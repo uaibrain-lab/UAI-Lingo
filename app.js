@@ -22,7 +22,7 @@ import {PLAN_WEEKS,PLAN_MINUTES,PLAN_DAYS,planLevels,readPlan,savePlan,buildStud
 import {dueReviewItems} from './review-queue.js';
 import {assessmentReviewPlan} from './assessment-feedback.js';
 import {matchesLesson,searchableUnits} from './lesson-search.js';
-import {mediaForLang,courseLang} from './open-media-catalog.js';
+import {mediaForLang,courseLang,mediaPlayback} from './open-media-catalog.js';
 import {sampleCourses,allLessons,isCorrectForLocale,normalise,validateCourse,ensureBuiltInLevel,ensureAllBuiltInLevels,isBuiltInLevelLoaded} from './data.js';
 import {markCoursesDirty,getCourseRevision,prepareSave,blank,load,save,sanitizeState,recordReview,streak,completedMap,sessionXP,todayXP,isoDay,mergeProgress} from './store.js';
 import {speak,speakConversation,canRecognize,startRecognition,stopRecognition,startRecording,stopRecording,cleanupSpeech} from './speech.js';
@@ -43,6 +43,7 @@ let studioStep='home',studioCourseId=null,studioLessonId=null,editorDraft=null;
 let theoryLessonId=null,exam=null,placementPicker=false,placementSelf='A2';
 let visibleLevel=null,learnQuery='';
 let videoLevel='todos',activeVideoId=null,videoActivated=false;
+let activeSourceMediaId=null;
 let songLevel='todos',activeSongId=null,songActivated=false,mediaResult=null;
 let writingLevel='todos',writingTaskId=null,activeReadingId=null,readingAnswers=[],contrastAnswers=[];
 let frDialogueId=null,frTurn=0,frLevel='todos',frWritingId=null,frWritingLevel='todos';
@@ -186,7 +187,7 @@ async function resumeAccountSession(){
  }catch(e){accountSyncError=e.message||'Não foi possível retomar a conta.';refreshCloudStatus();}
  finally{resumingAccount=false;}
 }
-function go(to){if(page==='tutor'&&to!=='tutor'){localTutor.close();tutorLessonId=null;}captureCultureProduction();if(activeArchiveId){captureArchiveNotes(activeArchive());persist();}activeArchiveId=null;archiveAnswers=[];archiveReviewIndices=null;frListeningId=null;frSoundId=null;frSoundChoice=null;grammarId=null;grammarSelections={};grammarReturnLessonId=null;cultureId=null;cultureSelections={};cultureReturnLessonId=null;activeReadingId=null;activeMilestoneLevel=null;activeFrenchBilanLevel=null;frenchBilanAnswers=Array(7).fill(null);cleanup();theoryLessonId=null;exam=null;placementPicker=false;activeVideoId=null;videoActivated=false;activeSongId=null;songActivated=false;mediaResult=null;speakingId=null;frDialogueId=null;frTurn=0;frWritingId=null;speakingChallengeId=null;speakingNotice='';writingTaskId=null;page=routes.includes(to)?to:'inicio';if(page==='estudio'&&!state.settings.authorMode)page='inicio';window.location.hash='/'+page;render();window.scrollTo({top:0,behavior:'instant'});}
+function go(to){activeSourceMediaId=null;if(page==='tutor'&&to!=='tutor'){localTutor.close();tutorLessonId=null;}captureCultureProduction();if(activeArchiveId){captureArchiveNotes(activeArchive());persist();}activeArchiveId=null;archiveAnswers=[];archiveReviewIndices=null;frListeningId=null;frSoundId=null;frSoundChoice=null;grammarId=null;grammarSelections={};grammarReturnLessonId=null;cultureId=null;cultureSelections={};cultureReturnLessonId=null;activeReadingId=null;activeMilestoneLevel=null;activeFrenchBilanLevel=null;frenchBilanAnswers=Array(7).fill(null);cleanup();theoryLessonId=null;exam=null;placementPicker=false;activeVideoId=null;videoActivated=false;activeSongId=null;songActivated=false;mediaResult=null;speakingId=null;frDialogueId=null;frTurn=0;frWritingId=null;speakingChallengeId=null;speakingNotice='';writingTaskId=null;page=routes.includes(to)?to:'inicio';if(page==='estudio'&&!state.settings.authorMode)page='inicio';window.location.hash='/'+page;render();window.scrollTo({top:0,behavior:'instant'});}
 function cleanup(){cleanupSpeech();speakingRecording=false;if(recordingUrl){URL.revokeObjectURL(recordingUrl);recordingUrl=null;}}
 function padIcon(icon,extra=''){return `<span class="emoji ${extra}">${icon}</span>`;}
 const btn=(action,content,cls='btn primary',extra='')=>`<button class="${cls}" data-action="${action}" ${extra}>${content}</button>`;
@@ -462,12 +463,23 @@ function renderWriting(){
  </section>`;
 }
 
+function renderSourcePlayer(e){
+ const p=mediaPlayback(e);if(!p)return '';
+ if(activeSourceMediaId!==e.id)return btn('source-media-open','▶ Carregar player','btn secondary',`data-id="${attributes(e.id)}"`);
+ const label=attributes(e.title);
+ const player=p.provider==='youtube'
+  ? `<iframe src="${attributes(embedUrl(p))}" title="${label}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+  : p.format==='audio'
+   ? `<audio controls preload="none" src="${attributes(p.src)}" aria-label="${label}"></audio>`
+   : `<video controls playsinline preload="metadata" src="${attributes(p.src)}" aria-label="${label}"></video>`;
+ return `<div class="source-media-player">${player}<p class="muted small">Se não carregar, abra o link da fonte abaixo.</p>${btn('source-media-close','Fechar player','btn secondary')}</div>`;
+}
 function renderSources(){
  const lang=courseLang(course().locale),list=mediaForLang(lang);
  const kindLabel={news:'Notícias',audiobook:'Audiolivro',library:'Biblioteca',video:'Vídeo',audio:'Áudio',course:'Curso',music:'Música',podcast:'Podcast'};
- const head=`<div class="page-heading"><div><span class="eyebrow">◎ FONTES ABERTAS</span><h1>Escuta e leitura reais em ${esc(course().language||'')}</h1><p>Músicas, vídeos, podcasts e leituras na fonte original. O acesso ao conteúdo público é gratuito quando disponível; extras, anúncios ou restrições regionais dependem do provedor. Nada é copiado para o app.</p></div>${freeChip()}</div>`;
+ const head=`<div class="page-heading"><div><span class="eyebrow">◎ FONTES ABERTAS</span><h1>Escuta e leitura reais em ${esc(course().language||'')}</h1><p>Músicas, vídeos, podcasts e leituras na fonte original. Os players são carregados apenas ao solicitar, diretamente do provedor. O acesso ao conteúdo público é gratuito quando disponível; extras, anúncios ou restrições regionais dependem do provedor. Nada é copiado para o app.</p></div>${freeChip()}</div>`;
  if(!list.length)return head+`<div class="video-intro"><strong>Ainda sem fontes verificadas para este idioma.</strong><p>Só entram aqui fontes cuja página foi aberta e cuja condição de uso foi registrada. Contribuições são bem-vindas (arquivo open-media-catalog.js).</p></div>`;
- return head+`<div class="video-intro"><strong>Como estudar</strong><p>1. Abra a fonte. 2. Faça a tarefa antes, durante e depois. 3. Escreva um resumo seu. Os níveis são sugestões, não certificação.</p></div><div class="videos-grid">${list.map(e=>`<article class="video-card"><div class="video-top"><span class="chip">${esc(kindLabel[e.kind]||e.kind)} · ${esc(e.levels.join('–'))}</span></div><h3>${esc(e.title)}</h3><p class="muted small">${esc(e.note||'')}</p><details><summary>Tarefas sugeridas</summary><ol class="video-prompts">${e.prompts.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></details><p class="muted small">Condição de uso: ${esc(e.license)} · conferido em ${esc(e.verifiedAt)}</p><p class="video-external"><a href="${attributes(e.url)}" target="_blank" rel="noopener noreferrer">Abrir ${esc(e.source)} ↗</a></p></article>`).join('')}</div>`;
+ return head+`<div class="video-intro"><strong>Como estudar</strong><p>1. Abra a fonte. 2. Faça a tarefa antes, durante e depois. 3. Escreva um resumo seu. Os níveis são sugestões, não certificação.</p></div><div class="videos-grid">${list.map(e=>`<article class="video-card"><div class="video-top"><span class="chip">${esc(kindLabel[e.kind]||e.kind)} · ${esc(e.levels.join('–'))}</span></div><h3>${esc(e.title)}</h3><p class="muted small">${esc(e.note||'')}</p><details><summary>Tarefas sugeridas</summary><ol class="video-prompts">${e.prompts.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></details><p class="muted small">Condição de uso: ${esc(e.license)} · conferido em ${esc(e.verifiedAt)}</p>${renderSourcePlayer(e)}<p class="video-external"><a href="${attributes(e.url)}" target="_blank" rel="noopener noreferrer">Abrir ${esc(e.source)} ↗</a></p></article>`).join('')}</div>`;
 }
 function renderMusic(){if(course().id!==sampleCourses[0].id)return `<div class="page-heading"><div><span class="eyebrow">RECURSO DO CURSO DE INGLÊS</span><h1>Atividades complementares de inglês</h1><p>Esta biblioteca foi elaborada para o inglês. Use a aba Aprender para teoria, exercícios com áudio e escrita no idioma selecionado.</p></div></div>${btn('nav','Ver idiomas →','btn primary','data-route="cursos"')}`;
  const watched=state.videoWatched||{};
@@ -1278,6 +1290,8 @@ async function performAction(action,el){
  if(action==='speaking-prev'){const c=findConversation(speakingId);if(!c)return;cleanup();speakingStep=Math.max(0,speakingStep-1);speakingReveal=Boolean(speakingAnswers(c)[speakingStep]);speakingNotice='';render();window.scrollTo(0,0);return;}
  if(action==='speaking-restart'){const c=findConversation(speakingId);if(!c)return;confirmBox('Refazer esta conversa?','As respostas anteriores desta conversa serão substituídas. Suas outras atividades serão mantidas.',()=>{delete state.writing[speakingKey(c)];delete state.writing[speakingPathKey(c)];delete state.writing[speakingReviewKey(c)];for(let i=0;i<c.turns.length;i++)delete state.writing[oralRetryKey(course().id,c.id,i)];cleanup();persist();speakingStep=0;speakingReveal=false;render();});return;}
 
+ if(action==='source-media-open'){if(page!=='fontes')return;const e=mediaForLang(courseLang(course().locale)).find(x=>x.id===id);if(!mediaPlayback(e))return;activeSourceMediaId=e.id;render();return;}
+ if(action==='source-media-close'){if(page!=='fontes')return;activeSourceMediaId=null;render();return;}
  if(action==='song-filter'){songLevel=el.dataset.level==='todos'||levels.includes(el.dataset.level)?el.dataset.level:'todos';render();return;}
  if(action==='song-open'){activeSongId=curatedSongs.find(v=>v.id===id)?.id||null;songActivated=false;mediaResult=null;page='musicas';window.location.hash='/musicas';render();window.scrollTo(0,0);return;}
  if(action==='song-back'){activeSongId=null;songActivated=false;mediaResult=null;render();return;}
@@ -1362,7 +1376,7 @@ async function performAction(action,el){
  if(action==='cancel-confirm'){closeConfirm();return;}
  if(action==='accept-confirm'){const callback=confirmAction;closeConfirm();callback?.();return;}
  if(action==='start-lesson'){const u=course().units.find(u=>u.lessons.some(l=>l.id===id));if(u)await ensureBuiltInLevel(course().id,u.level);startLesson(id);return;}
- if(action==='select-course'){activeReadingId=null;const chosen=allCourses().find(c=>c.id===id);if(chosen)await ensureBuiltInLevel(chosen.id,chosen.units[0]?.level||'A1');if(!chosen||!allLessons(chosen).length||!allLessons(chosen).some(l=>l.exercises.length)){notify('Primeiro adicione lições com exercícios.',true);return;}localTutor.close();tutorLessonId=null;state.settings.courseId=id;frDialogueId=null;frWritingId=null;visibleLevel=null;learnQuery='';persist();if(needsOnboarding()||(!hasFrenchAteliers()&&!hasEnglishExtras()&&['gramatica','cultura','conversar','escrever','acervo','videos','musicas'].includes(page))||(!hasFrenchAteliers()&&['gramatica','cultura'].includes(page)))go('inicio');else render();notify('Curso selecionado.');return;}
+ if(action==='select-course'){activeSourceMediaId=null;activeReadingId=null;const chosen=allCourses().find(c=>c.id===id);if(chosen)await ensureBuiltInLevel(chosen.id,chosen.units[0]?.level||'A1');if(!chosen||!allLessons(chosen).length||!allLessons(chosen).some(l=>l.exercises.length)){notify('Primeiro adicione lições com exercícios.',true);return;}localTutor.close();tutorLessonId=null;state.settings.courseId=id;frDialogueId=null;frWritingId=null;visibleLevel=null;learnQuery='';persist();if(needsOnboarding()||(!hasFrenchAteliers()&&!hasEnglishExtras()&&['gramatica','cultura','conversar','escrever','acervo','videos','musicas'].includes(page))||(!hasFrenchAteliers()&&['gramatica','cultura'].includes(page)))go('inicio');else render();notify('Curso selecionado.');return;}
  if(action==='start-review'){await ensureAllBuiltInLevels(course().id);startReview();return;}
  if(action==='choose'){if(run&&!run.feedback){run.answer=el.dataset.value;render();restoreChoiceFocus('choose',el.dataset.value);}return;}
  if(action==='add-token'){if(run&&!run.feedback){const i=Number(el.dataset.index);if(!run.order.includes(i))run.order.push(i);render();}return;}
@@ -1474,7 +1488,7 @@ document.addEventListener('keydown',dispatchStudyShortcut);
 document.addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el||el.disabled)return;Promise.resolve(performAction(el.dataset.action,el)).catch(err=>{console.error(err);notify(err.message||'Ocorreu um erro.',true);});});
 document.addEventListener('input',e=>{if(e.target?.id==='tutor-input')localTutor.draft(e.target.value);});
 document.addEventListener('change',e=>{if(e.target?.id==='backup-file'||e.target?.id==='course-file')handleFile(e.target);});
-window.addEventListener('hashchange',()=>{if(run||exam||theoryLessonId)return;const selected=location.hash.replace(/^#\/?/,'');if(routes.includes(selected)&&page!==selected){if(page==='tutor'){localTutor.close();tutorLessonId=null;}page=selected;render();}});
+window.addEventListener('hashchange',()=>{if(run||exam||theoryLessonId)return;const selected=location.hash.replace(/^#\/?/,'');if(routes.includes(selected)&&page!==selected){activeSourceMediaId=null;if(page==='tutor'){localTutor.close();tutorLessonId=null;}page=selected;render();}});
 window.addEventListener('beforeunload',()=>{cleanupSpeech();localTutor.close();});
 window.addEventListener('online',()=>{void resumeAccountSession();autoSync.schedule('resume');refreshCloudStatus();});
 window.addEventListener('offline',()=>{autoSync.pause();refreshCloudStatus();});

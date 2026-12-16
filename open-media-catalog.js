@@ -33,7 +33,8 @@ const newMedia20261216=[
     "title": "인사 · Greetings (episódio 1, parte 1)",
     "source": "King Sejong Institute Foundation",
     "url": "https://www.youtube.com/watch?v=-N14HsuAx7w",
-    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Apenas link ao YouTube.",
+    "playback": {"provider": "youtube", "videoId": "-N14HsuAx7w"},
+    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Incorporação indicada pelo oEmbed.",
     "licenseClass": "link-only",
     "verifiedAt": "2026-12-16",
     "note": "Diálogo orientado a cumprimentos; observe a situação e o grau de formalidade.",
@@ -54,7 +55,8 @@ const newMedia20261216=[
     "title": "식당에서 주문하기 · Ordering at Restaurants",
     "source": "King Sejong Institute Foundation",
     "url": "https://www.youtube.com/watch?v=MHFnJcjy1C0",
-    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Apenas link ao YouTube.",
+    "playback": {"provider": "youtube", "videoId": "MHFnJcjy1C0"},
+    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Incorporação indicada pelo oEmbed.",
     "licenseClass": "link-only",
     "verifiedAt": "2026-12-16",
     "note": "Cena didática de pedido num restaurante coreano.",
@@ -75,7 +77,8 @@ const newMedia20261216=[
     "title": "IU — 밤편지 (Through the Night)",
     "source": "1theK (원더케이)",
     "url": "https://www.youtube.com/watch?v=BzYnNdJhZQw",
-    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Apenas link ao YouTube.",
+    "playback": {"provider": "youtube", "videoId": "BzYnNdJhZQw"},
+    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Incorporação indicada pelo oEmbed.",
     "licenseClass": "link-only",
     "verifiedAt": "2026-12-16",
     "note": "Videoclipe oficial de balada coreana; use as legendas opcionais na fonte após a primeira escuta.",
@@ -96,7 +99,8 @@ const newMedia20261216=[
     "title": "AKMU — 어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
     "source": "AKMU",
     "url": "https://www.youtube.com/watch?v=m3DZsBw5bnE",
-    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Apenas link ao YouTube.",
+    "playback": {"provider": "youtube", "videoId": "m3DZsBw5bnE"},
+    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Incorporação indicada pelo oEmbed.",
     "licenseClass": "link-only",
     "verifiedAt": "2026-12-16",
     "note": "Balada em coreano no canal oficial do artista; contraste entre amor e separação.",
@@ -353,7 +357,8 @@ const newMedia20261216=[
     "title": "Veronica Maggio — Jag kommer",
     "source": "Veronica Maggio",
     "url": "https://www.youtube.com/watch?v=VjZwz3yxS9I",
-    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Apenas link ao YouTube.",
+    "playback": {"provider": "youtube", "videoId": "VjZwz3yxS9I"},
+    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Incorporação indicada pelo oEmbed.",
     "licenseClass": "link-only",
     "verifiedAt": "2026-12-16",
     "note": "Videoclipe oficial de pop sueco; acompanhe vocabulário cotidiano e ritmo.",
@@ -395,7 +400,8 @@ const newMedia20261216=[
     "title": "米津玄師 Kenshi Yonezu — Lemon",
     "source": "Kenshi Yonezu",
     "url": "https://www.youtube.com/watch?v=SX_ViT4Ra7k",
-    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Apenas link ao YouTube.",
+    "playback": {"provider": "youtube", "videoId": "SX_ViT4Ra7k"},
+    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Incorporação indicada pelo oEmbed.",
     "licenseClass": "link-only",
     "verifiedAt": "2026-12-16",
     "note": "Videoclipe oficial em japonês; exploração de vocabulário emocional e imagens poéticas.",
@@ -416,7 +422,8 @@ const newMedia20261216=[
     "title": "周杰倫 Jay Chou — 稻香 (Rice Field)",
     "source": "Jay Chou / JVR Music",
     "url": "https://www.youtube.com/watch?v=sHD_z90ZKV0",
-    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Apenas link ao YouTube.",
+    "playback": {"provider": "youtube", "videoId": "sHD_z90ZKV0"},
+    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Incorporação indicada pelo oEmbed.",
     "licenseClass": "link-only",
     "verifiedAt": "2026-12-16",
     "note": "Videoclipe oficial em mandarim de Taiwan; o título emprega caracteres tradicionais. O canto modifica a realização dos tons.",
@@ -459,7 +466,8 @@ const newMedia20261216=[
     "title": "Annalisa — Mon Amour",
     "source": "Annalisa",
     "url": "https://www.youtube.com/watch?v=RzyD08-w-tk",
-    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Apenas link ao YouTube.",
+    "playback": {"provider": "youtube", "videoId": "RzyD08-w-tk"},
+    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Incorporação indicada pelo oEmbed.",
     "licenseClass": "link-only",
     "verifiedAt": "2026-12-16",
     "note": "Videoclipe oficial de pop em italiano; título francês, canto predominantemente em italiano.",
@@ -502,7 +510,8 @@ const newMedia20261216=[
     "title": "Natalia Lafourcade — Hasta la Raíz",
     "source": "Natalia Lafourcade",
     "url": "https://www.youtube.com/watch?v=IKmPci5VXz0",
-    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Apenas link ao YouTube.",
+    "playback": {"provider": "youtube", "videoId": "IKmPci5VXz0"},
+    "license": "Canal oficial ou autorizado; sem licença de reuso identificada. Incorporação indicada pelo oEmbed.",
     "licenseClass": "link-only",
     "verifiedAt": "2026-12-16",
     "note": "Videoclipe oficial de pop mexicano em espanhol; linguagem figurada e interpretação musical.",
@@ -953,6 +962,7 @@ const newMedia20261216Round2=[
     "title": "Smiley — Acasă",
     "source": "Smiley · canal oficial de artista",
     "url": "https://www.youtube.com/watch?v=3uoXY8HKBlM",
+    "playback": {"provider": "youtube", "videoId": "3uoXY8HKBlM"},
     "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
     "licenseClass": "link-only",
     "verifiedAt": "2026-12-16",
@@ -1104,6 +1114,947 @@ const newMedia20261216Round2=[
   }
 ];
 
+// Rodada 3: oEmbed oficial confirmou ID, título, canal e iframe; Commons forneceu os arquivos e licenças.
+// Reproduzidos somente na fonte, nunca armazenados pelo app. Níveis são sugestões editoriais.
+const newMedia20261216Round3=[
+  {
+    "id": "cs-chinaski-tabacek",
+    "lang": "cs",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Chinaski - Tabacek",
+    "source": "ChinaskiVEVO",
+    "url": "https://www.youtube.com/watch?v=_nKNpSgEyMM",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop-rock tcheco; escute a pronúncia em ritmo musical.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "_nKNpSgEyMM"
+    }
+  },
+  {
+    "id": "cs-krystof-cesta",
+    "lang": "cs",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Kryštof - Cesta ft. Tomáš Klus",
+    "source": "KrystofVEVO",
+    "url": "https://www.youtube.com/watch?v=_spfCq_FAFE",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Dueto pop-rock; compare as vozes e identifique expressões recorrentes.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "_spfCq_FAFE"
+    }
+  },
+  {
+    "id": "da-rasmus-natteravn",
+    "lang": "da",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Rasmus Seebach - Natteravn",
+    "source": "RasmusSeebachVEVO",
+    "url": "https://www.youtube.com/watch?v=EoJVi5J4qJc",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop dinamarquês; compare a pronúncia cantada com a falada.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "EoJVi5J4qJc"
+    }
+  },
+  {
+    "id": "fi-haloo-maailman",
+    "lang": "fi",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Haloo Helsinki! - Maailman Toisella Puolen",
+    "source": "HalooHelsinkiVEVO",
+    "url": "https://www.youtube.com/watch?v=sS6Ta6SrTHs",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop-rock finlandês; observe palavras que se repetem.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "sS6Ta6SrTHs"
+    }
+  },
+  {
+    "id": "hr-parni-valjak-mirise",
+    "lang": "hr",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Parni valjak - Sve jos miriše na nju",
+    "source": "Croatia Records",
+    "url": "https://www.youtube.com/watch?v=coEMbzlkzV4",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada rock croata; observe como a interpretação transmite emoção.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "coEMbzlkzV4"
+    }
+  },
+  {
+    "id": "nl-suzan-freek-avon",
+    "lang": "nl",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Suzan & Freek - Als Het Avond Is (Officiële Video)",
+    "source": "SuzanenFreekVEVO",
+    "url": "https://www.youtube.com/watch?v=nBmhCIW7KCA",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Dueto pop neerlandês; compare as duas vozes.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "nBmhCIW7KCA"
+    }
+  },
+  {
+    "id": "pl-dawid-malomiast",
+    "lang": "pl",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Dawid Podsiadlo - Małomiasteczkowy",
+    "source": "DawidPodsiadloVEVO",
+    "url": "https://www.youtube.com/watch?v=X2XWBcd5jn0",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop polonês; identifique a atmosfera e vocabulário familiar.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "X2XWBcd5jn0"
+    }
+  },
+  {
+    "id": "pt-marisa-ainda-bem",
+    "lang": "pt",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "\"Ainda Bem\"  Marisa Monte - Clipe Oficial",
+    "source": "MARISAMONTE",
+    "url": "https://www.youtube.com/watch?v=t7M89YJAPhM",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "MPB brasileira; escute o ritmo e a articulação dos sons.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "t7M89YJAPhM"
+    }
+  },
+  {
+    "id": "pt-deolinda-parva",
+    "lang": "pt",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "\"Parva que Sou\" - Deolinda no Coliseu dos Recreios 2011",
+    "source": "Deolinda Lisboa",
+    "url": "https://www.youtube.com/watch?v=kGS7vAliIjI",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção ao vivo de Portugal; reflita sobre o tema geracional e o público.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "kGS7vAliIjI"
+    }
+  },
+  {
+    "id": "ru-mumiy-vladivostok",
+    "lang": "ru",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Мумий Тролль - Владивосток 2000",
+    "source": "Мумий Тролль (Mumiy Troll)",
+    "url": "https://www.youtube.com/watch?v=nj5nuYYrZvg",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Rock russo; observe a dicção e as referências a lugares.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "nj5nuYYrZvg"
+    }
+  },
+  {
+    "id": "de-lea-leiser",
+    "lang": "de",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "LEA - Leiser (Pseudo Video)",
+    "source": "LeaVEVO",
+    "url": "https://www.youtube.com/watch?v=rnzIN9H_G10",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop alemão; identifique os sons e as palavras reconhecíveis.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "rnzIN9H_G10"
+    }
+  },
+  {
+    "id": "de-easy-german-berlin",
+    "lang": "de",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "When Does Berlin Feel Like Home ? | Easy German 652",
+    "source": "Easy German",
+    "url": "https://www.youtube.com/watch?v=b0C_BOXmKt4",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas de rua: o que faz Berlim parecer um lar?",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "b0C_BOXmKt4"
+    }
+  },
+  {
+    "id": "hr-easy-basic-phrases",
+    "lang": "hr",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Easy Croatian 1 - Basic Phrases",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=0wqS5RelbtA",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Frases comuns em croata; pratique apresentações e cumprimentos.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "0wqS5RelbtA"
+    }
+  },
+  {
+    "id": "hr-easy-happiness",
+    "lang": "hr",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Easy Croatian 19 - What makes you happy?",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=tFjol6P_SYQ",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas: o que faz as pessoas felizes?",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "tFjol6P_SYQ"
+    }
+  },
+  {
+    "id": "ru-easy-introduction",
+    "lang": "ru",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Introduce Yourself in Russian | Super Easy Russian 28",
+    "source": "Easy Russian",
+    "url": "https://www.youtube.com/watch?v=3rcBCMlVxSc",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Apresentação pessoal em russo; pratique respostas curtas.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "3rcBCMlVxSc"
+    }
+  },
+  {
+    "id": "ro-easy-favourite-place",
+    "lang": "ro",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Your favourite place in Romania | Easy Romanian 1",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=yhFsqUx2T-g",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre lugares preferidos da Romênia.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "yhFsqUx2T-g"
+    }
+  },
+  {
+    "id": "pl-easy-living-poland",
+    "lang": "pl",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Can You Live In Poland without Polish? | Easy Polish 233",
+    "source": "Easy Polish",
+    "url": "https://www.youtube.com/watch?v=elqpH1oVvzo",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre viver na Polônia sem dominar o idioma.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "elqpH1oVvzo"
+    }
+  },
+  {
+    "id": "pt-easy-questions",
+    "lang": "pt",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "50+ Everyday Portuguese Questions (and How Brazilians Answer Them)",
+    "source": "Easy Portuguese",
+    "url": "https://www.youtube.com/watch?v=kdexvG5Pne0",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Perguntas do cotidiano e respostas de brasileiros.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "kdexvG5Pne0"
+    }
+  },
+  {
+    "id": "ja-shun-interviews",
+    "lang": "ja",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "【N5-N3】Easy Japanese street interview / Easy Japanese immersion",
+    "source": "Japanese with Shun",
+    "url": "https://www.youtube.com/watch?v=JTausXr-hMg",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevista em japonês para prática de imersão e escuta.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "JTausXr-hMg"
+    }
+  },
+  {
+    "id": "fi-first-day",
+    "lang": "fi",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "First Day in Finland – Easy Finnish Conversation & Listening Practice for Beginners (A2 - subtitles)",
+    "source": "Daily Finnish",
+    "url": "https://www.youtube.com/watch?v=3DvxBATpolI",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Diálogo didático sobre o primeiro dia na Finlândia.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "3DvxBATpolI"
+    }
+  },
+  {
+    "id": "da-easy-typical",
+    "lang": "da",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "What's typical Danish? | Easy Danish 1",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=3gSX30XOHmQ",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre características da cultura dinamarquesa.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "3gSX30XOHmQ"
+    }
+  },
+  {
+    "id": "cs-prague-walk",
+    "lang": "cs",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Walking through Prague Center (in Slow Czech) | Super Easy Czech 59",
+    "source": "Easy Czech",
+    "url": "https://www.youtube.com/watch?v=9-4SJ_1Ypv0",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Passeio pelo centro de Praga em tcheco mais lento.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "9-4SJ_1Ypv0"
+    }
+  },
+  {
+    "id": "nl-easy-visitor",
+    "lang": "nl",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Useful Questions To Know When Visiting the Netherlands | Super Easy Dutch 15",
+    "source": "Easy Dutch",
+    "url": "https://www.youtube.com/watch?v=bnz00l3r2Hw",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Perguntas úteis para visitar os Países Baixos.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "bnz00l3r2Hw"
+    }
+  },
+  {
+    "id": "it-easy-slow-conversation",
+    "lang": "it",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "10 Minute Conversation in Slow Italian | Super Easy Italian 52",
+    "source": "Easy Italian",
+    "url": "https://www.youtube.com/watch?v=-TMHzkcCjSw",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa lenta em italiano, para escuta intensiva.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "-TMHzkcCjSw"
+    }
+  },
+  {
+    "id": "zh-mandarin-hq-jobs",
+    "lang": "zh",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Chinese Street Interviews: \"What's your job?\" I Easy Mandarin I Learn Mandarin from the streets",
+    "source": "Chinese with Mandarin HQ",
+    "url": "https://www.youtube.com/watch?v=FBI_AcFxn2g",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas em mandarim sobre profissões.",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "FBI_AcFxn2g"
+    }
+  },
+  {
+    "id": "ru-kino-zvezda",
+    "lang": "ru",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Звезда по имени Солнце",
+    "source": "Kino - Topic",
+    "url": "https://www.youtube.com/watch?v=Z4jQ4hZfk00",
+    "license": "Link ao player publicado pelo canal; incorporação indicada pelo oEmbed. Sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Rock de Kino, gravação publicada no canal do artista distribuído pelo YouTube.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Z4jQ4hZfk00"
+    }
+  },
+  {
+    "id": "da-commons-danmark",
+    "lang": "da",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "I Danmark er jeg født",
+    "source": "Erik Damskier / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:I_Danmark_er_jeg_f%C3%B8dt_1.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseClass": "open-license",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção dinamarquesa interpretada por Erik Damskier (1 min).",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/I_Danmark_er_jeg_f%C3%B8dt_1.ogg",
+      "format": "audio"
+    }
+  },
+  {
+    "id": "da-commons-rose",
+    "lang": "da",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "En rose så jeg skyde",
+    "source": "Erik Damskier / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:En_rose_s%C3%A5_jeg_skyde.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseClass": "open-license",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção tradicional interpretada por Erik Damskier (41 s).",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/En_rose_s%C3%A5_jeg_skyde.ogg",
+      "format": "audio"
+    }
+  },
+  {
+    "id": "fi-commons-jaakar",
+    "lang": "fi",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Sikermä laulunäytelmästä Jääkärin morsian",
+    "source": "Ture Ara, coro e orquestra / Raita, Biblioteca Nacional da Finlândia",
+    "url": "https://commons.wikimedia.org/wiki/File:HMVX3127_01.mp3.ogg",
+    "license": "Domínio público indicado pelo acervo Raita; observe a legislação local.",
+    "licenseClass": "public-domain",
+    "verifiedAt": "2026-12-16",
+    "note": "Gravação finlandesa de 1929; repertório de teatro musical, de Sam Sihvo.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/HMVX3127_01.mp3.ogg",
+      "format": "audio"
+    }
+  },
+  {
+    "id": "fi-commons-suomen",
+    "lang": "fi",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Suomen laulu",
+    "source": "Suomen Laulu, regência de Heikki Klemetti / Raita",
+    "url": "https://commons.wikimedia.org/wiki/File:RAI-OdeonA228021_02.ogg",
+    "license": "Domínio público indicado pelo acervo Raita; observe a legislação local.",
+    "licenseClass": "public-domain",
+    "verifiedAt": "2026-12-16",
+    "note": "Gravação coral finlandesa de 1929.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/RAI-OdeonA228021_02.ogg",
+      "format": "audio"
+    }
+  },
+  {
+    "id": "nl-commons-wilhelmus",
+    "lang": "nl",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Wilhelmus — ensaio coral",
+    "source": "Wikimedia Commons / Wilhelmus~commonswiki",
+    "url": "https://commons.wikimedia.org/wiki/File:Wilhelmus_koor.oga",
+    "license": "Domínio público declarado na página do arquivo; observe a legislação local.",
+    "licenseClass": "public-domain",
+    "verifiedAt": "2026-12-16",
+    "note": "Ensaio coral do hino neerlandês; vocabulário histórico (2 min).",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Wilhelmus_koor.oga",
+      "format": "audio"
+    }
+  },
+  {
+    "id": "ru-commons-nochevala",
+    "lang": "ru",
+    "kind": "music",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "title": "Ночевала тучка золотая",
+    "source": "M. G. Tsybushchenko, N. A. Rostovsky, V. R. Petrov / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Nochevala_tuchka_zolotaya.ogg",
+    "license": "Domínio público indicado na página do arquivo; observe a legislação local.",
+    "licenseClass": "public-domain",
+    "verifiedAt": "2026-12-16",
+    "note": "Romance vocal histórico (antes de 1912), poema de Lermontov e música de Dargomyzhsky.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando apenas o título.",
+      "Durante a escuta, reconheça palavras familiares e identifique a emoção expressa.",
+      "Descreva o tema e a interpretação em duas frases suas, sem copiar a letra."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nochevala_tuchka_zolotaya.ogg",
+      "format": "audio"
+    }
+  },
+  {
+    "id": "pl-commons-dok",
+    "lang": "pl",
+    "kind": "audio",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Dok pływający — Wikipédia falada",
+    "source": "Equadus / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Spoken_Wikipedia_-_Polish_-_Dok_p%C5%82ywaj%C4%85cy.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseClass": "open-license",
+    "verifiedAt": "2026-12-16",
+    "note": "Leitura em polonês sobre doca flutuante; pratique vocabulário técnico (1 min 24 s).",
+    "prompts": [
+      "Antes de ouvir, leia o título e imagine três palavras relacionadas ao assunto.",
+      "Ouça uma vez para reconhecer o tema e depois anote palavras que entendeu.",
+      "Explique o que ouviu em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Spoken_Wikipedia_-_Polish_-_Dok_p%C5%82ywaj%C4%85cy.ogg",
+      "format": "audio"
+    }
+  },
+  {
+    "id": "de-commons-gereon",
+    "lang": "de",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Wikitongues — Gereon falando alemão",
+    "source": "Bogreudell / Wikitongues",
+    "url": "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Gereon_speaking_German.webm",
+    "license": "CC BY-SA 4.0",
+    "licenseClass": "open-license",
+    "verifiedAt": "2026-12-16",
+    "note": "Documentação linguística, fala espontânea em alemão (2 min 10 s).",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/WIKITONGUES-_Gereon_speaking_German.webm",
+      "format": "video"
+    }
+  },
+  {
+    "id": "nl-commons-john",
+    "lang": "nl",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Wikitongues — John falando neerlandês",
+    "source": "Wikitongues Inc.",
+    "url": "https://commons.wikimedia.org/wiki/File:John_speaking_Dutch.webm",
+    "license": "CC BY-SA 4.0",
+    "licenseClass": "open-license",
+    "verifiedAt": "2026-12-16",
+    "note": "Amostra breve de fala em neerlandês (23 s).",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/John_speaking_Dutch.webm",
+      "format": "video"
+    }
+  },
+  {
+    "id": "pl-commons-marta",
+    "lang": "pl",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Wikitongues — Marta falando polonês",
+    "source": "Wikitongues / Marta Sawicka",
+    "url": "https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Marta_speaking_Polish.webm",
+    "license": "CC BY-SA 4.0",
+    "licenseClass": "open-license",
+    "verifiedAt": "2026-12-16",
+    "note": "Amostra de fala em polonês (2 min 7 s).",
+    "prompts": [
+      "Antes de assistir, prepare três perguntas relacionadas ao assunto.",
+      "Na primeira escuta, identifique os participantes e o tema central.",
+      "Reconte uma ideia no idioma-alvo e formule uma pergunta complementar."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/WIKITONGUES-_Marta_speaking_Polish.webm",
+      "format": "video"
+    }
+  },
+  {
+    "id": "zh-commons-wu",
+    "lang": "zh",
+    "kind": "audio",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "吳宗憲 — Wikipédia falada",
+    "source": "Edctw / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Zh-%E5%90%B3%E5%AE%97%E6%86%B2.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseClass": "open-license",
+    "verifiedAt": "2026-12-16",
+    "note": "Leitura em mandarim sobre apresentador taiwanês, registro de 2006.",
+    "prompts": [
+      "Antes de ouvir, leia o título e imagine três palavras relacionadas ao assunto.",
+      "Ouça uma vez para reconhecer o tema e depois anote palavras que entendeu.",
+      "Explique o que ouviu em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "wikimedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Zh-%E5%90%B3%E5%AE%97%E6%86%B2.ogg",
+      "format": "audio"
+    }
+  }
+];
+
 export const mediaCatalog=[
  {id:'yle-selkouutiset',lang:'fi',kind:'news',levels:['A2','B1'],title:'Yle Selkouutiset · notícias em finlandês simples',source:'Yle',
   url:'https://yle.fi/selkouutiset',license:'Sem declaração de reuso na página; apenas link.',licenseClass:'link-only',verifiedAt:'2026-12-16',
@@ -1159,8 +2110,31 @@ export const mediaCatalog=[
  librivox('fr','LibriVox · audiolivros em francês'),
  librivox('en','LibriVox · audiolivros em inglês'),
  ...newMedia20261216,
- ...newMedia20261216Round2
+ ...newMedia20261216Round2,
+ ...newMedia20261216Round3
 ];
+
+// Playback is opt-in and bound to an explicitly verified catalog item.
+export function mediaPlayback(e){
+ const p=e?.playback;
+ if(!p||!['music','video','audio'].includes(e.kind))return null;
+ try{
+  const page=new URL(e.url);
+  if(page.protocol!=='https:'||page.username||page.password)return null;
+  if(p.provider==='youtube'){
+   if(page.origin!=='https://www.youtube.com'||page.pathname!=='/watch'||!/^[A-Za-z0-9_-]{11}$/.test(p.videoId||'')||page.searchParams.get('v')!==p.videoId)return null;
+   return {provider:'youtube',format:'video',videoId:p.videoId};
+  }
+  if(p.provider==='wikimedia'&&['open-license','public-domain'].includes(e.licenseClass)){
+   const u=new URL(p.url),format=e.kind==='video'?'video':'audio';
+   if(u.origin!=='https://upload.wikimedia.org'||u.username||u.password||u.search||u.hash||page.origin!=='https://commons.wikimedia.org'||!page.pathname.startsWith('/wiki/File:')||p.format!==format)return null;
+   const match=u.pathname.match(/^\/wikipedia\/commons\/[a-f0-9]\/[a-f0-9]{2}\/([^/]+)$/);
+   if(!match||decodeURIComponent(match[1])!==decodeURIComponent(page.pathname.slice('/wiki/File:'.length))||!(format==='video'?/\.webm$/i:/\.og[ga]$/i).test(match[1]))return null;
+   return {provider:'wikimedia',format,src:u.href};
+  }
+ }catch{}
+ return null;
+}
 
 export function validateMediaEntry(e,{allowedLangs=MEDIA_LANGS}={}){
  const errs=[];const need=(c,m)=>{if(!c)errs.push(`${e&&e.id||'?'}: ${m}`);};
@@ -1179,6 +2153,7 @@ export function validateMediaEntry(e,{allowedLangs=MEDIA_LANGS}={}){
  need(Array.isArray(e.prompts)&&e.prompts.length>=2&&e.prompts.every(p=>typeof p==='string'&&p.length>=10&&p.length<=300),'prompts autorais (2+, até 300 caracteres)');
  // nenhum texto de terceiros embutido: campos de conteúdo proibidos
  for(const k of ['text','transcript','lyrics','body'])need(!(k in e),`campo "${k}" proibido (catálogo guarda só link)`);
+ need(!('playback' in e)||!!mediaPlayback(e),'player inválido ou incompatível com a fonte');
  need(!e.note||e.note.length<=400,'nota longa demais (parece cópia de conteúdo)');
  return errs;
 }

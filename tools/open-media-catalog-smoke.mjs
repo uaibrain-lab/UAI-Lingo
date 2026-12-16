@@ -1,9 +1,9 @@
 import fs from 'node:fs';
-import {mediaCatalog,validateMediaCatalog,validateMediaEntry,mediaForLang,courseLang,MEDIA_LANGS,MEDIA_KINDS} from '../open-media-catalog.js';
+import {mediaCatalog,mediaPlayback,validateMediaCatalog,validateMediaEntry,mediaForLang,courseLang,MEDIA_LANGS,MEDIA_KINDS} from '../open-media-catalog.js';
 import {courseManifest} from '../course-manifest.js';
 const ok=(c,m)=>{if(!c){console.error('FAIL',m);process.exit(1);}};
 ok(validateMediaCatalog().length===0,'catálogo válido: '+validateMediaCatalog().join('; '));
-ok(mediaCatalog.length>=73,'catálogo multimídia expandido');
+ok(mediaCatalog.length>=110,'catálogo multimídia expandido');
 for(const lang of MEDIA_LANGS)ok(mediaForLang(lang).length>0,'cobertura '+lang);
 for(const lang of MEDIA_LANGS.filter(l=>!['en','fr'].includes(l)))ok(mediaForLang(lang).some(e=>['audio','video','music','podcast'].includes(e.kind)),'mídia autêntica em '+lang);
 // Cobertura funcional da rodada 2: música ou vídeo nos idiomas novos, além de áudio localizado.
@@ -33,6 +33,19 @@ ok(validateMediaCatalog([song,{...song,id:'duplicate-title',title:song.title.toU
 ok(validateMediaCatalog([song,{...song,id:'other-language',lang:song.lang==='es'?'it':'es'}]).length===0,'fontes compartilhadas entre idiomas permitidas');
 // sem declaração de reuso => link-only
 for(const e of mediaCatalog)if(/Sem declaração/.test(e.license))ok(e.licenseClass==='link-only','link-only quando sem reuso: '+e.id);
+// Player metadata is explicitly verified; URLs cannot be arbitrary iframe/media sources.
+const players=mediaCatalog.filter(mediaPlayback);
+ok(players.length>=47,'47 players verificados');
+const youtube=players.find(e=>e.playback.provider==='youtube'),native=players.find(e=>e.playback.provider==='wikimedia');
+const invalidPlayback=(e,patch)=>ok(validateMediaEntry({...e,...patch}).some(x=>x.includes('player inválido')),'rejeita metadata insegura');
+invalidPlayback(youtube,{playback:{provider:'youtube',videoId:'bad'}});
+invalidPlayback(youtube,{playback:{provider:'youtube',videoId:'X2XWBcd5jn0'}});
+invalidPlayback(youtube,{url:'https://evil.example/watch?v='+youtube.playback.videoId});
+invalidPlayback(native,{playback:{...native.playback,url:'https://evil.example/audio.ogg'}});
+invalidPlayback(native,{licenseClass:'link-only'});
+invalidPlayback(native,{playback:{...native.playback,format:'video'}});
+invalidPlayback(native,{playback:{...native.playback,url:native.playback.url.replace(/\.ogg$/,'.oga')}});
+ok(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8').includes("media-src 'self' blob: https://upload.wikimedia.org;"),'CSP autoriza apenas o host de mídia adicional');
 // integração
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 ok(app.includes("music:'Música',podcast:'Podcast'"),'categorias na página de fontes');

@@ -1,8 +1,8 @@
 // Exercita os handlers reais do app e a renderização das fontes em DOM mínimo.
-// Não abre sites de terceiros nem simula o player; os links continuam externos.
+// Não abre sites de terceiros; verifica ativação explícita, player correto e fallback.
 import assert from 'node:assert/strict';
 import {sampleCourses} from '../data.js';
-import {mediaForLang,courseLang} from '../open-media-catalog.js';
+import {mediaForLang,courseLang,mediaPlayback} from '../open-media-catalog.js';
 const handlers={},storage=new Map();
 const main={innerHTML:'',addEventListener(){}};
 const toast={textContent:'',className:'',classList:{add(){},remove(){}}};
@@ -16,7 +16,7 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
 const until=async(check,label)=>{for(let i=0;i<150;i++){if(check())return;await delay(10);}assert.fail(label+'\n'+main.innerHTML.slice(0,1000));};
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await delay(10);};
 await until(()=>main.innerHTML.includes('Um mundo de idiomas'),'catálogo inicial');
-let variants=0;
+let variants=0,players=0;
 const labels={music:'Música',podcast:'Podcast',video:'Vídeo',audio:'Áudio'};
 for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.id))){
  const list=mediaForLang(courseLang(course.locale));
@@ -28,15 +28,41 @@ for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.
  assert(main.innerHTML.includes('FONTES ABERTAS'));
  assert(main.innerHTML.includes('data-route="fontes"'));
  assert.equal((main.innerHTML.match(/class="video-card"/g)||[]).length,list.length,course.id);
- assert.doesNotMatch(main.innerHTML,/Ainda sem fontes verificadas|<iframe/);
+ assert.doesNotMatch(main.innerHTML,/Ainda sem fontes verificadas|<iframe|<audio|<video[ >]/);
  for(const entry of list){
   assert(main.innerHTML.includes(entry.url.replaceAll('&','&amp;')),entry.id+' URL');
   assert(main.innerHTML.includes('target="_blank" rel="noopener noreferrer"'),entry.id+' link externo');
   if(labels[entry.kind])assert(main.innerHTML.includes(labels[entry.kind]+' · '),entry.kind);
  }
+ const playable=list.filter(mediaPlayback);
+ assert.equal((main.innerHTML.match(/data-action="source-media-open"/g)||[]).length,playable.length,course.id);
+ await act('source-media-open',{id:'invalid'});
+ assert.doesNotMatch(main.innerHTML,/<iframe|<audio|<video[ >]/);
+ for(const entry of playable){
+  await act('source-media-open',{id:entry.id});
+  const player=mediaPlayback(entry);
+  assert.equal((main.innerHTML.match(/class="source-media-player"/g)||[]).length,1,entry.id);
+  if(player.provider==='youtube'){
+   assert(main.innerHTML.includes('https://www.youtube-nocookie.com/embed/'+player.videoId),entry.id);
+   assert.match(main.innerHTML,/<iframe /);
+  }else{
+   assert(main.innerHTML.includes(player.src),entry.id);
+   assert(main.innerHTML.includes('<'+player.format+' controls'),entry.id);
+  }
+  assert.doesNotMatch(main.innerHTML,/autoplay/);
+  assert(main.innerHTML.includes(entry.url.replaceAll('&','&amp;')),'fallback '+entry.id);
+  players++;
+ }
+ if(playable.length){
+  await act('source-media-close');assert.doesNotMatch(main.innerHTML,/<iframe|<audio|<video[ >]/);
+  await act('source-media-open',{id:playable[0].id});
+ }
+ await act('nav',{route:'inicio'});
+ await act('nav',{route:'fontes'});
+ assert.doesNotMatch(main.innerHTML,/<iframe|<audio|<video[ >]/);
  await act('nav',{route:'cursos'});
  await until(()=>main.innerHTML.includes('Um mundo de idiomas'),'retorno aos idiomas');
  variants++;
 }
 assert.equal(variants,sampleCourses.length-2);
-console.log('PASS: página Fontes, links externos seguros, contagem/categoria e navegação em '+variants+' variantes de cursos; sem iframe automático.');
+console.log('PASS: página Fontes, links externos seguros, contagem/categoria e navegação em '+variants+' variantes de cursos; '+players+' ativações verificadas, sem player automático.');
