@@ -1,9 +1,13 @@
 import fs from 'node:fs';
-import {mediaCatalog,validateMediaCatalog,validateMediaEntry,mediaForLang,courseLang,MEDIA_LANGS} from '../open-media-catalog.js';
+import {mediaCatalog,validateMediaCatalog,validateMediaEntry,mediaForLang,courseLang,MEDIA_LANGS,MEDIA_KINDS} from '../open-media-catalog.js';
 import {courseManifest} from '../course-manifest.js';
 const ok=(c,m)=>{if(!c){console.error('FAIL',m);process.exit(1);}};
 ok(validateMediaCatalog().length===0,'catálogo válido: '+validateMediaCatalog().join('; '));
-ok(mediaCatalog.length>=21,'catálogo piloto presente');
+ok(mediaCatalog.length>=48,'catálogo multimídia expandido');
+for(const lang of MEDIA_LANGS)ok(mediaForLang(lang).length>0,'cobertura '+lang);
+for(const lang of MEDIA_LANGS.filter(l=>!['en','fr'].includes(l)))ok(mediaForLang(lang).some(e=>['audio','video','music','podcast'].includes(e.kind)),'mídia autêntica em '+lang);
+ok(mediaForLang('ko').length>=5,'coreano com vídeos, música e podcast');
+for(const kind of ['music','podcast'])ok(MEDIA_KINDS.includes(kind)&&mediaCatalog.some(e=>e.kind===kind),'categoria '+kind);
 // todo locale dos cursos mapeia para um idioma suportado
 for(const c of Object.values(courseManifest.courses))ok(MEDIA_LANGS.includes(courseLang(c.locale)),'idioma suportado: '+c.locale);
 // pilotos verificados
@@ -15,10 +19,16 @@ bad({url:'http://yle.fi/x'},'http');bad({url:'https://localhost/x'},'localhost')
 bad({levels:['A0']},'nível');bad({licenseClass:'livre'},'classe');bad({license:''},'sem licença');bad({verifiedAt:'ontem'},'data');
 bad({prompts:['curto']},'prompts');bad({text:'transcrição copiada'},'texto embutido');bad({lang:'xx'},'idioma');bad({note:'x'.repeat(401)},'nota longa');
 ok(validateMediaCatalog([base,base]).some(e=>/duplicado/.test(e)),'id duplicado');
+const song=mediaCatalog.find(e=>e.kind==='music');
+const vid=new URL(song.url).searchParams.get('v');
+ok(validateMediaCatalog([song,{...song,id:'duplicate-url',title:'Outro título',url:`https://youtu.be/${vid}?si=x`}]).some(e=>/URL\/mídia duplicada/.test(e)),'mesmo vídeo com URL diferente');
+ok(validateMediaCatalog([song,{...song,id:'duplicate-title',title:song.title.toUpperCase(),url:'https://example.org/other'}]).some(e=>/título duplicado/.test(e)),'título normalizado');
+ok(validateMediaCatalog([song,{...song,id:'other-language',lang:song.lang==='es'?'it':'es'}]).length===0,'fontes compartilhadas entre idiomas permitidas');
 // sem declaração de reuso => link-only
 for(const e of mediaCatalog)if(/Sem declaração/.test(e.license))ok(e.licenseClass==='link-only','link-only quando sem reuso: '+e.id);
 // integração
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+ok(app.includes("music:'Música',podcast:'Podcast'"),'categorias na página de fontes');
 ok(/renderSources/.test(app)&&/fontes:renderSources/.test(app)&&app.includes("'fontes'"),'página fontes ligada no app');
 ok(fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8').includes('./open-media-catalog.js'),'precache do catálogo');
 console.log('open-media-catalog-smoke OK',mediaCatalog.length,'entradas');

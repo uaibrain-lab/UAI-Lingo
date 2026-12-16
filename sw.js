@@ -1,5 +1,5 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v620-sync2';
+const CACHE='uaibrain-linguas-v620-sync2-media-20261216';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 const OPTIONAL_FRENCH_LEVELS=['a2','b1','b2','c1','c2'];
 const SHELL=[

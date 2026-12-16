@@ -1,0 +1,42 @@
+// Exercita os handlers reais do app e a renderização das fontes em DOM mínimo.
+// Não abre sites de terceiros nem simula o player; os links continuam externos.
+import assert from 'node:assert/strict';
+import {sampleCourses} from '../data.js';
+import {mediaForLang,courseLang} from '../open-media-catalog.js';
+const handlers={},storage=new Map();
+const main={innerHTML:'',addEventListener(){}};
+const toast={textContent:'',className:'',classList:{add(){},remove(){}}};
+globalThis.window={location:{hash:'#/cursos'},addEventListener(){},scrollTo(){}};
+globalThis.location={hash:'#/cursos',protocol:'file:'};window.location=location;
+globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?main:s==='#toast'?toast:null;},getElementById(){return null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
+Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});
+globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
+await import('../app.js');
+const delay=ms=>new Promise(r=>setTimeout(r,ms));
+const until=async(check,label)=>{for(let i=0;i<150;i++){if(check())return;await delay(10);}assert.fail(label+'\n'+main.innerHTML.slice(0,1000));};
+const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await delay(10);};
+await until(()=>main.innerHTML.includes('Um mundo de idiomas'),'catálogo inicial');
+let variants=0;
+const labels={music:'Música',podcast:'Podcast',video:'Vídeo',audio:'Áudio'};
+for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.id))){
+ const list=mediaForLang(courseLang(course.locale));
+ await act('select-course',{id:course.id});
+ await until(()=>document.documentElement.dataset.courseLocale===course.locale&&main.innerHTML.includes('data-action="begin-zero"'),'seleção '+course.id);
+ await act('begin-zero');
+ await act('nav',{route:'fontes'});
+ await until(()=>main.innerHTML.includes('Escuta e leitura reais'),'fontes '+course.id);
+ assert(main.innerHTML.includes('FONTES ABERTAS'));
+ assert(main.innerHTML.includes('data-route="fontes"'));
+ assert.equal((main.innerHTML.match(/class="video-card"/g)||[]).length,list.length,course.id);
+ assert.doesNotMatch(main.innerHTML,/Ainda sem fontes verificadas|<iframe/);
+ for(const entry of list){
+  assert(main.innerHTML.includes(entry.url.replaceAll('&','&amp;')),entry.id+' URL');
+  assert(main.innerHTML.includes('target="_blank" rel="noopener noreferrer"'),entry.id+' link externo');
+  if(labels[entry.kind])assert(main.innerHTML.includes(labels[entry.kind]+' · '),entry.kind);
+ }
+ await act('nav',{route:'cursos'});
+ await until(()=>main.innerHTML.includes('Um mundo de idiomas'),'retorno aos idiomas');
+ variants++;
+}
+assert.equal(variants,sampleCourses.length-2);
+console.log('PASS: página Fontes, links externos seguros, contagem/categoria e navegação em '+variants+' variantes de cursos; sem iframe automático.');
