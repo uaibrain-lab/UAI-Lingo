@@ -1,0 +1,6 @@
+// Source authoral original do francês A1–C2. Apenas a ferramenta de build e os testes Node importam este módulo.
+// No navegador, data.js usa os pacotes content/*.json e não executa este arquivo.
+import {readFileSync} from 'node:fs';
+export const frenchCourse=JSON.parse(readFileSync(new URL('./sources/fr-pt-a1.json',import.meta.url),'utf8'));
+// Alias mantido para compatibilidade com ferramentas existentes. Não indica limitação a A1.
+export const frenchPreview=frenchCourse;

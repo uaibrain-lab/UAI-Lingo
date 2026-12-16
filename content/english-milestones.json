@@ -1,0 +1,836 @@
+[
+  {
+    "level": "A1",
+    "id": "finish-a1",
+    "title": "A new student at the library",
+    "focus": "Cumprimentos, horários, localização e pequenos pedidos",
+    "passage": "Marta has just moved to a new town. She wants to practise English, so she visits the community library on Tuesday morning. It is nine thirty, but the library opens at ten. She waits outside with a student called Ben.\n\nBen tells her that the English conversation club meets on Thursdays at five. The club is free, and beginners are welcome. Marta works on Thursday afternoons, so she cannot come at five. She asks about another activity. Ben shows her a notice: a reading group meets on Saturdays at eleven in the small room next to the café.\n\nAt ten, the librarian opens the door. Marta asks for a library card. She needs to show her name and address, but she does not need to pay. The librarian gives her a blue card. Marta is happy: she can borrow two books today and bring them back in three weeks.",
+    "turns": [
+      {
+        "speaker": "Librarian",
+        "text": "Good morning! Do you need help?"
+      },
+      {
+        "speaker": "Marta",
+        "text": "Yes, please. Where is the reading room?"
+      },
+      {
+        "speaker": "Librarian",
+        "text": "Go straight ahead. It is on your left, next to the café."
+      },
+      {
+        "speaker": "Marta",
+        "text": "Thank you. Is the reading group here today?"
+      },
+      {
+        "speaker": "Librarian",
+        "text": "No, it meets here on Saturday at eleven."
+      },
+      {
+        "speaker": "Marta",
+        "text": "Great. I will come on Saturday."
+      }
+    ],
+    "reading": [
+      {
+        "id": "finish-a1-r-1",
+        "prompt": "When does the library open?",
+        "choices": [
+          "At nine",
+          "At nine thirty",
+          "At ten",
+          "At eleven"
+        ],
+        "correctIndex": 2,
+        "explanation": "A biblioteca abre às dez."
+      },
+      {
+        "id": "finish-a1-r-2",
+        "prompt": "Why can Marta not attend the Thursday club?",
+        "choices": [
+          "She works that afternoon",
+          "The club is expensive",
+          "The club is for children",
+          "She has no library card"
+        ],
+        "correctIndex": 0,
+        "explanation": "Marta trabalha nas tardes de quinta-feira."
+      },
+      {
+        "id": "finish-a1-r-3",
+        "prompt": "Which group can Marta try instead?",
+        "choices": [
+          "A Tuesday art class",
+          "A Saturday reading group",
+          "A Friday sports club",
+          "A Wednesday language class"
+        ],
+        "correctIndex": 1,
+        "explanation": "O grupo de leitura se reúne aos sábados."
+      },
+      {
+        "id": "finish-a1-r-4",
+        "prompt": "How long may Marta keep the books?",
+        "choices": [
+          "One day",
+          "One week",
+          "Two weeks",
+          "Three weeks"
+        ],
+        "correctIndex": 3,
+        "explanation": "O prazo indicado é de três semanas."
+      }
+    ],
+    "listening": [
+      {
+        "id": "finish-a1-l-1",
+        "prompt": "Where is the reading room?",
+        "choices": [
+          "On the right",
+          "Upstairs",
+          "On the left near the café",
+          "Outside the building"
+        ],
+        "correctIndex": 2,
+        "explanation": "A bibliotecária diz left e next to the café."
+      },
+      {
+        "id": "finish-a1-l-2",
+        "prompt": "When is the reading group?",
+        "choices": [
+          "Today",
+          "Saturday at eleven",
+          "Thursday at five",
+          "Monday at ten"
+        ],
+        "correctIndex": 1,
+        "explanation": "O encontro é sábado às onze."
+      },
+      {
+        "id": "finish-a1-l-3",
+        "prompt": "What does Marta decide?",
+        "choices": [
+          "To come on Saturday",
+          "To leave town",
+          "To work at the café",
+          "To join today"
+        ],
+        "correctIndex": 0,
+        "explanation": "Marta diz que voltará no sábado."
+      }
+    ],
+    "writing": {
+      "prompt": "Write a short message to a friend. Say where you went, what you can do there and when you plan to return. Use complete sentences.",
+      "target": "45–80 words",
+      "minWords": 45
+    },
+    "oral": {
+      "prompt": "Introduce yourself to the librarian. Ask politely about a library activity and its time. You may speak or type.",
+      "target": "30–60 seconds or a few complete sentences"
+    },
+    "checks": [
+      "Incluí informações de lugar e horário.",
+      "Usei perguntas ou pedidos educados.",
+      "Revisei frases simples e verbos no presente."
+    ]
+  },
+  {
+    "level": "A2",
+    "id": "finish-a2",
+    "title": "A change of plans",
+    "focus": "Sequência temporal, passado e solução prática",
+    "passage": "On Friday evening, Theo and his cousin Lena planned a trip to the coast. They wanted to catch the 8:15 train on Saturday, visit a small museum and eat lunch by the sea. Theo bought two train tickets online. Everything looked easy until a message arrived at 7:00 the next morning: their train had been cancelled because of work on the tracks.\n\nLena suggested taking a bus, but the first bus would not arrive before noon. Theo checked the museum website and learned that it closed at one on Saturdays. Instead of rushing, they called the museum. A member of staff explained that a new exhibition would open the following weekend and offered to transfer their reservation at no extra cost.\n\nThey decided to postpone the trip for one week. As the train company promised a full refund, Theo requested the money back. Later that morning, the cousins explored a local street market. Lena bought some bread, and Theo took photos of the flower stalls. Their original plan had failed, but they still enjoyed the day. On Sunday, they wrote a new checklist: check public transport, confirm opening hours and keep a second option ready.",
+    "turns": [
+      {
+        "speaker": "Theo",
+        "text": "The train has been cancelled. What should we do?"
+      },
+      {
+        "speaker": "Lena",
+        "text": "Could we take the bus instead?"
+      },
+      {
+        "speaker": "Theo",
+        "text": "The earliest bus arrives at twelve fifteen. The museum closes at one."
+      },
+      {
+        "speaker": "Lena",
+        "text": "Then perhaps we should go next weekend."
+      },
+      {
+        "speaker": "Theo",
+        "text": "Good idea. I will ask for a refund and change our reservation."
+      },
+      {
+        "speaker": "Lena",
+        "text": "Let us visit the market this morning instead."
+      }
+    ],
+    "reading": [
+      {
+        "id": "finish-a2-r-1",
+        "prompt": "What changed their original plan?",
+        "choices": [
+          "A lost bag",
+          "A cancelled train",
+          "Bad weather at the coast",
+          "A museum ticket price"
+        ],
+        "correctIndex": 1,
+        "explanation": "A viagem ferroviária foi cancelada."
+      },
+      {
+        "id": "finish-a2-r-2",
+        "prompt": "Why was taking the bus impractical?",
+        "choices": [
+          "It was too expensive",
+          "The museum was closed all weekend",
+          "They would arrive shortly before closing",
+          "It stopped in another country"
+        ],
+        "correctIndex": 2,
+        "explanation": "O ônibus chegaria ao meio-dia e o museu fecharia às 13h."
+      },
+      {
+        "id": "finish-a2-r-3",
+        "prompt": "What did the museum offer?",
+        "choices": [
+          "Free lunch",
+          "A transfer to the next weekend",
+          "A free hotel room",
+          "New train tickets"
+        ],
+        "correctIndex": 1,
+        "explanation": "A reserva poderia ser transferida sem custo."
+      },
+      {
+        "id": "finish-a2-r-4",
+        "prompt": "What did they learn for future trips?",
+        "choices": [
+          "Never visit a museum",
+          "Plan alternatives and check schedules",
+          "Always take a bus",
+          "Avoid local markets"
+        ],
+        "correctIndex": 1,
+        "explanation": "O checklist final destaca horários e alternativas."
+      }
+    ],
+    "listening": [
+      {
+        "id": "finish-a2-l-1",
+        "prompt": "When does the earliest bus arrive?",
+        "choices": [
+          "At 8:15",
+          "At 10:00",
+          "At 12:15",
+          "At 1:30"
+        ],
+        "correctIndex": 2,
+        "explanation": "O áudio diz twelve fifteen."
+      },
+      {
+        "id": "finish-a2-l-2",
+        "prompt": "What does Theo say he will request?",
+        "choices": [
+          "A refund",
+          "A new camera",
+          "A taxi",
+          "A passport"
+        ],
+        "correctIndex": 0,
+        "explanation": "Theo vai pedir reembolso."
+      },
+      {
+        "id": "finish-a2-l-3",
+        "prompt": "What do they decide to do that morning?",
+        "choices": [
+          "Visit the coast",
+          "Go to the museum",
+          "Go to the market",
+          "Stay on the train"
+        ],
+        "correctIndex": 2,
+        "explanation": "Lena propõe visitar a feira."
+      }
+    ],
+    "writing": {
+      "prompt": "Send an email explaining why you need to change a booking, what happened and what alternative date you suggest.",
+      "target": "80–130 words",
+      "minWords": 80
+    },
+    "oral": {
+      "prompt": "Explain your new weekend plan to a friend, including why the old plan changed and what you will do instead.",
+      "target": "60–90 seconds"
+    },
+    "checks": [
+      "Relatei acontecimentos na sequência correta.",
+      "Expliquei o problema e uma alternativa.",
+      "Usei uma forma adequada de pedido ou sugestão."
+    ]
+  },
+  {
+    "level": "B1",
+    "id": "finish-b1",
+    "title": "The community garden vote",
+    "focus": "Opinião, relato e compromisso",
+    "passage": "For three years, residents in North Square have cared for a community garden. Volunteers grow vegetables, organize weekend workshops and leave part of the harvest for neighbours who need it. Recently, however, the neighbourhood council proposed using half the land for bicycle parking. The new train station has made cycling more popular, and bicycles are often left on the pavement.\n\nAt a public meeting, the council presented its figures: more than two hundred people cycle to the station each weekday, while only forty residents regularly work in the garden. Some volunteers felt that the comparison was unfair. The garden also serves people who do not attend the workshops; parents bring children to see how food grows, and visitors rest there during hot afternoons.\n\nA student called Farah suggested surveying both cyclists and garden users before making a decision. Her team discovered that many cyclists would use a secure parking area beside the station, where an unused storage building stood. Converting that building would cost more than removing part of the garden, but it could protect the green space.\n\nThe council agreed to study the costs for two months. In the meantime, volunteers offered to create a small temporary bicycle area near the garden entrance. Nobody got everything they wanted immediately, but the discussion changed. Instead of asking which group mattered more, people began asking how the needs of both groups could be met.",
+    "turns": [
+      {
+        "speaker": "Chair",
+        "text": "We need a decision about bicycle parking by the end of the month."
+      },
+      {
+        "speaker": "Farah",
+        "text": "Could we first ask cyclists where they would prefer to park?"
+      },
+      {
+        "speaker": "Chair",
+        "text": "That may delay the project. What would we learn?"
+      },
+      {
+        "speaker": "Farah",
+        "text": "Whether the unused building by the station is a practical alternative."
+      },
+      {
+        "speaker": "Volunteer",
+        "text": "We could provide temporary spaces near the gate while you study that option."
+      },
+      {
+        "speaker": "Chair",
+        "text": "All right. Let us collect the costs and responses before voting."
+      }
+    ],
+    "reading": [
+      {
+        "id": "finish-b1-r-1",
+        "prompt": "What problem prompted the proposal?",
+        "choices": [
+          "A shortage of fresh vegetables",
+          "Bicycles blocking pavements near the station",
+          "Too few gardening tools",
+          "An increase in rent"
+        ],
+        "correctIndex": 1,
+        "explanation": "O problema descrito eram bicicletas nas calçadas."
+      },
+      {
+        "id": "finish-b1-r-2",
+        "prompt": "Why did volunteers question the council figures?",
+        "choices": [
+          "The station was closed",
+          "Garden benefits extended beyond regular volunteers",
+          "Cyclists never used the station",
+          "The figures included weekends"
+        ],
+        "correctIndex": 1,
+        "explanation": "O uso do jardim ia além dos quarenta voluntários."
+      },
+      {
+        "id": "finish-b1-r-3",
+        "prompt": "What alternative did the survey identify?",
+        "choices": [
+          "A car park in another town",
+          "An unused building near the station",
+          "Selling the garden harvest",
+          "Closing the station"
+        ],
+        "correctIndex": 1,
+        "explanation": "A construção desocupada poderia abrigar bicicletas."
+      },
+      {
+        "id": "finish-b1-r-4",
+        "prompt": "Which description best captures the outcome?",
+        "choices": [
+          "A final unanimous vote",
+          "The garden was immediately closed",
+          "A delay to assess cost and a temporary compromise",
+          "No one proposed another option"
+        ],
+        "correctIndex": 2,
+        "explanation": "A decisão final foi adiada com solução temporária."
+      }
+    ],
+    "listening": [
+      {
+        "id": "finish-b1-l-1",
+        "prompt": "What information does Farah want first?",
+        "choices": [
+          "Bus fares",
+          "Cyclists’ preferred parking location",
+          "The gardener’s age",
+          "Weekend weather"
+        ],
+        "correctIndex": 1,
+        "explanation": "Farah quer consultar os ciclistas."
+      },
+      {
+        "id": "finish-b1-l-2",
+        "prompt": "What is the volunteer willing to offer?",
+        "choices": [
+          "Permanent closure of the garden",
+          "Temporary bicycle spaces",
+          "Free bicycles",
+          "Money for the station"
+        ],
+        "correctIndex": 1,
+        "explanation": "A proposta é temporária, junto ao portão."
+      },
+      {
+        "id": "finish-b1-l-3",
+        "prompt": "What will happen before the vote?",
+        "choices": [
+          "The building will be demolished",
+          "Costs and responses will be collected",
+          "The train station will close",
+          "The garden will be sold"
+        ],
+        "correctIndex": 1,
+        "explanation": "O presidente pede dados de custos e respostas."
+      }
+    ],
+    "writing": {
+      "prompt": "Write a short opinion piece describing both sides of the debate. State your position and support it with two reasons.",
+      "target": "140–210 words",
+      "minWords": 140
+    },
+    "oral": {
+      "prompt": "Summarize the disagreement at a community meeting and recommend a solution that acknowledges both groups.",
+      "target": "90 seconds"
+    },
+    "checks": [
+      "Apresentei os dois lados com fidelidade.",
+      "Expressei posição própria com pelo menos duas razões.",
+      "Usei conectores para organizar contraste e conclusão."
+    ]
+  },
+  {
+    "level": "B2",
+    "id": "finish-b2",
+    "title": "The quiet costs of a digital service",
+    "focus": "Inferência, trade-offs e evidências",
+    "passage": "A city council replaced most in-person permit appointments with an online system. Its first quarterly report celebrated a substantial improvement: applications were processed six days faster on average, and the number of incomplete forms fell. Officials credited clearer instructions and automated checks that warned applicants before submission. A local business association welcomed the change, saying entrepreneurs no longer had to leave their workplaces to queue at the council office.\n\nYet the same report contained a less publicised result. Applications from residents over sixty-five had declined sharply. A councillor suggested that older residents might simply need fewer permits, but an independent researcher compared the figures with the previous five years and found no evidence of a similar seasonal pattern. Interviews revealed that some people could not access the verification code sent to a smartphone, while others were uncomfortable uploading documents containing personal information.\n\nThe council considered returning to paper forms, but this would have removed many of the system's advantages. Instead, it piloted assisted digital appointments twice a week at neighbourhood libraries. Staff could guide residents without entering passwords on their behalf. Applicants could also request a printed receipt explaining how to track their case. Processing times rose slightly during the pilot, yet the share of older applicants returned almost to its former level.\n\nThe project team concluded that a service should not be judged solely by how quickly it processes the applications it receives. It should also be judged by who can reach the starting line. The challenge was not to choose between digital efficiency and inclusion, but to design an access route that preserved both.",
+    "turns": [
+      {
+        "speaker": "Manager",
+        "text": "Our online service has reduced processing times. Should we close the reception desk?"
+      },
+      {
+        "speaker": "Researcher",
+        "text": "Not before studying who has stopped applying."
+      },
+      {
+        "speaker": "Manager",
+        "text": "The overall satisfaction score is higher than last year."
+      },
+      {
+        "speaker": "Researcher",
+        "text": "That survey only reached people who completed an application."
+      },
+      {
+        "speaker": "Manager",
+        "text": "So what would you recommend?"
+      },
+      {
+        "speaker": "Researcher",
+        "text": "Offer assisted appointments at libraries and measure participation by age group."
+      },
+      {
+        "speaker": "Manager",
+        "text": "Would that not increase costs?"
+      },
+      {
+        "speaker": "Researcher",
+        "text": "Possibly, but excluding some applicants also carries a cost that the current figures do not capture."
+      }
+    ],
+    "reading": [
+      {
+        "id": "finish-b2-r-1",
+        "prompt": "Why was the initial performance report incomplete?",
+        "choices": [
+          "It ignored application processing times",
+          "It did not account for people unable to apply",
+          "It used only paper applications",
+          "It was written before the system opened"
+        ],
+        "correctIndex": 1,
+        "explanation": "Resultados condicionados a quem conseguiu enviar o pedido."
+      },
+      {
+        "id": "finish-b2-r-2",
+        "prompt": "What contradicted the councillor’s seasonal explanation?",
+        "choices": [
+          "A new smartphone model",
+          "Five years of comparative data",
+          "A budget forecast",
+          "A survey of council employees"
+        ],
+        "correctIndex": 1,
+        "explanation": "Série histórica não apontava sazonalidade semelhante."
+      },
+      {
+        "id": "finish-b2-r-3",
+        "prompt": "Why were libraries chosen for the pilot?",
+        "choices": [
+          "To replace all council officials",
+          "To provide accessible support without sharing passwords",
+          "To eliminate identity verification",
+          "To move all applications to paper"
+        ],
+        "correctIndex": 1,
+        "explanation": "Atendimento assistido sem coletar senhas do usuário."
+      },
+      {
+        "id": "finish-b2-r-4",
+        "prompt": "Which measure would best complement average processing time?",
+        "choices": [
+          "Total staff holiday days",
+          "Number of council buildings",
+          "Application access rates across groups",
+          "Cost of printer ink"
+        ],
+        "correctIndex": 2,
+        "explanation": "A participação por grupo revela exclusão no acesso."
+      }
+    ],
+    "listening": [
+      {
+        "id": "finish-b2-l-1",
+        "prompt": "What selection bias does the researcher identify?",
+        "choices": [
+          "Only completed applications entered the satisfaction survey",
+          "The survey excluded businesses only",
+          "Responses were collected by telephone",
+          "The survey asked no questions about speed"
+        ],
+        "correctIndex": 0,
+        "explanation": "A amostra ignora quem não conseguiu concluir a inscrição."
+      },
+      {
+        "id": "finish-b2-l-2",
+        "prompt": "What concrete proposal does the researcher make?",
+        "choices": [
+          "Close all libraries",
+          "Replace the online tool",
+          "Offer library assistance and track participation by age",
+          "Remove all data checks"
+        ],
+        "correctIndex": 2,
+        "explanation": "O áudio propõe suporte e acompanhamento por faixa etária."
+      },
+      {
+        "id": "finish-b2-l-3",
+        "prompt": "How does the researcher respond to the cost objection?",
+        "choices": [
+          "Costs do not matter",
+          "Exclusion has a cost outside current measures",
+          "The pilot is completely free",
+          "Applicants should all buy smartphones"
+        ],
+        "correctIndex": 1,
+        "explanation": "Há custos de exclusão que a métrica atual ignora."
+      }
+    ],
+    "writing": {
+      "prompt": "Write a balanced policy briefing. Discuss two benefits, two risks and an evidence-based recommendation. Avoid assuming that the published average captures every user.",
+      "target": "220–320 words",
+      "minWords": 200
+    },
+    "oral": {
+      "prompt": "Present a two-minute recommendation to the council, acknowledging the manager’s objection and defending an inclusive alternative.",
+      "target": "2 minutes"
+    },
+    "checks": [
+      "Distingui dados observados de hipóteses.",
+      "Reconheci custos e benefícios de diferentes grupos.",
+      "Justifiquei uma recomendação viável com evidências."
+    ]
+  },
+  {
+    "level": "C1",
+    "id": "finish-c1",
+    "title": "A forecast is not a promise",
+    "focus": "Nuance, probabilidades e atribuição de responsabilidade",
+    "passage": "When a coastal authority unveiled a new flood-risk map, its press release announced that the revised model would offer residents 'greater confidence about the future'. The accompanying technical report, however, was more cautious. It incorporated improved satellite measurements, but acknowledged that the height of future storm surges could not be predicted precisely. Several scenarios remained plausible because both weather patterns and the condition of coastal defences might change over time.\n\nA regional newspaper initially framed the map as evidence that certain streets were now safe. The headline followed a spokesperson's remark that the updated boundaries were 'more accurate'. Yet accuracy describes how well a model represents what is known; it does not guarantee that every future event will fall neatly within a line on a map. After a group of residents complained, the newspaper added an explanation of uncertainty, but the original headline had already circulated widely.\n\nThe authority faced a dilemma. A message filled with caveats might discourage readers from taking action, while an overly reassuring message could leave households unprepared. To address that tension, the communication team tested two versions of its guidance. One presented a single risk category for each street. The other explained likely ranges, practical warning signs and actions residents could take regardless of the category. Participants in the second group were better able to describe what they would do if an unexpected alert arrived, even though they reported feeling less certain about the precise level of risk.\n\nThe finding did not show that more complicated explanations are invariably superior. It suggested a distinction between certainty and preparedness. The authority therefore redesigned its leaflet around questions residents could act on: Where can I receive an alert? Which documents should I protect? What should I do if access roads close? The map remained useful, but ceased to be presented as a promise.",
+    "turns": [
+      {
+        "speaker": "Editor",
+        "text": "Readers want a clear answer. Can we say the neighbourhood is safe?"
+      },
+      {
+        "speaker": "Scientist",
+        "text": "We can say that the estimated risk is lower under the model assumptions."
+      },
+      {
+        "speaker": "Editor",
+        "text": "That sounds evasive. People may ignore the article."
+      },
+      {
+        "speaker": "Scientist",
+        "text": "Then explain the practical actions alongside the uncertainty."
+      },
+      {
+        "speaker": "Editor",
+        "text": "Would it help to quote a precise probability?"
+      },
+      {
+        "speaker": "Scientist",
+        "text": "Only if we also explain the time period and limits of the estimate."
+      },
+      {
+        "speaker": "Editor",
+        "text": "So we should not remove the number, but place it in context?"
+      },
+      {
+        "speaker": "Scientist",
+        "text": "Exactly. A useful forecast informs preparation; it cannot promise an outcome."
+      }
+    ],
+    "reading": [
+      {
+        "id": "finish-c1-r-1",
+        "prompt": "What distinction is central to the account?",
+        "choices": [
+          "Accuracy and legal validity",
+          "Certainty and preparedness",
+          "Weather and climate are identical",
+          "Press releases and maps cannot coexist"
+        ],
+        "correctIndex": 1,
+        "explanation": "A investigação diferencia sensação de certeza e preparação útil."
+      },
+      {
+        "id": "finish-c1-r-2",
+        "prompt": "Why was the first headline misleading?",
+        "choices": [
+          "It fabricated satellite measurements",
+          "It interpreted greater model accuracy as a guarantee of safety",
+          "It quoted nobody",
+          "It predicted the date of a storm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mais precisão do modelo não implica ausência de eventos extremos."
+      },
+      {
+        "id": "finish-c1-r-3",
+        "prompt": "What did the communication experiment suggest?",
+        "choices": [
+          "People with scenario-based guidance described clearer actions",
+          "Every participant correctly estimated flood probabilities",
+          "A single category always causes more concern",
+          "Uncertainty must be removed from public information"
+        ],
+        "correctIndex": 0,
+        "explanation": "A mensagem orientada a ações gerou respostas práticas melhores."
+      },
+      {
+        "id": "finish-c1-r-4",
+        "prompt": "Which claim is most faithful to the final paragraph?",
+        "choices": [
+          "Abandon every risk map",
+          "Communicate only the worst imaginable outcome",
+          "Use forecasts together with actionable preparations",
+          "Guarantee safety whenever estimates improve"
+        ],
+        "correctIndex": 2,
+        "explanation": "O documento reposiciona o mapa como ferramenta de preparação."
+      }
+    ],
+    "listening": [
+      {
+        "id": "finish-c1-l-1",
+        "prompt": "How does the scientist qualify the claim about safety?",
+        "choices": [
+          "By linking risk to model assumptions",
+          "By promising that no flood will occur",
+          "By ignoring possible storm surges",
+          "By calling for the map to be hidden"
+        ],
+        "correctIndex": 0,
+        "explanation": "A afirmação depende de pressupostos e condições."
+      },
+      {
+        "id": "finish-c1-l-2",
+        "prompt": "What should accompany a precise probability?",
+        "choices": [
+          "A celebrity quote",
+          "The period and limitations of the estimate",
+          "A guarantee of accuracy",
+          "A promise to publish no corrections"
+        ],
+        "correctIndex": 1,
+        "explanation": "Probabilidade sem intervalo e limitações pode enganar."
+      },
+      {
+        "id": "finish-c1-l-3",
+        "prompt": "How does the editor reformulate the proposed approach?",
+        "choices": [
+          "Remove every number",
+          "Reject scientific evidence",
+          "Keep the number but place it in context",
+          "Replace the report with a photo"
+        ],
+        "correctIndex": 2,
+        "explanation": "A reformulação preserva o dado contextualizado."
+      }
+    ],
+    "writing": {
+      "prompt": "Draft a short public advisory that separates known facts, plausible scenarios and concrete actions. Explain why one numerical forecast cannot guarantee safety.",
+      "target": "280–400 words",
+      "minWords": 250
+    },
+    "oral": {
+      "prompt": "Brief a journalist about the risks of an overconfident headline. Acknowledge why clarity matters while qualifying what the evidence can establish.",
+      "target": "2–3 minutes"
+    },
+    "checks": [
+      "Calibrei afirmações de certeza e possibilidade.",
+      "Diferenciei evidência, inferência e orientação prática.",
+      "Usei um registro apropriado a um público não especialista."
+    ]
+  },
+  {
+    "level": "C2",
+    "id": "finish-c2",
+    "title": "The annotation nobody signed",
+    "focus": "Subtexto, autoria, ambiguidade e ética interpretativa",
+    "passage": "The museum's new exhibition drew upon a collection of letters written by dockworkers during a period of industrial unrest. Most had survived as carbon copies, bearing neither signatures nor consistent dates. Curators believed that a short handwritten annotation on one letter—'We were asked to remember the silence'—might have been added decades later. The phrase appeared beside a paragraph describing negotiations that had officially ended in agreement, although several workers' accounts suggested that the decision had been accepted reluctantly.\n\nIn the exhibition catalogue, the original editor rendered the annotation as an accusation: 'They made us keep quiet.' The translation was forceful and memorable, but a visiting historian questioned whether it was defensible. The original wording did not identify who had asked, whom they had asked, or whether 'silence' referred to censorship, discretion, mourning or the absence of an official record. To choose a single interpretation was to resolve uncertainties the manuscript preserved.\n\nThe curator objected that visitors deserved a comprehensible narrative. Endless qualifications, she argued, could turn a moving testimony into an inaccessible puzzle. The historian agreed that interpretation was unavoidable, yet resisted the implication that accessibility required suppressing alternatives. The words 'we were asked' might indicate pressure; they might equally signal the writer's distance from a collective recollection. Even the term 'remember' could carry irony, as if silence itself had become the only authorised version of events.\n\nThe museum eventually displayed a literal rendering beside two competing interpretations, each accompanied by a note explaining what the surviving documents did and did not establish. Some visitors found the arrangement frustrating. Others began asking whose testimony the collection privileged and what had been lost when correspondence was copied, sorted and catalogued. The curators did not claim to have discovered the annotation's author. Nor did they treat every reading as equally likely. They made the limits of certainty visible while still indicating the evidence that favoured particular interpretations.\n\nThe controversy exposed a broader problem in public history: the desire for a coherent story can be both an invitation to learn and a mechanism that quietly edits disagreement out of the record. The final display did not eliminate that tension. It made the tension part of what the visitors were asked to examine.",
+    "turns": [
+      {
+        "speaker": "Curator",
+        "text": "A literal translation will strike visitors as unfinished. Should we not offer a clear interpretation?"
+      },
+      {
+        "speaker": "Historian",
+        "text": "We should offer one, but we ought to identify where the evidence ends and our judgement begins."
+      },
+      {
+        "speaker": "Curator",
+        "text": "If we show three readings, some people will assume they are equally plausible."
+      },
+      {
+        "speaker": "Historian",
+        "text": "Then explain why one reading is better supported, without erasing the others."
+      },
+      {
+        "speaker": "Curator",
+        "text": "The note may not even have been written by the letter’s author."
+      },
+      {
+        "speaker": "Historian",
+        "text": "Exactly, and that uncertainty matters to the authority we attribute to the line."
+      },
+      {
+        "speaker": "Curator",
+        "text": "So the display should be transparent about editorial choices, not devoid of interpretation."
+      },
+      {
+        "speaker": "Historian",
+        "text": "Yes. Openness about uncertainty need not become an abdication of judgement."
+      }
+    ],
+    "reading": [
+      {
+        "id": "finish-c2-r-1",
+        "prompt": "What is the main criticism of the catalogue translation?",
+        "choices": [
+          "It used an unfamiliar alphabet",
+          "It removed interpretive uncertainty by specifying coercion",
+          "It quoted no line from the letter",
+          "It contained several spelling mistakes"
+        ],
+        "correctIndex": 1,
+        "explanation": "A versão acusatória explicita coerção não inequivocamente presente no original."
+      },
+      {
+        "id": "finish-c2-r-2",
+        "prompt": "Why does the possible later date of the annotation matter?",
+        "choices": [
+          "It proves the letter was never copied",
+          "It changes what authority can be attributed to the remark",
+          "It identifies the museum director",
+          "It shows negotiations never happened"
+        ],
+        "correctIndex": 1,
+        "explanation": "A autoria e a data afetam o valor testemunhal do trecho."
+      },
+      {
+        "id": "finish-c2-r-3",
+        "prompt": "How do the historian and curator differ initially?",
+        "choices": [
+          "On whether visitors deserve any information",
+          "On whether clarity justifies resolving uncertainty",
+          "On how many letters exist",
+          "On the value of preserving carbon copies"
+        ],
+        "correctIndex": 1,
+        "explanation": "Discordam do quanto uma narrativa acessível pode simplificar."
+      },
+      {
+        "id": "finish-c2-r-4",
+        "prompt": "What does the final display seek to avoid?",
+        "choices": [
+          "Any interpretation whatsoever",
+          "Explaining why one reading is stronger",
+          "Both false certainty and indiscriminate equivalence",
+          "Showing the original document"
+        ],
+        "correctIndex": 2,
+        "explanation": "A apresentação admite incerteza sem tratar todas as leituras como equiprováveis."
+      }
+    ],
+    "listening": [
+      {
+        "id": "finish-c2-l-1",
+        "prompt": "What does the historian distinguish from evidence?",
+        "choices": [
+          "Personal editorial judgement",
+          "The date of the exhibition",
+          "The museum opening hours",
+          "The price of a ticket"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ele pede que a fronteira entre evidência e julgamento seja exposta."
+      },
+      {
+        "id": "finish-c2-l-2",
+        "prompt": "How should the museum prevent false equivalence among readings?",
+        "choices": [
+          "Suppress the less likely ones silently",
+          "Explain differences in their evidential support",
+          "Ask visitors to vote on historical truth",
+          "Publish only the shortest sentence"
+        ],
+        "correctIndex": 1,
+        "explanation": "A força relativa das interpretações deve ser explicitada."
+      },
+      {
+        "id": "finish-c2-l-3",
+        "prompt": "What does the historian mean by “abdication of judgement”?",
+        "choices": [
+          "A need to remove expert conclusions entirely",
+          "A duty to punish the editor",
+          "A loss of responsibility to weigh evidence",
+          "A demand to translate into fewer languages"
+        ],
+        "correctIndex": 2,
+        "explanation": "Admitir incerteza não elimina a obrigação de analisar evidências."
+      }
+    ],
+    "writing": {
+      "prompt": "Write a critical curatorial note evaluating the competing translations. Separate textual evidence, plausible inference and ungrounded speculation, and acknowledge what your preferred reading cannot establish.",
+      "target": "350–500 words",
+      "minWords": 320
+    },
+    "oral": {
+      "prompt": "Defend your editorial decision before a panel. Anticipate the strongest objection, explain the ethical stakes of translation and qualify your conclusion without becoming indecisive.",
+      "target": "3 minutes"
+    },
+    "checks": [
+      "Distingui níveis de evidência sem falsa equivalência.",
+      "Interpretei subtexto e possíveis leituras rivais.",
+      "Defendi uma escolha com ressalvas proporcionais."
+    ]
+  }
+]

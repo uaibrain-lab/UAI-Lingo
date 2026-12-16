@@ -1,0 +1,432 @@
+# UaiBrain Línguas v0.55.0 — validação técnica integrada (parcial)
+
+- Corrigida a gravação do ID de cada questão nas sessões concluídas, permitindo análise de desempenho por item. Na sincronização com clientes antigos, a versão com mais IDs é preservada.
+- Regras Firestore reforçadas: proibição de exclusão do progresso principal, validações de tipos e limites de mapas; Emulators restritos a 127.0.0.1.
+- 31 verificações REST Auth/Firestore preparadas; **não executadas neste ambiente** por indisponibilidade do Firebase CLI/Emulators.
+- Para executar localmente no Windows (Java 21, Node 20+), instale conscientemente `firebase-tools@15` e rode `powershell -ExecutionPolicy Bypass -File .\tools\validar-firebase-local.ps1`. Veja `VALIDACAO_INTEGRADA_V55.md`.
+- Zero deploy; Firebase produção permanece desconfigurado. O acervo CLE nos quatro níveis permanece base de consulta curricular, sem redistribuição dos PDFs.
+
+---
+
+> **v0.54.0:** modo seguro de testes Firebase via localhost, preservação de IDs de perguntas nas sessões enviadas e falha explícita para registros incompatíveis. Consulte `RELATORIO_AVANCO_V54.md` e `FIREBASE_INDEPENDENTE_V41.md`. Nenhum deploy autorizado.
+
+# Atualização v0.52.0 — auditoria pedagógica do francês
+
+- Corrigidos **6 itens curriculares** que aceitavam respostas fora da exigência do enunciado ou traziam modelos pouco naturais (IDs preservados). Ampliação autoral de **32 explicações** de resposta.
+- Nova suíte `node tools/french-quality-audit-smoke.mjs`: inspeciona estruturalmente **651 exercícios**, oficinas de gramática e cultura e seis avaliações; preserva diferenças essenciais de acento (`ou/où`, `a/à`). Ver `AUDITORIA_FRANCES_V52.md`.
+- Source of truth `sources/fr-pt-a1.json` e pacotes determinísticos atualizados. Service Worker com cache v0.52, para a nova versão não ficar presa ao cache da v0.51.
+- **Progresso do francês permanece 86% no índice editorial histórico**, 93/93 vínculos temáticos; homologação pedagógica humana e Firebase real **pendentes**. O índice de desenvolvimento aparece na conversa, não na interface.
+- **Sem deploy, sem migração automática de notas antigas e sem alterações no UaiBrain principal.** Confira `RELATORIO_AVANCO_V52.md`.
+
+---
+
+# Atualização v0.51.0 — Léxico e cultura em contexto (francês)
+
+- **13 oficinas autorais** de compreensão lexical/cultural, com **39 questões** explicadas, 13 produções livres, textos originais e glossários; ligadas diretamente às 13 lições antes sem apoio específico. A matriz agora associa **80/93 lições a gramática** e **13/93 a reforços lexicais/culturais**, totalizando **93/93 com um reforço pertinente**, sem misturar os tipos nem atribuir nível CEFR.
+- A nova rota **Léxico e cultura** tem filtros e acesso contextual pela teoria da lição; conteúdo → pergunta → alternativas → escrita. Acessível no desktop e via botão na jornada no celular. Teclas 1–4/Enter/Escape/Tab disponíveis sem interceptar campos de texto.
+- Progresso e respostas salvos com chave `frculture51:*` no `state.writing`; exportação Markdown; rascunho da lição preservado no retorno; não concede XP ou conclusão de aula.
+- **Offline-first:** metadados + módulo cultural incluídos no pré-cache v0.51.0. Mídias externas continuam exigindo conexão. Projeto Firebase próprio continua **não configurado/não homologado** e não houve deploy.
+- Todos os materiais novos são autorais; livros CLE e mídias protegidas não foram incluídos. Revisão por especialistas ainda pendente.
+- Testes: 54/54 suítes Node, Chromium DOM da nova trilha e regressões históricas aprovadas; JSON curricular preservado. Relatórios: `RELATORIO_AVANCO_V51.md` e `MATRIZ_LICOES_REFORCOS_V51.md`.
+- **Percentual global histórico de desenvolvimento do francês continua 86%**, comunicado somente na conversa e em documentação, nunca exibido como percentual de desenvolvimento dentro do aplicativo.
+
+---
+
+# Atualização v0.50.0 — precisão gramatical B2–C2
+
+- **9 novas oficinas e 27 questões autorais:** passé simple, futur antérieur, ênfase, nominalização, registros, inversão formal, acordos do particípio, pontuação e homófonos. **76 oficinas e 228 questões no total**.
+- **80/93 lições francesas vinculadas a reforço temático pertinente** (antes 71/93); 13 lições permanecem sem link gramatical forçado, aguardando material lexical/cultural pertinente.
+- Conteúdo e explicações em português, exemplos em francês e português, alertas de transferência, revisão de respostas e propostas de produção livre; critérios de autorrevisão das oficinas C1/C2.
+- Identificadores legados e chaves de progresso preservados. Inglês e os 14 pacotes JSON de currículo preservados byte a byte.
+- **Firebase independente:** preparação existente preservada. Não configurado/testado contra serviço real; não realizar deploy.
+- Livros CLE são referências bibliográficas, não material autorizado para redistribuição. Não foram incluídos.
+- Documentos `MATRIZ_LICOES_GRAMATICA_V50.md` e `RELATORIO_AVANCO_V50.md`. Progresso em porcentagens informado na conversa, não no aplicativo.
+
+---
+
+# Atualização v0.49.0 — Pontes entre lições e gramática francesa
+
+- Francês mantém 31 unidades, 93 lições e 651 exercícios curriculares; 8 novas oficinas complementares de gramática A1–B1 (total 67 oficinas / 201 questões / 67 propostas livres).
+- Vínculos curados para 71/93 lições, sem forçar recomendações para 22 lições ainda não cobertas; matriz detalhada: `MATRIZ_LICOES_GRAMATICA_V49.md`.
+- A teoria de uma lição vinculada oferece acesso a uma oficina de gramática, salvando rascunho e checklists antes de abrir; a oficina permite voltar à lição original. Nenhuma conclusão automática.
+- Firebase independente continua **não configurado nem homologado**. Não efetuar deploy sem autorização.
+- Os quatro livros CLE são referências de escopo linguístico, não arquivos de distribuição ou licença de reprodução.
+
+---
+
+# UaiBrain Línguas v0.48.0 — aprofundamento teórico/prático do francês
+
+**Quatro referências CLE disponíveis para consulta**, de débutant ao perfectionnement B2–C2, agora fundamentam uma matriz de temas e lacunas. Adicionadas 12 oficinas autorais A1–B1 (36 questões, 12 produções), totalizando 59 oficinas de gramática. Leia `MATRIZ_CLE_GRAMATICA_V48.md` e `RELATORIO_AVANCO_V48.md` para escopo e pendências. PDFs e exercícios das obras não são redistribuídos. Código preparado para Firebase próprio, **sem deploy, sem homologação Firebase real**. O progresso global histórico estimado do francês permanece 86% e é apresentado na conversa/relatório, não na interface.
+
+---
+
+> v0.47.0: sincronização mais segura, preservação do histórico de competências, bloqueio de truncamento de revisões e de restauração cruzada. Detalhes em `RELATORIO_AVANCO_V47.md`. Sem deploy ou homologação Firebase.
+
+> v0.47.0: sincronização mais segura, preservação do histórico de competências, bloqueio de truncamento de revisões e de restauração cruzada. Detalhes em `RELATORIO_AVANCO_V47.md`. Sem deploy ou homologação Firebase.
+
+# UaiBrain Línguas v0.46.0 — Escuta francesa com 24 materiais
+
+**Novidade:** sete atividades externas com fontes TV5MONDE verificadas, três clipes musicais e quatro vídeos, acompanhadas de teoria autoral, três escutas orientadas e filtros por tipo de mídia. **24/24 materiais** na meta editorial e **9 com música**. Fontes B2 usadas em extensão C1/C2 mantêm identificação original; material externo requer internet e não é redistribuído. Documentos: `FONTES_FRANCES_V46.md` e `RELATORIO_AVANCO_V46.md`.
+
+**Progresso do francês:** índice histórico estimado **80% → 86%**, exclusivamente na conversa e nos relatórios, nunca na interface. Percentual de produção planejada, não qualidade certificada. O Firebase independente ainda precisa ser configurado e testado; não houve deploy nem alterações no UaiBrain principal. Faça backup em Configurações antes de trocar de origem/domínio.
+
+---
+
+# UaiBrain Línguas v0.41.0 — Firebase independente, progresso e multimídia francesa
+
+**Decisão de produto:** aplicativo separado do UaiBrain principal, com projeto Firebase próprio a configurar. Esta entrega não cria projeto externo, não contém credenciais e **não executa deploy**. Continua utilizável offline em modo visitante. Regras, autenticação Google/e-mail e sincronização por conta estão preparadas no código, mas só ficam operacionais após configurar e homologar o Firebase independente. O progresso antigo em outro domínio deve ser exportado e restaurado por backup; o IndexedDB não migra automaticamente entre origens. Consulte `FIREBASE_INDEPENDENTE_V41.md`.
+
+**Francês:** agora há **17 atividades externas de escuta, música e vídeo**, incluindo seis novas atividades musicais oficiais da TV5MONDE com teoria autoral, contrastes e exercícios guiados A1–B1; acervo de inglês e estruturas de ambos os currículos não foram modificados. As fontes ficam hospedadas em seus provedores e exigem conexão; não copiar gravações, letras nem transcrições. Consulte `FONTES_MUSICA_FRANCES_V41.md`.
+
+**Progresso editorial do francês:** de **75% para 80%** (estimado, não certificado). Percentuais são apresentados na conversa/relatório, **não na interface**. A homologação com professor, testes móveis físicos, Firebase Emulator e domínio HTTPS real continuam pendentes. Os 651 exercícios curriculares continuam preservados; nenhuma alegação de equivalência pedagógica ao inglês com 1.333 exercícios.
+
+**Backup:** antes de ativar login ou mudar de conta, use Configurações → Baixar meus dados (.json). O modo visitante mantém seus dados locais; após login, vincule expressamente os dados ao UID. Trocas de conta com dados vinculados exigem exportar backup e redefinir os dados locais para evitar mistura de usuários. A sincronização manual conserva até 500 sessões atuais e 400 respostas/anotações por perfil, com divisão em documentos; confrontos textuais são exportáveis com prefixo `recovered:`. Cursos próprios importados ficam somente no dispositivo. Limitações e passos de configuração documentados.
+
+**Windows:** extraia o ZIP inteiro, faça backup dos estudos e execute `iniciar-site.bat` para testar em `http://127.0.0.1:8017`. Nenhum deploy foi realizado.
+
+---
+
+# UaiBrain Línguas v0.40.0 — Oficinas francesas completas e navegação por teclado
+
+**Novo:** 24 conversas guiadas (72 turnos), 24 oficinas de escrita e 24 oficinas de fonética para francês A1–C2. Os 11 materiais oficiais de escuta são preservados. As oficinas são autorais, com exemplos e autorrevisão, sem nota automática de competência linguística.
+
+**Teclado:** 1–4 escolhem a alternativa nas telas compatíveis; Enter verifica/continua apenas quando o botão correspondente está habilitado; setas movem foco entre alternativas; Tab percorre controles; Escape fecha a confirmação. A digitação em campos de texto não é capturada. Há pistas na interface e link "Pular para conteúdo".
+
+**Visual:** textos mais fáceis de ler, estados selecionados e foco visível, navegação direta por habilidade no início do francês, orientação introdutória mais compacta e melhorias móveis.
+
+**Progresso de desenvolvimento do francês: 62% → 75% (estimativa editorial).** A porcentagem aparece **na conversa e no relatório**, não no app. Saiba o que está pendente antes de interpretar esse valor: `RELATORIO_AVANCO_V40.md`.
+
+**Preservação:** inglês 87/192/1.333 e francês 31/93/651, pacotes curriculares idênticos; nenhuma publicação ou integração ao UaiBrain principal. No Windows, faça backup, extraia o ZIP completo e execute `iniciar-site.bat` (http://127.0.0.1:8017).
+
+---
+
+# UaiBrain Línguas v0.39.0 — Francês avançado e escuta francófona
+
+**Novidades:** o catálogo francês reúne 11 materiais oficiais de escuta (6 novos, com fonte B2 identificada corretamente mesmo quando a tarefa editorial é C1/C2) e 16 oficinas conceituais de fonética. O diário avançado permite registrar **hipótese → evidência → limites** e exportar essas anotações em Markdown. Corrigido o gabarito de *je + aime → j’aime*. As novas mídias permanecem na TV5MONDE, sem redistribuição; internet é necessária para acessá-las. As respostas locais e o currículo do inglês continuam preservados.
+
+**O índice de desenvolvimento do francês aparece apenas nos relatórios/conversa, nunca no aplicativo.** Estimativa atual: **62%**, mediante pesos e metas explicitados em `RELATORIO_AVANCO_V39.md`.
+
+**Sem deploy** e sem IA paga. Testes completos no relatório. Consulte `FONTES_FRANCES_V39.md`.
+
+---
+
+# UaiBrain Línguas v0.38.0 — Escuta e sons do francês
+
+Novidade: ao selecionar o francês, acesse **Escuta e sons** pelo menu lateral (ou **Escutar** no celular). O novo acervo tem **5 atividades autênticas externas** com três propostas originais de escuta por atividade e **12 oficinas de fonética** com explicação → questão → opções. As gravações e transcrições ficam na TV5MONDE e exigem conexão; o curso não copia nem redistribui mídia protegida. As atividades autorais e as anotações permanecem disponíveis offline após a instalação do cache. A fala sintetizada `fr-FR` depende do navegador e não avalia pronúncia.
+
+Mantenha um backup do progresso antes de atualizar. No Windows, extraia o ZIP completo, execute `iniciar-site.bat` e abra `http://127.0.0.1:8017`. **Nenhum deploy autorizado ou realizado.** Consulte `RELATORIO_AVANCO_V38.md` e `FONTES_FRANCES_V38.md`.
+
+---
+
+# UaiBrain Línguas v0.37.1 — Texto/áudio antes da pergunta
+
+Corrige a ordem dos exercícios de interpretação e escuta: **material primeiro, depois pergunta e alternativas**, nas lições, revisões e avaliações, em todos os idiomas onde esses formatos existem. Questões simples não mudam. O inglês e o francês mantêm o currículo, as respostas e o progresso.
+
+**Validado localmente:** 43/43 suítes Node, regressões Chromium DOM incluindo 18 arranjos em 390 px, 100 scripts JS/MJS válidos e currículos preservados. **Sem deploy**. Detalhes: `RELATORIO_AVANCO_V37_1.md`.
+
+**No Windows:** faça backup, extraia todos os arquivos e execute `iniciar-site.bat`; acesse `http://127.0.0.1:8017`. A nova versão usa identificador próprio de cache, mas não força atualização de abas anteriores.
+
+---
+
+# UaiBrain Línguas v0.37.0 — Primeiras oficinas francesas A1–C2
+
+O francês deixa de ter apenas aulas e exercícios curriculares: agora oferece **12 conversas guiadas (36 turnos)** e **12 propostas de escrita com reescrita**, duas por nível de A1 a C2. O conteúdo é autoral, mantido em português para as orientações e francês para as respostas. Em **Idiomas**, selecione Francês; no menu, abra **Conversar** ou **Escrever**. A voz `fr-FR` do navegador é sintética; o ditado é opcional e não mede pronúncia. Rascunhos, respostas e autorrevisões entram no backup JSON e podem ser exportados para portfólio Markdown, sem nota automática.
+
+**Início local Windows:** primeiro exporte o backup de estudos; extraia o ZIP e execute `iniciar-site.bat`. Acesse `http://127.0.0.1:8017` (não use `file://`). Nenhum deploy foi realizado. O inglês anterior, seus materiais e ambos os currículos estão preservados.
+
+**Testes:** `python tools/run-smokes-v37.py`, `python tools/e2e-french-ateliers-dom.py`, `node tools/build-course-packs.mjs --check`. Evidências e limites: `RELATORIO_AVANCO_V37.md` e `MATRIZ_HOMOLOGACAO_FRANCES.md`. A dificuldade editorial ainda não equivale a certificação CEFR/DELF/DALF, e não há homologação real de HTTPS/CSP/SW/IndexedDB/Firebase, navegador móvel, voz ou microfone.
+
+---
+
+# UaiBrain Línguas v0.36.0 — escuta internacional e agenda voluntária
+
+A partir da v0.35, o **Acervo e escuta** passa a reunir **40 materiais**, com **27 gravações de fala humana** e **108 questões autorais de escuta**. A v0.36 acrescenta quatro fontes oficiais British Council com relatos e entrevistas em diferentes contextos internacionais, sem inferir sotaques individuais nem redistribuir áudio, vídeo ou transcrições protegidos. A duração desconhecida é declarada como tal.
+
+Na página da atividade, use **Programar próxima escuta** e **Concluí uma nova escuta**. O acervo oferece filtro **Só reescutas pendentes**. Esta agenda de intervalos locais 1/3/7/14 dias não envia notificações, não fornece notas automáticas nem altera XP/SRS. Dados entram no backup de progresso e no portfólio Markdown.
+
+**Windows:** exporte backup em Configurações, extraia o ZIP por completo, execute `iniciar-site.bat` e abra `http://127.0.0.1:8017`. Com internet é possível abrir as mídias nos provedores; os conteúdos locais ficam offline depois da instalação do cache. **Sem deploy**.
+
+**Testes locais:** `python tools/run-smokes-v36.py`, `python tools/e2e-open-archive-dom.py`, `node tools/build-course-packs.mjs --check`. A fonte e direitos estão em `FONTES_INTERNACIONAIS_V36.md`; entrega e limites em `RELATORIO_AVANCO_V36.md`.
+
+---
+
+# UaiBrain Línguas v0.35.0 — vozes regionais e autoavaliação de escuta
+
+**Projeto independente, inglês prioritário e francês A1–C2 integralmente preservado.** O acervo reúne **36 materiais**, sendo **23 com fala humana**, **92 questões objetivas de escuta** e dez questões literárias. A v0.35 acrescenta quatro gravações verificadas da ABC Education (entrevistas de rua, entrevista guiada e narrativas pessoais de regiões australianas), 16 perguntas autorais e 12 atividades pré/durante/pós, com identificação clara do tipo de fala. Há também autorrevisão em quatro critérios e exportação de portfólio (.md), sem nota artificial nem inferência de sotaque.
+
+**Windows:** faça backup do seu progresso, extraia o ZIP inteiro e execute `iniciar-site.bat`. Acesse `http://127.0.0.1:8017` (não `file://`). No curso de inglês, abra **Acervo e escuta** e combine os filtros de nível, origem e **formato de fala**. As mídias externas são abertas na fonte e exigem conexão; o site funciona offline para conteúdos locais após a instalação do cache. **Não publicar sem autorização.**
+
+**Testes:** `python tools/run-smokes-v35.py`, `python tools/e2e-open-archive-dom.py`, `node tools/build-course-packs.mjs --check`. Chromium DOM valida navegação e formulários com módulos simulados, **não** combina HTTP+HTTPS+CSP+Service Worker+IndexedDB+Firebase nem substitui ensaios móveis reais. Direitos de terceiros e proveniência: `FONTES_REGIONAIS_V35.md`; detalhes da entrega e limitações: `RELATORIO_AVANCO_V35.md`.
+
+---
+
+# UaiBrain Línguas v0.29.0 — desafios abertos de expressão oral
+
+**Inglês continua prioritário; francês completo A1–C2 é complementar.** A nova experiência em **Conversar** permite registrar duas formulações de uma resposta, receber indicadores objetivos do texto e praticar novamente sem apagar a primeira tentativa. Não há nota automática de pronúncia, fluência ou gramática, nem API paga. A v0.29 acrescenta 24 desafios de fala autorais (2 em cada um dos 12 cenários) com resposta livre, gravação temporária, ditado opcional, critérios de autorrevisão e uma segunda formulação. Veja `RELATORIO_AVANCO_V29.md` para testes e limitações.
+
+A nova área funciona offline depois da instalação do Service Worker; texto do aluno é salvo localmente e no backup JSON, enquanto gravações de áudio são apenas temporárias. A versão conserva os IDs de cursos, lições e exercícios.
+
+**Windows:** extraia o ZIP e execute `iniciar-site.bat`; abra `http://127.0.0.1:8017`. Exporte um backup antes de atualizar. **Nenhum deploy foi realizado.**
+
+---
+
+# UaiBrain Línguas v0.27.0 — revisão guiada da produção escrita em inglês
+
+**Prioridade: consolidação pedagógica do inglês. Francês A1–C2 permanece complementar e inalterado.** A v0.27 aprofunda as 12 oficinas autorais de escrita, adicionando um painel offline de observações verificáveis (extensão, parágrafos, frases longas, termos frequentes e sinais explícitos de comparação, exemplos e cautela argumentativa). Após salvar uma reescrita, o estudante vê um comparativo de ocorrências de palavras adicionadas e retiradas, sem alegar que isso representa uma melhoria de proficiência.
+
+## Como experimentar
+
+Extraia o pacote e execute `iniciar-site.bat`; abra `http://127.0.0.1:8017` (não funciona corretamente em `file://`). Selecione **Escrever → B2 → Trabalho remoto**. Salve uma primeira versão e depois a reescrita. Os novos painéis aparecem **após salvar**, permanecem locais e funcionam offline após a instalação do cache. O feedback de linguagem permanece exclusivamente descritivo: não corrige gramática nem verifica evidências ou atribui notas CEFR.
+
+## Componentes da versão
+
+- `writing-feedback.js`: análise determinística limitada a 5.500 caracteres, sem API, sem nuvem, sem parâmetros enviados a terceiros.
+- `app.js` e `styles.css`: apresentam observações e comparação de versões, inclusive em telas estreitas; o módulo é carregado apenas na aba Escrever.
+- `sw.js`: `uaibrain-linguas-v27a-writing-diagnostics`, pré-cache do módulo; preserva o ciclo natural do Service Worker (sem atualização forçada de abas abertas).
+- `tools/writing-feedback-smoke.mjs`: valida observações, limites, alterações, persistência e cache.
+- `tools/e2e-writing-feedback-dom.py`: Chromium real com módulos/pacotes simulados em memória; verifica B2, persistência, retorno à oficina e viewport 390 px. **Não homologa CSP, IndexedDB nem Service Worker sobre HTTP real**.
+
+**Validação desta versão:** 32/32 suítes Node concluídas; Chromium DOM aprovado; pacotes do currículo reproduzidos pelo gerador sem alteração. O inglês conserva 87 unidades, 192 lições e 1.333 atividades curriculares; o francês conserva 31 unidades, 93 lições e 651 exercícios. Níveis CEFR de ambos são conteúdo curricular, não certificação. **Nenhum deploy foi realizado.**
+
+---
+
+# UaiBrain Línguas v0.26.0 — leitura comparativa avançada
+
+**Inglês prioritário; francês A1–C2 complementar.** Esta versão adiciona seis textos B complementares, 18 novas questões comparativas B2–C2 e caderno de evidências/síntese com persistência local. As 87 unidades e 192 lições do inglês e o currículo francês enviado pelo usuário estão inalterados. Para a implementação e os testes, veja `RELATORIO_AVANCO_V26.md`. **Nenhum deploy.**
+
+## Começar
+
+Extraia o ZIP no Windows e execute `iniciar-site.bat` (Python instalado). Abra `http://127.0.0.1:8017`. O projeto exige HTTP(S), não `file://`. Em **Praticar → Entenda além das palavras → Ler e interpretar**, os novos contrapontos aparecem abaixo do Texto A. O material fica offline após o cache ser instalado.
+
+---
+
+# UaiBrain Línguas v0.25.0 — pacotes determinísticos e francês completo
+
+**Importante:** Inglês continua sendo o produto principal e a prioridade de refinamento. O francês enviado pelo usuário contém **A1–C2**, não somente A1; a v0.23–v0.24 disponibilizava apenas a primeira faixa por escolha de implementação. Esta versão restaura **todo o conteúdo original** (31 unidades / 93 lições / 651 exercícios), preservando o ID histórico `fr-pt-a1` e sem alegar certificação ou revisão pedagógica.
+
+## Como iniciar
+
+No Windows, extraia o ZIP e execute `iniciar-site.bat` (Python 3 instalado). Abra `http://127.0.0.1:8017`. **Não abrir diretamente via `file://`**, pois os novos pacotes são carregados por `fetch`. Não houve deploy.
+
+## Arquitetura v0.25
+
+- `sources/fr-pt-a1.json`: arquivo-fonte francês A1–C2 integral, fornecido pelo usuário.
+- `data-source.js`: estrutura de origem do inglês, preservada para o build e testes Node.
+- `tools/build-course-packs.mjs`: gerador determinístico que mantém IDs e exercícios sem mudanças e cria 12 arquivos JSON (um por nível de cada idioma) e `course-manifest.js`.
+- `course-manifest.js`: metadados leves com todas as 118 unidades, sem carregar os exercícios das faixas ainda não visitadas, e hashes SHA-256 dos pacotes.
+- `data.js`: no navegador, usa manifesto + `ensureBuiltInLevel` com `fetch`, conferindo hash/tamanho, IDs, níveis e contagens antes de integrar as lições; testes Node continuam usando a fonte original.
+- `sw.js`: inglês A1–C2 e francês A1 disponíveis no pré-cache offline após instalação; francês A2–C2 carregados e armazenados em cache sob demanda depois da primeira visita online. Sem `skipWaiting`/`clients.claim`.
+- `firebase.json`: exclui fontes usadas só pelo build da publicação futura. A aplicação original UaiBrain/Firebase NÃO foi alterada.
+
+Para gerar ou verificar os pacotes (Node 22+): `node tools/build-course-packs.mjs` ou `node tools/build-course-packs.mjs --check`. Depois execute `node tools/course-packs-smoke.mjs`.
+
+## v0.29 — Desafios abertos de fala em inglês
+
+- Em **Conversar**, expanda **Desafios abertos** depois da grade de conversas; os 24 prompts têm situação em inglês, tarefa em português, três critérios de autorrevisão e nenhuma resposta única ou gabarito embutido.
+- Você pode falar antes de escrever, usar ditado do navegador quando disponível ou digitar; uma gravação temporária permite ouvir a própria voz, sem upload ou backup do áudio.
+- Primeira resposta, checklist e reformulação textual são salvos localmente em chaves individuais `speaking:open:<courseId>:<scenarioId>:<0|1>:<answer|retry|checks>` e entram no backup. Editar a primeira resposta invalida apenas a segunda versão e checklist do mesmo desafio; outros cenários continuam intactos.
+- Análise de conectores e comparação lexical **não** medem correção gramatical, fluência, pronúncia, adequação argumentativa ou nível CEFR. Não há XP automático por autorrevisão. O francês permanece integral A1–C2, complementar e sem oficinas inglesas exibidas enquanto ativo.
+- Execute `node tools/open-speaking-smoke.mjs` para o teste sem navegador e `python tools/e2e-open-speaking-dom.py` para o teste DOM com Chromium, se o Playwright Python estiver disponível.
+
+## Limitações e garantias
+
+- O francês dispõe de conteúdo A1–C2, porém supertestes e nivelamento ainda reutilizam algumas perguntas de prática e **não constituem certificação CEFR**.
+- O curso de francês não foi revisado por professor(a), e não foi homologado no celular. Voz/ditado em fr-FR dependem do navegador.
+- O teste Chromium `tools/e2e-packs-dom.py` usa DOM real, porém simula respostas dos pacotes na memória porque o navegador desta execução bloqueia localhost; portanto **não valida HTTP + IndexedDB + SW + CSP em conjunto**.
+- O inglês mantém 87 unidades, 192 lições, 1.333 atividades e avaliações independentes por unidade. A conclusão pedagógica até C2 exige revisão especializada, escuta autêntica, tarefas extensas e avaliações de produção oral e escrita.
+- Custo operacional previsto R$0 dentro das cotas do Firebase Spark; nenhum serviço pago e nenhum deploy autorizado.
+
+---
+
+# UaiBrain Línguas v0.24.0 — versão independente (estabilização e E2E)
+
+Site gratuito e offline-first, preparado para futura integração ao UaiBrain **sem alterar a aplicação principal**. O currículo piloto de inglês abrange A1–C2. O **inglês permanece prioridade**; francês agora está disponível de A1 a C2 como complemento opcional (nas versões 0.23–0.24 somente A1 era exibido) (6 unidades, 18 aulas e 126 atividades). Laboratórios avançados e mídia curada continuam exclusivos do inglês por enquanto.
+
+
+## Novidades v0.24 — carregamento sob demanda e testes de navegador
+
+- **Histórico v0.24:** inglês prioritário com 87 unidades, 192 aulas e 1.333 exercícios. Naquela versão, francês ainda aparecia somente como prévia A1; a v0.25 corrigiu a limitação.
+- **Módulos opcionais sob demanda:** Conversar, Escrever e Leituras críticas (na aba Praticar) passam a carregar quando abertos, usando `import()` e mantendo os módulos no cache offline. O grafo JS de partida passou de 38 para 35 módulos (redução de 58.936 bytes de fonte de módulos importados inicialmente). O conteúdo principal do inglês ainda carrega no início; a divisão por nível em JSON continua pendente.
+- **Snapshot de progresso otimizado:** sessões, rascunhos e preferências preservam snapshots próprios em gravações enfileiradas; cursos locais volumosos só são clonados após mudança de revisão. O IndexedDB v2 e os backups mantêm o formato anterior.
+- **Acessibilidade multi-idioma:** transcrições de diálogos e passagens seguem `course().locale` em `lang`; rótulos permanecem em português. Removido atributo `lang` duplicado.
+- **Teste de navegador real:** `tools/e2e-dom.py` usa Chromium e DOM real, com módulos ES via Blob e armazenamento de fallback simulado devido ao bloqueio da rede local neste ambiente. Testa inglês, francês, espanhol importado e recusado, oficinas lazy, questões, leitor de tela (`lang`) e viewport móvel. **Não substitui** o teste E2E HTTP/Firebase/IndexedDB.
+- **Testes:** 28/28 suítes smoke de Node, 41/41 verificações de sintaxe JS e teste E2E Chromium DOM passaram. Leia `RELATORIO_AVANCO_V24.md` para evidências e pendências.
+
+Opcionalmente, com Python Playwright instalado, execute `python tools/e2e-dom.py`. Para validar HTTP real, continue utilizando `npm run test:e2e` após instalar o Playwright Node e iniciar o servidor. Não há deploy.
+
+## Histórico v0.23 — inglês prioritário, francês A1 e estabilização (substituído pela v0.25)
+
+- **Inglês:** seis novas leituras autorais B2–C2, com 24 questões inéditas, interpretação, feedback e síntese escrita armazenada localmente. São atividades complementares, sem alterar as 87 unidades, 192 lições e 1.333 exercícios anteriores.
+- **Francês (naquela versão, prévia A1):** eram exibidos somente 6 unidades, 18 lições e 126 exercícios, apesar de o arquivo recebido conter A1–C2. **Na v0.25, os 31/93/651 já estão acessíveis.** Não misturar progresso entre os cursos. Conversação guiada, músicas, vídeos e oficina de escrita em inglês são ocultados ao estudar francês até que existam bibliotecas francófonas revisadas.
+- **Importação:** valida nível CEFR por unidade, estrutura teórica por lição, IDs duplicados, formas de exercícios e tamanho total. Arquivos individuais de curso: máximo de 1,5 MB; validação do objeto: 2 MB. Backups: máximo de 15 MB. O editor permite preparar a teoria antes de exportar.
+- **Acessibilidade:** menus e comandos continuam em português (`lang=pt-BR`); exemplos, passagens e frases do idioma estudado usam atributo `lang` do curso (`fr-FR` ou `en-US`) para leitores de tela. Uma interface em português inteira marcada como francesa seria um erro.
+- **Armazenamento:** migração IndexedDB v1→v2, armazenando cursos personalizados em `courses` e progresso em `kv`. Alterações em lições são persistidas separadamente; mudanças no progresso não precisam regravar os cursos. O backup JSON permanece consolidado e compatível. Fallback localStorage sinaliza falha, sem prometer espaço ilimitado.
+- **Firebase:** CSP por cabeçalho (`firebase.json`), somente serviços/fontes necessárias, sem reescrita global `**→index.html`; a navegação utiliza `#`. No Firestore, as revisões enviadas têm orçamento de bytes e o documento total não ultrapassa o limite conservador de 780 KB no cliente. Histórico local completo é mantido. **Regras, login e CSP requerem teste no Firebase Emulator/Hosting antes de qualquer publicação.**
+- **Service Worker:** cache versionado; atualização aguardará o fechamento das páginas antigas (sem `skipWaiting`/`clients.claim`); arquivos JS/CSS do aplicativo usam a cópia correspondente ao cache do cliente, evitando misturar módulos de versões diferentes. Arquivos ausentes devem retornar 404, nunca o HTML principal.
+
+### Verificação
+
+Os 25 testes simulados anteriores e `tools/hardening-smoke.mjs` foram aprovados. Há também `tools/e2e-real.mjs` para validação com Playwright **ainda não executada com sucesso neste ambiente**; é um teste opcional que exige instalar as dependências de desenvolvimento. A versão roda normalmente sem npm. Para os testes E2E, use um segundo terminal com `python -m http.server 8017`, e então:
+
+```powershell
+npm install
+npx playwright install chromium
+npm run test:e2e
+```
+
+**Atenção:** o Chromium disponível no ambiente de construção não conseguiu carregar a página local; nenhum teste físico Android/iPhone foi realizado. Segurança em produção, microfone, autenticação Firebase e intercâmbio de versões do Service Worker devem ser homologados.
+
+### Dívida técnica ainda aberta
+
+- Conteúdo do inglês distribuído por dezenas de módulos estáticos. A etapa de separar em pacotes JSON por nível com `import()` sob demanda ainda não foi implementada.
+- `app.js` tem trechos grandes e deverá ser segmentado em controladores por tela, mantendo os testes de regressão.
+- XP e gabaritos no cliente são manipuláveis; não se deve emitir certificado ou classificação competitiva de alto valor com a arquitetura atual.
+- Sincronização gratuita limita sessões remotas a 180 e usa seleção de revisões por recência. Para grandes históricos será necessário migrar para documentos paginados por usuário/curso sem exceder cotas Spark.
+
+## Executar no Windows
+
+1. Extraia o ZIP para `D:\Downloads\uaibrain-linguas-v0.24.0` (ou outra pasta).
+2. Com Python 3 disponível, execute `iniciar-site.bat`; alternativa: `python -m http.server 8017 --bind 127.0.0.1` dentro da pasta.
+3. No computador, abra `http://127.0.0.1:8017`.
+4. **Antes de atualizar, exporte um backup do progresso em Configurações.** Para preservar IndexedDB, continue usando o mesmo endereço, porta e navegador. Nunca abra por `file://`.
+
+No celular, o endereço `127.0.0.1` se refere ao celular, não ao PC. Testes de microfone precisam de HTTPS ou origem segura compatível. A validação real em Android e iOS está pendente. YouTube exige internet; exercícios embutidos, progresso e PWA operam localmente após carregamento.
+
+## Novidades v0.22 — laboratório de escrita e reescrita
+
+- Nova aba **Escrever** no menu lateral e na navegação móvel, com 12 propostas autorais em inglês (2 por nível A1, A2, B1, B2, C1, C2). Em outros idiomas, as propostas específicas não são exibidas.
+- Cada proposta apresenta uma situação, gênero textual, missão, roteiro de planejamento com quatro etapas, quatro perguntas de autorrevisão e um exemplo que pode ser aberto sob demanda.
+- Fluxo de **primeira versão → reescrita → comparação**. O aplicativo preserva as duas versões separadamente, a reflexão e o checklist; tudo é salvo localmente em `state.writing`, exportado no backup JSON e recuperado ao restaurá-lo.
+- Indicadores transparentes: contagem de palavras, quantidade aproximada de parágrafos e faixa de extensão sugerida. Nenhuma dessas métricas significa qualidade linguística, correção gramatical ou domínio CEFR. Não há uso de IA paga.
+- Layout responsivo com campos de digitação acessíveis, alvos de toque e comparação em colunas no desktop ou empilhada no celular. A **homologação em celulares reais permanece pendente**.
+- Novo teste `tools/writing-lab-smoke.mjs` com conteúdo, validação dos dados, persistência, backup e simulação de interface. Cache PWA atualizado em v0.23; o Service Worker não ativa novas versões enquanto ainda houver clientes controlados pela versão anterior.
+- **Curso preservado:** 87 unidades, 192 lições, 1.333 atividades curriculares, 11 vídeos com avaliação, 12 cenários de conversa. As 12 propostas novas são práticas complementares, não 12 lições novas.
+
+## Novidades v0.21 — laboratório de escuta autêntica
+
+- **3 palestras verificadas do TED** adicionadas à videoteca (B2, C1, C2), com vídeos de canal oficial, links para transcrições no TED e **12 perguntas autorais** com gabarito e explicação. O catálogo passou de 8 para **11 vídeos**, preservando os vídeos antigos e os IDs de progresso.
+- **Roteiro de escuta em três momentos** em cada vídeo: hipótese antes de ouvir, registro de evidências durante a escuta e síntese após assistir. Os campos ficam na chave `listening:<youtubeId>:<etapa>` de `state.writing`, sem gravações nem cópia de transcrições de terceiros. São incluídos no backup JSON local.
+- **Correção legível**: após submeter as questões de um vídeo ou música, a interface mostra a alternativa que o aluno marcou, a esperada e uma explicação. Nada é revelado antes do envio.
+- A biblioteca de vídeos continua exigindo internet, e os vídeos são carregados **somente após toque**. Caso o player bloqueie incorporação, existe o link oficial. As perguntas e o roteiro podem ser lidos offline, mas não comprovam escuta sem o vídeo.
+- **Não existe nota de fluência, reconhecimento fonético confiável ou certificação C2**. As respostas abertas continuam sendo autorrevisão sem avaliação automática.
+
+Veja `FONTES_VERIFICADAS_V21.md` para a proveniência de cada fonte nova.
+
+## Recursos incluídos
+
+- **87 unidades**, organizadas de A1 a C2, **192 lições** e **1.333 atividades de prática** (conteúdo inicial). Todas as 87 unidades têm pelo menos duas aulas; isso é **apenas cobertura estrutural mínima**, não comprovação de proficiência C2.
+- 87 bancos de supertestes independentes das questões usadas em aula, com 4 questões por lição; nivelamento inicial curto (autoavaliação + 9 perguntas), teoria antes das atividades, revisão, XP, progresso offline e portfólio de escrita.
+- **Desde v0.19:** aba **Conversar** com 12 cenários A1–C2, 36 turnos autorais, texto/microfone opcional, síntese de voz, exemplos para comparação e retomada de respostas locais. A atividade não concede XP nem infere fluência. O arquivo `conversation-practice.js` contém a biblioteca e critérios de revisão.
+- **Novidade v0.20:** as 12 conversas têm agora duas direções possíveis após o primeiro turno; as falas alternativas são autorais, escritas no arquivo `conversation-branches.js`. Mudanças de percurso preservam a primeira resposta, mas exigem confirmar a limpeza das respostas dependentes.
+- **Nova autorrevisão da fala:** checklist de três critérios por turno, com critérios diferentes em cada nível de A1 a C2. É um instrumento de reflexão, não uma pontuação automática ou correção linguística.
+- **Gravação privada da voz:** permite gravar e ouvir a própria fala usando MediaRecorder quando disponível. O áudio permanece somente como Blob temporário na página e é apagado ao sair do turno. **Não vai para IndexedDB, backup, Firebase ou outros servidores.** Já a transcrição de voz (quando disponível) ainda pode depender do serviço do navegador.
+- Conteúdo v0.18 preservado: `capstone-labs.js` contém 17 oficinas de B1 a C2, 119 atividades e 68 questões próprias de avaliação, com leitura e diálogos distintos da prática.
+- Interface voltada ao estudante, navegação por nível, contador e barra inferior de questões, recurso de autoria oculto por padrão, áudio sintetizado pelo dispositivo, microfone quando disponível, vídeos e músicas incorporados sem cópia de mídia protegida.
+- `firebase.json` e regras de Firestore incluídos para futura homologação, **sem deploy** e sem exigência de infraestrutura paga. A configuração de contas e sincronização ainda exige testes de segurança antes de publicação.
+
+## Testes
+
+Com Node.js 22 ou superior:
+
+```powershell
+Get-ChildItem tools\*smoke.mjs | ForEach-Object {
+  node $_.FullName
+  if ($LASTEXITCODE -ne 0) { throw "Falhou: $($_.Name)" }
+}
+```
+
+**24 suítes de testes automatizados passaram**, incluindo `tools/conversation-smoke.mjs` e `tools/conversation-branches-smoke.mjs`: contagens, IDs, gabaritos, testes independentes, todas as faixas A1–C2, backup de progresso anterior e itens offline. Os arquivos podem ser servidos pelo servidor HTTP local, conforme a checagem de distribuição. Ainda **não existe** validação visual em Android/iPhone nem certificação pedagógica.
+
+## Conversação guiada (v0.20)
+
+- Em **Conversar**, filtre A1–C2, escolha uma situação e responda a três turnos com escrita, ditado ou gravação local. Ouça a fala do interlocutor e, após salvar a resposta, compare-a a um exemplo autoral e a pistas lexicais.
+- Respostas, escolhas de caminho e checklists ficam em `state.writing`, guardadas no dispositivo e incluídas no **backup JSON**; para retomá-las, use o mesmo navegador/origem ou restaure o backup. **Não são sincronizadas pelo Firestore atual.**
+- O reconhecimento de fala (`SpeechRecognition`, quando disponível) pode depender de internet e de serviços do fabricante do navegador. **O texto digitado e o curso offline não dependem disso.** Microfone requer permissão e contexto seguro (HTTPS ou localhost em aparelho compatível).
+- Os áudios dos interlocutores são **voz sintetizada localmente pelo navegador**, não gravações humanas. Não há análise de pronúncia, conversação gerada dinamicamente ou pontuação CEFR.
+- Em telas pequenas, as ações de avançar ficam próximas da resposta; a interface foi implementada como responsiva, mas não homologada em Android/iPhone reais.
+
+Leia também `MATRIZ_CONVERSACAO.md` para os cenários e as limitações pedagógicas.
+
+Leia `ROADMAP.md`, `CURRICULO_INGLES_A1_C2.md`, `DESIGN_PRODUTO.md`, `PROXIMO_IDIOMA_FRANCES.md`, `RELATORIO_AVANCO_V18.md` e `RELATORIO_AVANCO_V19.md`.
+
+### Atualização sem perda de progresso
+
+Antes de atualizar, exporte o backup. Se conservar o mesmo endereço `http://127.0.0.1:8017` e o mesmo navegador, o armazenamento local continua acessível. O novo percurso é optativo; conversas já respondidas mantêm o roteiro original. Ao trocar para outro percurso depois de avançar, uma confirmação explica que apenas os turnos seguintes serão apagados, mantendo a primeira resposta. A gravação local não integra o backup, mesmo quando o texto é preservado.
+
+### Importação de cursos
+
+Para importar JSON, cada unidade precisa definir `level` (`A1`, `A2`, `B1`, `B2`, `C1` ou `C2`) e cada lição precisa ter `theory` com `concept`, `rule`, `examples` (source/target), `mistake` e `practice` não vazios. Limite de arquivo: 1,5 MB; limite serializado do curso validado: 2 MB. O estúdio permite editar teoria antes de exportar.
+
+## v0.30.0 — Projetos finais integradores e auditoria estrutural
+
+**Inglês continua prioritário.** Na aba **Praticar**, a seção **Projetos finais · A1–C2** apresenta seis cenários originais, com dificuldade crescente. Cada nível possui um texto de leitura, um diálogo para escuta via voz sintetizada, **4 questões de leitura + 3 de escuta**, uma proposta de redação, uma tarefa de apresentação oral (roteiro/transcrição digitado) e checklist de autorrevisão. São **42 questões objetivas e 12 propostas de produção livre**, complementares às 1.333 atividades curriculares e independentes dos supertestes por unidade.
+
+O gabarito e a transcrição do diálogo **não aparecem antes da correção**. Resultados por competência e histórico das últimas dez tentativas objetivas ficam salvos localmente. Textos e checklists entram no backup já existente. Existe exportação de **portfólio Markdown** para encaminhamento voluntário a um professor, com espaço para comentários humanos. Não há avaliação automática de pronúncia, certificação, atribuição de XP ou alteração de desbloqueios.
+
+Uma auditoria automatizada percorreu todos os pacotes curriculares (inglês **87 unidades, 192 lições, 1.333 exercícios**; francês **31 unidades, 93 lições, 651 exercícios**). Corrigiu-se uma associação ambígua do verbo `to be` na origem (`data-source.js`) e os 12 pacotes determinísticos foram regerados, preservando os identificadores históricos. Integridade estrutural não equivale a revisão linguística por especialistas.
+
+**Como testar:** `node tools/level-milestones-smoke.mjs`, `node tools/content-quality-smoke.mjs`, `node tools/build-course-packs.mjs --check`, `python tools/e2e-milestones-dom.py` (Chromium/Playwright Python instalado) ou `python tools/run-regression.py`. O último executa as suítes Node isoladamente. O teste DOM usa carregamento simulado de módulos e não cobre CSP, HTTP, IndexedDB ou Service Worker integrados. Os recursos HTTP foram testados separadamente; Chromium com localhost continua bloqueado pelo ambiente.
+
+**Arquivos:** `content/english-milestones.json` (dados carregados quando necessários), `level-milestones.js` (validação, correção e exportação), `MATRIZ_HOMOLOGACAO_INGLES.md` (critérios pendentes). O Service Worker mantém o pacote no pré-cache. No Firebase Hosting, ele fica dentro de `content/`, não de `sources/`, que é ignorada pelo deploy. **Não houve deploy.**
+
+
+## v0.31.0 — Acervo livre de obras clássicas e mídias de instituições
+
+A aba **Acervo livre** (inglês) reúne 13 recursos com fontes e informações de direitos: cinco trechos de obras clássicas, três audiolivros externos, três filmes mudos históricos e duas gravações musicais externas. As leituras incluem **dez perguntas novas** com correção objetiva; os demais itens oferecem roteiros de observação/escuta e anotações salvas em `state.writing`, incluídas no backup existente. A interface carrega `public-domain-library.js` sob demanda e funciona offline para metadados, leituras e anotações; abrir mídias externas exige internet. Não redistribuímos filmes, áudios, letras nem traduções recentes.
+
+Confira `ACERVO_LIVRE_DIREITOS_V31.md` antes de acrescentar conteúdo. O acervo registra direitos nos EUA e destaca que a legislação de outros países precisa ser analisada antes de qualquer redistribuição. Não usar ausência de reclamações como prova de domínio público. O inglês mantém prioridade; francês e IDs das aulas/provas continuam intactos.
+
+## v0.32.0 — Escuta autêntica NASA com transcrição oficial
+
+A aba **Acervo livre** inclui seis episódios do catálogo de podcasts da NASA sobre observação da Terra, colaboração espacial e decisões de equipes de controle. O aluno pode ouvir o áudio na página oficial, responder a 4 perguntas por episódio e manter um diário de escuta com hipóteses, evidências e síntese. São 24 perguntas novas além das dez questões literárias da v0.31. O catálogo total contém 19 recursos. Nenhum áudio/transcrição externa é incorporado ao ZIP; a reprodução externa exige internet.
+
+A curadoria e ressalvas jurídicas constam em `FONTES_AUDIO_NASA_V32.md`. As gravações podem conter componentes de terceiros; não assumir que tudo que está em um site da NASA é automaticamente reutilizável. **A transcrição fica acessível na mesma página do player**; o estudante é orientado a não consultá-la antes de responder. A avaliação é formativa, sem XP/certificado.
+
+Testes: `node tools/nasa-listening-smoke.mjs`, `node tools/open-archive-smoke.mjs`, `python tools/e2e-open-archive-dom.py`, `python tools/run-regression.py`.
+
+## v0.33.0 — Escuta cotidiana e origens diversas
+
+A aba anteriormente chamada **Acervo livre** é apresentada como **Acervo e escuta**, porque algumas fontes externas têm conteúdo protegido por direitos autorais. Foram adicionados oito materiais externos de VOA, ABC Education e British Council com 32 perguntas autorais e diário de escuta. Com isso, há 27 materiais, sendo 14 com fala humana (56 perguntas). Filtros por origem **não** afirmam a variedade efetiva de cada falante. O arquivo `FONTES_COTIDIANAS_V33.md` relaciona os oito links, o enquadramento jurídico e as condições de uso. `RELATORIO_AVANCO_V33.md` registra testes e limites.
+
+Para validar: `python tools/run-smokes-v33.py` (39 suítes), `python tools/e2e-open-archive-dom.py` (Chromium DOM; não é um teste HTTP/CSP), `node --check app.js` e verificar os links externos de origem quando conectado à internet. Não execute deploy sem autorização explícita.
+
+## Versão 0.42.0 — Gramática aplicada ao francês (17/10/2026)
+
+- Nova rota **Gramática aplicada** para francês, com 16 oficinas A1–B2, 48 questões e 16 tarefas autorais de escrita, teoria/contraste com português e feedback contextual.
+- Material original referenciado apenas pela abordagem didática dos livros enviados; **os PDFs e seus exercícios não são distribuídos**. Consultar `REFERENCIAS_GRAMATICA_V42.md`.
+- Progresso destas atividades no backup local e na infraestrutura de notas da sincronização manual, sem criar novos dados pessoais fora do fluxo do aplicativo.
+- Teste de contrato: `node tools/french-grammar-smoke.mjs`; navegador DOM: `python tools/e2e-french-grammar-dom.py`; regressão: `python tools/run-smokes-v37.py`.
+- Produto separado do UaiBrain principal, Firebase real pendente e **nenhuma publicação realizada**.
+
+---
+
+## v0.43.0 — Gramática francesa C1/C2 (17/10/2026)
+
+Adicionadas **19 oficinas originais avançadas** (8 C1 e 11 C2) com 57 questões, 38 exemplos, 19 produções e 57 critérios recolhíveis de autorrevisão. A Gramática aplicada possui agora **35 oficinas A1–C2 e 105 questões**. Os volumes de gramática fornecidos pelo usuário foram consultados somente como referências didáticas; nenhuma reprodução de texto, páginas ou questões faz parte desta entrega.
+
+O curso mantém login independente preparado, progresso local/backup e o modelo de sincronização manual pré-existente. **Firebase real não foi configurado nem homologado**; os dados não migram automaticamente entre domínios. Não houve deploy. Leia `RELATORIO_AVANCO_V43.md` e `REFERENCIAS_GRAMATICA_V43.md`.
+
+**Progresso editorial francês nesta versão:** gramática aplicada 100% da meta numérica de 32 oficinas (35 entregues); índice global histórico permanece **80%**, pois a gramática não integrava seus pesos anteriores. É um indicador de execução, não certificação pedagógica.
+
+---
+
+## v0.44.0 — Perfectionnement francês e revisão de erros
+
+Adicionadas 12 oficinas autorais B2–C2 baseadas em lacunas gramaticais frequentes (não em reprodução do livro de 2019 enviado). O catálogo totaliza **47 oficinas, 141 questões objetivas e 47 produções**. O botão **Revisar erros** filtra oficinas com respostas incorretas já verificadas, sem apagar dados. Os exercícios, a teoria e os exemplos novos estão disponíveis offline via pré-cache. Consulte `RELATORIO_AVANCO_V44.md` e `REFERENCIAS_GRAMATICA_V44.md`.
+
+**Avanço do francês:** índice histórico **80%**, sem alteração de fórmula (gramática avaliada à parte). Percentagens de desenvolvimento somente na conversa ou relatórios, nunca em telas do aplicativo. **Não houve deploy.** O Firebase dedicado segue pendente de configuração e testes reais.
+
+## v0.45.0 — projetos finais de francês A1–C2
+
+O francês ganhou seis projetos finais formativos em **Praticar**: leitura integral antes da pergunta, diálogo com voz sintética, 42 questões explicadas, redação, registro de produção oral, autorrevisão e portfólio exportável. O histórico e os rascunhos são preservados por idioma no progresso local, backup e mecanismo de sincronização manual previamente preparado. Os novos conteúdos entram no pré-cache offline da aplicação.
+
+Não são provas DELF/DALF nem certificações CEFR; os textos e áudios sintetizados são criações do aplicativo, e a avaliação escrita/oral exige professor. Consulte `RELATORIO_AVANCO_V45.md`. O Firebase exclusivo do UaiBrain Línguas ainda precisa ser configurado e homologado; **não publicar sem autorização explícita**.
+
+## v0.48.0 — Progressão de gramática a partir dos quatro volumes de referência CLE
+
+Nova ampliação **autoral**, principalmente A1–B1: 12 oficinas, 36 questões, 12 produções livres e teoria com contraste português/francês; total 59 oficinas gramaticais. Os materiais protegidos de referência não são distribuídos com o produto. Consulte `MATRIZ_CLE_GRAMATICA_V48.md` para a matriz bibliográfica, temas ensinados e lacunas que permanecem. Compatibilidade local: esquema e IDs legados preservados; o Service Worker tem versão atualizada e inclui `francais-grammaire-fondamentaux.js`. Sem deploy e sem homologação Firebase real.
+
+
+## v0.53.0 — revisão contextual do francês
+
+Treze enunciados ambíguos contextualizados, três nuances teóricas adicionadas sem mudar IDs/gabaritos/alternativas. Consulte `AUDITORIA_AMBIGUIDADE_FR_V53.md` e `MATRIZ_REVISAO_ALTERNATIVAS_FR_V53.md`. Sem deploy; índices do francês somente nos relatórios/conversa, não no aplicativo.

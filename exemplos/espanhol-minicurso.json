@@ -1,0 +1,123 @@
+{
+  "id": "es-pt-piloto",
+  "title": "Espanhol — mini exemplo",
+  "language": "Espanhol",
+  "nativeLanguage": "Português",
+  "flag": "🇪🇸",
+  "locale": "es-ES",
+  "level": "Demonstração",
+  "description": "Uma lição experimental para testar a arquitetura multi-idioma; ainda não é um curso.",
+  "units": [
+    {
+      "id": "saludos",
+      "title": "Saudações",
+      "subtitle": "Primeiras palavras",
+      "icon": "👋",
+      "color": "#e9a662",
+      "lessons": [
+        {
+          "id": "es-saludos-1",
+          "title": "¡Hola!",
+          "description": "Cumprimentos simples",
+          "goal": "Dizer olá, obrigado e até logo",
+          "exercises": [
+            {
+              "id": "es-1-q1",
+              "type": "choice",
+              "prompt": "Como se diz “olá” em espanhol?",
+              "choices": [
+                "Hola",
+                "Gracias",
+                "Adiós",
+                "Por favor"
+              ],
+              "answer": "Hola",
+              "tip": "Hola significa olá."
+            },
+            {
+              "id": "es-1-q2",
+              "type": "match",
+              "prompt": "Associe as saudações",
+              "pairs": [
+                [
+                  "Hola",
+                  "Olá"
+                ],
+                [
+                  "Gracias",
+                  "Obrigado(a)"
+                ],
+                [
+                  "Adiós",
+                  "Tchau"
+                ],
+                [
+                  "Buenos días",
+                  "Bom dia"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Buenos días costuma ser usado pela manhã."
+            },
+            {
+              "id": "es-1-q3",
+              "type": "order",
+              "prompt": "Organize “Bom dia” em espanhol",
+              "tokens": [
+                "días",
+                "Buenos"
+              ],
+              "answer": "Buenos días",
+              "tip": "Buenos días significa bom dia."
+            },
+            {
+              "id": "es-1-q4",
+              "type": "listen",
+              "prompt": "Escute e selecione o que foi dito.",
+              "speech": "Buenas noches",
+              "choices": [
+                "Buenos días",
+                "Buenas tardes",
+                "Buenas noches",
+                "Hola"
+              ],
+              "answer": "Buenas noches",
+              "tip": "Buenas noches significa boa noite."
+            },
+            {
+              "id": "es-1-q5",
+              "type": "speak",
+              "prompt": "Diga “Bom dia” em espanhol.",
+              "answer": "Buenos días",
+              "tip": "O acento indica a sílaba tônica."
+            },
+            {
+              "id": "es-1-q6",
+              "type": "type",
+              "prompt": "Traduza para espanhol: “Obrigado”.",
+              "answer": "Gracias",
+              "tip": "Gracias é uma das palavras mais usadas em espanhol."
+            }
+          ],
+          "theory": {
+            "concept": "Saudações básicas em espanhol",
+            "rule": "Use hola para cumprimentar de maneira informal, buenos días pela manhã, buenas tardes durante a tarde e buenas noches à noite. Para agradecer, diga gracias.",
+            "examples": [
+              {
+                "source": "Hola, ¿cómo estás?",
+                "target": "Olá, como você está?"
+              },
+              {
+                "source": "Buenos días, señora.",
+                "target": "Bom dia, senhora."
+              }
+            ],
+            "mistake": "Não confunda buenas noches com buenos días; a forma muda conforme a situação.",
+            "practice": "Cumprimente uma pessoa em espanhol e agradeça educadamente."
+          }
+        }
+      ],
+      "level": "A1"
+    }
+  ]
+}

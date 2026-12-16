@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {resolveStudyShortcut as key,shortcutLegend} from '../keyboard-navigation.js';
+const call=(screen,keyName,extra={})=>key({screen,key:keyName,...extra});
+assert.deepEqual(call('run','1'),{kind:'select',index:0});
+assert.deepEqual(call('exam','4'),{kind:'select',index:3});
+assert.deepEqual(call('sound','2'),{kind:'select',index:1});
+assert.deepEqual(call('run','Enter'),{kind:'action',action:'check-answer'});
+assert.deepEqual(call('run','Enter',{answered:true}),{kind:'action',action:'next-question'});
+assert.deepEqual(call('exam','Enter',{answered:true}),{kind:'action',action:'exam-submit'});
+assert.deepEqual(call('sound','Enter',{answered:true}),{kind:'action',action:'fr-sound-grade'});
+assert.deepEqual(call('review','Enter'),{kind:'action',action:'run-review-next'});
+assert.deepEqual(call('atelier','Enter',{answered:true}),{kind:'action',action:'fr-next'});
+for(const mode of ['run','exam','sound','atelier']){
+ assert.equal(call(mode,'Enter',{editing:true,answered:true}),null,'Enter em textarea jamais avança');
+ assert.equal(call(mode,'Enter',{actionButton:true,answered:true}),null,'Enter nativo sobre botão sem duplicação');
+ assert.equal(call(mode,'1',{editing:true}),null,'Número em input nunca seleciona');
+}
+assert.equal(call('atelier','Enter',{answered:true,isLastTurn:true}),null);
+assert.equal(call('exam','Enter',{answered:false}),null);
+assert.equal(call('none','Enter',{answered:true}),null);
+assert.equal(call('run','Escape'),null);
+assert.match(shortcutLegend('run','choice'),/1.*4.*Selecionar alternativa/);
+assert.doesNotMatch(shortcutLegend('run','type'),/Selecionar alternativa/);
+assert.match(shortcutLegend('atelier','type'),/Enter/);
+const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
+assert.match(app,/addEventListener\('keydown',dispatchStudyShortcut\)/);
+assert.match(app,/event\.isComposing/);
+assert.match(app,/event\.repeat/);
+assert.match(app,/confirm-dialog/);
+assert.match(app,/restoreChoiceFocus/);
+assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/keyboard-navigation\.js/);
+console.log('PASS política de atalhos 1–4/Enter, controles nativos, teclado em campos, confirmação e pacote offline');

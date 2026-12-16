@@ -1,0 +1,51 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {nasaListening} from '../nasa-listening.js';
+import {openArchive,archiveById,validateArchive,gradeArchiveQuestions} from '../public-domain-library.js';
+import {blank,sanitizeState} from '../store.js';
+assert.equal(nasaListening.length,6);
+assert.equal(validateArchive(),true);
+const counts={};const sourceURLs=new Set();const allCorrect=[];
+for(const entry of nasaListening){
+ assert.equal(entry.type,'spoken');assert.equal(entry.delivery,'external-link');
+ assert.ok(entry.source.startsWith('https://www.nasa.gov/podcasts/'));
+ assert.equal(entry.transcriptSource,entry.source);
+ assert.equal(archiveById(entry.id),entry);assert.ok(openArchive.includes(entry));
+ assert.ok(entry.rights.includes('terceiros'));
+ assert.equal(entry.questions.length,4);assert.equal(entry.prompts.length,3);
+ assert.ok(entry.segment.length>=40);
+ const responses=[];
+ for(const q of entry.questions){
+   assert.equal(q.choices.length,4);
+   assert.equal(new Set(q.choices).size,4);
+   assert.ok(q.explanation.length>25);
+   assert.ok(Number.isInteger(q.correctIndex)&&q.correctIndex>=0&&q.correctIndex<4);
+   counts[q.correctIndex]=(counts[q.correctIndex]||0)+1;
+   responses.push(q.correctIndex);
+ }
+ const good=gradeArchiveQuestions(entry,responses);
+ assert.equal(good.correct,4);allCorrect.push(good);
+ const wrong=gradeArchiveQuestions(entry,responses.map(x=>(x+1)%4));
+ assert.equal(wrong.correct,0);
+ assert.equal(gradeArchiveQuestions(entry,responses.slice(1)),null);
+ assert.equal(gradeArchiveQuestions(entry,responses.map(()=>-1)),null);
+ assert.ok(!sourceURLs.has(entry.source));sourceURLs.add(entry.source);
+}
+assert.deepEqual([0,1,2,3].map(i=>counts[i]),[6,6,6,6]);
+const state=blank();const example=nasaListening[0];
+state.writing[`archive:${example.id}:before`]='My hypothesis';
+state.writing[`archive:${example.id}:evidence`]='Birds and insects';
+state.writing[`archive:${example.id}:summary`]='An original summary in English';
+state.writing[`archive:${example.id}:quiz`]=JSON.stringify({answers:example.questions.map(q=>q.correctIndex)});
+const restored=sanitizeState(JSON.parse(JSON.stringify(state)));
+for(const part of ['before','evidence','summary','quiz'])assert.equal(restored.writing[`archive:${example.id}:${part}`],state.writing[`archive:${example.id}:${part}`]);
+const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+assert.match(app,/archive-listening-log/);assert.match(app,/archive-\${kind}/);assert.match(app,/captureArchiveNotes/);
+assert.match(app,/\['text','spoken'\]\.includes\(e\.type\)/);
+const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
+assert.match(sw,/nasa-listening\.js/);assert.match(sw,/v550-integrated/);
+assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
+const firebase=JSON.parse(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8'));
+assert.ok(!firebase.hosting.ignore.includes('nasa-listening.js'));
+assert.ok(firebase.hosting.headers[0].headers.some(x=>x.key==='Content-Security-Policy'));
+console.log('PASS 6 NASA audio episodes, 24 balanced-answer comprehension questions, license metadata, offline shell, notes and backup.');

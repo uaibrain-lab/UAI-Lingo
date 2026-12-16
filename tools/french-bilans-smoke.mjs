@@ -1,0 +1,46 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {validateFrenchBilans,FRENCH_LEVELS,getFrenchBilan,frenchBilanKey,gradeFrenchBilan,frenchBilanHistory,frenchBilanProgress,frenchBilanPortfolio} from '../francais-bilans.js';
+import {blank,sanitizeState} from '../store.js';
+import {writingShards,mergeWriting} from '../account-sync-model.js';
+const data=JSON.parse(readFileSync(new URL('../content/french-milestones.json',import.meta.url),'utf8'));
+assert.equal(validateFrenchBilans(data),true);
+assert.deepEqual(data.map(x=>x.level),FRENCH_LEVELS);
+const used=new Set(), counts=[0,0,0,0];
+for(const m of data){
+ assert.equal(getFrenchBilan(data,m.level),m);
+ assert.ok(m.passage.trim().split(/\s+/u).length>=150);
+ assert.ok(m.passage.includes('\n\n'));
+ assert.ok(m.turns.length>=6);
+ const questions=[...m.reading,...m.listening];
+ const keys=questions.map(q=>q.correctIndex),score=gradeFrenchBilan(m,keys);
+ assert.deepEqual([score.reading,score.listening,score.total],[4,3,7]);
+ assert.equal(gradeFrenchBilan(m,keys.map(x=>(x+1)%4)).total,0);
+ assert.equal(gradeFrenchBilan(m,Array(7).fill(null)),null);
+ assert.equal(gradeFrenchBilan(m,keys.slice(1)),null);
+ for(const q of questions){assert.ok(!used.has(q.id));used.add(q.id);counts[q.correctIndex]++;}
+ for(const [part] of [['objective'],['writing'],['oral'],['checks'],['history']])assert.ok(frenchBilanKey(m.level,part).startsWith('milestone:fr-pt-a1:'));
+}
+assert.equal(used.size,42);
+assert.ok(counts.every(x=>x>=8),JSON.stringify(counts));
+const state=blank(),level='C2';
+state.writing[frenchBilanKey(level,'objective')]=JSON.stringify({version:1,answers:[...data[5].reading,...data[5].listening].map(q=>q.correctIndex)});
+state.writing[frenchBilanKey(level,'writing')]='Je voudrais défendre une évaluation nuancée et rigoureuse.';
+state.writing[frenchBilanKey(level,'oral')]='Un échange argumenté et respectueux.';
+state.writing[frenchBilanKey(level,'checks')]='[true,false,true]';
+state.writing[frenchBilanKey(level,'history')]=JSON.stringify([{at:Date.now(),reading:4,listening:3}]);
+const copy=sanitizeState(JSON.parse(JSON.stringify(state)));
+assert.equal(frenchBilanProgress(data,copy.writing,level).score.total,7);
+assert.equal(frenchBilanHistory(copy.writing,level).length,1);
+assert.ok(writingShards(copy).some(shard=>Object.hasOwn(shard,frenchBilanKey(level,'writing'))));
+assert.equal(mergeWriting(blank(),{[frenchBilanKey(level,'oral')]:{text:'Texte récupéré',at:123}}).writing[frenchBilanKey(level,'oral')],'Texte récupéré');
+assert.match(frenchBilanPortfolio(data,copy.writing),/Je voudrais défendre une évaluation nuancée/);
+const broken=structuredClone(data);broken[0].reading[0].choices[2]=broken[0].reading[0].choices[1];assert.throws(()=>validateFrenchBilans(broken));
+for(const bad of ['B3','../../C2',null])assert.throws(()=>frenchBilanKey(bad,'writing'));
+const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
+for(const action of ['fr-bilan-open','fr-bilan-choice','fr-bilan-grade','fr-bilan-retry','fr-bilan-read','fr-bilan-listen','fr-bilan-save','fr-bilan-export','fr-bilan-back'])assert.match(app,new RegExp(action));
+assert.match(app,/lang="fr"/);
+const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
+assert.match(sw,/\.\/francais-bilans\.js/);assert.match(sw,/\.\/content\/french-milestones\.json/);
+assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
+console.log('PASS 6 avaliações integradoras FR A1–C2, 42 questões, 12 produções, 42 feedbacks, progresso isolado, exportação e pré-cache.');

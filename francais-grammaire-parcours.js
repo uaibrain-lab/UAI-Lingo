@@ -1,0 +1,329 @@
+// UaiBrain Línguas v0.49.0 — relações pedagógicas autorais.
+// Mapa curado das lições do currículo para oficinas complementares.
+// Uma ausência de vínculo significa "sem oficina diretamente correspondente", não domínio do conteúdo.
+// Não altera a progressão, os IDs, as avaliações ou o formato do progresso salvo.
+export const LESSON_GRAMMAR_MAP=Object.freeze({
+  "a1-salut": [
+    "etre-identite"
+  ],
+  "a1-nom": [
+    "etre-identite"
+  ],
+  "a1-etre": [
+    "etre-identite"
+  ],
+  "a1-articles": [
+    "articles-contexte",
+    "fondations-demonstratifs"
+  ],
+  "a1-famille": [
+    "fondations-possessifs"
+  ],
+  "a1-adjectifs": [
+    "adjectif-accord"
+  ],
+  "a1-negation": [
+    "negation-articles"
+  ],
+  "a1-er": [
+    "fondations-present-er"
+  ],
+  "a1-questions": [
+    "fondations-questions"
+  ],
+  "a1-manger": [
+    "articles-contexte"
+  ],
+  "a1-aide": [
+    "fondations-questions"
+  ],
+  "a2-pc-avoir": [
+    "passe-compose-avoir"
+  ],
+  "a2-pc-etre": [
+    "passe-compose-etre"
+  ],
+  "a2-pc-details": [
+    "passe-compose-avoir",
+    "passe-compose-etre"
+  ],
+  "a2-pronominaux": [
+    "fondations-pronominaux-routine"
+  ],
+  "a2-cod": [
+    "fondations-cod-coi"
+  ],
+  "a2-comparatif": [
+    "fondations-comparatifs"
+  ],
+  "a2-imparfait": [
+    "imparfait-passe"
+  ],
+  "a2-futur": [
+    "futur-proche-simple"
+  ],
+  "a2-y-en": [
+    "pronoms-y-en"
+  ],
+  "a2-si": [
+    "si-hypothese"
+  ],
+  "a2-restaurant": [
+    "fondations-partitifs-quantite"
+  ],
+  "a2-logement": [
+    "articles-contexte"
+  ],
+  "b1-pc-imparfait": [
+    "imparfait-passe"
+  ],
+  "b1-plus-que-parfait": [
+    "plus-que-parfait"
+  ],
+  "b1-connecteurs": [
+    "fondations-connecteurs-raisonnement"
+  ],
+  "b1-opinion": [
+    "fondations-connecteurs-raisonnement"
+  ],
+  "b1-relatifs": [
+    "relatifs-qui-que-ou",
+    "fondations-relatifs-dont"
+  ],
+  "b1-pronoms-doubles": [
+    "fondations-cod-coi",
+    "pronoms-y-en"
+  ],
+  "b1-conditionnel": [
+    "conditionnel-politesse"
+  ],
+  "b1-hypothese": [
+    "fondations-si-irreel"
+  ],
+  "b1-subjonctif1": [
+    "subjonctif-necessite"
+  ],
+  "b1-subjonctif2": [
+    "subjonctif-necessite"
+  ],
+  "b1-subj-vs-ind": [
+    "subjonctif-necessite"
+  ],
+  "b1-discours-rapporte": [
+    "discours-indirect"
+  ],
+  "b1-cause-consequence": [
+    "fondations-connecteurs-raisonnement"
+  ],
+  "b1-lettre": [
+    "conditionnel-politesse"
+  ],
+  "b1-entretien": [
+    "conditionnel-politesse"
+  ],
+  "b1-debat": [
+    "fondations-connecteurs-raisonnement"
+  ],
+  "b2-concession": [
+    "concession-opposition"
+  ],
+  "b2-but-cause": [
+    "cause-consequence"
+  ],
+  "b2-nuance": [
+    "concession-opposition",
+    "modalisation-probabilite"
+  ],
+  "b2-conditionnel-passe": [
+    "fondations-si-irreel"
+  ],
+  "b2-participes": [
+    "pontes-gerondif-b1",
+    "gerondif-participe"
+  ],
+  "b2-actualite": [
+    "modalisation-probabilite"
+  ],
+  "b2-essai": [
+    "concession-opposition"
+  ],
+  "b2-synthese": [
+    "discours-indirect"
+  ],
+  "b2-debat-oral": [
+    "concession-opposition"
+  ],
+  "c1-subj-nuances": [
+    "subjonctif-interpreta",
+    "perfectionnement-subjonctif-temps"
+  ],
+  "c1-connecteurs-logiques": [
+    "cause-consequence",
+    "perfectionnement-discours-concession"
+  ],
+  "c1-analyse-texte": [
+    "modalisation-probabilite",
+    "cause-consequence"
+  ],
+  "c1-academique": [
+    "passive-information",
+    "modalisation-probabilite"
+  ],
+  "c1-debat-idees": [
+    "cause-consequence",
+    "modalisation-probabilite"
+  ],
+  "c2-subtilites-temps": [
+    "chronologie-narrative"
+  ],
+  "c2-rhetorique": [
+    "argumentation-cohesion",
+    "mise-en-relief"
+  ],
+  "c2-traduction": [
+    "reformulation-registres"
+  ],
+  "c2-synthese-critique": [
+    "synthese-multisources",
+    "modalisation-sources"
+  ],
+  "c2-pastiche": [
+    "reformulation-registres",
+    "negations-registres"
+  ],
+  "c2-examen": [
+    "synthese-multisources"
+  ],
+  "a1-nombres": [
+    "pontes-nombres-achats"
+  ],
+  "a1-avoir": [
+    "pontes-avoir-expressions"
+  ],
+  "a1-heure": [
+    "pontes-heure-frequence"
+  ],
+  "a1-aller": [
+    "pontes-lieux-orientation"
+  ],
+  "a1-prix": [
+    "pontes-nombres-achats"
+  ],
+  "a1-directions": [
+    "pontes-lieux-orientation"
+  ],
+  "a2-frequence": [
+    "pontes-heure-frequence"
+  ],
+  "a2-modaux": [
+    "pontes-modaux-infinitif"
+  ],
+  "a2-voyage": [
+    "pontes-lieux-orientation"
+  ],
+  "a2-imperatif": [
+    "pontes-imperatif"
+  ],
+  "b1-gerondif": [
+    "pontes-gerondif-b1"
+  ],
+  "b1-passif": [
+    "pontes-passif-b1"
+  ],
+  "b2-passe-simple": ["precision-passe-simple"],
+  "b2-futur-anterieur": ["precision-futur-anterieur"],
+  "b2-mise-en-relief": ["precision-emphase"],
+  "b2-nominalisation": ["precision-nominalisation"],
+  "b2-registres": ["precision-registres"],
+  "c1-inversion": ["precision-inversion"],
+  "c2-accord-participe": ["precision-accord-participe"],
+  "c2-ponctuation-style": ["precision-ponctuation"],
+  "c2-dictee": ["precision-homophones"]
+});
+const MODULE_TITLES=Object.freeze({
+  "adjectif-accord": "Descrição e concordância",
+  "argumentation-cohesion": "Coesão argumentativa e precisão da tese",
+  "articles-contexte": "Artigos: apresentar e retomar",
+  "cause-consequence": "Causalidade e consequência em argumentos",
+  "chronologie-narrative": "Anterioridade, duração e marcos temporais",
+  "concession-opposition": "Concessão e oposição",
+  "conditionnel-politesse": "Conditionnel e polidez",
+  "discours-indirect": "Discurso indireto e reformulação",
+  "etre-identite": "Être e a apresentação",
+  "fondations-cod-coi": "Pronomes diretos e indiretos",
+  "fondations-comparatifs": "Comparação e superlativo",
+  "fondations-connecteurs-raisonnement": "Conectores: causa, consequência e contraste",
+  "fondations-demonstratifs": "Demonstrativos e referência",
+  "fondations-partitifs-quantite": "Partitivos e expressões de quantidade",
+  "fondations-possessifs": "Possessivos no diálogo",
+  "fondations-present-er": "Presente dos verbos em -er",
+  "fondations-pronominaux-routine": "Verbos pronominais: rotina e tempo",
+  "fondations-questions": "Perguntas: entonação e est-ce que",
+  "fondations-relatifs-dont": "Relativos: dont e ce qui/ce que",
+  "fondations-si-irreel": "Hipótese irreal: si + imparfait",
+  "futur-proche-simple": "Futuro próximo e futuro simples",
+  "gerondif-participe": "Gérondif, particípio e simultaneidade",
+  "imparfait-passe": "Imparfait e passé composé",
+  "mise-en-relief": "Ênfase e foco informativo",
+  "modalisation-probabilite": "Grau de certeza e modalização",
+  "modalisation-sources": "Fontes, ressalvas e atribuição de evidências",
+  "negation-articles": "Negações e artigos",
+  "negations-registres": "Negações e níveis de linguagem",
+  "passe-compose-avoir": "Passé composé com avoir",
+  "passe-compose-etre": "Passé composé com être",
+  "passive-information": "Passiva e organização da informação",
+  "perfectionnement-discours-concession": "Concessão graduada em argumento complexo",
+  "perfectionnement-subjonctif-temps": "Até que aconteça: avant que e jusqu’à ce que",
+  "plus-que-parfait": "Plus-que-parfait na narrativa",
+  "pontes-avoir-expressions": "Avoir: idade, posse e sensações",
+  "pontes-gerondif-b1": "Gérondif: ações simultâneas",
+  "pontes-heure-frequence": "Horas, dias e frequência",
+  "pontes-imperatif": "Imperativo: orientações e pedidos",
+  "pontes-lieux-orientation": "Lugares, países e direções",
+  "pontes-modaux-infinitif": "Vouloir, pouvoir e devoir + infinitivo",
+  "pontes-nombres-achats": "Números para preços e quantidades",
+  "pontes-passif-b1": "Voz passiva: o que aconteceu?",
+  "pronoms-y-en": "Os pronomes y e en",
+  "precision-passe-simple": "Passé simple: ler narrativas literárias",
+  "precision-futur-anterieur": "Futur antérieur: um evento antes do outro",
+  "precision-emphase": "C’est… qui/que: dar foco à informação",
+  "precision-nominalisation": "Nominalização: condensar uma informação",
+  "precision-registres": "Registros: da conversa ao texto formal",
+  "precision-inversion": "Inversão em perguntas e estilo formal",
+  "precision-accord-participe": "Acordo do particípio: casos que exigem análise",
+  "precision-ponctuation": "Pontuação, subordinação e ritmo do texto",
+  "precision-homophones": "Homófonos: decidir pela função na frase",
+  "reformulation-registres": "Reformulação entre gêneros e registros",
+  "relatifs-qui-que-ou": "Pronomes relativos essenciais",
+  "si-hypothese": "Si + présent e consequência",
+  "subjonctif-interpreta": "Indicatif e subjonctif: posição do falante",
+  "subjonctif-necessite": "Subjonctif: necessidade e dúvida",
+  "synthese-multisources": "Síntese crítica de fontes divergentes"
+});
+export function grammarRecommendations(lessonId){
+ const ids=LESSON_GRAMMAR_MAP[lessonId]||[];
+ return ids.map(id=>({id,title:MODULE_TITLES[id]}));
+}
+export function grammarRecommendationStatus(lessonId,writing={}){
+ return grammarRecommendations(lessonId).map(m=>{
+  let status='não realizada',errors=null;
+  try {const record=JSON.parse(writing[`frgrammar42:${m.id}:attempt`]||'null');
+   if(record?.version===1 && Array.isArray(record.answers) && record.answers.length===3 && record.answers.every(x=>Number.isInteger(x)&&x>=0&&x<=3)){
+    status='verificada'; // Correctness is computed in app.js against the live module answer key.
+   }
+  }catch{}
+  return {...m,status};
+ });
+}
+export function validateGrammarPathway(lessons,modules){
+ const lessonIds=new Set(lessons.map(x=>x.id)),byModule=new Map(modules.map(x=>[x.id,x])),levels=['A1','A2','B1','B2','C1','C2'];
+ if(lessonIds.size!==lessons.length||byModule.size!==modules.length)throw Error('IDs duplicados');
+ for(const [lessonId,ids] of Object.entries(LESSON_GRAMMAR_MAP)){
+  if(!lessonIds.has(lessonId)||!ids.length||ids.length>3||new Set(ids).size!==ids.length)throw Error('Vínculo inválido: '+lessonId);
+  const lesson=lessons.find(x=>x.id===lessonId);
+  for(const id of ids){const m=byModule.get(id);
+   if(!m||!m.title||levels.indexOf(m.level)>levels.indexOf(lesson.level)+1)throw Error(`Associação incompatível: ${lessonId} → ${id}`);
+  }
+ }
+ return {lessons:lessons.length,linkedLessons:Object.keys(LESSON_GRAMMAR_MAP).length,unlinkedLessons:lessons.filter(x=>!LESSON_GRAMMAR_MAP[x.id]).map(x=>x.id),links:Object.values(LESSON_GRAMMAR_MAP).flat().length,uniqueModules:new Set(Object.values(LESSON_GRAMMAR_MAP).flat()).size};
+}

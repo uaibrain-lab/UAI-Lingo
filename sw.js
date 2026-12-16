@@ -1,0 +1,43 @@
+// Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
+const CACHE='uaibrain-linguas-v550-integrated';
+// Higher-level French packs are cached on demand to preserve English-first install speed.
+const OPTIONAL_FRENCH_LEVELS=['a2','b1','b2','c1','c2'];
+const SHELL=[
+ './','./index.html','./styles.css','./app.js','./data.js','./course-manifest.js',
+ './keyboard-navigation.js','./learning.js','./store.js','./persistence-snapshot.js','./speech.js','./placement.js',
+ './curriculum.js','./francais-culture-parcours.js','./francais-lexique-culture.js','./firebase-config.js','./firebase-sync.js','./firebase-emulator-mode.js','./account-sync-model.js','./skills.js',
+ './assessment-feedback.js','./lesson-search.js','./writing-rubrics.js','./francais-grammaire-parcours.js',
+ './youtube-library.js','./music-library.js','./video-assessments.js',
+ './listening-guides.js','./listening-review.js','./regional-listening.js','./international-listening.js','./writing-lab.js','./advanced-readings.js','./contrast-readings.js',
+ './francais-ateliers.js','./francais-escuta.js','./francais-grammaire.js','./francais-grammaire-fondamentaux.js','./francais-grammaire-pontes.js','./francais-grammaire-avance.js','./francais-grammaire-perfectionnement.js','./francais-grammaire-precision.js','./conversation-practice.js','./conversation-branches.js','./oral-rehearsal.js','./speaking-challenges.js','./writing-feedback.js',
+ './level-milestones.js','./content/english-milestones.json','./francais-bilans.js','./content/french-milestones.json','./public-domain-library.js','./nasa-listening.js','./everyday-listening.js',
+ './icon.svg','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./manifest.webmanifest',
+ './content/en-pt-a1-a1.json','./content/en-pt-a1-a2.json','./content/en-pt-a1-b1.json',
+ './content/en-pt-a1-b2.json','./content/en-pt-a1-c1.json','./content/en-pt-a1-c2.json',
+ './content/fr-pt-a1-a1.json'
+];
+self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)));});
+self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('uaibrain-linguas-')&&key!==CACHE).map(key=>caches.delete(key)))));});
+// Cache-first static assets: the active client keeps a consistent version until all tabs close.
+// Navigation uses shell from the active cache. New SW activates naturally, no forced activation.
+self.addEventListener('fetch',event=>{
+ const req=event.request;if(req.method!=='GET'||new URL(req.url).origin!==self.location.origin)return;
+ const url=new URL(req.url);
+ event.respondWith((async()=>{
+  const cache=await caches.open(CACHE);
+  const path=url.pathname.replace(/\/+/g,'/');
+  if(req.mode==='navigate'){
+   const index=await cache.match('./index.html');
+   return index||fetch(req);
+  }
+  const cached=await cache.match(req);
+  if(cached)return cached;
+  // Missing scripts never receive HTML from a catch-all rewrite.
+  const response=await fetch(req);
+  // French A2–C2 packs are only downloaded when opened, then persist for offline reuse.
+  if(response.ok && /\/content\/(?:en-pt-a1|fr-pt-a1)-(?:a1|a2|b1|b2|c1|c2)\.json$/.test(path)){
+   await cache.put(req,response.clone()).catch(()=>{});
+  }
+  return response;
+ })());
+});

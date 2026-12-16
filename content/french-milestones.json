@@ -1,0 +1,866 @@
+[
+  {
+    "level": "A1",
+    "id": "fr-finish-a1",
+    "title": "Une première visite à la médiathèque",
+    "focus": "Apresentação, horários, lugares e pedidos simples",
+    "passage": "Sofia habite à Lyon depuis deux semaines. Elle apprend le français et cherche un endroit calme pour lire. Mercredi matin, elle va à la médiathèque de son quartier. Elle arrive à neuf heures, mais les portes ouvrent à neuf heures trente. Elle attend avec un voisin, Karim, qui travaille dans une boulangerie près du parc.\n\nKarim explique que la médiathèque est gratuite pour les habitants du quartier. Il y a des livres faciles en français, des journaux et une petite salle avec des ordinateurs. Sofia veut emprunter un livre et un dictionnaire. À l'accueil, une employée demande son nom et son adresse. Sofia montre une lettre avec son adresse et reçoit une carte verte.\n\nL'employée lui dit qu'elle peut garder les livres pendant trois semaines. Les ordinateurs sont au premier étage, mais la salle de lecture est au rez-de-chaussée, à côté du jardin. Sofia choisit un livre illustré. Elle décide de revenir samedi avec une amie qui étudie aussi le français.",
+    "turns": [
+      {
+        "speaker": "Employée",
+        "text": "Bonjour, vous cherchez quelque chose ?"
+      },
+      {
+        "speaker": "Sofia",
+        "text": "Oui, où est la salle de lecture, s’il vous plaît ?"
+      },
+      {
+        "speaker": "Employée",
+        "text": "Elle est au rez-de-chaussée, près du jardin."
+      },
+      {
+        "speaker": "Sofia",
+        "text": "Merci. Et la médiathèque ferme à quelle heure ?"
+      },
+      {
+        "speaker": "Employée",
+        "text": "Aujourd’hui, elle ferme à dix-huit heures."
+      },
+      {
+        "speaker": "Sofia",
+        "text": "Très bien, je vais lire ici cet après-midi."
+      }
+    ],
+    "reading": [
+      {
+        "id": "fr-finish-a1-r-1",
+        "prompt": "À quelle heure la médiathèque ouvre-t-elle ?",
+        "choices": [
+          "À neuf heures",
+          "À neuf heures trente",
+          "À dix heures",
+          "À dix-huit heures"
+        ],
+        "correctIndex": 1,
+        "explanation": "O texto informa que a abertura é às nove e meia."
+      },
+      {
+        "id": "fr-finish-a1-r-2",
+        "prompt": "Pourquoi Sofia vient-elle ?",
+        "choices": [
+          "Pour travailler dans une boulangerie",
+          "Pour faire du sport",
+          "Pour lire au calme",
+          "Pour acheter des journaux"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sofia procura um lugar tranquilo para ler."
+      },
+      {
+        "id": "fr-finish-a1-r-3",
+        "prompt": "Quelle couleur a sa carte ?",
+        "choices": [
+          "Bleue",
+          "Rouge",
+          "Jaune",
+          "Verte"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ela recebe uma carte verte."
+      },
+      {
+        "id": "fr-finish-a1-r-4",
+        "prompt": "Combien de temps peut-elle garder les livres ?",
+        "choices": [
+          "Trois jours",
+          "Une semaine",
+          "Deux semaines",
+          "Trois semaines"
+        ],
+        "correctIndex": 3,
+        "explanation": "O empréstimo dura três semanas."
+      }
+    ],
+    "listening": [
+      {
+        "id": "fr-finish-a1-l-1",
+        "prompt": "Où se trouve la salle de lecture ?",
+        "choices": [
+          "Au sous-sol",
+          "Au rez-de-chaussée",
+          "Au deuxième étage",
+          "Dehors dans le parc"
+        ],
+        "correctIndex": 1,
+        "explanation": "A funcionária informa que a sala fica no térreo."
+      },
+      {
+        "id": "fr-finish-a1-l-2",
+        "prompt": "À quelle heure la médiathèque ferme-t-elle ?",
+        "choices": [
+          "À seize heures",
+          "À dix-sept heures",
+          "À dix-huit heures",
+          "À dix-neuf heures"
+        ],
+        "correctIndex": 2,
+        "explanation": "No diálogo, o fechamento é às dezoito horas."
+      },
+      {
+        "id": "fr-finish-a1-l-3",
+        "prompt": "Que veut faire Sofia cet après-midi ?",
+        "choices": [
+          "Lire sur place",
+          "Acheter un ordinateur",
+          "Téléphoner à Karim",
+          "Aller à la boulangerie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sofia diz que vai ler ali naquela tarde."
+      }
+    ],
+    "writing": {
+      "prompt": "Écris un message à un ami : présente la médiathèque, précise son adresse approximative et propose un moment pour y aller ensemble.",
+      "target": "45–75 mots",
+      "minWords": 45
+    },
+    "oral": {
+      "prompt": "Présente-toi, demande poliment un renseignement et remercie la personne.",
+      "target": "30–60 secondes"
+    },
+    "checks": [
+      "Usei frases completas e vocabulário de horários.",
+      "Fiz um pedido ou pergunta educada.",
+      "Revisei artigos e verbos no presente."
+    ],
+    "grammar": [
+      "Présent de l’indicatif",
+      "Prépositions de lieu",
+      "Questions simples"
+    ]
+  },
+  {
+    "level": "A2",
+    "id": "fr-finish-a2",
+    "title": "Le jardin partagé du quartier",
+    "focus": "Passado, planos e participação comunitária",
+    "passage": "Samedi dernier, les habitants du quartier des Fleurs ont organisé leur première journée de jardinage collectif. Le terrain était abandonné depuis plusieurs années. Une association a demandé l'autorisation à la mairie, puis une douzaine de voisins ont préparé la terre. Ils ont retiré les déchets, installé un petit réservoir d'eau et planté des herbes aromatiques.\n\nLucie, qui travaille la semaine dans une pharmacie, est arrivée avec sa fille après le déjeuner. Elles ont apporté des gants et des graines de tomates. Un voisin plus âgé leur a montré comment protéger les jeunes plantes du vent. Tout le monde n'avait pas la même expérience, mais les participants ont partagé leurs idées sans se disputer. À quinze heures, la pluie a commencé. Le groupe a rangé les outils et s'est installé sous un abri pour discuter.\n\nLa prochaine rencontre aura lieu dans deux semaines, le dimanche matin. L'association souhaite également organiser un atelier gratuit pour les enfants. Lucie veut revenir, parce qu'elle a fait connaissance avec des personnes qu'elle croisait auparavant sans leur parler. Pour elle, le jardin est devenu un lieu de rencontre autant qu'un espace pour cultiver des légumes.",
+    "turns": [
+      {
+        "speaker": "Lucie",
+        "text": "Est-ce que la prochaine rencontre est samedi ?"
+      },
+      {
+        "speaker": "Nadia",
+        "text": "Non, cette fois, ce sera dimanche matin, dans deux semaines."
+      },
+      {
+        "speaker": "Lucie",
+        "text": "D’accord. Il faut apporter des outils ?"
+      },
+      {
+        "speaker": "Nadia",
+        "text": "Si tu as des gants, apporte-les. L’association fournira les pelles."
+      },
+      {
+        "speaker": "Lucie",
+        "text": "Et les enfants peuvent venir ?"
+      },
+      {
+        "speaker": "Nadia",
+        "text": "Oui, nous préparons un atelier gratuit pour eux."
+      }
+    ],
+    "reading": [
+      {
+        "id": "fr-finish-a2-r-1",
+        "prompt": "Que faisaient les voisins avant de planter ?",
+        "choices": [
+          "Ils vendaient des légumes",
+          "Ils nettoyaient et préparaient le terrain",
+          "Ils construisaient une serre chauffée",
+          "Ils ouvraient un restaurant"
+        ],
+        "correctIndex": 1,
+        "explanation": "Os moradores removeram lixo e prepararam a terra."
+      },
+      {
+        "id": "fr-finish-a2-r-2",
+        "prompt": "Qu’est-ce qui a interrompu le travail ?",
+        "choices": [
+          "Le vent",
+          "Une visite officielle",
+          "La pluie",
+          "Un problème de transport"
+        ],
+        "correctIndex": 2,
+        "explanation": "À quinze heures, la pluie a commencé."
+      },
+      {
+        "id": "fr-finish-a2-r-3",
+        "prompt": "Pourquoi Lucie souhaite-t-elle revenir ?",
+        "choices": [
+          "Pour gagner de l’argent",
+          "Pour connaître mieux ses voisins",
+          "Pour recevoir une note",
+          "Pour remplacer son travail"
+        ],
+        "correctIndex": 1,
+        "explanation": "O principal motivo apresentado é o contato com outras pessoas do bairro."
+      },
+      {
+        "id": "fr-finish-a2-r-4",
+        "prompt": "Quand a lieu la prochaine rencontre ?",
+        "choices": [
+          "Le soir même",
+          "Le samedi suivant",
+          "Dans un mois",
+          "Dans deux semaines"
+        ],
+        "correctIndex": 3,
+        "explanation": "O encontro ocorrerá em duas semanas."
+      }
+    ],
+    "listening": [
+      {
+        "id": "fr-finish-a2-l-1",
+        "prompt": "Quel jour est prévu pour la prochaine rencontre ?",
+        "choices": [
+          "Vendredi",
+          "Samedi",
+          "Dimanche",
+          "Lundi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nadia confirma domingo de manhã."
+      },
+      {
+        "id": "fr-finish-a2-l-2",
+        "prompt": "Que doit apporter Lucie si elle en possède ?",
+        "choices": [
+          "Des gants",
+          "Des pelles",
+          "Une table",
+          "Des chaises"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nadia recomenda trazer luvas, pois as pás serão fornecidas."
+      },
+      {
+        "id": "fr-finish-a2-l-3",
+        "prompt": "Qui pourra participer à un atelier gratuit ?",
+        "choices": [
+          "Les commerçants seulement",
+          "Les enfants",
+          "Les étudiants seulement",
+          "Les employés de la mairie"
+        ],
+        "correctIndex": 1,
+        "explanation": "O diálogo menciona um atelier gratuito para crianças."
+      }
+    ],
+    "writing": {
+      "prompt": "Raconte une activité collective à laquelle tu as participé ou aimerais participer. Décris ce qui s’est passé et ce que tu feras ensuite.",
+      "target": "70–110 mots",
+      "minWords": 70
+    },
+    "oral": {
+      "prompt": "Invite un voisin à une activité, propose une date et réponds à une question pratique.",
+      "target": "45–75 secondes"
+    },
+    "checks": [
+      "Diferenciei acontecimentos passados e planos futuros.",
+      "Usei conectores simples para organizar a narrativa.",
+      "Verifiquei concordâncias e artigos."
+    ],
+    "grammar": [
+      "Passé composé",
+      "Imparfait",
+      "Futur proche et futur simple"
+    ]
+  },
+  {
+    "level": "B1",
+    "id": "fr-finish-b1",
+    "title": "La bibliothèque d’objets",
+    "focus": "Relação entre consumo, hábitos e decisão fundamentada",
+    "passage": "Dans une petite ville française, une coopérative a ouvert une bibliothèque d'objets. Au lieu d'emprunter uniquement des livres, on peut y réserver une perceuse, une machine à coudre ou du matériel de camping. L'idée est née d'une question posée pendant une réunion de quartier : pourquoi acheter des appareils que nous n'utilisons que quelques heures par an ?\n\nAu départ, plusieurs habitants étaient sceptiques. Ils craignaient que les objets soient rendus en mauvais état ou que le service soit réservé aux personnes déjà engagées dans l'association. Les bénévoles ont donc établi des règles simples : chaque emprunt est enregistré, une formation rapide est proposée pour les appareils dangereux et une petite contribution permet de payer les réparations. Après six mois, la plupart des objets sont revenus dans un état satisfaisant.\n\nLe succès du projet ne se mesure pas uniquement au nombre d'emprunts. Les bénévoles remarquent aussi que les habitants échangent davantage de conseils : certains apprennent à réparer un meuble, d'autres découvrent des techniques de couture. Cependant, la coopérative rencontre deux difficultés. Elle manque d'espace de stockage et elle doit trouver des personnes disponibles le samedi. Son équipe refuse de présenter le partage comme une solution magique à tous les problèmes de consommation. Elle préfère parler d'une expérience locale qui fonctionne sous certaines conditions.",
+    "turns": [
+      {
+        "speaker": "Journaliste",
+        "text": "Pourquoi avez-vous choisi une bibliothèque d’objets ?"
+      },
+      {
+        "speaker": "Bénévole",
+        "text": "Parce que certains outils restent inutilisés presque toute l’année."
+      },
+      {
+        "speaker": "Journaliste",
+        "text": "Est-ce que le service est réservé aux membres ?"
+      },
+      {
+        "speaker": "Bénévole",
+        "text": "Non, les habitants peuvent s’inscrire. Une courte formation est parfois nécessaire."
+      },
+      {
+        "speaker": "Journaliste",
+        "text": "Et quel est votre principal problème aujourd’hui ?"
+      },
+      {
+        "speaker": "Bénévole",
+        "text": "Nous manquons surtout de place pour ranger les objets."
+      }
+    ],
+    "reading": [
+      {
+        "id": "fr-finish-b1-r-1",
+        "prompt": "Quel problème initial a inspiré le projet ?",
+        "choices": [
+          "Le prix des livres scolaires",
+          "La rare utilisation de certains équipements",
+          "L’absence de bibliothécaires",
+          "La fermeture des magasins de vêtements"
+        ],
+        "correctIndex": 1,
+        "explanation": "A iniciativa surgiu porque certos aparelhos são comprados e pouco utilizados."
+      },
+      {
+        "id": "fr-finish-b1-r-2",
+        "prompt": "Quelle mesure limite les risques matériels ?",
+        "choices": [
+          "L’interdiction de tout outil",
+          "L’achat obligatoire d’un nouvel objet",
+          "Une formation rapide et un suivi des emprunts",
+          "La suppression des réparations"
+        ],
+        "correctIndex": 2,
+        "explanation": "O texto descreve registro dos empréstimos e orientação para equipamentos de risco."
+      },
+      {
+        "id": "fr-finish-b1-r-3",
+        "prompt": "Pourquoi le projet a-t-il une dimension sociale ?",
+        "choices": [
+          "Il remplace toutes les associations",
+          "Il encourage des échanges de savoir-faire",
+          "Il oblige chaque habitant à emprunter",
+          "Il interdit les achats privés"
+        ],
+        "correctIndex": 1,
+        "explanation": "O compartilhamento favorece conversas e aprendizado entre vizinhos."
+      },
+      {
+        "id": "fr-finish-b1-r-4",
+        "prompt": "Quelle attitude le texte adopte-t-il envers l’initiative ?",
+        "choices": [
+          "Un enthousiasme sans réserves",
+          "Un rejet complet",
+          "Une description uniquement financière",
+          "Un soutien nuancé qui signale des limites"
+        ],
+        "correctIndex": 3,
+        "explanation": "A conclusão reconhece benefícios e limitações, sem apresentar solução universal."
+      }
+    ],
+    "listening": [
+      {
+        "id": "fr-finish-b1-l-1",
+        "prompt": "Quelle raison principale donne la bénévole ?",
+        "choices": [
+          "Des outils peu utilisés",
+          "Une hausse des impôts",
+          "Le manque de livres",
+          "Une campagne publicitaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ela menciona ferramentas que ficam inutilizadas quase o ano inteiro."
+      },
+      {
+        "id": "fr-finish-b1-l-2",
+        "prompt": "Faut-il toujours être membre de l’association ?",
+        "choices": [
+          "Oui, depuis six mois",
+          "Oui, pour tous les outils",
+          "Non, les habitants peuvent s’inscrire",
+          "Non, sans aucune inscription"
+        ],
+        "correctIndex": 2,
+        "explanation": "Os moradores podem se inscrever, com possível formação em determinados casos."
+      },
+      {
+        "id": "fr-finish-b1-l-3",
+        "prompt": "Quelle difficulté est mise en avant ?",
+        "choices": [
+          "Un conflit avec la mairie",
+          "Le manque d’espace",
+          "Le manque de demande",
+          "La disparition des outils"
+        ],
+        "correctIndex": 1,
+        "explanation": "O principal problema atual apontado é o espaço de armazenamento."
+      }
+    ],
+    "writing": {
+      "prompt": "Rédige une recommandation argumentée à ton quartier : faut-il créer une bibliothèque d’objets ? Présente deux avantages, une limite et une proposition concrète.",
+      "target": "130–180 mots",
+      "minWords": 130
+    },
+    "oral": {
+      "prompt": "Explique le projet à un interlocuteur sceptique et réponds à une objection sans l’ignorer.",
+      "target": "90–120 secondes"
+    },
+    "checks": [
+      "Distingui fatos observados e opiniões pessoais.",
+      "Apresentei uma objeção e uma resposta argumentada.",
+      "Usei conectores de causa e consequência."
+    ],
+    "grammar": [
+      "Connecteurs logiques",
+      "Pronoms relatifs",
+      "Expression de la cause"
+    ]
+  },
+  {
+    "level": "B2",
+    "id": "fr-finish-b2",
+    "title": "Le débat sur les horaires flexibles",
+    "focus": "Comparar evidências, interesses e condições de implementação",
+    "passage": "Une entreprise de services a proposé d'expérimenter des horaires plus souples pendant quatre mois. Chaque équipe pourrait choisir une plage d'arrivée entre huit et dix heures, à condition d'assurer une présence collective pour les réunions et les rendez-vous clients. La direction espère réduire les retards et les départs anticipés. Certains employés, notamment ceux qui accompagnent des enfants à l'école, voient dans la proposition une amélioration importante.\n\nLors d'une consultation interne, les opinions sont pourtant divisées. Le personnel d'accueil souligne que sa mission exige une présence continue. D'autres salariés s'inquiètent de devoir répondre à des messages tard le soir, sous prétexte que leurs horaires sont désormais « flexibles ». Une représentante du personnel rappelle qu'une liberté affichée peut se transformer en disponibilité permanente si l'entreprise ne définit pas des limites claires.\n\nLes responsables ont donc modifié leur projet. Les équipes pourront planifier leurs horaires deux semaines à l'avance, les heures de disponibilité seront publiées et les messages reçus hors de ces heures n'exigeront pas de réponse immédiate. Une évaluation distinguera plusieurs indicateurs : respect des engagements envers les clients, fatigue déclarée, absences et satisfaction des salariés. Aucun indicateur pris isolément ne suffira à conclure.\n\nL'enjeu dépasse le choix entre liberté et contrôle. Il s'agit de savoir si une organisation peut accorder une véritable marge de manœuvre à ses membres tout en protégeant le temps collectif et les personnes dont le travail ne permet pas la même flexibilité. L'entreprise annonce que les conclusions de l'essai resteront provisoires.",
+    "turns": [
+      {
+        "speaker": "Responsable",
+        "text": "Nous allons tester des horaires flexibles pendant quatre mois."
+      },
+      {
+        "speaker": "Employée",
+        "text": "Est-ce que cela veut dire que je dois répondre aux messages le soir ?"
+      },
+      {
+        "speaker": "Responsable",
+        "text": "Non. Les plages de disponibilité seront indiquées à l’avance."
+      },
+      {
+        "speaker": "Employée",
+        "text": "Et pour l’accueil, comment garantir une présence constante ?"
+      },
+      {
+        "speaker": "Responsable",
+        "text": "Chaque équipe établira un planning collectif deux semaines avant."
+      },
+      {
+        "speaker": "Employée",
+        "text": "Sur quels critères déciderez-vous de poursuivre ?"
+      },
+      {
+        "speaker": "Responsable",
+        "text": "Nous regarderons à la fois la qualité du service et le bien-être des équipes."
+      },
+      {
+        "speaker": "Employée",
+        "text": "C’est important de ne pas résumer le bilan à un seul chiffre."
+      }
+    ],
+    "reading": [
+      {
+        "id": "fr-finish-b2-r-1",
+        "prompt": "Quelle différence entre les équipes pose un problème d’équité ?",
+        "choices": [
+          "Le niveau d’études",
+          "La possibilité variable d’adapter les horaires",
+          "Le nombre de langues parlées",
+          "La distance entre les bureaux"
+        ],
+        "correctIndex": 1,
+        "explanation": "O atendimento exige presença contínua, diferentemente de outras funções."
+      },
+      {
+        "id": "fr-finish-b2-r-2",
+        "prompt": "Pourquoi publier les plages de disponibilité ?",
+        "choices": [
+          "Pour prolonger les réunions",
+          "Pour imposer les soirées",
+          "Pour borner les attentes de réponse",
+          "Pour supprimer les rendez-vous clients"
+        ],
+        "correctIndex": 2,
+        "explanation": "As faixas de disponibilidade deixam claro quando se espera resposta."
+      },
+      {
+        "id": "fr-finish-b2-r-3",
+        "prompt": "Comment le succès de l’essai sera-t-il évalué ?",
+        "choices": [
+          "Avec des indicateurs multiples",
+          "Avec les seuls retards",
+          "Avec les seules opinions de la direction",
+          "Avec le nombre de messages envoyés"
+        ],
+        "correctIndex": 0,
+        "explanation": "A avaliação combina serviço, fadiga, ausências e satisfação."
+      },
+      {
+        "id": "fr-finish-b2-r-4",
+        "prompt": "Que suggère la conclusion ?",
+        "choices": [
+          "La flexibilité est nécessairement injuste",
+          "Tout horaire fixe doit disparaître",
+          "Le projet garantit déjà son succès",
+          "Le compromis doit être testé et adapté"
+        ],
+        "correctIndex": 3,
+        "explanation": "A empresa fará experimento e evitará conclusões definitivas antes dos resultados."
+      }
+    ],
+    "listening": [
+      {
+        "id": "fr-finish-b2-l-1",
+        "prompt": "Combien de temps dure l’expérimentation ?",
+        "choices": [
+          "Deux semaines",
+          "Un mois",
+          "Quatre mois",
+          "Une année"
+        ],
+        "correctIndex": 2,
+        "explanation": "A duração anunciada é de quatro meses."
+      },
+      {
+        "id": "fr-finish-b2-l-2",
+        "prompt": "Les messages du soir exigent-ils une réponse immédiate ?",
+        "choices": [
+          "Oui, toujours",
+          "Non, les plages seront définies",
+          "Seulement les vendredis",
+          "Seulement pour les nouveaux salariés"
+        ],
+        "correctIndex": 1,
+        "explanation": "O responsável exclui uma obrigação geral de responder à noite."
+      },
+      {
+        "id": "fr-finish-b2-l-3",
+        "prompt": "Quel élément sera pris en compte pour poursuivre ?",
+        "choices": [
+          "Le nombre de réunions seulement",
+          "Le prix des bureaux seulement",
+          "La popularité de la direction",
+          "Le service et le bien-être des équipes"
+        ],
+        "correctIndex": 3,
+        "explanation": "A decisão considerará qualidade do atendimento e bem-estar das equipes."
+      }
+    ],
+    "writing": {
+      "prompt": "Rédige une note à la direction : propose un cadre pour les horaires flexibles, identifie au moins deux risques et explique comment en mesurer les effets.",
+      "target": "180–250 mots",
+      "minWords": 180
+    },
+    "oral": {
+      "prompt": "Défends une proposition dans une réunion en reconnaissant une contrainte de l’équipe d’accueil.",
+      "target": "2–3 minutes"
+    },
+    "checks": [
+      "Articulei tese, reservas e proposta viável.",
+      "Diferenciei possibilidade, obrigação e condição.",
+      "Usei conectores de concessão e finalidade."
+    ],
+    "grammar": [
+      "Conditionnel",
+      "Concession",
+      "Expression du but"
+    ]
+  },
+  {
+    "level": "C1",
+    "id": "fr-finish-c1",
+    "title": "Une ville face à ses archives",
+    "focus": "Análise de fontes, memória pública e incerteza metodológica",
+    "passage": "Lorsqu'une municipalité a annoncé la numérisation de ses archives photographiques, le projet a été présenté comme une manière d'ouvrir le passé à tous. Plusieurs milliers d'images, jusque-là consultables uniquement sur rendez-vous, devaient être mises en ligne avec leurs dates, leurs lieux et les noms des photographes. Les habitants ont d'abord accueilli cette annonce avec enthousiasme. Une photographie ancienne du marché central a rapidement circulé sur les réseaux sociaux, accompagnée de souvenirs personnels parfois contradictoires.\n\nLes archivistes ont pourtant signalé un problème moins visible : une légende écrite soixante ans plus tôt n'était pas toujours une description fiable. Certaines photographies représentaient des ouvrières sans les nommer, alors que les responsables d'une entreprise apparaissaient systématiquement identifiés. D'autres documents employaient des catégories administratives aujourd'hui discutées. Les publier sans explication risquait de reproduire les angles morts de l'institution; les modifier silencieusement aurait, à l'inverse, effacé la trace de ces choix passés.\n\nLe comité chargé du projet a retenu une solution imparfaite mais vérifiable. Les légendes originales seraient conservées et clairement distinguées des notices rédigées aujourd'hui. Une interface permettrait de signaler des erreurs et d'ajouter des témoignages, mais ceux-ci seraient attribués et soumis à un examen documentaire. Les archives ne promettaient donc pas de rendre le passé transparent : elles proposaient de montrer comment un savoir se construit, se corrige et demeure parfois incertain.\n\nCe choix a suscité des critiques opposées. Certains jugeaient la procédure trop lente; d'autres craignaient qu'une plateforme participative donne une apparence d'autorité à des souvenirs difficiles à vérifier. L'équipe a répondu que ni l'institution ni les témoins ne possèdent seuls la dernière parole. La confiance, selon elle, exige moins une certitude affichée qu'une méthode publique de vérification.",
+    "turns": [
+      {
+        "speaker": "Journaliste",
+        "text": "Pourquoi garder les anciennes légendes si elles contiennent des erreurs ?"
+      },
+      {
+        "speaker": "Archiviste",
+        "text": "Parce qu’elles témoignent aussi des catégories utilisées à leur époque."
+      },
+      {
+        "speaker": "Journaliste",
+        "text": "Vous acceptez pourtant des souvenirs d’habitants."
+      },
+      {
+        "speaker": "Archiviste",
+        "text": "Oui, mais nous les attribuons et les examinons avant de les intégrer."
+      },
+      {
+        "speaker": "Journaliste",
+        "text": "Peut-on garantir un récit définitif ?"
+      },
+      {
+        "speaker": "Archiviste",
+        "text": "Non. Nous pouvons surtout rendre nos choix et nos incertitudes vérifiables."
+      },
+      {
+        "speaker": "Journaliste",
+        "text": "Cela semble plus lent qu’une publication automatique."
+      },
+      {
+        "speaker": "Archiviste",
+        "text": "C’est vrai, mais la rapidité ne remplace pas une méthode transparente."
+      }
+    ],
+    "reading": [
+      {
+        "id": "fr-finish-c1-r-1",
+        "prompt": "Quel paradoxe motive la conservation des légendes anciennes ?",
+        "choices": [
+          "Elles sont toutes exactes",
+          "Leur inexactitude peut elle-même documenter des pratiques passées",
+          "Elles sont plus faciles à traduire",
+          "Elles remplacent les photographies"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mesmo quando falhas, as legendas documentam categorias e escolhas históricas."
+      },
+      {
+        "id": "fr-finish-c1-r-2",
+        "prompt": "Pourquoi séparer légende d’origine et notice actuelle ?",
+        "choices": [
+          "Pour éviter toute consultation publique",
+          "Pour cacher les corrections",
+          "Pour rendre visibles les couches d’interprétation",
+          "Pour éliminer les témoignages"
+        ],
+        "correctIndex": 2,
+        "explanation": "Distinguir camadas documentais impede correções silenciosas e facilita rastreabilidade."
+      },
+      {
+        "id": "fr-finish-c1-r-3",
+        "prompt": "Quelle conception de la confiance est défendue ?",
+        "choices": [
+          "Une méthode publiquement contrôlable",
+          "Une mémoire collective toujours consensuelle",
+          "Une autorité réservée à l’institution",
+          "Une publication sans vérification"
+        ],
+        "correctIndex": 0,
+        "explanation": "A confiança depende de procedimento verificável, não de certeza absoluta."
+      },
+      {
+        "id": "fr-finish-c1-r-4",
+        "prompt": "Quel rôle jouent les critiques opposées ?",
+        "choices": [
+          "Elles prouvent que le projet est impossible",
+          "Elles révèlent une erreur de traduction",
+          "Elles justifient l’abandon des archives",
+          "Elles montrent la tension entre ouverture, vitesse et fiabilité"
+        ],
+        "correctIndex": 3,
+        "explanation": "As críticas apontam compromissos entre participação, agilidade e qualidade da prova."
+      }
+    ],
+    "listening": [
+      {
+        "id": "fr-finish-c1-l-1",
+        "prompt": "Pourquoi ne pas supprimer les anciennes légendes ?",
+        "choices": [
+          "Parce qu’elles ont été écrites en ligne",
+          "Parce qu’elles témoignent de leur époque",
+          "Parce qu’elles appartiennent aux habitants",
+          "Parce qu’elles sont toujours complètes"
+        ],
+        "correctIndex": 1,
+        "explanation": "A arquivista explica que as legendas também revelam classificações de uma época."
+      },
+      {
+        "id": "fr-finish-c1-l-2",
+        "prompt": "Comment les témoignages sont-ils traités ?",
+        "choices": [
+          "Ils sont acceptés anonymement sans examen",
+          "Ils sont rejetés dans tous les cas",
+          "Ils sont attribués et examinés",
+          "Ils remplacent les documents originaux"
+        ],
+        "correctIndex": 2,
+        "explanation": "Os testemunhos têm autoria atribuída e passam por verificação documental."
+      },
+      {
+        "id": "fr-finish-c1-l-3",
+        "prompt": "Que garantit l’équipe, selon l’archiviste ?",
+        "choices": [
+          "Une transparence sur les choix et incertitudes",
+          "Un récit historique définitif",
+          "Une publication immédiate",
+          "L’absence totale d’erreurs futures"
+        ],
+        "correctIndex": 0,
+        "explanation": "A promessa não é narrativa final, mas explicitação de escolhas e incertezas."
+      }
+    ],
+    "writing": {
+      "prompt": "Rédige une note critique au conseil municipal : oppose deux modèles de publication des archives, puis propose une solution qui distingue preuves, témoignages et incertitudes.",
+      "target": "240–320 mots",
+      "minWords": 240
+    },
+    "oral": {
+      "prompt": "Participe à un débat : défends un protocole de vérification tout en répondant aux objections sur la lenteur.",
+      "target": "3–4 minutes"
+    },
+    "checks": [
+      "Marquei grau de certeza e origem das afirmações.",
+      "Confrontei interpretações sem inventar fatos.",
+      "Construí uma argumentação concessiva e coerente."
+    ],
+    "grammar": [
+      "Modalisation",
+      "Discours rapporté",
+      "Connecteurs concessifs"
+    ]
+  },
+  {
+    "level": "C2",
+    "id": "fr-finish-c2",
+    "title": "La mesure de ce qui compte",
+    "focus": "Debate epistemológico, ambiguidade e arquitetura argumentativa",
+    "passage": "On demande désormais à presque toute institution de démontrer son utilité par des indicateurs. Une bibliothèque compte les visites; un musée mesure le temps passé devant les œuvres; une école suit des taux de réussite. Cette exigence a une vertu réelle : elle oblige les responsables à décrire ce qu'ils font et permet de repérer certaines inégalités. Un service qui proclame son ouverture à tous sans examiner qui le fréquente risque de confondre intention et résultat.\n\nLa difficulté apparaît lorsque l'instrument de mesure cesse d'être traité comme un outil et devient la définition même de la réussite. Si un musée récompense uniquement le nombre d'entrées, il peut être tenté de privilégier l'exposition la plus spectaculaire au détriment d'un programme discret mais exigeant. Si une bibliothèque ne retient que le volume de prêts, le temps consacré à aider une personne à lire son premier document administratif devient presque invisible. Il ne s'ensuit pas que la fréquentation soit sans intérêt; il s'ensuit qu'elle ne suffit pas.\n\nCertains opposent à cette logique une défense de l'expérience singulière, irréductible au calcul. Leur objection touche un point essentiel, mais elle peut aussi servir de refuge commode : ce qui ne se compte pas facilement ne saurait, pour autant, échapper à toute discussion publique. Dire qu'un projet a transformé la relation des habitants à leur quartier demande encore des récits précis, des comparaisons et la possibilité de rencontrer des objections.\n\nUne évaluation adulte devrait donc organiser le dialogue entre des formes de preuve hétérogènes. Elle présenterait les chiffres avec leurs limites de collecte, situerait les témoignages sans les transformer en statistiques et expliciterait les décisions normatives qui président au choix des critères. Il lui faudrait également accepter les effets pervers de la mesure : dès qu'un indicateur devient une cible, les acteurs apprennent parfois à optimiser le chiffre plutôt que la réalité qu'il devait éclairer.\n\nL'enjeu n'est ni de proclamer la souveraineté des nombres ni de célébrer l'ineffable. Il est d'assumer que toute décision publique comporte un jugement, lequel gagne à être informé par des mesures sans pouvoir s'y dissoudre. La rigueur commence peut-être au moment où l'on cesse de demander à un tableau de bord de trancher une question que la société doit encore débattre.",
+    "turns": [
+      {
+        "speaker": "Présidente",
+        "text": "Nos financeurs réclament un tableau de bord unique."
+      },
+      {
+        "speaker": "Chercheuse",
+        "text": "Un tableau peut éclairer une décision, mais il ne devrait pas la remplacer."
+      },
+      {
+        "speaker": "Présidente",
+        "text": "Comment justifier une activité qui attire peu de visiteurs ?"
+      },
+      {
+        "speaker": "Chercheuse",
+        "text": "En documentant aussi ses effets, la méthode employée et ses limites."
+      },
+      {
+        "speaker": "Présidente",
+        "text": "Vous proposez donc d’abandonner les chiffres ?"
+      },
+      {
+        "speaker": "Chercheuse",
+        "text": "Pas du tout. Je demande de confronter plusieurs types de preuves."
+      },
+      {
+        "speaker": "Présidente",
+        "text": "Cela compliquera la présentation des résultats."
+      },
+      {
+        "speaker": "Chercheuse",
+        "text": "Sans doute, mais une simplicité trompeuse peut coûter plus cher qu’une nuance expliquée."
+      }
+    ],
+    "reading": [
+      {
+        "id": "fr-finish-c2-r-1",
+        "prompt": "À quelle dérive l’auteur s’oppose-t-il principalement ?",
+        "choices": [
+          "À la publication d’indicateurs",
+          "À l’assimilation de l’indicateur au but lui-même",
+          "À la formation des évaluateurs",
+          "À la diversité des activités culturelles"
+        ],
+        "correctIndex": 1,
+        "explanation": "A crítica central é tratar o indicador como definição completa do sucesso."
+      },
+      {
+        "id": "fr-finish-c2-r-2",
+        "prompt": "Quel statut accorde-t-il aux témoignages ?",
+        "choices": [
+          "Une preuve impossible à discuter",
+          "Une statistique à convertir automatiquement",
+          "Une information à contextualiser et confronter",
+          "Une donnée toujours supérieure aux chiffres"
+        ],
+        "correctIndex": 2,
+        "explanation": "Depoimentos devem ser situados e discutidos, sem equivaler automaticamente a estatísticas."
+      },
+      {
+        "id": "fr-finish-c2-r-3",
+        "prompt": "Quel est le rôle de la concession sur la quantification ?",
+        "choices": [
+          "Éviter un refus simpliste des mesures",
+          "Supprimer la thèse générale",
+          "Affirmer que tout est objectivement calculable",
+          "Accuser les bibliothèques de fraude"
+        ],
+        "correctIndex": 0,
+        "explanation": "A concessão admite valor das métricas antes de delimitar seus usos."
+      },
+      {
+        "id": "fr-finish-c2-r-4",
+        "prompt": "Que formule au mieux l’idée finale ?",
+        "choices": [
+          "Les chiffres doivent gouverner seuls",
+          "L’expérience suffit sans examen",
+          "Les critères sont neutres et universels",
+          "La décision exige jugement éclairé par des preuves variées"
+        ],
+        "correctIndex": 3,
+        "explanation": "O texto defende deliberação orientada por evidências heterogêneas e valores explícitos."
+      }
+    ],
+    "listening": [
+      {
+        "id": "fr-finish-c2-l-1",
+        "prompt": "Que conteste précisément la chercheuse ?",
+        "choices": [
+          "La nécessité de toute preuve",
+          "Le remplacement du jugement par le tableau de bord",
+          "La publication des chiffres",
+          "La recherche sur les effets culturels"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ela rejeita a substituição da decisão pelo instrumento de avaliação."
+      },
+      {
+        "id": "fr-finish-c2-l-2",
+        "prompt": "Comment justifier une activité peu fréquentée ?",
+        "choices": [
+          "En supprimant tout suivi",
+          "En déclarant que sa valeur est secrète",
+          "En documentant ses effets et limites",
+          "En ajoutant artificiellement des visiteurs"
+        ],
+        "correctIndex": 2,
+        "explanation": "A pesquisadora pede documentação dos efeitos e dos limites metodológicos."
+      },
+      {
+        "id": "fr-finish-c2-l-3",
+        "prompt": "Pourquoi accepte-t-elle une présentation plus complexe ?",
+        "choices": [
+          "Pour éviter une simplicité trompeuse",
+          "Pour exclure le public",
+          "Pour remplacer toute mesure",
+          "Pour empêcher la comparaison"
+        ],
+        "correctIndex": 0,
+        "explanation": "A nuance explicitada é preferível a um resumo enganoso."
+      }
+    ],
+    "writing": {
+      "prompt": "Rédige une tribune nuancée : les indicateurs peuvent-ils décider de la valeur d’un service public ? Reformule une objection forte à ta thèse, réponds-y sans la caricaturer et explicite les limites de tes preuves.",
+      "target": "300–420 mots",
+      "minWords": 300
+    },
+    "oral": {
+      "prompt": "Interviens devant un comité : compare deux conceptions de l’évaluation, réfute loyalement une objection et formule une recommandation provisoire.",
+      "target": "4–5 minutes"
+    },
+    "checks": [
+      "Construí uma tese com ressalvas explícitas e sem falso dilema.",
+      "Distingui proposições empíricas e juízos de valor.",
+      "Escolhi registro, progressão argumentativa e conectores apropriados."
+    ],
+    "grammar": [
+      "Nuance et modalisation",
+      "Concession et réfutation",
+      "Organisation du discours"
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {writingTasks,writingKey} from '../writing-lab.js';
+import {analyzeComposition,compareCompositions,tokensOf} from '../writing-feedback.js';
+import {blank,sanitizeState} from '../store.js';
+const task=id=>writingTasks.find(t=>t.id===id);
+assert.equal(writingTasks.length,12);
+assert.throws(()=>analyzeComposition({level:'X'},'hello'));
+assert.deepEqual(tokensOf('Don’t, well-known; café — 18'),['don’t','well-known','café','18']);
+assert.equal(analyzeComposition(task('a1-meet'),'Hello there.').words,2);
+const text='Remote work can improve work-life balance. However, it may also reduce spontaneous collaboration. For example, a team might meet in person for mentoring while working remotely on independent tasks.\n\nIn conclusion, a flexible policy could address both concerns.';
+const report=analyzeComposition(task('b2-remote'),text);
+assert.equal(report.paragraphs,2);assert.equal(report.signals.comparison,true);assert.equal(report.signals.example,true);assert.equal(report.signals.qualification,true);assert.equal(report.signals.conclusion,true);
+assert.ok(report.observations.every(x=>typeof x==='string'&&x.length>15));
+assert.ok(!report.observations.some(x=>x.includes('Não identifiquei marcadores')));
+const noMarkers=analyzeComposition(task('c2-synthesis'),'This is a claim about culture and heritage.');
+assert.ok(noMarkers.observations.some(x=>x.includes('may')));
+assert.ok(noMarkers.observations.some(x=>x.includes('however')));
+const long=analyzeComposition(task('b2-remote'),'word '.repeat(52));assert.equal(long.longSentences.length,1);
+const repetitive=analyzeComposition(task('b2-remote'),'Education matters. Education takes time. Education is important. Education is useful.');
+assert.ok(repetitive.recurring.some(item=>item.word==='education'&&item.count===4));
+assert.ok(analyzeComposition(task('b2-remote'),'<script>alert(1)</script> ').words>0); // Rendering must escape user text in app.js.
+const d='Remote work matters. It may help teams.',r='Remote work matters. However, hybrid policies may help teams collaborate.';
+const diff=compareCompositions(d,r);assert.equal(diff.firstWords,7);assert.ok(diff.added>0&&diff.removed>0);assert.ok(diff.newTerms.includes('however'));assert.equal(diff.unchanged,false);
+const same=compareCompositions('Hello.',' Hello. ');assert.equal(same.unchanged,true);
+const budget=analyzeComposition(task('b2-remote'),'education '.repeat(10000));assert.ok(budget.words<=5500/9+1); // bounded input budget
+const state=blank();state.writing[writingKey('b2-remote','draft')]=d;state.writing[writingKey('b2-remote','revision')]=r;
+const loaded=sanitizeState(JSON.parse(JSON.stringify(state)));assert.equal(loaded.writing[writingKey('b2-remote','revision')],r);
+const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.ok(sw.includes('./writing-feedback.js'));
+console.log('PASS writing-feedback: offline bounded analysis, neutral structural signals, long sentences, frequent terms, revision deltas, safe persistence and precache.');

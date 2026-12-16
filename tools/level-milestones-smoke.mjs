@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {validateMilestones,LEVEL_ORDER,getMilestone,gradeMilestone,milestoneKey,milestoneProgress,countWords,milestoneHistory,milestonePortfolioMarkdown} from '../level-milestones.js';
+import {blank,sanitizeState} from '../store.js';
+const data=JSON.parse(fs.readFileSync(new URL('../content/english-milestones.json',import.meta.url),'utf8'));
+assert.equal(validateMilestones(data),true);
+assert.deepEqual(data.map(x=>x.level),LEVEL_ORDER);
+const answers=new Set(),originals=new Set();
+for (const m of data){
+ const q=[...m.reading,...m.listening];assert.equal(q.length,7);
+ assert.ok(m.passage.trim().split(/\s+/).length>=125);
+ assert.ok(m.writing.prompt.length>55&&m.oral.prompt.length>55);
+ assert.equal(m.checks.length,3);
+ assert.ok(new Set(m.turns.map(t=>t.speaker)).size>=2);
+ assert.ok(m.turns.every(t=>t.text.length>12));
+ assert.equal(getMilestone(data,m.level),m);
+ const correct=q.map(q=>q.correctIndex);
+ const full=gradeMilestone(m,correct);assert.equal(full.total,7);assert.equal(full.reading,4);assert.equal(full.listening,3);
+ assert.equal(gradeMilestone(m,correct.slice(1)),null);
+ assert.equal(gradeMilestone(m,Array(7).fill(null)),null);
+ const wrong=q.map(q=>(q.correctIndex+1)%4),graded=gradeMilestone(m,wrong);
+ assert.equal(graded.total,0);
+ for (const question of q){
+  assert.ok(!answers.has(question.id),'duplicate question id');answers.add(question.id);
+  assert.equal(question.choices.length,new Set(question.choices).size);
+  assert.ok(question.explanation.length>=12);
+ }
+ assert.ok(!originals.has(m.passage),'duplicated reading');originals.add(m.passage);
+ assert.ok(!originals.has(m.turns.map(t=>t.text).join(' ')),'duplicated listening');originals.add(m.turns.map(t=>t.text).join(' '));
+ const state=blank();state.writing[milestoneKey(m.level,'objective')]=JSON.stringify({version:1,answers:correct,at:1730000000000});
+ state.writing[milestoneKey(m.level,'writing')]='I have considered several relevant facts.';
+ state.writing[milestoneKey(m.level,'oral')]='I would like to explain my choice.';
+ state.writing[milestoneKey(m.level,'checks')]='[true,false,true]';
+ state.writing[milestoneKey(m.level,'history')]=JSON.stringify([{at:1730000000000,reading:4,listening:3}]);
+ const copy=sanitizeState(JSON.parse(JSON.stringify(state)));
+ assert.equal(milestoneHistory(copy.writing,m.level)[0].reading,4);
+ const progress=milestoneProgress(data,copy.writing,m.level);
+ assert.equal(progress.score.total,7);assert.ok(progress.writingWords>=6&&progress.oralWords>=5);
+ assert.equal(milestoneProgress(data,{},m.level).score,null);
+}
+for (const bad of ['', 'B3','../../a',null])assert.throws(()=>milestoneKey(bad,'oral'));
+assert.throws(()=>milestoneKey('B2','evil'));
+const broken=structuredClone(data);broken[2].reading[0].choices[2]=broken[2].reading[0].choices[0];assert.throws(()=>validateMilestones(broken));
+const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+for (const act of ['milestone-open','milestone-choice','milestone-grade','milestone-retry','milestone-save-production','milestone-listen','milestone-back'])assert.match(app,new RegExp("'"+act+"'"));
+const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/english-milestones\.json/);assert.match(sw,/level-milestones\.js/);assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
+const report=milestonePortfolioMarkdown(data,{[milestoneKey('C2','writing')]:'My critical note about contested historical interpretation.',[milestoneKey('C2','oral')]:'My response to the editorial panel.'});
+assert.match(report,/Portfólio integrador/);assert.match(report,/C2/);assert.match(report,/My critical note/);assert.doesNotMatch(report,/A1.*Certificado de proficiência/);
+assert.ok(countWords('  first  second\nthird ')===3);
+console.log('PASS 6 independent CEFR-aligned formative milestone projects: 42 objective questions, 12 open tasks, progression, safe scoring, saved drafts, cache.');

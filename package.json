@@ -1,0 +1,25 @@
+{
+  "name": "uaibrain-linguas-standalone",
+  "private": true,
+  "version": "0.55.0",
+  "type": "module",
+  "scripts": {
+    "test:hardening": "node tools/hardening-smoke.mjs",
+    "test:e2e": "node tools/e2e-real.mjs",
+    "build:packs": "node tools/build-course-packs.mjs",
+    "check:packs": "node tools/build-course-packs.mjs --check",
+    "test:packs": "node tools/course-packs-smoke.mjs",
+    "test:smokes": "python tools/run-smokes-v37.py",
+    "test:french": "node tools/french-ateliers-smoke.mjs",
+    "test:archive": "node tools/listening-review-smoke.mjs",
+    "test:account": "node tools/account-sync-smoke.mjs",
+    "test:emulator-guard": "node tools/firebase-emulator-mode-smoke.mjs",
+    "test:emulator:integration": "node tools/firebase-emulator-integration.mjs --run",
+    "test:integration:local": "node tools/integration-trace-smoke.mjs",
+    "test:grammar": "node tools/french-grammar-smoke.mjs",
+    "test:quality:fr": "node tools/french-quality-audit-smoke.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.1"
+  }
+}

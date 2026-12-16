@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import {getContrast} from '../contrast-readings.js';
+import {getAdvancedReading} from '../advanced-readings.js';
+const storage=new Map(),nodes=new Map(),handlers={};const app={innerHTML:''};const toast={textContent:'',className:'',classList:{remove(){}}};let hash='';
+globalThis.window={location:{get hash(){return hash},set hash(v){hash=v}},addEventListener(){},scrollTo(){}};
+globalThis.location={get hash(){return hash},set hash(v){hash=v},protocol:'file:'};window.location=location;
+globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?app:s==='#toast'?toast:null},getElementById(id){return nodes.get(id)||null},addEventListener(t,h){handlers[t]=h},body:{appendChild(){}}};
+Object.defineProperty(globalThis,'navigator',{configurable:true,value:{onLine:false}});
+globalThis.localStorage={getItem(k){return storage.get(k)||null},setItem(k,v){storage.set(k,v)}};
+await import('../app.js');const sleep=()=>new Promise(r=>setTimeout(r,60));await sleep();
+async function click(action,extra={}){const target={disabled:false,dataset:{action,...extra},classList:{toggle(){}},querySelector(){return {textContent:''}},setAttribute(){}};handlers.click({target:{closest:()=>target}});await sleep();}
+await click('begin-zero');await click('nav',{route:'praticar'});assert.match(app.innerHTML,/Entenda além das palavras/);
+const id='c2-consensus',r=getAdvancedReading(id),b=getContrast(id);
+await click('reading-open',{id});assert.match(app.innerHTML,/Uma segunda perspectiva/);assert.match(app.innerHTML,/Negotiator’s dissenting note/);
+for(const [i,q] of b.questions.entries())await click('contrast-answer',{index:String(i),choice:String(q.correctIndex)});
+await click('contrast-grade');assert.match(app.innerHTML,/3\/3 respostas corretas na comparação/);
+const evidenceA=r.passage.slice(0,72),evidenceB=b.passage.slice(0,80),synthesis='Although the sources approach consensus differently, both distinguish temporary common aims from binding commitments. A responsible account should make the differences inspectable to readers.';
+nodes.set('contrast-evidence-a',{value:evidenceA});nodes.set('contrast-evidence-b',{value:evidenceB});nodes.set('contrast-synthesis',{value:synthesis});
+await click('contrast-save-notes');assert.match(app.innerHTML,/Trecho A:<\/strong> Localizado/);assert.match(app.innerHTML,/Trecho B:<\/strong> Localizado/);
+let state=JSON.parse(storage.get('uaibrain-linguas-local'));
+assert.equal(state.writing[`advanced-reading:${id}:evidence-a`],evidenceA);assert.equal(state.writing[`advanced-reading:${id}:evidence-b`],evidenceB);assert.equal(state.writing[`advanced-reading:${id}:synthesis`],synthesis);
+await click('reading-back');await click('reading-open',{id});assert.match(app.innerHTML,/3\/3 respostas corretas na comparação/);assert.match(app.innerHTML,/A responsible account/);
+await click('contrast-retry');assert.doesNotMatch(app.innerHTML,/3\/3 respostas corretas na comparação/);state=JSON.parse(storage.get('uaibrain-linguas-local'));assert.equal(state.writing[`advanced-reading:${id}:contrast`],undefined);assert.equal(state.writing[`advanced-reading:${id}:synthesis`],synthesis);
+await click('nav',{route:'cursos'});await click('select-course',{id:'fr-pt-a1'});await click('nav',{route:'praticar'});assert.doesNotMatch(app.innerHTML,/Uma segunda perspectiva|Entenda além das palavras/);
+await click('nav',{route:'cursos'});await click('select-course',{id:'en-pt-a1'});await click('nav',{route:'praticar'});await click('reading-open',{id});assert.match(app.innerHTML,/A responsible account/);
+console.log('PASS: paired-reading DOM actions, scoring, evidence, local progress, retry, language isolation.');

@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {grammarModules,GRAMMAR_LEVELS,grammarById,grammarKey,gradeGrammar,validateGrammar} from '../francais-grammaire.js';
+import {blank,sanitizeState} from '../store.js';
+import {writingShards,mergeWriting,safeWritingPayload,shardFor} from '../account-sync-model.js';
+assert.equal(validateGrammar(),true);
+assert.equal(grammarModules.length,76);
+assert.deepEqual(GRAMMAR_LEVELS,['A1','A2','B1','B2','C1','C2']);
+for(const level of GRAMMAR_LEVELS)assert.equal(grammarModules.filter(m=>m.level===level).length,level==='C1'?13:level==='C2'?18:level==='B2'?13:level==='A1'?12:level==='A2'?10:level==='B1'?10:8);
+assert.equal(grammarModules.filter(m=>Array.isArray(m.reviewPoints)).length,35);
+const all=grammarModules.flatMap(m=>m.questions);
+assert.equal(all.length,228);
+const ids=new Set(grammarModules.map(x=>x.id));assert.equal(ids.size,76);
+const answerCounts=[0,0,0,0];
+for(const m of grammarModules){
+ assert.equal(grammarById(m.id),m);
+ assert.ok(m.theory.length>200&&m.objective.length>35&&m.pitfall.length>45&&m.production.length>70);
+ assert.ok(m.examples.every(e=>e.fr.length>10&&e.pt.length>10));
+ const keys=m.questions.map(q=>q.answer);for(const v of keys)answerCounts[v]++;
+ assert.deepEqual(gradeGrammar(m,keys),{correct:3,total:3,feedback:m.questions.map(q=>({correct:true,correctAnswer:q.choices[q.answer],explanation:q.why}))});
+ assert.equal(gradeGrammar(m,keys.map(x=>(x+1)%4)).correct,0);
+ assert.throws(()=>gradeGrammar(m,[0]),/incompletas/);
+}
+assert.ok(answerCounts.every(x=>x>=20),'todas as posições de resposta usadas de modo balanceado');
+const initial=blank();const key=grammarKey('etre-identite','production');const other=grammarKey('etre-identite','attempt');
+const saved=sanitizeState({...initial,writing:{[key]:'Je suis ici pour apprendre le français.',[other]:JSON.stringify({version:1,answers:[0,1,2]})}});
+assert.equal(saved.writing[key],'Je suis ici pour apprendre le français.');
+assert.equal(Object.keys(saved.writing).length,2);
+const shards=writingShards(saved);assert.equal(shards.reduce((acc,s)=>acc+Object.keys(s).length,0),2);
+for(const shard of shards)safeWritingPayload(shard);
+assert.ok(shardFor(key)>=0&&shardFor(key)<8);
+const merged=mergeWriting(blank(),{[key]:{text:'Ma nouvelle rédaction.',at:12}});assert.equal(merged.writing[key],'Ma nouvelle rédaction.');
+const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
+assert.match(app,/renderGrammar\(/);assert.match(app,/grammar-grade/);assert.match(app,/grammar-save/);assert.match(app,/grammar-export/);assert.match(app,/data-route="gramatica"/);assert.match(sw,/francais-grammaire\.js/);assert.match(sw,/francais-grammaire-avance\.js/);
+assert.match(sw,/uaibrain-linguas-v550-integrated/);assert.match(sw,/francais-grammaire-perfectionnement\.js/);assert.match(app,/grammar-mistakes/);
+console.log('PASS 76 oficinas originais A1-C2, 228 questões, 76 produções, chaves legadas preservadas, 31 checklists avançados, shards e offline.');

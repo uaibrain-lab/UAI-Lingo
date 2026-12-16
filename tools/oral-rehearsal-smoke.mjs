@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {oralFocus,oralRetryKey,oralObservations,oralComparison} from '../oral-rehearsal.js';
+import {conversations} from '../conversation-practice.js';
+import {blank,sanitizeState} from '../store.js';
+assert.equal(Object.keys(oralFocus).length,6);
+assert.equal(conversations.length,12);
+for(const c of conversations){const result=oralObservations(c.level,c.turns[0].example);assert.ok(result.words>0);assert.ok(result.focus.length>25);assert.match(result.note,/não medem pronúncia/);}
+assert.equal(oralRetryKey('en-pt-a1','policy-b2',1),'speaking:retry:en-pt-a1:policy-b2:1');
+assert.throws(()=>oralRetryKey('a','../bad',0));
+assert.throws(()=>oralRetryKey('a','x',-1));
+assert.throws(()=>oralObservations('Z9','hello'));
+const report=oralObservations('B2','I think this is possible because I know the evidence. However, a different view might be valuable. For example, try an experiment?');
+assert.equal(report.signals.reason,true);assert.equal(report.signals.contrast,true);assert.equal(report.signals.caution,true);assert.equal(report.signals.example,true);assert.equal(report.signals.question,true);
+assert.ok(report.words>15);
+const repetitive=oralObservations('B1','School is useful. School is necessary. School can change society.');
+assert.deepEqual(repetitive.recurring.find(x=>x.word==='school'),{word:'school',count:3});
+const empty=oralObservations('A1','');assert.equal(empty.words,0);assert.ok(empty.observed.length===0);
+const clean=oralObservations('B1','<script>alert(1)</script>'.repeat(400));assert.equal(clean.characters,1000);
+const diff=oralComparison('I think school is important.','I think school can be useful, however access matters.');
+assert.ok(diff.changed);assert.ok(diff.added.includes('however'));assert.ok(diff.originalWords>0);assert.ok(diff.retryWords>0);
+assert.equal(oralComparison('Hello!','hello').changed,false);
+// Compatibilidade: nova tentativa em chave separada sem sobrescrever respostas legadas.
+const state=blank();const original='speaking:en-pt-a1:policy-b2';const retry=oralRetryKey('en-pt-a1','policy-b2',0);
+state.writing[original]=JSON.stringify(['First answer','','']);state.writing[retry]='Second formulation because the context changed.';
+const restored=sanitizeState(JSON.parse(JSON.stringify(state)));
+assert.equal(restored.writing[original],state.writing[original]);assert.equal(restored.writing[retry],state.writing[retry]);
+const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/oral-rehearsal\.js/);assert.match(sw,/v550-integrated/);
+assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
+assert.match(readFileSync(new URL('../app.js',import.meta.url),'utf8'),/speaking-save-retry/);
+console.log('PASS oral-rehearsal: all levels, text-only indicators, revision deltas, user data separation, bounded input and offline cache.');

@@ -1,0 +1,49 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/progress/{docId} {
+      allow read: if request.auth != null && request.auth.uid == uid && docId == 'main';
+      allow create, update: if request.auth != null && request.auth.uid == uid && docId == 'main'
+        && request.resource.data.keys().hasOnly(['sessions','reviews','updatedAt','schemaVersion','waivers','courseOnboarding','mastery','videoWatched'])
+        && request.resource.data.schemaVersion == 1
+        && request.resource.data.sessions is list
+        && request.resource.data.sessions.size() <= 180
+        && request.resource.data.reviews is map
+        && request.resource.data.reviews.size() <= 3000
+        && request.resource.data.mastery is map
+        && request.resource.data.mastery.size() <= 100
+        && request.resource.data.waivers is list && request.resource.data.waivers.size() <= 200
+        && request.resource.data.videoWatched is map
+        && request.resource.data.videoWatched.size() <= 500
+        && request.resource.data.courseOnboarding is map
+        && request.resource.data.courseOnboarding.size() <= 100
+        && request.resource.data.updatedAt is int
+        && request.resource.data.updatedAt >= 0;
+      // No automatic remote deletion of the canonical progress document.
+      allow delete: if false;
+    }
+    match /users/{uid}/writing/{shardId} {
+      allow read: if request.auth != null && request.auth.uid == uid
+        && shardId.matches('^shard_[0-7]$');
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && shardId.matches('^shard_[0-7]$')
+        && request.resource.data.keys().hasOnly(['schemaVersion','writing'])
+        && request.resource.data.schemaVersion == 1
+        && request.resource.data.writing is map
+        && request.resource.data.writing.size() <= 120;
+      allow delete: if false;
+    }
+    match /users/{uid}/sessions/{shardId} {
+      allow read: if request.auth != null && request.auth.uid == uid
+        && shardId.matches('^shard_[0-7]$');
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && shardId.matches('^shard_[0-7]$')
+        && request.resource.data.keys().hasOnly(['schemaVersion','sessions'])
+        && request.resource.data.schemaVersion == 1
+        && request.resource.data.sessions is list
+        && request.resource.data.sessions.size() <= 120;
+      allow delete: if false;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

@@ -1,0 +1,82 @@
+// Opt-in REAL Firestore/Auth Emulator REST tests. Not a mock and never uses production endpoints.
+// Start separately: firebase emulators:start --project demo-uaibrain-linguas --only auth,firestore
+// Execute: node tools/firebase-emulator-integration.mjs --run
+import assert from 'node:assert/strict';
+import {randomUUID} from 'node:crypto';
+if(!process.argv.includes('--run')){
+ console.log('Não iniciado: execute com --run APENAS após subir os Emulators em 127.0.0.1:9099/8080.');
+ process.exit(0);
+}
+const authBase='http://127.0.0.1:9099';
+const dbBase='http://127.0.0.1:8080/v1/projects/demo-uaibrain-linguas/databases/(default)/documents';
+async function request(url,{method='GET',token,body}={}){
+ const response=await fetch(url,{method,headers:{...(token?{Authorization:`Bearer ${token}`}:{}),...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined,signal:AbortSignal.timeout(7000)});
+ let value;try{value=await response.json();}catch{value=null;}
+ return {status:response.status,body:value};
+}
+const data={
+ schemaVersion:{integerValue:'1'},sessions:{arrayValue:{values:[]}},
+ reviews:{mapValue:{fields:{}}},mastery:{mapValue:{fields:{}}},
+ waivers:{arrayValue:{values:[]}},videoWatched:{mapValue:{fields:{}}},
+ courseOnboarding:{mapValue:{fields:{}}},updatedAt:{integerValue:'1771000000000'}
+};
+const writing={schemaVersion:{integerValue:'1'},writing:{mapValue:{fields:{}}}};
+const sessions={schemaVersion:{integerValue:'1'},sessions:{arrayValue:{values:[]}}};
+async function user(label){
+ const email=`f55-${label}-${randomUUID().slice(0,8)}@example.test`;
+ const result=await request(`${authBase}/identitytoolkit.googleapis.com/v1/accounts:signUp?key=fake-key`,{method:'POST',body:{email,password:'TestPass#2026!',returnSecureToken:true}});
+ assert.equal(result.status,200,`Auth Emulator signup ${label}: ${JSON.stringify(result.body)}`);
+ assert(result.body?.idToken && result.body?.localId);
+ return {token:result.body.idToken,uid:result.body.localId};
+}
+async function expect(label,expected,url,opt){
+ const r=await request(url,opt);
+ assert.equal(r.status,expected,`${label} expected HTTP ${expected}, got ${r.status}: ${JSON.stringify(r.body)}`);
+ console.log(`PASS ${label}: HTTP ${r.status}`);
+ return r;
+}
+try{
+ await request(`${authBase}/`);await request(`${dbBase}/`);
+ const A=await user('a'),B=await user('b');
+ const main=`${dbBase}/users/${A.uid}/progress/main`;
+ const mainB=`${dbBase}/users/${B.uid}/progress/main`;
+ const notes=`${dbBase}/users/${A.uid}/writing/shard_0`;
+ const sess=`${dbBase}/users/${A.uid}/sessions/shard_1`;
+ await expect('A grava progresso próprio',200,main,{method:'PATCH',token:A.token,body:{fields:data}});
+ await expect('A lê progresso próprio',200,main,{token:A.token});
+ await expect('B grava progresso próprio',200,mainB,{method:'PATCH',token:B.token,body:{fields:data}});
+ await expect('B não lê A',403,main,{token:B.token});
+ await expect('B não altera A',403,main,{method:'PATCH',token:B.token,body:{fields:data}});
+ await expect('B não apaga progresso de A',403,main,{method:'DELETE',token:B.token});
+ await expect('Owner não apaga progresso principal',403,main,{method:'DELETE',token:A.token});
+ await expect('A não cria segundo documento de progresso',403,`${dbBase}/users/${A.uid}/progress/hidden`,{method:'PATCH',token:A.token,body:{fields:data}});
+ await expect('Sem autenticação não lê A',403,main);
+ await expect('Schema inválido bloqueado',403,main,{method:'PATCH',token:A.token,body:{fields:{...data,schemaVersion:{integerValue:'2'}}}});
+ await expect('Campo extra bloqueado',403,main,{method:'PATCH',token:A.token,body:{fields:{...data,secret:{stringValue:'bad'}}}});
+ await expect('timestamp negativo bloqueado',403,main,{method:'PATCH',token:A.token,body:{fields:{...data,updatedAt:{integerValue:'-1'}}}});
+ await expect('reviews inválido bloqueado',403,main,{method:'PATCH',token:A.token,body:{fields:{...data,reviews:{arrayValue:{values:[]}}}}});
+ await expect('waivers inválido bloqueado',403,main,{method:'PATCH',token:A.token,body:{fields:{...data,waivers:{mapValue:{fields:{}}}}}});
+ await expect('mastery inválido bloqueado',403,main,{method:'PATCH',token:A.token,body:{fields:{...data,mastery:{stringValue:'bad'}}}});
+ const manyReviews={mapValue:{fields:Object.fromEntries(Array.from({length:3001},(_,i)=>[`q${i}`,{integerValue:'1'}]))}};
+ await expect('3001 revisões bloqueadas',403,main,{method:'PATCH',token:A.token,body:{fields:{...data,reviews:manyReviews}}});
+ await expect('A grava notas em shard permitido',200,notes,{method:'PATCH',token:A.token,body:{fields:writing}});
+ await expect('A grava sessões em shard permitido',200,sess,{method:'PATCH',token:A.token,body:{fields:sessions}});
+ await expect('B não lê anotações de A',403,notes,{token:B.token});
+ await expect('B não altera anotações de A',403,notes,{method:'PATCH',token:B.token,body:{fields:writing}});
+ await expect('Sem autenticação não lê anotações',403,notes);
+ await expect('campo de notas não previsto',403,notes,{method:'PATCH',token:A.token,body:{fields:{...writing,extras:{stringValue:'no'}}}});
+ await expect('Schema de notas inválido',403,notes,{method:'PATCH',token:A.token,body:{fields:{...writing,schemaVersion:{integerValue:'2'}}}});
+ await expect('B não lê sessões de A',403,sess,{token:B.token});
+ await expect('B não altera sessões de A',403,sess,{method:'PATCH',token:B.token,body:{fields:sessions}});
+ await expect('Sem autenticação não lê sessões',403,sess);
+ await expect('tipo errado em sessões',403,sess,{method:'PATCH',token:A.token,body:{fields:{...sessions,sessions:{mapValue:{fields:{}}}}}});
+ await expect('campo extra em sessões',403,sess,{method:'PATCH',token:A.token,body:{fields:{...sessions,unsafe:{stringValue:'x'}}}});
+ await expect('A não grava shard arbitrário',403,`${dbBase}/users/${A.uid}/writing/shard_8`,{method:'PATCH',token:A.token,body:{fields:writing}});
+ await expect('A não apaga shard de notas',403,notes,{method:'DELETE',token:A.token});
+ await expect('A não apaga shard de sessões',403,sess,{method:'DELETE',token:A.token});
+ console.log('PASS integração real Auth+Firestore Emulators — 31 verificações');
+}catch(e){
+ console.error('FAIL integração Auth/Firestore:',e?.message||e);
+ console.error('Verifique emulators:start --project demo-uaibrain-linguas --only auth,firestore, Java 21 e portas 9099/8080. Não usar Firebase real.');
+ process.exitCode=1;
+}
