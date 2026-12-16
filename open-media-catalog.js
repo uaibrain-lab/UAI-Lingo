@@ -7,7 +7,7 @@
 // Adicionar uma fonte exige abrir a página, registrar verifiedAt e a licença realmente declarada.
 
 export const MEDIA_LANGS=['en','fr','es','it','de','cs','da','fi','hr','ja','ko','nl','pl','pt','ro','ru','sv','zh'];
-export const MEDIA_KINDS=['news','audiobook','library','video','audio'];
+export const MEDIA_KINDS=['news','audiobook','library','video','audio','course'];
 export const MEDIA_LICENSE_CLASSES=['public-domain','open-license','link-only'];
 const LEVEL=/^(A1|A2|B1|B2|C1|C2)$/;
 
@@ -52,6 +52,9 @@ export const mediaCatalog=[
  {id:'wikisource-ru',lang:'ru',kind:'library',levels:['B1','B2','C1','C2'],title:'Викитека · biblioteca livre em russo',source:'Wikisource (ru)',
   url:'https://ru.wikisource.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0',license:'A página inicial não mostra licença; a situação autoral varia por texto. Apenas link.',licenseClass:'link-only',verifiedAt:'2026-12-16',
   note:'Mais de 500 mil textos em russo. Escolha poemas ou contos curtos e leia em voz alta.',prompts:GENERIC_PROMPTS},
+ {id:'etecaj-a1-hr',lang:'hr',kind:'course',levels:['A1'],title:'E-tečaj A1.HR · curso aberto de croata (Universidade de Zagreb)',source:'Universidade de Zagreb / Croaticum',
+  url:'https://a1.ffzg.unizg.hr/',license:'Curso gratuito segundo páginas do governo croata; o site não traz licença de reuso e pede login com Facebook ou Google. Apenas link.',licenseClass:'link-only',verifiedAt:'2026-12-16',
+  note:'80 unidades de cerca de 45 minutos, em Moodle, com interface em inglês e espanhol. Existe também o nível A2.',prompts:GENERIC_PROMPTS},
  librivox('es','LibriVox · audiolivros em espanhol'),
  librivox('de','LibriVox · audiolivros em alemão'),
  librivox('it','LibriVox · audiolivros em italiano'),
