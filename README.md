@@ -1,3 +1,18 @@
+# UAI-Lingo v0.61.0 — 20 variantes de imersão (A1–C2)
+
+O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://github.com/ArtCC/freelingo) (revisão `3eb525375ca7285c8443dc1fd66bd39321332970`) sob a licença AGPL-3.0, autorizada pelo proprietário do projeto.
+
+- **20 variantes / 18 idiomas**, 120 pacotes de nível, 960 unidades originais + 120 unidades de revisão, 6.334 lições e 70.946 exercícios do adaptador (incluem 2.595 questões do banco original).
+- 2.528 tópicos de gramática, 20.418 entradas de vocabulário, 5.917 expressões de uso. Conteúdo de imersão no idioma-alvo, com interface e instruções em português; não são traduções PT-BR inéditas nem certificações de nível.
+- Os cinco cursos anteriores permanecem disponíveis, com seus 15 pacotes e identificadores intactos: total de 25 trilhas, 6.646 lições e 73.119 exercícios.
+- Pacotes gzip por nível, verificáveis por SHA-256, carregados sob demanda e reutilizáveis offline por Service Worker. Navegadores recentes com suporte a DecompressionStream; nenhuma instalação de aplicativo auxiliar ou API paga.
+- Diagnóstico com as questões originais, áudio mediante voz disponível no navegador, prática escrita, escuta, associações e progresso separado. Nem todas as unidades importadas têm questões independentes suficientes para superteste.
+- O protocolo de nuvem permanece o existente: sincronização automática enquanto dentro de seus limites conservadores; a expansão do teto de 500 sessões e 400 anotações é a próxima etapa de escalabilidade.
+- Código e conteúdo importado: [LICENSE](LICENSE), [NOTICE](NOTICE.md) e [especificação técnica](ROADMAP_IDIOMAS.md).
+- Rebuild: `npm run build:packs` (Node e Python 3, sem dependências pagas). Revalidação: `npm run check:packs` e `npm run test:immersion`.
+
+---
+
 # UaiBrain Línguas v0.60.0 — Espanhol, Italiano e Alemão
 
 - Três novos cursos introdutórios A1 com conteúdos autorais: 9 lições, 3 unidades e 63 exercícios cada. Total: 5 idiomas, 312 lições e 2.173 exercícios disponíveis, preservando integralmente inglês/francês. Novos cursos **não cobrem todo o A1**.

@@ -1,0 +1,3247 @@
+{
+  "repository": "https://github.com/ArtCC/freelingo",
+  "commit": "3eb525375ca7285c8443dc1fd66bd39321332970",
+  "license": "AGPL-3.0",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "128919466b58bdd306cebf33025737d5a86a9bf0",
+      "size": 34514
+    },
+    {
+      "path": "backend/app/data/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "backend/app/data/_types.py",
+      "sha": "7f99dabfa5eabb3e186fb851d5e3be5a216e19eb",
+      "size": 2865
+    },
+    {
+      "path": "backend/app/data/assessment_bank.py",
+      "sha": "cd45acf6665201ed7900a0bcb4090ee37df92968",
+      "size": 1804
+    },
+    {
+      "path": "backend/app/data/cs/__init__.py",
+      "sha": "be8736cb7fac6679da21b8530b358311348dee67",
+      "size": 66
+    },
+    {
+      "path": "backend/app/data/cs/assessment_a1.py",
+      "sha": "7ce71c0d2b55aba3dbd17b692846e6b3f394c266",
+      "size": 7210
+    },
+    {
+      "path": "backend/app/data/cs/assessment_a2.py",
+      "sha": "8443ce6584eeea0e735c38dc5c5649da9ed41d0f",
+      "size": 8328
+    },
+    {
+      "path": "backend/app/data/cs/assessment_b1.py",
+      "sha": "40432380dde3e7b7831c3ecff59d44266a4733b9",
+      "size": 12959
+    },
+    {
+      "path": "backend/app/data/cs/assessment_b2.py",
+      "sha": "a2e2076303118057ad5d5d4ad55851ed3855630f",
+      "size": 11342
+    },
+    {
+      "path": "backend/app/data/cs/assessment_bank.py",
+      "sha": "126c364f4a864899f9da2f393623f573ec02cf87",
+      "size": 517
+    },
+    {
+      "path": "backend/app/data/cs/assessment_c1.py",
+      "sha": "ff0781dc8463849affd746521b1ee18c761f8441",
+      "size": 13402
+    },
+    {
+      "path": "backend/app/data/cs/assessment_c2.py",
+      "sha": "a005f22abafe04ad73500d30e33ea196493b0b99",
+      "size": 14118
+    },
+    {
+      "path": "backend/app/data/cs/curriculum.py",
+      "sha": "e4f40ce5a381baa3a4b7314cee22491d925c0075",
+      "size": 484
+    },
+    {
+      "path": "backend/app/data/cs/curriculum_a1.py",
+      "sha": "f4d2eb4c701a035dfc90e27d927dba38d4cb49b8",
+      "size": 5665
+    },
+    {
+      "path": "backend/app/data/cs/curriculum_a2.py",
+      "sha": "7ebd35086722aa05a5dd0181eea11b7b6095e287",
+      "size": 5691
+    },
+    {
+      "path": "backend/app/data/cs/curriculum_b1.py",
+      "sha": "0c05bbc4524d1ba64089742224e965d40690c432",
+      "size": 5485
+    },
+    {
+      "path": "backend/app/data/cs/curriculum_b2.py",
+      "sha": "5a9dce4e2962ce9cfa5054652d4a5107cf977710",
+      "size": 5749
+    },
+    {
+      "path": "backend/app/data/cs/curriculum_c1.py",
+      "sha": "5670aadfbc9d3103892fd6490598e2991a76d0c8",
+      "size": 6314
+    },
+    {
+      "path": "backend/app/data/cs/curriculum_c2.py",
+      "sha": "51a06e50a29e24c92f878fc5b4597e72f29261dd",
+      "size": 6072
+    },
+    {
+      "path": "backend/app/data/cs/grammar.py",
+      "sha": "866b955f046f62f9a3a2875d5292cbf01a542b0a",
+      "size": 522
+    },
+    {
+      "path": "backend/app/data/cs/grammar_a1.py",
+      "sha": "d5154c99b21c77fc42623db2954ddf9c9de8a472",
+      "size": 27896
+    },
+    {
+      "path": "backend/app/data/cs/grammar_a2.py",
+      "sha": "2d63b5f800b72572a4b7060425a7ae021f1c33d6",
+      "size": 37046
+    },
+    {
+      "path": "backend/app/data/cs/grammar_b1.py",
+      "sha": "a6968ffea530ad79f1fa05db61b75069a62f843f",
+      "size": 29181
+    },
+    {
+      "path": "backend/app/data/cs/grammar_b2.py",
+      "sha": "3249fd78a4052a1ec07c193b1898f8495532a288",
+      "size": 26950
+    },
+    {
+      "path": "backend/app/data/cs/grammar_c1.py",
+      "sha": "02a3db1975dcad5989a0844a11bba8aab9f6834e",
+      "size": 27571
+    },
+    {
+      "path": "backend/app/data/cs/grammar_c2.py",
+      "sha": "548d2f1bf937f98b6c91dd1873cd6d2e571406b7",
+      "size": 24206
+    },
+    {
+      "path": "backend/app/data/cs/phrasebook.py",
+      "sha": "c2fcfb8288924d307061fad99e176b93d8628b84",
+      "size": 506
+    },
+    {
+      "path": "backend/app/data/cs/phrasebook_a1.py",
+      "sha": "c6165b83d75578a7635e2ef4b3fb9bcfc03af541",
+      "size": 11700
+    },
+    {
+      "path": "backend/app/data/cs/phrasebook_a2.py",
+      "sha": "b810ee77801523bc0edb88df28108cf08cb3fbcb",
+      "size": 10660
+    },
+    {
+      "path": "backend/app/data/cs/phrasebook_b1.py",
+      "sha": "07d8392d34c439f5e820393bacd924d7058aa8f2",
+      "size": 11849
+    },
+    {
+      "path": "backend/app/data/cs/phrasebook_b2.py",
+      "sha": "6f3276ac70678eaa639c4b47e66420b7e1922556",
+      "size": 9933
+    },
+    {
+      "path": "backend/app/data/cs/phrasebook_c1.py",
+      "sha": "d6400ce4140152402b8a05ea85730a51e8e8038e",
+      "size": 11602
+    },
+    {
+      "path": "backend/app/data/cs/phrasebook_c2.py",
+      "sha": "887d2caf1b4a12c7725d106c5b3254385d4de6bc",
+      "size": 11445
+    },
+    {
+      "path": "backend/app/data/cs/vocabulary.py",
+      "sha": "d49975bff01a61d7d4040ccd039653f590e98a26",
+      "size": 395
+    },
+    {
+      "path": "backend/app/data/cs/vocabulary_a1.py",
+      "sha": "1da23d8381e41e6b9491639276ae8955241d0ba2",
+      "size": 38623
+    },
+    {
+      "path": "backend/app/data/cs/vocabulary_a2.py",
+      "sha": "f2ae85987ff6bfe512261f7141482310adfbc6fa",
+      "size": 41456
+    },
+    {
+      "path": "backend/app/data/cs/vocabulary_b1.py",
+      "sha": "6fcc50123ee04a52313ed4ba3f0b69e2a1e1ea9f",
+      "size": 27338
+    },
+    {
+      "path": "backend/app/data/cs/vocabulary_b2.py",
+      "sha": "00f1cc6143dabd44637624a257359c2dc2709b09",
+      "size": 26356
+    },
+    {
+      "path": "backend/app/data/cs/vocabulary_c1.py",
+      "sha": "3e5e3be6109fef029d8c9d014242924a045b9a30",
+      "size": 22466
+    },
+    {
+      "path": "backend/app/data/cs/vocabulary_c2.py",
+      "sha": "f5de0c15dd8d18e0cfcf3f5d54e6f060b1a36fb8",
+      "size": 22598
+    },
+    {
+      "path": "backend/app/data/curriculum.py",
+      "sha": "5e32c4333b2272fcb2e4a2078caaf319ff75d38c",
+      "size": 16751
+    },
+    {
+      "path": "backend/app/data/da/__init__.py",
+      "sha": "dc50f342d7c103f69dc24a1f5a15a4992c7d27a3",
+      "size": 67
+    },
+    {
+      "path": "backend/app/data/da/assessment_a1.py",
+      "sha": "90afb5c51bc11f8331ee162c367c40678c1c680e",
+      "size": 5916
+    },
+    {
+      "path": "backend/app/data/da/assessment_a2.py",
+      "sha": "efae3c80528ca0d91b13bfaf2502fe18d0e84bb6",
+      "size": 7767
+    },
+    {
+      "path": "backend/app/data/da/assessment_b1.py",
+      "sha": "55f0b08b41ace774669fadc6c05025fcf7a5b859",
+      "size": 13819
+    },
+    {
+      "path": "backend/app/data/da/assessment_b2.py",
+      "sha": "890a7d70fe7653c19ff6592078f99e33adc00064",
+      "size": 14435
+    },
+    {
+      "path": "backend/app/data/da/assessment_bank.py",
+      "sha": "1d39c9498af9b73861a7773dfcb17241a65cfe1e",
+      "size": 518
+    },
+    {
+      "path": "backend/app/data/da/assessment_c1.py",
+      "sha": "37a0b73095e942e34b64dd80093602f11c459b63",
+      "size": 11580
+    },
+    {
+      "path": "backend/app/data/da/assessment_c2.py",
+      "sha": "6ce2c605c3f611fce874d6f016605e5263171513",
+      "size": 11918
+    },
+    {
+      "path": "backend/app/data/da/curriculum.py",
+      "sha": "b01d3c0065ad241a972d8b693448901f7b270209",
+      "size": 485
+    },
+    {
+      "path": "backend/app/data/da/curriculum_a1.py",
+      "sha": "5ab064c24113a0867de8044a68358982455e7c13",
+      "size": 5623
+    },
+    {
+      "path": "backend/app/data/da/curriculum_a2.py",
+      "sha": "c890eab1bc7c5961ad8d46572c6cd992950a62fb",
+      "size": 5778
+    },
+    {
+      "path": "backend/app/data/da/curriculum_b1.py",
+      "sha": "43f91f60f7facddb6cf0d0781a521e126fdc6786",
+      "size": 5215
+    },
+    {
+      "path": "backend/app/data/da/curriculum_b2.py",
+      "sha": "eebfd30007ab9b88efd3ac5b0dcca3c2666c2eb6",
+      "size": 5496
+    },
+    {
+      "path": "backend/app/data/da/curriculum_c1.py",
+      "sha": "01a59d30d809e92f2067afd45a3b9cedfc1d4608",
+      "size": 6182
+    },
+    {
+      "path": "backend/app/data/da/curriculum_c2.py",
+      "sha": "ab887eae83f654325a455fd398824fd4dbabe005",
+      "size": 6058
+    },
+    {
+      "path": "backend/app/data/da/grammar.py",
+      "sha": "c4483d631f188254d1dbf9b3d22ebdbd062541ee",
+      "size": 530
+    },
+    {
+      "path": "backend/app/data/da/grammar_a1.py",
+      "sha": "9742efd262d627e2a5f2978912bb64d784aff375",
+      "size": 22236
+    },
+    {
+      "path": "backend/app/data/da/grammar_a2.py",
+      "sha": "ecdd71459a6366c95d3f6cc4c8b3e5126aa55450",
+      "size": 21646
+    },
+    {
+      "path": "backend/app/data/da/grammar_b1.py",
+      "sha": "5bdd081945ee70e51ac175d8ab89d6455eebe05b",
+      "size": 21048
+    },
+    {
+      "path": "backend/app/data/da/grammar_b2.py",
+      "sha": "1abf44dc01c094374af0ad8b2771cdff94f46448",
+      "size": 22276
+    },
+    {
+      "path": "backend/app/data/da/grammar_c1.py",
+      "sha": "8ffddc2f59470846f7ec2d17d57b3d11c745cb4a",
+      "size": 20996
+    },
+    {
+      "path": "backend/app/data/da/grammar_c2.py",
+      "sha": "a3bd1964d24a95b68391d1defc96eaa30a481199",
+      "size": 17321
+    },
+    {
+      "path": "backend/app/data/da/phrasebook.py",
+      "sha": "98702454b23a635f59e2fb595a14b445c23c1f1e",
+      "size": 507
+    },
+    {
+      "path": "backend/app/data/da/phrasebook_a1.py",
+      "sha": "60bfad33ed5140d7ad0fba6545135d3dc5b49038",
+      "size": 10968
+    },
+    {
+      "path": "backend/app/data/da/phrasebook_a2.py",
+      "sha": "4b376c2e0af3ea392c1ef42f1677f15864fba1ac",
+      "size": 10820
+    },
+    {
+      "path": "backend/app/data/da/phrasebook_b1.py",
+      "sha": "5ec73744b6dacf07b83f6eee3779195b765e6397",
+      "size": 10013
+    },
+    {
+      "path": "backend/app/data/da/phrasebook_b2.py",
+      "sha": "fe390b1b5f995d9fb5dd17b63ffda1c35849cff5",
+      "size": 9521
+    },
+    {
+      "path": "backend/app/data/da/phrasebook_c1.py",
+      "sha": "952a46027616920169908fe8fe728bda1db038cb",
+      "size": 9246
+    },
+    {
+      "path": "backend/app/data/da/phrasebook_c2.py",
+      "sha": "a77ae50691b178678a8a133bacf8f682ead0e2e2",
+      "size": 9669
+    },
+    {
+      "path": "backend/app/data/da/vocabulary.py",
+      "sha": "d6c4fb7077846fda661544656b40c34dc8bb91df",
+      "size": 396
+    },
+    {
+      "path": "backend/app/data/da/vocabulary_a1.py",
+      "sha": "7de0b2777065de79900650c698a115f305c8e347",
+      "size": 35470
+    },
+    {
+      "path": "backend/app/data/da/vocabulary_a2.py",
+      "sha": "4c2a7309f7fd406d0ca735521ba8bd0d55538d91",
+      "size": 40909
+    },
+    {
+      "path": "backend/app/data/da/vocabulary_b1.py",
+      "sha": "d353dbe1eb825fd3d3a1b971602e8374bf85066a",
+      "size": 26344
+    },
+    {
+      "path": "backend/app/data/da/vocabulary_b2.py",
+      "sha": "99a486bdbe327c18b81c98259f1999d2c9c8ae9f",
+      "size": 26007
+    },
+    {
+      "path": "backend/app/data/da/vocabulary_c1.py",
+      "sha": "ff158c82a65cbc0140e16d3a31a2d5ecff206fb0",
+      "size": 20689
+    },
+    {
+      "path": "backend/app/data/da/vocabulary_c2.py",
+      "sha": "0a89db3e5c03155e2f9b1b99c5bca822e183b698",
+      "size": 21321
+    },
+    {
+      "path": "backend/app/data/de/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "backend/app/data/de/assessment_bank.py",
+      "sha": "a0637c54791a551a253ad91da0fb754d8f6ed32b",
+      "size": 55925
+    },
+    {
+      "path": "backend/app/data/de/curriculum.py",
+      "sha": "b2e84ea378e5f5c775f7ac10dba660cd935235eb",
+      "size": 3524
+    },
+    {
+      "path": "backend/app/data/de/curriculum_a1.py",
+      "sha": "8e8271bf493e90bcda0b31ea20351f449e3a71a0",
+      "size": 9988
+    },
+    {
+      "path": "backend/app/data/de/curriculum_a2.py",
+      "sha": "da4b51a83e5d42d7c16d67d1dbb44955183d40a9",
+      "size": 10278
+    },
+    {
+      "path": "backend/app/data/de/curriculum_b1.py",
+      "sha": "b7e598bd157d1488c34a421ba107f86e8af32789",
+      "size": 10210
+    },
+    {
+      "path": "backend/app/data/de/curriculum_b2.py",
+      "sha": "215160f4628cf5b13a9571bb2079c72f84b15ca2",
+      "size": 11046
+    },
+    {
+      "path": "backend/app/data/de/curriculum_c1.py",
+      "sha": "ceec8b4a09a718800940521f23426e698609870b",
+      "size": 11750
+    },
+    {
+      "path": "backend/app/data/de/curriculum_c2.py",
+      "sha": "6a85d130b89e8971e8389365ac5a77f75d47e915",
+      "size": 12863
+    },
+    {
+      "path": "backend/app/data/de/grammar.py",
+      "sha": "f81a028d43f7691a170fed91e84604708b819055",
+      "size": 594
+    },
+    {
+      "path": "backend/app/data/de/grammar_a1.py",
+      "sha": "9889ec69bf82718ba6cec7219a9b4945235fadec",
+      "size": 62956
+    },
+    {
+      "path": "backend/app/data/de/grammar_a2.py",
+      "sha": "97a9737ef6226435cac759da1d79895fa5b774fb",
+      "size": 65745
+    },
+    {
+      "path": "backend/app/data/de/grammar_b1.py",
+      "sha": "0acfc88f435c40be622cc28028d722cd379c6e3f",
+      "size": 60633
+    },
+    {
+      "path": "backend/app/data/de/grammar_b2.py",
+      "sha": "8094e08c6607684b5c5d849f2a81403fcd48d595",
+      "size": 58650
+    },
+    {
+      "path": "backend/app/data/de/grammar_c1.py",
+      "sha": "b1c00ebb0574a2e608b11a9332a0c8eb7bc385e4",
+      "size": 54447
+    },
+    {
+      "path": "backend/app/data/de/grammar_c2.py",
+      "sha": "27c1db36390e20380bfa90732f8bdd23d84acfb8",
+      "size": 52174
+    },
+    {
+      "path": "backend/app/data/de/phrasebook.py",
+      "sha": "a8e84e8fe6fbb36e1265175cf54d6df52c249c54",
+      "size": 590
+    },
+    {
+      "path": "backend/app/data/de/phrasebook_a1.py",
+      "sha": "e118676018f79cdfa86bc0541bc433e810d2e7ed",
+      "size": 16539
+    },
+    {
+      "path": "backend/app/data/de/phrasebook_a2.py",
+      "sha": "e75cd34e8cb5051237ccdf8b1d3e8c8932b2c671",
+      "size": 16428
+    },
+    {
+      "path": "backend/app/data/de/phrasebook_b1.py",
+      "sha": "2352b3a3a797b9638e23246a9a3a4cf185cae9a4",
+      "size": 16957
+    },
+    {
+      "path": "backend/app/data/de/phrasebook_b2.py",
+      "sha": "6689de22278af0becafdc6bea9f82404104f2d55",
+      "size": 17829
+    },
+    {
+      "path": "backend/app/data/de/phrasebook_c1.py",
+      "sha": "337a4f4ff99c12f2be0dd59c63b117fe4f42f7a5",
+      "size": 16479
+    },
+    {
+      "path": "backend/app/data/de/phrasebook_c2.py",
+      "sha": "cd224a042b80880cc325fd2159e0bff2233d2728",
+      "size": 19143
+    },
+    {
+      "path": "backend/app/data/de/vocabulary.py",
+      "sha": "3155205b696c6aed011b28792793631675610984",
+      "size": 499
+    },
+    {
+      "path": "backend/app/data/de/vocabulary_a1.py",
+      "sha": "a86955b8a398a3989b2784d50b490d0603978125",
+      "size": 91317
+    },
+    {
+      "path": "backend/app/data/de/vocabulary_a2.py",
+      "sha": "2a822e470a494c1dd40b23d101b17f8bbc771c70",
+      "size": 67832
+    },
+    {
+      "path": "backend/app/data/de/vocabulary_b1.py",
+      "sha": "a050d5c8dc0d069b555d898891d1e786bd6dcd7e",
+      "size": 68256
+    },
+    {
+      "path": "backend/app/data/de/vocabulary_b2.py",
+      "sha": "29516ee53d227c3dabee2d0a127f3096466f1b73",
+      "size": 65408
+    },
+    {
+      "path": "backend/app/data/de/vocabulary_c1.py",
+      "sha": "8f986bb43aa7b5fd3cf3bb66b6027a3e43edcfaa",
+      "size": 68514
+    },
+    {
+      "path": "backend/app/data/de/vocabulary_c2.py",
+      "sha": "d4cdb614fa20726181c047c14e031296e508e9a1",
+      "size": 85699
+    },
+    {
+      "path": "backend/app/data/en_GB/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "backend/app/data/en_GB/assessment_bank.py",
+      "sha": "ad5f99382861d5e3b0a8967bf1c07155a8aa03f4",
+      "size": 43716
+    },
+    {
+      "path": "backend/app/data/en_GB/curriculum.py",
+      "sha": "648571ffeb7e2cced83dbb0c9fff127103f81c7b",
+      "size": 1102
+    },
+    {
+      "path": "backend/app/data/en_GB/curriculum_a1.py",
+      "sha": "e331a8e2545b3de730c3dd27294357e470b35e2c",
+      "size": 7170
+    },
+    {
+      "path": "backend/app/data/en_GB/curriculum_a2.py",
+      "sha": "a7701b2dbf610a367c51c1fdc115517207244d87",
+      "size": 6837
+    },
+    {
+      "path": "backend/app/data/en_GB/curriculum_b1.py",
+      "sha": "167484c8eeff29af95e150438c29580d5d82987f",
+      "size": 7570
+    },
+    {
+      "path": "backend/app/data/en_GB/curriculum_b2.py",
+      "sha": "9d9126db6e459b53e0dc083e5b8e516340dfaa58",
+      "size": 8136
+    },
+    {
+      "path": "backend/app/data/en_GB/curriculum_c1.py",
+      "sha": "0fa3f7140e74f4ac20103c18e5f79c4685794db4",
+      "size": 7406
+    },
+    {
+      "path": "backend/app/data/en_GB/curriculum_c2.py",
+      "sha": "464bc8272cb3d0aa38bbc55de3ea132c2612faa8",
+      "size": 8261
+    },
+    {
+      "path": "backend/app/data/en_GB/grammar.py",
+      "sha": "7d01633f4c0889badfc97f922a77e4e89da1750b",
+      "size": 663
+    },
+    {
+      "path": "backend/app/data/en_GB/grammar_base.py",
+      "sha": "3baea1502d64287e06d50ad102570fa4040fed09",
+      "size": 105147
+    },
+    {
+      "path": "backend/app/data/en_GB/grammar_extras_a1_a2.py",
+      "sha": "fbbd7f4ab267902357d87ab6f3a1082fe46b7ae3",
+      "size": 31510
+    },
+    {
+      "path": "backend/app/data/en_GB/grammar_extras_b1.py",
+      "sha": "f4ab25782de581467b43f8bfb599eef0e4a4d370",
+      "size": 37211
+    },
+    {
+      "path": "backend/app/data/en_GB/grammar_extras_b2.py",
+      "sha": "d1e35e12528d901392d0f5d59cd26a3fbda99933",
+      "size": 45074
+    },
+    {
+      "path": "backend/app/data/en_GB/grammar_extras_c1.py",
+      "sha": "9fcfbb594127d80ec990a0ecfb7b98a55483d4d2",
+      "size": 51786
+    },
+    {
+      "path": "backend/app/data/en_GB/grammar_extras_c2.py",
+      "sha": "ae8e58c9ae21f552beec003756e37cb46a4e6f0f",
+      "size": 32018
+    },
+    {
+      "path": "backend/app/data/en_GB/phrasebook.py",
+      "sha": "61794334d75252bb35c024c7a84ee4acc6ae3e66",
+      "size": 617
+    },
+    {
+      "path": "backend/app/data/en_GB/phrasebook_a1.py",
+      "sha": "1790b050a16f8e394d3c2b7023d1e16aa05f22b6",
+      "size": 11469
+    },
+    {
+      "path": "backend/app/data/en_GB/phrasebook_a2.py",
+      "sha": "9de21aa0341904713b9e2888104f25246d5269f6",
+      "size": 11703
+    },
+    {
+      "path": "backend/app/data/en_GB/phrasebook_b1.py",
+      "sha": "3ca7883412d5466efa6d1706ecf5122446681bf8",
+      "size": 12063
+    },
+    {
+      "path": "backend/app/data/en_GB/phrasebook_b2.py",
+      "sha": "4b37c59d0b02d0f03c740473f763e431f89ab44c",
+      "size": 11431
+    },
+    {
+      "path": "backend/app/data/en_GB/phrasebook_c1.py",
+      "sha": "76861674e614d222ddd29d4d3461f581d7b2c2d3",
+      "size": 10590
+    },
+    {
+      "path": "backend/app/data/en_GB/phrasebook_c2.py",
+      "sha": "fa19a22347c25fd563818673978cea267578bcdc",
+      "size": 10981
+    },
+    {
+      "path": "backend/app/data/en_GB/vocabulary.py",
+      "sha": "77a5d4b6d1a98b4be90164c35d2aa01bb2c7ea82",
+      "size": 518
+    },
+    {
+      "path": "backend/app/data/en_GB/vocabulary_a1.py",
+      "sha": "6ac54ff46b17f988afd76498da61a2de908bb308",
+      "size": 109669
+    },
+    {
+      "path": "backend/app/data/en_GB/vocabulary_a2.py",
+      "sha": "249a8ec58a28afeb47bbf311d0991abc53f65fd3",
+      "size": 65248
+    },
+    {
+      "path": "backend/app/data/en_GB/vocabulary_b1.py",
+      "sha": "4f7350217bbbc4e7d94851098fc83125ee9561be",
+      "size": 79205
+    },
+    {
+      "path": "backend/app/data/en_GB/vocabulary_b2.py",
+      "sha": "ce27d6535e745c88f8525524dd843c20ba8a89cd",
+      "size": 47230
+    },
+    {
+      "path": "backend/app/data/en_GB/vocabulary_c1.py",
+      "sha": "45318b9e09bdeded5fcd870db45b99b63afe527f",
+      "size": 44936
+    },
+    {
+      "path": "backend/app/data/en_GB/vocabulary_c2.py",
+      "sha": "5c9a88759d389f509916b5b3181a96334bdae3b8",
+      "size": 45432
+    },
+    {
+      "path": "backend/app/data/en_US/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "backend/app/data/en_US/assessment_bank.py",
+      "sha": "d8757864c228fdc2efc4757a3a3b18dcd7db10cd",
+      "size": 47902
+    },
+    {
+      "path": "backend/app/data/en_US/curriculum.py",
+      "sha": "3027a086b37a9609fdaf3375258aac23bfd59cab",
+      "size": 1102
+    },
+    {
+      "path": "backend/app/data/en_US/curriculum_a1.py",
+      "sha": "a484e7e07c33b929037ae3e3196615c92ecd1cda",
+      "size": 7170
+    },
+    {
+      "path": "backend/app/data/en_US/curriculum_a2.py",
+      "sha": "af4b91e43d325c6333d9b2a22bb650d8425af767",
+      "size": 6707
+    },
+    {
+      "path": "backend/app/data/en_US/curriculum_b1.py",
+      "sha": "cb9f5983d25c66b944133f0638eeda72266464a4",
+      "size": 7570
+    },
+    {
+      "path": "backend/app/data/en_US/curriculum_b2.py",
+      "sha": "a168a7f9ab5d08e0669ab4d37a1b261a777a70fc",
+      "size": 8025
+    },
+    {
+      "path": "backend/app/data/en_US/curriculum_c1.py",
+      "sha": "48ede5560a76069951712fa46a2cdb6fb5a95ab4",
+      "size": 7425
+    },
+    {
+      "path": "backend/app/data/en_US/curriculum_c2.py",
+      "sha": "66fd52c1e33f4c5ca777064169d4df8a76a40750",
+      "size": 8322
+    },
+    {
+      "path": "backend/app/data/en_US/grammar.py",
+      "sha": "8770ea29b8e1ad3c1f4c48881f353156168c10cb",
+      "size": 663
+    },
+    {
+      "path": "backend/app/data/en_US/grammar_base.py",
+      "sha": "4c6cb973ee427a742679382ae5ce6e208ff71695",
+      "size": 105228
+    },
+    {
+      "path": "backend/app/data/en_US/grammar_extras_a1_a2.py",
+      "sha": "5cbda1bcbb0bc9ab887a06d32c455e5021e1d906",
+      "size": 28364
+    },
+    {
+      "path": "backend/app/data/en_US/grammar_extras_b1.py",
+      "sha": "59af445ad47c1355082ae9a3ffdae790f7bbd949",
+      "size": 37627
+    },
+    {
+      "path": "backend/app/data/en_US/grammar_extras_b2.py",
+      "sha": "27e536f514bdfd75b4358262ca8b27fd40de904a",
+      "size": 45185
+    },
+    {
+      "path": "backend/app/data/en_US/grammar_extras_c1.py",
+      "sha": "e177ab4ed7a33fb265c8651feebd79de808a42b6",
+      "size": 51679
+    },
+    {
+      "path": "backend/app/data/en_US/grammar_extras_c2.py",
+      "sha": "0053a0010137075ddd6fca2cfbb02eb6f0191da2",
+      "size": 36489
+    },
+    {
+      "path": "backend/app/data/en_US/phrasebook.py",
+      "sha": "3e55f0170dd81ff0b53b98854ddcb3fb742dd4e5",
+      "size": 618
+    },
+    {
+      "path": "backend/app/data/en_US/phrasebook_a1.py",
+      "sha": "f6591f12b8feb7d86bcc9c68375ea3d1e30f7148",
+      "size": 11418
+    },
+    {
+      "path": "backend/app/data/en_US/phrasebook_a2.py",
+      "sha": "227cd2c7c44d3d166dc3c33608fff4ed9574b18e",
+      "size": 11611
+    },
+    {
+      "path": "backend/app/data/en_US/phrasebook_b1.py",
+      "sha": "10c23ab64aa9e61bc7bd102f95e2a50c2ff7b366",
+      "size": 9624
+    },
+    {
+      "path": "backend/app/data/en_US/phrasebook_b2.py",
+      "sha": "7318dabf109627cc4a52100b9b0b7816f18e4f38",
+      "size": 11436
+    },
+    {
+      "path": "backend/app/data/en_US/phrasebook_c1.py",
+      "sha": "20eefdc8ebbdd56eb78bd7ab66fa4895f845b75a",
+      "size": 10589
+    },
+    {
+      "path": "backend/app/data/en_US/phrasebook_c2.py",
+      "sha": "c83dd53a03bc8bb873243d7a3957a3ed09046d41",
+      "size": 14640
+    },
+    {
+      "path": "backend/app/data/en_US/vocabulary.py",
+      "sha": "bd9a23b5eb9688bb9d4e482d3e07d7f6b1421f80",
+      "size": 518
+    },
+    {
+      "path": "backend/app/data/en_US/vocabulary_a1.py",
+      "sha": "d1a5145af75d118e2024429b11cb73f4d25e9b25",
+      "size": 109615
+    },
+    {
+      "path": "backend/app/data/en_US/vocabulary_a2.py",
+      "sha": "743247340a8ebbaacf183693007fb58552846261",
+      "size": 65399
+    },
+    {
+      "path": "backend/app/data/en_US/vocabulary_b1.py",
+      "sha": "5b9efe3233929aec4a09e88409ea349588c2ecf1",
+      "size": 79285
+    },
+    {
+      "path": "backend/app/data/en_US/vocabulary_b2.py",
+      "sha": "82bbaa8118922edccce05f92f6562c15a29bea52",
+      "size": 47045
+    },
+    {
+      "path": "backend/app/data/en_US/vocabulary_c1.py",
+      "sha": "45318b9e09bdeded5fcd870db45b99b63afe527f",
+      "size": 44936
+    },
+    {
+      "path": "backend/app/data/en_US/vocabulary_c2.py",
+      "sha": "4c2d85f542d2d2482ad91bfa7cc449850d46c58d",
+      "size": 52827
+    },
+    {
+      "path": "backend/app/data/es/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "backend/app/data/es/assessment_bank.py",
+      "sha": "effe4cdf13ea97b4bf7378867dc7b755c955a00e",
+      "size": 47607
+    },
+    {
+      "path": "backend/app/data/es/curriculum.py",
+      "sha": "e6b55094f7c09c0b323a2bd0b2872c3e465bac4d",
+      "size": 3603
+    },
+    {
+      "path": "backend/app/data/es/curriculum_a1.py",
+      "sha": "3c534b05ac964fce7940d3d665860654290aa3f9",
+      "size": 8874
+    },
+    {
+      "path": "backend/app/data/es/curriculum_a2.py",
+      "sha": "5fa5c8ad1cdb6cd7a2bebe3d9e95107a36b88a95",
+      "size": 9929
+    },
+    {
+      "path": "backend/app/data/es/curriculum_b1.py",
+      "sha": "291f2366b7f3116430a2cfd82cda591da57a5203",
+      "size": 10329
+    },
+    {
+      "path": "backend/app/data/es/curriculum_b2.py",
+      "sha": "3db37b06ef2558c73cd5f5994356fd1daeec0436",
+      "size": 11386
+    },
+    {
+      "path": "backend/app/data/es/curriculum_c1.py",
+      "sha": "1a4064e9ec0d30d2418f6a1f45a191dac8d5b241",
+      "size": 11708
+    },
+    {
+      "path": "backend/app/data/es/curriculum_c2.py",
+      "sha": "5ad2270df93e084c19f660320f538945b4cb7ef6",
+      "size": 13108
+    },
+    {
+      "path": "backend/app/data/es/grammar.py",
+      "sha": "6ee9370e326d7893f8cc7581606a08c21099c61e",
+      "size": 595
+    },
+    {
+      "path": "backend/app/data/es/grammar_a1.py",
+      "sha": "dfdb49168925427fe691ccf497fb23e1a199f7f9",
+      "size": 56676
+    },
+    {
+      "path": "backend/app/data/es/grammar_a2.py",
+      "sha": "0183081e23bd56e303e6e293341fa19102007e40",
+      "size": 68909
+    },
+    {
+      "path": "backend/app/data/es/grammar_b1.py",
+      "sha": "84796d63551ab0a6698ccf6b2cf89d022bb29135",
+      "size": 51416
+    },
+    {
+      "path": "backend/app/data/es/grammar_b2.py",
+      "sha": "88fb8cf50f1bd1ae1106723cc332050dbed5f1d8",
+      "size": 57338
+    },
+    {
+      "path": "backend/app/data/es/grammar_c1.py",
+      "sha": "7cd7f90c15f0f467f70a94b8f073a2a31ecb3935",
+      "size": 51062
+    },
+    {
+      "path": "backend/app/data/es/grammar_c2.py",
+      "sha": "fee901bcd743efb616beb866fcce7e2a87f8bf28",
+      "size": 55731
+    },
+    {
+      "path": "backend/app/data/es/phrasebook.py",
+      "sha": "812b94ebd0a10c1a47b137244e2aca8ebcd25620",
+      "size": 591
+    },
+    {
+      "path": "backend/app/data/es/phrasebook_a1.py",
+      "sha": "0235bb057b9b473bf923a3293dcdf7112ec76160",
+      "size": 14524
+    },
+    {
+      "path": "backend/app/data/es/phrasebook_a2.py",
+      "sha": "ceae372e7dc807dfd7b1509c21e3c0a98b8466c4",
+      "size": 12918
+    },
+    {
+      "path": "backend/app/data/es/phrasebook_b1.py",
+      "sha": "b348cc59c51637c8eee981f7684aa9443b3c5ba7",
+      "size": 9266
+    },
+    {
+      "path": "backend/app/data/es/phrasebook_b2.py",
+      "sha": "e6b4bb465abbc3a635d12571e48f368a626886d6",
+      "size": 12975
+    },
+    {
+      "path": "backend/app/data/es/phrasebook_c1.py",
+      "sha": "603f74f8bd3511994d90a7b62925e0695065ac9d",
+      "size": 9808
+    },
+    {
+      "path": "backend/app/data/es/phrasebook_c2.py",
+      "sha": "93bfa92d90ee5af06d0f903a0734e88dd5dbb6e3",
+      "size": 14043
+    },
+    {
+      "path": "backend/app/data/es/vocabulary.py",
+      "sha": "8ded0ff35d7cb65abc00b59dc2743f3f878d5ef8",
+      "size": 500
+    },
+    {
+      "path": "backend/app/data/es/vocabulary_a1.py",
+      "sha": "5d0564c2b805e08f0ad6883510b8fe4bb012cef7",
+      "size": 78132
+    },
+    {
+      "path": "backend/app/data/es/vocabulary_a2.py",
+      "sha": "855650277c727aa42e4e0f2eac09a6db220d2ce7",
+      "size": 65222
+    },
+    {
+      "path": "backend/app/data/es/vocabulary_b1.py",
+      "sha": "0b0adb458dbfc2c8be2c3c2bebd13148fbe35913",
+      "size": 48175
+    },
+    {
+      "path": "backend/app/data/es/vocabulary_b2.py",
+      "sha": "b3bde22d987c727c516e56e45362c7184fb73d0a",
+      "size": 54897
+    },
+    {
+      "path": "backend/app/data/es/vocabulary_c1.py",
+      "sha": "1785b699797449d8697863cc3a7d84997c067865",
+      "size": 54537
+    },
+    {
+      "path": "backend/app/data/es/vocabulary_c2.py",
+      "sha": "a465473faf6e49c3dfc9d8ff7e6a50484cf44b7a",
+      "size": 58302
+    },
+    {
+      "path": "backend/app/data/fi/__init__.py",
+      "sha": "4eac522b94505de5a4dfca863e3d29bd59f678dd",
+      "size": 68
+    },
+    {
+      "path": "backend/app/data/fi/assessment_a1.py",
+      "sha": "81c2fe2785b6604ebeef82087c00e060e2b3c8b8",
+      "size": 5780
+    },
+    {
+      "path": "backend/app/data/fi/assessment_a2.py",
+      "sha": "48608de2c64ac5667e7cef03e6ddb231660a9e94",
+      "size": 6839
+    },
+    {
+      "path": "backend/app/data/fi/assessment_b1.py",
+      "sha": "f15a0752ff8fd3daac07cf9486b3300b22cbb180",
+      "size": 10991
+    },
+    {
+      "path": "backend/app/data/fi/assessment_b2.py",
+      "sha": "24886303d3e3d7af250274bd4c9f947252bbcd65",
+      "size": 12743
+    },
+    {
+      "path": "backend/app/data/fi/assessment_bank.py",
+      "sha": "217fac83cee67a88f7847d1b8e7f82236b396991",
+      "size": 519
+    },
+    {
+      "path": "backend/app/data/fi/assessment_c1.py",
+      "sha": "024c9947c0768e3d4b9b69e66f0966fa172ababc",
+      "size": 13526
+    },
+    {
+      "path": "backend/app/data/fi/assessment_c2.py",
+      "sha": "bfcf53aa1570a64812d4c4d3590815b4cb249dd2",
+      "size": 14287
+    },
+    {
+      "path": "backend/app/data/fi/curriculum.py",
+      "sha": "316b9861f55cd7bb1f6dcb90833a015bc2bb4b7c",
+      "size": 486
+    },
+    {
+      "path": "backend/app/data/fi/curriculum_a1.py",
+      "sha": "0b820799a25897dd81776856f82e2936300c44df",
+      "size": 4748
+    },
+    {
+      "path": "backend/app/data/fi/curriculum_a2.py",
+      "sha": "1578e133b3b3e94d280a7414447277cd17e537a3",
+      "size": 5357
+    },
+    {
+      "path": "backend/app/data/fi/curriculum_b1.py",
+      "sha": "b3a9aa88c3bdc73d5756c0d4a40a29b48ad48f37",
+      "size": 5181
+    },
+    {
+      "path": "backend/app/data/fi/curriculum_b2.py",
+      "sha": "d5c71518a9cc42dc0427f3a36a50ba57ad39e957",
+      "size": 5474
+    },
+    {
+      "path": "backend/app/data/fi/curriculum_c1.py",
+      "sha": "d0632e0140e33dd0dcb7b7a2108a78d86b1a6a87",
+      "size": 6278
+    },
+    {
+      "path": "backend/app/data/fi/curriculum_c2.py",
+      "sha": "bd17f0566633bf8e5501eac9680cd645f7dc1efd",
+      "size": 6174
+    },
+    {
+      "path": "backend/app/data/fi/grammar.py",
+      "sha": "1b35fe18d12356a0b02aaa2ccacf6a7cb8db3725",
+      "size": 524
+    },
+    {
+      "path": "backend/app/data/fi/grammar_a1.py",
+      "sha": "743204fe05f3f2db6347bcbfc92023c4b5a90095",
+      "size": 19681
+    },
+    {
+      "path": "backend/app/data/fi/grammar_a2.py",
+      "sha": "c03afca780279e18479c848eb7e0554513a4ceb4",
+      "size": 28095
+    },
+    {
+      "path": "backend/app/data/fi/grammar_b1.py",
+      "sha": "818245f49cef7606c0ea2b3a09999d244462a1f9",
+      "size": 24485
+    },
+    {
+      "path": "backend/app/data/fi/grammar_b2.py",
+      "sha": "6b0c52469a9493bdb29396550e0345ff966a3ba9",
+      "size": 24967
+    },
+    {
+      "path": "backend/app/data/fi/grammar_c1.py",
+      "sha": "a2b636a47071800b05a55efbaf072c57cbd3f369",
+      "size": 22086
+    },
+    {
+      "path": "backend/app/data/fi/grammar_c2.py",
+      "sha": "fa3ac4c65096a85a8bbdd5320ac7a1ae4c694304",
+      "size": 18271
+    },
+    {
+      "path": "backend/app/data/fi/phrasebook.py",
+      "sha": "8cb5b8b183b184d36afb62df0dade766712fc099",
+      "size": 508
+    },
+    {
+      "path": "backend/app/data/fi/phrasebook_a1.py",
+      "sha": "5ab893e3fbda046dac4e247048df07dddd1d8961",
+      "size": 10276
+    },
+    {
+      "path": "backend/app/data/fi/phrasebook_a2.py",
+      "sha": "266f2ba44851f2f1766c6cfb66fa470307d0ef22",
+      "size": 10157
+    },
+    {
+      "path": "backend/app/data/fi/phrasebook_b1.py",
+      "sha": "8fe0ad46dc2fc50e62f06bcfd00a60679fce8ee6",
+      "size": 9928
+    },
+    {
+      "path": "backend/app/data/fi/phrasebook_b2.py",
+      "sha": "d6072c835b0ba21cc83d400dd1740ef8f7106bab",
+      "size": 8901
+    },
+    {
+      "path": "backend/app/data/fi/phrasebook_c1.py",
+      "sha": "a80ca3acf588734dab56783cce0919ca26b10250",
+      "size": 11157
+    },
+    {
+      "path": "backend/app/data/fi/phrasebook_c2.py",
+      "sha": "4843b14650c9f153cbd8593470d3f8d91228c20e",
+      "size": 11794
+    },
+    {
+      "path": "backend/app/data/fi/vocabulary.py",
+      "sha": "254aad887fe05230955bb5b860d92ce1b482a552",
+      "size": 424
+    },
+    {
+      "path": "backend/app/data/fi/vocabulary_a1.py",
+      "sha": "38e3799e6370d822512468c809deebfa6fbeb199",
+      "size": 34449
+    },
+    {
+      "path": "backend/app/data/fi/vocabulary_a2.py",
+      "sha": "285783a74a2479dfffb1a38b03786df3dd2a2f3c",
+      "size": 37845
+    },
+    {
+      "path": "backend/app/data/fi/vocabulary_b1.py",
+      "sha": "29edb10ff9f9bd2d3fe23f3e12b5dfcb30a1a055",
+      "size": 25208
+    },
+    {
+      "path": "backend/app/data/fi/vocabulary_b2.py",
+      "sha": "c4aff30599f7e68b9d7343c68bfe9ac11823fb0e",
+      "size": 24778
+    },
+    {
+      "path": "backend/app/data/fi/vocabulary_c1.py",
+      "sha": "1883eaed57d29ee2ac1a1f70ccf047a31d9b4a43",
+      "size": 21794
+    },
+    {
+      "path": "backend/app/data/fi/vocabulary_c2.py",
+      "sha": "99dadb77ac94d51677b6280ccc62656fd114ed09",
+      "size": 22348
+    },
+    {
+      "path": "backend/app/data/fr/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "backend/app/data/fr/assessment_bank.py",
+      "sha": "dc4d5b81b182948a915a7b19af1434d19cb5ec4d",
+      "size": 61857
+    },
+    {
+      "path": "backend/app/data/fr/curriculum.py",
+      "sha": "b753b3c2210f95d7281a4b8e22e7ae7fe87aba4d",
+      "size": 3529
+    },
+    {
+      "path": "backend/app/data/fr/curriculum_a1.py",
+      "sha": "b417c326f904656132a64f7a2953e2405a61344e",
+      "size": 9716
+    },
+    {
+      "path": "backend/app/data/fr/curriculum_a2.py",
+      "sha": "f3e32575abae832322583661bf333ef5d50b3f7c",
+      "size": 9859
+    },
+    {
+      "path": "backend/app/data/fr/curriculum_b1.py",
+      "sha": "c42738ed82a656c00688665b784af3f02aec1817",
+      "size": 10450
+    },
+    {
+      "path": "backend/app/data/fr/curriculum_b2.py",
+      "sha": "10ff3e970dfb0163b9f98324c3d85f38fbeed272",
+      "size": 10662
+    },
+    {
+      "path": "backend/app/data/fr/curriculum_c1.py",
+      "sha": "fe5fc1eb3c6a7db63af6ceaf1618695ae2b6a862",
+      "size": 11253
+    },
+    {
+      "path": "backend/app/data/fr/curriculum_c2.py",
+      "sha": "9b4c6a9c6c539e7d7c126e231721931d2d76d5ec",
+      "size": 12355
+    },
+    {
+      "path": "backend/app/data/fr/grammar.py",
+      "sha": "f3623bd836d4b71793a99feaaef5ac921449a5b2",
+      "size": 594
+    },
+    {
+      "path": "backend/app/data/fr/grammar_a1.py",
+      "sha": "4775011a7cc139d03a07a2041851586077ffe510",
+      "size": 49715
+    },
+    {
+      "path": "backend/app/data/fr/grammar_a2.py",
+      "sha": "38618beb9ae3bfe6d242695c34a81c54f78e35df",
+      "size": 52772
+    },
+    {
+      "path": "backend/app/data/fr/grammar_b1.py",
+      "sha": "b8f11bae8e24bdcc8333d18e9fdbc0934c5768c4",
+      "size": 43692
+    },
+    {
+      "path": "backend/app/data/fr/grammar_b2.py",
+      "sha": "062dfaa8a468143c1070e5271e7aefad2cbed890",
+      "size": 53644
+    },
+    {
+      "path": "backend/app/data/fr/grammar_c1.py",
+      "sha": "143cdf0b5dac19d3ef3aab63e9d35a7f50c2ee96",
+      "size": 39777
+    },
+    {
+      "path": "backend/app/data/fr/grammar_c2.py",
+      "sha": "a326930fc8339fe89f725f776cae3a3039151b45",
+      "size": 40730
+    },
+    {
+      "path": "backend/app/data/fr/phrasebook.py",
+      "sha": "6230df1e8c174f1a87cb621f1337b03123a8c106",
+      "size": 590
+    },
+    {
+      "path": "backend/app/data/fr/phrasebook_a1.py",
+      "sha": "2a8cd5b62eea120eed5b934c31a6e0eb01e6cba9",
+      "size": 21344
+    },
+    {
+      "path": "backend/app/data/fr/phrasebook_a2.py",
+      "sha": "b74a12a6c7193c31cb2abef438edf8d9ce341189",
+      "size": 21716
+    },
+    {
+      "path": "backend/app/data/fr/phrasebook_b1.py",
+      "sha": "b6f44bf894f327cbadcf5a6cd5308612af653d63",
+      "size": 19545
+    },
+    {
+      "path": "backend/app/data/fr/phrasebook_b2.py",
+      "sha": "ee2bc30732b72258674db5612e05608a515ca470",
+      "size": 20878
+    },
+    {
+      "path": "backend/app/data/fr/phrasebook_c1.py",
+      "sha": "f471e06aa3d0fcb5d0e4970db8b77e9e0c61bd30",
+      "size": 15335
+    },
+    {
+      "path": "backend/app/data/fr/phrasebook_c2.py",
+      "sha": "188066d035563d1e484f50f21efd92a1f190cf62",
+      "size": 17397
+    },
+    {
+      "path": "backend/app/data/fr/vocabulary.py",
+      "sha": "ee78acaea64638a34634d0c9f1a256e31b7231b6",
+      "size": 499
+    },
+    {
+      "path": "backend/app/data/fr/vocabulary_a1.py",
+      "sha": "62204690129388b2a5cfceb16ddd09f97ce5fdd7",
+      "size": 89051
+    },
+    {
+      "path": "backend/app/data/fr/vocabulary_a2.py",
+      "sha": "1d4dc95f106ab4cd00a9b5a4d6061b7e7cdd7d1f",
+      "size": 65012
+    },
+    {
+      "path": "backend/app/data/fr/vocabulary_b1.py",
+      "sha": "a5cbc3681d676b613b693166f725de22f4fc61d4",
+      "size": 58716
+    },
+    {
+      "path": "backend/app/data/fr/vocabulary_b2.py",
+      "sha": "30bab1d750145d5bb50bf1b875a9ad9e715123dc",
+      "size": 60983
+    },
+    {
+      "path": "backend/app/data/fr/vocabulary_c1.py",
+      "sha": "6efc93f46d0c644f23028fe750035dfdf5013249",
+      "size": 62309
+    },
+    {
+      "path": "backend/app/data/fr/vocabulary_c2.py",
+      "sha": "a66983ea2bff6aa88fbb3738a23a54b50cd46ae8",
+      "size": 52861
+    },
+    {
+      "path": "backend/app/data/grammar.py",
+      "sha": "6a0e0550aa3b5c6d5a72e80150cafef802c09671",
+      "size": 1936
+    },
+    {
+      "path": "backend/app/data/hr/__init__.py",
+      "sha": "c8ae8c6fc695695e0f3891fdf2139e4ed31648d9",
+      "size": 69
+    },
+    {
+      "path": "backend/app/data/hr/assessment_a1.py",
+      "sha": "378670c9b203c763c5b971ab1e824ca7806e8512",
+      "size": 7251
+    },
+    {
+      "path": "backend/app/data/hr/assessment_a2.py",
+      "sha": "d44cf4c684c791a062f641a76bfa844124e8637d",
+      "size": 8743
+    },
+    {
+      "path": "backend/app/data/hr/assessment_b1.py",
+      "sha": "f2d0d626865fca0016588ee709bf285049c5fb82",
+      "size": 12686
+    },
+    {
+      "path": "backend/app/data/hr/assessment_b2.py",
+      "sha": "a506236c94d2a44b81b79a0b85e9cce23e962f43",
+      "size": 15754
+    },
+    {
+      "path": "backend/app/data/hr/assessment_bank.py",
+      "sha": "6245591762a1f38c157fa2ffe83b1480591cf006",
+      "size": 520
+    },
+    {
+      "path": "backend/app/data/hr/assessment_c1.py",
+      "sha": "9b9076bd5963df49b2726861924680324253da3f",
+      "size": 17342
+    },
+    {
+      "path": "backend/app/data/hr/assessment_c2.py",
+      "sha": "82313d60694b68f77ff178eb2eef043c31ab4666",
+      "size": 18208
+    },
+    {
+      "path": "backend/app/data/hr/curriculum.py",
+      "sha": "a6260270a9678e3fcb75855cb392c3381ac32337",
+      "size": 487
+    },
+    {
+      "path": "backend/app/data/hr/curriculum_a1.py",
+      "sha": "804ebaeda55e0e6958b062a351e0f0746518cc6b",
+      "size": 5243
+    },
+    {
+      "path": "backend/app/data/hr/curriculum_a2.py",
+      "sha": "92c84934be5df7eb229c3b0445bfc1a666c0009a",
+      "size": 5501
+    },
+    {
+      "path": "backend/app/data/hr/curriculum_b1.py",
+      "sha": "7f2cf72473403d213244c2436c8951146910077e",
+      "size": 6041
+    },
+    {
+      "path": "backend/app/data/hr/curriculum_b2.py",
+      "sha": "4216a900e5645a28aa2c10ffb1323077f6d4e616",
+      "size": 6722
+    },
+    {
+      "path": "backend/app/data/hr/curriculum_c1.py",
+      "sha": "a6e121ae2b0cf1e080fad3db5af1cedde47fb523",
+      "size": 6713
+    },
+    {
+      "path": "backend/app/data/hr/curriculum_c2.py",
+      "sha": "723da1acf19e83a8646b05b34c98fea4bd6eebff",
+      "size": 5913
+    },
+    {
+      "path": "backend/app/data/hr/grammar.py",
+      "sha": "ae5c842fbbe2aa58cf982d594f16033bc2da224d",
+      "size": 525
+    },
+    {
+      "path": "backend/app/data/hr/grammar_a1.py",
+      "sha": "784c54b302d41cd75c99d83160e214ffed591216",
+      "size": 22786
+    },
+    {
+      "path": "backend/app/data/hr/grammar_a2.py",
+      "sha": "327cb163d9eaea7b861ba61891a13877d7ee9741",
+      "size": 32076
+    },
+    {
+      "path": "backend/app/data/hr/grammar_b1.py",
+      "sha": "fbd5c15502723bfe721f4101843baacf6663890a",
+      "size": 28683
+    },
+    {
+      "path": "backend/app/data/hr/grammar_b2.py",
+      "sha": "41c813900dea619a2b4b0f17919315f56e06332f",
+      "size": 30538
+    },
+    {
+      "path": "backend/app/data/hr/grammar_c1.py",
+      "sha": "4292192125b31ca60b16c4442c085f095cf449dd",
+      "size": 27988
+    },
+    {
+      "path": "backend/app/data/hr/grammar_c2.py",
+      "sha": "d717ac818111d155dddade129a767af1e5a98d2c",
+      "size": 29241
+    },
+    {
+      "path": "backend/app/data/hr/phrasebook.py",
+      "sha": "d0226f2f64f5986e7e518d7f21730dedae87907b",
+      "size": 509
+    },
+    {
+      "path": "backend/app/data/hr/phrasebook_a1.py",
+      "sha": "eb5df5e737353d9758a67d4df5abf978a59910da",
+      "size": 9212
+    },
+    {
+      "path": "backend/app/data/hr/phrasebook_a2.py",
+      "sha": "5ac138917d46952591943f9e5af379a7bc9d359e",
+      "size": 10691
+    },
+    {
+      "path": "backend/app/data/hr/phrasebook_b1.py",
+      "sha": "c5f257f3d617ec7e58d371a12e88059e46a37833",
+      "size": 11770
+    },
+    {
+      "path": "backend/app/data/hr/phrasebook_b2.py",
+      "sha": "144c394b43ee2b0ee88c4fdb4b56cd94fc37dcc7",
+      "size": 10941
+    },
+    {
+      "path": "backend/app/data/hr/phrasebook_c1.py",
+      "sha": "62cb293751d22f57eec72e9c513830b1c107faf1",
+      "size": 11733
+    },
+    {
+      "path": "backend/app/data/hr/phrasebook_c2.py",
+      "sha": "733fa9a98cbef8196513480ed1cec2f0384b0721",
+      "size": 11613
+    },
+    {
+      "path": "backend/app/data/hr/vocabulary.py",
+      "sha": "9fe0215c850a88b77abbd31448f0f539783cfb21",
+      "size": 398
+    },
+    {
+      "path": "backend/app/data/hr/vocabulary_a1.py",
+      "sha": "49ee4232b686d79eb70716cdd914c0383e33369f",
+      "size": 27316
+    },
+    {
+      "path": "backend/app/data/hr/vocabulary_a2.py",
+      "sha": "9d1dd025990bab98dca265a81d4659150d0f7f38",
+      "size": 40126
+    },
+    {
+      "path": "backend/app/data/hr/vocabulary_b1.py",
+      "sha": "954b68cdd2ab79edc8a54573659324971f68d492",
+      "size": 27851
+    },
+    {
+      "path": "backend/app/data/hr/vocabulary_b2.py",
+      "sha": "a89a93e44c426e16ec0cf4fd174d4ff90eb1d3a9",
+      "size": 28276
+    },
+    {
+      "path": "backend/app/data/hr/vocabulary_c1.py",
+      "sha": "54adadba4d57c1388c76825e4389edb26fbbff0e",
+      "size": 23143
+    },
+    {
+      "path": "backend/app/data/hr/vocabulary_c2.py",
+      "sha": "ed49d109aca17b3a2f634436e5a2ec0086965c00",
+      "size": 24456
+    },
+    {
+      "path": "backend/app/data/it/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "backend/app/data/it/assessment_bank.py",
+      "sha": "a3ae54e087f095b1820082a7461a4a8842afcc4c",
+      "size": 47410
+    },
+    {
+      "path": "backend/app/data/it/curriculum.py",
+      "sha": "75b1ffdb703b503c34e1b2659685684e129f0e29",
+      "size": 3656
+    },
+    {
+      "path": "backend/app/data/it/curriculum_a1.py",
+      "sha": "6c3c5c58577099494a3c2f36126a6654f579e7de",
+      "size": 9491
+    },
+    {
+      "path": "backend/app/data/it/curriculum_a2.py",
+      "sha": "08863955be2300dce4024edec2ce33eec8c183f1",
+      "size": 10162
+    },
+    {
+      "path": "backend/app/data/it/curriculum_b1.py",
+      "sha": "ce012d613c6dcfa93901608e4d9aa9ba20ab22bb",
+      "size": 11171
+    },
+    {
+      "path": "backend/app/data/it/curriculum_b2.py",
+      "sha": "0859833b15f676fcb22e471d55d72a9696b68f5e",
+      "size": 12208
+    },
+    {
+      "path": "backend/app/data/it/curriculum_c1.py",
+      "sha": "19bf6e40b20b6764f9dc5e317119f87101bb4235",
+      "size": 11580
+    },
+    {
+      "path": "backend/app/data/it/curriculum_c2.py",
+      "sha": "4529870618387dfc641f3be13c5b70fdb586e436",
+      "size": 13522
+    },
+    {
+      "path": "backend/app/data/it/grammar.py",
+      "sha": "b043760e350c82d3fb68d79870240f8d13b3ebf3",
+      "size": 595
+    },
+    {
+      "path": "backend/app/data/it/grammar_a1.py",
+      "sha": "909c483daa46faa3413a4b35933bad33306f3ea2",
+      "size": 48226
+    },
+    {
+      "path": "backend/app/data/it/grammar_a2.py",
+      "sha": "4a6b55f36f1ec56567d8fb3a58552f376dbce256",
+      "size": 43541
+    },
+    {
+      "path": "backend/app/data/it/grammar_b1.py",
+      "sha": "fd4880d83aac05c4a3f6969be2bc108f46930b20",
+      "size": 41544
+    },
+    {
+      "path": "backend/app/data/it/grammar_b2.py",
+      "sha": "0c3e7e8eaf1610148f65180ce13325b81f868f2c",
+      "size": 34413
+    },
+    {
+      "path": "backend/app/data/it/grammar_c1.py",
+      "sha": "02c62498a3d878ee0f1328bd74fc461f1575c90c",
+      "size": 38848
+    },
+    {
+      "path": "backend/app/data/it/grammar_c2.py",
+      "sha": "71ec49bfb129c234d9dc5363ab3f625532867d61",
+      "size": 46448
+    },
+    {
+      "path": "backend/app/data/it/phrasebook.py",
+      "sha": "8fd4c3c4ec323e8d0a955b399de8980bcfa77713",
+      "size": 591
+    },
+    {
+      "path": "backend/app/data/it/phrasebook_a1.py",
+      "sha": "8c87945e62efea916e50fc46e793d601c4c858bc",
+      "size": 10607
+    },
+    {
+      "path": "backend/app/data/it/phrasebook_a2.py",
+      "sha": "f634af5f6d391230b6ab8e0db51861a4778fecdb",
+      "size": 10741
+    },
+    {
+      "path": "backend/app/data/it/phrasebook_b1.py",
+      "sha": "bbbc33c7d327dfccb069070f25cac11bf9271cc7",
+      "size": 8989
+    },
+    {
+      "path": "backend/app/data/it/phrasebook_b2.py",
+      "sha": "f74a2b274dea56cce7cf65db93f4af7bf5b69f48",
+      "size": 11827
+    },
+    {
+      "path": "backend/app/data/it/phrasebook_c1.py",
+      "sha": "021c2207b12097c12118da221661739a47260fe7",
+      "size": 10766
+    },
+    {
+      "path": "backend/app/data/it/phrasebook_c2.py",
+      "sha": "d5752ad6e67ae92c42f13e08cbf95a1c3800f384",
+      "size": 16637
+    },
+    {
+      "path": "backend/app/data/it/vocabulary.py",
+      "sha": "14b33b390dbf821e136ba31a496f4cc12508fdc7",
+      "size": 500
+    },
+    {
+      "path": "backend/app/data/it/vocabulary_a1.py",
+      "sha": "51e563d4de1847abab1f273f85999bfe4dca2a9c",
+      "size": 85200
+    },
+    {
+      "path": "backend/app/data/it/vocabulary_a2.py",
+      "sha": "c7567db28ffc600ce03e6796017c143968ab1a07",
+      "size": 59095
+    },
+    {
+      "path": "backend/app/data/it/vocabulary_b1.py",
+      "sha": "27f103fb2760102aade3542928ac9984ff67f82b",
+      "size": 55345
+    },
+    {
+      "path": "backend/app/data/it/vocabulary_b2.py",
+      "sha": "3d916bf2f48da5b699a78d0f462993394dfbd3e5",
+      "size": 61435
+    },
+    {
+      "path": "backend/app/data/it/vocabulary_c1.py",
+      "sha": "54c782e0fb0369ed51edae041218eed0442382b9",
+      "size": 61584
+    },
+    {
+      "path": "backend/app/data/it/vocabulary_c2.py",
+      "sha": "14a0928542cb6871495c75ee69a347f11b87d3ab",
+      "size": 71520
+    },
+    {
+      "path": "backend/app/data/ja/__init__.py",
+      "sha": "b716e3e58f828f9c52d546895b0a2ee52593afa3",
+      "size": 38
+    },
+    {
+      "path": "backend/app/data/ja/assessment_bank.py",
+      "sha": "b9778c2a1f02258bf51fbf09b04d286e1dfc59b9",
+      "size": 87479
+    },
+    {
+      "path": "backend/app/data/ja/curriculum.py",
+      "sha": "14cee15984b69a50a9419a35f786fb87040065a5",
+      "size": 774
+    },
+    {
+      "path": "backend/app/data/ja/curriculum_a1.py",
+      "sha": "09325739bedaea095950413ff93087f0f5c45d1d",
+      "size": 8232
+    },
+    {
+      "path": "backend/app/data/ja/curriculum_a2.py",
+      "sha": "617fe3ff10629832b3258126ebfc56233b3ed008",
+      "size": 7640
+    },
+    {
+      "path": "backend/app/data/ja/curriculum_b1.py",
+      "sha": "fd6cee60e68f80ab91ce9957604b0216e22bfa70",
+      "size": 7821
+    },
+    {
+      "path": "backend/app/data/ja/curriculum_b2.py",
+      "sha": "2eb975740fb7fd56c81792c979e783fa44b1facf",
+      "size": 7848
+    },
+    {
+      "path": "backend/app/data/ja/curriculum_c1.py",
+      "sha": "d20b7f1385e756992acc599f45f0f6ce26c3e4bc",
+      "size": 8145
+    },
+    {
+      "path": "backend/app/data/ja/curriculum_c2.py",
+      "sha": "0e089e22e8c44ffbd2d3749aaf6db777f3723142",
+      "size": 8469
+    },
+    {
+      "path": "backend/app/data/ja/grammar.py",
+      "sha": "2c0e4decaa32f8b0a1b3264eece498446d665d47",
+      "size": 594
+    },
+    {
+      "path": "backend/app/data/ja/grammar_a1.py",
+      "sha": "5ce45aff858859ced5c5073c8a2cc341c59da778",
+      "size": 81983
+    },
+    {
+      "path": "backend/app/data/ja/grammar_a2.py",
+      "sha": "631f7c96819ca97ce0ebd4173739fc9f20e44a7d",
+      "size": 81286
+    },
+    {
+      "path": "backend/app/data/ja/grammar_b1.py",
+      "sha": "a8b8c13df1b0b689d507250f74176fa42e211ece",
+      "size": 95277
+    },
+    {
+      "path": "backend/app/data/ja/grammar_b2.py",
+      "sha": "cf3574572d617e1c70329300b75e11de89cdc6a0",
+      "size": 103323
+    },
+    {
+      "path": "backend/app/data/ja/grammar_c1.py",
+      "sha": "e52d7c78f5568784d67c45cca3b61513d983882c",
+      "size": 152406
+    },
+    {
+      "path": "backend/app/data/ja/grammar_c2.py",
+      "sha": "606b4f0b7c4631919437012beff7ed2161793b4d",
+      "size": 157789
+    },
+    {
+      "path": "backend/app/data/ja/phrasebook.py",
+      "sha": "c07a1e4d8d4505786274ef040b4a79495093903e",
+      "size": 589
+    },
+    {
+      "path": "backend/app/data/ja/phrasebook_a1.py",
+      "sha": "cbaddd10a4e45fb7be4659dc9de92f23c69ea05c",
+      "size": 18131
+    },
+    {
+      "path": "backend/app/data/ja/phrasebook_a2.py",
+      "sha": "d87097437c870eb573aeb2911a6ac0710e869b91",
+      "size": 16476
+    },
+    {
+      "path": "backend/app/data/ja/phrasebook_b1.py",
+      "sha": "8f0b87f16f5e2d783d05d5f08d4fc19c3e81ece7",
+      "size": 17752
+    },
+    {
+      "path": "backend/app/data/ja/phrasebook_b2.py",
+      "sha": "2dea0938040a7bfd3993e0d0bc5f463630404c0c",
+      "size": 16871
+    },
+    {
+      "path": "backend/app/data/ja/phrasebook_c1.py",
+      "sha": "1320f48b1878d44bc943e9977bca1945e37d47c0",
+      "size": 15049
+    },
+    {
+      "path": "backend/app/data/ja/phrasebook_c2.py",
+      "sha": "4090540132d76eb6accf6adab6eaace2ad3ab3f2",
+      "size": 15795
+    },
+    {
+      "path": "backend/app/data/ja/vocabulary.py",
+      "sha": "5e7e2ceb0d5bc459437b2214e19e055a930ffffd",
+      "size": 499
+    },
+    {
+      "path": "backend/app/data/ja/vocabulary_a1.py",
+      "sha": "d4f50286e13fe1a35a9f290a53364beb44b1cd80",
+      "size": 72476
+    },
+    {
+      "path": "backend/app/data/ja/vocabulary_a2.py",
+      "sha": "ad3961aed2ef038022720f2458f6e8fd71f145ed",
+      "size": 71379
+    },
+    {
+      "path": "backend/app/data/ja/vocabulary_b1.py",
+      "sha": "788a0bbea5e02b0f17b73aed92f43a475e246c50",
+      "size": 76227
+    },
+    {
+      "path": "backend/app/data/ja/vocabulary_b2.py",
+      "sha": "e73a87140538c461f2cce454cb5e3ab3fea71feb",
+      "size": 80112
+    },
+    {
+      "path": "backend/app/data/ja/vocabulary_c1.py",
+      "sha": "0a06bf281effd6fb58d13521e1d0273c67d026bd",
+      "size": 107233
+    },
+    {
+      "path": "backend/app/data/ja/vocabulary_c2.py",
+      "sha": "a9d6fbc468f04c57ea0d0305722375a5d0a6275e",
+      "size": 90862
+    },
+    {
+      "path": "backend/app/data/ko/__init__.py",
+      "sha": "9ee27ddb766b6f627f852fc128e867f2c0d1f522",
+      "size": 36
+    },
+    {
+      "path": "backend/app/data/ko/assessment_bank.py",
+      "sha": "f8a5adbfac7a4292cc479cd9caf9dbf84d7b3020",
+      "size": 73819
+    },
+    {
+      "path": "backend/app/data/ko/curriculum.py",
+      "sha": "f087573af5e1548e5b5742be85aded82ebf20eee",
+      "size": 724
+    },
+    {
+      "path": "backend/app/data/ko/curriculum_a1.py",
+      "sha": "f79281e3c8649b84146ddf9e769c9cd5f4dbed5f",
+      "size": 8241
+    },
+    {
+      "path": "backend/app/data/ko/curriculum_a2.py",
+      "sha": "be2235412efbbe34e9ab7b03d67a7577b44cbbe6",
+      "size": 8525
+    },
+    {
+      "path": "backend/app/data/ko/curriculum_b1.py",
+      "sha": "b93485d8cbd7aeb90621b9ff318b9e4ac118803a",
+      "size": 8400
+    },
+    {
+      "path": "backend/app/data/ko/curriculum_b2.py",
+      "sha": "a18c2764ec6e70c9783d0a9e4caebaf8c7e2679e",
+      "size": 8525
+    },
+    {
+      "path": "backend/app/data/ko/curriculum_c1.py",
+      "sha": "298ebd222d1e9c038cca43f0301f82e2f3cc64ba",
+      "size": 9170
+    },
+    {
+      "path": "backend/app/data/ko/curriculum_c2.py",
+      "sha": "97c6dda4086b5114c495bb4733bbfd8f34f6b14f",
+      "size": 9474
+    },
+    {
+      "path": "backend/app/data/ko/grammar.py",
+      "sha": "e60379723573c1219aa7ce911c5e6f4006af500d",
+      "size": 594
+    },
+    {
+      "path": "backend/app/data/ko/grammar_a1.py",
+      "sha": "f377abba6d3a8d14a98b38939c4357f93a35ec71",
+      "size": 61172
+    },
+    {
+      "path": "backend/app/data/ko/grammar_a2.py",
+      "sha": "317642a21b338c37e0a28e97b8b55071d22b77be",
+      "size": 59045
+    },
+    {
+      "path": "backend/app/data/ko/grammar_b1.py",
+      "sha": "b591813d0dfadf2542b5eeb0028dc227cd0fe61f",
+      "size": 61369
+    },
+    {
+      "path": "backend/app/data/ko/grammar_b2.py",
+      "sha": "460b9e6f830048380610adf718d3d4ae0a1b6b48",
+      "size": 68808
+    },
+    {
+      "path": "backend/app/data/ko/grammar_c1.py",
+      "sha": "46516018ca8af91ab682f68060a5ed1e66ceb59b",
+      "size": 72770
+    },
+    {
+      "path": "backend/app/data/ko/grammar_c2.py",
+      "sha": "c70420603cfa7911937e1e1c6135a185169efb37",
+      "size": 79257
+    },
+    {
+      "path": "backend/app/data/ko/phrasebook.py",
+      "sha": "cd122325f7ea11ffcfdc9527fddebf42199795e3",
+      "size": 595
+    },
+    {
+      "path": "backend/app/data/ko/phrasebook_a1.py",
+      "sha": "60d9a8c77ac85f935e11cbc21fe7f9f698d83007",
+      "size": 15673
+    },
+    {
+      "path": "backend/app/data/ko/phrasebook_a2.py",
+      "sha": "53df26526456f1aec68deb49cdc044470a6e9b95",
+      "size": 15913
+    },
+    {
+      "path": "backend/app/data/ko/phrasebook_b1.py",
+      "sha": "f8089a4a156da74136d85e147725c3661b691fb6",
+      "size": 16446
+    },
+    {
+      "path": "backend/app/data/ko/phrasebook_b2.py",
+      "sha": "2188e8268b44a48bced8c343fcf6fb9b995cb433",
+      "size": 15966
+    },
+    {
+      "path": "backend/app/data/ko/phrasebook_c1.py",
+      "sha": "a94fc8e079aa910ebc78092e408b836f6f46fc2a",
+      "size": 14867
+    },
+    {
+      "path": "backend/app/data/ko/phrasebook_c2.py",
+      "sha": "da76bc0a6ebc4633462d5dd4e33915eba16a43e4",
+      "size": 15481
+    },
+    {
+      "path": "backend/app/data/ko/vocabulary.py",
+      "sha": "aadc82d4827af3a1c5483ee27866c02dcc6fe36c",
+      "size": 499
+    },
+    {
+      "path": "backend/app/data/ko/vocabulary_a1.py",
+      "sha": "8f6c19ddd68a1886eb61f2dc4db20b844d67637d",
+      "size": 61301
+    },
+    {
+      "path": "backend/app/data/ko/vocabulary_a2.py",
+      "sha": "cfa069394b2345248afc53b13abb2c9967bf8272",
+      "size": 65212
+    },
+    {
+      "path": "backend/app/data/ko/vocabulary_b1.py",
+      "sha": "68e8cfd028558cb5701d8f7eaa032d061bc2c509",
+      "size": 51991
+    },
+    {
+      "path": "backend/app/data/ko/vocabulary_b2.py",
+      "sha": "960e783324f03f5407a271ee223a36d513435b18",
+      "size": 56913
+    },
+    {
+      "path": "backend/app/data/ko/vocabulary_c1.py",
+      "sha": "978e5fa770ea6bdaaf6b9538f6b6756e1b16b745",
+      "size": 79903
+    },
+    {
+      "path": "backend/app/data/ko/vocabulary_c2.py",
+      "sha": "fad5769a7d52e434b04ee4c1865a216063d65089",
+      "size": 83170
+    },
+    {
+      "path": "backend/app/data/nl/__init__.py",
+      "sha": "a9557522196e86b0594372e25e197ef14b157033",
+      "size": 53
+    },
+    {
+      "path": "backend/app/data/nl/assessment_a1.py",
+      "sha": "50b991b48df8192c5cf8998b9f03c5abff86b368",
+      "size": 6899
+    },
+    {
+      "path": "backend/app/data/nl/assessment_a2.py",
+      "sha": "e654b2cdf98149bb85bc334bdd6b817b596a0598",
+      "size": 9633
+    },
+    {
+      "path": "backend/app/data/nl/assessment_b1.py",
+      "sha": "ac08ff8461b5e9c93b12a37ef398af6cebdb624e",
+      "size": 11876
+    },
+    {
+      "path": "backend/app/data/nl/assessment_b2.py",
+      "sha": "47a07c096624ad02749ca1d11265c0227f64cf6c",
+      "size": 13991
+    },
+    {
+      "path": "backend/app/data/nl/assessment_bank.py",
+      "sha": "f077c11a4dc49eb63980957f3a709626d632ed39",
+      "size": 524
+    },
+    {
+      "path": "backend/app/data/nl/assessment_c1.py",
+      "sha": "05f5a8fb0b824b41078e2fc3b48948b0e97eb06b",
+      "size": 21852
+    },
+    {
+      "path": "backend/app/data/nl/assessment_c2.py",
+      "sha": "cef81b540f7bdb4224014caa6b64091b6a30d3c4",
+      "size": 25068
+    },
+    {
+      "path": "backend/app/data/nl/curriculum.py",
+      "sha": "3f01e0169f094ce930cac58da877865d330ea440",
+      "size": 57703
+    },
+    {
+      "path": "backend/app/data/nl/grammar.py",
+      "sha": "fdcffea7a47ab06ac48fbe02fbbb3e9ef0f425bc",
+      "size": 540
+    },
+    {
+      "path": "backend/app/data/nl/grammar_a1.py",
+      "sha": "b7a0632d017667984b54935b51bef6a5e73101fe",
+      "size": 22410
+    },
+    {
+      "path": "backend/app/data/nl/grammar_a2.py",
+      "sha": "304cf3e63e48db1e7aec1cf53c09da2baf881ec6",
+      "size": 28534
+    },
+    {
+      "path": "backend/app/data/nl/grammar_b1.py",
+      "sha": "0227294c90a158087849ad158720aacb46ff42de",
+      "size": 29183
+    },
+    {
+      "path": "backend/app/data/nl/grammar_b2.py",
+      "sha": "4902b92912a592070999dd79b2a6cb040e632e8f",
+      "size": 32554
+    },
+    {
+      "path": "backend/app/data/nl/grammar_c1.py",
+      "sha": "da492837df291438c4c300cd55ceb9d6d9cf9f63",
+      "size": 34372
+    },
+    {
+      "path": "backend/app/data/nl/grammar_c2.py",
+      "sha": "6861c369943627451c0e4b68e8f9424dca040d1e",
+      "size": 27800
+    },
+    {
+      "path": "backend/app/data/nl/phrasebook.py",
+      "sha": "8ad5d60b7ff4ca232c84ac14d12da24837158795",
+      "size": 506
+    },
+    {
+      "path": "backend/app/data/nl/phrasebook_a1.py",
+      "sha": "79170015f1f9de0cb40a7df63993e2d287b44a6d",
+      "size": 11796
+    },
+    {
+      "path": "backend/app/data/nl/phrasebook_a2.py",
+      "sha": "336be03d15b66a053316392741c14358c8532985",
+      "size": 14137
+    },
+    {
+      "path": "backend/app/data/nl/phrasebook_b1.py",
+      "sha": "4a19012b26da8edef52beb5377c658d8e5849a68",
+      "size": 12175
+    },
+    {
+      "path": "backend/app/data/nl/phrasebook_b2.py",
+      "sha": "658c9a6d2cbaf546b17b8f5a3fdb56949ab2b1b7",
+      "size": 12756
+    },
+    {
+      "path": "backend/app/data/nl/phrasebook_c1.py",
+      "sha": "f6784ada7e5a97f568e149d3e4ab0bd44a4906e1",
+      "size": 13260
+    },
+    {
+      "path": "backend/app/data/nl/phrasebook_c2.py",
+      "sha": "1aad4625aea1337ab0214d8fa790979e66a11d15",
+      "size": 16001
+    },
+    {
+      "path": "backend/app/data/nl/vocabulary.py",
+      "sha": "eef83650293d8a33be30765b3e45ea99c8bedc01",
+      "size": 410
+    },
+    {
+      "path": "backend/app/data/nl/vocabulary_a1.py",
+      "sha": "c8ba685535519babd13c35b2d54881ef3daf2bf5",
+      "size": 55542
+    },
+    {
+      "path": "backend/app/data/nl/vocabulary_a2.py",
+      "sha": "ddf527cdff41d17f36b1997e4f838a8220c63651",
+      "size": 41406
+    },
+    {
+      "path": "backend/app/data/nl/vocabulary_b1.py",
+      "sha": "e8a351f4f94cc9c4f0eb71b9bbec1eb31dd52cd4",
+      "size": 38886
+    },
+    {
+      "path": "backend/app/data/nl/vocabulary_b2.py",
+      "sha": "dd373a97fd503beda318614a8d2b1abea176bfc5",
+      "size": 30494
+    },
+    {
+      "path": "backend/app/data/nl/vocabulary_c1.py",
+      "sha": "256b102bd64c68be5cddb8c62faa742c1ac64331",
+      "size": 36219
+    },
+    {
+      "path": "backend/app/data/nl/vocabulary_c2.py",
+      "sha": "3f3c6f730d97aaf3fab5eb03a8186a7a99d8f86d",
+      "size": 37852
+    },
+    {
+      "path": "backend/app/data/phrasebook.py",
+      "sha": "a08582a3cd8cd6e734ca6e585894cdb07d5432b3",
+      "size": 2390
+    },
+    {
+      "path": "backend/app/data/pl/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "backend/app/data/pl/assessment_bank.py",
+      "sha": "c0086741475db35cbf85906a0cd444484fd0ac47",
+      "size": 61110
+    },
+    {
+      "path": "backend/app/data/pl/curriculum.py",
+      "sha": "d52914227fd2100a0336fc23a81605014fc6864e",
+      "size": 3656
+    },
+    {
+      "path": "backend/app/data/pl/curriculum_a1.py",
+      "sha": "4e135a0cee6b5a0a01e75e146ef8d65d78d412b7",
+      "size": 8129
+    },
+    {
+      "path": "backend/app/data/pl/curriculum_a2.py",
+      "sha": "b7f0c945e58a2d69e851c8016e6029a8f52b2444",
+      "size": 7924
+    },
+    {
+      "path": "backend/app/data/pl/curriculum_b1.py",
+      "sha": "a87f3359af17d489bfccf178a7fcfdf9e6d4f95f",
+      "size": 7986
+    },
+    {
+      "path": "backend/app/data/pl/curriculum_b2.py",
+      "sha": "1956f5e2f9817ba10fbdcce27f9678ed7460baa7",
+      "size": 7929
+    },
+    {
+      "path": "backend/app/data/pl/curriculum_c1.py",
+      "sha": "60e0cbec9cb8472f032009cb84e57134f03f5595",
+      "size": 7532
+    },
+    {
+      "path": "backend/app/data/pl/curriculum_c2.py",
+      "sha": "04013a0196abc00f1cb83365b534855d18b52b62",
+      "size": 7087
+    },
+    {
+      "path": "backend/app/data/pl/grammar.py",
+      "sha": "ba987c457a66b01c1965ae7670523bbc74c2071c",
+      "size": 594
+    },
+    {
+      "path": "backend/app/data/pl/grammar_a1.py",
+      "sha": "75c90a95e4234a51e9530f9d3dbb30e75fcebb1c",
+      "size": 53954
+    },
+    {
+      "path": "backend/app/data/pl/grammar_a2.py",
+      "sha": "1bdffa5772dd9ccb904d02971e454f148bf38fab",
+      "size": 54442
+    },
+    {
+      "path": "backend/app/data/pl/grammar_b1.py",
+      "sha": "5a7e09ef7f22317fff07cd21e8758d5e15c1216a",
+      "size": 57911
+    },
+    {
+      "path": "backend/app/data/pl/grammar_b2.py",
+      "sha": "0f6eec280975094210f75cfa619fb28374352744",
+      "size": 51470
+    },
+    {
+      "path": "backend/app/data/pl/grammar_c1.py",
+      "sha": "b9c8a2ad34385c4394880e1834ace88474127147",
+      "size": 63895
+    },
+    {
+      "path": "backend/app/data/pl/grammar_c2.py",
+      "sha": "02f4603cf693e53ac52c19d7b8adee484058133a",
+      "size": 66116
+    },
+    {
+      "path": "backend/app/data/pl/phrasebook.py",
+      "sha": "d2e24860f3a51ff7c9a7fa848074976dc5ceadad",
+      "size": 590
+    },
+    {
+      "path": "backend/app/data/pl/phrasebook_a1.py",
+      "sha": "f33a9e4501ac56924387e5fd061053d50451cd3e",
+      "size": 15504
+    },
+    {
+      "path": "backend/app/data/pl/phrasebook_a2.py",
+      "sha": "a8ba581a38ce9276a3fcd3f5aeecfe593c0cae54",
+      "size": 14047
+    },
+    {
+      "path": "backend/app/data/pl/phrasebook_b1.py",
+      "sha": "378232ba4a4f7166dbbb54ac6149d14d7ecd7679",
+      "size": 17024
+    },
+    {
+      "path": "backend/app/data/pl/phrasebook_b2.py",
+      "sha": "e33911cf15f184171cbf06f1ea671d15d53c1437",
+      "size": 14060
+    },
+    {
+      "path": "backend/app/data/pl/phrasebook_c1.py",
+      "sha": "7809530c4af7b8f453b27efb9509391f8dca5e0b",
+      "size": 13286
+    },
+    {
+      "path": "backend/app/data/pl/phrasebook_c2.py",
+      "sha": "a35a14c7c0e1b452f09c79ed5dae9a794b7c35cc",
+      "size": 18000
+    },
+    {
+      "path": "backend/app/data/pl/vocabulary.py",
+      "sha": "06e553c7527a359e70b6a462bc9579b0ed20aa5f",
+      "size": 499
+    },
+    {
+      "path": "backend/app/data/pl/vocabulary_a1.py",
+      "sha": "3dabee79483629d042c91f0ebe14aa6fa242ff64",
+      "size": 94267
+    },
+    {
+      "path": "backend/app/data/pl/vocabulary_a2.py",
+      "sha": "ad158803cdb80ef9217633081f2709260fdf72db",
+      "size": 64240
+    },
+    {
+      "path": "backend/app/data/pl/vocabulary_b1.py",
+      "sha": "a66f246386f94bbe817cc74de2d3a360e09cf53c",
+      "size": 66538
+    },
+    {
+      "path": "backend/app/data/pl/vocabulary_b2.py",
+      "sha": "e2614fb9a46e32aec8ce92bb1075f8068eeda324",
+      "size": 68587
+    },
+    {
+      "path": "backend/app/data/pl/vocabulary_c1.py",
+      "sha": "99193d0a7b70467932a50193e0042c1205819ed5",
+      "size": 76162
+    },
+    {
+      "path": "backend/app/data/pl/vocabulary_c2.py",
+      "sha": "978c9b6ef18fec1e098eb99a2de921e9f7646b0b",
+      "size": 71009
+    },
+    {
+      "path": "backend/app/data/pt/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "backend/app/data/pt/assessment_bank.py",
+      "sha": "4fee04115040af111ae25e641d58cc191f61ce3b",
+      "size": 46315
+    },
+    {
+      "path": "backend/app/data/pt/curriculum.py",
+      "sha": "6f121bdae4ea9a20d59f5d122cd3c0b253d59f65",
+      "size": 3656
+    },
+    {
+      "path": "backend/app/data/pt/curriculum_a1.py",
+      "sha": "131bc34b38718ee0c8ae06b2beda60aaf8695790",
+      "size": 9449
+    },
+    {
+      "path": "backend/app/data/pt/curriculum_a2.py",
+      "sha": "d9112d63b7baa3be64a4a034508637ca968eecb2",
+      "size": 10198
+    },
+    {
+      "path": "backend/app/data/pt/curriculum_b1.py",
+      "sha": "b4dfa0559421700a99f2aaad3c44db3d19e6e1d8",
+      "size": 10634
+    },
+    {
+      "path": "backend/app/data/pt/curriculum_b2.py",
+      "sha": "4b742b218cc98ada92328e38ccecaa55d7a3915f",
+      "size": 12298
+    },
+    {
+      "path": "backend/app/data/pt/curriculum_c1.py",
+      "sha": "f16cf170d7f4a5ad370d7638a58980e0d794f048",
+      "size": 11644
+    },
+    {
+      "path": "backend/app/data/pt/curriculum_c2.py",
+      "sha": "52a02ec91e4a5ade6b69c5bff039b495690d79e8",
+      "size": 13339
+    },
+    {
+      "path": "backend/app/data/pt/grammar.py",
+      "sha": "7846e330e9fe719dda63f04abef8b769805a22ac",
+      "size": 598
+    },
+    {
+      "path": "backend/app/data/pt/grammar_a1.py",
+      "sha": "bcdf417f1bfd584f3224ac67b12e85c783bd6b38",
+      "size": 46849
+    },
+    {
+      "path": "backend/app/data/pt/grammar_a2.py",
+      "sha": "376ef079dcebfdeeead55f3dea9db018eef45145",
+      "size": 41231
+    },
+    {
+      "path": "backend/app/data/pt/grammar_b1.py",
+      "sha": "9c3251532c112d2084d4011af04a0e63c7480c82",
+      "size": 33142
+    },
+    {
+      "path": "backend/app/data/pt/grammar_b2.py",
+      "sha": "0ccb97f1fc1b626c7223d03693529367d3a9cadd",
+      "size": 23281
+    },
+    {
+      "path": "backend/app/data/pt/grammar_c1.py",
+      "sha": "170549b3cb89e93e41a68448e66c3734b4a58898",
+      "size": 21015
+    },
+    {
+      "path": "backend/app/data/pt/grammar_c2.py",
+      "sha": "45a3a94821466034d20c06cbddb055a905af0a3d",
+      "size": 30129
+    },
+    {
+      "path": "backend/app/data/pt/phrasebook.py",
+      "sha": "bf668a29fa46b8ac9a32f457a15a8830fde8b31a",
+      "size": 594
+    },
+    {
+      "path": "backend/app/data/pt/phrasebook_a1.py",
+      "sha": "f64357520607dcf51a5ea71942989e07d253c744",
+      "size": 11058
+    },
+    {
+      "path": "backend/app/data/pt/phrasebook_a2.py",
+      "sha": "acad00419d9ff9069c79acfa1ad5b5d524314349",
+      "size": 10745
+    },
+    {
+      "path": "backend/app/data/pt/phrasebook_b1.py",
+      "sha": "70cda6defcd7c3eb5a04dea6a95d434639792b1d",
+      "size": 9265
+    },
+    {
+      "path": "backend/app/data/pt/phrasebook_b2.py",
+      "sha": "847a11617efc941917ed396d5591012d1e161fa5",
+      "size": 13371
+    },
+    {
+      "path": "backend/app/data/pt/phrasebook_c1.py",
+      "sha": "5602073eb79ab7046822230d3d7b08132e0f28b0",
+      "size": 13838
+    },
+    {
+      "path": "backend/app/data/pt/phrasebook_c2.py",
+      "sha": "b8f98e11ca5bbfd54317abc0ed31c9d44bae2d08",
+      "size": 19667
+    },
+    {
+      "path": "backend/app/data/pt/vocabulary.py",
+      "sha": "d8228b254c3dd648643a0197e504c79cc96f432d",
+      "size": 503
+    },
+    {
+      "path": "backend/app/data/pt/vocabulary_a1.py",
+      "sha": "dba661939471a698762a22a70948395b3618a06b",
+      "size": 83588
+    },
+    {
+      "path": "backend/app/data/pt/vocabulary_a2.py",
+      "sha": "673a9ed3bbae506623c34bdab8de37fe207f56df",
+      "size": 62711
+    },
+    {
+      "path": "backend/app/data/pt/vocabulary_b1.py",
+      "sha": "7d0a07d8446ac9dbd3c11989c242c6cf11fd2922",
+      "size": 58545
+    },
+    {
+      "path": "backend/app/data/pt/vocabulary_b2.py",
+      "sha": "71c94627ff4ea054648c2b9c42f235ce2201c19d",
+      "size": 60618
+    },
+    {
+      "path": "backend/app/data/pt/vocabulary_c1.py",
+      "sha": "dbd47cf9ead893136e75332e5e7268f8067b7c26",
+      "size": 61255
+    },
+    {
+      "path": "backend/app/data/pt/vocabulary_c2.py",
+      "sha": "ad0a30bb3798aea7c4308a0ea34690b81722f9af",
+      "size": 65447
+    },
+    {
+      "path": "backend/app/data/pt_BR/__init__.py",
+      "sha": "7a2c4dbbe2a90a46303d8c059a30cdbabdbe6853",
+      "size": 57
+    },
+    {
+      "path": "backend/app/data/pt_BR/assessment_bank.py",
+      "sha": "4819ec7c927e1fa32d4ed44ad2163616b5baae0c",
+      "size": 71709
+    },
+    {
+      "path": "backend/app/data/pt_BR/curriculum.py",
+      "sha": "f8b31c189df5bb97342fd367ff43b469999fb06a",
+      "size": 497
+    },
+    {
+      "path": "backend/app/data/pt_BR/curriculum_a1.py",
+      "sha": "44697de9a0d05cd0558fd06b6a059eb4b0e20a70",
+      "size": 11932
+    },
+    {
+      "path": "backend/app/data/pt_BR/curriculum_a2.py",
+      "sha": "65c6f8a0f469a28c7fd3b23c5a773ff7640f90e7",
+      "size": 11471
+    },
+    {
+      "path": "backend/app/data/pt_BR/curriculum_b1.py",
+      "sha": "499d9b7161abdcde4eba19707c773db97c634ed2",
+      "size": 12343
+    },
+    {
+      "path": "backend/app/data/pt_BR/curriculum_b2.py",
+      "sha": "e1386a9252827d30132cd1e567c537ef7b5e4d6d",
+      "size": 13869
+    },
+    {
+      "path": "backend/app/data/pt_BR/curriculum_c1.py",
+      "sha": "bc042bab8cb539ac55e1d9355d4d0e4f0a1868d3",
+      "size": 12807
+    },
+    {
+      "path": "backend/app/data/pt_BR/curriculum_c2.py",
+      "sha": "c1e69c4af78bd886a21199bf10e57ac6c4a4bed5",
+      "size": 14830
+    },
+    {
+      "path": "backend/app/data/pt_BR/grammar.py",
+      "sha": "a73c82b2d63535a4945e827f007b7a8470b2e93e",
+      "size": 556
+    },
+    {
+      "path": "backend/app/data/pt_BR/grammar_a1.py",
+      "sha": "9ab6b76da7d0f31ba529648ddb0c434f34a0a617",
+      "size": 61233
+    },
+    {
+      "path": "backend/app/data/pt_BR/grammar_a2.py",
+      "sha": "312168cd39e43ed34b5a885235f01b21ba0d7a5e",
+      "size": 47893
+    },
+    {
+      "path": "backend/app/data/pt_BR/grammar_b1.py",
+      "sha": "813707e77fd40beeca673401ef3305e4a27204df",
+      "size": 40011
+    },
+    {
+      "path": "backend/app/data/pt_BR/grammar_b2.py",
+      "sha": "bdf51c691ea572121922165b3e26b8a040c0284b",
+      "size": 37499
+    },
+    {
+      "path": "backend/app/data/pt_BR/grammar_c1.py",
+      "sha": "a036287131e32ba220c8f91dc5befc72759cb178",
+      "size": 34999
+    },
+    {
+      "path": "backend/app/data/pt_BR/grammar_c2.py",
+      "sha": "ec7107748952de8faff841ac7c01039b2681c705",
+      "size": 40147
+    },
+    {
+      "path": "backend/app/data/pt_BR/phrasebook.py",
+      "sha": "ef11e4e6d32aec8dc92ef3d4b3638ee75c287632",
+      "size": 516
+    },
+    {
+      "path": "backend/app/data/pt_BR/phrasebook_a1.py",
+      "sha": "3402d98bad17e4bed0925bbf6065ddeb0a0f3b97",
+      "size": 11144
+    },
+    {
+      "path": "backend/app/data/pt_BR/phrasebook_a2.py",
+      "sha": "4a5915a1df788db0d5d437c7df439b22ec8fb4b5",
+      "size": 11008
+    },
+    {
+      "path": "backend/app/data/pt_BR/phrasebook_b1.py",
+      "sha": "352abfcb97ea7250fb4eca01b46d41aa3f319191",
+      "size": 9070
+    },
+    {
+      "path": "backend/app/data/pt_BR/phrasebook_b2.py",
+      "sha": "6f916d198a86115397f431807f2b7f1094fd19dc",
+      "size": 13225
+    },
+    {
+      "path": "backend/app/data/pt_BR/phrasebook_c1.py",
+      "sha": "7fdec3d6bb477e6ad1d59fab1ff93bbdef25e2a1",
+      "size": 13279
+    },
+    {
+      "path": "backend/app/data/pt_BR/phrasebook_c2.py",
+      "sha": "b70429af03fa3f40ae21eb382cda54b24352d8b0",
+      "size": 19018
+    },
+    {
+      "path": "backend/app/data/pt_BR/vocabulary.py",
+      "sha": "70e5ffe78f7d1f9cd7b62a4c6cf3ccbf46159200",
+      "size": 430
+    },
+    {
+      "path": "backend/app/data/pt_BR/vocabulary_a1.py",
+      "sha": "32b46240b50f7f36e08337ff2d0b01802d7e2dba",
+      "size": 75455
+    },
+    {
+      "path": "backend/app/data/pt_BR/vocabulary_a2.py",
+      "sha": "33d50d2be60acf7d94261369ebe9132320d31c65",
+      "size": 51039
+    },
+    {
+      "path": "backend/app/data/pt_BR/vocabulary_b1.py",
+      "sha": "3552351885de5274b050b1930b7d21ea8a701f6a",
+      "size": 45255
+    },
+    {
+      "path": "backend/app/data/pt_BR/vocabulary_b2.py",
+      "sha": "ea773e58a8dd1e90655f26ecc892d86ae07354c6",
+      "size": 47218
+    },
+    {
+      "path": "backend/app/data/pt_BR/vocabulary_c1.py",
+      "sha": "701f551d1c6b1c13b502e89b9166f94eb94958a8",
+      "size": 48716
+    },
+    {
+      "path": "backend/app/data/pt_BR/vocabulary_c2.py",
+      "sha": "9a9d4396589b1c04152dd94fb6b3017f057abdab",
+      "size": 53310
+    },
+    {
+      "path": "backend/app/data/ro/__init__.py",
+      "sha": "89487bc1f35a8e77094f973d118055f8c2fc7e13",
+      "size": 61
+    },
+    {
+      "path": "backend/app/data/ro/assessment_a1.py",
+      "sha": "7bca2372bf6117ec561b4339cae3442d35aa127e",
+      "size": 8386
+    },
+    {
+      "path": "backend/app/data/ro/assessment_a2.py",
+      "sha": "73d9e902e1681939db8fbb880e4227c8a77bdb31",
+      "size": 11318
+    },
+    {
+      "path": "backend/app/data/ro/assessment_b1.py",
+      "sha": "a7ef8e22bbbb56abc123594e5b7fa150de5de4c1",
+      "size": 10839
+    },
+    {
+      "path": "backend/app/data/ro/assessment_b2.py",
+      "sha": "393dfca67f8b9802e60409975939b239a44aa988",
+      "size": 11868
+    },
+    {
+      "path": "backend/app/data/ro/assessment_bank.py",
+      "sha": "378df21a29f04a265fb6f701ab00740196b9f678",
+      "size": 489
+    },
+    {
+      "path": "backend/app/data/ro/assessment_c1.py",
+      "sha": "b3e900a4664d2bcf3cc17de4b95a9384e9ab0fa4",
+      "size": 12338
+    },
+    {
+      "path": "backend/app/data/ro/assessment_c2.py",
+      "sha": "964701e69b45f8b6e1ae1c35850aded51fd069a8",
+      "size": 12671
+    },
+    {
+      "path": "backend/app/data/ro/curriculum.py",
+      "sha": "2afc02a9af81dd8dead4bc5cac18c0e4009c7648",
+      "size": 487
+    },
+    {
+      "path": "backend/app/data/ro/curriculum_a1.py",
+      "sha": "6d1989c93edc9eee5a28c4bdd619476af88e7aa5",
+      "size": 4979
+    },
+    {
+      "path": "backend/app/data/ro/curriculum_a2.py",
+      "sha": "b52109b2b4f0e4922c39121fe1a14ce235c461d5",
+      "size": 5492
+    },
+    {
+      "path": "backend/app/data/ro/curriculum_b1.py",
+      "sha": "bca2266b4f40b199b7acd669d77ed6d25f6fb6b2",
+      "size": 5215
+    },
+    {
+      "path": "backend/app/data/ro/curriculum_b2.py",
+      "sha": "24da6007938e8155e6e6f741ad93a3c78e666e42",
+      "size": 5306
+    },
+    {
+      "path": "backend/app/data/ro/curriculum_c1.py",
+      "sha": "72d5643cda58d4ee4dc2cb2963d178c50a9f3227",
+      "size": 6503
+    },
+    {
+      "path": "backend/app/data/ro/curriculum_c2.py",
+      "sha": "05e208536a8f6f109a3298d8e357af9b4c141989",
+      "size": 6068
+    },
+    {
+      "path": "backend/app/data/ro/grammar.py",
+      "sha": "a128f498917fbc4f5c0e58a72b988cbc6756095c",
+      "size": 525
+    },
+    {
+      "path": "backend/app/data/ro/grammar_a1.py",
+      "sha": "82ce94a87aacfae579adcf75512eabad2a7e2cfb",
+      "size": 22154
+    },
+    {
+      "path": "backend/app/data/ro/grammar_a2.py",
+      "sha": "7ef1e5934e7f0545226d65ae483f9bc2f300d29a",
+      "size": 31379
+    },
+    {
+      "path": "backend/app/data/ro/grammar_b1.py",
+      "sha": "d69f6f1c3303c4efdc6046b11ae5194eeaa314a9",
+      "size": 24162
+    },
+    {
+      "path": "backend/app/data/ro/grammar_b2.py",
+      "sha": "a3b2b83da63b39c0e05cf9efdafe3f35cb0278ae",
+      "size": 25637
+    },
+    {
+      "path": "backend/app/data/ro/grammar_c1.py",
+      "sha": "a8d18446562b869f4142476ab5eac4743a700dd9",
+      "size": 30502
+    },
+    {
+      "path": "backend/app/data/ro/grammar_c2.py",
+      "sha": "a794a12a50828258114ebcf6438aa22023764c47",
+      "size": 24850
+    },
+    {
+      "path": "backend/app/data/ro/phrasebook.py",
+      "sha": "3f6c1893110a59220de230d923edc07e98dbe3e4",
+      "size": 509
+    },
+    {
+      "path": "backend/app/data/ro/phrasebook_a1.py",
+      "sha": "e4ce36bd039adda2fcfdd4ee7691cb75f3906f8e",
+      "size": 10494
+    },
+    {
+      "path": "backend/app/data/ro/phrasebook_a2.py",
+      "sha": "21cfcdb4039827e169e299b38fb208559a403f9a",
+      "size": 10193
+    },
+    {
+      "path": "backend/app/data/ro/phrasebook_b1.py",
+      "sha": "034c1bbab730d391c53b2b56f69fce6b97faf37e",
+      "size": 9900
+    },
+    {
+      "path": "backend/app/data/ro/phrasebook_b2.py",
+      "sha": "1810cbcf2f9cee8b018b45c49f2ab98a386b411a",
+      "size": 8948
+    },
+    {
+      "path": "backend/app/data/ro/phrasebook_c1.py",
+      "sha": "d8fd46a943f2ffbd7352338b0499c44d6a88e77d",
+      "size": 9908
+    },
+    {
+      "path": "backend/app/data/ro/phrasebook_c2.py",
+      "sha": "ba753461b322c78f63a98f000d72f6a0757a1bf9",
+      "size": 10124
+    },
+    {
+      "path": "backend/app/data/ro/vocabulary.py",
+      "sha": "718f3510605201a3e73cf02bbeff45776147a7a9",
+      "size": 398
+    },
+    {
+      "path": "backend/app/data/ro/vocabulary_a1.py",
+      "sha": "c9ef96dbdce7f0b9d8534b396e8eb6e28168496e",
+      "size": 33259
+    },
+    {
+      "path": "backend/app/data/ro/vocabulary_a2.py",
+      "sha": "440ab3eb2a64e879fd5dce936db14e7e9961f986",
+      "size": 38151
+    },
+    {
+      "path": "backend/app/data/ro/vocabulary_b1.py",
+      "sha": "75ae104667528bbf340a3917c69950ed06a802a5",
+      "size": 25520
+    },
+    {
+      "path": "backend/app/data/ro/vocabulary_b2.py",
+      "sha": "2fd943974b26f565003b1cc52d5a1e499f2c04f3",
+      "size": 25154
+    },
+    {
+      "path": "backend/app/data/ro/vocabulary_c1.py",
+      "sha": "defdfc2302a37d5ce4976d846bb550095f2f0cbf",
+      "size": 21239
+    },
+    {
+      "path": "backend/app/data/ro/vocabulary_c2.py",
+      "sha": "c7558ff0a714c2acd3dcabbf87ab9ede23a36f61",
+      "size": 21814
+    },
+    {
+      "path": "backend/app/data/ru/__init__.py",
+      "sha": "423fc1c63053ae28205e3546bcbff8033ff77f56",
+      "size": 34
+    },
+    {
+      "path": "backend/app/data/ru/assessment_a1.py",
+      "sha": "d85cfd37b4be6ccb23d7c5b4c9d989cc969f2539",
+      "size": 9796
+    },
+    {
+      "path": "backend/app/data/ru/assessment_a2.py",
+      "sha": "59d29f0732996d6ba1e03c02ccf6fe912d53d19b",
+      "size": 15311
+    },
+    {
+      "path": "backend/app/data/ru/assessment_b1.py",
+      "sha": "4ff9b23322ed2557579a65e0c48bac2411009f62",
+      "size": 22711
+    },
+    {
+      "path": "backend/app/data/ru/assessment_b2.py",
+      "sha": "43ce40b3f5a4f32be5ea0f1f4d833401bd966d12",
+      "size": 23202
+    },
+    {
+      "path": "backend/app/data/ru/assessment_bank.py",
+      "sha": "176977dff9e2b10f42c3ac34b91e91f3f9549df7",
+      "size": 516
+    },
+    {
+      "path": "backend/app/data/ru/assessment_c1.py",
+      "sha": "29966f641ab856a95baefad9c7713bcbe0ffaede",
+      "size": 24009
+    },
+    {
+      "path": "backend/app/data/ru/assessment_c2.py",
+      "sha": "6551b569fd445cd6a15ae03261b50ccc2110e698",
+      "size": 27190
+    },
+    {
+      "path": "backend/app/data/ru/curriculum.py",
+      "sha": "4071d4b52e5c5033aa5b5bdc728add2c34920ebe",
+      "size": 466
+    },
+    {
+      "path": "backend/app/data/ru/curriculum_a1.py",
+      "sha": "04c81b1e84a327b01d29085540c269e89bfdddcd",
+      "size": 9929
+    },
+    {
+      "path": "backend/app/data/ru/curriculum_a2.py",
+      "sha": "44388316c2e71068477222483968989b491c5ed1",
+      "size": 9370
+    },
+    {
+      "path": "backend/app/data/ru/curriculum_b1.py",
+      "sha": "9171771fd729f714aefc28d187b8c08c76c3ef79",
+      "size": 9675
+    },
+    {
+      "path": "backend/app/data/ru/curriculum_b2.py",
+      "sha": "30b38d9602c5ab1c276c30b34798db837090ce36",
+      "size": 9237
+    },
+    {
+      "path": "backend/app/data/ru/curriculum_c1.py",
+      "sha": "e18b0055d12881e28c29bd4b2f0c043d5df8fe56",
+      "size": 11596
+    },
+    {
+      "path": "backend/app/data/ru/curriculum_c2.py",
+      "sha": "fe5b5d1ddfcdeab1b85fe86aad144fefd6f192e0",
+      "size": 10175
+    },
+    {
+      "path": "backend/app/data/ru/grammar.py",
+      "sha": "d043a35a8569868f3438c9ffc05ec6223b0b9f57",
+      "size": 547
+    },
+    {
+      "path": "backend/app/data/ru/grammar_a1.py",
+      "sha": "0295185d653b487467f872722ab20da6c4a88613",
+      "size": 53525
+    },
+    {
+      "path": "backend/app/data/ru/grammar_a2.py",
+      "sha": "9ce37b5bf2c0c188786f4281984d67220d06317c",
+      "size": 57081
+    },
+    {
+      "path": "backend/app/data/ru/grammar_b1.py",
+      "sha": "8c504b7f4f3ba295caa1d2cd2cc8776b7787be72",
+      "size": 61785
+    },
+    {
+      "path": "backend/app/data/ru/grammar_b2.py",
+      "sha": "7b5bc8fecd78f8be56acdaa3da0bb9ac262faa18",
+      "size": 60617
+    },
+    {
+      "path": "backend/app/data/ru/grammar_c1.py",
+      "sha": "34f8d07751ba7657bf9675a72c7aa96c45b60bc8",
+      "size": 60458
+    },
+    {
+      "path": "backend/app/data/ru/grammar_c2.py",
+      "sha": "fd4208cbfd181aaef983a4f87780c7cb11948e06",
+      "size": 47615
+    },
+    {
+      "path": "backend/app/data/ru/phrasebook.py",
+      "sha": "746ca54d00531e6aa4d335f570e918ae13781f3a",
+      "size": 533
+    },
+    {
+      "path": "backend/app/data/ru/phrasebook_a1.py",
+      "sha": "03f4d9754cddc80b5a2dfdbc3c249251c687e4b3",
+      "size": 14388
+    },
+    {
+      "path": "backend/app/data/ru/phrasebook_a2.py",
+      "sha": "6e146d13aa8306350a89a4625cdb8d4822834e43",
+      "size": 13332
+    },
+    {
+      "path": "backend/app/data/ru/phrasebook_b1.py",
+      "sha": "003545083f4c276d4219b9670733c06a71300d89",
+      "size": 13915
+    },
+    {
+      "path": "backend/app/data/ru/phrasebook_b2.py",
+      "sha": "1efc7ffd23195cd1f08702f9b085dd1dbf2c0f1f",
+      "size": 14440
+    },
+    {
+      "path": "backend/app/data/ru/phrasebook_c1.py",
+      "sha": "88cbbfe2f836449625c370ce91050eef82672bfe",
+      "size": 15732
+    },
+    {
+      "path": "backend/app/data/ru/phrasebook_c2.py",
+      "sha": "3895530090af9871811f7d197889fad7a5873f14",
+      "size": 17037
+    },
+    {
+      "path": "backend/app/data/ru/vocabulary.py",
+      "sha": "3bac00afe28f410a1222899db5a152f59d1cf9bc",
+      "size": 416
+    },
+    {
+      "path": "backend/app/data/ru/vocabulary_a1.py",
+      "sha": "b2ee815b38809cac8a4741dd6b5432e5117a4739",
+      "size": 50084
+    },
+    {
+      "path": "backend/app/data/ru/vocabulary_a2.py",
+      "sha": "e4110e7480365efe052382464d9e6c1b2ce1724a",
+      "size": 54758
+    },
+    {
+      "path": "backend/app/data/ru/vocabulary_b1.py",
+      "sha": "ba304aaef6571aa8d3796152771a8afe82be0ada",
+      "size": 37319
+    },
+    {
+      "path": "backend/app/data/ru/vocabulary_b2.py",
+      "sha": "279dbbad8d5a1dd7c9fec4da7cc8a9e4729a1a9e",
+      "size": 37895
+    },
+    {
+      "path": "backend/app/data/ru/vocabulary_c1.py",
+      "sha": "1542bb87dba34c60b54f0c00190d8ee4d24899cc",
+      "size": 35784
+    },
+    {
+      "path": "backend/app/data/ru/vocabulary_c2.py",
+      "sha": "6d2ae4507c6e3a2c40391a5e728fa642c0c7033a",
+      "size": 35077
+    },
+    {
+      "path": "backend/app/data/situations.py",
+      "sha": "49b72a997bb337c874d007768d7b2f2ee3b1cc46",
+      "size": 17810
+    },
+    {
+      "path": "backend/app/data/sv/__init__.py",
+      "sha": "ab29da436411e58a72ab834f9a13d3d7d6494869",
+      "size": 67
+    },
+    {
+      "path": "backend/app/data/sv/assessment_a1.py",
+      "sha": "fa522a5d16ac17d578d831f58f72ae7f35b7659d",
+      "size": 5541
+    },
+    {
+      "path": "backend/app/data/sv/assessment_a2.py",
+      "sha": "349545e6ef0111ccadbaf49b526575e9b11682a7",
+      "size": 7396
+    },
+    {
+      "path": "backend/app/data/sv/assessment_b1.py",
+      "sha": "56d693d0a9be563b6c4aec51b6b04c36fa9d05bc",
+      "size": 8263
+    },
+    {
+      "path": "backend/app/data/sv/assessment_b2.py",
+      "sha": "ffd5adfa4b6494151ce5b4321a242a33eeb3217d",
+      "size": 9270
+    },
+    {
+      "path": "backend/app/data/sv/assessment_bank.py",
+      "sha": "486abba41d28cc0376ef07d503fd30bb3a153481",
+      "size": 516
+    },
+    {
+      "path": "backend/app/data/sv/assessment_c1.py",
+      "sha": "dc830c67c2f6088264fd91cb298973c3e532b44e",
+      "size": 9315
+    },
+    {
+      "path": "backend/app/data/sv/assessment_c2.py",
+      "sha": "cb3b66814265a4e00d98a48bb6a314b5305d4b2e",
+      "size": 10455
+    },
+    {
+      "path": "backend/app/data/sv/curriculum.py",
+      "sha": "135e1fa783fb5ac6838e0cb26ef666753ac575d2",
+      "size": 39927
+    },
+    {
+      "path": "backend/app/data/sv/grammar.py",
+      "sha": "f042a9177617c8357734be8e9ebd0f3e9abca537",
+      "size": 563
+    },
+    {
+      "path": "backend/app/data/sv/grammar_a1.py",
+      "sha": "00bebff2af0a220a1ca4e2524317c3c02f6b0f85",
+      "size": 20247
+    },
+    {
+      "path": "backend/app/data/sv/grammar_a2.py",
+      "sha": "a2b6057e4cf34073fdc47e2228089571a3671f1a",
+      "size": 19243
+    },
+    {
+      "path": "backend/app/data/sv/grammar_b1.py",
+      "sha": "5cebd972541451d87f05d0c998d9590e88302c2a",
+      "size": 17275
+    },
+    {
+      "path": "backend/app/data/sv/grammar_b2.py",
+      "sha": "37165115ee2de6db74c375ac3de30557d4504ba8",
+      "size": 18017
+    },
+    {
+      "path": "backend/app/data/sv/grammar_c1.py",
+      "sha": "00b17cc0c0e25e8648fb731ef4e9b08f23f92645",
+      "size": 18462
+    },
+    {
+      "path": "backend/app/data/sv/grammar_c2.py",
+      "sha": "55fa513e792120044c741b8bf2f36eb07ffa3d6c",
+      "size": 14769
+    },
+    {
+      "path": "backend/app/data/sv/phrasebook.py",
+      "sha": "641b992ec1ef3d79ca4035506687db26db374141",
+      "size": 508
+    },
+    {
+      "path": "backend/app/data/sv/phrasebook_a1.py",
+      "sha": "ab190236e2e8f057dd193a8335308aa4e14dbed8",
+      "size": 9529
+    },
+    {
+      "path": "backend/app/data/sv/phrasebook_a2.py",
+      "sha": "a30ac1c7040fd0cbd94f088de14822b46e788d21",
+      "size": 9911
+    },
+    {
+      "path": "backend/app/data/sv/phrasebook_b1.py",
+      "sha": "0143e65a3aab9b47dc26470cea2171a4500901d1",
+      "size": 10686
+    },
+    {
+      "path": "backend/app/data/sv/phrasebook_b2.py",
+      "sha": "839deb38ae133e4f98eee266649b6532073d3d93",
+      "size": 9637
+    },
+    {
+      "path": "backend/app/data/sv/phrasebook_c1.py",
+      "sha": "37aa7c1a737f22d8e4b548b26517f2f568356f66",
+      "size": 9957
+    },
+    {
+      "path": "backend/app/data/sv/phrasebook_c2.py",
+      "sha": "b68d7a79ed3bf92224c75edeac423e87773d8de1",
+      "size": 10309
+    },
+    {
+      "path": "backend/app/data/sv/vocabulary.py",
+      "sha": "04d2aab987f1e25c5a0cee6c80eb2f7ae20e7d70",
+      "size": 397
+    },
+    {
+      "path": "backend/app/data/sv/vocabulary_a1.py",
+      "sha": "4139901192fb7c4d474769c63dccdc5adbff5ad2",
+      "size": 35644
+    },
+    {
+      "path": "backend/app/data/sv/vocabulary_a2.py",
+      "sha": "7aa468c927e05b721d8bb7e6a40659e4bb69e404",
+      "size": 35712
+    },
+    {
+      "path": "backend/app/data/sv/vocabulary_b1.py",
+      "sha": "21beb0663cf2659fac045db09199760e2a370002",
+      "size": 24381
+    },
+    {
+      "path": "backend/app/data/sv/vocabulary_b2.py",
+      "sha": "0f473dcbb340acd9e00909c603a2d182dab3f446",
+      "size": 23999
+    },
+    {
+      "path": "backend/app/data/sv/vocabulary_c1.py",
+      "sha": "e5801c5e1beda6d068637e2385aa9159c9d97abe",
+      "size": 20032
+    },
+    {
+      "path": "backend/app/data/sv/vocabulary_c2.py",
+      "sha": "08bf15f9ba4467fabd35be89ad8cd75823f3709e",
+      "size": 21144
+    },
+    {
+      "path": "backend/app/data/vocabulary.py",
+      "sha": "c520f271213167a9f13d6209a0824247dd9618fe",
+      "size": 2255
+    },
+    {
+      "path": "backend/app/data/zh/__init__.py",
+      "sha": "392d7e174bc30afaa150e3731906351af8f47de0",
+      "size": 46
+    },
+    {
+      "path": "backend/app/data/zh/assessment_bank.py",
+      "sha": "a3d8f4fa6163a6c74d0ae9f3152ef1d6af2893c2",
+      "size": 67651
+    },
+    {
+      "path": "backend/app/data/zh/curriculum.py",
+      "sha": "8bee7d447c1b1c51758b1dcca662bf9c31d1280e",
+      "size": 761
+    },
+    {
+      "path": "backend/app/data/zh/curriculum_a1.py",
+      "sha": "60dae4cffa8079cd430f23a95b1127565a397938",
+      "size": 7460
+    },
+    {
+      "path": "backend/app/data/zh/curriculum_a2.py",
+      "sha": "f9f58133b9e86cb83149860de9f562f11d875e71",
+      "size": 7315
+    },
+    {
+      "path": "backend/app/data/zh/curriculum_b1.py",
+      "sha": "cc2e2ef718b36f67809177aea17417f2628d9a76",
+      "size": 7316
+    },
+    {
+      "path": "backend/app/data/zh/curriculum_b2.py",
+      "sha": "90beca0863ccb824428d34aeddab5db11825b788",
+      "size": 7445
+    },
+    {
+      "path": "backend/app/data/zh/curriculum_c1.py",
+      "sha": "b1f6dc298274ea23beb5aaf6ec6512c7a33c8ad0",
+      "size": 7720
+    },
+    {
+      "path": "backend/app/data/zh/curriculum_c2.py",
+      "sha": "40c84d64eb2873e7b7e2084906f664e838330a83",
+      "size": 8258
+    },
+    {
+      "path": "backend/app/data/zh/grammar.py",
+      "sha": "1419e490196ee8864b8ed2e714f0e4608446671b",
+      "size": 594
+    },
+    {
+      "path": "backend/app/data/zh/grammar_a1.py",
+      "sha": "124ff1de00333ea3c700c27181492669ef00e459",
+      "size": 8901
+    },
+    {
+      "path": "backend/app/data/zh/grammar_a2.py",
+      "sha": "46f7a6da073d9ed167145a410c192533423579ca",
+      "size": 9184
+    },
+    {
+      "path": "backend/app/data/zh/grammar_b1.py",
+      "sha": "f3fabc4e4e8424b383c96a8256cffefcd22a2ce7",
+      "size": 9448
+    },
+    {
+      "path": "backend/app/data/zh/grammar_b2.py",
+      "sha": "20b4ae8e273dd995403ca92ccbf06b4092e6e883",
+      "size": 10012
+    },
+    {
+      "path": "backend/app/data/zh/grammar_c1.py",
+      "sha": "ff4f860d520b28071f66190453e6eb2b7a02799c",
+      "size": 10582
+    },
+    {
+      "path": "backend/app/data/zh/grammar_c2.py",
+      "sha": "2c688f210dc67137141ad495076ec7f848236eab",
+      "size": 10639
+    },
+    {
+      "path": "backend/app/data/zh/grammar_common.py",
+      "sha": "26b9a643729fda6b79fc3f97677fea3186f6654e",
+      "size": 119085
+    },
+    {
+      "path": "backend/app/data/zh/phrasebook.py",
+      "sha": "f9a520a33067a8dbd96dd564098fe05960b569be",
+      "size": 595
+    },
+    {
+      "path": "backend/app/data/zh/phrasebook_a1.py",
+      "sha": "ab69fdba30c04bd76380eb5abb6f59de494e6f4f",
+      "size": 8402
+    },
+    {
+      "path": "backend/app/data/zh/phrasebook_a2.py",
+      "sha": "d2a3d2017ebe4e7c80e9d0b11899afbc1a782a6a",
+      "size": 8967
+    },
+    {
+      "path": "backend/app/data/zh/phrasebook_b1.py",
+      "sha": "a2802f3a35d39ba8aaac7d1d41fe757730de245c",
+      "size": 9302
+    },
+    {
+      "path": "backend/app/data/zh/phrasebook_b2.py",
+      "sha": "c78d3738f7d2d62d2f986e5c9a0910d0bafd8db2",
+      "size": 8294
+    },
+    {
+      "path": "backend/app/data/zh/phrasebook_c1.py",
+      "sha": "256edead766d260f2b99da59d78bcb9c2939c900",
+      "size": 8687
+    },
+    {
+      "path": "backend/app/data/zh/phrasebook_c2.py",
+      "sha": "bee965f44b0168fb906a58620052ad63870414f9",
+      "size": 9016
+    },
+    {
+      "path": "backend/app/data/zh/phrasebook_common.py",
+      "sha": "0ad1498a4df1e269b825666f36f9d075a9b8f1cf",
+      "size": 1072
+    },
+    {
+      "path": "backend/app/data/zh/vocabulary.py",
+      "sha": "eea8a06f5f0074ac677b197e6eae39c3a64a9c50",
+      "size": 499
+    },
+    {
+      "path": "backend/app/data/zh/vocabulary_a1.py",
+      "sha": "01a39c61df0a34152b8b2286ebbae8ab753ca570",
+      "size": 55733
+    },
+    {
+      "path": "backend/app/data/zh/vocabulary_a2.py",
+      "sha": "2b437243d2f604341646824a65cbeee3ac733805",
+      "size": 57369
+    },
+    {
+      "path": "backend/app/data/zh/vocabulary_b1.py",
+      "sha": "1719c3c4f1009b142fb981317695682a4f71c2f4",
+      "size": 31362
+    },
+    {
+      "path": "backend/app/data/zh/vocabulary_b2.py",
+      "sha": "38a7948d1cc5f48fe3cfbb4d9adc6fda6525c566",
+      "size": 35512
+    },
+    {
+      "path": "backend/app/data/zh/vocabulary_c1.py",
+      "sha": "8b841a0a8fde6fdee1d0ff7c92d51d89214c3d74",
+      "size": 26776
+    },
+    {
+      "path": "backend/app/data/zh/vocabulary_c2.py",
+      "sha": "7194477d0a997dde850e0c5a0315751e02964bed",
+      "size": 27052
+    },
+    {
+      "path": "backend/app/data/zh/vocabulary_common.py",
+      "sha": "833812f49ad940dd7f79c6d5945bdb9f1dd16b89",
+      "size": 16926
+    }
+  ]
+}

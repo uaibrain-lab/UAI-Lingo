@@ -14,6 +14,15 @@ export function createPlacement(course,rating='A2'){
  const selected=available.slice(begin,begin+Math.min(3,available.length));
  const questions=[];
  for(const level of selected){
+  if(course.coverage==='immersion'){
+   const bank=course.units.filter(u=>u.level===level).flatMap(u=>u.lessons.flatMap(l=>l.exercises.filter(q=>q.upstreamQuestionId).map(q=>({...q,lessonId:l.id,unitId:u.id}))));
+   const used=new Set();
+   for(const skill of ['grammar','vocabulary','reading']){
+    const chosen=bank.find(q=>q.skill===skill&&!used.has(q.id))||bank.find(q=>!used.has(q.id));
+    if(chosen){used.add(chosen.id);questions.push({...chosen,assessmentLevel:level});}
+   }
+   continue;
+  }
   const units=course.units.filter(u=>u.level===level&&unitTestQuestions(u,'placement').length>0);
   if(!units.length)continue;
   const positions=[0,Math.floor((units.length-1)/2),units.length-1];

@@ -587,3 +587,9 @@ button:focus-visible,[role="checkbox"]:focus-visible,.choice:focus-visible{outli
 @media(max-width:530px){.tutor-panel{padding:16px}.tutor-modes .btn{flex:1 1 130px;min-height:44px}.tutor-actions .btn{min-height:44px}.tutor-message{max-width:95%}.tutor-entry .btn{width:100%}.tutor-chat{max-height:42vh}}
 
 .tutor-course-tools{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.tutor-source{display:block;margin-top:8px;color:var(--muted);font-size:.8rem}.tutor-course-tools .btn{min-height:44px}
+
+/* Immersion source data may include multiline explanations and contexts. */
+.theory-card p,.example span { white-space: pre-line; overflow-wrap: anywhere; }
+.immersion-title { margin-top: 2.5rem; }
+.open-source-attribution { margin: 1.5rem 0; }
+.open-source-attribution a { text-decoration: underline; }

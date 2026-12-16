@@ -11,7 +11,7 @@ import {dueReviewItems} from '../review-queue.js';
 import {sessionShards} from '../account-sync-model.js';
 import {savePlan,readPlan,planLevels,buildStudyPlan} from '../study-plan.js';
 import {matchingVoices} from '../speech.js';
-assert.equal(sampleCourses.length,5);
+assert.equal(sampleCourses.length,25);
 const fixtures=[['es-pt-a1','es-ES','Espanhol','Buenos días.'],['it-pt-a1','it-IT','Italiano','Buongiorno.'],['de-pt-a1','de-DE','Alemão','Guten Morgen']];
 const state=blank(),allIds=new Set();
 for(const [id,locale,language,greeting] of fixtures){
@@ -61,7 +61,7 @@ const savedProcess=globalThis.process;
 try{
  globalThis.process=undefined;
  const runtime=await import('../data.js?browser-starter-test');
- assert.equal(runtime.sampleCourses.length,5);
+ assert.equal(runtime.sampleCourses.length,25);
  for(const [id] of fixtures){
   const c=runtime.sampleCourses.find(c=>c.id===id);assert.equal(c.units[0].lessons[0].exercises.length,0);
   let requests=0;const fetcher=async url=>{requests++;return new Response(fs.readFileSync(url,'utf8'))};

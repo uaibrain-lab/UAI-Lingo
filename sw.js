@@ -1,5 +1,5 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v600-multilingual-starters';
+const CACHE='uaibrain-linguas-v610-immersion';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 const OPTIONAL_FRENCH_LEVELS=['a2','b1','b2','c1','c2'];
 const SHELL=[
@@ -35,7 +35,7 @@ self.addEventListener('fetch',event=>{
   // Missing scripts never receive HTML from a catch-all rewrite.
   const response=await fetch(req);
   // French A2–C2 packs are only downloaded when opened, then persist for offline reuse.
-  if(response.ok && /\/content\/(?:[a-z]{2,3}-pt-a1)-(?:a1|a2|b1|b2|c1|c2)\.json$/.test(path)){
+  if(response.ok && /\/content\/(?:[a-z]{2,3}-pt-a1|fl-[a-z]{2,3}-[a-z]{2})-(?:a1|a2|b1|b2|c1|c2)\.json(?:\.gz)?$/.test(path)){
    await cache.put(req,response.clone()).catch(()=>{});
   }
   return response;

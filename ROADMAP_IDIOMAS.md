@@ -1,3 +1,29 @@
+# Expansão de idiomas — UAI-Lingo v0.61
+
+**Mudança de estratégia autorizada em 16/12/2026:** o código e o conteúdo reutilizado passam a AGPL-3.0; o material do FreeLingo não precisa ser recriado. O projeto incorpora as 20 variantes, sem sobrescrever as 5 trilhas anteriores em português.
+
+| Variantes de imersão | Localidades | Cobertura de dados |
+|---|---|---|
+| Inglês, Português | en-US, en-GB, pt-BR, pt-PT | A1–C2 |
+| Francês, Espanhol, Italiano, Alemão | fr-FR, es-ES, it-IT, de-DE | A1–C2 |
+| Holandês, Sueco, Dinamarquês, Finlandês | nl-NL, sv-SE, da-DK, fi-FI | A1–C2 |
+| Polonês, Tcheco, Croata, Romeno | pl-PL, cs-CZ, hr-HR, ro-RO | A1–C2 |
+| Japonês, Mandarim simplificado, Coreano, Russo | ja-JP, zh-CN, ko-KR, ru-RU | A1–C2 |
+
+O conversor determinístico usa 648 arquivos originais conferidos por SHA Git, 960 unidades curriculares, 2.528 tópicos gramaticais, 1.986 conjuntos de vocabulário (20.418 entradas), 703 categorias de frases (5.917 expressões), 2.595 questões originais. Produz 6.334 lições e 70.946 exercícios, inclusive revisões e treino adicional. O currículo mantém as competências/associações originais, as anotações, exemplos, definições, registro/romanização e IDs estáveis. A escolha de imersão não equivale a curso bilíngue em PT-BR ou material revisto por profissional.
+
+## Próximos passos
+
+- Cobertura funcional: 20 seleções, 120 pacotes A1–C2, diagnóstico com banco real, progresso, prática e cache sob demanda; preservar os 15 pacotes anteriores.
+- Idioma de apoio PT-BR opcional e gradual, sem inventar traduções nem bloquear os cursos de imersão. IA local opcional; manter instruções explícitas sobre limitações.
+- Escalar o protocolo de replicação automático sem cobrança. **O limite atual de 500 sessões e 400 anotações permanece**; não descartar histórico, migrar shards com segurança e controlar leituras/escritas Spark. Revisão e teste de regras Firebase de produção antes de deploy.
+- Homologação física do navegador, TTS/microfone por variante e escrita com IMEs. Supertestes independentes e revisão didática de todos os níveis/idiomas.
+- Fonte e créditos: [NOTICE](NOTICE.md). Build sem acesso à internet: `npm run build:packs`.
+
+---
+
+## Histórico v0.60 (antes da autorização AGPL)
+
 # Expansão de idiomas — UAI-Lingo
 
 O catálogo de referência do [FreeLingo](https://github.com/ArtCC/freelingo#study-languages) declara 20 variantes de estudo (18 idiomas, contando duas variantes de inglês e duas de português). A referência foi usada **somente para identificar a cobertura de idiomas**. Currículo, exemplos, questões, explicações, áudio e código do UAI-Lingo são próprios; não foram transplantados conteúdos AGPL.
@@ -40,3 +66,7 @@ A ordem é uma decisão de engenharia/produto revisável: espanhol, italiano e a
 - Teste de handlers reais em DOM mínimo: escolha de idioma antes do onboarding, primeira lição 7/7 em cada idioma, áudio com locale correto (motor de voz simulado), tutor sem GPU, progresso/XP/revisões isolados.
 - Teste com transporte Firebase simulado: concluída lição espanhola durante sincronização em andamento, sem envio paralelo; próximo lote retém sessão e progresso.
 - Sem navegador físico neste ambiente (wrapper Chromium presente sem executável real); E2E visual, voz real, Firebase Spark de produção e revisão didática permanecem pendentes.
+
+## Validação v0.61 — 16/12/2026
+
+70/70 suítes Node aprovadas. Suítes novas verificam todos os hashes dos 120 packs gzip, contagens e IDs globais, banco diagnóstico real em diferentes níveis, correspondência de opções exatas e caracteres, progresso por idioma, leitura preguiçosa no caminho de navegador e rejeição de pacote adulterado. O teste dos handlers reais em DOM mínimo completa a primeira lição de cada variante com pontuação máxima e valida locale de áudio simulado e histórico separado. Build reproduzível (`npm run check:packs`) sem divergências; nenhuma modificação dos 15 packs históricos. Não equivale a homologação de voz, IME, revisão pedagógica ou Firebase de produção.
