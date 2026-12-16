@@ -24,7 +24,8 @@
     "test:immersion": "node tools/immersion-smoke.mjs && node tools/immersion-ui-smoke.mjs",
     "test:languages": "node tools/starter-languages-smoke.mjs && node tools/starter-languages-ui-smoke.mjs",
     "test:tutor": "node tools/tutor-smoke.mjs && node tools/tutor-course-smoke.mjs",
-    "test:tutor:browser": "node tools/tutor-browser-integration.mjs"
+    "test:tutor:browser": "node tools/tutor-browser-integration.mjs",
+    "test:media": "node tools/open-media-catalog-smoke.mjs"
   },
   "devDependencies": {
     "playwright": "^1.56.1"
