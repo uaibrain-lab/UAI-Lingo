@@ -8,6 +8,7 @@ import {SYNC2,CHUNK_ID_PATTERN,buildChunks,chunkHash,validateChunkDoc,validateFo
 import {syncV2,normalizeMeta,V2_POLICY} from '../sync-v2-engine.js';
 
 const DAY=86_400_000,T0=Date.UTC(2026,0,1);
+const OPEN={...V2_POLICY,maxChunksPerRun:100000,dailyReads:1e9,dailyWrites:1e9}; // sem orçamento, para medir o protocolo puro
 const clone=x=>JSON.parse(JSON.stringify(x));
 
 class FakeFirestore{
@@ -49,7 +50,7 @@ class FakeFirestore{
 class Device{
  constructor(server,name,now=1_800_000_000_000+3_600_000){this.server=server;this.name=name;this.now=now;this.state={...blank(),ownerUid:'UidAa55'};this.meta=null;this.last=null;}
  async sync({write=true}={}){
-  const r=await syncV2({local:this.state,meta:this.meta,backend:this.server,write,now:this.now});
+  const r=await syncV2({local:this.state,meta:this.meta,backend:this.server,write,now:this.now,policy:this.policy??OPEN});
   const {cloudRevision,cloudV2,cloudConverged,cloudStats,...state}=r;
   this.state=state;this.meta=cloudV2;this.last={converged:cloudConverged,...cloudStats};return r;
  }
@@ -183,7 +184,7 @@ const ids=s=>new Set(s.sessions.map(x=>x.id));
 
 // 6. Metadados corrompidos são normalizados; o conjunto de sincronização local nunca depende deles para preservar dados.
 {
- assert.deepEqual(normalizeMeta(null),{cursor:0,hashes:{},legacyRev:null,legacyCheckedAt:0,fullAt:0});
+ assert.deepEqual(normalizeMeta(null),{cursor:0,hashes:{},legacyRev:null,legacyCheckedAt:0,fullAt:0,usage:{day:'',reads:0,writes:0}});
  assert.deepEqual(normalizeMeta({cursor:-1,hashes:{a:'zz',ses_000001_0:'0123456789abcdef'}}).hashes,{ses_000001_0:'0123456789abcdef'});
  const server=new FakeFirestore(),a=new Device(server,'A');a.session(1);await a.sync();
  const b=new Device(server,'B');b.meta={cursor:Number.MAX_SAFE_INTEGER,hashes:{},fullAt:b.now};b.session(2);await b.sync();
@@ -228,5 +229,19 @@ const ids=s=>new Set(s.sessions.map(x=>x.id));
  assert.equal(merged.sessions.length,1500);assert.equal(merged.waivers.length,301);
  const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
  assert.doesNotMatch(app,/state\.sessions\.slice\(-500\)/,'o app não apara mais o histórico ao concluir uma lição');
+}
+// 10. Proteção das cotas gratuitas: teto por execução, orçamento diário por aparelho e reinício no dia seguinte.
+{
+ const server=new FakeFirestore(),a=new Device(server,'A');a.policy={...V2_POLICY,maxChunksPerRun:10,dailyWrites:25,dailyReads:1e9};
+ for(let i=0;i<400;i++)a.session(i,{day:i%90});
+ await a.sync();assert.equal(a.last.converged,false,'backlog grande é dividido em várias execuções');assert.ok(a.last.written<=10);
+ await a.sync();await a.sync();assert.ok(server.writes<=25,`orçamento diário respeitado: ${server.writes}`);
+ await assert.rejects(()=>a.sync(),e=>e.code==='resource-exhausted'&&/Limite diário/.test(e.message),'esgotado: falha como cota (agendador espera 1 h)');
+ const pull=await a.sync({write:false}).catch(e=>e);assert.ok(!(pull instanceof Error&&pull.code==='resource-exhausted')||a.meta.usage.reads>=a.policy.dailyReads,'leitura continua possível enquanto o orçamento de leitura existir');
+ const stored=server.docs.size;a.now+=DAY;await a.sync();assert.ok(server.docs.size>stored,'no dia seguinte o envio continua de onde parou');
+ a.policy={...a.policy,dailyWrites:1000,maxChunksPerRun:1000};await a.sync();assert.equal(a.last.converged,true);
+ const b=new Device(server,'B');await b.sync({write:false});assert.equal(b.state.sessions.length,400,'nenhuma sessão perdida pelo fracionamento');
+ // Limite de leituras: só consultas são contadas e o dia vira.
+ const c=new Device(server,'C');c.policy={...V2_POLICY,dailyReads:3};await c.sync({write:false});await assert.rejects(()=>c.sync({write:false}),e=>e.code==='resource-exhausted');
 }
 console.log('PASS sync v2: 9.000 sessões/40.000 revisões/2.000 anotações sem corte; escrita incremental; dois aparelhos convergem; migração v1; falha fechada; regras espelhadas');

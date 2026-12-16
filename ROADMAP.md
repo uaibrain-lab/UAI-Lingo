@@ -5,7 +5,10 @@
 - [x] Migração do v1 (legível, nunca apagado), reconciliação semanal, regras do Firestore com espelho estático e teste de Emulator preparado.
 - [x] `tools/sync-v2-smoke.mjs`: 9.000 sessões, 40.000 revisões, 2.000 anotações; dois aparelhos, corrida de commit, queda de rede, migração e regras.
 - [ ] Executar `tools/firebase-emulator-integration.mjs --run` (Java + emulador) e homologar com dois aparelhos reais e Firebase Spark.
-- [ ] Armazenamento local fragmentado: `persist()` ainda grava o estado inteiro no IndexedDB e `cloudProgressSignature` serializa todo o histórico a cada exercício.
+- [x] Armazenamento local incremental (IndexedDB v3): ≈ 17 ms e 3 entradas por exercício com 9 mil sessões/40 mil revisões (antes ≈ 235 ms e 9,6 MB); migração do formato antigo e recuperação de falha testadas com IndexedDB simulado (`tools/incremental-store-smoke.mjs`).
+- [x] Proteção das cotas gratuitas: lotes de no mínimo 10 min, consulta a cada 30 min, orçamento diário por aparelho (300 gravações/600 leituras) e teto de 100 blocos por execução.
+- [ ] Homologar a persistência incremental em IndexedDB real (Chrome/Android/Windows) e medir em celular modesto.
+- [ ] Rastrear blocos sujos no motor de sincronização para não reconstruir/comparar todos os blocos a cada lote.
 
 ---
 

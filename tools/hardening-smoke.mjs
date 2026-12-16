@@ -43,6 +43,6 @@ assert.match(app,/document\.documentElement\.lang='pt-BR'/);
 assert.match(app,/strong lang="\$\{attributes\(course\(\)\.locale\)\}"/);
 assert.match(app,/markCoursesDirty/);
 const store=fs.readFileSync(new URL('../store.js',import.meta.url),'utf8');
-assert.match(store,/indexedDB\.open\(DB,2\)/);
+assert.match(store,/indexedDB\.open\(DB,3\)/);
 assert.match(store,/COURSE_STORE='courses'/);
 console.log('PASS hardening: strict course imports, French levels/theory, bounded JSON, fail-closed cloud payload, CSP, safe SW, explicit language tags, IndexedDB v2.');

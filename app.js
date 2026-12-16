@@ -23,14 +23,13 @@ import {dueReviewItems} from './review-queue.js';
 import {assessmentReviewPlan} from './assessment-feedback.js';
 import {matchesLesson,searchableUnits} from './lesson-search.js';
 import {sampleCourses,allLessons,isCorrectForLocale,normalise,validateCourse,ensureBuiltInLevel,ensureAllBuiltInLevels,isBuiltInLevelLoaded} from './data.js';
-import {markCoursesDirty,getCourseRevision,blank,load,save,sanitizeState,recordReview,streak,completedMap,sessionXP,todayXP,isoDay,mergeProgress} from './store.js';
-import {createProgressSnapshotter} from './persistence-snapshot.js';
+import {markCoursesDirty,getCourseRevision,prepareSave,blank,load,save,sanitizeState,recordReview,streak,completedMap,sessionXP,todayXP,isoDay,mergeProgress} from './store.js';
 import {speak,speakConversation,canRecognize,startRecognition,stopRecognition,startRecording,stopRecording,cleanupSpeech} from './speech.js';
 import {configured,currentUser,login,loginEmail,registerEmail,resetEmailPassword,logout,pullAndMerge,push,resume,cloudPayload} from './firebase-sync.js';
 import {accountGuard,hasLocalProgress,validateRestoreOwnership} from './account-sync-model.js';
 import {tutorMaterial,COURSE_ACTIONS} from './tutor-course.js';
 import {createTutor,TUTOR_MODES,canUseTutor} from './tutor.js';
-import {createAutoSyncScheduler,cloudProgressSignature,syncMetadata,setSyncMetadata,mergeSyncResponse} from './auto-sync.js';
+import {createAutoSyncScheduler,syncMetadata,setSyncMetadata,mergeSyncResponse} from './auto-sync.js';
 import {lessonGuide,unitTestQuestions,scoreUnitTest,displayChoices} from './learning.js';
 import {createPlacement,gradePlacement,placementLessonAllowed} from './placement.js';
 import {levelCatalog} from './curriculum.js';
@@ -111,8 +110,8 @@ const totalCourses=()=>allCourses().length;
 const totalXP=()=>sessionXP(state.sessions);
 const goal=()=>Number(state.settings.dailyGoal)||30;
 function notify(message,isError=false){const toast=$('#toast');toast.textContent=message;toast.className='toast visible '+(isError?'error':'');clearTimeout(toastTimeout);toastTimeout=setTimeout(()=>toast.classList.remove('visible'),4800);}
-const snapshotProgress=createProgressSnapshotter();
-let writingMirror={},lastCloudSignature='',syncGeneration=0;
+// cloudEpoch conta alterações locais de progresso (sem serializar o histórico): detecta edições durante uma sincronização.
+let writingMirror={},cloudEpoch=0,syncGeneration=0;
 function refreshWritingMirror(){writingMirror={...(state.writing||{})};}
 let accountSyncBusy=false,accountSyncError='',resumingAccount=false;
 function cloudEligible(){return configured()&&Boolean(currentUser()?.uid&&currentUser().uid===state.ownerUid)&&navigator.onLine!==false&&document.visibilityState!=='hidden'&&!accountSyncBusy;}
@@ -138,11 +137,10 @@ function persist({fromCloud=false}={}){
  const stamp=Date.now();state.writingUpdatedAt ||= {};
  for(const [key,value] of Object.entries(state.writing||{}))if(writingMirror[key]!==value)state.writingUpdatedAt[key]=stamp;
  refreshWritingMirror();state.updatedAt=stamp;
- const signature=cloudProgressSignature(state),changed=signature!==lastCloudSignature;
- if(!fromCloud&&changed&&state.ownerUid)setSyncMetadata(state,{dirty:true});
- lastCloudSignature=signature;
- const snapshot=snapshotProgress(state,getCourseRevision());
- saveQueue=saveQueue.catch(()=>{}).then(()=>save(snapshot));
+ // Diferença síncrona e barata contra o que já foi gravado; só as entradas alteradas vão ao IndexedDB.
+ let changed=false;
+ const patch=prepareSave(state,getCourseRevision(),cloudChanged=>{changed=cloudChanged;if(!fromCloud&&changed){cloudEpoch++;if(state.ownerUid)setSyncMetadata(state,{dirty:true});}});
+ saveQueue=saveQueue.catch(()=>{}).then(()=>save(patch));
  saveQueue.catch(e=>notify(e.message,true));
  if(!fromCloud&&changed){saveQueue.then(()=>{autoSync.schedule('change');refreshCloudStatus();},()=>{});}
 }
@@ -159,12 +157,12 @@ async function synchronizeAccount({link=false,automatic=false,readOnly=false}={}
   refreshCloudStatus();
   await saveQueue;guard();
   if(navigator.onLine===false)throw Object.assign(Error('Sem conexão. Seu progresso permanece local.'),{code:'unavailable'});
-  const sent=structuredClone(state),sentSignature=cloudProgressSignature(sent);
+  const sent=structuredClone({...state,customCourses:[]}),sentEpoch=cloudEpoch; // cursos locais não vão à nuvem
   cloudPayload(sent); // validação antes de qualquer leitura.
   // v2: consulta incremental por cursor e escrita só dos blocos alterados (ver PROTOCOLO_SYNC_V2.md).
   const result=readOnly?await pullAndMerge(sent,{meta:syncMetadata(sent).v2}):await push(sent,{meta:syncMetadata(sent).v2});
   guard();
-  const concurrent=cloudProgressSignature(state)!==sentSignature;
+  const concurrent=cloudEpoch!==sentEpoch;
   state=mergeSyncResponse(state,result,concurrent);
   // Alterações concorrentes continuam pendentes e serão incluídas no próximo lote.
   setSyncMetadata(state,{dirty:concurrent||result.cloudConverged===false,lastSyncedAt:Date.now(),remoteRevision:result.cloudRevision??null,v2:result.cloudV2??null});
@@ -1475,5 +1473,5 @@ window.addEventListener('offline',()=>{autoSync.pause();refreshCloudStatus();});
 window.addEventListener('focus',()=>{void resumeAccountSession();autoSync.schedule('resume');refreshCloudStatus();});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')autoSync.pause();else{void resumeAccountSession();autoSync.schedule('resume');refreshCloudStatus();}});
 
-async function boot(){try{state=await load();}catch(e){console.error(e);state=blank();}refreshWritingMirror();lastCloudSignature=cloudProgressSignature(state);try{const current=course(),first=current.units[recommendedIndex()]?.level||'A1';await ensureBuiltInLevel(current.id,first);}catch(e){console.error('Conteúdo inicial:',e);}const selected=location.hash.replace(/^#\/?/,'');page=routes.includes(selected)?selected:'inicio';render();if('serviceWorker' in navigator && location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});if(configured()&&navigator.onLine!==false)void resumeAccountSession();}
+async function boot(){try{state=await load();}catch(e){console.error(e);state=blank();}refreshWritingMirror();try{const current=course(),first=current.units[recommendedIndex()]?.level||'A1';await ensureBuiltInLevel(current.id,first);}catch(e){console.error('Conteúdo inicial:',e);}const selected=location.hash.replace(/^#\/?/,'');page=routes.includes(selected)?selected:'inicio';render();if('serviceWorker' in navigator && location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});if(configured()&&navigator.onLine!==false)void resumeAccountSession();}
 boot();

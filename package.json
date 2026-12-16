@@ -19,7 +19,7 @@
     "test:grammar": "node tools/french-grammar-smoke.mjs",
     "test:quality:fr": "node tools/french-quality-audit-smoke.mjs",
     "test:study-plan": "node tools/study-plan-smoke.mjs && node tools/study-plan-ui-smoke.mjs",
-    "test:sync-v2": "node tools/sync-v2-smoke.mjs",
+    "test:sync-v2": "node tools/sync-v2-smoke.mjs && node tools/incremental-store-smoke.mjs",
     "test:auto-sync": "node tools/auto-sync-smoke.mjs && node tools/auto-sync-ui-smoke.mjs",
     "test:immersion": "node tools/immersion-smoke.mjs && node tools/immersion-ui-smoke.mjs",
     "test:languages": "node tools/starter-languages-smoke.mjs && node tools/starter-languages-ui-smoke.mjs",

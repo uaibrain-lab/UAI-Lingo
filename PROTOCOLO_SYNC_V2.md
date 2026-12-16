@@ -36,10 +36,16 @@ a sincronização para com mensagem explícita e o progresso local permanece int
 
 ## Custo no plano Spark (20 mil escritas / 50 mil leituras por dia)
 
-Um exercício concluído altera tipicamente 1 bloco de sessão, 1 de revisão e 1 de domínio = **3 gravações** por lote (lotes
-com debounce de 30 s e intervalo mínimo de 2 min). Cada gravação é relida uma vez no sync seguinte (o `rev` só existe no
-servidor). Estimativa para 100 lições/dia: ≈ 200 gravações e < 1.000 leituras por usuário/dia. Primeira carga de um catálogo
-de 9 mil sessões + 40 mil revisões: ≈ 840 gravações (uma vez).
+As cotas do Spark valem para o **projeto inteiro**, somando todos os usuários. Por isso a nuvem funciona como ponte entre
+aparelhos e backup, em lotes: debounce de 1 min, intervalo mínimo de 10 min entre envios e consulta de mudanças a cada 30 min.
+Um lote típico altera 1 bloco de sessão, 1 de revisão e 1 de domínio = **3 gravações**; cada gravação é relida uma vez no sync
+seguinte (o `rev` só existe no servidor). Estimativa (não medida em produção) para 2 h de estudo/dia: ≈ 12 lotes × 3 ≈ 40
+gravações e ≈ 150 leituras por usuário, ou seja, algumas centenas de usuários ativos por dia dentro de 20 mil gravações.
+
+Proteções no cliente (`V2_POLICY`): orçamento por aparelho e por dia UTC de **300 gravações e 600 leituras**; ao esgotar, a
+sincronização falha como cota e o agendador espera 1 h, enquanto o app segue 100 % funcional offline. No máximo **100 blocos**
+por execução: um backlog grande (ex.: 840 blocos de um histórico gigante) é enviado ao longo de alguns dias, sem estourar o dia.
+Se o projeto passar de algumas centenas de usuários ativos, será preciso acompanhar o uso no console do Firebase e revisar o plano.
 
 ## Segurança
 
@@ -54,5 +60,15 @@ do documento porque consultas por `rev` precisam ser provadas apenas pelo dono.
   jar do emulador, e **não foi executado** no ambiente de desenvolvimento desta rodada.
 - Sem navegador real e sem Firebase de produção: o backend `firestoreBackend` (`firebase-sync.js`) foi exercitado apenas
   contra um Firestore em memória (`tools/sync-v2-smoke.mjs`).
-- O armazenamento local (IndexedDB) ainda grava o estado inteiro a cada `persist()`; com dezenas de milhares de registros isso
-  precisa ser fragmentado (ver ROADMAP).
+- O armazenamento local passou a ser incremental (IndexedDB v3, ver abaixo), mas só foi exercitado com um IndexedDB simulado.
+  O motor ainda reconstrói e compara todos os blocos a cada sincronização (≈ 0,3 s com 60 mil itens neste servidor), o que é
+  aceitável a cada 10 min, mas pode ser reduzido com rastreamento de blocos sujos.
+
+## Armazenamento local (IndexedDB v3)
+
+`sessions`, `reviews`, `mastery`, `writing` e `watched` são stores por chave; `kv` guarda só o restante (configurações,
+dispensas, diagnóstico). `prepareSave()` compara o estado com uma cópia-sombra em memória (identidade, depois valor) e grava
+apenas as entradas alteradas, na mesma transação; remoções também. Medido neste servidor com 9 mil sessões + 40 mil revisões:
+≈ 17 ms e 3 entradas por exercício (antes ≈ 235 ms e 9,6 MB). Estado no formato antigo é lido e migrado na primeira gravação;
+se uma gravação falha, o estado vai ao `localStorage` e a gravação seguinte reescreve tudo. A detecção de alterações para a
+nuvem deixou de serializar o histórico.

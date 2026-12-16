@@ -1,7 +1,10 @@
 import {mergeProgress} from './store.js';
 import {mergeWriting} from './account-sync-model.js';
 // Agendador independente do Firebase. Sem listeners caros por documento nem polling em segundo plano.
-export const SYNC_POLICY=Object.freeze({debounce:30_000,maxWait:120_000,minInterval:120_000,pullInterval:300_000,retryBase:60_000,retryMax:900_000,quotaRetry:3_600_000});
+// Plano gratuito (Spark): 20 mil gravações e 50 mil leituras por dia para TODOS os usuários juntos.
+// Por isso a nuvem é um backup/ponte entre aparelhos, não um fluxo em tempo real: lotes de, no mínimo, 10 minutos,
+// consulta de mudanças a cada 30 minutos e orçamento diário por aparelho (ver V2_POLICY.daily*).
+export const SYNC_POLICY=Object.freeze({debounce:60_000,maxWait:600_000,minInterval:600_000,pullInterval:1_800_000,retryBase:60_000,retryMax:900_000,quotaRetry:3_600_000});
 export function cloudProgressSignature(state){
  return JSON.stringify([state.sessions||[],state.reviews||{},state.mastery||{},state.writing||{},state.writingUpdatedAt||{},state.waivers||[],state.courseOnboarding||{},state.videoWatched||{}]);
 }
