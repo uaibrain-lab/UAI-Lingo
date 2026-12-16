@@ -600,6 +600,510 @@ const newMedia20261216=[
   }
 ];
 
+// Rodada editorial 2 (2026-12-16): páginas oficiais, catálogos e players nas fontes; disponibilidade regional não testada.
+const newMedia20261216Round2=[
+  {
+    "id": "cs-ct-abrakadabra",
+    "lang": "cs",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Abrakadabra — Jitka Molavcová",
+    "source": "ČT edu / Česká televize",
+    "url": "https://edu.ceskatelevize.cz/video/15274-pisen-abrakadabra",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção tcheca em interpretação vocal e piano, de Josef Kainar e Jiří Pazour. Use o player da televisão pública.",
+    "prompts": [
+      "Identifique três palavras rimadas ou sons repetidos.",
+      "Descreva o clima da canção em duas frases em tcheco."
+    ]
+  },
+  {
+    "id": "cs-ct-toulavi-zpevaci",
+    "lang": "cs",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Toulaví zpěváci — Jitka Molavcová",
+    "source": "ČT edu / Česká televize",
+    "url": "https://edu.ceskatelevize.cz/video/15297-pisen-toulavi-zpevaci",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Interpretação da canção de Jiří Suchý e Jiří Šlitr, com Jan Maxián ao piano.",
+    "prompts": [
+      "Anote palavras que indiquem pessoas, lugares ou movimento.",
+      "Conte, com palavras suas, o tema que percebeu."
+    ]
+  },
+  {
+    "id": "cs-ct-praha",
+    "lang": "cs",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Život v ČR: Hlavní město Praha",
+    "source": "ČT edu / Česká televize",
+    "url": "https://edu.ceskatelevize.cz/video/13964-zivot-v-cr-hlavni-mesto-praha",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Vídeo de 2:56 preparado para estudantes de tcheco como segunda língua, sobre Praga e mobilidade urbana.",
+    "prompts": [
+      "Liste três lugares ou meios de transporte que reconhecer.",
+      "Explique como chegaria ao centro da sua cidade."
+    ]
+  },
+  {
+    "id": "da-grundlovssang-2024",
+    "lang": "da",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Der hvor du har hjemme — Grundlovssang 2024",
+    "source": "Højskolesangbogen / Højskolerne",
+    "url": "https://hojskolesangbogen.dk/nyheder/2024/maj/kvindelig-sangskriverduo-vinder-konkurrence-om-ny-grundlovssang-",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção de Dy Plambeck e Marianne Søgaard sobre democracia e pertencimento. A página oficial inclui a seção de escuta.",
+    "prompts": [
+      "Separe vocabulário de participação cívica e de vida cotidiana.",
+      "Explique o que significa pertencer a um lugar em dinamarquês."
+    ]
+  },
+  {
+    "id": "fi-yle-cha-cha-cha",
+    "lang": "fi",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Käärijä — Cha Cha Cha (UMK23)",
+    "source": "Yle Areena",
+    "url": "https://areena.yle.fi/1-64860166",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Videoclipe finlandês de 3 minutos publicado pela Yle; mistura rap e energia de pista. Disponibilidade pode variar por região.",
+    "prompts": [
+      "Identifique a mudança de ritmo e expressões coloquiais.",
+      "Descreva em finlandês como muda a atmosfera da música."
+    ]
+  },
+  {
+    "id": "fi-yle-supisuomea-1",
+    "lang": "fi",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Supisuomea 1: Tervetuloa Suomeen",
+    "source": "Yle Areena",
+    "url": "https://areena.yle.fi/1-1016",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Primeiro episódio de 29 minutos da série para adultos que aprendem finlandês; cumprimentos e conversa em café.",
+    "prompts": [
+      "Anote duas formas de cumprimentar alguém.",
+      "Simule um pedido curto em um café em finlandês."
+    ]
+  },
+  {
+    "id": "hr-hrt-notica-truba",
+    "lang": "hr",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Notica: Truba",
+    "source": "Školski HRT",
+    "url": "https://skolski.hrt.hr/emisije/587/truba",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Programa educativo em croata de 15:14 dedicado ao trompete, com explicações e exemplos musicais.",
+    "prompts": [
+      "Anote termos para instrumentos e suas partes.",
+      "Descreva com suas palavras o som do trompete em croata."
+    ]
+  },
+  {
+    "id": "hr-hrt-notica-renesansa",
+    "lang": "hr",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Notica: Renesansa 2",
+    "source": "Školski HRT",
+    "url": "https://skolski.hrt.hr/emisije/893/renesansa-2",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio de 15 minutos sobre música no Renascimento no programa educativo da televisão croata.",
+    "prompts": [
+      "Liste palavras referentes a períodos históricos e estilos.",
+      "Compare a música apresentada com um gênero atual em croata."
+    ]
+  },
+  {
+    "id": "ja-erin-greetings",
+    "lang": "ja",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Erin’s Challenge 1: First-meeting Greetings",
+    "source": "The Japan Foundation",
+    "url": "https://www.erin.jpf.go.jp/en/lesson/01/basic/",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Diálogo filmado de apresentação em sala de aula; vídeo e opções de legenda na página oficial.",
+    "prompts": [
+      "Apresente-se em japonês em três frases sem copiar o diálogo.",
+      "Reconheça o padrão usado para dizer de onde uma pessoa vem."
+    ]
+  },
+  {
+    "id": "ja-erin-ordering",
+    "lang": "ja",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Erin’s Challenge 8: Ordering — Fast-Food",
+    "source": "The Japan Foundation",
+    "url": "https://www.erin.jpf.go.jp/en/lesson/08/basic/",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Cena curta em uma loja de donuts; escolha suas próprias palavras para praticar pedidos em japonês.",
+    "prompts": [
+      "Identifique como a cliente solicita o alimento.",
+      "Crie um pedido de dois itens e uma bebida em japonês."
+    ]
+  },
+  {
+    "id": "nl-ntr-winkel-sinkel",
+    "lang": "nl",
+    "kind": "music",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "De winkel van Sinkel",
+    "source": "NTR / Schooltv",
+    "url": "https://schooltv.nl/video-item/de-winkel-van-sinkel-liedje-uit-koekeloere",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção educativa neerlandesa sobre um comerciante; fonte informa disponibilidade até 31/12/2032 e opção Embed.",
+    "prompts": [
+      "Anote duas expressões de atendimento ou saudação.",
+      "Imagine um diálogo curto entre vendedor e cliente em neerlandês."
+    ]
+  },
+  {
+    "id": "nl-ntr-fiets",
+    "lang": "nl",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Hoe wordt een fiets gemaakt?",
+    "source": "NTR / Schooltv · Het Klokhuis",
+    "url": "https://schooltv.nl/video-item/hoe-wordt-een-fiets-gemaakt-van-300-onderdelen",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Vídeo sobre fabricação de bicicletas; fonte informa disponibilidade até 31/12/2032 e opção Embed.",
+    "prompts": [
+      "Liste três partes da bicicleta e um verbo de fabricação.",
+      "Conte em três passos como uma bicicleta é montada."
+    ]
+  },
+  {
+    "id": "pl-pr-ale-pieknie",
+    "lang": "pl",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Ale pięknie! — kolędy z RCKL i Muzyką Zakorzenioną",
+    "source": "Polskie Radio · Dwójka",
+    "url": "https://www.polskieradio.pl/8/478/Artykul/3625533,ale-pieknie-koleduj-z-rckl-i-muzyka-zakorzeniona-wideo",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Retransmissão de concerto de canções natalinas tradicionais de seis regiões da Polônia; vídeo na publicação da emissora.",
+    "prompts": [
+      "Compare a pronúncia e o ritmo de dois grupos do concerto.",
+      "Escreva uma breve descrição de uma tradição musical polonesa."
+    ]
+  },
+  {
+    "id": "pl-zpe-utwory-stanu-wojennego",
+    "lang": "pl",
+    "kind": "video",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "title": "Utwory stanu wojennego",
+    "source": "Zintegrowana Platforma Edukacyjna / Englishsquare.pl",
+    "url": "https://zpe.gov.pl/a/film-edukacyjny/Dru5IeGiZ",
+    "license": "O vídeo da parte 1 declara CC BY-SA 3.0 e autoria Englishsquare.pl; o catálogo só indexa o link.",
+    "licenseClass": "open-license",
+    "verifiedAt": "2026-12-16",
+    "note": "Vídeo da parte 1 sobre literatura polonesa produzida durante a lei marcial; vocabulário literário e histórico avançado.",
+    "prompts": [
+      "Anote três conceitos históricos explicados pelo professor.",
+      "Resuma em polonês como o contexto histórico aparece nas obras."
+    ]
+  },
+  {
+    "id": "pt-rtp-jorge-palma",
+    "lang": "pt",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Viva a Música: Jorge Palma",
+    "source": "RTP Play · Antena 1",
+    "url": "https://www.rtp.pt/play/p274/e511531/viva-a-musica",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Registro de concerto de 39 minutos em português europeu, publicado em 10/12/2020.",
+    "prompts": [
+      "Anote expressões reconhecidas nas músicas sem copiar letras.",
+      "Descreva a interpretação vocal e o instrumental em português."
+    ]
+  },
+  {
+    "id": "pt-rtp-helder-moutinho",
+    "lang": "pt",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Viva a Música: Hélder Moutinho",
+    "source": "RTP Play · Antena 1",
+    "url": "https://www.rtp.pt/play/p274/e512868/viva-a-musica",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Concerto de 48 minutos do fadista português, no acervo da Antena 1 de 17/12/2020.",
+    "prompts": [
+      "Identifique palavras que expressem sentimento ou memória.",
+      "Compare a interpretação de uma faixa com outra usando vocabulário próprio."
+    ]
+  },
+  {
+    "id": "pt-ebc-rafa-laranja",
+    "lang": "pt",
+    "kind": "audio",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Nacional no Samba: Rafa Laranja",
+    "source": "EBC Rádios · Rádio Nacional",
+    "url": "https://radios.ebc.com.br/nacional-no-samba/2022/06/nacional-no-samba-recebe-cantora-rafa-laranja",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevista brasileira com a cantora e compositora de Santos e apresentações do seu repertório, de 18/06/2022.",
+    "prompts": [
+      "Identifique momentos em que a entrevistada fala da trajetória musical.",
+      "Faça uma pequena apresentação da artista usando suas próprias palavras."
+    ]
+  },
+  {
+    "id": "ro-smiley-acasa",
+    "lang": "ro",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Smiley — Acasă",
+    "source": "Smiley · canal oficial de artista",
+    "url": "https://www.youtube.com/watch?v=3uoXY8HKBlM",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Videoclipe oficial de pop romeno; título e autoria conferidos no canal do artista. Link externo, sem garantia de incorporação.",
+    "prompts": [
+      "Identifique vocabulário relacionado a casa e sentimentos.",
+      "Explique em romeno o que faz um lugar parecer seu lar."
+    ]
+  },
+  {
+    "id": "ro-rrm-jipa-doniga",
+    "lang": "ro",
+    "kind": "audio",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "title": "Interviu cu Diana Jipa și Ștefan Doniga",
+    "source": "Radio România Muzical",
+    "url": "https://www.romania-muzical.ro/arhiva-articol/titlu/3961241/15/2/2026",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevista sobre repertório, gravações e novos projetos dos músicos, em romeno. A publicação contém áudio e texto de apoio.",
+    "prompts": [
+      "Anote expressões de opinião e referências a projetos musicais.",
+      "Resuma em romeno o evento que os entrevistados comentam."
+    ]
+  },
+  {
+    "id": "ru-arzamas-gitara",
+    "lang": "ru",
+    "kind": "video",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "title": "Русская семиструнная гитара: лекция-концерт",
+    "source": "Arzamas",
+    "url": "https://arzamas.academy/materials/1992",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Ivan Juk apresenta a guitarra russa de sete cordas com música, canto e explicação em russo.",
+    "prompts": [
+      "Liste palavras ligadas às cordas, à execução e à música.",
+      "Descreva em russo uma diferença entre a guitarra apresentada e outra que conheça."
+    ]
+  },
+  {
+    "id": "sv-ur-lagar-traditioner",
+    "lang": "sv",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Nyfiken på Sverige: Lagar och traditioner",
+    "source": "UR Play",
+    "url": "https://urplay.se/program/206230-nyfiken-pa-sverige-lagar-och-traditioner",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio de 8 minutos falado e legendado em sueco, voltado a recém-chegados. Oferta indicada até 31/12/2027.",
+    "prompts": [
+      "Separe palavras ligadas a costumes de palavras ligadas a leis.",
+      "Explique uma tradição do seu país em sueco."
+    ]
+  },
+  {
+    "id": "sv-ur-sveriges-historia",
+    "lang": "sv",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Nyfiken på Sverige: Sveriges historia",
+    "source": "UR Play",
+    "url": "https://urplay.se/program/206223-nyfiken-pa-sverige-sveriges-historia",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "História da Suécia em sueco com legendas em sueco; oferta indicada até 31/12/2027.",
+    "prompts": [
+      "Reconheça três palavras ou marcadores de tempo.",
+      "Faça um resumo cronológico breve em sueco."
+    ]
+  },
+  {
+    "id": "de-dw-doener",
+    "lang": "de",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Deutschlands beliebtestes Streetfood ist: der Döner!",
+    "source": "Deutsche Welle · Euromaxx",
+    "url": "https://amp.dw.com/de/deutschlands-beliebtestes-streetfood-ist-der-d%C3%B6ner/video-76738362",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio de 26 minutos sobre comida de rua, vida e cultura na Europa.",
+    "prompts": [
+      "Anote vocabulário de comida e ingredientes no segmento sobre o döner.",
+      "Explique em alemão por que um prato de rua é popular no seu país."
+    ]
+  },
+  {
+    "id": "it-rai-in-cucina",
+    "lang": "it",
+    "kind": "video",
+    "levels": [
+      "A2"
+    ],
+    "title": "Per usare l’italiano: in cucina!",
+    "source": "Rai Scuola",
+    "url": "https://www.raiscuola.rai.it/italianoperstranieri/articoli/2021/06/Per-usare-litaliano-bf90d582-6ced-4334-a08e-027a8957c2f1.html",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Vídeo da unidade A2 do curso de italiano para estrangeiros, com tema de cozinha.",
+    "prompts": [
+      "Anote verbos e nomes de utensílios que entendeu.",
+      "Explique como preparar uma receita simples em italiano."
+    ]
+  },
+  {
+    "id": "zh-au-survive-thrive",
+    "lang": "zh",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "title": "真理華語 Survive & Thrive — 生活華語影片",
+    "source": "真理大學華語文中心 · Aletheia University",
+    "url": "https://clc.au.edu.tw/p/16-1086-118156.php?Lang=zh-tw",
+    "license": "Página oficial de acesso público; sem licença de reuso identificada. Apenas link externo.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Série gratuita de vídeos de mandarim de Taiwan, indicada pela universidade, com situações de transporte, compras e vida no campus. A página liga ao canal.",
+    "prompts": [
+      "Escolha um vídeo com situação de interesse e reconheça cinco palavras em mandarim.",
+      "Crie um diálogo curto no contexto apresentado, usando palavras próprias."
+    ]
+  }
+];
+
 export const mediaCatalog=[
  {id:'yle-selkouutiset',lang:'fi',kind:'news',levels:['A2','B1'],title:'Yle Selkouutiset · notícias em finlandês simples',source:'Yle',
   url:'https://yle.fi/selkouutiset',license:'Sem declaração de reuso na página; apenas link.',licenseClass:'link-only',verifiedAt:'2026-12-16',
@@ -654,7 +1158,8 @@ export const mediaCatalog=[
  librivox('it','LibriVox · audiolivros em italiano'),
  librivox('fr','LibriVox · audiolivros em francês'),
  librivox('en','LibriVox · audiolivros em inglês'),
- ...newMedia20261216
+ ...newMedia20261216,
+ ...newMedia20261216Round2
 ];
 
 export function validateMediaEntry(e,{allowedLangs=MEDIA_LANGS}={}){

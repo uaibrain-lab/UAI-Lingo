@@ -3,9 +3,16 @@ import {mediaCatalog,validateMediaCatalog,validateMediaEntry,mediaForLang,course
 import {courseManifest} from '../course-manifest.js';
 const ok=(c,m)=>{if(!c){console.error('FAIL',m);process.exit(1);}};
 ok(validateMediaCatalog().length===0,'catálogo válido: '+validateMediaCatalog().join('; '));
-ok(mediaCatalog.length>=48,'catálogo multimídia expandido');
+ok(mediaCatalog.length>=73,'catálogo multimídia expandido');
 for(const lang of MEDIA_LANGS)ok(mediaForLang(lang).length>0,'cobertura '+lang);
 for(const lang of MEDIA_LANGS.filter(l=>!['en','fr'].includes(l)))ok(mediaForLang(lang).some(e=>['audio','video','music','podcast'].includes(e.kind)),'mídia autêntica em '+lang);
+// Cobertura funcional da rodada 2: música ou vídeo nos idiomas novos, além de áudio localizado.
+for(const lang of ['cs','da','fi','hr','ja','nl','pl','pt','ro','ru','sv','de','it','zh'])
+ ok(mediaForLang(lang).length>=4,'mínimo de quatro fontes em '+lang);
+for(const lang of ['cs','da','fi','nl','pl','pt','ro'])
+ ok(mediaForLang(lang).some(e=>e.kind==='music'),'música selecionada em '+lang);
+for(const lang of ['cs','fi','hr','ja','nl','pl','ru','sv','de','it','zh'])
+ ok(mediaForLang(lang).some(e=>e.kind==='video'),'vídeo selecionado em '+lang);
 ok(mediaForLang('ko').length>=5,'coreano com vídeos, música e podcast');
 for(const kind of ['music','podcast'])ok(MEDIA_KINDS.includes(kind)&&mediaCatalog.some(e=>e.kind===kind),'categoria '+kind);
 // todo locale dos cursos mapeia para um idioma suportado
