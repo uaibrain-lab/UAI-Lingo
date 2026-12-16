@@ -6,11 +6,13 @@ export function cloudProgressSignature(state){
  return JSON.stringify([state.sessions||[],state.reviews||{},state.mastery||{},state.writing||{},state.writingUpdatedAt||{},state.waivers||[],state.courseOnboarding||{},state.videoWatched||{}]);
 }
 // Metadados locais, também no backup; não são transmitidos ao Firestore.
+// v2: cursor incremental e hashes dos blocos já sincronizados (ver sync-v2-engine.js). Só otimizam: perdê-los
+// apenas força uma releitura completa; os merges nunca dependem deles para preservar dados.
 export function syncMetadata(state){
  const owner=state.ownerUid,meta=state.settings?.cloudSync;
- if(!owner)return {ownerUid:null,dirty:false,lastSyncedAt:0,remoteRevision:null};
- if(meta?.ownerUid!==owner||typeof meta.dirty!=='boolean')return {ownerUid:owner,dirty:true,lastSyncedAt:0,remoteRevision:null};
- return {ownerUid:owner,dirty:meta.dirty,lastSyncedAt:Number.isFinite(meta.lastSyncedAt)&&meta.lastSyncedAt>=0?meta.lastSyncedAt:0,remoteRevision:validRemoteRevision(meta.remoteRevision)};
+ if(!owner)return {ownerUid:null,dirty:false,lastSyncedAt:0,remoteRevision:null,v2:null};
+ if(meta?.ownerUid!==owner||typeof meta.dirty!=='boolean')return {ownerUid:owner,dirty:true,lastSyncedAt:0,remoteRevision:null,v2:null};
+ return {ownerUid:owner,dirty:meta.dirty,lastSyncedAt:Number.isFinite(meta.lastSyncedAt)&&meta.lastSyncedAt>=0?meta.lastSyncedAt:0,remoteRevision:validRemoteRevision(meta.remoteRevision),v2:meta.v2&&typeof meta.v2==='object'?meta.v2:null};
 }
 export function validRemoteRevision(value){return Number.isSafeInteger(value)&&value>=0?value:null;}
 export function canSkipRemoteShards(known,observed){return validRemoteRevision(known)!==null&&validRemoteRevision(known)===validRemoteRevision(observed);}

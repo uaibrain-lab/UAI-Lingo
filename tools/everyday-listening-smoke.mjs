@@ -34,7 +34,7 @@ for(const [key,value] of Object.entries({before:'Hypothesis about accents',evide
 const copy=sanitizeState(JSON.parse(JSON.stringify(state)));
 for(const kind of ['before','evidence','summary','notes','quiz'])assert.equal(copy.writing[`archive:${e.id}:${kind}`],state.writing[`archive:${e.id}:${kind}`]);
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');assert.match(app,/archive-region/);assert.match(app,/e\.origin/);assert.match(app,/Ouvir na fonte original/);assert.doesNotMatch(app,/O áudio e a transcrição estão na mesma página oficial da NASA/);
-const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/everyday-listening\.js/);assert.match(sw,/v610-immersion/);
+const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/everyday-listening\.js/);assert.match(sw,/v620-sync2/);
 const hosting=JSON.parse(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8'));
 assert.ok(hosting.hosting.headers[0].headers.some(x=>x.key==='Content-Security-Policy'));
 console.log('PASS: 13 real-world English resources, 52 verified answer structures, 3 source origins, rights, backup, UI and offline cache.');

@@ -23,12 +23,14 @@ const tooBig=structuredClone(french);tooBig.description='x'.repeat(2_000_100);
 assert.throws(()=>validateCourse(tooBig),/2 MB/);
 const base=blank();base.sessions.push({id:'a',lessonId:'hello',courseId:'en-pt-a1',total:4,correct:4,xp:45,timestamp:1,mode:'lesson'});
 for(let i=0;i<3000;i++)base.reviews['en-pt-a1:item-'+i]={last:i,interval:1,extra:'x'.repeat(120)};
-assert.throws(()=>cloudPayload(base),/Nenhuma revisão foi omitida ou enviada/,'oversized cloud reviews must be rejected, never silently truncated');
-assert.equal(Object.keys(base.reviews).length,3000,'A rejected sync must not mutate local reviews');
-const smaller=blank();smaller.sessions=base.sessions;smaller.reviews=Object.fromEntries(Object.entries(base.reviews).slice(0,25));
-const cloud=cloudPayload(smaller);
-assert.equal(Object.keys(cloud.reviews).length,25,'Every review must be included when within budget');
-assert.ok(new TextEncoder().encode(JSON.stringify(cloud)).byteLength<780_000);
+// v2: o histórico de revisões é fragmentado em blocos; 3.000 revisões cabem integralmente, nada é cortado.
+const cloud=cloudPayload(base);
+assert.equal(cloud.items,3001,'Every review and session must be included in cloud chunks');assert.ok(cloud.chunks>20,'reviews are spread across small chunks');
+assert.equal(Object.keys(base.reviews).length,3000,'Validation must not mutate local reviews');
+// Um único registro monstruoso continua sendo recusado explicitamente, nunca truncado.
+const monster=blank();monster.reviews['en-pt-a1:x']={last:1,extra:'x'.repeat(9000)};
+assert.throws(()=>cloudPayload(monster),/grande demais/,'oversized single review must be rejected, never silently truncated');
+assert.equal(monster.reviews['en-pt-a1:x'].extra.length,9000);
 const config=JSON.parse(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8'));
 assert.equal(config.hosting.rewrites,undefined,'No catchall should mask 404s for missing scripts');
 const headers=config.hosting.headers[0].headers;const csp=headers.find(h=>h.key==='Content-Security-Policy').value;

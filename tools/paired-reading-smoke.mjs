@@ -35,5 +35,5 @@ for(const [k,v] of Object.entries(state.writing))assert.equal(restored.writing[k
 assert.equal(restored.mastery['en-pt-a1'].hello,168);
 assert.equal(english.units.length,87);assert.equal(frenchCourse.units.length,31);assert.equal(frenchCourse.units.flatMap(u=>u.lessons).length,93);assert.equal(frenchCourse.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).length,651);
 assert.equal(createPlacement(frenchCourse,'C2').questions.length,9);
-const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/v610-immersion/);assert.match(sw,/contrast-readings\.js/);assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
+const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/v620-sync2/);assert.match(sw,/contrast-readings\.js/);assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
 console.log('PASS: 6 paired texts, 18 new cross-source questions, grounded citations, written evidence and backup; English/FR unchanged.');

@@ -2,8 +2,9 @@ import assert from 'node:assert/strict';
 import {blank,mergeProgress} from '../store.js';
 import {cloudPayload} from '../firebase-sync.js';
 import {SHARDS,writingShards,sessionShards,mergeWriting,assertCloudSyncCoverage} from '../account-sync-model.js';
+import {buildChunks} from '../sync-v2-model.js';
 const a={...blank(),ownerUid:'AlunoA',writing:{'fr:a1:essay':'Primeiro texto'},writingUpdatedAt:{'fr:a1:essay':100},sessions:[{id:'s1',courseId:'fr-pt-a1',lessonId:'a1-greetings',correct:1,total:2,xp:20,mode:'lesson',timestamp:100,details:[{id:'q1',type:'choice',correct:true},{id:'q2',type:'listen',correct:false}]}]};
-const stored=cloudPayload(a);assert.equal(stored.sessions.length,1);assert.deepEqual(stored.sessions[0].details,a.sessions[0].details);
+const stored=cloudPayload(a);assert.equal(stored.items,2);const storedSession=[...buildChunks(a).values()].flatMap(c=>Object.values(c.items)).find(x=>x.id==='s1');assert.deepEqual(storedSession.details,a.sessions[0].details);
 const notes=writingShards(a),history=sessionShards(a);
 assert.equal(notes.length,SHARDS);assert.equal(history.length,SHARDS);
 assert.equal(history.flat().length,1);
@@ -20,6 +21,7 @@ const invalid={...a,sessions:[{...a.sessions[0],details:[{id:'q1',type:'bad',cor
 assert.throws(()=>cloudPayload(invalid),/Nenhum histórico foi omitido/);
 assert.throws(()=>sessionShards(invalid),/Nenhum histórico foi omitido/);
 assert.equal(JSON.stringify(a),snapshot,'falha de sincronização não altera origem local');
+// Sem teto de 500 sessões: o histórico completo é aceito e distribuído em blocos.
 const excess={...a,sessions:Array.from({length:501},(_,i)=>({...a.sessions[0],id:`sess-${i}`}))};
-assert.throws(()=>assertCloudSyncCoverage(excess),/500 sessões/);
+assert.doesNotThrow(()=>assertCloudSyncCoverage(excess));assert.equal(cloudPayload(excess).items,502);
 console.log('PASS protocolo puro de duas cópias: IDs por questão, resgate de versões, falha fechada e origem intocada');

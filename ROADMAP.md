@@ -1,3 +1,14 @@
+## v0.62.0 — sincronização escalável (protocolo v2)
+
+- [x] Novo protocolo em blocos pequenos e estáveis (`users/{uid}/sync2`), pull incremental por cursor `rev`, escrita só dos blocos alterados e merge sem perda entre dispositivos. Ver [PROTOCOLO_SYNC_V2.md](PROTOCOLO_SYNC_V2.md).
+- [x] Removidos os cortes silenciosos: 500 sessões (ao concluir lição e ao carregar/mesclar), 400 anotações, 200 dispensas, 300 vídeos; limites antigos de 180 sessões/3.000 revisões no documento principal substituídos por blocos.
+- [x] Migração do v1 (legível, nunca apagado), reconciliação semanal, regras do Firestore com espelho estático e teste de Emulator preparado.
+- [x] `tools/sync-v2-smoke.mjs`: 9.000 sessões, 40.000 revisões, 2.000 anotações; dois aparelhos, corrida de commit, queda de rede, migração e regras.
+- [ ] Executar `tools/firebase-emulator-integration.mjs --run` (Java + emulador) e homologar com dois aparelhos reais e Firebase Spark.
+- [ ] Armazenamento local fragmentado: `persist()` ainda grava o estado inteiro no IndexedDB e `cloudProgressSignature` serializa todo o histórico a cada exercício.
+
+---
+
 ## v0.60.0 — expansão multi-idioma
 
 - [x] Espanhol (es-ES), italiano (it-IT) e alemão (de-DE), 3 unidades/9 lições/63 exercícios autorais por curso. Trilha A1 **inicial**, sem alegar cobertura integral.
