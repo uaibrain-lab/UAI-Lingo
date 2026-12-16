@@ -1,0 +1,63 @@
+// Teste de integração do app com transporte simulado (não é Firebase real/DOM real).
+import assert from 'node:assert/strict';
+import {mkdtemp,symlink,writeFile,rm,readdir,readFile} from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {blank} from '../store.js';
+const root=fileURLToPath(new URL('../',import.meta.url)),dir=await mkdtemp(path.join(os.tmpdir(),'lingo-auto-sync-'));
+const fields=new Map(),handlers={},events={},storage=new Map();
+const main={innerHTML:'',addEventListener(){}},toast={textContent:'',className:'',classList:{add(){},remove(){}}};
+let t=2_000_000,online=false;
+const realNow=Date.now,realTimeout=globalThis.setTimeout,realClear=globalThis.clearTimeout,scheduled=new Map();
+Date.now=()=>t;
+let serial=0;
+globalThis.setTimeout=(fn,delay,...args)=>{
+ if(delay>=20_000){const key={id:++serial,unref(){}};scheduled.set(key,{fn:()=>fn(...args),at:t+delay});return key;}
+ return realTimeout(fn,delay,...args);
+};
+globalThis.clearTimeout=key=>{if(!scheduled.delete(key))realClear(key);};
+const wait=()=>new Promise(r=>realTimeout(r,20));
+async function tick(ms){const until=t+ms;while(scheduled.size){const [key,task]=[...scheduled].sort((a,b)=>a[1].at-b[1].at)[0];if(task.at>until)break;t=task.at;scheduled.delete(key);task.fn();await wait();}t=until;await wait();}
+try{
+ for(const entry of await readdir(root))if(entry.endsWith('.js')&&!['app.js','firebase-sync.js'].includes(entry))await symlink(path.join(root,entry),path.join(dir,entry));
+ await writeFile(path.join(dir,'package.json'),'{"type":"module"}');
+ await writeFile(path.join(dir,'app.js'),await readFile(path.join(root,'app.js')));
+ await writeFile(path.join(dir,'firebase-sync.js'),`
+ let user=null;export const requests=[];let resolveFirst;
+ export const configured=()=>true;export const currentUser=()=>user;
+ export async function resume(){user={uid:'uidA',email:'test@example.test'};return user;}
+ export const login=resume,loginEmail=resume,registerEmail=resume,resetEmailPassword=async()=>{};
+ export async function logout(){user=null;}
+ export function cloudPayload(s){return s;}
+ export async function push(s){requests.push({kind:'push',snapshot:structuredClone(s)});if(requests.length===1)await new Promise(r=>resolveFirst=r);return structuredClone(s);}
+ export async function pullAndMerge(s){requests.push({kind:'pull',snapshot:structuredClone(s)});return structuredClone(s);}
+ export const finishFirst=()=>resolveFirst?.();
+ `);
+ globalThis.window={location:{hash:''},addEventListener(name,fn){events[name]=fn;},scrollTo(){}};
+ globalThis.location={hash:'',protocol:'file:'};window.location=location;
+ globalThis.document={documentElement:{dataset:{}},visibilityState:'visible',querySelector(s){return s==='#app'?main:s==='#toast'?toast:null;},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
+ Object.defineProperty(globalThis,'navigator',{value:{get onLine(){return online;}},configurable:true});
+ globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
+ const initial={...blank(),ownerUid:'uidA'};initial.settings.cloudSync={ownerUid:'uidA',dirty:false,lastSyncedAt:0};
+ storage.set('uaibrain-linguas-local',JSON.stringify(initial));
+ const cloud=await import(pathToFileURL(path.join(dir,'firebase-sync.js')));
+ await import(pathToFileURL(path.join(dir,'app.js')));await wait();
+ async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await wait();}
+ const stored=()=>JSON.parse(storage.get('uaibrain-linguas-local'));
+ assert.match(main.innerHTML,/BEM-VINDO/);
+ await act('begin-zero');assert.ok(stored().courseOnboarding['en-pt-a1']);assert.equal(stored().settings.cloudSync.dirty,true);assert.equal(cloud.requests.length,0);
+ online=true;events.online();await wait();await wait();assert.equal(cloud.requests.length,1,'reconnection automatically pushes pending changes');
+ assert.ok(cloud.requests[0].snapshot.courseOnboarding['en-pt-a1']);
+ await act('select-course',{id:'fr-pt-a1'});await act('begin-zero');assert.ok(stored().courseOnboarding['fr-pt-a1']);
+ cloud.finishFirst();await wait();await wait();
+ assert.ok(stored().courseOnboarding['fr-pt-a1'],'concurrent change preserved');assert.equal(stored().settings.cloudSync.dirty,true);
+ await tick(120_000);assert.equal(cloud.requests.length,2);assert.ok(cloud.requests[1].snapshot.courseOnboarding['fr-pt-a1']);assert.equal(stored().settings.cloudSync.dirty,false);
+ await act('nav',{route:'ajustes'});assert.match(main.innerHTML,/Sincronizado em/);
+ await act('logout');await tick(600_000);assert.equal(cloud.requests.length,2,'logout suspends automatic sync');
+ assert.equal(stored().ownerUid,'uidA');
+ console.log('PASS: app offline -> reconnect -> automatic push -> concurrent second-language edit -> resync -> logout, simulated transport.');
+}finally{
+ scheduled.clear();Date.now=realNow;globalThis.setTimeout=realTimeout;globalThis.clearTimeout=realClear;
+ await rm(dir,{recursive:true,force:true});
+}

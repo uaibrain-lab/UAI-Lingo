@@ -32,7 +32,7 @@ assert.equal(cloud.writing[newKey],state.writing[newKey]);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(sw,/francais-grammaire-fondamentaux\.js/);
-assert.match(sw,/uaibrain-linguas-v560-study-plan/);
+assert.match(sw,/uaibrain-linguas-v570-auto-sync/);
 assert.match(app,/grammarModules\.length/);
 assert.match(app,/grammar-mistakes/);
 assert.ok(app.indexOf('<h2>1. Entenda a ideia</h2>')<app.indexOf('<h2>2. Pratique o que aprendeu</h2>'));

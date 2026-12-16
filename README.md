@@ -1,3 +1,14 @@
+# UaiBrain Línguas v0.57.0 — sincronização automática local-first
+
+- Após entrar e vincular os dados uma vez, o progresso é salvo no dispositivo e sincronizado automaticamente quando a página está ativa e online; alterações offline são retomadas na próxima conexão/sessão.
+- Envio em lotes (30 s após a última alteração, com limite de espera de 120 s durante estudo contínuo e intervalo mínimo de 120 s entre operações). A consulta sem alterações é feita a cada 5 minutos; se o marcador remoto não mudou, basta uma leitura.
+- Conflitos preservam sessões e redações, novas atividades não são sobrescritas por uma resposta atrasada. Erros transitórios usam espera progressiva; quota suspende as tentativas por uma hora; erros permanentes exigem ação.
+- Indicador em Configurações e botão de sincronização manual como contingência. Nenhum serviço pago ou backend novo; Firebase Spark continua previsto, sujeito às quotas compartilhadas.
+- O plano de estudos e preferências continuam locais/no backup. Não há sincronização com o navegador fechado; o progresso pendente permanece no dispositivo.
+- `npm run test:auto-sync`: agendador e integração simulada com a aplicação. As 31 verificações Auth + Firestore do Emulator também foram executadas com sucesso. Firebase de produção permanece desconfigurado; nenhum deploy. Veja [relatório v0.57](RELATORIO_AVANCO_V57.md).
+
+---
+
 # UaiBrain Línguas v0.56.0 — plano de estudos personalizado
 
 - Na página inicial, **Meu plano de estudos**: escolha meta por nível, 4/8/12/16 semanas, frequência e minutos diários. O calendário usa as lições do curso, atualiza as pendências e alerta quando o objetivo não cabe no tempo disponível.

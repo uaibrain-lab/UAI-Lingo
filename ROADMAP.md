@@ -1,3 +1,14 @@
+## v0.57.0 — conta e sincronização automática
+
+- [x] Sincronizar após vinculação, alterações de progresso, reconexão e retomada da sessão; preservar fila local persistente.
+- [x] Agrupar alterações, limitar frequência, consultar marcador remoto, tratar retentativas e conflitos concorrentes sem perda de atividades.
+- [x] Executar 31 verificações de isolamento e validação no Firebase Emulator (Auth + Firestore).
+- [ ] Configurar projeto Firebase Spark independente; homologar sincronização entre dois dispositivos reais e produção.
+- [ ] Sincronizar plano de estudos por idioma com esquema/regras próprios, se desejado.
+- [ ] Próxima frente: inferência local no navegador, sem custo de API.
+
+---
+
 ## Nova frente v0.56.0 — plano de estudos e IA local-first
 
 O [roadmap de evolução inspirado no FreeLingo](ROADMAP_EVOLUCAO_FREELINGO.md) detalha as próximas frentes: planejamento adaptativo, tutor IA no navegador sem custo de inferência para o mantenedor, BYOK opcional, vocabulário, FSRS, fala/escrita, jogos e validação. Nenhuma funcionalidade paga ou publicação automática.

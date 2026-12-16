@@ -61,7 +61,8 @@
 ## Fase 6 — estabilidade e publicação
 
 - [ ] Homologar HTTPS/PWA, Service Worker, cache de modelo, CSP, IndexedDB, backup/restore, acessibilidade e aparelhos reais; testes de perda de conexão e falta de espaço durante inferência.
-- [ ] Firebase Emulator (casos de regras já preparados), dois dispositivos/usuários, conflito e retenção escalável de histórico sem exceder Spark. Nunca armazenar pesos ou áudio desnecessário no Firestore. Alertar e preservar progresso local na falta de quota.
+- [x] v0.57: sincronização automática local-first após vínculo, com envio agrupado, retomada offline, consulta econômica por marcador remoto, isolamento por conta e retentativas limitadas. Testes do agendador e da aplicação com transporte simulado; 31 verificações de regras Auth + Firestore executadas no Emulator.
+- [ ] Homologar em dois dispositivos reais, configurar projeto independente Spark e revisar retenção escalável de histórico. Nunca armazenar pesos ou áudio desnecessário no Firestore. Alertar e preservar progresso local na falta de quota.
 - [ ] Revisão pedagógica independente das 285 lições EN/FR (1.984 atividades curriculares), das atividades IA e dos novos materiais; não usar contagens como validação de eficácia.
 - [ ] Telemetria somente opcional e minimizada/local, se útil; evitar sistemas de marketing, cobrança, Stripe/RevenueCat, assinaturas, Redis, PostgreSQL e infraestrutura Docker central do FreeLingo. Não são requisitos do UAI-Lingo.
 - [ ] Publicar somente após autorização, com revisão de licenças, testes comprovados e documentação de limites.
