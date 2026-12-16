@@ -36,7 +36,7 @@
         "headers": [
           {
             "key": "Content-Security-Policy",
-            "value": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://img.youtube.com https://*.ytimg.com; font-src 'self' data:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://embed.ted.com; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://securetoken.googleapis.com https://identitytoolkit.googleapis.com https://www.gstatic.com; media-src 'self' blob:; worker-src 'self'; form-action 'self'; frame-ancestors 'self'"
+            "value": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.gstatic.com blob: 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://img.youtube.com https://*.ytimg.com; font-src 'self' data:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://embed.ted.com; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://securetoken.googleapis.com https://identitytoolkit.googleapis.com https://www.gstatic.com https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.xethub.hf.co https://raw.githubusercontent.com; media-src 'self' blob:; worker-src 'self'; form-action 'self'; frame-ancestors 'self'"
           },
           {
             "key": "X-Content-Type-Options",

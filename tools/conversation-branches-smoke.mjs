@@ -82,7 +82,7 @@ assert.ok(!JSON.stringify(before).includes('recorded audio'));
 assert.equal(before.writing['speaking:branch:en-pt-a1:coffee-a1'],'alternate');
 await click('speaking-back'); // revoga URL ao sair.
 assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/conversation-branches\.js/);
-assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/uaibrain-linguas-v570-auto-sync/);
+assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/uaibrain-linguas-v590-grounded-tutor/);
 // Alterar percurso após ter respondido mais adiante requer confirmação e preserva o turno 1.
 await click('speaking-open',{id:'coffee-a1'});
 await click('speaking-prev');await click('speaking-prev');await click('speaking-prev');

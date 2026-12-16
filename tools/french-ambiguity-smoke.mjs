@@ -42,6 +42,6 @@ for(const level of ['A1','A2','B1','B2','C1','C2']){
  assert.deepEqual(unitQuestions.map(q=>q.id), frenchCourse.units.filter(u=>u.level===level).flatMap(u=>u.lessons.flatMap(l=>l.exercises.map(q=>q.id))),level);
 }
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v570-auto-sync/);
+assert.match(sw,/uaibrain-linguas-v590-grounded-tutor/);
 assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
 console.log(`PASS editorial French v53: ${fixtures.length} contextualized choices, 3 theory nuances, 93 lessons, 651 IDs, 6 deterministic level packs`);

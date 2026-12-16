@@ -1,3 +1,21 @@
+# UaiBrain Línguas v0.59.0 — tutor com material do curso
+
+- Consulta imediata, sem WebGPU e sem transferir pesos: explicação, exemplos, erros comuns e proposta de prática da lição. Traduções exatas de exemplos disponíveis e saudações EN/FR com distinção de contexto; fontes indicadas por lição e respostas desconhecidas explicitamente reconhecidas.
+- A IA generativa continua opcional e local. Perguntas cobertas pelo material recebem resposta determinística; perguntas abertas, conversação e correção usam o motor somente após ativação. O prompt inclui regra e exemplos da lição, com limites de tamanho. Nada é enviado ao Firebase, e não há XP automático.
+- O conteúdo de outros níveis só é pesquisado se já tiver sido carregado no navegador. Não é um dicionário completo nem revisão docente. Veja [relatório v0.59](RELATORIO_AVANCO_V59.md).
+
+---
+
+# UaiBrain Línguas v0.58.0 — Tutor IA local experimental
+
+- Tutor no menu e nas lições: dúvidas, conversação e correção de texto em contexto de idioma/nível/tema. A IA não altera XP ou domínio.
+- Qwen2.5 0.5B Instruct (Apache-2.0; quantização q4f32_1) e WebLLM 0.2.79 em Web Worker/WebGPU. Sem API de inferência, chaves, servidores ou funções pagas. Na primeira ativação, transferência automática estimada em 310 MB de arquivos externos; cache reutilizável, cancelamento e opção de liberar espaço. O navegador pode remover o cache.
+- Runtime JS e biblioteca WASM fixados por SHA-256; revisão do modelo e URLs fixadas. Sem download ao abrir o curso, nem instalação de programas. Em dispositivos sem WebGPU/memória, atividades regulares continuam disponíveis.
+- Conversas em memória, isoladas por idioma/conta e descartadas ao sair; não vão para Firebase, backup ou serviços de IA. Modelo pequeno e experimental, pode errar. O acesso e download dependem de disponibilidade dos distribuidores públicos.
+- Testes: `npm run test:tutor`; `npm run test:tutor:browser` (opcional, Playwright e navegador com WebGPU). Consulte [relatório v0.58](RELATORIO_AVANCO_V58.md). Nenhum deploy.
+
+---
+
 # UaiBrain Línguas v0.57.0 — sincronização automática local-first
 
 - Após entrar e vincular os dados uma vez, o progresso é salvo no dispositivo e sincronizado automaticamente quando a página está ativa e online; alterações offline são retomadas na próxima conexão/sessão.

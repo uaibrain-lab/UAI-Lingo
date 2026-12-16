@@ -1,3 +1,23 @@
+## v0.59.0 — tutor com fundamentação no material e consulta sem GPU
+
+- [x] Quatro atalhos contextuais de consulta: explicação, exemplos, erros comuns e proposta de prática; disponíveis sem modelo.
+- [x] Respostas exatas dos exemplos carregados, saudações inglesas/francesas com desambiguação, fonte por lição e resposta honesta quando não houver correspondência.
+- [x] Regras e exemplos no prompt generativo; preservar tutor WebGPU e isolamento de histórico.
+- [ ] Homologar o fluxo em navegadores reais, incluindo recarregamento offline; medir qualidade do modelo em questões abertas e ampliar a cobertura com revisão curricular.
+- [ ] Provedores pessoais opt-in (BYOK) e avaliação de modelos adicionais; não ampliar custos ou permissões sem necessidade.
+
+---
+
+## v0.58.0 — tutor IA local experimental
+
+- [x] Fluxo de ativação sob demanda, Web Worker, WebGPU, Qwen2.5 0.5B e WebLLM; verificação de integridade dos executáveis, cache e descarte.
+- [x] Tutor textual integrado à navegação e à lição, modos de dúvida/conversa/correção e escopo por conta/idioma; sem XP e sem transmissão de conversa.
+- [ ] Homologação física, qualidade de respostas por CEFR, aparelhos de baixa memória e fallback CPU com desempenho utilizável.
+- [ ] Memória revisável local opt-in, vínculo com dificuldades e conteúdo pedagógico estruturado, provedores opcionais pessoais.
+- [ ] Firebase independente Spark, homologação da sincronização real e publicação somente autorizada.
+
+---
+
 ## v0.57.0 — conta e sincronização automática
 
 - [x] Sincronizar após vinculação, alterações de progresso, reconexão e retomada da sessão; preservar fila local persistente.
