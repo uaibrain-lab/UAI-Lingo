@@ -45,6 +45,9 @@ for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.
   if(player.provider==='youtube'){
    assert(main.innerHTML.includes('https://www.youtube-nocookie.com/embed/'+player.videoId),entry.id);
    assert.match(main.innerHTML,/<iframe /);
+  }else if(player.format==='audio-iframe'){
+   assert(main.innerHTML.includes(player.src.replaceAll('&','&amp;')),entry.id);
+   assert.match(main.innerHTML,/<iframe class="source-podcast-frame"/);
   }else{
    assert(main.innerHTML.includes(player.src),entry.id);
    assert(main.innerHTML.includes('<'+player.format+' controls'),entry.id);

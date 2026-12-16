@@ -3,7 +3,7 @@ import {mediaCatalog,mediaPlayback,validateMediaCatalog,validateMediaEntry,media
 import {courseManifest} from '../course-manifest.js';
 const ok=(c,m)=>{if(!c){console.error('FAIL',m);process.exit(1);}};
 ok(validateMediaCatalog().length===0,'catálogo válido: '+validateMediaCatalog().join('; '));
-ok(mediaCatalog.length>=110,'catálogo multimídia expandido');
+ok(mediaCatalog.length>=161,'catálogo multimídia expandido');
 for(const lang of MEDIA_LANGS)ok(mediaForLang(lang).length>0,'cobertura '+lang);
 for(const lang of MEDIA_LANGS.filter(l=>!['en','fr'].includes(l)))ok(mediaForLang(lang).some(e=>['audio','video','music','podcast'].includes(e.kind)),'mídia autêntica em '+lang);
 // Cobertura funcional da rodada 2: música ou vídeo nos idiomas novos, além de áudio localizado.
@@ -35,7 +35,7 @@ ok(validateMediaCatalog([song,{...song,id:'other-language',lang:song.lang==='es'
 for(const e of mediaCatalog)if(/Sem declaração/.test(e.license))ok(e.licenseClass==='link-only','link-only quando sem reuso: '+e.id);
 // Player metadata is explicitly verified; URLs cannot be arbitrary iframe/media sources.
 const players=mediaCatalog.filter(mediaPlayback);
-ok(players.length>=47,'47 players verificados');
+ok(players.length>=95,'95 players verificados');
 const youtube=players.find(e=>e.playback.provider==='youtube'),native=players.find(e=>e.playback.provider==='wikimedia');
 const invalidPlayback=(e,patch)=>ok(validateMediaEntry({...e,...patch}).some(x=>x.includes('player inválido')),'rejeita metadata insegura');
 invalidPlayback(youtube,{playback:{provider:'youtube',videoId:'bad'}});
@@ -46,6 +46,22 @@ invalidPlayback(native,{licenseClass:'link-only'});
 invalidPlayback(native,{playback:{...native.playback,format:'video'}});
 invalidPlayback(native,{playback:{...native.playback,url:native.playback.url.replace(/\.ogg$/,'.oga')}});
 ok(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8').includes("media-src 'self' blob: https://upload.wikimedia.org;"),'CSP autoriza apenas o host de mídia adicional');
+const fireside=players.find(e=>e.playback.provider==='fireside'),podbean=players.find(e=>e.playback.provider==='podbean');
+ok(players.filter(e=>e.playback.provider==='fireside').length>=4,'quatro podcasts Fireside');
+ok(players.filter(e=>e.playback.provider==='podbean').length>=3,'três podcasts Podbean');
+ok(players.some(e=>e.kind==='podcast'&&e.playback.provider==='youtube'),'podcasts com player do YouTube');
+for(const e of [fireside,podbean]){
+ ok(mediaPlayback(e).format==='audio-iframe','formato oficial de áudio');
+ invalidPlayback(e,{kind:'music'});
+ invalidPlayback(e,{url:'https://evil.example/123'});
+ invalidPlayback(e,{playback:{...e.playback,episodeId:'<script>'}});
+ invalidPlayback(e,{lang:'de'});
+}
+invalidPlayback(fireside,{url:'https://www.easyspanish.fm/28?redirect=https://evil.example'});
+invalidPlayback(podbean,{url:'https://www.swedishlinguist.com/contact/'});
+ok(validateMediaCatalog([fireside,{...fireside,id:'same-podcast-player',title:'Título alternativo',url:'https://www.easyspanish.fm/100'}]).some(e=>/player\/mídia duplicado/.test(e)),'mesmo player não pode ser atribuído a duas entradas');
+const csp=JSON.parse(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8')).hosting.headers[0].headers.find(h=>h.key==='Content-Security-Policy').value;
+ok(csp.includes('frame-src https://www.youtube-nocookie.com https://www.youtube.com https://embed.ted.com https://player.fireside.fm https://www.podbean.com;'),'CSP adiciona somente dois provedores autorizados de podcast');
 // integração
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 ok(app.includes("music:'Música',podcast:'Podcast'"),'categorias na página de fontes');

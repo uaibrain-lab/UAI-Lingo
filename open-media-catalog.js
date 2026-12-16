@@ -2055,6 +2055,1273 @@ const newMedia20261216Round3=[
   }
 ];
 
+// Rodada 4: oEmbed confirma os metadados de vídeos e podcasts no YouTube.
+// Players Fireside e Podbean foram encontrados nas páginas dos episódios e retornaram HTTP 200.
+// As gravações permanecem nos provedores; os níveis são estimativas pedagógicas.
+const newMedia20261216Round4=[
+  {
+    "id": "es-mon-laferte-querer",
+    "lang": "es",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Mon Laferte - Tu Falta De Querer",
+    "source": "MonLaferteVEVO",
+    "url": "https://www.youtube.com/watch?v=WT-VE9OyAJk",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada pop-rock de artista chilena; observe a articulação e a interpretação emocional.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "WT-VE9OyAJk"
+    }
+  },
+  {
+    "id": "es-shakira-antologia",
+    "lang": "es",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Shakira - Antología (Official Live Video)",
+    "source": "shakiraVEVO",
+    "url": "https://www.youtube.com/watch?v=pWgVRK_Ggww",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Apresentação ao vivo de balada da cantora colombiana; acompanhe a voz e o ritmo.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "pWgVRK_Ggww"
+    }
+  },
+  {
+    "id": "es-juanes-pido",
+    "lang": "es",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Juanes - A Dios Le Pido",
+    "source": "JuanesVEVO",
+    "url": "https://www.youtube.com/watch?v=kMIaYXxLnUA",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop-rock colombiano; observe expressões de desejo e a repetição.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "kMIaYXxLnUA"
+    }
+  },
+  {
+    "id": "es-drexler-transforma",
+    "lang": "es",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Jorge Drexler - Todo se transforma (video clip)",
+    "source": "Jorge Drexler",
+    "url": "https://www.youtube.com/watch?v=QfhEKpFiepM",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção do artista uruguaio; observe a relação entre as ideias expressas.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "QfhEKpFiepM"
+    }
+  },
+  {
+    "id": "es-easy-barcelona-leisure",
+    "lang": "es",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "How Do Barcelona Locals Spend their Free Time? | Easy Spanish 375",
+    "source": "Easy Spanish",
+    "url": "https://www.youtube.com/watch?v=2WGnDrVPG8A",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas em Barcelona sobre atividades de lazer; compare as respostas.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "2WGnDrVPG8A"
+    }
+  },
+  {
+    "id": "es-easy-mexican-breakfast",
+    "lang": "es",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "What Do Mexicans Have for Breakfast? | Easy Spanish 383",
+    "source": "Easy Spanish",
+    "url": "https://www.youtube.com/watch?v=LyjV6FSRcgQ",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas em espanhol do México sobre café da manhã e hábitos alimentares.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "LyjV6FSRcgQ"
+    }
+  },
+  {
+    "id": "it-pausini-solitudine",
+    "lang": "it",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Laura Pausini - La Solitudine (Official Video)",
+    "source": "laurapausinitv",
+    "url": "https://www.youtube.com/watch?v=FpOEN93LX-E",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada pop italiana; identifique as emoções e palavras familiares.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "FpOEN93LX-E"
+    }
+  },
+  {
+    "id": "it-eros-bella-cosa",
+    "lang": "it",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Eros Ramazzotti - Più Bella Cosa (Official Video)",
+    "source": "ErosRamazzottiVEVO",
+    "url": "https://www.youtube.com/watch?v=eTOKcxIujgE",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop italiano; compare a dicção nos trechos mais lentos e mais rápidos.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "eTOKcxIujgE"
+    }
+  },
+  {
+    "id": "it-elisa-luce",
+    "lang": "it",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Elisa - Luce (Tramonti a Nord Est)",
+    "source": "ElisaVEVO",
+    "url": "https://www.youtube.com/watch?v=tPwqOWK6EFw",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção pop italiana; observe imagens sugeridas pela voz e pelo videoclipe.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "tPwqOWK6EFw"
+    }
+  },
+  {
+    "id": "it-easy-how-to-eat",
+    "lang": "it",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "How to Eat Like an Italian in Italy | Easy Italian 260",
+    "source": "Easy Italian",
+    "url": "https://www.youtube.com/watch?v=GMESW_LNHTI",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre costumes à mesa e alimentação na Itália.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "GMESW_LNHTI"
+    }
+  },
+  {
+    "id": "it-easy-slow-everyday",
+    "lang": "it",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "An Everyday Conversation in Slow Italian | Super Easy Italian 63",
+    "source": "Easy Italian",
+    "url": "https://www.youtube.com/watch?v=DtkPriOj59U",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Diálogo em ritmo reduzido; preste atenção às perguntas e aos conectores.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "DtkPriOj59U"
+    }
+  },
+  {
+    "id": "ja-spitz-cherry",
+    "lang": "ja",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "スピッツ / チェリー",
+    "source": "spitzclips",
+    "url": "https://www.youtube.com/watch?v=Eze6-eHmtJg",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Videoclipe de pop-rock japonês; identifique sons e palavras reconhecíveis.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Eze6-eHmtJg"
+    }
+  },
+  {
+    "id": "ja-aimer-kataomoi",
+    "lang": "ja",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Aimer 『カタオモイ』MUSIC VIDEO（FULL ver.）",
+    "source": "Aimer Official YouTube Channel",
+    "url": "https://www.youtube.com/watch?v=kxs9Su_mbpU",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada japonesa; escute diferenças de ritmo e de intensidade.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "kxs9Su_mbpU"
+    }
+  },
+  {
+    "id": "ja-utada-first-love",
+    "lang": "ja",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "宇多田ヒカル - First Love",
+    "source": "HikaruUtadaVEVO",
+    "url": "https://www.youtube.com/watch?v=o1sUaVJUeB0",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada pop com predomínio do japonês e algumas expressões em inglês.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "o1sUaVJUeB0"
+    }
+  },
+  {
+    "id": "ja-yoasobi-gunjo",
+    "lang": "ja",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "YOASOBI「群青」Official Music Video",
+    "source": "YOASOBI",
+    "url": "https://www.youtube.com/watch?v=Y4nEEZwckuU",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop japonês com ritmo mais rápido; faça uma segunda escuta focada na dicção.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Y4nEEZwckuU"
+    }
+  },
+  {
+    "id": "ja-shun-podcast-intro",
+    "lang": "ja",
+    "kind": "podcast",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Japanese Podcast for beginners / Ep1 Self-introduction (Genki 1 level)",
+    "source": "Japanese with Shun",
+    "url": "https://www.youtube.com/watch?v=OlZx_o60qAs",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Podcast de autoapresentação, vocabulário inicial e estruturas simples.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "OlZx_o60qAs"
+    }
+  },
+  {
+    "id": "ja-shun-podcast-routine",
+    "lang": "ja",
+    "kind": "podcast",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Japanese Podcast for beginners / Ep3 Daily routine (Genki 1 level)",
+    "source": "Japanese with Shun",
+    "url": "https://www.youtube.com/watch?v=OeQzO5g4Y1o",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Podcast para iniciantes sobre rotina diária; observe expressões de tempo.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "OeQzO5g4Y1o"
+    }
+  },
+  {
+    "id": "ja-teppei-podcast-genki",
+    "lang": "ja",
+    "kind": "podcast",
+    "levels": [
+      "A1"
+    ],
+    "title": "Japanese podcast for beginners (Nihongo con Teppei)#1『元気ですか？について！』",
+    "source": "Teppei",
+    "url": "https://www.youtube.com/watch?v=drTGtJEvRCA",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Podcast curto sobre o cumprimento 元気ですか; pratique uma resposta própria.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "drTGtJEvRCA"
+    }
+  },
+  {
+    "id": "sv-hakan-goteborg",
+    "lang": "sv",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Håkan Hellström - Känn ingen sorg för mig Göteborg (Official Video)",
+    "source": "Håkan Hellström",
+    "url": "https://www.youtube.com/watch?v=-fusSPk4j0k",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop-rock de Gotemburgo; ouça a pronúncia cantada de um artista sueco.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "-fusSPk4j0k"
+    }
+  },
+  {
+    "id": "sv-veronica-valkommen",
+    "lang": "sv",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Veronica Maggio — Välkommen in",
+    "source": "Veronica Maggio - Topic",
+    "url": "https://www.youtube.com/watch?v=tGvFj5xETc0",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Gravação pop em sueco distribuída pelo canal do artista; observe o ritmo da fala cantada.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "tGvFj5xETc0"
+    }
+  },
+  {
+    "id": "sv-laleh-goliat",
+    "lang": "sv",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "LALEH - Goliat (Lyric video with fans)",
+    "source": "Laleh",
+    "url": "https://www.youtube.com/watch?v=2z4WvIxT4w8",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop em sueco com participação de fãs no vídeo; identifique a atmosfera da música.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "2z4WvIxT4w8"
+    }
+  },
+  {
+    "id": "sv-kent-andetag",
+    "lang": "sv",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Kent — Utan dina andetag",
+    "source": "Kent - Topic",
+    "url": "https://www.youtube.com/watch?v=vyVoE0k1vvs",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada rock em sueco publicada no canal de catálogo do grupo.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "vyVoE0k1vvs"
+    }
+  },
+  {
+    "id": "sv-easy-typical",
+    "lang": "sv",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Easy Swedish 1 - Typical Swedish",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=avoKDIEyJ6M",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre costumes e percepções da cultura sueca.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "avoKDIEyJ6M"
+    }
+  },
+  {
+    "id": "ko-iu-love-wins",
+    "lang": "ko",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "IU 'Love wins all' MV",
+    "source": "이지금 [IU Official]",
+    "url": "https://www.youtube.com/watch?v=JleoAppaxi0",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada pop coreana; observe a intensidade da interpretação audiovisual.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "JleoAppaxi0"
+    }
+  },
+  {
+    "id": "ko-akmu-200",
+    "lang": "ko",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Akdong Musician(AKMU) - 200% M/V",
+    "source": "AKMU",
+    "url": "https://www.youtube.com/watch?v=0Oi8jDMvd_w",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop coreano; compare as duas vozes e os ritmos do clipe.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "0Oi8jDMvd_w"
+    }
+  },
+  {
+    "id": "ko-bts-spring-day",
+    "lang": "ko",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "BTS (방탄소년단) '봄날 (Spring Day)' Official MV",
+    "source": "HYBE LABELS",
+    "url": "https://www.youtube.com/watch?v=xEeFrLSkMm8",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop coreano; identifique palavras familiares e o clima da interpretação.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "xEeFrLSkMm8"
+    }
+  },
+  {
+    "id": "ko-leemujin-traffic",
+    "lang": "ko",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "[MV] Lee Mujin(이무진) _ Traffic light(신호등)",
+    "source": "1theK (원더케이)",
+    "url": "https://www.youtube.com/watch?v=SK6Sm2Ki9tI",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop coreano com metáfora do semáforo; compare o ritmo e as pausas.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "SK6Sm2Ki9tI"
+    }
+  },
+  {
+    "id": "ko-easy-travel",
+    "lang": "ko",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "15 must-know expressions when travelling in Korea | Super Easy Korean 21",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=in3QD4BzUB4",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Expressões para viajar pela Coreia; faça pausas para praticar a pronúncia.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "in3QD4BzUB4"
+    }
+  },
+  {
+    "id": "ko-sejong-conversation3",
+    "lang": "ko",
+    "kind": "video",
+    "levels": [
+      "B1"
+    ],
+    "title": "Sejong Korean Conversation 3 (Ch.1 도입)_Kor",
+    "source": "King Sejong Institute Foundation",
+    "url": "https://www.youtube.com/watch?v=pCQDvPgAkwo",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Abertura do capítulo 1 da série Sejong Korean Conversation 3, em coreano.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "pCQDvPgAkwo"
+    }
+  },
+  {
+    "id": "ro-voltaj-capat",
+    "lang": "ro",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Voltaj - De la capat (Official Video)",
+    "source": "VOLTAJ",
+    "url": "https://www.youtube.com/watch?v=uZF8jCgUQFI",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção pop-rock em romeno; escute a articulação e descreva o clipe.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "uZF8jCgUQFI"
+    }
+  },
+  {
+    "id": "ro-andra-bine",
+    "lang": "ro",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Andra - Inevitabil Va Fi Bine (Official Video)",
+    "source": "Andra",
+    "url": "https://www.youtube.com/watch?v=t5lBs6kePCA",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop romeno; observe a repetição e as emoções transmitidas.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "t5lBs6kePCA"
+    }
+  },
+  {
+    "id": "ro-easy-freedom",
+    "lang": "ro",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "What Romanians think about freedom | Easy Romanian 4",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=OLn5uO5v3-I",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas com romenos sobre o significado de liberdade. Compare os pontos de vista.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "OLn5uO5v3-I"
+    }
+  },
+  {
+    "id": "zh-mayday-stubborn",
+    "lang": "zh",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Mayday — 倔強",
+    "source": "Mayday - Topic",
+    "url": "https://www.youtube.com/watch?v=wUbvxhrDj_M",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Rock em mandarim de banda taiwanesa; gravação do catálogo oficial no YouTube.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "wUbvxhrDj_M"
+    }
+  },
+  {
+    "id": "zh-mayday-cangjie",
+    "lang": "zh",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Mayday五月天【倉頡】MV官方完整版",
+    "source": "相信音樂BinMusic",
+    "url": "https://www.youtube.com/watch?v=hiKYufVEUtI",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Videoclipe de rock da banda taiwanesa publicado pela gravadora.",
+    "prompts": [
+      "Antes de ouvir, imagine o tema usando o título e o que você conhece do idioma.",
+      "Durante a escuta, reconheça palavras e diferenças de ritmo; não copie a letra.",
+      "Descreva a interpretação e a mensagem percebida em duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "hiKYufVEUtI"
+    }
+  },
+  {
+    "id": "zh-easy-taiwan-student",
+    "lang": "zh",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Student life in Taiwan | Easy Taiwanese Mandarin 11",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=6zOOpl3vuKo",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas em mandarim de Taiwan sobre a vida estudantil.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "6zOOpl3vuKo"
+    }
+  },
+  {
+    "id": "de-easy-everyday-food",
+    "lang": "de",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "What Do Germans Eat Everyday? | Easy German 635",
+    "source": "Easy German",
+    "url": "https://www.youtube.com/watch?v=VNPOLfs-iv0",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre o que os alemães comem no dia a dia.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "VNPOLfs-iv0"
+    }
+  },
+  {
+    "id": "zh-abby-convenience",
+    "lang": "zh",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Convenience Store Culture in Taiwan - intermediate Chinese Podcast - Chinese & English Subtitles",
+    "source": "Talk Taiwanese Mandarin With Abby",
+    "url": "https://www.youtube.com/watch?v=Z6OeYmWRe6E",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Podcast em mandarim de Taiwan sobre a cultura das lojas de conveniência.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Z6OeYmWRe6E"
+    }
+  },
+  {
+    "id": "zh-abby-market",
+    "lang": "zh",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Traditional Market in Taiwan - Intermediate Chinese Podcast - HSK4 HSK5",
+    "source": "Talk Taiwanese Mandarin With Abby",
+    "url": "https://www.youtube.com/watch?v=4IMvJJOkT00",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Podcast em mandarim de Taiwan sobre compras em feira tradicional.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "4IMvJJOkT00"
+    }
+  },
+  {
+    "id": "sv-linguist-teacher",
+    "lang": "sv",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Från ny i Sverige till lärare i svenska! Samtal B1-B2",
+    "source": "Swedish Linguist",
+    "url": "https://www.youtube.com/watch?v=IPaYF59M8A0",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa com alguém que passou de recém-chegado na Suécia a professor de sueco.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "IPaYF59M8A0"
+    }
+  },
+  {
+    "id": "sv-easy-phrases",
+    "lang": "sv",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Useful everyday phrases - Super Easy Swedish 1",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=8HRwbnVcN-o",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Frases úteis do cotidiano em sueco; pratique em voz alta após ouvir.",
+    "prompts": [
+      "Faça uma previsão do assunto com base no título antes de assistir.",
+      "Identifique os participantes, expressões familiares e uma informação que chamou sua atenção.",
+      "Reconte uma ideia no idioma-alvo usando palavras próprias e formule uma pergunta."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "8HRwbnVcN-o"
+    }
+  },
+  {
+    "id": "ko-allthings-learning",
+    "lang": "ko",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "SUB)이 대만인은 어떻게 꾸준히 한국어를 연습했을까? 🇰🇷🎙️Korean Podcast for Intermediate",
+    "source": "All Things Korean Podcast",
+    "url": "https://www.youtube.com/watch?v=LEKmQF8QZGk",
+    "license": "Player oficial ou publicado pelo canal indicado no oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa em coreano com convidado de Taiwan sobre como manteve a prática do idioma.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "LEKmQF8QZGk"
+    }
+  },
+  {
+    "id": "es-podcast-easy-28",
+    "lang": "es",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Easy Spanish #28 — Choques culturales en México",
+    "source": "Easy Spanish",
+    "url": "https://www.easyspanish.fm/28",
+    "license": "Áudio público; página do episódio oferece player incorporável oficial. Transcrições interativas e extras podem exigir assinatura.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa sobre contrastes culturais em México: hábitos, sotaque e cotidiano (22 min).",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "fireside",
+      "episodeId": "6GOBTOTs"
+    }
+  },
+  {
+    "id": "es-podcast-easy-269",
+    "lang": "es",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Easy Spanish #269 — Cuenta la leyenda",
+    "source": "Easy Spanish",
+    "url": "https://www.easyspanish.fm/269",
+    "license": "Áudio público; página do episódio oferece player incorporável oficial. Transcrições interativas e extras podem exigir assinatura.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Narrativas de tradição oral de México e Colômbia (21 min).",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "fireside",
+      "episodeId": "71B7D3Qx"
+    }
+  },
+  {
+    "id": "it-podcast-easy-250",
+    "lang": "it",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Easy Italian #250 — Un napoletano a Bologna",
+    "source": "Easy Italian",
+    "url": "https://www.easyitalian.fm/250",
+    "license": "Áudio público; página do episódio oferece player incorporável oficial. Transcrições interativas e extras podem exigir assinatura.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Viagem a Bolonha, tradições culinárias regionais e conversa sobre cotidiano (27 min).",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "fireside",
+      "episodeId": "Z7wPGw-9"
+    }
+  },
+  {
+    "id": "it-podcast-easy-249",
+    "lang": "it",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Easy Italian #249 — Ho imparato l’italiano per mio nonno",
+    "source": "Easy Italian",
+    "url": "https://www.easyitalian.fm/249",
+    "license": "Áudio público; página do episódio oferece player incorporável oficial. Transcrições interativas e extras podem exigir assinatura.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevista sobre aprendizagem motivada pela herança familiar e raízes na Puglia (23 min).",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "fireside",
+      "episodeId": "fSVTrAlA"
+    }
+  },
+  {
+    "id": "sv-simple-pod-336",
+    "lang": "sv",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Simple Swedish Podcast #336 — Svensk litteratur",
+    "source": "Swedish Linguist / Fredrik Arhusiander",
+    "url": "https://www.swedishlinguist.com/336-svensk-litteratur/",
+    "license": "Player incorporado pela página do criador; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio sobre literatura sueca; pratique vocabulário cultural.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "podbean",
+      "episodeId": "qsw5t-1b58471-pb"
+    }
+  },
+  {
+    "id": "sv-simple-pod-335",
+    "lang": "sv",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Simple Swedish Podcast #335 — 10 svenska djur",
+    "source": "Swedish Linguist / Fredrik Arhusiander",
+    "url": "https://www.swedishlinguist.com/335-10-svenska-djur/",
+    "license": "Player incorporado pela página do criador; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Dez animais da Suécia; pratique vocabulário relacionado à natureza.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "podbean",
+      "episodeId": "xg39p-1b4904e-pb"
+    }
+  },
+  {
+    "id": "sv-simple-pod-213",
+    "lang": "sv",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Simple Swedish Podcast #213 — Att träna på att prata",
+    "source": "Swedish Linguist / Fredrik Arhusiander",
+    "url": "https://www.swedishlinguist.com/ssp-213-att-trana-pa-att-prata-tre-kategorier/",
+    "license": "Player incorporado pela página do criador; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Discussão de formas de praticar o sueco falado em diferentes contextos.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ],
+    "playback": {
+      "provider": "podbean",
+      "episodeId": "7mnxn-15753e7-pb"
+    }
+  },
+  {
+    "id": "de-podcast-easy-715",
+    "lang": "de",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Easy German #715 — Berlin ist nicht Deutschland",
+    "source": "Easy German",
+    "url": "https://www.easygerman.org/podcast/episodes/715",
+    "license": "Episódio público na página do produtor; sem licença de reuso identificada. Apenas link.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa sobre Berlim e as diferenças regionais na Alemanha.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ]
+  },
+  {
+    "id": "ro-podcast-ziua-muncii",
+    "lang": "ro",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Podcastul de limba română #032 — 1 Mai, Ziua Muncii",
+    "source": "Florin Dimulescu / Artemira Publishing (Apple Podcasts)",
+    "url": "https://podcasts.apple.com/ro/podcast/032-1-mai-ziua-muncii/id1594389551?i=1000612185952&l=ro",
+    "license": "Episódio listado publicamente no Apple Podcasts; sem licença de reuso identificada. Apenas link.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio de 6 min sobre o Dia do Trabalho na Romênia, ontem e hoje.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ]
+  },
+  {
+    "id": "ro-podcast-pastele",
+    "lang": "ro",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Podcastul de limba română #031 — Paștele: origini și tradiții",
+    "source": "Florin Dimulescu / Artemira Publishing (Apple Podcasts)",
+    "url": "https://podcasts.apple.com/ro/podcast/031-pa%C8%99tele-origini-%C8%99i-tradi%C8%9Bii/id1594389551?i=1000608154450&l=ro",
+    "license": "Episódio listado publicamente no Apple Podcasts; sem licença de reuso identificada. Apenas link.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio de 13 min sobre tradições pascais romenas e suas diferenças culturais.",
+    "prompts": [
+      "Imagine três palavras que espera ouvir sobre o assunto.",
+      "Ouça um trecho de dois minutos sem transcrição, depois repita e identifique a ideia central.",
+      "Resuma o trecho com suas palavras no idioma-alvo e acrescente uma opinião pessoal."
+    ]
+  }
+];
+
 export const mediaCatalog=[
  {id:'yle-selkouutiset',lang:'fi',kind:'news',levels:['A2','B1'],title:'Yle Selkouutiset · notícias em finlandês simples',source:'Yle',
   url:'https://yle.fi/selkouutiset',license:'Sem declaração de reuso na página; apenas link.',licenseClass:'link-only',verifiedAt:'2026-12-16',
@@ -2111,19 +3378,34 @@ export const mediaCatalog=[
  librivox('en','LibriVox · audiolivros em inglês'),
  ...newMedia20261216,
  ...newMedia20261216Round2,
- ...newMedia20261216Round3
+ ...newMedia20261216Round3,
+ ...newMedia20261216Round4
 ];
 
 // Playback is opt-in and bound to an explicitly verified catalog item.
 export function mediaPlayback(e){
  const p=e?.playback;
- if(!p||!['music','video','audio'].includes(e.kind))return null;
+ if(!p||!['music','video','audio','podcast'].includes(e.kind))return null;
  try{
   const page=new URL(e.url);
   if(page.protocol!=='https:'||page.username||page.password)return null;
   if(p.provider==='youtube'){
    if(page.origin!=='https://www.youtube.com'||page.pathname!=='/watch'||!/^[A-Za-z0-9_-]{11}$/.test(p.videoId||'')||page.searchParams.get('v')!==p.videoId)return null;
    return {provider:'youtube',format:'video',videoId:p.videoId};
+  }
+  // Only publisher-provided podcast embeds, never arbitrary iframe URLs.
+  if(p.provider==='fireside'&&e.kind==='podcast'){
+   const shows={
+    'https://www.easyspanish.fm':{lang:'es',id:'33SzVKkd'},
+    'https://www.easyitalian.fm':{lang:'it',id:'zqkXBwOO'}
+   };
+   const show=shows[page.origin];
+   if(!show||e.lang!==show.lang||!/^\/\d+\/?$/.test(page.pathname)||page.search||page.hash||!/^[A-Za-z0-9_-]{8}$/.test(p.episodeId||''))return null;
+   return {provider:'fireside',format:'audio-iframe',src:`https://player.fireside.fm/v3/${show.id}+${p.episodeId}?accent=DC2626&theme=light`};
+  }
+  if(p.provider==='podbean'&&e.kind==='podcast'){
+   if(page.origin!=='https://www.swedishlinguist.com'||e.lang!=='sv'||!/^\/(?:ssp-)?\d+-[a-z0-9-]+\/?$/.test(page.pathname)||page.search||page.hash||!/^[a-z0-9]{5}-[a-f0-9]{7}-pb$/.test(p.episodeId||''))return null;
+   return {provider:'podbean',format:'audio-iframe',src:`https://www.podbean.com/player-v2/?i=${p.episodeId}`};
   }
   if(p.provider==='wikimedia'&&['open-license','public-domain'].includes(e.licenseClass)){
    const u=new URL(p.url),format=e.kind==='video'?'video':'audio';
@@ -2174,13 +3456,18 @@ function mediaUrlKey(raw){
 }
 function mediaTitleKey(title){return String(title||'').normalize('NFKC').toLocaleLowerCase('und').replace(/[\p{P}\p{S}\s]+/gu,' ').trim();}
 export function validateMediaCatalog(list=mediaCatalog,opts){
- const errs=[],seen=new Set(),urls=new Set(),titles=new Set();
+ const errs=[],seen=new Set(),urls=new Set(),titles=new Set(),players=new Set();
  for(const e of list){
   errs.push(...validateMediaEntry(e,opts));if(!e||typeof e!=='object')continue;
   if(seen.has(e.id))errs.push(`${e.id}: id duplicado`);seen.add(e.id);
   const url=`${e.lang}:${mediaUrlKey(e.url)}`,title=`${e.lang}:${mediaTitleKey(e.title)}`;
   if(urls.has(url))errs.push(`${e.id}: URL/mídia duplicada no idioma`);urls.add(url);
   if(titles.has(title))errs.push(`${e.id}: título duplicado no idioma`);titles.add(title);
+  const p=mediaPlayback(e);
+  if(p){
+   const key=`${e.lang}:${p.provider}:${p.videoId||p.src}`;
+   if(players.has(key))errs.push(`${e.id}: player/mídia duplicado no idioma`);players.add(key);
+  }
  }
  return errs;
 }

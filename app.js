@@ -469,6 +469,8 @@ function renderSourcePlayer(e){
  const label=attributes(e.title);
  const player=p.provider==='youtube'
   ? `<iframe src="${attributes(embedUrl(p))}" title="${label}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+  : p.format==='audio-iframe'
+   ? `<iframe class="source-podcast-frame" src="${attributes(p.src)}" title="${label}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>`
   : p.format==='audio'
    ? `<audio controls preload="none" src="${attributes(p.src)}" aria-label="${label}"></audio>`
    : `<video controls playsinline preload="metadata" src="${attributes(p.src)}" aria-label="${label}"></video>`;
