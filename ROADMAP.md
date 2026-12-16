@@ -1,3 +1,14 @@
+## Nova frente v0.56.0 — plano de estudos e IA local-first
+
+O [roadmap de evolução inspirado no FreeLingo](ROADMAP_EVOLUCAO_FREELINGO.md) detalha as próximas frentes: planejamento adaptativo, tutor IA no navegador sem custo de inferência para o mantenedor, BYOK opcional, vocabulário, FSRS, fala/escrita, jogos e validação. Nenhuma funcionalidade paga ou publicação automática.
+
+- [x] Plano determinístico por idioma, meta de nível e cronograma redistribuído conforme progresso real; alerta de capacidade e persistência local/backup.
+- [x] Correção de lapsos históricos na fila de revisão, sem modificar os resultados registrados.
+- [ ] Spike de inferência local com modelo aberto validado, depois tutor contextual, voz e provedores opcionais.
+- [ ] Homologar navegador/dispositivos reais e Firebase conforme pendências v0.55, preservadas abaixo.
+
+---
+
 ## Atualização v0.54.0 — integridade de sincronização (local)
 
 - [x] Preservar IDs das questões no detalhamento das sessões enviadas ao Firebase, inclusive em shards.

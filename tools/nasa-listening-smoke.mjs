@@ -43,7 +43,7 @@ const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/archive-listening-log/);assert.match(app,/archive-\${kind}/);assert.match(app,/captureArchiveNotes/);
 assert.match(app,/\['text','spoken'\]\.includes\(e\.type\)/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/nasa-listening\.js/);assert.match(sw,/v550-integrated/);
+assert.match(sw,/nasa-listening\.js/);assert.match(sw,/v560-study-plan/);
 assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
 const firebase=JSON.parse(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8'));
 assert.ok(!firebase.hosting.ignore.includes('nasa-listening.js'));

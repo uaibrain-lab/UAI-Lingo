@@ -35,7 +35,7 @@ assert.equal(mergeWriting(blank(),{[key]:{text:state.writing[key],at:42}}).writi
 assert.equal(cultureById('inexistent'),null);
 assert.equal(cultureForLesson('a1-etre'),null);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/v550-integrated/);assert.match(sw,/francais-lexique-culture\.js/);assert.match(sw,/francais-culture-parcours\.js/);
+assert.match(sw,/v560-study-plan/);assert.match(sw,/francais-lexique-culture\.js/);assert.match(sw,/francais-culture-parcours\.js/);
 const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
 for(const action of ['lesson-culture-open','culture-return-lesson','culture-grade','culture-save','culture-export','captureCultureProduction'])assert.ok(app.includes(action),action);
 assert.ok(app.indexOf('1. Leia antes de responder')<app.indexOf('2. Agora responda'));

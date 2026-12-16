@@ -544,3 +544,23 @@ button:focus-visible,[role="checkbox"]:focus-visible,.choice:focus-visible{outli
 
 .french-lesson-culture{border-left:3px solid #5cbaaf}
 .french-lesson-culture .btn{margin-top:14px}
+
+/* Plano de estudos: usa a mesma identidade e os controles do aplicativo. */
+.study-plan-home{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 24px}
+.study-plan-home h2,.study-plan-editor h2,.study-plan-calendar h2{font-size:20px;margin-bottom:7px}
+.study-plan-editor,.study-plan-calendar{margin-bottom:20px}
+.study-plan-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.study-plan-fields label{min-width:0;display:flex;flex-direction:column;gap:7px}
+.study-plan-fields select{width:100%;padding:12px;min-height:44px;background:var(--surface-2);border:1px solid var(--border);border-radius:10px;color:var(--text);font:inherit}
+.study-plan-editor>.small{margin-top:12px}
+.study-plan-calendar .progress-line{margin:12px 0}
+.study-plan-warning{border:1px solid var(--border);border-left:4px solid var(--purple);padding:12px;border-radius:8px;margin:12px 0}
+.study-plan-agenda{display:grid;gap:8px;margin:16px 0}
+.study-plan-day{display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--border)}
+.study-plan-day small{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.study-plan-day ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.study-plan-day li{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+.study-plan-day li span{overflow-wrap:anywhere}
+.study-plan-more{margin:12px 0}
+.study-plan-more summary{cursor:pointer;color:var(--purple);padding:10px 0}
+@media(max-width:650px){.study-plan-home{flex-direction:column;align-items:stretch}.study-plan-fields{grid-template-columns:1fr}.study-plan-day{grid-template-columns:1fr;gap:8px}.study-plan-day li{flex-wrap:wrap}.study-plan-day .btn{min-height:44px}}

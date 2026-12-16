@@ -1,3 +1,13 @@
+# UaiBrain Línguas v0.56.0 — plano de estudos personalizado
+
+- Na página inicial, **Meu plano de estudos**: escolha meta por nível, 4/8/12/16 semanas, frequência e minutos diários. O calendário usa as lições do curso, atualiza as pendências e alerta quando o objetivo não cabe no tempo disponível.
+- A agenda usa o progresso existente, sem marcar lições como concluídas nem contornar desbloqueios; o plano fica no dispositivo e no backup JSON.
+- Revisão: exercícios que já foram errados voltam na data programada, não por erro histórico permanente. Os lapsos continuam preservados.
+- Nova direção: [roadmap completo de evolução](ROADMAP_EVOLUCAO_FREELINGO.md) inspirado no FreeLingo, com IA executada no navegador como eixo prioritário, sem instalação manual, sem custo de inferência para o mantenedor. **IA generativa ainda não implementada nesta versão**.
+- Teste: `npm run test:study-plan`. Nenhum deploy e nenhuma alteração no currículo, regras ou configuração do Firebase.
+
+---
+
 # UaiBrain Línguas v0.55.0 — validação técnica integrada (parcial)
 
 - Corrigida a gravação do ID de cada questão nas sessões concluídas, permitindo análise de desempenho por item. Na sincronização com clientes antigos, a versão com mais IDs é preservada.
