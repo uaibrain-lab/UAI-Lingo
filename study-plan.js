@@ -32,7 +32,7 @@ export function savePlan(course,settings,plan){
  const valid=validatePlan(course,plan);
  if(!valid)throw Error('Escolha uma meta, frequência e prazo válidos.');
  const old=settings?.studyPlans;
- const entries=old&&typeof old==='object'&&!Array.isArray(old)?Object.entries(old).filter(([id])=>/^[a-z0-9-]{1,70}$/.test(id)&&id!==course.id).slice(-15):[];
+ const entries=old&&typeof old==='object'&&!Array.isArray(old)?Object.entries(old).filter(([id])=>/^[a-z0-9-]{1,70}$/.test(id)&&id!==course.id).slice(-39):[];
  return {...settings,studyPlans:Object.fromEntries([...entries,[course.id,valid]])};
 }
 export function buildStudyPlan(course,plan,{today,completed=new Set(),completedToday=new Set()}={}){

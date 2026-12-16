@@ -25,7 +25,10 @@ export function lookupCoursePhrase(materials,phrase,direction){
 // These greetings have contextual distinctions explicitly taught by the built-in lessons.
 const GREETINGS={
  'en-pt-a1':{lesson:'Diga olá',pairs:{'bom dia':'Good morning.','olá':'Hello.','oi':'Hi.','boa tarde':'Good afternoon.','boa noite':'Good evening (ao chegar/cumprimentar); Good night (ao se despedir ou antes de dormir).','tchau':'Goodbye.'}},
- 'fr-pt-a1':{lesson:'Bonjour !',pairs:{'bom dia':'Bonjour.','olá':'Bonjour (geral ou formal); Salut (informal).','oi':'Salut (informal).','boa noite':'Bonsoir (ao chegar/cumprimentar); Bonne nuit (ao ir dormir).','tchau':'Au revoir; Salut (informal).','obrigado':'Merci.','obrigada':'Merci.'}}
+ 'fr-pt-a1':{lesson:'Bonjour !',pairs:{'bom dia':'Bonjour.','olá':'Bonjour (geral ou formal); Salut (informal).','oi':'Salut (informal).','boa noite':'Bonsoir (ao chegar/cumprimentar); Bonne nuit (ao ir dormir).','tchau':'Au revoir; Salut (informal).','obrigado':'Merci.','obrigada':'Merci.'}},
+ 'es-pt-a1':{lesson:'¡Hola!',pairs:{'bom dia':'Buenos días.','olá':'Hola.','boa tarde':'Buenas tardes.','boa noite':'Buenas noches (na chegada ou na despedida).','até logo':'Hasta luego.'}},
+ 'it-pt-a1':{lesson:'Ciao!',pairs:{'bom dia':'Buongiorno.','oi':'Ciao (informal).','boa noite':'Buonasera (ao chegar à noite); Buonanotte (ao ir dormir).','até logo':'Arrivederci.'}},
+ 'de-pt-a1':{lesson:'Hallo!',pairs:{'bom dia':'Guten Morgen (de manhã); Guten Tag (durante o dia).','olá':'Hallo.','boa noite':'Guten Abend (ao chegar); Gute Nacht (antes de dormir).'}}
 };
 export function answerCourseQuestion(context,question){
  const q=str(question,600),language=languageName(context.language);

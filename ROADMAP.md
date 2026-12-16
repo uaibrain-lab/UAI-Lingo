@@ -1,3 +1,13 @@
+## v0.60.0 — expansão multi-idioma
+
+- [x] Espanhol (es-ES), italiano (it-IT) e alemão (de-DE), 3 unidades/9 lições/63 exercícios autorais por curso. Trilha A1 **inicial**, sem alegar cobertura integral.
+- [x] Registry de packs, PWA, escolha antes do onboarding, diagnóstico por nível disponível, ortografia específica, síntese e tutor na localidade selecionada, progresso individual.
+- [x] Corrigir envio direto de conclusão/dispensa que contornava o agendador de sincronização em lotes.
+- [ ] Expandir e revisar os três A1; preparar suporte a escrita não latina e demais línguas/variantes; revisar limites de retenção Spark para escala. Ver [roadmap dos idiomas](ROADMAP_IDIOMAS.md).
+- [ ] Revisão pedagógica e homologação física dos novos cursos; Firebase produção continua não configurado.
+
+---
+
 ## v0.59.0 — tutor com fundamentação no material e consulta sem GPU
 
 - [x] Quatro atalhos contextuais de consulta: explicação, exemplos, erros comuns e proposta de prática; disponíveis sem modelo.

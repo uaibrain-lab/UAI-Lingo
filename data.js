@@ -3,17 +3,19 @@
 import {courseManifest} from './course-manifest.js';
 const isNode=typeof process!=='undefined' && Boolean(process.versions?.node);
 const deepClone=x=>JSON.parse(JSON.stringify(x));
-let english, frenchPreview;
+let english, frenchPreview, additionalCourses;
 if(isNode){
  const source=await import('./data-source.js');
  english=source.english;
- ({frenchCourse:frenchPreview}=await import('./francais-a1.js')); 
+ ({frenchCourse:frenchPreview}=await import('./francais-a1.js'));
+ ({starterCourses:additionalCourses}=await import('./sources/starter-courses.js'));
 }else{
  english=deepClone(courseManifest.courses['en-pt-a1']);
  frenchPreview=deepClone(courseManifest.courses['fr-pt-a1']);
+ additionalCourses=Object.entries(courseManifest.courses).filter(([id])=>!['en-pt-a1','fr-pt-a1'].includes(id)).map(([,value])=>deepClone(value));
 }
 export {english,frenchPreview};
-export const sampleCourses=[english,frenchPreview];
+export const sampleCourses=[english,frenchPreview,...additionalCourses];
 export {courseManifest};
 const loaded=new Set(isNode?Object.keys(courseManifest.packs):[]);
 const pending=new Map();
@@ -65,7 +67,7 @@ export function allLessons(course){return course.units.flatMap(unit=>unit.lesson
 export function normalise(value){return String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’‘]/g,"'").replace(/[^\p{L}\p{N}\s']/gu,' ').replace(/\s+/g,' ').trim();}
 export function isCorrect(q,input){return [q.answer,...(q.aliases||[])].some(ans=>normalise(ans)===normalise(input));}
 export function isCorrectForLocale(q,input,locale='en-US'){
- const same=(a,b)=>{const fmt=v=>{let text=String(v??'').toLocaleLowerCase(locale).replace(/[’‘]/g,"'");if(!/^fr(?:-|$)/i.test(locale))text=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return text.replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();};return fmt(a)===fmt(b);};
+ const same=(a,b)=>{const fmt=v=>{let text=String(v??'').normalize('NFC').toLocaleLowerCase(locale).replace(/[’‘]/g,"'");if(!/^(?:fr|es|it|de)(?:-|$)/i.test(locale))text=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return text.replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();};return fmt(a)===fmt(b);};
  return [q.answer,...(q.aliases||[])].some(ans=>same(ans,input));
 }
 

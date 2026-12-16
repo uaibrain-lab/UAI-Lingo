@@ -1,3 +1,12 @@
+# UaiBrain Línguas v0.60.0 — Espanhol, Italiano e Alemão
+
+- Três novos cursos introdutórios A1 com conteúdos autorais: 9 lições, 3 unidades e 63 exercícios cada. Total: 5 idiomas, 312 lições e 2.173 exercícios disponíveis, preservando integralmente inglês/francês. Novos cursos **não cobrem todo o A1**.
+- Catálogo antes do onboarding, conteúdo e dados de estudo separados por idioma, diagnóstico inicial, plano e revisão. Áudio com locale selecionado, preferência por vozes locais e alternativa textual; consulta e tutor local integrados. Progresso individual e XP do idioma na página de estatísticas; cabeçalho ainda mostra XP global.
+- Sem inferência paga, sem novos serviços. Eliminados dois envios de progresso diretos que contornavam a sincronização automática agendada, preservando o agrupamento e a proteção de conta.
+- [Roadmap de idiomas](ROADMAP_IDIOMAS.md) baseado na cobertura de 20 variantes do FreeLingo, sem copiar código/material. Testes: 68/68 suites Node; 15 packs verificados. Homologação em dispositivo real e revisão docente pendentes.
+
+---
+
 # UaiBrain Línguas v0.59.0 — tutor com material do curso
 
 - Consulta imediata, sem WebGPU e sem transferir pesos: explicação, exemplos, erros comuns e proposta de prática da lição. Traduções exatas de exemplos disponíveis e saudações EN/FR com distinção de contexto; fontes indicadas por lição e respostas desconhecidas explicitamente reconhecidas.

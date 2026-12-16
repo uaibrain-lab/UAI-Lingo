@@ -2,6 +2,7 @@
 // Run: node tools/build-course-packs.mjs [--check]
 import {english} from '../data-source.js';
 import {frenchCourse} from '../francais-a1.js';
+import {starterCourses} from '../sources/starter-courses.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -9,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const dir=path.join(root,'content');
 const levels=['A1','A2','B1','B2','C1','C2'];
-const models=[english,frenchCourse];
+const models=[english,frenchCourse,...starterCourses];
 const manifest={schemaVersion:1,courses:{},packs:{}};
 const out=new Map();
 const encode=(obj)=>JSON.stringify(obj)+'\n';

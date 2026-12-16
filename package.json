@@ -1,7 +1,7 @@
 {
   "name": "uaibrain-linguas-standalone",
   "private": true,
-  "version": "0.59.0",
+  "version": "0.60.0",
   "type": "module",
   "scripts": {
     "test:hardening": "node tools/hardening-smoke.mjs",
@@ -20,6 +20,7 @@
     "test:quality:fr": "node tools/french-quality-audit-smoke.mjs",
     "test:study-plan": "node tools/study-plan-smoke.mjs && node tools/study-plan-ui-smoke.mjs",
     "test:auto-sync": "node tools/auto-sync-smoke.mjs && node tools/auto-sync-ui-smoke.mjs",
+    "test:languages": "node tools/starter-languages-smoke.mjs && node tools/starter-languages-ui-smoke.mjs",
     "test:tutor": "node tools/tutor-smoke.mjs && node tools/tutor-course-smoke.mjs",
     "test:tutor:browser": "node tools/tutor-browser-integration.mjs"
   },

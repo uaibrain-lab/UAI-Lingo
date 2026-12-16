@@ -1,10 +1,17 @@
 let activeRecognition=null;
 let activeRecorder=null;
 let activeStream=null;
+// Prefer installed voices; fall back only to another voice of the same language.
+export function matchingVoices(voices,lang){
+ const wanted=String(lang).toLowerCase().replaceAll('_','-'),base=wanted.split('-')[0];
+ return (Array.isArray(voices)?voices:[]).filter(v=>{const code=String(v.lang||'').toLowerCase().replaceAll('_','-');return code.split('-')[0]===base;}).sort((a,b)=>{
+  const score=v=>(v.localService===true?2:0)+(String(v.lang).toLowerCase().replaceAll('_','-')===wanted?1:0);return score(b)-score(a);
+ });
+}
 export function speak(text,lang='en-US',rate=.88){
  if(!('speechSynthesis' in window))throw Error('Seu navegador não oferece leitura de voz.');
  speechSynthesis.cancel();const utter=new SpeechSynthesisUtterance(text);utter.lang=lang;utter.rate=rate;utter.pitch=1;
- const list=speechSynthesis.getVoices();const choice=list.find(v=>v.lang.toLowerCase()===lang.toLowerCase())||list.find(v=>v.lang.toLowerCase().startsWith(lang.split('-')[0].toLowerCase()));if(choice)utter.voice=choice;
+ const list=speechSynthesis.getVoices(),choice=matchingVoices(list,lang)[0];if(list.length&&!choice)throw Error('Nenhuma voz deste idioma está disponível no dispositivo. Você pode usar a transcrição.');if(choice)utter.voice=choice;
  speechSynthesis.speak(utter);return utter;
 }
 // Sequência de falas com pausa natural e vozes distintas quando disponíveis.
@@ -12,7 +19,8 @@ export function speak(text,lang='en-US',rate=.88){
 export function speakConversation(turns,lang='en-US',rate=.86){
  if(!('speechSynthesis' in window))throw Error('Seu navegador não oferece áudio sintetizado.');
  speechSynthesis.cancel();
- const all=speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith(lang.split('-')[0].toLowerCase()));
+ const list=speechSynthesis.getVoices(),matched=matchingVoices(list,lang);if(list.length&&!matched.length)throw Error('Nenhuma voz deste idioma está disponível no dispositivo. Use a transcrição do diálogo.');
+ const installed=matched.filter(v=>v.localService===true),all=installed.length?installed:matched;
  const labels=[...new Set(turns.map(x=>x.speaker))];
  const voices=labels.map((_,i)=>all[i%Math.max(1,all.length)]||null);
  const play=i=>{if(i>=turns.length)return;const turn=turns[i];

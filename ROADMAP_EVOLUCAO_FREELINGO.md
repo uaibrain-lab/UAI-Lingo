@@ -11,6 +11,12 @@
 - IA não avalia proficiência certificada nem substitui professor. Correção com evidências e incerteza; aluno pode contestar. Não remover conteúdo autoral nem conceder progresso/XP a respostas geradas.
 - A interface deve continuar com a identidade atual, responsiva, sem indicadores de engenharia ou propaganda. Controles da IA aparecem no contexto; detalhes avançados em ajustes.
 
+## Expansão de idiomas (v0.60)
+
+- [x] Espanhol, italiano e alemão selecionáveis, com material A1 inicial autoral, exercícios, revisão, tutor, áudio e progresso separado. Sem declarar cobertura integral do A1.
+- [ ] Completar A1 e ampliar níveis; preparar mandarim, japonês, coreano e russo (escritas/IME), outras línguas europeias e variantes regionais.
+- [ ] Separar idioma nativo/interface para português como língua estrangeira e revisar retenção/sincronização Spark antes de escalar. Veja [roadmap de idiomas](ROADMAP_IDIOMAS.md).
+
 ## Fase 1 — jornada e revisão (v0.56)
 
 - [x] Plano de estudos determinístico por idioma: meta até nível, 4/8/12/16 semanas, 3/5/7 dias, minutos disponíveis; cronograma a partir do diagnóstico, respeitando ordem, IDs e desbloqueios existentes.

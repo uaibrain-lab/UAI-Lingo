@@ -1,5 +1,5 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v590-grounded-tutor';
+const CACHE='uaibrain-linguas-v600-multilingual-starters';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 const OPTIONAL_FRENCH_LEVELS=['a2','b1','b2','c1','c2'];
 const SHELL=[
@@ -14,7 +14,7 @@ const SHELL=[
  './icon.svg','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./manifest.webmanifest',
  './content/en-pt-a1-a1.json','./content/en-pt-a1-a2.json','./content/en-pt-a1-b1.json',
  './content/en-pt-a1-b2.json','./content/en-pt-a1-c1.json','./content/en-pt-a1-c2.json',
- './content/fr-pt-a1-a1.json'
+ './content/fr-pt-a1-a1.json', './content/es-pt-a1-a1.json', './content/it-pt-a1-a1.json', './content/de-pt-a1-a1.json'
 ];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('uaibrain-linguas-')&&key!==CACHE).map(key=>caches.delete(key)))));});
@@ -35,7 +35,7 @@ self.addEventListener('fetch',event=>{
   // Missing scripts never receive HTML from a catch-all rewrite.
   const response=await fetch(req);
   // French A2–C2 packs are only downloaded when opened, then persist for offline reuse.
-  if(response.ok && /\/content\/(?:en-pt-a1|fr-pt-a1)-(?:a1|a2|b1|b2|c1|c2)\.json$/.test(path)){
+  if(response.ok && /\/content\/(?:[a-z]{2,3}-pt-a1)-(?:a1|a2|b1|b2|c1|c2)\.json$/.test(path)){
    await cache.put(req,response.clone()).catch(()=>{});
   }
   return response;
