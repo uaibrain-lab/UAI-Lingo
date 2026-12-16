@@ -3,11 +3,11 @@ import {mediaCatalog,validateMediaCatalog,validateMediaEntry,mediaForLang,course
 import {courseManifest} from '../course-manifest.js';
 const ok=(c,m)=>{if(!c){console.error('FAIL',m);process.exit(1);}};
 ok(validateMediaCatalog().length===0,'catálogo válido: '+validateMediaCatalog().join('; '));
-ok(mediaCatalog.length>=8,'catálogo piloto presente');
+ok(mediaCatalog.length>=11,'catálogo piloto presente');
 // todo locale dos cursos mapeia para um idioma suportado
 for(const c of Object.values(courseManifest.courses))ok(MEDIA_LANGS.includes(courseLang(c.locale)),'idioma suportado: '+c.locale);
 // pilotos verificados
-for(const l of ['fi','sv','es','de','it'])ok(mediaForLang(l).length>0,'piloto '+l);
+for(const l of ['fi','sv','es','de','it','pl','ja','nl'])ok(mediaForLang(l).length>0,'piloto '+l);
 // validador rejeita casos ruins
 const base=mediaCatalog[0];const bad=(patch,why)=>ok(validateMediaEntry({...base,...patch}).length>0,'deve rejeitar: '+why);
 bad({url:'http://yle.fi/x'},'http');bad({url:'https://localhost/x'},'localhost');bad({url:'javascript:alert(1)'},'js url');
