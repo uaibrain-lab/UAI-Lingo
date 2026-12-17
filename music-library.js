@@ -237,6 +237,39 @@ export const curatedSongs = Object.freeze([
       {prompt:'Qual aspecto linguístico é especialmente útil para estudantes B1?',choices:['Contrações e formas coloquiais da fala','Apenas terminologia jurídica formal','Vocabulário técnico de laboratório','Somente formas arcaicas literárias'],answer:0,explanation:'A gravação oferece contato com formas reduzidas e coloquiais do dinamarquês atual.'}
     ]
   }
+  ,{
+    id:'song-hr-rim-tim-tagi-dim',videoId:'kmg8EAD-Kjw',language:'hr',level:'B1',title:'Rim Tim Tagi Dim',artist:'Baby Lasagna',topic:'Migração, vida rural e cultura pop croata',
+    objective:'Interpretar uma narrativa musical sobre sair de casa, referências culturais e contraste entre vida rural e urbana.',
+    lyricsUrl:'https://www.youtube.com/watch?v=kmg8EAD-Kjw',sourceUrl:'https://www.youtube.com/watch?v=kmg8EAD-Kjw',
+    prompts:["Resuma com suas palavras o conflito entre partir e permanecer sugerido pelo videoclipe.","Identifique elementos visuais que remetem à vida comunitária na Ístria, sem transcrever a letra."],
+    quiz:[
+      {prompt:"Quem é o artista creditado na publicação oficial?",choices:["Baby Lasagna","Tobias Rahim","Käärijä","Dawid Podsiadło"],answer:0,explanation:"O canal oficial do artista publica o videoclipe."},
+      {prompt:"Qual região croata aparece associada à produção do vídeo?",choices:["Ístria","Eslavônia","Dalmácia","Eslavônia Oriental"],answer:0,explanation:"A descrição oficial agradece à cidade de Umag e a participantes locais."},
+      {prompt:"Qual tema é adequado para uma análise B1 desta canção?",choices:["A tensão entre partir de casa e buscar novas oportunidades","Uma descrição técnica de instrumentos de laboratório","A história da navegação viking","Uma receita tradicional detalhada"],answer:0,explanation:"A narrativa acompanha alguém que deixa o ambiente familiar em busca de uma vida diferente."}
+    ]
+  },
+  ,{
+    id:'song-sv-jag-kommer',videoId:'VjZwz3yxS9I',language:'sv',level:'B1',title:'Jag kommer',artist:'Veronica Maggio',topic:'Pop sueco e expressão de movimento',
+    objective:'Praticar escuta seletiva em sueco por meio de uma gravação pop oficial e observar imagens de deslocamento e expectativa.',
+    lyricsUrl:'https://www.youtube.com/watch?v=VjZwz3yxS9I',sourceUrl:'https://www.youtube.com/watch?v=VjZwz3yxS9I',
+    prompts:["Registre palavras suecas que reconhece relacionadas a movimento ou localização, sem copiar versos.","Explique como o videoclipe representa deslocamento e expectativa."],
+    quiz:[
+      {prompt:"Quem interpreta a gravação?",choices:["Veronica Maggio","S10","Ewa Farna","Doris Dragović"],answer:0,explanation:"A publicação é do Official Artist Channel de Veronica Maggio."},
+      {prompt:"Qual gravadora é creditada na descrição do videoclipe?",choices:["Universal Music AB","Sony Music Denmark","Polydor Croatia","Warner Music Finland"],answer:0,explanation:"A descrição oficial informa os direitos de Universal Music AB."},
+      {prompt:"Qual estratégia de escuta é apropriada para B1?",choices:["Identificar palavras-chave e inferir o contexto sem exigir compreensão de cada palavra","Traduzir e publicar a letra inteira","Ignorar o áudio e avaliar apenas a capa","Presumir que toda expressão tem tradução literal"],answer:0,explanation:"A compreensão global e o uso de pistas contextuais são estratégias úteis nesse nível."}
+    ]
+  },
+  ,{
+    id:'song-cs-zkraceno-v-prekladu',videoId:'6zW46gDKUPI',language:'cs',level:'B1',title:'Zkraceno v překladu',artist:'Ewa Farna',topic:'Mídia digital, pressa e cultura pop tcheca',
+    objective:'Compreender uma crítica bem-humorada ao consumo acelerado de manchetes, hashtags e clickbait no cotidiano.',
+    lyricsUrl:'https://www.youtube.com/watch?v=6zW46gDKUPI',sourceUrl:'https://www.youtube.com/watch?v=6zW46gDKUPI',
+    prompts:["Explique em tcheco, com suas palavras, como a pressa pode afetar a compreensão de notícias.","Identifique elementos visuais que reforçam o tom leve e irônico do videoclipe."],
+    quiz:[
+      {prompt:"Qual artista apresenta o videoclipe oficial?",choices:["Ewa Farna","S10","Veronica Maggio","Baby Lasagna"],answer:0,explanation:"O canal oficial de Ewa Farna publicou o videoclipe."},
+      {prompt:"Qual fenômeno contemporâneo é abordado pela canção?",choices:["Consumo apressado de manchetes, hashtags e clickbait","A navegação marítima medieval","A agricultura industrial do século XIX","A exploração espacial"],answer:0,explanation:"A artista descreve a influência de manchetes e clickbait e a falta de tempo para aprofundar assuntos."},
+      {prompt:"Qual abordagem linguística ajuda a estudar a gravação?",choices:["Observar o registro coloquial e discutir o tema sem transcrever a letra","Copiar a letra integral para o catálogo","Substituir o áudio por uma tradução automática completa","Memorizar apenas os créditos técnicos"],answer:0,explanation:"A proposta é trabalhar compreensão e interpretação com produção própria do estudante."}
+    ]
+  }
 ]);
 export function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
