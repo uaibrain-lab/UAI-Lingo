@@ -11,7 +11,7 @@ assert.ok(curatedSongs.some(s=>s.language==='pt'&&s.videoId==='oGolZH2789s'));
 assert.ok(curatedSongs.some(s=>s.language==='fi'&&s.videoId==='tYIO3Z2Dyhs'));
 assert.ok(curatedSongs.some(s=>s.language==='da'&&s.videoId==='i1n80Y0dOI8'));
 assert.ok(curatedSongs.some(s=>s.language==='da'&&s.videoId==='HfmWPfqyYyY'));
-assert.ok(curatedSongs.some(s=>s.language==='hr'&&s.videoId==='kmg8EAD-Kjw'));
+assert.ok(curatedSongs.some(s=>s.language==='hr'&&s.videoId==='mnYjIKOJPD4'));
 assert.ok(curatedSongs.some(s=>s.language==='sv'&&s.videoId==='VjZwz3yxS9I'));
 assert.ok(curatedSongs.some(s=>s.language==='cs'&&s.videoId==='6zW46gDKUPI'));
 assert.ok(curatedSongs.some(s=>s.language==='pl'&&s.videoId==='X2XWBcd5jn0'));
