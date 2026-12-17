@@ -4,7 +4,7 @@
 // Todos os links do YouTube são carregados no player oficial sob demanda.
 export const curatedSongs = Object.freeze([
   {
-    id:'song-a1-world', videoId:'CaCSuzR4DwM',level:'A1', title:'What a Wonderful World',artist:'Louis Armstrong',topic:'Natureza e sentimentos',
+    id:'song-a1-world',language:'en', videoId:'CaCSuzR4DwM',level:'A1', title:'What a Wonderful World',artist:'Louis Armstrong',topic:'Natureza e sentimentos',
     objective:'Identificar descrições concretas da natureza e o sentimento predominante na canção.',
     lyricsUrl:'https://www.youtube.com/watch?v=CaCSuzR4DwM',sourceUrl:'https://www.youtube.com/watch?v=CaCSuzR4DwM',
     prompts:['Descreva em inglês duas coisas bonitas ao seu redor.','O sentimento da música é positivo, negativo ou ambíguo? Justifique.'],
@@ -15,7 +15,7 @@ export const curatedSongs = Object.freeze([
     ]
   },
   {
-    id:'song-a2-sun',videoId:'GKdl-GCsNJ0',level:'A2',title:'Here Comes the Sun',artist:'The Beatles',topic:'Estações e esperança',
+    id:'song-a2-sun',language:'en',videoId:'GKdl-GCsNJ0',level:'A2',title:'Here Comes the Sun',artist:'The Beatles',topic:'Estações e esperança',
     objective:'Reconhecer mudança de estação e a metáfora de recuperação após um período difícil.',
     lyricsUrl:'https://www.thebeatles.com/here-comes-sun',sourceUrl:'https://www.thebeatles.com/here-comes-sun',
     prompts:['Descreva a mudança do clima usando duas frases no presente.','Por que a chegada do sol pode representar uma mudança emocional?'],
@@ -26,7 +26,7 @@ export const curatedSongs = Object.freeze([
     ]
   },
   {
-    id:'song-b1-lean',videoId:'QRwzFzSryG0',level:'B1',title:'Lean on Me',artist:'Bill Withers',topic:'Amizade e solidariedade',
+    id:'song-b1-lean',language:'en',videoId:'QRwzFzSryG0',level:'B1',title:'Lean on Me',artist:'Bill Withers',topic:'Amizade e solidariedade',
     objective:'Compreender o convite ao apoio mútuo e inferir o sentido figurado do título.',
     lyricsUrl:'https://www.youtube.com/watch?v=QRwzFzSryG0',sourceUrl:'https://nmaahc.si.edu/about/news/statement-passing-soul-legend-and-songwriter-bill-withers',
     prompts:['Conte uma situação em que você ajudou ou recebeu ajuda.','Explique a diferença entre apoio emocional e uma solução prática.'],
@@ -37,7 +37,7 @@ export const curatedSongs = Object.freeze([
     ]
   },
   {
-    id:'song-b2-imagine',videoId:'iqLvgC11-Ls',level:'B2',title:'Imagine',artist:'John Lennon',topic:'Utopia e convivência',
+    id:'song-b2-imagine',language:'en',videoId:'iqLvgC11-Ls',level:'B2',title:'Imagine',artist:'John Lennon',topic:'Utopia e convivência',
     objective:'Analisar propostas hipotéticas, imagens de coletividade e o propósito persuasivo do texto.',
     lyricsUrl:'https://www.johnlennon.com/news/imagine-all-the-people-living-life-in-peace/',sourceUrl:'https://www.johnlennon.com/news/imagine-all-the-people-living-life-in-peace/',
     prompts:['Escreva um parágrafo em inglês sobre a diferença entre um ideal e uma política concreta.','Identifique uma hipótese que o compositor pede que o ouvinte considere.'],
@@ -48,7 +48,7 @@ export const curatedSongs = Object.freeze([
     ]
   },
   {
-    id:'song-c1-fair',videoId:'-Jj4s9I-53g',level:'C1',title:'Scarborough Fair/Canticle',artist:'Simon & Garfunkel',topic:'Intertextualidade e protesto',
+    id:'song-c1-fair',language:'en',videoId:'-Jj4s9I-53g',level:'C1',title:'Scarborough Fair/Canticle',artist:'Simon & Garfunkel',topic:'Intertextualidade e protesto',
     objective:'Interpretar a justaposição de uma balada tradicional e imagens de conflito armado.',
     lyricsUrl:'https://simonandgarfunkel.com/track/scarborough-fair-canticle/',sourceUrl:'https://simonandgarfunkel.com/music/parsley-sage-rosemary-and-thyme/',
     prompts:['Explique como duas vozes ou narrativas podem modificar a interpretação de uma canção.','Compare imagens de amor distante e de guerra em um texto curto.'],
@@ -59,7 +59,7 @@ export const curatedSongs = Object.freeze([
     ]
   },
   {
-    id:'song-c2-silence',videoId:'4fWyzwo1xg0',level:'C2',title:'The Sound of Silence',artist:'Simon & Garfunkel',topic:'Metáfora e crítica social',
+    id:'song-c2-silence',language:'en',videoId:'4fWyzwo1xg0',level:'C2',title:'The Sound of Silence',artist:'Simon & Garfunkel',topic:'Metáfora e crítica social',
     objective:'Analisar paradoxos, imagens urbanas e crítica à comunicação superficial.',
     lyricsUrl:'https://simonandgarfunkel.com/track/the-sound-of-silence-9/',sourceUrl:'https://simonandgarfunkel.com/track/the-sound-of-silence-9/',
     prompts:['Defenda duas interpretações possíveis para a palavra silence nesse contexto.','Escreva uma análise curta sobre como comunicação não é sinônimo de compreensão.'],
@@ -71,7 +71,7 @@ export const curatedSongs = Object.freeze([
   }
 ,
   {
-    id:'song-es-despacito',videoId:'kJQP7kiw5Fk',language:'es',level:'A2',title:'Despacito',artist:'Luis Fonsi ft. Daddy Yankee',topic:'Música pop latina e colaboração',
+    id:'song-es-despacito',language:'en',videoId:'kJQP7kiw5Fk',language:'es',level:'A2',title:'Despacito',artist:'Luis Fonsi ft. Daddy Yankee',topic:'Música pop latina e colaboração',
     objective:'Reconhecer a articulação de dois artistas porto-riquenhos em um videoclipe oficial e observar ritmo, repetição e registro coloquial sem depender de uma transcrição.',
     lyricsUrl:'https://www.youtube.com/watch?v=kJQP7kiw5Fk',sourceUrl:'https://www.youtube.com/watch?v=kJQP7kiw5Fk',
     prompts:['Identifique os dois intérpretes e descreva a colaboração em espanhol.','Anote palavras que você reconhece sem copiar a letra.'],
@@ -82,7 +82,7 @@ export const curatedSongs = Object.freeze([
     ]
   },
   {
-    id:'song-ja-lemon',videoId:'SX_ViT4Ra7k',language:'ja',level:'B1',title:'Lemon',artist:'Kenshi Yonezu',topic:'J-pop e trilha audiovisual',
+    id:'song-ja-lemon',language:'en',videoId:'SX_ViT4Ra7k',language:'ja',level:'B1',title:'Lemon',artist:'Kenshi Yonezu',topic:'J-pop e trilha audiovisual',
     objective:'Explorar uma gravação oficial de J-pop, observar a relação entre música e drama televisivo e praticar escuta seletiva em japonês.',
     lyricsUrl:'https://www.youtube.com/watch?v=SX_ViT4Ra7k',sourceUrl:'https://www.youtube.com/watch?v=SX_ViT4Ra7k',
     prompts:['Registre três palavras ou expressões japonesas que conseguir reconhecer.','Descreva em japonês a atmosfera transmitida pelo arranjo, sem transcrever a letra.'],
@@ -93,7 +93,7 @@ export const curatedSongs = Object.freeze([
     ]
   },
   {
-    id:'song-ro-dragostea',videoId:'jRx5PrAlUdY',language:'ro',level:'A2',title:'Dragostea Din Tei',artist:'O-Zone',topic:'Pop moldavo e romeno',
+    id:'song-ro-dragostea',language:'en',videoId:'jRx5PrAlUdY',language:'ro',level:'A2',title:'Dragostea Din Tei',artist:'O-Zone',topic:'Pop moldavo e romeno',
     objective:'Ouvir uma gravação pop de grande circulação associada ao repertório romeno e observar a presença de artistas moldavos na música em língua romena.',
     lyricsUrl:'https://www.youtube.com/watch?v=jRx5PrAlUdY',sourceUrl:'https://www.youtube.com/watch?v=jRx5PrAlUdY',
     prompts:['Identifique o nome do grupo e a língua predominante da gravação.','Descreva em romeno a energia e o ritmo percebidos, sem copiar a letra.'],
