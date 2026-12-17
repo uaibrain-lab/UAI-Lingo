@@ -269,8 +269,7 @@ export const curatedSongs = Object.freeze([
       {prompt:"Qual fenômeno contemporâneo é abordado pela canção?",choices:["Consumo apressado de manchetes, hashtags e clickbait","A navegação marítima medieval","A agricultura industrial do século XIX","A exploração espacial"],answer:0,explanation:"A artista descreve a influência de manchetes e clickbait e a falta de tempo para aprofundar assuntos."},
       {prompt:"Qual abordagem linguística ajuda a estudar a gravação?",choices:["Observar o registro coloquial e discutir o tema sem transcrever a letra","Copiar a letra integral para o catálogo","Substituir o áudio por uma tradução automática completa","Memorizar apenas os créditos técnicos"],answer:0,explanation:"A proposta é trabalhar compreensão e interpretação com produção própria do estudante."}
     ]
-  }
-
+  },
   {
     id:'song-b1-dalmaciju-srce-ljubi',language:'hr',videoId:'xJoeGJc75e4',level:'B1',title:'Dalmaciju srce ljubi',artist:'Duško Lokin i Grupa La Vita',topic:'Dalmatia e identidade regional',
     objective:'Reconhecer referências regionais e discutir como música popular expressa pertencimento cultural.',
@@ -293,6 +292,17 @@ export const curatedSongs = Object.freeze([
       {prompt:'Quem publicou o videoclipe identificado nesta entrada?',choices:['Croatia Records','UAI-Lingo','Uma biblioteca de domínio público','Um canal de notícias estrangeiro'],answer:0,explanation:'A descrição da publicação identifica Croatia Records como canal responsável.'}
     ]
   },
+  ,{
+    id:'song-da-fugle',language:'da',videoId:'_xAjt64AoD0',level:'B1',title:'Fugle',artist:'Djämes Braun',topic:'Pop dinamarquês, cotidiano e linguagem coloquial',
+    objective:'Praticar escuta seletiva em dinamarquês com um videoclipe oficial e observar vocabulário cotidiano e expressões coloquiais.',
+    lyricsUrl:'https://www.youtube.com/watch?v=_xAjt64AoD0',sourceUrl:'https://www.youtube.com/watch?v=_xAjt64AoD0',
+    prompts:['Anote palavras dinamarquesas que conseguir reconhecer sem transcrever versos.','Descreva, em dinamarquês, uma cena do videoclipe usando frases próprias.'],
+    quiz:[
+      {prompt:'Quem publica o videoclipe oficial de “Fugle”?',choices:['Djämes Braun','Eurovision Song Contest','Croatia Records','Yle'],answer:0,explanation:'A gravação foi publicada no Official Artist Channel de Djämes Braun.'},
+      {prompt:'Qual idioma é indicado pela publicação e pelo contexto da gravação?',choices:['Dinamarquês','Croata','Finlandês','Neerlandês'],answer:0,explanation:'O título, a descrição e a publicação do artista identificam a faixa como parte do repertório dinamarquês.'},
+      {prompt:'Qual estratégia é adequada para uma atividade B1?',choices:['Identificar palavras-chave e inferir o contexto sem exigir compreensão de cada palavra','Copiar a letra integral para o aplicativo','Traduzir automaticamente cada verso e republicá-lo','Avaliar somente a qualidade da imagem'],answer:0,explanation:'A escuta global e a inferência contextual são estratégias apropriadas para este nível.'}
+    ]
+  }
 ]);\nexport function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
  const ids=new Set(),videoIds=new Set(),titles=new Set();for(const song of songs){
