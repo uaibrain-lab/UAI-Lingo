@@ -71,7 +71,7 @@ export const curatedSongs = Object.freeze([
   }
 ,
   {
-    id:'song-es-despacito',language:'en',videoId:'kJQP7kiw5Fk',language:'es',level:'A2',title:'Despacito',artist:'Luis Fonsi ft. Daddy Yankee',topic:'Música pop latina e colaboração',
+    id:'song-es-despacito',videoId:'kJQP7kiw5Fk',language:'es',level:'A2',title:'Despacito',artist:'Luis Fonsi ft. Daddy Yankee',topic:'Música pop latina e colaboração',
     objective:'Reconhecer a articulação de dois artistas porto-riquenhos em um videoclipe oficial e observar ritmo, repetição e registro coloquial sem depender de uma transcrição.',
     lyricsUrl:'https://www.youtube.com/watch?v=kJQP7kiw5Fk',sourceUrl:'https://www.youtube.com/watch?v=kJQP7kiw5Fk',
     prompts:['Identifique os dois intérpretes e descreva a colaboração em espanhol.','Anote palavras que você reconhece sem copiar a letra.'],
@@ -82,7 +82,7 @@ export const curatedSongs = Object.freeze([
     ]
   },
   {
-    id:'song-ja-lemon',language:'en',videoId:'SX_ViT4Ra7k',language:'ja',level:'B1',title:'Lemon',artist:'Kenshi Yonezu',topic:'J-pop e trilha audiovisual',
+    id:'song-ja-lemon',videoId:'SX_ViT4Ra7k',language:'ja',level:'B1',title:'Lemon',artist:'Kenshi Yonezu',topic:'J-pop e trilha audiovisual',
     objective:'Explorar uma gravação oficial de J-pop, observar a relação entre música e drama televisivo e praticar escuta seletiva em japonês.',
     lyricsUrl:'https://www.youtube.com/watch?v=SX_ViT4Ra7k',sourceUrl:'https://www.youtube.com/watch?v=SX_ViT4Ra7k',
     prompts:['Registre três palavras ou expressões japonesas que conseguir reconhecer.','Descreva em japonês a atmosfera transmitida pelo arranjo, sem transcrever a letra.'],
@@ -93,7 +93,7 @@ export const curatedSongs = Object.freeze([
     ]
   },
   {
-    id:'song-ro-dragostea',language:'en',videoId:'jRx5PrAlUdY',language:'ro',level:'A2',title:'Dragostea Din Tei',artist:'O-Zone',topic:'Pop moldavo e romeno',
+    id:'song-ro-dragostea',videoId:'jRx5PrAlUdY',language:'ro',level:'A2',title:'Dragostea Din Tei',artist:'O-Zone',topic:'Pop moldavo e romeno',
     objective:'Ouvir uma gravação pop de grande circulação associada ao repertório romeno e observar a presença de artistas moldavos na música em língua romena.',
     lyricsUrl:'https://www.youtube.com/watch?v=jRx5PrAlUdY',sourceUrl:'https://www.youtube.com/watch?v=jRx5PrAlUdY',
     prompts:['Identifique o nome do grupo e a língua predominante da gravação.','Descreva em romeno a energia e o ritmo percebidos, sem copiar a letra.'],
