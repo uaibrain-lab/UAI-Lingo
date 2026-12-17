@@ -169,12 +169,40 @@ export const curatedSongs = Object.freeze([
       {prompt:'Qual idioma é usado na gravação apresentada?',choices:['Sueco','Dinamarquês','Norueguês','Islandês'],answer:0,explanation:'A descrição e a gravação identificam o repertório em sueco.'}
     ]
   }
+
+  ,{
+    id:'song-it-danimarca',language:'it',videoId:'KCsQjg7Glbk',level:'A2',title:'Danimarca',artist:'Nayt',topic:'Hip-hop italiano contemporâneo e narrativa urbana',
+    objective:'Praticar escuta seletiva em uma faixa de hip-hop italiano publicada pelo canal oficial do artista; observar como um topônimo funciona como eixo de uma narrativa musical.',
+    lyricsUrl:'https://www.youtube.com/watch?v=KCsQjg7Glbk',sourceUrl:'https://www.youtube.com/watch?v=KCsQjg7Glbk',
+    prompts:['Descriva em italiano a atmosfera da faixa sem transcrever versos.','Identifique o título e explique, com suas palavras, o que um nome de país pode evocar numa narrativa.'],
+    quiz:[
+      {prompt:'Qual artista publicou a faixa identificada no canal oficial?',choices:['Nayt','Marracash','Fabri Fibra','Ghali'],answer:0,explanation:'A página do vídeo identifica Nayt como artista e o canal é o Official Artist Channel do músico.'},
+      {prompt:'Qual é o título da faixa?',choices:['Danimarca','Portogallo','Svezia','Finlandia'],answer:0,explanation:'O título oficial publicado é “Danimarca”.'},
+      {prompt:'Qual prática de escuta é adequada para esta atividade?',choices:['Resumir a impressão e registrar vocabulário próprio','Copiar a letra integral para o aplicativo','Baixar e redistribuir o videoclipe','Publicar uma transcrição completa'],answer:0,explanation:'A atividade usa apenas referência e perguntas autorais, sem reproduzir letra ou gravação.'}
+    ]
+  },
+  {
+    id:'song-pt-portugal-acustico',language:'pt',videoId:'oGolZH2789s',level:'A2',title:'Portugal (Acústico)',artist:'Ananda',topic:'Pop brasileiro acústico e referências geográficas',
+    objective:'Praticar compreensão auditiva em português brasileiro por meio de um videoclipe acústico publicado no canal oficial da artista; distinguir o país citado no título da variedade linguística da gravação.',
+    lyricsUrl:'https://www.youtube.com/watch?v=oGolZH2789s',sourceUrl:'https://www.youtube.com/watch?v=oGolZH2789s',
+    prompts:['Descreva em português brasileiro a instrumentação e a atmosfera da versão acústica.','Explique por que o título menciona Portugal sem presumir que a gravação seja em português europeu.'],
+    quiz:[
+      {prompt:'Quem interpreta a versão acústica publicada no canal oficial?',choices:['Ananda','Marília Mendonça','Ludmilla','IZA'],answer:0,explanation:'A publicação é identificada como “Ananda - Portugal - Acústico” no canal oficial da artista.'},
+      {prompt:'Qual formato é indicado no título oficial do vídeo?',choices:['Acústico','Ao vivo em estádio','Remix eletrônico','Entrevista'],answer:0,explanation:'O título da publicação identifica explicitamente a versão como acústica.'},
+      {prompt:'Qual variedade de português é mais adequada para contextualizar a artista?',choices:['Português brasileiro','Português europeu, apenas por causa do título','Português angolano','Português moçambicano'],answer:0,explanation:'Ananda é uma artista brasileira; “Portugal” é uma referência no título, não evidência de que a gravação seja em português europeu.'}
+    ]
+  }
+
 ]);
 export function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
- const ids=new Set();for(const song of songs){
+ const ids=new Set(),videoIds=new Set(),titles=new Set();for(const song of songs){
   if(ids.has(song.id)||!/^song-[a-z0-9-]{1,65}$/.test(song.id))throw Error('ID duplicado/inválido');ids.add(song.id);
   if(!/^[A-Za-z0-9_-]{11}$/.test(song.videoId))throw Error('ID de vídeo inválido');
+  if(videoIds.has(song.videoId))throw Error('Vídeo duplicado');videoIds.add(song.videoId);
+  if(!/^[a-z]{2,3}$/.test(song.language||''))throw Error('Idioma ausente/inválido');
+  const norm=v=>String(v||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const titleKey=song.language+':'+norm(song.title)+':'+norm(song.artist);if(titles.has(titleKey))throw Error('Título/artista duplicado');titles.add(titleKey);
   if(!['A1','A2','B1','B2','C1','C2'].includes(song.level)||!song.objective||!song.sourceUrl||!Array.isArray(song.quiz)||song.quiz.length<3)throw Error('Canção sem metadados/avaliação');
   for(const q of song.quiz)if(typeof q.prompt!=='string'||q.choices.length!==4||q.answer<0||q.answer>3||!q.explanation)throw Error('Pergunta de música incompleta');
  }return true;
