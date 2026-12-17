@@ -191,8 +191,7 @@ export const curatedSongs = Object.freeze([
       {prompt:'Qual formato é indicado no título oficial do vídeo?',choices:['Acústico','Ao vivo em estádio','Remix eletrônico','Entrevista'],answer:0,explanation:'O título da publicação identifica explicitamente a versão como acústica.'},
       {prompt:'Qual variedade de português é mais adequada para contextualizar a artista?',choices:['Português brasileiro','Português europeu, apenas por causa do título','Português angolano','Português moçambicano'],answer:0,explanation:'Ananda é uma artista brasileira; “Portugal” é uma referência no título, não evidência de que a gravação seja em português europeu.'}
     ]
-  }
-
+  },
   {
     id:'song-a2-ruoska',language:'fi',videoId:'tYIO3Z2Dyhs',level:'B1',title:'Ruoska',artist:'Käärijä x Erika Vikman',topic:'Expressão figurada e cultura pop finlandesa',
     objective:'Identificar o tom performático de um dueto pop finlandês e discutir como imagens figuradas constroem o tema da música.',
@@ -204,6 +203,18 @@ export const curatedSongs = Object.freeze([
       {prompt:'Qual atividade de escuta respeita os direitos autorais?',choices:['Anotar vocabulário com palavras próprias sem copiar a letra','Reproduzir a letra integral no material do curso','Baixar e redistribuir a gravação','Substituir o link oficial por uma cópia local'],answer:0,explanation:'O estudante pode registrar observações e vocabulário original sem redistribuir a letra ou a gravação.'}
     ]
   },
+  ,{
+    id:'song-da-den-danske-sang',language:'da',videoId:'i1n80Y0dOI8',level:'A2',title:'Den Danske Sang',artist:'Anne Dorte Michelsen',topic:'Identidade cultural e canção dinamarquesa',
+    objective:'Praticar compreensão auditiva em dinamarquês com um videoclipe oficial lançado pela Warner Music Denmark; identificar referências culturais sem transcrever a letra.',
+    lyricsUrl:'https://www.youtube.com/watch?v=i1n80Y0dOI8',sourceUrl:'https://www.youtube.com/watch?v=i1n80Y0dOI8',
+    prompts:['Descreva em dinamarquês, com palavras próprias, a atmosfera da gravação.','Que elementos de identidade cultural podem ser discutidos a partir do título?'],
+    quiz:[
+      {prompt:'Qual gravadora publicou o videoclipe oficial?',choices:['Warner Music Denmark','Tonika Records','Magic Records','Yle'],answer:0,explanation:'A publicação oficial identifica Warner Music Denmark como canal publicador.'},
+      {prompt:'Qual é o título da gravação?',choices:['Den Danske Sang','De Diepte','Ruoska','Danimarca'],answer:0,explanation:'O título apresentado pela publicação oficial é “Den Danske Sang”.'},
+      {prompt:'Qual estratégia respeita os direitos autorais durante a atividade?',choices:['Registrar impressões e vocabulário próprio sem copiar a letra','Copiar a letra integral para o curso','Baixar e redistribuir o videoclipe','Substituir a fonte oficial por uma cópia reupada'],answer:0,explanation:'A atividade utiliza o link oficial e perguntas autorais, sem reproduzir a letra nem a gravação.'}
+    ]
+  }
+
 ]);
 export function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
