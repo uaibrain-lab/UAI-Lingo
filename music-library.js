@@ -303,7 +303,8 @@ export const curatedSongs = Object.freeze([
       {prompt:'Qual estratégia é adequada para uma atividade B1?',choices:['Identificar palavras-chave e inferir o contexto sem exigir compreensão de cada palavra','Copiar a letra integral para o aplicativo','Traduzir automaticamente cada verso e republicá-lo','Avaliar somente a qualidade da imagem'],answer:0,explanation:'A escuta global e a inferência contextual são estratégias apropriadas para este nível.'}
     ]
   }
-]);\nexport function validateSongs(songs){
+]);
+export function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
  const ids=new Set(),videoIds=new Set(),titles=new Set();for(const song of songs){
   if(ids.has(song.id)||!/^song-[a-z0-9-]{1,65}$/.test(song.id))throw Error('ID duplicado/inválido');ids.add(song.id);
