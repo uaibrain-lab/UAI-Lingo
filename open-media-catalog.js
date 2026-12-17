@@ -5089,6 +5089,1494 @@ const newMedia20261216Round5=[
   }
 ];
 
+// Rodada 6: metadados conferidos no oEmbed ou na página pública; sem cópias de mídia.
+const newMedia20261216Round6=[
+  {
+    "id": "ro-carlas-dreams-sub-pielea",
+    "lang": "ro",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Carla's Dreams - Sub Pielea Mea (#eroina) | Official Video",
+    "source": "Carla's Dreams",
+    "url": "https://www.youtube.com/watch?v=1VYJ3UQCmtM",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "1VYJ3UQCmtM"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop da Moldávia em romeno; linguagem metafórica.",
+    "prompts": [
+      "Identifique expressões de proximidade e intensidade sem copiar a letra.",
+      "Explique em romeno como uma imagem figurada pode comunicar um sentimento."
+    ]
+  },
+  {
+    "id": "ro-delia-aripi",
+    "lang": "ro",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Delia feat. Kaira - Pe Aripi de Vant | Official Video",
+    "source": "Delia",
+    "url": "https://www.youtube.com/watch?v=b9ZEvK12Tww",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "b9ZEvK12Tww"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop romeno de Delia e Kaira; imagens de movimento e vento.",
+    "prompts": [
+      "Observe imagens de voo ou movimento na música e no clipe.",
+      "Formule uma interpretação própria da relação entre movimento e sentimento."
+    ]
+  },
+  {
+    "id": "ro-irina-rimes-visele",
+    "lang": "ro",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Irina Rimes - Visele (Videoclip Oficial)",
+    "source": "Quantum Music",
+    "url": "https://www.youtube.com/watch?v=UJ5b99IqF-E",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "UJ5b99IqF-E"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop moldavo; vocabulário de sonhos e sentimentos.",
+    "prompts": [
+      "Liste palavras ou sons que associou a sonhos e emoções.",
+      "Descreva um sonho ou desejo seu em duas frases simples."
+    ]
+  },
+  {
+    "id": "ro-acum-andrea",
+    "lang": "ro",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "40 - Camelia & Andrea (de ce limba română e favorita lui Andrea și câte limbi vorbește el în total)",
+    "source": "Acum înțeleg! (fostul \"Learn Romanian Podcast\")",
+    "url": "https://www.youtube.com/watch?v=szv-nfUvKfs",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "szv-nfUvKfs"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa longa em romeno sobre motivação para aprender idiomas.",
+    "prompts": [
+      "Anote as razões que o convidado apresenta para aprender romeno.",
+      "Compare a motivação dele com a sua, sem repetir suas palavras."
+    ]
+  },
+  {
+    "id": "ro-acum-expressions",
+    "lang": "ro",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "5 - 10 Expresii din limba română colocvială",
+    "source": "Acum înțeleg! (fostul \"Learn Romanian Podcast\")",
+    "url": "https://www.youtube.com/watch?v=sYApLH_CzfE",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "sYApLH_CzfE"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Expressões do romeno coloquial, com contexto de uso.",
+    "prompts": [
+      "Escolha duas expressões e identifique seus contextos de uso.",
+      "Crie um diálogo novo usando as expressões adequadamente, sem reproduzir os exemplos."
+    ]
+  },
+  {
+    "id": "ro-acum-values",
+    "lang": "ro",
+    "kind": "podcast",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "title": "42 - Cum sunt românii și valori românești",
+    "source": "Acum înțeleg! (fostul \"Learn Romanian Podcast\")",
+    "url": "https://www.youtube.com/watch?v=fZ8rGT_j_rg",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "fZ8rGT_j_rg"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio sobre valores e percepções da sociedade romena.",
+    "prompts": [
+      "Identifique uma opinião e um exemplo sobre valores sociais.",
+      "Formule uma ressalva para evitar transformar uma opinião individual em estereótipo."
+    ]
+  },
+  {
+    "id": "ro-easy-abroad",
+    "lang": "ro",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "What is it like to live abroad? | Easy Romanian 3",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=docG4XRsQ-w",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "docG4XRsQ-w"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre experiências de morar fora do país.",
+    "prompts": [
+      "Anote uma dificuldade e uma vantagem apresentadas pelas pessoas entrevistadas.",
+      "Explique onde gostaria de morar e por quê."
+    ]
+  },
+  {
+    "id": "ro-easy-cartoons",
+    "lang": "ro",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Which cartoons did you watch as a child? | Easy Romanian 5",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=k8dA2RmQ3hY",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "k8dA2RmQ3hY"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistados recordam os desenhos animados da infância.",
+    "prompts": [
+      "Identifique um desenho animado lembrado e a época em que era assistido.",
+      "Conte em três frases o que você via na infância usando o passado."
+    ]
+  },
+  {
+    "id": "ro-easy-holiday",
+    "lang": "ro",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "What is your favourite holiday? | Easy Romanian 2",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=iBy9mWJIl88",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "iBy9mWJIl88"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas de rua sobre datas festivas favoritas na Romênia.",
+    "prompts": [
+      "Anote duas festas mencionadas e uma razão apontada por um entrevistado.",
+      "Conte qual celebração você prefere usando uma frase de comparação."
+    ]
+  },
+  {
+    "id": "zh-jay-blue-porcelain",
+    "lang": "zh",
+    "kind": "music",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "title": "周杰倫 Jay Chou【青花瓷 Blue and White Porcelain】-Official Music Video",
+    "source": "周杰倫 Jay Chou",
+    "url": "https://www.youtube.com/watch?v=Z8Mqw0b9ADs",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Z8Mqw0b9ADs"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção mandarim de Taiwan; imagens poéticas da cerâmica.",
+    "prompts": [
+      "Identifique uma imagem de objeto, cor ou paisagem que conseguiu reconhecer.",
+      "Explique a impressão que a imagem poética causou em você."
+    ]
+  },
+  {
+    "id": "zh-jj-jiangnan",
+    "lang": "zh",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "林俊傑 JJ Lin — 江南",
+    "source": "JJ Lin - Topic",
+    "url": "https://www.youtube.com/watch?v=QUNcX9Z3Mqo",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "QUNcX9Z3Mqo"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada do cantor singapurense em mandarim.",
+    "prompts": [
+      "Identifique uma referência a lugar ou paisagem que conseguiu entender.",
+      "Escreva duas frases sobre a atmosfera sugerida pela música."
+    ]
+  },
+  {
+    "id": "zh-stefanie-encounter",
+    "lang": "zh",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "孫燕姿 Sun Yan-Zi - 遇見 Encounter (official 官方完整版MV)",
+    "source": "Timeless Music",
+    "url": "https://www.youtube.com/watch?v=m4nu_F_9dWU",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "m4nu_F_9dWU"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop em mandarim de cantora de Singapura; sentimentos e encontros.",
+    "prompts": [
+      "Observe as palavras ligadas a encontros e emoções.",
+      "Descreva um encontro importante em mandarim com vocabulário próprio."
+    ]
+  },
+  {
+    "id": "zh-abby-indie",
+    "lang": "zh",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Taiwan’s Indie Music Scene - Intermediate Chinese Podcast with Transcript: Taipei Gig Guide",
+    "source": "Talk Taiwanese Mandarin With Abby",
+    "url": "https://www.youtube.com/watch?v=NF5l12dOBec",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "NF5l12dOBec"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa sobre música independente e apresentações em Taipei.",
+    "prompts": [
+      "Identifique um termo ligado a música e outro ligado à vida cultural local.",
+      "Escreva uma breve recomendação de evento musical na sua cidade."
+    ]
+  },
+  {
+    "id": "zh-mcpodcast-new-year",
+    "lang": "zh",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Is Jan 1st a Big Deal in China? 🧧 New Year Traditions in Asia & The West | Multi-Subs",
+    "source": "Mandarin Chinese Podcast",
+    "url": "https://www.youtube.com/watch?v=MwoNVMFv0Vg",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "MwoNVMFv0Vg"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa em mandarim sobre tradições de Ano Novo em diferentes culturas.",
+    "prompts": [
+      "Anote duas diferenças de celebração mencionadas na conversa.",
+      "Compare as tradições com uma celebração do seu país."
+    ]
+  },
+  {
+    "id": "zh-mc-annoying",
+    "lang": "zh",
+    "kind": "video",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "title": "What Behaviors Do Chinese Find Really Annoying ? - Advanced Chinese - Chinese Street Interview",
+    "source": "Mandarin Corner",
+    "url": "https://www.youtube.com/watch?v=lhYViU0hG_U",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "lhYViU0hG_U"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Opiniões espontâneas sobre comportamentos e convivência.",
+    "prompts": [
+      "Anote dois exemplos de comportamento mencionados pelos entrevistados.",
+      "Explique suas preferências de convivência sem generalizar a sociedade chinesa."
+    ]
+  },
+  {
+    "id": "zh-mc-world",
+    "lang": "zh",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "How Much Do Chinese Know About the World? - Chinese Street Interview - Intermediate Chinese",
+    "source": "Mandarin Corner",
+    "url": "https://www.youtube.com/watch?v=Ao4DU5yfCco",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Ao4DU5yfCco"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas de rua em Guilin com perguntas sobre geografia e conhecimentos gerais.",
+    "prompts": [
+      "Responda a duas perguntas antes de ouvir os entrevistados.",
+      "Compare sua resposta com as opiniões ou respostas ouvidas, distinguindo o que é verificável."
+    ]
+  },
+  {
+    "id": "ja-higedan-pretender",
+    "lang": "ja",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Official髭男dism - Pretender [Official Live Video]",
+    "source": "Official髭男dism",
+    "url": "https://www.youtube.com/watch?v=h8rZAMiRTTo",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "h8rZAMiRTTo"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Apresentação oficial ao vivo de pop-rock japonês.",
+    "prompts": [
+      "Observe como a interpretação muda entre trechos mais calmos e intensos.",
+      "Escreva uma frase sobre as emoções que a apresentação transmite."
+    ]
+  },
+  {
+    "id": "ja-radwimps-zenzen",
+    "lang": "ja",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "RADWIMPS - 前前前世 (movie ver.) [Official Music Video]",
+    "source": "RADWIMPS",
+    "url": "https://www.youtube.com/watch?v=PDSkFeMVNFs",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "PDSkFeMVNFs"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Rock japonês; escuta de ritmo rápido e dicção.",
+    "prompts": [
+      "Escolha um pequeno trecho rápido e tente reconhecer as mudanças de ritmo.",
+      "Descreva em japonês o efeito da velocidade da interpretação."
+    ]
+  },
+  {
+    "id": "ja-yoasobi-halzion",
+    "lang": "ja",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "YOASOBI「ハルジオン」Official Music Video",
+    "source": "YOASOBI",
+    "url": "https://www.youtube.com/watch?v=kzdJkT4kp-A",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "kzdJkT4kp-A"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop japonês, linguagem figurada e memórias.",
+    "prompts": [
+      "Identifique palavras que associou a lembranças e emoções.",
+      "Descreva em japonês uma imagem sugerida pelo videoclipe."
+    ]
+  },
+  {
+    "id": "ja-shun-homesick",
+    "lang": "ja",
+    "kind": "podcast",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Japanese Podcast for beginners / Ep4 Homesick (Genki 1 level)",
+    "source": "Japanese with Shun",
+    "url": "https://www.youtube.com/watch?v=42wHSU74fq0",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "42wHSU74fq0"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio sobre saudade de casa e vida fora.",
+    "prompts": [
+      "Anote uma situação que você relaciona à saudade de casa.",
+      "Descreva o que sentiria falta se morasse longe."
+    ]
+  },
+  {
+    "id": "ja-shun-weather",
+    "lang": "ja",
+    "kind": "podcast",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Japanese Podcast for beginners / Ep2 When it's hot and when it's cold (Genki 1 level)",
+    "source": "Japanese with Shun",
+    "url": "https://www.youtube.com/watch?v=1VVZFkqYwAE",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "1VVZFkqYwAE"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio sobre calor e frio dirigido a iniciantes.",
+    "prompts": [
+      "Identifique vocabulário de temperatura e clima.",
+      "Descreva o clima da sua cidade com duas frases em japonês."
+    ]
+  },
+  {
+    "id": "ja-easy-today",
+    "lang": "ja",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "What Did Japanese People Do Today? | Easy Japanese Street Interviews (N5–N4)",
+    "source": "Japanese with Shun",
+    "url": "https://www.youtube.com/watch?v=wA6VBD5XEg8",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "wA6VBD5XEg8"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas no Japão sobre atividades do dia.",
+    "prompts": [
+      "Identifique duas atividades feitas no dia pelas pessoas entrevistadas.",
+      "Diga o que você fez hoje usando o passado em japonês."
+    ]
+  },
+  {
+    "id": "ja-shun-conversation",
+    "lang": "ja",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "【N4-N3】Easy Japanese Conversation with @JapanesewithShun",
+    "source": "Ayano's Japanese Learning Hub",
+    "url": "https://www.youtube.com/watch?v=QUC3WsA1WOU",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "QUC3WsA1WOU"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa espontânea em japonês adaptada a N4–N3.",
+    "prompts": [
+      "Observe como os interlocutores pedem detalhes ou confirmam entendimento.",
+      "Crie duas perguntas novas para continuar a conversa."
+    ]
+  },
+  {
+    "id": "ja-teppei-conversation",
+    "lang": "ja",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "50 Minutes of Natural Japanese Conversation with @nihongoconteppei | Intermediate Practice w/subs",
+    "source": "Sayuri Saying",
+    "url": "https://www.youtube.com/watch?v=ybYV7cGkmgU",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "ybYV7cGkmgU"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa natural com Nihongo con Teppei para intermediários.",
+    "prompts": [
+      "Escolha três minutos e identifique como um interlocutor retoma a fala do outro.",
+      "Resuma esse segmento em japonês e escreva uma pergunta de seguimento."
+    ]
+  },
+  {
+    "id": "it-ferro-sere-nere",
+    "lang": "it",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Tiziano Ferro - Sere Nere",
+    "source": "TizianoFerroVEVO",
+    "url": "https://www.youtube.com/watch?v=Ga9sIlmVh50",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Ga9sIlmVh50"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop italiano sobre sentimentos e memória.",
+    "prompts": [
+      "Observe palavras ou expressões que ajudam a transmitir saudade e memória.",
+      "Descreva uma lembrança usando duas frases próprias em italiano."
+    ]
+  },
+  {
+    "id": "it-maneskin-torna-casa",
+    "lang": "it",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Måneskin - Torna a casa",
+    "source": "ManeskinVEVO",
+    "url": "https://www.youtube.com/watch?v=ZZjnfWx0cvw",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "ZZjnfWx0cvw"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada de rock italiano; imagens e intensidade da interpretação.",
+    "prompts": [
+      "Observe os contrastes entre os momentos de intensidade e os mais suaves.",
+      "Descreva o significado que a ideia de voltar para casa tem para você."
+    ]
+  },
+  {
+    "id": "it-mengoni-essenziale",
+    "lang": "it",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Marco Mengoni - L'essenziale (Videoclip)",
+    "source": "MarcoMengoniVEVO",
+    "url": "https://www.youtube.com/watch?v=unRjK82bDLw",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "unRjK82bDLw"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop italiano com vocabulário abstrato relacionado a prioridades.",
+    "prompts": [
+      "Identifique palavras que soam relacionadas a escolhas e prioridades.",
+      "Explique em italiano o que considera essencial na sua rotina."
+    ]
+  },
+  {
+    "id": "it-easy-247",
+    "lang": "it",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Easy Italian #247 — L’ananas della discordia",
+    "source": "Easy Italian",
+    "url": "https://www.easyitalian.fm/247",
+    "playback": {
+      "provider": "fireside",
+      "episodeId": "FoIUaoqX"
+    },
+    "license": "Episódio público e player oficial Fireside fornecido pelo produtor; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa sobre preferências alimentares e divergências de opinião.",
+    "prompts": [
+      "Anote os argumentos ou opiniões sobre o abacaxi mencionados na conversa.",
+      "Apresente sua opinião sobre um ingrediente controverso em italiano."
+    ]
+  },
+  {
+    "id": "it-easy-248",
+    "lang": "it",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Easy Italian #248 — Se passate per Arezzo, fermatevi qui",
+    "source": "Easy Italian",
+    "url": "https://www.easyitalian.fm/248",
+    "playback": {
+      "provider": "fireside",
+      "episodeId": "laeuFqMW"
+    },
+    "license": "Episódio público e player oficial Fireside fornecido pelo produtor; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa sobre Arezzo, na Toscana, com recomendações culturais.",
+    "prompts": [
+      "Identifique um detalhe sobre Arezzo e uma recomendação do episódio.",
+      "Imagine que vai visitar a cidade: formule duas perguntas ao anfitrião."
+    ]
+  },
+  {
+    "id": "it-easy-daily",
+    "lang": "it",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "How to Talk About Daily Routine in Italian | Super Easy Italian 57",
+    "source": "Easy Italian",
+    "url": "https://www.youtube.com/watch?v=F4XWtchHCx8",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "F4XWtchHCx8"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Rotina diária em italiano falado devagar.",
+    "prompts": [
+      "Identifique horários ou ações da rotina mencionados.",
+      "Conte sua própria rotina com três verbos no presente."
+    ]
+  },
+  {
+    "id": "it-easy-jobs",
+    "lang": "it",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "How Italians Ask What You Do | Easy Italian 272",
+    "source": "Easy Italian",
+    "url": "https://www.youtube.com/watch?v=PwhwnFNGTDg",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "PwhwnFNGTDg"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre maneiras de perguntar e falar da profissão.",
+    "prompts": [
+      "Observe duas maneiras de perguntar sobre ocupação.",
+      "Crie um diálogo em que duas pessoas falam de trabalho ou estudos."
+    ]
+  },
+  {
+    "id": "ko-day6-beautiful",
+    "lang": "ko",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "DAY6 \"You Were Beautiful(예뻤어)\" M/V",
+    "source": "JYP Entertainment",
+    "url": "https://www.youtube.com/watch?v=BS7tz2rAOSA",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "BS7tz2rAOSA"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop-rock coreano sobre lembranças e relações.",
+    "prompts": [
+      "Identifique expressões associadas à recordação e ao sentimento.",
+      "Faça uma descrição breve de uma lembrança positiva usando uma frase própria."
+    ]
+  },
+  {
+    "id": "ko-lee-hi-breathe",
+    "lang": "ko",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "LEE HI - '한숨 (BREATHE)' M/V",
+    "source": "OfficialLEEHI",
+    "url": "https://www.youtube.com/watch?v=5iSlfF8TQ9k",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "5iSlfF8TQ9k"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada coreana com tema emocional e acolhimento.",
+    "prompts": [
+      "Observe expressões que associou a conforto e esforço.",
+      "Escreva uma frase de incentivo em coreano para uma situação comum."
+    ]
+  },
+  {
+    "id": "ko-taeyeon-i",
+    "lang": "ko",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "TAEYEON 태연 'I (feat. Verbal Jint)' MV",
+    "source": "SMTOWN",
+    "url": "https://www.youtube.com/watch?v=4OrCA1OInoo",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "4OrCA1OInoo"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop coreano com colaboração de rap; imagens e expressão pessoal.",
+    "prompts": [
+      "Compare a dicção nos trechos cantados e no rap, sem copiar versos.",
+      "Descreva como os elementos visuais contribuem para sua interpretação."
+    ]
+  },
+  {
+    "id": "ko-intermediate-korea",
+    "lang": "ko",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "(SUB/PDF) Korean Podcast Intermediate 한국어 팟캐스트 중급 韓国語 ハングル ポッドキャスト 中級 韩语播客 #1_Korea_한국",
+    "source": "JyeJye's Korean Podcast",
+    "url": "https://www.youtube.com/watch?v=8oW34SdZczA",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "8oW34SdZczA"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio em coreano sobre a Coreia, com foco em compreensão intermediária.",
+    "prompts": [
+      "Identifique duas observações sobre o país feitas no episódio.",
+      "Formule uma pergunta em coreano sobre um aspecto cultural que queira conhecer."
+    ]
+  },
+  {
+    "id": "ko-easy-pets",
+    "lang": "ko",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Do you have a pet? | Easy Korean 24",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=kcbLFsEOniw",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "kcbLFsEOniw"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre animais de estimação.",
+    "prompts": [
+      "Identifique dois animais mencionados e uma resposta de cada entrevistado.",
+      "Conte se tem ou gostaria de ter um animal de estimação."
+    ]
+  },
+  {
+    "id": "ko-sejong-shopping",
+    "lang": "ko",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Sejong Korean Conversation 1 (Ch.5 shopping)_Eng",
+    "source": "King Sejong Institute Foundation",
+    "url": "https://www.youtube.com/watch?v=opf0kP-F8Sw",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "opf0kP-F8Sw"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa didática de compras no curso oficial da Fundação King Sejong.",
+    "prompts": [
+      "Reconheça palavras e estruturas usadas em compras.",
+      "Crie uma interação curta perguntando o preço de um produto."
+    ]
+  },
+  {
+    "id": "en-adele-hello",
+    "lang": "en",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Adele - Hello (Official Music Video)",
+    "source": "Adele",
+    "url": "https://www.youtube.com/watch?v=YQHsXMglC9A",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "YQHsXMglC9A"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada britânica; vocabulário de lembrança e comunicação.",
+    "prompts": [
+      "Reconheça vocabulário relacionado a telefonar, lembrar e comunicar.",
+      "Crie uma mensagem curta em inglês para retomar contato com alguém."
+    ]
+  },
+  {
+    "id": "en-fleetwood-dreams",
+    "lang": "en",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Fleetwood Mac - Dreams (Official Music Video) [4K]",
+    "source": "Fleetwood Mac",
+    "url": "https://www.youtube.com/watch?v=Y3ywicffOj4",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Y3ywicffOj4"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop-rock anglófono; linguagem figurada.",
+    "prompts": [
+      "Observe uma imagem ou comparação que comunique emoção.",
+      "Explique sua leitura da canção sem repetir a letra."
+    ]
+  },
+  {
+    "id": "en-norah-dont-know",
+    "lang": "en",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Norah Jones - Don't Know Why",
+    "source": "norahjonesVEVO",
+    "url": "https://www.youtube.com/watch?v=tO4dxvguQDk",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "tO4dxvguQDk"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Jazz-pop dos Estados Unidos; dicção e expressão de incerteza.",
+    "prompts": [
+      "Identifique formas que expressem dúvida ou incerteza.",
+      "Crie duas frases em inglês descrevendo algo que você não sabe ao certo."
+    ]
+  },
+  {
+    "id": "en-bbc-apps",
+    "lang": "en",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Can apps teach you a language? ⏲️ 6 Minute English",
+    "source": "BBC Learning English",
+    "url": "https://www.youtube.com/watch?v=-XcALxwXJVY",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "-XcALxwXJVY"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio sobre aplicativos de aprendizagem de idiomas.",
+    "prompts": [
+      "Observe um argumento favorável e uma possível limitação dos apps.",
+      "Explique como usaria um aplicativo junto com prática real de conversação."
+    ]
+  },
+  {
+    "id": "en-bbc-food",
+    "lang": "en",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Learning a new food culture ⏲️ 6 Minute English",
+    "source": "BBC Learning English",
+    "url": "https://www.youtube.com/watch?v=5kr5ADrMeYU",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "5kr5ADrMeYU"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio da BBC sobre adaptação a uma cultura alimentar diferente.",
+    "prompts": [
+      "Identifique uma dificuldade relacionada à adaptação alimentar.",
+      "Conte como você reagiria a uma comida nova, usando uma estrutura hipotética."
+    ]
+  },
+  {
+    "id": "en-bbc-sleep",
+    "lang": "en",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Why you need a good night's sleep ⏲️ 6 Minute English",
+    "source": "BBC Learning English",
+    "url": "https://www.youtube.com/watch?v=j2PdEQpu5js",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "j2PdEQpu5js"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio da BBC sobre a importância do sono.",
+    "prompts": [
+      "Anote duas informações ou recomendações apresentadas sobre sono.",
+      "Explique uma delas em inglês, distinguindo a informação ouvida de sua opinião."
+    ]
+  },
+  {
+    "id": "en-easy-idioms",
+    "lang": "en",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "12 English Idioms YOU MUST KNOW! | Easy English 120",
+    "source": "Easy English",
+    "url": "https://www.youtube.com/watch?v=NqRtCXjYNAg",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "NqRtCXjYNAg"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Expressões idiomáticas do inglês contextualizadas.",
+    "prompts": [
+      "Escolha duas expressões apresentadas e anote seu significado com palavras próprias.",
+      "Crie um contexto diferente em que uma das expressões funcionaria naturalmente."
+    ]
+  },
+  {
+    "id": "en-easy-jubilee",
+    "lang": "en",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "The Queen's Platinum Jubilee | Easy English 123",
+    "source": "Easy English",
+    "url": "https://www.youtube.com/watch?v=zpn6SxwLe7M",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "zpn6SxwLe7M"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Reportagem de Easy English sobre uma celebração pública britânica.",
+    "prompts": [
+      "Identifique referências à celebração e opiniões de pessoas entrevistadas.",
+      "Compare um evento público britânico com uma tradição do Brasil."
+    ]
+  },
+  {
+    "id": "fr-brel-quitte-pas",
+    "lang": "fr",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Jacques Brel - Ne me quitte pas (Official Lyric Video)",
+    "source": "Jacques Brel",
+    "url": "https://www.youtube.com/watch?v=e0esAGxzP6Y",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "e0esAGxzP6Y"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Chanson belga em francês; repetição e pedidos.",
+    "prompts": [
+      "Reconheça formas relacionadas a pedidos e à repetição.",
+      "Explique como o modo de cantar altera a força emocional de um pedido."
+    ]
+  },
+  {
+    "id": "fr-cabrel-a-mourir",
+    "lang": "fr",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Francis Cabrel - Je l'aime à mourir (Lyrics vidéo officielle)",
+    "source": "franciscabrelVEVO",
+    "url": "https://www.youtube.com/watch?v=MzvlalfN0Es",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "MzvlalfN0Es"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Chanson francesa; metáforas sobre afeto.",
+    "prompts": [
+      "Observe como a voz e as imagens figuradas expressam afeto.",
+      "Escreva duas frases próprias descrevendo uma relação importante."
+    ]
+  },
+  {
+    "id": "fr-clara-grenade",
+    "lang": "fr",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Clara Luciani - La grenade (Clip officiel)",
+    "source": "ClaraLucianiVEVO",
+    "url": "https://www.youtube.com/watch?v=85m-Qgo9_nE",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "85m-Qgo9_nE"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop francês; metáforas e afirmação de identidade.",
+    "prompts": [
+      "Identifique uma metáfora ou imagem de força que reconheceu.",
+      "Descreva a mensagem percebida em francês, sem copiar versos."
+    ]
+  },
+  {
+    "id": "fr-indila-derniere-danse",
+    "lang": "fr",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Indila - Dernière Danse (Clip Officiel)",
+    "source": "IndilaVEVO",
+    "url": "https://www.youtube.com/watch?v=K5KAc5CoCuk",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "K5KAc5CoCuk"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop francês; imagens emocionais e movimento.",
+    "prompts": [
+      "Observe palavras relacionadas a movimento e emoção.",
+      "Descreva em francês o ambiente visual do clipe."
+    ]
+  },
+  {
+    "id": "fr-innerfrench-08",
+    "lang": "fr",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "InnerFrench E08 — La vérité sur les Français",
+    "source": "InnerFrench / Apple Podcasts",
+    "url": "https://podcasts.apple.com/fr/podcast/e08-la-v%C3%A9rit%C3%A9-sur-les-fran%C3%A7ais/id1231472946?i=1000386430932",
+    "license": "Episódio público no distribuidor, áudio original disponível; restrição de incorporação observada na página. Apenas link, sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Reflexão em francês intermediário sobre estereótipos e diversidade de comportamentos na França.",
+    "prompts": [
+      "Identifique um estereótipo discutido e a maneira como o apresentador o questiona.",
+      "Formule uma opinião cautelosa que respeite diferenças individuais."
+    ]
+  },
+  {
+    "id": "fr-easy-cooking",
+    "lang": "fr",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "French Eating Habits: What Do They Cook? | Easy French 221",
+    "source": "Easy French",
+    "url": "https://www.youtube.com/watch?v=N-SqRVLB14I",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "N-SqRVLB14I"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre os hábitos culinários na França.",
+    "prompts": [
+      "Anote dois pratos ou hábitos culinários citados.",
+      "Descreva o que costuma cozinhar e compare com uma resposta ouvida."
+    ]
+  },
+  {
+    "id": "fr-easy-job-interview",
+    "lang": "fr",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Job Interview in French: Getting Hired at Easy Coffee (Slow French)",
+    "source": "Easy French",
+    "url": "https://www.youtube.com/watch?v=PjcbR7TxxF8",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "PjcbR7TxxF8"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Simulação de entrevista de emprego em francês lento.",
+    "prompts": [
+      "Identifique duas perguntas de entrevista e como o candidato responde.",
+      "Simule uma resposta curta a uma pergunta sobre suas competências."
+    ]
+  },
+  {
+    "id": "fr-easy-paris-cost",
+    "lang": "fr",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "How Much Do You Need to Live Like a Parisian? | Easy French 220",
+    "source": "Easy French",
+    "url": "https://www.youtube.com/watch?v=7PUt9qUxvI8",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "7PUt9qUxvI8"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre custo de vida e cotidiano parisiense.",
+    "prompts": [
+      "Identifique os gastos ou necessidades de que falam os entrevistados.",
+      "Elabore uma frase comparando o custo de dois itens, sem inventar valores."
+    ]
+  },
+  {
+    "id": "fr-quebec-stroll",
+    "lang": "fr",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "A STROLL DOWN MONT-ROYAL AVENUE (Easy French) | Quebec Comprehensible Input",
+    "source": "Wandering French",
+    "url": "https://www.youtube.com/watch?v=MTWbvhBFaeM",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "MTWbvhBFaeM"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Caminhada narrada em francês no bairro de Mont-Royal, Quebec.",
+    "prompts": [
+      "Observe como o narrador descreve lugares e direções na avenida.",
+      "Apresente sua rua ou seu bairro em três frases em francês."
+    ]
+  },
+  {
+    "id": "es-bomba-estereo-soy-yo",
+    "lang": "es",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Bomba Estéreo - Soy Yo (Official Video)",
+    "source": "BombaEstereoVEVO",
+    "url": "https://www.youtube.com/watch?v=bxWxXncl53U",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "bxWxXncl53U"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop eletrônico colombiano; afirmação de identidade e confiança.",
+    "prompts": [
+      "Observe a relação entre o ritmo, os gestos e a expressão de identidade.",
+      "Descreva uma situação de confiança usando suas próprias palavras."
+    ]
+  },
+  {
+    "id": "es-cafe-tacvba-eres",
+    "lang": "es",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Café Tacvba - Eres (Video Oficial)",
+    "source": "CafeTacubaVEVO",
+    "url": "https://www.youtube.com/watch?v=98Akpf1ph2o",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "98Akpf1ph2o"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Rock alternativo mexicano; formas de descrever uma pessoa querida.",
+    "prompts": [
+      "Reconheça adjetivos ou formas de descrever alguém.",
+      "Escreva duas frases originais sobre uma pessoa que admira."
+    ]
+  },
+  {
+    "id": "es-easy-cycling",
+    "lang": "es",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Do People Cycle in Mexico City? | Easy Spanish 384",
+    "source": "Easy Spanish",
+    "url": "https://www.youtube.com/watch?v=mhHMzXBc_IE",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "mhHMzXBc_IE"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre mobilidade e bicicleta na Cidade do México.",
+    "prompts": [
+      "Anote uma vantagem e uma dificuldade mencionadas por ciclistas.",
+      "Compare o transporte de bicicleta na sua cidade com o que ouviu."
+    ]
+  },
+  {
+    "id": "es-easy-neighbors",
+    "lang": "es",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Do Barcelona Locals Get On With their Neighbors? | Easy Spanish 385",
+    "source": "Easy Spanish",
+    "url": "https://www.youtube.com/watch?v=f7Xo3abyf60",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "f7Xo3abyf60"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre relações de vizinhança em Barcelona.",
+    "prompts": [
+      "Identifique dois tipos de relação com vizinhos nas entrevistas.",
+      "Conte em espanhol como descreveria a convivência na sua rua."
+    ]
+  },
+  {
+    "id": "de-helden-denkmal",
+    "lang": "de",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Wir Sind Helden - Denkmal (Official Video)",
+    "source": "WirsindHeldenVEVO",
+    "url": "https://www.youtube.com/watch?v=aC872j2-PDw",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "aC872j2-PDw"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop-rock alemão; metáforas, ação e expressão de opinião.",
+    "prompts": [
+      "Reconheça vocabulário ligado a objetos, monumentos ou ações.",
+      "Explique em alemão uma interpretação do título da canção."
+    ]
+  },
+  {
+    "id": "de-peter-schilling-major-tom",
+    "lang": "de",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Peter Schilling - Major Tom (...völlig losgelöst) (Hit-Sommernacht, 18.08.1984)",
+    "source": "Peter Schilling",
+    "url": "https://www.youtube.com/watch?v=I20l28CnNaU",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "I20l28CnNaU"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Neue Deutsche Welle; cenário de ficção científica e vocabulário espacial.",
+    "prompts": [
+      "Reconheça palavras associadas ao espaço ou a uma viagem.",
+      "Descreva a situação narrativa com três palavras e uma frase própria."
+    ]
+  },
+  {
+    "id": "de-easy-berlin-district",
+    "lang": "de",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Is This Berlin’s Most Alternative District? | Easy German 600",
+    "source": "Easy German",
+    "url": "https://www.youtube.com/watch?v=JOJ2HhNkA_E",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "JOJ2HhNkA_E"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Reportagem de rua sobre um bairro de Berlim.",
+    "prompts": [
+      "Identifique dois elementos do bairro descritos na reportagem.",
+      "Compare o bairro com um lugar que conhece usando uma frase em alemão."
+    ]
+  },
+  {
+    "id": "de-easy-berliners-home",
+    "lang": "de",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Who Do Berliners Live With? | Easy German 601",
+    "source": "Easy German",
+    "url": "https://www.youtube.com/watch?v=cp0MEmad9Fo",
+    "playback": {
+      "provider": "youtube",
+      "videoId": "cp0MEmad9Fo"
+    },
+    "license": "Publicação do artista, distribuidor ou produtor identificado; sem licença de reuso constatada. Incorporação indicada pelo oEmbed.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre com quem os berlinenses moram.",
+    "prompts": [
+      "Observe expressões usadas para descrever com quem alguém mora.",
+      "Conte sua situação de moradia usando o presente e uma preposição adequada."
+    ]
+  }
+];
+
 export const mediaCatalog=[
  {id:'yle-selkouutiset',lang:'fi',kind:'news',levels:['A2','B1'],title:'Yle Selkouutiset · notícias em finlandês simples',source:'Yle',
   url:'https://yle.fi/selkouutiset',license:'Sem declaração de reuso na página; apenas link.',licenseClass:'link-only',verifiedAt:'2026-12-16',
@@ -5147,7 +6635,8 @@ export const mediaCatalog=[
  ...newMedia20261216Round2,
  ...newMedia20261216Round3,
  ...newMedia20261216Round4,
- ...newMedia20261216Round5
+ ...newMedia20261216Round5,
+ ...newMedia20261216Round6
 ];
 
 // Playback is opt-in and bound to an explicitly verified catalog item.
@@ -5227,7 +6716,7 @@ function mediaUrlKey(raw){
   return host+u.pathname.replace(/\/+$/,'')+u.search;
  }catch{return String(raw||'');}
 }
-function mediaTitleKey(title){return String(title||'').normalize('NFKC').toLocaleLowerCase('und').replace(/[\p{P}\p{S}\s]+/gu,' ').trim();}
+function mediaTitleKey(title){return String(title||'').normalize('NFKC').replace(/\p{Cf}/gu,'').toLocaleLowerCase('und').replace(/[\p{P}\p{S}\s]+/gu,' ').trim();}
 export function validateMediaCatalog(list=mediaCatalog,opts){
  const errs=[],seen=new Set(),urls=new Set(),titles=new Set(),players=new Set();
  for(const e of list){

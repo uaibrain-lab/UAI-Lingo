@@ -3,7 +3,7 @@ import {mediaCatalog,mediaPlayback,validateMediaCatalog,validateMediaEntry,media
 import {courseManifest} from '../course-manifest.js';
 const ok=(c,m)=>{if(!c){console.error('FAIL',m);process.exit(1);}};
 ok(validateMediaCatalog().length===0,'catálogo válido: '+validateMediaCatalog().join('; '));
-ok(mediaCatalog.length>=233,'catálogo multimídia expandido');
+ok(mediaCatalog.length>=295,'catálogo multimídia expandido');
 for(const lang of MEDIA_LANGS)ok(mediaForLang(lang).length>0,'cobertura '+lang);
 for(const lang of MEDIA_LANGS.filter(l=>!['en','fr'].includes(l)))ok(mediaForLang(lang).some(e=>['audio','video','music','podcast'].includes(e.kind)),'mídia autêntica em '+lang);
 // Cobertura funcional da rodada 2: música ou vídeo nos idiomas novos, além de áudio localizado.
@@ -30,12 +30,14 @@ const song=mediaCatalog.find(e=>e.kind==='music');
 const vid=new URL(song.url).searchParams.get('v');
 ok(validateMediaCatalog([song,{...song,id:'duplicate-url',title:'Outro título',url:`https://youtu.be/${vid}?si=x`}]).some(e=>/URL\/mídia duplicada/.test(e)),'mesmo vídeo com URL diferente');
 ok(validateMediaCatalog([song,{...song,id:'duplicate-title',title:song.title.toUpperCase(),url:'https://example.org/other'}]).some(e=>/título duplicado/.test(e)),'título normalizado');
+const invisibleTitle=song.title.slice(0,2)+'\u200B\u202A'+song.title.slice(2)+'\u202C';
+ok(validateMediaCatalog([song,{...song,id:'duplicate-invisible-title',title:invisibleTitle,url:'https://example.org/other'}]).some(e=>/título duplicado/.test(e)),'título normalizado ignora formatação invisível');
 ok(validateMediaCatalog([song,{...song,id:'other-language',lang:song.lang==='es'?'it':'es'}]).length===0,'fontes compartilhadas entre idiomas permitidas');
 // sem declaração de reuso => link-only
 for(const e of mediaCatalog)if(/Sem declaração/.test(e.license))ok(e.licenseClass==='link-only','link-only quando sem reuso: '+e.id);
 // Player metadata is explicitly verified; URLs cannot be arbitrary iframe/media sources.
 const players=mediaCatalog.filter(mediaPlayback);
-ok(players.length>=158,'158 players verificados');
+ok(players.length>=219,'219 players verificados');
 const youtube=players.find(e=>e.playback.provider==='youtube'),native=players.find(e=>e.playback.provider==='wikimedia');
 const invalidPlayback=(e,patch)=>ok(validateMediaEntry({...e,...patch}).some(x=>x.includes('player inválido')),'rejeita metadata insegura');
 invalidPlayback(youtube,{playback:{provider:'youtube',videoId:'bad'}});
@@ -73,6 +75,21 @@ for(const lang of ['cs','da','fi','hr','nl','pl','pt','ru','de']){
 const apple=mediaCatalog.find(e=>e.id==='cs-slowczech-353');
 ok(!!apple,'episódio específico slowczech');
 ok(validateMediaCatalog([apple,{...apple,id:'duplicate-apple-storefront',title:'Different localized title',url:apple.url.replace('/ie/podcast/','/us/podcast/').replace('353-6-czech-things-youll-eventually-need-at-home','other-title') }]).some(e=>/URL\/mídia duplicada/.test(e)),'Apple Podcasts: ignora tradução e storefront na deduplicação');
+// Rodada 6: cobertura mínima global, com novas mídias de imersão e fontes específicas.
+// Baseline dos idiomas já publicados; novos idiomas entram primeiro pela validação geral.
+for(const lang of ['en','fr','es','it','de','cs','da','fi','hr','ja','ko','nl','pl','pt','ro','ru','sv','zh'])ok(mediaForLang(lang).length>=14,'cobertura mínima de 14 fontes em '+lang);
+for(const [lang,min] of Object.entries({ro:20,zh:18,ja:20,it:19,ko:18,en:15,fr:16,es:17,de:17})){
+ const items=mediaForLang(lang);
+ ok(items.length>=min,'expansão rodada 6 '+lang);
+ for(const kind of ['music','video','podcast'])ok(items.some(e=>e.kind===kind),'categoria '+kind+' '+lang);
+ ok(items.some(e=>e.levels.includes('A1')||e.levels.includes('A2'))&&items.some(e=>e.levels.includes('B2')||e.levels.includes('C1')),'níveis variados '+lang);
+}
+for(const id of ['it-easy-248','it-easy-247']){
+ const entry=mediaCatalog.find(e=>e.id===id);
+ ok(mediaPlayback(entry)?.provider==='fireside','player oficial italiano '+id);
+}
+const restricted=mediaCatalog.find(e=>e.id==='fr-innerfrench-08');
+ok(restricted?.licenseClass==='link-only'&&!mediaPlayback(restricted),'Apple Podcasts sem iframe');
 // integração
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 ok(app.includes("music:'Música',podcast:'Podcast'"),'categorias na página de fontes');
