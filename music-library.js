@@ -238,14 +238,14 @@ export const curatedSongs = Object.freeze([
     ]
   }
   ,{
-    id:'song-hr-rim-tim-tagi-dim',videoId:'kmg8EAD-Kjw',language:'hr',level:'B1',title:'Rim Tim Tagi Dim',artist:'Baby Lasagna',topic:'Migração, vida rural e cultura pop croata',
-    objective:'Interpretar uma narrativa musical sobre sair de casa, referências culturais e contraste entre vida rural e urbana.',
-    lyricsUrl:'https://www.youtube.com/watch?v=kmg8EAD-Kjw',sourceUrl:'https://www.youtube.com/watch?v=kmg8EAD-Kjw',
-    prompts:["Resuma com suas palavras o conflito entre partir e permanecer sugerido pelo videoclipe.","Identifique elementos visuais que remetem à vida comunitária na Ístria, sem transcrever a letra."],
+    id:'song-hr-zivot-nije-siv',videoId:'mnYjIKOJPD4',language:'hr',level:'A2',title:'Život nije siv',artist:'Mia Dimšić',topic:'Otimismo, identidade e cotidiano croata',
+    objective:'Praticar compreensão auditiva em croata com uma canção pop de Mia Dimšić e discutir perspectivas positivas sobre o cotidiano.',
+    lyricsUrl:'https://www.youtube.com/watch?v=mnYjIKOJPD4',sourceUrl:'https://www.youtube.com/watch?v=mnYjIKOJPD4',
+    prompts:['Descreva em croata a mensagem geral que você percebeu, sem transcrever versos.','Observe os créditos do videoclipe e identifique quem compôs a música e quem realizou o arranjo.'],
     quiz:[
-      {prompt:"Quem é o artista creditado na publicação oficial?",choices:["Baby Lasagna","Tobias Rahim","Käärijä","Dawid Podsiadło"],answer:0,explanation:"O canal oficial do artista publica o videoclipe."},
-      {prompt:"Qual região croata aparece associada à produção do vídeo?",choices:["Ístria","Eslavônia","Dalmácia","Eslavônia Oriental"],answer:0,explanation:"A descrição oficial agradece à cidade de Umag e a participantes locais."},
-      {prompt:"Qual tema é adequado para uma análise B1 desta canção?",choices:["A tensão entre partir de casa e buscar novas oportunidades","Uma descrição técnica de instrumentos de laboratório","A história da navegação viking","Uma receita tradicional detalhada"],answer:0,explanation:"A narrativa acompanha alguém que deixa o ambiente familiar em busca de uma vida diferente."}
+      {prompt:'Quem interpreta e assina a composição da canção?',choices:['Mia Dimšić','Baby Lasagna','Severina','Doris Dragović'],answer:0,explanation:'A publicação do canal oficial de Mia Dimšić credita a música e a letra à própria artista.'},
+      {prompt:'Qual gravadora é creditada no videoclipe?',choices:['Croatia Records','Universal Music AB','Sony Music Denmark','Warner Music Finland'],answer:0,explanation:'A descrição oficial informa © 2016 Croatia Records.'},
+      {prompt:'Qual tema central é apropriado para uma atividade A2?',choices:['Otimismo e modo de encarar a vida cotidiana','Terminologia jurídica avançada','História da navegação medieval','Debate técnico sobre engenharia de áudio'],answer:0,explanation:'A canção oferece uma mensagem acessível sobre perspectiva, saúde e vida cotidiana.'}
     ]
   },
   {
