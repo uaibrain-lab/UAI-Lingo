@@ -201,7 +201,7 @@ export function validateSongs(songs){
   if(!/^[A-Za-z0-9_-]{11}$/.test(song.videoId))throw Error('ID de vídeo inválido');
   if(videoIds.has(song.videoId))throw Error('Vídeo duplicado');videoIds.add(song.videoId);
   if(!/^[a-z]{2,3}$/.test(song.language||''))throw Error('Idioma ausente/inválido');
-  const norm=v=>String(v||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   const titleKey=song.language+':'+norm(song.title)+':'+norm(song.artist);if(titles.has(titleKey))throw Error('Título/artista duplicado');titles.add(titleKey);
   if(!['A1','A2','B1','B2','C1','C2'].includes(song.level)||!song.objective||!song.sourceUrl||!Array.isArray(song.quiz)||song.quiz.length<3)throw Error('Canção sem metadados/avaliação');
   for(const q of song.quiz)if(typeof q.prompt!=='string'||q.choices.length!==4||q.answer<0||q.answer>3||!q.explanation)throw Error('Pergunta de música incompleta');
