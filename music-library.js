@@ -103,6 +103,39 @@ export const curatedSongs = Object.freeze([
       {prompt:'Que cuidado cultural é importante ao classificar esta gravação?',choices:['Reconhecer a ligação do grupo com a Moldávia e a língua romena','Afirmar que a canção representa todos os sotaques da Romênia','Classificar a língua como italiano','Inferir a origem de cada ouvinte pelo videoclipe'],answer:0,explanation:'O-Zone é um grupo moldavo; a música em romeno não deve ser tratada como representação única de toda a diversidade regional.'}
     ]
   }
+  ,{
+    id:'song-fi-cha-cha-cha',language:'fi',videoId:'znWi3zN8Ucg',level:'A2',title:'Cha Cha Cha',artist:'Käärijä',topic:'Rap, metal e pop finlandês',
+    objective:'Observar a mistura de estilos apresentada pela candidatura finlandesa ao Eurovision 2023 e reconhecer a presença do finlandês em uma produção pop contemporânea.',
+    lyricsUrl:'https://www.youtube.com/watch?v=znWi3zN8Ucg',sourceUrl:'https://yle.fi/aihe/a/20-10004837',
+    prompts:['Descreva em finlandês a mistura de estilos musicais que você percebe.','Anote palavras reconhecidas por conta própria, sem transcrever a letra.'],
+    quiz:[
+      {prompt:'Quem interpreta Cha Cha Cha?',choices:['Käärijä','The Rasmus','Lordi','Darude'],answer:0,explanation:'A página de imprensa da emissora finlandesa Yle identifica Käärijä como intérprete.'},
+      {prompt:'Em qual evento a canção representou a Finlândia?',choices:['Eurovision Song Contest 2023','Eurovision Song Contest 2019','Festival de Sanremo 2023','Melodifestivalen 2024'],answer:0,explanation:'A Yle identifica Käärijä como representante finlandês no Eurovision 2023.'},
+      {prompt:'Que combinação estilística é associada à música na apresentação da Yle?',choices:['Rap, metal e elementos eletrônicos','Somente música clássica','Jazz tradicional e bossa nova','Country e bluegrass'],answer:0,explanation:'A biografia da Yle descreve a música do artista como aberta a rap, metal e música eletrônica.'}
+    ]
+  }
+  ,{
+    id:'song-nl-de-diepte',language:'nl',videoId:'v2m-MGSys0k',level:'B1',title:'De Diepte',artist:'S10',topic:'Pop neerlandês e expressão pessoal',
+    objective:'Escutar uma gravação em neerlandês apresentada no Eurovision 2022 e observar como a artista escolhe narrar histórias pessoais em sua própria língua.',
+    lyricsUrl:'https://www.youtube.com/watch?v=v2m-MGSys0k',sourceUrl:'https://www.youtube.com/watch?v=v2m-MGSys0k',
+    prompts:['Descreva em neerlandês a atmosfera que percebe na gravação.','Registre duas expressões que você reconheceu sem copiar versos.'],
+    quiz:[
+      {prompt:'Quem interpreta De Diepte?',choices:['S10','Duncan Laurence','Davina Michelle','Anouk'],answer:0,explanation:'O vídeo oficial do Eurovision identifica S10 como intérprete.'},
+      {prompt:'Em qual idioma S10 canta a música?',choices:['Neerlandês','Inglês','Alemão','Frísio'],answer:0,explanation:'A descrição oficial do Eurovision destaca que S10 canta em sua própria língua, o neerlandês.'},
+      {prompt:'Em qual edição do Eurovision a canção representou os Países Baixos?',choices:['2022','2018','2020','2024'],answer:0,explanation:'A publicação oficial identifica a participação dos Países Baixos no Eurovision 2022.'}
+    ]
+  }
+  ,{
+    id:'song-pl-cicho',language:'pl',videoId:'IvsqIr0_cCQ',level:'A2',title:'Cicho',artist:'Ewa Farna',topic:'Pop polonês e identidade intercultural',
+    objective:'Conhecer uma gravação do repertório em polonês de uma artista polonesa-tcheca e distinguir idioma da canção de identidade cultural da intérprete.',
+    lyricsUrl:'https://www.youtube.com/watch?v=IvsqIr0_cCQ',sourceUrl:'https://ewafarna.com/pl/',
+    prompts:['Descreva em polonês a atmosfera do videoclipe.','Pesquise no site oficial como a trajetória da artista conecta contextos polonês e tcheco.'],
+    quiz:[
+      {prompt:'Quem interpreta Cicho?',choices:['Ewa Farna','S10','Doda','Margaret'],answer:0,explanation:'O canal oficial de Ewa Farna identifica a artista como intérprete da gravação.'},
+      {prompt:'Qual gravadora é creditada na publicação oficial?',choices:['Magic Records','Universal Classics','Deutsche Grammophon','Sub Pop'],answer:0,explanation:'A descrição do vídeo oficial credita Magic Records.'},
+      {prompt:'Como o site oficial descreve a trajetória cultural de Ewa Farna?',choices:['Artista polonesa e tcheca','Artista exclusivamente sueca','Cantora moldava radicada na Itália','Artista dinamarquesa e islandesa'],answer:0,explanation:'A biografia oficial descreve Ewa Farna como cantora polonesa-tcheca.'}
+    ]
+  }
 ]);
 export function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
