@@ -193,6 +193,17 @@ export const curatedSongs = Object.freeze([
     ]
   }
 
+  {
+    id:'song-a2-ruoska',language:'fi',videoId:'tYIO3Z2Dyhs',level:'B1',title:'Ruoska',artist:'Käärijä x Erika Vikman',topic:'Expressão figurada e cultura pop finlandesa',
+    objective:'Identificar o tom performático de um dueto pop finlandês e discutir como imagens figuradas constroem o tema da música.',
+    lyricsUrl:'https://www.youtube.com/watch?v=tYIO3Z2Dyhs',sourceUrl:'https://www.youtube.com/watch?v=tYIO3Z2Dyhs',
+    prompts:['Descreva em português como a colaboração entre dois artistas pode influenciar a interpretação de uma música.','Identifique, sem transcrever a letra, uma imagem ou recurso visual que ajude a compreender o videoclipe.'],
+    quiz:[
+      {prompt:'Quem interpreta a gravação?',choices:['Käärijä e Erika Vikman','Käärijä e Joost','Erika Vikman e S10','Käärijä sozinho'],answer:0,explanation:'A publicação oficial da Warner Music Finland credita a gravação a Käärijä x Erika Vikman.'},
+      {prompt:'Qual é a fonte mais adequada para assistir à obra indexada?',choices:['O vídeo publicado pela Warner Music Finland no YouTube','Uma cópia reupada sem créditos','Um arquivo de áudio hospedado pelo aplicativo','Uma transcrição integral reproduzida no curso'],answer:0,explanation:'A entrada aponta para o videoclipe publicado no canal verificado da Warner Music Finland.'},
+      {prompt:'Qual atividade de escuta respeita os direitos autorais?',choices:['Anotar vocabulário com palavras próprias sem copiar a letra','Reproduzir a letra integral no material do curso','Baixar e redistribuir a gravação','Substituir o link oficial por uma cópia local'],answer:0,explanation:'O estudante pode registrar observações e vocabulário original sem redistribuir a letra ou a gravação.'}
+    ]
+  },
 ]);
 export function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
