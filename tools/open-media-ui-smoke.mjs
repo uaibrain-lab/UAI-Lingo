@@ -34,6 +34,26 @@ for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.
   assert(main.innerHTML.includes('target="_blank" rel="noopener noreferrer"'),entry.id+' link externo');
   if(labels[entry.kind])assert(main.innerHTML.includes(labels[entry.kind]+' · '),entry.kind);
  }
+ // Category + level filters, empty state, and reset to the complete catalog.
+ const countCards=()=> (main.innerHTML.match(/class="video-card"/g)||[]).length;
+ const music=list.filter(e=>e.kind==='music');
+ const sample=music.find(mediaPlayback);
+ if(sample){await act('source-media-open',{id:sample.id});assert.match(main.innerHTML,/<iframe|<audio|<video[ >]/);}
+ await act('source-kind-filter',{value:'music'});
+ assert.equal(countCards(),music.length,course.id+' filtro categoria');
+ assert.doesNotMatch(main.innerHTML,/<iframe|<audio|<video[ >]/);
+ await act('source-level-filter',{value:'B1'});
+ assert.equal(countCards(),music.filter(e=>e.levels.includes('B1')).length,course.id+' filtro combinado');
+ await act('source-level-filter',{value:'C2'});
+ assert.equal(countCards(),music.filter(e=>e.levels.includes('C2')).length,course.id+' filtro C2');
+ if(!countCards())assert(main.innerHTML.includes('Nenhuma mídia com estes filtros'));
+ if(sample&&!sample.levels.includes('C2')){
+  await act('source-media-open',{id:sample.id});
+  assert.doesNotMatch(main.innerHTML,/<iframe|<audio|<video[ >]/);
+ }
+ await act('source-kind-filter',{value:'todos'});
+ await act('source-level-filter',{value:'todos'});
+ assert.equal(countCards(),list.length,course.id+' reset filtros');
  const playable=list.filter(mediaPlayback);
  assert.equal((main.innerHTML.match(/data-action="source-media-open"/g)||[]).length,playable.length,course.id);
  await act('source-media-open',{id:'invalid'});
@@ -60,8 +80,10 @@ for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.
   await act('source-media-close');assert.doesNotMatch(main.innerHTML,/<iframe|<audio|<video[ >]/);
   await act('source-media-open',{id:playable[0].id});
  }
+ await act('source-kind-filter',{value:'music'});
  await act('nav',{route:'inicio'});
  await act('nav',{route:'fontes'});
+ assert.equal(countCards(),list.length,course.id+' restauração ao navegar');
  assert.doesNotMatch(main.innerHTML,/<iframe|<audio|<video[ >]/);
  await act('nav',{route:'cursos'});
  await until(()=>main.innerHTML.includes('Um mundo de idiomas'),'retorno aos idiomas');

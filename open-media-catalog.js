@@ -3322,6 +3322,1773 @@ const newMedia20261216Round4=[
   }
 ];
 
+// Rodada 5: reforça os idiomas com menor cobertura e as variantes de imersão em inglês/francês.
+// Metadados e iframe do YouTube verificados via oEmbed; os links de áudio foram conferidos nas páginas de origem e por resposta HTTP do arquivo original.
+const newMedia20261216Round5=[
+  {
+    "id": "cs-ewa-farna-telo",
+    "lang": "cs",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Ewa Farna - Tělo [Official Music Video]",
+    "source": "EWA FARNA",
+    "url": "https://www.youtube.com/watch?v=EHICGC9zwLQ",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop tcheco da cantora Ewa Farna; observe a articulação e a interpretação.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "EHICGC9zwLQ"
+    }
+  },
+  {
+    "id": "cs-lucie-chci-spat",
+    "lang": "cs",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Lucie - Chci zas v tobe spat",
+    "source": "LucieVEVO",
+    "url": "https://www.youtube.com/watch?v=08DlOhdKvwY",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Rock tcheco do grupo Lucie; compare a voz e os trechos mais lentos.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "08DlOhdKvwY"
+    }
+  },
+  {
+    "id": "cs-mirai-pridej",
+    "lang": "cs",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Mirai - Když nemůžeš, tak přidej (Official Music Video)",
+    "source": "MiraiVEVO",
+    "url": "https://www.youtube.com/watch?v=7De-UU9qB9Q",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop-rock tcheco; observe imperativos e palavras familiares na interpretação.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "7De-UU9qB9Q"
+    }
+  },
+  {
+    "id": "cs-easy-daily-food",
+    "lang": "cs",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "What do Czechs eat everyday? | Easy Czech 46",
+    "source": "Easy Czech",
+    "url": "https://www.youtube.com/watch?v=JdQs9cZ1bFk",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas de rua sobre alimentação cotidiana na Tchéquia.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "JdQs9cZ1bFk"
+    }
+  },
+  {
+    "id": "cs-easy-prague-transport",
+    "lang": "cs",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "What Transport Do People Use In Prague? | Easy Czech 43",
+    "source": "Easy Czech",
+    "url": "https://www.youtube.com/watch?v=DahV-fjLqEc",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre meios de transporte em Praga.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "DahV-fjLqEc"
+    }
+  },
+  {
+    "id": "cs-slowczech-house",
+    "lang": "cs",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Czech house visit etiquette: 8 things you might not know (yet) in slow Czech",
+    "source": "slowczech | Speak Czech in YOUR Real Life",
+    "url": "https://www.youtube.com/watch?v=wlfxB27-1_o",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Explicação em tcheco sobre costumes ao visitar uma casa na Tchéquia.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "wlfxB27-1_o"
+    }
+  },
+  {
+    "id": "da-kim-larsen-papirsklip",
+    "lang": "da",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Kim Larsen - Papirsklip (Officiel Audio)",
+    "source": "Kim Larsen",
+    "url": "https://www.youtube.com/watch?v=OlXY0AJBtio",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Gravação oficial de Kim Larsen; repertório de pop dinamarquês.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "OlXY0AJBtio"
+    }
+  },
+  {
+    "id": "da-medina-kun-for-mig",
+    "lang": "da",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Medina — Kun For Mig",
+    "source": "Medina - Topic",
+    "url": "https://www.youtube.com/watch?v=cGdgi66TYQE",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop dinamarquês com elementos eletrônicos; observe o ritmo de pronúncia.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "cGdgi66TYQE"
+    }
+  },
+  {
+    "id": "da-easy-studying",
+    "lang": "da",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Studying in Denmark | Easy Danish 2",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=AGdMRYP1QiA",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre estudar na Dinamarca; escute opiniões e experiências.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "AGdMRYP1QiA"
+    }
+  },
+  {
+    "id": "da-easy-autumn",
+    "lang": "da",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Autumn in Denmark | Easy Danish 3",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=EFzPDGypeLs",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre o outono na Dinamarca, estações e hábitos.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "EFzPDGypeLs"
+    }
+  },
+  {
+    "id": "fi-jvg-ikuinen-vappu",
+    "lang": "fi",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "JVG — Ikuinen vappu",
+    "source": "JVG - Topic",
+    "url": "https://www.youtube.com/watch?v=xzmaAIkAtms",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop e rap finlandeses; escute a dicção em ritmo mais rápido e o vocabulário familiar.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "xzmaAIkAtms"
+    }
+  },
+  {
+    "id": "fi-jenni-muruseni",
+    "lang": "fi",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Jenni Vartiainen - Missä muruseni on [Official Music Video]",
+    "source": "JenniVartiainen",
+    "url": "https://www.youtube.com/watch?v=EO0p_U1w89A",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada pop em finlandês; ouça as diferenças de intensidade vocal.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "EO0p_U1w89A"
+    }
+  },
+  {
+    "id": "fi-vesala-tequila",
+    "lang": "fi",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Vesala - Tequila (virallinen musiikkivideo)",
+    "source": "Warner Music Finland",
+    "url": "https://www.youtube.com/watch?v=7Koqo1UzBxI",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop finlandês; observe a repetição e a interpretação audiovisual.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "7Koqo1UzBxI"
+    }
+  },
+  {
+    "id": "fi-suomeksi-perheet",
+    "lang": "fi",
+    "kind": "podcast",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "23. Suomeksi -podcast: Perheet 🇫🇮",
+    "source": "suomeksi",
+    "url": "https://www.youtube.com/watch?v=wDbz7gdV5rw",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Podcast em finlandês sobre famílias e relações familiares.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "wDbz7gdV5rw"
+    }
+  },
+  {
+    "id": "fi-suomeksi-uusivuosi",
+    "lang": "fi",
+    "kind": "podcast",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "10. Suomeksi -podcast: Uusivuosi A2/B1 🇫🇮 🎉",
+    "source": "suomeksi",
+    "url": "https://www.youtube.com/watch?v=h1c5SPhaH2I",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Podcast sobre o Ano-Novo; observe expressões relacionadas ao calendário e às tradições.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "h1c5SPhaH2I"
+    }
+  },
+  {
+    "id": "fi-daily-shopping",
+    "lang": "fi",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Shopping in Finnish Stores – Easy Finnish Conversation & Listening Practice for Beginners (subtitle)",
+    "source": "Daily Finnish",
+    "url": "https://www.youtube.com/watch?v=-nuD3ZmSNpY",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Diálogo didático em finlandês sobre compras em lojas.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "-nuD3ZmSNpY"
+    }
+  },
+  {
+    "id": "hr-oliver-cesarica",
+    "lang": "hr",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Oliver Dragojević - Cesarica (Official video)",
+    "source": "Croatia Records",
+    "url": "https://www.youtube.com/watch?v=2NkmIOE-yOE",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção de Oliver Dragojević, com vocabulário e pronúncia de influência dálmata.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "2NkmIOE-yOE"
+    }
+  },
+  {
+    "id": "hr-gibonni-mirakul",
+    "lang": "hr",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Gibonni — Mirakul",
+    "source": "Gibonni - Topic",
+    "url": "https://www.youtube.com/watch?v=G-CJ8uRM7Dc",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop-rock croata de Gibonni; observe a voz e a mensagem musical.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "G-CJ8uRM7Dc"
+    }
+  },
+  {
+    "id": "hr-nina-dani-godine",
+    "lang": "hr",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Nina Badric - Dani i godine",
+    "source": "aquariusrecordshr",
+    "url": "https://www.youtube.com/watch?v=XP7RQ9f8zNE",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Balada pop croata; observe expressões de tempo e sonoridade.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "XP7RQ9f8zNE"
+    }
+  },
+  {
+    "id": "hr-easy-zagreb",
+    "lang": "hr",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Easy Croatian 2 - What do you like the most about Zagreb?",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=x9VYYGFN5x4",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre lugares e aspectos favoritos de Zagreb.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "x9VYYGFN5x4"
+    }
+  },
+  {
+    "id": "hr-easy-favorite-food",
+    "lang": "hr",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Easy Croatian 7 - Favorite Food!",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=uX3PU--20fM",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre pratos favoritos; compare o vocabulário de alimentação.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "uX3PU--20fM"
+    }
+  },
+  {
+    "id": "hr-easy-sayings",
+    "lang": "hr",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Easy Croatian Special 5 - Sayings and Proverbs",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=BdTKrlLPAeA",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Expressões idiomáticas e provérbios croatas em exemplos comentados.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "BdTKrlLPAeA"
+    }
+  },
+  {
+    "id": "nl-blof-zoutelande",
+    "lang": "nl",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "BLØF - Zoutelande (Official Video) ft. Geike Arnaert",
+    "source": "BLOFVEVO",
+    "url": "https://www.youtube.com/watch?v=N0OLEgc-Glk",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Dueto pop com cantor neerlandês e cantora belga; compare as duas pronúncias.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "N0OLEgc-Glk"
+    }
+  },
+  {
+    "id": "nl-doemaar-sinds",
+    "lang": "nl",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Doe Maar - Sinds 1 Dag Of 2",
+    "source": "DoeMaarVEVO",
+    "url": "https://www.youtube.com/watch?v=P7-cE0awSM0",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop neerlandês de Doe Maar; observe a articulação e o ritmo.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "P7-cE0awSM0"
+    }
+  },
+  {
+    "id": "nl-froukje-dansen",
+    "lang": "nl",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Ik Wil Dansen - Froukje",
+    "source": "Froukje",
+    "url": "https://www.youtube.com/watch?v=LyPihweZYA0",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop eletrônico em neerlandês; escute como as sílabas se encaixam no ritmo.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "LyPihweZYA0"
+    }
+  },
+  {
+    "id": "nl-easy-dinner",
+    "lang": "nl",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "What Do the Dutch Eat for Dinner? | Easy Dutch 46",
+    "source": "Easy Dutch",
+    "url": "https://www.youtube.com/watch?v=O8B0D9GNMhs",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre refeições de jantar nos Países Baixos.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "O8B0D9GNMhs"
+    }
+  },
+  {
+    "id": "nl-easy-happy",
+    "lang": "nl",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Why Are the Dutch so Happy? | Easy Dutch 66",
+    "source": "Easy Dutch",
+    "url": "https://www.youtube.com/watch?v=i_6t37LSedE",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre felicidade e qualidade de vida nos Países Baixos.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "i_6t37LSedE"
+    }
+  },
+  {
+    "id": "nl-kim-culture-shock",
+    "lang": "nl",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "☕A coffee with Kim: talking with a student about stereotypes, culture shocks &the Dutch language🇳🇱",
+    "source": "Dutchies to be - Learn Dutch with Kim",
+    "url": "https://www.youtube.com/watch?v=CAhYwPIg6-M",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa em neerlandês com estudante sobre diferenças culturais e aprendizagem.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "CAhYwPIg6-M"
+    }
+  },
+  {
+    "id": "pl-meskie-poczatek",
+    "lang": "pl",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Męskie Granie Orkiestra 2018 (Kortez, Podsiadło, Zalewski) – Początek (LIVE) Official Video",
+    "source": "MeskieGranie",
+    "url": "https://www.youtube.com/watch?v=QRxH-II0OsA",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Apresentação ao vivo do coletivo Męskie Granie; escute vozes e ritmos.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "QRxH-II0OsA"
+    }
+  },
+  {
+    "id": "pl-kwiat-jabloni-spac",
+    "lang": "pl",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Kwiat Jabłoni - \"Dziś późno pójdę spać\"",
+    "source": "Kwiat Jabłoni",
+    "url": "https://www.youtube.com/watch?v=FWDXwrgdm9w",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção folk-pop polonesa; compare a pronúncia dos intérpretes.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "FWDXwrgdm9w"
+    }
+  },
+  {
+    "id": "pl-sanah-szampan",
+    "lang": "pl",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "sanah - Szampan (Official Video)",
+    "source": "sanahVEVO",
+    "url": "https://www.youtube.com/watch?v=S7sN-cFhwuk",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop polonês; observe a dicção e as palavras reconhecíveis.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "S7sN-cFhwuk"
+    }
+  },
+  {
+    "id": "pl-easy-food",
+    "lang": "pl",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "What do Poles eat? | Easy Polish 145",
+    "source": "Easy Polish",
+    "url": "https://www.youtube.com/watch?v=duJyVd0oPTQ",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre hábitos alimentares poloneses.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "duJyVd0oPTQ"
+    }
+  },
+  {
+    "id": "pl-easy-slow-beginners",
+    "lang": "pl",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "Slow and Simple Polish for Beginners | Super Easy Polish 106",
+    "source": "Easy Polish",
+    "url": "https://www.youtube.com/watch?v=8MKevHMCKyc",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa em polonês lento para iniciantes.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "8MKevHMCKyc"
+    }
+  },
+  {
+    "id": "pl-polski-daily-inclusive",
+    "lang": "pl",
+    "kind": "podcast",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "title": "Polski Daily Podcast135: Inkluzywny język polski | Inclusive Polish language",
+    "source": "Polski Daily",
+    "url": "https://www.youtube.com/watch?v=dNRoyuKdg8o",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio de Polski Daily sobre linguagem inclusiva e escolhas linguísticas em polonês.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "dNRoyuKdg8o"
+    }
+  },
+  {
+    "id": "pt-gil-aquele-abraco",
+    "lang": "pt",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Gilberto Gil - \"Aquele Abraço\" - Gilberto Gil (1969)",
+    "source": "Gilberto Gil",
+    "url": "https://www.youtube.com/watch?v=HB8vbB5ILUU",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Gravação de Gilberto Gil, MPB brasileira; escute referências culturais e pronúncia.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "HB8vbB5ILUU"
+    }
+  },
+  {
+    "id": "pt-djavan-oceano",
+    "lang": "pt",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Djavan - Oceano (Áudio Oficial)",
+    "source": "DjavanVEVO",
+    "url": "https://www.youtube.com/watch?v=P-lxOj0XpEE",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Áudio oficial de Djavan; escute a interpretação e o vocabulário em português brasileiro.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "P-lxOj0XpEE"
+    }
+  },
+  {
+    "id": "pt-ana-moura-desfado",
+    "lang": "pt",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Ana Moura - Desfado (Ao Vivo)",
+    "source": "AnaMouraVEVO",
+    "url": "https://www.youtube.com/watch?v=TZurR7xGk4c",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Fado contemporâneo português em apresentação ao vivo; compare a pronúncia cantada.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "TZurR7xGk4c"
+    }
+  },
+  {
+    "id": "pt-carminho-quarto",
+    "lang": "pt",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "CARMINHO - O quarto ( fado Menor ) - [Official Music Video]",
+    "source": "Carminho",
+    "url": "https://www.youtube.com/watch?v=Fd4ZdFZhJPg",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Fado menor de Carminho; escute a interpretação em português europeu.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Fd4ZdFZhJPg"
+    }
+  },
+  {
+    "id": "pt-easy-brazil-origins",
+    "lang": "pt",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Brazilians Tell Us Where They're From (Real Street Conversations)",
+    "source": "Easy Portuguese",
+    "url": "https://www.youtube.com/watch?v=7R927spyHe8",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas com brasileiros sobre seus lugares de origem.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "7R927spyHe8"
+    }
+  },
+  {
+    "id": "pt-easy-typical-portuguese",
+    "lang": "pt",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Are You A Typical Portuguese? | Easy Portuguese 120",
+    "source": "Easy Portuguese",
+    "url": "https://www.youtube.com/watch?v=2Ij-Ri9TVQc",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre costumes e identidade em Portugal.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "2Ij-Ri9TVQc"
+    }
+  },
+  {
+    "id": "pt-leo-brazil-portugal",
+    "lang": "pt",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Uma brasileira que cresceu em Portugal e fala como portuguesa",
+    "source": "Portuguese With Leo",
+    "url": "https://www.youtube.com/watch?v=tFqJlzSVsy8",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevista de Portuguese With Leo com uma brasileira criada em Portugal; compare variedades do português.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "tFqJlzSVsy8"
+    }
+  },
+  {
+    "id": "ru-zemfira-iskala",
+    "lang": "ru",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Земфира — Искала (Official Video)",
+    "source": "zemfira",
+    "url": "https://www.youtube.com/watch?v=Jn1kng-nFuY",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Rock de Zemfira; observe o ritmo e a articulação em russo.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Jn1kng-nFuY"
+    }
+  },
+  {
+    "id": "ru-ddt-osen",
+    "lang": "ru",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "ДДТ — Что такое осень (Official Music Video)",
+    "source": "officialddt",
+    "url": "https://www.youtube.com/watch?v=LvaYk-phy14",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Rock russo de DDT; escute a pronúncia e as referências sazonais.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "LvaYk-phy14"
+    }
+  },
+  {
+    "id": "ru-splin-vyhoda",
+    "lang": "ru",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "СПЛИН - Выхода нет [Клип]",
+    "source": "Официальный канал группы Сплин",
+    "url": "https://www.youtube.com/watch?v=SDTD4pL0mLc",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Rock russo de Сплин; note contrastes na interpretação vocal.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "SDTD4pL0mLc"
+    }
+  },
+  {
+    "id": "ru-easy-russian-cook",
+    "lang": "ru",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "How to Cook Like A Russian?| Easy Russian 83",
+    "source": "Easy Russian",
+    "url": "https://www.youtube.com/watch?v=bzILjaOqN4U",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa sobre práticas culinárias russas e vocabulário de alimentos.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "bzILjaOqN4U"
+    }
+  },
+  {
+    "id": "ru-easy-office-life",
+    "lang": "ru",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "The Office Life in Slow Russian | Super Easy Russian 50",
+    "source": "Easy Russian",
+    "url": "https://www.youtube.com/watch?v=hsfTkMhGClI",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Diálogo em russo lento sobre ambiente de trabalho e rotina de escritório.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "hsfTkMhGClI"
+    }
+  },
+  {
+    "id": "ru-easy-days-week",
+    "lang": "ru",
+    "kind": "video",
+    "levels": [
+      "A1"
+    ],
+    "title": "Days Of Week in Russian | Super Easy Russian 29",
+    "source": "Easy Russian",
+    "url": "https://www.youtube.com/watch?v=WSguH8tnTIo",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Aula em russo sobre os dias da semana.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "WSguH8tnTIo"
+    }
+  },
+  {
+    "id": "de-nena-luftballons",
+    "lang": "de",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "NENA | 99 Luftballons [1983] [Offizielles HD Musikvideo]",
+    "source": "NENA",
+    "url": "https://www.youtube.com/watch?v=Fpu5a0Bl8eY",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop em alemão de Nena; identifique números, imagens e referências culturais.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Fpu5a0Bl8eY"
+    }
+  },
+  {
+    "id": "de-annenmay-oft",
+    "lang": "de",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Oft Gefragt - AnnenMayKantereit (Offizielles Video)",
+    "source": "AnnenMayKantereit",
+    "url": "https://www.youtube.com/watch?v=KG9-jSqXz4U",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção alemã de AnnenMayKantereit; escute a articulação vocal e a mensagem.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "KG9-jSqXz4U"
+    }
+  },
+  {
+    "id": "de-peterfox-alles-neu",
+    "lang": "de",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Peter Fox - Alles neu (offizielles Video)",
+    "source": "Peter Fox",
+    "url": "https://www.youtube.com/watch?v=qdtLCfEcPL4",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop e hip-hop em alemão de Peter Fox; observe a articulação e as mudanças de ritmo.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "qdtLCfEcPL4"
+    }
+  },
+  {
+    "id": "de-easy-daily-routine",
+    "lang": "de",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "What’s your daily routine? | Super Easy German (78)",
+    "source": "Easy German",
+    "url": "https://www.youtube.com/watch?v=F0CFFJLQUcM",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversas sobre rotina diária em alemão.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "F0CFFJLQUcM"
+    }
+  },
+  {
+    "id": "fr-zaz-je-veux",
+    "lang": "fr",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "ZAZ - Je veux (Clip officiel)",
+    "source": "Zaz Official",
+    "url": "https://www.youtube.com/watch?v=0TFNGRYMz1U",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Chanson francesa de Zaz; observe a dicção e o ritmo inspirado no jazz.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "0TFNGRYMz1U"
+    }
+  },
+  {
+    "id": "fr-stromae-papaoutai",
+    "lang": "fr",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Stromae - papaoutai (Official Video)",
+    "source": "StromaeVEVO",
+    "url": "https://www.youtube.com/watch?v=oiKj0Z_Xnjc",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop francófono de artista belga; observe contrastes entre voz, ritmo e narrativa visual.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "oiKj0Z_Xnjc"
+    }
+  },
+  {
+    "id": "fr-coeur-pirate-enfants",
+    "lang": "fr",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "COEUR DE PIRATE - Comme des enfants (clip officiel)",
+    "source": "Universal Music France",
+    "url": "https://www.youtube.com/watch?v=PaUI6Tvd1sA",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção de artista quebequense; escute a pronúncia e a interpretação.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "PaUI6Tvd1sA"
+    }
+  },
+  {
+    "id": "fr-easy-breakfast",
+    "lang": "fr",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "What Do The French Have For Breakfast? | Easy French 218",
+    "source": "Easy French",
+    "url": "https://www.youtube.com/watch?v=EAX8mc_ovDk",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas sobre café da manhã na França.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "EAX8mc_ovDk"
+    }
+  },
+  {
+    "id": "fr-easy-montreal",
+    "lang": "fr",
+    "kind": "video",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Easy French 12 - Montreal",
+    "source": "Easy Languages",
+    "url": "https://www.youtube.com/watch?v=zfMY9Y-0mas",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas em francês em Montreal; compare a variedade quebequense.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "zfMY9Y-0mas"
+    }
+  },
+  {
+    "id": "fr-innerfrench-188",
+    "lang": "fr",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "E188 N'apprenez pas le français en 2026",
+    "source": "innerFrench",
+    "url": "https://www.youtube.com/watch?v=AqxY-gvgiqM",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio de InnerFrench sobre perspectivas e estratégias para aprender francês.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "AqxY-gvgiqM"
+    }
+  },
+  {
+    "id": "en-tracy-fast-car",
+    "lang": "en",
+    "kind": "music",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Tracy Chapman - Fast Car (Official Music Video)",
+    "source": "Tracy Chapman",
+    "url": "https://www.youtube.com/watch?v=AIOAlaACuv4",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Canção de Tracy Chapman; escute a narração e a articulação em inglês americano.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "AIOAlaACuv4"
+    }
+  },
+  {
+    "id": "en-coldplay-yellow",
+    "lang": "en",
+    "kind": "music",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Coldplay - Yellow (Official Video)",
+    "source": "Coldplay",
+    "url": "https://www.youtube.com/watch?v=yKNxeF4KMsY",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Pop-rock britânico; observe a interpretação vocal e palavras familiares.",
+    "prompts": [
+      "Antes de ouvir, faça uma previsão do tema pelo título.",
+      "Durante a escuta, identifique palavras familiares, repetições e contrastes na voz; não copie a letra.",
+      "Descreva a interpretação e o tema percebido com duas frases próprias no idioma-alvo."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "yKNxeF4KMsY"
+    }
+  },
+  {
+    "id": "en-easy-brits-breakfast",
+    "lang": "en",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "What do Brits Eat for Breakfast | Easy English 117",
+    "source": "Easy English",
+    "url": "https://www.youtube.com/watch?v=Y48ATz0pGT8",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevistas com britânicos sobre hábitos de café da manhã.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "Y48ATz0pGT8"
+    }
+  },
+  {
+    "id": "en-voa-grammar-library",
+    "lang": "en",
+    "kind": "video",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Everyday Grammar TV: Grammar and Libraries, Part 1",
+    "source": "VOA Learning English",
+    "url": "https://www.youtube.com/watch?v=LCcKsIlacbI",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Atividade de gramática e bibliotecas publicada por VOA Learning English.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "LCcKsIlacbI"
+    }
+  },
+  {
+    "id": "en-bbc-scared-speaking",
+    "lang": "en",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Scared to speak English? ⏲️ 6 Minute English",
+    "source": "BBC Learning English",
+    "url": "https://www.youtube.com/watch?v=YAsDeXcYyTg",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "6 Minute English sobre timidez e confiança ao falar inglês; escute o diálogo em ritmo didático.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "YAsDeXcYyTg"
+    }
+  },
+  {
+    "id": "en-easy-routines",
+    "lang": "en",
+    "kind": "video",
+    "levels": [
+      "A1",
+      "A2"
+    ],
+    "title": "How to talk about your daily routine: Easy English Conversations 💬 Episode 4",
+    "source": "BBC Learning English",
+    "url": "https://www.youtube.com/watch?v=bq6GBbh3uhU",
+    "license": "Link ao player publicado pelo canal, com incorporação indicada pelo oEmbed; sem licença de reuso identificada.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Conversa em inglês sobre rotina diária e expressões de tempo.",
+    "prompts": [
+      "Antes de assistir, formule uma pergunta sobre o assunto no idioma-alvo.",
+      "Identifique vocabulário do cotidiano e duas informações dos participantes.",
+      "Reconte uma ideia com palavras próprias e responda à sua pergunta inicial."
+    ],
+    "playback": {
+      "provider": "youtube",
+      "videoId": "bq6GBbh3uhU"
+    }
+  },
+  {
+    "id": "cs-slowczech-353",
+    "lang": "cs",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "slowczech #353 — 6 Czech Things You’ll Eventually Need at Home",
+    "source": "slowczech / Apple Podcasts",
+    "url": "https://podcasts.apple.com/ie/podcast/353-6-czech-things-youll-eventually-need-at-home/id1466543587?i=1000796535358",
+    "license": "Episódio público na página do produtor/distribuidor, com áudio disponível; sem autorização de reuso/incorporação identificada. Apenas link.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Costumes e objetos cotidianos de uma casa tcheca, narrados por Nikola.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ]
+  },
+  {
+    "id": "da-dio-kaffekultur",
+    "lang": "da",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Dansk i ørerne #118 — Dansk kaffekultur",
+    "source": "Dansk i ørerne / Sofie Lindholm",
+    "url": "https://danskioererne.dk/podcast/118-dansk-kaffekultur/",
+    "license": "Episódio público na página do produtor/distribuidor, com áudio disponível; sem autorização de reuso/incorporação identificada. Apenas link.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio de 13 min sobre cultura do café na Dinamarca.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ]
+  },
+  {
+    "id": "da-dio-biblioteker",
+    "lang": "da",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Dansk i ørerne #117 — Biblioteker",
+    "source": "Dansk i ørerne / Sofie Lindholm",
+    "url": "https://danskioererne.dk/podcast/117-biblioteker/",
+    "license": "Episódio público na página do produtor/distribuidor, com áudio disponível; sem autorização de reuso/incorporação identificada. Apenas link.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Episódio de 14 min sobre bibliotecas dinamarquesas e serviços culturais.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ]
+  },
+  {
+    "id": "hr-sbs-108",
+    "lang": "hr",
+    "kind": "podcast",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Lagani hrvatski #108 — Prednosti četverodnevnog radnog tjedna",
+    "source": "SBS Hrvatski / Croatian Studies Centre, Macquarie University",
+    "url": "https://www.sbs.com.au/language/croatian/hr/podcast-episode/lagani-hrvatski-epizoda-108-prednosti-cetverodnevnog-radnog-tjedna/eyaoq0ucv",
+    "license": "Episódio público na página do produtor/distribuidor, com áudio disponível; sem autorização de reuso/incorporação identificada. Apenas link.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Notícia em croata simplificado sobre semana de trabalho de quatro dias (6 min).",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ]
+  },
+  {
+    "id": "hr-sbs-106",
+    "lang": "hr",
+    "kind": "podcast",
+    "levels": [
+      "A2",
+      "B1"
+    ],
+    "title": "Lagani hrvatski #106 — Nova petogodišnja kulturno-umjetnička politika australske vlade",
+    "source": "SBS Hrvatski / Croatian Studies Centre, Macquarie University",
+    "url": "https://www.sbs.com.au/language/croatian/hr/podcast-episode/lagani-hrvatski-epizoda-106-nova-petogodisnja-kulturno-umjetnicka-politika-australske-vlade/m2s15s8mz",
+    "license": "Episódio público na página do produtor/distribuidor, com áudio disponível; sem autorização de reuso/incorporação identificada. Apenas link.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Notícia em croata claro sobre política cultural e artística da Austrália (5 min).",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ]
+  },
+  {
+    "id": "nl-npo-culture-496",
+    "lang": "nl",
+    "kind": "podcast",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "title": "Een uur cultuur #496 — Joris Suk (ontwerper)",
+    "source": "NPO Radio 1",
+    "url": "https://www.nporadio1.nl/podcasts/een-uur-cultuur/149094/496-joris-suk-ontwerper-s04",
+    "license": "Episódio público na página do produtor/distribuidor, com áudio disponível; sem autorização de reuso/incorporação identificada. Apenas link.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Designer Joris Suk conversa sobre obras, livros, teatro, música e recomendações culturais.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ]
+  },
+  {
+    "id": "pt-ebc-branka-samba",
+    "lang": "pt",
+    "kind": "audio",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "É Tudo Brasil — O samba como herança viva na trajetória de Branka",
+    "source": "EBC Rádios / Rádio Nacional",
+    "url": "https://radios.ebc.com.br/e-tudo-brasil/2025/12/o-samba-como-heranca-viva-na-trajetoria-de-branka",
+    "license": "Episódio público na página do produtor/distribuidor, com áudio disponível; sem autorização de reuso/incorporação identificada. Apenas link.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Entrevista de Branka a Luciana Valle sobre samba, Clara Nunes, turnê e tradição musical.",
+    "prompts": [
+      "Escute um trecho e identifique o tema e os participantes.",
+      "Resuma a informação principal em duas frases e compare com uma experiência própria."
+    ]
+  },
+  {
+    "id": "ru-max-school",
+    "lang": "ru",
+    "kind": "podcast",
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "title": "Russian With Max #384 — Какой была школа в нашем детстве?",
+    "source": "Russian With Max",
+    "url": "https://www.russianwithmax.com/384-what-was-school-like-when-we-were-kids/",
+    "license": "Episódio público na página do produtor/distribuidor, com áudio disponível; sem autorização de reuso/incorporação identificada. Apenas link. Transcrições completas e extras podem exigir assinatura.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Diálogo sobre experiências escolares na infância e formulação de perguntas em russo.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ]
+  },
+  {
+    "id": "ru-max-proverbs",
+    "lang": "ru",
+    "kind": "podcast",
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "title": "Russian With Max #382 — Мудрость или глупость. Обсуждаем популярные русские пословицы",
+    "source": "Russian With Max",
+    "url": "https://www.russianwithmax.com/382-wisdom-or-nonsense-popular-russian-proverbs/",
+    "license": "Episódio público na página do produtor/distribuidor, com áudio disponível; sem autorização de reuso/incorporação identificada. Apenas link. Transcrições completas e extras podem exigir assinatura.",
+    "licenseClass": "link-only",
+    "verifiedAt": "2026-12-16",
+    "note": "Discussão de provérbios russos e significados culturais.",
+    "prompts": [
+      "Antes de ouvir, imagine três palavras relacionadas ao tema.",
+      "Escute dois minutos sem transcrição e repita o trecho para reconhecer a ideia central.",
+      "Resuma a ideia no idioma-alvo e acrescente uma opinião ou pergunta sua."
+    ]
+  }
+];
+
 export const mediaCatalog=[
  {id:'yle-selkouutiset',lang:'fi',kind:'news',levels:['A2','B1'],title:'Yle Selkouutiset · notícias em finlandês simples',source:'Yle',
   url:'https://yle.fi/selkouutiset',license:'Sem declaração de reuso na página; apenas link.',licenseClass:'link-only',verifiedAt:'2026-12-16',
@@ -3379,7 +5146,8 @@ export const mediaCatalog=[
  ...newMedia20261216,
  ...newMedia20261216Round2,
  ...newMedia20261216Round3,
- ...newMedia20261216Round4
+ ...newMedia20261216Round4,
+ ...newMedia20261216Round5
 ];
 
 // Playback is opt-in and bound to an explicitly verified catalog item.
@@ -3449,6 +5217,11 @@ function mediaUrlKey(raw){
    ['youtube.com','youtube-nocookie.com','music.youtube.com'].includes(host)?
    (u.pathname==='/watch'?u.searchParams.get('v'):u.pathname.match(/^\/(?:embed|shorts|live)\/([A-Za-z0-9_-]{11})\/?$/)?.[1]):null;
   if(/^[A-Za-z0-9_-]{11}$/.test(videoId||''))return 'youtube:'+videoId;
+  // Apple Podcasts episode identifiers are stable across storefronts and localized titles.
+  if(host==='podcasts.apple.com'){
+   const show=u.pathname.match(/\/id(\d+)\/?$/)?.[1],episode=u.searchParams.get('i');
+   if(show&&/^\d+$/.test(episode||''))return 'apple-podcast:'+show+':'+episode;
+  }
   u.hash='';for(const key of [...u.searchParams.keys()])if(/^utm_/i.test(key)||['fbclid','gclid'].includes(key))u.searchParams.delete(key);
   u.searchParams.sort();
   return host+u.pathname.replace(/\/+$/,'')+u.search;
@@ -3473,4 +5246,6 @@ export function validateMediaCatalog(list=mediaCatalog,opts){
 }
 
 export const mediaForLang=(lang,list=mediaCatalog)=>list.filter(e=>e.lang===lang);
+export const filterMediaForLang=(lang,{kind='todos',level='todos'}={},list=mediaCatalog)=>
+ mediaForLang(lang,list).filter(e=>(kind==='todos'||e.kind===kind)&&(level==='todos'||e.levels.includes(level)));
 export const courseLang=locale=>String(locale||'').slice(0,2).toLowerCase();

@@ -1,9 +1,9 @@
 import fs from 'node:fs';
-import {mediaCatalog,mediaPlayback,validateMediaCatalog,validateMediaEntry,mediaForLang,courseLang,MEDIA_LANGS,MEDIA_KINDS} from '../open-media-catalog.js';
+import {mediaCatalog,mediaPlayback,validateMediaCatalog,validateMediaEntry,mediaForLang,filterMediaForLang,courseLang,MEDIA_LANGS,MEDIA_KINDS} from '../open-media-catalog.js';
 import {courseManifest} from '../course-manifest.js';
 const ok=(c,m)=>{if(!c){console.error('FAIL',m);process.exit(1);}};
 ok(validateMediaCatalog().length===0,'catálogo válido: '+validateMediaCatalog().join('; '));
-ok(mediaCatalog.length>=161,'catálogo multimídia expandido');
+ok(mediaCatalog.length>=233,'catálogo multimídia expandido');
 for(const lang of MEDIA_LANGS)ok(mediaForLang(lang).length>0,'cobertura '+lang);
 for(const lang of MEDIA_LANGS.filter(l=>!['en','fr'].includes(l)))ok(mediaForLang(lang).some(e=>['audio','video','music','podcast'].includes(e.kind)),'mídia autêntica em '+lang);
 // Cobertura funcional da rodada 2: música ou vídeo nos idiomas novos, além de áudio localizado.
@@ -35,7 +35,7 @@ ok(validateMediaCatalog([song,{...song,id:'other-language',lang:song.lang==='es'
 for(const e of mediaCatalog)if(/Sem declaração/.test(e.license))ok(e.licenseClass==='link-only','link-only quando sem reuso: '+e.id);
 // Player metadata is explicitly verified; URLs cannot be arbitrary iframe/media sources.
 const players=mediaCatalog.filter(mediaPlayback);
-ok(players.length>=95,'95 players verificados');
+ok(players.length>=158,'158 players verificados');
 const youtube=players.find(e=>e.playback.provider==='youtube'),native=players.find(e=>e.playback.provider==='wikimedia');
 const invalidPlayback=(e,patch)=>ok(validateMediaEntry({...e,...patch}).some(x=>x.includes('player inválido')),'rejeita metadata insegura');
 invalidPlayback(youtube,{playback:{provider:'youtube',videoId:'bad'}});
@@ -62,6 +62,17 @@ invalidPlayback(podbean,{url:'https://www.swedishlinguist.com/contact/'});
 ok(validateMediaCatalog([fireside,{...fireside,id:'same-podcast-player',title:'Título alternativo',url:'https://www.easyspanish.fm/100'}]).some(e=>/player\/mídia duplicado/.test(e)),'mesmo player não pode ser atribuído a duas entradas');
 const csp=JSON.parse(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8')).hosting.headers[0].headers.find(h=>h.key==='Content-Security-Policy').value;
 ok(csp.includes('frame-src https://www.youtube-nocookie.com https://www.youtube.com https://embed.ted.com https://player.fireside.fm https://www.podbean.com;'),'CSP adiciona somente dois provedores autorizados de podcast');
+// Os cursos de imersão en/fr também usam as fontes compartilhadas.
+for(const lang of ['en','fr'])ok(mediaForLang(lang).length>=7&&mediaForLang(lang).some(e=>e.kind==='podcast'),'fontes de imersão '+lang);
+for(const lang of ['cs','da','fi','hr','nl','pl','pt','ru','de']){
+ ok(mediaForLang(lang).length>=13,'expansão rodada 5 '+lang);
+ const expected=mediaForLang(lang).filter(e=>e.kind==='video'&&e.levels.includes('A2'));
+ ok(JSON.stringify(filterMediaForLang(lang,{kind:'video',level:'A2'}))===JSON.stringify(expected),'filtros combinados '+lang);
+ ok(filterMediaForLang(lang,{kind:'music',level:'C2'}).length===0,'filtro sem resultados '+lang);
+}
+const apple=mediaCatalog.find(e=>e.id==='cs-slowczech-353');
+ok(!!apple,'episódio específico slowczech');
+ok(validateMediaCatalog([apple,{...apple,id:'duplicate-apple-storefront',title:'Different localized title',url:apple.url.replace('/ie/podcast/','/us/podcast/').replace('353-6-czech-things-youll-eventually-need-at-home','other-title') }]).some(e=>/URL\/mídia duplicada/.test(e)),'Apple Podcasts: ignora tradução e storefront na deduplicação');
 // integração
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 ok(app.includes("music:'Música',podcast:'Podcast'"),'categorias na página de fontes');
