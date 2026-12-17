@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {tutorMaterial,guideAnswer,lookupCoursePhrase,answerCourseQuestion,promptMaterial,COURSE_ACTIONS} from '../tutor-course.js';
+import {createTutor,tutorMessages} from '../tutor.js';
+const context=(id,language)=>{
+ const pack=JSON.parse(fs.readFileSync(new URL('../content/'+id+'-a1.json',import.meta.url)));
+ const materials=pack.units.flatMap(u=>u.lessons.map(l=>tutorMaterial(l,l.theory))).filter(Boolean);
+ return {courseId:id,language,level:'A1',lesson:materials[0].title,material:materials[0],materials};
+};
+const en=context('en-pt-a1','Inglês'),fr=context('fr-pt-a1','Francês');
+assert.equal(answerCourseQuestion(en,'Como digo bom dia em inglês? Responda em uma frase.').content,'Good morning.');
+assert.equal(answerCourseQuestion(fr,'Como se diz “bom dia” em francês?').content,'Bonjour.');
+assert.match(answerCourseQuestion(en,'Como digo boa noite em inglês?').content,/Good evening.*Good night/);
+assert.match(answerCourseQuestion(fr,'Como digo boa noite em francês?').content,/Bonsoir.*Bonne nuit/);
+assert.equal(answerCourseQuestion(en,'Como digo bom dia em francês?'),null);
+assert.equal(answerCourseQuestion(en,'Como digo bom dia para uma pessoa alta em inglês?'),null);
+assert.equal(answerCourseQuestion(en,'Como digo abacaxi interestelar em inglês?'),null);
+assert.equal(answerCourseQuestion(en,'Como digo “Bom dia, Ana.” em inglês?').content,'Good morning, Ana.');
+assert.equal(answerCourseQuestion(fr,'O que significa «Salut, ça va ?»?').content,'Oi, tudo bem?');
+assert.equal(lookupCoursePhrase(fr.materials,'Salut, ca va ?', 'toPortuguese').length,0,'preserve French accent distinctions');
+for(const ctx of [en,fr])for(const action of Object.keys(COURSE_ACTIONS)){const answer=guideAnswer(ctx,action);assert(answer.content);assert.equal(answer.source,ctx.material.title);}
+assert.match(promptMaterial(en),/Good morning/);
+assert.match(tutorMessages(en,'explain',[],'Por quê?')[0].content,/Good morning/);
+let calls=0;const t=createTutor({supported:()=>false,makeWorker:()=>{calls++;throw Error('No GPU');}});
+assert(t.send(en,'Como digo bom dia em inglês?'));assert.equal(t.snapshot.history.at(-1).content,'Good morning.');assert.equal(t.snapshot.history.at(-1).source,'Diga olá');
+assert(t.guide(en,'mistake'));assert.match(t.snapshot.history.at(-1).content,/Good night/);
+assert(t.send(en,'Pergunta sem correspondência'));assert.match(t.snapshot.history.at(-1).content,/Não encontrei/);
+assert.equal(calls,0);assert.equal(t.snapshot.status,'idle');
+t.context('fr|guest');assert.equal(t.snapshot.history.length,0);
+assert(t.send(fr,'Como digo bom dia em francês?'));assert.equal(t.snapshot.history.at(-1).content,'Bonjour.');
+assert.equal(t.guide(fr,'invalid'),false);assert.equal(t.guide({material:null},'summary'),false);
+t.mode('correct');assert.equal(t.send(fr,'Je suis ici.'),false);
+console.log('PASS EN/FR exact course grounding, contextual greetings, 4 study actions, prompt evidence, unsupported GPU, account isolation');

@@ -3,25 +3,29 @@
 import {courseManifest} from './course-manifest.js';
 const isNode=typeof process!=='undefined' && Boolean(process.versions?.node);
 const deepClone=x=>JSON.parse(JSON.stringify(x));
-let english, frenchPreview;
+let english, frenchPreview, additionalCourses;
 if(isNode){
  const source=await import('./data-source.js');
  english=source.english;
- ({frenchCourse:frenchPreview}=await import('./francais-a1.js')); 
+ ({frenchCourse:frenchPreview}=await import('./francais-a1.js'));
+ ({starterCourses:additionalCourses}=await import('./sources/starter-courses.js'));
+ additionalCourses=[...additionalCourses,...Object.values(courseManifest.courses).filter(c=>c.coverage==='immersion').map(deepClone)];
 }else{
  english=deepClone(courseManifest.courses['en-pt-a1']);
  frenchPreview=deepClone(courseManifest.courses['fr-pt-a1']);
+ additionalCourses=Object.entries(courseManifest.courses).filter(([id])=>!['en-pt-a1','fr-pt-a1'].includes(id)).map(([,value])=>deepClone(value));
 }
 export {english,frenchPreview};
-export const sampleCourses=[english,frenchPreview];
+export const sampleCourses=[english,frenchPreview,...additionalCourses];
 export {courseManifest};
-const loaded=new Set(isNode?Object.keys(courseManifest.packs):[]);
+const loaded=new Set(isNode?Object.keys(courseManifest.packs).filter(key=>!key.startsWith('fl-')):[]);
+const defaultFetcher=isNode?async (url)=>new Response(await (await import('node:fs/promises')).readFile(url)):fetch;
 const pending=new Map();
 const builtin=id=>sampleCourses.find(c=>c.id===id)||null;
 export const isBuiltInLevelLoaded=(id,level)=>!courseManifest.packs[`${id}:${level}`]||loaded.has(`${id}:${level}`);
 export function areBuiltInLevelsLoaded(id){return Object.keys(courseManifest.packs).filter(key=>key.startsWith(`${id}:`)).every(key=>loaded.has(key));}
 // Browser only; Node imports are fully materialized to preserve existing model/test contracts.
-export async function ensureBuiltInLevel(id,level,fetcher=fetch){
+export async function ensureBuiltInLevel(id,level,fetcher=defaultFetcher){
  const key=`${id}:${level}`;
  const pack=courseManifest.packs[key];
  if(!pack||loaded.has(key))return builtin(id);
@@ -29,8 +33,7 @@ export async function ensureBuiltInLevel(id,level,fetcher=fetch){
   const request=(async()=>{
    const response=await fetcher(new URL(pack.file,import.meta.url));
    if(!response.ok)throw Error(`Falha ao carregar ${level} (${response.status}).`);
-   const text=await response.text();
-   const bytes=new TextEncoder().encode(text);
+   const bytes=new Uint8Array(await response.arrayBuffer());
    if(bytes.byteLength!==pack.bytes)throw Error(`Pacote ${level} incompleto.`);
    // WebCrypto verifies that a cached file belongs to the matching manifest release.
    if(globalThis.crypto?.subtle){
@@ -38,7 +41,13 @@ export async function ensureBuiltInLevel(id,level,fetcher=fetch){
     const got=[...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('');
     if(got!==pack.sha256)throw Error(`Integridade inválida para ${level}.`);
    }
-   const parsed=JSON.parse(text),target=builtin(id);
+   let raw=bytes;
+   if(pack.encoding==='gzip'){
+    if(typeof DecompressionStream!=='function')throw Error('Atualize o navegador para abrir este pacote de imersão (gzip).');
+    raw=new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+    if(raw.byteLength!==pack.uncompressedBytes)throw Error('Tamanho descompactado inválido.');
+   }
+   const parsed=JSON.parse(new TextDecoder().decode(raw)),target=builtin(id);
    if(!target||parsed.schemaVersion!==1||parsed.courseId!==id||parsed.level!==level||!Array.isArray(parsed.units)||parsed.units.length!==pack.units)throw Error(`Estrutura inválida do pacote ${level}.`);
    const offsets=new Map(target.units.map((u,i)=>[u.id,i]));
    let questions=0,lessons=0;
@@ -65,7 +74,9 @@ export function allLessons(course){return course.units.flatMap(unit=>unit.lesson
 export function normalise(value){return String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’‘]/g,"'").replace(/[^\p{L}\p{N}\s']/gu,' ').replace(/\s+/g,' ').trim();}
 export function isCorrect(q,input){return [q.answer,...(q.aliases||[])].some(ans=>normalise(ans)===normalise(input));}
 export function isCorrectForLocale(q,input,locale='en-US'){
- const same=(a,b)=>{const fmt=v=>{let text=String(v??'').toLocaleLowerCase(locale).replace(/[’‘]/g,"'");if(!/^fr(?:-|$)/i.test(locale))text=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return text.replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();};return fmt(a)===fmt(b);};
+ // Multiple-choice bank questions compare the selected option exactly, preserving tone marks and punctuation.
+ if(q.exactChoice)return String(input??'')===q.answer;
+ const same=(a,b)=>{const fmt=v=>{let text=String(v??'').normalize('NFC').toLocaleLowerCase(locale).replace(/[’‘]/g,"'");if(/^en(?:-|$)/i.test(locale))text=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return text.replace(/[^\p{L}\p{N}\p{M}\s]/gu,' ').replace(/\s+/g,' ').trim();};return fmt(a)===fmt(b);};
  return [q.answer,...(q.aliases||[])].some(ans=>same(ans,input));
 }
 

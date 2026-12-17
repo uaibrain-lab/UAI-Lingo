@@ -23,8 +23,8 @@ export function serializeCloudSession(session){
 }
 export function assertCloudSyncCoverage(state){
  // Never silently ignore older local records or trim a lesson's detailed results.
- if(!Array.isArray(state.sessions)||state.sessions.length>500)
-  throw Error('O histórico supera as 500 sessões suportadas pela versão local. Nenhum dado foi enviado; exporte um backup.');
+ if(!Array.isArray(state.sessions))
+  throw Error('Histórico de sessões inválido. Nenhum dado foi enviado; exporte um backup.');
  const ids=new Set();
  for(const item of state.sessions){
   serializeCloudSession(item);
@@ -35,8 +35,6 @@ export function assertCloudSyncCoverage(state){
   if(!/^[a-z0-9:_-]{1,130}$/i.test(key)||typeof value!=='string'||value.length>6000)
    throw Error('Uma anotação não cabe no formato de sincronização. Exporte o backup JSON; nada foi enviado.');
  }
- if(Object.keys(state.writing||{}).length>400)
-  throw Error('Há mais de 400 anotações. Exporte o backup JSON antes de sincronizar.');
 }
 export function validateRestoreOwnership(incoming,local,loggedUid){
  const original=incoming?.ownerUid||null;
@@ -67,7 +65,6 @@ export function mergeWriting(local,remote){const writing={...(local.writing||{})
  if(incomingAt>localAt){const backupKey=recoveryKey(k,old,writing);if(!Object.hasOwn(writing,backupKey)){writing[backupKey]=old;writingUpdatedAt[backupKey]=localAt;recovered++;}writing[k]=incoming;writingUpdatedAt[k]=incomingAt;}
  else{const backupKey=recoveryKey(k,incoming,writing);if(!Object.hasOwn(writing,backupKey)){writing[backupKey]=incoming;writingUpdatedAt[backupKey]=incomingAt;recovered++;}}
  }
- if(Object.keys(writing).length>400)throw Error('Limite de anotações alcançado ao recuperar conflitos. Exporte o backup; a sincronização foi interrompida sem substituir as cópias.');
  return {...local,writing,writingUpdatedAt,recoveredCount:recovered};}
 export function accountGuard(local,uid){if(!uid)throw Error('Entre em uma conta primeiro.');if(local.ownerUid&&local.ownerUid!==uid)throw Error('Este dispositivo tem dados de outra conta. Exporte o backup, redefina os dados locais e depois conecte a nova conta. Nenhum dado foi mesclado.');}
 export function hasLocalProgress(state){return Boolean((state.sessions||[]).length||Object.keys(state.reviews||{}).length||Object.keys(state.writing||{}).length||(state.customCourses||[]).length||(state.waivers||[]).length);}

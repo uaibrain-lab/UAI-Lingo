@@ -39,6 +39,6 @@ try{
  assert.deepEqual(removed.customCourses,[]);
 }finally{globalThis.structuredClone=original;}
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
-assert.match(app,/snapshotProgress\(state,getCourseRevision\(\)\)/);
+assert.match(app,/prepareSave\(state,getCourseRevision\(\)/);
 assert.match(app,/markCoursesDirty\(\)/);
 console.log('PASS stable queued progress snapshots, no redundant 350KB course clones, course edits and removals preserve snapshots.');

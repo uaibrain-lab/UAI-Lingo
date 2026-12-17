@@ -1,3 +1,66 @@
+# UAI-Lingo v0.61.0 — 20 variantes de imersão (A1–C2)
+
+O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://github.com/ArtCC/freelingo) (revisão `3eb525375ca7285c8443dc1fd66bd39321332970`) sob a licença AGPL-3.0, autorizada pelo proprietário do projeto.
+
+- **20 variantes / 18 idiomas**, 120 pacotes de nível, 960 unidades originais + 120 unidades de revisão, 6.334 lições e 70.946 exercícios do adaptador (incluem 2.595 questões do banco original).
+- 2.528 tópicos de gramática, 20.418 entradas de vocabulário, 5.917 expressões de uso. Conteúdo de imersão no idioma-alvo, com interface e instruções em português; não são traduções PT-BR inéditas nem certificações de nível.
+- Os cinco cursos anteriores permanecem disponíveis, com seus 15 pacotes e identificadores intactos: total de 25 trilhas, 6.646 lições e 73.119 exercícios.
+- Pacotes gzip por nível, verificáveis por SHA-256, carregados sob demanda e reutilizáveis offline por Service Worker. Navegadores recentes com suporte a DecompressionStream; nenhuma instalação de aplicativo auxiliar ou API paga.
+- Diagnóstico com as questões originais, áudio mediante voz disponível no navegador, prática escrita, escuta, associações e progresso separado. Nem todas as unidades importadas têm questões independentes suficientes para superteste.
+- O protocolo de nuvem permanece o existente: sincronização automática enquanto dentro de seus limites conservadores; a expansão do teto de 500 sessões e 400 anotações é a próxima etapa de escalabilidade.
+- Código e conteúdo importado: [LICENSE](LICENSE), [NOTICE](NOTICE.md) e [especificação técnica](ROADMAP_IDIOMAS.md).
+- Rebuild: `npm run build:packs` (Node e Python 3, sem dependências pagas). Revalidação: `npm run check:packs` e `npm run test:immersion`.
+
+---
+
+# UaiBrain Línguas v0.60.0 — Espanhol, Italiano e Alemão
+
+- Três novos cursos introdutórios A1 com conteúdos autorais: 9 lições, 3 unidades e 63 exercícios cada. Total: 5 idiomas, 312 lições e 2.173 exercícios disponíveis, preservando integralmente inglês/francês. Novos cursos **não cobrem todo o A1**.
+- Catálogo antes do onboarding, conteúdo e dados de estudo separados por idioma, diagnóstico inicial, plano e revisão. Áudio com locale selecionado, preferência por vozes locais e alternativa textual; consulta e tutor local integrados. Progresso individual e XP do idioma na página de estatísticas; cabeçalho ainda mostra XP global.
+- Sem inferência paga, sem novos serviços. Eliminados dois envios de progresso diretos que contornavam a sincronização automática agendada, preservando o agrupamento e a proteção de conta.
+- [Roadmap de idiomas](ROADMAP_IDIOMAS.md) baseado na cobertura de 20 variantes do FreeLingo, sem copiar código/material. Testes: 68/68 suites Node; 15 packs verificados. Homologação em dispositivo real e revisão docente pendentes.
+
+---
+
+# UaiBrain Línguas v0.59.0 — tutor com material do curso
+
+- Consulta imediata, sem WebGPU e sem transferir pesos: explicação, exemplos, erros comuns e proposta de prática da lição. Traduções exatas de exemplos disponíveis e saudações EN/FR com distinção de contexto; fontes indicadas por lição e respostas desconhecidas explicitamente reconhecidas.
+- A IA generativa continua opcional e local. Perguntas cobertas pelo material recebem resposta determinística; perguntas abertas, conversação e correção usam o motor somente após ativação. O prompt inclui regra e exemplos da lição, com limites de tamanho. Nada é enviado ao Firebase, e não há XP automático.
+- O conteúdo de outros níveis só é pesquisado se já tiver sido carregado no navegador. Não é um dicionário completo nem revisão docente. Veja [relatório v0.59](RELATORIO_AVANCO_V59.md).
+
+---
+
+# UaiBrain Línguas v0.58.0 — Tutor IA local experimental
+
+- Tutor no menu e nas lições: dúvidas, conversação e correção de texto em contexto de idioma/nível/tema. A IA não altera XP ou domínio.
+- Qwen2.5 0.5B Instruct (Apache-2.0; quantização q4f32_1) e WebLLM 0.2.79 em Web Worker/WebGPU. Sem API de inferência, chaves, servidores ou funções pagas. Na primeira ativação, transferência automática estimada em 310 MB de arquivos externos; cache reutilizável, cancelamento e opção de liberar espaço. O navegador pode remover o cache.
+- Runtime JS e biblioteca WASM fixados por SHA-256; revisão do modelo e URLs fixadas. Sem download ao abrir o curso, nem instalação de programas. Em dispositivos sem WebGPU/memória, atividades regulares continuam disponíveis.
+- Conversas em memória, isoladas por idioma/conta e descartadas ao sair; não vão para Firebase, backup ou serviços de IA. Modelo pequeno e experimental, pode errar. O acesso e download dependem de disponibilidade dos distribuidores públicos.
+- Testes: `npm run test:tutor`; `npm run test:tutor:browser` (opcional, Playwright e navegador com WebGPU). Consulte [relatório v0.58](RELATORIO_AVANCO_V58.md). Nenhum deploy.
+
+---
+
+# UaiBrain Línguas v0.57.0 — sincronização automática local-first
+
+- Após entrar e vincular os dados uma vez, o progresso é salvo no dispositivo e sincronizado automaticamente quando a página está ativa e online; alterações offline são retomadas na próxima conexão/sessão.
+- Envio em lotes (30 s após a última alteração, com limite de espera de 120 s durante estudo contínuo e intervalo mínimo de 120 s entre operações). A consulta sem alterações é feita a cada 5 minutos; se o marcador remoto não mudou, basta uma leitura.
+- Conflitos preservam sessões e redações, novas atividades não são sobrescritas por uma resposta atrasada. Erros transitórios usam espera progressiva; quota suspende as tentativas por uma hora; erros permanentes exigem ação.
+- Indicador em Configurações e botão de sincronização manual como contingência. Nenhum serviço pago ou backend novo; Firebase Spark continua previsto, sujeito às quotas compartilhadas.
+- O plano de estudos e preferências continuam locais/no backup. Não há sincronização com o navegador fechado; o progresso pendente permanece no dispositivo.
+- `npm run test:auto-sync`: agendador e integração simulada com a aplicação. As 31 verificações Auth + Firestore do Emulator também foram executadas com sucesso. Firebase de produção permanece desconfigurado; nenhum deploy. Veja [relatório v0.57](RELATORIO_AVANCO_V57.md).
+
+---
+
+# UaiBrain Línguas v0.56.0 — plano de estudos personalizado
+
+- Na página inicial, **Meu plano de estudos**: escolha meta por nível, 4/8/12/16 semanas, frequência e minutos diários. O calendário usa as lições do curso, atualiza as pendências e alerta quando o objetivo não cabe no tempo disponível.
+- A agenda usa o progresso existente, sem marcar lições como concluídas nem contornar desbloqueios; o plano fica no dispositivo e no backup JSON.
+- Revisão: exercícios que já foram errados voltam na data programada, não por erro histórico permanente. Os lapsos continuam preservados.
+- Nova direção: [roadmap completo de evolução](ROADMAP_EVOLUCAO_FREELINGO.md) inspirado no FreeLingo, com IA executada no navegador como eixo prioritário, sem instalação manual, sem custo de inferência para o mantenedor. **IA generativa ainda não implementada nesta versão**.
+- Teste: `npm run test:study-plan`. Nenhum deploy e nenhuma alteração no currículo, regras ou configuração do Firebase.
+
+---
+
 # UaiBrain Línguas v0.55.0 — validação técnica integrada (parcial)
 
 - Corrigida a gravação do ID de cada questão nas sessões concluídas, permitindo análise de desempenho por item. Na sincronização com clientes antigos, a versão com mais IDs é preservada.

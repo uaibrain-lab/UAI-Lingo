@@ -21,13 +21,13 @@ assert.ok(Number.isInteger(shardFor('some-key')));assert.throws(()=>safeWritingP
 const sessions=Array.from({length:500},(_,i)=>({id:'sess'+i,courseId:i%2?'en-pt-a1':'fr-pt-a1',lessonId:'lesson'+i,correct:i%5,total:5,xp:i,mode:'lesson',timestamp:1720000000000+i}));
 const sh=sessionShards({...initial,sessions});assert.equal(sh.reduce((sum,a)=>sum+a.length,0),500);for(const group of sh)safeSessionPayload(group);
 const n=mergeProgress({...initial,sessions:sessions.slice(0,250)},{sessions:sessions.slice(250)});assert.equal(n.sessions.length,500);
-const rules=files('firestore.rules');assert.match(rules,/request\.auth\.uid == uid/);assert.match(rules,/writing\/\{shardId\}/);assert.match(rules,/sessions\/\{shardId\}/);assert.match(rules,/allow read, write: if false/);
+const rules=files('firestore.rules');assert.match(rules,/request\.auth\.uid == uid/);assert.match(rules,/writing\/\{shardId\}/);assert.match(rules,/sessions\/\{shardId\}/);assert.match(rules,/sync2\/\{chunkId\}/);assert.match(rules,/allow read, write: if false/);
 const cfg=JSON.parse(files('firebase.json'));assert.equal(cfg.hosting.public,'.');assert.ok(cfg.firestore.rules==='firestore.rules');assert.doesNotMatch(cfg.hosting.headers[0].headers[0].value,/uaibrain\.web\.app/);
 assert.match(files('firebase-config.js'),/CONFIG = null/);
 assert.equal(validateFrenchExtension(),true);assert.equal(frenchListening.length,24);assert.equal(frenchListening.filter(x=>x.mediaType==='musica').length,9);
 assert.ok(frenchListening.filter(x=>x.mediaType==='musica').every(x=>x.theory?.explain.length>=80&&x.prompts.length===3));
 const app=files('app.js');assert.match(app,/action==='link-local-account'/);assert.match(app,/login-email/);assert.match(app,/recovered:/);assert.match(app,/e\.theory\.concept/);
-const backend=files('firebase-sync.js');assert.match(backend,/signInWithEmailAndPassword/);assert.match(backend,/sendPasswordResetEmail/);assert.match(backend,/runTransaction/);assert.match(backend,/writingRefs/);assert.match(backend,/sessionRefs/);
+const backend=files('firebase-sync.js');assert.match(backend,/signInWithEmailAndPassword/);assert.match(backend,/sendPasswordResetEmail/);assert.match(backend,/runTransaction/);assert.match(backend,/queryChanged/);assert.match(backend,/SYNC2\.collection/);assert.match(backend,/readLegacy/);
 
 // Detailed response IDs cannot be lost when session history moves between devices.
 const trace={id:'s-detailed',courseId:'fr-pt-a1',lessonId:'l1',mode:'lesson',timestamp:111,correct:1,total:2,xp:15,details:[{id:'q1',type:'choice',correct:true},{id:'q2',type:'listen',correct:false}]};
@@ -36,7 +36,7 @@ const traced=sessionShards({...initial,sessions:[trace]}).flat();
 assert.deepEqual(traced[0].details,trace.details);
 assert.throws(()=>sessionShards({...initial,sessions:[{...trace,details:[{id:'q',type:'unrecognized',correct:true}]}]}),/Nenhum histórico foi omitido/);
 assert.throws(()=>assertCloudSyncCoverage({...initial,sessions:[trace,trace]}),/duplicados/);
-assert.throws(()=>assertCloudSyncCoverage({...initial,sessions:Array.from({length:501},(_,i)=>({...trace,id:`s${i}`}))}),/500 sessões/);
+assert.doesNotThrow(()=>assertCloudSyncCoverage({...initial,sessions:Array.from({length:501},(_,i)=>({...trace,id:`s${i}`}))}),'sem teto de 500 sessões');
 assert.throws(()=>serializeCloudSession({...trace,details:Array(201).fill({id:'q',type:'choice',correct:true})}),/detalhes demais/);
 
 console.log('PASS 17 recursos franceses, 6 músicas com teoria; conta isolada; conflitos preservados; 400 notas, 500 sessões em blocos e regras verificadas estaticamente.');

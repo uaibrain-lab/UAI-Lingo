@@ -1,3 +1,5 @@
+> **Atualização v0.57:** a sincronização deixa de depender do botão manual depois do vínculo inicial. Funciona automaticamente com a página ativa e online, retoma pendências locais ao reconectar e usa limites de frequência para economizar quota. O botão fica como contingência. As 31 verificações de regras Auth + Firestore passaram nos Emulators locais. O documento histórico abaixo mantém as instruções de configuração; produção ainda não configurada.
+
 # Firebase independente — UaiBrain Línguas v0.41.0
 
 O curso deixa de ser integrado ao UaiBrain. **Nunca** utilizar credenciais ou projeto Firebase do UaiBrain principal. Os arquivos não incluem segredos, identidade real do projeto nem deploy. Crie um projeto **separado** no Console Firebase no plano Spark, crie app Web, habilite Authentication (Google + E-mail/senha), crie Firestore, copie a configuração pública Web para `firebase-config.js` no lugar de `null` (variável `UAIBRAIN_LINGUAS_FIREBASE_CONFIG`) e configure os domínios autorizados. A configuração do SDK não substitui as regras de segurança.

@@ -1,12 +1,17 @@
 // Firebase totalmente opcional, importado apenas quando o usuário escolhe conectar.
-import {mergeProgress} from './store.js';
 import {resolveFirebaseEmulators} from './firebase-emulator-mode.js';
-import {writingShards,safeWritingPayload,mergeWriting,sessionShards,safeSessionPayload,SHARDS,accountGuard,assertCloudSyncCoverage,serializeCloudSession} from './account-sync-model.js';
-let sdk=null;let user=null;let context=null;let working=false;
+import {SHARDS,accountGuard} from './account-sync-model.js';
+import {SYNC2,mergeItems,chunkHash,validateChunkDoc,validateForCloud} from './sync-v2-model.js';
+import {syncV2} from './sync-v2-engine.js';
+let sdk=null;let initPending=null;let user=null;let context=null;let working=false;
 export const configured=()=>Boolean(window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG?.apiKey&&window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG?.projectId);
-export function currentUser(){return user;}
+export function currentUser(){return sdk?sdk.authentication.currentUser:user;}
 async function init(){
- if(sdk)return sdk;if(!configured())throw Error('Configure firebase-config.js primeiro.');
+ if(sdk)return sdk;if(initPending)return initPending;
+ initPending=initialize().finally(()=>{initPending=null;});return initPending;
+}
+async function initialize(){
+ if(!configured())throw Error('Configure firebase-config.js primeiro.');
  const emulators=resolveFirebaseEmulators(window.UAIBRAIN_LINGUAS_FIREBASE_EMULATORS,window.location);
  if(emulators&&!/^demo-[a-z0-9-]+$/.test(String(window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG?.projectId||'')))
   throw Error('Emulator requer um projectId demo-* separado, nunca o projeto Firebase real.');
@@ -34,52 +39,65 @@ export async function loginEmail(email,password){if(!email||!password)throw Erro
 export async function registerEmail(email,password){if(!email||password.length<6)throw Error('Informe um e-mail e uma senha com pelo menos 6 caracteres.');const api=await init();const result=await api.auth.createUserWithEmailAndPassword(api.authentication,email,password);user=result.user;return user;}
 export async function resetEmailPassword(email){const api=await init();await api.auth.sendPasswordResetEmail(api.authentication,email);}
 export async function logout(){const api=await init();await api.auth.signOut(api.authentication);user=null;context=null;}
-function writingRefs(api){return Array.from({length:SHARDS},(_,i)=>api.db.doc(api.firestore,'users',user.uid,'writing',`shard_${i}`));}
-function sessionRefs(api){return Array.from({length:SHARDS},(_,i)=>api.db.doc(api.firestore,'users',user.uid,'sessions',`shard_${i}`));}
-function foldRemote(local,docs){let out=local;for(const doc of docs){if(doc.exists())out=mergeWriting(out,doc.data().writing||{});}return out;}
-export async function pullAndMerge(local){if(!user)return local;accountGuard(local,user.uid);const api=await init();const ref=api.db.doc(api.firestore,'users',user.uid,'progress','main');const snaps=await Promise.all([api.db.getDoc(ref),...writingRefs(api).map(r=>api.db.getDoc(r)),...sessionRefs(api).map(r=>api.db.getDoc(r))]);let merged=snaps[0].exists()?mergeProgress(local,snaps[0].data()):local;for(const doc of snaps.slice(1+SHARDS))if(doc.exists())merged=mergeProgress(merged,{sessions:doc.data().sessions||[]});return foldRemote(merged,snaps.slice(1,1+SHARDS));}
-const maxRemoteBytes=780_000;
-function completeReviewsForCloud(reviews,budget=260_000){
- const kept={};
- for(const [id,r] of Object.entries(reviews||{})){
-  if(typeof id!=='string'||id.length>180||!r||typeof r!=='object'||Array.isArray(r))
-   throw Error('Histórico de revisão incompatível com a nuvem. Exporte o backup JSON; nenhum dado foi enviado.');
-  kept[id]=r;
- }
- if(new TextEncoder().encode(JSON.stringify(kept)).length>budget)
-  throw Error('O histórico de revisões excedeu o limite seguro de sincronização. Nenhuma revisão foi omitida ou enviada; faça backup JSON e mantenha o progresso local.');
- return kept;
-}
-export function cloudPayload(result){
- assertCloudSyncCoverage(result);
- const doc={schemaVersion:1,sessions:result.sessions.slice(-180).map(serializeCloudSession),reviews:completeReviewsForCloud(result.reviews),mastery:result.mastery||{},waivers:(result.waivers||[]).slice(-200),courseOnboarding:result.courseOnboarding||{},videoWatched:result.videoWatched||{},updatedAt:Date.now()};
- const bytes=new TextEncoder().encode(JSON.stringify(doc)).length;
- if(bytes>maxRemoteBytes)throw Error('Progresso remoto acima do limite seguro. Exporte o backup local e reduza o histórico antes de sincronizar.');
- return doc;
-}
-export async function push(local){if(!user)throw Error('Entre em sua conta para sincronizar.');if(working)throw Error('Uma sincronização já está em andamento. Tente novamente.');accountGuard(local,user.uid);working=true;try{
- const api=await init(),main=api.db.doc(api.firestore,'users',user.uid,'progress','main'),refs=writingRefs(api),sessionDocs=sessionRefs(api);
- // Toda leitura ocorre antes das escritas. Conflitos textuais são preservados em cópias recovered:.
- const result=await api.db.runTransaction(api.firestore,async tx=>{
-   const docs=[];for(const r of [main,...refs,...sessionDocs])docs.push(await tx.get(r));
-   let merged=docs[0].exists()?mergeProgress(local,docs[0].data()):local;
-   for(const doc of docs.slice(1+SHARDS))if(doc.exists())merged=mergeProgress(merged,{sessions:doc.data().sessions||[]});
-   merged=foldRemote(merged,docs.slice(1,1+SHARDS));
-   const payload=cloudPayload(merged);tx.set(main,payload);
-   const shards=writingShards(merged);
-   for(let i=0;i<SHARDS;i++){
-     if(!Object.keys(shards[i]).length&&!docs[i+1].exists())continue;
-     const newPayload=safeWritingPayload(shards[i]);
-     if(docs[i+1].exists()&&JSON.stringify(docs[i+1].data().writing)===JSON.stringify(shards[i]))continue;
-     tx.set(refs[i],newPayload);
+function assertIdentity(api,uid){if(currentUser()?.uid!==uid||api.authentication.currentUser?.uid!==uid)throw Error('Conta alterada durante a sincronização. Nenhum dado foi aplicado.');}
+// Valida o estado inteiro antes de qualquer leitura remota (falha fechada, nada é cortado).
+export function cloudPayload(state){return validateForCloud(state);}
+const PAGE=200;
+// Backend Firestore do protocolo v2. Toda leitura vem do servidor; escritas ocorrem em transações curtas.
+function firestoreBackend(api,uid){
+ const col=api.db.collection(api.firestore,'users',uid,SYNC2.collection);
+ return {
+  async queryChanged(cursor){
+   const out=[];let last=null;
+   for(;;){
+    const parts=[api.db.where('rev','>',new api.db.Timestamp(Math.floor(cursor/1e6),(cursor%1e6)*1000)),api.db.orderBy('rev')];
+    if(last)parts.push(api.db.startAfter(last));
+    parts.push(api.db.limit(PAGE));
+    const snap=await api.db.getDocsFromServer(api.db.query(col,...parts));assertIdentity(api,uid);
+    for(const d of snap.docs){const v=d.data();out.push({id:d.id,kind:v.kind,items:v.items||{},rev:v.rev?v.rev.seconds*1e6+Math.floor(v.rev.nanoseconds/1000):0});}
+    if(snap.docs.length<PAGE)return out;
+    last=snap.docs[snap.docs.length-1];
    }
-   const sections=sessionShards(merged);
-   for(let i=0;i<SHARDS;i++){
-     if(!sections[i].length&&!docs[i+1+SHARDS].exists())continue;
-     const newPayload=safeSessionPayload(sections[i]);
-     if(docs[i+1+SHARDS].exists()&&JSON.stringify(docs[i+1+SHARDS].data().sessions)===JSON.stringify(sections[i]))continue;
-     tx.set(sessionDocs[i],newPayload);
-   }
-   return merged;
- });return result;
- }finally{working=false;}}
+  },
+  async commit(entries){
+   const refs=entries.map(e=>api.db.doc(col,e.id));
+   const result=await api.db.runTransaction(api.firestore,async tx=>{
+    assertIdentity(api,uid);
+    const snaps=[];for(const ref of refs)snaps.push(await tx.get(ref)); // todas as leituras antes das escritas
+    return entries.map((entry,i)=>{
+     const remote=snaps[i].exists()?snaps[i].data().items||{}:null;
+     const items=remote?mergeItems(entry.kind,entry.items,remote):entry.items;
+     const same=remote&&chunkHash(remote)===chunkHash(items);
+     if(!same){
+      const doc={schemaVersion:SYNC2.schemaVersion,kind:entry.kind,items,rev:api.db.serverTimestamp()};
+      validateChunkDoc(entry.id,doc);
+      tx.set(refs[i],doc);
+     }
+     return {id:entry.id,kind:entry.kind,items,wrote:!same};
+    });
+   },{maxAttempts:3});
+   assertIdentity(api,uid);return result;
+  },
+  // Documentos v1 (progress/main + 8 blocos de notas + 8 de sessões) continuam legíveis e nunca são apagados.
+  async readLegacy(knownRev){
+   const main=await api.db.getDocFromServer(api.db.doc(api.firestore,'users',uid,'progress','main'));assertIdentity(api,uid);
+   const rev=main.exists()&&Number.isSafeInteger(main.data().updatedAt)?main.data().updatedAt:-1;
+   if(rev===knownRev)return null;
+   const refs=[];for(let i=0;i<SHARDS;i++){refs.push(api.db.doc(api.firestore,'users',uid,'writing',`shard_${i}`));refs.push(api.db.doc(api.firestore,'users',uid,'sessions',`shard_${i}`));}
+   const snaps=await Promise.all(refs.map(r=>api.db.getDocFromServer(r)));assertIdentity(api,uid);
+   const data=i=>snaps[i].exists()?snaps[i].data():null;
+   return {rev,main:main.exists()?main.data():null,writing:snaps.filter((_,i)=>i%2===0).map((_,j)=>data(j*2)),sessions:snaps.filter((_,i)=>i%2===1).map((_,j)=>data(j*2+1))};
+  }
+ };
+}
+async function run(local,meta,write){
+ const uid=currentUser()?.uid;if(!uid)throw Error('Entre em sua conta para sincronizar.');
+ if(working)throw Error('Uma sincronização já está em andamento. Tente novamente.');
+ accountGuard(local,uid);cloudPayload(local);working=true;
+ try{const api=await init();assertIdentity(api,uid);return await syncV2({local,meta,backend:firestoreBackend(api,uid),write});}
+ finally{working=false;}
+}
+// Só leitura incremental: no caso comum custa uma consulta (mínimo de 1 leitura), sem tocar em blocos antigos.
+export const pullAndMerge=(local,{meta=null}={})=>run(local,meta,false);
+// Pull + merge + escrita apenas dos blocos alterados.
+export const push=(local,{meta=null}={})=>run(local,meta,true);

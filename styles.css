@@ -544,3 +544,60 @@ button:focus-visible,[role="checkbox"]:focus-visible,.choice:focus-visible{outli
 
 .french-lesson-culture{border-left:3px solid #5cbaaf}
 .french-lesson-culture .btn{margin-top:14px}
+
+/* Plano de estudos: usa a mesma identidade e os controles do aplicativo. */
+.study-plan-home{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 24px}
+.study-plan-home h2,.study-plan-editor h2,.study-plan-calendar h2{font-size:20px;margin-bottom:7px}
+.study-plan-editor,.study-plan-calendar{margin-bottom:20px}
+.study-plan-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.study-plan-fields label{min-width:0;display:flex;flex-direction:column;gap:7px}
+.study-plan-fields select{width:100%;padding:12px;min-height:44px;background:var(--surface-2);border:1px solid var(--border);border-radius:10px;color:var(--text);font:inherit}
+.study-plan-editor>.small{margin-top:12px}
+.study-plan-calendar .progress-line{margin:12px 0}
+.study-plan-warning{border:1px solid var(--border);border-left:4px solid var(--purple);padding:12px;border-radius:8px;margin:12px 0}
+.study-plan-agenda{display:grid;gap:8px;margin:16px 0}
+.study-plan-day{display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--border)}
+.study-plan-day small{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.study-plan-day ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.study-plan-day li{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+.study-plan-day li span{overflow-wrap:anywhere}
+.study-plan-more{margin:12px 0}
+.study-plan-more summary{cursor:pointer;color:var(--purple);padding:10px 0}
+@media(max-width:650px){.study-plan-home{flex-direction:column;align-items:stretch}.study-plan-fields{grid-template-columns:1fr}.study-plan-day{grid-template-columns:1fr;gap:8px}.study-plan-day li{flex-wrap:wrap}.study-plan-day .btn{min-height:44px}}
+
+.cloud-sync-status{border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin:9px 0;overflow-wrap:anywhere}
+
+/* Local tutor — consistent with the existing learning panels. */
+.tutor-entry,.tutor-toolbar,.tutor-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tutor-entry p,.tutor-activation p,.tutor-notice p,.tutor-theory p{margin:6px 0 12px;color:var(--muted)}
+.tutor-panel{max-width:860px;margin-inline:auto}
+.tutor-status{font-weight:700;color:var(--green,#61d7a7)}
+.tutor-activation,.tutor-notice,.tutor-loading{padding:18px;margin:14px 0;border:1px solid var(--border);border-radius:14px;background:var(--bg)}
+.tutor-error{margin:10px 0;color:var(--text);border-left:3px solid #e56f79;padding:8px 12px}
+.tutor-loading progress{width:100%;accent-color:var(--purple,#a68bfa);height:14px}.tutor-loading p{margin:6px 0 12px}
+.tutor-modes{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.tutor-chat{display:flex;flex-direction:column;gap:12px;max-height:52vh;min-height:120px;overflow-y:auto;overscroll-behavior:contain;padding:14px 4px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.tutor-empty{color:var(--muted);padding:18px;text-align:center}
+.tutor-message{border:1px solid var(--border);background:var(--bg);border-radius:14px;padding:12px 14px;max-width:92%;align-self:flex-start;overflow-wrap:anywhere}
+.tutor-message.student{align-self:flex-end;border-color:var(--purple,#a68bfa)}
+.tutor-message p{white-space:pre-wrap;margin-top:5px}
+.tutor-label{display:block;margin:16px 0 6px;font-weight:700}
+#tutor-input{width:100%;resize:vertical;padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);min-height:74px}
+.tutor-actions{justify-content:flex-start;margin:10px 0 16px}
+@media(max-width:530px){.tutor-panel{padding:16px}.tutor-modes .btn{flex:1 1 130px;min-height:44px}.tutor-actions .btn{min-height:44px}.tutor-message{max-width:95%}.tutor-entry .btn{width:100%}.tutor-chat{max-height:42vh}}
+
+.tutor-course-tools{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.tutor-source{display:block;margin-top:8px;color:var(--muted);font-size:.8rem}.tutor-course-tools .btn{min-height:44px}
+
+/* Immersion source data may include multiline explanations and contexts. */
+.theory-card p,.example span { white-space: pre-line; overflow-wrap: anywhere; }
+.immersion-title { margin-top: 2.5rem; }
+.open-source-attribution { margin: 1.5rem 0; }
+.open-source-attribution a { text-decoration: underline; }
+
+/* Opt-in players in the multilingual sources catalog. */
+.source-media-player{width:100%;min-width:0;margin-top:.65rem;display:grid;gap:.5rem}
+.source-media-player iframe,.source-media-player video{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#111}
+.source-media-player audio{display:block;width:100%}
+
+/* Audio embeds use compact height, rather than the video aspect ratio. */
+.source-media-player iframe.source-podcast-frame{aspect-ratio:auto;height:220px;background:transparent}

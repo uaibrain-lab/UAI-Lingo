@@ -1,0 +1,14 @@
+# Licenciamento e atribuições
+
+O código de autoria do projeto UAI-Lingo nesta versão é disponibilizado sob a **GNU Affero General Public License v3.0** (AGPL-3.0). Consulte o arquivo [LICENSE](LICENSE). Obras de terceiros conservam seus respectivos direitos e licenças; esta autorização não pretende relicenciar material que o proprietário do UAI-Lingo não possui.
+
+## FreeLingo
+
+- Projeto e contribuidores: [ArtCC/FreeLingo](https://github.com/ArtCC/freelingo).
+- Revisão incorporada: [3eb525375ca7285c8443dc1fd66bd39321332970](https://github.com/ArtCC/freelingo/tree/3eb525375ca7285c8443dc1fd66bd39321332970).
+- Licença original: GNU AGPL v3. Veja [licença upstream](https://github.com/ArtCC/freelingo/blob/3eb525375ca7285c8443dc1fd66bd39321332970/LICENSE).
+- Materiais originais: captura integral dos arquivos Python da camada de dados e da licença, em `sources/freelingo/*.zip`; `sources/freelingo/index.json` identifica os caminhos, tamanhos e hashes Git SHA-1 originais. Arquivos extraídos dos ZIPs são os mesmos blobs upstream.
+- Modificação de 2026-12-16: `tools/build-immersion.py` converte os dados para o motor UAI-Lingo, cria exercícios determinísticos de prática complementar e preserva o banco original. `tools/build-course-packs.mjs` empacota o currículo e verifica artefatos; `content/fl-*.json.gz` é a distribuição compilada em pacotes por nível.
+- O material continua em seu idioma original, com notas/traduções disponíveis no upstream. Não representa endosso dos autores originais nem revisão profissional das novas atividades.
+
+O código-fonte correspondente, arquivos originais e instruções de compilação estão no [repositório UAI-Lingo](https://github.com/uaibrain-lab/UAI-Lingo/tree/feat/local-first-study-plan-v056), também vinculado na interface. Os modelos opcionais de IA e bibliotecas externas continuam sujeitos a suas próprias licenças.

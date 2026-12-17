@@ -74,7 +74,28 @@ try{
  await expect('A não grava shard arbitrário',403,`${dbBase}/users/${A.uid}/writing/shard_8`,{method:'PATCH',token:A.token,body:{fields:writing}});
  await expect('A não apaga shard de notas',403,notes,{method:'DELETE',token:A.token});
  await expect('A não apaga shard de sessões',403,sess,{method:'DELETE',token:A.token});
- console.log('PASS integração real Auth+Firestore Emulators — 31 verificações');
+ // Protocolo v2 (users/{uid}/sync2). Escritas usam documents:commit com REQUEST_TIME, como o SDK com serverTimestamp(),
+ // para que cada negativo falhe pela regra testada e não por um rev inválido.
+ const project='projects/demo-uaibrain-linguas/databases/(default)/documents';
+ const chunk=(kind,items={},extra={},version='2')=>({schemaVersion:{integerValue:version},kind:{stringValue:kind},items:{mapValue:{fields:items}},...extra});
+ const v2=id=>`${dbBase}/users/${A.uid}/sync2/${id}`;
+ const commit=(token,uid,id,fields,expected,label)=>expect(label,expected,`${dbBase}:commit`,{method:'POST',token,body:{writes:[{update:{name:`${project}/users/${uid}/sync2/${id}`,fields},updateTransforms:[{fieldPath:'rev',setToServerValue:'REQUEST_TIME'}]}]}});
+ await commit(A.token,A.uid,'rev_001',chunk('rev',{k:{mapValue:{fields:{last:{integerValue:'1'}}}}}),200,'A grava bloco v2 válido (controle positivo)');
+ await expect('A lê o próprio bloco v2',200,v2('rev_001'),{token:A.token});
+ await expect('A lê a própria coleção sync2 (consulta por rev)',200,`${dbBase}/users/${A.uid}/sync2`,{token:A.token});
+ await expect('B não lê bloco v2 de A',403,v2('rev_001'),{token:B.token});
+ await expect('Sem autenticação não lê bloco v2',403,v2('rev_001'));
+ await commit(B.token,A.uid,'rev_002',chunk('rev'),403,'B não grava bloco v2 de A');
+ await commit(A.token,A.uid,'qualquer',chunk('rev'),403,'ID de bloco fora do padrão');
+ await commit(A.token,A.uid,'ses_020500_9',chunk('ses'),403,'sub-bloco de sessão inexistente (_9)');
+ await commit(A.token,A.uid,'rev_003',chunk('ses'),403,'kind diferente do ID');
+ await commit(A.token,A.uid,'rev_004',chunk('rev',{},{extra:{stringValue:'x'}}),403,'campo extra em bloco v2');
+ await commit(A.token,A.uid,'rev_005',chunk('rev',{},{},'1'),403,'schemaVersion 1 em bloco v2');
+ await commit(A.token,A.uid,'wri_01',chunk('wri',Object.fromEntries(Array.from({length:101},(_,i)=>[`k${i}`,{mapValue:{fields:{}}}]))),403,'101 anotações no mesmo bloco bloqueadas');
+ await commit(A.token,A.uid,'wri_02',chunk('wri',Object.fromEntries(Array.from({length:100},(_,i)=>[`k${i}`,{mapValue:{fields:{}}}]))),200,'100 anotações cabem no bloco');
+ await expect('rev manual (não request.time) bloqueado',403,v2('rev_006'),{method:'PATCH',token:A.token,body:{fields:{...chunk('rev'),rev:{timestampValue:'2026-12-16T12:00:00Z'}}}});
+ await expect('A não apaga bloco v2',403,v2('rev_001'),{method:'DELETE',token:A.token});
+ console.log('PASS integração real Auth+Firestore Emulators — 31 verificações v1 + 15 verificações v2');
 }catch(e){
  console.error('FAIL integração Auth/Firestore:',e?.message||e);
  console.error('Verifique emulators:start --project demo-uaibrain-linguas --only auth,firestore, Java 21 e portas 9099/8080. Não usar Firebase real.');

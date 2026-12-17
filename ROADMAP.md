@@ -1,3 +1,71 @@
+## v0.62.0 — sincronização escalável (protocolo v2)
+
+- [x] Fontes abertas por idioma (`open-media-catalog.js`): catálogo só de links com licença/condição, data de verificação e tarefas autorais; validador (https público, A1–C2, sem texto de terceiros) e página "Fontes abertas" para todos os cursos sem acervo próprio. Piloto verificado em 2026-12-16: Yle Selkouutiset (fi), 8 Sidor (sv), Gutenberg (es) e LibriVox (es/de/it/fr/en), Wolne Lektury (pl), Aozora Bunko (ja) Gutenberg (nl/cs/da/pt) Wikisource (ru) e os cursos abertos A1.HR/A2.HR (hr) Gutenberg (zh/ro), Goethe-Institut A1–A2 (de) e VideoELE A1–B2 (es). Italiano ainda sem fonte para iniciantes (Rai italiano.rai.it bloqueou a leitura automatizada).
+- [ ] Ampliar o catálogo idioma a idioma (ko — KBS World bloqueou a leitura automatizada, Gutenberg só tem um dicionário — e material A1–A2 nos demais idiomas; ctext.org descartado por bloquear acesso automatizado e Wikisource ko/zh não abriu): cada fonte só entra após abrir a página e registrar a condição de uso. Transcrições completas só de material em domínio público/licença aberta; TED e institucionais (CC BY-NC-ND/sem reuso) ficam como link, por incompatibilidade com a AGPL.
+- [x] Novo protocolo em blocos pequenos e estáveis (`users/{uid}/sync2`), pull incremental por cursor `rev`, escrita só dos blocos alterados e merge sem perda entre dispositivos. Ver [PROTOCOLO_SYNC_V2.md](PROTOCOLO_SYNC_V2.md).
+- [x] Removidos os cortes silenciosos: 500 sessões (ao concluir lição e ao carregar/mesclar), 400 anotações, 200 dispensas, 300 vídeos; limites antigos de 180 sessões/3.000 revisões no documento principal substituídos por blocos.
+- [x] Migração do v1 (legível, nunca apagado), reconciliação semanal, regras do Firestore com espelho estático e teste de Emulator preparado.
+- [x] `tools/sync-v2-smoke.mjs`: 9.000 sessões, 40.000 revisões, 2.000 anotações; dois aparelhos, corrida de commit, queda de rede, migração e regras.
+- [ ] Executar `tools/firebase-emulator-integration.mjs --run` (Java + emulador) e homologar com dois aparelhos reais e Firebase Spark.
+- [x] Armazenamento local incremental (IndexedDB v3): ≈ 17 ms e 3 entradas por exercício com 9 mil sessões/40 mil revisões (antes ≈ 235 ms e 9,6 MB); migração do formato antigo e recuperação de falha testadas com IndexedDB simulado (`tools/incremental-store-smoke.mjs`).
+- [x] Proteção das cotas gratuitas: lotes de no mínimo 10 min, consulta a cada 30 min, orçamento diário por aparelho (300 gravações/600 leituras) e teto de 100 blocos por execução.
+- [ ] Homologar a persistência incremental em IndexedDB real (Chrome/Android/Windows) e medir em celular modesto.
+- [ ] Rastrear blocos sujos no motor de sincronização para não reconstruir/comparar todos os blocos a cada lote.
+
+---
+
+## v0.60.0 — expansão multi-idioma
+
+- [x] Espanhol (es-ES), italiano (it-IT) e alemão (de-DE), 3 unidades/9 lições/63 exercícios autorais por curso. Trilha A1 **inicial**, sem alegar cobertura integral.
+- [x] Registry de packs, PWA, escolha antes do onboarding, diagnóstico por nível disponível, ortografia específica, síntese e tutor na localidade selecionada, progresso individual.
+- [x] Corrigir envio direto de conclusão/dispensa que contornava o agendador de sincronização em lotes.
+- [ ] Expandir e revisar os três A1; preparar suporte a escrita não latina e demais línguas/variantes; revisar limites de retenção Spark para escala. Ver [roadmap dos idiomas](ROADMAP_IDIOMAS.md).
+- [ ] Revisão pedagógica e homologação física dos novos cursos; Firebase produção continua não configurado.
+
+---
+
+## v0.59.0 — tutor com fundamentação no material e consulta sem GPU
+
+- [x] Quatro atalhos contextuais de consulta: explicação, exemplos, erros comuns e proposta de prática; disponíveis sem modelo.
+- [x] Respostas exatas dos exemplos carregados, saudações inglesas/francesas com desambiguação, fonte por lição e resposta honesta quando não houver correspondência.
+- [x] Regras e exemplos no prompt generativo; preservar tutor WebGPU e isolamento de histórico.
+- [ ] Homologar o fluxo em navegadores reais, incluindo recarregamento offline; medir qualidade do modelo em questões abertas e ampliar a cobertura com revisão curricular.
+- [ ] Provedores pessoais opt-in (BYOK) e avaliação de modelos adicionais; não ampliar custos ou permissões sem necessidade.
+
+---
+
+## v0.58.0 — tutor IA local experimental
+
+- [x] Fluxo de ativação sob demanda, Web Worker, WebGPU, Qwen2.5 0.5B e WebLLM; verificação de integridade dos executáveis, cache e descarte.
+- [x] Tutor textual integrado à navegação e à lição, modos de dúvida/conversa/correção e escopo por conta/idioma; sem XP e sem transmissão de conversa.
+- [ ] Homologação física, qualidade de respostas por CEFR, aparelhos de baixa memória e fallback CPU com desempenho utilizável.
+- [ ] Memória revisável local opt-in, vínculo com dificuldades e conteúdo pedagógico estruturado, provedores opcionais pessoais.
+- [ ] Firebase independente Spark, homologação da sincronização real e publicação somente autorizada.
+
+---
+
+## v0.57.0 — conta e sincronização automática
+
+- [x] Sincronizar após vinculação, alterações de progresso, reconexão e retomada da sessão; preservar fila local persistente.
+- [x] Agrupar alterações, limitar frequência, consultar marcador remoto, tratar retentativas e conflitos concorrentes sem perda de atividades.
+- [x] Executar 31 verificações de isolamento e validação no Firebase Emulator (Auth + Firestore).
+- [ ] Configurar projeto Firebase Spark independente; homologar sincronização entre dois dispositivos reais e produção.
+- [ ] Sincronizar plano de estudos por idioma com esquema/regras próprios, se desejado.
+- [ ] Próxima frente: inferência local no navegador, sem custo de API.
+
+---
+
+## Nova frente v0.56.0 — plano de estudos e IA local-first
+
+O [roadmap de evolução inspirado no FreeLingo](ROADMAP_EVOLUCAO_FREELINGO.md) detalha as próximas frentes: planejamento adaptativo, tutor IA no navegador sem custo de inferência para o mantenedor, BYOK opcional, vocabulário, FSRS, fala/escrita, jogos e validação. Nenhuma funcionalidade paga ou publicação automática.
+
+- [x] Plano determinístico por idioma, meta de nível e cronograma redistribuído conforme progresso real; alerta de capacidade e persistência local/backup.
+- [x] Correção de lapsos históricos na fila de revisão, sem modificar os resultados registrados.
+- [ ] Spike de inferência local com modelo aberto validado, depois tutor contextual, voz e provedores opcionais.
+- [ ] Homologar navegador/dispositivos reais e Firebase conforme pendências v0.55, preservadas abaixo.
+
+---
+
 ## Atualização v0.54.0 — integridade de sincronização (local)
 
 - [x] Preservar IDs das questões no detalhamento das sessões enviadas ao Firebase, inclusive em shards.
