@@ -203,7 +203,7 @@ export const curatedSongs = Object.freeze([
       {prompt:'Qual atividade de escuta respeita os direitos autorais?',choices:['Anotar vocabulário com palavras próprias sem copiar a letra','Reproduzir a letra integral no material do curso','Baixar e redistribuir a gravação','Substituir o link oficial por uma cópia local'],answer:0,explanation:'O estudante pode registrar observações e vocabulário original sem redistribuir a letra ou a gravação.'}
     ]
   },
-  ,{
+  {
     id:'song-da-den-danske-sang',language:'da',videoId:'i1n80Y0dOI8',level:'A2',title:'Den Danske Sang',artist:'Anne Dorte Michelsen',topic:'Identidade cultural e canção dinamarquesa',
     objective:'Praticar compreensão auditiva em dinamarquês com um videoclipe oficial lançado pela Warner Music Denmark; identificar referências culturais sem transcrever a letra.',
     lyricsUrl:'https://www.youtube.com/watch?v=i1n80Y0dOI8',sourceUrl:'https://www.youtube.com/watch?v=i1n80Y0dOI8',
@@ -248,7 +248,7 @@ export const curatedSongs = Object.freeze([
       {prompt:"Qual tema é adequado para uma análise B1 desta canção?",choices:["A tensão entre partir de casa e buscar novas oportunidades","Uma descrição técnica de instrumentos de laboratório","A história da navegação viking","Uma receita tradicional detalhada"],answer:0,explanation:"A narrativa acompanha alguém que deixa o ambiente familiar em busca de uma vida diferente."}
     ]
   },
-  ,{
+  {
     id:'song-sv-jag-kommer',videoId:'VjZwz3yxS9I',language:'sv',level:'B1',title:'Jag kommer',artist:'Veronica Maggio',topic:'Pop sueco e expressão de movimento',
     objective:'Praticar escuta seletiva em sueco por meio de uma gravação pop oficial e observar imagens de deslocamento e expectativa.',
     lyricsUrl:'https://www.youtube.com/watch?v=VjZwz3yxS9I',sourceUrl:'https://www.youtube.com/watch?v=VjZwz3yxS9I',
@@ -259,7 +259,7 @@ export const curatedSongs = Object.freeze([
       {prompt:"Qual estratégia de escuta é apropriada para B1?",choices:["Identificar palavras-chave e inferir o contexto sem exigir compreensão de cada palavra","Traduzir e publicar a letra inteira","Ignorar o áudio e avaliar apenas a capa","Presumir que toda expressão tem tradução literal"],answer:0,explanation:"A compreensão global e o uso de pistas contextuais são estratégias úteis nesse nível."}
     ]
   },
-  ,{
+  {
     id:'song-cs-zkraceno-v-prekladu',videoId:'6zW46gDKUPI',language:'cs',level:'B1',title:'Zkraceno v překladu',artist:'Ewa Farna',topic:'Mídia digital, pressa e cultura pop tcheca',
     objective:'Compreender uma crítica bem-humorada ao consumo acelerado de manchetes, hashtags e clickbait no cotidiano.',
     lyricsUrl:'https://www.youtube.com/watch?v=6zW46gDKUPI',sourceUrl:'https://www.youtube.com/watch?v=6zW46gDKUPI',
