@@ -270,8 +270,30 @@ export const curatedSongs = Object.freeze([
       {prompt:"Qual abordagem linguística ajuda a estudar a gravação?",choices:["Observar o registro coloquial e discutir o tema sem transcrever a letra","Copiar a letra integral para o catálogo","Substituir o áudio por uma tradução automática completa","Memorizar apenas os créditos técnicos"],answer:0,explanation:"A proposta é trabalhar compreensão e interpretação com produção própria do estudante."}
     ]
   }
-]);
-export function validateSongs(songs){
+
+  {
+    id:'song-b1-dalmaciju-srce-ljubi',language:'hr',videoId:'xJoeGJc75e4',level:'B1',title:'Dalmaciju srce ljubi',artist:'Duško Lokin i Grupa La Vita',topic:'Dalmatia e identidade regional',
+    objective:'Reconhecer referências regionais e discutir como música popular expressa pertencimento cultural.',
+    lyricsUrl:'https://www.youtube.com/watch?v=xJoeGJc75e4',sourceUrl:'https://www.youtube.com/watch?v=xJoeGJc75e4',
+    prompts:['Que elementos de uma região podem aparecer numa canção?','Compare identidade regional e identidade nacional usando exemplos próprios.'],
+    quiz:[
+      {prompt:'Qual região é explicitamente evocada pelo título?',choices:['Dalmácia','Ístria','Eslavônia','Međimurje'],answer:0,explanation:'Dalmaciju é a forma acusativa de Dalmacija, a Dalmácia.'},
+      {prompt:'Qual tema combina melhor com a proposta desta atividade?',choices:['Pertencimento regional e cultura local','Tecnologia espacial','Rotina de escritório','Regras de trânsito'],answer:0,explanation:'A atividade explora a referência geográfica e a expressão de identidade regional.'},
+      {prompt:'Qual é a fonte indicada para a gravação?',choices:['Canal oficial da Croatia Records','Arquivo de áudio hospedado pelo curso','Transcrição integral independente','Gravação criada pelo UAI-Lingo'],answer:0,explanation:'O vídeo foi publicado no canal verificado da gravadora Croatia Records.'}
+    ]
+  },
+  {
+    id:'song-b1-tisina-croatian',language:'hr',videoId:'OHIIsvd9Fio',level:'B1',title:'Tišina',artist:'Dean Dvornik, Lidija Bačić Lille, Zoki i Jadran',topic:'Silêncio e relações humanas',
+    objective:'Praticar inferência de sentido a partir do título e discutir como o silêncio funciona na comunicação.',
+    lyricsUrl:'https://www.youtube.com/watch?v=OHIIsvd9Fio',sourceUrl:'https://www.youtube.com/watch?v=OHIIsvd9Fio',
+    prompts:['Em que situações o silêncio comunica alguma coisa?','Crie duas frases em croata usando vocabulário relacionado a sentimentos e comunicação.'],
+    quiz:[
+      {prompt:'O que significa “Tišina” em português?',choices:['Silêncio','Alegria','Viagem','Promessa'],answer:0,explanation:'Tišina significa silêncio em croata.'},
+      {prompt:'Qual aspecto linguístico pode ser explorado pelo título?',choices:['Substantivo abstrato relacionado à comunicação','Vocabulário de alimentação','Termos de navegação marítima','Números ordinais'],answer:0,explanation:'O título permite trabalhar um substantivo abstrato e seu campo semântico.'},
+      {prompt:'Quem publicou o videoclipe identificado nesta entrada?',choices:['Croatia Records','UAI-Lingo','Uma biblioteca de domínio público','Um canal de notícias estrangeiro'],answer:0,explanation:'A descrição da publicação identifica Croatia Records como canal responsável.'}
+    ]
+  },
+]);\nexport function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
  const ids=new Set(),videoIds=new Set(),titles=new Set();for(const song of songs){
   if(ids.has(song.id)||!/^song-[a-z0-9-]{1,65}$/.test(song.id))throw Error('ID duplicado/inválido');ids.add(song.id);
