@@ -135,6 +135,39 @@ export const curatedSongs = Object.freeze([
       {prompt:'Qual gravadora é creditada na publicação oficial?',choices:['Magic Records','Universal Classics','Deutsche Grammophon','Sub Pop'],answer:0,explanation:'A descrição do vídeo oficial credita Magic Records.'},
       {prompt:'Como o site oficial descreve a trajetória cultural de Ewa Farna?',choices:['Artista polonesa e tcheca','Artista exclusivamente sueca','Cantora moldava radicada na Itália','Artista dinamarquesa e islandesa'],answer:0,explanation:'A biografia oficial descreve Ewa Farna como cantora polonesa-tcheca.'}
     ]
+  },
+  {
+    id:'song-cs-big-mac',language:'cs',videoId:'2I7W-1FeXqk',level:'B1',title:'BIG MAC',artist:'Ewa Farna',topic:'Pop tcheco contemporâneo e identidade intercultural',
+    objective:'Praticar escuta seletiva em uma gravação oficial da artista polonesa-tcheca, observando vocabulário cotidiano e registro coloquial em tcheco.',
+    lyricsUrl:'https://www.youtube.com/watch?v=2I7W-1FeXqk',sourceUrl:'https://www.youtube.com/watch?v=2I7W-1FeXqk',
+    prompts:['Identifique palavras tchecas que você reconhece sem transcrever versos.','Descreva em tcheco a atitude da intérprete no videoclipe.'],
+    quiz:[
+      {prompt:'Quem interpreta BIG MAC?',choices:['Ewa Farna','Doris Dragović','S10','Noija'],answer:0,explanation:'O canal oficial EWA FARNA publicou o videoclipe e identifica a artista como intérprete.'},
+      {prompt:'Qual aspecto da trajetória da artista ajuda a contextualizar esta gravação?',choices:['Sua atuação musical nos contextos polonês e tcheco','Uma carreira exclusivamente islandesa','Sua origem dinamarquesa','Uma trajetória apenas em língua inglesa'],answer:0,explanation:'A biografia oficial apresenta Ewa Farna como artista polonesa-tcheca.'},
+      {prompt:'Qual estratégia de escuta é adequada sem reproduzir material protegido?',choices:['Anotar vocabulário próprio e resumir a impressão geral','Copiar a letra integral para o aplicativo','Redistribuir o videoclipe','Publicar uma transcrição completa'],answer:0,explanation:'O exercício pede observações autorais e não redistribui letra ou gravação.'}
+    ]
+  },
+  {
+    id:'song-hr-nek-se-prica',language:'hr',videoId:'QNDnw8HCYBQ',level:'B1',title:'Nek se priča nastavi',artist:'Doris Dragović',topic:'Pop croata contemporâneo',
+    objective:'Acompanhar uma produção pop croata recente e reconhecer expressões de continuidade narrativa e relações pessoais.',
+    lyricsUrl:'https://www.youtube.com/watch?v=QNDnw8HCYBQ',sourceUrl:'https://www.youtube.com/watch?v=QNDnw8HCYBQ',
+    prompts:['Resuma em croata a situação emocional sugerida pelo título.','Registre duas palavras reconhecidas durante a escuta, sem copiar versos.'],
+    quiz:[
+      {prompt:'Quem interpreta a gravação?',choices:['Doris Dragović','Ewa Farna','Veronica Maggio','Marino'],answer:0,explanation:'A publicação oficial da Tonika Records identifica Doris Dragović como intérprete.'},
+      {prompt:'Qual selo publicou o vídeo oficial?',choices:['Tonika Records','Magic Records','Ultra Records','Yle'],answer:0,explanation:'O videoclipe foi publicado no canal oficial Tonika Records.'},
+      {prompt:'Qual tema é apropriado para uma atividade de escuta desta canção?',choices:['Continuidade de uma conversa e relações pessoais','Instruções de navegação marítima','Vocabulário de astronomia técnica','Uma reportagem sobre transporte público'],answer:0,explanation:'O título e o enquadramento editorial permitem trabalhar a ideia de uma história ou conversa que continua.'}
+    ]
+  },
+  {
+    id:'song-sv-5-minuter',language:'sv',videoId:'tjBQ0HmiP_w',level:'B1',title:'5 minuter',artist:'Noija',topic:'Pop alternativo sueco e versão musical',
+    objective:'Praticar compreensão auditiva em sueco com uma versão alternativa de uma canção originalmente interpretada por Veronica Maggio.',
+    lyricsUrl:'https://www.youtube.com/watch?v=tjBQ0HmiP_w',sourceUrl:'https://www.youtube.com/watch?v=tjBQ0HmiP_w',
+    prompts:['Identifique o tema geral sugerido pela repetição do título, sem transcrever a letra.','Compare a atmosfera da gravação com outra música sueca que você conheça.'],
+    quiz:[
+      {prompt:'Quem publicou esta versão oficial de 5 minuter?',choices:['Noija','Veronica Maggio','Doris Dragović','Ewa Farna'],answer:0,explanation:'O canal oficial de Noija apresenta a gravação como versão alternativa.'},
+      {prompt:'Qual artista interpretou originalmente a canção?',choices:['Veronica Maggio','Robyn','Lykke Li','Agnes'],answer:0,explanation:'A descrição do vídeo identifica explicitamente a gravação original de Veronica Maggio.'},
+      {prompt:'Qual idioma é usado na gravação apresentada?',choices:['Sueco','Dinamarquês','Norueguês','Islandês'],answer:0,explanation:'A descrição e a gravação identificam o repertório em sueco.'}
+    ]
   }
 ]);
 export function validateSongs(songs){
