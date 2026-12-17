@@ -215,6 +215,28 @@ export const curatedSongs = Object.freeze([
     ]
   }
 
+  ,{
+    id:'song-pl-malomiasteczkowy',language:'pl',videoId:'X2XWBcd5jn0',level:'B1',title:'Małomiasteczkowy',artist:'Dawid Podsiadło',topic:'Vida urbana e identidade local',
+    objective:'Compreender referências à vida em uma pequena cidade e contrastes entre centro urbano e periferia.',
+    lyricsUrl:'https://www.youtube.com/watch?v=X2XWBcd5jn0',sourceUrl:'https://www.youtube.com/watch?v=X2XWBcd5jn0',
+    prompts:['Compare, em polonês, a vida em uma cidade pequena e em uma metrópole.','Identifique elementos visuais do videoclipe que ajudam a contextualizar o título, sem transcrever a letra.'],
+    quiz:[
+      {prompt:'Quem interpreta a gravação?',choices:['Dawid Podsiadło','Tobias Rahim','Käärijä','Ewa Farna'],answer:0,explanation:'O canal oficial do artista publica o videoclipe “Dawid Podsiadlo - Małomiasteczkowy”.'},
+      {prompt:'Qual tema é adequado para orientar a escuta?',choices:['Contrastes entre cidade pequena e espaço urbano','Vocabulário de culinária marítima','Instruções de transporte aéreo','Terminologia de astronomia'],answer:0,explanation:'O título e a descrição oficial do vídeo contextualizam a narrativa em torno de uma pequena localidade e do plantio de uma árvore no centro da cidade.'},
+      {prompt:'Qual fonte deve ser usada para assistir?',choices:['O vídeo publicado pelo canal oficial de Dawid Podsiadło','Uma cópia sem créditos','Um arquivo redistribuído pelo curso','Uma transcrição integral'],answer:0,explanation:'A entrada aponta para a publicação do Official Artist Channel do artista.'}
+    ]
+  },
+  {
+    id:'song-da-stor-mand',language:'da',videoId:'HfmWPfqyYyY',level:'B1',title:'STOR MAND',artist:'Tobias Rahim & Andreas Odbjerg',topic:'Linguagem coloquial e cultura urbana dinamarquesa',
+    objective:'Reconhecer contrações e formas coloquiais do dinamarquês contemporâneo em uma colaboração pop.',
+    lyricsUrl:'https://www.youtube.com/watch?v=HfmWPfqyYyY',sourceUrl:'https://www.youtube.com/watch?v=HfmWPfqyYyY',
+    prompts:['Anote formas coloquiais que conseguir reconhecer, sem reproduzir versos.','Descreva como o videoclipe e as referências a Aarhus situam culturalmente a canção.'],
+    quiz:[
+      {prompt:'Quais artistas são creditados na publicação?',choices:['Tobias Rahim e Andreas Odbjerg','Dawid Podsiadło e Ewa Farna','Käärijä e Erika Vikman','Anne Dorte Michelsen e S10'],answer:0,explanation:'O título e a descrição do canal oficial de Tobias Rahim creditam a colaboração com Andreas Odbjerg.'},
+      {prompt:'Qual cidade dinamarquesa é mencionada na descrição da canção?',choices:['Aarhus','Oslo','Helsinque','Varsóvia'],answer:0,explanation:'A descrição oficial inclui referência explícita a Aarhus.'},
+      {prompt:'Qual aspecto linguístico é especialmente útil para estudantes B1?',choices:['Contrações e formas coloquiais da fala','Apenas terminologia jurídica formal','Vocabulário técnico de laboratório','Somente formas arcaicas literárias'],answer:0,explanation:'A gravação oferece contato com formas reduzidas e coloquiais do dinamarquês atual.'}
+    ]
+  }
 ]);
 export function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
