@@ -292,7 +292,7 @@ export const curatedSongs = Object.freeze([
       {prompt:'Quem publicou o videoclipe identificado nesta entrada?',choices:['Croatia Records','UAI-Lingo','Uma biblioteca de domínio público','Um canal de notícias estrangeiro'],answer:0,explanation:'A descrição da publicação identifica Croatia Records como canal responsável.'}
     ]
   },
-  ,{
+  {
     id:'song-da-fugle',language:'da',videoId:'_xAjt64AoD0',level:'B1',title:'Fugle',artist:'Djämes Braun',topic:'Pop dinamarquês, cotidiano e linguagem coloquial',
     objective:'Praticar escuta seletiva em dinamarquês com um videoclipe oficial e observar vocabulário cotidiano e expressões coloquiais.',
     lyricsUrl:'https://www.youtube.com/watch?v=_xAjt64AoD0',sourceUrl:'https://www.youtube.com/watch?v=_xAjt64AoD0',
