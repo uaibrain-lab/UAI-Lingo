@@ -69,6 +69,40 @@ export const curatedSongs = Object.freeze([
       {prompt:'Qual cuidado é necessário numa análise C2?',choices:['Distinguir texto, inferência e possíveis interpretações','Declarar a intenção exclusiva do autor sem provas','Ignorar todas as ambiguidades','Tomar cada metáfora como descrição literal'],answer:0,explanation:'Uma leitura avançada identifica evidências textuais e evita apresentar interpretação como certeza única.'}
     ]
   }
+,
+  {
+    id:'song-es-despacito',videoId:'kJQP7kiw5Fk',language:'es',level:'A2',title:'Despacito',artist:'Luis Fonsi ft. Daddy Yankee',topic:'Música pop latina e colaboração',
+    objective:'Reconhecer a articulação de dois artistas porto-riquenhos em um videoclipe oficial e observar ritmo, repetição e registro coloquial sem depender de uma transcrição.',
+    lyricsUrl:'https://www.youtube.com/watch?v=kJQP7kiw5Fk',sourceUrl:'https://www.youtube.com/watch?v=kJQP7kiw5Fk',
+    prompts:['Identifique os dois intérpretes e descreva a colaboração em espanhol.','Anote palavras que você reconhece sem copiar a letra.'],
+    quiz:[
+      {prompt:'Quais artistas aparecem creditados no título oficial?',choices:['Luis Fonsi e Daddy Yankee','Luis Fonsi e Ricky Martin','Daddy Yankee e Shakira','Enrique Iglesias e Maluma'],answer:0,explanation:'O título oficial do vídeo credita Luis Fonsi com participação de Daddy Yankee.'},
+      {prompt:'Qual variedade linguística é especialmente relevante para contextualizar os intérpretes?',choices:['Espanhol porto-riquenho','Espanhol rioplatense','Espanhol castelhano peninsular','Espanhol andino'],answer:0,explanation:'Luis Fonsi e Daddy Yankee são artistas de Porto Rico; a atividade não presume que toda a gravação represente uma única variedade.'},
+      {prompt:'Qual é a melhor estratégia para estudar a gravação sem reproduzir material protegido?',choices:['Ouvir, registrar vocabulário próprio e consultar fontes autorizadas','Copiar a letra integral para o aplicativo','Baixar e redistribuir o videoclipe','Publicar uma transcrição completa'],answer:0,explanation:'O catálogo mantém apenas referência e atividades originais, sem copiar letra ou áudio.'}
+    ]
+  },
+  {
+    id:'song-ja-lemon',videoId:'SX_ViT4Ra7k',language:'ja',level:'B1',title:'Lemon',artist:'Kenshi Yonezu',topic:'J-pop e trilha audiovisual',
+    objective:'Explorar uma gravação oficial de J-pop, observar a relação entre música e drama televisivo e praticar escuta seletiva em japonês.',
+    lyricsUrl:'https://www.youtube.com/watch?v=SX_ViT4Ra7k',sourceUrl:'https://www.youtube.com/watch?v=SX_ViT4Ra7k',
+    prompts:['Registre três palavras ou expressões japonesas que conseguir reconhecer.','Descreva em japonês a atmosfera transmitida pelo arranjo, sem transcrever a letra.'],
+    quiz:[
+      {prompt:'Quem é o artista identificado no canal oficial?',choices:['Kenshi Yonezu','Gen Hoshino','Masaki Suda','米津玄師と菅田将暉'],answer:0,explanation:'O canal oficial de Kenshi Yonezu publicou o videoclipe de Lemon.'},
+      {prompt:'A descrição oficial associa a canção a qual produção?',choices:['A série televisiva Unnatural','Um filme de animação chamado Your Name','Uma campanha olímpica','Uma série histórica sobre Edo'],answer:0,explanation:'A descrição do vídeo identifica Lemon como tema do drama televisivo Unnatural.'},
+      {prompt:'Qual prática evita confundir interpretação pessoal com informação confirmada?',choices:['Separar impressões sobre a música dos créditos e dados da fonte','Atribuir ao artista qualquer interpretação possível','Tratar o videoclipe como documento histórico literal','Presumir que toda palavra desconhecida é um nome próprio'],answer:0,explanation:'A atividade distingue resposta estética pessoal de metadados verificáveis da publicação.'}
+    ]
+  },
+  {
+    id:'song-ro-dragostea',videoId:'jRx5PrAlUdY',language:'ro',level:'A2',title:'Dragostea Din Tei',artist:'O-Zone',topic:'Pop moldavo e romeno',
+    objective:'Ouvir uma gravação pop de grande circulação associada ao repertório romeno e observar a presença de artistas moldavos na música em língua romena.',
+    lyricsUrl:'https://www.youtube.com/watch?v=jRx5PrAlUdY',sourceUrl:'https://www.youtube.com/watch?v=jRx5PrAlUdY',
+    prompts:['Identifique o nome do grupo e a língua predominante da gravação.','Descreva em romeno a energia e o ritmo percebidos, sem copiar a letra.'],
+    quiz:[
+      {prompt:'Qual grupo interpreta a gravação?',choices:['O-Zone','Akcent','Morandi','Fly Project'],answer:0,explanation:'A publicação oficial da Ultra Records identifica O-Zone como intérprete.'},
+      {prompt:'Qual gravadora publicou o videoclipe oficial localizado?',choices:['Ultra Records','BBC Music','Deutsche Grammophon','Naxos'],answer:0,explanation:'O vídeo está publicado no canal verificado da Ultra Records.'},
+      {prompt:'Que cuidado cultural é importante ao classificar esta gravação?',choices:['Reconhecer a ligação do grupo com a Moldávia e a língua romena','Afirmar que a canção representa todos os sotaques da Romênia','Classificar a língua como italiano','Inferir a origem de cada ouvinte pelo videoclipe'],answer:0,explanation:'O-Zone é um grupo moldavo; a música em romeno não deve ser tratada como representação única de toda a diversidade regional.'}
+    ]
+  }
 ]);
 export function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
