@@ -303,6 +303,19 @@ export const curatedSongs = Object.freeze([
       {prompt:'Qual estratégia é adequada para uma atividade B1?',choices:['Identificar palavras-chave e inferir o contexto sem exigir compreensão de cada palavra','Copiar a letra integral para o aplicativo','Traduzir automaticamente cada verso e republicá-lo','Avaliar somente a qualidade da imagem'],answer:0,explanation:'A escuta global e a inferência contextual são estratégias apropriadas para este nível.'}
     ]
   }
+
+  ,{
+    id:'song-ro-padure',language:'ro',videoId:'ULIpk2hHG3s',level:'B1',title:'Pădure',artist:'Irina Rimes',topic:'Natureza, identidade e imaginário cultural romeno',
+    objective:'Praticar compreensão auditiva em romeno com uma gravação oficial contemporânea e observar imagens da natureza e referências culturais sem transcrever a letra.',
+    lyricsUrl:'https://www.youtube.com/watch?v=ULIpk2hHG3s',sourceUrl:'https://www.youtube.com/watch?v=ULIpk2hHG3s',
+    prompts:['Descreva em romeno a atmosfera criada pelas imagens da natureza.','Registre palavras que você reconheceu por conta própria, sem copiar versos.'],
+    quiz:[
+      {prompt:'Quem interpreta “Pădure”?',choices:['Irina Rimes','O-Zone','Mia Dimšić','S10'],answer:0,explanation:'A publicação está no Official Artist Channel de Irina Rimes.'},
+      {prompt:'Qual é o significado aproximado do título em português?',choices:['Floresta','Silêncio','Pequena cidade','Esperança'],answer:0,explanation:'“Pădure” significa floresta em romeno.'},
+      {prompt:'Qual gravadora é creditada na publicação oficial?',choices:['Global Records','Croatia Records','Warner Music Finland','Magic Records'],answer:0,explanation:'A descrição do videoclipe informa © e ℗ 2024 Global Records.'}
+    ]
+  }
+
 ]);
 export function validateSongs(songs){
  if(!Array.isArray(songs)||!songs.length)throw Error('Catálogo vazio');
