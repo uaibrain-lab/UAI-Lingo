@@ -42,6 +42,17 @@ export const frenchListening=[
   'Na segunda, distinga descrição histórica, juízo de valor e hipótese causal; identifique quem faz cada afirmação.',
   'Após conferir a fonte, escreva uma síntese nuançada e um contraponto possível, sem inventar falas ou consensos.'
  ],{sourceLevel:'B2',sourceRegion:'Relações França–África — tema'})
+
+ item('tv5-astuces-reportage-2024','B1','Astuces pour apprendre : le reportage','Reportagem sobre linguagem audiovisual e construção jornalística','Reportage pédagogique','https://apprendre.tv5monde.com/fr/exercices/b1-intermediaire/astuces-pour-apprendre-le-reportage','Relacionar imagens e banda sonora, analisar o comentário jornalístico e identificar a função das entrevistas.',[
+  'Assista uma vez sem ler o material: resuma o assunto geral e identifique o gênero audiovisual.',
+  'Na segunda escuta, observe como imagens, narração e entrevistas contribuem de maneiras diferentes para a reportagem.',
+  'Consulte as atividades da TV5MONDE e registre um exemplo de informação transmitida pela imagem e outro pela fala.'
+ ],{sourceLevel:'B1',sourceRegion:'Francofonia — material pedagógico TV5MONDE',mediaType:'reportage'}),
+ item('tv5-astuces-interview-2024','B1','Astuces pour apprendre : l’interview','Técnicas de entrevista e organização de perguntas','Interview pédagogique','https://apprendre.tv5monde.com/fr/exercices/b1-intermediaire/astuces-pour-apprendre-linterview','Reconhecer a estrutura de uma entrevista e distinguir pergunta aberta, relance e resposta desenvolvida.',[
+  'Antes de abrir as atividades, formule o tema provável a partir do título e da imagem da página.',
+  'Assista ao conteúdo e identifique como o entrevistador conduz a conversa sem confundir pergunta com opinião do entrevistado.',
+  'Use as atividades oficiais para rever técnicas de entrevista e anote duas expressões úteis para formular perguntas.'
+ ],{sourceLevel:'B1',sourceRegion:'Francofonia — material pedagógico TV5MONDE',mediaType:'interview'})
 ];
 const p=(id,level,topic,content,exampleA,exampleB,question,choices,answer,explanation)=>Object.freeze({id,level,topic,content,exampleA,exampleB,question,choices:Object.freeze(choices),answer,explanation});
 export const frenchSounds=Object.freeze([
