@@ -149,6 +149,17 @@ const newAuthentic=[
   'Revise a escuta distinguindo acontecimentos relatados, relações de causa propostas e juízos de valor; atribua afirmações aos locutores quando possível.',
   'Confronte a fonte original e redija uma síntese C2 de 220 a 320 palavras que apresente uma interpretação, uma objeção e uma lacuna documental.'
  ],{sourceLevel:'B2',theory:{concept:'Narrativa histórica, modalização e contra-argumento',explain:'Uma narrativa histórica seleciona recortes e estabelece relações entre eventos; conectores como toutefois, en revanche ou néanmoins podem articular leituras concorrentes. A progressão cronológica não comprova causalidade, e a ausência de uma perspectiva no vídeo não prova que ela inexista fora dele.',contrast:'À la suite de exprime sequência temporal; du fait de introduz uma explicação causal. Confundir os dois pode distorcer a tese do documentário.',practice:'Organize um microensaio com tese, evidência, interpretação alternativa e limite documental. Destaque explicitamente os conectores empregados.'}})
+
+ item('tv5-lyceens-rue-b1','B1','Quand les lycéens sont dans la rue','Reportagem sobre mobilização estudantil e participação juvenil','Reportagem / atualidade','https://apprendre.tv5monde.com/fr/exercices/b1-intermediaire/quand-les-lyceens-sont-dans-la-rue','Identificar reivindicações, participantes e enquadramento jornalístico sem confundir imagens de contexto com falas dos entrevistados.',[
+  'Assista uma primeira vez sem legendas e resuma o assunto em uma frase, distinguindo o tema geral dos detalhes ainda não compreendidos.',
+  'Na segunda escuta, identifique quem apresenta as reivindicações e registre duas informações explicitamente sustentadas pela reportagem.',
+  'Consulte as atividades e legendas na TV5MONDE; separe fatos relatados, opiniões dos participantes e interpretação da edição.'
+ ],{sourceLevel:'B1',sourceRegion:'França — mobilização estudantil',mediaType:'reportage'}),
+ item('tv5-vie-chere-senegal-b1','B1','Contre la vie chère !','Reportagem sobre custo de vida e mobilização no Senegal','Reportagem / atualidade','https://apprendre.tv5monde.com/fr/exercices/b1-intermediaire/contre-la-vie-chere','Compreender vocabulário socioeconômico e distinguir reivindicações, medidas anunciadas e consequências verificadas.',[
+  'Antes de abrir as legendas, identifique o problema social tratado e anote palavras que você reconhece com segurança.',
+  'Na segunda escuta, diferencie uma reivindicação, uma promessa ou medida e um efeito observado; não trate essas categorias como equivalentes.',
+  'Confira o exercício oficial e escreva uma síntese curta que atribua cada afirmação ao seu contexto ou interlocutor.'
+ ],{sourceLevel:'B1',sourceRegion:'Senegal — tema da reportagem',mediaType:'reportage'})
 ];
 frenchListening.push(...newAuthentic);
 Object.freeze(frenchListening);
