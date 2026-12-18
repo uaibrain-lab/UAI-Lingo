@@ -151,6 +151,18 @@ const newAuthentic=[
  ],{sourceLevel:'B2',theory:{concept:'Narrativa histórica, modalização e contra-argumento',explain:'Uma narrativa histórica seleciona recortes e estabelece relações entre eventos; conectores como toutefois, en revanche ou néanmoins podem articular leituras concorrentes. A progressão cronológica não comprova causalidade, e a ausência de uma perspectiva no vídeo não prova que ela inexista fora dele.',contrast:'À la suite de exprime sequência temporal; du fait de introduz uma explicação causal. Confundir os dois pode distorcer a tese do documentário.',practice:'Organize um microensaio com tese, evidência, interpretação alternativa e limite documental. Destaque explicitamente os conectores empregados.'}})
 ];
 frenchListening.push(...newAuthentic);
+
+ // Rodada 12 — duas fontes audiovisuais oficiais TV5MONDE, com disponibilidade indicada na origem.
+ item('tv5-bretagne-reportage','B1','Ça bouge en Bretagne','Reportagem sobre território, turismo e atividades na Bretanha','Reportagem audiovisual','https://apprendre.tv5monde.com/fr/exercices/b1-intermediaire/ca-bouge-en-bretagne','Reconstruir a sequência de informações jornalísticas e distinguir imagem, comentário e entrevista.',[
+  'Assista primeiro sem consultar as perguntas e identifique o assunto geral e o espaço retratado.',
+  'Na segunda escuta, registre duas informações apresentadas pelo comentário e uma pista visual; não trate a imagem como confirmação automática da fala.',
+  'Conclua a atividade oficial e explique como os marcadores temporais organizam a reportagem, usando exemplos próprios.'
+ ],{sourceLevel:'B1',sourceRegion:'Bretanha — região retratada'}),
+ item('tv5-correspondante-portrait','B1','Correspondante : les métiers de l’info','Retrato audiovisual sobre o trabalho de uma correspondente jornalística','Retrato / entrevista','https://apprendre.tv5monde.com/fr/exercices/b1-intermediaire/correspondante','Identificar funções jornalísticas, contexto profissional e a relação entre imagem e informação.',[
+  'Na primeira visualização, identifique a função profissional apresentada e o contexto sem inferir dados biográficos não mencionados.',
+  'Na segunda, separe uma informação obtida pela fala de outra transmitida pelas imagens ou pela edição.',
+  'Faça os exercícios oficiais e explique, com suas palavras, como uma correspondente reúne e contextualiza informações.'
+ ],{sourceLevel:'B1',sourceRegion:'Burkina Faso — contexto do retrato'})
 Object.freeze(frenchListening);
 
 // Exportação local somente de respostas escritas pelo estudante; não inclui trechos protegidos.
