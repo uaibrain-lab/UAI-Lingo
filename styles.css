@@ -718,3 +718,7 @@ body.is-offline .topbar{margin-top:26px}
  footer a,.site-footer a,.sidebar-foot a,.legal a,a[href*="github"]{display:inline-block;padding:14px 6px}
 }
 @media(max-width:850px){.mobile-nav-item small{font-size:11px;letter-spacing:0}}
+
+.continue-card{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;padding:14px 16px;border:1px solid #7c5cff;border-radius:16px;background:rgba(124,92,255,.14)}.continue-card strong{display:block;margin-top:2px}.continue-card small{opacity:.8;font-size:12px;letter-spacing:.06em}
+
+.chr-search{display:block;margin:0 0 10px}.chr-search input{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--border,#27304a);background:var(--surface-2,#141b34);color:inherit;font-size:16px}.chr-cell[hidden],.chr-row[hidden]{display:none!important}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

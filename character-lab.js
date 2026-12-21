@@ -48,13 +48,14 @@ export function dueCount(host,lang){const now=Date.now();return allItems(lang).f
 function stats(host,lang,list){let learned=0,mastered=0,due=0;const now=Date.now();for(const i of list){const r=rec(host,lang,i.c);if(!r)continue;learned++;if(r.b>=4)mastered++;if(r.d<=now)due++;}return {learned,mastered,due,total:list.length};}
 
 // ---- Estado da interface ----
-const ui={kind:'',tab:null,sel:null,mode:'view',train:null,want:null,lang:null};
+const ui={q:'',kind:'',tab:null,sel:null,mode:'view',train:null,want:null,lang:null};
 function ensureUi(lang){if(ui.lang!==lang){ui.lang=lang;ui.tab=tabsFor(lang)[0].id;ui.sel=null;ui.mode='view';ui.train=null;ui.want=null;}}
 
 // ---- Utilidades ----
 const shuffle=a=>{const r=[...a];for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]];}return r;};
 const pick=(a,n)=>shuffle(a).slice(0,n);
 const readingText=item=>isKana(item)?item.ro:item.r;
+const norm=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function reading(item){return isKana(item)?item.ro:item.r;}
 
 // ---- Grade de kana na ordem do gojūon ----
@@ -73,7 +74,7 @@ export function render(host){
 }
 function repaint(host){
  const root=document.getElementById('chr-root');if(!root)return;
- const lang=ui.lang;root.innerHTML=inner(host,lang);mount(host);
+ const lang=ui.lang;root.innerHTML=inner(host,lang);mount(host);bindSearch();
 }
 function inner(host,lang){
  ui.want=null;
@@ -87,7 +88,7 @@ function gridHTML(host,lang){
   if(!item)return '<span class="chr-cell chr-empty" aria-hidden="true"></span>';
   const r=rec(host,lang,item.c),b=r?r.b:-1,due=r&&isDue(r);
   const sub=isKana(item)?item.ro:(item.m||'').split(',')[0];
-  return `<button class="chr-cell chr-b${b<0?'n':b} ${due?'chr-due':''}" data-action="chr-open" data-id="${esc(item.c)}" aria-label="${esc(item.c)}, ${esc(reading(item))}${due?', para revisar':''}"><span class="chr-cell-glyph" lang="${LOCALE[lang]}">${esc(item.c)}</span><small>${esc(sub)}</small></button>`;
+  return `<button class="chr-cell chr-b${b<0?'n':b} ${due?'chr-due':''}" data-q="${esc(norm([item.c,reading(item),item.m||'',item.ro||''].join(' ')))}" data-action="chr-open" data-id="${esc(item.c)}" aria-label="${esc(item.c)}, ${esc(reading(item))}${due?', para revisar':''}"><span class="chr-cell-glyph" lang="${LOCALE[lang]}">${esc(item.c)}</span><small>${esc(sub)}</small></button>`;
  };
  const body=tab.kana?kanaGrid(tab.list).map(row=>`<div class="chr-row">${row.map(cell).join('')}</div>`).join(''):`<div class="chr-flow">${tab.list.filter(i=>!ui.kind||i.k===ui.kind).map(cell).join('')}</div>`;
  const intro=lang==='ja'
@@ -97,7 +98,8 @@ function gridHTML(host,lang){
  <div class="chr-toolbar"><div class="chr-tabs" role="tablist" aria-label="Conjunto de caracteres">${tabsFor(lang).map(t=>`<button role="tab" aria-selected="${t.id===tab.id}" class="chr-tab ${t.id===tab.id?'active':''}" data-action="chr-tab" data-id="${t.id}">${esc(t.label)}</button>`).join('')}</div>
  <button class="btn primary" data-action="chr-train">✍ Treinar${st.due?` (${st.due} para revisar)`:''}</button></div>
  <p class="chr-legend muted small"><span class="chr-dot chr-bn"></span> novo <span class="chr-dot chr-b0"></span> começando <span class="chr-dot chr-b3"></span> firmando <span class="chr-dot chr-b5"></span> dominado · borda destacada = hora de revisar · ${st.mastered} dominado(s)</p>
-${tab.kana?'':`<div class="chr-kinds" role="group" aria-label="Filtrar por tipo de origem">${['',...Object.keys(KIND_LABELS).filter(k=>tab.list.some(i=>i.k===k))].map(k=>`<button class="chr-chip ${ui.kind===k?'active':''}" aria-pressed="${ui.kind===k}" data-action="chr-kind" data-id="${k}">${k?esc(KIND_LABELS[k]):'Todos'}</button>`).join('')}</div>`}
+<label class="chr-search"><span class="sr-only">Buscar caractere</span><input id="chr-search" type="search" inputmode="search" autocomplete="off" placeholder="Buscar por caractere, leitura ou significado" value="${esc(ui.q||'')}"></label>
+ ${tab.kana?'':`<div class="chr-kinds" role="group" aria-label="Filtrar por tipo de origem">${['',...Object.keys(KIND_LABELS).filter(k=>tab.list.some(i=>i.k===k))].map(k=>`<button class="chr-chip ${ui.kind===k?'active':''}" aria-pressed="${ui.kind===k}" data-action="chr-kind" data-id="${k}">${k?esc(KIND_LABELS[k]):'Todos'}</button>`).join('')}</div>`}
  <div class="chr-grid ${tab.kana?'chr-kana':''}">${body}</div>`;
 }
 function artBlock(item){
@@ -225,7 +227,8 @@ function mount(host){
   onMistake:()=>{mistakes++;say(`Quase: tente de novo (${mistakes} erro${mistakes>1?'s':''})`);},
   onComplete:()=>{say('Completo!');want.onDone(mistakes);}});
 }
-export function afterRender(host){if(document.getElementById('chr-root'))mount(host);}
+function bindSearch(){const inp=document.getElementById('chr-search');if(!inp)return;const apply=()=>{ui.q=inp.value;const q=norm(inp.value.trim());let n=0;document.querySelectorAll('.chr-cell[data-q]').forEach(c=>{const hit=!q||c.dataset.q.includes(q);c.hidden=!hit;if(hit)n++;});document.querySelectorAll('.chr-row').forEach(r=>{r.hidden=![...r.querySelectorAll('.chr-cell[data-q]')].some(c=>!c.hidden);});let e=document.getElementById('chr-nohit');if(!n&&q){if(!e){e=document.createElement('p');e.id='chr-nohit';e.className='muted';e.setAttribute('role','status');e.textContent='Nenhum caractere encontrado.';inp.closest('.chr-search').after(e);}}else if(e)e.remove();};inp.addEventListener('input',apply);if(inp.value)apply();}
+export function afterRender(host){if(document.getElementById('chr-root')){mount(host);bindSearch();}}
 
 // ---- Ações ----
 export async function action(name,el,host){
@@ -234,7 +237,7 @@ export async function action(name,el,host){
  ensureUi(lang);
  const id=el?.dataset?.id;
  switch(name){
-  case 'chr-tab':ui.tab=id;ui.kind='';ui.sel=null;break;
+  case 'chr-tab':ui.tab=id;ui.kind='';ui.q='';ui.sel=null;break;
   case 'chr-kind':ui.kind=id||'';break;
   case 'chr-open':{const item=findItem(lang,id);if(!item)return true;const tab=tabsFor(lang).find(t=>t.list.includes(item));if(tab)ui.tab=tab.id;ui.sel=id;ui.mode='view';break;}
   case 'chr-back':ui.sel=null;break;
