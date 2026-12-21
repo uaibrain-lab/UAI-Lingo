@@ -48,7 +48,7 @@ export function dueCount(host,lang){const now=Date.now();return allItems(lang).f
 function stats(host,lang,list){let learned=0,mastered=0,due=0;const now=Date.now();for(const i of list){const r=rec(host,lang,i.c);if(!r)continue;learned++;if(r.b>=4)mastered++;if(r.d<=now)due++;}return {learned,mastered,due,total:list.length};}
 
 // ---- Estado da interface ----
-const ui={tab:null,sel:null,mode:'view',train:null,want:null,lang:null};
+const ui={kind:'',tab:null,sel:null,mode:'view',train:null,want:null,lang:null};
 function ensureUi(lang){if(ui.lang!==lang){ui.lang=lang;ui.tab=tabsFor(lang)[0].id;ui.sel=null;ui.mode='view';ui.train=null;ui.want=null;}}
 
 // ---- Utilidades ----
@@ -89,7 +89,7 @@ function gridHTML(host,lang){
   const sub=isKana(item)?item.ro:(item.m||'').split(',')[0];
   return `<button class="chr-cell chr-b${b<0?'n':b} ${due?'chr-due':''}" data-action="chr-open" data-id="${esc(item.c)}" aria-label="${esc(item.c)}, ${esc(reading(item))}${due?', para revisar':''}"><span class="chr-cell-glyph" lang="${LOCALE[lang]}">${esc(item.c)}</span><small>${esc(sub)}</small></button>`;
  };
- const body=tab.kana?kanaGrid(tab.list).map(row=>`<div class="chr-row">${row.map(cell).join('')}</div>`).join(''):`<div class="chr-flow">${tab.list.map(cell).join('')}</div>`;
+ const body=tab.kana?kanaGrid(tab.list).map(row=>`<div class="chr-row">${row.map(cell).join('')}</div>`).join(''):`<div class="chr-flow">${tab.list.filter(i=>!ui.kind||i.k===ui.kind).map(cell).join('')}</div>`;
  const intro=lang==='ja'
   ?'Aprenda kana e kanji desenhando, traço a traço, e descubra o objeto que inspirou cada desenho. Funciona offline.'
   :'Aprenda hanzi desenhando, traço a traço, e descubra o objeto que inspirou cada desenho. Funciona offline.';
@@ -97,6 +97,7 @@ function gridHTML(host,lang){
  <div class="chr-toolbar"><div class="chr-tabs" role="tablist" aria-label="Conjunto de caracteres">${tabsFor(lang).map(t=>`<button role="tab" aria-selected="${t.id===tab.id}" class="chr-tab ${t.id===tab.id?'active':''}" data-action="chr-tab" data-id="${t.id}">${esc(t.label)}</button>`).join('')}</div>
  <button class="btn primary" data-action="chr-train">✍ Treinar${st.due?` (${st.due} para revisar)`:''}</button></div>
  <p class="chr-legend muted small"><span class="chr-dot chr-bn"></span> novo <span class="chr-dot chr-b0"></span> começando <span class="chr-dot chr-b3"></span> firmando <span class="chr-dot chr-b5"></span> dominado · borda destacada = hora de revisar · ${st.mastered} dominado(s)</p>
+${tab.kana?'':`<div class="chr-kinds" role="group" aria-label="Filtrar por tipo de origem">${['',...Object.keys(KIND_LABELS).filter(k=>tab.list.some(i=>i.k===k))].map(k=>`<button class="chr-chip ${ui.kind===k?'active':''}" aria-pressed="${ui.kind===k}" data-action="chr-kind" data-id="${k}">${k?esc(KIND_LABELS[k]):'Todos'}</button>`).join('')}</div>`}
  <div class="chr-grid ${tab.kana?'chr-kana':''}">${body}</div>`;
 }
 function artBlock(item){
@@ -233,7 +234,8 @@ export async function action(name,el,host){
  ensureUi(lang);
  const id=el?.dataset?.id;
  switch(name){
-  case 'chr-tab':ui.tab=id;ui.sel=null;break;
+  case 'chr-tab':ui.tab=id;ui.kind='';ui.sel=null;break;
+  case 'chr-kind':ui.kind=id||'';break;
   case 'chr-open':{const item=findItem(lang,id);if(!item)return true;const tab=tabsFor(lang).find(t=>t.list.includes(item));if(tab)ui.tab=tab.id;ui.sel=id;ui.mode='view';break;}
   case 'chr-back':ui.sel=null;break;
   case 'chr-mode':ui.mode=id;break;
