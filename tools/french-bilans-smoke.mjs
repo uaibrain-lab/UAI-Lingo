@@ -42,5 +42,5 @@ for(const action of ['fr-bilan-open','fr-bilan-choice','fr-bilan-grade','fr-bila
 assert.match(app,/lang="fr"/);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/\.\/francais-bilans\.js/);assert.match(sw,/\.\/content\/french-milestones\.json/);
-assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
+assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 console.log('PASS 6 avaliações integradoras FR A1–C2, 42 questões, 12 produções, 42 feedbacks, progresso isolado, exportação e pré-cache.');

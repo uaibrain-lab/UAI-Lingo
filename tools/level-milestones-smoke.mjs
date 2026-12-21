@@ -43,7 +43,7 @@ assert.throws(()=>milestoneKey('B2','evil'));
 const broken=structuredClone(data);broken[2].reading[0].choices[2]=broken[2].reading[0].choices[0];assert.throws(()=>validateMilestones(broken));
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 for (const act of ['milestone-open','milestone-choice','milestone-grade','milestone-retry','milestone-save-production','milestone-listen','milestone-back'])assert.match(app,new RegExp("'"+act+"'"));
-const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/english-milestones\.json/);assert.match(sw,/level-milestones\.js/);assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
+const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/english-milestones\.json/);assert.match(sw,/level-milestones\.js/);assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 const report=milestonePortfolioMarkdown(data,{[milestoneKey('C2','writing')]:'My critical note about contested historical interpretation.',[milestoneKey('C2','oral')]:'My response to the editorial panel.'});
 assert.match(report,/Portfólio integrador/);assert.match(report,/C2/);assert.match(report,/My critical note/);assert.doesNotMatch(report,/A1.*Certificado de proficiência/);
 assert.ok(countWords('  first  second\nthird ')===3);

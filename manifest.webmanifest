@@ -1,24 +1,28 @@
 {
+  "id": "./",
   "name": "UaiBrain Línguas",
   "short_name": "UaiLínguas",
-  "description": "Aprenda idiomas sem mensalidade",
+  "description": "Aprenda idiomas sem mensalidade, com áudio, fala, exercícios, caracteres e revisão inteligente.",
+  "lang": "pt-BR",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "categories": ["education"],
   "background_color": "#0c1124",
   "theme_color": "#0c1124",
   "icons": [
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ],
+  "shortcuts": [
+    {"name": "Praticar e revisar", "short_name": "Praticar", "url": "./?r=praticar", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    {"name": "Caracteres (kana, kanji, hanzi)", "short_name": "Caracteres", "url": "./?r=caracteres", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    {"name": "Continuar aprendendo", "short_name": "Aprender", "url": "./?r=aprender", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]}
   ]
 }

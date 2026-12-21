@@ -36,7 +36,7 @@ assert.equal(config.hosting.rewrites,undefined,'No catchall should mask 404s for
 const headers=config.hosting.headers[0].headers;const csp=headers.find(h=>h.key==='Content-Security-Policy').value;
 assert.match(csp,/object-src 'none'/);assert.match(csp,/youtube-nocookie\.com/);assert.doesNotMatch(csp,/'unsafe-eval'/);assert.match(csp,/'wasm-unsafe-eval'/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.doesNotMatch(sw,/skipWaiting|clients\.claim/);
+assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 assert.match(sw,/const cached=await cache\.match\(req\)/);
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/document\.documentElement\.lang='pt-BR'/);

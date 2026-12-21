@@ -12,3 +12,10 @@ O código de autoria do projeto UAI-Lingo nesta versão é disponibilizado sob a
 - O material continua em seu idioma original, com notas/traduções disponíveis no upstream. Não representa endosso dos autores originais nem revisão profissional das novas atividades.
 
 O código-fonte correspondente, arquivos originais e instruções de compilação estão no [repositório UAI-Lingo](https://github.com/uaibrain-lab/UAI-Lingo/tree/feat/local-first-study-plan-v056), também vinculado na interface. Os modelos opcionais de IA e bibliotecas externas continuam sujeitos a suas próprias licenças.
+
+## Laboratório de caracteres (v0.6.0)
+- `vendor/hanzi-writer.esm.js`: Hanzi Writer 3.7.3, licença MIT (`vendor/hanzi-writer.LICENSE.txt`).
+- `content/chars/ja-kanji.json`, `zh-hanzi.json`: traços de Make Me a Hanzi / Arphic Public License (`content/chars/ARPHICPL.TXT`).
+- `content/chars/ja-kana.json`: traços do animCJK, LGPL (`content/chars/LGPL.txt`). Detalhes em `content/chars/LICENSES.md`.
+- Textos de origem, histórias e esboços SVG: autoria do projeto; os esboços são didáticos, não formas históricas.
+- Regenerar os traços: `node tools/build-character-strokes.mjs <zh-dir> <ja-dir> <graphicsJaKana.txt>`.

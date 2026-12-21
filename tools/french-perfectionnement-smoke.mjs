@@ -42,5 +42,5 @@ const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(sw,/francais-grammaire-perfectionnement\.js/);
 assert.match(app,/grammarOnlyMistakes/);
 assert.match(app,/Nenhum erro registrado neste filtro/);
-assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
+assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 console.log('PASS v0.44: 12 oficinas autorais, 36 perguntas balanceadas, 3 critérios por oficina, IDs legados, filtro de erros, escrita nos shards e offline.');

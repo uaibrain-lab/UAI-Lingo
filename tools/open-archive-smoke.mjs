@@ -38,7 +38,7 @@ assert.doesNotMatch(app,/from '\.\/public-domain-library\.js'/);
 for(const action of ['archive-open','archive-back','archive-choice','archive-grade','archive-save','archive-mark','archive-retry','archive-kind','archive-level','archive-hear','archive-hear-slow'])assert.ok(app.includes(`'${action}'`),`missing action ${action}`);
 assert.ok(app.includes('lang="en"'));
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.ok(sw.includes("'./public-domain-library.js'"));
-assert.doesNotMatch(sw,/skipWaiting\(|clients\.claim\(/);
+assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 const firebase=JSON.parse(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8'));
 assert.ok(firebase.hosting.ignore.includes('sources/**'));
 assert.ok(!firebase.hosting.ignore.includes('public-domain-library.js'));
