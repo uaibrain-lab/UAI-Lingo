@@ -44,6 +44,7 @@ function grade(host,lang,c,ok,mistakes=0){
  return b;
 }
 const isDue=(r,now=Date.now())=>!r||r.d<=now;
+export function hasChar(lang,c){return !!findItem(lang,c);}
 export function dueCount(host,lang){const now=Date.now();return allItems(lang).filter(i=>{const r=rec(host,lang,i.c);return r&&r.d<=now;}).length;}
 function stats(host,lang,list){let learned=0,mastered=0,due=0;const now=Date.now();for(const i of list){const r=rec(host,lang,i.c);if(!r)continue;learned++;if(r.b>=4)mastered++;if(r.d<=now)due++;}return {learned,mastered,due,total:list.length};}
 
