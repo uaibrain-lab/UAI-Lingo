@@ -699,3 +699,22 @@ html[data-course-locale^="ja"] :lang(ja),html[data-course-locale^="zh"] :lang(zh
 .chr-home{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0;padding:18px 20px;border:1px solid var(--line,#27304a);border-radius:18px;background:linear-gradient(135deg,rgba(124,92,255,.16),rgba(124,92,255,.04))}.chr-home h2{margin:2px 0 4px;font-size:18px}.chr-home p{margin:0;opacity:.85}
 
 .chr-kinds{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.chr-chip{border:1px solid var(--line,#27304a);background:transparent;color:inherit;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;min-height:36px}.chr-chip.active{background:rgba(124,92,255,.25);border-color:#7c5cff}
+
+/* ---- UX PWA: menu "Mais", avisos, offline, alvos de toque ---- */
+.more-backdrop{position:fixed;inset:0;z-index:60;background:rgba(5,8,20,.55)}
+.more-sheet{position:fixed;left:10px;right:10px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:61;background:var(--surface,#10172e);border:1px solid var(--border,#27304a);border-radius:20px;padding:12px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.more-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.more-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:64px;border:1px solid transparent;border-radius:14px;background:transparent;color:inherit;cursor:pointer}
+.more-item span{font-size:22px}.more-item small{font-size:12px}.more-item.active{background:rgba(124,92,255,.2);border-color:#7c5cff}
+.mobile-nav-item{position:relative;min-height:56px}.mobile-nav-item .nav-dot{position:absolute;top:6px;right:calc(50% - 20px);width:9px;height:9px;border-radius:50%;background:#f59e0b}
+.nudge{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:14px 0;padding:14px 18px;border:1px solid var(--border,#27304a);border-radius:16px;background:rgba(124,92,255,.08)}
+.nudge p{margin:4px 0 0;opacity:.85}.nudge-actions{display:flex;gap:8px;flex-wrap:wrap}
+body.is-offline::before{content:'Sem conexão · o que já foi baixado funciona e o progresso fica salvo neste aparelho';position:fixed;top:0;left:0;right:0;z-index:90;padding:4px 10px calc(4px) 10px;padding-top:calc(4px + env(safe-area-inset-top));text-align:center;font-size:12px;background:#92400e;color:#fff}
+body.is-offline .topbar{margin-top:26px}
+@media(max-width:850px){
+ small,.small,.eyebrow,.crumb,.pill-intro,.stat-pill span{font-size:max(12px,1em)}
+ .topbar .top-items>*,.avatar,button.avatar,.topbar button{min-width:44px;min-height:44px}
+ .btn,button.btn{min-height:44px}
+ footer a,.site-footer a,.sidebar-foot a,.legal a,a[href*="github"]{display:inline-block;padding:14px 6px}
+}
+@media(max-width:850px){.mobile-nav-item small{font-size:11px;letter-spacing:0}}
