@@ -695,3 +695,5 @@ html[data-course-locale^="ja"] :lang(ja),html[data-course-locale^="zh"] :lang(zh
 .chr-hint-emoji{font-size:24px;vertical-align:middle;margin-left:6px}
 
 @media(max-width:530px){.mobile-nav-item{overflow:hidden}.mobile-nav-item small{font-size:10px;letter-spacing:-.03em;max-width:100%;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}}
+
+.chr-home{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0;padding:18px 20px;border:1px solid var(--line,#27304a);border-radius:18px;background:linear-gradient(135deg,rgba(124,92,255,.16),rgba(124,92,255,.04))}.chr-home h2{margin:2px 0 4px;font-size:18px}.chr-home p{margin:0;opacity:.85}
