@@ -27,7 +27,7 @@ const TABS={
 };
 const isKana=item=>item.ro!==undefined;
 const tabsFor=lang=>TABS[lang]||[];
-const tabOf=(lang,id)=>tabsFor(lang).find(t=>t.id===id)||tabsFor(lang)[0];
+const tabOf=(lang,id)=>id==='review'?{id:'review',label:'Revisão',list:allItems(lang)}:(tabsFor(lang).find(t=>t.id===id)||tabsFor(lang)[0]);
 const allItems=lang=>tabsFor(lang).flatMap(t=>t.list);
 const findItem=(lang,c)=>allItems(lang).find(i=>i.c===c);
 const artFor=item=>ART[item.c]||'';
@@ -84,7 +84,7 @@ function inner(host,lang){
  return gridHTML(host,lang);
 }
 function gridHTML(host,lang){
- const tab=tabOf(lang,ui.tab),st=stats(host,lang,tab.list);
+ const tab=tabOf(lang,ui.tab),st=stats(host,lang,tab.list),totalDue=dueCount(host,lang);
  const cell=item=>{
   if(!item)return '<span class="chr-cell chr-empty" aria-hidden="true"></span>';
   const r=rec(host,lang,item.c),b=r?r.b:-1,due=r&&isDue(r);
@@ -97,7 +97,7 @@ function gridHTML(host,lang){
   :'Aprenda hanzi desenhando, traço a traço, e descubra o objeto que inspirou cada desenho. Funciona offline.';
  return `<div class="page-heading"><div><span class="eyebrow">${lang==='ja'?'文字':'汉字'} CARACTERES</span><h1>${lang==='ja'?'Kana e kanji: aprenda desenhando':'Hanzi: aprenda desenhando'}</h1><p>${intro}</p></div><div class="heading-count"><strong>${st.learned}/${st.total}</strong><span>já vistos</span></div></div>
  <div class="chr-toolbar"><div class="chr-tabs" role="tablist" aria-label="Conjunto de caracteres">${tabsFor(lang).map(t=>`<button role="tab" aria-selected="${t.id===tab.id}" class="chr-tab ${t.id===tab.id?'active':''}" data-action="chr-tab" data-id="${t.id}">${esc(t.label)}</button>`).join('')}</div>
- <button class="btn primary" data-action="chr-train">✍ Treinar${st.due?` (${st.due} para revisar)`:''}</button></div>
+ <button class="btn primary" data-action="chr-train">✍ Treinar${st.due?` (${st.due} para revisar)`:''}</button>${totalDue?`<button class="btn secondary" data-action="chr-review">⏱ Revisar vencidos (${totalDue})</button>`:''}</div>
  <p class="chr-legend muted small"><span class="chr-dot chr-bn"></span> novo <span class="chr-dot chr-b0"></span> começando <span class="chr-dot chr-b3"></span> firmando <span class="chr-dot chr-b5"></span> dominado · borda destacada = hora de revisar · ${st.mastered} dominado(s)</p>
 <label class="chr-search"><span class="sr-only">Buscar caractere</span><input id="chr-search" type="search" inputmode="search" autocomplete="off" placeholder="Buscar por caractere, leitura ou significado" value="${esc(ui.q||'')}"></label>
  ${tab.kana?'':`<div class="chr-kinds" role="group" aria-label="Filtrar por tipo de origem">${['',...Object.keys(KIND_LABELS).filter(k=>tab.list.some(i=>i.k===k))].map(k=>`<button class="chr-chip ${ui.kind===k?'active':''}" aria-pressed="${ui.kind===k}" data-action="chr-kind" data-id="${k}">${k?esc(KIND_LABELS[k]):'Todos'}</button>`).join('')}</div>`}
@@ -175,8 +175,9 @@ function makeExercise(host,lang,tab,item){
  // parts
  const withParts=wrongFrom(list,item,3);return {...mk(`Qual caractere junta ${(item.p||[]).join(' + ')}?`,item,withParts,i=>({c:i.c}))};
 }
-function startTrain(host,lang){
- const tab=tabOf(lang,ui.tab),queue=buildQueue(host,lang,tab);
+function buildReviewQueue(host,lang){const now=Date.now();return allItems(lang).map(i=>[i,rec(host,lang,i.c)]).filter(([,r])=>r&&r.d<=now).sort((a,b)=>a[1].d-b[1].d).slice(0,SESSION_SIZE).map(([i])=>i);}
+function startTrain(host,lang,review){
+ const tab=review?tabOf(lang,'review'):tabOf(lang,ui.tab),queue=review?buildReviewQueue(host,lang):buildQueue(host,lang,tab);
  if(!queue.length){host.notify('Nada para treinar agora neste conjunto. Volte mais tarde ou abra outro conjunto.');return;}
  ui.sel=null;ui.train={tab:tab.id,queue,i:0,ok:0,bad:0,ex:makeExercise(host,lang,tab,queue[0]),answered:null,done:false};
 }
@@ -246,6 +247,7 @@ export async function action(name,el,host){
   case 'chr-prev':case 'chr-next':{const list=tabOf(lang,ui.tab).list,i=list.findIndex(x=>x.c===ui.sel),j=i+(name==='chr-next'?1:-1);if(list[j]){ui.sel=list[j].c;ui.mode='view';}break;}
   case 'chr-audio':{try{host.speak(id,LOCALE[lang]);}catch(e){host.notify(e.message||'Áudio indisponível neste aparelho.',true);}return true;}
   case 'chr-train':startTrain(host,lang);break;
+  case 'chr-review':startTrain(host,lang,true);break;
   case 'chr-train-exit':ui.train=null;break;
   case 'chr-peek':try{writer?.animateCharacter?.();}catch{}return true;
   case 'chr-skip':case 'chr-next-ex':{

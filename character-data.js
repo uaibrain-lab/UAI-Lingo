@@ -147,7 +147,33 @@ export const KANJI=[
  K('南','みなみ · なん','sul','emp','🌴','Origem debatida; talvez uma casa ou instrumento musical, emprestado para “sul”.'),
  K('品','しな · ひん','mercadoria, qualidade','comp','📦','Três 口 (bocas ou recipientes): várias coisas, as mercadorias.',['口']),
  K('比','くら(べる) · ひ','comparar','comp','⚖️','Duas pessoas lado a lado: comparar uma com a outra.'),
- K('回','まわ(る) · かい','girar, vez','pict','🔄','Um redemoinho: uma espiral que gira e volta.')
+ K('回','まわ(る) · かい','girar, vez','pict','🔄','Um redemoinho: uma espiral que gira e volta.'),
+ K('工','く · こう','trabalho, artesanato','pict','🛠️','O esquadro de um carpinteiro: a ferramenta do artesão e do trabalho manual.'),
+ K('肉','にく','carne','pict','🥩','Um pedaço de carne com as veias e fibras desenhadas dentro.'),
+ K('谷','たに · こく','vale','pict','🏞️','A água saindo pela abertura entre duas encostas: o vale.'),
+ K('高','たか(い) · こう','alto, caro','pict','🗼','Uma torre alta com teto e andares.'),
+ K('長','なが(い) · ちょう','longo, chefe','pict','🧓','Uma pessoa de cabelos longos e bengala: o idoso, o chefe.'),
+ K('食','た(べる) · しょく','comer','comp','🍚','Uma tampa (亼) sobre uma vasilha de comida: a refeição servida.'),
+ K('走','はし(る) · そう','correr','comp','🏃','Uma pessoa balançando os braços (夭) sobre o pé (止): correndo.'),
+ K('里','さと · り','aldeia','comp','🏘️','田 (campo) + 土 (terra): onde se vive e se cultiva.',['田','土']),
+ K('秋','あき · しゅう','outono','comp','🍂','禾 (cereal) + 火 (fogo): o cereal maduro e a queima da colheita.',['禾','火']),
+ K('朝','あさ · ちょう','manhã','comp','🌅','O sol (日) nascendo entre a vegetação, com a lua (月) ainda no céu.',['日','月']),
+ K('道','みち · どう','caminho','comp','🛣️','辶 (andar) + 首 (cabeça): seguir à frente, o caminho.',['辶','首']),
+ K('買','か(う) · ばい','comprar','comp','🛒','罒 (rede) + 貝 (concha, antiga moeda): pegar mercadoria com dinheiro.',['貝']),
+ K('鳴','な(く) · めい','cantar, soar','comp','🎶','口 (boca) + 鳥 (ave): a boca da ave, o canto.',['口','鳥']),
+ K('兄','あに · けい','irmão mais velho','comp','🧑','口 (boca) sobre uma pessoa (儿): quem fala e orienta, o irmão mais velho.'),
+ K('雲','くも · うん','nuvem','fono','☁️','雨 (chuva) + 云 (som “un” e antiga forma de nuvem).',['雨','云']),
+ K('電','でん','eletricidade, raio','comp','⚡','雨 (chuva) + 申 (antiga forma de relâmpago): o raio na tempestade.',['雨','申']),
+ K('星','ほし · せい','estrela','fono','⭐','日 (sol, luz) + 生 (som “sei”): a luz que nasce no céu.',['日','生']),
+ K('姉','あね · し','irmã mais velha','fono','👧','女 (mulher) + 市 (som “shi”).',['女','市']),
+ K('妹','いもうと · まい','irmã mais nova','fono','👧','女 (mulher) + 未 (som “mai”, também “ainda não”: a mais jovem).',['女','未']),
+ K('紙','かみ · し','papel','fono','📄','糸 (fio, fibra) + 氏 (som “shi”): papel feito de fibras.',['糸','氏']),
+ K('線','せん','linha','fono','📏','糸 (fio) + 泉 (som “sen”): um fio, uma linha.',['糸','泉']),
+ K('絵','え · かい','desenho, pintura','fono','🎨','糸 (fio) + 会 (som “kai”): linhas de fio que se juntam em imagem.',['糸','会']),
+ K('野','の · や','campo, selvagem','fono','🌾','里 (aldeia) + 予 (som “yo”): a terra além da aldeia.',['里','予']),
+ K('店','みせ · てん','loja','fono','🏪','广 (casa com telhado) + 占 (som “ten”): o estabelecimento.',['广','占']),
+ K('歌','うた · か','canção, cantar','fono','🎤','可 (som “ka”) + 欠 (boca aberta): cantar de boca aberta.',['可','欠']),
+ K('計','はか(る) · けい','medir, contar','comp','🧮','言 (palavra) + 十 (dez): contar em voz alta até dez.',['言','十'])
 ];
 
 // Hanzi (chinês simplificado) com origem curada. 'use' reaproveita a história do kanji de mesmo desenho.
@@ -214,7 +240,16 @@ export const HANZI=[
  Z('喝','hē','beber','fono','🥤','口 (boca) + 曷 (som “hé”).',['口','曷']),
  Z('听','tīng','ouvir','comp','👂','口 (boca) + 斤. Forma simplificada de 聽.',['口','斤']),
  Z('有','yǒu','ter, haver','comp','🤲','Uma mão (又) segurando carne (月): ter alguma coisa.',['又','月']),
- Z('在','zài','estar em','fono','📍','才 (som “cái/zài”) + 土 (terra): estar em um lugar.',['才','土'])
+ Z('在','zài','estar em','fono','📍','才 (som “cái/zài”) + 土 (terra): estar em um lugar.',['才','土']),
+ Z('工','gōng','trabalho','pict'),Z('肉','ròu','carne','pict'),Z('谷','gǔ','vale','pict'),Z('高','gāo','alto','pict'),
+ Z('食','shí','comer, alimento','comp'),Z('走','zǒu','andar, correr','comp'),Z('里','lǐ','aldeia, dentro','comp'),Z('秋','qiū','outono','comp'),
+ Z('朝','cháo','manhã, de frente para','comp'),Z('道','dào','caminho, via','comp'),Z('兄','xiōng','irmão mais velho','comp'),
+ Z('星','xīng','estrela','fono'),Z('妹','mèi','irmã mais nova','fono'),Z('野','yě','campo, selvagem','fono'),Z('店','diàn','loja','fono'),Z('歌','gē','canção','fono'),
+ Z('电','diàn','eletricidade','comp','⚡','Forma simplificada de 電: do antigo “chuva + raio”, ficou só o desenho do relâmpago.'),
+ Z('长','cháng','longo, chefe','pict','🧓','Forma simplificada de 長: a pessoa de cabelos longos.'),
+ Z('计','jì','contar, planejar','comp','🧮','讠 (fala) + 十 (dez): contar em voz alta. Forma simplificada de 計.',['讠','十']),
+ Z('纸','zhǐ','papel','fono','📄','纟 (fio, fibra) + 氏 (som “shì/zhǐ”). Forma simplificada de 紙.',['纟','氏']),
+ Z('线','xiàn','linha, fio','fono','📏','纟 (fio) + 戋 (som “jiān/xiàn”). Forma simplificada de 線.',['纟','戋'])
 ];
 { // completa as histórias do chinês reutilizando as dos kanji idênticos
  const byChar=new Map(KANJI.map(k=>[k.c,k]));
