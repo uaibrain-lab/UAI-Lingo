@@ -724,3 +724,5 @@ body.is-offline .topbar{margin-top:26px}
 .chr-search{display:block;margin:0 0 10px}.chr-search input{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--border,#27304a);background:var(--surface-2,#141b34);color:inherit;font-size:16px}.chr-cell[hidden],.chr-row[hidden]{display:none!important}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 .chr-chip-row{display:flex;flex-wrap:wrap;gap:8px}.chr-chip-glyph{min-width:48px;min-height:48px;font-size:24px;padding:4px 10px}
+
+.chr-words{margin-top:10px}.chr-words ul{margin:6px 0 0;padding-left:18px}.chr-words li{margin:3px 0}.chr-word{font-size:1.15em;font-weight:600}

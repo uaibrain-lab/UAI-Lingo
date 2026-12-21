@@ -237,7 +237,7 @@ function render(){document.documentElement.lang='pt-BR';document.documentElement
 function countLessons(){return lessons().length;}
 function dueItems(){return dueReviewItems(lessons(),completed(),state.reviews,course().id);}
 function dueCount(){return dueItems().length;}
-function chrStats(){const l=charLang();if(!l)return null;const pre='chr:'+l+':u',now=Date.now();let seen=0,due=0;for(const [k,v] of Object.entries(state.writing||{})){if(!k.startsWith(pre))continue;try{const r=JSON.parse(v);if(r&&Number.isFinite(r.b)){seen++;if(r.d<=now)due++;}}catch{}}return{seen,due,total:l==='ja'?253:127};}
+function chrStats(){const l=charLang();if(!l)return null;const pre='chr:'+l+':u',now=Date.now();let seen=0,due=0;for(const [k,v] of Object.entries(state.writing||{})){if(!k.startsWith(pre))continue;try{const r=JSON.parse(v);if(r&&Number.isFinite(r.b)){seen++;if(r.d<=now)due++;}}catch{}}return{seen,due,total:l==='ja'?256:137};}
 function needsOnboarding(){return !state.courseOnboarding?.[course().id]&&!state.sessions.some(s=>s.courseId===course().id)&&!(state.waivers||[]).some(w=>w.courseId===course().id);}
 function recommendedIndex(){const c=state.courseOnboarding?.[course().id];return c?.choice==='placement'&&Number.isInteger(c.recommendedUnit)?Math.max(0,Math.min(course().units.length-1,c.recommendedUnit)):0;}
 function nextLesson(){const list=lessons(),start=course().units[recommendedIndex()]?.lessons?.[0]?.id;const begin=Math.max(0,list.findIndex(l=>l.id===start));return list.slice(begin).find(l=>!completed().has(l.id))||list.find(l=>!completed().has(l.id))||list[0];}

@@ -1,6 +1,6 @@
 // Laboratório de caracteres: kana, kanji e hanzi com ordem dos traços, traçado guiado, origem do desenho
 // e treino com repetição espaçada. Funciona offline; o progresso fica em state.writing (chaves "chr:<lang>:u<hex>").
-import {KANJI,HANZI,HIRAGANA,KATAKANA,KIND_LABELS,KIND_HELP,KANA_CONFUSIONS} from './character-data.js';
+import {KANJI,HANZI,HIRAGANA,KATAKANA,KIND_LABELS,KIND_HELP,KANA_CONFUSIONS,WORDS_JA,WORDS_ZH} from './character-data.js';
 import {ART} from './character-art.js';
 
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -56,6 +56,8 @@ function ensureUi(lang){if(ui.lang!==lang){ui.lang=lang;ui.tab=tabsFor(lang)[0].
 const shuffle=a=>{const r=[...a];for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]];}return r;};
 const pick=(a,n)=>shuffle(a).slice(0,n);
 const readingText=item=>isKana(item)?item.ro:item.r;
+const wordsOf=lang=>lang==='ja'?WORDS_JA:WORDS_ZH;
+const wordsWith=(lang,c)=>wordsOf(lang).filter(w=>w[0].includes(c));
 const norm=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function reading(item){return isKana(item)?item.ro:item.r;}
 
@@ -107,6 +109,7 @@ function artBlock(item){
  const svg=artFor(item);
  return svg?`<span class="chr-art-svg">${svg}</span>`:(item.e?`<span class="chr-emoji" aria-hidden="true">${esc(item.e)}</span>`:'');
 }
+function wordsBlock(lang,item){if(isKana(item))return '';const ws=wordsWith(lang,item.c).slice(0,6);if(!ws.length)return '';return `<div class="chr-words"><span class="muted small">Palavras com este caractere:</span><ul>${ws.map(([w,r,m])=>`<li><span lang="${LOCALE[lang]}" class="chr-word">${esc(w)}</span> <span class="muted">${esc(r)}</span> · ${esc(m)}</li>`).join('')}</ul></div>`;}
 function detailHTML(host,lang,item){
  const tab=tabOf(lang,ui.tab),list=tab.list,idx=list.findIndex(i=>i.c===item.c),r=rec(host,lang,item.c);
  ui.want={c:item.c,mode:ui.mode,onDone:mistakes=>{
@@ -127,7 +130,7 @@ function detailHTML(host,lang,item){
   const left=pictorial?`<span class="chr-art">${art}</span>`:equation?`<span class="chr-equation" lang="${LOCALE[lang]}">${esc(equation)}</span>`:'';
   const hint=!pictorial&&item.e?`<span class="chr-hint-emoji" title="Dica visual para memorizar; não é a origem do caractere" aria-label="Dica visual">${esc(item.e)}</span>`:'';
   origin=`${left?`<div class="chr-morph" ${pictorial?'data-morph':''}>${left}<span class="chr-arrow" aria-hidden="true">→</span><span class="chr-glyph" lang="${LOCALE[lang]}">${esc(item.c)}</span></div>`:''}
-  <p><span class="chr-kind chr-kind-${item.k}" title="${esc(KIND_HELP[item.k])}">${esc(KIND_LABELS[item.k])}</span> ${hint}</p><p class="chr-story">${esc(item.s)}</p>${parts}
+  <p><span class="chr-kind chr-kind-${item.k}" title="${esc(KIND_HELP[item.k])}">${esc(KIND_LABELS[item.k])}</span> ${hint}</p><p class="chr-story">${esc(item.s)}</p>${parts}${wordsBlock(lang,item)}
   ${pictorial&&artFor(item)?'<p class="muted small">O desenho do objeto é um esboço didático, não a forma histórica do caractere.</p>':''}`;
  }
  const modes=[['view','▶ Ver os traços'],['trace','✍ Traçar com guia'],['memory','🧠 De memória']];
@@ -164,12 +167,13 @@ function makeExercise(host,lang,tab,item){
  if(!r)return {type:'learn',item};
  const kinds=['draw','draw'];
  if(isKana(item)){kinds.push('read');if(box>=2)kinds.push('source');}
- else{kinds.push('meaning');if(item.k==='pict'&&(artFor(item)||item.e))kinds.push('pict');if((item.p||[]).length>=2)kinds.push('parts');}
+ else{kinds.push('meaning');if(wordsWith(lang,item.c).length)kinds.push('word','word');if(item.k==='pict'&&(artFor(item)||item.e))kinds.push('pict');if((item.p||[]).length>=2)kinds.push('parts');}
  const type=kinds[Math.floor(Math.random()*kinds.length)];
  if(type==='draw')return {type,item};
  const mk=(prompt,right,wrongs,fmt)=>{const choices=shuffle([right,...wrongs]);return {type,item,prompt,choices:choices.map(fmt),answer:choices.indexOf(right),fmt:type};};
  if(type==='read'){const w=wrongFrom(list,item,3);return {...mk('Qual é a leitura deste kana?',item,w,i=>({t:i.ro})),big:item.c};}
  if(type==='source'){const kanjiPool=[...new Set(list.map(i=>i.from))].filter(c=>c!==item.from);const rightC={c:item.from},w=pick(kanjiPool,3).map(c=>({c}));const choices=shuffle([rightC,...w]);return {type,item,prompt:'De qual kanji este kana se originou?',big:item.c,choices:choices.map(x=>({c:x.c})),answer:choices.indexOf(rightC)};}
+ if(type==='word'){const ws=wordsWith(lang,item.c),w=pick(ws,1)[0],others=wordsOf(lang).filter(x=>x[1]!==w[1]&&x[2]!==w[2]);const wr=pick(others,3);const ask=Math.random()<.5?1:2;const choices=shuffle([w,...wr]);return {type,item,word:w,ask,prompt:ask===1?'Como se lê esta palavra?':'O que significa esta palavra?',big:w[0],choices:choices.map(x=>({t:ask===1?x[1]:x[2]})),answer:choices.indexOf(w)};}
  if(type==='meaning'){const w=wrongFrom(list,item,3,i=>i.m!==item.m);return {...mk('Qual é o significado?',item,w,i=>({t:i.m})),big:item.c};}
  if(type==='pict'){const w=wrongFrom(list,item,3);return {...mk('Qual caractere nasceu deste desenho?',item,w,i=>({c:i.c})),art:artBlock(item)};}
  // parts
@@ -197,7 +201,7 @@ function trainHTML(host,lang){
  }else{
   const a=t.answered;
   const choices=ex.choices.map((c,i)=>{const cls=a?(i===ex.answer?'correct':(i===a.pick?'wrong':'')):'';return `<button class="chr-choice ${cls}" data-action="chr-pick" data-id="${i}" ${a?'disabled':''}>${c.c?`<span class="chr-choice-glyph" lang="${LOCALE[lang]}">${esc(c.c)}</span>`:esc(c.t)}</button>`;}).join('');
-  const reveal=a?`<div class="chr-feedback ${a.ok?'ok':'bad'}" role="status"><strong>${a.ok?'Isso!':'Quase.'}</strong> ${isKana(item)?`${esc(item.c)} (${esc(item.ro)}) veio do kanji <span lang="ja">${esc(item.from)}</span>.`:esc(item.s)}</div><button class="btn primary" data-action="chr-next-ex">Continuar →</button>`:'';
+  const reveal=a?`<div class="chr-feedback ${a.ok?'ok':'bad'}" role="status"><strong>${a.ok?'Isso!':'Quase.'}</strong> ${ex.word?`<span lang="${LOCALE[lang]}">${esc(ex.word[0])}</span> (${esc(ex.word[1])}) · ${esc(ex.word[2])}.`:isKana(item)?`${esc(item.c)} (${esc(item.ro)}) veio do kanji <span lang="ja">${esc(item.from)}</span>.`:esc(item.s)}</div><button class="btn primary" data-action="chr-next-ex">Continuar →</button>`:'';
   body=`<h1 class="chr-train-title">${esc(ex.prompt)}</h1>${ex.big?`<div class="chr-prompt-glyph" lang="${LOCALE[lang]}">${esc(ex.big)}</div>`:''}${ex.art?`<div class="chr-prompt-art">${ex.art}</div>`:''}<div class="chr-choices">${choices}</div>${reveal}`;
  }
  return `<div class="chr-train">${head}${body}</div>`;
