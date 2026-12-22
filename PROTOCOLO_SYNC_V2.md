@@ -57,7 +57,7 @@ Se o projeto passar de algumas centenas de usuários ativos, será preciso acomp
 ## Segurança
 
 Regras (`firestore.rules`): só o dono lê/escreve; ID de bloco por padrão fixo; `kind` igual ao prefixo do ID; `schemaVersion == 2`;
-campos permitidos fixos; `items` com teto por tipo; `rev == request.time`; sem exclusão. A leitura da coleção não depende do ID
+campos permitidos fixos; `items` com teto por tipo; `rev == request.time`. Exclusão só pelo dono, usada apenas em “Excluir conta” (`deleteAccount`); a sincronização nunca apaga. A leitura da coleção não depende do ID
 do documento porque consultas por `rev` precisam ser provadas apenas pelo dono.
 
 ## Limitações conhecidas

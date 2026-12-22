@@ -42,5 +42,5 @@ const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/async function synchronizeAccount/);
 assert.match(app,/await saveQueue;/);
 assert.match(app,/validateRestoreOwnership\(data,state,currentUser\(\)\?\.uid\)/);
-assert.match(app,/Resumo dos dados deste dispositivo/);
+assert.match(app,/Seus dados e backup/);
 console.log('PASS v0.47: sync fails closed without truncation; restores respect account ownership; conflict recovery is stable; before/after cloud merges retain French answers.');

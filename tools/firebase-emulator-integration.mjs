@@ -48,7 +48,7 @@ try{
  await expect('B não lê A',403,main,{token:B.token});
  await expect('B não altera A',403,main,{method:'PATCH',token:B.token,body:{fields:data}});
  await expect('B não apaga progresso de A',403,main,{method:'DELETE',token:B.token});
- await expect('Owner não apaga progresso principal',403,main,{method:'DELETE',token:A.token});
+ await expect('Dono apaga o próprio progresso',200,main,{method:'DELETE',token:A.token});
  await expect('A não cria segundo documento de progresso',403,`${dbBase}/users/${A.uid}/progress/hidden`,{method:'PATCH',token:A.token,body:{fields:data}});
  await expect('Sem autenticação não lê A',403,main);
  await expect('Schema inválido bloqueado',403,main,{method:'PATCH',token:A.token,body:{fields:{...data,schemaVersion:{integerValue:'2'}}}});
@@ -72,8 +72,8 @@ try{
  await expect('tipo errado em sessões',403,sess,{method:'PATCH',token:A.token,body:{fields:{...sessions,sessions:{mapValue:{fields:{}}}}}});
  await expect('campo extra em sessões',403,sess,{method:'PATCH',token:A.token,body:{fields:{...sessions,unsafe:{stringValue:'x'}}}});
  await expect('A não grava shard arbitrário',403,`${dbBase}/users/${A.uid}/writing/shard_8`,{method:'PATCH',token:A.token,body:{fields:writing}});
- await expect('A não apaga shard de notas',403,notes,{method:'DELETE',token:A.token});
- await expect('A não apaga shard de sessões',403,sess,{method:'DELETE',token:A.token});
+ await expect('Dono apaga shard de notas',200,notes,{method:'DELETE',token:A.token});
+ await expect('Dono apaga shard de sessões',200,sess,{method:'DELETE',token:A.token});
  // Protocolo v2 (users/{uid}/sync2). Escritas usam documents:commit com REQUEST_TIME, como o SDK com serverTimestamp(),
  // para que cada negativo falhe pela regra testada e não por um rev inválido.
  const project='projects/demo-uaibrain-linguas/databases/(default)/documents';
@@ -94,8 +94,12 @@ try{
  await commit(A.token,A.uid,'wri_01',chunk('wri',Object.fromEntries(Array.from({length:101},(_,i)=>[`k${i}`,{mapValue:{fields:{}}}]))),403,'101 anotações no mesmo bloco bloqueadas');
  await commit(A.token,A.uid,'wri_02',chunk('wri',Object.fromEntries(Array.from({length:100},(_,i)=>[`k${i}`,{mapValue:{fields:{}}}]))),200,'100 anotações cabem no bloco');
  await expect('rev manual (não request.time) bloqueado',403,v2('rev_006'),{method:'PATCH',token:A.token,body:{fields:{...chunk('rev'),rev:{timestampValue:'2026-12-16T12:00:00Z'}}}});
- await expect('A não apaga bloco v2',403,v2('rev_001'),{method:'DELETE',token:A.token});
- console.log('PASS integração real Auth+Firestore Emulators — 31 verificações v1 + 15 verificações v2');
+ await expect('B não apaga bloco v2 de A',403,v2('rev_001'),{method:'DELETE',token:B.token});
+ await commit(A.token,A.uid,'day_abcdefgh',chunk('day',{'rev|k':{mapValue:{fields:{last:{integerValue:'1'}}}}}),200,'A grava o arquivo de mudanças do aparelho');
+ await commit(A.token,A.uid,'day_ABC',chunk('day'),403,'arquivo de mudanças com ID inválido');
+ await commit(B.token,A.uid,'day_abcdefgh',chunk('day'),403,'B não grava o arquivo de mudanças de A');
+ await expect('Dono apaga bloco v2',200,v2('rev_001'),{method:'DELETE',token:A.token});
+ console.log('PASS integração real Auth+Firestore Emulators — 31 verificações v1 + 19 verificações v2');
 }catch(e){
  console.error('FAIL integração Auth/Firestore:',e?.message||e);
  console.error('Verifique emulators:start --project demo-uaibrain-linguas --only auth,firestore, Java 21 e portas 9099/8080. Não usar Firebase real.');

@@ -23,7 +23,7 @@ try:
         page.evaluate('''async (item)=>{const m=await import('./store.js');const s=await m.load();s.sessions.push(item);s.writing['francais38:fr-pt-a1:listen:e2e:evidence']='Une preuve linguistique vérifiable.';s.writingUpdatedAt['francais38:fr-pt-a1:listen:e2e:evidence']=1760000000100;await m.save(s);}''',payload)
         page.reload(wait_until='domcontentloaded')
         page.locator('button[data-action="nav"][data-route="ajustes"]:visible').first.click()
-        page.get_by_text('Resumo dos dados deste dispositivo').wait_for(timeout=12000)
+        page.get_by_text('Seus dados e backup').wait_for(timeout=12000)
         assert '1 sessões' in page.locator('.settings-grid').inner_text() or '1 sessão' in page.locator('.settings-grid').inner_text()
         with page.expect_download(timeout=10000) as item:
             page.locator('button[data-action="export-backup"]').click()

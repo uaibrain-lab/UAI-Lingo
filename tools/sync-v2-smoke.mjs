@@ -202,7 +202,7 @@ const ids=s=>new Set(s.sessions.map(x=>x.id));
  const flat=m.replace(/\s+/g,' ');
  for(const [kind,max] of Object.entries(SYNC2.limits))assert.ok(kind==='vid'?flat.includes(`: ${max};`):flat.includes(`kind == '${kind}' ? ${max}`)||flat.includes(`: kind == '${kind}' ? ${max}`),`limite ${kind}=${max} nas regras`);
  assert.match(rules,/request\.resource\.data\.rev == request\.time/);assert.match(rules,/schemaVersion == 2/);
- assert.match(rules,/allow delete: if false/);assert.match(rules,/match \/users\/\{uid\}\/progress\/\{docId\}/,'regras v1 mantidas para leitura de legado');
+ assert.match(rules,/allow delete: if request\.auth != null && request\.auth\.uid == uid/);assert.match(rules,/match \/users\/\{uid\}\/progress\/\{docId\}/,'regras v1 mantidas para leitura de legado');
  assert.throws(()=>validateChunkDoc('ses_000001_0',{schemaVersion:2,kind:'rev',items:{},rev:1}),/kind/);
  assert.throws(()=>validateChunkDoc('ses_000001_9',{schemaVersion:2,kind:'ses',items:{},rev:1}),/id de bloco/);
  assert.throws(()=>validateChunkDoc('rev_001',{schemaVersion:2,kind:'rev',items:{},rev:1,extra:1}),/campos/);

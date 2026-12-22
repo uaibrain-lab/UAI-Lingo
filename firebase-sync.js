@@ -42,6 +42,27 @@ export async function logout(){const api=await init();await api.auth.signOut(api
 function assertIdentity(api,uid){if(currentUser()?.uid!==uid||api.authentication.currentUser?.uid!==uid)throw Error('Conta alterada durante a sincronização. Nenhum dado foi aplicado.');}
 // Valida o estado inteiro antes de qualquer leitura remota (falha fechada, nada é cortado).
 export function cloudPayload(state){return validateForCloud(state);}
+// Exclui a conta e tudo o que ela guardou na nuvem (LGPD). Os estudos salvos no aparelho não são tocados.
+// Exige login recente ANTES de apagar qualquer coisa: o Firebase recusaria excluir a conta depois, deixando-a vazia.
+export async function deleteAccount({now=Date.now()}={}){
+ const api=await init(),u=api.authentication.currentUser;if(!u)throw Error('Entre em sua conta para excluí-la.');
+ if(working)throw Error('Aguarde a sincronização terminar e tente de novo.');
+ const {authTime}=await u.getIdTokenResult(),age=now-Date.parse(authTime);
+ if(!(age<240_000))throw Object.assign(Error('Por segurança, saia e entre de novo na conta e repita a exclusão em até 4 minutos.'),{code:'auth/requires-recent-login'});
+ working=true;
+ try{
+  const base=['users',u.uid];let removed=0;
+  for(const name of [SYNC2.collection,'progress','writing','sessions']){
+   // Consulta só nas coleções com leitura liberada por lista; as antigas têm endereços fixos.
+   const ids=name===SYNC2.collection?(await api.db.getDocsFromServer(api.db.collection(api.firestore,...base,name))).docs.map(d=>d.id):name==='progress'?['main']:Array.from({length:SHARDS},(_,i)=>`shard_${i}`);
+   for(let i=0;i<ids.length;i+=400){assertIdentity(api,u.uid);const batch=api.db.writeBatch(api.firestore);for(const id of ids.slice(i,i+400))batch.delete(api.db.doc(api.firestore,...base,name,id));await batch.commit();}
+   removed+=ids.length;
+  }
+  await api.auth.deleteUser(u);user=null;context=null;return removed;
+ }finally{working=false;}
+}
+// Uso exclusivo dos testes com o Emulator (tools/firebase-sync-emulator.mjs).
+export function useSdkForTests(api){if(api.app?.options?.projectId?.startsWith('demo-'))sdk=api;}
 const PAGE=200;
 // Backend Firestore do protocolo v2. Toda leitura vem do servidor; escritas ocorrem em transações curtas.
 function firestoreBackend(api,uid){

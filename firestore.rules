@@ -19,8 +19,8 @@ service cloud.firestore {
         && request.resource.data.courseOnboarding.size() <= 100
         && request.resource.data.updatedAt is int
         && request.resource.data.updatedAt >= 0;
-      // No automatic remote deletion of the canonical progress document.
-      allow delete: if false;
+      // Só o dono, ao excluir a própria conta. A sincronização nunca apaga documentos.
+      allow delete: if request.auth != null && request.auth.uid == uid;
     }
     match /users/{uid}/writing/{shardId} {
       allow read: if request.auth != null && request.auth.uid == uid
@@ -31,7 +31,8 @@ service cloud.firestore {
         && request.resource.data.schemaVersion == 1
         && request.resource.data.writing is map
         && request.resource.data.writing.size() <= 120;
-      allow delete: if false;
+      // Só o dono, ao excluir a própria conta. A sincronização nunca apaga documentos.
+      allow delete: if request.auth != null && request.auth.uid == uid;
     }
     match /users/{uid}/sessions/{shardId} {
       allow read: if request.auth != null && request.auth.uid == uid
@@ -42,7 +43,8 @@ service cloud.firestore {
         && request.resource.data.schemaVersion == 1
         && request.resource.data.sessions is list
         && request.resource.data.sessions.size() <= 120;
-      allow delete: if false;
+      // Só o dono, ao excluir a própria conta. A sincronização nunca apaga documentos.
+      allow delete: if request.auth != null && request.auth.uid == uid;
     }
     // Protocolo v2: blocos pequenos e estáveis (ver PROTOCOLO_SYNC_V2.md). Os limites abaixo espelham SYNC2.limits.
     function maxItems(kind) {
@@ -60,8 +62,8 @@ service cloud.firestore {
         && request.resource.data.items is map
         && request.resource.data.items.size() <= maxItems(request.resource.data.kind)
         && request.resource.data.rev == request.time;
-      // Nenhuma exclusão remota automática de progresso.
-      allow delete: if false;
+      // Só o dono, ao excluir a própria conta. A sincronização nunca apaga documentos.
+      allow delete: if request.auth != null && request.auth.uid == uid;
     }
     match /{document=**} { allow read, write: if false; }
   }

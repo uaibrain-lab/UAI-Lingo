@@ -31,7 +31,7 @@ with sync_playwright() as p:
   expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=15000)
   page.locator('button[data-action="begin-zero"]').first.click()
   page.locator('button[data-action="nav"][data-route="ajustes"]:visible').first.click()
-  expect(page.locator('#app')).to_contain_text('Resumo dos dados deste dispositivo')
+  expect(page.locator('#app')).to_contain_text('Seus dados e backup')
   first={'schemaVersion':1,'sessions':[{'id':'a','lessonId':'l','courseId':'fr-pt-a1','timestamp':100,'total':2,'correct':1,'xp':25,'mode':'lesson'}], 'ownerUid':'UidAa55','writing':{'fr:writing:c2':'Mon argument en français.'}}
   page.locator('#backup-file').set_input_files({'name':'backupA.json','mimeType':'application/json','buffer':__import__('json').dumps(first).encode()})
   expect(page.locator('#confirm-dialog')).to_contain_text('Restaurar backup?')

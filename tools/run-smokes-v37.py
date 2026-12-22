@@ -10,3 +10,4 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=7) as ex:
  results=sorted(ex.map(run,files))
 for f,status,info in results:print(('PASS' if status==0 else 'FAIL'),f, info if status!=0 else '')
 print(f'RESULT {sum(s==0 for _,s,_ in results)}/{len(results)}')
+import sys;sys.exit(0 if all(s==0 for _,s,_ in results) else 1)

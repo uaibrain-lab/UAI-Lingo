@@ -35,6 +35,7 @@ try{
  export function cloudPayload(s){return s;}
  export async function push(s){requests.push({kind:'push',snapshot:structuredClone(s)});if(requests.length===1)await new Promise(r=>resolveFirst=r);return structuredClone(s);}
  export async function pullAndMerge(s){requests.push({kind:'pull',snapshot:structuredClone(s)});return structuredClone(s);}
+export async function deleteAccount(){requests.push({kind:'delete'});}
  export const finishFirst=()=>resolveFirst?.();
  `);
  globalThis.window={location:{hash:''},addEventListener(name,fn){events[name]=fn;},scrollTo(){}};
