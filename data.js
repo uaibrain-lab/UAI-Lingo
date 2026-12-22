@@ -100,7 +100,19 @@ export function isCorrectForLocale(q,input,locale='en-US'){
  if(q.exactChoice)return String(input??'')===q.answer;
  // Japonês e chinês não usam espaços: os do modelo são só ajuda de leitura.
  const same=(a,b)=>{const fmt=v=>{let text=String(v??'').normalize('NFC').toLocaleLowerCase(locale).replace(/[’‘]/g,"'");if(/^en(?:-|$)/i.test(locale))text=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return text.replace(/[^\p{L}\p{N}\p{M}\s]/gu,' ').replace(/\s+/g,/^(?:ja|zh)(?:-|$)/i.test(locale)?'':' ').trim();};return fmt(a)===fmt(b);};
- return [q.answer,...(q.aliases||[])].some(ans=>same(ans,input));
+ if([q.answer,...(q.aliases||[])].some(ans=>same(ans,input)))return true;
+ // Inglês digitado ou falado: I'm = I am, colour = color. Em questões de escolha a diferença pode ser o assunto, então não vale.
+ if(!/^en(?:-|$)/i.test(locale)||!['type','speak'].includes(q.type))return false;
+ const given=englishForms(input,q.type==='speak');return [q.answer,...(q.aliases||[])].some(ans=>englishForms(ans,q.type==='speak').some(f=>given.includes(f)));
+}
+const NUMBERS='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ');
+export function englishForms(value,spoken=false){
+ let t=String(value??'').toLowerCase().replace(/[’‘`´]/g,"'").replace(/\bcan ?not\b|\bcan't\b/g,'can not').replace(/\bwon't\b/g,'will not').replace(/\bshan't\b/g,'shall not').replace(/n't\b/g,' not').replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will').replace(/\blet's\b/g,'let us')
+  .replace(/\b(col|fav|hon|lab|flav|rum|hum|neighb|behavi)our/g,'$1or').replace(/\b(cent|theat|met|lit)re(s?)\b/g,'$1er$2').replace(/\bgrey\b/g,'gray').replace(/\bprogramme(s?)\b/g,'program$1').replace(/\b(organ|real|recogn|apolog)is(e|es|ed|ing|ation)\b/g,'$1iz$2').replace(/\b(travel|cancel)l(ed|ing|er)/g,'$1$2');
+ if(spoken)t=t.replace(/[a-z]+/g,w=>NUMBERS.includes(w)?String(NUMBERS.indexOf(w)):w);
+ const is=/\b(he|she|it|that|there|here|what|where|who|how|when|everything|everyone|someone|nothing|name|this)'s\b/g,out=[];
+ for(const s of [' is',' has'])for(const d of [' would',' had'])out.push(t.replace(is,`$1${s}`).replace(/\b(i|you|he|she|it|we|they|there|who)'d\b/g,`$1${d}`).replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim());
+ return [...new Set(out)];
 }
 
 // Deslize de digitação: só acento, ou uma única letra numa resposta longa. Não vale como acerto; dá uma segunda chance.

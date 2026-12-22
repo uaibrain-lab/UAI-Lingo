@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {english} from '../data-source.js';
+import {REFINED} from '../sources/english-refine.js';
+import {isCorrectForLocale as ok,validateCourse} from '../data.js';
+const L=english.units.flatMap(u=>u.lessons),mine=L.filter(l=>/^u\d+-fundamentos$/.test(l.id));assert.equal(REFINED.length,30);assert.equal(mine.length,30);
+for(const l of L)for(const e of l.theory?.examples||[])assert.ok(!/^(Observe o sentido|Resposta contextual)/.test(e.target),l.id);
+assert.equal(new Set(mine.map(l=>l.theory.mistake)).size,30);
+for(const l of mine){assert.equal(l.exercises.length,10);assert.ok(l.theory.examples.length>=4);assert.equal(new Set(l.theory.examples.map(e=>e.source)).size,l.theory.examples.length,l.id);
+ for(const e of l.exercises){if(e.choices){assert.ok(e.choices.includes(e.answer),e.id);assert.equal(new Set(e.choices).size,e.choices.length,e.id);}
+  if(e.type==='order')assert.deepEqual([...e.tokens].sort(),e.answer.split(' ').sort(),e.id);
+  if(e.type==='type')for(const c of L.flatMap(x=>x.exercises).filter(x=>x===e))assert.ok(ok(c,c.answer,'en-US'));
+  if(e.type==='choice'&&e.prompt.includes('___'))assert.equal(e.choices.length,4,e.id);}
+ // Nenhuma alternativa errada da escuta é aceita como resposta digitada.
+ const t=l.exercises.find(e=>e.id.endsWith('-new-q3')),h=l.exercises.find(e=>e.id.endsWith('-new-q4'));for(const c of h.choices.filter(c=>c!==h.answer))assert.ok(!ok(t,c,'en-US'),`${l.id}: ${c}`);}
+const q=(answer,type='type')=>({type,answer});
+for(const [a,b] of [['I am a student',"I'm a student"],["It's late",'It is late'],['She has left',"She's left"],['We will not go',"We won’t go"],['I would go',"I'd go"],['You must not park here',"You mustn't park here"],['My favourite colour','My favorite color'],['You cannot stop',"You can't stop"]])assert.ok(ok(q(a),b,'en-US')&&ok(q(b),a,'en-GB'),a);
+assert.ok(!ok(q('I am a student'),'I was a student','en-US'));assert.ok(!ok(q("It's late"),'Its late','en-US'));
+assert.ok(!ok({type:'choice',answer:"it's",choices:["it's",'it is']},'it is','en-US'),'na escolha a diferença conta');
+assert.ok(ok(q('I am twenty','speak'),"I'm 20",'en-US'));assert.ok(!ok(q('twenty'),'20','en-US'));
+assert.ok(!ok(q('I am here'),"I'm here",'fr-FR'));
+console.log('PASS revisão do inglês: 30 lições, 90 exercícios novos, contrações e grafias aceitas');
+for(const e of L.flatMap(l=>l.exercises).filter(e=>e.type==='order'&&e.tokens.length>2)){assert.notEqual([...e.tokens].reverse().join(' '),e.answer,e.id);assert.notEqual(e.tokens.join(' '),e.answer,e.id);assert.deepEqual([...e.tokens].sort(),e.answer.split(' ').sort(),e.id);}
