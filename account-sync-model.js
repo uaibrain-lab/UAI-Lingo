@@ -60,6 +60,8 @@ function recoveryKey(k,text,existing){let i=1,key;do{key=`recovered:${k}`.slice(
 export function mergeWriting(local,remote){const writing={...(local.writing||{})},writingUpdatedAt={...(local.writingUpdatedAt||{})};let recovered=0;
  for(const [k,v] of Object.entries(remote||{})){if(!/^[a-z0-9:_-]{1,130}$/i.test(k)||!v||typeof v.text!=='string')continue;const incoming=v.text.slice(0,6000),incomingAt=Math.max(0,Number(v.at)||0);const old=writing[k];if(old===undefined){writing[k]=incoming;writingUpdatedAt[k]=incomingAt;continue;}
  if(old===incoming){writingUpdatedAt[k]=Math.max(Number(writingUpdatedAt[k])||0,incomingAt);continue;}
+ // Progresso de caractere não é texto escrito: vale o registro mais recente, sem criar cópias de recuperação.
+ if(/^chr:[a-z]{2}:u[0-9a-f]+$/.test(k)){if(incomingAt>(Number(writingUpdatedAt[k])||0)){writing[k]=incoming;writingUpdatedAt[k]=incomingAt;}continue;}
  // Nunca sobrescrever: uma edição simultânea permanece em entrada de recuperação exportável.
  const localAt=Number(writingUpdatedAt[k])||0;
  if(incomingAt>localAt){const backupKey=recoveryKey(k,old,writing);if(!Object.hasOwn(writing,backupKey)){writing[backupKey]=old;writingUpdatedAt[backupKey]=localAt;recovered++;}writing[k]=incoming;writingUpdatedAt[k]=incomingAt;}

@@ -7,9 +7,9 @@ acima de 500 sessões/400 anotações e reescrevia blocos inteiros a cada altera
 
 | Bloco | Conteúdo | Chave de distribuição | Blocos | Limite regras |
 |---|---|---|---|---|
-| `ses_DDDDDD_S` | sessões (imutáveis, com `details`) | dia UTC do `timestamp` + `hash(id)%4` | 1 por dia × 4 | 600 itens |
-| `rev_NNN` | revisões espaçadas | `hash(lição)%128` (exercícios da mesma lição ficam juntos) | 128 | 1.500 |
-| `wri_NN` | anotações `{text,at}` | `hash(chave)%64` | 64 | 100 |
+| `ses_DDDDDD_S` | sessões (imutáveis, com `details`) | dia UTC do `timestamp` + faixa de 6 h (antes de 23/12/2026: `hash(id)%4`) | 1 por dia × 4 | 600 itens |
+| `rev_NNN` | revisões espaçadas | `hash(lição)%128` (exercícios da mesma lição ficam juntos; cartões de vocabulário dividem 4 blocos por curso) | 128 | 1.500 |
+| `wri_NN` | anotações `{text,at}` | `hash(chave)%64`; caracteres (`chr:`) dividem 4 blocos por idioma | 64 | 100 |
 | `mst_NN` | domínio de lições | `hash(curso:lição)%16` | 16 | 1.500 |
 | `wav_N` | dispensas de unidade | `hash(curso:unidade)%8` | 8 | 400 |
 | `onb_0`, `vid_0` | diagnóstico por curso; vídeos assistidos | único | 1 + 1 | 200 / 2.000 |
@@ -29,8 +29,10 @@ a sincronização para com mensagem explícita e o progresso local permanece int
    são gravados em transações de até 25 documentos que releem o bloco remoto e fazem a união (`mergeItems`) — dois
    aparelhos nunca sobrescrevem um ao outro.
 4. **Convergência**: até 3 rodadas por sincronização; uma rodada sem mudanças escreve 0 documentos.
-5. **Reconciliação completa** a cada 7 dias (e em aparelho novo): cursor e hashes são refeitos; blocos que sumiram do servidor
-   são reenviados. Perder `cursor`/`hashes` só aumenta custo, nunca perde dados.
+5. **Conferência semanal**: relê só os blocos alterados desde a conferência anterior e compara a contagem de blocos
+   (`getCountFromServer`, 1 leitura). A releitura completa só acontece em aparelho novo, sem metadados ou se a contagem
+   não bater. Perder `cursor`/`hashes` só aumenta custo, nunca perde dados.
+   Se o bloco remoto tem itens a mais e o local não acrescenta nada, guarda-se o hash local: ele não fica pendente.
 6. **Migração**: na primeira sincronização v2 e a cada 6 h (1 leitura se nada mudou) o app confere `progress/main`; se o v1
    mudou, importa `main` + blocos v1 e envia ao v2. Aparelhos antigos continuam escrevendo no v1 sem quebrar.
 

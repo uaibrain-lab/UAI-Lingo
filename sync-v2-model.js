@@ -5,7 +5,7 @@
 // de 1 MiB por documento e obriga a recusar (ou cortar) o histórico.
 //
 // v2 grava o progresso em BLOCOS pequenos e estáveis, em users/{uid}/sync2/{chunkId}:
-//   ses_DDDDDD_S  sessões imutáveis, por dia UTC (DDDDDD = dias desde 1970) e sub-bloco hash(id)%4
+//   ses_DDDDDD_S  sessões imutáveis, por dia UTC (DDDDDD = dias desde 1970) e faixa de 6 h (até 22/12/2026: hash(id)%4)
 //   rev_NNN       revisões espaçadas, 128 blocos; agrupadas por lição (uma lição = um bloco)
 //   wri_NN        anotações, 64 blocos por hash da chave
 //   mst_NN        domínio de lições, 16 blocos
@@ -45,11 +45,15 @@ export function stable(x){
 export function chunkHash(items){const text=stable(items);return fnv32(text).toString(16).padStart(8,'0')+fnv32(text,0x9747b28c).toString(16).padStart(8,'0');}
 
 // Exercícios têm IDs como "<lição>-q3" ou "<lição>-ex-<hash>"; revisões da mesma lição ficam juntas.
-export function reviewGroup(key){return String(key).replace(/-(?:q\d+|[a-z]{1,6}-[0-9a-f]{8,16})$/,'');}
+// Cartões de vocabulário dividem 4 blocos por curso: um treino de 15 palavras não pode virar 15 gravações.
+export function reviewGroup(key){const card=/^(.+:cartao)-[0-9a-z]+$/.exec(String(key));if(card)return `${card[1]}#${fnv32(String(key))%4}`;return String(key).replace(/-(?:q\d+|[a-z]{1,6}-[0-9a-f]{8,16})$/,'');}
 export function sessionDay(timestamp){return Math.min(999999,Math.max(0,Math.floor(num(timestamp)/86_400_000)));}
-export function sessionChunkId(session){return `ses_${pad(sessionDay(session.timestamp),6)}_${fnv32(session.id)%SYNC2.shards.ses}`;}
+// Estudos seguidos caem no mesmo bloco (faixa de 6 h). Dias anteriores mantêm a distribuição antiga: nada é reenviado.
+export const SESSION_WINDOW_FROM=20810; // 23/12/2026 UTC
+export function sessionChunkId(session){const day=sessionDay(session.timestamp),slot=day>=SESSION_WINDOW_FROM?Math.min(3,Math.floor(num(session.timestamp)%86_400_000/21_600_000)):fnv32(session.id)%SYNC2.shards.ses;return `ses_${pad(day,6)}_${slot}`;}
 export const reviewChunkId=key=>`rev_${pad(fnv32(reviewGroup(key))%SYNC2.shards.rev,3)}`;
-export const writingChunkId=key=>`wri_${pad(fnv32(key)%SYNC2.shards.wri,2)}`;
+// Progresso de caracteres ("chr:<idioma>:u<hex>"): 4 blocos por idioma, para um treino gravar poucos documentos.
+export function writingChunkId(key){const c=/^(chr:[a-z]{2}):u([0-9a-f]+)$/.exec(key);return `wri_${pad(c?fnv32(c[1])%16*4+(fnv32(key)>>>8)%4:fnv32(key)%SYNC2.shards.wri,2)}`;}
 export const masteryChunkId=key=>`mst_${pad(fnv32(key)%SYNC2.shards.mst,2)}`;
 export const waiverChunkId=key=>`wav_${fnv32(key)%SYNC2.shards.wav}`;
 export const kindOf=id=>String(id).split('_')[0];
@@ -152,14 +156,14 @@ export function mergeItems(kind,local,remote){
 // Incorpora blocos remotos ao estado local usando as mesmas regras do restante do app.
 export function foldChunks(local,docs){
  if(!docs.length)return local;
- const remote={sessions:[],reviews:{},mastery:{},waivers:[],courseOnboarding:{},videoWatched:{}},notes={};
+ const remote={sessions:[],reviews:{},mastery:{},waivers:[],courseOnboarding:{},videoWatched:{}};let notes={};
  for(const doc of docs){
   const items=doc.items||{};
   switch(doc.kind){
    case 'ses':remote.sessions.push(...Object.values(items));break;
-   case 'rev':Object.assign(remote.reviews,items);break;
-   case 'wri':Object.assign(notes,items);break;
-   case 'mst':for(const [key,at] of Object.entries(items)){const i=key.indexOf(':');if(i<1)continue;const c=key.slice(0,i),l=key.slice(i+1);(remote.mastery[c]??={})[l]=at;}break;
+   case 'rev':remote.reviews=mergeItems('rev',items,remote.reviews);break; // a mesma chave pode estar em dois blocos
+   case 'wri':notes=mergeItems('wri',items,notes);break;
+   case 'mst':for(const [key,at] of Object.entries(items)){const i=key.indexOf(':');if(i<1)continue;const c=key.slice(0,i),l=key.slice(i+1);const m=remote.mastery[c]??={};m[l]=Math.max(num(m[l]),num(at));}break;
    case 'wav':remote.waivers.push(...Object.values(items));break;
    case 'onb':Object.assign(remote.courseOnboarding,items);break;
    case 'vid':Object.assign(remote.videoWatched,items);break;

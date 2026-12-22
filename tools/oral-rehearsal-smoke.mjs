@@ -25,7 +25,7 @@ const state=blank();const original='speaking:en-pt-a1:policy-b2';const retry=ora
 state.writing[original]=JSON.stringify(['First answer','','']);state.writing[retry]='Second formulation because the context changed.';
 const restored=sanitizeState(JSON.parse(JSON.stringify(state)));
 assert.equal(restored.writing[original],state.writing[original]);assert.equal(restored.writing[retry],state.writing[retry]);
-const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/oral-rehearsal\.js/);assert.match(sw,/v625-leve/);
+const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/oral-rehearsal\.js/);assert.match(sw,/v626-palavras/);
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 assert.match(readFileSync(new URL('../app.js',import.meta.url),'utf8'),/speaking-save-retry/);
 console.log('PASS oral-rehearsal: all levels, text-only indicators, revision deltas, user data separation, bounded input and offline cache.');

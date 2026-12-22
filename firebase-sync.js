@@ -59,6 +59,7 @@ function firestoreBackend(api,uid){
     last=snap.docs[snap.docs.length-1];
    }
   },
+  async countAll(){const snap=await api.db.getCountFromServer(api.db.query(col));assertIdentity(api,uid);return snap.data().count;},
   async commit(entries){
    const refs=entries.map(e=>api.db.doc(col,e.id));
    const result=await api.db.runTransaction(api.firestore,async tx=>{
