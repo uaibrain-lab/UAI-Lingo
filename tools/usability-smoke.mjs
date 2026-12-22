@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {isCorrectForLocale} from '../data.js';
+import {isCorrectForLocale,nearMiss} from '../data.js';
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 // Japonês e chinês: espaço do modelo é opcional; nos demais idiomas ele conta.
 const q={answer:'わたし は がくせい です。'};
@@ -16,3 +16,9 @@ console.log('usability-smoke ok');
 // Foco e anúncio: a tela é redesenhada inteira, então isto não pode sumir.
 const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');assert.match(html,/id="sr-live"[^>]*aria-live/);
 assert.match(app,/renderPage\(\);syncLayer\(\);settleFocus\(token\)/);assert.match(app,/back\.inert=true/);assert.match(app,/back\.inert=false/);
+// Deslizes de digitação: segunda chance, nunca acerto automático.
+const nm=(a,b,l)=>nearMiss({answer:a},b,l);
+assert.equal(nm('Je suis étudiant.','je suis etudiant','fr-FR'),'accent');assert.equal(nm('I am a student.','I am a studant','en-US'),'typo');assert.equal(nm('student','stduent','en-US'),'typo');
+assert.equal(nm('cat','car','en-US'),null);assert.equal(nm('I like tea.','I love tea.','en-US'),null);assert.equal(nm('わたしはがくせいです','わたしわがくせいです','ja-JP'),'typo');assert.equal(nm('水','氷','ja-JP'),null);assert.equal(nm('hello','hello','en-US'),null);
+assert.equal(nm('가방이 있어요','카방이 있어요','ko-KR'),'typo');
+assert.ok(!exam.slice(0,exam.indexOf('function makeRun')).includes('nearMiss('));

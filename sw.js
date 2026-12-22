@@ -1,8 +1,8 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v624-usabilidade-20261222-r2';
+const CACHE='uaibrain-linguas-v625-leve-20261222-r1';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 // Módulo de caracteres (kana, kanji, hanzi): baixado sob demanda e mantido offline depois.
-const CHARACTER_ASSETS=/\/(?:content\/(?:chars|pt)\/[a-z0-9-]+\.json|vendor\/hanzi-writer\.esm\.js|character-(?:lab|data|art)\.js)$/;
+const CHARACTER_ASSETS=/\/(?:content\/(?:(?:chars|pt)\/|outline-)[a-z0-9-]+\.json|open-media-catalog\.js|vendor\/hanzi-writer\.esm\.js|character-(?:lab|data|art)\.js)$/;
 const OPTIONAL_FRENCH_LEVELS=['a2','b1','b2','c1','c2'];
 const SHELL=[
  './','./index.html','./styles.css','./app.js','./data.js','./course-manifest.js',

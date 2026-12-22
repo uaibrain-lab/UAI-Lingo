@@ -10,6 +10,8 @@ if(isNode){
  ({frenchCourse:frenchPreview}=await import('./francais-a1.js'));
  ({starterCourses:additionalCourses}=await import('./sources/starter-courses.js'));
  additionalCourses=[...additionalCourses,...Object.values(courseManifest.courses).filter(c=>c.coverage==='immersion').map(deepClone)];
+ const {readFileSync}=await import('node:fs');
+ for(const c of additionalCourses)if(c.outline)c.units=JSON.parse(readFileSync(new URL(c.outline.file,import.meta.url),'utf8')).units;
 }else{
  english=deepClone(courseManifest.courses['en-pt-a1']);
  frenchPreview=deepClone(courseManifest.courses['fr-pt-a1']);
@@ -24,8 +26,28 @@ const pending=new Map();
 const builtin=id=>sampleCourses.find(c=>c.id===id)||null;
 export const isBuiltInLevelLoaded=(id,level)=>!courseManifest.packs[`${id}:${level}`]||loaded.has(`${id}:${level}`);
 export function areBuiltInLevelsLoaded(id){return Object.keys(courseManifest.packs).filter(key=>key.startsWith(`${id}:`)).every(key=>loaded.has(key));}
+async function verified(response,sha256,label){
+ if(!response.ok)throw Error(`Falha ao carregar ${label} (${response.status}).`);
+ const bytes=new Uint8Array(await response.arrayBuffer());
+ if(globalThis.crypto?.subtle){const digest=await crypto.subtle.digest('SHA-256',bytes),got=[...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('');if(got!==sha256)throw Error(`Integridade inválida para ${label}.`);}
+ return bytes;
+}
+export const needsOutline=c=>Boolean(c?.outline&&!c.units.length);
+// Índice (unidades e títulos) de um curso de imersão: preenchido no próprio objeto, uma única vez.
+export async function ensureOutline(id,fetcher=defaultFetcher){
+ const target=builtin(id);if(!needsOutline(target))return target;
+ const key=`outline:${id}`;
+ if(!pending.has(key))pending.set(key,(async()=>{
+  const bytes=await verified(await fetcher(new URL(target.outline.file,import.meta.url)),target.outline.sha256,'o índice do curso');
+  const parsed=JSON.parse(new TextDecoder().decode(bytes));
+  if(parsed.courseId!==id||!Array.isArray(parsed.units)||!parsed.units.length)throw Error('Índice do curso incompatível.');
+  if(!target.units.length)target.units.push(...parsed.units);return target;
+ })().finally(()=>pending.delete(key)));
+ return pending.get(key);
+}
 // Browser only; Node imports are fully materialized to preserve existing model/test contracts.
 export async function ensureBuiltInLevel(id,level,fetcher=defaultFetcher){
+ if(needsOutline(builtin(id)))await ensureOutline(id,fetcher);
  const key=`${id}:${level}`;
  const pack=courseManifest.packs[key];
  if(!pack||loaded.has(key))return builtin(id);
@@ -80,6 +102,18 @@ export function isCorrectForLocale(q,input,locale='en-US'){
  const same=(a,b)=>{const fmt=v=>{let text=String(v??'').normalize('NFC').toLocaleLowerCase(locale).replace(/[’‘]/g,"'");if(/^en(?:-|$)/i.test(locale))text=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return text.replace(/[^\p{L}\p{N}\p{M}\s]/gu,' ').replace(/\s+/g,/^(?:ja|zh)(?:-|$)/i.test(locale)?'':' ').trim();};return fmt(a)===fmt(b);};
  return [q.answer,...(q.aliases||[])].some(ans=>same(ans,input));
 }
+
+// Deslize de digitação: só acento, ou uma única letra numa resposta longa. Não vale como acerto; dá uma segunda chance.
+export function nearMiss(q,input,locale='en-US'){
+ if(q?.exactChoice||isCorrectForLocale(q,input,locale))return null;
+ const cjk=/^(?:ja|zh)(?:-|$)/i.test(locale),clean=v=>String(v??'').normalize('NFC').toLocaleLowerCase(locale).replace(/[’‘]/g,"'").replace(/[^\p{L}\p{N}\p{M}\s]/gu,' ').replace(/\s+/g,cjk?'':' ').trim(),bare=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+ const given=clean(input);if(!given)return null;
+ for(const answer of [q.answer,...(q.aliases||[])]){const want=clean(answer);
+  if(/^\p{Script=Latin}/u.test(want)&&bare(want)===bare(given))return 'accent';
+  const a=[...want],b=[...given];if(a.length<(/^(?:ja|zh|ko)/i.test(locale)?4:6)||Math.abs(a.length-b.length)>1)continue;
+  let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;let x=a.length,y=b.length;while(x>i&&y>i&&a[x-1]===b[y-1]){x--;y--;}
+  const swap=x-i===2&&y-i===2&&a[i]===b[i+1]&&a[i+1]===b[i];if(x-i<=1&&y-i<=1||swap)return 'typo';}
+ return null;}
 
 export function validateCourse(data){
  if(!data||typeof data!=='object'||Array.isArray(data))throw Error('Arquivo inválido.');

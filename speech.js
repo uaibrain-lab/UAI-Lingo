@@ -8,11 +8,16 @@ export function matchingVoices(voices,lang){
   const score=v=>(v.localService===true?2:0)+(String(v.lang).toLowerCase().replaceAll('_','-')===wanted?1:0);return score(b)-score(a);
  });
 }
+// Navegadores entregam a lista de vozes aos poucos; vazia significa "ainda não sei", não "não tem".
+export function voiceStatus(lang){if(!('speechSynthesis' in window))return 'missing';const list=speechSynthesis.getVoices?.()||[];return !list.length?'unknown':matchingVoices(list,lang).length?'ok':'missing';}
+let speechWatch=null,onSilent=null;
+export function onSpeechSilent(callback){onSilent=callback;}
+function watch(utter){clearTimeout(speechWatch);const done=()=>clearTimeout(speechWatch);utter.onstart=done;utter.onerror=done;speechWatch=setTimeout(()=>onSilent?.(),5000);}
 export function speak(text,lang='en-US',rate=.88){
  if(!('speechSynthesis' in window))throw Error('Seu navegador não oferece leitura de voz.');
  speechSynthesis.cancel();const utter=new SpeechSynthesisUtterance(text);utter.lang=lang;utter.rate=rate;utter.pitch=1;
  const list=speechSynthesis.getVoices(),choice=matchingVoices(list,lang)[0];if(list.length&&!choice)throw Error('Nenhuma voz deste idioma está disponível no dispositivo. Você pode usar a transcrição.');if(choice)utter.voice=choice;
- speechSynthesis.speak(utter);return utter;
+ watch(utter);speechSynthesis.speak(utter);return utter;
 }
 // Sequência de falas com pausa natural e vozes distintas quando disponíveis.
 // Não usa IA paga nem produz arquivo MP3; a qualidade depende das vozes instaladas.
@@ -51,4 +56,4 @@ export async function startRecording(onStop){
  rec.start();return true;
 }
 export function stopRecording(){if(activeRecorder&&activeRecorder.state!=='inactive')activeRecorder.stop();activeRecorder=null;if(activeStream){activeStream.getTracks().forEach(t=>t.stop());activeStream=null;}}
-export function cleanupSpeech(){stopRecognition();stopRecording();if('speechSynthesis' in window)speechSynthesis.cancel();}
+export function cleanupSpeech(){clearTimeout(speechWatch);stopRecognition();stopRecording();if('speechSynthesis' in window)speechSynthesis.cancel();}

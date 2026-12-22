@@ -70,10 +70,11 @@ try {
  globalThis.process=undefined;
  const runtime=await import('../data.js?immersion-browser');
  const c=runtime.sampleCourses.find(x=>x.locale==='ja-JP');
- assert(!runtime.isBuiltInLevelLoaded(c.id,'A1'));
+ assert(!runtime.isBuiltInLevelLoaded(c.id,'A1'));assert(runtime.needsOutline(c)&&c.lessonCount>200);
+ await assert.rejects(()=>runtime.ensureOutline(c.id,async url=>{const bad=fs.readFileSync(url);bad[40]^=1;return new Response(bad);}),/Integridade/);assert(runtime.needsOutline(c));
  let requests=0;const fetcher=async url=>{requests++;return new Response(fs.readFileSync(url));};
  const [a,b]=await Promise.all([runtime.ensureBuiltInLevel(c.id,'A1',fetcher),runtime.ensureBuiltInLevel(c.id,'A1',fetcher)]);
- assert.equal(a,b);assert.equal(requests,1);assert(a.units[0].lessons[0].exercises.length);
+ assert.equal(a,b);assert.equal(requests,2,'um índice e um nível, sem downloads repetidos');assert.equal(runtime.allLessons(c).length,c.lessonCount);assert(a.units[0].lessons[0].exercises.length);
  assert(!runtime.isBuiltInLevelLoaded(c.id,'A2'));
  await assert.rejects(()=>runtime.ensureBuiltInLevel(c.id,'A2',async url=>{const corrupt=fs.readFileSync(url);corrupt[5]^=1;return new Response(corrupt);}),/Integridade inválida|incorrect header|gzip|Tamanho/i);
  assert(!runtime.isBuiltInLevelLoaded(c.id,'A2'));await runtime.ensureBuiltInLevel(c.id,'A2',fetcher);
