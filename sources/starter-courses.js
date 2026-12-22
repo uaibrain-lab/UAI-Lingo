@@ -1,3 +1,4 @@
+import {mixTokens} from './english-refine.js';
 // Original PT-BR teaching material, not derived from the reference project's curriculum.
 // Each lesson has an authored explanation, contextual examples, a targeted contrast and a dialogue.
 const lesson=(id,title,goal,rule,mistake,practice,examples,quiz,dialogue)=>({id,title,goal,rule,mistake,practice,examples,quiz,dialogue});
@@ -239,3 +240,5 @@ export const starterCourses=[
  materialize({id:'it-pt-a1',language:'Italiano',title:'Italiano',flag:'🇮🇹',locale:'it-IT',region:'Itália',greeting:'CIAO!',voiceSample:'Ciao! Benvenuto al tuo corso.',description:'Primeiros passos do A1: apresentações, pedidos e situações do cotidiano. Trilha inicial, ainda não cobre todo o nível.'},IT),
  materialize({id:'de-pt-a1',language:'Alemão',title:'Alemão',flag:'🇩🇪',locale:'de-DE',region:'Alemanha',greeting:'HALLO!',voiceSample:'Hallo! Willkommen in deinem Kurs.',description:'Primeiros passos do A1: apresentações, pedidos e situações do cotidiano. Trilha inicial, ainda não cobre todo o nível.'},DE)
 ];
+
+for(const c of starterCourses)mixTokens(c.units);

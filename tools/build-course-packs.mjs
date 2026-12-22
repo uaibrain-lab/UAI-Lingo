@@ -3,7 +3,6 @@
 import {english} from '../data-source.js';
 import {frenchCourse} from '../francais-a1.js';
 import {starterCourses} from '../sources/starter-courses.js';
-import {mixTokens} from '../sources/english-refine.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -15,7 +14,6 @@ const dir=path.join(root,'content');
 const levels=['A1','A2','B1','B2','C1','C2'];
 const immersion=JSON.parse(execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),[path.join(root,'tools/build-immersion.py')],{encoding:'utf8',maxBuffer:128*1024*1024}));
 const models=[english,frenchCourse,...starterCourses,...immersion];
-for(const c of [frenchCourse,...starterCourses])mixTokens(c.units);
 const manifest={schemaVersion:1,courses:{},packs:{}};
 const out=new Map();
 const encode=(obj)=>JSON.stringify(obj)+'\n';
