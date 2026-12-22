@@ -744,3 +744,6 @@ body.is-offline .topbar{margin-top:26px}
 
 @media(max-width:700px){.md-table table{font-size:14px}.md-table th,.md-table td{padding:7px 8px}}
 .theory-card .md{margin-top:14px}
+
+/* Atalhos de teclado não ajudam em tela de toque. */
+@media(hover:none) and (pointer:coarse){.keyboard-shortcuts{display:none!important}}
