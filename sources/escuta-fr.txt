@@ -1,0 +1,646 @@
+@ lune-chanson | A2 | musica | Au clair de la lune | W:5/50/Au_Clair_de_la_Lune_1913.ogg | https://commons.wikimedia.org/wiki/File:Au_Clair_de_la_Lune_1913.ogg
+credit: Geraldine Farrar e Edmond Clément, 1913 · domínio público
+intro: Canção popular gravada em 1913. O som é antigo e a voz é lírica: concentre-se só na primeira estrofe. O texto é a letra tradicional; a gravação pode ter pequenas diferenças.
+? À qui parle la personne qui chante ? | À son ami Pierrot | À sa mère | À un voisin inconnu | À la lune
+= A segunda linha diz “mon ami Pierrot”.
+? Que veut-elle emprunter ? | Une plume | Une chandelle | Une clé | Un manteau
+= “Prête-moi ta plume”: empreste-me a sua pena de escrever.
+? Pourquoi en a-t-elle besoin ? | Pour écrire un mot | Pour allumer le feu | Pour ouvrir la porte | Pour faire un dessin
+= “Pour écrire un mot”: escrever um bilhete.
+? Quel est son problème ? | Elle n’a plus de lumière | Elle a perdu ses clés | Elle est malade | Elle a faim
+= “Ma chandelle est morte, je n’ai plus de feu”: a vela apagou.
+_ Prête-moi ta [plume]
+_ Pour [écrire] un mot
+_ Ouvre-moi ta [porte]
+* prêter = emprestar
+* la plume = pena de escrever
+* la chandelle = vela
+text:
+Au clair de la lune,
+Mon ami Pierrot,
+Prête-moi ta plume
+Pour écrire un mot.
+Ma chandelle est morte,
+Je n’ai plus de feu ;
+Ouvre-moi ta porte,
+Pour l’amour de Dieu.
+
+@ vendee-globe | B1 | noticia | Un tour du monde à la voile | W:5/55/2017-01-19_-_Armel_Le_Cl%C3%A9ac%27h_remporte_le_Vend%C3%A9e_Globe.ogg | https://fr.wikinews.org/wiki/Armel_Le_Cl%C3%A9ac%27h_remporte_le_Vend%C3%A9e_Globe
+credit: Wikinews, voz de Momo112 · CC BY-SA 4.0
+intro: Notícia curta de janeiro de 2017 sobre uma regata de volta ao mundo.
+? Qu’est-ce qu’Armel Le Cléac’h a gagné ? | Une course autour du monde | Un match de football | Une course cycliste | Un prix littéraire
+= Ele venceu o Vendée Globe “en bouclant son tour du monde”.
+? Combien de jours la course a-t-elle duré pour lui ? | 74 jours | 64 jours | 47 jours | 84 jours
+= “74 jours 3 heures”: soixante-quatorze.
+? D’où vient le concurrent qui le suivait de près ? | Du pays de Galles | De Bretagne | D’Espagne | D’Irlande
+= Alex Thomson é “le Gallois”, do País de Gales. O bretão é o vencedor.
+? Quand la victoire est-elle devenue claire ? | La nuit précédente | Dès le départ | Une semaine avant | Au milieu du parcours
+= “Ce n’est qu’au cours de la nuit dernière que la victoire finale s’est dessinée.”
+_ en bouclant son [tour] du monde
+_ il était [talonné] par le Gallois
+_ au cours de la [nuit] dernière
+* remporter = vencer, conquistar
+* boucler = completar, fechar
+* talonner = seguir de perto
+text:
+Le navigateur Armel Le Cléac’h a remporté l’édition 2016-2017 du Vendée Globe en bouclant son tour du monde en 74 jours 3 heures 35 minutes 46 secondes. Jusque dans les dernières heures, il était talonné par le Gallois Alex Thomson. Ce n’est qu’au cours de la nuit dernière que la victoire finale s’est dessinée pour le Breton.
+
+@ kinder | B1 | noticia | L’inventeur de l’œuf en chocolat | W:4/4f/2016-12-30_-_Italie_mort_de_l%27inventeur_de_l%27%C5%93uf_Kinder_Surprise.ogg | https://fr.wikinews.org/wiki/Italie_:_mort_de_l%27inventeur_de_l%27%C5%93uf_Kinder_Surprise
+credit: Wikinews, voz de Momo112 · CC BY-SA 4.0
+intro: Notícia de dezembro de 2016. Preste atenção aos números e aos países.
+? Quel âge avait William Salice ? | 83 ans | 73 ans | 93 ans | 63 ans
+= “À l’âge de 83 ans”: oitenta e três, quatre-vingt-trois.
+? Combien d’œufs sont vendus par an en France ? | Près de 100 millions | Près de 10 millions | Près de 83 millions | Plus de 200 millions
+= “Près de 100 millions d’œufs vendus par an en France.”
+? Pourquoi l’œuf est-il interdit aux États-Unis ? | Parce qu’il y a une surprise à l’intérieur | Parce qu’il contient trop de sucre | Parce qu’il est trop cher | Parce qu’il n’est pas italien
+= “En raison de la présence de la surprise à l’intérieur… pour cette raison, l’œuf est même interdit.”
+? Pourquoi est-il interdit au Chili ? | À cause d’une loi contre l’obésité | À cause d’un accident | À cause d’un procès | À cause de la surprise
+= “À la suite d’une nouvelle loi contre l’obésité.”
+_ un véritable [succès] commercial
+_ l’œuf est même [interdit] aux États-Unis
+_ une nouvelle [loi] contre l’obésité
+* décéder = falecer
+* interdit = proibido
+* à la suite de = em consequência de
+text:
+L’inventeur de l’œuf Kinder Surprise, William Salice, est décédé à l’âge de 83 ans ce 29 décembre, en Italie, à la suite d’un AVC.
+Cet œuf en chocolat est un véritable succès commercial avec près de 100 millions d’œufs vendus par an en France. L’œuf est aussi l’objet de polémiques en raison de la présence de la surprise à l’intérieur. En effet, pour cette raison, l’œuf est même interdit aux États-Unis. L’œuf est également interdit au Chili depuis cet été à la suite d’une nouvelle loi contre l’obésité.
+
+@ hermione | B1 | noticia | Le voyage de l’Hermione | W:8/8e/2018-02-21_-_Europe_L%27Hermione_part_pour_un_p%C3%A9riple_de_quatre_mois_et_demi_en_M%C3%A9diterran%C3%A9e.ogg | https://fr.wikinews.org/wiki/Europe_:_L%27Hermione_part_pour_un_p%C3%A9riple_de_quatre_mois_et_demi_en_M%C3%A9diterran%C3%A9e
+credit: Wikinews, voz de Poslovitch · CC BY-SA 4.0
+intro: Um navio histórico reconstruído parte em viagem. Notícia de fevereiro de 2018.
+? D’où part le bateau ? | De La Rochelle | De Marseille | De Barcelone | De Tanger
+= “A levé l’ancre de La Rochelle.” As outras cidades são escalas.
+? Combien d’escales sont prévues ? | 12 | 2 | 16 | 20
+= “Un total de 12 escales.”
+? Quand l’Hermione rentrera-t-elle à Rochefort ? | Le 16 juin | Le 6 juin | Le 16 juillet | Le 21 février
+= “Retrouvera le port de Rochefort le 16 juin.”
+? Quel était le projet lancé en 1997 ? | Reconstruire le navire à l’identique | Acheter un bateau américain | Fermer l’arsenal | Écrire un livre sur La Fayette
+= “Reconstruire à l’identique la célèbre frégate.”
+_ a levé l’[ancre] de La Rochelle
+_ un périple de quatre mois et [demi]
+_ reconstruire à l’[identique] la célèbre frégate
+* lever l’ancre = levantar âncora, partir
+* une escale = escala, parada
+* une poignée de = um punhado de
+text:
+L’Hermione, célèbre réplique du trois-mâts de La Fayette inaugurée il y a trois ans aux États-Unis, a levé l’ancre de La Rochelle en direction de la Méditerranée, pour un périple de quatre mois et demi comptabilisant un total de 12 escales dont Tanger (Maroc), Barcelone (Espagne) ou encore Marseille. L’Hermione retrouvera le port de Rochefort le 16 juin.
+Une nouvelle consécration pour le pari fou lancé en 1997 par une poignée de passionnés : reconstruire à l’identique la célèbre frégate, tout en faisant revivre les métiers de l’époque et l’arsenal rochefortais.
+
+@ galileo | B1 | noticia | Le GPS européen | W:5/57/2016-12-15_-_Espace_Galileo_entre_en_service_aujourd%27hui.ogg | https://fr.wikinews.org/wiki/Espace_:_Galileo_entre_en_service_aujourd%27hui
+credit: Wikinews, voz de Momo112 · CC BY-SA 4.0
+intro: O dia em que o sistema Galileo começou a funcionar, em dezembro de 2016.
+? Qu’est-ce que Galileo ? | Un système de positionnement européen | Un téléphone espagnol | Un télescope américain | Un avion de ligne
+= “Le système de positionnement européen Galileo, concurrent du GPS américain.”
+? Quel jour de la semaine est-ce ? | Jeudi | Mardi | Vendredi | Lundi
+= “Ce jeudi 15 décembre 2016.”
+? Quand les deux premiers satellites ont-ils été lancés ? | Fin 2011 | Fin 2016 | Début 2001 | Début 2015
+= “Mis en orbite fin 2011.”
+? Le système couvre-t-il déjà toute la planète ? | Non, il faudra encore attendre | Oui, depuis ce jour | Oui, depuis 2011 | Non, et il ne la couvrira jamais
+= “Il faudra attendre encore quelques mois, voire quelques années.”
+_ commence à [fournir] ses premiers services
+_ ont été mis en [orbite]
+_ que ce système couvre la totalité du [globe]
+* concurrent = concorrente
+* fournir = fornecer
+* voire = ou até mesmo
+text:
+Le système de positionnement européen Galileo, concurrent du GPS américain, commence à fournir ses premiers services ce jeudi 15 décembre 2016. Les deux premiers satellites constituant ce programme ont été mis en orbite fin 2011 et il faudra attendre encore quelques mois, voire quelques années, pour que ce système couvre la totalité du globe.
+Au niveau des récepteurs, actuellement, seuls les smartphones Aquaris X5 Plus du constructeur espagnol BQ pourront utiliser les services de Galileo, mais de nombreux autres récepteurs devraient rapidement voir le jour.
+
+@ connie | B1 | noticia | Une centenaire sort de l’hôpital | W:d/dc/2020-04-16_-_Une_Britannique_de_106_ans_survit_%C3%A0_la_COVID-19.ogg | https://fr.wikinews.org/wiki/Une_Britannique_de_106_ans_survit_%C3%A0_la_COVID-19
+credit: Wikinews, crédito da voz na página do arquivo · CC BY-SA 4.0
+intro: Uma história de abril de 2020, com uma fala da neta no final.
+? Qu’a fait le personnel de l’hôpital ? | Il a applaudi Connie | Il a chanté pour Connie | Il a offert un gâteau | Il a téléphoné à la famille
+= “Le personnel de l’hôpital de Birmingham a applaudi Connie Titchen.”
+? Quel jour est-elle entrée à l’hôpital ? | Le jour de la fête des mères | Le jour de son anniversaire | Le jour de Noël | Le jour de Pâques
+= “Le 20 mars, jour de la fête des mères au Royaume-Uni.”
+? Combien d’arrière-petits-enfants a-t-elle ? | Huit | Cinq | Trois | Dix
+= “Ses cinq petits-enfants et ses huit arrière-petits-enfants.”
+? Selon sa petite-fille, quel est son secret ? | Elle est active et indépendante | Elle mange très peu | Elle dort beaucoup | Elle ne prend aucun médicament
+= “Elle est physiquement active et très indépendante.”
+_ elle avait [hâte] de voir ses cinq petits-enfants
+_ le [secret] de sa vieillesse
+_ elle a recommencé à [marcher]
+* avoir hâte de = não ver a hora de
+* une haie d’honneur = corredor de honra
+* la hanche = quadril
+text:
+Une Britannique de 106 ans, qui pense être la personne la plus âgée du Royaume-Uni à avoir survécu à la COVID-19, est sortie de l’hôpital ce mardi.
+Le personnel de l’hôpital de Birmingham a applaudi Connie Titchen en lui faisant une haie d’honneur dans les couloirs de l’hôpital à sa sortie. Titchen, qui a vécu au temps des deux guerres mondiales, a été admise à l’hôpital le 20 mars, jour de la fête des mères au Royaume-Uni, pour un soupçon de pneumonie et a reçu un diagnostic de la COVID-19 peu de temps après. En quittant l’hôpital, elle a dit à une infirmière qu’elle se sentait chanceuse de survivre et qu’elle avait hâte de voir ses cinq petits-enfants et ses huit arrière-petits-enfants. « Je pense que le secret de sa vieillesse est qu’elle est physiquement active et très indépendante. Elle a subi une opération de la hanche en décembre et, dans les 30 jours, elle a recommencé à marcher », a déclaré sa petite-fille, Alex Jones.
+
+@ pollution | B2 | noticia | Un nuage sur Paris | W:8/83/2016-12-08_-_France_un_important_nuage_de_pollution_recouvre_Paris.ogg | https://fr.wikinews.org/wiki/France_:_un_important_nuage_de_pollution_recouvre_Paris
+credit: Wikinews, voz de Momo112 · CC BY-SA 4.0
+intro: Poluição em Paris, dezembro de 2016. Repare como a causa é apresentada com cautela.
+? Depuis combien de temps dure le pic de pollution ? | Une semaine | Dix jours | Un mois | Dix ans
+= “Depuis une semaine, la capitale française subit un pic de pollution.”
+? Quelle serait la cause du nuage ? | L’absence de vent | Un incendie | La pluie | Une grève des transports
+= “Serait dû à une absence prolongée de vent.” O condicional indica informação não confirmada.
+? Comment choisit-on les voitures qui peuvent circuler ? | Selon leur plaque, paire ou impaire | Selon leur couleur | Selon leur âge | Selon le nombre de passagers
+= “Seuls les véhicules aux immatriculations paires ou impaires, selon le jour, peuvent circuler.”
+? Qu’est-ce qui est nouveau cette fois ? | La mesure dure plusieurs jours de suite | La mesure est utilisée pour la première fois | La mesure ne concerne que Lyon | La mesure interdit tous les véhicules
+= É a quarta vez desde 1997, mas a primeira “plusieurs jours de suite”.
+_ la capitale française [subit] un pic de pollution
+_ qui [empêche] les particules
+_ plusieurs jours de [suite]
+* subir = sofrer, passar por
+* du jamais vu = algo nunca visto
+* une immatriculation = placa do veículo
+text:
+Depuis une semaine, la capitale française subit un pic de pollution intense avec 90 microgrammes de particules fines par mètre cube d’air alors que la limite maximale recommandée est de 50 microgrammes par mètre cube. Du jamais vu depuis au moins 10 ans. Ce nuage de smog serait dû à une absence prolongée de vent qui empêche les particules et le dioxyde d’azote de se disperser.
+Des mesures de circulation alternée ont été instaurées à Paris, Lyon et Villeurbanne, ce qui signifie que seuls les véhicules aux immatriculations paires ou impaires, selon le jour, peuvent circuler sur la voie publique. C’est la quatrième fois depuis 1997 que la circulation alternée est mise en place, mais c’est la première fois qu’elle est utilisée plusieurs jours de suite.
+
+@ edf | B2 | noticia | La fin des boutiques | W:3/37/2017-01-18_-_France_EDF_va_fermer_toutes_ses_boutiques.ogg | https://fr.wikinews.org/wiki/France_:_EDF_va_fermer_toutes_ses_boutiques
+credit: Wikinews, voz de Momo112 · CC BY-SA 4.0
+intro: Notícia econômica de janeiro de 2017, com muitos números. Anote cada um com o que ele mede.
+? Qu’est-ce qu’EDF a annoncé ? | La fermeture de toutes ses boutiques | L’ouverture de 77 boutiques | Une hausse des prix | L’achat d’un concurrent
+= “La fermeture de l’ensemble de ses boutiques physiques d’ici 2019.”
+? Combien de postes seront supprimés dans les boutiques ? | 420 | 77 | 110 | 240
+= “420 suppressions de postes pour les 77 boutiques.”
+? Combien y avait-il de boutiques en 2013 ? | 110 | 77 | 120 | 420
+= “Elles étaient 110 en 2013.”
+? Pourquoi l’entreprise prend-elle cette décision ? | Pour réduire ses coûts | Pour vendre plus d’électricité | Pour respecter une loi | Pour s’installer à l’étranger
+= “EDF cherche à réduire ses coûts alors que l’entreprise connaît d’importantes difficultés financières.”
+_ d’[ici] 2019
+_ EDF cherche à [réduire] ses coûts
+_ d’importantes [difficultés] financières
+* d’ici 2019 = até 2019
+* la suppression de postes = corte de vagas
+* mettre à contribution = exigir esforço de
+text:
+Le groupe français producteur et fournisseur d’énergie Électricité de France (EDF) a annoncé la fermeture de l’ensemble de ses boutiques physiques d’ici 2019. Cette mesure représente 420 suppressions de postes pour les 77 boutiques qui restent ouvertes aujourd’hui sur le territoire. Leur nombre a déjà été progressivement réduit dans le temps : elles étaient 110 en 2013. EDF cherche à réduire ses coûts alors que l’entreprise connaît d’importantes difficultés financières. De manière générale, c’est la branche commerciale de l’entreprise qui est la plus mise à contribution, celle-ci ayant perdu en seulement deux ans 2 000 salariés sur 12 000. L’objectif pour 2019 vise la suppression d’autant de postes, pour arriver à 8 000.
+
+@ potager | B2 | noticia | Un potager dans l’espace | W:0/0d/2016-11-07_-_Un_potager_dans_l%27espace.ogg | https://fr.wikinews.org/wiki/Un_potager_dans_l%27espace_%3F
+credit: Wikinews, voz de Momo112 · CC BY-SA 4.0
+intro: Três estudantes querem plantar no espaço. Notícia de novembro de 2016.
+? Que veulent étudier les étudiants ? | L’effet de l’apesanteur sur les légumes | Le goût des légumes congelés | La vie des insectes dans l’espace | Le sommeil des astronautes
+= “Étudient les effets de l’apesanteur sur la culture des légumes.”
+? Où aura lieu le second test ? | Sur Terre | Sur la Lune | Dans un avion | À bord de la station
+= “En conditions normales de gravité (sur Terre).”
+? À quoi servirait l’autosuffisance alimentaire ? | À permettre de longs voyages | À réduire la pollution | À nourrir les étudiants | À vendre des légumes
+= “Indispensable pour les voyages à long terme et/ou interplanétaires.”
+? Qu’est-ce que la Nasa n’avait jamais testé ? | Les boutures | Les graines | La culture de plantes | La salade
+= Com sementes já havia experiências; “cela n’a jamais concerné les boutures”.
+_ si les boutures produisent des [racines]
+_ faire un [pas] de plus
+_ la germination de [graines] en apesanteur
+* un potager = horta
+* une bouture = muda, estaca de planta
+* l’apesanteur = ausência de gravidade
+text:
+Trois étudiants de la faculté d’agriculture de l’école Edith Stein de Ravensburg étudient les effets de l’apesanteur sur la culture des légumes dans le cadre du projet V3PO. L’objectif de cette étude, qui se déroulera à bord de la Station spatiale internationale en 2017, est de déterminer si les boutures produisent des racines en apesanteur et comment celles-ci se comportent avec le temps. Un second test sera effectué en conditions normales de gravité (sur Terre) afin d’en tirer une conclusion.
+L’objectif est de faire un pas de plus vers l’autosuffisance alimentaire des astronautes, indispensable pour les voyages à long terme et/ou interplanétaires.
+Depuis plusieurs années, la Nasa tente de développer des méthodes pour faire de l’agriculture dans la Station spatiale internationale. La Nasa a déjà effectué des expériences semblables dans le passé avec la germination de graines en apesanteur, mais cela n’a jamais concerné les boutures.
+
+@ lune-crateres | B2 | noticia | La Lune se refait une beauté | W:7/7d/2016-10-24_La_Lune_se_refait_une_beaut%C3%A9.ogg | https://fr.wikinews.org/wiki/La_Lune_se_refait_une_beaut%C3%A9_!
+credit: Wikinews, voz de Momo112 · CC BY-SA 4.0
+intro: Ciência em menos de um minuto. Notícia de outubro de 2016.
+? Qu’est-ce qui change le sol de la Lune ? | Les impacts d’astéroïdes et de comètes | Le vent et la pluie | Les tremblements de terre | Les robots
+= “La surface lunaire est constamment heurtée par divers astéroïdes et comètes.”
+? Tous les combien de temps le sol est-il retourné ? | Environ tous les 81 000 ans | Environ tous les 8 000 ans | Environ tous les 220 ans | Environ tous les 2 009 ans
+= “Approximativement tous les 81 000 ans.”
+? Pourquoi la Lune est-elle mal protégée ? | Elle n’a pas d’atmosphère | Elle est trop petite | Elle est trop froide | Elle tourne trop vite
+= “Le satellite terrestre ne possède pas d’atmosphère.”
+? Combien de nouveaux cratères a-t-on comptés ? | Environ 220 | Environ 120 | Environ 81 | Environ 2 000
+= “Recenser environ 220 nouveaux cratères.”
+_ la [surface] lunaire est constamment heurtée
+_ ne [possède] pas d’atmosphère
+_ prises depuis son [lancement] en 2009
+* se refaire une beauté = retocar o visual
+* heurter = atingir, bater em
+* recenser = contabilizar
+text:
+Une étude réalisée par une équipe de l’université d’État de l’Arizona dirigée par le professeur Emerson Speyerer a montré que la surface lunaire est constamment heurtée par divers astéroïdes et comètes, provoquant des changements au niveau du sol lunaire. À l’aide de la sonde spatiale Lunar Reconnaissance Orbiter de la NASA, l’équipe de scientifiques a réussi à prouver que les premiers centimètres du sol de la Lune, qui font partie du régolithe, sont retournés approximativement tous les 81 000 ans. Cela est dû selon eux au fait que le satellite terrestre ne possède pas d’atmosphère pour se protéger contre ces impacts d’astéroïdes et de comètes.
+Plusieurs photos de la sonde de la NASA, prises depuis son lancement en 2009, ont permis de recenser environ 220 nouveaux cratères à sa surface.
+
+@ tiangong | C1 | noticia | Une station spatiale va tomber | W:c/cc/2018-03-14_-_Espace_la_station_spatiale_chinoise_Tiangong-1_retombera_sur_Terre_d%C3%A9but_avril.ogg | https://fr.wikinews.org/wiki/Espace_:_la_station_spatiale_chinoise_Tiangong-1_retombera_sur_Terre_d%C3%A9but_avril
+credit: Wikinews, voz de Poslovitch · CC0
+intro: Reportagem de quase dois minutos, de março de 2018. Separe o que é certo do que é provável.
+? Que sait-on de l’annonce chinoise de 2016 ? | Elle a été démentie ensuite | Elle a été confirmée par la Nasa | Elle n’a jamais existé | Elle parlait de l’ISS
+= “Annonce démentie par la suite.”
+? Pourquoi la station a-t-elle été abandonnée ? | À cause d’une panne de propulseurs | À cause d’un incendie | À cause d’une collision | À cause de son coût
+= “À la suite de la panne de propulseurs pour la maintenir en orbite.”
+? Que deviendra la plus grande partie de la station ? | Elle brûlera dans l’atmosphère | Elle tombera sur une ville | Elle restera en orbite | Elle sera récupérée
+= “La plupart des éléments de la station brûleront dans l’atmosphère.”
+? Quel argument montre que le risque est faible ? | Aucun accident majeur sur 25 000 rentrées | La station est très légère | La trajectoire est connue | L’Europe n’est pas concernée
+= “Sur les 25 000 rentrées… aucune n’a causé d’accident majeur.”
+? Pourquoi l’événement intéresse-t-il les agences ? | Il prépare la fin de l’ISS | Il permet d’économiser du carburant | Il annonce une nouvelle station | Il concerne des astronautes à bord
+= “Il s’agit de préparer le désorbitage de l’ISS.”
+_ poursuit sa descente [incontrôlée]
+_ le danger reste très [faible]
+_ un challenge de [taille]
+* affûter = afiar, refinar
+* une panne = pane, defeito
+* sombrer = afundar
+text:
+Après l’annonce de la perte de contrôle de la station spatiale Tiangong-1 par l’administration chinoise en 2016 - annonce démentie par la suite -, le bureau des débris spatiaux de l’agence spatiale européenne (ESA) a récemment affûté les estimations : la rentrée dans l’atmosphère aura probablement lieu entre le 29 mars et le 9 avril 2018. D’une masse de 8,5 tonnes et orbitant actuellement à 250 kilomètres d’altitude (soit bien en dessous de la Station spatiale internationale, orbitant à environ 400 kilomètres de la Terre), la station chinoise lancée le 30 septembre 2011 a été abandonnée à la suite de la panne de propulseurs pour la maintenir en orbite, et poursuit sa descente incontrôlée depuis septembre 2016.
+L’ESA indique qu’elle ne peut pas prévoir aujourd’hui l’heure et l’emplacement précis de cette rentrée, mais celle-ci devrait se produire entre 43º nord et 43º sud (ce qui correspond au sud de l’Europe et de l’Asie, à l’Afrique saharienne ainsi qu’à une grande partie de l’Amérique du Sud). Il n’y a cependant pas de grande inquiétude à avoir : la plupart des éléments de la station brûleront dans l’atmosphère, échauffés par les frottements entre l’objet et l’air. Le reste - probablement les moteurs - risque de toucher le sol... ou sombrer dans l’océan (qui recouvre 70 % de la surface du globe). Si leur trajectoire exacte ne pourra être prédite que quelques heures avant la rentrée atmosphérique, le danger reste très faible : sur les 25 000 rentrées atmosphériques qui se sont produites par le passé, aucune n’a causé d’accident majeur.
+La rentrée atmosphérique de Tiangong-1 intéresse particulièrement l’agence européenne, mais aussi les autres agences spatiales. En effet, il s’agit de préparer le désorbitage de l’ISS, qui aura lieu dans les années 2020. Un challenge de taille, puisque la station internationale a une masse de 400 tonnes et une envergure de 109 mètres, soit respectivement 50 et 7 fois plus que la station spatiale chinoise.
+
+@ cigale | B1 | historia | La Cigale et la Fourmi | G:20971-02 | https://www.gutenberg.org/ebooks/20971
+credit: La Fontaine, voluntários do LibriVox · domínio público
+intro: A cigarra e a formiga. O francês é do século XVII, mas a história é conhecida.
+? Qu’a fait la cigale tout l’été ? | Elle a chanté | Elle a dormi | Elle a voyagé | Elle a travaillé
+= “La cigale, ayant chanté tout l’été.”
+? Que demande-t-elle à la fourmi ? | Un peu de grain | Une chanson | Un lit | De l’argent
+= Ela pede “quelque grain pour subsister”.
+? Que promet-elle ? | De payer plus tard, avec intérêt | De chanter pour la fourmi | De travailler tout l’hiver | De partir le lendemain
+= “Je vous paierai… intérêt et principal.”
+? Que répond la fourmi à la fin ? | Qu’elle peut danser | Qu’elle peut entrer | Qu’elle peut chanter | Qu’elle doit revenir demain
+= “Eh bien : dansez maintenant.” É uma recusa irônica.
+_ Quand la [bise] fut venue
+_ Jusqu’à la [saison] nouvelle
+_ Eh bien : [dansez] maintenant
+* se trouver dépourvu = ficar sem nada
+* la bise = vento frio do norte
+* emprunter = pegar emprestado
+text:
+La cigale, ayant chanté
+Tout l’été,
+Se trouva fort dépourvue
+Quand la bise fut venue.
+Pas un seul petit morceau
+De mouche ou de vermisseau
+Elle alla crier famine
+Chez la fourmi sa voisine,
+La priant de lui prêter
+Quelque grain pour subsister
+Jusqu’à la saison nouvelle
+« Je vous paierai, lui dit-elle,
+Avant l’oût, foi d’animal,
+Intérêt et principal. »
+La fourmi n’est pas prêteuse ;
+C’est là son moindre défaut.
+« Que faisiez-vous au temps chaud ?
+Dit-elle à cette emprunteuse.
+— Nuit et jour à tout venant
+Je chantais, ne vous déplaise.
+— Vous chantiez ? j’en suis fort aise.
+Eh bien : dansez maintenant. »
+
+@ corbeau | B1 | historia | Le Corbeau et le Renard | G:20971-03 | https://www.gutenberg.org/ebooks/20971
+credit: La Fontaine, voluntários do LibriVox · domínio público
+intro: O corvo e a raposa. Repare no tom dos elogios.
+? Que tient le corbeau dans son bec ? | Un fromage | Un morceau de viande | Une branche | Un fruit
+= “Tenait en son bec un fromage.”
+? Qu’est-ce qui attire le renard ? | L’odeur | Le chant | La couleur | La faim du corbeau
+= “Par l’odeur alléché.”
+? Pourquoi le corbeau ouvre-t-il le bec ? | Pour montrer sa voix | Pour manger | Pour appeler à l’aide | Pour mordre le renard
+= “Pour montrer sa belle voix, il ouvre un large bec.”
+? Quelle est la leçon ? | Il faut se méfier des flatteurs | Il faut partager son repas | Il faut chanter tous les jours | Il faut se lever tôt
+= “Tout flatteur vit aux dépens de celui qui l’écoute.”
+_ Tenait en son bec un [fromage]
+_ Vit aux [dépens] de celui qui l’écoute
+_ qu’on ne l’y [prendrait] plus
+* aux dépens de = à custa de
+* flatteur = bajulador
+* honteux = envergonhado
+text:
+Maître corbeau, sur un arbre perché
+Tenait en son bec un fromage.
+Maître renard par l’odeur alléché
+Lui tint à peu près ce langage :
+« Hé ! bonjour Monsieur du Corbeau
+Que vous êtes joli ! que vous me semblez beau !
+Sans mentir, si votre ramage
+Se rapporte à votre plumage
+Vous êtes le phénix des hôtes de ces bois »
+À ces mots le corbeau ne se sent pas de joie
+Et pour montrer sa belle voix
+Il ouvre un large bec laisse tomber sa proie.
+Le renard s’en saisit et dit : « Mon bon Monsieur
+Apprenez que tout flatteur
+Vit aux dépens de celui qui l’écoute :
+Cette leçon vaut bien un fromage sans doute. »
+Le corbeau honteux et confus
+Jura mais un peu tard, qu’on ne l’y prendrait plus.
+
+@ grenouille | B1 | historia | La Grenouille et le Bœuf | G:20971-04 | https://www.gutenberg.org/ebooks/20971
+credit: La Fontaine, voluntários do LibriVox · domínio público
+intro: A rã que queria ser do tamanho do boi.
+? Quelle est la taille de la grenouille au début ? | Plus petite qu’un œuf | Grosse comme un chien | Grosse comme un bœuf | Plus grande que sa sœur
+= “Elle, qui n’était pas grosse en tout comme un œuf.”
+? Pourquoi se gonfle-t-elle ? | Pour égaler le bœuf | Pour faire peur au bœuf | Pour flotter sur l’eau | Pour faire rire sa sœur
+= “Pour égaler l’animal en grosseur.”
+? À qui pose-t-elle des questions ? | À sa sœur | Au bœuf | À un prince | À personne
+= “Regardez bien, ma sœur ; est-ce assez ?”
+? Comment finit l’histoire ? | Elle éclate | Elle devient énorme | Elle s’enfuit | Elle se marie
+= “S’enfla si bien qu’elle creva.”
+_ Une grenouille [vit] un bœuf
+_ Le [monde] est plein de gens
+* envieux = invejoso
+* s’enfler = inchar
+* crever = estourar
+text:
+Une grenouille vit un bœuf
+Qui lui sembla de belle taille.
+Elle, qui n’était pas grosse en tout comme un œuf,
+Envieuse, s’étend, et s’enfle et se travaille,
+Pour égaler l’animal en grosseur,
+Disant : « Regardez bien, ma sœur ;
+Est-ce assez ? dites-moi : n’y suis-je point encore ?
+Nenni.— M’y voici donc ?— Point du tout.— M’y voilà ?
+— Vous n’en approchez point. » La chétive pécore
+S’enfla si bien qu’elle creva.
+Le monde est plein de gens qui ne sont pas plus sages.
+Tout bourgeois veut bâtir comme les grands seigneurs,
+Tout prince a des ambassadeurs,
+Tout marquis veut avoir des pages.
+
+@ rats | B1 | historia | Le Rat de ville et le Rat des champs | G:20971-10 | https://www.gutenberg.org/ebooks/20971
+credit: La Fontaine, voluntários do LibriVox · domínio público
+intro: Dois ratos, dois modos de vida. Acompanhe quem fala no fim.
+? Qui invite qui ? | Le rat de ville invite le rat des champs | Le rat des champs invite le rat de ville | Un chat invite les deux rats | Un roi invite les deux rats
+= “Autrefois le rat des villes invita le rat des champs.”
+? Qu’est-ce qui interrompt le repas ? | Un bruit à la porte | Un orage | Une dispute | Un incendie
+= “À la porte de la salle ils entendirent du bruit.”
+? Que propose ensuite le rat de ville ? | De finir le repas | De partir à la campagne | D’appeler un ami | De fermer la porte
+= “Achevons tout notre rôt.”
+? Pourquoi le rat des champs préfère-t-il chez lui ? | Il y mange tranquillement | Il y mange mieux | Sa maison est plus grande | Il n’aime pas son ami
+= “Mais rien ne vient m’interrompre : je mange tout à loisir.”
+_ Mais [quelqu’un] troubla la fête
+_ Ils [entendirent] du bruit
+_ [Demain] vous viendrez chez moi
+* à loisir = com calma
+* détaler = sair correndo
+* fi de = abaixo, fora com
+text:
+Autrefois le rat des villes
+Invita le rat des champs
+D’une façon fort civile,
+À des reliefs d’ortolans
+Sur un tapis de Turquie
+Le couvert se trouva mis.
+Je laisse à penser la vie
+Que firent ces deux amis.
+Le régal fut fort honnête :
+Rien ne manquait au festin ;
+Mais quelqu’un troubla la fête
+Pendant qu’ils étaient en train.
+À la porte de la salle
+Ils entendirent du bruit :
+Le rat de ville détale,
+Son camarade le suit.
+Le bruit cesse, on se retire :
+Rats en campagne aussitôt ;
+Et le citadin de dire :
+« Achevons tout notre rôt.
+— C’est assez, dit le rustique ;
+Demain vous viendrez chez moi.
+Ce n’est pas que je me pique
+De tous vos festins de roi ;
+Mais rien ne vient m’interrompre :
+Je mange tout à loisir.
+Adieu donc. Fi du plaisir
+Que la crainte peut corrompre ! »
+
+@ cigogne | B1 | historia | Le Renard et la Cigogne | G:20971-19 | https://www.gutenberg.org/ebooks/20971
+credit: La Fontaine, voluntários do LibriVox · domínio público
+intro: Um jantar servido no prato errado, e depois outro.
+? Comment le renard sert-il le repas ? | Dans une assiette | Dans un vase | Dans un verre | Dans un panier
+= “Servi sur une assiette”: a cegonha não consegue comer.
+? Que mange la cigogne chez le renard ? | Rien | Toute la soupe | La moitié du plat | Un peu de viande
+= “N’en put attraper miette.”
+? Comment se venge-t-elle ? | Elle sert le dîner dans un vase étroit | Elle ne prépare rien | Elle appelle les chiens | Elle ferme sa porte
+= “En un vase à long col et d’étroite embouchure.”
+? Dans quel état repart le renard ? | Il a faim et il a honte | Il est content et rassasié | Il est blessé | Il est en colère contre ses amis
+= “À jeun… honteux comme un renard qu’une poule aurait pris.”
+_ servi sur une [assiette]
+_ Pour se [venger] de cette tromperie
+_ Attendez-vous à la [pareille]
+* à jeun = em jejum
+* se venger = vingar-se
+* rendre la pareille = pagar na mesma moeda
+text:
+Compère le renard se mit un jour en frais,
+Et retint à dîner commère la cigogne.
+Le régal fut petit et sans beaucoup d’apprêts :
+Le galand, pour toute besogne,
+Avait un brouet clair : il vivait chichement.
+Ce brouet fut par lui servi sur une assiette :
+La cigogne au long bec n’en put attraper miette,
+Et le drôle eut lapé le tout en un moment.
+Pour se venger de cette tromperie,
+À quelque temps de là, la cigogne le prie.
+« Volontiers, lui dit-il, car avec mes amis,
+Je ne fais point cérémonie. »
+À l’heure dite, il courut au logis
+De la cigogne son hôtesse ;
+Loua très fort sa politesse ;
+Trouva le dîner cuit à point :
+Bon appétit surtout, renards n’en manquent point.
+Il se réjouissait à l’odeur de la viande
+Mise en menus morceaux, et qu’il croyait friande.
+On servit, pour l’embarrasser,
+En un vase à long col et d’étroite embouchure.
+Le bec de la cigogne y pouvait bien passer ;
+Mais le museau du sire était d’autre mesure.
+Il lui fallut à jeun retourner au logis,
+Honteux comme un renard qu’une poule aurait pris,
+Serrant la queue, et portant bas l’oreille.
+Trompeurs, c’est pour vous que j’écris :
+Attendez-vous à la pareille.
+
+@ loup-chien | B2 | historia | Le Loup et le Chien | G:20971-06 | https://www.gutenberg.org/ebooks/20971
+credit: La Fontaine, voluntários do LibriVox · domínio público
+intro: Conforto ou liberdade? A virada está num detalhe do pescoço.
+? Dans quel état est le loup au début ? | Il est très maigre | Il est blessé | Il est gras | Il est vieux
+= “Un loup n’avait que les os et la peau.”
+? Que propose le chien ? | De quitter les bois et de le suivre | De se battre | De partager la forêt | D’attaquer son maître
+= “Quittez les bois, vous ferez bien… Suivez-moi.”
+? Que remarque le loup en chemin ? | Le cou pelé du chien | La queue coupée du chien | Une porte fermée | Un piège
+= “Il vit le cou du chien pelé.”
+? Qu’est-ce qui a causé cette marque ? | Un collier | Une maladie | Un combat | Le froid
+= “Le collier dont je suis attaché.”
+? Que choisit finalement le loup ? | Sa liberté | Le repas | L’amitié du chien | La vengeance
+= Ao saber que o cão não corre onde quer, “maître loup s’enfuit, et court encor”.
+_ Un loup n’avait que les os et la [peau]
+_ vous ne [courez] donc pas
+_ maître loup s’[enfuit]
+* maigre = magro
+* le collier = coleira
+* s’enfuir = fugir
+text:
+Un loup n’avait que les os et la peau,
+Tant les chiens faisaient bonne garde.
+Ce loup rencontre un dogue aussi puissant que beau,
+Gras, poli, qui s’était fourvoyé par mégarde.
+L’attaquer, le mettre en quartiers,
+Sire loup l’eût fait volontiers ;
+Mais il fallait livrer bataille,
+Et le mâtin était de taille
+À se défendre hardiment.
+Le loup donc, l’aborde humblement,
+Entre en propos, et lui fait compliment
+Sur son embonpoint, qu’il admire.
+« Il ne tiendra qu’à vous, beau sire,
+D’être aussi gras que moi, lui répartit le chien.
+Quittez les bois, vous ferez bien :
+Vos pareils y sont misérables,
+Cancres, hères, et pauvres diables,
+Dont la condition est de mourir de faim.
+Car quoi ? rien d’assuré ; point de franche lippée ;
+Tout à la pointe de l’épée.
+Suivez moi, vous aurez un bien meilleur destin. »
+Le loup reprit : « Que me faudra-t-il faire ?
+— Presque rien, dit le chien : donner la chasse aux gens
+Portant bâtons et mendiants ;
+Flatter ceux du logis, à son maître complaire :
+Moyennant quoi votre salaire
+Sera force reliefs de toutes les façons :
+Os de poulets, os de pigeons,
+Sans parler de mainte caresse. »
+Le loup déjà se forge une félicité
+Qui le fait pleurer de tendresse
+Chemin faisant, il vit le cou du chien pelé.
+« Qu’est-ce là ? lui dit-il.— Rien.— Quoi ? rien ?— Peu de chose.
+— Mais encor ?— Le collier dont je suis attaché
+De ce que vous voyez est peut-être la cause.
+— Attaché ? dit le loup : vous ne courez donc pas
+Où vous voulez ?— Pas toujours ; mais qu’importe ?
+— Il importe si bien, que de tous vos repas
+Je ne veux en aucune sorte,
+Et ne voudrais pas même à ce prix un trésor. »
+Cela dit, maître loup s’enfuit, et court encor.
+
+@ loup-agneau | B2 | historia | Le Loup et l’Agneau | G:20971-11 | https://www.gutenberg.org/ebooks/20971
+credit: La Fontaine, voluntários do LibriVox · domínio público
+intro: Um debate em que só um lado tem razão. A moral vem na primeira linha.
+? Que fait l’agneau au début ? | Il boit | Il dort | Il mange | Il cherche sa mère
+= “Un agneau se désaltérait”: matava a sede.
+? De quoi le loup l’accuse-t-il d’abord ? | De troubler son eau | De voler sa nourriture | De faire du bruit | De se moquer de lui
+= “Qui te rend si hardi de troubler mon breuvage ?”
+? Pourquoi est-ce impossible ? | L’agneau boit plus bas que lui | L’eau est déjà sale | L’agneau ne boit pas d’eau | La rivière est gelée
+= “Plus de vingt pas au-dessous d’Elle”: a água corre do lobo para o cordeiro.
+? Pourquoi l’agneau n’a-t-il pas pu médire l’an passé ? | Il n’était pas né | Il était ailleurs | Il ne savait pas parler | Il aimait le loup
+= “Comment l’aurais-je fait si je n’étais pas né ?”
+? Que critique cette fable ? | La force qui décide sans justice | La paresse des bergers | La bêtise des agneaux | Le manque d’eau
+= O lobo o leva “sans autre forme de procès”, sem julgamento.
+_ La [raison] du plus fort est toujours la meilleure
+_ Comment l’aurais-je fait si je n’étais pas [né]
+_ Sans [autre] forme de procès
+* se désaltérer = matar a sede
+* médire = falar mal
+* un procès = processo, julgamento
+text:
+La raison du plus fort est toujours la meilleure :
+Nous l’allons montrer tout à l’heure.
+Un Agneau se désaltérait
+Dans le courant d’une onde pure.
+Un loup survient à jeun, qui cherchait aventure,
+Et que la faim en ces lieux attirait.
+« Qui te rend si hardi de troubler mon breuvage ?
+Dit cet animal plein de rage :
+Tu seras châtié de ta témérité.
+— Sire, répond l’agneau, que Votre Majesté
+Ne se mette pas en colère ;
+Mais plutôt qu’elle considère
+Que je me vas désaltérant
+Dans le courant,
+Plus de vingt pas au-dessous d’Elle ;
+Et que par conséquent, en aucune façon
+Je ne puis troubler sa boisson.
+— Tu la troubles, reprit cette bête cruelle ;
+Et je sais que de moi tu médis l’an passé.
+— Comment l’aurais-je fait si je n’étais pas né ?
+Reprit l’agneau ; je tette encor ma mère
+— Si ce n’est toi, c’est donc ton frère.
+— Je n’en ai point.— C’est donc l’un des tiens ;
+Car vous ne m’épargnez guère,
+Vous, vos bergers et vos chiens.
+On me l’a dit : il faut que je me venge. »
+Là-dessus, au fond des forêts
+Le loup l’emporte et puis le mange,
+Sans autre forme de procès.
+
+@ bucheron | B2 | historia | La Mort et le Bûcheron | G:20971-17 | https://www.gutenberg.org/ebooks/20971
+credit: La Fontaine, voluntários do LibriVox · domínio público
+intro: Um lenhador exausto chama a Morte. Ouça o que ele pede quando ela chega.
+? Que porte le bûcheron ? | Du bois | De l’eau | Des pierres | Un enfant
+= “Sous le faix du fagot”: um feixe de lenha.
+? Que fait-il quand il n’en peut plus ? | Il pose sa charge et pense à sa vie | Il rentre chez lui | Il s’endort | Il appelle sa femme
+= “Il met bas son fagot, il songe à son malheur.”
+? Que demande-t-il à la Mort ? | De l’aider à recharger le bois | De l’emporter | De lui donner du pain | De partir
+= “C’est, dit-il, afin de m’aider à recharger ce bois.”
+? Quelle est la morale ? | On préfère souffrir que mourir | On doit travailler moins | On doit aider les pauvres | On ne doit pas couper les arbres
+= “Plutôt souffrir que mourir, c’est la devise des hommes.”
+_ il [songe] à son malheur
+_ Il appelle la [Mort]
+_ Plutôt [souffrir] que mourir
+* un fagot = feixe de lenha
+* songer à = pensar em
+* une devise = lema
+text:
+Un pauvre bûcheron, tout couvert de ramée,
+Sous le faix du fagot aussi bien que des ans
+Gémissant et courbé, marchait à pas pesants,
+Et tâchait de gagner sa chaumine enfumée.
+Enfin, n’en pouvant plus d’effort et de douleur,
+Il met bas son fagot, il songe à son malheur.
+Quel plaisir a-t-il eu depuis qu’il est au monde ?
+En est-il un plus pauvre en la machine ronde ?
+Point de pain quelquefois et jamais de repos.
+Sa femme, ses enfants, les soldats, les impôts,
+Le créancier et la corvée
+Lui font d’un malheureux la peinture achevée.
+Il appelle la Mort. Elle vient sans tarder,
+Lui demande ce qu’il faut faire.
+« C’est, dit-il, afin de m’aider
+À recharger ce bois, tu ne tarderas guère. »
+Le trépas vient tout guérir ;
+Mais ne bougeons d’où nous sommes :
+Plutôt souffrir que mourir,
+C’est la devise des hommes.
+
+@ chene | C1 | historia | Le Chêne et le Roseau | G:20971-23 | https://www.gutenberg.org/ebooks/20971
+credit: La Fontaine, voluntários do LibriVox · domínio público
+intro: O carvalho e o junco. A linguagem é mais rica: ouça duas ou três vezes.
+? Quel ton le chêne emploie-t-il avec le roseau ? | Une pitié pleine d’orgueil | Une peur sincère | Une admiration discrète | Une colère violente
+= Ele lamenta o junco enquanto se compara ao Cáucaso.
+? Que regrette le chêne ? | Que le roseau ne pousse pas près de lui | Que le roseau soit trop grand | Que le vent soit faible | Que l’eau soit froide
+= “Encor si vous naissiez à l’abri du feuillage dont je couvre le voisinage.”
+? Comment le roseau résiste-t-il ? | Il plie | Il se cache | Il s’accroche au chêne | Il pousse plus haut
+= “Je plie, et ne romps pas.”
+? Que veut dire « attendons la fin » ? | Le chêne n’a pas encore tout affronté | Le roseau est fatigué | L’orage est terminé | La conversation est trop longue
+= O junco duvida da segurança do carvalho, e a tempestade confirma.
+? Qu’arrive-t-il au chêne ? | Le vent le déracine | Le vent casse une branche | Le bûcheron le coupe | Il plie à son tour
+= “Fait si bien qu’il déracine celui de qui la tête au ciel était voisine.”
+_ Je [plie], et ne romps pas
+_ Mais [attendons] la fin
+_ Le vent [redouble] ses efforts
+* le roseau = junco, caniço
+* plier = dobrar-se, curvar-se
+* rompre = quebrar
+text:
+Le chêne un jour dit au roseau :
+« Vous avez bien sujet d’accuser la nature ;
+Un roitelet pour vous est un pesant fardeau ;
+Le moindre vent qui d’aventure
+Fait rider la face de l’eau,
+Vous oblige à baisser la tête.
+Cependant que mon front, au Caucase pareil,
+Non content d’arrêter les rayons du soleil,
+Brave l’effort de la tempête.
+Tout vous est aquilon, tout me semble zéphyr.
+Encor si vous naissiez à l’abri du feuillage
+Dont je couvre le voisinage,
+Vous n’auriez pas tant à souffrir :
+Je vous défendrai de l’orage ;
+Mais vous naissez le plus souvent
+Sur les humides bords des royaumes du vent.
+La nature envers vous me semble bien injuste.
+— Votre compassion, lui répondit l’arbuste,
+Part d’un bon naturel ; mais quittez ce souci :
+Les vents me sont moins qu’à vous redoutables ;
+Je plie, et ne romps pas. Vous avez jusqu’ici
+Contre leurs coups épouvantables
+Résisté sans courber le dos ;
+Mais attendons la fin. » Comme il disait ces mots,
+Du bout de l’horizon accourt avec furie
+Le plus terrible des enfants
+Que le nord eût porté jusque là dans ses flancs.
+L’arbre tient bon ; le roseau plie.
+Le vent redouble ses efforts,
+Et fait si bien qu’il déracine
+Celui de qui la tête au ciel était voisine,
+Et dont les pieds touchaient à l’empire des morts.

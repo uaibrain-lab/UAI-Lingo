@@ -1,0 +1,399 @@
+@ grapes | A2 | historia | The Fox and the Grapes | G:19616-01 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: Menos de um minuto. A raposa quer as uvas; veja o que ela diz no final.
+? Where are the grapes? | High on a vine | On the ground | In a basket | On a table
+= “Hanging from a vine that was trained along a high trellis.”
+? How does the fox try to get them? | He jumps | He climbs a tree | He asks a friend | He throws a stone
+= “By jumping as high as he could.”
+? Why does he stop? | They are out of reach | They are not ripe | He is not hungry | Somebody comes
+= “They were just out of reach: so he gave up trying.”
+? What does he say about the grapes? | They are sour | They are sweet | They are too small | They are expensive
+= Ele não alcançou, então diz: “I see now they are quite sour.”
+_ they were just out of [reach]
+_ so he gave [up] trying
+_ they are quite [sour]
+* out of reach = fora de alcance
+* give up = desistir
+* sour = azedo, verde
+text:
+A hungry Fox saw some fine bunches of Grapes hanging from a vine that was trained along a high trellis, and did his best to reach them by jumping as high as he could into the air. But it was all in vain, for they were just out of reach: so he gave up trying, and walked away with an air of dignity and unconcern, remarking, "I thought those Grapes were ripe, but I see now they are quite sour."
+
+@ golden-eggs | A2 | historia | The Goose that Laid the Golden Eggs | G:19616-02 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: Um casal, uma gansa e muita pressa.
+? How often does the goose lay a golden egg? | Every day | Every week | Every month | Once a year
+= “Which laid a Golden Egg every day.”
+? What do the man and his wife think? | They are not getting rich fast enough | They have too many eggs | The goose is ill | The eggs are not real
+= “They were not getting rich fast enough.”
+? What do they find inside the goose? | Nothing special | A lot of gold | One last egg | A letter
+= “It was just like any other goose.”
+? What is the lesson? | Greedy people can lose everything | Geese are clever | Gold is dangerous | Work is boring
+= “Much wants more and loses all.”
+_ they decided to [kill] it
+_ it was just [like] any other goose
+_ Much wants more and [loses] all
+* lay an egg = pôr um ovo
+* at once = de uma vez
+* wealth = riqueza
+text:
+A Man and his Wife had the good fortune to possess a Goose which laid a Golden Egg every day. Lucky though they were, they soon began to think they were not getting rich fast enough, and, imagining the bird must be made of gold inside, they decided to kill it in order to secure the whole store of precious metal at once. But when they cut it open they found it was just like any other goose. Thus, they neither got rich all at once, as they had hoped, nor enjoyed any longer the daily addition to their wealth.
+Much wants more and loses all.
+
+@ fox-crow | A2 | historia | The Fox and the Crow | G:19616-09 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: A raposa elogia o corvo por um motivo bem concreto.
+? What does the crow have in her beak? | A piece of cheese | A piece of bread | A small fish | A ring
+= “With a piece of cheese in her beak.”
+? What does the fox say about the crow? | She is beautiful | She is stupid | She is too thin | She is noisy
+= “Her beauty is without equal.”
+? Why does the crow sing? | To show the fox she can | To call her family | To wake the fox | To scare the fox
+= “Just to show the Fox that she could sing.”
+? What does the crow need, according to the fox? | Wits | A better voice | More food | New feathers
+= “What you want is wits.” Aqui want significa “faltar”.
+_ a [piece] of cheese in her beak
+_ she gave a [loud] caw
+_ Down came the [cheese]
+* beak = bico
+* flattered = lisonjeada
+* wits = esperteza
+text:
+A Crow was sitting on a branch of a tree with a piece of cheese in her beak when a Fox observed her and set his wits to work to discover some way of getting the cheese. Coming and standing under the tree he looked up and said, "What a noble bird I see above me! Her beauty is without equal, the hue of her plumage exquisite. If only her voice is as sweet as her looks are fair, she ought without doubt to be Queen of the Birds." The Crow was hugely flattered by this, and just to show the Fox that she could sing she gave a loud caw. Down came the cheese, of course, and the Fox, snatching it up, said, "You have a voice, madam, I see: what you want is wits."
+
+@ pitcher | A2 | historia | The Crow and the Pitcher | G:19616-20 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: Um corvo com sede resolve um problema de física.
+? What is the crow’s problem? | She cannot reach the water | The water is dirty | The pitcher is empty | She is lost
+= “She could not reach it with her beak.”
+? What does she drop into the pitcher? | Pebbles | Leaves | Seeds | Feathers
+= “She began dropping pebbles into the Pitcher.”
+? What happens to the water? | It rises | It disappears | It gets cold | It changes colour
+= “With each pebble the water rose a little higher.”
+? What is the lesson? | Need makes us inventive | Birds should not drink | Water is expensive | Friends help each other
+= “Necessity is the mother of invention.”
+_ A [thirsty] Crow found a Pitcher
+_ she hit upon a clever [plan]
+_ the water [rose] a little higher
+* pitcher = jarro
+* pebble = pedrinha
+* brim = borda
+text:
+A thirsty Crow found a Pitcher with some water in it, but so little was there that, try as she might, she could not reach it with her beak, and it seemed as though she would die of thirst within sight of the remedy. At last she hit upon a clever plan. She began dropping pebbles into the Pitcher, and with each pebble the water rose a little higher until at last it reached the brim, and the knowing bird was enabled to quench her thirst.
+Necessity is the mother of invention.
+
+@ lion-mouse | A2 | historia | The Lion and the Mouse | G:19616-19 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: O pequeno promete ajudar o grande. Siga a ordem dos fatos.
+? What wakes the lion? | A mouse running over his face | A hunter’s gun | The rain | Another lion
+= “Waked up by a Mouse running over his face.”
+? Why does the lion laugh? | He thinks a mouse cannot help him | The mouse tells a joke | The mouse dances | He is happy to eat
+= A ideia de um bicho tão pequeno ajudá-lo “amused the Lion”.
+? How is the lion caught? | In a net | In a cage | In a river | In a hole
+= “The Lion got entangled in a net.”
+? How does the mouse free him? | It bites through the ropes | It calls the hunters | It opens a door | It finds a knife
+= “It set to work to gnaw the ropes with its teeth.”
+_ one day I will [repay] you
+_ he laughed [aloud]
+_ even a Mouse can [help] a Lion
+* spare = poupar
+* net = rede
+* gnaw = roer
+text:
+A Lion asleep in his lair was waked up by a Mouse running over his face. Losing his temper he seized it with his paw and was about to kill it. The Mouse, terrified, piteously entreated him to spare its life. "Please let me go," it cried, "and one day I will repay you for your kindness." The idea of so insignificant a creature ever being able to do anything for him amused the Lion so much that he laughed aloud, and good-humouredly let it go. But the Mouse's chance came, after all. One day the Lion got entangled in a net which had been spread for game by some hunters, and the Mouse heard and recognised his roars of anger and ran to the spot. Without more ado it set to work to gnaw the ropes with its teeth, and succeeded before long in setting the Lion free. "There!" said the Mouse, "you laughed at me when I promised I would repay you: but now you see, even a Mouse can help a Lion."
+
+@ wind-sun | A2 | historia | The North Wind and the Sun | G:19616-22 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: Uma aposta entre o vento e o sol.
+? What do the wind and the sun argue about? | Who is stronger | Who is older | Who is kinder | Who is faster
+= “Each claiming that he was stronger than the other.”
+? What must they make the traveller do? | Take off his cloak | Stop walking | Go home | Close his eyes
+= “Which could soonest strip him of his cloak.”
+? What does the man do when the wind blows? | He holds his cloak tighter | He runs away | He drops his cloak | He falls down
+= “The more closely the man wrapped it round himself.”
+? Who wins? | The Sun | The North Wind | The traveller | Nobody
+= O sol aquece e o homem tira a capa.
+_ each claiming that he was [stronger] than the other
+_ the [harder] he blew
+_ [Persuasion] is better than force
+* cloak = capa
+* wrap = enrolar
+* the harder…, the more… = quanto mais forte…, mais…
+text:
+A dispute arose between the North Wind and the Sun, each claiming that he was stronger than the other. At last they agreed to try their powers upon a traveller, to see which could soonest strip him of his cloak. The North Wind had the first try; and, gathering up all his force for the attack, he came whirling furiously down upon the man, and caught up his cloak as though he would wrest it from him by one single effort: but the harder he blew, the more closely the man wrapped it round himself. Then came the turn of the Sun. At first he beamed gently upon the traveller, who soon unclasped his cloak and walked on with it hanging loosely about his shoulders: then he shone forth in his full strength, and the man, before he had gone many steps, was glad to throw his cloak right off and complete his journey more lightly clad.
+Persuasion is better than force
+
+@ mice-council | B1 | historia | The Mice in Council | G:19616-06 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: Uma reunião, uma ideia ótima e uma pergunta incômoda.
+? Why do the mice meet? | To protect themselves from the cat | To share food | To choose a king | To find a new house
+= “Securing themselves against the attacks of the cat.”
+? What is the plan? | To put a bell on the cat | To move away | To fight the cat | To feed the cat
+= “Fasten a bell round the neck of our enemy the cat.”
+? How would the plan help? | They would hear the cat coming | The cat would run away | The cat would be happy | The cat would sleep
+= “Its tinkling warn us of her approach.”
+? What does the old mouse point out? | Nobody has said who will do it | The plan is too expensive | The bell is too small | The cat is already dead
+= “May I ask who is going to bell the cat?”
+_ I have hit [upon] a plan
+_ warn us of her [approach]
+_ who is going to [bell] the cat
+* fasten = prender
+* warn = avisar
+* bell the cat = assumir a parte arriscada
+text:
+Once upon a time all the Mice met together in Council, and discussed the best means of securing themselves against the attacks of the cat. After several suggestions had been debated, a Mouse of some standing and experience got up and said, "I think I have hit upon a plan which will ensure our safety in the future, provided you approve and carry it out. It is that we should fasten a bell round the neck of our enemy the cat, which will by its tinkling warn us of her approach." This proposal was warmly applauded, and it had been already decided to adopt it, when an old Mouse got upon his feet and said, "I agree with you all that the plan before us is an admirable one: but may I ask who is going to bell the cat?"
+
+@ dog-bell | B1 | historia | The Mischievous Dog | G:19616-04 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: O cachorro acha que ganhou um prêmio.
+? What was wrong with the dog? | He bit people for no reason | He slept all day | He ran away | He barked at night
+= “Snap at people and bite them without any provocation.”
+? Why did his master give him a bell? | To warn people | To reward him | To find him at night | To call the other dogs
+= “To warn people of his presence.”
+? How did the dog feel about it? | Proud | Ashamed | Afraid | Angry
+= “The Dog was very proud of the bell.”
+? What does the old dog explain? | The bell is a sign of shame | The bell is made of gold | The bell is too loud | Every dog has a bell
+= “It is a badge of disgrace.”
+_ who was a great [nuisance]
+_ The Dog was very [proud] of the bell
+_ it is a badge of [disgrace]
+* nuisance = incômodo
+* merit = mérito
+* disgrace = vergonha (falso amigo de “desgraça”)
+text:
+There was once a Dog who used to snap at people and bite them without any provocation, and who was a great nuisance to every one who came to his master's house. So his master fastened a bell round his neck to warn people of his presence. The Dog was very proud of the bell, and strutted about tinkling it with immense satisfaction. But an old dog came up to him and said, "The fewer airs you give yourself the better, my friend. You don't think, do you, that your bell was given you as a reward of merit? On the contrary, it is a badge of disgrace."
+Notoriety is often mistaken for fame.
+
+@ bat | B1 | historia | The Bat and the Weasels | G:19616-07 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: O morcego é pássaro ou rato? Depende de quem pergunta.
+? Who does the first weasel hate? | Birds | Mice | Bats | Dogs
+= “He was an enemy of all birds on principle.”
+? What does the bat say to the first weasel? | “I’m a mouse” | “I’m a bird” | “I’m a weasel” | “I’m ill”
+= “I’m not a bird at all: I’m a mouse.”
+? What does it say to the second one? | “I’m a bird” | “I’m a mouse” | “I’m a bat” | “I’m sorry”
+= “But I’m not a mouse, I’m a bird.”
+? What does the story advise? | Understand the situation before you speak | Always tell the truth | Never trust birds | Fly only at night
+= “Look and see which way the wind blows before you commit yourself.”
+_ I'm not a [bird] at all
+_ before you [commit] yourself
+* weasel = doninha
+* let go = soltar
+* not… at all = de jeito nenhum
+text:
+A Bat fell to the ground and was caught by a Weasel, and was just going to be killed and eaten when it begged to be let go. The Weasel said he couldn't do that because he was an enemy of all birds on principle. "Oh, but," said the Bat, "I'm not a bird at all: I'm a mouse." "So you are," said the Weasel, "now I come to look at you"; and he let it go. Some time after this the Bat was caught in just the same way by another Weasel, and, as before, begged for its life. "No," said the Weasel, "I never let a mouse go by any chance." "But I'm not a mouse," said the Bat; "I'm a bird." "Why, so you are," said the Weasel; and he too let the Bat go.
+Look and see which way the wind blows before you commit yourself.
+
+@ swallow | B1 | historia | The Spendthrift and the Swallow | G:19616-14 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: Um homem tira uma conclusão cedo demais.
+? What does the man still own at the start? | Only his clothes | A small house | A horse | Some gold
+= “Nothing left but the clothes in which he stood.”
+? Why does he sell his coat? | He thinks summer has come | He is hungry | The coat is old | A friend asks for it
+= “Thinking that summer had come.”
+? What happens next? | The weather turns very cold | It rains for days | Somebody steals his money | The swallow sings
+= “There came a sharp frost.”
+? What does “One swallow does not make summer” mean? | One sign is not enough proof | Birds love the sun | Summer is short | It is good to travel
+= Um único sinal não basta para concluir.
+_ who had [wasted] his fortune
+_ there came a sharp [frost]
+_ One swallow does not make [summer]
+* spendthrift = gastador
+* swallow = andorinha
+* frost = geada
+text:
+A Spendthrift, who had wasted his fortune, and had nothing left but the clothes in which he stood, saw a Swallow one fine day in early spring. Thinking that summer had come, and that he could now do without his coat, he went and sold it for what it would fetch. A change, however, took place in the weather, and there came a sharp frost which killed the unfortunate Swallow. When the Spendthrift saw its dead body he cried, "Miserable bird! Thanks to you I am perishing of cold myself."
+One swallow does not make summer.
+
+@ wolf-lamb | B1 | historia | The Wolf and the Lamb | G:19616-11 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: Compare com a versão francesa de La Fontaine, se você também estuda francês.
+? What is the wolf looking for? | An excuse | A friend | Some water | His family
+= “Without some plausible excuse; so he cast about for a grievance.”
+? Why is the first accusation impossible? | The lamb was not born then | The lamb was far away | The lamb cannot speak | The lamb was asleep
+= “I wasn’t born then.”
+? What has the lamb never tasted? | Grass | Milk | Bread | Snow
+= “I have never yet tasted grass.” Só bebeu leite da mãe.
+? What does the end show? | The wolf never cared about the truth | The lamb was guilty | The wolf was sorry | The lamb escaped
+= “I’m not going without my dinner.”
+_ for I wasn't [born] then
+_ I have never yet [tasted] grass
+_ I'm not going [without] my dinner
+* stray = afastar-se
+* grievance = queixa
+* retort = retrucar
+text:
+A Wolf came upon a Lamb straying from the flock, and felt some compunction about taking the life of so helpless a creature without some plausible excuse; so he cast about for a grievance and said at last, "Last year, sirrah, you grossly insulted me." "That is impossible, sir," bleated the Lamb, "for I wasn't born then." "Well," retorted the Wolf, "you feed in my pastures." "That cannot be," replied the Lamb, "for I have never yet tasted grass." "You drink from my spring, then," continued the Wolf. "Indeed, sir," said the poor Lamb, "I have never yet drunk anything but my mother's milk." "Well, anyhow," said the Wolf, "I'm not going without my dinner": and he sprang upon the Lamb and devoured it without more ado.
+
+@ woodman | B1 | historia | Mercury and the Woodman | G:19616-17 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: Dois lenhadores, a mesma situação, respostas diferentes.
+? What does the woodman lose? | His axe | His ring | His boat | His hat
+= “His axe… fell into the water.”
+? What does he say about the golden axe? | It is not his | It is his | It is broken | It is too heavy
+= “The Woodman replied that it was not.”
+? Why does Mercury give him all three axes? | Because he is honest | Because he is poor | Because he is strong | Because he pays
+= “So pleased with his honesty.”
+? What does the second man do? | He lies about the golden axe | He dives into the river | He thanks Mercury | He goes home at once
+= “That’s mine, that’s mine.”
+? What does the second man get? | Nothing | A silver axe | His own axe | Two axes
+= Mercúrio não devolve nem o machado dele.
+_ was so [pleased] with his honesty
+_ filled with [envy] of his good fortune
+_ [Honesty] is the best policy
+* axe = machado
+* dive (dived) = mergulhar
+* try one’s luck = tentar a sorte
+text:
+A Woodman was felling a tree on the bank of a river, when his axe, glancing off the trunk, flew out of his hands and fell into the water. As he stood by the water's edge lamenting his loss, Mercury appeared and asked him the reason for his grief; and on learning what had happened, out of pity for his distress he dived into the river and, bringing up a golden axe, asked him if that was the one he had lost. The Woodman replied that it was not, and Mercury then dived a second time, and, bringing up a silver axe, asked if that was his. "No, that is not mine either," said the Woodman. Once more Mercury dived into the river, and brought up the missing axe. The Woodman was overjoyed at recovering his property, and thanked his benefactor warmly; and the latter was so pleased with his honesty that he made him a present of the other two axes. When the Woodman told the story to his companions, one of these was filled with envy of his good fortune and determined to try his luck for himself. So he went and began to fell a tree at the edge of the river, and presently contrived to let his axe drop into the water. Mercury appeared as before, and, on learning that his axe had fallen in, he dived and brought up a golden axe, as he had done on the previous occasion. Without waiting to be asked whether it was his or not the fellow cried, "That's mine, that's mine," and stretched out his hand eagerly for the prize: but Mercury was so disgusted at his dishonesty that he not only declined to give him the golden axe, but also refused to recover for him the one he had let fall into the stream.
+Honesty is the best policy.
+
+@ servants | B2 | historia | The Mistress and Her Servants | G:19616-23 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: Uma solução que piora o problema.
+? When do the servants have to get up? | When the cock crows | At midnight | After breakfast | When they like
+= “As soon as the cock crew.”
+? What do they believe? | Without the cock they could sleep longer | The cock is ill | The mistress is asleep | Winter is over
+= “If it were not for the cock… they could sleep longer.”
+? What is the result of their action? | They have to get up even earlier | They lose their job | They sleep all morning | They buy another cock
+= “Waked them up earlier than ever.”
+? What did they fail to do? | Think about the consequences | Ask for money | Clean the house | Lock the door
+= “They weren’t prepared for the consequences.”
+_ They [disliked] intensely having to get up
+_ They weren't prepared for the [consequences]
+_ waked them up [earlier] than ever
+* thrifty = econômica
+* cock = galo
+* wring (wrung) = torcer
+text:
+A Widow, thrifty and industrious, had two servants, whom she kept pretty hard at work. They were not allowed to lie long abed in the mornings, but the old lady had them up and doing as soon as the cock crew. They disliked intensely having to get up at such an hour, especially in winter-time: and they thought that if it were not for the cock waking up their Mistress so horribly early, they could sleep longer. So they caught it and wrung its neck. But they weren't prepared for the consequences. For what happened was that their Mistress, not hearing the cock crow as usual, waked them up earlier than ever, and set them to work in the middle of the night.
+
+@ doctor | B2 | historia | The Old Woman and the Doctor | G:19616-15 | https://www.gutenberg.org/ebooks/19616
+credit: Aesop, voluntários do LibriVox · domínio público
+intro: Um processo no tribunal com um argumento esperto.
+? What was the agreement? | She pays only if he cures her | She pays before each visit | He works for free | She gives him her house
+= “A high fee if he cured her, while if he failed he was to receive nothing.”
+? What did the doctor do at every visit? | He stole something | He brought food | He asked for money | He changed the treatment
+= “He took away with him some article out of the house.”
+? Why does he go to court? | She refuses to pay | She is still blind | She sold her furniture | She insulted him
+= “She refused to pay him his fee… he sued her.”
+? What is her argument? | She cannot see any of her things now | She never agreed to pay | He is not a real doctor | She has no money
+= Ela diz que está “blinder than ever”, porque já não vê nada na casa.
+? What is she really saying? | The doctor robbed her | The cure was painful | The judge is wrong | The house was always empty
+= É ironia: a casa está vazia porque ele levou tudo.
+_ she should pay him a high [fee]
+_ and the [cure] was complete
+_ I am [blinder] than ever
+* fee = honorários
+* sue = processar
+* claimant = autor da ação
+text:
+An Old Woman became almost totally blind from a disease of the eyes, and, after consulting a Doctor, made an agreement with him in the presence of witnesses that she should pay him a high fee if he cured her, while if he failed he was to receive nothing. The Doctor accordingly prescribed a course of treatment, and every time he paid her a visit he took away with him some article out of the house, until at last, when he visited her for the last time, and the cure was complete, there was nothing left. When the Old Woman saw that the house was empty she refused to pay him his fee; and, after repeated refusals on her part, he sued her before the magistrates for payment of her debt. On being brought into court she was ready with her defence. "The claimant," said she, "has stated the facts about our agreement correctly. I undertook to pay him a fee if he cured me, and he, on his part, promised to charge nothing if he failed. Now, he says I am cured; but I say that I am blinder than ever, and I can prove what I say. When my eyes were bad I could at any rate see well enough to be aware that my house contained a certain amount of furniture and other things; but now, when according to him I am cured, I am entirely unable to see anything there at all."
+
+@ bert-danger | B1 | filme | Ready for danger, 1951 | V:d/d0/Duck_And_Cover_%281951%29_Bert_The_Turtle.webm#62,128 | https://commons.wikimedia.org/wiki/File:Duck_And_Cover_(1951)_Bert_The_Turtle.webm
+credit: Archer Productions, 1951 · domínio público (EUA)
+intro: Trecho de um filme escolar americano da Guerra Fria. O tema é o medo da bomba atômica, e o conselho é da época, não orientação atual.
+? What kind of person is Bert? | Very careful | Very lazy | Very funny | Very angry
+= “Bert is a very, very careful fellow.”
+? What are the children practising? | How to protect themselves | A song | A dance | A game with a ball
+= “These children are practicing to duck and cover.”
+? How are people ready for fires? | They have alarms and a fire department | They live near rivers | They do not use fire | They build with stone
+= “We have alarm boxes… and a fine fire department.”
+? What other danger is mentioned? | Cars | Dogs | Storms | Rivers
+= “Automobiles can be dangerous, too.”
+? Who must obey safety rules on the road? | Drivers and people walking | Only drivers | Only children | Only the police
+= “Car drivers and people who are walking must obey.”
+_ It can [burn] whole buildings
+_ if someone is [careless]
+_ They sometimes cause bad [accidents]
+* duck = abaixar-se
+* careless = descuidado
+* fire drill = treino de incêndio
+text:
+Hey, Bert... come on out and meet all these nice people! Please? Oh, all right. We really can't blame you. You see, friends, Bert is a very, very careful fellow. When there's danger, this is the way he keeps from being hurt. Sometimes, it even saves his life.
+That's why these children are practicing to duck and cover, just like you do in your school. They all know the atomic bomb is very dangerous. Since it may be used against us, we must get ready for it, just as we have gotten ready for many other dangers that are around us all the time.
+Fire is a danger. It can burn whole buildings if someone is careless. But we are ready for fires. We have alarm boxes to call for help, and a fine fire department to put out the fire and you have fire drills in your school so you know what to do.
+Automobiles can be dangerous, too. They sometimes cause bad accidents. But we are ready. We have safety rules that car drivers and people who are walking must obey.
+
+@ bert-school | B1 | filme | At Betty’s school, 1951 | V:d/d0/Duck_And_Cover_%281951%29_Bert_The_Turtle.webm#196,285 | https://commons.wikimedia.org/wiki/File:Duck_And_Cover_(1951)_Bert_The_Turtle.webm
+credit: Archer Productions, 1951 · domínio público (EUA)
+intro: Outro trecho do mesmo filme. Atenção às condições com if e when. O conselho é da época, não orientação atual.
+? What does Betty ask her teacher? | How they can tell when it will explode | Where the bomb is | Who made the film | When school finishes
+= “How can we tell when the atom bomb is going to explode?”
+? How many kinds of attack are there? | Two | One | Three | Four
+= “Two kinds of attack: with warning, and without any warning.”
+? What does the signal mean? | Stop and go to a safe place | Start playing | Call the police | Open the windows
+= “Stop whatever you are doing and get to the nearest safe place fast.”
+? What if you are far from home? | Go to a friend’s or neighbor’s house | Run home | Wait in the street | Go back to school
+= “Go to the closest friend’s or neighbor’s house.”
+? What if you don’t know where to go? | Ask an adult | Follow the cars | Look for a map | Stay where you are
+= “Ask a grown-up to help you.”
+_ with warning, and [without] any warning
+_ get to the [nearest] safe place fast
+_ ask a [grown-up] to help you
+* warning = aviso
+* whatever = o que quer que
+* grown-up = adulto
+text:
+In Betty's school they are talking about getting ready for the atom bomb, too. Betty is asking her teacher, "How can we tell when the atom bomb is going to explode?" And her teacher is explaining that there are two kinds of attack: with warning, and without any warning. We think that most of the time we will be warned before the bomb explodes, so there will be time for us to get into our homes, schools or some other safe place. Our Civil Defense workers, and our men in uniform will do everything they can to warn us before enemy planes can bring a bomb near us.
+You might be playing in your school playground when the signal comes. That signal means to stop whatever you are doing and get to the nearest safe place fast. Always remember the atom bomb can explode any time of the day or night, no matter what you are doing. You might be out playing at home, when the warning comes. Then be sure to get into the house right away, where your parents have fixed a safe place for you to go. If you are not close to home when you hear the warning, go to the closest friend's or neighbor's house. If you are not sure where to go, ask a grown-up to help you.
+You know the places marked with the "S" sign. They're safe places to go when you hear the alarm. Yes, if everything goes all right, we will hear a warning before the bomb explodes.
+
+@ ted-30-days | B1 | palestra | Try something new for 30 days | T:matt_cutts_try_something_new_for_30_days | https://www.ted.com/talks/matt_cutts_try_something_new_for_30_days/transcript
+credit: Matt Cutts, TED2011 · player e transcrição oficiais do TED
+intro: Palestra de três minutos, com humor. A transcrição fica no site do TED.
+? Why did the speaker start his challenges? | He felt stuck | He lost his job | A doctor told him to | He wanted to be famous
+= Ele conta que se sentia preso na rotina (stuck in a rut).
+? What changed about his sense of time? | The months became more memorable | The days felt longer and boring | He forgot more | He was always late
+= Os meses deixaram de passar voando e ficaram na memória.
+? What happened to his self-confidence? | It grew | It fell | It stayed the same | It disappeared
+= Com desafios maiores, a confiança cresceu.
+? What did he write in one month? | A novel | A song | A computer game | A cookbook
+= Um romance de 50 mil palavras, escrito em novembro.
+? What does he think of his book? | It is terrible | It is the best in America | It is too short | It is almost finished
+= Ele brinca que o livro é horrível, porque foi feito em um mês.
+* stuck in a rut = preso na rotina
+* from scratch = do zero
+* sleep-deprived = com sono atrasado
+
+@ ted-goals | B2 | palestra | Keep your goals to yourself | T:derek_sivers_keep_your_goals_to_yourself | https://www.ted.com/talks/derek_sivers_keep_your_goals_to_yourself/transcript
+credit: Derek Sivers, TEDGlobal 2010 · player e transcrição oficiais do TED
+intro: Três minutos sobre metas, com uma tese que contraria o senso comum. A transcrição fica no site do TED.
+? What does he ask the audience to imagine? | Telling someone their goal | Failing an exam | Meeting a psychologist | Starting a company
+= Ele pede que imaginem contar a meta a alguém e receber os parabéns.
+? What is his main claim? | Telling people your goal makes it less likely | Goals are useless | You need many goals | You should write your goals every day
+= Segundo os estudos que ele cita, anunciar a meta reduz a chance de cumpri-la.
+? Why does this happen, according to him? | The mind feels the goal is already done | Friends give bad advice | People become afraid | There is no time left
+= O reconhecimento dos outros dá uma satisfação antecipada.
+? In the 2009 tests, how long did the silent group work? | The whole 45 minutes | 33 minutes | 30 minutes | Over an hour
+= Quem ficou calado trabalhou, em média, os 45 minutos.
+? How did the other group feel when they stopped? | Closer to their goal | Very tired | Far from their goal | Angry
+= Pararam aos 33 minutos em média e se sentiam mais perto da meta.
+* keep something to yourself = guardar para si
+* likely = provável
+* conventional wisdom = senso comum
+
+@ moon | C1 | discurso | We choose to go to the Moon | W:5/50/Jfk_rice_university_we_choose_to_go_to_the_moon.ogg | https://en.wikisource.org/wiki/We_choose_to_go_to_the_moon
+credit: John F. Kennedy, 12 de setembro de 1962 · domínio público
+intro: Discurso real de 17 minutos, com sotaque de Boston, público e eco. Ouça por partes; as perguntas seguem a ordem da fala.
+? What image does he use to explain human progress? | Fifty years that stand for all of history | A long road across Texas | A tree with many branches | A ship leaving port
+= Ele condensa a história humana em meio século: “condense, if you will…”.
+? In that image, what happened “last month”? | Electric lights and telephones arrived | People learned to write | The printing press came | The steam engine appeared
+= “Last month electric lights and telephones and automobiles and airplanes became available.”
+? What does he say about space science? | It has no conscience of its own | It is always good | It belongs to one nation | It should wait
+= “Space science… has no conscience of its own”: depende do uso que se faz.
+? Why go to the Moon and “do the other things”? | Because they are hard | Because they are easy | Because they are cheap | Because they are secret
+= “Not because they are easy, but because they are hard.”
+? How does he compare the space budget? | It is less than Americans spend on cigarettes and cigars | It is more than the army’s | It is the same as in 1961 | It is smaller than Rice University’s
+= “Somewhat less than we pay for cigarettes and cigars every year.”
+? Which reason did George Mallory give for climbing Everest? | “Because it is there” | “Because it is hard” | “Because I was asked” | “Because nobody else can”
+= Kennedy cita Mallory e conclui: “space is there, and we’re going to climb it”.
+_ we meet in an hour of change and [challenge]
+_ not because they are easy, but because they are [hard]
+_ one we are [unwilling] to postpone
+* outstrip = superar
+* founder = naufragar, fracassar
+* postpone = adiar
+text:
+We meet at a college noted for knowledge, in a city noted for progress, in a state noted for strength, and we stand in need of all three, for we meet in an hour of change and challenge, in a decade of hope and fear, in an age of both knowledge and ignorance. The greater our knowledge increases, the greater our ignorance unfolds.
+[…]
+There is no strife, no prejudice, no national conflict in outer space as yet. Its hazards are hostile to us all. Its conquest deserves the best of all mankind, and its opportunity for peaceful cooperation may never come again. But why, some say, the moon? Why choose this as our goal? And they may well ask why climb the highest mountain? Why, 35 years ago, fly the Atlantic? Why does Rice play Texas?
+We choose to go to the moon in this decade and do the other things, not because they are easy, but because they are hard, because that goal will serve to organize and measure the best of our energies and skills, because that challenge is one that we are willing to accept, one we are unwilling to postpone, and one which we intend to win, and the others, too.

@@ -47,7 +47,7 @@ invalidPlayback(native,{playback:{...native.playback,url:'https://evil.example/a
 invalidPlayback(native,{licenseClass:'link-only'});
 invalidPlayback(native,{playback:{...native.playback,format:'video'}});
 invalidPlayback(native,{playback:{...native.playback,url:native.playback.url.replace(/\.ogg$/,'.oga')}});
-ok(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8').includes("media-src 'self' blob: https://upload.wikimedia.org;"),'CSP autoriza apenas o host de mídia adicional');
+ok(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8').includes("media-src 'self' blob: https://upload.wikimedia.org https://archive.org https://*.archive.org https://www.gutenberg.org;"),'CSP autoriza só os acervos de mídia usados');
 const fireside=players.find(e=>e.playback.provider==='fireside'),podbean=players.find(e=>e.playback.provider==='podbean');
 ok(players.filter(e=>e.playback.provider==='fireside').length>=4,'quatro podcasts Fireside');
 ok(players.filter(e=>e.playback.provider==='podbean').length>=3,'três podcasts Podbean');
