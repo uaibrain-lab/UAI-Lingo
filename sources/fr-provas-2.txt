@@ -1,0 +1,399 @@
+@b1-pc-imparfait
+Je ___ quand le téléphone a sonné. | dormais | ai dormi | dormirai | dors
+Il faisait beau, alors nous ___ de sortir. | avons décidé | décidions toujours | décidons | aurons décidé
+Elle traversait la rue quand tu l’as appelée | Elle a traversé la rue après ton appel | Elle traversera la rue quand tu l’appelleras | Elle traversait la rue quand elle t’a appelé
+Enquanto eu lia, ele cozinhava. | Pendant que je lisais, il cuisinait. | Pendant que j’ai lu, il a cuisiné. | Pendant je lisais, il cuisinait. | Pendant que je lirai, il cuisinait.
+Ce jour-là, il y ___ un monde fou dans le métro. | avait | a eu toujours | aura | ait
+Il pleuvait encore quand nous sommes arrivés | Il a plu avant notre arrivée | Il pleuvait encore quand nous sommes partis | Il ne pleuvait plus quand nous sommes arrivés
+@b1-plus-que-parfait
+Elle a retrouvé les clés qu’elle ___ la veille. | avait perdues | a perdu demain | perdrait | aura perdues
+Ils ___ déjà partis quand j’ai appelé. | étaient | avaient | sont | seraient
+Je n’avais jamais vu la mer | Je n’ai jamais vu la mer | Je n’aurais jamais vu la mer | Je n’avais plus vu ma mère
+Ele tinha esquecido o meu nome. | Il avait oublié mon nom. | Il a oublié mon nom. | Il était oublié mon nom. | Il oubliait mon nom.
+Nous étions fatigués parce que nous ___ mal dormi. | avions | étions | avons | aurions
+On m’avait prévenu du danger | On m’a prévenu du danger | On me prévenait du danger | On t’avait prévenu du danger
+@b1-connecteurs
+J’adore cette ville ; ___, je n’y vivrais pas. | cependant | parce que | de plus | donc
+Il a manqué le début du film, ___ il n’a rien compris. | alors | pourtant | en revanche | d’abord
+Finalement, personne n’est venu | Heureusement, personne n’est venu | Finalement, tout le monde est venu | Ensuite, personne n’est venu
+Em primeiro lugar, por fim. | D’abord, enfin. | Pourtant, donc. | Ensuite, parce que. | Car, puis.
+Le vin est cher ; ___, il n’est pas bon. | en plus | car | donc | afin que
+Puis il a pris son manteau et il est sorti | Avant de sortir, il a pris son manteau | Puis il a pris son manteau et il s’est assis | Puis il a rendu son manteau et il est sorti
+@b1-opinion
+Je ne suis pas de ton ___. | avis | opinion que | raison | accord
+Je ___ que cette règle est injuste. | trouve | regarde | dis-moi | cherche
+Vous avez tort, à mon avis | Vous avez raison, à mon avis | Il a tort, à mon avis | Vous avez tort, à son avis
+Do meu ponto de vista. | De mon point de vue. | De ma point de vue. | Dans mon point vu. | Par mon vue de point.
+Tu as ___, je me suis trompé. | raison | tort | accord | avis
+Je suis tout à fait de votre avis | Je ne suis pas tout à fait de votre avis | Il est tout à fait de votre avis | Je suis tout à fait de son avis
+@b1-relatifs
+Voici l’outil ___ j’ai besoin. | dont | que | qui | où
+C’est l’année ___ nous nous sommes rencontrés. | où | que | dont | qui
+C’est la chanson que je préfère | C’est la chanteuse que je préfère | C’est la chanson qui me fait rire | C’est la chanson dont je parle
+A casa que fica na esquina. | La maison qui est au coin. | La maison que est au coin. | La maison dont est au coin. | La maison où est au coin.
+Les gens ___ j’admire sont discrets. | que | qui | dont | où
+L’hôtel où nous dormons est vide | L’hôtel que nous cherchons est vide | L’hôtel où nous dînons est vide | L’hôtel dont nous parlons est vide
+@b1-pronoms-doubles
+Ta montre ? Je ___ rendrai demain. | te la | la te | te le | la toi
+Ses parents ? Il ___ téléphone chaque dimanche. | leur | les | lui | eux
+Ne le lui dites pas | Dites-le-lui | Ne me le dites pas | Ne leur dites rien
+Ele me deu isso. | Il me l’a donné. | Il l’a me donné. | Il m’a le donné. | Il a me le donné.
+Du café ? Je vous ___ apporte tout de suite. | en | y | le | les
+Je le leur ai promis | Je le lui ai promis | Je te l’ai promis | Je les leur ai pris
+@b1-conditionnel
+___-vous l’amabilité de m’attendre ? | Auriez | Avez eu | Aurez | Ayez
+À votre place, je ne ___ rien. | signerais | signerai | signais | signe
+On devrait partir plus tôt | On devait partir plus tôt | On devra partir plus tard | On pourrait partir plus tôt
+Você poderia repetir? | Pourriez-vous répéter ? | Pouviez-vous répété ? | Pourrez-vous répétez ? | Puissiez-vous répéter ?
+Ils ___ habiter au bord d’un lac. | aimeraient | aimerait | aimeront | aimaient été
+J’aurais besoin d’un conseil | J’avais besoin d’un conseil | J’aurai besoin d’un conseiller | Tu aurais besoin d’un conseil
+@b1-hypothese
+Si nous ___ plus riches, nous voyagerions. | étions | serions | sommes | serons
+Si tu manges trop vite, tu ___ mal au ventre. | auras | aurais eu | avais | aies
+S’il faisait moins froid, je sortirais | S’il fait moins froid, je sortirai | S’il faisait moins froid, je dormirais | S’il faisait plus froid, je sortirais
+Se eu pudesse, ajudaria. | Si je pouvais, j’aiderais. | Si je pourrais, j’aiderais. | Si je pouvais, j’aiderai. | Si je peux, j’aidais.
+Que ferais-tu si on te ___ ce poste ? | proposait | proposerait | propose | proposera
+Si j’étais toi, j’accepterais | Si j’étais lui, j’accepterais | Si j’étais toi, je refuserais | Si tu étais moi, tu accepterais
+@b1-gerondif
+Il s’est brûlé ___ le four. | en ouvrant | ouvrant en | en ouvert | d’ouvrir
+On apprend beaucoup ___ des erreurs. | en faisant | en fait de | faisant en | pour fait
+Elle travaille en écoutant la radio | Elle travaille en regardant la télé | Elle travaille et écoute sa mère | Elle s’endort en écoutant la radio
+Sabendo disso, você decidirá melhor. | En sachant cela, tu décideras mieux. | En savant cela, tu décideras mieux. | En savoir cela, tu décideras mieux. | En su cela, tu décideras mieux.
+Tu gagneras du temps en ___ le métro. | prenant | prendre | pris | prend
+Il est tombé en courant | Il est tombé en descendant | Il est arrivé en courant | Elle est tombée en dansant
+@b1-subjonctif1
+Il faut que vous ___ patients. | soyez | êtes | serez | sommes
+Il est nécessaire que je ___ mon passeport. | prenne | prends | prendrai | prendrais
+Il faut que tu dormes davantage | Il faut que tu donnes davantage | Il faut dormir davantage | Il faut que tu sortes davantage
+É preciso que nós partamos. | Il faut que nous partions. | Il faut que nous partons. | Il faut que nous partirons. | Il faut nous partir que.
+Le médecin veut qu’elle ___ du sport. | fasse | fait | fera | faisait
+Il ne faut pas qu’il le sache | Il faut absolument qu’il le sache | Il ne faut pas qu’il le fasse | Il ne sait pas qu’il le faut
+@b1-subjonctif2
+Je suis triste que tu ___ partir. | doives | dois | devras | devrais
+Il est rare qu’il ___ à l’heure. | vienne | vient | viendra | venait
+Je regrette qu’elle soit absente | Je regrette son absence d’hier | Je sais qu’elle est absente | Je regrette qu’il soit absent
+Temo que seja tarde demais. | J’ai peur qu’il ne soit trop tard. | J’ai peur qu’il est trop tard. | J’ai peur qu’il sera trop tard. | J’ai peur que trop tard est.
+Ça m’étonne que vous n’___ rien entendu. | ayez | avez | aurez | aviez
+Il vaut mieux que nous attendions | Il vaut mieux que vous attendiez | Il faut que nous attendions | Il vaut mieux ne pas attendre
+@b1-subj-vs-ind
+Il est certain qu’il ___ gagner. | va | aille | allât | soit
+Je ne crois pas que ce ___ une bonne idée. | soit | est | sera été | étant
+J’espère que tu vas bien | Je souhaite que tu ailles bien | J’espère qu’il va bien | Je sais que tu vas mal
+Acho que ele tem razão. | Je crois qu’il a raison. | Je crois qu’il ait raison. | Je crois qu’il aie raison. | Je crois qu’il soit raison.
+Nous voulons que tout le monde ___ content. | soit | est | sera | serait
+Il paraît qu’elle est malade | Il faut qu’elle soit malade | Il paraît qu’il est malade | Il paraît qu’elle est mariée
+@b1-passif
+Le voleur ___ par la police hier soir. | a été arrêté | a arrêté | est arrêtant | arrêtait
+Les billets ___ vendus en ligne à partir de demain. | seront | ont | étaient | auront
+La maison a été vendue en mars | La maison sera vendue en mars | La maison a été louée en mars | La maison est à vendre en mars
+A carta foi escrita por uma criança. | La lettre a été écrite par un enfant. | La lettre a écrit par un enfant. | La lettre a été écrit pour un enfant. | La lettre était écrire par un enfant.
+Ces tableaux ont été ___ en Italie. | peints | peint | peindre | peintes
+Le concert est annulé | Le concert est annoncé | Le concert a commencé | Le contrat est annulé
+@b1-discours-rapporte
+Elle m’a dit qu’elle ___ le lendemain. | viendrait | viendra | vient demain | vienne
+Il m’a demandé ___ je faisais là. | ce que | que | qu’est-ce que | si que
+Il a répondu qu’il ne savait rien | Il a répondu qu’il ne dirait rien | Elle a répondu qu’elle ne savait rien | Il répond qu’il sait tout
+Ela perguntou se eu estava pronto. | Elle a demandé si j’étais prêt. | Elle a demandé que j’étais prêt. | Elle a demandé si je sois prêt. | Elle a demandé est-ce que j’étais prêt.
+Ils ont dit qu’ils ___ ce film la semaine précédente. | avaient vu | ont vus | verront | auraient voir
+On m’a dit que tu cherchais un emploi | On m’a dit que tu quittais ton emploi | On m’a demandé si tu cherchais un emploi | Tu m’as dit que tu cherchais un emploi
+@b1-cause-consequence
+___ ton aide, j’ai terminé à temps. | Grâce à | À cause de | Puisque | Parce que
+Le vol est annulé ___ la tempête. | à cause de | grâce à | parce que | car
+Puisque tu insistes, j’accepte | Si tu insistes, je refuse | Puisque tu insistes, je pars | Tu insistes, mais je refuse
+Por isso, ele está cansado. | C’est pourquoi il est fatigué. | C’est parce que il est fatigué. | C’est pour quoi que il est fatigué. | Car il est fatigué de.
+Il a tellement crié ___ il n’a plus de voix. | qu’ | parce qu’ | puisqu’ | comme
+Je suis resté, car il pleuvait trop | Je suis sorti, car il ne pleuvait pas | Je suis resté, mais il ne pleuvait pas | Je suis resté pendant qu’il pleuvait
+@b1-lettre
+Veuillez trouver ci-___ mon dossier. | joint | contre | mis | dedans
+Je vous serais ___ de bien vouloir me répondre. | reconnaissant | remercié | merci | content que
+Dans l’attente de votre réponse | Merci pour votre réponse | Dans l’attente de votre visite | Suite à votre réponse
+Atenciosamente (e-mail formal) | Cordialement, | Bisous, | À plus, | Salut,
+Suite ___ notre conversation, je vous envoie le devis. | à | de | pour | sur
+Je me permets de vous contacter | Je vous permets de me contacter | Je vous promets de vous contacter | Je me permets de vous corriger
+@b1-entretien
+J’ai travaillé trois ans ___ tant que comptable. | en | à | comme | dans
+Quelles sont vos ___ pour ce poste ? | motivations | loisirs | bureaux | entreprises
+Je suis disponible immédiatement | Je serai disponible en janvier | Je suis responsable immédiatement | Je ne suis pas disponible
+Fui responsável por uma equipe. | J’ai été responsable d’une équipe. | J’ai été responsable par une équipe. | J’étais le responsable une équipe. | J’ai eu responsable d’équipe à.
+J’ai ___ une formation en informatique. | suivi | pris part | fait suivre | passé de
+Parlez-moi de vos points forts | Parlez-moi de vos projets | Quels sont vos points faibles | Parlez-moi de votre famille
+@b1-debat
+___, c’est cher, mais c’est utile. | Certes | Donc | Car | Puisque
+Si j’ai bien ___, vous êtes contre. | compris | comprendre | comprenant | comprise
+Je ne partage pas votre point de vue | Je partage votre point de vue | Je n’oublie pas votre point de vue | Je ne connais pas votre point de vue
+Por um lado... por outro... | D’un côté… de l’autre… | D’une fois… d’autre fois… | Un bord… un autre bord… | De l’un… à l’autre…
+Laissez-moi ___, s’il vous plaît. | finir | fini | finissant | à finir
+Pouvez-vous préciser votre idée | Pouvez-vous répéter votre idée | Pouvez-vous préciser votre adresse | Pouvez-vous défendre cette idée
+@b2-concession
+Il a accepté le poste ___ le salaire soit bas. | bien que | malgré | même si | pourtant
+___ ses efforts, il a échoué. | Malgré | Bien que | Quoique | Même si
+Elle a beau crier, personne ne l’écoute | Elle crie, et tout le monde l’écoute | Elle parle bas, mais on l’écoute | Elle a beau chanter, personne ne l’applaudit
+Mesmo que ela peça, direi não. | Même si elle demande, je dirai non. | Même si elle demandera, je dirai non. | Même qu’elle demande, je dirai non. | Malgré elle demande, je dirai non.
+Quoi qu’il ___, je reste calme. | arrive | arrivera | arrivait | est arrivé
+Il est parti sans que je le voie | Il est parti dès que je l’ai vu | Il est parti pour que je le voie | Elle est partie sans me voir
+@b2-but-cause
+Il a parlé lentement ___ tout le monde comprenne. | pour que | parce que | depuis que | étant donné que
+Elle a noté l’adresse ___ ne pas l’oublier. | afin de | afin que | de peur que | pour que
+Je chuchote de peur de le réveiller | Je chuchote pour qu’il se réveille | Je chante de peur de l’ennuyer | Je me tais parce qu’il est réveillé
+Já que você está aqui, me ajude. | Puisque tu es là, aide-moi. | Pour que tu es là, aide-moi. | De peur que tu es là, aide-moi. | Afin que tu sois là, aide-moi de.
+___ du mauvais temps, le match est reporté. | En raison | Afin | Pour que | De sorte
+Il a économisé en vue d’acheter une maison | Il a économisé sans acheter de maison | Il a déménagé pour économiser | Il a vendu sa maison pour voyager
+@b2-nuance
+Son discours est, dans une certaine ___, convaincant. | mesure | façon de | taille | raison que
+Il est vrai que le projet est risqué ; ___, il mérite d’être tenté. | cependant | par conséquent | en effet | c’est-à-dire
+Ce n’est pas tout à fait exact | C’est tout à fait exact | Ce n’est pas du tout exact | C’est presque trop exact
+Por assim dizer. | En quelque sorte. | Par ainsi dire. | Quelque part sorte. | De quelque dire.
+C’est ___ une question de goût qu’un défaut. | plutôt | aussitôt | bientôt | tantôt que
+Il n’a pas entièrement tort | Il a entièrement tort | Il n’a pas du tout raison | Il a peut-être tort
+@b2-passe-simple
+Le roi ___ son armée et partit au combat. | réunit | réunissa | réuna | réunissit
+Ils ___ longtemps avant de se séparer. | marchèrent | marchirent | marchurent | marchâmes
+Il but son verre et se leva | Il boit son verre et se lève | Il prit son verre et s’assit | Elle but son verre et se tut
+“Elle eut peur” quer dizer: | Elle a eu peur. | Elle est peureuse. | Elle aura peur. | Elle avait eu peur.
+Soudain, la porte ___ et un inconnu entra. | s’ouvrit | s’ouvra | s’ouvrut | s’ouvrait toujours
+Nul ne sut jamais la vérité | Nul ne dit jamais la vérité | Chacun apprit enfin la vérité | Nul ne sait encore la vérité
+@b2-conditionnel-passe
+Si j’avais su, je ne ___ pas venu. | serais | aurais | serai | étais
+Tu ___ pu me prévenir ! | aurais | serais | auras | avais eu
+Le suspect aurait quitté le pays | Le suspect a quitté le pays | Le suspect aurait aimé ce pays | Le suspect quittera le pays
+Eles deveriam ter esperado. | Ils auraient dû attendre. | Ils devraient avoir attendre. | Ils auraient devoir attendu. | Ils étaient dû attendre.
+Sans toi, nous ___ perdus. | nous serions | nous aurions | nous serons | nous avions
+J’aurais préféré rester chez moi | Je préfère rester chez moi | J’aurais préféré partir de chez moi | J’avais préféré rester chez eux
+@b2-futur-anterieur
+Quand vous ___ ce livre, rendez-le-moi. | aurez lu | avez lire | auriez lu | aviez lu
+Dans une heure, ils ___ arrivés. | seront | auront | étaient | seraient
+Il aura sûrement manqué son train | Il a sûrement manqué son train | Il manquera sûrement son train | Il aurait dû manquer son train
+Assim que ela tiver saído, ligo para você. | Dès qu’elle sera sortie, je t’appellerai. | Dès qu’elle aura sortie, je t’appellerai. | Dès qu’elle soit sortie, je t’appelle. | Dès qu’elle serait sortie, je t’appellerai.
+D’ici ce soir, j’___ rangé tout le garage. | aurai | aurais été | ai eu | avais
+Tu comprendras quand tu auras grandi | Tu comprenais quand tu étais grand | Tu comprendras quand tu auras lu | Tu as compris en grandissant
+@b2-mise-en-relief
+___ me plaît chez lui, c’est son humour. | Ce qui | Ce que | Ce dont | Celui
+C’est de toi ___ je parle. | que | dont | qui | où
+C’est à Lyon que je l’ai connue | C’est à Lyon que je l’ai perdue | C’est de Lyon que je viens | C’était à Lyon qu’elle vivait
+O que me preocupa é o preço. | Ce qui m’inquiète, c’est le prix. | Ce que m’inquiète, c’est le prix. | Ce dont m’inquiète, c’est le prix. | Qui m’inquiète, est le prix.
+Ce ___ j’ai envie, c’est de silence. | dont | que | qui | quoi
+Ce n’est pas moi qui ai commencé | C’est moi qui ai commencé | Ce n’est pas lui qui a commencé | Ce n’est pas moi qui ai commandé
+@b2-nominalisation
+La ___ du pont a duré trois ans. | construction | construire | construit | constructeur
+Le verbe « échouer » donne le nom ___. | échec | échoir | échoué | échouement
+La hausse des prix inquiète les ménages | La baisse des prix rassure les ménages | La hausse des prix inquiète les marchands | Les prix hauts inquiètent les ménages
+O desaparecimento das abelhas. | La disparition des abeilles. | Le disparaître des abeilles. | La disparue des abeilles. | La disparaissance des abeilles.
+Le nom qui correspond à « sage » est ___. | sagesse | sagerie | sagité | sageté
+Son retour a surpris tout le monde | Son départ a surpris tout le monde | Son retour a réjoui tout le monde | Son discours a surpris tout le monde
+@b2-participes
+C’est une nouvelle ___. | surprenante | surprenant | en surprenant | surpris
+___ malade, il n’a pas pu voyager. | Étant | Été | Ayant | Soyant
+N’ayant rien compris, il se tut | Ayant tout compris, il se tut | N’ayant rien compris, il partit | N’ayant rien entendu, il rit
+Tendo perdido o trem, ela voltou. | Ayant manqué le train, elle est rentrée. | Étant manqué le train, elle est rentrée. | En manqué le train, elle est rentrée. | Avoir manqué le train, elle est rentrée.
+Le soleil s’étant ___, nous sommes rentrés. | couché | couchant | coucher | couchée
+Des enfants jouant dans la rue | Des enfants joyeux dans la rue | Les enfants jouaient dans la cour | Des enfants jouant dans la boue
+@b2-actualite
+Le ministre ___ lors d’une conférence de presse. | s’est exprimé | s’est déprimé | a imprimé | s’exprimant
+___ les experts, la situation est grave. | D’après | Afin | Malgré | Dès
+La grève se poursuivra demain | La grève s’est terminée hier | La grève commencera demain | La trêve se poursuivra demain
+Segundo fontes próximas ao caso. | Selon des sources proches du dossier. | Selon sources près au dossier. | Second des sources proches du dossier. | Selon les fontaines du dossier.
+Trois personnes ont été ___ dans l’accident. | blessées | blessés | blessé | blesser
+Le procès s’ouvre lundi à Paris | Le procès s’achève lundi à Paris | Le procès s’ouvre jeudi à Paris | Le musée s’ouvre lundi à Paris
+@b2-registres
+« J’ai pas un rond » signifie : ___ | Je n’ai pas d’argent. | Je n’ai pas faim. | Je n’ai pas de temps. | Je n’ai pas de voiture.
+Le mot courant pour « un gosse » est ___. | un enfant | un voisin | un repas | un bruit
+Ça te dit d’aller bouffer un truc | Souhaitez-vous dîner avec nous | Ça te dit d’aller voir un film | Il a dit d’acheter un truc
+Na linguagem formal, “um livro” (bouquin) é: | un ouvrage | un bouquin sympa | un machin | un papelard
+Dans une lettre officielle, on évite ___. | « C’est super sympa » | « Je vous prie de » | « Veuillez » | « Nous vous remercions »
+Je suis crevé, je vais me pieuter | Je suis fatigué, je reste debout | Je suis énervé, je vais me promener | Je suis arrivé, je vais me présenter
+@b2-expressions
+Il pleut des ___. | cordes | cordons | seaux d’or | pierres
+« Avoir un coup de barre » signifie : ___ | être soudain fatigué | être en retard | gagner de l’argent | se blesser
+Elle a pris ses jambes à son cou | Elle a pris son courage à deux mains | Elle a mis son foulard à son cou | Elle a perdu la tête
+“Pôr a carroça na frente dos bois”: | mettre la charrue avant les bœufs | mettre les bœufs au garage | mettre de l’eau dans son vin | mettre la voiture avant le cheval
+« Tomber à l’eau », pour un projet, c’est ___. | échouer | réussir | commencer | coûter cher
+Il ne faut pas vendre la peau de l’ours | Il ne faut pas réveiller le chat qui dort | Il ne faut pas voir la peur de l’ours | Il faut vendre la peau de l’ours
+@b2-essai
+On peut ___ que cette mesure soit insuffisante. | craindre | prouver | affirmer | savoir
+En ___, deux arguments s’opposent à cette thèse. | effet | faite | résultat que | conclusion de
+Nous verrons d’abord les avantages | Nous avons vu tous les avantages | Nous verrons ensuite les dangers | Nous vivrons d’abord à l’avance
+Em suma, a questão continua aberta. | En somme, la question reste ouverte. | En sommeil, la question reste ouverte. | À somme, la question rester ouverte. | En addition, la question est ouvert.
+Il ne suffit pas de punir ; ___ faut-il prévenir. | encore | jamais | toujours pas | déjà
+Prenons l’exemple des transports | Prenons les transports en commun | Prenez l’exemple des sports | Prenons l’exemple des parents
+@b2-synthese
+L’auteur ___ l’accent sur le rôle des parents. | met | fait | donne | pose de
+En ___ termes, rien ne change. | d’autres | des autres | autre | quelques d’
+Le texte aborde trois problèmes | Le texte adopte trois programmes | Le texte résout trois problèmes | Le texte oublie trois problèmes
+O documento ressalta que... | Le document souligne que… | Le document sous la ligne que… | Le document ressort que… | Le document ligne que…
+Une bonne synthèse évite ___ personnelle. | toute opinion | chaque phrase | l’idée générale | le plan
+L’article porte sur le logement | L’article sort du logement | L’article porte sur les jugements | L’article compare les logements
+@b2-debat-oral
+Je me ___ de vous interrompre. | permets | permis | permettre | promets à
+Vous ne répondez pas ___ ma question. | à | sur | de | pour
+Revenons au sujet, si vous le voulez bien | Changeons de sujet, si vous voulez | Revenez me voir, si vous le voulez bien | Votre sujet me convient très bien
+Gostaria de reagir ao que você disse. | J’aimerais réagir à ce que vous avez dit. | J’aimerais réagir de ce que vous avez dit. | J’aimerais réagir ce que vous disez. | J’aimerais agir au que vous avez dit.
+Je vous laisse la ___. | parole | mot | langue | voix de
+Là-dessus, nous sommes d’accord | Là-dessus, nous ne serons jamais d’accord | Là-bas, nous serons mieux | Au-dessus, nous avons de l’eau
+@c1-inversion
+À peine ___ entré qu’il se mit à crier. | était-il | il était | fut-ce | soit-il
+Ainsi ___ une amitié de trente ans. | s’acheva | acheva-t | s’achevant | elle s’acheva-t
+Sans doute a-t-elle oublié l’heure | Sans doute n’a-t-elle pas oublié l’heure | Sans douleur, elle a passé l’heure | Sans doute a-t-il oublié l’heure
+“Talvez ele venha” (registro formal): | Peut-être viendra-t-il. | Peut-être vienne-t-il. | Peut-être que viendra-t-il. | Peut-être il viendra-t.
+Tout au plus ___ dix personnes. | étaient-ils | ils fussent-ils | seraient ils-été | eurent-elles été
+Du moins le croyait-il sincèrement | Du moins, il le voyait clairement | Du moins le croyait-elle sincèrement | Le moins croyant était sincère
+@c1-subj-nuances
+C’est la seule solution qui ___ possible. | soit | étant | fût-ce | sera été
+Avant que tu ne ___, écoute-moi. | partes | pars | partiras | partais
+Je cherche quelqu’un qui sache coudre | Je connais quelqu’un qui sait coudre | Je cherche quelqu’un qui puisse courir | J’attends quelqu’un qui sache coudre
+Embora ela tenha razão. | Quoiqu’elle ait raison. | Quoiqu’elle a raison. | Quoi que elle aura raison. | Quoiqu’elle avait raison.
+Après qu’il ___ parti, le silence revint. | fut | soit que | fusse | serait
+C’est le meilleur vin que j’aie bu | C’est le meilleur vin que tu aies bu | C’est le premier vin que j’ai vu | C’est le meilleur pain que j’aie mangé
+@c1-connecteurs-logiques
+___ de preuves, il fut relâché. | Faute | Manque | Sans | Défaut
+Je viendrai, à moins que tu ne ___ malade. | sois | es | seras | serais
+Pour peu qu’on l’encourage, il réussit | Pour peu qu’il s’encourage, on réussit | Un peu de courage, et il réussit | Pourvu qu’on l’embauche, il réussira
+Contanto que você me avise. | Pourvu que tu me préviennes. | Pourvu que tu me préviens. | Prévu que tu me préviennes. | Pour que vu tu me préviennes.
+Quand bien même il s’excuserait, je ne lui ___ pas. | pardonnerais | pardonne | pardonnerai | pardonnais
+Dès lors que tu acceptes, tout va bien | Dès que tu arrives, tout va mieux | Tant que tu refuses, rien ne va | Alors que tu acceptes, rien ne va
+@c1-collocations
+Il a ___ fin à ses fonctions. | mis | fait | donné | pris
+Cette mesure ___ ses fruits. | porte | donne lieu | tient | sort
+Elle a tiré parti de la situation | Elle est partie de cette situation | Elle a pris parti dans la situation | Elle a tiré un trait sur la situation
+Chamar a atenção. | attirer l’attention | clamer l’attention | tirer l’attention dessus | prendre à l’attention
+Le contrat ___ effet le 1er janvier. | prend | fait | met | donne
+Le ministre a prononcé un discours | Le ministre a annoncé son retour | Le ministre a renoncé au discours | Le ministre a prononcé un divorce
+@c1-faux-amis
+« Quitter » veut dire ___. | partir de | payer entièrement | rester calme | couper
+Pour « constipado » (resfriado), on dit ___. | enrhumé | constipé | contrarié | compris
+Il a subi une opération | Il a suivi une opération | Il a réussi une opération | Il subira une opération
+“Ela está esperando o ônibus.” | Elle attend le bus. | Elle espère le bus. | Elle entend le bus. | Elle atteint le bus.
+« Un cadre » dans une entreprise, c’est ___. | un responsable | un tableau noir | une équipe | un ordinateur
+Il porte un costume gris | Il a une habitude grise | Il porte une coutume grise | Il apporte un costume gris
+@c1-humour-ironie
+« Il n’est pas bête » est une litote qui signifie : ___ | Il est très intelligent. | Il est sot. | Il aime les animaux. | Il est moyen.
+« Merci de ton aide ! », dit à quelqu’un qui n’a rien fait, est ___. | ironique | neutre | sincère | menaçant
+Bravo, tu as encore perdu les clés | Bravo, tu as retrouvé les clés | Dommage, tu as encore perdu | Bravo, tu as encore gagné
+“Estou morrendo de fome” é: | une hyperbole | une litote | un euphémisme | une antithèse
+Il « nous a quittés » est un ___ pour « il est mort ». | euphémisme | pléonasme | calembour | paradoxe
+Charmant, vraiment, cet accueil glacial | Charmant, vraiment, cet accueil chaleureux | Méchant, vraiment, cet animal | Charmant, vraiment, ce village
+@c1-analyse-texte
+L’auteur ___ une thèse contestable. | défend | interdit | défense | se défend
+Un texte ___ cherche à provoquer le débat. | polémique | descriptif | injonctif | poétique neutre
+L’auteur réfute cet argument | L’auteur répète cet argument | L’auteur renforce cet argument | L’auteur résume cet argument
+O tom do texto é irônico. | Le ton du texte est ironique. | Le son du texte est ironique. | Le ton du texte est ironie. | La tone du texte est ironique.
+Cet exemple sert à ___ la thèse. | illustrer | illustrant | lustrer | s’illustrer de
+Le narrateur s’adresse aux jeunes | Le narrateur se méfie des jeunes | Le narrateur s’adresse aux gens | L’auteur se moque des jeunes
+@c1-academique
+Il ___ de rappeler que l’échantillon est réduit. | convient | conviendrait à | convainc | convenu
+Ces données ___ indiquer une amélioration. | semblent | sont | prouvent | démontrent
+Cette étude s’inscrit dans la durée | Cette étude s’interdit la durée | Cette étudiante s’inscrit à la fac | Cette étude s’inspire de la nature
+“Como demonstra Silva (2020)...” | Comme le montre Silva (2020)… | Comment montre Silva (2020)… | Comme montre-le Silva (2020)… | Quand le montre Silva (2020)…
+Nous ___ ici à deux hypothèses. | nous limiterons | limiterons-nous | se limitera | limitons
+Les résultats demeurent incertains | Les résultats deviennent certains | Les résultats demeurent inchangés | Les résultats étaient attendus
+@c1-oral-formel
+Je vous remercie ___ votre attention. | de | à | sur | par
+Mon intervention s’___ autour de deux axes. | articule | articulent | article | agit
+Passons à présent au point suivant | Passons rapidement ce point | Le point suivant est absent | Pensons à présent au poids suivant
+Fico à disposição para perguntas. | Je reste à votre disposition pour toute question. | Je reste à votre position pour toute question. | Je suis dispos pour questions. | Je reste disposé de vos questions à.
+Seriez-vous ___ à revoir vos délais ? | disposés | disponibles de | déposés | exposés
+Nous pourrions trouver un terrain d’entente | Nous pourrions vendre un terrain | Nous ne trouverons pas d’entente | Nous pourrions trouver un train d’attente
+@c1-francophonie
+Au Québec, « une blonde » peut désigner ___. | une petite amie | une bière chaude | une voiture | une tempête
+À Bruxelles, 90 se dit ___. | nonante | octante | septante | quatre-vingts
+Il fait frette, mets ta tuque | Il fait chaud, ôte ta veste | Il fait froid, mets tes bottes | Il est tard, mets ta montre
+“Dirigir” no Quebec, informalmente: | chauffer | magasiner | jaser | niaiser
+« Jaser », au Québec, veut dire ___. | bavarder | danser | courir | dormir
+On déjeune à midi, on dîne le soir | On dîne à midi, on soupe le soir | On déjeune le matin, on dîne à midi | On dîne le soir, on soupe à minuit
+@c1-litterature
+« Tes yeux sont deux lacs » est une ___. | métaphore | comparaison | litote | énumération
+« Le vent hurlait sa colère » contient une ___. | personnification | antithèse | périphrase | gradation négative
+La nuit étendait son manteau sur la ville | La nuit, elle attendait son manteau en ville | La pluie étendait son manteau sur la ville | La nuit s’étendait au-delà de la ville
+“Rápido como o raio” é: | une comparaison | une métaphore | un oxymore | une litote
+« Une obscure clarté » est un ___. | oxymore | euphémisme | pléonasme | zeugme sonore
+Il mourut comme il avait vécu, seul | Il mourut comme il avait voulu, seul | Il vécut comme il était né, seul | Il mourut avant d’avoir vécu
+@c1-debat-idees
+La question se pose ___ savoir qui paiera. | de | à | pour | en
+D’aucuns ___ que le progrès résoudra tout. | prétendent | prétend | prétendant | prétendons
+Encore faut-il s’entendre sur les mots | Il faut encore attendre ces mots | Encore faut-il entendre ces mots | On s’entend toujours sur les mots
+Cabe perguntar se... | Il y a lieu de se demander si… | Il a lieu de demander si… | C’est lieu de se demander que… | Il y a un lieu où demander si…
+Ces deux positions ne sont pas ___. | inconciliables | conciliantes à | inconciliés de | conciliation
+On aurait tort de s’en réjouir trop vite | On aurait raison de s’en réjouir | On aura tort de réagir trop vite | On aurait tort de rejoindre la ville
+@c2-subtilites-temps
+« Je ___ vous poser une question » (politesse). | voulais | voulus | ai voulu hier | veuille
+En 1815, Napoléon perd ; six ans plus tard, il ___ à Sainte-Hélène. | mourra | mourrait été | meure | mourusse
+Un peu plus, et il tombait | Un peu plus tard, il tombait | Un peu plus, et il montait | Il tombait un peu plus chaque jour
+“O presidente estaria doente” (rumor): | Le président serait malade. | Le président sera malade. | Le président était malade. | Le président fût malade.
+Tu ___ ça tout de suite ! (ordre) | me rangeras | m’as rangé | me rangerais été | me rangeais
+Encore une minute, et le train partait | Encore une minute avant le départ du train | Dans une minute, le train partira | Encore une minute, et le train arrivait
+@c2-accord-participe
+Combien de fautes avez-vous ___ ? | faites | fait | faits | faire
+Elles se sont ___ les cheveux. | coupé | coupées | coupés | coupée
+Les efforts qu’il a fallu | Les effets qu’il a voulus | L’effort qu’il a fait | Les efforts qu’elle a faits
+“As canções que ouvi.” | Les chansons que j’ai entendues. | Les chansons que j’ai entendu. | Les chansons que j’ai entendus. | Les chansons que j’ai entendue.
+Ils se sont ___ sans se dire un mot. | regardés | regardé | regardées | regarder
+Elle s’est laissé convaincre | Elle s’est laissé conduire | Il s’est laissé convaincre | Elle s’est fait conduire
+@c2-ponctuation-style
+Il ne restait qu’une issue ___ fuir. | : | ; mais | , donc : | ?
+Le signe qui isole une parenthèse avec plus de force est ___. | le tiret | le point | l’apostrophe | la cédille
+Elle parla ; il se tut | Elle parla et il parla | Il parla ; elle se tut | Elle partit ; il se tut
+“Quanto mais... mais...” | Plus il parle, plus on s’ennuie. | Le plus il parle, le plus on s’ennuie. | Plus qu’il parle, plus que on s’ennuie. | Tant plus il parle, tant plus s’ennuie.
+Une phrase sans verbe, comme « Silence. », est ___. | nominale | passive | subordonnée | interrogative
+Partir, revenir, partir encore | Partir pour ne plus revenir | Venir, partir, dormir encore | Partir ou revenir, peu importe
+@c2-synonymes
+Il est ___ savoir parler anglais. | censé | sensé | sans c’est | cessé
+Le bateau courait un danger ___. | imminent | éminent | immanent | émanant
+Une erreur de conjecture | Une erreur de conjugaison | Un horreur de conjoncture | Une ère de conquête
+“Compreender” (abranger), registro formal: | englober | gober | encombrer | dénombrer
+On ___ une peine à un condamné, on n’enfreint pas une peine. | inflige | infliger | afflige | enfreint
+Il a fait preuve de prudence | Il a fait l’épreuve de prudence | Il a fait preuve d’imprudence | Il a la preuve de sa présence
+@c2-expressions-litt
+Qui ___ le vent récolte la tempête. | sème | s’aime | cueille | souffle à
+Il ne faut pas mettre tous ses œufs dans le même ___. | panier | plat | four | sac à main
+Tel est pris qui croyait prendre | Tel père, tel fils, dit-on | Tel est pris qui voulait rendre | Tout est bien qui finit bien
+“Quem não arrisca não petisca.” | Qui ne tente rien n’a rien. | Qui ne risque rien ne mange rien. | Qui dort dîne. | Qui va lentement va sûrement.
+Séparer le bon grain de ___. | l’ivraie | l’ivresse | l’orage | l’avoine
+Une hirondelle ne fait pas le printemps | Une hirondelle annonce le printemps | L’habit ne fait pas le moine | Une seule fleur ne fait pas le jardin
+@c2-neologismes
+« Divulgâcher » est un équivalent français de ___. | spoiler | booster | liker | forwarder
+Un mot formé d’initiales, comme « ONU », est un ___. | sigle | suffixe | calque | patois
+Ce mot est tombé en désuétude | Ce mot est entré dans l’usage | Ce mur est tombé en ruine | Ce mot est tombé du ciel
+“Abreviar uma palavra cortando-a” (ex.: ciné) é: | une troncation | une traduction | une élision du son | une conjugaison
+« Mot-valise » : « courriel » unit ___. | courrier et électronique | cours et réel | courir et ciel | courage et miel
+L’usage finit toujours par l’emporter | L’usage finit toujours par se perdre | L’usine finit toujours par fermer | L’image finit toujours par l’emporter
+@c2-rhetorique
+« Il faut manger pour vivre, et non vivre pour manger » est un ___. | chiasme | euphémisme | pléonasme | calembour
+« Va, cours, vole » forme une ___. | gradation | litote | périphrase | métonymie
+Je ne vous dirai rien de ses dettes | Je vous dirai tout de ses dettes | Je ne vous dois rien, dit-il | Je ne vous dirai rien de ses fêtes
+“Beber um copo” (= o conteúdo) é: | une métonymie | une anaphore | un oxymore | une hyperbole
+Une question qui n’attend pas de réponse est ___. | rhétorique | théorique | indirecte | fermée
+Mieux vaut une tête bien faite que bien pleine | Mieux vaut une fête bien faite que bien pleine | Mieux vaut une tête pleine que bien faite | Mieux vaut tard que jamais
+@c2-traduction
+« Ele pretende viajar » se traduit par : ___ | Il compte voyager. | Il prétend voyager. | Il entend dire voyager. | Il fait semblant de voyager.
+« Saudade » n’a pas d’équivalent exact ; on peut dire ___. | « tu me manques » | « je te manque » | « tu me rates » | « je me manque »
+On ne traduit pas des mots, mais des textes | On ne traduit pas des textes, mais des mots | On traduit les mots avant les textes | On ne trahit pas les morts, mais les textes
+“Há dois anos que não o vejo.” | Il y a deux ans que je ne l’ai pas vu. | Il a deux ans que je ne le vois. | Depuis deux ans que je l’ai pas vu. | Il y a deux ans je ne le voyais.
+« Esquisito » se traduit par ___, et non par « exquis ». | bizarre | délicieux | élégant | précis
+Le sens prime sur la forme | La forme prime sur le sens | Le sens s’exprime par la forme | Le sang coule sur la ferme
+@c2-synthese-critique
+Force est de ___ que rien n’a changé. | constater | constaté | constatant | constat
+Cette conclusion ___ d’un raisonnement hâtif. | procède | précède | procédé | possède
+L’argument ne résiste pas à l’examen | L’argument n’assiste pas à l’examen | L’argument résiste à tout examen | L’agent ne résiste pas à l’examen
+O argumento carece de fundamento. | L’argument est dépourvu de fondement. | L’argument est pourvu de fondement. | L’argument carence de fondement. | L’argument est fondé de manque.
+L’auteur passe ___ silence un point essentiel. | sous | en-dessous | au | par
+Sa thèse, pour séduisante qu’elle soit, est fausse | Sa thèse est séduisante, et elle est juste | Sa thèse, bien qu’ennuyeuse, est juste | Sa thèse séduisait parce qu’elle était fausse
+@c2-pastiche
+Version soutenue de « il est mort » : ___ | il s’est éteint | il a clamsé | il est crevé | il a cassé sa pipe
+Version familière de « je ne comprends rien » : ___ | j’y pige que dalle | je n’y entends goutte | cela m’échappe | je demeure perplexe
+Il n’en crut point ses yeux | Il n’en croit plus ses yeux | Il ne vit point ses yeux | Il en crut ses aïeux
+“Ele fugiu” (registro literário): | Il prit la fuite. | Il s’est tiré. | Il s’est cassé. | Il a filé vite fait.
+« Nonobstant » appartient au registre ___. | soutenu | familier | argotique | enfantin
+Que voulez-vous que j’y fasse | Que voulez-vous que je fasse ici | Qu’est-ce que tu veux que j’en sache | Qu’avez-vous voulu que j’y voie
+@c2-dictee
+___ que tu dises, je te croirai. | Quoi | Quoique | Qu’oie | Quoi-que
+Il ne sait pas ___ il va, ni avec qui. | où | ou | houx | août
+Elle s’en est allée sans rien dire | Elle s’en est allée pour tout dire | Il s’en est allé sans rien dire | Elle s’est endormie sans rien dire
+Escolha a grafia correta. | Ces enfants se sont trompés. | Ses enfants ce sont trompés. | C’est enfants se sont trompés. | Ces enfants ce son trompés.
+Les enfants ont mis ___ manteaux. | leurs | leur | l’heure | leurs s’
+Quelle qu’en soit la raison | Quelle qu’ait été la saison | Quelqu’un a sans doute raison | Quelle que soit la maison
+@c2-examen
+Dans une synthèse, il faut ___ les documents entre eux. | confronter | recopier | conforter à | juxtaposer mot à mot
+Un plan qui oppose deux thèses avant de les dépasser est ___. | dialectique | alphabétique | chronologique | descriptif
+Veillez à respecter le nombre de mots | Veuillez répéter le nombre de mots | Veillez à respecter le nombre de pages | Vous avez dépassé le nombre de mots
+Administrar o tempo da prova. | gérer son temps | administrer l’heure de | diriger sa montre | passer le temps
+Reformuler, c’est redire ___. | autrement | exactement | rarement | deux fois
+Relisez-vous avant de rendre votre copie | Rendez votre copie sans la relire | Relisez le texte avant de répondre | Reposez-vous avant de rendre votre copie

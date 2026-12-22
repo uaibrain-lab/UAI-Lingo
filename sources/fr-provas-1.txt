@@ -1,0 +1,252 @@
+@a1-salut
+Il est 22 heures et vous entrez dans un hôtel. Vous dites : « ___ ! » | Bonsoir | Bonjour | Merci | Salut toi
+— Merci beaucoup ! — De ___. | rien | merci | bonjour | plaît
+Bonne soirée, madame | Bonne journée, madame | Bonne nuit, madame | Bonne route, madame
+Até amanhã! | À demain ! | À bientôt ! | À lundi ! | Bonne nuit !
+Un thé, s’il vous ___. | plaît | merci | rien | va
+Ça va bien, et toi | Ça ne va pas bien | Comment vas-tu | Tu vas où
+@a1-nom
+Comment vous ___-vous ? | appelez | appelles | appelle | appelons
+Mon voisin ___ Didier. | s’appelle | m’appelle | t’appelles | appelle-t
+Elle s’appelle Louise Petit | Il s’appelle Louis Petit | Je m’appelle Louise Petit | Tu t’appelles Louise Petit
+Qual é o seu sobrenome? | Quel est votre nom de famille ? | Quel est votre âge ? | Quelle est votre famille ? | Comment va votre famille ?
+Tu ___ comment ? | t’appelles | s’appelle | m’appelle | vous appelez
+Enchanté, moi c’est Roland | Désolé, je suis en retard | Bonjour, il est midi | Merci, à demain
+@a1-nombres
+Sept plus six font ___. | treize | seize | quinze | douze
+Dix-neuf moins trois font ___. | seize | six | quatorze | dix-sept
+Il y a quinze élèves | Il y a cinq élèves | Il y a seize élèves | Il y a treize élèves
+Tenho onze livros. | J’ai onze livres. | J’ai douze livres. | J’ai un livre. | J’ai deux livres.
+Après dix-huit vient ___. | dix-neuf | dix-sept | vingt | quatre-vingts
+J’habite au numéro quatorze | J’habite au numéro quatre | J’habite au numéro quinze | J’habite au numéro quarante
+@a1-etre
+Vous ___ très gentille, madame. | êtes | est | sommes | sont
+Mes clés ___ dans la voiture. | sont | est | sommes | êtes
+Nous sommes en vacances | Ils sont en vacances | Vous êtes en vacances | Je suis en vacances
+Ela é advogada. | Elle est avocate. | Elle est une avocate de. | Elle a avocate. | Elle es avocate.
+Tu ___ fatigué ce soir ? | es | est | as | êtes
+Je suis dans le train | Tu es dans le train | Elle est dans le train | Vous êtes dans le train
+@a1-avoir
+Mon grand-père ___ quatre-vingts ans. | a | est | fait | as
+Les enfants ___ sommeil. | ont | sont | avons | a
+Nous avons deux chats | Ils ont deux chats | Vous avez deux chats | J’ai deux chats
+Você está com medo? | Tu as peur ? | Tu es peur ? | Tu fais peur ? | Tu as faim ?
+Vous ___ raison, c’est vrai. | avez | êtes | ont | avons
+Il a trente ans | Il a treize ans | Il a trois ans | Elle a trente ans
+@a1-articles
+Il y a ___ homme devant la porte. | un | une | des | la
+J’aime beaucoup ___ musique. | la | le | un | les
+Les fleurs sont sur la table | La fleur est sur la table | Des fleurs sont sous la table | Les fleurs sont sous la table
+Compro maçãs. | J’achète des pommes. | J’achète les pomme. | J’achète une pommes. | J’achète la pomme.
+___ hôtel est complet. | L’ | Le | La | Les
+C’est une idée intéressante | Ce sont des idées intéressantes | C’est l’idée intéressante | C’est un livre intéressant
+@a1-famille
+C’est la maison de Paul : c’est ___ maison. | sa | son | ses | leur
+Tu viens avec ___ amie Louise ? | ton | ta | tes | toi
+Mes cousins habitent à Nice | Mon cousin habite à Nice | Ma cousine habite à Nice | Tes cousins habitent à Nice
+Meus filhos estão na escola. | Mes enfants sont à l’école. | Mon enfants sont à l’école. | Ma enfants sont à l’école. | Mes enfants est à l’école.
+Le père de ma mère est mon ___. | grand-père | oncle | frère | cousin
+Voici ma tante et ses filles | Voici mon oncle et ses filles | Voici ma tante et ses fils | Voici ta tante et tes filles
+@a1-adjectifs
+Ma valise est très ___. | lourde | lourd | lourds | lourdes
+Ses frères sont ___. | sportifs | sportif | sportive | sportives
+Elle est petite et blonde | Il est petit et blond | Elle est grande et blonde | Elles sont petites et brunes
+Uma casa velha. | Une vieille maison. | Un vieux maison. | Une vieux maison. | Une vieil maison.
+Les rues sont ___ aujourd’hui. | dangereuses | dangereux | dangereuse | danger
+Mon frère est sérieux et calme | Ma sœur est sérieuse et calme | Mon frère est heureux et calme | Mon père est sérieux et drôle
+@a1-negation
+Je n’ai ___ dans mon sac : il est vide. | rien | jamais | personne | plus de
+Il ___ habite plus ici. | n’ | ne | pas | non
+Nous ne comprenons pas la question | Nous comprenons bien la question | Nous ne posons pas la question | Vous ne comprenez pas la question
+Ela nunca bebe café. | Elle ne boit jamais de café. | Elle ne boit pas jamais café. | Elle jamais boit de café. | Elle boit ne jamais de café.
+Tu n’aimes ___ le poisson ? | pas | rien de | personne | non
+Il ne fume plus depuis janvier | Il fume encore depuis janvier | Il ne fume jamais en janvier | Elle fume moins depuis janvier
+@a1-er
+Nous ___ la télé après le dîner. | regardons | regardez | regardent | regarde
+Vous ___ quelle musique ? | écoutez | écoutons | écoutent | écoutes
+Les voisins chantent très bien | Le voisin danse très bien | Les voisins mangent très bien | Vous chantez très bien
+Eles procuram um apartamento. | Ils cherchent un appartement. | Ils cherchez un appartement. | Ils cherche un appartement. | Ils cherchons un appartement.
+Tu ___ à quelle heure ? | déjeunes | déjeune | déjeunent | déjeuner
+Nous étudions le soir | Vous étudiez le soir | J’étudie le soir | Nous étudions le samedi
+@a1-heure
+Il est 15 h 15 : il est trois heures ___. | et quart | et demie | moins le quart | pile
+Aujourd’hui, c’est mardi. Demain, c’est ___. | mercredi | jeudi | lundi | vendredi
+Il est six heures et demie | Il est dix heures et demie | Il est six heures et quart | Il est sept heures et demie
+São vinte para as nove. | Il est neuf heures moins vingt. | Il est neuf heures vingt. | Il est vingt heures neuf. | Il est huit heures vingt.
+Il est 12 h : il est ___. | midi | minuit | deux heures | demie
+Le magasin ouvre à huit heures | Le magasin ferme à huit heures | Le magasin ouvre à onze heures | Le musée ouvre à huit heures
+@a1-questions
+— ___ tu rentres ? — À minuit. | Quand est-ce que | Où est-ce que | Qui est-ce que | Combien est-ce que
+— ___ coûte ce billet ? — Neuf euros. | Combien | Comment | Pourquoi | Qui
+Où habitent tes parents | Que font tes parents | Quand viennent tes parents | Comment vont tes parents
+O que você está fazendo? | Qu’est-ce que tu fais ? | Est-ce que tu fais ? | Qui est-ce que tu fais ? | Où est-ce que tu fais ?
+— ___ est au téléphone ? — C’est maman. | Qui | Que | Où | Quoi
+Pourquoi est-ce que tu ris | Est-ce que tu ris souvent | Quand est-ce que tu ris | Pourquoi est-ce que tu pars
+@a1-aller
+Nous ___ à la montagne en février. | allons | allez | vont | aller
+Elle va ___ États-Unis. | aux | au | en | à la
+Je vais appeler le docteur | J’appelle le docteur | Tu vas appeler le docteur | Je vais attendre le docteur
+Eles vão mudar de casa. | Ils vont déménager. | Ils allons déménager. | Ils vont à déménager. | Ils va déménager.
+Tu vas ___ boulangerie ? | à la | au | aux | à l’
+Vous allez au théâtre ce soir | Vous allez au travail ce soir | Nous allons au théâtre ce soir | Ils vont au théâtre samedi
+@a1-manger
+Je prends ___ confiture avec mon pain. | de la | du | des | un
+Il n’y a plus ___ lait. | de | du | le | des
+Je voudrais une soupe et du pain | Je voudrais une soupe sans pain | Il voudrait une soupe et du pain | Je voudrais une salade et du pain
+Você quer água? | Tu veux de l’eau ? | Tu veux du eau ? | Tu veux de la eau ? | Tu veux une eau de ?
+Au petit déjeuner, je mange ___ œufs. | des | du | de la | un
+Encore un peu de fromage | Encore un peu de potage | Un morceau de fromage | Plus jamais de fromage
+@a1-prix
+___ chaussures sont trop petites. | Ces | Ce | Cette | Cet
+70 s’écrit ___. | soixante-dix | septante-dix | soixante | quatre-vingt-dix
+Ça fait quatre-vingts euros | Ça fait vingt-quatre euros | Ça fait quatre-vingt-dix euros | Ça fait soixante euros
+Este hotel é barato. | Cet hôtel n’est pas cher. | Ce hôtel n’est pas cher. | Cette hôtel n’est pas cher. | Ces hôtel n’est pas cher.
+___ homme est mon professeur. | Cet | Ce | Cette | Ces
+Ce sac coûte cinquante euros | Ce sac coûte cinq euros | Ce sac coûte soixante euros | Ces sacs coûtent cinquante euros
+@a1-directions
+La pharmacie est ___ de la poste. | à côté | en face le | tout droit | entre
+___ le pont, puis tournez à droite. | Traversez | Traverser vous | Traverses-vous | Traversé
+Continuez jusqu’au feu | Tournez avant le feu | Continuez après le pont | Arrêtez-vous au parc
+O carro está atrás do prédio. | La voiture est derrière l’immeuble. | La voiture est devant l’immeuble. | La voiture est dans l’immeuble. | La voiture est à droite de l’immeuble.
+Le parking est ___ l’hôtel : on le voit en sortant. | devant | loin | à gauche | tout droit
+La gare est au bout de la rue | La gare est au début de la rue | Le bar est au bout de la rue | La gare est derrière la rue
+@a1-temps
+___ fait nuit très tôt en décembre. | Il | Elle | Ce | On est
+Prends un parapluie, il ___ ! | pleut | fait beau | fait chaud | neige pas
+Il y a du brouillard ce matin | Il y a du soleil ce matin | Il y a du vent ce matin | Il y avait du monde ce matin
+Faz quanto graus? | Quelle température fait-il ? | Quel temps il est ? | Quelle heure fait-il ? | Quelle saison fait-il ?
+Au ___, les fleurs poussent. | printemps | hiver | été | automne
+En été, il fait très lourd | En hiver, il fait très froid | En été, il pleut très fort | En automne, il fait doux
+@a1-aide
+Je ne ___ pas ce mot. Que veut-il dire ? | comprends | comprend | comprenez | comprendre
+___-vous m’aider à porter ce carton ? | Pouvez | Pouvons | Peux | Peut
+Pouvez-vous écrire votre nom | Pouvez-vous dire votre nom | Voulez-vous écrire votre nom | Pouvez-vous lire votre nom
+Estou perdido. | Je suis perdu. | J’ai perdu. | Je me perds de. | Je suis perdre.
+Excusez-moi ___ vous déranger. | de | pour que | à | en
+Est-ce que vous parlez portugais | Est-ce que vous parlez anglais | Est-ce que tu parles portugais | Est-ce que vous comprenez le portugais
+@a2-pc-avoir
+Vous ___ une lettre hier ? | avez reçu | êtes reçu | avez recevoir | avez recevé
+Nous avons ___ le bus trop longtemps. | attendu | attendé | attendi | attendre
+Elle a choisi la robe noire | Elle choisit la robe noire | Il a choisi la robe noire | Elle a choisi la robe rouge
+Eu li esse jornal. | J’ai lu ce journal. | J’ai lit ce journal. | Je suis lu ce journal. | J’ai lire ce journal.
+Ils ___ leurs devoirs avant le dîner. | ont fini | sont fini | ont finir | a fini
+Tu as bu tout le café | Tu bois tout le café | J’ai bu tout le café | Tu as bu tout le lait
+@a2-pc-etre
+Ma tante est ___ en Suisse en 1950. | née | né | naître | naissée
+Ils ___ descendus du train à Lille. | sont | ont | étaient été | avaient
+Nous sommes montés au dernier étage | Nous sommes descendus au premier étage | Ils sont montés au dernier étage | Nous avons monté la valise
+Elas voltaram tarde. | Elles sont revenues tard. | Elles sont revenu tard. | Elles ont revenues tard. | Elles ont revenu tard.
+Elle ___ sortie sans son manteau. | est | a | s’est | va
+Il est mort l’an dernier | Il est né l’an dernier | Elle est morte cette année | Il est parti l’an dernier
+@a2-pc-details
+Je n’ai ___ vu la neige. | jamais | hier | déjà | ne
+Ils se sont mariés ___ dix ans. | il y a | depuis | dans | pour
+Avant-hier, j’ai vu ton frère | Hier, j’ai vu ton frère | Avant-hier, j’ai vu ton père | La semaine dernière, j’ai vu ton frère
+Ainda não terminamos. | Nous n’avons pas encore fini. | Nous avons pas encore fini ne. | Nous n’avons fini pas encore. | Nous ne sommes pas encore finir.
+La ___ dernière, j’ai changé de travail. | semaine | mois | an | hier
+J’ai déjà répondu à ce message | Je n’ai pas répondu à ce message | Je vais répondre à ce message | J’ai déjà lu ce message
+@a2-pronominaux
+Nous ___ couchons tard le samedi. | nous | se | vous | on
+Tu ___ les dents avant de dormir ? | te brosses | te brosse | se brosses | brosses-te
+Ils se lèvent à cinq heures | Elle se lève à cinq heures | Ils se couchent à cinq heures | Ils se lèvent à sept heures
+Eu me visto rápido. | Je m’habille vite. | Je me habille vite. | J’habille vite me. | Je s’habille vite.
+Vous ne ___ pas assez. | vous reposez | se reposez | vous repose | reposez-vous
+Je me prépare en dix minutes | Je me prépare en six minutes | Tu te prépares en dix minutes | Je me promène dix minutes
+@a2-frequence
+Elle ne va ___ au cinéma : une fois par an. | presque jamais | toujours | tous les jours | souvent pas
+Je prends mes vitamines deux fois ___ jour. | par | en | au | le
+Il oublie toujours son téléphone | Il oublie parfois son téléphone | Il n’oublie jamais son téléphone | Il cherche toujours son téléphone
+De vez em quando, vamos à praia. | De temps en temps, on va à la plage. | De temps à temps, on va à la plage. | En temps du temps, on va à la plage. | Le temps en temps, on va à la plage.
+Nous dînons dehors ___ les vendredis. | tous | toutes | chaque | tout
+D’habitude, je prends l’escalier | D’habitude, je prends l’ascenseur | Parfois, je prends l’escalier | Aujourd’hui, je prends l’escalier
+@a2-modaux
+Vous ___ arriver avant neuf heures, c’est obligatoire. | devez | voulez bien | pouvez-vous | devoir
+Mes parents ne ___ pas venir demain. | peuvent | peut | pouvez | pouvons
+Elle veut apprendre à conduire | Elle doit apprendre à conduire | Elle peut apprendre à conduire | Ils veulent apprendre à conduire
+Devo ir ao banco. | Je dois aller à la banque. | Je dois à aller à la banque. | Je doit aller à la banque. | Je veux aller à la banque.
+Nous ___ partir tôt pour éviter la circulation. | voulons | voulez | veulent | veut
+On ne peut pas fumer ici | On peut fumer ici | On ne doit pas courir ici | On ne veut pas fumer ici
+@a2-cod
+Ces fleurs, je ___ ai achetées pour toi. | les | leur | la | en
+Ta sœur ? Je ne ___ connais pas. | la | lui | le | les y
+Je t’attends depuis une heure | Tu m’attends depuis une heure | Je l’attends depuis une heure | Je t’attends dans une heure
+Vou comprá-lo amanhã. | Je vais l’acheter demain. | Je le vais acheter demain. | Je vais acheter le demain. | Je l’achète vais demain.
+Vous nous ___ ? Nous sommes derrière vous. | entendez | entendons | entends | entendre
+Le film, on le regarde ce soir | Le film, on le regarde demain | La série, on la regarde ce soir | Le film, on l’a regardé hier
+@a2-comparatif
+Elle chante ___ que moi : elle est professionnelle. | mieux | meilleure | plus bien | bonne
+L’Everest est la montagne ___ haute du monde. | la plus | plus | la moins | le plus
+Le train est plus rapide que le bus | Le train est moins rapide que le bus | Le bus est plus rapide que le train | Le train est aussi cher que le bus
+Tenho tantos livros quanto você. | J’ai autant de livres que toi. | J’ai aussi livres que toi. | J’ai autant livres comme toi. | J’ai tant que livres toi.
+Ce café est ___ fort que l’autre, ajoute de l’eau. | plus | moins | aussi peu | mieux
+C’est le pire jour de l’année | C’est le premier jour de l’année | C’est le meilleur jour de l’année | C’est le dernier jour de l’année
+@a2-imparfait
+Autrefois, les gens ___ des lettres. | écrivaient | écrivait | ont écrivaient | écrivions
+Nous ___ toujours nos vacances chez ma tante. | passions | passaient | passiez | passons eu
+Elle portait des lunettes rondes | Elle porte des lunettes rondes | Il portait des lunettes rondes | Elle portait des lunettes noires
+Eu tinha medo do escuro. | J’avais peur du noir. | J’ai eu peur le noir. | J’étais peur du noir. | J’avait peur du noir.
+Quand tu ___ petite, tu pleurais souvent. | étais | était | as | êtes
+Il y avait un cinéma dans cette rue | Il y a un cinéma dans cette rue | Il y aura un cinéma dans cette rue | Il y avait un jardin dans cette rue
+@a2-futur
+Tu ___ tes amis samedi prochain. | verras | voiras | vois hier | verra
+Ils ___ en retard, c’est sûr. | seront | serons | sera | étront
+Elle viendra avec son mari | Elle venait avec son mari | Il viendra avec sa femme | Elle viendra sans son mari
+Farei o jantar. | Je ferai le dîner. | Je faisai le dîner. | Je fairai le dîner. | Je ferais été le dîner.
+Nous ___ la réponse demain. | aurons | avons eu | auront | avrons
+Il neigera dimanche | Il neige dimanche | Il neigeait dimanche | Il pleuvra dimanche
+@a2-y-en
+Du sucre ? Non merci, je n’___ mets pas. | en | y | le | lui
+Tu penses à tes vacances ? — Oui, j’___ pense souvent. | y | en | les | leur
+Il en a acheté trois | Il l’a acheté hier | Elle en a acheté trois | Il en a acheté treize
+Estou voltando de lá. | J’en reviens. | J’y reviens de. | Je le reviens. | Je reviens y.
+Le gymnase ? Elle ___ va deux fois par semaine. | y | en | le | la
+Allons-y tout de suite | Allez-y tout de suite | Allons-y tout à l’heure | On y va demain
+@a2-si
+Si vous ___ faim, il y a des fruits. | avez | aurez | auriez | ayez
+Si tu rates le bus, tu ___ un taxi. | prendras | prenais | prendrais été | as pris
+Désolé, je suis déjà pris | D’accord, je suis très content | Désolé, je suis en retard | Désolée, je n’ai pas compris
+Por que não? | Pourquoi pas ? | Pourquoi non ? | Parce que pas ? | Pour quoi rien ?
+S’il ___ demain, nous resterons ici. | pleut | pleuvra | pleuvait | pleuvrait
+Ça te dirait d’aller nager | Ça te plaît d’aller nager | Tu dirais que tu vas nager | Ça vous dirait d’aller dîner
+@a2-voyage
+Je voudrais ___ une chambre pour trois nuits. | réserver | réservé | réserve | réservez
+Il faut composter son ___ avant de monter. | billet | valise | quai | voyage
+Le vol a deux heures de retard | Le vol dure deux heures | Le vol part dans deux heures | Le train a deux heures de retard
+O café da manhã está incluído? | Le petit déjeuner est compris ? | Le petit déjeuner est comprendre ? | Le déjeuner est petit compris ? | Le petit déjeuner est fermé ?
+Le train part du ___ numéro sept. | quai | billet | gare | siège
+Je voudrais une place côté fenêtre | Je voudrais une place côté couloir | Je voudrais une chambre avec fenêtre | Je voudrais une place en première
+@a2-sante
+J’ai mal ___ dents. | aux | au | à la | des
+Vous devez prendre ce sirop trois ___ par jour. | fois | temps | heures | jours
+Il s’est cassé la jambe | Il s’est cassé le bras | Elle s’est cassé la jambe | Il s’est lavé les jambes
+Estou resfriada. | Je suis enrhumée. | J’ai enrhumée. | Je suis froide. | Je fais un rhume froid.
+Le médecin m’a donné une ___ pour la pharmacie. | ordonnance | rendez-vous | santé | maladie
+Respirez bien fort | Reposez-vous bien | Parlez plus fort | Respirez par le nez
+@a2-restaurant
+Comme dessert, je ___ la mousse au chocolat. | prendrai | prenez | prendre | prenons
+Encore un ___ de vin ? | verre | tasse | tranche | assiette
+La soupe est trop salée | La soupe est trop sucrée | La soupe est très chaude | La sauce est trop salée
+Uma garrafa de água. | Une bouteille d’eau. | Une bouteille de l’eau. | Un bouteille d’eau. | Une bouteille eau.
+Vous désirez ___ boisson ? | une | un | du | des
+C’est complet ce soir | C’est ouvert ce soir | C’est gratuit ce soir | C’est complet demain
+@a2-logement
+Le frigo est dans la ___. | cuisine | chambre | salle | salon
+Le chat dort ___ la chaise, à l’ombre. | sous | entre | à côté | en face
+L’appartement donne sur la mer | L’appartement donne sur la rue | L’appartement est loin de la mer | La maison donne sur la mer
+O aluguel está muito alto. | Le loyer est très élevé. | Le loyer est très haute. | La location est très grand. | Le loyer est très fort haut.
+Nous habitons au troisième ___. | étage | pièce | immeuble | chambre
+Il faut changer la serrure | Il faut fermer la fenêtre | Il faut changer la lumière | Il faut chercher la voiture
+@a2-travail
+Elle est au chômage : elle ___ du travail. | cherche | trouve déjà | perd | gagne
+J’ai travaillé là-bas ___ six mois, puis je suis parti. | pendant | depuis | il y a | dans
+Mon contrat finit en juin | Mon contrat commence en juin | Mon contrat finit en juillet | Mon congé finit en juin
+Ela ganha bem. | Elle gagne bien sa vie. | Elle gagne bonne sa vie. | Elle a gagné la vie. | Elle fait bien gagne.
+Je suis ___ depuis 2010. | infirmier | l’infirmier | un infirmier de | des infirmiers
+Il a changé de métier | Il a changé de maison | Il a cherché un métier | Elle va changer de métier
+@a2-imperatif
+___ tranquilles, les enfants, le film commence ! | Soyez | Êtes | Être | Sois
+Ne ___ pas cette porte, s’il te plaît. | ferme | fermes | fermez-tu | fermer
+Prenez la première rue à droite | Prends la première rue à droite | Prenez la dernière rue à droite | Prenons la première rue à gauche
+Vamos esperar um pouco! | Attendons un peu ! | Attendez un peu ! | Attends un peu ! | Attendre un peu !
+___-moi ton adresse, je viens tout de suite. | Donne | Donnes | Donner | Donnez
+N’ayez pas peur du chien | Vous n’avez pas peur du chien | N’aie pas peur du chien | N’ayez pas peur du bruit
