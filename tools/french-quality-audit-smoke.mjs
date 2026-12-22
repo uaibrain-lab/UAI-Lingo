@@ -52,7 +52,7 @@ function checkCourse(course){
      break;
     }
     case 'speak':speakCount++;assert(q.answer.length>=3,`Empty oral reference: ${q.id}`);break;
-    case 'read': case 'dialogue': contextCount++;assert(q.choices.length===4&&new Set(q.choices.map(clean)).size===4&&q.choices.includes(q.answer),q.id);{const text=q.type==='read'?q.passage:q.turns.map(t=>t.text).join('\n');assert(text.length>=80,q.id);assert(text.includes(q.tip.match(/« (.+) »$/s)[1]),`Prova fora do texto: ${q.id}`);}break;
+    case 'read': case 'dialogue': contextCount++;assert(q.choices.length===4&&new Set(q.choices.map(clean)).size===4&&q.choices.includes(q.answer),q.id);{const text=q.type==='read'?q.passage:q.turns.map(t=>t.text).join('\n');assert(text.length>=80,q.id);assert(text.includes(q.tip.match(/«\s(.+)\s»$/s)[1]),`Prova fora do texto: ${q.id}`);}break;
     default:assert.fail('Unexpected type '+q.type+' in '+q.id);
    }
    if(q.tip.length<13)flagged.push(`${u.level} ${q.id}: explicação curta (${q.tip.length} caracteres)`);

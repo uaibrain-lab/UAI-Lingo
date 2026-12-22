@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - run: python3 tools/run-smokes-v37.py
-      - run: node tools/build-course-packs.mjs --check && node tools/build-vocab.mjs --check
+      - run: node tools/build-course-packs.mjs --check && node tools/build-vocab.mjs --check && node tools/build-tcf.mjs --check
   firebase-emulador:
     runs-on: ubuntu-latest
     timeout-minutes: 15

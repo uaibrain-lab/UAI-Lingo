@@ -8,5 +8,6 @@ export function parseLectures(raw){
 export const lectures=[1,2].flatMap(n=>parseLectures(readFileSync(new URL(`./fr-lectures-${n}.txt`,import.meta.url),'utf8')));
 export function addLectures(units){const by=new Map(lectures.map(l=>[l.id,l]));
  for(const lesson of units.flatMap(u=>u.lessons)){const l=by.get(lesson.id);if(!l)continue;
-  lesson.exercises.push(...l.questions.map((q,i)=>({type:l.dialogue?'dialogue':'read',id:`${lesson.id}-lect${i+1}`,prompt:q.prompt,...(l.dialogue?{turns:l.turns}:{passage:l.passage}),choices:[q.answer,...q.wrong],answer:q.answer,tip:`O trecho que mostra isso: « ${q.proof} »`})));}
+  const nb=s=>s.replace(/ (?=[?!;:»])/g,'\u00a0').replace(/« /g,'«\u00a0');if(l.passage)l.passage=nb(l.passage);l.turns?.forEach(t=>{t.text=nb(t.text);});for(const q of l.questions){q.prompt=nb(q.prompt);q.answer=nb(q.answer);q.wrong=q.wrong.map(nb);q.proof=nb(q.proof);}
+  lesson.exercises.push(...l.questions.map((q,i)=>({type:l.dialogue?'dialogue':'read',id:`${lesson.id}-lect${i+1}`,prompt:q.prompt,...(l.dialogue?{turns:l.turns}:{passage:l.passage}),choices:[q.answer,...q.wrong],answer:q.answer,tip:`O trecho que mostra isso: «\u00a0${q.proof}\u00a0»`})));}
 }
