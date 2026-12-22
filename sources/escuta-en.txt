@@ -1,3 +1,46 @@
+@ words-numbers | A1 | palavras | Numbers | C | https://commons.wikimedia.org/wiki/Category:U.S._English_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ En-us-three.ogg | three | três | nove, um, oito | Dvortygirl · CC BY-SA 3.0
+♪ En-us-nine.ogg | nine | nove | um, oito, cinco | TheDaveRoss · CC BY-SA 3.0
+♪ En-us-one.ogg | one | um | oito, cinco, seis | Dvortygirl · CC BY-SA 3.0
+♪ En-us-eight.ogg | eight | oito | cinco, seis, três | TheDaveRoss · CC BY-SA 3.0
+♪ En-us-five.ogg | five | cinco | seis, três, nove | Dvortygirl · domínio público
+♪ En-us-six.ogg | six | seis | três, nove, um | TheDaveRoss · CC BY-SA 3.0
+text:
+
+@ words-week | A1 | palavras | Days of the week | C | https://commons.wikimedia.org/wiki/Category:U.S._English_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ En-us-Thursday.ogg | Thursday | quinta-feira | segunda-feira, sábado, terça-feira | Dvortygirl · CC BY-SA 3.0
+♪ En-us-Monday.ogg | Monday | segunda-feira | sábado, terça-feira, sexta-feira | Dvortygirl · CC BY-SA 3.0
+♪ En-us-Saturday.ogg | Saturday | sábado | terça-feira, sexta-feira, domingo | Dvortygirl · CC BY-SA 3.0
+♪ En-us-Tuesday.ogg | Tuesday | terça-feira | sexta-feira, domingo, quinta-feira | Dvortygirl · CC BY-SA 3.0
+♪ En-us-Friday.ogg | Friday | sexta-feira | domingo, quinta-feira, segunda-feira | Dvortygirl · CC BY-SA 3.0
+♪ En-us-Sunday.ogg | Sunday | domingo | quinta-feira, segunda-feira, sábado | Dvortygirl · CC BY-SA 3.0
+text:
+
+@ words-family | A1 | palavras | Family | C | https://commons.wikimedia.org/wiki/Category:U.S._English_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ En-us-daughter.ogg | daughter | filha | irmão, mãe, filho | Dvortygirl · CC BY-SA 3.0
+♪ En-us-brother.ogg | brother | irmão | mãe, filho, irmã | Dvortygirl · CC BY-SA 3.0
+♪ En-us-mother.ogg | mother | mãe | filho, irmã, pai | Dvortygirl · CC BY-SA 3.0
+♪ En-us-son.ogg | son | filho | irmã, pai, filha | Dvortygirl · CC BY-SA 3.0
+♪ En-us-sister.ogg | sister | irmã | pai, filha, irmão | Dvortygirl · CC BY-SA 3.0
+♪ En-us-father.ogg | father | pai | filha, irmão, mãe | Dvortygirl · CC BY-SA 3.0
+text:
+
+@ words-food | A1 | palavras | Food and drink | C | https://commons.wikimedia.org/wiki/Category:U.S._English_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ En-us-water.ogg | water | água | queijo, pão, maçã | Dvortygirl · CC BY-SA 3.0
+♪ En-us-cheese.ogg | cheese | queijo | pão, maçã, leite | Dvortygirl · CC BY-SA 3.0
+♪ En-us-bread.ogg | bread | pão | maçã, leite, água | Dvortygirl · CC BY-SA 3.0
+♪ En-us-apple.ogg | apple | maçã | leite, água, queijo | Dvortygirl · CC BY-SA 3.0
+♪ En-us-milk.ogg | milk | leite | água, queijo, pão | Dvortygirl · CC BY-SA 3.0
+text:
+
 @ grapes | A2 | historia | The Fox and the Grapes | G:19616-01 | https://www.gutenberg.org/ebooks/19616
 credit: Aesop, voluntários do LibriVox · domínio público
 intro: Menos de um minuto. A raposa quer as uvas; veja o que ela diz no final.

@@ -1,3 +1,33 @@
+@ mots-nombres | A1 | palavras | Les nombres | C | https://commons.wikimedia.org/wiki/Category:French_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ Fr-sept.ogg | sept | sete | um, dez, quatro | Bouillaguet Flora, Vion Nicolas · CC BY 2.0 FR
+♪ Fr-un.ogg | un | um | dez, quatro, oito | Vion Nicolas · CC BY 2.0 FR
+♪ Fr-dix.ogg | dix | dez | quatro, oito, sete | Bouillaguet Flora, Vion Nicolas · CC BY 2.0 FR
+♪ Fr-quatre.ogg | quatre | quatro | oito, sete, um | Vion Nicolas · CC BY 2.0 FR
+♪ Fr-huit.ogg | huit | oito | sete, um, dez | Bouillaguet Flora, Vion Nicolas · CC BY 2.0 FR
+text:
+
+@ mots-famille | A1 | palavras | La famille | C | https://commons.wikimedia.org/wiki/Category:French_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ Fr-père.ogg | père | pai | irmã, filho, mãe | Vion Nicolas · CC BY 2.0 FR
+♪ Fr-sœur.ogg | sœur | irmã | filho, mãe, irmão | Vion Nicolas · CC BY 2.0 FR
+♪ Fr-fils.ogg | fils | filho | mãe, irmão, filha | Vion Nicolas · CC BY 2.0 FR
+♪ Fr-mère.ogg | mère | mãe | irmão, filha, pai | Vion Nicolas · CC BY 2.0 FR
+♪ Fr-frère.ogg | frère | irmão | filha, pai, irmã | Vion Nicolas · CC BY 2.0 FR
+♪ Fr-fille.ogg | fille | filha | pai, irmã, filho | Vion Nicolas · CC BY 2.0 FR
+text:
+
+@ mots-table | A1 | palavras | À table | C | https://commons.wikimedia.org/wiki/Category:French_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ Fr-lait.ogg | lait | leite | maçã, água, queijo | Vion Nicolas · CC BY 2.0 FR
+♪ Fr-pomme.ogg | pomme | maçã | água, queijo, leite | Vion Nicolas · CC BY 2.0 FR
+♪ Fr-eau.ogg | eau | água | queijo, leite, maçã | Vion Nicolas · CC BY 2.0 FR
+♪ Fr-fromage.ogg | fromage | queijo | leite, maçã, água | Vion Nicolas · CC BY 2.0 FR
+text:
+
 @ lune-chanson | A2 | musica | Au clair de la lune | W:5/50/Au_Clair_de_la_Lune_1913.ogg | https://commons.wikimedia.org/wiki/File:Au_Clair_de_la_Lune_1913.ogg
 credit: Geraldine Farrar e Edmond Clément, 1913 · domínio público
 intro: Canção popular gravada em 1913. O som é antigo e a voz é lírica: concentre-se só na primeira estrofe. O texto é a letra tradicional; a gravação pode ter pequenas diferenças.

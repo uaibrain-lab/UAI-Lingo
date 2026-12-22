@@ -6,7 +6,8 @@ const root=new URL('../',import.meta.url),read=f=>fs.readFileSync(new URL(f,root
 const csp=/"value": "(default-src[^"]+)"/.exec(read('firebase.json'))[1],rule=n=>csp.split(';').map(s=>s.trim()).find(s=>s.startsWith(n+' ')).split(' ').slice(1);
 const allowed=(url,n)=>rule(n).some(r=>r.startsWith('https://')&&(r.includes('*.')?new URL(url).hostname.endsWith(r.split('*')[1]):new URL(url).origin===r));
 for(const lang of ['en','fr']){const p=JSON.parse(read(`content/real/${lang}.json`));assert.ok(p.items.length>=20-1,lang);
- for(const x of p.items){assert.ok(KINDS[x.kind]);for(const u of x.media.src)assert.ok(allowed(u,x.media.type==='ted'?'frame-src':'media-src'),'CSP bloqueia '+u);
+ for(const x of p.items){assert.ok(KINDS[x.kind]);for(const u of x.media.src||x.questions.flatMap(q=>q.clip.src))assert.ok(allowed(u,x.media.type==='ted'?'frame-src':'media-src'),'CSP bloqueia '+u);
+  if(x.media.type==='clips')assert.ok(x.level==='A1'&&x.gaps.length===x.questions.length&&x.questions.every(q=>q.clip.by&&q.clip.page));
   for(const q of x.questions){assert.equal(new Set(q.choices).size,4);assert.deepEqual([...order(q,x.id)].sort(),[...q.choices].sort());}
   const all=score(x,x.questions.map(q=>q.answer),x.gaps.map(g=>g.answer));assert.equal(all.correct,all.total);assert.equal(score(x,[],[]).correct,0);}
  // A resposta certa não pode cair sempre na mesma posição.
