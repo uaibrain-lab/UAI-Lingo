@@ -5,7 +5,8 @@
 // de 1 MiB por documento e obriga a recusar (ou cortar) o histórico.
 //
 // v2 grava o progresso em BLOCOS pequenos e estáveis, em users/{uid}/sync2/{chunkId}:
-//   ses_DDDDDD_S  sessões imutáveis, por dia UTC (DDDDDD = dias desde 1970) e faixa de 6 h (até 22/12/2026: hash(id)%4)
+//   ses_DDDDDD_S  sessões imutáveis, por dia UTC (DDDDDD = dias desde 1970) ; desde 23/12/2026, por quinzena) e hash(id)%4
+//   day_XXXXXXXX  arquivo de mudanças de UM aparelho desde a última consolidação (chaves "tipo|chave")
 //   rev_NNN       revisões espaçadas, 128 blocos; agrupadas por lição (uma lição = um bloco)
 //   wri_NN        anotações, 64 blocos por hash da chave
 //   mst_NN        domínio de lições, 16 blocos
@@ -22,10 +23,10 @@ export const SYNC2=Object.freeze({
  schemaVersion:2,
  maxChunkBytes:900_000, // Firestore limita 1 MiB por documento; margem para metadados.
  maxItemBytes:8_192,
- limits:Object.freeze({ses:600,rev:1500,wri:100,mst:1500,wav:400,onb:200,vid:2000}),
+ limits:Object.freeze({ses:600,rev:1500,wri:100,mst:1500,wav:400,onb:200,day:2000,vid:2000}),
  shards:Object.freeze({ses:4,rev:128,wri:64,mst:16,wav:8})
 });
-export const CHUNK_ID_PATTERN=/^(ses_[0-9]{6}_[0-3]|rev_[0-9]{3}|wri_[0-9]{2}|mst_[0-9]{2}|wav_[0-7]|onb_0|vid_0)$/;
+export const CHUNK_ID_PATTERN=/^(ses_[0-9]{6}_[0-3]|rev_[0-9]{3}|wri_[0-9]{2}|mst_[0-9]{2}|wav_[0-7]|onb_0|vid_0|day_[a-z0-9]{8})$/;
 const KEY_PATTERN=/^(?!__.*__$).{1,180}$/s;
 const NOTE_PATTERN=/^[a-z0-9:_-]{1,130}$/i;
 const SLUG_PATTERN=/^[a-z0-9-]{1,70}$/;
@@ -48,9 +49,10 @@ export function chunkHash(items){const text=stable(items);return fnv32(text).toS
 // Cartões de vocabulário dividem 4 blocos por curso: um treino de 15 palavras não pode virar 15 gravações.
 export function reviewGroup(key){const card=/^(.+:cartao)-[0-9a-z]+$/.exec(String(key));if(card)return `${card[1]}#${fnv32(String(key))%4}`;return String(key).replace(/-(?:q\d+|[a-z]{1,6}-[0-9a-f]{8,16})$/,'');}
 export function sessionDay(timestamp){return Math.min(999999,Math.max(0,Math.floor(num(timestamp)/86_400_000)));}
-// Estudos seguidos caem no mesmo bloco (faixa de 6 h). Dias anteriores mantêm a distribuição antiga: nada é reenviado.
-export const SESSION_WINDOW_FROM=20810; // 23/12/2026 UTC
-export function sessionChunkId(session){const day=sessionDay(session.timestamp),slot=day>=SESSION_WINDOW_FROM?Math.min(3,Math.floor(num(session.timestamp)%86_400_000/21_600_000)):fnv32(session.id)%SYNC2.shards.ses;return `ses_${pad(day,6)}_${slot}`;}
+// Desde 23/12/2026 as sessões são agrupadas por quinzena: um aparelho novo lê ~100 blocos por ano, não um por dia.
+// Dias anteriores mantêm o endereço antigo: nada é reenviado.
+export const SESSION_WINDOW_FROM=20810,SESSION_WINDOW_DAYS=14;
+export function sessionChunkId(session){const day=sessionDay(session.timestamp),start=day>=SESSION_WINDOW_FROM?SESSION_WINDOW_FROM+Math.floor((day-SESSION_WINDOW_FROM)/SESSION_WINDOW_DAYS)*SESSION_WINDOW_DAYS:day;return `ses_${pad(start,6)}_${fnv32(session.id)%SYNC2.shards.ses}`;}
 export const reviewChunkId=key=>`rev_${pad(fnv32(reviewGroup(key))%SYNC2.shards.rev,3)}`;
 // Progresso de caracteres ("chr:<idioma>:u<hex>"): 4 blocos por idioma, para um treino gravar poucos documentos.
 export function writingChunkId(key){const c=/^(chr:[a-z]{2}):u([0-9a-f]+)$/.exec(key);return `wri_${pad(c?fnv32(c[1])%16*4+(fnv32(key)>>>8)%4:fnv32(key)%SYNC2.shards.wri,2)}`;}
@@ -153,11 +155,24 @@ export function mergeItems(kind,local,remote){
  return out;
 }
 
+// Horário de cada registro, para separar o que mudou desde a última consolidação.
+const itemTime=(kind,v)=>kind==='ses'||kind==='wav'?num(v?.timestamp):kind==='rev'?num(v?.last):kind==='wri'||kind==='onb'?num(v?.at):num(v);
+// Arquivo de mudanças: só os registros recentes dos blocos alterados. Retorna null se algum bloco mudou por um registro
+// antigo (ex.: backup importado) ou se ficou grande: nesses casos os blocos definitivos são gravados.
+export function buildDelta(dirty,since,{maxItems=1200,maxBytes=250_000}={}){
+ const items={};let count=0;
+ for(const {kind,items:all} of dirty){let hit=false;
+  for(const [key,v] of Object.entries(all)){const t=itemTime(kind,v);if(t&&t<since)continue;items[`${kind}|${key}`]=v;hit=true;if(++count>maxItems)return null;}
+  if(!hit)return null;}
+ return fits(JSON.stringify(items),maxBytes)?items:null;
+}
+export function splitDelta(items){const out={};for(const [k,v] of Object.entries(items||{})){const i=k.indexOf('|');if(i===3)(out[k.slice(0,3)]??={})[k.slice(4)]=v;}return Object.entries(out).map(([kind,items])=>({kind,items}));}
+
 // Incorpora blocos remotos ao estado local usando as mesmas regras do restante do app.
 export function foldChunks(local,docs){
  if(!docs.length)return local;
  const remote={sessions:[],reviews:{},mastery:{},waivers:[],courseOnboarding:{},videoWatched:{}};let notes={};
- for(const doc of docs){
+ for(const doc of docs.flatMap(d=>d.kind==='day'?splitDelta(d.items):[d])){
   const items=doc.items||{};
   switch(doc.kind){
    case 'ses':remote.sessions.push(...Object.values(items));break;

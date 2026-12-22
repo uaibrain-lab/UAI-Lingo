@@ -184,7 +184,7 @@ const ids=s=>new Set(s.sessions.map(x=>x.id));
 
 // 6. Metadados corrompidos são normalizados; o conjunto de sincronização local nunca depende deles para preservar dados.
 {
- assert.deepEqual(normalizeMeta(null),{cursor:0,hashes:{},legacyRev:null,legacyCheckedAt:0,fullAt:0,usage:{day:'',reads:0,writes:0}});
+ assert.deepEqual(normalizeMeta(null),{cursor:0,hashes:{},legacyRev:null,legacyCheckedAt:0,fullAt:0,baseAt:0,usage:{day:'',reads:0,writes:0}});
  assert.deepEqual(normalizeMeta({cursor:-1,hashes:{a:'zz',ses_000001_0:'0123456789abcdef'}}).hashes,{ses_000001_0:'0123456789abcdef'});
  const server=new FakeFirestore(),a=new Device(server,'A');a.session(1);await a.sync();
  const b=new Device(server,'B');b.meta={cursor:Number.MAX_SAFE_INTEGER,hashes:{},fullAt:b.now};b.session(2);await b.sync();

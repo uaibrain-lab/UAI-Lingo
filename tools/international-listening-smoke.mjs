@@ -63,7 +63,7 @@ assert.match(md,/Agenda pessoal de reescuta/);
 assert.match(md,/This is my own conclusion/);
 assert.doesNotMatch(md,/## Transcri(?:ç|c)ão/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/international-listening\.js/);assert.match(sw,/uaibrain-linguas-v626-palavras-20261222-r1/);
+assert.match(sw,/international-listening\.js/);assert.match(sw,/uaibrain-linguas-v627-delta-20261222-r1/);
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 for(const action of ['archive-relisten-start','archive-relisten-done','archive-relisten-cancel','archive-due-only'])assert.match(app,new RegExp(action));

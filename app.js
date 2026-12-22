@@ -161,6 +161,8 @@ function persist({fromCloud=false}={}){
  saveQueue.catch(e=>notify(e.message,true));
  if(!fromCloud&&changed){saveQueue.then(()=>{autoSync.schedule('change');refreshCloudStatus();},()=>{});}
 }
+// Fica fora do estado e do backup: restaurar um backup em outro celular não pode repetir a identidade do aparelho.
+function deviceId(){let id=lsGet('uai-device');if(!/^[a-z0-9]{8}$/.test(id||'')){id=Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>'abcdefghijklmnopqrstuvwxyz012345'[b%32]).join('');lsSet('uai-device',id);if(lsGet('uai-device')!==id)return null;}return id;}
 async function synchronizeAccount({link=false,automatic=false,readOnly=false}={}){
  if(accountSyncBusy)throw Error('Sincronização já em andamento. Aguarde a conclusão.');
  const identity=currentUser();if(!identity)throw Error('Entre em sua conta para sincronizar.');
@@ -177,7 +179,7 @@ async function synchronizeAccount({link=false,automatic=false,readOnly=false}={}
   const sent=structuredClone({...state,customCourses:[]}),sentEpoch=cloudEpoch; // cursos locais não vão à nuvem
   cloudPayload(sent); // validação antes de qualquer leitura.
   // v2: consulta incremental por cursor e escrita só dos blocos alterados (ver PROTOCOLO_SYNC_V2.md).
-  const result=readOnly?await pullAndMerge(sent,{meta:syncMetadata(sent).v2}):await push(sent,{meta:syncMetadata(sent).v2});
+  const result=readOnly?await pullAndMerge(sent,{meta:syncMetadata(sent).v2}):await push(sent,{meta:syncMetadata(sent).v2,device:deviceId()});
   guard();
   const concurrent=cloudEpoch!==sentEpoch;
   state=mergeSyncResponse(state,result,concurrent);

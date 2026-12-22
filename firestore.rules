@@ -47,13 +47,13 @@ service cloud.firestore {
     // Protocolo v2: blocos pequenos e estáveis (ver PROTOCOLO_SYNC_V2.md). Os limites abaixo espelham SYNC2.limits.
     function maxItems(kind) {
       return kind == 'ses' ? 600 : kind == 'rev' ? 1500 : kind == 'wri' ? 100
-        : kind == 'mst' ? 1500 : kind == 'wav' ? 400 : kind == 'onb' ? 200 : 2000;
+        : kind == 'mst' ? 1500 : kind == 'wav' ? 400 : kind == 'onb' ? 200 : kind == 'day' ? 2000 : 2000;
     }
     match /users/{uid}/sync2/{chunkId} {
       // Leitura sem depender do ID: consultas por "rev" precisam ser provadas apenas pelo dono.
       allow read: if request.auth != null && request.auth.uid == uid;
       allow create, update: if request.auth != null && request.auth.uid == uid
-        && chunkId.matches('^(ses_[0-9]{6}_[0-3]|rev_[0-9]{3}|wri_[0-9]{2}|mst_[0-9]{2}|wav_[0-7]|onb_0|vid_0)$')
+        && chunkId.matches('^(ses_[0-9]{6}_[0-3]|rev_[0-9]{3}|wri_[0-9]{2}|mst_[0-9]{2}|wav_[0-7]|onb_0|vid_0|day_[a-z0-9]{8})$')
         && request.resource.data.keys().hasOnly(['schemaVersion','kind','items','rev'])
         && request.resource.data.schemaVersion == 2
         && request.resource.data.kind == chunkId.split('_')[0]

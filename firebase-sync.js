@@ -60,6 +60,9 @@ function firestoreBackend(api,uid){
    }
   },
   async countAll(){const snap=await api.db.getCountFromServer(api.db.query(col));assertIdentity(api,uid);return snap.data().count;},
+  // Só este aparelho escreve neste documento: não precisa reler. A transação falha na hora se não houver conexão.
+  async putDelta(id,items){const doc={schemaVersion:SYNC2.schemaVersion,kind:'day',items,rev:api.db.serverTimestamp()};validateChunkDoc(id,doc);
+   await api.db.runTransaction(api.firestore,async tx=>{assertIdentity(api,uid);tx.set(api.db.doc(col,id),doc);},{maxAttempts:3});assertIdentity(api,uid);},
   async commit(entries){
    const refs=entries.map(e=>api.db.doc(col,e.id));
    const result=await api.db.runTransaction(api.firestore,async tx=>{
@@ -91,14 +94,14 @@ function firestoreBackend(api,uid){
   }
  };
 }
-async function run(local,meta,write){
+async function run(local,meta,write,device=null){
  const uid=currentUser()?.uid;if(!uid)throw Error('Entre em sua conta para sincronizar.');
  if(working)throw Error('Uma sincronização já está em andamento. Tente novamente.');
  accountGuard(local,uid);cloudPayload(local);working=true;
- try{const api=await init();assertIdentity(api,uid);return await syncV2({local,meta,backend:firestoreBackend(api,uid),write});}
+ try{const api=await init();assertIdentity(api,uid);return await syncV2({local,meta,backend:firestoreBackend(api,uid),write,device});}
  finally{working=false;}
 }
 // Só leitura incremental: no caso comum custa uma consulta (mínimo de 1 leitura), sem tocar em blocos antigos.
 export const pullAndMerge=(local,{meta=null}={})=>run(local,meta,false);
 // Pull + merge + escrita apenas dos blocos alterados.
-export const push=(local,{meta=null}={})=>run(local,meta,true);
+export const push=(local,{meta=null,device=null}={})=>run(local,meta,true,device);

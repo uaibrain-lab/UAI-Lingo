@@ -35,7 +35,7 @@ assert.match(app,/grammar-return-lesson/);
 assert.match(app,/theoryLessonId===lessonId/);
 assert.match(app,/state\.writing\[\x60rubric:/);
 assert.match(sw,/francais-grammaire-parcours\.js/);
-assert.match(sw,/v626-palavras/);
+assert.match(sw,/v627-delta/);
 const allUnits=course.units.length;
 assert.equal(allUnits,31);
 console.log(`PASS: 93 lições, ${result.linkedLessons} associações em lições, ${result.links} links em ${result.uniqueModules} oficinas, ${result.unlinkedLessons.length} lacunas explicitadas; rascunho e chaves intactos.`);
