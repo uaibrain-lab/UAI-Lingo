@@ -13,3 +13,6 @@ assert.match(app,/if\(!q\.retry\)\{if\(correct\)run\.correct\+\+;state\.reviews=
 const exam=app.slice(app.indexOf('function renderExam('),app.indexOf('function renderRun()'));assert.ok(!/\$\{[^}]*typeKeys\(q\)/.test(exam.slice(0,exam.indexOf('function makeRun'))));
 assert.match(app,/function savedRun\(\)/);assert.match(app,/addEventListener\('popstate'/);
 console.log('usability-smoke ok');
+// Foco e anúncio: a tela é redesenhada inteira, então isto não pode sumir.
+const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');assert.match(html,/id="sr-live"[^>]*aria-live/);
+assert.match(app,/renderPage\(\);syncLayer\(\);settleFocus\(token\)/);assert.match(app,/back\.inert=true/);assert.match(app,/back\.inert=false/);
