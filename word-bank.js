@@ -13,7 +13,7 @@ export function collectWords(lessons,completed,{guide,translate=()=>null,reading
 }
 // Vocabulário por tema (inglês e francês): fica fora da trilha e usa os mesmos cartões.
 export const THEME_COURSES=['en-pt-a1','fr-pt-a1'];
-export const themeWords=(theme,courseId)=>theme.words.map(([source,meaning,ipa,usage])=>({key:cardKey(courseId,source),source,meaning,native:true,reading:ipa,usage,usageMeaning:'',usageReading:'',theme:theme.id,level:theme.level,phrase:false}));
+export const themeWords=(theme,courseId)=>theme.words.map(([source,meaning,ipa,usage,usageMeaning=''])=>({key:cardKey(courseId,source),source,meaning,native:true,reading:ipa,usage,usageMeaning,usageReading:'',theme:theme.id,level:theme.level,phrase:false}));
 // "gentil(le)" e "beau / belle": a voz lê só a primeira forma.
 export const spokenForm=s=>String(s).split(' / ')[0].replace(/\s*\([^)]*\)/g,'').trim()||String(s);
 export function themeProgress(words,reviews,now=Date.now()){let started=0,firm=0,due=0;for(const w of words){const r=reviews[w.key];if(!r)continue;started++;if(r.due<=now)due++;else if(r.interval>=21)firm++;}return {total:words.length,started,firm,due};}

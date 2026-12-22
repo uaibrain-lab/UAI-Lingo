@@ -2,7 +2,8 @@
 // No navegador, data.js usa os pacotes content/*.json e não executa este arquivo.
 import {readFileSync} from 'node:fs';
 import {mixTokens} from './sources/english-refine.js';
+import {addLectures} from './sources/french-lectures.js';
 export const frenchCourse=JSON.parse(readFileSync(new URL('./sources/fr-pt-a1.json',import.meta.url),'utf8'));
-mixTokens(frenchCourse.units); // só as poucas frases que vinham invertidas
+addLectures(frenchCourse.units);mixTokens(frenchCourse.units); // só as poucas frases que vinham invertidas
 // Alias mantido para compatibilidade com ferramentas existentes. Não indica limitação a A1.
 export const frenchPreview=frenchCourse;

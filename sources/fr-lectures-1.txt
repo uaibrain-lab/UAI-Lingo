@@ -1,0 +1,339 @@
+@a1-salut
+Nadia: Bonjour, monsieur !
+Le voisin: Bonjour, madame. Vous allez bien ?
+Nadia: Très bien, merci. Et vous ?
+Le voisin: Ça va, merci. Bonne journée !
+Nadia: Merci, au revoir !
+? Que tipo de conversa é esta? | Educada, entre pessoas que não são íntimas | Entre dois amigos de infância | Uma discussão | Uma compra numa loja => Bonjour, monsieur !
+? O que o vizinho deseja a Nadia? | Um bom dia | Uma boa noite | Boa viagem | Bom apetite => Bonne journée !
+@a1-nom
+Salut ! Je m’appelle Camille et voici mon ami. Il s’appelle Hugo. Le professeur s’appelle monsieur Lambert. Et toi, comment tu t’appelles ?
+? Como se chama o amigo de Camille? | Hugo | Lambert | Camille | O texto não diz => Il s’appelle Hugo.
+? A última pergunta é dirigida a alguém… | tratado informalmente, por “tu” | tratado formalmente, por “vous” | que já disse o nome | que não está presente => comment tu t’appelles ?
+@a1-nombres
+Léa: Tu as quel numéro, Karim ?
+Karim: J’ai le douze. Et toi ?
+Léa: Moi, j’ai le quinze.
+Karim: Et Inès ?
+Léa: Inès a le dix-huit. Elle est la dernière.
+? Qual é o número de Karim? | 12 | 2 | 15 | 18 => J’ai le douze.
+? Quem tem o maior número? | Inès | Léa | Karim | Os três têm o mesmo => Inès a le dix-huit.
+@a1-etre
+Je suis Paulo. Je suis brésilien et je suis infirmier. Ma femme, Julie, est française. Elle est professeure. Aujourd’hui, nous sommes à Lyon avec des amis. Ils sont étudiants.
+? Qual é a profissão de Paulo? | Enfermeiro | Professor | Estudante | Médico => je suis infirmier
+? Onde eles estão hoje? | Em Lyon | No Brasil | Em casa, em Paris | Na escola => nous sommes à Lyon
+@a1-avoir
+La mère: Tu as froid, Tom ?
+Tom: Non, j’ai chaud. Mais j’ai très faim !
+La mère: Il est midi. On mange ?
+Tom: Oui ! Et j’ai soif aussi.
+La mère: D’accord. Il y a de l’eau sur la table.
+? O que Tom sente? | Calor, fome e sede | Frio e fome | Só sede | Frio e sono => j’ai très faim
+? O que há sobre a mesa? | Água | Café | Pão | Um casaco => Il y a de l’eau sur la table.
+@a1-articles
+Dans mon sac, il y a un livre, une bouteille d’eau et des clés. Le livre est pour le cours de français. La bouteille est vide. Les clés sont les clés de la maison.
+? Para que serve o livro? | Para a aula de francês | Para dar de presente | Para a mãe | Para a viagem => Le livre est pour le cours de français.
+? Como está a garrafa? | Vazia | Cheia | Quebrada | Em casa => La bouteille est vide.
+@a1-famille
+Sur la photo, il y a mes parents, ma sœur Alice et son mari. Leur fils s’appelle Noé : c’est mon neveu. À droite, c’est mon grand-père avec son chien. Mon amie Zoé n’est pas sur la photo.
+? Quem é Noé? | O filho de Alice | O marido de Alice | O irmão de quem fala | O cachorro do avô => Leur fils s’appelle Noé
+? Quem não aparece na foto? | Zoé | O avô | O cunhado | Alice => n’est pas sur la photo
+@a1-adjectifs
+Marc: Comment est ta nouvelle voisine ?
+Emma: Elle est grande et très gentille.
+Marc: Et son appartement ?
+Emma: Il est petit, mais il est beau. Elle est heureuse ici.
+Marc: Et ses enfants ?
+Emma: Ils sont petits et un peu timides.
+? Como é o apartamento? | Pequeno, mas bonito | Grande e feio | Grande e bonito | Pequeno e escuro => Il est petit, mais il est beau.
+? Como são os filhos da vizinha? | Um pouco tímidos | Muito barulhentos | Altos | Infelizes => un peu timides
+@a1-negation
+Le samedi, je ne travaille pas. Je ne vais jamais au bureau et je ne regarde pas mes e-mails. Mon frère, lui, n’aime pas rester à la maison. Il ne mange plus de viande, alors nous allons dans un petit restaurant végétarien.
+? O que a pessoa nunca faz aos sábados? | Ir ao escritório | Sair com o irmão | Ir a restaurantes | Descansar => Je ne vais jamais au bureau
+? O que mudou na alimentação do irmão? | Ele não come mais carne | Ele nunca comeu carne | Ele só come carne | Ele não come mais fora => Il ne mange plus de viande
+@a1-er
+La journaliste: Vous habitez à Marseille ?
+Omar: Oui, j’habite près du port. Je travaille dans une école.
+La journaliste: Vous parlez quelles langues ?
+Omar: Je parle français et arabe. Ma femme parle aussi italien.
+La journaliste: Vous aimez la ville ?
+Omar: Oui, nous aimons beaucoup la mer.
+? Onde Omar trabalha? | Numa escola | No porto | Num jornal | Num restaurante => Je travaille dans une école.
+? Quem fala italiano? | A mulher de Omar | Omar | A jornalista | Os alunos => Ma femme parle aussi italien.
+@a1-heure
+Le lundi, le cours de musique commence à neuf heures et demie. Le mercredi, il commence à dix heures moins le quart. Le vendredi, il n’y a pas de cours : l’école est fermée. Le cours finit toujours à midi.
+? A que horas começa a aula na quarta-feira? | 9h45 | 10h15 | 9h30 | 10h45 => à dix heures moins le quart
+? Em que dia não há aula? | Sexta-feira | Segunda-feira | Quarta-feira | Sábado => Le vendredi, il n’y a pas de cours
+@a1-questions
+Inès: Est-ce que tu habites ici ?
+Paul: Non, j’habite à Lille.
+Inès: Pourquoi tu es à Paris ?
+Paul: Parce que ma sœur habite ici.
+Inès: Quand est-ce que tu pars ?
+Paul: Dimanche soir.
+? Por que Paul está em Paris? | Porque a irmã mora lá | Porque trabalha lá | Porque estuda lá | Porque mora lá => Parce que ma sœur habite ici.
+? Quando ele vai embora? | Domingo à noite | Domingo de manhã | Hoje | Na segunda => Dimanche soir.
+@a1-aller
+Ce matin, Clara va à la poste, puis elle va au marché. À midi, elle va déjeuner chez sa tante. L’après-midi, ses enfants vont au parc avec leur père. Ce soir, toute la famille va regarder un film.
+? Aonde Clara vai depois do correio? | À feira | Ao parque | Ao cinema | À escola => puis elle va au marché
+? O que a família vai fazer à noite? | Ver um filme | Jantar na casa da tia | Ir ao parque | Fazer compras => va regarder un film
+@a1-manger
+Le serveur: Bonjour, vous désirez ?
+La cliente: Je voudrais un thé et une tarte aux pommes, s’il vous plaît.
+Le serveur: Désolé, il n’y a plus de tarte. Il y a du gâteau au chocolat.
+La cliente: Alors, du gâteau, s’il vous plaît. Et de l’eau aussi.
+Le serveur: Très bien, madame.
+? Por que a cliente muda o pedido? | A torta acabou | O chá está frio | Ela não gosta de maçã | O bolo é mais barato => il n’y a plus de tarte
+? O que ela pede no fim? | Chá, bolo de chocolate e água | Café e torta | Só água | Chá e torta de maçã => Alors, du gâteau
+@a1-prix
+Au marché, les pommes coûtent trois euros le kilo. Ce fromage coûte douze euros : c’est cher ! Cette salade coûte un euro cinquante. Pour vingt euros, Hélène achète le fromage, deux kilos de pommes et une salade.
+? Quanto custa o quilo de maçã? | 3 euros | 12 euros | 1,50 euro | 20 euros => trois euros le kilo
+? O que o texto diz do queijo? | É caro | É barato | Está em promoção | Acabou => c’est cher !
+@a1-directions
+Le touriste: Excusez-moi, où est le musée ?
+La passante: Allez tout droit, puis prenez la deuxième rue à gauche.
+Le touriste: C’est loin ?
+La passante: Non, c’est à cinq minutes à pied. Le musée est en face de la banque.
+Le touriste: Merci beaucoup !
+? Qual rua o turista deve pegar? | A segunda à esquerda | A primeira à esquerda | A segunda à direita | A terceira à direita => la deuxième rue à gauche
+? Onde fica o museu? | Em frente ao banco | Atrás do banco | Ao lado da estação | Longe do centro => en face de la banque
+@a1-temps
+En hiver, à Montréal, il fait très froid et il neige souvent. Au printemps, il pleut un peu. En été, il fait chaud et les gens vont au parc. Ma saison préférée est l’automne : il fait frais et les arbres sont rouges.
+? Como é o inverno em Montreal? | Muito frio, com neve | Chuvoso e quente | Fresco e seco | Curto e ensolarado => il fait très froid et il neige souvent
+? Por que a pessoa gosta do outono? | É fresco e as árvores ficam vermelhas | Faz calor | Neva | Ela viaja nessa época => les arbres sont rouges
+@a1-aide
+Ana: Excusez-moi, monsieur. Pouvez-vous m’aider ?
+L’employé: Oui, bien sûr. Vous cherchez quelque chose ?
+Ana: Je cherche le quai numéro six.
+L’employé: C’est au premier étage, à droite.
+Ana: Pardon, pouvez-vous parler plus lentement ?
+L’employé: Le premier étage. À droite.
+? O que Ana procura? | A plataforma seis | O trem das seis | A saída | O banheiro => le quai numéro six
+? Por que ela fala de novo? | O funcionário falou rápido demais | Ela mudou de ideia | O funcionário não respondeu | Ela perdeu a passagem => pouvez-vous parler plus lentement ?
+@a2-pc-avoir
+Hier soir, nous avons fêté l’anniversaire de Samir. J’ai préparé un gâteau, mais j’ai oublié le sucre ! Samir a goûté le gâteau et il a ri. Finalement, nous avons acheté une glace et nous avons dansé jusqu’à minuit.
+? Qual foi o problema do bolo? | Faltou açúcar | Queimou | Ficou pequeno | Caiu no chão => j’ai oublié le sucre
+? Como Samir reagiu? | Riu | Ficou bravo | Foi embora | Fez outro bolo => il a ri
+@a2-pc-etre
+Lucie: Tu es partie où ce week-end ?
+Manon: Je suis allée à Bordeaux avec ma mère.
+Lucie: Vous êtes restées longtemps ?
+Manon: Deux jours. Nous sommes arrivées samedi matin et nous sommes rentrées hier soir.
+Lucie: Et ton frère ?
+Manon: Il n’est pas venu. Il est tombé malade.
+? Com quem Manon viajou? | Com a mãe | Com o irmão | Com Lucie | Sozinha => avec ma mère
+? Por que o irmão não foi? | Ficou doente | Estava trabalhando | Perdeu o trem | Não gosta de viajar => Il est tombé malade.
+@a2-pc-details
+Il y a trois jours, Bruno a perdu son téléphone dans le bus. Avant-hier, il a appelé la compagnie, mais personne n’a répondu. Ce matin, une dame a trouvé le téléphone et elle a appelé sa mère. Bruno n’a pas encore dit merci à la dame.
+? Quando Bruno perdeu o telefone? | Há três dias | Anteontem | Hoje de manhã | Na semana passada => Il y a trois jours
+? O que Bruno ainda não fez? | Agradecer à senhora | Ligar para a empresa | Falar com a mãe | Pegar o ônibus => n’a pas encore dit merci
+@a2-pronominaux
+Pendant la semaine, Farid se réveille à six heures, mais il se lève à six heures vingt. Il se douche, il s’habille vite et il part. Le dimanche, il ne se dépêche pas : il se lève tard et il se repose. Le soir, il se couche toujours avant onze heures.
+? O que Farid faz entre 6h e 6h20, durante a semana? | Fica na cama, já acordado | Toma banho | Toma café | Vai para o trabalho => il se lève à six heures vingt
+? O que é diferente no domingo? | Ele se levanta tarde | Ele se deita depois da meia-noite | Ele se levanta às seis | Ele trabalha => il se lève tard
+@a2-frequence
+Le médecin: Vous faites du sport ?
+Mme Petit: Oui, je marche tous les jours. Je nage parfois, le week-end.
+Le médecin: Et vous mangez des légumes ?
+Mme Petit: Souvent, oui. Mais je mange rarement du poisson.
+Le médecin: Vous fumez ?
+Mme Petit: Non, jamais.
+? O que a sra. Petit faz todo dia? | Caminha | Nada | Come peixe | Fuma => je marche tous les jours
+? O que ela come poucas vezes? | Peixe | Legumes | Carne | Frutas => je mange rarement du poisson
+@a2-modaux
+Mes voisins veulent organiser une fête dans la cour. Ils doivent demander l’autorisation au propriétaire. Moi, je ne peux pas venir : je dois travailler ce soir-là. Mais mes enfants veulent y aller et ils peuvent rester jusqu’à dix heures.
+? O que os vizinhos precisam fazer antes da festa? | Pedir autorização ao proprietário | Convidar o bairro todo | Alugar um salão | Comprar comida => Ils doivent demander l’autorisation
+? Por que a pessoa não vai? | Precisa trabalhar | Não foi convidada | Não quer ir | Precisa cuidar dos filhos => je dois travailler ce soir-là
+@a2-cod
+Chloé: Tu connais ce livre ?
+Yann: Oui, je l’ai lu l’année dernière. Je l’adore.
+Chloé: Tu peux me le prêter ?
+Yann: Je ne l’ai plus. Je l’ai donné à ma cousine.
+Chloé: Tu la vois bientôt ?
+Yann: Oui, je la vois samedi. Je vais lui demander.
+? Onde está o livro agora? | Com a prima de Yann | Com Yann | Com Chloé | Na biblioteca => Je l’ai donné à ma cousine.
+? O que Yann vai fazer no sábado? | Encontrar a prima | Comprar outro livro | Ler o livro de novo | Visitar Chloé => je la vois samedi
+@a2-comparatif
+Mon ancien appartement était plus grand que celui-ci, mais il était moins calme. Ici, le loyer est aussi cher, mais la cuisine est meilleure et les voisins sont plus sympathiques. En plus, c’est l’immeuble le plus proche du métro.
+? O que o apartamento antigo tinha de melhor? | O tamanho | O silêncio | A cozinha | Os vizinhos => plus grand que celui-ci
+? O que é igual nos dois? | O preço do aluguel | O tamanho | A distância do metrô | O barulho => le loyer est aussi cher
+@a2-imparfait
+Quand ma grand-mère était petite, elle habitait à la campagne. Il n’y avait pas de télévision. Le soir, son père racontait des histoires et toute la famille écoutait. Elle allait à l’école à pied, même quand il neigeait.
+? O que a família fazia à noite? | Ouvia histórias | Via televisão | Dormia cedo | Lia o jornal => son père racontait des histoires
+? Como ela ia para a escola? | A pé | De ônibus | De bicicleta | Com o pai, de carro => Elle allait à l’école à pied
+@a2-futur
+La fille: Papa, qu’est-ce qu’on fera cet été ?
+Le père: En juillet, nous irons chez ta tante, en Bretagne.
+La fille: Il y aura une piscine ?
+Le père: Non, mais nous serons à côté de la mer.
+La fille: Et en août ?
+Le père: En août, je travaillerai et toi, tu feras un stage de voile.
+? Onde ficarão em julho? | Na casa da tia, perto do mar | Num hotel com piscina | Em casa | Num acampamento => nous irons chez ta tante
+? O que o pai fará em agosto? | Trabalhar | Velejar | Viajar de novo | Visitar a tia => je travaillerai
+@a2-y-en
+Tous les samedis, je vais au marché. J’y achète des fruits et des œufs. Des œufs, j’en prends toujours douze, parce que mes enfants en mangent beaucoup. Mon mari n’aime pas le marché : il n’y va jamais. Il préfère le supermarché.
+? Quantos ovos a pessoa compra? | Doze | Dois | Dez | O texto não diz => j’en prends toujours douze
+? Aonde o marido nunca vai? | À feira | Ao supermercado | À escola | Ao restaurante => il n’y va jamais
+@a2-si
+Rachid: On va au concert vendredi ?
+Eva: Vendredi, je ne peux pas, je suis occupée. Samedi, peut-être ?
+Rachid: Samedi, il n’y a pas de concert. Mais si tu veux, on peut aller au cinéma.
+Eva: Bonne idée ! Et s’il fait beau, on mangera dehors avant.
+Rachid: Avec plaisir !
+? O que eles decidem fazer no sábado? | Ir ao cinema | Ir ao show | Ficar em casa | Nada, Eva está ocupada => on peut aller au cinéma
+? Em que caso vão comer ao ar livre? | Se o tempo estiver bom | Se o show for cancelado | Se Eva não puder sair | Se chover => s’il fait beau, on mangera dehors
+@a2-voyage
+L’employée: Bonjour, vous allez où ?
+Le voyageur: À Nantes. Un aller-retour, s’il vous plaît.
+L’employée: Vous partez quand ?
+Le voyageur: Demain matin, et je reviens lundi.
+L’employée: Il y a un train direct à huit heures dix. C’est soixante-quatre euros.
+Le voyageur: Parfait, je le prends.
+? Que tipo de passagem ele compra? | Ida e volta | Só ida | De ônibus | De primeira classe => Un aller-retour
+? O que se sabe do trem? | É direto e sai às 8h10 | Tem uma troca | Sai na segunda | Sai às 10h08 => un train direct à huit heures dix
+@a2-sante
+Depuis hier, Mathilde a mal à la gorge et elle a de la fièvre. Ce matin, elle a téléphoné au cabinet du docteur Roy. Elle a rendez-vous à seize heures. En attendant, elle reste au lit et elle boit beaucoup de thé.
+? O que Mathilde tem? | Dor de garganta e febre | Dor de cabeça | Dor de barriga | Dor nas costas => mal à la gorge
+? O que ela faz até a consulta? | Fica na cama e toma chá | Vai trabalhar | Vai à farmácia | Toma um remédio => elle reste au lit
+@a2-restaurant
+Le serveur: Bonsoir, vous avez réservé ?
+M. Faure: Oui, une table pour quatre, au nom de Faure.
+Le serveur: Par ici. Le plat du jour, c’est le poulet rôti.
+M. Faure: Mon fils est végétarien. Vous avez quelque chose pour lui ?
+Le serveur: Bien sûr, nous avons des lasagnes aux légumes.
+M. Faure: Très bien. Et une carafe d’eau, s’il vous plaît.
+? Para quantas pessoas é a mesa? | Quatro | Duas | Três | Cinco => une table pour quatre
+? O que o garçom sugere para o filho? | Lasanha de legumes | Frango assado | Uma salada | Uma sopa => des lasagnes aux légumes
+@a2-logement
+Mon studio est au cinquième étage, sans ascenseur. Le lit est sous la fenêtre et le bureau est entre l’armoire et la porte. Il n’y a pas de balcon, mais il y a beaucoup de lumière. La salle de bains est petite, mais neuve.
+? Qual é um inconveniente do lugar? | Não há elevador | É escuro | Não tem banheiro | É barulhento => sans ascenseur
+? Onde fica a cama? | Embaixo da janela | Entre o armário e a porta | Na varanda | Perto do banheiro => Le lit est sous la fenêtre
+@a2-travail
+Le recruteur: Vous travaillez où actuellement ?
+Mme Diallo: Dans une pharmacie, depuis trois ans.
+Le recruteur: Et avant ?
+Mme Diallo: J’ai travaillé dans un hôpital pendant cinq ans.
+Le recruteur: Pourquoi voulez-vous changer ?
+Mme Diallo: Je cherche un travail plus près de chez moi.
+? Há quanto tempo ela está na farmácia? | Há três anos | Há cinco anos | Há oito anos | Há três meses => depuis trois ans
+? Por que ela quer mudar? | Quer trabalhar mais perto de casa | Quer ganhar mais | Foi demitida | Não gosta da farmácia => plus près de chez moi
+@a2-imperatif
+Pour faire des crêpes, mélangez la farine et les œufs. Ajoutez le lait petit à petit. Laissez reposer la pâte une heure. Ensuite, versez un peu de pâte dans la poêle chaude. N’oubliez pas de retourner la crêpe ! Mangez-la avec du sucre ou du citron.
+? O que é preciso fazer antes de cozinhar? | Deixar a massa descansar uma hora | Pôr açúcar na massa | Esfriar a frigideira | Cortar o limão => Laissez reposer la pâte une heure
+? Como se coloca o leite? | Aos poucos | De uma vez | Quente | No fim, depois de assar => petit à petit
+@b1-pc-imparfait
+Il était presque minuit et je lisais dans mon lit. Il faisait froid et le vent soufflait. Soudain, quelqu’un a frappé à la porte. Je me suis levé et j’ai regardé par la fenêtre : c’était ma voisine. Elle avait l’air inquiète. Son chat était sur mon toit et elle n’arrivait pas à le faire descendre.
+? O que interrompeu a leitura? | Alguém bateu à porta | O vento quebrou a janela | O gato entrou no quarto | A luz acabou => quelqu’un a frappé à la porte
+? Por que a vizinha estava preocupada? | O gato dela estava no telhado | Ela tinha perdido a chave | Alguém entrou na casa dela | Ela estava doente => Son chat était sur mon toit
+@b1-plus-que-parfait
+Sophie: Alors, ton voyage à Rome ?
+Idris: Compliqué ! Quand je suis arrivé à l’aéroport, l’avion était déjà parti.
+Sophie: Non ! Tu t’étais trompé d’heure ?
+Idris: Oui. J’avais noté dix-huit heures, mais c’était seize heures.
+Sophie: Et l’hôtel ?
+Idris: Heureusement, je n’avais pas encore payé la première nuit.
+? Por que Idris perdeu o avião? | Anotou o horário errado | O trânsito estava ruim | O voo foi antecipado | Esqueceu o passaporte => J’avais noté dix-huit heures
+? Por que ele diz “heureusement”? | Ainda não tinha pago a primeira noite | O hotel devolveu o dinheiro | Encontrou outro voo barato | Sophie o ajudou => je n’avais pas encore payé
+@b1-connecteurs
+D’abord, l’équipe a voulu annuler la course à cause de la pluie. Ensuite, le temps s’est amélioré et les coureurs ont pris le départ. Pourtant, au bout d’une heure, l’orage est revenu. Finalement, les organisateurs ont arrêté la course ; en revanche, tous les participants ont reçu une médaille.
+? Por que a corrida foi interrompida? | A tempestade voltou | Faltaram corredores | Houve um acidente | Já tinha acabado => l’orage est revenu
+? O que os participantes receberam? | Uma medalha | O dinheiro de volta | Nada | Um convite para outra corrida => tous les participants ont reçu une médaille
+@b1-opinion
+Aline: À mon avis, on devrait interdire les téléphones à l’école.
+Bastien: Je ne suis pas d’accord. Ils peuvent être utiles en classe.
+Aline: Peut-être, mais je trouve que les élèves ne s’écoutent plus.
+Bastien: Là, tu as raison. Il me semble que le problème, c’est surtout la récréation.
+Aline: Alors, on pourrait les interdire seulement pendant les pauses ?
+Bastien: Tout à fait, c’est une bonne solution.
+? Em que Bastien concorda com Aline? | Os alunos não se escutam mais | Os celulares são inúteis | É preciso proibir tudo | A escola é boa => Là, tu as raison.
+? A que acordo eles chegam? | Proibir só nos intervalos | Proibir o dia todo | Não proibir nada | Proibir só nas aulas => seulement pendant les pauses
+@b1-relatifs
+Le quartier où j’ai grandi a beaucoup changé. La boulangerie que mes parents adoraient est devenue une banque. L’homme qui la dirigeait habite maintenant à la montagne. Mais il reste un endroit dont tout le monde parle encore : le petit cinéma, qui n’a jamais fermé.
+? O que aconteceu com a padaria? | Virou um banco | Mudou para a montanha | Continua igual | Virou um cinema => est devenue une banque
+? O que o cinema tem de especial? | Nunca fechou | É o maior da cidade | Acabou de abrir | Pertence aos pais dele => qui n’a jamais fermé
+@b1-pronoms-doubles
+Le chef: Vous avez envoyé le dossier à Mme Klein ?
+L’assistant: Oui, je le lui ai envoyé hier.
+Le chef: Et les photos ?
+L’assistant: Je ne les lui ai pas encore données. Je vais les lui apporter cet après-midi.
+Le chef: Parfait. Et les clients de Lyon, vous leur avez parlé ?
+L’assistant: Oui, ils veulent un rendez-vous. Je leur en ai proposé un mardi.
+? O que a sra. Klein já recebeu? | O dossiê | As fotos | As duas coisas | Nada => je le lui ai envoyé hier
+? O que foi proposto aos clientes de Lyon? | Um encontro na terça | Um desconto | O envio das fotos | Uma viagem => Je leur en ai proposé un mardi.
+@b1-conditionnel
+Bonjour Thomas, je suis désolée pour ton dos. À ta place, je consulterais un kiné. Tu devrais aussi changer de chaise, car la tienne est trop basse. Pourrais-tu me dire si tu viens quand même samedi ? Nous aimerions te voir, mais on comprendrait si tu préférais te reposer. Bises, Claire
+? Que conselho Claire dá? | Procurar um fisioterapeuta e trocar de cadeira | Ficar de cama | Comprar um colchão | Voltar ao trabalho => je consulterais un kiné
+? Como ela trata a possível ausência no sábado? | Com compreensão | Com irritação | Com indiferença | Com surpresa => on comprendrait si tu préférais te reposer
+@b1-hypothese
+Mila: Si tu gagnais un million, tu ferais quoi ?
+Victor: J’arrêterais de travailler, bien sûr !
+Mila: Vraiment ? Moi, je continuerais, mais j’ouvrirais ma propre école.
+Victor: Et si l’école ne marchait pas ?
+Mila: J’essaierais autre chose. Pour l’instant, si j’obtiens mon diplôme en juin, je chercherai déjà un poste.
+? O que Mila faria com o dinheiro? | Abriria uma escola | Pararia de trabalhar | Viajaria | Guardaria tudo => j’ouvrirais ma propre école
+? Qual plano de Mila é real e possível agora? | Procurar emprego depois do diploma | Ganhar um milhão | Fechar a escola | Parar de estudar => je chercherai déjà un poste
+@b1-gerondif
+Beaucoup de gens apprennent une langue en écoutant des chansons. D’autres progressent en parlant avec des voisins. Moi, j’ai appris l’espagnol en travaillant dans un restaurant à Séville. En servant les clients, j’entendais les mêmes phrases tous les jours. Tout en faisant des erreurs, je me faisais comprendre.
+? Como a pessoa aprendeu espanhol? | Trabalhando num restaurante | Ouvindo músicas | Num curso | Falando com vizinhos => en travaillant dans un restaurant à Séville
+? O que se entende da última frase? | Ela errava, mas era entendida | Ela não errava mais | Ninguém a entendia | Ela tinha medo de errar => je me faisais comprendre
+@b1-subjonctif1
+La directrice: Il faut que nous finissions le rapport avant vendredi.
+Malik: D’accord. Il faut que je fasse les graphiques ?
+La directrice: Oui, et il faut que Nora vérifie les chiffres.
+Malik: Elle est en congé jusqu’à jeudi.
+La directrice: Alors, il faut que quelqu’un prenne sa place. Vous pouvez ?
+Malik: Oui, mais il faudra que j’aie accès à ses fichiers.
+? Qual é o problema? | Nora está de folga | Os gráficos sumiram | O relatório está errado | O prazo já passou => Elle est en congé jusqu’à jeudi.
+? Do que Malik precisa? | Ter acesso aos arquivos de Nora | De mais uma semana | De um computador novo | Da ajuda da diretora => que j’aie accès à ses fichiers
+@b1-subjonctif2
+Chère Amélie, je suis ravie que tu aies trouvé un appartement ! J’ai peur que le quartier soit un peu bruyant, mais il est important que tu te sentes chez toi. Il est dommage que je ne puisse pas venir t’aider dimanche. Papa doute que ton canapé passe par la porte. Mesure-le avant !
+? Qual é o receio de quem escreve? | Que o bairro seja barulhento | Que o aluguel seja caro | Que Amélie desista | Que o apartamento seja pequeno => J’ai peur que le quartier soit un peu bruyant
+? O que o pai pensa sobre o sofá? | Talvez não passe pela porta | É feio | É caro demais | Vai caber com certeza => Papa doute que ton canapé passe par la porte.
+@b1-subj-vs-ind
+Hélène: Tu crois que Marc viendra ?
+Joël: Je pense qu’il viendra, mais je ne suis pas sûr qu’il soit à l’heure.
+Hélène: J’espère qu’il apportera le gâteau.
+Joël: Je sais qu’il l’a commandé. Je doute qu’il l’ait oublié.
+Hélène: Et ses enfants ?
+Joël: Il est possible qu’ils viennent aussi.
+? O que Joël tem como certo? | Marc encomendou o bolo | Marc chegará na hora | Os filhos virão | Marc esqueceu o bolo => Je sais qu’il l’a commandé.
+? Sobre os filhos de Marc, Joël… | acha possível que venham | tem certeza de que vêm | tem certeza de que não vêm | não sabe quem são => Il est possible qu’ils viennent aussi.
+@b1-passif
+Le vieux pont a été construit en 1880 par une entreprise de la région. Il a été abîmé par une inondation l’hiver dernier et il est actuellement fermé. Les travaux seront réalisés par des ingénieurs locaux et la réouverture est annoncée pour le mois de mai. Les commerçants, eux, ont été oubliés : aucune aide n’a été prévue.
+? O que danificou a ponte? | Uma inundação | Um acidente | Obras malfeitas | O tempo, desde 1880 => Il a été abîmé par une inondation
+? De que se queixariam os comerciantes? | Nenhuma ajuda foi prevista | A ponte vai mudar de lugar | Os engenheiros são de fora | A ponte nunca reabrirá => aucune aide n’a été prévue
+@b1-discours-rapporte
+Lola: Tu as parlé au propriétaire ?
+Simon: Oui. Il m’a dit que le chauffage serait réparé demain.
+Lola: Il a parlé du loyer ?
+Simon: Il m’a demandé si nous avions payé. Je lui ai répondu que nous l’avions fait lundi.
+Lola: Et il nous croit ?
+Simon: Il a dit qu’il vérifierait.
+? O que o proprietário prometeu? | Consertar o aquecimento no dia seguinte | Baixar o aluguel | Devolver o dinheiro | Visitar o apartamento => le chauffage serait réparé demain
+? Quando o aluguel foi pago, segundo Simon? | Na segunda | No dia seguinte | Ainda não foi pago | Naquele dia => nous l’avions fait lundi
+@b1-cause-consequence
+Grâce à une nouvelle ligne de tramway, le centre-ville est plus calme. Comme il y a moins de voitures, les terrasses sont pleines. En revanche, à cause des travaux, plusieurs magasins ont perdu des clients pendant un an ; c’est pourquoi la mairie a décidé de baisser leurs impôts.
+? Qual foi um efeito positivo do bonde? | O centro ficou mais calmo | As lojas venderam mais durante as obras | Os impostos subiram | Há mais carros => le centre-ville est plus calme
+? Por que a prefeitura baixou os impostos? | As obras afastaram os clientes | O bonde deu lucro | As calçadas estão cheias | Os moradores pediram => à cause des travaux
+@b1-lettre
+Objet : demande de report de rendez-vous. Madame, Je vous écris au sujet de notre rendez-vous du 12 mars. En raison d’un déplacement professionnel, je ne serai pas disponible ce jour-là. Pourriez-vous me proposer une autre date, si possible la semaine suivante ? Je vous remercie par avance de votre compréhension. Cordialement, Julien Morel
+? Qual é o objetivo do e-mail? | Adiar um encontro | Cancelar um contrato | Pedir um emprego | Confirmar uma data => demande de report de rendez-vous
+? Por que ele não pode no dia 12? | Tem uma viagem de trabalho | Está de férias | Está doente | Esqueceu a data => En raison d’un déplacement professionnel
+@b1-entretien
+Le recruteur: Parlez-moi de votre parcours.
+Mme Costa: Je suis diplômée en gestion et j’ai fait un stage de six mois dans une banque.
+Le recruteur: Pourquoi ce poste vous intéresse-t-il ?
+Mme Costa: J’aimerais travailler au contact des clients. C’est ce que j’ai préféré pendant mon stage.
+Le recruteur: Quand seriez-vous disponible ?
+Mme Costa: À partir du premier septembre.
+? O que ela mais gostou no estágio? | O contato com os clientes | O salário | Os números | O horário => travailler au contact des clients
+? Quando ela pode começar? | Em 1º de setembro | Imediatamente | Em seis meses | Em dezembro => À partir du premier septembre.
+@b1-debat
+La modératrice: Faut-il rendre les transports gratuits ?
+M. Roche: Oui. D’un côté, on pollue moins ; de l’autre, on aide les familles.
+Mme Vial: C’est vrai, mais il faut reconnaître que quelqu’un devra payer.
+M. Roche: Que voulez-vous dire exactement ?
+Mme Vial: Je veux dire que les impôts augmenteraient.
+M. Roche: Certes, mais les embouteillages coûtent cher aussi.
+? Qual é a objeção da sra. Vial? | Os impostos aumentariam | Haveria mais poluição | As famílias perderiam | Os ônibus quebrariam => les impôts augmenteraient
+? Como o sr. Roche responde? | Admite, mas lembra o custo dos congestionamentos | Muda de opinião | Nega que haverá custo | Encerra o debate => les embouteillages coûtent cher aussi

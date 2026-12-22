@@ -1,0 +1,224 @@
+@b2-concession
+Bien que la ville ait investi des millions dans les pistes cyclables, peu d’habitants ont abandonné leur voiture. Même si les trajets à vélo sont souvent plus rapides, beaucoup craignent les accidents. Malgré ces réticences, le nombre de cyclistes a doublé près des écoles. La municipalité y voit un encouragement ; les commerçants, pourtant, restent sceptiques.
+? Pourquoi beaucoup d’habitants gardent-ils leur voiture ? | Ils ont peur des accidents | Le vélo est plus lent | Les pistes sont payantes | Ils habitent trop loin => beaucoup craignent les accidents
+? Où l’effet des pistes est-il visible ? | Près des écoles | Dans les commerces | En banlieue | Nulle part => le nombre de cyclistes a doublé près des écoles
+@b2-but-cause
+La journaliste: Pourquoi avoir gardé le silence si longtemps ?
+Le directeur: Pour ne pas inquiéter les salariés. Étant donné que rien n’était décidé, je préférais attendre.
+La journaliste: Certains disent que vous vous êtes tu de peur que l’action ne chute.
+Le directeur: C’est faux. J’ai parlé dès que possible, afin que chacun puisse se préparer.
+La journaliste: Se préparer à quoi, exactement ?
+Le directeur: À un déménagement, pas à des licenciements.
+? Quelle raison le directeur donne-t-il à son silence ? | Aucune décision n’était prise | Il protégeait le cours de l’action | Il était absent | Les syndicats l’exigeaient => Étant donné que rien n’était décidé
+? Qu’est-ce qui attend les salariés, selon lui ? | Un déménagement | Des licenciements | Une augmentation | Un changement de directeur => À un déménagement, pas à des licenciements.
+@b2-nuance
+Certes, le télétravail a amélioré la vie de nombreux salariés ; il serait cependant excessif d’y voir une solution pour tous. Dans une certaine mesure, il creuse l’écart entre ceux qui disposent d’un bureau chez eux et ceux qui travaillent dans leur cuisine. Il n’en reste pas moins que presque personne, parmi les personnes interrogées, ne souhaite revenir à la situation d’avant.
+? Quelle est la position de l’auteur ? | Le télétravail a des avantages, mais aussi des limites | Le télétravail est un échec | Le télétravail convient à tout le monde | Il refuse de se prononcer => il serait cependant excessif d’y voir une solution pour tous
+? Que veulent presque toutes les personnes interrogées ? | Ne pas revenir en arrière | Retrouver l’ancienne organisation | Changer de métier | Avoir un plus grand bureau => presque personne, parmi les personnes interrogées, ne souhaite revenir
+@b2-passe-simple
+Le vieil homme posa sa valise et regarda longuement la maison. Rien n’avait changé. Il s’approcha, hésita, puis frappa trois coups. Une jeune femme ouvrit. Elle ne le reconnut pas. Il voulut parler, mais aucun mot ne vint. Alors il lui tendit une photographie jaunie. Elle pâlit, fit un pas en arrière, puis murmura : « Grand-père ? »
+? Qu’est-ce qui permet à la jeune femme de comprendre ? | La photographie | La voix de l’homme | La valise | Une lettre => il lui tendit une photographie jaunie
+? Pourquoi l’homme ne dit-il rien ? | Il n’arrive pas à parler | Il ne connaît pas la langue | Il s’est trompé de maison | On lui interdit de parler => aucun mot ne vint
+@b2-conditionnel-passe
+Nadège: Tu aurais dû m’appeler avant de signer !
+Rémi: Je sais. Si j’avais lu la dernière page, j’aurais vu les frais.
+Nadège: Et maintenant ?
+Rémi: D’après un ami, l’agence aurait déjà perdu deux procès pour la même raison.
+Nadège: C’est vérifié ?
+Rémi: Pas encore. J’aurais aimé avoir une preuve avant d’en parler.
+? Que Rémi regrette-t-il ? | De ne pas avoir lu tout le contrat | D’avoir appelé Nadège | D’avoir perdu un procès | De ne pas avoir signé => Si j’avais lu la dernière page
+? L’information sur les procès est… | une rumeur à vérifier | un fait prouvé | un mensonge de Rémi | une menace de l’agence => l’agence aurait déjà perdu deux procès
+@b2-futur-anterieur
+Dès que les archéologues auront terminé les fouilles, le terrain sera rendu au propriétaire. D’ici là, celui-ci n’aura touché aucune indemnité. Quand les objets auront été nettoyés et classés, ils rejoindront le musée régional. Un vase manque déjà à l’inventaire : quelqu’un l’aura sans doute rangé dans la mauvaise caisse.
+? Quand le propriétaire récupérera-t-il son terrain ? | Après la fin des fouilles | Avant les fouilles | Quand le musée ouvrira | Jamais => Dès que les archéologues auront terminé les fouilles
+? Comment l’auteur explique-t-il l’absence du vase ? | Il suppose une erreur de rangement | Il accuse un voleur | Il affirme qu’il est cassé | Il pense qu’il n’a jamais existé => quelqu’un l’aura sans doute rangé dans la mauvaise caisse
+@b2-mise-en-relief
+Karine: Ce qui m’a surprise, c’est le silence du public.
+Denis: Moi, c’est la fin que je n’ai pas comprise.
+Karine: Pourtant, c’est elle qui donne tout son sens au film !
+Denis: Ce dont je me souviens surtout, c’est de la musique.
+Karine: C’est un élève du conservatoire qui l’a composée.
+Denis: Un élève ? Voilà ce que j’appelle du talent.
+? Qu’est-ce que Denis n’a pas compris ? | La fin du film | La musique | Le silence du public | Le titre => c’est la fin que je n’ai pas comprise
+? Qui a composé la musique ? | Un élève du conservatoire | Denis | Le réalisateur | Un compositeur célèbre => C’est un élève du conservatoire qui l’a composée.
+@b2-nominalisation
+La fermeture de l’usine a entraîné la suppression de deux cents emplois. L’annonce de cette décision, faite un vendredi soir, a provoqué la colère des syndicats. La région promet la création d’un centre de formation, mais le financement du projet reste flou. En attendant, le départ des plus jeunes accélère le vieillissement de la population.
+? Qu’est-ce qui reste incertain ? | L’argent pour le centre de formation | La fermeture de l’usine | Le nombre d’emplois supprimés | La date de l’annonce => le financement du projet reste flou
+? Quelle est la conséquence du départ des jeunes ? | La population vieillit | L’usine rouvre | Les syndicats se calment | Les loyers montent => accélère le vieillissement de la population
+@b2-participes
+Ayant grandi au bord de la mer, Solène connaissait les marées par cœur. Voyant le ciel s’assombrir, elle conseilla aux touristes de rentrer. La plupart l’écoutèrent ; un couple, trouvant l’avertissement exagéré, continua sa promenade. Une heure plus tard, la mer ayant recouvert le chemin, il fallut appeler les secours.
+? Pourquoi Solène connaît-elle si bien les marées ? | Elle a grandi près de la mer | Elle est secouriste | Elle a étudié la météo | Elle guide des touristes => Ayant grandi au bord de la mer
+? Pourquoi le couple a-t-il continué ? | Il jugeait l’avertissement exagéré | Il n’avait rien entendu | Il cherchait quelqu’un | Le chemin était fermé => trouvant l’avertissement exagéré
+@b2-actualite
+La présentatrice: Une enquête a été ouverte après l’incendie du marché couvert.
+Le reporter: Oui. Selon les pompiers, le feu serait parti d’une cuisine. Il n’y a aucun blessé.
+La présentatrice: Certains commerçants dénoncent un manque d’entretien.
+Le reporter: En effet. D’après eux, la mairie avait été alertée il y a six mois.
+La présentatrice: Qu’a répondu la mairie ?
+Le reporter: Elle affirme que des travaux étaient prévus pour l’automne.
+? Que sait-on avec certitude ? | Personne n’a été blessé | Le feu était volontaire | La mairie est coupable | La cuisine était neuve => Il n’y a aucun blessé.
+? Que reprochent les commerçants à la mairie ? | De ne pas avoir réagi à leur alerte | D’avoir fermé le marché | D’avoir augmenté les loyers | D’avoir caché des blessés => la mairie avait été alertée il y a six mois
+@b2-registres
+Théo: T’as vu ma bagnole ? Elle est nickel !
+Mme Arnaud: Votre voiture est très propre, en effet, Théo. Mais nous sommes en réunion.
+Théo: Oups, pardon. Je voulais dire que j’avais fait nettoyer le véhicule de service.
+Mme Arnaud: Voilà qui est mieux. Avez-vous le rapport ?
+Théo: Ouais, enfin… oui, bien sûr. Le voici.
+? Pourquoi Théo change-t-il sa façon de parler ? | Le contexte est professionnel | Il parle à un enfant | Il ne connaît pas le mot « voiture » | Il se moque de Mme Arnaud => nous sommes en réunion
+? Que signifie « nickel » ici ? | Très propre | Très rapide | Très chère | En métal => Votre voiture est très propre
+@b2-expressions
+Pour son mariage, Antoine avait vu grand. Le traiteur lui a coûté les yeux de la tête et, à la dernière minute, le photographe lui a posé un lapin. Sa sœur, qui a le bras long, a trouvé un remplaçant en une heure. « C’est du gâteau », a-t-elle dit en souriant. Lui, il était dans tous ses états.
+? Qu’a fait le photographe ? | Il n’est pas venu | Il a offert un animal | Il est arrivé en avance | Il a demandé trop cher => le photographe lui a posé un lapin
+? Pourquoi la sœur a-t-elle réussi si vite ? | Elle a des relations | Elle est photographe | Elle est très grande | Elle a payé le double => qui a le bras long
+@b2-essai
+Peut-on encore parler de vie privée à l’heure des réseaux sociaux ? D’aucuns affirment qu’elle a disparu, puisque chacun expose son quotidien. Or, montrer n’est pas tout dire : nous choisissons ce que nous publions. Le véritable danger se situe ailleurs, dans les données que nous livrons sans le savoir. Ainsi, la question n’est pas tant ce que nous montrons que ce qu’on nous prend.
+? Quelle est la thèse de l’auteur ? | Le danger vient surtout des données collectées à notre insu | La vie privée a totalement disparu | Il faut supprimer les réseaux sociaux | Publier des photos est toujours dangereux => dans les données que nous livrons sans le savoir
+? À quoi sert le mot « Or » ? | À introduire une objection | À donner un exemple | À conclure | À exprimer une condition => Or, montrer n’est pas tout dire
+@b2-synthese
+Selon l’auteure, l’ennui serait nécessaire aux enfants. Autrement dit, un emploi du temps trop rempli les empêcherait d’imaginer. Elle s’appuie sur l’observation de quarante familles, tout en reconnaissant que l’échantillon est réduit. En somme, elle ne condamne ni le sport ni la musique, mais plaide pour quelques heures sans programme chaque semaine.
+? Que recommande l’auteure ? | Laisser du temps libre aux enfants | Supprimer les activités sportives | Allonger les vacances | Surveiller davantage les enfants => quelques heures sans programme chaque semaine
+? Quelle limite reconnaît-elle à son étude ? | Le petit nombre de familles | Le manque de musique | L’âge des enfants | La durée de l’école => l’échantillon est réduit
+@b2-debat-oral
+Le maire: Si je comprends bien, vous refusez le projet de tour.
+Mme Haddad: Pas tout à fait. Permettez-moi de préciser : je refuse sa hauteur.
+Le maire: Je comprends votre point de vue, mais sans ces étages, le projet n’est plus rentable.
+Mme Haddad: Vous dites donc que la rentabilité passe avant le paysage ?
+Le maire: Ce n’est pas ce que j’ai dit. Je voudrais ajouter que trente logements seront sociaux.
+? Que conteste exactement Mme Haddad ? | La hauteur de la tour | Le projet tout entier | Les logements sociaux | Le prix des loyers => je refuse sa hauteur
+? Que fait le maire à la fin ? | Il corrige une interprétation et ajoute un argument | Il quitte le débat | Il accepte de réduire la tour | Il s’excuse => Ce n’est pas ce que j’ai dit.
+@c1-inversion
+Peut-être le lecteur s’étonnera-t-il de ne trouver ici aucune date. À peine les archives avaient-elles été ouvertes qu’un incendie en détruisit la moitié ; aussi l’historien dut-il se fier aux témoignages. Sans doute ceux-ci comportent-ils des erreurs. Du moins restituent-ils une atmosphère que nul document officiel n’aurait su rendre.
+? Pourquoi l’historien s’est-il appuyé sur des témoignages ? | Une partie des archives avait brûlé | Il se méfiait des documents officiels | Les archives étaient secrètes | Il préférait la fiction => un incendie en détruisit la moitié
+? Quel mérite l’auteur reconnaît-il aux témoignages ? | Ils rendent une atmosphère | Ils sont exacts | Ils donnent les dates | Ils sont nombreux => restituent-ils une atmosphère
+@c1-subj-nuances
+L’éditrice: Je cherche un traducteur qui connaisse vraiment le milieu médical.
+L’agent: Mme Oliveira est la seule qui ait traduit ce genre d’ouvrage chez nous.
+L’éditrice: Est-elle disponible avant que le salon n’ouvre ?
+L’agent: Oui, à condition que vous lui envoyiez le texte cette semaine.
+L’éditrice: Après qu’elle aura rendu le premier chapitre, nous déciderons.
+? L’éditrice a-t-elle déjà trouvé le traducteur idéal au début ? | Non, elle décrit une personne qu’elle espère trouver | Oui, c’est un ami | Oui, elle l’a déjà engagé | Non, elle n’en veut plus => Je cherche un traducteur qui connaisse
+? Quelle est la condition posée ? | Recevoir le texte dans la semaine | Être payée d’avance | Rencontrer l’auteur | Traduire tout le livre avant le salon => à condition que vous lui envoyiez le texte cette semaine
+@c1-connecteurs-logiques
+Faute de témoins, l’affaire faillit être classée. Dès lors que l’expert eut examiné le bateau, tout changea : quand bien même le moteur aurait lâché, la coque n’aurait pas dû céder. L’assureur accepta de rouvrir le dossier, sous réserve que le propriétaire produise les factures d’entretien. Or celles-ci, comme par hasard, demeuraient introuvables.
+? Qu’a démontré l’expert ? | La panne du moteur n’explique pas la rupture de la coque | Le moteur fonctionnait bien | Le bateau était neuf | Il y avait des témoins => la coque n’aurait pas dû céder
+? Que suggère « comme par hasard » ? | Un soupçon envers le propriétaire | Une simple coïncidence | La négligence de l’expert | La chance de l’assureur => comme par hasard, demeuraient introuvables
+@c1-collocations
+Avant de prendre une décision, le comité a mené une enquête auprès des usagers. Le débat, qui aura lieu en mars, devra tenir compte de leurs critiques. La présidente n’a pas mâché ses mots : selon elle, la direction a commis une erreur en passant sous silence les premiers incidents. Reste à relever le défi le plus difficile : regagner la confiance du public.
+? Que reproche la présidente à la direction ? | D’avoir caché les premiers incidents | D’avoir organisé un débat | D’avoir consulté les usagers | D’avoir décidé trop tard => en passant sous silence les premiers incidents
+? Que signifie « n’a pas mâché ses mots » ? | Elle a parlé franchement | Elle a parlé trop vite | Elle a refusé de parler | Elle a bafouillé => La présidente n’a pas mâché ses mots
+@c1-faux-amis
+Rita: J’ai assisté à une conférence hier, mais je n’ai pas pu aider l’organisateur.
+Benoît: Ah, donc tu étais dans la salle. Et ensuite ?
+Rita: J’ai attendu Paul une heure à la librairie. J’espérais qu’il viendrait.
+Benoît: À la bibliothèque, tu veux dire ?
+Rita: Non, non, à la librairie : je voulais acheter son roman.
+Benoît: D’accord. Et il est venu ?
+Rita: Actuellement, il est en voyage. Je l’ignorais.
+? Quel a été le rôle de Rita à la conférence ? | Elle était dans le public | Elle a aidé à l’organiser | Elle a pris la parole | Elle a vendu des livres => J’ai assisté à une conférence hier
+? Pourquoi est-elle allée à la librairie ? | Pour acheter un livre | Pour emprunter un livre | Pour travailler | Pour assister à une lecture => je voulais acheter son roman
+@c1-humour-ironie
+Quel accueil ! Après trois heures de retard, un seul guichet ouvert, et un employé qui, entre deux soupirs, nous invita à « profiter de l’attente ». Le café, lui, n’était pas mauvais : on devinait même, en cherchant bien, un léger goût de café. Je ne saurais trop recommander cet aéroport à mes pires ennemis.
+? Que pense réellement l’auteur de l’accueil ? | Il l’a trouvé déplorable | Il l’a trouvé chaleureux | Il n’a pas d’avis | Il a été agréablement surpris => un seul guichet ouvert
+? Comment comprendre la remarque sur le café ? | Il n’avait presque aucun goût | Il était excellent | Il était trop fort | Il était gratuit => en cherchant bien, un léger goût de café
+@c1-analyse-texte
+On nous répète que les jeunes ne lisent plus. L’affirmation est commode ; elle est surtout ancienne. En 1925 déjà, on accusait le cinéma de vider les bibliothèques. Or les chiffres dont nous disposons montrent moins une disparition qu’un déplacement : on lit autrement, sur d’autres supports, et par fragments. Que cela nous déplaise est une chose ; en faire une catastrophe en est une autre.
+? Quelle est la thèse défendue ? | La lecture change de forme plutôt qu’elle ne disparaît | Les jeunes ne lisent plus | Le cinéma a tué la lecture | Il faut fermer les bibliothèques => moins une disparition qu’un déplacement
+? À quoi sert l’exemple de 1925 ? | À montrer que cette plainte n’est pas nouvelle | À prouver que le cinéma est dangereux | À regretter le passé | À donner une statistique récente => elle est surtout ancienne
+@c1-academique
+Il convient de souligner que les résultats présentés ici demeurent provisoires. On observe une corrélation entre la durée du sommeil et la mémorisation ; celle-ci semble toutefois varier selon l’âge. Comme le souligne Perrin, une corrélation ne saurait tenir lieu d’explication. Des études complémentaires permettraient de préciser le rôle éventuel du stress.
+? Quelle attitude scientifique le texte illustre-t-il ? | La prudence | La certitude | L’indifférence | La polémique => les résultats présentés ici demeurent provisoires
+? Quel facteur reste à étudier ? | Le stress | La durée du sommeil | La mémoire | La nationalité => le rôle éventuel du stress
+@c1-oral-formel
+Mme Sorel: Mon exposé s’articule en trois parties. Commençons par le calendrier.
+M. Brandt: Pardonnez-moi, pourrions-nous aborder d’abord le budget ?
+Mme Sorel: Je vous propose un compromis : cinq minutes sur le calendrier, puis nous y viendrons.
+M. Brandt: Cela me convient, pour autant que nous ayons le temps d’en discuter.
+Mme Sorel: Bien entendu. Passons donc à la première diapositive.
+? Que demande M. Brandt ? | De changer l’ordre des sujets | D’annuler l’exposé | D’allonger la réunion | De supprimer le budget => pourrions-nous aborder d’abord le budget
+? Comment Mme Sorel réagit-elle ? | Elle propose une solution intermédiaire | Elle refuse sèchement | Elle cède complètement | Elle ignore la question => Je vous propose un compromis
+@c1-francophonie
+Maude: En fin de semaine, je vais magasiner avec ma blonde.
+Gilles: Pardon ? Ah oui, tu veux dire que tu fais des courses avec ta copine !
+Maude: C’est ça. On prendra mon char. Et toi, en Belgique, tu dis « septante » ?
+Gilles: Oui, et « nonante » aussi. À Paris, ça fait sourire.
+Maude: Chez nous, ce qui fait sourire, c’est « le week-end » : on préfère éviter l’anglais.
+? Que va faire Maude ? | Faire des achats avec sa compagne | Travailler dans un magasin | Changer de voiture | Partir pour la Belgique => je vais magasiner avec ma blonde
+? Que remarque Maude à propos de « week-end » ? | Au Québec, on évite ce mot anglais | On ne le comprend pas | C’est un mot belge | Il est plus correct => on préfère éviter l’anglais
+@c1-litterature
+La ville dormait encore, roulée dans sa brume comme un chat dans un châle. Les réverbères, vieux gardiens fatigués, clignaient des yeux. Une charrette passa, et le silence, vexé, se referma derrière elle. Jeanne marchait vite. Elle portait sa peine sur le dos, un sac de pierres que personne n’aurait songé à lui prendre.
+? À quoi le silence est-il comparé, implicitement ? | À une personne susceptible | À un chat | À une charrette | À une pierre => le silence, vexé, se referma derrière elle
+? Que représente le « sac de pierres » ? | Le chagrin de Jeanne | Ses courses | Son métier | Un cadeau => Elle portait sa peine sur le dos
+@c1-debat-idees
+Certains estiment que les musées devraient rendre toutes les œuvres acquises à l’époque coloniale, tandis que d’autres redoutent de voir les collections se vider. La question se pose de savoir qui, au juste, peut parler au nom d’une œuvre. L’enjeu n’est pas seulement juridique : il s’agit aussi de reconnaître une histoire. Une voie moyenne consisterait à examiner chaque cas, sans que cet examen serve de prétexte à l’inaction.
+? Que craint l’auteur à propos de l’examen au cas par cas ? | Qu’il serve d’excuse pour ne rien faire | Qu’il coûte trop cher | Qu’il vide les musées | Qu’il soit illégal => sans que cet examen serve de prétexte à l’inaction
+? Outre le droit, quelle dimension est en jeu ? | La reconnaissance d’une histoire | Le tourisme | Le prix des œuvres | La restauration des tableaux => il s’agit aussi de reconnaître une histoire
+@c2-subtilites-temps
+Mme Leroy: Bonjour, je voulais vous demander un petit service.
+Le gardien: Je vous écoute.
+Mme Leroy: Mon fils passera ce soir. Vous lui remettrez ces clés, si cela ne vous dérange pas.
+Le gardien: C’est noté. Il aura encore oublié les siennes, je suppose ?
+Mme Leroy: Il semblerait. D’après lui, on les lui aurait volées.
+Le gardien: Et vous le croyez ?
+Mme Leroy: Mettons que je faisais semblant.
+? Pourquoi Mme Leroy dit-elle « je voulais » ? | Par politesse | Parce qu’elle a changé d’avis | Parce que c’était hier | Parce qu’elle hésite entre deux services => je voulais vous demander un petit service
+? Que pense-t-elle du vol des clés ? | Elle n’y croit guère | Elle en est certaine | Elle accuse le gardien | Elle a porté plainte => Mettons que je faisais semblant.
+@c2-accord-participe
+Les lettres que Berthe avait écrites, son frère les a retrouvées dans une malle. Elle ne les avait jamais envoyées. Les deux amies s’étaient parlé une dernière fois en 1943, puis s’étaient perdues de vue. Que de regrets elle a dû avoir ! Les réponses qu’elle avait espérées, elle se les était finalement inventées, dans un cahier que personne n’a lu.
+? Que sont devenues les lettres ? | Elles n’ont jamais été envoyées | Elles ont été brûlées | L’amie les a reçues | Berthe les a publiées => Elle ne les avait jamais envoyées.
+? D’où venaient les réponses du cahier ? | De l’imagination de Berthe | De son amie | De son frère | D’un journal => elle se les était finalement inventées
+@c2-ponctuation-style
+Il avait tout prévu : l’heure, le lieu, les mots. Il n’avait oublié qu’une chose — elle pouvait ne pas venir. La pluie commença ; les passants pressèrent le pas ; lui resta. À minuit, le garçon retourna les chaises. Alors seulement, avec cette lenteur qu’ont les vaincus, il plia sa lettre, la glissa sous la tasse, et sortit.
+? Quel imprévu a tout fait échouer ? | La personne attendue n’est pas venue | Il a plu | Le café était fermé | Il avait oublié sa lettre => elle pouvait ne pas venir
+? Quel effet produisent les points-virgules ? | Ils opposent l’agitation des autres à son immobilité | Ils annoncent un dialogue | Ils marquent des questions | Ils accélèrent la fin => les passants pressèrent le pas ; lui resta
+@c2-synonymes
+La rédactrice: Vous écrivez que l’éruption est « éminente ». Vous vouliez dire « imminente » ?
+Le stagiaire: Oui, elle va se produire d’un moment à l’autre.
+La rédactrice: Et ici, « une conjecture économique difficile » ?
+Le stagiaire: La situation, quoi… Ah ! « Conjoncture ».
+La rédactrice: Exactement. Une conjecture, c’est une supposition.
+Le stagiaire: J’étais pourtant censé avoir relu.
+La rédactrice: Et moi, je vous croyais sensé !
+? Que veut dire le stagiaire au sujet de l’éruption ? | Elle est toute proche | Elle est remarquable | Elle est impossible | Elle est terminée => elle va se produire d’un moment à l’autre
+? Sur quoi joue la dernière réplique ? | Sur « censé » et « sensé », de même prononciation | Sur le métier du stagiaire | Sur l’économie | Sur le volcan => je vous croyais sensé
+@c2-expressions-litt
+L’habit ne fait pas le moine, dit-on ; mais au village, on jugeait volontiers le nouveau médecin sur ses chaussures trouées. Chat échaudé craint l’eau froide : son prédécesseur était parti avec la caisse. Lui ne s’en émut pas. Petit à petit, l’oiseau fait son nid. Au bout d’un an, c’est à sa porte que l’on frappait la nuit, et plus personne ne regardait ses pieds.
+? Pourquoi les villageois se méfiaient-ils ? | Le médecin précédent les avait volés | Le nouveau était trop jeune | Il soignait mal | Il venait de la ville => son prédécesseur était parti avec la caisse
+? Comment a-t-il gagné leur confiance ? | Avec le temps et la patience | En changeant de chaussures | En rendant l’argent | En quittant le village => Petit à petit, l’oiseau fait son nid.
+@c2-neologismes
+Faut-il dire « courriel » ou « e-mail » ? Les uns y voient une question d’honneur, les autres une querelle de grammairiens. L’usage, lui, tranche sans demander la permission. Bien des mots que nous croyons français depuis toujours furent d’abord des intrus. À l’inverse, maint néologisme officiel, forgé avec soin, n’a jamais quitté le papier qui l’avait vu naître.
+? Selon l’auteur, qui décide du sort des mots ? | L’usage | Les grammairiens | L’État | Les traducteurs => L’usage, lui, tranche sans demander la permission.
+? Qu’arrive-t-il à beaucoup de néologismes officiels ? | Ils ne sont jamais employés | Ils remplacent les anciens mots | Ils deviennent anglais | Ils changent de sens => n’a jamais quitté le papier qui l’avait vu naître
+@c2-rhetorique
+On nous a promis du travail, et nous avons eu des formulaires. On nous a promis des soins, et nous avons eu des files d’attente. On nous a promis d’écouter, et nous avons eu des discours. Je ne parlerai pas des routes, ni du train supprimé, ni de l’école qui ferme : vous les connaissez. Nous ne demandons pas la charité ; nous demandons des comptes.
+? Quel procédé structure les premières phrases ? | La répétition en début de phrase (anaphore) | La comparaison | L’euphémisme | L’inversion du sujet => On nous a promis du travail
+? Que fait l’orateur en disant « Je ne parlerai pas des routes » ? | Il en parle tout en prétendant se taire | Il change de sujet | Il s’excuse | Il oublie son texte => Je ne parlerai pas des routes, ni du train supprimé
+@c2-traduction
+Le client: L’auteur « prétend » avoir vu la scène. Il a donc l’intention de la voir ?
+La traductrice: Non. En français, prétendre, c’est affirmer, avec un doute sur la vérité.
+Le client: Et « on s’est vus il y a deux ans » ?
+La traductrice: « Nous nous sommes vus », dans un registre familier. Le « on » vaut « nous ».
+Le client: Pourquoi ne pas traduire mot à mot ?
+La traductrice: Parce que le mot à mot est fidèle aux mots, rarement à ce qu’ils disent.
+? Que suggère le verbe « prétendre » ? | Que l’affirmation est douteuse | Que l’auteur a un projet | Que la scène est belle | Que l’auteur a menti, sans aucun doute => avec un doute sur la vérité
+? Quelle conception de la traduction défend-elle ? | Rendre le sens plutôt que les mots | Rester au plus près de chaque mot | Embellir le texte | Supprimer les passages familiers => rarement à ce qu’ils disent
+@c2-synthese-critique
+Force est de constater que l’ouvrage séduit. L’auteur écrit bien, trop bien peut-être : la formule y tient parfois lieu de preuve. À la lumière des travaux récents, sa thèse centrale paraît fragile, et l’on cherche en vain les sources du quatrième chapitre. Il serait pourtant injuste de le refermer là. S’il ne démontre pas, il oblige à reposer la question, ce qui n’est pas son moindre mérite.
+? Quel est le principal reproche ? | Le style remplace parfois la démonstration | Le livre est mal écrit | Le sujet est sans intérêt | Le livre est trop long => la formule y tient parfois lieu de preuve
+? Quel est le jugement final ? | Nuancé : fragile, mais stimulant | Entièrement négatif | Enthousiaste | Indifférent => il oblige à reposer la question
+@c2-pastiche
+Version A : « Le mec s’est planté en beauté, et devant tout le monde. » Version B : « Le candidat a échoué publiquement. » Version C : « Sous les regards de l’assemblée entière, il essuya un revers dont il ne devait point se relever. » Les faits sont les mêmes ; seule la première rit, seule la troisième condamne. La deuxième, qui se croit neutre, a simplement choisi de se taire.
+? Selon l’auteur, qu’apporte la version C ? | Un jugement définitif | De l’humour | De la neutralité | Des faits nouveaux => seule la troisième condamne
+? Que pense-t-il de la neutralité de la version B ? | C’est aussi un choix | C’est la seule vraie version | C’est une erreur de langue | C’est une plaisanterie => a simplement choisi de se taire
+@c2-dictee
+Quant à Lise, elle ne sait plus quand elle a perdu ses clés. Est-ce au bureau, où elle les pose toujours, ou à la gare ? Ces derniers temps, ses affaires disparaissent. C’est son collègue qui s’est inquiété le premier : « Tes clés sont là, sous ton nez ! » Elle a ri, puis elle a changé de lunettes.
+? Où étaient les clés ? | Juste devant elle | À la gare | Chez son collègue | Dans son sac => Tes clés sont là, sous ton nez !
+? Dans « où elle les pose toujours », « où » indique… | un lieu | un choix | une date | une cause => au bureau, où elle les pose toujours
+@c2-examen
+L’examinatrice: Vous avez lu les trois documents. Par où commenceriez-vous ?
+Le candidat: Par leur point commun : tous interrogent la gratuité de la culture.
+L’examinatrice: Et vos propres idées, où les placez-vous ?
+Le candidat: Pas dans la synthèse. Je les réserve à la seconde partie, le texte argumentatif.
+L’examinatrice: Que feriez-vous s’il vous restait dix minutes ?
+Le candidat: Je relirais les accords et je vérifierais que je n’ai rien recopié mot à mot.
+? Que faut-il éviter dans la synthèse, d’après le candidat ? | Donner son opinion | Comparer les documents | Reformuler | Chercher un point commun => Pas dans la synthèse.
+? À quoi serviraient les dernières minutes ? | À relire et vérifier la reformulation | À ajouter un document | À compter les mots | À changer de sujet => je n’ai rien recopié mot à mot

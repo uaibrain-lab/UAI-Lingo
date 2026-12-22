@@ -12,7 +12,7 @@ const levels=['A1','A2','B1','B2','C1','C2'];
 const clean=s=>String(s).normalize('NFC').trim().toLocaleLowerCase('fr-FR');
 const token=s=>clean(s).replace(/[.,!?;:«»]/g,'').replace(/\s+/g,' ').trim();
 const ids=new Set(),lessonIds=new Set(),observed={};
-let exerciseCount=0,lessonCount=0,choiceCount=0,typeCount=0,orderCount=0,listenCount=0,matchCount=0,speakCount=0;
+let exerciseCount=0,lessonCount=0,choiceCount=0,typeCount=0,orderCount=0,listenCount=0,matchCount=0,speakCount=0,contextCount=0;
 const flagged=[];
 function checkCourse(course){
  for(const u of course.units)for(const lesson of u.lessons){
@@ -52,6 +52,7 @@ function checkCourse(course){
      break;
     }
     case 'speak':speakCount++;assert(q.answer.length>=3,`Empty oral reference: ${q.id}`);break;
+    case 'read': case 'dialogue': contextCount++;assert(q.choices.length===4&&new Set(q.choices.map(clean)).size===4&&q.choices.includes(q.answer),q.id);{const text=q.type==='read'?q.passage:q.turns.map(t=>t.text).join('\n');assert(text.length>=80,q.id);assert(text.includes(q.tip.match(/« (.+) »$/s)[1]),`Prova fora do texto: ${q.id}`);}break;
     default:assert.fail('Unexpected type '+q.type+' in '+q.id);
    }
    if(q.tip.length<13)flagged.push(`${u.level} ${q.id}: explicação curta (${q.tip.length} caracteres)`);
@@ -61,7 +62,8 @@ function checkCourse(course){
 }
 assert.equal(frenchCourse.id,'fr-pt-a1');checkCourse(frenchCourse);
 assert.deepEqual([lessonCount,exerciseCount,choiceCount,listenCount,matchCount,orderCount,typeCount,speakCount],
- [93,651,186,93,93,93,93,93]);
+ [93,837,186,93,93,93,93,93]);
+assert.equal(contextCount,186);
 assert.equal(validateGrammar(),true);assert.equal(grammarModules.length,76);
 const lessonIndex=frenchCourse.units.flatMap(u=>u.lessons.map(l=>({id:l.id,level:u.level})));
 assert.equal(validateCulture(lessonIndex),true);assert.equal(frenchCultureModules.length,13);

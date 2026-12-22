@@ -8,7 +8,7 @@ const en=sampleCourses[0],fr=sampleCourses[1];
 assert.equal(en.id,'en-pt-a1');assert.equal(en.units.length,87);assert.equal(allLessons(en).length,192);
 assert.equal(fr.id,'fr-pt-a1');assert.equal(validateCourse(fr).id,fr.id);assert.equal(fr.units.length,31);assert.equal(allLessons(fr).length,93);
 assert.deepEqual(['A1','A2','B1','B2','C1','C2'].map(level=>fr.units.filter(u=>u.level===level).length),[6,6,6,5,4,4]);
-assert.equal(allLessons(fr).reduce((n,l)=>n+l.exercises.length,0),651);
+assert.equal(allLessons(fr).reduce((n,l)=>n+l.exercises.length,0),837);
 const qids=new Set();for(const l of allLessons(fr))for(const q of l.exercises){assert.ok(!qids.has(q.id));qids.add(q.id);if(['choice','listen'].includes(q.type))assert.ok(q.choices.includes(q.answer));}
 assert.ok(fr.units.every(u=>unitTestQuestions(u,'skip').length===12));
 assert.equal(isCorrectForLocale({answer:'où'},'ou','fr-FR'),false);
