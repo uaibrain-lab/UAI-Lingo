@@ -20,6 +20,9 @@ O código-fonte correspondente, arquivos originais e instruções de compilaçã
 - Textos de origem, histórias e esboços SVG: autoria do projeto; os esboços são didáticos, não formas históricas.
 - Regenerar os traços: `node tools/build-character-strokes.mjs <zh-dir> <ja-dir> <graphicsJaKana.txt>`.
 
+## Traduções em inglês (alemão, francês, espanhol, italiano e coreano)
+- `content/en/*.json`: traduções de palavras e frases escritas pelo próprio FreeLingo (AGPL-3.0). A maioria foi removida do projeto original em 15/06/2026 (commit `5a4d1d53`) e recuperada do histórico público com `tools/build-english-help.py`, que descarta textos misturados ou ambíguos.
+
 ## Teoria em português (cursos de imersão)
 - `content/pt/fl-ja-jp-a1.json` e `content/pt/fl-zh-cn-a1.json`: tradução e adaptação didática, feitas com IA, do material FreeLingo (AGPL-3.0). Os pacotes originais em `content/fl-*.json.gz` não foram alterados.
 - Leituras (romaji e pinyin) geradas com fugashi/UniDic e pypinyin, com correções manuais. Ainda sem revisão por falante nativo ou professor.

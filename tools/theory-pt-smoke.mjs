@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import zlib from 'node:zlib';
 import {PT_PACKS,ensurePt,markdown,meaningExercises,translation,promptText,orderable} from '../theory-pt.js';
 const root=new URL('../',import.meta.url),read=p=>fs.readFileSync(new URL(p,root));
-const sw=read('sw.js').toString();assert.match(sw,/theory-pt\.js/);assert.match(sw,/chars\|pt/);
+const sw=read('sw.js').toString();assert.match(sw,/theory-pt\.js/);assert.match(sw,/chars\|pt\|en/);
 // Texto de usuário/pacote nunca vira HTML.
 assert.ok(!markdown('<img src=x onerror=1> **a** | b').includes('<img'));
 assert.match(markdown('| a | b |\n|---|---|\n| 1 | 2 |'),/<table>/);
