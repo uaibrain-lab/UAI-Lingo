@@ -1,0 +1,98 @@
+0|Números de 0 a 20|zero;um;dois;três;quatro;cinco;seis;sete;oito;nove;dez;onze;doze;treze;catorze;quinze;dezesseis;dezessete;dezoito;dezenove;vinte
+21|Sala de aula|o livro;o caderno;a caneta;o lápis;a página;a palavra;a frase;a pergunta;a resposta;o exercício
+31|Cumprimentos e cortesia|bom dia, olá;oi (informal), tchau;até logo, adeus;boa noite (ao chegar);boa noite (ao ir dormir);até breve;obrigado(a);por favor;de nada;desculpe, perdão;com licença, desculpe;sim;não;como;prazer em conhecê-lo(a)
+46|Apresentar-se|eu me chamo;o nome, o primeiro nome;o sobrenome, o nome;a idade;francês;francesa;senhor;senhora;senhorita;chamar-se;morar
+57|Nacionalidades|francês / francesa;inglês / inglesa;espanhol(a);italiano(a);alemão / alemã;chinês / chinesa;japonês / japonesa;americano(a);belga;suíço(a);o país;a nacionalidade
+69|Profissões|médico(a);professor(a);engenheiro(a);estudante universitário(a);advogado(a);cozinheiro(a);garçom / garçonete;vendedor(a);funcionário(a);diretor(a);enfermeiro(a);desempregado(a)
+81|Família|a mãe;o pai;a irmã;o irmão;a filha, a menina;o filho;o marido;a esposa, a mulher;a criança, o filho;os pais;a avó;o avô;o tio;a tia;o primo;a prima
+97|Aparência e personalidade|grande, alto(a);pequeno(a), baixo(a);jovem;velho / velha;bonito / bonita;fofo(a), bonitinho(a);gentil;malvado(a);inteligente;legal, simpático(a);forte;fraco(a);magro(a), esbelto(a);gordo(a), grande;bonito(a)
+112|Cores|vermelho;azul;verde;amarelo;preto;branco;cinza;marrom;laranja;rosa
+122|Partes do corpo|a cabeça;o rosto;o olho;a orelha;o nariz;a boca;a mão;o braço;a perna;o pé
+132|Roupas|a camisa;a camiseta;a calça;o vestido;a saia;os sapatos;o casaco, o sobretudo;a jaqueta;o chapéu;as meias
+142|Rotina diária|acordar;levantar-se;lavar-se;vestir-se;tomar café da manhã;ir;trabalhar;estudar;almoçar;jantar;deitar-se, ir dormir;dormir;descansar;passear
+156|Horas e partes do dia|a manhã;a tarde;o começo da noite;a noite, a madrugada;hoje;amanhã;ontem;agora;em breve;tarde;cedo;a semana;o fim de semana;meio-dia;meia-noite
+171|Comida e bebida|o pão;o queijo;o leite;a água;o café;o chá;o vinho;a cerveja;o suco;o macarrão, a massa;o arroz;a carne;o peixe;o frango;os legumes, as verduras;as frutas;o açúcar;o sal
+189|Lazer|o cinema;a música;o esporte;a leitura;a dança;a viagem;a culinária, a cozinha;a televisão;o futebol;o tênis;a natação;a caminhada na natureza, a trilha;a jardinagem;a pintura
+203|Lugares da cidade|a padaria;a farmácia;o supermercado;os correios;o banco;a escola;o restaurante;o hotel;o hospital;a estação de trem;o aeroporto;a prefeitura;o parque
+216|Direções e posições|sempre em frente;à direita;à esquerda;ao lado de;em frente a, do outro lado de;perto de;longe de;na frente de, diante de;atrás de;entre;dentro de, em;sobre, em cima de;embaixo de
+229|Casa e cômodos|a casa;o apartamento;o cômodo;o banheiro;a sala de estar;o quarto;a mesa;a cadeira;a cama
+238|Meios de transporte|o carro;o ônibus;o trem;o avião;o metrô;a bicicleta;o táxi;a pé;a passagem, o bilhete;o ponto de ônibus;a faixa de pedestres;o semáforo, o sinal vermelho
+250|Tempo e clima|o tempo está bom;o tempo está ruim;quente;frio;nublado;ensolarado;chuvoso;com vento, ventoso;está chovendo, chove;está nevando, neva;o sol;a chuva;o vento;a tempestade, o temporal
+264|Dias, meses e datas|segunda-feira;terça-feira;quarta-feira;quinta-feira;sexta-feira;sábado;domingo;janeiro;fevereiro;março;abril;maio;junho;julho;agosto;setembro;outubro;novembro;dezembro;a data
+284|Revisão A1|falar;entender, compreender;gostar de, amar;o trabalho;o amigo / a amiga;comer;beber;a cidade;o cachorro;o gato
+294|Viagens|a mala;o passaporte;a reserva;a passagem de avião;o quarto de hotel;a praia;o museu;o monumento;o mapa, o cartão;a lembrança;visitar (um lugar);partir, ir embora;chegar
+307|Experiências de vida|a experiência;o encontro;a descoberta;o estágio;conseguir, ter sucesso;tentar, experimentar;mudar de casa;mudar;a formação, o curso;a oportunidade;inesperado(a);memorável
+319|Infância|a infância;o brinquedo;o jogo, a brincadeira;a pré-escola;o desenho animado;o lanche da tarde;brincar, jogar;crescer;aprender, ensinar;sonhar;o pátio da escola;a lembrança de infância
+331|Lembranças do passado|o passado;lembrar-se;esquecer;a época;antigamente;a nostalgia;inesquecível;contar, narrar;evocar, mencionar;guardar, manter;o álbum de fotos;o arrependimento, a saudade
+343|Fazer compras|comprar;vender;o preço;caro / cara;barato, em conta;o tamanho, a altura;o número (de calçado);pagar;o caixa;o recibo;trocar;a cesta
+355|Presentes e ocasiões|o presente;oferecer, dar de presente;o aniversário;o casamento;comemorar;a festa;o convite;a surpresa;o buquê;embrulhar, embalar;agradecer;o Natal
+367|Dinheiro e preços|o dinheiro;o euro;custar;caro;o dinheiro em espécie;o troco, as moedas
+373|Vida urbana|o centro da cidade;o subúrbio, a periferia;o bairro;o trânsito;a calçada;o semáforo;a rotatória;a praça, o lugar;o edifício, a construção;o prédio (de apartamentos);a loja;a feira, o mercado
+385|Cultura e diversão|o show, o concerto;o espetáculo;o teatro;a exposição;o festival;o filme;o ator / a atriz;o palco, a cena;aplaudir;o gênero;popular
+396|Animais e natureza|o pássaro;a árvore;a flor;o rio;a montanha;a floresta;o mar
+403|Saúde e bem-estar|a saúde;o remédio;a dor;a consulta, o compromisso;a febre;a gripe;machucar-se;curar, sarar;a receita médica;doente
+413|Conselhos|o conselho;aconselhar;é preciso;é melhor;a recomendação;dever, ter de;tomar cuidado, prestar atenção;evitar;a solução;o remédio, a solução;útil
+424|Mundo do trabalho|a profissão;a empresa;o salário;o colega de trabalho;a reunião;o projeto;o chefe / a chefe;a entrevista;o currículo;contratar;a folga, as férias;o dia de trabalho
+436|Projetos e ambições|o objetivo;o sonho;prever, planejar;realizar;o futuro;preparar;o plano;esperar, ter esperança;a ambição;lançar-se, arriscar-se;a motivação
+447|Palavras de ligação|primeiro, em primeiro lugar;em seguida;depois, então;depois, depois de;mais tarde;então;finalmente;no fim;porque;mas;portanto, então;quando
+459|Histórias|a história;o conto;o personagem;a lenda;o começo;o fim;acontecer, passar-se;o herói / a heroína;o mistério;interessante;o romance
+470|Casos e anedotas|o caso, a anedota;engraçado;estranho;era uma vez;um dia;de repente;por acaso;incrível;enganar-se;rir;a piada
+481|Revisão A2|o passé composé (passado concluído);o imperfeito;a comparação;melhor (adjetivo);melhor (advérbio);o imperativo;o futuro simples;o condicional;o pronome;quem, que (sujeito) / que (objeto);a cortesia;expressar-se
+493|Emoções|a alegria;a tristeza;o medo;a raiva;a decepção;o orgulho;o alívio;ciumento(a), invejoso(a);angustiado(a);comovido(a);sentir;a vergonha;confuso(a), constrangido(a)
+506|Desejos|o desejo, o voto;desejar;o desejo;desejar, querer;a vontade;ter vontade de;a força de vontade;querer;a necessidade;a satisfação
+516|Trabalho e carreira|a carreira;a promoção;pedir demissão;o desemprego;o contrato;a candidatura;o diploma;a competência;ganhar a vida;o empregador / a empregadora;o cargo;a carta de apresentação;a experiência profissional
+529|Estudos|os estudos;a graduação;o mestrado;a faculdade;a prova, o exame;a nota;revisar, estudar para a prova;a aula, o curso;a bolsa de estudos;a pesquisa;o doutorado;especializar-se
+541|Experiências marcantes|o desafio;a provação, a prova;superar;o fracasso;o êxito;tirar lições;marcante;adaptar-se;ultrapassar;enriquecedor(a);a trajetória
+552|Conquistas|realizar, cumprir;a façanha;orgulhoso / orgulhosa;a meta, o objetivo;atingir, alcançar;o reconhecimento;o mérito;perseverar;a progressão;o esforço;o sucesso;notável
+564|Notícias e mídia|as notícias, a atualidade;o jornal;o artigo;a primeira página;a reportagem;informar;a fonte;a notícia policial, o fato do cotidiano;o testemunho, o depoimento;o acontecimento, o evento;o escândalo;o debate
+576|Sociedade|a sociedade;o cidadão / a cidadã;a lei;o governo;a igualdade;a liberdade;o direito;a desigualdade;a discriminação;a solidariedade;o progresso;engajar-se, comprometer-se
+588|Descrever em detalhe|a aparência;o caráter, o temperamento;a silhueta;a tez, o tom de pele;elegante;atraente;tagarela, falante;tímido(a);curioso / curiosa;generoso / generosa;sério / séria;distinto(a), elegante
+600|Pessoas e relações|o conhecido, o conhecimento;o vizinho / a vizinha;a testemunha;a cumplicidade;abrir-se, fazer confidências;dar-se bem;brigar, discutir;a confiança;o mal-entendido;o casal;o cônjuge;conviver com, frequentar
+612|Viagens e descobertas|o destino;a estadia;o itinerário;a hospedagem;a paisagem;descobrir;explorar;o guia;a diferença de fuso horário;o mochileiro;que traz mudança de ares;escapar da rotina
+624|Situações hipotéticas|se;a hipótese;imaginar;supor;com a condição de que;caso, para o caso de;mesmo se;a não ser que;contanto que;a consequência;o cenário, o roteiro;cogitar, considerar
+636|Dar opinião|na minha opinião;eu penso que;segundo eu, a meu ver;eu acredito que;parece-me que;eu concordo;eu não concordo;ter razão;estar errado;o argumento;convencer;o ponto de vista
+648|Debates|discutir, conversar;defender;opor-se;a polêmica;contestar;matizar, ponderar;o acordo, o meio-termo;a contradição;o consenso;em compensação, por outro lado;no entanto
+659|Revisão B1|o subjuntivo;o mais-que-perfeito;a voz passiva;cujo, de que;o discurso indireto;entretanto;por consequência;além disso;o registro (de linguagem);a coerência;matizado(a), ponderado(a);aprofundar
+671|Sentimentos complexos|a angústia;a mágoa, o pesar;a gratidão;o ressentimento;a melancolia;a indignação;o rancor;o apaziguamento;amargo / amarga;abalado(a), transtornado(a);sereno(a);exaltado(a)
+683|Hipóteses e especulações|conjecturar;presumir;a suposição;a eventualidade;plausível;inverossímil;previsível;impensável;deduzir;a especulação;revelar-se;concluir a partir disso que
+695|Hábitos e modos de vida|o modo de vida;a rotina;o costume;o ritmo;arraigado(a);sedentário(a);o cotidiano;atropelar-se, apressar-se;dedicar-se a;a cadência;preguiçoso / preguiçosa;sobrecarregado(a)
+707|Mudanças|abalar, transformar;a mutação, a transformação;a transição;evoluir;inverter;a virada, o ponto de inflexão;radical;progressivo / progressiva;a reviravolta, o abalo;derrubar, inverter;a ruptura;metamorfosear-se
+719|Escrever ensaios|a tese;a introdução;o desenvolvimento;a conclusão;fundamentar, sustentar;refutar;a citação;o parágrafo;pertinente;o raciocínio;a objetividade;a questão central, a problemática
+731|Linguagem acadêmica|não obstante;todavia;de fato, com efeito;especialmente, notadamente;doravante, a partir de agora;aliás, por outro lado;além do mais;a saber, isto é;mais, ainda mais;destacar, sublinhar;pôr em evidência;convém, é adequado
+743|Expressões idiomáticas|dar o bolo, não aparecer ao encontro;estar deprimido, na fossa;desistir de adivinhar;meter a colher, dar palpite;desmaiar;estar com pigarro, rouco;não é nenhum bicho de sete cabeças;estar cheio de energia;estar por fora, viajar;encher o saco, amolar;ser cara de pau;quebrar a cabeça
+755|Cultura e patrimônio|o patrimônio;a obra;a obra-prima;a tradição;o artesanato;o saber fazer, a técnica;a gastronomia;a terra e suas tradições (origem regional);a difusão;a herança;o afresco;emblemático(a)
+767|Debates avançados|antes de tudo;convém destacar que;a título de exemplo;é verdade que... mas;embora;ainda assim, não deixa de ser verdade que;contradizer-se;refutável;infundado(a);o postulado;o sofisma;irrefutável
+779|Temas de sociedade|o desenvolvimento sustentável;a imigração;a laicidade;o aquecimento global;a globalização;as desigualdades sociais;o sistema educacional;a exclusão digital;o poder de compra;a diversidade;a integração
+790|Literatura|o conto, a notícia;o poema;a metáfora;a personificação;o narrador;o enredo;o registro literário;a figura de linguagem;a narrativa;o autor / a autora
+800|Leitura e análise|percorrer, ler por alto;folhear;o prefácio;o capítulo;o resumo;a releitura, a revisão;sutil;impactante;enfadonho / enfadonha;a trama;a prosa
+811|Atualidade avançada|o editorial;a crônica, a coluna;o correspondente;o despacho de agência;o semanário;a censura;a difamação;repercutir, repassar;a cobertura da imprensa;a notícia falsa, o trote;a investigação
+822|Mídia e comunicação|a rede social;o influenciador / a influenciadora;o burburinho, o viral;a transmissão ao vivo;o fluxo de informação;o canal;o telejornal;a audiência;a desinformação;viral;o clique;inscrever-se, assinar
+834|Revisão B2|o subjuntivo passado;o gerúndio;a concessão;o discurso relatado;o registro formal;a coesão;a nominalização;a síntese;a defesa, a argumentação;eloquente
+844|Nuances|a nuance;equívoco, ambíguo;implícito;tácito;o eufemismo;a lítotes, a atenuação;a hipérbole;a antífrase;o pressuposto;o subentendido;ambíguo(a)
+855|Formalidade e protocolo|o protocolo;o decoro;a deferência;a etiqueta;protocolar;solene;o tratamento por “vous”;o tratamento por “tu”;o pronunciamento;as boas maneiras, o decoro;a subserviência
+866|Vocabulário acadêmico|a asserção;corroborar;invalidar, desmentir;o paradigma;a dicotomia;a propensão;o axioma;a heurística;empírico(a);a variável;a amostra
+877|Pesquisa e método|a metodologia;a abordagem;o viés;a reprodutibilidade;o protocolo experimental;a metanálise;a experimentação;o corpus;a revisão por pares
+886|Mundo profissional avançado|o que está em jogo, o desafio;o valor agregado, a mais-valia;o pré-requisito;o caderno de encargos, as especificações;a licitação;o prestador de serviços;a rentabilidade;o faturamento;a estratégia;o painel de indicadores;a perenidade, a continuidade;a governança
+898|Vocabulário técnico|a infraestrutura;a plataforma;a implantação;a interface;o parâmetro;a manutenção;o algoritmo;o banco de dados;o servidor;a cibersegurança;a automação
+909|Humor e ironia|irônico(a);sarcástico(a);cáustico(a);de humor seco, que brinca sem rir;o trocadilho;o jogo de palavras;o escárnio;a capacidade de rir de si mesmo;a sátira;a paródia;o dito espirituoso;espirituoso(a)
+921|Cultura francesa|a França continental, o Hexágono;a República;o lema, a divisa;o jacobinismo (centralismo);a arte de viver, as boas maneiras;a mudança de ares;a influência, a projeção;a francofonia;a exceção cultural;o patrimônio imaterial
+931|Discurso e retórica|a retórica;a anáfora;o paralelismo;a antítese;a pergunta retórica;a eloquência;a arenga, o discurso inflamado;o libelo, a acusação;a tribuna, o artigo de opinião;a verve;oratório(a)
+942|Apresentações formais|a apresentação oral;os slides;a abertura que prende a atenção;o apoio visual;cativar;o desempenho, a apresentação;a plateia
+949|Variedades do francês|o francês do Quebec;o belgicismo;o helvetismo;o acadianismo;a variedade regional (diatópica);o francês da França;o crioulo;a diglossia;a interferência linguística;o particularismo;corrente, de uso comum;o empréstimo
+961|Dialetos e regionalismos|o falar local, o patoá;o regionalismo;o occitano;o bretão;o alsaciano;o corso;o basco;o flamengo;o catalão;a língua regional;o bilinguismo;a revitalização
+973|Análise crítica|a análise;destrinchar;a crítica construtiva;a avaliação;a pertinência;o conteúdo;a forma;o preconceito;o ângulo de abordagem;a chave de leitura;discernir
+984|Síntese e resumo|resumir;a reformulação;condensar;a paráfrase;o essencial;conciso(a);o confronto, a comparação;colocar em perspectiva;cruzar;o trecho
+994|Revisão C1|a impessoalidade;a ortotipografia;a correlação dos tempos verbais;a figura de retórica;o falso cognato;o registro culto;a colocação (combinação usual);a derivação;a fluidez;a desenvoltura
+1004|Excelência e domínio|o domínio;a virtuosidade;a destreza;a sutileza, o refinamento;a precisão;idiomático(a);a correção gramatical;impecável;a espontaneidade;o requinte
+1014|Literatura avançada|o lirismo;a efusão;o páthos;a elipse;o assíndeto;o polissíndeto;o quiasmo;a epífora;a prosódia;a aliteração;a assonância;a diérese
+1026|Estilo e escrita|a pena, o estilo de escrita;lapidado(a);empolado(a), pomposo(a);despojado(a);incisivo / incisiva;ornado(a) com flor-de-lis;lapidar;o fôlego;o brio, a garbosidade;o arroubo lírico;o fraseado
+1037|Tradução|a tradução;a equivalência;a transposição;a modulação;a adaptação;intraduzível;a língua de partida;a língua de chegada;a fidelidade;o decalque;o barbarismo;o solecismo
+1049|Mediação linguística|a mediação;a interpretação (profissão);a glosa;a perífrase;a explicitação;o intermédio;a intermediação;a ponte, a passarela;desambiguar;a facilitação
+1059|História da língua francesa|o latim vulgar;o francês antigo;o francês médio;o frâncico;a etimologia;o empréstimo lexical;o Renascimento;a Academia Francesa;a reforma ortográfica;o neologismo;o arcaísmo;a normatização
+1071|Civilização francesa|o Século das Luzes;o humanismo;o cartesianismo;o existencialismo;o surrealismo;o enciclopedismo;o estruturalismo;a centralização;o universalismo;o patrimônio mundial
+1081|Criação de textos|o ensaio;o conto;o relatório formal;a ata, a resenha;o rascunho;aprimorar, dar o acabamento;encorpar, desenvolver;enxugar, podar;a reescrita;o manuscrito
+1091|Publicação e edição|o editor / a editora (pessoa);a editora (empresa);a tiragem;o projeto gráfico;a revisão de provas;o direito autoral;a impressão;o público leitor;o prólogo;o posfácio;a edição digital
+1102|Consolidação C2|a acuidade;a sutileza;a perspicácia;a versatilidade;o rigor;a erudição;o discernimento;a excelência
+1110|Francofonia e instituições|a Organização Internacional da Francofonia;a diversidade linguística;a insegurança linguística;o plurilinguismo;endógeno(a);a organização internacional;a carta, o estatuto;majoritariamente;a África subsaariana
+1119|Francês e mundo digital|a gíria que inverte sílabas (verlan);o anglicismo;a mensagem de texto;a abreviação;a linguagem inclusiva;o ponto mediano;a truncação;o emoji;o processamento automático;a soberania digital
+1129|Consolidação final|o apogeu;a retrospectiva;o balanço;o coroamento;a consolidação;a retroalimentação;a concretização, o desfecho;o aperfeiçoamento;o falante nativo

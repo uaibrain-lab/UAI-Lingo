@@ -1,0 +1,96 @@
+0|Identidade|nome;idade;país;cidade;idioma, língua;estudante, aluno(a);professor(a);e-mail;endereço;nacionalidade;profissão;casado(a);solteiro(a);soletrar;apresentar
+15|Cumprimentos e despedidas|olá;tchau, adeus;por favor;obrigado(a);desculpe, sinto muito;com licença;bem-vindo(a);legal, agradável;conhecer, encontrar;bem, ótimo;começo da noite
+26|Números de 1 a 20|um;dois;três;quatro;cinco;seis;sete;oito;nove;dez;onze;doze;treze;catorze;quinze;dezesseis;dezessete;dezoito;dezenove;vinte
+46|Números e quantidades|zero;primeiro;segundo;terceiro;cem, cento;mil;milhão;dúzia;par;metade, meio
+56|Sala de aula|livro;caderno;caneta;lápis;página;palavra;frase;pergunta;resposta;exercício
+66|Inglês americano informal|Ei! Oi!;E aí, tudo bem?;incrível, demais;amigão, camarada;pratas, dólares (gíria);legal, bacana;sim, é (informal);totalmente, com certeza
+74|Família e relações|mãe;pai;irmã;irmão;avó;avô;filho;filha;marido;esposa;amigo(a);família;pais (pai e mãe);filhos, crianças;tio;tia
+90|Cores|vermelho;azul;verde;amarelo;branco;preto;laranja;rosa;roxo;marrom;cinza;cor;prata;dourado, ouro;azul-marinho;violeta;turquesa;bege;verde-oliva;ciano;magenta;verde-azulado;coral;verde-limão;lavanda;índigo;bordô;creme;pêssego;verde-menta;marfim;rubi;esmeralda;safira;bronze;cobre;castanho-claro;cinza-chumbo
+128|Adjetivos básicos|grande;pequeno;alto;baixo, curto;velho;jovem;feliz;triste;bom;ruim, mau;rápido;lento;quente;frio;novo;bonito, lindo
+144|Partes do corpo|cabeça;rosto;olho;nariz;boca;orelha;mão;braço;perna;pé;dedo (da mão);ombro;joelho
+157|Rotina diária|acordar;levantar-se;tomar café da manhã;ir para o trabalho;almoçar;ir para casa;jantar;ir para a cama;escovar os dentes;tomar banho;ir e voltar do trabalho;trabalhar;estudar;cozinhar;limpar
+172|Expressões de tempo|hoje;amanhã;sempre;normalmente;frequentemente;às vezes;nunca;todo dia;semana;mês;ano;manhã;tarde;noite
+186|Verbos básicos|ser, estar;ter;fazer;ir;vir;ver;obter, conseguir, ficar;dizer;saber, conhecer;pensar, achar;gostar;querer;usar;dar;viver, morar
+201|Comida e bebida|pão;leite;café;chá;água;suco;fruta;legume, verdura;carne;arroz;frango;salada;refeição;com fome;delicioso
+216|Casa e móveis|casa;apartamento;cômodo, quarto;cozinha;quarto de dormir;banheiro;sala de estar;jardim;mesa;cadeira;cama;sofá;janela;porta;chão, andar
+231|Cidade e lugares|escola;hospital;supermercado;restaurante;banco;parque;estação;aeroporto;hotel;loja;biblioteca;rua;estrada;centro;perto
+246|Preposições de lugar|em, dentro de;em cima de, sobre;em, junto a;embaixo de;ao lado de;atrás de;na frente de;entre;acima de;em frente a, do outro lado;do lado de fora;do lado de dentro
+258|Verbos de ação|correr;andar, caminhar;comer;beber;ler;escrever;falar, conversar;ouvir com atenção;assistir, observar;brincar, jogar, tocar;carregar
+269|Roupas|camisa;calça;vestido;jaqueta;sapatos;meias;chapéu;casaco;suéter;saia;vestir, usar;tamanho
+281|Esportes e hobbies|futebol;tênis;basquete;natação;ciclismo;ioga;academia;time, equipe;partida;ganhar;perder;hobby, passatempo;corrida
+294|Tempo passado|ontem;ontem à noite;semana passada;ano passado;atrás (há … tempo);em 2020;naquela época;então, depois;antes;depois;quando
+305|Passado regular|andou, caminhou;conversou, falou;brincou, jogou, tocou;assistiu;cozinhou;trabalhou;estudou;ouviu;ligou, chamou;limpou;visitou;terminou;começou;esperou;ajudou
+320|Passado irregular|foi (go);veio;viu;teve;conseguiu, ficou (get);fez, fabricou;disse;pegou, levou;comeu;bebeu;soube, conhecia;comprou;pensou, achou;encontrou;saiu, deixou
+335|Habilidades|falar;dirigir;desenhar;cantar;tocar um instrumento;andar de bicicleta;usar um computador;nadar;dançar;capacidade;habilidade
+346|Tempo livre|filme;música;jogo;TV;internet;viajar;relaxar;aproveitar, curtir;favorito;fim de semana
+356|Passado irregular (mais verbos)|começou;quebrou;trouxe;pegou, apanhou;escolheu;caiu;sentiu;voou;esqueceu;cresceu;ouviu;manteve, guardou;correu;dormiu;gastou, passou (tempo);ficou de pé;contou, disse a;vestiu, usou;ganhou, venceu;escreveu
+376|Narrar o passado|de repente;imediatamente;por fim, com o tempo;enquanto isso;no começo;no fim;mais tarde;em seguida, próximo;depois disso
+385|Planos e intenções|plano, planejar;esperança, esperar;esperar, contar com;pretender;decisão;em breve
+391|Clima|ensolarado;nublado;chuvoso;com vento;com neve;temperatura;previsão;graus;tempestade;neblina
+401|Adjetivos para comparar|barato;caro;confortável;perigoso;popular;difícil;moderno;silencioso, tranquilo;lotado
+410|Lugares|vilarejo;campo, interior;litoral;montanha;ilha;bairro;subúrbio;região
+418|Cidades e países|capital;população;continente;fronteira;norte;sul;leste;oeste;turista;atração;cultura;clima
+430|Esportes e desempenho|talentoso;praticar, treino;competir;treinador;campeonato;pontuação, placar;atlético;melhorar;resultado;atleta;condicionamento físico
+441|Escola e trabalho|matéria, assunto;prova, exame;nota, série;lição de casa;diploma, graduação;colega de trabalho;escritório;salário;reunião;projeto;permissão;regra
+453|Compras|preço;recibo;cesta;carrinho;fila, linha;dinheiro vivo;troco, mudar;liquidação, venda;desconto;ter dinheiro para, poder pagar;marca;embalagem
+465|Dinheiro|moeda;cédula, bilhete;custo, custar;gastar, passar (tempo);economizar, salvar;grátis, livre;que vale;orçamento;conta (a pagar);carteira;taxa de câmbio;caixa eletrônico
+477|Corpo e saúde|costas;estômago, barriga;garganta;doer, machucar;dor;remédio, medicina;médico(a);consulta, compromisso;saudável
+486|Sintomas|dor de cabeça;febre;tosse;espirrar;cansado;tonto;enjoo;receita médica;alergia;recuperar-se;sintoma
+497|Transporte|ônibus;trem;avião;táxi;metrô;tabela de horários;passagem, ingresso;plataforma;partida;chegada;atraso;horário de pico
+509|Viagem e hospedagem|passaporte;bagagem;fazer check-in;reserva;destino;turismo, visita a pontos turísticos;lembrança;moeda (de um país);alfândega;hospedagem;itinerário;passeio guiado, excursão
+521|Dar direções|vire à esquerda;vire à direita;siga em frente;cruzamento;rotatória;semáforo;esquina, canto;quarteirão;longe;distância;mapa
+532|Transporte nos EUA|via expressa;posto de gasolina;só de ida, mão única;de ida e volta;cartão do metrô de Nova York;transporte por aplicativo
+538|Animais e natureza|leão;elefante;inseto;baleia;floresta;deserto;vale;espécie;habitat;vida selvagem
+548|Mais adjetivos|tradicional;empolgante;chato, entediante;simpático, amigável;seguro
+553|Expressões de tempo (B1)|recentemente;já;ainda (não), já (em perguntas);desde;ultimamente;alguma vez;até agora;por, durante;acabar de, apenas
+562|Mudanças de vida|formar-se;aposentar-se;mudar-se, mover;promover;casar-se;divorciar-se, divórcio;desistir, pedir demissão;marco;carreira
+571|Experiências|experiência;conquista;desafio;oportunidade;memorável;inesquecível;benefício;conseguir, administrar;ter sucesso
+580|Condições e possibilidades|se;a menos que;desde que, contanto que;supor;possibilidade;provável;improvável;caso contrário
+588|Situações hipotéticas|imaginar;fingir;sonho, sonhar;desejar, desejo;fantasia;ideal;perguntar-se, imaginar;e se;irreal, pouco realista;alternativa
+598|Decisões e consequências|consequência;resultado, desfecho;risco;opção;considerar;ponderar, pesar;arriscar-se;lidar com;afetar
+607|Meio ambiente|poluição;mudança climática;renovável;sustentável;reciclar;pegada de carbono;desmatamento;aquecimento global
+615|Processos|processo;etapa;fabricar;produzir;distribuir;instalar;operar;sistema;eficiente;automático
+625|Notícias e acontecimentos|descobrir;dano, danificar;resgatar, resgate;testemunha, presenciar;investigar;protesto, protestar;eleição
+632|Mídia|manchete;artigo;transmissão, transmitir;público, audiência;imprensa;fonte;questão, edição;matéria especial, recurso;opinião
+641|Conectores|porém, no entanto;embora;portanto;além disso (reforça);além do mais;mesmo assim, contudo;apesar de;além disso, em acréscimo;por outro lado;como resultado
+651|Descrição em detalhe|características;parecer-se com;distinguir;específico;típico;particular, determinado;propósito, finalidade;função;definir
+660|Tecnologia|aparelho, dispositivo;software, programa;baixar;enviar, subir (arquivo);sem fio;busca, pesquisar;senha;atualizar, atualização;tela;inteligência artificial
+670|Comunicação|entender mal;esclarecer;parafrasear;resumir;formal;informal;tom;traduzir;fluente;citar errado
+680|Dar conselhos|aconselhar;recomendar;sugerir;dica;evitar;certificar-se;é melhor que (conselho forte);sábio
+688|Obrigação e necessidade|dever, ter de;exigir;obrigatório;essencial;necessário;proibido;permitir;autorizar;dever, obrigação;responsabilidade
+698|Conselhos e sugestões|incentivar;conselho;caso, para o caso de
+701|Obrigações no trabalho|obrigação;requisito;prazo;política, norma;voluntário;proibir;regulamento
+708|Verbos para relatar|alegar, afirmar;negar;admitir;insistir;explicar;prometer;avisar, alertar;mencionar;confirmar;acusar
+718|Jornalismo|jornalista;editor(a);entrevista, entrevistar;publicar;coluna;notícia de última hora;cobertura
+725|Relatar notícias|segundo, de acordo com;relatar, reportagem;anunciar;revelar;estimar, estimativa;provas, evidências
+731|Sentimentos e arrependimentos|arrepender-se, arrependimento;envergonhado (por culpa);culpado;decepcionado;frustrado;constrangido, com vergonha;aliviado;grato;ciumento, invejoso;orgulhoso
+741|Passado hipotético|quem dera, se ao menos;erro;perder, sentir falta;chance;acabar sendo, revelar-se;deveria ter;de outro modo, diferente;olhando para trás
+749|Cultura e entretenimento|exposição;escultura;obra-prima;ensaio;gênero;festival;galeria;orquestra;manuscrito;coreografia;local do evento
+760|Dar opinião|na minha opinião;eu acho;eu acredito;até onde sei;pessoalmente;sinceramente;aparentemente, pelo visto;tender a;apontar, ressaltar;argumentar, discutir
+770|Sociedade|sociedade;comunidade;governo;pobreza;igualdade;liberdade;direito, certo;tradição;geração
+779|Revisão B1|obviamente;infelizmente;com certeza, absolutamente;basicamente;na verdade;sério, seriamente
+785|Vocabulário acadêmico|analisar;concluir;demonstrar;avaliar;justificar;significativo;suposição, premissa;implicação;critério;hipótese;perspectiva;relevante;coerente, constante;variável
+799|Narrativa e sequência|posteriormente;antes de;consequentemente;em retrospecto;antecessor;simultaneamente;precedente, anterior;subsequente;crônica, narrar;culminar;previsível;visão em retrospecto;desenrolar-se;ponto de virada
+813|Emoções (B2)|remorso;apreensivo;sobrecarregado, tomado (de emoção);melancolia;contentamento;anseio;ressentimento;nostalgia;expectativa;frustração;indiferença;angústia;euforia;apatia
+827|Vida profissional|negociar;colaborar;implementar;prioridades;retorno, avaliação;transparente;estratégia;objetivo;delegar;parte interessada;iniciativa
+838|Linguagem hipotética|hipoteticamente;supostamente;presumivelmente;especular;cenário;contingência, imprevisto;probabilidade;potencial;hipotético;conjectura;viável
+849|Indústria e processos|automação;infraestrutura;aquisição, compras;terceirizar;emissão;logística;subsídio;protótipo;cadeia de suprimentos;custos fixos;conformidade
+860|Ciência e pesquisa|metodologia;resultados, constatações;correlação;estrutura, modelo teórico;sistemático;empírico;fenômeno;teórico;abrangente;avaliação
+870|Mídia e sociedade|influência;viés;censura;controvérsia;campanha;estereótipo;diversidade;desigualdade;jornalismo;circulação, tiragem;propaganda (política);globalização;convencional, dominante;fazer sensacionalismo;responsabilização, prestação de contas
+885|Atualidades|alegação, acusação;disputa, conflito;cúpula;sanção;tratado;referendo;coalizão;correspondente;testemunha ocular;especulação;avanço, descoberta importante
+896|Instituições dos EUA|Congresso;Senado;Suprema Corte;seguro público de saúde para idosos;Primeira Emenda (liberdade de expressão);federal;bipartidário;distrito eleitoral, eleitorado
+904|Conceitos abstratos|ambiguidade;paradigma;nuance;integridade;resiliência;empatia;escrutínio, exame minucioso;autonomia;consenso;legado;magnitude;precedente;dilema, enigma;ímpeto;catalisador;manifestação;dilema, impasse;item básico, elemento principal;efeitos negativos, consequências
+923|Verbos avançados|aliviar;agravar;abranger;minar, enfraquecer;defender, advogar;mitigar;fundamentar, comprovar;perpetuar;articular, expressar bem;conciliar;transcender;ser o exemplo perfeito de;delinear;contornar;proliferar;galvanizar, mobilizar;disseminar;instigar;abrir mão de
+942|Escrita formal|com relação a;à luz de;com o argumento de que;de acordo com, em conformidade com;não obstante;ao passo que;até agora, até então;na medida em que;disso, deste (formal);ainda assim;nos termos de;supracitado;por meio deste;nele, nisso (formal);conferir, conceder;dali em diante;alegar, pretender ser;conforme;pelo qual
+961|Expressões idiomáticas|encarar algo difícil de uma vez;enrolar, fazer rodeios;a gota d'água;dar um voto de confiança;não levar ao pé da letra, desconfiar;um mal que vem para bem;em cima do muro;ler nas entrelinhas;num piscar de olhos, sem hesitar;a ponta do iceberg;voltar à estaca zero;a decisão está com você;encerrar por hoje;começar com tudo;dar o pontapé inicial;perder a oportunidade;ficar em cima do muro;mexer os pauzinhos;agarrar-se a qualquer coisa
+980|Discurso acadêmico|tese, alegação;premissa;corroborar;refutar;extrapolar;ressalva;dicotomia;síntese;citar;coerente;inferência;atestar;elucidar;demarcar;tangencial;sintetizar, encapsular;saliente, relevante;reiterar
+998|Pensamento crítico|falácia;percepção;validade;subjetividade;cético;contra-argumento;abrangente, predominante;sustentar, embasar;cheio de nuances;examinar minuciosamente;predisposição;falível;discrepância;provisório, hesitante
+1012|Debate e retórica|rebater;conceder, admitir;asserção;retórica;convincente;repreensão, repreender;credibilidade;objetividade;prerrogativa;pragmático;estipular;suscitar, obter (resposta);interpretar;vacilar;aquiescer, consentir;repudiar;concordar;postular
+1030|Adjetivos precisos|seminal, muito influente;esquivo, difícil de captar;rebuscado, confuso;astuto, perspicaz;tênue;nascente, incipiente;inseparável;sensato, criterioso;efêmero;comovente;controverso;lúcido, claro;vazio, sem conteúdo;onipresente;esotérico, para poucos;espúrio, falso;difundido, que permeia tudo;criterioso, exigente;palpável
+1049|Registro formal e literário|embora, ainda que;doravante;baseado em;promulgar;proporcional, compatível;inequívoco;pertinente;desdobramento, consequência;aparentemente, supostamente;à primeira vista (prima facie);pelo próprio fato (ipso facto);ressalva, condição;até agora (formal);além dos poderes legais (ultra vires);em virtude de;englobar, incluir
+1065|Expressões idiomáticas avançadas|ir direto ao ponto;queimar pontes, cortar relações;uma faca de dois gumes;uma área cinzenta;jogar a prudência para o alto;reinventar a roda;ir além dos limites;um beco sem saída, situação paradoxal;maquiar os problemas;mudar as regras no meio do jogo;um gesto simbólico;esclarecer;andar na corda bamba;fazer de tudo, não deixar nada por tentar;um presente de grego;jogar fora o bebê com a água do banho;uma mudança radical;se correr o bicho pega, se ficar o bicho come
+1083|Recursos literários|alusão;metáfora;ironia;sátira;motivo (tema recorrente);justaposição;paradoxo;prenúncio;eufemismo;prosa;imagens (linguagem figurada);personificação;oxímoro;alegoria;hipérbole;sinédoque
+1099|Análise acadêmica|epistemologia;ontologia;hegemonia;desconstruir;interrogar, questionar;postular;taxonomia;discurso;justapor;axioma;dialética;silogismo;pedagogia;hermenêutica;metacognição;reducionismo;princípio, preceito
+1116|Comunicação nos EUA|assumir a responsabilidade;fazer um contato rápido;imprevisto, surpresa difícil;estimativa aproximada;pisar na bola;arrasar, sair-se muito bem;vocês (sul dos EUA);perceber o clima do ambiente;o essencial, o resultado final;bater papo por interesse;aprovar sem examinar;pedir a opinião de alguém entendido;quem critica depois do fato;pensar grande, arriscar tudo;jogar conversa fora;jogar duro;agir com dignidade;na diagonal;perdido nos detalhes
+1135|Verbos de pensamento e fala|supor, conjecturar;expor em detalhe;atribuir, imputar;interpretar mal;discorrer longamente;inferir;contestar;asseverar;ofuscar, confundir de propósito;aduzir, apresentar como prova;opinar;afirmar com convicção;contradizer, negar
+1148|Revisão final C2|enigma;propensão;vicário, vivido por meio de outro;subjugar;recapitular;melhorar (algo ruim);benevolente;convincente, bem fundamentado;sorrateiro;feito por obrigação, superficial;impedir, excluir;ridicularizar;barulhento e indisciplinado;abstruso, obscuro;volúvel, instável;bajulador;infinidade, excesso;magnânimo;loquaz, falador

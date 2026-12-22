@@ -11,6 +11,12 @@ export function collectWords(lessons,completed,{guide,translate=()=>null,reading
    seen.set(source,{key:cardKey(courseId,source),source,meaning,native:!immersion||Boolean(translated),reading:reading(source)||'',usage:e.usage||'',usageMeaning:e.usage?translate(e.usage)||'':'',usageReading:e.usage?reading(e.usage)||'':'',lessonId:l.id,lesson:l.title,phrase:immersion?kind==='phrasebook':/\s/.test(source)});}}
  return [...seen.values()];
 }
+// Vocabulário por tema (inglês e francês): fica fora da trilha e usa os mesmos cartões.
+export const THEME_COURSES=['en-pt-a1','fr-pt-a1'];
+export const themeWords=(theme,courseId)=>theme.words.map(([source,meaning,ipa,usage])=>({key:cardKey(courseId,source),source,meaning,native:true,reading:ipa,usage,usageMeaning:'',usageReading:'',theme:theme.id,level:theme.level,phrase:false}));
+// "gentil(le)" e "beau / belle": a voz lê só a primeira forma.
+export const spokenForm=s=>String(s).split(' / ')[0].replace(/\s*\([^)]*\)/g,'').trim()||String(s);
+export function themeProgress(words,reviews,now=Date.now()){let started=0,firm=0,due=0;for(const w of words){const r=reviews[w.key];if(!r)continue;started++;if(r.due<=now)due++;else if(r.interval>=21)firm++;}return {total:words.length,started,firm,due};}
 export function wordStatus(review,now=Date.now()){if(!review)return 'nova';if(review.lastCorrect===false)return 'dificil';if(review.due<=now)return 'revisar';return review.interval>=21?'firme':'aprendendo';}
 export const STATUS_LABEL={nova:'Nova',dificil:'Difícil',revisar:'Revisar',aprendendo:'Aprendendo',firme:'Firme'};
 // Vencidas primeiro (as mais atrasadas), depois até 8 novas.

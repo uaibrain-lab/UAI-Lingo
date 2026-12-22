@@ -40,6 +40,6 @@ assert.ok(writingShards(state).some(shard=>newKey in shard));
 const merged=mergeWriting(blank(),{[newKey]:{text:newer,at:44}});
 assert.equal(merged.writing[newKey],newer);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v630-ingles-20261222-r1/);
+assert.match(sw,/uaibrain-linguas-v632-offline-20261222-r1/);
 assert.match(sw,/\.\/francais-grammaire-precision\.js/);
 console.log('PASS 9 oficinas autorais, 27 questões, 9 links pertinentes, 13 lacunas deliberadas, persistência legado/novo, offline.');
