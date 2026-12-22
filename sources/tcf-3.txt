@@ -1,0 +1,311 @@
+#co
+@A1
+Femme: Bonjour, je voudrais une chambre pour deux personnes, pour trois nuits.
+? Où est la femme ? | Dans un hôtel | Dans une boulangerie | Dans une banque | Dans un cinéma
+= Ela pede um quarto para três noites.
+@A1
+Homme: Combien coûtent les tomates ?
+Femme: Deux euros cinquante le kilo.
+? Quel est le prix d’un kilo ? | 2,50 € | 2,15 € | 12,50 € | 5 €
+= “Deux euros cinquante” = 2,50 €.
+@A1
+Femme: Tu aimes le poisson ?
+Homme: Pas du tout. Je préfère le poulet.
+? Qu’est-ce que l’homme préfère manger ? | Du poulet | Du poisson | Des légumes | Du fromage
+= “Je préfère le poulet”.
+@A1
+Homme: Allô, maman ? Je suis à la gare. Tu peux venir me chercher ?
+? Que demande l’homme ? | Qu’on vienne le prendre | Qu’on lui achète un billet | De l’argent | L’heure du train
+= “Venir me chercher” = vir me buscar.
+@A2
+Annonce: Le vol pour Lyon est retardé d’une heure. L’embarquement aura lieu porte douze à seize heures.
+? Qu’annonce-t-on ? | Un retard | Une annulation | Un changement de destination | Une arrivée
+= “Retardé d’une heure” = atrasado uma hora.
+@A2
+Femme: Tu viens au marché avec moi ?
+Homme: J’aimerais bien, mais je dois finir de repeindre la cuisine avant ce soir.
+? Pourquoi l’homme refuse-t-il ? | Il a des travaux à terminer | Il n’aime pas le marché | Il doit cuisiner | Il est fatigué
+= Ele precisa terminar de pintar a cozinha.
+@A2
+Répondeur: Salut, c’est Amandine. J’ai oublié mon parapluie chez toi. Tu peux l’apporter au bureau demain ?
+? Que souhaite Amandine ? | Récupérer un objet oublié | Emprunter un manteau | Inviter son ami à dîner | Annuler une réunion
+= Ela esqueceu o guarda-chuva e pede que o levem.
+@A2
+Vendeur: Ce modèle est garanti deux ans. Si vous avez un problème dans les trente premiers jours, nous l’échangeons directement.
+? Que se passe-t-il en cas de panne la première semaine ? | L’appareil est échangé | Il faut payer la réparation | La garantie ne s’applique pas encore | Il faut attendre deux ans
+= Dentro dos primeiros 30 dias há troca direta.
+@A2
+Homme: Comment tu vas au travail maintenant ?
+Femme: Avant, je prenais la voiture. Depuis le printemps, j’y vais à pied, c’est à vingt minutes.
+? Comment la femme va-t-elle au travail aujourd’hui ? | À pied | En voiture | À vélo | En bus
+= Antes ia de carro; agora vai a pé.
+@B1
+Femme: J’ai failli ne pas venir : le bus n’est jamais passé. Heureusement, mon voisin partait dans la même direction.
+? Comment la femme est-elle finalement venue ? | Son voisin l’a emmenée | Elle a attendu le bus suivant | Elle a marché | Elle a pris un taxi
+= O vizinho ia na mesma direção.
+@B1
+Homme: J’hésite à adopter un chien.
+Femme: Le mien est adorable, mais réfléchis : il faut le sortir même quand il pleut et même quand tu es malade.
+? Que veut faire la femme ? | Rappeler les contraintes d’un animal | Déconseiller absolument les chiens | Proposer de donner son chien | Se plaindre de la pluie
+= Ela gosta do cão, mas lembra as obrigações.
+@B1
+Journaliste: Vous chantez dans une chorale depuis un an. Vous saviez lire la musique ?
+Invité: Pas une note. J’apprends à l’oreille. Ce qui m’a surpris, c’est qu’au bout d’une heure, on oublie complètement ses soucis.
+? Qu’est-ce qui a étonné l’invité ? | L’effet de détente du chant | La difficulté de lire la musique | Le niveau des autres | La durée des répétitions
+= Ao fim de uma hora, esquecem-se as preocupações.
+@B1
+Annonce: La collecte de vêtements aura lieu samedi devant la mairie. Merci d’apporter uniquement des habits propres, dans des sacs fermés. Les chaussures ne sont pas acceptées.
+? Que peut-on donner ? | Un pull lavé | Des bottes | Une chemise sale | Des livres
+= Só roupas limpas; sapatos não.
+@B1
+Femme: La formation était trop théorique, non ?
+Homme: Le matin, oui. Mais les exercices de l’après-midi, je les réutilise déjà tous les jours.
+? Quel est l’avis de l’homme ? | La formation a été utile, surtout l’après-midi | Elle n’a servi à rien | Le matin était le meilleur moment | Les exercices étaient trop difficiles
+= Ele já usa os exercícios da tarde todos os dias.
+@B1
+Homme: Si on prenait le train de nuit plutôt que l’avion ?
+Femme: C’est plus long… mais on dort pendant le trajet et on gagne une nuit d’hôtel. Allez, d’accord.
+? Qu’est-ce qui décide la femme ? | L’économie d’une nuit d’hôtel | La rapidité du train | La peur de l’avion | Le paysage
+= “On gagne une nuit d’hôtel”.
+@B2
+Journaliste: Les supermarchés suppriment les promotions sur la viande. Bonne nouvelle ?
+Invitée: Pour l’image de l’enseigne, sûrement. Pour la planète, on verra quand on saura si les prix ordinaires, eux, ont bougé.
+? Que pense l’invitée ? | Il est trop tôt pour juger l’effet réel | La mesure est excellente pour la planète | La mesure nuit à l’image du magasin | La viande deviendra gratuite
+= “On verra quand on saura si…”.
+@B2
+Femme: Mon équipe ne pose jamais de questions en réunion. C’est bon signe, non ?
+Homme: Ou alors ils les posent entre eux, après. Demande-toi ce qui leur est arrivé la dernière fois que l’un d’eux en a posé une.
+? Que suggère l’homme ? | Le silence peut venir d’une crainte | L’équipe a tout compris | Les réunions sont inutiles | L’équipe ne travaille pas
+= O silêncio pode ser medo de repetir uma má experiência.
+@B2
+Homme: J’ai lu que marcher dix mille pas par jour était indispensable.
+Femme: Ce chiffre vient surtout d’une campagne publicitaire. Bouger compte, c’est certain ; le nombre rond, beaucoup moins.
+? Que conteste la femme ? | La valeur précise du chiffre | L’utilité de l’activité physique | L’existence de la campagne | Le fait que l’homme marche
+= Ela aceita o exercício, não o número redondo.
+@B2
+Chroniqueur: On dit que les séries ont tué la patience du public. Des gens regardent pourtant huit heures d’affilée une histoire où il ne se passe presque rien. Ce qu’ils ne supportent plus, c’est d’attendre la semaine suivante.
+? Qu’est-ce qui a changé, selon lui ? | Le refus d’attendre entre deux épisodes | L’incapacité à regarder longtemps | La qualité des scénarios | Le nombre de spectateurs
+= Aguentam 8 horas; não aguentam esperar uma semana.
+@B2
+Femme: La mairie consulte les habitants sur le futur parc.
+Homme: Un mardi à quinze heures. Devine qui sera là.
+? Que critique l’homme ? | L’horaire exclut une partie des habitants | Le parc est inutile | La mairie ne consulte personne | La réunion durera trop longtemps
+= Quem trabalha não poderá ir numa terça às 15h.
+@B2
+Homme: Pourquoi refuser cette promotion ?
+Femme: Parce qu’on me propose d’encadrer des gens au lieu de faire le métier que j’aime. Ce n’est pas la même chose en mieux, c’est autre chose.
+? Comment la femme voit-elle cette promotion ? | Comme un changement de métier | Comme une récompense idéale | Comme une baisse de salaire | Comme une erreur administrative
+= “Ce n’est pas la même chose en mieux, c’est autre chose”.
+@C1
+Linguiste: Chaque génération découvre avec effroi que la suivante parle mal. Si c’était vrai depuis le temps qu’on le répète, nous en serions réduits aux grognements.
+? Que montre ce raisonnement ? | La plainte sur le déclin de la langue est peu fondée | La langue s’appauvrit rapidement | Les jeunes ne parlent plus | Les anciens parlaient par grognements
+= Ironia: se fosse verdade, já só grunhiríamos.
+@C1
+Femme: Le directeur a salué « la franchise » de ceux qui ont critiqué le projet.
+Homme: Oui, et il a ajouté que maintenant que chacun s’était exprimé, on pouvait avancer comme prévu.
+? Que comprend-on ? | Les critiques ne changeront rien | Le projet est abandonné | Les critiques seront punis | Le directeur a changé d’avis
+= Vão avançar exatamente como previsto.
+@C1
+Médecin: Prescrire un antibiotique prend deux minutes ; expliquer pourquoi on n’en prescrit pas en prend dix. Il ne faut pas chercher ailleurs une partie du problème.
+? Selon le médecin, qu’est-ce qui favorise la surprescription ? | Le manque de temps en consultation | L’ignorance des patients | Le prix des médicaments | La loi actuelle
+= Explicar a recusa leva mais tempo.
+@C1
+Urbaniste: On a élargi l’avenue pour résorber les bouchons. Elle les a accueillis avec une générosité remarquable : il y en a désormais sur quatre voies.
+? Qu’est-ce que l’élargissement a produit ? | Davantage de circulation embouteillée | La fin des bouchons | Moins de voitures | Une avenue plus agréable
+= Ironia: agora há engarrafamento em quatro faixas.
+@C1
+Écrivaine: Mes proches se cherchent dans mes romans. Ceux que j’ai vraiment pris pour modèles ne se reconnaissent jamais ; les autres m’en veulent.
+? Quel paradoxe l’écrivaine décrit-elle ? | Les vrais modèles ne se reconnaissent pas | Ses proches ne lisent pas ses livres | Elle n’invente rien | Tout le monde est flatté
+= Os modelos reais não se reconhecem; os outros se ofendem.
+@C2
+Juriste: La loi interdit au riche comme au pauvre de dormir sous les ponts, et l’on voit que la mesure est équitable, puisqu’elle gêne l’un autant que l’autre qui en a besoin.
+? Quel est le procédé du juriste ? | Une ironie dénonçant une égalité de façade | Un éloge sincère de la loi | Une proposition de construire des ponts | Une défense des riches
+= Só o pobre precisa dormir sob a ponte: a igualdade é aparente.
+@C2
+Historienne: Dire que cet homme fut « de son temps » n’excuse rien : d’autres, qui en étaient tout autant, ont su dire non.
+? Que rejette l’historienne ? | L’argument de l’époque comme excuse | L’étude du passé | Le courage des opposants | L’idée qu’il ait existé
+= Outros da mesma época recusaram.
+@C2
+Critique: On lui fait grief d’être obscur. Le reproche serait recevable si, sous l’obscurité, l’on n’eût trouvé, à force de patience, qu’une évidence ; il s’y cache au contraire une difficulté réelle.
+? Quelle position prend le critique ? | L’obscurité est justifiée par la complexité du propos | L’auteur cache le vide sous des mots compliqués | Le style est limpide | Il ne vaut pas la peine de le lire
+= Sob a obscuridade há uma dificuldade real, não uma banalidade.
+#st
+@A1
+? Vous ___ français ? | parlez | parle | parlons | parlent
+= Vous → terminação -ez.
+@A1
+? C’est ___ école de mon fils. | l’ | le | la | les
+= Diante de vogal: l’.
+@A1
+? Il n’y a pas ___ lait. | de | du | le | un
+= Negação: du → de.
+@A2
+? Je téléphone à mes parents : je ___ téléphone le dimanche. | leur | les | lui | en
+= Téléphoner à + plural → leur.
+@A2
+? Nous ___ levés à six heures. | nous sommes | avons | nous avons | sommes nous
+= Verbo pronominal usa être: nous nous sommes levés.
+@A2
+? Il y a ___ fruits dans ce panier. | beaucoup de | beaucoup des | très | plusieurs de
+= Beaucoup de + substantivo.
+@B1
+? Je viendrai ___ j’aurai fini. | quand | pendant | avant que | jusqu’à
+= Quand + futur.
+@B1
+? J’ai peur qu’il ne ___ pas à temps. | vienne | vient | viendra | viendrait
+= Après “avoir peur que”: subjonctif.
+@B1
+? C’est le film ___ tout le monde parle. | dont | que | qui | où
+= Parler de → dont.
+@B1
+? Elle m’a demandé ___ je faisais. | ce que | qu’est-ce que | que | quoi
+= Pergunta indireta: ce que.
+@B2
+? Il a plu toute la nuit, ___ les rues sont inondées. | si bien que | bien que | afin que | à moins que
+= Consequência: si bien que.
+@B2
+? À peine ___-il arrivé qu’il repartit. | était | a | avait | fut-il
+= À peine + inversão; arriver usa être: était-il.
+@B2
+? Les efforts qu’il a ___ n’ont pas suffi. | fournis | fourni | fournies | fournir
+= COD antes (les efforts): concordância no masculino plural.
+@B2
+? En ___ qu’il accepte, qui paiera ? | admettant | admis | admettre | admettrait
+= En admettant que + subjonctif.
+@C1
+? Elle s’est ___ compte de son erreur. | rendu | rendue | rendus | rendre
+= Se rendre compte: particípio invariável.
+@C1
+? Si grands ___ leurs mérites, ils ne sont pas irremplaçables. | que soient | que sont | qu’ils seraient | soient-ils que
+= “Si + adjetivo + que + subjonctif” expressa concessão.
+@C2
+? Il s’en est fallu de peu que nous ne ___ le train. | manquions | manquons | manquerons | manquerions
+= Il s’en est fallu de peu que + (ne explétif) + subjonctif.
+@C2
+? Quelques efforts qu’il ___, il échoue. | fasse | fait | fera | ferait
+= “Quelques… que” + subjonctif.
+#ce
+@A1
+[Vitrine] Soldes : moins 50 % sur les chaussures jusqu’à samedi.
+? Qu’est-ce qui est moins cher ? | Les chaussures | Les vêtements | Les sacs | Tout le magasin
+= A liquidação é só de sapatos.
+@A1
+[SMS] Je suis devant la porte mais tu n’ouvres pas. Tu dors ? Appelle-moi. Zoé
+? Où est Zoé ? | Devant chez la personne | Au lit | Au travail | Dans le métro
+= “Je suis devant la porte”.
+@A1
+[Affiche] Cours de danse le lundi à 18 h, salle 3. Le premier cours est gratuit.
+? Que peut-on faire gratuitement ? | Essayer un premier cours | Suivre tous les cours | Louer la salle | Venir le mardi
+= Só a primeira aula é grátis.
+@A1
+[Mot à un collègue] Ta clé est sur mon bureau, à côté de l’ordinateur. Bonne soirée ! Paul
+? Où est la clé ? | Près de l’ordinateur | Dans la voiture | Sur la porte | Dans un sac
+= “À côté de l’ordinateur”.
+@A2
+[Menu] Formule midi à 14 € : un plat et un dessert, du lundi au vendredi. Boisson non comprise.
+? Qu’est-ce qui n’est pas inclus ? | La boisson | Le dessert | Le plat | Le service du lundi
+= “Boisson non comprise”.
+@A2
+[Avis] L’eau sera coupée jeudi de 9 h à 12 h pour des travaux. Pensez à remplir quelques bouteilles la veille.
+? Que conseille-t-on de faire mercredi ? | Mettre de l’eau de côté | Fermer les fenêtres | Appeler un plombier | Faire des travaux
+= Encher garrafas na véspera.
+@A2
+[Courriel] Salut Théo, je déménage samedi. Tu aurais deux heures pour m’aider à porter les cartons ? Pizza offerte ! Max
+? Que demande Max ? | De l’aide pour déménager | Une recette de pizza | Des cartons vides | Une chambre pour dormir
+= Ele pede ajuda para carregar caixas.
+@A2
+[Billet] Concert de 20 h 30. Les portes ouvrent à 19 h 45. Aucune entrée après le début du spectacle.
+? Que se passe-t-il si on arrive à 21 h ? | On ne peut plus entrer | On paie un supplément | On attend l’entracte | On change de salle
+= Ninguém entra após o início.
+@A2
+[Journal intime] Premier jour au collège. Je ne connaissais personne et je me suis perdue deux fois. À midi, une fille de ma classe m’a proposé de manger avec elle.
+? Qu’est-ce qui a amélioré la journée ? | Une camarade l’a invitée à déjeuner | Elle a trouvé sa salle | Le repas était bon | Un professeur l’a aidée
+= Uma colega a convidou para almoçar.
+@B1
+[Annonce] Jardin partagé cherche bénévoles. Aucune expérience nécessaire : nous vous montrerons. Il faut seulement pouvoir venir un samedi sur deux.
+? Quelle est la seule condition ? | Être disponible régulièrement | Savoir jardiner | Payer une cotisation | Posséder des outils
+= “Un samedi sur deux”.
+@B1
+[Courriel] Madame, nous avons bien reçu votre réclamation. Le billet ne peut être remboursé, mais nous vous proposons un bon d’achat du même montant, valable un an.
+? Que propose l’entreprise ? | Un avoir à utiliser dans l’année | Un remboursement en argent | Un nouveau billet immédiat | Rien du tout
+= Um vale de mesmo valor, válido por um ano.
+@B1
+[Blog] J’ai tenu un mois sans acheter de plats tout préparés. Pas par vertu : mon budget ne suivait plus. Résultat, je sais maintenant faire une soupe.
+? Pourquoi l’auteur a-t-il changé d’habitude ? | Pour des raisons d’argent | Pour sa santé | Par conviction écologique | Pour apprendre à cuisiner
+= “Mon budget ne suivait plus”.
+@B1
+[Règlement] Les vélos ne sont admis dans le métro qu’en dehors des heures de pointe, soit avant 7 h, de 10 h à 16 h et après 20 h.
+? Quand peut-on prendre le métro avec un vélo ? | À midi | À 8 h 30 | À 18 h | Jamais en semaine
+= Meio-dia está no intervalo permitido.
+@B1
+[Lettre] Cher voisin, votre musique ne me dérange pas en journée. Après 22 h, en revanche, mon bébé se réveille. Pourrions-nous en parler ?
+? Que souhaite l’auteur ? | Moins de bruit la nuit | Que la musique cesse complètement | Qu’on garde son bébé | Que le voisin déménage
+= O problema é só depois das 22h.
+@B1
+[Article] Depuis que la cantine indique le poids des restes jetés chaque jour, le gaspillage a baissé d’un quart, sans qu’aucune règle nouvelle ait été imposée.
+? Qu’est-ce qui a fait baisser le gaspillage ? | L’affichage d’une information | Une interdiction | Des repas plus petits obligatoires | Une amende
+= Bastou mostrar o peso desperdiçado.
+@B2
+[Tribune] Interdire les devoirs à la maison passerait pour égalitaire. Mais les familles aisées remplaceraient aussitôt le cahier par des cours particuliers. L’égalité se gagne à l’école, pas en retirant ce qu’elle demande.
+? Quelle est la thèse de l’auteur ? | Supprimer les devoirs ne réduirait pas les inégalités | Les devoirs doivent être interdits | Les cours particuliers sont gratuits | L’école demande trop peu
+= As famílias ricas compensariam com aulas particulares.
+@B2
+[Reportage] La bibliothèque prête désormais des instruments de musique. Les ukulélés partent en une heure ; les violons, eux, reviennent souvent après trois jours.
+? Que suggère la dernière remarque ? | Le violon décourage plus vite les emprunteurs | Les violons sont abîmés | Personne n’emprunte d’ukulélé | Le prêt dure trois jours au maximum
+= Devolver após três dias sugere desistência.
+@B2
+[Communiqué] L’entreprise se dit « fière » d’avoir réduit ses emballages de 30 %. Elle précise, en petits caractères, que le calcul porte sur le poids, le carton ayant été remplacé par un plastique plus léger.
+? Pourquoi ce chiffre est-il trompeur ? | Le gain de poids cache un matériau peut-être pire | Aucun emballage n’a changé | Le carton est plus léger que le plastique | Le chiffre réel est de 50 %
+= Menos peso, mas agora é plástico.
+@B2
+[Essai] Demander son chemin était une petite dette contractée envers un inconnu. Le téléphone nous en a libérés ; il nous a aussi privés d’une occasion de découvrir que les inconnus, souvent, aiment aider.
+? Quel est le point de vue de l’auteur ? | La commodité a un coût social | Le téléphone est inutile | Les inconnus refusent d’aider | Il faut interdire les cartes numériques
+= Ganhamos autonomia e perdemos um encontro.
+@B2
+[Entretien] Je ne me lève pas tôt par discipline. Je me lève tôt parce qu’à six heures, personne n’attend rien de moi.
+? Qu’apprécie cette personne le matin ? | L’absence de sollicitations | Le lever du soleil | Le sport | Le silence de la rue après midi
+= Às seis ninguém pede nada.
+@B2
+[Étude] Les personnes à qui l’on demande d’estimer la durée d’une tâche se trompent moins quand on les invite d’abord à se rappeler combien de temps la précédente leur a réellement pris.
+? Qu’est-ce qui améliore les prévisions ? | Se souvenir d’expériences réelles | Être optimiste | Travailler plus vite | Demander à un chef
+= Lembrar o tempo real da tarefa anterior.
+@C1
+[Chronique] « Restez vous-même », conseillent ceux qui n’ont pas vu le candidat à l’œuvre. Ses amis, mieux informés, lui suggèrent plutôt de s’en abstenir le temps de la campagne.
+? Que sous-entend le chroniqueur ? | Le naturel du candidat lui nuirait | Le candidat est très apprécié tel qu’il est | Ses amis ne le connaissent pas | La campagne est déjà gagnée
+= Os amigos aconselham que ele não seja ele mesmo.
+@C1
+[Analyse] La plateforme ne force personne à rester. Elle se borne à ne jamais proposer de fin : ni dernière page, ni générique, ni raison de poser l’appareil.
+? Quel mécanisme est décrit ? | L’absence de point d’arrêt retient l’utilisateur | Une obligation contractuelle | Une punition en cas de départ | Un paiement à la minute
+= Não obriga; apenas nunca oferece um fim.
+@C1
+[Essai] On admire chez l’artisan la main sûre, oubliant les milliers de gestes manqués qui l’ont instruite. La maîtrise a ceci d’ingrat qu’elle efface ses propres preuves.
+? Que veut dire l’auteur ? | L’aisance fait oublier l’apprentissage qu’elle a coûté | Les artisans ratent souvent leurs pièces | Le talent est inné | Les preuves du travail sont conservées
+= O domínio apaga os rastros do esforço.
+@C1
+[Rapport] La baisse des accidents coïncide avec l’installation des radars. Elle coïncide également avec une hausse marquée du prix du carburant, qu’il serait imprudent de tenir pour négligeable.
+? Quelle précaution l’auteur invite-t-il à prendre ? | Ne pas attribuer la baisse aux seuls radars | Supprimer les radars | Baisser le prix du carburant | Ignorer la coïncidence
+= Há outra causa possível.
+@C1
+[Nécrologie] Il n’aimait pas les honneurs, ce qui ne l’empêcha pas d’en accepter plusieurs, avec l’air résigné d’un homme à qui l’on impose un second dessert.
+? Quel trait l’auteur révèle-t-il avec humour ? | Une modestie un peu jouée | Un refus absolu des distinctions | Une grande gourmandise | Une amertume profonde
+= Aceitava as honrarias fingindo resignação, mas gostava.
+@C2
+[Essai] Nos aïeux écrivaient « je vous prie d’agréer » à des gens qu’ils eussent volontiers étranglés. On aurait tort d’y voir de l’hypocrisie : la formule tenait la main.
+? Quel rôle l’auteur attribue-t-il à la formule ? | Contenir la violence par la forme | Tromper le destinataire | Exprimer une affection sincère | Allonger inutilement la lettre
+= “Tenait la main”: a fórmula continha o gesto.
+@C2
+[Préface] Je n’ai rien corrigé aux erreurs de jeunesse que l’on va lire, non que je les approuve, mais parce qu’à les redresser on me prêterait une sagesse que je n’avais pas.
+? Pourquoi l’auteur ne corrige-t-il rien ? | Pour ne pas falsifier ce qu’il était | Parce qu’il les juge justes | Parce qu’il n’en a pas eu le temps | Parce que l’éditeur l’interdit
+= Corrigir daria ao jovem uma sabedoria que ele não tinha.
+@C2
+[Libelle] À entendre nos réformateurs, il suffirait de nommer les choses autrement pour qu’elles le fussent. Que ne rebaptisent-ils la pénurie abondance !
+? Que raille l’auteur ? | La croyance qu’un nouveau nom change la réalité | La pénurie de mots | L’abondance des réformes réussies | La précision du vocabulaire officiel
+= Ironia: então chamem a escassez de abundância.
+#ee
+Vous ne pouvez pas aller à l’anniversaire d’un(e) collègue. Écrivez-lui un message pour vous excuser, expliquer pourquoi et proposer autre chose.|60|120
+Vous avez passé une semaine sans réseaux sociaux. Écrivez un article pour le journal de votre quartier racontant cette expérience et votre opinion.|120|150
+« Le télétravail doit-il devenir un droit ? » Document 1 : une salariée dit qu’il lui permet de s’occuper de sa famille. Document 2 : un responsable craint que les équipes ne se connaissent plus. Présentez les deux opinions avec vos propres mots, puis donnez la vôtre.|120|180
+#eo
+Entretien dirigé : parlez de vos études ou de votre métier, et de ce que vous aimeriez faire dans cinq ans.|0|120
+Exercice en interaction : vous voulez suivre un cours de cuisine. Posez des questions sur le programme, le prix, les horaires et les ingrédients. L’examinateur joue l’organisateur.|120|210
+Expression d’un point de vue : « La publicité destinée aux enfants devrait-elle être interdite ? » Donnez votre opinion avec des arguments et des exemples.|0|270
