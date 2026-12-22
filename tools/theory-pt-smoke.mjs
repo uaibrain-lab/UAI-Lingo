@@ -1,0 +1,39 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import zlib from 'node:zlib';
+import {PT_PACKS,ensurePt,markdown,meaningExercises,translation,promptText,orderable} from '../theory-pt.js';
+const root=new URL('../',import.meta.url),read=p=>fs.readFileSync(new URL(p,root));
+const sw=read('sw.js').toString();assert.match(sw,/theory-pt\.js/);assert.match(sw,/chars\|pt/);
+// Texto de usuário/pacote nunca vira HTML.
+assert.ok(!markdown('<img src=x onerror=1> **a** | b').includes('<img'));
+assert.match(markdown('| a | b |\n|---|---|\n| 1 | 2 |'),/<table>/);
+const app=read('app.js').toString(),cut=(a,b)=>app.slice(app.indexOf(a),app.indexOf(b));
+// A ajuda (leitura + tradução da resposta) existe só na prática, nunca em prova ou diagnóstico.
+assert.ok(cut('function renderRun()','function renderRunReview').includes('run-support'));
+assert.equal(app.split('class="run-support"').length,2);
+assert.ok(cut('function renderRun()','function renderRunReview').includes('promptText('));
+let total=0,extras=0;
+for(const [id,levels] of Object.entries(PT_PACKS))for(const level of levels){
+ const file=`content/pt/${id}-${level.toLowerCase()}.json`,pack=JSON.parse(read(file));
+ const course=JSON.parse(zlib.gunzipSync(read(`content/${id}-${level.toLowerCase()}.json.gz`)));course.id=id;
+ const original=course.units.flatMap(u=>u.lessons).map(l=>l.exercises.map(e=>e.id));
+ await ensurePt(id,level,course,async()=>({ok:true,json:async()=>pack}));
+ const has=s=>assert.ok(!s||Object.hasOwn(pack.t,String(s).trim()),`${id} sem tradução: ${String(s).slice(0,60)}`);
+ const ids=new Set();
+ course.units.flatMap(u=>u.lessons).forEach((l,i)=>{total++;const k=l.sourceRef.kind;
+  if(k!=='assessment'){has(l.title);has(l.description);}
+  if(k==='grammar'){has(l.theory.rule);has(l.theory.mistake);}
+  for(const e of l.theory.examples){has(e.source);if(k==='vocabulary'){has(e.definition);has(e.usage);}else has(e.context||e.target);if(/[ぁ-ヿ一-鿿]/.test(e.source))assert.ok(pack.r[e.source.trim()],'leitura '+e.source);}
+  // Todos os exercícios originais continuam lá, na mesma ordem.
+  assert.deepEqual(l.exercises.filter(e=>!e.ptExtra).map(e=>e.id),original[i]);
+  for(const e of l.exercises){assert.ok(!ids.has(e.id),'ID repetido '+e.id);ids.add(e.id);if(!e.ptExtra)continue;extras++;assert.ok(e.id.length<200);
+   if(e.type==='choice'){assert.ok(e.choices.includes(e.answer)&&e.choices.length>=3&&new Set(e.choices).size===e.choices.length,e.id);}
+   else assert.deepEqual([...e.tokens].sort(),e.answer.split(' ').sort(),e.id);}
+ });
+ for(const row of Object.values(pack.w))for(const w of row)assert.ok(w[0]&&w[1]&&w[2]);
+ for(const v of Object.values(pack.t))assert.ok(v&&!/[{}]/.test(v)&&(v.split('**').length%2===1));
+}
+assert.equal(translation('fl-ja-jp','水'),'água');
+assert.equal(promptText('fl-ja-jp','Qual?\n飲み物としての水。','pt'),'Qual?\nÁgua para beber.');
+assert.equal(promptText('fl-ja-jp','Qual?\n飲み物としての水。','orig'),'Qual?\n飲み物としての水。');
+console.log(`theory-pt-smoke ok: ${total} lições, ${extras} exercícios de significado`);

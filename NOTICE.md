@@ -19,3 +19,7 @@ O código-fonte correspondente, arquivos originais e instruções de compilaçã
 - `content/chars/ja-kana.json`: traços do animCJK, LGPL (`content/chars/LGPL.txt`). Detalhes em `content/chars/LICENSES.md`.
 - Textos de origem, histórias e esboços SVG: autoria do projeto; os esboços são didáticos, não formas históricas.
 - Regenerar os traços: `node tools/build-character-strokes.mjs <zh-dir> <ja-dir> <graphicsJaKana.txt>`.
+
+## Teoria em português (cursos de imersão)
+- `content/pt/fl-ja-jp-a1.json` e `content/pt/fl-zh-cn-a1.json`: tradução e adaptação didática, feitas com IA, do material FreeLingo (AGPL-3.0). Os pacotes originais em `content/fl-*.json.gz` não foram alterados.
+- Leituras (romaji e pinyin) geradas com fugashi/UniDic e pypinyin, com correções manuais. Ainda sem revisão por falante nativo ou professor.

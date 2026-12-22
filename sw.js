@@ -1,8 +1,8 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v621-chars-pwa-20261221-r1';
+const CACHE='uaibrain-linguas-v622-teoria-pt-20261222-r1';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 // Módulo de caracteres (kana, kanji, hanzi): baixado sob demanda e mantido offline depois.
-const CHARACTER_ASSETS=/\/(?:content\/chars\/[a-z-]+\.json|vendor\/hanzi-writer\.esm\.js|character-(?:lab|data|art)\.js)$/;
+const CHARACTER_ASSETS=/\/(?:content\/(?:chars|pt)\/[a-z0-9-]+\.json|vendor\/hanzi-writer\.esm\.js|character-(?:lab|data|art)\.js)$/;
 const OPTIONAL_FRENCH_LEVELS=['a2','b1','b2','c1','c2'];
 const SHELL=[
  './','./index.html','./styles.css','./app.js','./data.js','./course-manifest.js',
@@ -12,7 +12,7 @@ const SHELL=[
  './youtube-library.js','./music-library.js','./video-assessments.js',
  './listening-guides.js','./listening-review.js','./regional-listening.js','./international-listening.js','./writing-lab.js','./advanced-readings.js','./contrast-readings.js',
  './francais-ateliers.js','./francais-escuta.js','./francais-grammaire.js','./francais-grammaire-fondamentaux.js','./francais-grammaire-pontes.js','./francais-grammaire-avance.js','./francais-grammaire-perfectionnement.js','./francais-grammaire-precision.js','./conversation-practice.js','./conversation-branches.js','./oral-rehearsal.js','./speaking-challenges.js','./writing-feedback.js',
- './level-milestones.js','./content/english-milestones.json','./francais-bilans.js','./content/french-milestones.json','./public-domain-library.js','./nasa-listening.js','./everyday-listening.js',
+ './theory-pt.js','./level-milestones.js','./content/english-milestones.json','./francais-bilans.js','./content/french-milestones.json','./public-domain-library.js','./nasa-listening.js','./everyday-listening.js',
  './icon.svg','./icon-192.png','./icon-512.png','./icon-maskable-192.png','./icon-maskable-512.png','./apple-touch-icon.png','./manifest.webmanifest',
  './content/en-pt-a1-a1.json','./content/en-pt-a1-a2.json','./content/en-pt-a1-b1.json',
  './content/en-pt-a1-b2.json','./content/en-pt-a1-c1.json','./content/en-pt-a1-c2.json',
