@@ -21,8 +21,8 @@ assert.doesNotMatch(main.innerHTML,/AINDA SEM CONTEÚDO/);
 let n=0;
 for(const c of sampleCourses.filter(c=>c.coverage==='immersion')){
  await act('select-course',{id:c.id});
- for(let i=0;i<80&&!main.innerHTML.includes('Trilha de imersão');i++)await new Promise(r=>setTimeout(r,10));
- assert.match(main.innerHTML,/Trilha de imersão/);assert.equal(document.documentElement.dataset.courseLocale,c.locale);
+ for(let i=0;i<80&&!main.innerHTML.includes('As instruções dos exercícios são sempre em português');i++)await new Promise(r=>setTimeout(r,10));
+ assert.match(main.innerHTML,/As instruções dos exercícios são sempre em português/);assert.equal(document.documentElement.dataset.courseLocale,c.locale);
  await act('begin-zero');await act('nav',{route:'aprender'});
  const l=c.units[0].lessons[0];
  await act('start-lesson',{id:l.id});assert.match(main.innerHTML,/ENTENDA O CONCEITO/);

@@ -76,7 +76,8 @@ export function isCorrect(q,input){return [q.answer,...(q.aliases||[])].some(ans
 export function isCorrectForLocale(q,input,locale='en-US'){
  // Multiple-choice bank questions compare the selected option exactly, preserving tone marks and punctuation.
  if(q.exactChoice)return String(input??'')===q.answer;
- const same=(a,b)=>{const fmt=v=>{let text=String(v??'').normalize('NFC').toLocaleLowerCase(locale).replace(/[’‘]/g,"'");if(/^en(?:-|$)/i.test(locale))text=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return text.replace(/[^\p{L}\p{N}\p{M}\s]/gu,' ').replace(/\s+/g,' ').trim();};return fmt(a)===fmt(b);};
+ // Japonês e chinês não usam espaços: os do modelo são só ajuda de leitura.
+ const same=(a,b)=>{const fmt=v=>{let text=String(v??'').normalize('NFC').toLocaleLowerCase(locale).replace(/[’‘]/g,"'");if(/^en(?:-|$)/i.test(locale))text=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return text.replace(/[^\p{L}\p{N}\p{M}\s]/gu,' ').replace(/\s+/g,/^(?:ja|zh)(?:-|$)/i.test(locale)?'':' ').trim();};return fmt(a)===fmt(b);};
  return [q.answer,...(q.aliases||[])].some(ans=>same(ans,input));
 }
 

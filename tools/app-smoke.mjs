@@ -10,7 +10,7 @@ globalThis.location={hash:'',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#app')return main;if(sel==='#toast')return toast;if(sel==='#answer-input')return typeField;return null;},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}},};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
 await import('../app.js');await new Promise(r=>setTimeout(r,20));
-assert.match(main.innerHTML,/Você já sabe um pouco de Inglês/);
+assert.match(main.innerHTML,/Que idioma você quer aprender/);await act('select-course',{id:'en-pt-a1'});await new Promise(r=>setTimeout(r,20));assert.match(main.innerHTML,/Você já sabe um pouco de Inglês/);
 await act('begin-zero');
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 await act('nav',{route:'aprender'});assert.match(main.innerHTML,/Primeiros contatos/);

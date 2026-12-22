@@ -5,7 +5,7 @@ import {serializeCloudSession,sessionShards} from '../account-sync-model.js';
 import {cloudPayload} from '../firebase-sync.js';
 import {buildChunks} from '../sync-v2-model.js';
 const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
-assert(app.includes('details:run.results.map(({id,type,correct})=>({id,type,correct}))'),'O encerramento da sessão deve preservar IDs');
+assert(app.includes('details:run.results.filter(r=>!r.retry).map(({id,type,correct})=>({id,type,correct}))'),'O encerramento da sessão deve preservar IDs');
 const old={id:'session-0',courseId:'fr-pt-a1',lessonId:'fr-a1-01',mode:'lesson',timestamp:1,correct:1,total:2,xp:5,details:[{type:'choice',correct:true},{type:'listen',correct:false}]};
 const traced={...old,details:[{id:'fr-a1-q1',type:'choice',correct:true},{id:'fr-a1-q2',type:'listen',correct:false}]};
 const base=blank();

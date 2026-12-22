@@ -52,6 +52,6 @@ saved=JSON.parse(memory.get('uaibrain-linguas-local'));
 assert.deepEqual(getWritingChecks(saved.writing[writingKey(task.id,'checks')]),[false,true,false,false]);
 assert.equal(saved.writing[writingKey(task.id,'reflection')],'I need to make the final question clearer.');
 await click('writing-back');await click('writing-open',{id:task.id});assert.match(app.innerHTML,/What hobbies do you like/);
-await click('nav',{route:'inicio'});assert.match(app.innerHTML,/Aprender um idioma/);
+await click('nav',{route:'inicio'});assert.match(app.innerHTML,/HOJE · \d+ DE \d+ XP|META DE HOJE/);
 const restored=sanitizeState(saved);assert.equal(restored.writing[writingKey(task.id,'revision')],saved.writing[writingKey(task.id,'revision')]);
 console.log('PASS: 12 tarefas, 6 níveis, análise transparente, fluxo completo de escrita e revisão, backup, navegação e cache.');
