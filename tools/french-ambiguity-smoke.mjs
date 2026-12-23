@@ -32,8 +32,8 @@ for(const [id,pattern] of [
  ['b1-discours-rapporte',/manutenção do presente/],
  ['c1-subj-nuances',/indicativo pode surgir/],
 ])assert.match(lessons.get(id).theory.rule,pattern,id);
-assert.equal(frenchCourse.units.flatMap(u=>u.lessons).length,93);
-assert.equal(byId.size,837);
+assert.equal(frenchCourse.units.flatMap(u=>u.lessons).length,105);
+assert.equal(byId.size,945);
 const frPacks=Object.keys(courseManifest.packs).filter(k=>k.startsWith('fr-pt-a1:'));
 assert.equal(frPacks.length,6);
 for(const level of ['A1','A2','B1','B2','C1','C2']){
@@ -42,6 +42,6 @@ for(const level of ['A1','A2','B1','B2','C1','C2']){
  assert.deepEqual(unitQuestions.map(q=>q.id), frenchCourse.units.filter(u=>u.level===level).flatMap(u=>u.lessons.flatMap(l=>l.exercises.map(q=>q.id))),level);
 }
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v640-escutac2-20261222-r1/);
+assert.match(sw,/uaibrain-linguas-v641-fra1-20261222-r1/);
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
-console.log(`PASS editorial French v53: ${fixtures.length} contextualized choices, 3 theory nuances, 93 lessons, 837 IDs, 6 deterministic level packs`);
+console.log(`PASS editorial French v53: ${fixtures.length} contextualized choices, 3 theory nuances, 105 lessons, 945 IDs, 6 deterministic level packs`);

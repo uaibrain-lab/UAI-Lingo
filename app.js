@@ -34,7 +34,7 @@ import {tutorMaterial,COURSE_ACTIONS} from './tutor-course.js';
 import {createTutor,TUTOR_MODES,canUseTutor} from './tutor.js';
 import {createAutoSyncScheduler,syncMetadata,setSyncMetadata,mergeSyncResponse} from './auto-sync.js';
 import {lessonGuide,unitTestQuestions,scoreUnitTest,displayChoices} from './learning.js';
-import {createPlacement,gradePlacement,placementLessonAllowed} from './placement.js';
+import {createPlacement,gradePlacement,placementLessonAllowed,recommendedUnitIndex} from './placement.js';
 import {levelCatalog} from './curriculum.js';
 import {curatedVideos,levels,parseYouTubeId,normalizeVideo,embedUrl,watchUrl} from './youtube-library.js';
 import {getListeningGuide,noteKey,sanitizeListeningNote} from './listening-guides.js';
@@ -286,7 +286,7 @@ function dueItems(){return dueReviewItems(lessons(),completed(),state.reviews,co
 function dueCount(){return dueItems().length;}
 function chrStats(){const l=charLang();if(!l)return null;const pre='chr:'+l+':u',now=Date.now();let seen=0,due=0;for(const [k,v] of Object.entries(state.writing||{})){if(!k.startsWith(pre))continue;try{const r=JSON.parse(v);if(r&&Number.isFinite(r.b)){seen++;if(r.d<=now)due++;}}catch{}}return{seen,due,total:l==='ja'?256:137};}
 function needsOnboarding(){return !state.courseOnboarding?.[course().id]&&!state.sessions.some(s=>s.courseId===course().id)&&!(state.waivers||[]).some(w=>w.courseId===course().id);}
-function recommendedIndex(){const c=state.courseOnboarding?.[course().id];return c?.choice==='placement'&&Number.isInteger(c.recommendedUnit)?Math.max(0,Math.min(course().units.length-1,c.recommendedUnit)):0;}
+function recommendedIndex(){return recommendedUnitIndex(course().units,state.courseOnboarding?.[course().id]);}
 function nextLesson(){const list=lessons(),start=course().units[recommendedIndex()]?.lessons?.[0]?.id;const begin=Math.max(0,list.findIndex(l=>l.id===start));return list.slice(begin).find(l=>!completed().has(l.id))||list.find(l=>!completed().has(l.id))||list[0];}
 function lessonIsUnlocked(id){return placementLessonAllowed(lessons(),id,completed(),course().units,recommendedIndex(),state.waivers,course().id);}
 function progressCard(){const done=completed().size,all=countLessons(),today=todayXP(state.sessions);return `<div class="journey-panel"><div class="panel-head"><span>SEU PROGRESSO</span><span class="muted">${done}/${all} lições</span></div><div class="circle-progress" style="--pct:${percent(done,all)}"><div><strong>${percent(done,all)}<small>%</small></strong><span>concluído</span></div></div><div class="tiny-progress-label"><span>Meta diária <strong>${Math.min(today,goal())}/${goal()} XP</strong></span><span>${Math.min(100,percent(today,goal()))}%</span></div><div class="progress-line"><span style="width:${Math.min(100,percent(today,goal()))}%"></span></div><p>Constância vale mais que pressa. Um pouco por dia faz diferença.</p></div>`;}
@@ -1018,7 +1018,7 @@ function examSubmit(){
  if(exam.kind==='placement'){
   const result=gradePlacement(exam.diagnostic,exam.answers,course());
   exam.results=[{unitTitle:`Diagnóstico ${exam.rating}`,correct:result.correct,total:result.total,percent:result.percent,pass:true,byLesson:[],placementResult:result}];
-  exam.stage='summary';state.courseOnboarding[course().id]={choice:'placement',selfRated:exam.rating,at:Date.now(),recommendedUnit:result.recommendedUnit,diagnosticScore:result.percent,diagnosticLevels:result.levels};persist();
+  exam.stage='summary';state.courseOnboarding[course().id]={choice:'placement',selfRated:exam.rating,at:Date.now(),recommendedUnit:result.recommendedUnit,recommendedUnitId:course().units[result.recommendedUnit]?.id,diagnosticScore:result.percent,diagnosticLevels:result.levels};persist();
  } else {
   const unit=course().units[exam.unitIndex],score=scoreUnitTest(unit,exam.answers,exam.kind);
   exam.results.push({unitId:unit.id,unitTitle:unit.title,...score});if(score.pass)grantUnit(unit,exam.kind,score);exam.stage='summary';

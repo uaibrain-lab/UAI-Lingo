@@ -222,3 +222,78 @@ L’examinatrice: Que feriez-vous s’il vous restait dix minutes ?
 Le candidat: Je relirais les accords et je vérifierais que je n’ai rien recopié mot à mot.
 ? Que faut-il éviter dans la synthèse, d’après le candidat ? | Donner son opinion | Comparer les documents | Reformuler | Chercher un point commun => Pas dans la synthèse.
 ? À quoi serviraient les dernières minutes ? | À relire et vérifier la reformulation | À ajouter un document | À compter les mots | À changer de sujet => je n’ai rien recopié mot à mot
+
+@a1-partitifs
+Au petit-déjeuner, Marc mange du pain avec de la confiture et il boit du café. Sa sœur prend des fruits et de l’eau. Elle ne boit pas de café.
+? O que Marc passa no pão? | Geleia | Manteiga | Mel | Queijo => du pain avec de la confiture
+? Qual destas coisas a irmã não toma? | Café | Água | Frutas | Nada, ela toma tudo => Elle ne boit pas de café
+
+@a1-quantites
+Vendeur: Bonjour ! Vous désirez ?
+Cliente: Un kilo de tomates et six œufs, s’il vous plaît.
+Vendeur: Et avec ça ?
+Cliente: Un peu de fromage. C’est tout, merci.
+Vendeur: Ça fait huit euros.
+? Quantos ovos a cliente pede? | Seis | Um | Oito | Doze => six œufs
+? Quanto ela paga? | Oito euros | Seis euros | Um euro | Dez euros => Ça fait huit euros
+
+@a1-boire-prendre
+Le matin, je prends le petit-déjeuner à sept heures. Je bois un chocolat chaud. Mes parents boivent du café et ils prennent le bus à huit heures.
+? A que horas a pessoa toma o café da manhã? | Às sete | Às oito | Às seis | Ao meio-dia => à sept heures
+? O que os pais fazem às oito? | Pegam o ônibus | Tomam chocolate | Pegam o trem | Tomam o café da manhã => ils prennent le bus à huit heures
+
+@a1-maison
+J’habite dans un petit appartement. Il y a un salon, une cuisine et une seule chambre. Il n’y a pas de balcon, mais il y a une grande fenêtre dans le salon.
+? Quantos quartos tem o apartamento? | Um | Dois | Três | Nenhum => une seule chambre
+? O que há na sala? | Uma janela grande | Uma varanda | Uma cama | Uma geladeira => il y a une grande fenêtre dans le salon
+
+@a1-prepositions
+Où sont mes clés ? Elles ne sont pas dans mon sac. Elles ne sont pas sur la table. Ah, les voilà : sous le canapé, à côté du chat !
+? Onde as chaves são encontradas? | Embaixo do sofá | Dentro da bolsa | Sobre a mesa | Atrás da porta => sous le canapé
+? O que está perto das chaves? | O gato | O cachorro | A bolsa | A mesa => à côté du chat
+
+@a1-demonstratifs
+Agent: Voici l’appartement. Cette pièce est le salon.
+Client: Cet escalier va où ?
+Agent: Il va à la chambre. Ces fenêtres donnent sur le parc.
+Client: J’aime beaucoup cet endroit !
+? Para onde vai a escada? | Para o quarto | Para o parque | Para a sala | Para a cozinha => Il va à la chambre
+? Para onde dão as janelas? | Para o parque | Para a rua | Para o quarto | Para a escada => Ces fenêtres donnent sur le parc
+
+@a1-couleurs
+Léa aime les couleurs. Aujourd’hui, elle porte une jupe rouge et un pull gris. Son frère préfère le noir : son pantalon et ses chaussures sont noirs.
+? De que cor é a saia de Léa? | Vermelha | Cinza | Preta | Amarela => une jupe rouge
+? Que cor o irmão prefere? | Preto | Vermelho | Cinza | Azul => Son frère préfère le noir
+
+@a1-vetements
+Vendeuse: Je peux vous aider ?
+Client: Je cherche un pantalon noir.
+Vendeuse: Quelle taille ?
+Client: Du quarante. Je peux l’essayer ?
+Vendeuse: Bien sûr, les cabines sont au fond.
+? O que o cliente procura? | Uma calça preta | Uma camisa preta | Uma calça azul | Sapatos pretos => un pantalon noir
+? Onde ficam os provadores? | No fundo | Na entrada | No andar de cima | Ao lado do caixa => les cabines sont au fond
+
+@a1-possessifs
+Je vous présente ma famille. Mon frère s’appelle Lucas et ma sœur, Emma. Nos parents travaillent à l’hôpital. Leur maison est près de la mienne.
+? Como se chama a irmã? | Emma | Lucas | O texto não diz | Léa => ma sœur, Emma
+? Onde os pais trabalham? | No hospital | Numa escola | Em casa | Num banco => Nos parents travaillent à l’hôpital
+
+@a1-loisirs
+Le week-end, Paul joue au foot avec ses voisins. Sa femme fait de la natation le samedi. Le dimanche, ils jouent aux cartes en famille.
+? Com quem Paul joga futebol? | Com os vizinhos | Com os colegas | Com a família | Sozinho => avec ses voisins
+? Quando a família joga cartas? | No domingo | No sábado | Na sexta | Todos os dias => Le dimanche, ils jouent aux cartes
+
+@a1-futur-proche
+Ce week-end, je vais rendre visite à mes grands-parents. Nous allons préparer un gâteau. Mon frère ne va pas venir, parce qu’il va travailler.
+? O que vão preparar? | Um bolo | Uma sopa | Um jantar | Uma torta salgada => Nous allons préparer un gâteau
+? Por que o irmão não vai? | Porque vai trabalhar | Porque está doente | Porque vai viajar | Porque vai estudar => parce qu’il va travailler
+
+@a1-corps
+Docteur: Qu’est-ce qui ne va pas ?
+Patient: J’ai mal à la tête et à la gorge depuis hier.
+Docteur: Vous avez de la fièvre ?
+Patient: Un peu, oui.
+Docteur: Reposez-vous et buvez beaucoup d’eau.
+? Desde quando ele sente dor? | Desde ontem | Desde hoje cedo | Há uma semana | Há um mês => depuis hier
+? O que o médico recomenda? | Repousar e beber muita água | Fazer exercício | Voltar amanhã | Tomar um antibiótico => Reposez-vous et buvez beaucoup d’eau

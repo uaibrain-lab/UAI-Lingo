@@ -2243,8 +2243,1507 @@
       "level": "A1"
     },
     {
-      "id": "a2-u1",
+      "id": "a1-u7",
       "number": "07",
+      "title": "À table",
+      "subtitle": "À mesa",
+      "color": "#4f7cff",
+      "icon": "🍽️",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "a1-partitifs",
+          "title": "Du, de la, des",
+          "description": "Artigos partitivos",
+          "goal": "Falar do que se come e se bebe sem dizer a quantidade exata",
+          "theory": {
+            "concept": "O francês marca uma quantidade indefinida com um artigo próprio, que o português costuma omitir.",
+            "rule": "Du antes de masculino (du pain), de la antes de feminino (de la soupe), de l’ antes de vogal (de l’eau) e des no plural (des fruits). Na negação, todos viram de ou d’: Je ne mange pas de pain.",
+            "examples": [
+              {
+                "source": "Je mange du pain.",
+                "target": "Como pão."
+              },
+              {
+                "source": "Elle boit de l’eau.",
+                "target": "Ela bebe água."
+              },
+              {
+                "source": "Nous ne prenons pas de viande.",
+                "target": "Não comemos carne."
+              }
+            ],
+            "mistake": "Não diga “je mange pain”: o francês pede o artigo. E não diga “pas du pain” na negação comum.",
+            "practice": "Diga três coisas que você come e uma que não come."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Je voudrais ___ confiture.”",
+              "choices": [
+                "du",
+                "de la",
+                "des",
+                "de l’"
+              ],
+              "answer": "de la",
+              "tip": "Confiture é feminino.",
+              "id": "a1-partitifs-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Il n’y a pas ___ lait.”",
+              "choices": [
+                "du",
+                "de la",
+                "des",
+                "de"
+              ],
+              "answer": "de",
+              "tip": "Depois da negação, o partitivo vira de.",
+              "id": "a1-partitifs-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "le pain",
+                  "o pão"
+                ],
+                [
+                  "la viande",
+                  "a carne"
+                ],
+                [
+                  "l’eau",
+                  "a água"
+                ],
+                [
+                  "les légumes",
+                  "os legumes"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Alimentos básicos com o artigo.",
+              "id": "a1-partitifs-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Eu como arroz.”",
+              "tokens": [
+                "mange",
+                "riz",
+                "Je",
+                "du"
+              ],
+              "answer": "Je mange du riz",
+              "tip": "Riz é masculino.",
+              "id": "a1-partitifs-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que ela bebe?",
+              "speech": "Elle boit du jus d’orange",
+              "choices": [
+                "leite",
+                "café",
+                "suco de laranja",
+                "chá"
+              ],
+              "answer": "suco de laranja",
+              "tip": "Jus d’orange é suco de laranja.",
+              "id": "a1-partitifs-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Eu quero um pouco de água.”",
+              "answer": "Je voudrais de l’eau",
+              "tip": "De l’ antes de vogal.",
+              "id": "a1-partitifs-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Não como peixe.”",
+              "answer": "Je ne mange pas de poisson",
+              "tip": "Na negação, de.",
+              "id": "a1-partitifs-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-quantites",
+          "title": "Au marché",
+          "description": "Quantidades",
+          "goal": "Pedir quantidades no mercado",
+          "theory": {
+            "concept": "Quando a quantidade é dita, o artigo partitivo dá lugar a de.",
+            "rule": "Un kilo de, un litre de, une bouteille de, un paquet de, beaucoup de, un peu de, assez de, trop de + substantivo sem artigo. Antes de vogal, d’: beaucoup d’oranges. Perguntar: Combien de… ?",
+            "examples": [
+              {
+                "source": "Un kilo de tomates, s’il vous plaît.",
+                "target": "Um quilo de tomates, por favor."
+              },
+              {
+                "source": "J’ai beaucoup d’amis.",
+                "target": "Tenho muitos amigos."
+              },
+              {
+                "source": "Combien de bouteilles ?",
+                "target": "Quantas garrafas?"
+              }
+            ],
+            "mistake": "Depois de beaucoup, un peu, trop e assez não vai des nem du.",
+            "practice": "Monte uma lista de compras com quantidades."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Un litre ___ lait.”",
+              "choices": [
+                "du",
+                "de",
+                "de la",
+                "des"
+              ],
+              "answer": "de",
+              "tip": "Depois de uma medida, só de.",
+              "id": "a1-quantites-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Como se diz “pouco de açúcar, um pouco”?",
+              "choices": [
+                "un peu du sucre",
+                "peu le sucre",
+                "un peu à sucre",
+                "un peu de sucre"
+              ],
+              "answer": "un peu de sucre",
+              "tip": "Un peu de + substantivo.",
+              "id": "a1-quantites-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "une bouteille",
+                  "uma garrafa"
+                ],
+                [
+                  "un paquet",
+                  "um pacote"
+                ],
+                [
+                  "une tranche",
+                  "uma fatia"
+                ],
+                [
+                  "une boîte",
+                  "uma lata ou caixa"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Embalagens e porções.",
+              "id": "a1-quantites-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Quero um quilo de maçãs.”",
+              "tokens": [
+                "voudrais",
+                "kilo",
+                "pommes",
+                "Je",
+                "un",
+                "de"
+              ],
+              "answer": "Je voudrais un kilo de pommes",
+              "tip": "Kilo de + plural.",
+              "id": "a1-quantites-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Quanto a cliente pede?",
+              "speech": "Deux kilos de pommes de terre",
+              "choices": [
+                "um quilo",
+                "meio quilo",
+                "dois quilos",
+                "três quilos"
+              ],
+              "answer": "dois quilos",
+              "tip": "Deux = dois.",
+              "id": "a1-quantites-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Há gente demais.”",
+              "answer": "Il y a trop de monde",
+              "tip": "Trop de = demais.",
+              "id": "a1-quantites-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Uma garrafa de suco.”",
+              "answer": "Une bouteille de jus",
+              "tip": "Bouteille de + substantivo.",
+              "id": "a1-quantites-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-boire-prendre",
+          "title": "Prendre et boire",
+          "description": "Dois verbos irregulares",
+          "goal": "Conjugar prendre e boire no presente",
+          "theory": {
+            "concept": "Prendre e boire são muito usados e mudam o radical no plural.",
+            "rule": "Prendre: je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent. Boire: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent. Prendre também vale para refeições e transporte: prendre le petit-déjeuner, prendre le bus.",
+            "examples": [
+              {
+                "source": "Je prends un café.",
+                "target": "Tomo um café."
+              },
+              {
+                "source": "Nous buvons du thé.",
+                "target": "Bebemos chá."
+              },
+              {
+                "source": "Ils prennent le métro.",
+                "target": "Eles pegam o metrô."
+              }
+            ],
+            "mistake": "Ils prennent tem dois n; nous prenons tem um só.",
+            "practice": "Diga o que você toma de manhã e que transporte pega."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Vous ___ un dessert ?”",
+              "choices": [
+                "prennez",
+                "prenez",
+                "prendez",
+                "prenons"
+              ],
+              "answer": "prenez",
+              "tip": "Vous prenez, com um n só.",
+              "id": "a1-boire-prendre-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elles ___ beaucoup d’eau.”",
+              "choices": [
+                "buvent",
+                "boivez",
+                "boit",
+                "boivent"
+              ],
+              "answer": "boivent",
+              "tip": "No plural ils/elles: boivent.",
+              "id": "a1-boire-prendre-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "je bois",
+                  "eu bebo"
+                ],
+                [
+                  "nous buvons",
+                  "nós bebemos"
+                ],
+                [
+                  "tu prends",
+                  "você pega"
+                ],
+                [
+                  "ils prennent",
+                  "eles pegam"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Formas irregulares.",
+              "id": "a1-boire-prendre-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Nós pegamos o ônibus.”",
+              "tokens": [
+                "prenons",
+                "bus",
+                "Nous",
+                "le"
+              ],
+              "answer": "Nous prenons le bus",
+              "tip": "Nous prenons.",
+              "id": "a1-boire-prendre-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Que forma você ouviu?",
+              "speech": "Ils prennent le train",
+              "choices": [
+                "il prend",
+                "nous prenons",
+                "ils prennent",
+                "vous prenez"
+              ],
+              "answer": "ils prennent",
+              "tip": "No plural ouve-se o n final.",
+              "id": "a1-boire-prendre-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Você bebe leite?”",
+              "answer": "Tu bois du lait",
+              "tip": "Tu bois.",
+              "id": "a1-boire-prendre-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Eu pego o metrô às oito.”",
+              "answer": "Je prends le métro à huit heures",
+              "tip": "Prendre le métro.",
+              "id": "a1-boire-prendre-q7"
+            }
+          ]
+        }
+      ],
+      "added": true
+    },
+    {
+      "id": "a1-u8",
+      "number": "08",
+      "title": "Chez moi",
+      "subtitle": "Em casa",
+      "color": "#57c7c1",
+      "icon": "🏠",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "a1-maison",
+          "title": "La maison et les pièces",
+          "description": "A casa e os cômodos",
+          "goal": "Descrever a casa e os móveis",
+          "theory": {
+            "concept": "Il y a apresenta o que existe num lugar e não muda no plural.",
+            "rule": "La cuisine, le salon, la chambre, la salle de bains, le jardin. Il y a + artigo: Il y a une table. Negação: Il n’y a pas de garage.",
+            "examples": [
+              {
+                "source": "Il y a deux chambres.",
+                "target": "Há dois quartos."
+              },
+              {
+                "source": "La cuisine est petite.",
+                "target": "A cozinha é pequena."
+              },
+              {
+                "source": "Il n’y a pas de jardin.",
+                "target": "Não há jardim."
+              }
+            ],
+            "mistake": "Chambre é o quarto de dormir; salle de bains é o banheiro com banho; les toilettes são o vaso.",
+            "practice": "Descreva sua casa em três frases."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Onde se dorme?",
+              "choices": [
+                "dans la cuisine",
+                "dans la chambre",
+                "dans le garage",
+                "dans l’entrée"
+              ],
+              "answer": "dans la chambre",
+              "tip": "Chambre = quarto.",
+              "id": "a1-maison-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Dans le salon, il y ___ un canapé.”",
+              "choices": [
+                "est",
+                "ont",
+                "as",
+                "a"
+              ],
+              "answer": "a",
+              "tip": "Il y a é invariável.",
+              "id": "a1-maison-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "le lit",
+                  "a cama"
+                ],
+                [
+                  "la chaise",
+                  "a cadeira"
+                ],
+                [
+                  "le canapé",
+                  "o sofá"
+                ],
+                [
+                  "le frigo",
+                  "a geladeira"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Móveis e aparelhos.",
+              "id": "a1-maison-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Há uma mesa na cozinha.”",
+              "tokens": [
+                "y",
+                "une",
+                "dans",
+                "cuisine",
+                "Il",
+                "a",
+                "table",
+                "la"
+              ],
+              "answer": "Il y a une table dans la cuisine",
+              "tip": "Il y a + artigo.",
+              "id": "a1-maison-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Quantos quartos há?",
+              "speech": "Chez nous, il y a trois chambres",
+              "choices": [
+                "dois",
+                "quatro",
+                "três",
+                "um"
+              ],
+              "answer": "três",
+              "tip": "Trois = três.",
+              "id": "a1-maison-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Minha casa tem um jardim.”",
+              "answer": "Dans ma maison, il y a un jardin",
+              "tip": "Il y a.",
+              "id": "a1-maison-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Não há elevador.”",
+              "answer": "Il n’y a pas d’ascenseur",
+              "tip": "Pas d’ antes de vogal.",
+              "id": "a1-maison-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-prepositions",
+          "title": "Sur, sous, dans, devant",
+          "description": "Preposições de lugar",
+          "goal": "Dizer onde as coisas estão",
+          "theory": {
+            "concept": "A preposição indica a posição em relação a um ponto de referência.",
+            "rule": "Sur (sobre), sous (embaixo), dans (dentro), devant (na frente), derrière (atrás), entre, à côté de (ao lado de), en face de (em frente a). À côté de + le = à côté du.",
+            "examples": [
+              {
+                "source": "Le chat est sous la table.",
+                "target": "O gato está embaixo da mesa."
+              },
+              {
+                "source": "La clé est dans le sac.",
+                "target": "A chave está na bolsa."
+              },
+              {
+                "source": "La banque est à côté du cinéma.",
+                "target": "O banco fica ao lado do cinema."
+              }
+            ],
+            "mistake": "Sur e sous soam diferente e significam o contrário: treine o som de u e de ou.",
+            "practice": "Diga onde estão três objetos à sua volta."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Le livre est ___ la table.” (em cima)",
+              "choices": [
+                "sous",
+                "sur",
+                "sans",
+                "chez"
+              ],
+              "answer": "sur",
+              "tip": "Sur = sobre.",
+              "id": "a1-prepositions-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “La poste est à côté ___ musée.”",
+              "choices": [
+                "de le",
+                "de la",
+                "des",
+                "du"
+              ],
+              "answer": "du",
+              "tip": "De + le = du.",
+              "id": "a1-prepositions-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "devant",
+                  "na frente"
+                ],
+                [
+                  "derrière",
+                  "atrás"
+                ],
+                [
+                  "entre",
+                  "entre"
+                ],
+                [
+                  "sous",
+                  "embaixo"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Posições.",
+              "id": "a1-prepositions-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “O carro está atrás da casa.”",
+              "tokens": [
+                "voiture",
+                "derrière",
+                "maison",
+                "La",
+                "est",
+                "la"
+              ],
+              "answer": "La voiture est derrière la maison",
+              "tip": "Derrière = atrás.",
+              "id": "a1-prepositions-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Onde está o cachorro?",
+              "speech": "Le chien est devant la porte",
+              "choices": [
+                "atrás da porta",
+                "embaixo da cama",
+                "na frente da porta",
+                "no jardim"
+              ],
+              "answer": "na frente da porta",
+              "tip": "Devant = na frente.",
+              "id": "a1-prepositions-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Os óculos estão sobre a cama.”",
+              "answer": "Les lunettes sont sur le lit",
+              "tip": "Sur.",
+              "id": "a1-prepositions-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “A farmácia fica em frente à escola.”",
+              "answer": "La pharmacie est en face de l’école",
+              "tip": "En face de.",
+              "id": "a1-prepositions-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-demonstratifs",
+          "title": "Ce, cet, cette, ces",
+          "description": "Demonstrativos",
+          "goal": "Apontar pessoas e coisas",
+          "theory": {
+            "concept": "O demonstrativo concorda com o substantivo; o francês não separa este de aquele.",
+            "rule": "Ce + masculino (ce lit), cet + masculino começado por vogal ou h mudo (cet appartement), cette + feminino (cette chaise), ces + plural. Para contrastar: ce livre-ci, ce livre-là.",
+            "examples": [
+              {
+                "source": "Ce quartier est calme.",
+                "target": "Este bairro é tranquilo."
+              },
+              {
+                "source": "Cet hôtel est cher.",
+                "target": "Este hotel é caro."
+              },
+              {
+                "source": "Ces fenêtres sont grandes.",
+                "target": "Estas janelas são grandes."
+              }
+            ],
+            "mistake": "Cet e cette soam iguais, mas cet é masculino.",
+            "practice": "Aponte quatro coisas, uma para cada forma."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “___ immeuble est ancien.”",
+              "choices": [
+                "Ce",
+                "Cet",
+                "Cette",
+                "Ces"
+              ],
+              "answer": "Cet",
+              "tip": "Immeuble é masculino e começa por vogal.",
+              "id": "a1-demonstratifs-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “___ cuisine est moderne.”",
+              "choices": [
+                "Cet",
+                "Ce",
+                "Ces",
+                "Cette"
+              ],
+              "answer": "Cette",
+              "tip": "Cuisine é feminino.",
+              "id": "a1-demonstratifs-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "ce mur",
+                  "esta parede"
+                ],
+                [
+                  "cette porte",
+                  "esta porta"
+                ],
+                [
+                  "cet escalier",
+                  "esta escada"
+                ],
+                [
+                  "ces rideaux",
+                  "estas cortinas"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Demonstrativo com o nome.",
+              "id": "a1-demonstratifs-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Esta casa é bonita.”",
+              "tokens": [
+                "maison",
+                "jolie",
+                "Cette",
+                "est"
+              ],
+              "answer": "Cette maison est jolie",
+              "tip": "Maison é feminino.",
+              "id": "a1-demonstratifs-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual demonstrativo você ouviu?",
+              "speech": "Ces meubles sont vieux",
+              "choices": [
+                "ce",
+                "cette",
+                "ces",
+                "cet"
+              ],
+              "answer": "ces",
+              "tip": "Meubles está no plural.",
+              "id": "a1-demonstratifs-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Este apartamento é pequeno.”",
+              "answer": "Cet appartement est petit",
+              "tip": "Cet antes de vogal.",
+              "id": "a1-demonstratifs-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Gosto deste bairro.”",
+              "answer": "J’aime ce quartier",
+              "tip": "Ce.",
+              "id": "a1-demonstratifs-q7"
+            }
+          ]
+        }
+      ],
+      "added": true
+    },
+    {
+      "id": "a1-u9",
+      "number": "09",
+      "title": "Couleurs et vêtements",
+      "subtitle": "Cores e roupas",
+      "color": "#ffb56b",
+      "icon": "👕",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "a1-couleurs",
+          "title": "Les couleurs",
+          "description": "Cores e concordância",
+          "goal": "Dizer as cores e concordar o adjetivo",
+          "theory": {
+            "concept": "As cores vêm depois do substantivo e concordam com ele.",
+            "rule": "Rouge, jaune e rose não mudam no feminino. Vert/verte, bleu/bleue, noir/noire, gris/grise, blanc/blanche, violet/violette. No plural, acrescente -s. Marron e orange são invariáveis. Perguntar: De quelle couleur est… ?",
+            "examples": [
+              {
+                "source": "Une robe verte.",
+                "target": "Um vestido verde."
+              },
+              {
+                "source": "Des chaussures blanches.",
+                "target": "Sapatos brancos."
+              },
+              {
+                "source": "De quelle couleur est ta voiture ?",
+                "target": "De que cor é o seu carro?"
+              }
+            ],
+            "mistake": "Blanc vira blanche no feminino, não “blance”.",
+            "practice": "Descreva a cor de cinco objetos."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Une chemise ___.” (branca)",
+              "choices": [
+                "blanc",
+                "blanche",
+                "blance",
+                "blanches"
+              ],
+              "answer": "blanche",
+              "tip": "Chemise é feminino singular.",
+              "id": "a1-couleurs-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Des yeux ___.” (marrons)",
+              "choices": [
+                "marrons",
+                "marronne",
+                "marronnes",
+                "marron"
+              ],
+              "answer": "marron",
+              "tip": "Marron não varia.",
+              "id": "a1-couleurs-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "rouge",
+                  "vermelho"
+                ],
+                [
+                  "vert",
+                  "verde"
+                ],
+                [
+                  "jaune",
+                  "amarelo"
+                ],
+                [
+                  "gris",
+                  "cinza"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Cores básicas.",
+              "id": "a1-couleurs-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Tenho uma bolsa preta.”",
+              "tokens": [
+                "un",
+                "noir",
+                "J’ai",
+                "sac"
+              ],
+              "answer": "J’ai un sac noir",
+              "tip": "Sac é masculino.",
+              "id": "a1-couleurs-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "De que cor é o carro?",
+              "speech": "Sa voiture est bleue",
+              "choices": [
+                "branco",
+                "vermelho",
+                "azul",
+                "preto"
+              ],
+              "answer": "azul",
+              "tip": "Bleue = azul.",
+              "id": "a1-couleurs-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “O céu está cinza.”",
+              "answer": "Le ciel est gris",
+              "tip": "Gris.",
+              "id": "a1-couleurs-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “As flores são amarelas.”",
+              "answer": "Les fleurs sont jaunes",
+              "tip": "Plural com -s.",
+              "id": "a1-couleurs-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-vetements",
+          "title": "Les vêtements",
+          "description": "Roupas, porter e mettre",
+          "goal": "Dizer o que se veste",
+          "theory": {
+            "concept": "Porter descreve o que se está usando; mettre é o ato de vestir.",
+            "rule": "Un pantalon, une chemise, une robe, un manteau, des chaussures. Porter é regular em -er. Mettre: je mets, tu mets, il met, nous mettons, vous mettez, ils mettent.",
+            "examples": [
+              {
+                "source": "Il porte un manteau.",
+                "target": "Ele está de casaco."
+              },
+              {
+                "source": "Je mets mes chaussures.",
+                "target": "Calço os sapatos."
+              },
+              {
+                "source": "Quelle taille faites-vous ?",
+                "target": "Que tamanho você usa?"
+              }
+            ],
+            "mistake": "Para calçado, o número é pointure; para roupa, taille.",
+            "practice": "Diga o que você está vestindo hoje."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Il fait froid, je ___ un pull.”",
+              "choices": [
+                "met",
+                "mets",
+                "porter",
+                "mettez"
+              ],
+              "answer": "mets",
+              "tip": "Je mets.",
+              "id": "a1-vetements-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Como se pergunta o número do calçado?",
+              "choices": [
+                "Quelle est votre taille de chaud ?",
+                "Quel est votre nombre de pied ?",
+                "Combien mesurez-vous le soulier ?",
+                "Quelle est votre pointure ?"
+              ],
+              "answer": "Quelle est votre pointure ?",
+              "tip": "Pointure = número do calçado.",
+              "id": "a1-vetements-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "un manteau",
+                  "um casaco"
+                ],
+                [
+                  "une jupe",
+                  "uma saia"
+                ],
+                [
+                  "des gants",
+                  "luvas"
+                ],
+                [
+                  "un chapeau",
+                  "um chapéu"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Peças de roupa.",
+              "id": "a1-vetements-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Ela está de vestido verde.”",
+              "tokens": [
+                "porte",
+                "robe",
+                "Elle",
+                "une",
+                "verte"
+              ],
+              "answer": "Elle porte une robe verte",
+              "tip": "Porter = estar usando.",
+              "id": "a1-vetements-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que ele veste?",
+              "speech": "Il porte une chemise blanche",
+              "choices": [
+                "um casaco preto",
+                "uma camisa azul",
+                "uma camisa branca",
+                "um pulôver branco"
+              ],
+              "answer": "uma camisa branca",
+              "tip": "Chemise = camisa.",
+              "id": "a1-vetements-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Vista o casaco.”",
+              "answer": "Mettez votre manteau",
+              "tip": "Imperativo de mettre.",
+              "id": "a1-vetements-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Calço os sapatos.”",
+              "answer": "Je mets mes chaussures",
+              "tip": "Mets mes.",
+              "id": "a1-vetements-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-possessifs",
+          "title": "Mon, ma, mes, notre, leur",
+          "description": "Possessivos",
+          "goal": "Dizer a quem as coisas pertencem",
+          "theory": {
+            "concept": "O possessivo concorda com a coisa possuída, não com o dono.",
+            "rule": "Mon/ma/mes, ton/ta/tes, son/sa/ses; notre/nos, votre/vos, leur/leurs. Antes de feminino começado por vogal usa-se mon, ton, son: mon amie. Son sac pode ser dele ou dela.",
+            "examples": [
+              {
+                "source": "Mon père et ma mère.",
+                "target": "Meu pai e minha mãe."
+              },
+              {
+                "source": "Mon amie habite à Lyon.",
+                "target": "Minha amiga mora em Lyon."
+              },
+              {
+                "source": "Nos enfants vont à l’école.",
+                "target": "Nossos filhos vão à escola."
+              }
+            ],
+            "mistake": "Não diga “ma amie”: antes de vogal é mon amie.",
+            "practice": "Apresente sua família e seus objetos usando quatro possessivos."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “C’est ___ adresse.” (minha)",
+              "choices": [
+                "ma",
+                "mon",
+                "mes",
+                "moi"
+              ],
+              "answer": "mon",
+              "tip": "Adresse é feminino com vogal: mon.",
+              "id": "a1-possessifs-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Les élèves aiment ___ professeur.” (deles)",
+              "choices": [
+                "leurs",
+                "son",
+                "ses",
+                "leur"
+              ],
+              "answer": "leur",
+              "tip": "Um professor para todos: leur.",
+              "id": "a1-possessifs-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "mon sac",
+                  "minha bolsa"
+                ],
+                [
+                  "ta clé",
+                  "sua chave"
+                ],
+                [
+                  "nos livres",
+                  "nossos livros"
+                ],
+                [
+                  "leurs amis",
+                  "os amigos deles"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Possessivo e número.",
+              "id": "a1-possessifs-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “A irmã dele é médica.”",
+              "tokens": [
+                "sœur",
+                "médecin",
+                "Sa",
+                "est"
+              ],
+              "answer": "Sa sœur est médecin",
+              "tip": "Sa concorda com sœur.",
+              "id": "a1-possessifs-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "De quem se fala?",
+              "speech": "Voici notre nouvelle voisine",
+              "choices": [
+                "minha vizinha",
+                "a vizinha deles",
+                "nossa vizinha",
+                "sua vizinha"
+              ],
+              "answer": "nossa vizinha",
+              "tip": "Notre = nossa.",
+              "id": "a1-possessifs-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Onde está o seu passaporte?”",
+              "answer": "Où est votre passeport",
+              "tip": "Votre, formal.",
+              "id": "a1-possessifs-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Meus pais moram aqui.”",
+              "answer": "Mes parents habitent ici",
+              "tip": "Mes no plural.",
+              "id": "a1-possessifs-q7"
+            }
+          ]
+        }
+      ],
+      "added": true
+    },
+    {
+      "id": "a1-u10",
+      "number": "10",
+      "title": "Loisirs et santé",
+      "subtitle": "Lazer e saúde",
+      "color": "#eb81ae",
+      "icon": "⚽",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "a1-loisirs",
+          "title": "Faire et jouer",
+          "description": "Esportes, música e lazer",
+          "goal": "Falar de esportes, instrumentos e passatempos",
+          "theory": {
+            "concept": "O verbo e a preposição mudam conforme a atividade.",
+            "rule": "Jouer à + esporte ou jogo (jouer au foot, aux cartes). Jouer de + instrumento (jouer du piano, de la guitare). Faire de + atividade (faire du vélo, de la natation). Faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+            "examples": [
+              {
+                "source": "Je joue au tennis.",
+                "target": "Jogo tênis."
+              },
+              {
+                "source": "Elle joue de la guitare.",
+                "target": "Ela toca violão."
+              },
+              {
+                "source": "Nous faisons du vélo.",
+                "target": "Andamos de bicicleta."
+              }
+            ],
+            "mistake": "Vous faites, nunca “vous faisez”.",
+            "practice": "Diga o que você faz no fim de semana."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Il joue ___ piano.”",
+              "choices": [
+                "au",
+                "du",
+                "à la",
+                "de le"
+              ],
+              "answer": "du",
+              "tip": "Instrumento pede de.",
+              "id": "a1-loisirs-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Vous ___ du sport ?”",
+              "choices": [
+                "faisez",
+                "font",
+                "faisons",
+                "faites"
+              ],
+              "answer": "faites",
+              "tip": "Vous faites.",
+              "id": "a1-loisirs-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "la natation",
+                  "a natação"
+                ],
+                [
+                  "la randonnée",
+                  "a trilha"
+                ],
+                [
+                  "les échecs",
+                  "o xadrez"
+                ],
+                [
+                  "la lecture",
+                  "a leitura"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Passatempos.",
+              "id": "a1-loisirs-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Meus amigos jogam basquete.”",
+              "tokens": [
+                "amis",
+                "au",
+                "Mes",
+                "jouent",
+                "basket"
+              ],
+              "answer": "Mes amis jouent au basket",
+              "tip": "Jouer au.",
+              "id": "a1-loisirs-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que ela faz aos sábados?",
+              "speech": "Le samedi, elle fait de la danse",
+              "choices": [
+                "natação",
+                "ioga",
+                "dança",
+                "ciclismo"
+              ],
+              "answer": "dança",
+              "tip": "Danse = dança.",
+              "id": "a1-loisirs-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Eu gosto de ler.”",
+              "answer": "J’aime lire",
+              "tip": "Aimer + infinitivo.",
+              "id": "a1-loisirs-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Eles fazem caminhada.”",
+              "answer": "Ils font de la randonnée",
+              "tip": "Ils font.",
+              "id": "a1-loisirs-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-futur-proche",
+          "title": "Aller + infinitif",
+          "description": "Futuro próximo",
+          "goal": "Falar de planos imediatos",
+          "theory": {
+            "concept": "O futuro mais comum na fala usa o verbo aller seguido do infinitivo.",
+            "rule": "Je vais, tu vas, il va, nous allons, vous allez, ils vont + infinitivo. A negação envolve aller: Je ne vais pas sortir. Marcadores: ce soir, demain, la semaine prochaine.",
+            "examples": [
+              {
+                "source": "Je vais étudier ce soir.",
+                "target": "Vou estudar hoje à noite."
+              },
+              {
+                "source": "Nous allons voyager.",
+                "target": "Vamos viajar."
+              },
+              {
+                "source": "Il ne va pas venir.",
+                "target": "Ele não vai vir."
+              }
+            ],
+            "mistake": "Não ponha preposição entre aller e o infinitivo.",
+            "practice": "Conte três planos para amanhã."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Demain, ils ___ partir.”",
+              "choices": [
+                "vas",
+                "vont",
+                "allons",
+                "va"
+              ],
+              "answer": "vont",
+              "tip": "Ils vont.",
+              "id": "a1-futur-proche-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Qual é a negativa correta?",
+              "choices": [
+                "Je vais ne pas sortir.",
+                "Je ne sors pas vais.",
+                "Je vais sortir ne pas.",
+                "Je ne vais pas sortir."
+              ],
+              "answer": "Je ne vais pas sortir.",
+              "tip": "Ne… pas cerca o verbo aller.",
+              "id": "a1-futur-proche-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "ce soir",
+                  "hoje à noite"
+                ],
+                [
+                  "demain",
+                  "amanhã"
+                ],
+                [
+                  "bientôt",
+                  "em breve"
+                ],
+                [
+                  "la semaine prochaine",
+                  "semana que vem"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Marcadores de futuro.",
+              "id": "a1-futur-proche-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Vou ligar amanhã.”",
+              "tokens": [
+                "vais",
+                "demain",
+                "Je",
+                "appeler"
+              ],
+              "answer": "Je vais appeler demain",
+              "tip": "Aller + infinitivo.",
+              "id": "a1-futur-proche-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Quando vai ser?",
+              "speech": "On va se voir samedi prochain",
+              "choices": [
+                "sábado passado",
+                "amanhã",
+                "sábado que vem",
+                "domingo que vem"
+              ],
+              "answer": "sábado que vem",
+              "tip": "Samedi prochain.",
+              "id": "a1-futur-proche-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Nós vamos almoçar.”",
+              "answer": "Nous allons déjeuner",
+              "tip": "Allons + infinitivo.",
+              "id": "a1-futur-proche-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Você vai trabalhar?”",
+              "answer": "Tu vas travailler",
+              "tip": "Tu vas.",
+              "id": "a1-futur-proche-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-corps",
+          "title": "J’ai mal à…",
+          "description": "O corpo e a saúde",
+          "goal": "Dizer onde dói e pedir ajuda",
+          "theory": {
+            "concept": "Para dor, o francês usa avoir mal à seguido da parte do corpo com artigo.",
+            "rule": "Avoir mal à la tête, au ventre, à l’épaule, aux dents. À + le = au, à + les = aux. Também: avoir de la fièvre, avoir un rhume, se sentir mal.",
+            "examples": [
+              {
+                "source": "J’ai mal à la tête.",
+                "target": "Estou com dor de cabeça."
+              },
+              {
+                "source": "Il a mal au dos.",
+                "target": "Ele está com dor nas costas."
+              },
+              {
+                "source": "Elle a mal aux pieds.",
+                "target": "Ela está com dor nos pés."
+              }
+            ],
+            "mistake": "Não diga “j’ai mal de tête” para a dor do momento: use mal à la tête.",
+            "practice": "Diga onde dói e o que você precisa."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “J’ai mal ___ ventre.”",
+              "choices": [
+                "à la",
+                "au",
+                "aux",
+                "à le"
+              ],
+              "answer": "au",
+              "tip": "Ventre é masculino: au.",
+              "id": "a1-corps-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle a mal ___ dents.”",
+              "choices": [
+                "au",
+                "à la",
+                "à les",
+                "aux"
+              ],
+              "answer": "aux",
+              "tip": "Plural: aux.",
+              "id": "a1-corps-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "la gorge",
+                  "a garganta"
+                ],
+                [
+                  "le bras",
+                  "o braço"
+                ],
+                [
+                  "la jambe",
+                  "a perna"
+                ],
+                [
+                  "les yeux",
+                  "os olhos"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Partes do corpo.",
+              "id": "a1-corps-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Estou com dor de garganta.”",
+              "tokens": [
+                "mal",
+                "la",
+                "J’ai",
+                "à",
+                "gorge"
+              ],
+              "answer": "J’ai mal à la gorge",
+              "tip": "Gorge é feminino.",
+              "id": "a1-corps-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a queixa?",
+              "speech": "Mon fils a de la fièvre",
+              "choices": [
+                "tosse",
+                "dor de dente",
+                "febre",
+                "gripe"
+              ],
+              "answer": "febre",
+              "tip": "Fièvre = febre.",
+              "id": "a1-corps-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Preciso de um médico.”",
+              "answer": "J’ai besoin d’un médecin",
+              "tip": "Avoir besoin de.",
+              "id": "a1-corps-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Você está com dor nas costas?”",
+              "answer": "Tu as mal au dos",
+              "tip": "Mal au dos.",
+              "id": "a1-corps-q7"
+            }
+          ]
+        }
+      ],
+      "added": true
+    },
+    {
+      "id": "a2-u1",
+      "number": "11",
       "title": "Raconter le passé",
       "subtitle": "Contar o que aconteceu",
       "color": "#4f7cff",
@@ -2620,7 +4119,7 @@
     },
     {
       "id": "a2-u2",
-      "number": "08",
+      "number": "12",
       "title": "Routine et devoirs",
       "subtitle": "Rotina e obrigações",
       "color": "#57c7c1",
@@ -2994,7 +4493,7 @@
     },
     {
       "id": "a2-u3",
-      "number": "09",
+      "number": "13",
       "title": "Gens et souvenirs",
       "subtitle": "Pessoas, comparações e memórias",
       "color": "#ffb56b",
@@ -3369,7 +4868,7 @@
     },
     {
       "id": "a2-u4",
-      "number": "10",
+      "number": "14",
       "title": "Projets",
       "subtitle": "Planos e convites",
       "color": "#eb81ae",
@@ -3747,7 +5246,7 @@
     },
     {
       "id": "a2-u5",
-      "number": "11",
+      "number": "15",
       "title": "Voyager et se soigner",
       "subtitle": "Viagem, saúde e restaurantes",
       "color": "#75b9f6",
@@ -4125,7 +5624,7 @@
     },
     {
       "id": "a2-u6",
-      "number": "12",
+      "number": "16",
       "title": "Maison et travail",
       "subtitle": "Casa, trabalho e instruções",
       "color": "#9274fb",
@@ -4500,7 +5999,7 @@
     },
     {
       "id": "b1-u1",
-      "number": "13",
+      "number": "17",
       "title": "Récits",
       "subtitle": "Narrar com clareza",
       "color": "#4f7cff",
@@ -4874,7 +6373,7 @@
     },
     {
       "id": "b1-u2",
-      "number": "14",
+      "number": "18",
       "title": "Opinions",
       "subtitle": "Opinião, relativos e pronomes",
       "color": "#57c7c1",
@@ -5254,7 +6753,7 @@
     },
     {
       "id": "b1-u3",
-      "number": "15",
+      "number": "19",
       "title": "Hypothèses",
       "subtitle": "Condicional, hipóteses e gerúndio",
       "color": "#ffb56b",
@@ -5628,7 +7127,7 @@
     },
     {
       "id": "b1-u4",
-      "number": "16",
+      "number": "20",
       "title": "Subjonctif",
       "subtitle": "Subjuntivo em uso",
       "color": "#eb81ae",
@@ -6009,7 +7508,7 @@
     },
     {
       "id": "b1-u5",
-      "number": "17",
+      "number": "21",
       "title": "Société",
       "subtitle": "Voz passiva, discurso indireto e causa",
       "color": "#75b9f6",
@@ -6391,7 +7890,7 @@
     },
     {
       "id": "b1-u6",
-      "number": "18",
+      "number": "22",
       "title": "Vie professionnelle",
       "subtitle": "E-mails, entrevistas e debates",
       "color": "#9274fb",
@@ -6779,7 +8278,7 @@
     },
     {
       "id": "b2-u1",
-      "number": "19",
+      "number": "23",
       "title": "Argumenter",
       "subtitle": "Argumentar com nuance",
       "color": "#4f7cff",
@@ -7165,7 +8664,7 @@
     },
     {
       "id": "b2-u2",
-      "number": "20",
+      "number": "24",
       "title": "Temps avancés",
       "subtitle": "Tempos e modos avançados",
       "color": "#57c7c1",
@@ -7539,7 +9038,7 @@
     },
     {
       "id": "b2-u3",
-      "number": "21",
+      "number": "25",
       "title": "Structures",
       "subtitle": "Estruturas e estilo",
       "color": "#ffb56b",
@@ -7919,7 +9418,7 @@
     },
     {
       "id": "b2-u4",
-      "number": "22",
+      "number": "26",
       "title": "Société et langue",
       "subtitle": "Atualidade, registros e expressões",
       "color": "#eb81ae",
@@ -8295,7 +9794,7 @@
     },
     {
       "id": "b2-u5",
-      "number": "23",
+      "number": "27",
       "title": "Écrire et débattre",
       "subtitle": "Texto argumentativo e debate",
       "color": "#75b9f6",
@@ -8670,7 +10169,7 @@
     },
     {
       "id": "c1-u1",
-      "number": "24",
+      "number": "28",
       "title": "Style et nuance",
       "subtitle": "Estilo, inversão e subjuntivo refinado",
       "color": "#4f7cff",
@@ -9051,7 +10550,7 @@
     },
     {
       "id": "c1-u2",
-      "number": "25",
+      "number": "29",
       "title": "Lexique et sens",
       "subtitle": "Léxico, falsos cognatos e ironia",
       "color": "#57c7c1",
@@ -9428,7 +10927,7 @@
     },
     {
       "id": "c1-u3",
-      "number": "26",
+      "number": "30",
       "title": "Textes et discours",
       "subtitle": "Análise, escrita acadêmica e exposição oral",
       "color": "#ffb56b",
@@ -9802,7 +11301,7 @@
     },
     {
       "id": "c1-u4",
-      "number": "27",
+      "number": "31",
       "title": "Cultures francophones",
       "subtitle": "Francofonia, literatura e debate de ideias",
       "color": "#eb81ae",
@@ -10188,7 +11687,7 @@
     },
     {
       "id": "c2-u1",
-      "number": "28",
+      "number": "32",
       "title": "Précision",
       "subtitle": "Valores dos tempos, concordância e ritmo",
       "color": "#4f7cff",
@@ -10565,7 +12064,7 @@
     },
     {
       "id": "c2-u2",
-      "number": "29",
+      "number": "33",
       "title": "Lexique fin",
       "subtitle": "Parônimos, provérbios e evolução da língua",
       "color": "#57c7c1",
@@ -10941,7 +12440,7 @@
     },
     {
       "id": "c2-u3",
-      "number": "30",
+      "number": "34",
       "title": "Discours",
       "subtitle": "Retórica, tradução e crítica",
       "color": "#ffb56b",
@@ -11324,7 +12823,7 @@
     },
     {
       "id": "c2-u4",
-      "number": "31",
+      "number": "35",
       "title": "Maîtrise",
       "subtitle": "Registro, ortografia e preparação final",
       "color": "#eb81ae",

@@ -19,7 +19,7 @@ const out=new Map();
 const encode=(obj)=>JSON.stringify(obj)+'\n';
 for (const course of models){
  const {units,...head}=course;
- const outline=units.map(u=>({id:u.id,number:u.number,title:u.title,subtitle:course.coverage==='immersion'?u.subtitle.slice(0,180):u.subtitle,color:u.color,icon:u.icon,level:u.level,lessons:u.lessons.map(l=>course.coverage==='immersion'?{id:l.id,title:l.title,exercises:[]}:{id:l.id,title:l.title,description:l.description,goal:l.goal,exercises:[]})}));
+ const outline=units.map(u=>({id:u.id,number:u.number,title:u.title,subtitle:course.coverage==='immersion'?u.subtitle.slice(0,180):u.subtitle,color:u.color,icon:u.icon,level:u.level,...(u.added?{added:true}:{}),lessons:u.lessons.map(l=>course.coverage==='immersion'?{id:l.id,title:l.title,exercises:[]}:{id:l.id,title:l.title,description:l.description,goal:l.goal,exercises:[]})}));
  // O índice dos cursos de imersão é baixado só quando o curso é aberto.
  if(course.coverage==='immersion'){const file=`content/outline-${course.id}.json`,text=encode({schemaVersion:1,courseId:course.id,units:outline});out.set(file,text);manifest.courses[course.id]={...head,units:[],lessonCount:outline.reduce((n,u)=>n+u.lessons.length,0),outline:{file,sha256:crypto.createHash('sha256').update(text).digest('hex')}};}
  else manifest.courses[course.id]={...head,units:outline};

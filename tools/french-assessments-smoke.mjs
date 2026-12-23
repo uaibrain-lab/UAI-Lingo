@@ -17,5 +17,5 @@ for(const [id,rows] of assessments){if(rows.length!==6){bad.push(`${id}: ${rows.
   if(ear&&tcf.includes(x[0]))bad.push(`${id} ${i+1}: já está no simulado`);});}
 assert.deepEqual(bad,[]);
 const all=new Set();for(const u of c.units){for(const [kind,k] of [['skip',4],['placement',2]]){const q=unitTestQuestions(u,kind);assert.equal(q.length,k*u.lessons.length,u.id+kind);assert.ok(q.every(x=>/-(?:prova|diag)\d$/.test(x.id)));for(const x of q){assert.ok(!all.has(x.id));all.add(x.id);assert.ok(x.choices.includes(x.answer));}}}
-assert.equal(all.size,558);const d=createPlacement(c,'B1');assert.equal(d.questions.length,9);assert.ok(d.questions.some(q=>q.type==='listen'));
-console.log('PASS provas do francês: 558 perguntas inéditas');
+assert.equal(all.size,630);const d=createPlacement(c,'B1');assert.equal(d.questions.length,9);assert.ok(d.questions.some(q=>q.type==='listen'));
+console.log('PASS provas do francês: 630 perguntas inéditas');

@@ -397,3 +397,98 @@ Veillez à respecter le nombre de mots | Veuillez répéter le nombre de mots | 
 Administrar o tempo da prova. | gérer son temps | administrer l’heure de | diriger sa montre | passer le temps
 Reformuler, c’est redire ___. | autrement | exactement | rarement | deux fois
 Relisez-vous avant de rendre votre copie | Rendez votre copie sans la relire | Relisez le texte avant de répondre | Reposez-vous avant de rendre votre copie
+@a1-partitifs
+Au petit-déjeuner, je prends ___ beurre. | du | de la | des | de l’
+Nous mangeons ___ soupe ce soir. | de la | du | des | de
+Tu veux de la salade ? | Tu veux de la soupe ? | Il veut de la salade. | Tu vois la salade ?
+Ela come frutas. | Elle mange des fruits. | Elle mange de fruits. | Elle mange du fruits. | Elle mange les de fruits.
+Je bois ___ huile ? Non, jamais ! | de l’ | du | de la | des
+Je n’ai pas de fromage. | J’ai du fromage. | Je n’ai pas de froment. | Tu n’as pas de fromage.
+
+@a1-quantites
+Elle achète une bouteille ___ huile. | d’ | de l’ | du | des
+Il y a beaucoup ___ pain sur la table. | de | du | des | le
+Je voudrais un paquet de riz. | Je voudrais un paquet de thé. | Je voudrais un panier de riz. | Il voudrait un paquet de riz.
+Quantos ovos? | Combien d’œufs ? | Combien des œufs ? | Combien les œufs de ? | Comment d’œufs ?
+Vous avez assez ___ argent ? | d’ | de l’ | du | de la
+Deux tranches de jambon. | Douze tranches de jambon. | Deux branches de jambon. | Dix tranches de jambon.
+
+@a1-boire-prendre
+Nous ___ l’avion demain matin. | prenons | prennons | prendons | prennent
+Je ___ un verre de lait avant de dormir. | bois | boit | buvez | boive
+Vous buvez du vin ? | Vous avez du vin ? | Tu bois du vin ? | Vous buvez du pain ?
+Eles bebem suco. | Ils boivent du jus. | Ils buvent du jus. | Ils boit du jus. | Ils boivons du jus.
+Elle ___ sa douche à six heures. | prend | prends | prenne | prendre
+Nous buvons de l’eau. | Vous buvez de l’eau. | Nous avons de l’eau. | Nous buvons de l’huile.
+
+@a1-maison
+Je prépare le repas dans la ___. | cuisine | chambre | cave | entrée
+Il n’y a pas ___ douche ici. | de | une | la | des
+La chambre est au premier étage. | La chambre est au dernier étage. | La chaise est au premier étage. | La chambre est au deuxième étage.
+O sofá é novo. | Le canapé est neuf. | Le canapé est neuve. | La canapé est neuf. | Le canapé a neuf.
+On se lave dans la salle de ___. | bains | manger | classe | séjour
+Il y a quatre chaises. | Il y a quatre chaussures. | Il y a trois chaises. | Il y a quatorze chaises.
+
+@a1-prepositions
+Les vêtements sont ___ l’armoire. | dans | sur la | entre | chez
+Le jardin est ___ la maison, pas devant. | derrière | dedans | chez | vers à
+La lampe est entre le lit et le bureau. | La lampe est entre le lit et le tableau. | La lampe est sur le lit et le bureau. | La lampe est entre la ligne et le bureau.
+Embaixo da cadeira. | sous la chaise | sur la chaise | dans la chaise | devant la chaise
+Nous habitons en face ___ parc. | du | de le | au | des
+Le sac est sous la chaise. | Le sac est sur la chaise. | Le sac est dans la chaise. | Le lac est sous la chaise.
+
+@a1-demonstratifs
+___ été, je reste chez moi. | Cet | Ce | Cette | Ces
+Tu connais ___ voisins ? | ces | ce | cette | cet
+Ce miroir est très beau. | Ce miroir est très haut. | Ce tiroir est très beau. | Ces miroirs sont très beaux.
+Esta cadeira. | cette chaise | ce chaise | cet chaise | ces chaise
+___ tapis est à ma mère. | Ce | Cet | Cette | Ça
+Cette armoire est lourde. | Cette armoire est sourde. | Cette histoire est lourde. | Cette armoire est lente.
+
+@a1-couleurs
+La neige est ___. | blanche | blanc | noire | blanches
+Les feuilles sont ___ au printemps. | vertes | vert | verte | verts
+Ma porte est violette. | Ma porte est verte. | Ta porte est violette. | Ma botte est violette.
+Uma mala cinza. | une valise grise | une valise gris | un valise grise | une grise valise
+Elle a une veste ___. (azul) | bleue | bleu | bleus | bleues
+Le mur est jaune. | Le mur est jeune. | Le mur est jauni. | Les murs sont jaunes.
+
+@a1-vetements
+En hiver, nous ___ des gants. | mettons | metons | mettez | mettent
+Quelle ___ faites-vous ? Du trente-huit. | taille | pointe | grandeur de pied | mesurage
+Je cherche une écharpe rouge. | Je cherche une écharpe rose. | Je cherche une chemise rouge. | Il cherche une écharpe rouge.
+Posso provar? | Je peux essayer ? | Je peux prouver ? | Je peux tenter de goûter ? | Je sais essayer ?
+Aujourd’hui, elle ___ un jean. | porte | portes | portent | port
+Ces bottes sont trop petites. | Ces boîtes sont trop petites. | Ces bottes sont très petites. | Ses bottes sont petites.
+
+@a1-possessifs
+Julie cherche ___ lunettes. | ses | son | sa | leur
+Nous aimons ___ quartier. | notre | nos | nous | la nôtre
+Ton école est loin d’ici. | Ton étoile est loin d’ici. | Son école est loin d’ici. | Ton école est près d’ici.
+Seus filhos (de vocês). | vos enfants | votre enfants | vous enfants | tes enfant
+Paul et Marie vendent ___ voitures (duas). | leurs | leur | ses | sa
+Mon oncle est avocat. | Mon ongle est abîmé. | Ton oncle est avocat. | Mon oncle est avare.
+
+@a1-loisirs
+Ma fille joue ___ violon. | du | au | à le | à la
+Nous ___ de la musique ensemble. | faisons | faison | faites | font
+Tu joues aux échecs ? | Tu joues aux cartes ? | Il joue aux échecs ? | Tu penses aux échecs ?
+Toco violão. | Je joue de la guitare. | Je joue à la guitare. | Je touche la guitare. | Je fais à la guitare.
+Ils ___ du ski en hiver. | font | fait | faisent | faites
+Elle fait du yoga le lundi. | Elle fait du yoga le jeudi. | Elle fait du judo le lundi. | Elle fait du yaourt le lundi.
+
+@a1-futur-proche
+Je ___ acheter du pain. | vais | vas | va | allez
+Vous ___ aimer ce film. | allez | allé | aller | vont
+Il va pleuvoir cet après-midi. | Il va pleurer cet après-midi. | Il a plu cet après-midi. | Il va pleuvoir ce matin.
+Ela não vai dormir. | Elle ne va pas dormir. | Elle va ne dormir pas. | Elle ne dort pas va. | Elle va pas ne dormir.
+Nous allons ___ à huit heures. | commencer | commençons | commencé | commence
+Tu vas prendre le train ? | Tu vas prendre le thé ? | Tu vas apprendre le train ? | Il va prendre le train.
+
+@a1-corps
+Après le match, il a mal ___ jambes. | aux | au | à la | à l’
+J’ai mal ___ oreille. | à l’ | au | aux | à la
+Elle a un gros rhume. | Elle a un gros rhum. | Il a un gros rhume. | Elle a une grosse plume.
+Sinto-me mal. | Je me sens mal. | Je me sens mauvais. | Je sens du mal à. | Je me suis mal.
+Vous avez mal ___ bras ? | au | à la | aux le | de le
+J’ai mal aux yeux. | J’ai mal aux œufs. | J’ai mal au nez. | Tu as mal aux yeux.

@@ -33,7 +33,7 @@ const state=blank();state.mastery['en-pt-a1']={hello:168};state.writing['advance
 const restored=sanitizeState(JSON.parse(JSON.stringify(state)));
 for(const [k,v] of Object.entries(state.writing))assert.equal(restored.writing[k],v,'Backup key '+k);
 assert.equal(restored.mastery['en-pt-a1'].hello,168);
-assert.equal(english.units.length,87);assert.equal(frenchCourse.units.length,31);assert.equal(frenchCourse.units.flatMap(u=>u.lessons).length,93);assert.equal(frenchCourse.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).length,837);
+assert.equal(english.units.length,87);assert.equal(frenchCourse.units.length,35);assert.equal(frenchCourse.units.flatMap(u=>u.lessons).length,105);assert.equal(frenchCourse.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).length,945);
 assert.equal(createPlacement(frenchCourse,'C2').questions.length,9);
-const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/v640-escutac2/);assert.match(sw,/contrast-readings\.js/);assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
+const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/v641-fra1/);assert.match(sw,/contrast-readings\.js/);assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 console.log('PASS: 6 paired texts, 18 new cross-source questions, grounded citations, written evidence and backup; English/FR unchanged.');

@@ -3,6 +3,15 @@
 // Uma ausência de vínculo significa "sem oficina diretamente correspondente", não domínio do conteúdo.
 // Não altera a progressão, os IDs, as avaliações ou o formato do progresso salvo.
 export const LESSON_GRAMMAR_MAP=Object.freeze({
+  "a1-partitifs": ["fondations-partitifs-quantite"],
+  "a1-quantites": ["fondations-partitifs-quantite", "pontes-nombres-achats"],
+  "a1-demonstratifs": ["fondations-demonstratifs"],
+  "a1-prepositions": ["pontes-lieux-orientation"],
+  "a1-couleurs": ["adjectif-accord"],
+  "a1-possessifs": ["fondations-possessifs"],
+  "a1-futur-proche": ["futur-proche-simple"],
+  "a1-corps": ["pontes-avoir-expressions"],
+  "a1-maison": ["articles-contexte"],
   "a1-salut": [
     "etre-identite"
   ],

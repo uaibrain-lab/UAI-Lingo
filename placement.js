@@ -57,9 +57,21 @@ export function gradePlacement(diagnostic,answers,course){
  return {correct,total:qs.length,percent:Math.round(100*correct/qs.length),levels,recommendedLevel,recommendedUnit};
 }
 
+// Unidades com `added:true` entraram depois no meio do curso: não podem deslocar o nivelamento salvo
+// nem voltar a trancar o que o aluno já tinha alcançado.
+export function recommendedUnitIndex(units,record){
+ if(record?.choice!=='placement')return 0;
+ let index=record.recommendedUnitId?units.findIndex(u=>u.id===record.recommendedUnitId):-1;
+ if(index<0&&Number.isInteger(record.recommendedUnit)){const core=units.filter(u=>!u.added);index=units.indexOf(core[Math.max(0,Math.min(core.length-1,record.recommendedUnit))]);}
+ return Math.max(0,index);
+}
 export function placementLessonAllowed(lessons,id,completed,units,recommendedUnit,waivers=[],courseId=null){
  const index=lessons.findIndex(l=>l.id===id);
  if(index<0)return false;
  const baseline=units?.[recommendedUnit]?.lessons?.[0]?.id;
- const previous=lessons[index-1];const previousUnit=units?.find(u=>u.lessons?.some(l=>l.id===previous?.id));const legacyPassed=previousUnit&&waivers.some(w=>w.courseId===courseId&&w.unitId===previousUnit.id);return index===0||completed.has(previous?.id)||id===baseline||Boolean(legacyPassed);
+ if(index===0||id===baseline||completed.has(id))return true;
+ const added=new Set((units||[]).filter(u=>u.added).flatMap(u=>u.lessons.map(l=>l.id)));
+ const opens=previous=>{if(!previous)return false;const unit=units?.find(u=>u.lessons?.some(l=>l.id===previous.id));return completed.has(previous.id)||Boolean(unit&&waivers.some(w=>w.courseId===courseId&&w.unitId===unit.id));};
+ // Uma lição antiga também abre pela antiga anterior, pulando as unidades inseridas depois.
+ return opens(lessons[index-1])||(!added.has(id)&&opens(lessons.slice(0,index).reverse().find(l=>!added.has(l.id))));
 }
