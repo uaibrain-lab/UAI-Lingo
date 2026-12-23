@@ -674,3 +674,169 @@ Le vent redouble ses efforts,
 Et fait si bien qu’il déracine
 Celui de qui la tête au ciel était voisine,
 Et dont les pieds touchaient à l’empire des morts.
+
+@ albatros | C1 | historia | L’Albatros | W:c/c5/Thalie_Envol%C3%A9e_-_Charles_Baudelaire_-_L%27albatros.oga | https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L%E2%80%99Albatros
+credit: Baudelaire, voz de Antoine Motte dit Falisse (Thalie Envolée) · domínio público
+intro: Poema de Baudelaire em leitura expressiva. Ouça uma vez pelo sentido e outra pelas rimas.
+? Pourquoi les hommes d’équipage prennent-ils des albatros ? | Pour s’amuser | Pour les manger | Pour les soigner | Pour les vendre
+= O primeiro verso: “Souvent, pour s’amuser…”.
+? Que devient l’oiseau une fois sur le pont ? | Maladroit et honteux | Agressif et fier | Endormi | Invisible
+= “Ces rois de l’azur, maladroits et honteux”.
+? À qui le poème compare-t-il l’albatros ? | Au Poëte | Au marin | À l’archer | Au navire
+= “Le Poëte est semblable au prince des nuées”.
+? Qu’est-ce qui empêche l’albatros de marcher ? | Ses ailes de géant | Une blessure à la patte | Les planches mouillées | La tempête
+= O que o faz grande no céu atrapalha no chão.
+? Que symbolise l’exil « sur le sol au milieu des huées » ? | L’artiste incompris parmi les hommes | Un voyage en bateau raté | La nostalgie de la mer | La cruauté de la tempête
+= A última estrofe transforma a cena numa alegoria do poeta.
+_ Le navire glissant sur les [gouffres] amers
+_ Comme des avirons [traîner] à côté d’eux
+_ Ses ailes de géant l’empêchent de [marcher]
+* le gouffre = abismo
+* l’aviron = remo
+* la huée = vaia
+text:
+Souvent, pour s’amuser, les hommes d’équipage
+Prennent des albatros, vastes oiseaux des mers,
+Qui suivent, indolents compagnons de voyage,
+Le navire glissant sur les gouffres amers.
+
+À peine les ont-ils déposés sur les planches,
+Que ces rois de l’azur, maladroits et honteux,
+Laissent piteusement leurs grandes ailes blanches
+Comme des avirons traîner à côté d’eux.
+
+Ce voyageur ailé, comme il est gauche et veule !
+Lui, naguère si beau, qu’il est comique et laid !
+L’un agace son bec avec un brûle-gueule,
+L’autre mime, en boitant, l’infirme qui volait !
+
+Le Poëte est semblable au prince des nuées
+Qui hante la tempête et se rit de l’archer ;
+Exilé sur le sol au milieu des huées,
+Ses ailes de géant l’empêchent de marcher.
+@ aveugles | C2 | historia | Les Aveugles | W:2/27/Thalie_Envol%C3%A9e_-_Charles_Baudelaire_-_Les_Aveugles.oga | https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Les_Aveugles
+credit: Baudelaire, voz de Arnaud Sottiaux (Thalie Envolée) · domínio público
+intro: Um soneto sobre olhar e não encontrar resposta. Sintaxe invertida e vocabulário literário.
+? À quoi les aveugles sont-ils comparés ? | À des mannequins et à des somnambules | À des soldats | À des enfants perdus | À des statues de saints
+= “Pareils aux mannequins… comme les somnambules”.
+? Comment tiennent-ils la tête ? | Levée vers le ciel | Penchée vers les pavés | Tournée vers la ville | Cachée dans leurs mains
+= “Restent levés au ciel”; nunca a inclinam para a calçada.
+? Que fait la ville autour d’eux ? | Elle chante, rit et beugle | Elle dort en silence | Elle pleure | Elle les insulte
+= “Tu chantes, ris et beugles”.
+? Comment le poète se juge-t-il par rapport aux aveugles ? | Plus hébété qu’eux | Plus lucide qu’eux | Plus heureux qu’eux | Tout à fait différent
+= “Plus qu’eux hébété”.
+? Sur quoi le poème se termine-t-il ? | Une question sur ce qu’ils cherchent au Ciel | Une prière exaucée | La guérison des aveugles | Le retour du silence
+= O último verso é a pergunta.
+_ Dardant on ne sait où leurs globes [ténébreux]
+_ Ce frère du silence [éternel]
+_ Éprise du plaisir jusqu’à l’[atrocité]
+* affreux = medonho
+* les pavés = o calçamento
+* hébété = aturdido
+text:
+Contemple-les, mon âme ; ils sont vraiment affreux !
+Pareils aux mannequins ; vaguement ridicules ;
+Terribles, singuliers comme les somnambules ;
+Dardant on ne sait où leurs globes ténébreux.
+
+Leurs yeux, d’où la divine étincelle est partie,
+Comme s’ils regardaient au loin, restent levés
+Au ciel ; on ne les voit jamais vers les pavés
+Pencher rêveusement leur tête appesantie.
+
+Ils traversent ainsi le noir illimité,
+Ce frère du silence éternel. Ô cité !
+Pendant qu’autour de nous tu chantes, ris et beugles,
+Éprise du plaisir jusqu’à l’atrocité,
+Vois ! je me traîne aussi ! mais, plus qu’eux hébété,
+Je dis : Que cherchent-ils au Ciel, tous ces aveugles ?
+@ spleen-souvenirs | C2 | historia | Spleen : « J’ai plus de souvenirs » | W:e/e8/Thalie_Envol%C3%A9e_-_Charles_Baudelaire_-_Spleen_-_J%27ai_plus_de_souvenirs.oga | https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Spleen_(%C2%AB_J%E2%80%99ai_plus_de_souvenirs_que_si_j%E2%80%99avais_mille_ans_%C2%BB)
+credit: Baudelaire, gravação do projeto Thalie Envolée · domínio público
+intro: Uma sucessão de imagens para a memória e o tédio. Ouça por partes.
+? Que dit le poète de ses souvenirs ? | Il en a plus que s’il avait mille ans | Il les a tous perdus | Ils sont tous joyeux | Il en a très peu
+= É o primeiro verso.
+? Que cache moins de secrets que son cerveau ? | Un gros meuble à tiroirs | Un coffre-fort vide | Une bibliothèque publique | Un jardin fermé
+= “Un gros meuble à tiroirs… cache moins de secrets”.
+? Laquelle de ces images le poète s’applique-t-il ? | Un cimetière abhorré de la lune | Un phare sur la côte | Un jardin au printemps | Une horloge arrêtée
+= “Je suis un cimetière abhorré de la lune”.
+? D’où l’ennui est-il le fruit ? | De la morne incuriosité | D’un excès de travail | De la pauvreté | De la vieillesse des amis
+= “L’ennui, fruit de la morne incuriosité”.
+? À quoi la « matière vivante » est-elle réduite à la fin ? | À un granit et à un vieux sphinx oublié | À une fleur fanée | À un fleuve gelé | À un oiseau en cage
+= “Qu’un granit entouré d’une vague épouvante… un vieux sphinx”.
+_ J’ai plus de [souvenirs] que si j’avais mille ans
+_ C’est une pyramide, un immense [caveau]
+_ Rien n’égale en longueur les [boiteuses] journées
+* la quittance = recibo
+* le caveau = jazigo
+* boiteux = manco, arrastado
+text:
+J’ai plus de souvenirs que si j’avais mille ans.
+
+Un gros meuble à tiroirs encombré de bilans,
+De vers, de billets doux, de procès, de romances,
+Avec de lourds cheveux roulés dans des quittances,
+Cache moins de secrets que mon triste cerveau.
+C’est une pyramide, un immense caveau,
+Qui contient plus de morts que la fosse commune.
+— Je suis un cimetière abhorré de la lune,
+Où comme des remords se traînent de longs vers
+Qui s’acharnent toujours sur mes morts les plus chers.
+Je suis un vieux boudoir plein de roses fanées,
+Où gît tout un fouillis de modes surannées,
+Où les pastels plaintifs et les pâles Boucher,
+Seuls, respirent l’odeur d’un flacon débouché.
+
+Rien n’égale en longueur les boiteuses journées,
+Quand sous les lourds flocons des neigeuses années
+L’ennui, fruit de la morne incuriosité,
+Prend les proportions de l’immortalité.
+— Désormais tu n’es plus, ô matière vivante !
+Qu’un granit entouré d’une vague épouvante,
+Assoupi dans le fond d’un Saharah brumeux ;
+Un vieux sphinx ignoré du monde insoucieux,
+Oublié sur la carte, et dont l’humeur farouche
+Ne chante qu’aux rayons du soleil qui se couche.
+@ spleen-ciel | C2 | historia | Spleen : « Quand le ciel bas et lourd » | W:0/0d/Thalie_Envol%C3%A9e_-_Charles_Baudelaire_-_Spleen_-_Quand_le_ciel_bas_et_lourd.oga | https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Spleen_(%C2%AB_Quand_le_ciel_bas_et_lourd_p%C3%A8se_comme_un_couvercle_%C2%BB)
+credit: Baudelaire, gravação do projeto Thalie Envolée · domínio público
+intro: Cinco estrofes e uma só grande frase até quase o fim: acompanhe os “Quand”.
+? À quoi le ciel est-il comparé ? | À un couvercle | À un miroir | À un drap blanc | À une mer calme
+= “Pèse comme un couvercle”.
+? En quoi la terre est-elle changée ? | En un cachot humide | En un désert | En un jardin | En un champ de bataille
+= “La terre est changée en un cachot humide”.
+? Comment l’Espérance est-elle représentée ? | Comme une chauve-souris qui se cogne | Comme une colombe qui s’envole | Comme une lampe allumée | Comme une ancre
+= Ela bate nos muros com a asa tímida.
+? Qu’imite la pluie ? | Les barreaux d’une prison | Des larmes de joie | Un voile de mariée | Le bruit des tambours
+= “D’une vaste prison imite les barreaux”.
+? Qui l’emporte à la fin du poème ? | L’Angoisse | L’Espoir | Les cloches | Le poète
+= O Espoir chora vencido e a Angústia finca a bandeira negra.
+_ Sur l’esprit [gémissant] en proie aux longs ennuis
+_ Des cloches tout à coup [sautent] avec furie
+_ Sur mon crâne incliné plante son [drapeau] noir
+* le couvercle = tampa
+* le cachot = masmorra
+* le corbillard = carro funerário
+text:
+Quand le ciel bas et lourd pèse comme un couvercle
+Sur l’esprit gémissant en proie aux longs ennuis,
+Et que de l’horizon embrassant tout le cercle
+Il nous verse un jour noir plus triste que les nuits ;
+
+Quand la terre est changée en un cachot humide,
+Où l’Espérance, comme une chauve-souris,
+S’en va battant les murs de son aile timide
+Et se cognant la tête à des plafonds pourris ;
+
+Quand la pluie étalant ses immenses traînées
+D’une vaste prison imite les barreaux,
+Et qu’un peuple muet d’infâmes araignées
+Vient tendre ses filets au fond de nos cerveaux,
+
+Des cloches tout à coup sautent avec furie
+Et lancent vers le ciel un affreux hurlement,
+Ainsi que des esprits errants et sans patrie
+Qui se mettent à geindre opiniâtrement.
+
+— Et de longs corbillards, sans tambours ni musique,
+Défilent lentement dans mon âme ; l’Espoir,
+Vaincu, pleure, et l’Angoisse atroce, despotique,
+Sur mon crâne incliné plante son drapeau noir.
