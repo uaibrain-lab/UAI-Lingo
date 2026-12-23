@@ -68,7 +68,7 @@ for(const id of expected){
 }
 assert.equal(practice,84);assert.equal(examQuestions,48);assert.equal(reviewed.size,12);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v638-palavras-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v639-frases-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
 const data=fs.readFileSync(new URL('../data-source.js',import.meta.url),'utf8');
 assert.match(data,/applyMasteryLabs/);
 console.log('PASS: 12 oficinas em A1–C2, 84 práticas, 48 questões inéditas, 6 níveis, bancos completos, gabaritos, revisão, offline e progresso legado.');

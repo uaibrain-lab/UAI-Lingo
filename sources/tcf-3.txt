@@ -164,7 +164,7 @@ Critique: On lui fait grief d’être obscur. Le reproche serait recevable si, s
 ? Il a plu toute la nuit, ___ les rues sont inondées. | si bien que | bien que | afin que | à moins que
 = Consequência: si bien que.
 @B2
-? À peine ___-il arrivé qu’il repartit. | était | a | avait | fut-il
+? À peine ___-il arrivé qu’il repartit. | était | a | avait | serait
 = À peine + inversão; arriver usa être: était-il.
 @B2
 ? Les efforts qu’il a ___ n’ont pas suffi. | fournis | fourni | fournies | fournir
