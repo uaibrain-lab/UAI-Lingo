@@ -16,5 +16,5 @@ assert.match(sync,/connectAuthEmulator/);assert.match(sync,/Emulator requer um p
 const config=readFileSync(new URL('../firebase-config.js',import.meta.url),'utf8');
 assert.match(config,/FIREBASE_CONFIG = null/);assert.match(config,/FIREBASE_EMULATORS = null/);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/firebase-emulator-mode\.js/);assert.match(sw,/v668-read/);
+assert.match(sw,/firebase-emulator-mode\.js/);assert.match(sw,/v669-read/);
 console.log('PASS modo Emulator: opt-in obrigatório, localhost HTTP, portas válidas e cache offline; produção bloqueada');

@@ -1651,11 +1651,11 @@ SNSの普及が人々のコミュニケーション様式にもたらした変�
 批判的な意見を伝える際には、「私の理解が間違っているかもしれませんが」と前置きすることで表現を和らげることができる。|hihanteki na iken o tsutaeru sai ni wa, "watashi no rikai ga machigatte iru ka mo shiremasen ga" to maeoki suru koto de hyōgen o yawarageru koto ga dekiru.
 暗示する|anjisuru
 社長の「次の決算が勝負だ」という言葉は、目標未達の場合には事業撤退もありうることを暗示していた。|shachō no "tsugi no kessan ga shōbu da" to iu kotoba wa, mokuhyō mitatsu no baai ni wa jigyō tettai mo ari uru koto o anji shite ita.
-取引先の部長が「お越しになる」という尊敬語を用いるべき相手に、うっかり「来る」と言ってしまい冷や汗をかいた。|torihiki saki no buchō ga "o koshi ni naru"to iu sonkei go o mochiirubeki aite ni, ukkari"kuru" to itte shimai hiyaase o kaita.
-面接で「私がやりました」ではなく「私がさせていただきました」と謙譲語を用いることで、謙虚な印象を与えることができる。|mensetsu de "watashi ga yarimashita"de wa naku"watashi ga sasete itadakimashita" to kenjō go o mochiiru koto de, kenkyo na inshō o ataeru koto ga dekiru.
+取引先の部長が「お越しになる」という尊敬語を用いるべき相手に、うっかり「来る」と言ってしまい冷や汗をかいた。|torihiki saki no buchō ga "o koshi ni naru" to iu sonkei go o mochiirubeki aite ni, ukkari "kuru" to itte shimai hiyaase o kaita.
+面接で「私がやりました」ではなく「私がさせていただきました」と謙譲語を用いることで、謙虚な印象を与えることができる。|mensetsu de "watashi ga yarimashita" de wa naku "watashi ga sasete itadakimashita" to kenjō go o mochiiru koto de, kenkyo na inshō o ataeru koto ga dekiru.
 議論が白熱しても、最低限の丁寧語を保つことが、感情的な対立を未然に防ぐ緩衝材としての役割を果たす。|giron ga hakunetsu shite mo, saiteigen no teinei go o tamotsu koto ga, kanjōteki na tairitsu o mizen ni fusegu kanshōzai to shite no yakuwari o hatasu.
 言い回し|iimawashi
-「できません」という否定の言い回しを「今後の検討課題とさせてください」に変えるだけで、相手の受ける印象は劇的に和らぐ。|"dekimasen"to iu hitei no iimawashi o"kongo no kentō kadai to sasete kudasai" ni kaeru dake de, aite no ukeru inshō wa gekiteki ni yawaragu.
+「できません」という否定の言い回しを「今後の検討課題とさせてください」に変えるだけで、相手の受ける印象は劇的に和らぐ。|"dekimasen" to iu hitei no iimawashi o "kongo no kentō kadai to sasete kudasai" ni kaeru dake de, aite no ukeru inshō wa gekiteki ni yawaragu.
 距離感|kyorikan
 上司との適切な距離感がつかめず、タメ口と敬語が混ざった不安定な話し方になり、かえって不自然な印象を与えてしまった。|jōshi to no tekisetsu na kyori kan ga tsukamezu, tameguchi to keigo ga mazatta fu antei na hanashikata ni nari, kaette fushizen na inshō o ataete shimatta.
 立場|tachiba
@@ -1902,13 +1902,13 @@ B: 今日はちょっと...|B: kyō wa chotto...
 「景気は回復基調」政府はそう強調するが、実質賃金が前年同月比で11ヶ月連続のマイナスとなっていることには、十分な説明がなされていない。|"keiki wa kaifuku kichō" seifu wa sō kyōchō suru ga, jisshitsu chingin ga zennen dōgetsu hi de 11 kagetsu renzoku no mainasu to natte iru koto ni wa, jūbun na setsumei ga nasarete inai.
 関係者によると、合併交渉は最終段階にあるとされるが、独占禁止法上の問題がクリアされておらず、予断を許さない状況という。|kankeisha ni yoru to, gappei kōshō wa saishū dankai ni aru to sareru ga, dokusen kinshi hōjō no mondai ga kuria sarete orazu, yodan o yurusanai jōkyō to iu.
 都心のマンション価格が高騰している。もっとも、この数字は超高額物件に引っ張られた平均値であり、一般的なファミリー向け物件の値動きとは異なる。|toshin no manshon kakaku ga kōtō shite iru. mottomo, kono sūji wa chō kōgaku bukken ni hipparareta heikinchi de ari, ippanteki na famiriimuke bukken no neugoki to wa kotonaru.
-改革案を「時代に逆行する」と批判する声がある一方で、現場からは「待望の施策」と評価する意見も出ている。|kaikaku an o "jidai ni gyakkō suru"to hihan suru koe ga aru ippō de, genba kara wa"taibō no shisaku" to hyōka suru iken mo dete iru.
+改革案を「時代に逆行する」と批判する声がある一方で、現場からは「待望の施策」と評価する意見も出ている。|kaikaku an o "jidai ni gyakkō suru" to hihan suru koe ga aru ippō de, genba kara wa "taibō no shisaku" to hyōka suru iken mo dete iru.
 この問題については、専門家の間でも意見が分かれており、統一的な見解はいまだ示されていない。|kono mondai ni tsuite wa, senmonka no aida de mo iken ga wakarete ori, tōitsuteki na kenkai wa imada shimesarete inai.
 山田（2023）は、SNSの過剰利用が若年層の自己肯定感に悪影響を及ぼすと指摘している。一方で、田中（2024）は、SNSの利用方法次第でむしろ社会的つながりが強化されると主張しており、両者の見解は対立している。|yamada ( 2023) wa, SNS no kajō riyō ga jakunen sō no jiko kōtei kan ni aku eikyō o oyobosu to shiteki shite iru. ippō de, tanaka ( 2024) wa, SNS no riyō hōhō shidai de mushiro shakaiteki tsunagari ga kyōka sareru to shuchō shite ori, ryōsha no kenkai wa tairitsu shite iru.
-首相は記者会見で「経済対策は予定通り実行する」と述べたが、これに対して野党側は「具体性に欠ける」と批判している。|shushō wa kisha kaiken de "keizai taisaku wa yotei tōri jikkō suru"to nobeta ga, kore ni taishite yatō gawa wa"gutaisei ni kakeru" to hihan shite iru.
+首相は記者会見で「経済対策は予定通り実行する」と述べたが、これに対して野党側は「具体性に欠ける」と批判している。|shushō wa kisha kaiken de "keizai taisaku wa yotei tōri jikkō suru" to nobeta ga, kore ni taishite yatō gawa wa "gutaisei ni kakeru" to hihan shite iru.
 本件について、業界関係者は匿名を条件に「現時点ではコメントできない」としながらも、水面下で調整が進んでいることを示唆した。|honken ni tsuite, gyōkai kankeisha wa tokumei o jōken ni "genjiten de wa komento dekinai" to shinagara mo, suimenka de chōsei ga susunde iru koto o shisa shita.
 環境省の統計（2022）によれば、国内のプラスチックごみ排出量は前年比で3%減少した。しかし、この数字には海外に輸出された廃プラスチックが含まれていないことに留意する必要がある。|kankyōshō no tōkei ( 2022) ni yoreba, kokunai no purasuchikku gomi haishutsu ryō wa zennen hi de 3% genshō shita. shikashi, kono sūji ni wa kaigai ni yushutsu sareta hai purasuchikku ga fukumarete inai koto ni ryūi suru hitsuyō ga aru.
-井上（2021）が「敬語の乱れは日本語の衰退ではなく変化である」と述べているように、言語変化を一概に「乱れ」と断じることはできない。|inoue ( 2021) ga "keigo no midare wa nihongo no suitai de wa naku henka de aru"to nobete iru yō ni, gengo henka o ichigai ni"midare" to danjiru koto wa dekinai.
+井上（2021）が「敬語の乱れは日本語の衰退ではなく変化である」と述べているように、言語変化を一概に「乱れ」と断じることはできない。|inoue ( 2021) ga "keigo no midare wa nihongo no suitai de wa naku henka de aru" to nobete iru yō ni, gengo henka o ichigai ni "midare" to danjiru koto wa dekinai.
 確かに、リモートワークには通勤時間の削減という明確な利点がある。しかし、対面コミュニケーションの減少が組織の一体感を損なっていることもまた事実である。|tashika ni, rimōto wāku ni wa tsūkin jikan no sakugen to iu meikaku na riten ga aru. shikashi, taimen komyunikeishon no genshō ga soshiki no ittai kan o sokonatte iru koto mo mata jijitsu de aru.
 興味深いことに、この二つの無関係に見える現象には共通の構造が見られる。|kyōmi fukai koto ni, kono futatsu no mu kankei ni mieru genshō ni wa kyōtsū no kōzō ga mirareru.
 言うまでもなく、気候変動対策は一国のみで完結する問題ではない。しかし残念ながら、国際的な協調体制はいまだ十分に機能しているとは言い難い。|iu made mo naku, kikō hendō taisaku wa ichikoku nomi de kanketsu suru mondai de wa nai. shikashi zannennagara, kokusaiteki na kyōchō taisei wa imada jūbun ni kinō shite iru to wa iigatai.
@@ -1982,7 +1982,7 @@ B: 私が作成しました。|B: watashi ga sakusei shimashita.
 社説は終始冷静な語調を保ちつつも、政策の矛盾に対する痛烈な批判を含んでいた。|shasetsu wa shūshi reisei na gochō o tamochitsutsu mo, seisaku no mujun ni taisuru tsūretsu na hihan o fukunde ita.
 文体|buntai
 志賀直哉の文体は無駄を極限まで削ぎ落とした簡潔さで知られ、日本近代文学の一つの頂点をなしている。|shiga naoya no buntai wa muda o kyokugen made sogiotoshita kanketsusa de shirare, nihon kindai bungaku no hitotsu no chōten o nashite iru.
-『こころ』の語り手は「私」という一人称を用いながらも、自らの認識の限界を自覚している点で特異である。|"kokoro"no katarite wa"watashi" to iu ichi ninshō o mochiinagara mo, mizukara no ninshiki no genkai o jikaku shite iru ten de tokui de aru.
+『こころ』の語り手は「私」という一人称を用いながらも、自らの認識の限界を自覚している点で特異である。|"kokoro" no katarite wa "watashi" to iu ichi ninshō o mochiinagara mo, mizukara no ninshiki no genkai o jikaku shite iru ten de tokui de aru.
 描写|byōsha
 色彩や温度にまで言及した精緻な描写が、読者をその場に立たせているかのような没入感を生んでいる。|shikisai ya ondo ni made genkyū shita seichi na byōsha ga, dokusha o sono ba ni tatasete iru ka no yō na botsunyū kan o unde iru.
 伏線|fukusen
@@ -2366,9 +2366,9 @@ AI技術の急速な発展に伴い、機械が下す判断に対する倫理の
 この現象の背景には、明治以来の中央集権的行政システムが深く関わっている。|kono genshō no haikei ni wa, meiji irai no chūō shūkenteki gyōsei shisutemu ga fukaku kakawatte iru.
 いわゆる「空気を読む」文化は、日本の組織行動を理解する上で不可欠の概念である。|iwayuru "kūki o yomu" bunka wa, nihon no soshiki kōdō o rikai suru ue de fukaketsu no gainen de aru.
 日本語の「お疲れさまです」は、単なる労いの挨拶ではなく、職場における相互の存在承認と連帯感の表出として機能する。|nihongo no "o tsukaresama desu" wa, tannaru negirai no aisatsu de wa naku, shokuba ni okeru sōgo no sonzai shōnin to rentai kan no hyōshutsu to shite kinō suru.
-「それは難しいですね」という返答は、多くの場合、婉曲な拒否を意味する。直接「いいえ」と言わないことで相手の面子を保つ配慮が働いている。|"sore wa muzukashii desu ne"to iu hentō wa, ōku no baai, enkyoku na kyohi o imi suru. chokusetsu"iie" to iwanai koto de aite no mentsu o tamotsu hairyo ga hataraite iru.
-日本の「わび・さび」の美意識は、西洋の「ミニマリズム」に類似する面もあるが、不完全性や経年変化を積極的に評価する点で独自性をもつ。|nihon no "wabi sabi"no bi ishiki wa, seiyō no"minimarizumu" ni ruiji suru men mo aru ga, fu kanzensei ya keinen henka o sekkyokuteki ni hyōka suru ten de dokujisei o motsu.
-「根回し」とは、正式な会議の前に非公式に関係者と調整を行う慣行で、英語の"laying the groundwork"や"consensus-building behind the scenes"に近いが、上下関係の配慮を含む点でより複雑なプロセスである。|"nemawashi"to wa, seishiki na kaigi no mae ni hi kōshiki ni kankeisha to chōsei o okonau kankō de, eigo no"laying the groundwork"ya"consensus- building behind the scenes" ni chikai ga, jōge kankei no hairyo o fukumu ten de yori fukuzatsu na purosesu de aru.
+「それは難しいですね」という返答は、多くの場合、婉曲な拒否を意味する。直接「いいえ」と言わないことで相手の面子を保つ配慮が働いている。|"sore wa muzukashii desu ne" to iu hentō wa, ōku no baai, enkyoku na kyohi o imi suru. chokusetsu "iie" to iwanai koto de aite no mentsu o tamotsu hairyo ga hataraite iru.
+日本の「わび・さび」の美意識は、西洋の「ミニマリズム」に類似する面もあるが、不完全性や経年変化を積極的に評価する点で独自性をもつ。|nihon no "wabi sabi" no bi ishiki wa, seiyō no "minimarizumu" ni ruiji suru men mo aru ga, fu kanzensei ya keinen henka o sekkyokuteki ni hyōka suru ten de dokujisei o motsu.
+「根回し」とは、正式な会議の前に非公式に関係者と調整を行う慣行で、英語の"laying the groundwork"や"consensus-building behind the scenes"に近いが、上下関係の配慮を含む点でより複雑なプロセスである。|"nemawashi" to wa, seishiki na kaigi no mae ni hi kōshiki ni kankeisha to chōsei o okonau kankō de, eigo no "laying the groundwork" ya "consensus- building behind the scenes" ni chikai ga, jōge kankei no hairyo o fukumu ten de yori fukuzatsu na purosesu de aru.
 初詣は宗教的行為というより、新年の節目に社会的な所属意識を確認する年中行事としての性格が強いとされる。|hatsumōde wa shūkyōteki kōi to iu yori, shinnen no fushime ni shakaiteki na shozoku ishiki o kakunin suru nenjū gyōji to shite no seikaku ga tsuyoi to sareru.
 （専門的）本薬剤は副作用の発現率を有意に低減する。|senmonteki) hon yakuzai wa fuku sayō no hatsugen ritsu o yūi ni teigen suru.
 （一般向け）この薬を使うと副作用が出る割合が下がり、統計的な検定では、その差は偶然のばらつきだけでは説明しにくいと判断されました。|ippanmuke) kono kusuri o tsukau to fuku sayō ga deru wariai ga sagari, tōkeiteki na kentei de wa, sono sa wa gūzen no baratsuki dake de wa setsumei shinikui to handan saremashita.
@@ -2378,7 +2378,7 @@ AI技術の急速な発展に伴い、機械が下す判断に対する倫理の
 確かにAIによる自動化は雇用を脅かす側面がある。しかし、歴史を振り返れば、技術革新は常に新たな雇用を創出してきた。問題は変化の速度と、それに対応できる社会制度の整備にある。|tashika ni AI ni yoru jidōka wa koyō o obiyakasu sokumen ga aru. shikashi, rekishi o furikaereba, gijutsu kakushin wa tsune ni arata na koyō o sōshutsu shite kita. mondai wa henka no sokudo to, sore ni taiō dekiru shakai seido no seibi ni aru.
 果たして、GDPの成長だけが国民の幸福を測る唯一の指標であろうか。|hatashite, GDP no seichō dake ga kokumin no kōfuku o hakaru yuiitsu no shihyō de arō ka.
 周知の通り、日本の財政状況は先進国中最悪の水準にある。にもかかわらず、この事実が政策論争において十分な重みを与えられているとは言いがたい。|shūchi no tōri, nihon no zaisei jōkyō wa senshinkokuchū saiaku no suijun ni aru. ni mo kakawarazu, kono jijitsu ga seisaku ronsō ni oite jūbun na omomi o ataerarete iru to wa iigatai.
-ある試算によれば、再生可能エネルギーへの完全移行には約50兆円の投資が必要とされる。この数字は確かに巨額である。だが、気候変動による経済損失が年々拡大していることを考慮すれば、この投資は「コスト」ではなく「保険」と捉えるべきではないか。|aru shisan ni yoreba, saisei kanō enerugii e no kanzen ikō ni wa yaku 50 chō en no tōshi ga hitsuyō to sareru. kono sūji wa tashika ni kyogaku de aru. da ga, kikō hendō ni yoru keizai sonshitsu ga nennen kakudai shite iru koto o kōryo sureba, kono tōshi wa "kosuto"de wa naku"hoken" to toraerubeki de wa nai ka.
+ある試算によれば、再生可能エネルギーへの完全移行には約50兆円の投資が必要とされる。この数字は確かに巨額である。だが、気候変動による経済損失が年々拡大していることを考慮すれば、この投資は「コスト」ではなく「保険」と捉えるべきではないか。|aru shisan ni yoreba, saisei kanō enerugii e no kanzen ikō ni wa yaku 50 chō en no tōshi ga hitsuyō to sareru. kono sūji wa tashika ni kyogaku de aru. da ga, kikō hendō ni yoru keizai sonshitsu ga nennen kakudai shite iru koto o kōryo sureba, kono tōshi wa "kosuto" de wa naku "hoken" to toraerubeki de wa nai ka.
 以上三つの論点を総合すれば、現行制度は早急な改革を要するという結論に到達せざるを得ない。|ijō mittsu no ronten o sōgō sureba, genkō seido wa sakkyū na kaikaku o yōsuru to iu ketsuron ni tōtatsu sezaru o enai.
 本提案が、貴社の次期事業計画において一つの選択肢としてご検討いただければ、望外の喜びでございます。|hon teian ga, kisha no jiki jigyō keikaku ni oite hitotsu no sentakushi to shite go kentō itadakereba, bōgai no yorokobi de gozaimasu.
 確かに初期投資は小さくない。しかし、3年目以降のコスト削減効果は、複数の導入事例において試算の1.4倍に達している。|tashika ni shoki tōshi wa chiisaku nai. shikashi, 3 nenme ikō no kosuto sakugen kōka wa, fukusū no dōnyū jirei ni oite shisan no 1. 4 bai ni tasshite iru.
@@ -2401,7 +2401,7 @@ AI技術の急速な発展に伴い、機械が下す判断に対する倫理の
 （ビジネスカタカナ語）本件、来週までにアジェンダを共有の上、ブレストを実施したい。|bijinesukatakana go) honken, raishū made ni ajienda o kyōyū no ue, buresuto o jisshi shitai.
 （SNS文体）わかりみがふかい。。。|SNS buntai) wakari mi ga fukai...
 （役割語）そうですわね、おほほほ。わたくしとしたことが、とんだ粗相をいたしましたわ。|yakuwari go) sō desu wa ne, ohoho ho. watakushi to shita koto ga, tonda sosō o itashimashita wa.
-（方言のネオ方言化）それ、めっちゃやばくない？（関西方言「めっちゃ」と若者ことば「やばい」の融合）|hōgen no neo hōgenka) sore, metcha yabaku nai? ( kansai hōgen "metcha"to wakamono kotoba"yabai" no yūgō)
+（方言のネオ方言化）それ、めっちゃやばくない？（関西方言「めっちゃ」と若者ことば「やばい」の融合）|hōgen no neo hōgenka) sore, metcha yabaku nai? ( kansai hōgen "metcha" to wakamono kotoba "yabai" no yūgō)
 国境の長いトンネルを抜けると雪国であった。夜の底が白くなった。（川端康成『雪国』）|kokkyō no nagai tonneru o nukeru to yukiguni de atta. yoru no soko ga shiroku natta. ( kawabata yasunari "yukiguni")
 私という人間は、結局のところ、取り替えのきく消耗品にすぎないのかもしれない。だとしたら、せめて最後まで静かに消耗しきってしまおう。|watashi to iu ningen wa, kekkyoku no tokoro, torikae no kiku shōmōhin ni suginai no ka mo shirenai. da to shitara, semete saigo made shizuka ni shōmō shi kitte shimaō.
 ざわざわと木々が騒ぐ。いや、ざわめくというより、ささやきかけるようだ。梢のささやきが、耳の奥にこびりついて離れない。|zawazawa to kigi ga sawagu. iya, zawameku to iu yori, sasayakikakeru yō da. kozue no sasayaki ga, mimi no oku ni kobiritsuite hanarenai.
@@ -2422,12 +2422,12 @@ AI技術の急速な発展に伴い、機械が下す判断に対する倫理の
 敷衍すると、この現象は単に一企業の問題ではなく、業界全体の構造的課題を反映していると考えられる。|fuen suru to, kono genshō wa tanni ichi kigyō no mondai de wa naku, gyōkai zentai no kōzōteki kadai o hanei shite iru to kangaerareru.
 本議論の射程外ではあるが、付言すれば、国際比較の観点からも類似のパターンが観察されている。|hon giron no shateigai de wa aru ga, fugen sureba, kokusai hikaku no kanten kara mo ruiji no patān ga kansatsu sarete iru.
 以上の議論を総合すると、A仮説が現時点では最も説明力が高い。ただし、この結論は既存データの制約内での暫定的判断であることを強調しておきたい。|ijō no giron o sōgō suru to, A kasetsu ga genjiten de wa mottomo setsumeiryoku ga takai. tadashi, kono ketsuron wa kison dēta no seiyakunai de no zanteiteki handan de aru koto o kyōchō shite okitai.
-同白書は「少子化対策の強化が必要」と繰り返すが、「強化」の具体的な指標や、既存施策の費用対効果分析は示されていない。|dō hakusho wa "shōshika taisaku no kyōka ga hitsuyō"to kurikaesu ga,"kyōka" no gutaiteki na shihyō ya, kison shisaku no hiyō tai kōka bunseki wa shimesarete inai.
+同白書は「少子化対策の強化が必要」と繰り返すが、「強化」の具体的な指標や、既存施策の費用対効果分析は示されていない。|dō hakusho wa "shōshika taisaku no kyōka ga hitsuyō" to kurikaesu ga, "kyōka" no gutaiteki na shihyō ya, kison shisaku no hiyō tai kōka bunseki wa shimesarete inai.
 当該推計は、現在の出生率が今後50年間一定であるとの仮定に立っているが、この仮定自体が政策介入の効果を捨象しており、論点先取の感を否めない。|tōgai suikei wa, genzai no shusshō ritsu ga kongo 50 nenkan ittei de aru to no katei ni tatte iru ga, kono katei jitai ga seisaku kainyū no kōka o shashō shite ori, ronten senshu no kan o inamenai.
 「地方創生」というスローガンの下で多様な事業が実施されているが、KPI（重要業績評価指標）の設定が不十分であり、政策効果の検証が事実上不可能になっている。|"chihō sōsei" to iu surōgan no moto de tayō na jigyō ga jisshi sarete iru ga, KPI ( jūyō gyōseki hyōka shihyō) no settei ga fu jūbun de ari, seisaku kōka no kenshō ga jijitsujō fu kanō ni natte iru.
 規制緩和によって経済成長に資するとの主張は、短期的なGDP押し上げ効果のみを論拠としており、長期的な社会的コスト（格差拡大・環境負荷）を外部化している。|kisei kanwa ni yotte keizai seichō ni shisuru to no shuchō wa, tankiteki na GDP oshiage kōka nomi o ronkyo to shite ori, chōkiteki na shakaiteki kosuto ( kakusa kakudai kankyō fuka) o gaibuka shite iru.
-本答申は「コンセンサスを得た」と述べているが、審議会の議事録を精査する限り、複数の委員から根本的な異論が出されており、「コンセンサス」の定義自体が問題となる。|hon tōshin wa "konsensasu o eta"to nobete iru ga, shingi kai no gijiroku o seisa suru kagiri, fukusū no iin kara konponteki na iron ga dasarete ori,"konsensasu" no teigi jitai ga mondai to naru.
-著者はAとBの間に「相関がある」と述べているにもかかわらず、後続の章では両者の「因果関係」を前提とした政策提言を行っており、相関と因果の混同という初歩的誤りを犯している。|chosha wa A to B no aida ni "sōkan ga aru"to nobete iru ni mo kakawarazu, kōzoku no shō de wa ryōsha no"inga kankei" o zentei to shita seisaku teigen o okonatte ori, sōkan to inga no kondō to iu shohoteki ayamari o okashite iru.
+本答申は「コンセンサスを得た」と述べているが、審議会の議事録を精査する限り、複数の委員から根本的な異論が出されており、「コンセンサス」の定義自体が問題となる。|hon tōshin wa "konsensasu o eta" to nobete iru ga, shingi kai no gijiroku o seisa suru kagiri, fukusū no iin kara konponteki na iron ga dasarete ori, "konsensasu" no teigi jitai ga mondai to naru.
+著者はAとBの間に「相関がある」と述べているにもかかわらず、後続の章では両者の「因果関係」を前提とした政策提言を行っており、相関と因果の混同という初歩的誤りを犯している。|chosha wa A to B no aida ni "sōkan ga aru" to nobete iru ni mo kakawarazu, kōzoku no shō de wa ryōsha no "inga kankei" o zentei to shita seisaku teigen o okonatte ori, sōkan to inga no kondō to iu shohoteki ayamari o okashite iru.
 当該調査は業界団体の資金提供を受けて実施されており、利益相反の可能性を排除できない。この点を明示しないまま「客観的データ」と称するのは、情報の透明性に欠けると言わざるを得ない。|tōgai chōsa wa gyōkai dantai no shikin teikyō o ukete jisshi sarete ori, rieki sōhan no kanōsei o haijo dekinai. kono ten o meiji shinai mama "kyakkanteki dēta" to shōsuru no wa, jōhō no tōmeisei ni kakeru to iwazaru o enai.
 著者は「伝統的価値観の崩壊が少年犯罪を増加させている」と論じるが、少年犯罪の統計は90年代をピークに減少傾向にあり、著者の前提とする事実認識自体が誤っている。|chosha wa "dentōteki kachikan no hōkai ga shōnen hanzai o zōka sasete iru" to ronjiru ga, shōnen hanzai no tōkei wa 90 nendai o piiku ni genshō keikō ni ari, chosha no zentei to suru jijitsu ninshiki jitai ga ayamatte iru.
 この言説が依拠するのは、一本の症例対照研究のみであり、より大規模なコホート研究やメタ分析による追試を経ていない。従って、現時点では示唆的知見にとどまり、確立したエビデンスとは言いがたい。|kono gensetsu ga ikyo suru no wa, ichipon no shōrei taishō kenkyū nomi de ari, yori dai kibo na kohōto kenkyū ya meta bunseki ni yoru tsuishi o hete inai. shitagatte, genjiten de wa shisateki chiken ni todomari, kakuritsu shita ebidensu to wa iigatai.
