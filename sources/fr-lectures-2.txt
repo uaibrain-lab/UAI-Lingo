@@ -684,3 +684,78 @@ Avant l’oral, Inès avait un trac fou et un chat dans la gorge. Son examinateu
 Texto a um amigo : « Désolé, j’peux pas passer, j’ai un boulot de dingue. » Texto ao chefe : « Je vous prie de m’excuser : une charge de travail imprévue me retient. »
 ? O que muda entre as duas mensagens? | O registro | A informação principal | O idioma | O destinatário é o mesmo => Je vous prie de m’excuser
 ? Por que a pessoa não pode ir ao encontro do amigo? | Tem muito trabalho | Está doente | Vai viajar | Perdeu o ônibus => j’ai un boulot de dingue
+
+@c2-figures
+« Partir, c’est renoncer ; rester, c’est renoncer aussi. » Par ce balancement, la narratrice ne choisit pas : elle fait sentir que toute décision coûte quelque chose.
+? O que o paralelismo faz sentir? | Que toda decisão tem um preço | Que partir é melhor | Que ficar é melhor | Que nada importa => toute décision coûte quelque chose
+? A narradora escolhe? | Não | Sim, partir | Sim, ficar | Escolhe depois, no texto => la narratrice ne choisit pas
+
+@c2-cohesion
+La commune a interdit la baignade dans le lac. Cette mesure, prise en urgence, vise à protéger les nageurs d’une algue toxique. Celle-ci prolifère avec la chaleur.
+? O que “cette mesure” retoma? | A proibição do banho | A alga | O calor | O lago => interdit la baignade
+? O que “celle-ci” retoma? | A alga | A medida | A prefeitura | A natação => d’une algue toxique. Celle-ci prolifère
+
+@c2-concision
+Version initiale : « Nous sommes dans l’obligation de procéder à l’annulation de la réunion qui était prévue à l’avance. » Version révisée : « Nous devons annuler la réunion prévue. »
+? O que a versão revisada elimina? | Perífrases e redundâncias | A informação principal | O sujeito | A data exata => Nous devons annuler la réunion prévue
+? Qual expressão era redundante no original? | prévue à l’avance | la réunion | l’annulation | nous sommes => prévue à l’avance
+
+@c2-concordance
+Le témoin déclara qu’il avait vu la voiture la veille et qu’elle roulait très vite. Il ajouta qu’il reviendrait le lendemain avec des photos.
+? Quando ele viu o carro? | Na véspera | No dia seguinte | Naquele dia | Uma semana antes => la voiture la veille
+? O que ele prometeu trazer? | Fotos | O carro | Outra testemunha | Um mapa => avec des photos
+
+@c2-accords-pronominaux
+Les deux sœurs ne s’étaient pas vues depuis des années. Elles se sont écrit, puis se sont donné rendez-vous à Namur, où elles se sont embrassées longuement.
+? Há quanto tempo não se viam? | Há anos | Há dias | Há um mês | Nunca tinham se visto => depuis des années
+? Onde marcaram o encontro? | Em Namur | Em Liège | Em Bruxelas | Na casa de uma => rendez-vous à Namur
+
+@c2-pieges-accord
+Ci-joint les copies demandées. Les originaux, ci-inclus dans l’enveloppe bleu marine, devront m’être retournés d’ici une quinzaine de jours.
+? Que cor é o envelope? | Azul-marinho | Azul-claro | Marrom | Branco => l’enveloppe bleu marine
+? Em que prazo devolver os originais? | Cerca de quinze dias | Cinco dias | Um mês | Hoje => d’ici une quinzaine de jours
+
+@c2-presupposes
+« Notre nouveau directeur, lui, écoute les salariés », lança-t-elle en réunion. Personne n’osa répondre : chacun avait compris ce que ce « lui » laissait entendre de l’ancien.
+? O que “lui” insinua? | Que o antigo diretor não escutava | Que o novo não escuta | Que os dois escutavam | Que ela era a diretora => ce que ce « lui » laissait entendre de l’ancien
+? Por que ninguém respondeu? | Todos entenderam a indireta | Ninguém ouviu | A reunião tinha acabado | O diretor proibiu => chacun avait compris
+
+@c2-connotation
+Selon le journal qu’on lit, les mêmes manifestants sont des « citoyens mobilisés » ou des « agitateurs ». Le lecteur avisé remarque que le fait rapporté, lui, ne change pas.
+? O que muda entre os jornais? | A forma de nomear os manifestantes | O fato ocorrido | O número de pessoas | A data => des « citoyens mobilisés » ou des « agitateurs »
+? O que o leitor atento percebe? | O fato não muda | Os jornais concordam | Não houve protesto | Os fatos são inventados => le fait rapporté, lui, ne change pas
+
+@c2-ironie-satire
+Admirons la sagesse de notre municipalité : pour lutter contre la chaleur, elle a abattu les derniers platanes et installé à leur place un magnifique parking goudronné.
+? Qual é a verdadeira opinião do autor? | A decisão é absurda | A decisão é sábia | O estacionamento é necessário | As árvores atrapalhavam => Admirons la sagesse
+? O que torna a frase irônica? | Cortar árvores para combater o calor | Plantar plátanos | Fechar o estacionamento | Elogiar o verão => elle a abattu les derniers platanes
+
+@c2-discours-officiel
+Mesdames, Messieurs, il y a des victoires qui ne font pas de bruit. Celle que nous célébrons ce soir est de celles-là : patiente, collective, obstinée. Qu’elle nous inspire.
+? Como é descrita a vitória? | Paciente, coletiva e obstinada | Rápida e individual | Barulhenta | Inesperada e frágil => patiente, collective, obstinée
+? Como termina o trecho? | Com um voto de inspiração | Com um pedido de dinheiro | Com uma crítica | Com uma pergunta => Qu’elle nous inspire
+
+@c2-juridique
+Article 4. L’usager est tenu de présenter son titre à toute réquisition des agents. À défaut, il s’expose à une amende, sans préjudice des poursuites prévues par la loi.
+? O que o usuário deve apresentar quando solicitado? | O bilhete ou título | O endereço | O contrato de trabalho | A amostra => présenter son titre
+? Além da multa, o que pode ocorrer? | Ações judiciais previstas em lei | Nada mais | Prisão imediata | Perda do emprego => sans préjudice des poursuites
+
+@c2-scientifique
+Menée auprès de quarante patients, l’étude observe une amélioration du sommeil. Faute de groupe témoin, il reste toutefois impossible d’attribuer ce progrès au seul traitement.
+? O que foi observado? | Melhora do sono | Piora do sono | Nenhum efeito | Cura completa => une amélioration du sommeil
+? Por que não se pode atribuir ao tratamento? | Falta grupo controle | Poucos meses | Erro nos dados | Pacientes desistiram => Faute de groupe témoin
+
+@c2-variation
+Arrivée à Québec, Aline fut surprise qu’on l’invite à « dîner » à midi. Son hôte ajouta qu’ils iraient ensuite magasiner, et que le souper serait prêt vers dix-huit heures.
+? A que horas é o “dîner” do convite? | Ao meio-dia | Às 18h | De manhã | À meia-noite => à « dîner » à midi
+? O que farão depois? | Compras | Jantar imediatamente | Um passeio de carro | Dormir => ils iraient ensuite magasiner
+
+@c2-histoire-langue
+En 1539, François Ier impose que les actes de justice soient rédigés en français et non plus en latin. La mesure renforce le pouvoir royal autant qu’elle sert les justiciables.
+? O que a medida de 1539 substitui nos atos? | O latim | O francês antigo falado | O italiano | O grego => et non plus en latin
+? A quem, além do rei, ela serve? | Aos que recorrem à justiça | Aos poetas | Aos mercadores estrangeiros | Só ao clero => elle sert les justiciables
+
+@c2-mediation
+Chargée de traduire la brochure d’un musée, Sofia a renoncé au mot à mot. Elle a explicité deux allusions historiques et remplacé un jeu de mots intraduisible par une courte note.
+? Que método ela abandonou? | A tradução palavra por palavra | A nota explicativa | A adaptação | A revisão => a renoncé au mot à mot
+? O que fez com o trocadilho? | Substituiu por uma nota curta | Traduziu literalmente | Apagou sem avisar | Inventou outra piada longa => remplacé un jeu de mots intraduisible par une courte note

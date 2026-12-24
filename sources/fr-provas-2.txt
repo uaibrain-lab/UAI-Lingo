@@ -1063,3 +1063,122 @@ Il bosse dans une petite boîte. | Il bosse dans une petite botte. | Il brosse u
 Esse filme é incrível. (familiar) | Ce film est ouf. | Ce film est œuf. | Ce film est ouvre. | Ce film est à fou de.
 “Piger” signifie ___. (entender) | comprendre | comprimer | complaire | compter
 Passe-moi tes notes, s’il te plaît. | Passe-moi tes bottes, s’il te plaît. | Passe-moi ta note, s’il te plaît. | Passez-moi vos notes, s’il vous plaît.
+@c2-figures
+Cette « obscure clarté » est un ___. | oxymore | oxygène | homonyme | hiatus
+Dire « il n’est pas très fin » pour « il est sot » relève de l’___. | euphémisme | euphorie | hyperbole même | anaphore
+Ce procédé crée un effet d’insistance. | Ce procédé crée un effet d’ironie. | Ce processus crée un effet d’insistance. | Ce procédé crée un effet d’attente.
+Há que ler nas entrelinhas. | Il faut lire entre les lignes. | Il faut lire entre lignes les. | Il faut lire dans les interlignes de soi. | Il faut livre entre les lignes.
+La métaphore file tout au long du poème : on parle de métaphore ___. | filée | filmée | fêlée | filtrée
+Le texte joue sur les contrastes. | Le texte joue sur les contraires. | Le texte jouit des contrastes. | Le texte joue sur les contrats.
+
+@c2-cohesion
+Il a démissionné. Ce ___ a surpris ses proches. | départ | partir | parti | partage
+Le maire et le préfet se sont vus ; ___ dernier a refusé. | ce | cette | celui | ces
+L’intéressé n’a pas souhaité répondre. | L’intéressée n’a pas su répondre. | L’intérêt n’a pas souhaité répondre. | L’intéressé a souhaité répondre.
+Esse fenômeno se repete todo verão. | Ce phénomène se reproduit chaque été. | Ce phénomène reproduit chaque été soi. | Cette phénomène se reproduit à chaque été. | Ce phénomène se produise chaque été.
+Une ___ situation ne peut durer. | telle | tel | tels | telles
+Cette hypothèse mérite examen. | Cette hypothèse mérite un examen médical. | Cette hypothèque mérite examen. | Cette hypothèse mérite d’être oubliée.
+
+@c2-concision
+Il est inutile de répéter « ___ ensemble ». | collaborer | travailler seul | chanter | dormir
+Un texte qu’on ne peut comprendre est ___. | incompréhensible | incompris | incompétent | incomplet
+Soyez bref et précis. | Soyez bref et pressé. | Soyez brave et précis. | Sois bref et précis.
+Vá direto ao ponto. | Allez droit au but. | Allez droit au bout de point. | Va direct à le but. | Allez tout droit la pointe.
+Cette phrase peut être ___ sans rien perdre. | allégée | allongée | alléguée | alliée
+Chaque mot doit porter. | Chaque mot doit partir. | Chaque mois doit porter. | Chaque mot doit plaire.
+
+@c2-concordance
+Elle ignorait que son frère ___ déjà parti. | était | serait-ce | est-il | soit
+Il a juré qu’il ne ___ plus. (“je ne le ferai plus”) | recommencerait | recommence-t | recommençât-il | recommencer
+Il disait qu’il habitait à Liège. | Il disait qu’il habiterait à Liège. | Il dit qu’il habite à Liège. | Ils disaient qu’ils habitaient à Liège.
+No dia anterior, ele tinha ligado. | La veille, il avait appelé. | Hier, il a appelé avait. | Le lendemain, il avait appelé. | La veille, il aura appelé.
+Galilée affirmait que la Terre ___. (verdade permanente) | tourne | tournera-t | tourner | tournée
+On nous avertit que le train aurait du retard. | On nous avertit que le train avait du retard. | On nous avertit que le train aura du retard. | On vous avertit que le train aurait du retard.
+
+@c2-accords-pronominaux
+Ils se sont ___ des lettres pendant des années. | écrit | écrits | écrite | écrites
+Les lettres qu’ils se sont ___ sont perdues. | écrites | écrit | écrits | écrite
+Elles se sont plu dès le premier jour. | Elles se sont plaint dès le premier jour. | Elles se sont plu dès le premier soir. | Elles se sont vues dès le premier jour.
+Ela se perguntou por quê. | Elle s’est demandé pourquoi. | Elle s’est demandée pourquoi. | Elle a demandé soi pourquoi. | Elle s’est demander pourquoi.
+Elle s’est ___ à la tâche. (mettre) | mise | mis | mit | mettre
+Ils se sont rendu compte de leur erreur. | Ils se sont rendu compte de leur horreur. | Ils se sont rendus chez leur sœur. | Ils vont se rendre compte de leur erreur.
+
+@c2-pieges-accord
+Des chaussettes vert ___ : adjectif composé invariable. | pomme | pommes | pommé | pommée
+Des yeux ___. (noisette) | noisette | noisettes | noisetté | noisetier
+La réunion a duré une heure et demie. | La réunion a duré une demi-heure. | La réunion a duré une heure et demi-tour. | La réunion a duré deux heures et demie.
+Envie o mais rápido possível. | Envoyez le plus vite possible. | Envoyez le plus vite possibles. | Envoyez plus vite que possible le. | Envoyez au plus possible vite.
+Ils sortent ___-tête, même en hiver. | nu | nus | nue | nues
+Elle porte des gants orange. | Elle porte des gants rouges. | Elle porte des gants d’orage. | Il porte des gants orange.
+
+@c2-presupposes
+Demander « pourquoi avez-vous échoué ? » ___ qu’il y a eu échec. | présuppose | propose | prépose | prédispose
+Il n’a rien dit, mais il l’a laissé ___. | entendre | attendre | étendre | entendu
+Je n’ai rien insinué du tout. | Je n’ai rien inventé du tout. | J’ai tout insinué. | Je n’ai rien signé du tout.
+Ele disse isso de propósito para me provocar. | Il l’a dit exprès pour me provoquer. | Il l’a dit de propos à me provoquer. | Il a dit cela par hasard pour moi. | Il l’a dit express pour me provoquer à.
+Sa remarque était pleine de ___-entendus. | sous | sur | entre | mal
+Elle aussi a menti. | Elle aussi a ri. | Elle a aussitôt menti. | Elle n’a pas menti.
+
+@c2-connotation
+Elle ne dépense rien pour les autres : elle est ___. | avare | économe | généreuse | discrète
+Ce mot a une ___ péjorative. | connotation | connaissance | constatation | consonance
+Il s’obstine contre toute évidence. | Il s’abstient contre toute évidence. | Il s’obstine avec évidence. | Elle s’obstine contre toute évidence.
+Chamam-no de teimoso; ele se diz perseverante. | On le dit têtu ; il se dit persévérant. | On le dit têtu ; il dit persévérant à soi. | Il se dit têtu ; on le dit persévérant. | On lui dit têtu ; il se persévère.
+Un « bavard » parle beaucoup ; un orateur ___ parle bien. | éloquent | évident | élevé | élastique
+Le choix des mots n’est jamais neutre. | Le choix des mots n’est jamais net. | Le choix des mots est toujours neutre. | Le choix des mois n’est jamais neutre.
+
+@c2-ironie-satire
+Il faut prendre cette phrase au second ___. | degré | grade | gré | temps
+Sous couvert d’éloge, le texte ___ une critique. | dissimule | dissipe | dissout | distille de
+Voilà qui est fort réussi ! | Voilà qui est fort risqué ! | Voilà qui n’est pas réussi ! | Voilà qui était fort réussi !
+Ele fala sério ou está brincando? | Il parle sérieusement ou il plaisante ? | Il parle sérieux ou il plaisir ? | Il dit sérieusement ou il joue de blague ? | Il parle avec sérieux ou bien il plaint ?
+Son air faussement ___ accentue la satire. | naïf | natif | naïve | nocif
+Personne n’est dupe de ce compliment. | Personne n’est digne de ce compliment. | Tout le monde est dupe de ce compliment. | Personne n’est dupe de ce complément.
+
+@c2-discours-officiel
+C’est avec une vive ___ que je prends la parole. | émotion | émission | motion de soi | émeute
+Il ___ à chacun de prendre sa part. | appartient | apparaît | apporte | apprend
+Nous saluons la mémoire des disparus. | Nous saluons la mémoire des députés. | Nous saluons la victoire des disparus. | Nous saluions la mémoire des disparus.
+Declaro aberta a sessão. | Je déclare la séance ouverte. | Je déclare la séance ouvert. | J’ouvre déclarée la séance. | Je déclare à la séance d’ouvrir.
+Puissions-nous ___ à la hauteur de cet héritage. | être | soyons | sommes | étions
+Vive la République ! | Vivre la République ! | Vive le public ! | Vive la réplique !
+
+@c2-juridique
+Le bail peut être ___ avec un préavis d’un mois. | résilié | résigné | résumé | résidé
+Toute infraction est punie, ___ peine étant aggravée en cas de récidive. | la | le | les | un
+Les dispositions susvisées s’appliquent. | Les dispositions suivantes s’appliquent. | Les propositions susvisées s’appliquent. | Les dispositions susvisées s’expliquent.
+Ninguém pode ser julgado sem ser ouvido. | Nul ne peut être jugé sans être entendu. | Nul peut pas être jugé sans entendre. | Aucun peut être jugé sans être attendu. | Personne peut être jugé sans s’entendre.
+Le présent arrêté entre en ___ le 1er juin. | vigueur | valeur de loi | viguier | rigueur
+Sous réserve d’acceptation du dossier. | Sous réserve d’acceptation du docteur. | Sans réserve d’acceptation du dossier. | Sous réserve d’attestation du dossier.
+
+@c2-scientifique
+Les auteurs ___ de reproduire l’expérience. | recommandent | reconnaissent à | recommencent de | réclament que
+La différence n’est pas statistiquement ___. | significative | signifiante de | signée | signalée
+Ces données doivent être interprétées avec prudence. | Ces données doivent être interprétées avec pudeur. | Ces données peuvent être interprétées sans prudence. | Ces dons doivent être interprétés avec prudence.
+Correlação não é causalidade. | Corrélation n’est pas causalité. | Corrélation est pas de causalité. | La corrélation ce n’est causalité. | Corrélation n’a pas causalité.
+L’article a été relu par des ___. | pairs | paires | pères | parts
+Le protocole est décrit en détail. | Le protocole est écrit en détail. | Le protocole est décrié en détail. | Le protocole est décrit en détresse.
+
+@c2-variation
+En Belgique, soixante-dix se dit ___. | septante | septembre | septième | sept-dix
+Ces différences relèvent de la variation ___. | géographique | géométrique | généalogique | gymnastique
+Il habite au Québec depuis longtemps. | Il habite à Québec depuis longtemps. | Il habitait au Québec il y a longtemps. | Elle habite au Québec depuis longtemps.
+Nenhum sotaque é neutro. | Aucun accent n’est neutre. | Aucun accent est neutre pas. | Nul accent n’est pas neutre. | Aucune accent n’est neutre.
+« Courriel » est un mot venu du ___. | Québec | Canada anglais | Sénégal | Maroc
+Les deux formes sont correctes. | Les deux formes sont correctives. | Les deux fermes sont correctes. | Les deux formes sont concrètes.
+
+@c2-histoire-langue
+« Hôpital » et « hôtel » remontent à la même ___ latine. | racine | racine carrée | rame | rançon
+Le verbe « choir » est aujourd’hui presque ___. | désuet | désert | désolé | désigné
+Les emprunts à l’anglais suscitent des débats. | Les empreintes à l’anglais suscitent des débats. | Les emprunts à l’anglais suscitent des dégâts. | Les emprunts à l’italien suscitent des débats.
+A ortografia é fruto da história. | L’orthographe est le fruit de l’histoire. | L’orthographe est fruit à l’histoire. | La orthographe est le fruit de histoire. | L’orthographe fait fruit d’histoire.
+Ce terme est attesté ___ le Moyen Âge. | depuis | pendant que | il y a | dans
+La norme finit par suivre l’usage. | La norme finit par suivre l’usine. | La forme finit par suivre l’usage. | La norme commence par suivre l’usage.
+
+@c2-mediation
+Un « faux ami » peut induire en ___. | erreur | horreur | errance de | ère
+La traduction doit rendre l’___ de l’auteur. | intention | attention | intension à soi | tension de
+Ce jeu de mots est intraduisible. | Ce jeu de mots est introuvable. | Ce jeu de mots est traduisible. | Ce jeu de rôle est intraduisible.
+Trata-se de um assunto delicado. | Il s’agit d’un sujet sensible. | Il s’agit d’un sujet sensé. | Il agit d’un sujet sensible. | Il s’agit d’une sujet sensible.
+Mieux vaut une périphrase qu’un faux ___. | sens | sang | cent | son
+Le message reste fidèle à l’original. | Le message reste fragile à l’original. | Le message reste fidèle à l’origine. | La messagère reste fidèle à l’original.
