@@ -59,3 +59,81 @@ _ vivía un [hidalgo]
 text:
 En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor.
 
+@ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
+credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
+intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
+? ¿Cuántos años tiene cuando habla? | Cien años y cuatro días | Ochenta años | Noventa y cuatro | Ciento diez
+= «tengo 100 años y 4 días».
+? ¿Dónde nació? | En Madrid | En Santiago | En Barcelona | En Valparaíso
+= «nací en Madrid».
+? ¿Qué encontró en Chile? | La esperanza de la libertad | Un clima muy frío | Una gran herencia | Su primera guerra
+= «en Chile viví la esperanza de la libertad».
+? ¿De qué trabajó en la universidad? | De profesor | De portero | De estudiante de medicina | De bibliotecario
+= «he sido profesor de la Escuela de la Universidad Técnica del Estado».
+_ en este momento tengo 100 [años] y 4 días
+_ la pobreza, que marca a un [niño].
+_ en Chile viví la [esperanza] de la libertad
+* la niñez = a infância
+* el diario = o jornal
+* el fallo = a sentença (judicial)
+text:
+Mi nombre es Víctor Pey Casado, en este momento tengo 100 años y 4 días, nací en Madrid, hice la guerra civil española, hice el exilio. Quedé marcado por varias cosas en España, primero por lo que significaba la escasez de medios que hubo en mi niñez, la pobreza, que marca a un niño. Llegué a Chile y en Chile viví la esperanza de la libertad, del trabajo, y de lo que significaba también la democracia. Y aquí me he desarrollado, he sido profesor de la Escuela de la Universidad Técnica del Estado, en la Escuela de Ingenieros Industriales, lo que ahora es la Universidad de Santiago.
+
+@ venezolana | B1 | entrevista | Primeros días en São Paulo | V:9/93/Testimonio_de_una_venezolana_sobre_sus_primeros_d%C3%ADas_en_S%C3%A3o_Paulo_%282017%29.webm#0,117 | https://commons.wikimedia.org/wiki/File:Testimonio_de_una_venezolana_sobre_sus_primeros_d%C3%ADas_en_S%C3%A3o_Paulo_%282017%29.webm
+credit: Wilfredo Rodríguez (Wilfredor) · CC0
+intro: Uma venezuelana recém-chegada ao Brasil conta a viagem. Ótimo para brasileiros. O trecho vai de 0:00 a 1:57.
+? ¿Qué idioma no puede hablar? | Portugués | Español | Inglés | Francés
+= «no puedo hablar portugués».
+? ¿Con quién vino a pasar unos días? | Con su hijo | Con su esposo | Con una amiga | Con su madre
+= «Vine a pasar unos días de vacaciones con mi hijo».
+? ¿Por dónde pasó el vuelo? | Por Panamá | Por Lima | Por Bogotá | Por Miami
+= «el vuelo fue de Maiquetía a Panamá».
+? ¿Cuánto duró el viaje, más o menos? | Casi 14 horas | Unas 3 horas | Dos días | Media hora
+= «Fueron casi 14 horas de vuelo».
+_ Yo acabo de [llegar] a São Paulo.
+_ Fue un [choque] grande.
+_ El vuelo fue [cómodo], confortable.
+* acabar de = acabar de
+* la aeromoza = a aeromoça
+* el refrigerio = o lanche
+text:
+Hola a todos los que son de Venezuela. Yo soy venezolana, pero no puedo hablar portugués. Yo acabo de llegar a São Paulo. Vine por una cosa del destino. Vine a pasar unos días de vacaciones con mi hijo y estoy pensando en quedarme. Fue un choque grande. El viaje en avión fue fuerte, porque antiguamente viajaba directo de Maiquetía a Brasil, a São Paulo. Esta vez no hubo vuelo directo de Maiquetía a São Paulo, y el vuelo fue de Maiquetía a Panamá, e inmediatamente de Panamá, por el cambio de horario, a São Paulo. Fueron casi 14 horas de vuelo. No obstante, estaba bastante contenta porque iba a ver a mi hijo, que tenía casi 4 años que no lo veía. El vuelo fue cómodo, confortable.
+
+@ juan-marine | B2 | entrevista | Juan Mariné: al lado de la cámara | V:8/86/Entrevista_a_Juan_Marin%C3%A9.webm#37,129 | https://commons.wikimedia.org/wiki/File:Entrevista_a_Juan_Marin%C3%A9.webm
+credit: El Salto TV · CC BY 3.0
+intro: O diretor de fotografia Juan Mariné conta como entrou no cinema. O trecho vai de 0:37 a 2:09.
+? ¿Dónde empezó de mozo de mecánico? | En una casa de transportes | En un teatro | En una escuela | En un periódico
+= «Empecé de mozo de mecánico en una casa de transporte».
+? ¿Qué tenía de especial la cámara que llegó a Barcelona? | Grababa sonido e imagen a la vez | Era de madera | Sacaba fotos en color | No necesitaba luz
+= «grababa al mismo tiempo sonido e imagen».
+? ¿Qué hizo cuando nadie podía ponerla en marcha? | Quitó un motor e hizo unas conexiones | Llamó a Francia | La devolvió | Compró otra
+= «quité un motor, hice unas conexiones».
+? ¿Qué le pidieron después? | Que se quedara al lado de la cámara | Que se fuera a casa | Que pagara la máquina | Que aprendiera a conducir
+= «No, tú te quedas aquí. Al lado de la cámara».
+_ Yo conseguí [entrar] en el cine
+_ quité un [motor], hice unas conexiones
+_ Les he hecho [caso].
+* la triquiñuela = o truque, a manha
+* poner en marcha = fazer funcionar
+* hacer caso = obedecer
+text:
+Yo conseguí entrar en el cine porque me habían curado durante dos meses. Yo ya veía perfectamente. Empecé de mozo de mecánico en una casa de transporte que estaba en la calle Aribau de Barcelona. Y entonces llegó a Barcelona la primera cámara de cine que era sincrónica. Que grababa al mismo tiempo sonido e imagen. Me puse a leer lo que venía con la máquina, y me estudié todo lo que tenía, y todas las triquiñuelas que tenía la máquina. Y en un momento dado que la máquina no había ni dios que la pusiera en marcha, quité un motor, hice unas conexiones, cerré, apreté y rrrrrrr. Un aplauso sonó.
+Yo me voy a casa porque ya he acabado con vosotros. No, tú te quedas aquí. Al lado de la cámara todo el tiempo. Y les he hecho caso. Les he hecho caso porque desde entonces estoy al lado de la cámara.
+
+@ drexler-ted | C1 | palestra | Jorge Drexler: poesía, música e identidad | T:jorge_drexler_poetry_music_and_identity | https://www.ted.com/talks/jorge_drexler_poetry_music_and_identity?language=es
+credit: Jorge Drexler, TED2017 · player oficial do TED (o app não copia vídeo nem transcrição)
+intro: Uma TED Talk em espanhol sobre a origem de uma canção. As perguntas cobrem os primeiros dois minutos; a transcrição está no site do TED.
+? ¿Qué va a contar Drexler? | La historia de una canción | La historia de su país | Cómo arreglar una guitarra | Un viaje a la Luna
+= “Les voy a contar la historia de una canción.”
+? ¿Con quién estaba aquella noche en Madrid? | Con Joaquín Sabina | Con su padre | Con un periodista | Con Vicente Espinel
+= “con mi maestro y amigo Joaquín Sabina”.
+? ¿Dónde anotó los versos? | En un posavasos | En una servilleta de tela | En su mano | En un periódico
+= “lo único que encontré fue un posavasos”.
+? ¿En qué tipo de estrofa debía escribir? | En décimas | En sonetos | En haikus | En tercetos
+= “Escribe las estrofas para esa canción en décimas.”
+? ¿Cuántos versos tiene una décima? | Diez | Ocho | Catorce | Doce
+= “que tiene diez versos”.
+* el posavasos = o porta-copos
+* la estrofa = a estrofe
+* la bordona = o bordão (corda grave)
+text:

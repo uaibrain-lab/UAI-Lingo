@@ -49,3 +49,67 @@ _ come una ciliegia [matura]
 text:
 Non so come andasse, ma il fatto gli è che un bel giorno questo pezzo di legno capitò nella bottega di un vecchio falegname, il quale aveva nome mastr’Antonio, se non che tutti lo chiamavano maestro Ciliegia, per via della punta del suo naso, che era sempre lustra e paonazza, come una ciliegia matura.
 
+@ nespoli | A2 | entrevista | Un saluto dallo spazio | W:f/f4/ESA-Astronaut-Paolo-Nespoli_Voice-intro-ITA.flac | https://commons.wikimedia.org/wiki/File:ESA-Astronaut-Paolo-Nespoli_Voice-intro-ITA.flac
+credit: Paolo Nespoli, ESA · CC BY 3.0 IGO
+intro: O astronauta Paolo Nespoli se apresenta a bordo da Estação Espacial. Frases curtas e claras.
+? Dove è nato Paolo Nespoli? | A Milano | A Roma | A Napoli | A Torino
+= «nato a Milano, in Italia».
+? Da dove parla? | Dalla Stazione spaziale internazionale | Da un ufficio di Roma | Da un aereo | Da una scuola
+= «Vi parlo dalla Stazione spaziale internazionale».
+? Quando è stato il suo primo volo? | Alla fine del 2007 | Nel 2010 | Nel luglio 2017 | Nel 1999
+= «è stato alla fine del 2007».
+? Con quale navicella è tornato nel 2017? | Con una Sojuz russa | Con il Discovery | Con un razzo italiano | Con un pallone
+= «sempre con una navicella Sojuz».
+_ [nato] a Milano, in Italia
+_ Il mio primo [volo] nello spazio
+_ A tutti, un [saluto] dallo spazio.
+* la navicella = a nave espacial
+* la spedizione = a expedição
+* di nuovo = de novo
+text:
+Salve. Sono Paolo Nespoli, astronauta dell'Agenzia spaziale europea, nato a Milano, in Italia. Vi parlo dalla Stazione spaziale internazionale dove mi trovo a vivere e lavorare per la missione VITA dell'Agenzia spaziale italiana. Il mio primo volo nello spazio è stato alla fine del 2007 sullo Space Shuttle americano Discovery per la missione STS-120, una missione di costruzione della Stazione spaziale internazionale. Con la navicella russa Sojuz sono poi tornato sulla Stazione nel 2010 e 2011 per la spedizione 26/27. E ora di nuovo, nel luglio 2017, sempre con una navicella Sojuz, sono tornato sulla Stazione spaziale per la spedizione 52/53. A tutti, un saluto dallo spazio.
+
+@ rde | B2 | entrevista | Studenti che riparano computer | V:c/cf/Linux_Day_Pesaro_2026_-_Talk_di_RDE_Elettronica.webm#0,104 | https://commons.wikimedia.org/wiki/File:Linux_Day_Pesaro_2026_-_Talk_di_RDE_Elettronica.webm
+credit: Full equinoxe, Linux Day Pesaro · CC BY-SA 4.0
+intro: Três estudantes apresentam o projeto deles num Linux Day. Fala de palco, com hesitações. O trecho vai de 0:00 a 1:44.
+? Quanti sono i ragazzi della RDE? | Tre | Due | Cinque | Dieci
+= «La RDE siamo noi tre».
+? Che cosa raccolgono? | Elettronica in disuso o rotta | Vestiti usati | Libri di scuola | Bottiglie di vetro
+= «Raccogliamo tutta quell'elettronica in disuso».
+? Quando è nata ufficialmente la RDE? | Il 16 maggio 2026 | Il 1° gennaio 2020 | A settembre 2025 | Il 25 aprile 2024
+= «Noi nasciamo ufficialmente il 16 maggio 2026».
+? A che cosa paragonano il professore? | A un annaffiatoio | A un motore | A una bussola | A un faro
+= «lui è un po' l'annaffiatoio».
+_ le diamo una nuova [vita]
+_ passiamo dai computer, ai [ventilatori]
+_ noi fossimo un po' un [bocciolo]
+* in disuso = fora de uso
+* il ventilatore = o ventilador
+* sbocciare = desabrochar
+text:
+Allora, intanto ci presentiamo: io sono Riccardo Dafne. Io sono Giovanni Mazza. E io sono Giovanni Gasparre. E siamo la RDE. Siamo tutti studenti del Marconi, siamo della classe 5H.
+La RDE siamo noi tre, non è questa grande cosa dietro, che però facciamo un lavoro abbastanza importante. Raccogliamo tutta quell'elettronica in disuso, obsoleta, danneggiata, anche a volte proprio rotta completamente e le diamo una nuova vita. E questo ci porta a riparare di tutto: veramente, passiamo dai computer, ai ventilatori, ai vari elettrodomestici.
+Allora, come nasciamo? Noi nasciamo ufficialmente il 16 maggio 2026.
+Ed è un po' come se noi fossimo un po' un bocciolo e lui è un po' l'annaffiatoio.
+
+@ immagini-libere | B2 | entrevista | Quali immagini si possono usare? | V:5/5c/How_to_select_free_images_for_Wikimedia_projects_-_Come_scegliere_immagini_libere_per_i_progetti_Wikimedia.ogv#0,115 | https://commons.wikimedia.org/wiki/File:How_to_select_free_images_for_Wikimedia_projects_-_Come_scegliere_immagini_libere_per_i_progetti_Wikimedia.ogv
+credit: Aragorn / Wikimedia Italia · CC BY-SA 4.0
+intro: Vídeo explicativo sobre direitos autorais, com narração clara. O trecho vai de 0:00 a 1:55.
+? Qual è il problema per molte istituzioni culturali? | I diritti d'autore | La mancanza di spazio | Il costo delle foto | La lingua
+= «Il problema? I diritti d'autore.»
+? Dopo quanti anni dalla morte l'opera è di pubblico dominio? | Più di settanta | Più di dieci | Esattamente venti | Più di duecento
+= «se l'autore è morto da più di settant'anni».
+? Quante licenze sono accettate su Commons, oltre al pubblico dominio? | Tre | Una | Sette | Nessuna
+= «Solo queste tre licenze sono accettate».
+? Che cosa bisogna indicare al momento del caricamento? | Autore, fonte e licenza | Solo il prezzo | Il numero di telefono | La macchina usata
+= «indicate sempre chi è l'autore, qual è la fonte dell'immagine».
+_ Il problema? I diritti d'[autore].
+_ l'opera è in pubblico [dominio]
+_ quali diritti sono stati [acquisiti].
+* rilasciare = liberar (licença)
+* il caricamento = o envio (upload)
+* la donazione = a doação
+text:
+Molte istituzioni culturali incontrano difficoltà nel contribuire ai progetti Wikimedia. Il problema? I diritti d'autore. In questo video spiegheremo quali immagini potete usare, come controllare i due livelli di copyright e come documentarne lo stato per evitare cancellazioni.
+Un'immagine è considerata libera e quindi accettata su Wikimedia Commons se è in pubblico dominio, oppure rilasciata con una licenza che consente il riuso. Ad esempio, se l'autore è morto da più di settant'anni, l'opera è in pubblico dominio. In alternativa, l'autore o chi detiene i diritti può scegliere una licenza libera come CC0, CC BY o CC BY SA. Solo queste tre licenze sono accettate su Wikimedia Commons.
+Quando caricate un'immagine, verificate prima che diritti ha la vostra Istituzione sull'opera. Ad esempio, se proviene da una donazione, controllate nella documentazione quali diritti sono stati acquisiti. Poi, al momento del caricamento indicate sempre chi è l'autore, qual è la fonte dell'immagine.

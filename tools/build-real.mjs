@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 const root=new URL('../',import.meta.url),fail=m=>{throw Error(m);};let bad=0;
-const LEVELS=['A1','A2','B1','B2','C1','C2'],KINDS=['palavras','musica','historia','noticia','filme','palestra','discurso'];
+const LEVELS=['A1','A2','B1','B2','C1','C2'],KINDS=['palavras','musica','historia','noticia','filme','palestra','discurso','entrevista'];
 const plain=s=>s.replace(/[’‘]/g,"'").replace(/[\s\u00a0]+/g,' ').toLowerCase();
 function media(ref){const [k,rest]=[ref[0],ref.slice(2)],commons='https://upload.wikimedia.org/wikipedia/commons/';
  if(k==='W'){const name=rest.split('/').pop();return {type:'audio',src:[`${commons}transcoded/${rest}/${name}.mp3`,commons+rest]};}

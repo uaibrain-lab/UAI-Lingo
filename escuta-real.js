@@ -1,7 +1,7 @@
 // Escuta real: gravações humanas (músicas, histórias, notícias, filmes, palestras) tocadas direto da fonte original.
 // O app não copia áudio nem vídeo. Só o texto livre e as perguntas próprias ficam em content/real/<idioma>.json.
 export const REAL_LANGS=['en','fr','es','it','de','ru','ja','zh'];
-export const KINDS={palavras:['◔','Palavras'],musica:['♫','Música'],historia:['◉','História'],noticia:['▤','Notícia'],filme:['▶','Filme'],palestra:['✦','Palestra TED'],discurso:['🎙','Discurso']};
+export const KINDS={palavras:['◔','Palavras'],musica:['♫','Música'],historia:['◉','História'],noticia:['▤','Notícia'],filme:['▶','Filme'],palestra:['✦','Palestra TED'],discurso:['🎙','Discurso'],entrevista:['❝','Entrevista']};
 const LEVELS=['A1','A2','B1','B2','C1','C2'],packs=new Map();
 let host=null,lang='',level='todos',kind='todos',open=null,work=null;
 export const realKey=(l,id)=>`real:${l}:${id}`;
@@ -19,7 +19,7 @@ export const screenId=()=>`real:${open?.id||'lista'}`;
 function player(x){const {esc,btn}=host,m=x.media;
  if(m.type==='clips')return `<p>Toque em ♫ para ouvir cada palavra.</p><p id="real-error" class="study-plan-warning" role="status" hidden></p>`;
  if(m.type==='ted')return `<div id="real-player" class="real-player">${btn('real-ted','▶ Carregar o vídeo do TED','btn primary')}<p class="muted small">O vídeo vem direto do TED e só carrega quando você toca aqui.</p></div>`;
- const tag=m.type,src=m.src.map(u=>`<source src="${esc(u)}"${/\.webm(#|$)/.test(u)?' type="video/webm"':/\.mov(#|$)/.test(u)?' type="video/mp4"':/\.mp3$/.test(u)?' type="audio/mpeg"':' type="audio/ogg"'}>`).join('');
+ const tag=m.type,src=m.src.map(u=>`<source src="${esc(u)}"${/\.webm(#|$)/.test(u)?' type="video/webm"':/\.mov(#|$)/.test(u)?' type="video/mp4"':/\.mp3$/.test(u)?' type="audio/mpeg"':/\.flac$/.test(u)?' type="audio/flac"':' type="audio/ogg"'}>`).join('');
  return `<div id="real-player" class="real-player"><${tag} id="real-media" controls preload="none" ${tag==='video'?'playsinline':''} aria-label="${esc(x.title)}">${src}</${tag}><div class="real-speed" role="group" aria-label="Velocidade">${[['0.75','Devagar'],['1','Normal']].map(([v,t])=>`<button class="btn secondary" data-action="real-speed" data-id="${v}" aria-pressed="${v==='1'}">${t}</button>`).join('')}${btn('real-back5','↺ 5 segundos','btn secondary')}</div><p id="real-error" class="study-plan-warning" role="status" hidden></p></div>`;}
 function workArea(){const {esc,btn}=host,x=open,w=work,ready=x.questions.every((q,i)=>w.answers[i]),words=x.kind==='palavras',l=lang,cl=words?'pt-BR':lang;
  const listen=(kind,i)=>btn('real-clip','♫ Ouvir','btn secondary real-clip',`data-kind="${kind}" data-index="${i}" aria-label="Ouvir a gravação ${i+1}"`);
@@ -35,7 +35,7 @@ function detail(){const {esc,btn}=host,x=open,k=KINDS[x.kind];
  <section class="white-panel">${player(x)}<p class="muted small">${esc(x.credit)}. <a href="${esc(x.page)}" target="_blank" rel="noopener noreferrer">Ver a fonte ↗</a></p></section><div id="real-work">${workArea()}</div>`;}
 function home(){const {esc,btn}=host,all=items(),w=host.writing(),have=LEVELS.filter(l=>all.some(x=>x.level===l)),kinds=Object.keys(KINDS).filter(k=>all.some(x=>x.kind===k)),list=all.filter(x=>(level==='todos'||x.level===level)&&(kind==='todos'||x.kind===kind)),done=all.filter(x=>readReal(w,lang,x.id)).length;
  const chips=(act,cur,opts,label)=>`<div class="video-filters" role="group" aria-label="${label}">${opts.map(([v,t])=>btn(act,t,cur===v?'btn primary':'btn secondary',`data-id="${v}" aria-pressed="${cur===v}"`)).join('')}</div>`;
- return `<div class="page-heading"><div><span class="eyebrow">🎧 ESCUTA REAL</span><h1>Gente de verdade falando</h1><p>${kinds.map(k=>({palavras:'Palavras',musica:'Músicas',historia:'Histórias',noticia:'Notícias',filme:'Vídeos',palestra:'Palestras',discurso:'Discursos'})[k]).join(', ')} com voz humana, tocados direto da fonte. Você ouve, responde e completa o que faltou. ${done} de ${all.length} feitas.</p></div></div>
+ return `<div class="page-heading"><div><span class="eyebrow">🎧 ESCUTA REAL</span><h1>Gente de verdade falando</h1><p>${kinds.map(k=>({palavras:'Palavras',musica:'Músicas',historia:'Histórias',noticia:'Notícias',filme:'Vídeos',palestra:'Palestras',discurso:'Discursos',entrevista:'Entrevistas'})[k]).join(', ')} com voz humana, tocados direto da fonte. Você ouve, responde e completa o que faltou. ${done} de ${all.length} feitas.</p></div></div>
  ${host.offline()?'<p class="study-plan-warning" role="status">Você está sem internet. As gravações precisam de conexão para tocar.</p>':''}
  ${chips('real-level',level,[['todos','Todos os níveis'],...have.map(l=>[l,l])],'Filtrar por nível')}${chips('real-kind',kind,[['todos','Tudo'],...kinds.map(k=>[k,KINDS[k][1]])],'Filtrar por tipo')}
  <div class="tcf-grid real-grid">${list.map(x=>{const r=readReal(w,lang,x.id);return `<button class="theme-card" data-action="real-open" data-id="${x.id}"><small>${KINDS[x.kind][0]} ${KINDS[x.kind][1]} · ${x.level}</small><strong lang="${lang}">${esc(x.title)}</strong><small>${r?`✓ ${r.correct} de ${r.total}`:`${x.questions.length} perguntas${x.gaps.length?' e ditado':''}`}</small></button>`;}).join('')||'<p>Nada com esses filtros.</p>'}</div>`;}

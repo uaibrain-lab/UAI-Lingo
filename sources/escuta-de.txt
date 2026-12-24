@@ -90,3 +90,58 @@ _ harten [Rücken]
 text:
 Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt. Er lag auf seinem panzerartig harten Rücken und sah, wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen geteilten Bauch.
 
+@ dreisam | B1 | entrevista | Interview auf der WikiCon | V:b/bb/WikiCon_-_WikiTV-Interview_-_Dreisam.webm#6,63 | https://commons.wikimedia.org/wiki/File:WikiCon_-_WikiTV-Interview_-_Dreisam.webm
+credit: Flo Sorg e WikiTV · CC BY-SA 3.0
+intro: Entrevista num encontro da Wikipédia em Karlsruhe. O trecho usado vai de 0:06 a 1:03.
+? Wie heißt er im wirklichen Leben? | Christian Schröder | Christian Dreisam | Florian Sorg | Peter Schneider
+= „im wirklichen Leben heiße ich Christian Schröder“.
+? In welchem Bereich arbeitet er vor allem? | Geowissenschaften | Medizin | Geschichte | Informatik
+= „ich arbeite vor allem in dem Bereich Geowissenschaften“.
+? Wie viele Tage ist er ungefähr dabei? | Um die 2000 | Um die 200 | Etwa 100 | Über 20000
+= „es müssten jetzt um die 2000 Tage sein“.
+? Worum ging sein erster Beitrag? | Um ein Antibiotikum | Um einen Vulkan | Um eine Stadt | Um ein Computerspiel
+= „über ein Antibiotikum namens Ciprofloxacin“.
+_ mein [Aliasname] ist Dreisam
+_ es müssten jetzt um die 2000 [Tage] sein
+_ über ein [Antibiotikum] namens Ciprofloxacin
+* der Zähler = o contador
+* einnehmen = tomar (remédio)
+* tatsächlich = de fato
+text:
+Hallo auf der WikiCon in Karlsruhe! Kannst du uns deinen Namen sagen und was du bei Wikipedia so machst?
+Hallo, mein Aliasname ist Dreisam, im wirklich Leben heiße ich Christian Schröder, und ich arbeite vor allem in dem Bereich Geowissenschaften auf der deutschen Wikipedia.
+Wie lange bist du schon aktiv mit Wikipedia?
+Das weiß ich gar nicht ganz genau, aber auf meiner Seite ist so ein Zähler, ich glaube es müssten jetzt um die 2000 Tage sein.
+Mein erster Artikel war ein Edit über etwas ganz anderes, nämlich über ein Antibiotikum namens Ciprofloxacin.
+Es ging darum, ob, wenn man das einnimmt, ob dann die Pille irgendwie nicht mehr wirkt oder so, und da dachte ich, schreib' ich was drüber.
+
+@ nepfer | B2 | entrevista | Nationalbibliothek: Daten für alle | V:4/4c/Interview_Matthias_Nepfer-HD.ogv#18,162 | https://commons.wikimedia.org/wiki/File:Interview_Matthias_Nepfer-HD.ogv
+credit: infoclio.ch · CC BY-SA 4.0
+intro: Matthias Nepfer, da Biblioteca Nacional da Suíça, explica por que abrir o acervo. O trecho vai de 0:18 a 2:42.
+? Was hat die Nationalbibliothek entschieden? | Ihre Daten und Inhalte frei zugänglich zu machen | Ein neues Gebäude zu bauen | Keine Bücher mehr zu kaufen | Eintritt zu verlangen
+= „dass sie ihre Daten und Inhalte frei zugänglich machen will“.
+? Wohin will man gehen? | Dahin, wo die Leute sind | Ins Ausland | Zurück ins Archiv | Nur an die Universitäten
+= „Wir wollen da hingehen wo die Leute sind.“
+? Wie viele Wikipedians in Residence hatte die Bibliothek? | Zwei | Einen | Fünf | Zehn
+= „Wir hatten zwei Wikipedian in Residence bei uns“.
+? Was soll der Hackathon erreichen? | Die Nutzung der Daten ermöglichen und anregen | Bücher verkaufen | Computer reparieren | Personal einstellen
+= „die Nutzung dieser Daten zu ermöglichen und zu animieren“.
+? Welche Plattform wird als Beispiel genannt? | Wikimedia Commons | Ein Fernsehsender | Eine Zeitung | Ein Onlineshop
+= „beispielsweise auf Wikimedia Commons“.
+_ Daten und Inhalte frei [zugänglich] machen
+_ Hier treffen ganz unterschiedliche [Communities] aufeinander.
+_ Eine Bibliothek hat verschiedene Rollen und [Aufgaben].
+* der Bestand = o acervo
+* veröffentlichen = publicar
+* sichtbar = visível
+text:
+Die Nationalbibliothek hat entschieden, dass sie ihre Daten und Inhalte frei zugänglich machen will.
+Wir wollen da hingehen wo die Leute sind.
+Was im Internet nicht beim ersten Treffer gefunden wird, das existiert nicht.
+Wir hatten zwei Wikipedian in Residence bei uns in der Nationalbibliothek.
+An diesem Hackathon geht es nun darum, die Nutzung dieser Daten zu ermöglichen und zu animieren.
+Hier treffen ganz unterschiedliche Communities aufeinander.
+Wir haben einerseits Metadaten über unsere Bestände veröffentlicht.
+Die können frei verwendet werden.
+Eine Bibliothek hat verschiedene Rollen und Aufgaben.
+Sie müssen an einem Ort sein, wo sie auch gefunden werden, beispielsweise auf Wikimedia Commons.

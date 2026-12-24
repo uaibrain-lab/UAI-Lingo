@@ -80,3 +80,112 @@ _ 别了二十余年的[故乡]
 text:
 我冒了严寒，回到相隔二千余里，别了二十余年的故乡去。
 
+@ taipei-metro | A2 | entrevista | 台北捷运的广播 | W:e/ec/%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B-%E8%BB%8A%E7%AB%99%E8%88%87%E5%88%97%E8%BB%8A%E7%9A%84%E5%BB%A3%E6%92%AD.ogg | https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B-%E8%BB%8A%E7%AB%99%E8%88%87%E5%88%97%E8%BB%8A%E7%9A%84%E5%BB%A3%E6%92%AD.ogg
+credit: onlymyself65536 · CC BY-SA 4.0
+intro: Aviso real do metrô de Taipei. Só o trecho até 0:11 é em mandarim; depois o mesmo aviso se repete em taiwanês, hakka e inglês.
+? 这是哪个车站？ | 台北车站 | 淡水车站 | 北京车站 | 新店车站
+= 广播说“台北车站”。
+? 广播是说给谁听的？ | 旅客 | 司机 | 学生 | 店员
+= “方向的旅客”。
+? 旅客要做什么？ | 在本站换车 | 在本站买票 | 不要下车 | 排队吃饭
+= “请在本站换车”。
+? 下面哪个方向在广播里？ | 淡水 | 高雄 | 台南 | 花莲
+= “往淡水、新店、南势角方向”。
+_ 往淡水、新店、南势角[方向]的旅客
+_ 请在本站[换车]
+* 旅客 = passageiro
+* 换车 = fazer baldeação
+* 本站 = esta estação
+text:
+台北车站
+往淡水、新店、南势角方向的旅客
+请在本站换车
+
+@ caifang-jieshao | B1 | entrevista | 采访开场：大家好，我是…… | V:f/f4/%E9%87%87%E8%AE%BFvivo_%26_MediaTek%E7%A0%94%E5%8F%91%E5%A4%A7%E4%BD%AC%EF%BC%9A%E8%93%9D%E5%8E%82%E4%B8%8E%E5%A4%A9%E7%8E%91%E5%90%88%E4%BD%9C%E8%83%8C%E5%90%8E%E7%9A%84%E6%95%85%E4%BA%8B.webm#0,52 | https://commons.wikimedia.org/wiki/File:%E9%87%87%E8%AE%BFvivo_%26_MediaTek%E7%A0%94%E5%8F%91%E5%A4%A7%E4%BD%AC%EF%BC%9A%E8%93%9D%E5%8E%82%E4%B8%8E%E5%A4%A9%E7%8E%91%E5%90%88%E4%BD%9C%E8%83%8C%E5%90%8E%E7%9A%84%E6%95%85%E4%BA%8B.webm
+credit: 极客湾Geekerwan · CC BY 3.0
+intro: Começo de uma entrevista: apresentações formais e informais. O trecho vai de 0:00 a 0:52.
+? 他们今天参观哪里？ | vivo在东莞的总部 | 北京的大学 | 上海的博物馆 | 台北的书店
+= “vivo位于东莞的总部参观”。
+? 采访几位嘉宾？ | 两位 | 一位 | 五位 | 十位
+= “同时采访两位业界大佬”。
+? Nathan在联发科技负责什么？ | 手机产品的技术规划和形象 | 做饭 | 卖手机 | 开车
+= “负责手机产品的技术规划跟形象的工作”。
+? 吴洪涛在vivo负责什么？ | 手机芯片的规划 | 广告拍摄 | 门店装修 | 财务
+= “负责手机芯片的规划工作”。
+_ 今天我们来到了vivo位于东莞的[总部]参观
+_ 要不先来[介绍]一下自己好了
+_ 在vivo负责手机[芯片]的规划工作
+* 总部 = sede
+* 大佬 = figurão, chefão
+* 负责 = ser responsável por
+text:
+今天我们来到了vivo位于东莞的总部参观
+了解他们手机研发流程的同时
+同时采访两位业界大佬的机会
+要不先来介绍一下自己好了
+大家好
+我是李俊男
+那我在联发科技里面在负责
+手机产品的技术规划跟形象的工作
+大家好 我是Daniel 吴洪涛
+在vivo负责手机芯片的规划工作
+我们今天主要聊的话题也是两家的一些合作
+
+@ quan-dahe | C1 | entrevista | 全大核方案是怎么想到的 | V:f/f4/%E9%87%87%E8%AE%BFvivo_%26_MediaTek%E7%A0%94%E5%8F%91%E5%A4%A7%E4%BD%AC%EF%BC%9A%E8%93%9D%E5%8E%82%E4%B8%8E%E5%A4%A9%E7%8E%91%E5%90%88%E4%BD%9C%E8%83%8C%E5%90%8E%E7%9A%84%E6%95%85%E4%BA%8B.webm#402,478 | https://commons.wikimedia.org/wiki/File:%E9%87%87%E8%AE%BFvivo_%26_MediaTek%E7%A0%94%E5%8F%91%E5%A4%A7%E4%BD%AC%EF%BC%9A%E8%93%9D%E5%8E%82%E4%B8%8E%E5%A4%A9%E7%8E%91%E5%90%88%E4%BD%9C%E8%83%8C%E5%90%8E%E7%9A%84%E6%95%85%E4%BA%8B.webm
+credit: 极客湾Geekerwan · CC BY 3.0
+intro: Parte técnica da mesma entrevista: por que mudar a arquitetura do processador. O trecho vai de 6:42 a 7:58.
+? 这个方案源自什么？ | 对使用者行为的洞察 | 老板的命令 | 一次意外 | 抄别人的设计
+= “源自于针对使用者的行为的洞察”。
+? 观察到什么变化？ | 重载使用越来越多 | 大家不玩游戏了 | 手机越来越小 | 直播消失了
+= “重载的使用率是越来越高”。
+? 大家最担心什么？ | 能效会不会暴涨 | 屏幕会不会碎 | 价格太低 | 颜色不好看
+= “担心说能效会不会暴涨”。
+? 他们和谁一起解决了问题？ | vivo团队 | 一所小学 | 电视台 | 银行
+= “跟vivo团队一起解决这个能效的疑虑”。
+_ 针对使用者的行为的[洞察]
+_ 我们需要跳脱一个[惯性]思维
+_ 其实也有很多很多的[担忧]
+* 洞察 = percepção, insight
+* 能效 = eficiência energética
+* 质疑 = questionamento
+text:
+这个应该还是源自于针对使用者的行为的洞察
+我们观察到现在使用者的
+重载的使用率是越来越高
+那时候我们就觉得我们需要跳脱一个惯性思维
+所以我们就用全大核才能解决这个事情
+当然提出全大核的时候
+大家觉得性能很好
+但是其实也有很多很多的担忧
+所以大家都会担心说能效会不会暴涨
+所以我们花了好多的时间去解决这个问题
+跟vivo团队一起解决这个能效的疑虑
+
+@ g-assist | B2 | entrevista | 让AI帮我超频？ | V:2/24/AI%E5%8A%A9%E6%89%8B%E8%83%BD%E5%B8%AE%E6%88%91%E8%B6%85%E9%A2%91%EF%BC%9FCOMPUTEX_NV%E5%B1%95%E5%8C%BA%E4%BD%93%E9%AA%8C_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_01.webm#183,222 | https://commons.wikimedia.org/wiki/File:AI%E5%8A%A9%E6%89%8B%E8%83%BD%E5%B8%AE%E6%88%91%E8%B6%85%E9%A2%91%EF%BC%9FCOMPUTEX_NV%E5%B1%95%E5%8C%BA%E4%BD%93%E9%AA%8C_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_01.webm
+credit: 极客湾Geekerwan · CC BY 3.0
+intro: Vlog de tecnologia numa feira: o apresentador pede à assistente que acelere a placa de vídeo. O trecho vai de 3:03 a 3:42.
+? 他半开玩笑地提出什么要求？ | 帮他超频 | 帮他订票 | 帮他做饭 | 帮他翻译
+= “有本事你帮我超个频啊？”
+? 对方怎么回答？ | 可以 | 不行 | 明天再说 | 要付钱
+= “结果他来了句 可以”。
+? G-Assist超频超了多少？ | 大约60MHz | 大约600MHz | 两倍 | 一点也没有
+= “超了个60MHz左右”。
+? 他觉得这个超频怎么样？ | 比较保守 | 非常激进 | 很危险 | 完全没用
+= “他还是比较保守的”。
+_ 有本事你帮我超个[频]啊？
+_ 他还是比较[保守]的
+_ 居然[电脑]都能自己超频了
+* 超频 = overclock
+* 有一说一 = para ser sincero
+* 居然 = quem diria, até
+text:
+于是我就半开玩笑地跟NV的同学说
+有本事你帮我超个频啊？
+结果他来了句 可以
+直接当场把我整不会了
+于是我们现场让这个G-Assist给显卡超频
+有一说一 他还是比较保守的
+一上来也就超了个60MHz左右 没有超太多
+但是它真的可以这么干
+这个确实有点意思
+居然电脑都能自己超频了
