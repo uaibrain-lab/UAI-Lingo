@@ -1,0 +1,197 @@
+@a1-1
+Lucía: ¡Hola! Soy Lucía. ¿Cómo te llamas?
+Marcos: Me llamo Marcos. Encantado.
+Lucía: Mucho gusto. ¿Eres de Madrid?
+Marcos: No, soy de Sevilla, pero ahora vivo aquí.
+? De onde é Marcos? | De Sevilha | De Madri | De Lima | De Bogotá => soy de Sevilla
+? Onde Marcos mora agora? | Na cidade onde conversam | Em Sevilha | Com Lucía | Em outro país => ahora vivo aquí
+@a1-2
+Me llamo Ana y soy colombiana. Soy enfermera y trabajo en un hospital. Mi marido es argentino; él es cocinero en un restaurante italiano.
+? Qual é a profissão de Ana? | Enfermeira | Cozinheira | Médica | Professora => Soy enfermera
+? De onde é o marido de Ana? | Da Argentina | Da Colômbia | Da Itália | Da Espanha => Mi marido es argentino
+@a1-3
+En mi familia somos cinco. Mi padre es alto y moreno. Mi madre es baja y muy simpática. Mi hermana menor es rubia, como mi abuela.
+? Quantas pessoas há na família? | Cinco | Quatro | Três | Seis => somos cinco
+? Com quem a irmã mais nova se parece no cabelo? | Com a avó | Com a mãe | Com o pai | Com o narrador => es rubia, como mi abuela
+@a1-4
+Paula: ¿A qué hora te levantas?
+Diego: Me levanto a las siete y desayuno en casa.
+Paula: ¿Y trabajas por la tarde?
+Diego: No, trabajo por la mañana. Por la tarde estudio inglés.
+? A que horas Diego se levanta? | Às sete | Às seis | Às oito | Ao meio-dia => Me levanto a las siete
+? O que Diego faz à tarde? | Estuda inglês | Trabalha | Toma café da manhã | Dorme => Por la tarde estudio inglés
+@a1-5
+A mí me gusta mucho la música y bailar los fines de semana. A mi hermano no le gusta bailar: prefiere leer en casa. A los dos nos encantan las películas.
+? O que o irmão prefere fazer? | Ler em casa | Dançar | Ouvir música | Sair no fim de semana => prefiere leer en casa
+? Do que os dois gostam muito? | De filmes | De dançar | De ler | De esportes => A los dos nos encantan las películas
+@a1-6
+Turista: Perdone, ¿dónde está la farmacia?
+Señora: Está en la calle Mayor, al lado del banco.
+Turista: ¿Está lejos?
+Señora: No, está muy cerca. Siga todo recto y gire a la derecha.
+? Ao lado do que fica a farmácia? | Do banco | Do museu | Da estação | Do mercado => al lado del banco
+? Como o turista deve ir? | Em frente e depois à direita | À esquerda e depois em frente | De metrô | De ônibus => Siga todo recto y gire a la derecha
+@a1-7
+Este verano voy a viajar a México con dos amigas. Vamos a visitar la capital y después vamos a descansar en la playa. No vamos a alquilar un coche.
+? Com quem a pessoa vai viajar? | Com duas amigas | Sozinha | Com a família | Com o namorado => con dos amigas
+? O que elas não vão fazer? | Alugar um carro | Visitar a capital | Ir à praia | Descansar => No vamos a alquilar un coche
+@a2-1
+Elena: ¿Qué hiciste el sábado?
+Javier: Fui al mercado por la mañana y después cociné para mis padres.
+Elena: ¿Les gustó la comida?
+Javier: Sí, mucho, pero mi padre no comió postre.
+? O que Javier fez depois do mercado? | Cozinhou para os pais | Foi ao cinema | Comeu fora | Visitou Elena => después cociné para mis padres
+? O que o pai não comeu? | A sobremesa | A comida toda | A salada | O pão => no comió postre
+@a2-2
+Cuando era niño, vivía en un pueblo pequeño. Todas las tardes jugaba en la plaza con mis primos. No teníamos teléfono móvil, pero nunca nos aburríamos.
+? Onde a pessoa morava quando criança? | Num povoado pequeno | Numa capital | Na praia | Numa fazenda isolada => vivía en un pueblo pequeño
+? Como eram as tardes? | Brincando na praça com os primos | Usando o celular | Estudando sozinho | Trabalhando com os pais => jugaba en la plaza con mis primos
+@a2-3
+Rosa: ¿Has comprado el regalo para Carmen?
+Luis: Sí, lo compré ayer. Es un libro.
+Rosa: ¿Se lo vas a dar hoy?
+Luis: No, se lo daré el viernes, en su fiesta.
+? O que Luis comprou? | Um livro | Flores | Bombons | Uma camisa => Es un libro
+? Quando vai entregar o presente? | Na sexta, na festa | Hoje | Ontem | No sábado => se lo daré el viernes
+@a2-4
+Vivo en un barrio más tranquilo que el centro. Mi piso es más pequeño que el anterior, pero es mucho más luminoso. Para mí, es el mejor lugar de la ciudad.
+? Como é o apartamento atual? | Menor e mais iluminado | Maior e mais escuro | Menor e mais barulhento | Igual ao anterior => más pequeño que el anterior, pero es mucho más luminoso
+? O bairro comparado ao centro é: | Mais tranquilo | Mais movimentado | Mais caro | Mais distante da praia => más tranquilo que el centro
+@a2-5
+Médico: ¿Qué le pasa?
+Paciente: Me duele la garganta y tengo un poco de fiebre.
+Médico: Beba mucha agua, descanse dos días y no tome bebidas muy frías.
+? O que o paciente sente? | Dor de garganta e febre | Dor nas costas | Dor de cabeça e tosse | Enjoo => Me duele la garganta y tengo un poco de fiebre
+? O que o médico manda evitar? | Bebidas muito geladas | Água | Descanso | Comida quente => no tome bebidas muy frías
+@a2-6
+El año que viene terminaré el curso y buscaré trabajo en otra ciudad. Si encuentro algo interesante, me mudaré en marzo. Me gustaría vivir cerca del mar.
+? O que a pessoa fará ao terminar o curso? | Procurar trabalho em outra cidade | Fazer outro curso | Viajar por um ano | Voltar à casa dos pais => buscaré trabajo en otra ciudad
+? O que ela gostaria? | De morar perto do mar | De morar na montanha | De não se mudar | De trabalhar em casa => Me gustaría vivir cerca del mar
+@a2-7
+Ayer, mientras volvía a casa, encontré una cartera en la calle. Primero miré dentro y vi una tarjeta con un nombre. Después llamé al dueño y finalmente se la devolví.
+? O que a pessoa encontrou? | Uma carteira | Um celular | Uma chave | Um cartão solto => encontré una cartera en la calle
+? O que fez no final? | Devolveu a carteira ao dono | Entregou à polícia | Guardou o dinheiro | Deixou na rua => finalmente se la devolví
+@b1-1
+Madre: Quiero que ordenes tu habitación antes de salir.
+Hijo: Ahora no puedo; espero que no te enfades.
+Madre: Entonces, cuando vuelvas, la ordenas. No creo que tardes mucho.
+? O que a mãe quer? | Que o filho arrume o quarto | Que o filho não saia | Que o filho cozinhe | Que o filho durma cedo => Quiero que ordenes tu habitación
+? Quando o quarto deve ser arrumado, no fim da conversa? | Quando o filho voltar | Antes de sair | Amanhã cedo | Nunca => cuando vuelvas, la ordenas
+@b1-2
+Te recomiendo que visites Valencia en primavera. Es importante que reserves el hotel con antelación, porque en marzo hay fiestas. Ojalá tengas buen tiempo.
+? O que é importante fazer? | Reservar o hotel com antecedência | Ir no verão | Comprar roupa de frio | Evitar as festas => Es importante que reserves el hotel con antelación
+? Por que reservar antes? | Porque há festas em março | Porque os hotéis fecham | Porque chove muito | Porque é barato => porque en marzo hay fiestas
+@b1-3
+Marta: ¿Has estado alguna vez en Perú?
+Andrés: Sí, fui el año pasado. Nunca había visto montañas tan altas.
+Marta: Yo todavía no he salido de Europa.
+? Quando Andrés foi ao Peru? | No ano passado | Este mês | Nunca foi | Na infância => fui el año pasado
+? O que Marta ainda não fez? | Saiu da Europa | Viu montanhas | Viajou de avião | Conheceu Andrés => todavía no he salido de Europa
+@b1-4
+La biblioteca municipal fue inaugurada en 1985. Este año se han renovado las salas de lectura y se ha ampliado el horario. Las obras fueron pagadas por el ayuntamiento.
+? Quem pagou as obras? | A prefeitura | Os leitores | Uma empresa privada | O governo nacional => pagadas por el ayuntamiento
+? O que mudou este ano? | Salas reformadas e horário ampliado | Mudança de endereço | Novo nome | Fechamento aos sábados => se han renovado las salas de lectura y se ha ampliado el horario
+@b1-5
+El barrio donde crecí ha cambiado mucho. La panadería que estaba en la esquina ahora es un banco. El señor cuyo perro me daba miedo todavía vive allí.
+? O que há hoje no lugar da padaria? | Um banco | Uma farmácia | Outra padaria | Um bar => ahora es un banco
+? Quem ainda mora no bairro? | O dono do cachorro que dava medo | O padeiro | O gerente do banco | Ninguém conhecido => El señor cuyo perro me daba miedo todavía vive allí
+@b1-6
+Sara: Si tuviera más tiempo, aprendería a tocar el piano.
+Iván: ¿Y por qué no empiezas los domingos?
+Sara: Habría empezado este mes, pero mi vecina no soporta el ruido.
+? O que Sara gostaria de aprender? | A tocar piano | A cantar | A dançar | A pintar => aprendería a tocar el piano
+? O que a impediu de começar este mês? | A vizinha não tolera barulho | O preço das aulas | A falta de piano | O trabalho aos domingos => mi vecina no soporta el ruido
+@b1-7
+Ayer me llamó Teresa. Me dijo que había cambiado de trabajo y que estaba muy contenta. Además, me pidió que la ayudara con la mudanza del sábado.
+? O que Teresa contou? | Que tinha mudado de emprego | Que estava desempregada | Que ia se casar | Que não se mudaria => había cambiado de trabajo
+? O que ela pediu? | Ajuda na mudança | Dinheiro emprestado | Uma carona ao trabalho | Que ligasse depois => me pidió que la ayudara con la mudanza
+@b2-1
+Si la empresa nos hubiera avisado antes, habríamos podido organizarnos. Nos pidieron que entregáramos el informe en dos días, como si no tuviéramos otras tareas.
+? O que faltou por parte da empresa? | Avisar com antecedência | Pagar o relatório | Contratar mais gente | Ler o relatório => Si la empresa nos hubiera avisado antes
+? Que prazo foi pedido? | Dois dias | Duas semanas | Um mês | Nenhum prazo => entregáramos el informe en dos días
+@b2-2
+Nora: ¿Sigues viviendo con tus padres?
+Pablo: Sí, pero estoy a punto de mudarme. Acabo de firmar el contrato.
+Nora: ¡Por fin! Llevabas un año buscando piso.
+? Pablo já se mudou? | Ainda não, mas está prestes a se mudar | Sim, há um ano | Não e desistiu | Sim, ontem => estoy a punto de mudarme
+? Há quanto tempo procurava apartamento? | Um ano | Um mês | Dois anos | Uma semana => Llevabas un año buscando piso
+@b2-3
+El teletrabajo ahorra tiempo de transporte; no obstante, puede aumentar el aislamiento. Por consiguiente, muchas empresas optan por un modelo mixto que combine ambas ventajas.
+? Qual é a desvantagem citada? | O isolamento | O custo do transporte | A queda de salário | A falta de internet => puede aumentar el aislamiento
+? O que muitas empresas escolhem? | Um modelo híbrido | Só presencial | Só remoto | Reduzir a jornada => optan por un modelo mixto
+@b2-4
+Rubén: ¿Qué tal el examen de conducir?
+Celia: Pan comido. Lo que me costó un ojo de la cara fueron las clases.
+Rubén: Y yo que metí la pata en la rotonda y suspendí...
+? Como foi a prova para Celia? | Muito fácil | Muito difícil | Ela não fez | Cara demais => Pan comido
+? Por que Rubén foi reprovado? | Cometeu um erro na rotatória | Não pagou as aulas | Chegou atrasado | Não estudou a teoria => metí la pata en la rotonda
+@b2-5
+En mi opinión, las ciudades deberían limitar el tráfico en el centro. Es cierto que algunos comerciantes temen perder clientes; sin embargo, las calles peatonales suelen atraer a más gente.
+? Qual é a tese do autor? | Limitar o trânsito no centro | Ampliar os estacionamentos | Fechar o comércio | Proibir pedestres => deberían limitar el tráfico en el centro
+? Qual objeção ele reconhece? | Comerciantes temem perder clientes | O transporte é caro | Há poucos pedestres | As ruas são estreitas => algunos comerciantes temen perder clientes
+@b2-6
+La estación estaba vacía cuando llegó Julián. Había prometido no volver, pero allí estaba, con la misma maleta. De pronto, alguien pronunció su nombre.
+? O que Julián tinha prometido? | Não voltar | Esperar o trem | Levar outra mala | Escrever uma carta => Había prometido no volver
+? O que quebra a cena? | Alguém diz o nome dele | O trem parte | A mala se abre | As luzes se apagam => alguien pronunció su nombre
+@b2-7
+Aprobado el nuevo plan de transporte. Según el alcalde, las primeras líneas empezarán a funcionar en verano. La oposición, por su parte, considera insuficiente el presupuesto.
+? Quando as linhas devem começar? | No verão | No inverno | Em dois anos | Já funcionam => empezarán a funcionar en verano
+? O que a oposição critica? | O orçamento insuficiente | O traçado das linhas | A data das eleições | O preço da passagem => considera insuficiente el presupuesto
+@c1-1
+Por mucho que se insista en que la medida es temporal, nadie ha fijado una fecha para retirarla. No es que me oponga a ella; es que exijo que se explique con claridad.
+? O que falta, segundo o autor? | Uma data para retirar a medida | Apoio popular | Dinheiro | Uma lei nova => nadie ha fijado una fecha para retirarla
+? Qual é a posição do autor? | Não é contra, mas exige explicação clara | É totalmente contra | Apoia sem reservas | É indiferente => No es que me oponga a ella; es que exijo que se explique
+@c1-2
+Se han analizado las respuestas de ochocientos participantes. Los resultados sugieren una relación entre el descanso y el rendimiento, si bien no permiten establecer una causa.
+? Quantas pessoas responderam? | Oitocentas | Oitenta | Oito mil | Não se informa => ochocientos participantes
+? O que os resultados não permitem? | Estabelecer causalidade | Ver qualquer relação | Publicar o estudo | Contar as respostas => no permiten establecer una causa
+@c1-3
+El lenguaje médico abunda en términos precisos que, fuera de la consulta, pueden resultar opacos. Un buen profesional no renuncia al rigor: lo traduce para que el paciente decida con conocimiento.
+? O que pode acontecer com os termos fora do consultório? | Ficar difíceis de entender | Perder a validade | Tornar-se populares | Mudar de sentido => pueden resultar opacos
+? O que faz o bom profissional? | Mantém o rigor e torna compreensível | Evita explicar | Abandona a precisão | Decide pelo paciente => lo traduce para que el paciente decida con conocimiento
+@c1-4
+Elisa: ¿Qué tal la reunión de vecinos?
+Bruno: Fascinante. Solo tres horas para decidir el color del felpudo.
+Elisa: Vaya, qué eficacia la vuestra.
+? O que Bruno quer dizer com “fascinante”? | Que foi tediosa, com ironia | Que adorou de verdade | Que foi muito produtiva | Que não foi => Solo tres horas para decidir el color del felpudo
+? O comentário de Elisa sobre eficiência é: | Irônico | Um elogio sincero | Uma pergunta técnica | Uma reclamação sobre o preço => qué eficacia la vuestra
+@c1-5
+¿De verdad podemos permitirnos esperar? Cada año perdido encarece las soluciones. No pedimos milagros: pedimos calendario, presupuesto y responsables.
+? Para que serve a pergunta inicial? | Para persuadir: ela não espera resposta | Para obter um dado | Para mostrar dúvida real | Para encerrar o debate => ¿De verdad podemos permitirnos esperar?
+? O que o orador pede? | Cronograma, orçamento e responsáveis | Um milagre | Mais um ano de estudos | Desculpas públicas => pedimos calendario, presupuesto y responsables
+@c1-6
+Che, ¿vos venís mañana? Te paso a buscar con el auto a las ocho. Traé abrigo, que ahorita a la noche refresca.
+? Que traço aparece nessa fala? | O voseo | O uso de vosotros | O tratamento por usted | O leísmo => ¿vos venís mañana?
+? O que a pessoa deve levar? | Um agasalho | O carro | Comida | Dinheiro => Traé abrigo
+@c1-7
+El informe celebra el aumento de la lectura digital. Conviene matizar, sin embargo, que mide horas de pantalla y no comprensión, por lo que su conclusión resulta precipitada.
+? Qual é a crítica ao relatório? | Mede tempo de tela, não compreensão | Usa dados antigos | Ignora os livros impressos | Não tem conclusão => mide horas de pantalla y no comprensión
+? Como o autor avalia a conclusão? | Precipitada | Sólida | Irrelevante | Pessimista => su conclusión resulta precipitada
+@c2-1
+De haber sabido que la cita se aplazaría, no habría cruzado media ciudad. Sea como fuere, ya que estoy aquí, aprovecharé la mañana, a no ser que me llamen de la oficina.
+? O compromisso: | Foi adiado | Aconteceu na hora | Foi no escritório | Nunca existiu => que la cita se aplazaría
+? O que poderia mudar o plano da manhã? | Uma ligação do escritório | A chuva | O trânsito | Um novo adiamento => a no ser que me llamen de la oficina
+@c2-2
+La tarde caía sin prisa sobre los tejados, y el silencio, espeso como la miel, se adueñaba de las calles. Nada se movía; diríase que el pueblo contenía el aliento.
+? A que o silêncio é comparado? | Ao mel | À pedra | À água | À noite => espeso como la miel
+? Que efeito produz “el pueblo contenía el aliento”? | Personifica o povoado | Informa uma doença | Descreve uma festa | Indica ventania => el pueblo contenía el aliento
+@c2-3
+La intérprete no tradujo literalmente la broma del ponente: buscó un juego de palabras que produjera la misma risa en el público. Fidelidad, sostiene, no es copiar, sino provocar un efecto equivalente.
+? O que a intérprete fez com a piada? | Recriou para obter o mesmo efeito | Traduziu palavra por palavra | Omitiu a piada | Explicou em nota => buscó un juego de palabras que produjera la misma risa
+? Para ela, fidelidade é: | Provocar um efeito equivalente | Copiar a estrutura | Falar devagar | Evitar humor => sino provocar un efecto equivalente
+@c2-4
+El castellano tomó del árabe voces como «aceituna» y, siglos después, de las lenguas americanas otras como «canoa». Cada préstamo delata un contacto entre pueblos.
+? Que palavra veio do árabe? | Aceituna | Canoa | Castellano | Préstamo => del árabe voces como «aceituna»
+? O que cada empréstimo revela? | Um contato entre povos | Um erro de escrita | Uma regra gramatical | A origem latina => delata un contacto entre pueblos
+@c2-5
+La reseña no se limita a resumir la novela: sostiene que su estructura fragmentaria, lejos de ser un capricho, refleja la memoria rota de la protagonista.
+? Segundo a resenha, a estrutura fragmentada: | Reflete a memória partida da protagonista | É um capricho do autor | Atrapalha sem motivo | Imita um jornal => refleja la memoria rota de la protagonista
+? A resenha, além de resumir: | Defende uma interpretação | Conta o final | Compara preços | Entrevista o autor => sostiene que su estructura fragmentaria
+@c2-6
+Cabe la posibilidad de que los datos estén incompletos. Yo diría, no obstante, que la tendencia es clara. De lo que no cabe duda es de que hará falta seguir observando.
+? Do que o falante tem certeza? | De que é preciso continuar observando | De que os dados estão completos | De que a tendência mudou | De que não há dados => De lo que no cabe duda es de que hará falta seguir observando
+? “Yo diría” serve para: | Atenuar a afirmação | Dar uma ordem | Negar os dados | Contar o passado => Yo diría, no obstante, que la tendencia es clara
+@c2-7
+Muchas lenguas indígenas sobreviven gracias a la transmisión familiar, pero eso no basta. Sin escuelas, medios y servicios que las usen, su prestigio se erosiona generación tras generación.
+? O que mantém muitas dessas línguas? | A transmissão familiar | A escola obrigatória | A televisão | A lei internacional => sobreviven gracias a la transmisión familiar
+? O que causa a perda de prestígio? | A falta de uso em escolas, mídia e serviços | O excesso de falantes | A escrita | O bilinguismo => Sin escuelas, medios y servicios que las usen

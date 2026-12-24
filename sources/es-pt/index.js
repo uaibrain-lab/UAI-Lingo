@@ -1,6 +1,7 @@
 // Explicações de gramática do espanhol em português (sources/es-pt/grammar-<nível>.txt).
 // Formato: @chave, "# conceito", regra em markdown, "! errado → certo. nota" e "= exemplo | tradução".
 import {readFileSync,existsSync} from 'node:fs';
+import {parseLectures} from '../french-lectures.js';
 export function parseGrammar(raw){
  return new Map(raw.split(/^@/m).slice(1).map(block=>{const [key,...lines]=block.trimEnd().split('\n');
   const concept=lines.filter(l=>l.startsWith('# ')).map(l=>l.slice(2)).join(' '),mistakes=lines.filter(l=>l.startsWith('! ')).map(l=>l.slice(2)),
@@ -39,4 +40,15 @@ export function spanishPtPack(level,units){
  }
  if(missing.length)throw Error(`Sem tradução (${level}): ${missing.slice(0,8).join(', ')}`);
  return {schemaVersion:1,courseId:'es-pt-a1',level:level.toUpperCase(),t,r:{},w:{}};
+}
+
+// Leitura ou diálogo original por unidade (sources/es-pt/lectures.txt), na primeira lição de gramática.
+export const lectures=parseLectures(readFileSync(new URL('./lectures.txt',import.meta.url),'utf8'));
+export function addSpanishLectures(units){
+ for(const lecture of lectures){
+  const [level,n]=lecture.id.split('-'),unit=units.find(u=>u.id.includes(`-unit-${level}-unit-${n}-`));
+  const lesson=unit?.lessons.find(l=>l.sourceRef?.kind==='grammar');if(!lesson)throw Error(`Texto sem unidade: ${lecture.id}`);
+  if(lesson.exercises.some(q=>q.id.startsWith(lesson.id+'-lect')))continue;
+  lesson.exercises.push(...lecture.questions.map((q,i)=>({type:lecture.dialogue?'dialogue':'read',id:`${lesson.id}-lect${i+1}`,prompt:q.prompt,...(lecture.dialogue?{turns:lecture.turns}:{passage:lecture.passage}),choices:[q.answer,...q.wrong],answer:q.answer,tip:`O trecho que mostra isso: “${q.proof}”`})));
+ }
 }
