@@ -1,5 +1,5 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v652-es-20261222-r1';
+const CACHE='uaibrain-linguas-v653-es-20261222-r1';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 // Módulo de caracteres (kana, kanji, hanzi): baixado sob demanda e mantido offline depois.
 const CHARACTER_ASSETS=/\/(?:content\/(?:(?:chars|pt|en|vocab|tcf|real)\/|outline-)[a-z0-9-]+\.json|open-media-catalog\.js|tcf\.js|escuta-real\.js|vendor\/hanzi-writer\.esm\.js|character-(?:lab|data|art)\.js)$/;
@@ -16,7 +16,7 @@ const SHELL=[
  './icon.svg','./icon-192.png','./icon-512.png','./icon-maskable-192.png','./icon-maskable-512.png','./apple-touch-icon.png','./manifest.webmanifest',
  './content/en-pt-a1-a1.json','./content/en-pt-a1-a2.json','./content/en-pt-a1-b1.json',
  './content/en-pt-a1-b2.json','./content/en-pt-a1-c1.json','./content/en-pt-a1-c2.json',
- './content/fr-pt-a1-a1.json', , , 
+ './content/fr-pt-a1-a1.json',
 ];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('uaibrain-linguas-')&&key!==CACHE).map(key=>caches.delete(key)))));});
