@@ -38,5 +38,5 @@ const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/assessmentReviewPlan\(unit,exam\.questions,exam\.answers\)/);
 assert.match(app,/Seu próximo passo/);assert.match(app,/Como revisar:/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v660-zh-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);assert.match(sw,/assessment-feedback\.js/);
+assert.match(sw,/uaibrain-linguas-v661-ru-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);assert.match(sw,/assessment-feedback\.js/);
 console.log(`PASS: ${independentA1NextIds.length} novas unidades, ${count} questões, 18 textos inéditos, 18 diálogos, plano de revisão e PWA.`);

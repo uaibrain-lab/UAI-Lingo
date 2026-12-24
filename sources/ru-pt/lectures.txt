@@ -1,0 +1,209 @@
+@a1-1
+Привет! Меня зовут Анна. Это мой друг Павел. Мы студенты. Я читаю по-русски медленно, а Павел читает быстро. Очень приятно познакомиться!
+? Quem é Pavel? | Amigo de Anna | Irmão de Anna | Professor de Anna | Vizinho de Anna => Это мой друг Павел
+? Como Anna lê em russo? | Devagar | Depressa | Não lê | Só em voz alta => Я читаю по-русски медленно
+@a1-2
+Это моя семья. Вот мама, а вот папа. Мою сестру зовут Ольга. У меня есть кот, его зовут Барсик. На столе лежат моя книга и мой телефон.
+? Qual é o nome da irmã? | Olga | Anna | Maria | Elena => Мою сестру зовут Ольга
+? O que está sobre a mesa? | Um livro e um telefone | Um gato | Uma bolsa e chaves | Um caderno => На столе лежат моя книга и мой телефон
+@a1-3
+Утром я завтракаю и иду в университет. Днём я учусь, а вечером работаю в библиотеке. В десять часов я уже дома и ложусь спать.
+? Onde o narrador trabalha à noite? | Na biblioteca | No café | Na loja | No hospital => вечером работаю в библиотеке
+? O que faz de manhã? | Toma café e vai à universidade | Trabalha | Dorme até tarde | Vai à loja => Утром я завтракаю и иду в университет
+@a1-4
+Покупатель: Здравствуйте! Можно чай и пирожок?
+Продавец: Конечно. Чай с сахаром?
+Покупатель: Нет, без сахара. Сколько это стоит?
+Продавец: Сто пятьдесят рублей.
+? Como a pessoa quer o chá? | Sem açúcar | Com açúcar | Com leite | Com limão => Нет, без сахара
+? Quanto custa? | 150 rublos | 115 rublos | 50 rublos | 500 rublos => Сто пятьдесят рублей
+@a1-5
+Мой дом стоит рядом с парком. В квартире есть кухня и две комнаты. Аптека находится слева, а метро прямо. Куда я иду сейчас? Я иду в парк.
+? Onde fica a farmácia? | À esquerda | À direita | Em frente | Atrás do parque => Аптека находится слева
+? Para onde o narrador vai agora? | Para o parque | Para casa | Para o metrô | Para a farmácia => Я иду в парк
+@a1-6
+Меня зовут Игорь, мне двадцать пять лет. Я люблю футбол и музыку. В субботу мы с друзьями встречаемся в кафе и говорим о новых фильмах.
+? Quantos anos tem Igor? | 25 | 15 | 20 | 52 => мне двадцать пять лет
+? Quando ele encontra os amigos? | No sábado | No domingo | Na sexta | Todo dia => В субботу мы с друзьями встречаемся в кафе
+@a1-7
+Вчера был выходной, и я гулял по городу. Погода была хорошая. Завтра мы поедем на поезде в Казань. Билеты уже у меня в сумке.
+? Como estava o tempo ontem? | Bom | Chuvoso | Muito frio | Nevando => Погода была хорошая
+? Como vão a Kazan? | De trem | De ônibus | De avião | De carro => мы поедем на поезде в Казань
+@a1-8
+Сегодня я впервые в этом городе. Сначала я нашёл гостиницу, потом пообедал в маленьком кафе. Вечером я купил карту и гулял около реки.
+? O que o narrador fez primeiro? | Encontrou o hotel | Almoçou | Comprou um mapa | Passeou no rio => Сначала я нашёл гостиницу
+? Onde passeou? | Perto do rio | No parque | No museu | Na estação => гулял около реки
+@a2-1
+Мы живём на третьем этаже. Наша соседка Нина Петровна очень добрая. Когда мы уезжаем, она поливает наши цветы, а мы иногда покупаем ей хлеб.
+? O que Nina Petrovna faz quando eles viajam? | Rega as flores | Cuida do gato | Compra pão | Limpa o apartamento => она поливает наши цветы
+? Em que andar moram? | No terceiro | No segundo | No quinto | No primeiro => Мы живём на третьем этаже
+@a2-2
+Покупатель: Извините, где у вас молоко?
+Продавец: В конце зала, рядом с сыром.
+Покупатель: А яблоки свежие?
+Продавец: Да, их привезли сегодня утром. Килограмм стоит сто рублей.
+? Onde está o leite? | No fundo, ao lado do queijo | Na entrada | Ao lado do pão | No caixa => В конце зала, рядом с сыром
+? Quando as maçãs chegaram? | Hoje de manhã | Ontem à noite | Na semana passada | Agora há pouco à tarde => их привезли сегодня утром
+@a2-3
+У меня со вчерашнего дня болит горло и есть небольшая температура. Врач сказал, что нужно больше пить тёплую воду и три дня оставаться дома.
+? O que dói? | A garganta | A cabeça | A barriga | As costas => болит горло
+? Quantos dias deve ficar em casa? | Três | Dois | Cinco | Sete => три дня оставаться дома
+@a2-4
+Сегодня я работал до шести, потом ходил в спортзал. Завтра у меня будет свободный день, поэтому я буду спать долго и приготовлю обед для родителей.
+? Até que horas trabalhou hoje? | Até as seis | Até as cinco | Até as sete | Até as oito => я работал до шести
+? Para quem vai cozinhar amanhã? | Para os pais | Para os amigos | Para os vizinhos | Para a irmã => приготовлю обед для родителей
+@a2-5
+Чтобы доехать до музея, садитесь на автобус номер пять. Выйдите на третьей остановке, перейдите улицу и идите пешком ещё две минуты.
+? Qual ônibus leva ao museu? | O 5 | O 3 | O 2 | O 15 => садитесь на автобус номер пять
+? Em que ponto descer? | No terceiro | No segundo | No quinto | No último => Выйдите на третьей остановке
+@a2-6
+Марина: Ты свободен в пятницу вечером?
+Олег: В пятницу я занят до восьми. Давай в субботу?
+Марина: Хорошо. Встретимся в полдень у театра.
+Олег: Договорились!
+? Por que Oleg propõe sábado? | Está ocupado na sexta | Vai viajar | Está doente | Não gosta de teatro => В пятницу я занят до восьми
+? Onde vão se encontrar? | Perto do teatro | No café | Na estação | No parque => Встретимся в полдень у театра
+@a2-7
+Летом мы хотели поехать на море, но выбрали озеро. Оно ближе к дому, там тише и дешевле. Кроме того, моя бабушка не любит жару.
+? O que escolheram? | O lago | O mar | A montanha | A cidade => но выбрали озеро
+? Qual motivo envolve a avó? | Ela não gosta de calor | Ela mora no lago | Ela não nada | Ela está doente => моя бабушка не любит жару
+@a2-8
+Утром я сам купил проездной и поехал в центр. В банке мне помогли заполнить анкету. Потом я заказал обед по-русски и ни разу не открыл словарь.
+? Onde o ajudaram a preencher o formulário? | No banco | No correio | Na estação | No museu => В банке мне помогли заполнить анкету
+? O que não precisou fazer? | Abrir o dicionário | Pagar o almoço | Ir ao centro | Comprar o passe => ни разу не открыл словарь
+@b1-1
+В прошлом году я переехал в другой город. Сначала мне было трудно, потому что я никого не знал. Потом я записался в хор и там нашёл настоящих друзей.
+? Por que foi difícil no começo? | Não conhecia ninguém | Não tinha emprego | Não falava a língua | O aluguel era caro => потому что я никого не знал
+? Onde fez amigos? | No coral | No trabalho | Na academia | Na universidade => я записался в хор
+@b1-2
+Из аэропорта лучше ехать на электричке: она идёт без пробок сорок минут. На такси быстрее только ночью, а стоит это почти в пять раз дороже.
+? Por que o trem urbano é recomendado? | Não pega trânsito | É mais novo | Funciona só à noite | É gratuito => она идёт без пробок сорок минут
+? Quando o táxi é mais rápido? | Só à noite | De manhã | No fim de semana | Sempre => На такси быстрее только ночью
+@b1-3
+Клиент: Здравствуйте, у меня не работает стиральная машина.
+Мастер: Что именно происходит?
+Клиент: Она набирает воду, но не крутится.
+Мастер: Тогда приеду в среду после двух. Пока не включайте её.
+? Qual é o defeito? | Enche de água, mas não gira | Não enche de água | Vaza no chão | Não liga de jeito nenhum => Она набирает воду, но не крутится
+? O que o técnico pede? | Que não ligue a máquina | Que compre uma peça | Que ligue na quarta | Que tire foto => Пока не включайте её
+@b1-4
+Мы собирались пойти в поход, однако прогноз обещал сильный дождь. Поэтому встречу перенесли на следующее воскресенье, чтобы никто не заболел.
+? Por que adiaram? | Previsão de chuva forte | Alguém adoeceu | Faltou transporte | O parque fechou => прогноз обещал сильный дождь
+? Para quando? | O domingo seguinte | O sábado | O mês que vem | A sexta => встречу перенесли на следующее воскресенье
+@b1-5
+Коллеги долго спорили, когда проводить собрание. Одни предлагали утро, другие вечер. В итоге договорились: раз в две недели по четвергам в обеденный перерыв.
+? O que discutiam? | Quando fazer a reunião | Quem chefiaria | Onde almoçar | O orçamento => когда проводить собрание
+? Com que frequência ficou? | A cada duas semanas | Toda semana | Uma vez por mês | Todo dia => раз в две недели по четвергам
+@b1-6
+Я передал Антону, что ты опоздаешь на полчаса. Но он, кажется, понял, что ты вообще не придёшь, и ушёл домой. Позвони ему и объясни.
+? Quanto a pessoa ia se atrasar? | Meia hora | Uma hora | Dez minutos | Um dia => ты опоздаешь на полчаса
+? O que Anton entendeu? | Que a pessoa não viria | Que chegaria cedo | Que a reunião mudou | Que devia ligar => что ты вообще не придёшь
+@b1-7
+Уважаемые жильцы! В пятницу с девяти до пяти часов не будет горячей воды из-за ремонта труб. Пожалуйста, заранее наберите воду и не оставляйте краны открытыми.
+? O que vai faltar? | Água quente | Luz | Gás | Toda a água e a luz => не будет горячей воды
+? Por quê? | Conserto dos canos | Falta de pagamento | Limpeza do prédio | Uma tempestade => из-за ремонта труб
+@b1-8
+В поезде я обнаружил, что забыл кошелёк в кафе. Я позвонил туда, описал его цвет и попросил сохранить. Вечером друг забрал кошелёк и привёз мне.
+? O que esqueceu? | A carteira | O celular | A mala | O passaporte => забыл кошелёк в кафе
+? Quem a buscou? | Um amigo | O garçom | A polícia | Ele mesmo => Вечером друг забрал кошелёк
+@b2-1
+Моя начальница никогда не повышает голос. Если кто-то ошибается, она сначала спрашивает, что помешало, и только потом обсуждает, кто что исправит.
+? O que ela faz primeiro diante de um erro? | Pergunta o que atrapalhou | Aponta o culpado | Refaz o trabalho sozinha | Marca uma reunião geral => она сначала спрашивает, что помешало
+? Como é o tom dela? | Nunca levanta a voz | É sempre irônico | É muito severo | É indiferente => никогда не повышает голос
+@b2-2
+За качество перевода отвечает редактор, а за сроки руководитель проекта. Переводчик сдаёт черновик в понедельник, и без проверки текст клиенту не отправляют.
+? Quem responde pelos prazos? | O gerente do projeto | O revisor | O tradutor | O cliente => за сроки руководитель проекта
+? Que condição há para enviar ao cliente? | O texto ser revisado | O pagamento adiantado | Ser segunda-feira | A assinatura do tradutor => без проверки текст клиенту не отправляют
+@b2-3
+Прежде чем менять расписание, мы опросили сотрудников, посчитали расходы и только затем объявили решение. Благодаря этому почти никто не возражал.
+? Qual foi o último passo? | Anunciar a decisão | Ouvir os funcionários | Calcular os custos | Testar o horário => только затем объявили решение
+? Qual foi o resultado? | Quase ninguém objetou | Houve muitos protestos | O plano foi cancelado | Os custos subiram => почти никто не возражал
+@b2-4
+Предупреждаю сразу: если мы перенесём срок ещё раз, клиент может отказаться от договора. Не могли бы вы попросить коллег помочь нам на этой неделе?
+? Qual é o risco? | O cliente desistir do contrato | A multa dobrar | A equipe sair | O orçamento acabar => клиент может отказаться от договора
+? O que se pede? | Ajuda dos colegas nesta semana | Mais um adiamento | Um novo contrato | Folga na sexta => попросить коллег помочь нам на этой неделе
+@b2-5
+Я согласен работать по выходным, но только при условии, что за это дадут отгулы. Иначе команда быстро устанет, и качество неизбежно упадёт.
+? Sob que condição aceita? | Se houver folgas compensatórias | Se pagarem o dobro | Se for só um mês | Se puder trabalhar de casa => при условии, что за это дадут отгулы
+? O que acontece caso contrário? | A qualidade cai | O projeto para | O cliente reclama | A equipe cresce => качество неизбежно упадёт
+@b2-6
+Секретарь: Директор просил передать, что встреча будет в три, а не в два.
+Инна: Странно, в письме написано иначе.
+Секретарь: Письмо отправили вчера, а изменения внесли сегодня утром.
+? Qual é o horário correto? | Três horas | Duas horas | Quatro horas | Uma hora => встреча будет в три, а не в два
+? Por que o e-mail diverge? | Foi enviado antes da mudança | Tinha erro de digitação | Era de outra reunião | Foi mandado a outra pessoa => а изменения внесли сегодня утром
+@b2-7
+Уважаемый господин Орлов! К сожалению, мы не можем принять предложенную цену. Тем не менее нам интересно сотрудничество, и мы готовы обсудить объём заказа.
+? O que a empresa recusa? | O preço proposto | A parceria | O prazo de entrega | A reunião => мы не можем принять предложенную цену
+? O que aceita discutir? | O volume do pedido | A forma de pagamento | O nome do projeto | A garantia => готовы обсудить объём заказа
+@b2-8
+Сначала каждый написал свой вариант плана, потом мы сравнили их и спорили почти час. В конце объединили две идеи и записали, кто за что отвечает.
+? Como começaram? | Cada um escreveu sua versão | O chefe apresentou o plano | Fizeram uma votação | Contrataram um consultor => Сначала каждый написал свой вариант плана
+? O que registraram no fim? | Quem é responsável pelo quê | O orçamento | As críticas | A data da próxima reunião => записали, кто за что отвечает
+@c1-1
+По словам соседей, старый кинотеатр скоро снесут. Официального подтверждения, однако, нет: в администрации говорят лишь, что здание обследуют. Возможно, его даже отремонтируют.
+? Quem afirma que o cinema será demolido? | Os vizinhos | A prefeitura | Um jornal | O dono => По словам соседей
+? O que a administração confirma? | Apenas que o prédio está sendo avaliado | Que haverá demolição | Que já foi vendido | Que a reforma começou => говорят лишь, что здание обследуют
+@c1-2
+Я чуть было не согласился на ту должность. Нельзя сказать, что она мне не нравилась; просто я не был готов переезжать именно тогда, когда заболела мать.
+? Ele aceitou o cargo? | Não, quase aceitou | Sim, e se mudou | Sim, por pouco tempo | Nem chegou a considerar => Я чуть было не согласился на ту должность
+? O que de fato o impediu? | Não querer se mudar naquele momento | Não gostar do cargo | O salário baixo | A recusa da empresa => не был готов переезжать именно тогда, когда заболела мать
+@c1-3
+Нет, вы меня не так поняли. Я говорил не о том, что отчёт плохой, а о том, что его прочитают люди, далёкие от нашей темы. Давайте добавим пояснения.
+? Qual era a preocupação real? | Os leitores não conhecerem o assunto | O relatório ser ruim | O prazo ser curto | Faltarem dados => его прочитают люди, далёкие от нашей темы
+? O que propõe? | Acrescentar explicações | Reescrever tudo | Encurtar o texto | Mudar o público => Давайте добавим пояснения
+@c1-4
+Хотя проект и оказался дороже, чем ожидали, отказываться от него было бы ошибкой. Если бы мы тогда остановились, сегодня пришлось бы начинать всё заново.
+? Qual é a posição sobre o projeto? | Abandoná-lo teria sido um erro | Era barato | Deveria ter parado | É cedo para julgar => отказываться от него было бы ошибкой
+? O que teria acontecido se parassem? | Teriam de recomeçar do zero hoje | Teriam economizado | Nada mudaria | Venderiam o projeto => сегодня пришлось бы начинать всё заново
+@c1-5
+Автор статьи считает, что удалённая работа повышает эффективность. Его данные убедительны для программистов. Отсюда, впрочем, не следует, что то же верно для учителей или врачей.
+? Para quem os dados são convincentes? | Programadores | Professores | Médicos | Todos => убедительны для программистов
+? Qual é a conclusão do narrador? | Não se pode generalizar | O autor mentiu | O remoto é sempre pior | Médicos devem trabalhar de casa => Отсюда, впрочем, не следует
+@c1-6
+Благодарю за подробное письмо. Во многом я с вами согласен, и всё же позволю себе усомниться в сроках: три недели представляются мне слишком оптимистичной оценкой.
+? Sobre o que há discordância? | O prazo | O preço | A equipe | O tema => позволю себе усомниться в сроках
+? Como o prazo de três semanas é visto? | Otimista demais | Folgado demais | Exato | Irrelevante => слишком оптимистичной оценкой
+@c1-7
+Катя: Как тебе мой пирог?
+Лев: Очень необычный. Особенно смелое решение не класть сахар.
+Катя: Ой! Я что, забыла?
+Лев: Зато для здоровья полезно. С вареньем будет отлично.
+? O que Lev insinua sobre o bolo? | Que faltou açúcar | Que está ótimo como está | Que está salgado | Que queimou => смелое решение не класть сахар
+? Como ele suaviza a crítica? | Sugerindo comer com geleia | Pedindo mais um pedaço | Mudando de assunto | Elogiando a forma => С вареньем будет отлично
+@c1-8
+На практикуме мы договаривались об аренде зала. Хозяин просил больше, чем мы могли заплатить. Тогда мы предложили снять зал на будни, и он снизил цену на треть.
+? Que proposta destravou o acordo? | Alugar em dias úteis | Pagar adiantado | Alugar por um ano | Dividir o salão => предложили снять зал на будни
+? Quanto o preço caiu? | Um terço | Metade | Um quarto | Dez por cento => он снизил цену на треть
+@c2-1
+Сказав «постараюсь прийти», он ничего не обещал, и формально упрекнуть его не в чем. Однако все поняли это как согласие, и он, судя по всему, это заметил и промолчал.
+? Ele prometeu vir? | Formalmente não | Sim, explicitamente | Sim, por escrito | Recusou claramente => он ничего не обещал
+? O que o torna criticável? | Ter percebido o mal-entendido e calado | Ter chegado atrasado | Ter mentido | Ter mudado de ideia => он, судя по всему, это заметил и промолчал
+@c2-2
+«Ну, квартира у вас, конечно, с характером», — сказала гостья, глядя на облупленный потолок. Хозяин поблагодарил и предпочёл не уточнять, с каким именно.
+? O que a visitante sugere? | Que o apartamento precisa de reforma | Que é luxuoso | Que é barato | Que quer comprá-lo => глядя на облупленный потолок
+? Como o dono reage? | Agradece e não pede detalhes | Fica ofendido | Pede explicações | Concorda e critica => предпочёл не уточнять
+@c2-3
+Пересказывая чужое мнение, легко незаметно присвоить ему свою интонацию. Напишешь «он признал» вместо «он сказал», и читатель уже решит, что прежде человек что-то скрывал.
+? O que o verbo «признал» pode sugerir? | Que a pessoa escondia algo antes | Que ela mentiu agora | Que ela tem autoridade | Que ela hesita => прежде человек что-то скрывал
+? Qual é o perigo ao relatar opiniões? | Impor o próprio tom sem notar | Esquecer a data | Citar demais | Ser longo => легко незаметно присвоить ему свою интонацию
+@c2-4
+Бабушка читала сказку на разные голоса: волк у неё хрипел, лиса тянула слова, а заяц тараторил. Мы знали текст наизусть и всё равно слушали, затаив дыхание.
+? Como falava a raposa? | Arrastando as palavras | Com voz rouca | Muito depressa | Sussurrando => лиса тянула слова
+? Por que é notável que ouvissem atentos? | Já sabiam o texto de cor | Era muito tarde | A história era nova | Estavam com medo => Мы знали текст наизусть
+@c2-5
+Объяснять просто не значит врать по мелочи. Можно сказать ребёнку, что вакцина знакомит организм с противником, и не утверждать при этом, будто она защищает всегда и всех.
+? Qual é a tese? | Simplificar sem distorcer | Simplificar exige mentir um pouco | Crianças não entendem ciência | Só especialistas devem explicar => Объяснять просто не значит врать по мелочи
+? O que não se deve afirmar? | Que a proteção é total e para todos | Que existe um adversário | Que o corpo aprende | Que há vacinas => будто она защищает всегда и всех
+@c2-6
+Я бы с удовольствием помог, но взяться за вторую рукопись до марта не смогу, не испортив первую. Зато могу посоветовать коллегу, которому доверяю как себе.
+? O que o narrador recusa? | Pegar um segundo manuscrito antes de março | Revisar o primeiro | Indicar um colega | Trabalhar em março => взяться за вторую рукопись до марта не смогу
+? Que alternativa oferece? | Recomendar um colega de confiança | Cobrar mais caro | Entregar em abril sem falta | Fazer só metade => могу посоветовать коллегу
+@c2-7
+Шутка, уместная за кухонным столом, на совещании может прозвучать как выпад. Дело не в словах: меняется то, кто слушает и имеет ли он возможность ответить тем же.
+? Do que depende o efeito da piada? | De quem ouve e se pode responder | Só das palavras | Do volume da voz | Do horário => кто слушает и имеет ли он возможность ответить тем же
+? Como pode soar numa reunião? | Como um ataque | Como um elogio | Como algo infantil | Como uma ordem => может прозвучать как выпад
+@c2-8
+В итоговой работе мы переводили речь юбиляра. Дословный вариант был точен, но мёртв; вольный смешил зал, но приписывал старику остроты. Пришлось искать середину.
+? Qual o defeito da versão literal? | Era exata, mas sem vida | Era longa demais | Tinha erros graves | Era engraçada demais => Дословный вариант был точен, но мёртв
+? Qual o defeito da versão livre? | Atribuía ao velho piadas que não eram dele | Não fazia rir | Omitia o final | Era formal demais => приписывал старику остроты

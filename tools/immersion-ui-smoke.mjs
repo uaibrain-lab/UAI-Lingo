@@ -31,7 +31,7 @@ for(const c of sampleCourses.filter(c=>c.coverage==='immersion'&&!c.merged)){
  await act('theory-audio',{text:l.theory.examples[0].source});assert.equal(utterances.at(-1).lang,c.locale);
  await act('theory-to-practice');
  for(const q of l.exercises){
-  if(['choice','listen','dialogue'].includes(q.type)){if(q.type==='listen'){await act('listen');assert.equal(utterances.at(-1).lang,c.locale);}await act('choose',{value:q.answer});await act('check-answer');}
+  if(['choice','listen','dialogue','read'].includes(q.type)){if(q.type==='listen'){await act('listen');assert.equal(utterances.at(-1).lang,c.locale);}await act('choose',{value:q.answer});await act('check-answer');}
   else if(q.type==='match'){for(let i=0;i<q.pairs.length;i++){await act('match-left',{index:String(i)});await act('match-right',{index:String(i)});}}
   else if(q.type==='type'){answerInput.value=q.answer;answerInput.listeners.input();await act('check-answer');}
   else if(q.type==='speak'){await act('toggle-manual');fields.set('speech-fallback',{value:q.answer});await act('speech-submit');}
