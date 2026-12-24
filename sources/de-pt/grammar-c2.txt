@@ -1,0 +1,177 @@
+@grammar-sprachkritik
+# Crítica da linguagem
+Analisa enquadramentos e eufemismos, sem purismo.
+! Sprachkritik mit Sprachpurismus gleichsetzen. → Sprachkritik analysiert die Funktion eines Ausdrucks.
+= "Steuererleichterung" vs "Steuergeschenk" — zwei Frames für dieselbe Maßnahme. | "Alívio fiscal" x "presente fiscal": dois enquadramentos.
+= "Personalabbau" vs "Freisetzung von Arbeitskräften" — Euphemismus für Entlassungen. | "Corte de pessoal" x "liberação de mão de obra": eufemismo.
+= "Klimahysterie" vs "Klimaschutz" — dysphemistisches vs neutrales Framing. | "Histeria climática" x "proteção do clima".
+@grammar-verhandlungssprache
+# Linguagem de negociação
+Recuse com suavidade: *Da sehe ich noch Gesprächsbedarf*.
+! Das ist völlig inakzeptabel. → Da sehe ich noch erheblichen Gesprächsbedarf.
+= Wir werden Ihren Vorschlag sorgfältig prüfen. | Vamos examinar sua proposta com cuidado.
+= Ihre Position ist nachvollziehbar, allerdings müssen wir die finanziellen Rahmenbedingungen berücksichtigen. | Sua posição é compreensível, mas há o orçamento.
+= Wären Sie bereit, über eine alternative Lösung nachzudenken? | O senhor estaria disposto a pensar em alternativa?
+@grammar-kulturelle-referenzen
+# Referências culturais
+*Des Pudels Kern* (Fausto), *kafkaesk*: use só o que você entende.
+! Referenzen ohne Verständnis des Kontextes benutzen. → Nur Referenzen verwenden, die man wirklich versteht.
+= Damit sind wir am Ende der Fahnenstange angelangt. | Chegamos ao limite.
+= Nun ist das also des Pudels Kern! | Então é esse o xis da questão!
+= Die Bearbeitung meines Antrags war geradezu kafkaesk. | O trâmite do meu pedido foi kafkiano.
+@grammar-komplexe-satzgefuege
+# Períodos complexos
+Encaixes são possíveis, mas mais de três níveis cansam.
+! Zu viele Verschachtelungsebenen. → Höchstens drei Ebenen, sonst den Satz teilen.
+= Ich glaube, dass er, obwohl er wenig Erfahrung hat, die Aufgabe, die ihm gestellt wurde, gut lösen wird. | Acho que ele, apesar da pouca experiência, resolverá bem a tarefa que recebeu.
+= Die Frage, ob die Maßnahmen, die die Regierung ergriffen hat, ausreichen, wird kontrovers diskutiert. | Discute-se se bastam as medidas do governo.
+= Was immer auch geschehen mag — wir werden eine Lösung finden, die für alle tragbar ist. | Aconteça o que acontecer, acharemos uma solução aceitável.
+@grammar-alle-modi
+# Todos os modos
+Indicativo, imperativo, **Konjunktiv I** (relato, receitas) e **II** (irreal).
+! Er sagte, er wäre krank. → Er sagte, er sei krank.
+= Er sagte, er sei krank gewesen. | Ele disse que tinha estado doente.
+= Wenn ich mehr Zeit gehabt hätte, wäre ich gekommen. | Se tivesse tido tempo, teria vindo.
+= Man nehme 200g Mehl. | Tomam-se 200 g de farinha.
+= Gehen wir doch heute Abend ins Kino! | Vamos ao cinema hoje à noite!
+@grammar-stilistik
+# Estilística
+Do coloquial ao solene, o contexto decide.
+! Hi, ich hab Bock auf den Job! → Sehr geehrte Damen und Herren, hiermit bewerbe ich mich.
+= Haste mal Feuer? (umgangssprachlich) | Tem fogo aí? (gíria)
+= Könntest du mir bitte Feuer geben? (standard) | Pode me dar fogo, por favor? (padrão)
+= Dürfte ich Sie um Feuer bitten? (gehoben) | Poderia lhe pedir fogo? (formal)
+= Es wäre mir eine Ehre, wenn Sie mir Feuer geben würden. (ironisch-gehoben) | Seria uma honra se me desse fogo. (ironia solene)
+@grammar-integration-grammatisch
+# Integrar as estruturas
+Feche sempre a segunda parte da moldura verbal.
+! Bei langen Satzklammern den zweiten Teil vergessen. → Die Satzklammer bewusst abschließen.
+= Ich hätte das, wenn ich ehrlich bin, nicht anders gemacht, auch wenn es vielleicht komplizierter gewesen wäre. | Para ser sincero, eu não teria feito diferente, mesmo sendo talvez mais complicado.
+= Das, was ich eigentlich sagen wollte, bevor du mich unterbrochen hast, ist, dass wir das Meeting verschieben müssen. | O que eu ia dizer antes de você me cortar é que precisamos adiar a reunião.
+= Worauf ich hinauswill, ist Folgendes: Wir brauchen einen neuen Ansatz. | Aonde quero chegar: precisamos de nova abordagem.
+@grammar-erzaehlperspektiven
+# Perspectivas narrativas
+1ª pessoa, onisciente, pessoal e neutra; mantenha a escolhida.
+! Er betrat das Zimmer. Ich war müde. (ungewollt) → Er betrat das Zimmer. Er war müde.
+= Ich wusste sofort, dass etwas nicht stimmte. | Percebi na hora que algo estava errado.
+= Herr Meier wusste nicht, dass ihn eine Überraschung erwartete. | O sr. Meier não sabia que uma surpresa o esperava.
+= Er blickte aus dem Fenster. Wie lange sollte das noch so weitergehen? | Olhou pela janela. Até quando aquilo continuaria?
+= Ein Mann in blauem Mantel betrat das Gebäude. Er trug keine Tasche. | Um homem de casaco azul entrou no prédio. Não levava bolsa.
+@grammar-literarische-mittel
+# Recursos literários
+Comparação usa **wie**; metáfora identifica sem *wie*; metonímia, assíndeto, apóstrofe.
+! Er ist wie ein Bär an Stärke. (Metapher) → Er ist ein Bär an Stärke.
+= Der Wind heulte um das Haus wie ein verletztes Tier. | O vento uivava em torno da casa como um bicho ferido.
+= Das Weiße Haus dementierte die Vorwürfe. | A Casa Branca desmentiu as acusações.
+= Ich kam, sah und siegte. | Vim, vi e venci.
+= O Freiheit, wie lange muss man noch auf dich warten? | Ó liberdade, quanto ainda te esperaremos?
+@grammar-nuancen
+# Nuances
+*kennen* (pessoas, lugares) x *wissen* (fatos); *studieren* x *lernen*; *gefallen, mögen, lieben*.
+! Ich weiß ihn gut. → Ich kenne ihn gut.
+= Ich kenne ihn gut, aber ich weiß nicht, wo er wohnt. | Conheço-o bem, mas não sei onde mora.
+= Der Film hat mir gut gefallen. — Ich mag Komödien. — Ich liebe dich. | Gostei do filme. Gosto de comédias. Eu te amo.
+= Sie studiert an der Humboldt-Universität. — Er lernt für die Prüfung. | Ela cursa a Humboldt. Ele estuda para a prova.
+= Das Handy kann ich gut gebrauchen! — Verwenden Sie bitte einen Kugelschreiber. | O celular vem a calhar! Use caneta, por favor.
+@grammar-falsche-freunde
+# Falsos cognatos
+*bekommen* = receber (não "become"); *aktuell* = atual; *Gift* = veneno; *sensibel* = sensível.
+! I have become a letter. → I received a letter. Bekommen é receber.
+= Ich habe ein Geschenk bekommen. | Ganhei um presente.
+= Die aktuellen Nachrichten sind wichtig. | As notícias atuais são importantes.
+= Vorsicht, das ist Gift! | Cuidado, é veneno!
+= Sie ist sehr sensibel. | Ela é muito sensível.
+= Das ist also die Lösung. | Então essa é a solução.
+@grammar-uebersetzung
+# Tradução
+Expressões pedem equivalente, não palavra por palavra.
+! Good appetite! → Enjoy your meal!
+= Das ist nicht mein Bier. → That's not my problem. | Isso não é problema meu.
+= Das kannst du laut sagen. → You can say that again. | Pode apostar.
+= Ich habe die Nase voll. → I'm fed up. | Estou de saco cheio.
+= Mach's gut! → Take care! | Se cuida!
+= Guten Appetit! → Enjoy your meal! | Bom apetite!
+@grammar-sprachwandel
+# Mudança linguística
+Do antigo alto-alemão a Lutero e ao uso atual: mudar é natural.
+! Sprachwandel als Sprachverfall abwerten. → Sprachwandel ist ein natürlicher Prozess.
+= Ahd. gast → gesti, Nhd. Gast → Gäste | O plural antigo explica o trema em Gäste.
+= Ahd. mîn → Nhd. mein, Ahd. hûs → Nhd. Haus | Vogais longas viraram ditongos.
+= Luther (1545): Und Gott sprach / Es werde Liecht. → Heute: Es werde Licht. | A grafia de Lutero e a atual.
+= Heute: dem Peter sein Auto (ugs.) vs. Peters Auto (Standard) | "o carro do Peter": coloquial x padrão
+@grammar-sprachgeschichte
+# História da escrita
+Regras de 1901, Duden e a reforma de 1996 (*daß → dass*).
+! Vor der Reform 1996 gab es keine Regeln. → Die Regeln von 1901 waren verbindlich.
+= Vor 1996: Er wußte, daß es kalt war. → Heute: Er wusste, dass es kalt war. | Antes e depois da reforma.
+= Grimms Märchen: Es war einmal ein König, der hatte drei Töchter. | Era uma vez um rei que tinha três filhas.
+= Duden (1880) legte 27.000 Wörter normiert fest. | O Duden de 1880 normatizou 27 mil palavras.
+@grammar-textsorten
+# Gêneros textuais
+Notícia, artigo acadêmico, ata e carta de candidatura têm convenções próprias.
+! In einer Nachricht die eigene Meinung äußern. → Nachrichten sind neutral; Meinung gehört in den Kommentar.
+= Laut Polizeiangaben ereignete sich der Unfall gegen 18 Uhr. | Segundo a polícia, o acidente foi por volta das 18h.
+= Die vorliegende Arbeit untersucht den Einfluss von... | Este trabalho investiga a influência de...
+= TOP 3: Genehmigung des Protokolls. Einstimmig genehmigt. | Item 3: ata aprovada por unanimidade.
+= Sehr geehrte Damen und Herren, hiermit bewerbe ich mich... | Prezados, venho candidatar-me...
+@grammar-akademisches-schreiben
+# Escrita acadêmica
+Separe resultados (descrição) de discussão (interpretação) e cite as fontes.
+! Ergebnisse und Diskussion vermischen. → Ergebnisse beschreiben, Diskussion deuten.
+= Die vorliegende Arbeit untersucht die Frage, inwiefern... | Este trabalho examina em que medida...
+= Wie Müller (2020) darlegt, ist dieser Zusammenhang signifikant. | Como expõe Müller (2020), a relação é significativa.
+= Die Ergebnisse deuten darauf hin, dass ein Zusammenhang besteht (vgl. Abb. 3). | Os resultados indicam relação (ver fig. 3).
+= Zusammenfassend kann festgehalten werden, dass Hypothese 1 bestätigt wurde. | Em suma, a hipótese 1 se confirmou.
+@grammar-kreatives-schreiben
+# Escrita criativa
+Mostre com detalhes e varie os verbos de fala.
+! Immer nur sagte er und fragte sie. → Variieren: flüsterte, murmelte, rief.
+= Seine Hände zitterten, als er den Brief öffnete. Drinnen: nichts. Nur Stille. | As mãos tremiam ao abrir a carta. Dentro, nada.
+= Der Nebel hing schwer über den Feldern, als wäre die Welt in Watte gepackt. | A névoa pesava nos campos, como se o mundo estivesse em algodão.
+= Das glaubst du doch selbst nicht, murmelte sie und wandte sich ab. | "Nem você acredita nisso", murmurou, virando-se.
+= Die Turmuhr schlug Mitternacht. Zwölf schwere Schläge. Und dann Stille. | O relógio da torre bateu meia-noite. Depois, silêncio.
+@grammar-modalpartikeln
+# Partículas modais
+**doch, denn, mal, ja, eben, wohl** colorem a frase; *denn* só em perguntas.
+! Ich gehe denn nach Hause. → Ich gehe dann nach Hause.
+= Das ist doch ganz einfach! | Mas é bem simples!
+= Was machst du denn da? | O que é que você está fazendo aí?
+= Komm mal her! | Vem cá um pouco!
+= Das ist ja wunderbar! | Que maravilha!
+= Dann musst du eben Geduld haben. | Então tem que ter paciência mesmo.
+= Er wird wohl den Zug verpasst haben. | Ele deve ter perdido o trem.
+@grammar-fluessigkeit
+# Fluência
+Comunicar com precisão e naturalidade, com marcadores como *also, halt, naja*.
+! Flüssigkeit mit Schnelligkeit verwechseln. → Flüssigkeit ist mühelose und genaue Kommunikation.
+= Naja, das ist halt so — was will man machen? | Pois é, é assim mesmo, fazer o quê?
+= Ich würde sagen — also, wenn Sie mich fragen — dass wir den Termin besser verschieben sollten. | Eu diria, se me perguntam, que é melhor adiar.
+= Also, um es kurz zu machen: Die Sache ist die... | Bom, resumindo: a questão é...
+@grammar-deutschsprachige-welt
+# O mundo de língua alemã
+Alemanha, Áustria, Suíça e outros; dialeto suíço não é o alemão padrão suíço.
+! Schweizerdeutsch und Schweizer Hochdeutsch gleichsetzen. → Schweizerdeutsch sind Dialekte; Schweizer Hochdeutsch ist die Standardvarietät.
+= In Österreich sagt man heuer, in Deutschland dieses Jahr. | Na Áustria, "este ano" é heuer.
+= Die Schweiz kennt vier Amtssprachen: Deutsch, Französisch, Italienisch und Rätoromanisch. | A Suíça tem quatro línguas oficiais.
+= Laut Goethe-Institut lernen weltweit über 15 Millionen Menschen Deutsch. | Segundo o Goethe-Institut, mais de 15 milhões aprendem alemão.
+@grammar-sprachpolitik-de
+# Política linguística
+O Conselho de Ortografia decide a grafia; Duden é privado e o VDS é uma associação.
+! Alle sprachpolitischen Institutionen sind staatlich. → Duden ist privat, der VDS ist ein Verein.
+= Vor 1996: Er wußte, daß es kalt war. → Nach 1996: Er wusste, dass es kalt war. | Efeito da reforma ortográfica.
+= Das Gendersternchen (Lehrer*innen) wird vom Rat für deutsche Rechtschreibung derzeit nicht empfohlen. | O asterisco de gênero não é recomendado pelo Conselho.
+= Der Verein Deutsche Sprache kritisiert Anglizismen wie 'downloaden' und schlägt 'herunterladen' vor. | A associação critica anglicismos.
+@grammar-digitales-deutsch
+# Alemão digital
+Anglicismos conjugados à alemã (*gepostet, geliked*) e neologismos.
+! Ich habe das Foto gepost. → Ich habe das Foto gepostet.
+= Ich habe das Foto auf Instagram gepostet und es wurde sofort geliked. | Postei a foto no Instagram e logo curtiram.
+= Das meme ist total viral gegangen — alle reden darüber. | O meme viralizou.
+= DeepL übersetzt Deutsch präziser als viele ältere Systeme. | O DeepL traduz melhor que sistemas antigos.
+@grammar-mehrsprachigkeit-de
+# Plurilinguismo
+Alternar línguas é competência; há minorias protegidas como os sorábios.
+! Mehrsprachigkeit als Hindernis betrachten. → Mehrsprachigkeit ist eine Ressource.
+= In der Lausitz sind Ortsschilder zweisprachig: Bautzen / Budyšin. | Na Lusácia as placas são bilíngues.
+= Lass uns später im Café treffen, ich muss vorher noch was erledigen, tamam mı? | Vamos nos ver depois no café, tenho algo antes, beleza?
+= Die Europäische Charta der Regional- und Minderheitensprachen schützt Friesisch, Dänisch, Sorbisch und Romanes. | A Carta Europeia protege essas línguas minoritárias.

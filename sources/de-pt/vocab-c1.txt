@@ -1,0 +1,247 @@
+die Nuance~Nuance, feiner Unterschied | a nuance
+die Feinheit~kleiner, aber wichtiger Unterschied in Bedeutung oder Gestaltung | a sutileza
+der Zwischenton~feine, oft nur indirekt erkennbare Bedeutung zwischen eindeutigen Positionen | o meio-tom
+die Schattierung~leichte Abwandlung oder feiner Unterschied einer Bedeutung | a gradação de sombra
+der Beiklang~Beiklang oder Nebenbedeutung | a conotação
+die Färbung~besondere emotionale, stilistische oder regionale Prägung eines Ausdrucks | a coloração (do tom)
+der Unterton~indirekt mitschwingende Haltung oder Bedeutung einer Aussage | o subtom
+die Abstufung~Unterteilung in mehrere Grade zwischen zwei Ausprägungen | a graduação
+differenziert~feine Unterschiede und mehrere Gesichtspunkte berücksichtigend | matizado
+vielschichtig~vielschichtig und komplex | de muitas camadas
+die Ambivalenz~Ambivalenz, zwiespältige Gefühle | a ambivalência
+die Grauzone~Bereich, in dem Regeln oder die Grenze zwischen erlaubt und verboten nicht eindeutig sind | a zona cinzenta
+die Erkenntnis~durch Denken, Erfahrung oder Forschung gewonnenes Wissen | a descoberta, o conhecimento
+der Erkenntnisgewinn~Wissenszuwachs | o ganho de conhecimento
+die Evidenz~empirische Belege, die eine wissenschaftliche Aussage stützen | a evidência
+das Paradigma~grundlegendes Denkmodell, das die Forschung in einem Fach prägt | o paradigma
+die Kausalität~Kausalität, Ursache-Wirkung | a causalidade
+die Korrelation~Korrelation als statistischer Zusammenhang | a correlação
+die Replikation~Wiederholung einer Untersuchung, um ihre Ergebnisse zu überprüfen | a replicação
+die Validität~Maß dafür, ob ein Verfahren tatsächlich das erfasst, was es erfassen soll | a validade
+die Reliabilität~Zuverlässigkeit eines Messverfahrens bei wiederholter Anwendung | a confiabilidade
+der Rückschluss~aus Beobachtungen abgeleitete Aussage über Ursachen oder Zusammenhänge | a inferência
+postulieren~postulieren, als Annahme aufstellen | postular
+extrapolieren~extrapolieren, Daten hochrechnen | extrapolar
+sich erdreisten~sich anmaßen (gehoben) | ter a ousadia de
+gestatten~gestatten (formell erlauben) | permitir
+ersuchen~in förmlicher Sprache um etwas bitten | solicitar formalmente
+anheimstellen~jemandem eine Entscheidung oder Beurteilung überlassen; sehr formell | deixar a critério
+bezüglich~in Bezug auf; eine bestimmte Sache betreffend | referente a
+zwecks~mit dem Ziel oder zum Zweck einer Handlung | para fins de
+infolge~als Folge von; aufgrund eines Ereignisses | em consequência de
+hiermit~mit dieser Mitteilung oder Handlung; häufig in förmlichen Schreiben | por meio desta
+beiliegend~einem Schreiben als Anlage hinzugefügt | anexo
+vorab~vorab, im Voraus | de antemão
+anderweitig~anderweitig, sonst wo | de outro modo
+die Beschaffenheit~Gesamtheit der Eigenschaften und des Zustands einer Sache | a natureza, a constituição
+die Grundlagenforschung~wissenschaftliche Arbeit zum grundlegenden Verständnis ohne unmittelbares Anwendungsziel | a pesquisa básica
+die Feldforschung~Untersuchung im natürlichen Lebens- oder Handlungsumfeld statt im Labor | a pesquisa de campo
+die Metastudie~Untersuchung, die Ergebnisse mehrerer vorhandener Studien zusammenführt und bewertet | a metanálise
+die Randomisierung~zufällige Zuteilung von Untersuchungseinheiten zu Gruppen oder Bedingungen | a randomização
+die Doppelblindstudie~Untersuchung, bei der weder Teilnehmende noch betreuende Forschende die jeweilige Gruppenzuteilung kennen | o estudo duplo-cego
+der Peer-Review~Begutachtung wissenschaftlicher Arbeiten durch unabhängige Fachleute | a revisão por pares
+die Kohorte~Gruppe von Personen mit einem gemeinsamen Merkmal, die wissenschaftlich untersucht wird | a coorte
+der Querschnitt~Betrachtung verschiedener Personen oder Fälle zu einem bestimmten Zeitpunkt | o estudo transversal
+die Langzeitstudie~wissenschaftliche Untersuchung, die Entwicklungen über einen langen Zeitraum verfolgt | o estudo longitudinal
+die Signifikanz~Ergebnis eines statistischen Tests, bei dem die Daten nach einem festgelegten Kriterium gegen die Nullhypothese sprechen | a significância
+das Gütekriterium~Maßstab zur Beurteilung der Qualität eines wissenschaftlichen Verfahrens | o critério de qualidade
+die Fallstudie~eingehende Untersuchung eines einzelnen Falls in seinem Zusammenhang | o estudo de caso
+die Schnittstelle~Verbindungspunkt, an dem Systeme oder Bereiche Informationen austauschen | a interface
+die Implementierung~praktische Umsetzung einer geplanten Lösung, besonders in Software | a implementação
+die Inbetriebnahme~erstmaliges Einschalten und Verwenden einer Anlage oder eines Systems | a entrada em operação
+das Protokoll~festgelegte Regeln für den Austausch von Daten zwischen Systemen | o protocolo, a ata
+die Rechenleistung~Fähigkeit eines Computers, eine bestimmte Menge an Berechnungen pro Zeit auszuführen | o poder de processamento
+die Latenz~zeitliche Verzögerung zwischen einer Anfrage und der Reaktion oder Datenübertragung | a latência
+der Algorithmus~Algorithmus als Rechenvorschrift | o algoritmo
+die Redundanz~mehrfaches Vorhandensein von Daten oder Komponenten zur Absicherung gegen Ausfälle | a redundância
+die Skalierbarkeit~Fähigkeit eines Systems, durch angepasste Ressourcen mit veränderter Belastung umzugehen | a escalabilidade
+die Wartbarkeit~Eigenschaft eines Systems, mit vertretbarem Aufwand geprüft, korrigiert und verändert werden zu können | a facilidade de manutenção
+das Lastenheft~Dokument, in dem ein Auftraggeber die Anforderungen an eine Leistung festlegt | o caderno de requisitos
+das Pflichtenheft~Dokument, in dem der Auftragnehmer die geplante Umsetzung der Anforderungen beschreibt | a especificação funcional
+die Geschäftsleitung~Personen, die ein Unternehmen führen und wesentliche Entscheidungen treffen | a diretoria
+die Tarifverhandlung~Gespräche zwischen Gewerkschaften und Arbeitgebern über Löhne und Arbeitsbedingungen | a negociação salarial coletiva
+die Betriebsvereinbarung~schriftliche Regelung zwischen Arbeitgeber und Betriebsrat für einen Betrieb | o acordo de empresa
+die Akquise~Gewinnung neuer Kunden oder Aufträge | a prospecção de clientes
+das Outsourcing~Auslagerung von Dienstleistungen | a terceirização
+die Wertschöpfungskette~Abfolge der Tätigkeiten, durch die aus Ausgangsstoffen ein vermarktbares Produkt entsteht | a cadeia de valor
+der Jahresabschluss~rechnerischer Abschluss eines Geschäftsjahres, insbesondere mit Bilanz und Gewinn-und-Verlust-Rechnung | o balanço anual
+der Geschäftsbericht~Veröffentlichung über die wirtschaftliche Lage und Tätigkeit eines Unternehmens | o relatório anual
+der Aufsichtsrat~Gremium, das die Leitung eines Unternehmens überwacht | o conselho fiscal
+die Dividende~an Anteilseigner ausgeschütteter Teil des Unternehmensgewinns | o dividendo
+die Insolvenz~Insolvenz, Zahlungsunfähigkeit | a insolvência
+der Umsatzrückgang~Abnahme der Erlöse aus dem Verkauf von Waren oder Dienstleistungen | a queda de faturamento
+die Ironie~Ausdruck, bei dem das Gemeinte vom wörtlich Gesagten abweicht, oft ins Gegenteil | a ironia
+der Sarkasmus~Sarkasmus als beißende Ironie | o sarcasmo
+der Galgenhumor~scherzhafte Haltung angesichts einer bedrohlichen oder hoffnungslosen Lage | o humor negro
+die Satire~künstlerische Darstellung, die Missstände durch Spott, Überzeichnung oder Ironie kritisiert | a sátira
+der Zynismus~Zynismus, menschenverachtende Haltung | o cinismo
+die Pointe~überraschender, oft komischer Schlusspunkt einer Erzählung oder eines Witzes | o desfecho da piada
+die Übertreibung~Übertreibung, Überzeichnung | o exagero
+der Wortwitz~komische Wirkung durch Mehrdeutigkeit, Klang oder ungewöhnliche Kombination von Wörtern | o trocadilho
+die Anspielung~indirekter Hinweis auf eine als bekannt vorausgesetzte Person, Aussage oder Begebenheit | a alusão
+augenzwinkernd~humorvoll und nicht ganz ernst gemeint | com uma piscadela
+spöttisch~jemanden oder etwas mit ironischen oder herabsetzenden Bemerkungen lächerlich machend | zombeteiro
+selbstironisch~selbstironisch, sich selbst aufs Korn nehmend | autoirônico
+die Hochkultur~traditionell als besonders anspruchsvoll bewertete Kunstformen wie klassische Musik oder Literatur | a alta cultura
+die Subkultur~Lebensweise einer Gruppe mit eigenen Normen, die von der Mehrheitskultur abweichen | a subcultura
+die Populärkultur~kulturelle Angebote und Praktiken, die ein breites Publikum erreichen | a cultura popular
+der Zeitgeist~für eine Epoche typische Denkweisen, Einstellungen und Wertvorstellungen | o espírito da época
+die Avantgarde~Avantgarde als Kunstvorreiter | a vanguarda
+der Kanon~Auswahl von Werken, die in einer Gemeinschaft als besonders bedeutend gelten | o cânone
+die Rezeption~Aufnahme, Deutung und Wirkung eines Werkes beim Publikum | a recepção
+die Ästhetik~Lehre von sinnlicher Wahrnehmung, Schönheit und Kunst; auch die gestalterische Wirkung eines Werkes | a estética
+das Kunstwerk~durch künstlerische Gestaltung entstandenes Werk, etwa ein Bild oder eine Skulptur | a obra de arte
+die Inszenierung~gestalterische Umsetzung eines Theaterstücks für die Bühne | a encenação
+intellektuell~das Denken, den Verstand und die geistige Auseinandersetzung betreffend | intelectual
+das Gedankengut~Gesamtheit der Ideen und Vorstellungen einer Person, Gruppe oder Bewegung | o ideário
+die Rhetorik~Kunst und Lehre des wirkungsvollen Redens | a retórica
+die Eloquenz~Eloquenz, Wortgewandtheit | a eloquência
+die Ausdrucksweise~Art, Gedanken sprachlich zu formulieren | o modo de se expressar
+die Formulierung~sprachliche Fassung eines Gedankens mit bestimmten Wörtern | a formulação
+der Redeschwall~lange, kaum unterbrochene Folge vieler Worte | a verborragia
+die Wortgewandtheit~Fähigkeit, sich flüssig, treffend und abwechslungsreich auszudrücken | a facilidade com as palavras
+die Redewendung~Redewendung als feste Wendung | a expressão idiomática
+der Vortrag~zusammenhängende mündliche Darstellung eines Themas vor Zuhörern | a palestra
+die Ansprache~meist kurze Rede an eine Gruppe zu einem bestimmten Anlass | o discurso
+der Lapsus~Lapsus, versehentlicher Fehler | o lapso
+der Versprecher~unbeabsichtigter Fehler beim Sprechen, etwa ein vertauschtes Wort oder ein falscher Laut | o erro de fala
+die Schlagfertigkeit~Fähigkeit, schnell und treffend auf unerwartete Äußerungen zu reagieren | a presença de espírito
+die Gliederung~geordnete Einteilung eines Textes oder Vortrags in Abschnitte | a estrutura, o roteiro
+der Aufhänger~aktueller Anlass oder auffälliger Einstieg, der Interesse an einem Thema weckt | o gancho
+die Folie~einzelne angezeigte Seite einer Präsentation | o slide
+das Schaubild~Schaubild oder Diagramm | o diagrama
+die Visualisierung~bildliche Darstellung von Informationen oder Zusammenhängen | a visualização
+veranschaulichen~durch Beispiele oder Bilder leichter verständlich machen | ilustrar, tornar claro
+das Handout~an Zuhörer verteiltes Blatt mit den wichtigsten Informationen eines Vortrags | o material impresso (de apoio)
+einschlägig~einschlägig, relevant zum Thema | pertinente, especializado
+das Fazit~Fazit als Abschluss | o balanço final
+das Resümee~Resümee, Zusammenfassung | o resumo final
+der Leitfaden~Leitfaden als Anleitung | o guia
+die Varietät~Ausprägung einer Sprache mit eigenen regionalen, sozialen oder funktionalen Merkmalen | a variedade linguística
+die Standardsprache~überregional anerkannte, normierte Sprachform für öffentliche und formelle Kommunikation | a língua padrão
+die Umgangssprache~Sprachform der informellen alltäglichen Kommunikation | a linguagem coloquial
+der Jargon~besondere Ausdrucksweise einer Berufs- oder Interessengruppe | o jargão
+der Soziolekt~für eine soziale Gruppe typische Sprachform | o socioleto
+der Regiolekt~regional geprägte Alltagssprache zwischen Dialekt und Standardsprache | o regioleto
+die Hochsprache~überregional anerkannte, normierte Sprachform, besonders in formellen Kontexten | a língua culta
+die Fachsprache~für ein Fachgebiet typische Ausdrucksweise mit speziellen Begriffen | a linguagem técnica
+das Register~an Situation, Zweck und Gesprächspartner angepasste Ausdrucksweise | o registro
+der Sprachwandel~Veränderung von Lauten, Wörtern, Bedeutungen oder Grammatik im Lauf der Zeit | a mudança linguística
+die Lehnübersetzung~wortgetreue Nachbildung eines fremdsprachigen Ausdrucks mit eigenen sprachlichen Mitteln | o decalque
+der Anglizismus~aus dem Englischen übernommenes Wort oder sprachliches Merkmal | o anglicismo
+der Dialekt~regional begrenzte Sprachform mit eigenen Lauten, Wörtern und grammatischen Regeln | o dialeto
+die Mundart~Mundart als Regionalvariante | o falar regional
+bairisch~zu den oberdeutschen Dialekten großer Teile Bayerns und Österreichs gehörend | bávaro
+niederdeutsch~zur Sprache des norddeutschen Raums gehörend, die die hochdeutsche Lautverschiebung nicht mitgemacht hat | baixo-alemão
+sächsisch~zu den ostmitteldeutschen Dialekten Sachsens gehörend | saxão
+schwäbisch~zu den alemannischen Dialekten Württembergs und Bayerisch-Schwabens gehörend | suábio
+die Sprachgrenze~geografische Grenze zwischen Gebieten mit unterschiedlichen Sprachen oder Sprachformen | a fronteira linguística
+die Dialektfärbung~erkennbare regionale Merkmale in einer ansonsten standardnahen Sprechweise | o sotaque dialetal
+die Aussprachevariante~eine von mehreren gebräuchlichen Arten, ein Wort auszusprechen | a variante de pronúncia
+die Dialektpflege~Bemühung, regionale Sprachformen zu erhalten und weiterzugeben | a preservação dos dialetos
+der Sprachatlas~Kartensammlung zur geografischen Verteilung sprachlicher Merkmale | o atlas linguístico
+die Zweisprachigkeit~Fähigkeit, zwei Sprachen zu verwenden; auch ihr Nebeneinander in einer Gemeinschaft | o bilinguismo
+die Analyse~systematische Untersuchung einzelner Bestandteile und ihrer Zusammenhänge | a análise
+die Auswertung~systematische Prüfung und Deutung erhobener Informationen | a avaliação (de dados)
+die Kenngröße~Zahlenwert, der eine wichtige Eigenschaft eines Systems oder einer Datenmenge beschreibt | o indicador
+der Parameter~Größe, deren Wert die Eigenschaften oder das Verhalten eines Modells bestimmt | o parâmetro
+die Stichprobe~für eine Untersuchung ausgewählter Teil einer größeren Menge von Personen oder Fällen | a amostra
+der Störfaktor~zusätzlicher Einfluss, der ein Untersuchungsergebnis verzerren kann | o fator de interferência
+die Fehlerquote~Anteil fehlerhafter Fälle an der Gesamtzahl der betrachteten Fälle | a taxa de erro
+die Abweichung~Unterschied zwischen einem beobachteten Wert und einem Vergleichswert | o desvio
+die Tendenz~erkennbare Richtung einer Entwicklung oder eines Verhaltens | a tendência
+schlüssig~logisch zusammenhängend und ohne innere Widersprüche | conclusivo
+stichhaltig~stichhaltig, gut begründet | sólido (argumento)
+die Plausibilität~Eigenschaft einer Aussage, nachvollziehbar und einleuchtend zu sein | a plausibilidade
+die Synthese~Zusammenführung verschiedener Elemente oder Ansätze zu einem neuen Ganzen | a síntese
+die Verknüpfung~Verbindung einzelner Elemente miteinander | a ligação
+die Verzahnung~enges Zusammenwirken aufeinander abgestimmter Teile oder Systeme | o entrelaçamento
+die Fusion~Fusion oder Verschmelzung | a fusão
+die Kombination~Zusammenstellung oder Verbindung mehrerer Elemente | a combinação
+verschmelzen~sich so verbinden, dass ein einheitliches Ganzes entsteht | fundir-se
+integrieren~in ein größeres Ganzes einbeziehen oder eingliedern | integrar
+harmonisieren~Regeln oder Verfahren so angleichen, dass sie miteinander vereinbar sind | harmonizar
+abstimmen~mit anderen koordinieren oder aufeinander ausrichten | coordenar, ajustar
+ineinandergreifen~so zusammenwirken, dass die einzelnen Teile einander ergänzen | engrenar
+der Einklang~Übereinstimmung oder harmonisches Zusammenwirken | a consonância
+die Ganzheitlichkeit~Berücksichtigung aller wesentlichen Teile und ihrer Zusammenhänge | a visão de conjunto
+in Anbetracht~unter Berücksichtigung von; wenn man etwas bedenkt | em vista de
+angesichts~beim Betrachten oder unter Berücksichtigung einer Situation | diante de
+hinsichtlich~in Bezug auf; eine bestimmte Sache betreffend | no que diz respeito a
+vermöge~aufgrund oder mithilfe einer Fähigkeit oder Eigenschaft; gehoben | em virtude de
+kraft~aufgrund einer rechtlichen Befugnis oder wirksamen Regelung | por força de
+zulasten~zum Nachteil oder auf Kosten von jemandem | em prejuízo de
+zugunsten~zum Vorteil oder Nutzen von jemandem | em favor de
+unbeschadet~ohne etwas zu beeinträchtigen oder dessen Gültigkeit einzuschränken; rechtssprachlich | sem prejuízo de
+vorbehaltlich~unter der Bedingung, dass etwas noch geprüft oder genehmigt wird | com a ressalva de
+mithilfe~unter Nutzung der Unterstützung einer Person oder eines Mittels | com a ajuda de
+anhand~gestützt auf oder unter Verwendung von etwas als Grundlage | com base em
+demzufolge~demzufolge, als Folge | por conseguinte
+Die vorliegende Arbeit befasst sich mit... | Este trabalho trata de...
+Im Folgenden soll untersucht werden, inwiefern... | A seguir, investigaremos em que medida...
+Vor diesem Hintergrund stellt sich die Frage, ob... | Nesse contexto, coloca-se a questão de se...
+Diese Annahme bedarf einer näheren Betrachtung. | Essa suposição requer um exame mais atento.
+Es lässt sich konstatieren, dass... | Pode-se constatar que...
+Daraus ergibt sich die Schlussfolgerung, dass... | Daí resulta a conclusão de que...
+Zusammenfassend lässt sich festhalten, dass... | Em resumo, pode-se registrar que...
+Die Daten legen nahe, dass... | Os dados sugerem que...
+Dies wirft weiterführende Fragen auf. | Isso levanta novas questões.
+In der Fachliteratur herrscht Einigkeit darüber, dass... | Na literatura especializada há consenso de que...
+Es sei an dieser Stelle angemerkt, dass... | Observe-se neste ponto que...
+Ein nicht zu vernachlässigender Aspekt ist... | Um aspecto não desprezível é...
+In Anbetracht der bisherigen Erkenntnisse... | Em vista do que se sabe até agora...
+Abschließend sei erwähnt, dass... | Para concluir, mencione-se que...
+Meine sehr verehrten Damen und Herren, | Minhas estimadas senhoras e senhores,
+Ich möchte Ihre Aufmerksamkeit auf ... lenken. | Gostaria de chamar sua atenção para ....
+Lassen Sie mich dies anhand eines Beispiels verdeutlichen. | Permitam-me esclarecer isso com um exemplo.
+Der entscheidende Punkt ist... | O ponto decisivo é...
+Wie Sie sehen werden... | Como os senhores verão...
+An dieser Stelle möchte ich kurz innehalten. | Neste ponto quero fazer uma breve pausa.
+Ich komme nun zum Kern meiner Ausführungen. | Chego agora ao cerne da minha exposição.
+Wenn Sie mir diesen kleinen Exkurs gestatten... | Se me permitem essa breve digressão...
+Wenngleich ..., so ist doch... | Ainda que ..., ainda assim...
+Erlauben Sie mir, eine Schlussfolgerung zu ziehen. | Permitam-me tirar uma conclusão.
+Ich danke Ihnen für Ihre Aufmerksamkeit. | Agradeço a atenção dos senhores.
+Einwände sind selbstverständlich willkommen. | Objeções são naturalmente bem-vindas.
+Dem möchte ich noch hinzufügen... | A isso eu gostaria de acrescentar...
+Dass dies nicht ohne Folgen bleiben kann, liegt auf der Hand. | É evidente que isso não pode ficar sem consequências.
+Mit Verlaub möchte ich darauf hinweisen, dass... | Com a devida licença, gostaria de observar que...
+Das wirft die grundsätzliche Frage auf, ob... | Isso levanta a questão fundamental de se...
+Man sollte sich vor voreiligen Schlüssen hüten. | Convém evitar conclusões precipitadas.
+Es wäre ein Trugschluss zu glauben, dass... | Seria uma ilusão acreditar que...
+Lassen Sie uns das Problem von einer anderen Seite angehen. | Vamos abordar o problema por outro lado.
+In diesem Punkt herrscht weitgehend Konsens. | Nesse ponto há amplo consenso.
+Ich kann mich des Eindrucks nicht erwehren, dass... | Não consigo evitar a impressão de que...
+Dem liegt die Annahme zugrunde, dass... | Isso se baseia na suposição de que...
+Mir scheint, dass hier ein Denkfehler vorliegt. | Parece-me que há aqui um erro de raciocínio.
+Die Crux der Sache liegt darin, dass... | O xis da questão está em que...
+Man könnte dem entgegnen, dass... | Poder-se-ia replicar que...
+Ich kann Ihre Bedenken durchaus nachvollziehen. | Compreendo perfeitamente suas ressalvas.
+Das soll nicht heißen, dass... | Isso não quer dizer que...
+Die Beweislast liegt bei demjenigen, der die Behauptung aufstellt. | O ônus da prova cabe a quem faz a afirmação.
+Grüß Gott! | Olá! (sul e Áustria)
+Servus! | Oi / Tchau! (Áustria e Baviera)
+Pfiat di! | Tchau! (Baviera e Áustria)
+Das ist leiwand. | Isso é o máximo. (Áustria)
+Das geht sich aus. | Dá tempo, dá certo. (Áustria)
+Grüezi! | Olá! (Suíça)
+Merci vielmal! | Muito obrigado! (Suíça)
+Uf Wiederluege! | Até logo! (Suíça)
+Das ist ein Schmafu. | Isso é uma porcaria. (Áustria)
+Es isch schön gsi. | Foi bom. (suíço-alemão)
+Ein Kracherl, bitte. | Um refrigerante, por favor. (Áustria)
+Passt schon. | Está bom assim.
+Das Velo abstellen. | Estacionar a bicicleta. (Suíça)
+Die Bundesregierung hat beschlossen, dass... | O governo federal decidiu que...
+Dies wirft die grundsätzliche Frage nach der Verhältnismäßigkeit auf. | Isso levanta a questão fundamental da proporcionalidade.
+Im Grundgesetz ist verankert, dass... | Está consagrado na Lei Fundamental que...
+Die Opposition wirft der Regierung vor, ... | A oposição acusa o governo de ....
+Darüber hinaus besteht dringender Handlungsbedarf. | Além disso, há necessidade urgente de agir.
+Dem stehen allerdings erhebliche verfassungsrechtliche Bedenken entgegen. | Contra isso há, porém, sérias objeções constitucionais.
+Die Fraktion hat einen entsprechenden Antrag eingebracht. | A bancada apresentou um requerimento nesse sentido.
+Die Zivilgesellschaft fordert mehr Transparenz. | A sociedade civil exige mais transparência.
+Dieses Thema ist Gegenstand einer kontroversen öffentlichen Debatte. | Esse tema é objeto de um debate público controverso.
+Der Gesetzentwurf sieht vor, dass... | O projeto de lei prevê que...
+Das verstößt gegen das Diskriminierungsverbot. | Isso viola a proibição de discriminação.
+Langfristig betrachtet ist diese Politik nicht nachhaltig. | A longo prazo, essa política não é sustentável.
+Die Mehrheitsverhältnisse im Bundestag lassen dies derzeit nicht zu. | A correlação de forças no Bundestag não permite isso no momento.

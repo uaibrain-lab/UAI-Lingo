@@ -1,0 +1,230 @@
+@grammar-verb-sein
+# O verbo sein (ser, estar)
+ich **bin**, du **bist**, er/sie/es **ist**, wir **sind**, ihr **seid**, sie/Sie **sind**. O sujeito não pode ser omitido.
+! Ich bin heiße Tom. → Ich heiße Tom. Não junte sein e heißen.
+! Sind müde. → Wir sind müde. O pronome é obrigatório.
+= Ich bin Student. | Sou estudante.
+= Bist du aus Berlin? | Você é de Berlim?
+= Wir sind müde. | Estamos cansados.
+= Sie ist Lehrerin. | Ela é professora.
+= Seid ihr fertig? | Vocês estão prontos?
+= Das Wetter ist schön. | O tempo está bom.
+@grammar-verb-haben
+# O verbo haben (ter)
+ich **habe**, du **hast**, er **hat**, wir **haben**, ihr **habt**, sie **haben**. Idade usa *sein*; frio usa *mir ist kalt*.
+! Ich habe 25 Jahre. → Ich bin 25 Jahre alt.
+! Ich habe kalt. → Mir ist kalt.
+= Ich habe einen Bruder. | Tenho um irmão.
+= Hast du Zeit? | Você tem tempo?
+= Er hat Hunger. | Ele está com fome.
+= Wir haben kein Geld. | Não temos dinheiro.
+= Habt ihr Kinder? | Vocês têm filhos?
+= Sie hat Geburtstag. | Ela faz aniversário.
+@grammar-personalpronomen
+# Pronomes pessoais
+**ich, du, er, sie, es, wir, ihr, sie, Sie** (formal). O pronome segue o gênero da palavra: *der Tisch → er*.
+! Wo wohnen? → Wo wohnst du? O pronome não se omite.
+! Der Tisch ist alt. Sie ist kaputt. → Der Tisch ist alt. Er ist kaputt.
+= Ich komme aus Spanien. | Venho da Espanha.
+= Wo wohnst du? | Onde você mora?
+= Er ist mein Freund. | Ele é meu amigo.
+= Wir gehen ins Kino. | Vamos ao cinema.
+= Kommt ihr mit? | Vocês vêm junto?
+= Woher kommen Sie? | De onde o senhor é?
+@grammar-ja-nein-doch
+# Ja, nein e doch
+A uma pergunta negativa, para contradizer e afirmar, usa-se **doch**; **nein** confirma a negação.
+! Hast du keinen Hunger? — Ja, ich habe Hunger. → Hast du keinen Hunger? — Doch, ich habe Hunger.
+= Kommst du mit? — Ja, gern. | Você vem? — Sim, com prazer.
+= Kommst du mit? — Nein, ich habe keine Zeit. | Você vem? — Não, não tenho tempo.
+= Kommst du nicht mit? — Doch, ich komme mit. | Você não vem? — Vou, sim.
+= Hast du keinen Hunger? — Doch, ich habe Hunger. | Você não está com fome? — Estou, sim.
+= Magst du keinen Kaffee? — Nein, ich trinke keinen Kaffee. | Você não gosta de café? — Não, não tomo café.
+= Bist du nicht müde? — Doch, sehr! | Você não está cansado? — Estou, muito!
+@grammar-bestimmte-artikel
+# Artigos definidos
+**der** (masculino), **die** (feminino), **das** (neutro); no plural sempre **die**. Aprenda cada substantivo com o artigo.
+! Die Auto ist schnell. → Das Auto ist schnell.
+! Der Kinder spielen. → Die Kinder spielen.
+= Der Hund ist braun. | O cachorro é marrom.
+= Die Katze schläft. | A gata está dormindo.
+= Das Kind spielt. | A criança brinca.
+= Die Bücher sind neu. | Os livros são novos.
+= Der Tisch ist aus Holz. | A mesa é de madeira.
+= Die Stadt ist schön. | A cidade é bonita.
+@grammar-unbestimmte-artikel
+# Artigos indefinidos
+**ein** (der/das), **eine** (die). Não há indefinido no plural, e profissões e nacionalidades vêm sem artigo.
+! Ich bin ein Lehrer. → Ich bin Lehrer.
+! Da ist eine Männer. → Da sind Männer.
+= Das ist ein Tisch. | Isto é uma mesa.
+= Ich habe eine Frage. | Tenho uma pergunta.
+= Das ist ein Buch. | Isto é um livro.
+= Es gibt ein Problem. | Há um problema.
+= Hier sind Stühle. | Aqui há cadeiras.
+= Ein Hund ist ein Haustier. | O cachorro é um animal de estimação.
+@grammar-genus
+# Gênero dos substantivos
+Pistas: **-ung, -heit, -keit, -tion, -tät** são femininos; **-chen** é neutro; dias, meses e estações são masculinos.
+! der Information → die Information
+! die Mädchen → das Mädchen
+= der Lehrer → die Lehrerin | o professor → a professora
+= die Freiheit | a liberdade
+= das Mädchen | a menina
+= der Montag | a segunda-feira
+= die Universität | a universidade
+= das Instrument | o instrumento
+@grammar-possessivartikel
+# Possessivos
+**mein, dein, sein, ihr, unser, euer, ihr, Ihr**; ganham **-e** antes de feminino e plural. *euer* + e vira *eure*.
+! Das ist sein Freundin. → Das ist seine Freundin.
+! Das ist euere Katze. → Das ist eure Katze.
+= Das ist mein Buch. | Este é meu livro.
+= Das ist meine Tasche. | Esta é minha bolsa.
+= Sein Auto ist neu. | O carro dele é novo.
+= Unsere Kinder sind klein. | Nossos filhos são pequenos.
+= Ist das euer Hund? | É o cachorro de vocês?
+= Wo ist Ihr Pass? | Onde está o seu passaporte?
+@grammar-adjektive
+# Adjetivos
+Depois de *sein* o adjetivo não muda (*Der Film ist interessant*). Antes do substantivo ele ganha terminação.
+! Der Film ist interessante. → Der Film ist interessant.
+! Das ist ein groß Haus. → Das ist ein großes Haus.
+= Der Film ist interessant. | O filme é interessante.
+= Mein Zimmer ist klein. | Meu quarto é pequeno.
+= Die Suppe ist zu heiß. | A sopa está quente demais.
+= Bist du müde? | Você está cansado?
+= Das ist zu teuer. | Isso é caro demais.
+= Deutsch ist nicht schwer. | Alemão não é difícil.
+@grammar-akkusativ
+# Acusativo
+É o caso do objeto direto e vem depois de **für, durch, ohne, gegen, um**. Só o masculino muda: **der → den, ein → einen**.
+! Ich sehe der Mann. → Ich sehe den Mann.
+! Das ist für der Vater. → Das ist für den Vater.
+= Ich sehe den Mann. | Vejo o homem.
+= Er kauft einen Computer. | Ele compra um computador.
+= Das Geschenk ist für die Mutter. | O presente é para a mãe.
+= Wir gehen durch den Park. | Atravessamos o parque.
+= Ich habe keinen Hunger. | Não estou com fome.
+= Ohne dich macht es keinen Spaß. | Sem você não tem graça.
+@grammar-regelmaessige-verben
+# Verbos regulares no presente
+Radical + **-e, -st, -t, -en, -t, -en**. Radical em -t/-d insere e: *du arbeitest*.
+! Du arbeitst. → Du arbeitest.
+! Er wohne in Berlin. → Er wohnt in Berlin.
+= Ich wohne in Berlin. | Moro em Berlim.
+= Du lernst Deutsch. | Você aprende alemão.
+= Er arbeitet bei Siemens. | Ele trabalha na Siemens.
+= Wir kaufen ein Auto. | Compramos um carro.
+= Tanzt du gern? | Você gosta de dançar?
+= Sie spielen Fußball. | Eles jogam futebol.
+@grammar-trennbare-verben
+# Verbos separáveis
+O prefixo vai para o fim da frase: *Ich stehe um 7 Uhr **auf***. Com modal, o infinitivo fica inteiro.
+! Ich aufstehe um 7 Uhr. → Ich stehe um 7 Uhr auf.
+! Kannst du mich morgen anrufst? → Kannst du mich morgen anrufen?
+= Ich stehe jeden Tag um 7 Uhr auf. | Levanto todo dia às 7.
+= Rufst du mich morgen an? | Você me liga amanhã?
+= Wir kaufen am Samstag ein. | Fazemos compras no sábado.
+= Sie sieht abends fern. | Ela vê TV à noite.
+= Wann fängt der Film an? | Quando começa o filme?
+= Kommst du mit ins Kino? | Você vem ao cinema?
+@grammar-uhrzeit
+# As horas
+**halb vier = 3h30** (metade do caminho para as quatro). *Viertel nach/vor*; depois de *halb* não se diz *Uhr*.
+! Es ist halb drei = 3:30 → Es ist halb vier = 3:30
+! Um halb drei Uhr → Um halb drei
+= Wie spät ist es? — Es ist halb zehn. | Que horas são? — Nove e meia.
+= Der Bus kommt um Viertel nach acht. | O ônibus chega às oito e quinze.
+= Der Film beginnt um zwanzig Uhr. | O filme começa às 20h.
+= Ich arbeite von neun bis fünf. | Trabalho das nove às cinco.
+= Es ist fünf vor zwölf. | São cinco para as doze.
+= Um wie viel Uhr frühstückst du? | A que horas você toma café?
+@grammar-wochentage
+# Dias, meses e preposições
+**am** para dias e partes do dia, **im** para meses e estações, **um** para horas, **von… bis** para intervalos.
+! In Montag arbeite ich. → Am Montag arbeite ich.
+! Am Sommer ist es heiß. → Im Sommer ist es heiß.
+= Am Montag habe ich frei. | Na segunda estou de folga.
+= Im Sommer fahren wir ans Meer. | No verão vamos à praia.
+= Der Kurs beginnt um 9 Uhr. | O curso começa às 9.
+= Ich arbeite von Dienstag bis Freitag. | Trabalho de terça a sexta.
+= Am Wochenende schlafe ich lange. | No fim de semana durmo até tarde.
+= Im Januar ist es kalt. | Em janeiro faz frio.
+@grammar-moegen-gern
+# Gostar: mögen e gern
+**mögen** + substantivo; **verbo + gern** para atividades; **lieber** (prefiro), **am liebsten** (mais que tudo).
+! Ich mag Tennis spielen. → Ich spiele gern Tennis.
+! Ich mag mehr Kaffee. → Ich mag Kaffee lieber.
+= Ich mag Schokolade. | Gosto de chocolate.
+= Magst du klassische Musik? | Você gosta de música clássica?
+= Ich spiele gern Tennis. | Gosto de jogar tênis.
+= Ich trinke lieber Tee als Kaffee. | Prefiro chá a café.
+= Am liebsten esse ich Pizza. | O que mais gosto de comer é pizza.
+= Möchtest du etwas trinken? | Quer beber alguma coisa?
+@grammar-verneinung
+# Negação: nicht e kein
+**kein** nega substantivo com *ein* ou sem artigo; **nicht** nega verbo, adjetivo ou substantivo definido.
+! Ich habe nicht ein Auto. → Ich habe kein Auto.
+! Der Film ist kein gut. → Der Film ist nicht gut.
+= Ich verstehe das nicht. | Não entendo isso.
+= Das ist nicht teuer. | Isso não é caro.
+= Ich habe kein Auto. | Não tenho carro.
+= Er trinkt keinen Kaffee. | Ele não toma café.
+= Das ist keine gute Idee. | Não é uma boa ideia.
+= Ich habe keine Zeit. | Não tenho tempo.
+@grammar-imperativ
+# Imperativo
+du: radical sem pronome (**Komm!**, sem o trema de *fahren*); ihr: **Esst!**; Sie: verbo + Sie (**Nehmen Sie**). Sein: *sei, seid, seien Sie*.
+! Du komm hier! → Komm hierher!
+! Fähr nach Hause! → Fahr nach Hause!
+= Komm bitte hierher! | Venha cá, por favor!
+= Warte einen Moment! | Espere um momento!
+= Esst langsam! | Comam devagar!
+= Nehmen Sie Platz! | Sente-se, por favor!
+= Sei ruhig! | Fique quieto!
+= Lies den Text! | Leia o texto!
+@grammar-es-gibt
+# Es gibt (há)
+**es gibt** + acusativo, sempre no singular, mesmo com plural.
+! Es geben viele Leute. → Es gibt viele Leute.
+! Es gibt der Supermarkt. → Es gibt einen Supermarkt.
+= Es gibt einen Supermarkt in der Nähe. | Há um supermercado aqui perto.
+= Gibt es hier ein Krankenhaus? | Há um hospital aqui?
+= Es gibt keine Probleme. | Não há problemas.
+= In Berlin gibt es viele Museen. | Em Berlim há muitos museus.
+= Es gibt heute Abend eine Party. | Hoje à noite tem festa.
+= Gibt es noch Kaffee? | Ainda tem café?
+@grammar-lokalpraepositionen
+# Preposições de lugar
+**auf, unter, neben, vor, an, in**: indicando posição (*wo?*) pedem dativo. *in dem = im*, *an dem = am*.
+! Das Buch ist auf der Tisch. → Das Buch ist auf dem Tisch.
+! Ich bin in das Kino. → Ich bin im Kino.
+= Das Buch liegt auf dem Tisch. | O livro está em cima da mesa.
+= Die Katze ist unter dem Bett. | O gato está debaixo da cama.
+= Das Kino ist neben dem Bahnhof. | O cinema fica ao lado da estação.
+= Wir warten vor dem Kino. | Esperamos em frente ao cinema.
+= Der Spiegel hängt an der Wand. | O espelho está pendurado na parede.
+= Mein Handy ist in der Tasche. | Meu celular está na bolsa.
+@grammar-dativ-basic
+# Dativo básico
+Depois de **mit, nach, bei, von, zu, aus**: der/das → **dem**, die → **der**. *zum*, *zur*.
+! Ich fahre mit der Bus. → Ich fahre mit dem Bus.
+! Ich gehe zu der Arbeit. → Ich gehe zur Arbeit.
+= Ich fahre mit dem Bus. | Vou de ônibus.
+= Er geht zum Arzt. | Ele vai ao médico.
+= Ich wohne bei meinen Eltern. | Moro com meus pais.
+= Nach der Arbeit gehe ich ins Fitnessstudio. | Depois do trabalho vou à academia.
+= Das Geschenk ist von meiner Freundin. | O presente é da minha namorada.
+= Ich komme aus der Türkei. | Venho da Turquia.
+@grammar-werden-futur
+# Futuro com werden
+**werden** (ich werde, du wirst, er wird) + infinitivo no fim. Com advérbio de tempo, o presente também serve.
+! Ich werde morgen nach Berlin fahre. → Ich werde morgen nach Berlin fahren.
+! Morgen ich werde gehen. → Morgen werde ich gehen.
+= Ich werde morgen nach München fahren. | Amanhã vou para Munique.
+= Es wird am Wochenende regnen. | Vai chover no fim de semana.
+= Wirst du zur Party kommen? | Você vai à festa?
+= Wir werden dich besuchen. | Vamos te visitar.
+= Er wird nächste Woche umziehen. | Ele vai se mudar semana que vem.
+= Morgen gehe ich ins Kino. | Amanhã vou ao cinema.

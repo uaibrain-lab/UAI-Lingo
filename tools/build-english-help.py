@@ -79,4 +79,4 @@ for cid,r in T.items():
                 clean=re.sub(r"['\"‘“«(].*?['\"’”»)]",' ',e)
                 if level not in ls or MIXED.match(e) or (kind=='ctx' and any(z(w.lower(),'en')<1.2 for w in re.findall(r"[^\W\d_]+",clean))):continue
                 t[('@' if kind=='ctx' else '')+s]=e # "@frase" = situação de uso; sem prefixo = significado
-        if t and MERGED.get(cid,cid) not in("es-pt-a1","it-pt-a1"):json.dump({'schemaVersion':1,'courseId':MERGED.get(cid,cid),'level':level,'lang':'en','t':t,'r':{},'w':{},'x':{}},open(f'{ROOT}/content/en/{MERGED.get(cid,cid)}-{level.lower()}.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+        if t and MERGED.get(cid,cid) not in("es-pt-a1","it-pt-a1","de-pt-a1"):json.dump({'schemaVersion':1,'courseId':MERGED.get(cid,cid),'level':level,'lang':'en','t':t,'r':{},'w':{},'x':{}},open(f'{ROOT}/content/en/{MERGED.get(cid,cid)}-{level.lower()}.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))

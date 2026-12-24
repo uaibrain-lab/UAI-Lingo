@@ -1,0 +1,271 @@
+die Exzellenz~Exzellenz, Höchstleistung | a excelência
+die Meisterschaft~außergewöhnlich hohe Fertigkeit in einem bestimmten Gebiet | a maestria
+die Virtuosität~Virtuosität, technische Meisterschaft | o virtuosismo
+die Perfektion~Perfektion, absolute Fehlerfreiheit | a perfeição
+die Verfeinerung~Verbesserung feiner Einzelheiten einer Technik oder Gestaltung | o refinamento
+die Souveränität~sicheres, selbstständiges und gelassenes Beherrschen einer Situation | o domínio soberano
+die Brillanz~außergewöhnliche Klarheit, geistige Schärfe oder herausragende Qualität | o brilhantismo
+unübertroffen~unübertroffen, nicht zu überbieten | insuperável
+vorbildlich~vorbildlich, mustergültig | exemplar
+mustergültig~so gelungen, dass es anderen als Beispiel dienen kann | modelar
+beispiellos~beispiellos, ohne Vorbild | sem precedentes
+hervorragend~hervorragend, ausgezeichnet | excelente
+die Fabel~kurze lehrhafte Erzählung, oft mit Tieren, die menschliche Eigenschaften zeigen | a fábula
+der Bilderreichtum~häufige und vielfältige Verwendung anschaulicher sprachlicher Bilder | a riqueza de imagens
+die Versdichtung~literarisches Schreiben in rhythmisch gegliederten Zeilen statt in Prosa | a poesia em versos
+der Schelmenroman~Roman über die Abenteuer einer listigen Außenseiterfigur, oft mit Gesellschaftskritik | o romance picaresco
+die Rahmenerzählung~äußere Geschichte, in die eine oder mehrere weitere Geschichten eingebettet sind | a narrativa-moldura
+der Bildungsroman~Roman über die geistige und persönliche Entwicklung einer Hauptfigur | o romance de formação
+die Literaturkritik~begründete Analyse und Bewertung literarischer Werke | a crítica literária
+die Vieldeutigkeit~Eigenschaft, mehrere unterschiedliche Interpretationen zuzulassen | a ambiguidade
+die Textsorte~Gruppe von Texten mit gemeinsamen Merkmalen und Funktionen, etwa Bericht oder Rezension | o tipo de texto
+das Stilmittel~sprachliches Gestaltungsmittel, mit dem eine bestimmte Wirkung erzielt wird | o recurso estilístico
+die Werktreue~enge Orientierung am Original bei dessen Aufführung oder Bearbeitung | a fidelidade à obra
+die Schaffenskrise~Phase, in der eine künstlerisch tätige Person kaum neue Werke hervorbringen kann | a crise criativa
+der Sprachduktus~charakteristische Art, Gedanken sprachlich und rhythmisch zu gestalten | o estilo de linguagem
+die Sprachgewalt~besonders starke Ausdruckskraft und Wirkung sprachlicher Gestaltung | a força da linguagem
+der Satzbau~Satzbau und Syntax | a construção da frase
+die Wortstellung~Reihenfolge der Wörter und Satzglieder in einem Satz | a ordem das palavras
+die Eleganz~stilistische Geschmeidigkeit und geschmackvolle Klarheit des Ausdrucks | a elegância
+die Prägnanz~knappe, treffende und einprägsame Darstellung eines Gedankens | a concisão
+der Nominalstil~Ausdrucksweise mit vielen Substantiven und substantivierten Vorgängen | o estilo nominal
+der Verbalstil~Ausdrucksweise, die Handlungen und Vorgänge vor allem durch Verben darstellt | o estilo verbal
+blumig~mit vielen sprachlichen Bildern und schmückenden Wendungen versehen | floreado
+holprig~holprig und ungeschickt | truncado, desajeitado
+geschliffen~geschliffen und elegant | polido
+die Bandbreite~Umfang und Vielfalt der verfügbaren Möglichkeiten | a amplitude
+die Übersetzung~schriftliche Wiedergabe eines Textes in einer anderen Sprache | a tradução
+die Dolmetschung~mündliche Übertragung einer Äußerung in eine andere Sprache | a interpretação (oral)
+die Übertragung~Wiedergabe eines Werkes in einer anderen Sprache, Form oder einem anderen Medium | a transposição
+die Transkreation~kreative Anpassung eines Textes an eine andere Sprache und Kultur unter Erhalt seiner Wirkung | a transcriação
+die Ausgangssprache~Sprache, in der der zu übersetzende Originaltext verfasst ist | a língua de partida
+die Zielsprache~Sprache, in die ein Text übertragen wird | a língua de chegada
+sinngetreu~die Bedeutung des Originals bewahrend, auch bei anderer Formulierung | fiel ao sentido
+wortgetreu~wortgetreu, wörtlich | literal
+die Lokalisierung~Anpassung eines Produkts oder Inhalts an Sprache und kulturelle Konventionen eines Marktes | a localização
+der Übersetzungsdienst~Anbieter, der Texte in andere Sprachen überträgt | o serviço de tradução
+die Sprachmittlung~sinngemäße Weitergabe von Informationen, um Verständnis zwischen Menschen zu ermöglichen | a mediação linguística
+dolmetschen~gesprochene Äußerungen mündlich in eine andere Sprache übertragen | interpretar (oralmente)
+die Mediation~Vermittlung von Inhalten zwischen Personen, Sprachen oder kulturellen Perspektiven | a mediação
+die Paraphrasierung~Wiedergabe eines Inhalts mit anderen Worten bei weitgehend gleicher Bedeutung | a paráfrase
+die Zusammenfassung~verkürzte Darstellung der wichtigsten Informationen eines Textes oder Gesprächs | o resumo
+die Sinnübertragung~Wiedergabe der Bedeutung eines Textes in einer anderen Sprache ohne Bindung an den Wortlaut | a transposição de sentido
+die Wiedergabe~erneute Darstellung oder Vermittlung eines bereits geäußerten Inhalts | a reprodução (do conteúdo)
+der Vermittler~Person, die Verständigung oder eine Einigung zwischen Parteien unterstützt | o mediador
+die Brückenfunktion~Rolle, die Verständigung zwischen getrennten Gruppen oder Bereichen ermöglicht | a função de ponte
+die Auslegung~Erklärung und Interpretation der Bedeutung eines Textes oder einer Regel | a interpretação (de um texto)
+die Deutung~Interpretation der Bedeutung eines Textes, Zeichens oder Geschehens | a exegese
+die Präzisierung~genauere Bestimmung oder Formulierung einer zunächst unklaren Aussage | a precisão maior
+sinngemäß~sinngemäß, nicht wörtlich | em essência
+die Zeitgeschichte~jüngere Geschichte, deren Ereignisse noch zur Erfahrung lebender Generationen gehören | a história contemporânea
+die Geschichtsschreibung~wissenschaftliche Erforschung und Darstellung vergangener Ereignisse | a historiografia
+das Zeitalter~größerer geschichtlicher Zeitraum mit prägenden gemeinsamen Merkmalen | a era
+der Wendepunkt~Wende, entscheidender Punkt | o ponto de virada
+die Zwischenkriegszeit~Zeit zwischen zwei Kriegen, meist zwischen dem Ersten und Zweiten Weltkrieg | o período entreguerras
+die Aufarbeitung~kritische Auseinandersetzung mit vergangenen Ereignissen und ihrer Verantwortung | o acerto de contas com o passado
+das Vermächtnis~Werte, Ideen oder Werke, die jemand der Nachwelt hinterlässt | o legado
+die Geschichtsvergessenheit~Vergessen historischer Tatsachen | o esquecimento da história
+der Zeitzeuge~Person, die ein historisches Ereignis selbst erlebt hat und darüber berichten kann | a testemunha da época
+das Archiv~Einrichtung oder Sammlung zur dauerhaften Aufbewahrung historisch wichtiger Unterlagen | o arquivo
+die Primärquelle~unmittelbares Zeugnis aus der untersuchten Zeit oder von einem beteiligten Menschen | a fonte primária
+die Sekundärliteratur~wissenschaftliche Texte, die andere Quellen oder Werke untersuchen und einordnen | a bibliografia secundária
+die Zivilisation~Gesellschaft mit ihren entwickelten sozialen, technischen und kulturellen Strukturen | a civilização
+das Weltkulturerbe~von der UNESCO als für die Menschheit außergewöhnlich wertvoll anerkannte Kulturstätten | o patrimônio mundial
+die Geistesgeschichte~Geschichte geistiger Strömungen, Vorstellungen und kultureller Ausdrucksformen | a história intelectual
+die Sittengeschichte~Erforschung des Wandels von Alltagsgewohnheiten und gesellschaftlichen Verhaltensnormen | a história dos costumes
+die Geisteshaltung~grundlegende Einstellung, die das Denken und Handeln einer Person oder Gruppe prägt | a mentalidade
+das Gedankengut~Gesamtheit der Ideen und Vorstellungen einer Person oder Bewegung | o ideário
+die Ideengeschichte~Erforschung der Entstehung, Entwicklung und Wirkung von Ideen | a história das ideias
+die Kultiviertheit~durch Bildung, Rücksicht und verfeinerte Umgangsformen geprägtes Verhalten | o refinamento cultural
+das Menschenbild~Vorstellung vom Wesen, den Fähigkeiten und der Stellung des Menschen | a concepção de ser humano
+die Weltanschauung~Gesamtheit grundlegender Vorstellungen über Welt, Leben und menschliche Werte | a visão de mundo
+der Kulturpessimismus~Haltung, die die kulturelle Entwicklung überwiegend als Verfall bewertet | o pessimismo cultural
+die Leitkultur~als maßgeblich beanspruchte kulturelle Werte und Normen einer Gesellschaft; politisch umstrittener Begriff | a cultura de referência
+die Schöpfungskraft~Fähigkeit, eigenständige neue Ideen oder künstlerische Werke hervorzubringen | a força criadora
+das Ideenfeuerwerk~Ideenfeuerwerk, sprühende Kreativität | a chuva de ideias
+die Inspiration~Inspiration, schöpferischer Impuls | a inspiração
+der Schaffensdrang~starker innerer Antrieb, produktiv oder künstlerisch tätig zu sein | o ímpeto criativo
+der Geistesblitz~plötzlich auftauchende, überraschend klare oder hilfreiche Idee | o lampejo de gênio
+die Einfallskraft~Einfallskraft und Erfindungsgabe | a inventividade
+die Eingebung~spontan auftauchende Idee oder innere Anregung | a inspiração súbita
+das Improvisationstalent~Fähigkeit, ohne Vorbereitung passende Lösungen oder Darbietungen zu entwickeln | o talento para improvisar
+die Ideenvielfalt~große Zahl unterschiedlicher Einfälle oder Lösungsmöglichkeiten | a variedade de ideias
+das Gedankenspiel~Gedankenspiel und Gedankenexperiment | o exercício mental
+ortstypisch~ortstypisch, regional | típico do lugar
+die Sinnestäuschung~Wahrnehmung, die nicht mit der tatsächlichen äußeren Situation übereinstimmt | a ilusão dos sentidos
+die Abhandlung~ausführlicher, systematisch aufgebauter Text über ein wissenschaftliches Thema | o tratado
+die Monographie~wissenschaftliches Buch, das ein einzelnes Thema umfassend behandelt | a monografia
+die Dissertation~wissenschaftliche Arbeit zum Erwerb des Doktorgrades | a tese de doutorado
+die Habilitationsschrift~wissenschaftliche Arbeit zum Nachweis der Befähigung zu selbstständiger Forschung und Lehre in einem Fach | a tese de livre-docência
+das Peer-Review-Verfahren~Begutachtung wissenschaftlicher Arbeiten durch unabhängige Fachleute | o processo de revisão por pares
+die Zitierweise~festgelegte Form, in der Quellen und wörtliche Übernahmen angegeben werden | o sistema de citação
+die Fußnote~ergänzende Anmerkung oder Quellenangabe am unteren Rand einer Seite | a nota de rodapé
+die Bibliographie~geordnetes Verzeichnis von Veröffentlichungen zu einem Thema oder von einem Autor | a bibliografia
+das Quellenverzeichnis~Liste der für eine Arbeit verwendeten Dokumente und Materialien | a lista de fontes
+das Impressum~Angaben über Herausgeber und verantwortliche Personen einer Veröffentlichung | o expediente (créditos legais)
+die Verlagsbindung~vertragliche Bindung eines Autors oder Werkes an einen bestimmten Verlag | o vínculo com a editora
+das Erscheinungsdatum~Tag, an dem eine Veröffentlichung erstmals verfügbar wird | a data de publicação
+die Sprachbeherrschung~Fähigkeit, eine Sprache sicher zu verstehen und angemessen zu verwenden | o domínio da língua
+der Sprachnachweis~Dokument oder Prüfungsergebnis, das bestimmte Sprachkenntnisse bestätigt | o certificado de proficiência
+die Wendigkeit~Fähigkeit, sich schnell und flexibel auf neue Gesprächssituationen einzustellen | a agilidade
+die Nuanciertheit~feine Abstufung und genaue Unterscheidung im sprachlichen Ausdruck | o caráter matizado
+die Feinfühligkeit~Empfindsamkeit für subtile Bedeutungen und die Wirkung von Worten auf andere | a delicadeza
+die Sprachkompetenz~Kenntnisse und Fähigkeiten, mit denen man Sprache versteht und situationsgerecht verwendet | a competência linguística
+das Fingerspitzengefühl~feines Gespür für angemessenes Verhalten in empfindlichen Situationen | o tato
+die Redekunst~Fähigkeit, durch wirkungsvolles Sprechen zu überzeugen oder zu bewegen | a arte de falar
+die Ausdrucksfähigkeit~Fähigkeit, Gedanken und Gefühle verständlich und angemessen zu vermitteln | a capacidade de expressão
+das Schriftdeutsch~deutsche Sprachform, die in schriftlichen Texten verwendet wird | o alemão escrito
+der Spracherwerb~Prozess, durch den ein Mensch eine Sprache verstehen und verwenden lernt | a aquisição da linguagem
+die Fachterminologie~Gesamtheit der genau definierten Begriffe eines Fachgebiets | a terminologia especializada
+das Fachvokabular~Wortschatz, der in einem bestimmten beruflichen oder wissenschaftlichen Gebiet verwendet wird | o vocabulário técnico
+der Sprachgebrauch~Art, wie Menschen Wörter und grammatische Formen tatsächlich verwenden | o uso da língua
+das Fachgebiet~abgegrenzter Bereich beruflichen oder wissenschaftlichen Wissens | a área de especialidade
+die Amtssprache~offiziell festgelegte Sprache für Behörden und staatliche Verfahren | a língua oficial
+das Behördendeutsch~oft schwer verständliche, formelhafte Ausdrucksweise der öffentlichen Verwaltung | o alemão burocrático
+die Rechtssprache~fachliche Ausdrucksweise von Gesetzen, Gerichten und juristischen Texten | a linguagem jurídica
+die Wissenschaftssprache~fachlich präzise Ausdrucksweise zur Darstellung wissenschaftlicher Erkenntnisse | a linguagem científica
+das Fachgespräch~Austausch über ein spezielles Thema zwischen fachkundigen Personen | a conversa técnica
+allgemeinverständlich~auch ohne besondere Fachkenntnisse nachvollziehbar | compreensível a todos
+der Laie~Laie, Nichtfachmann | o leigo
+die Eindeutigkeit~Eigenschaft einer Aussage, nur eine klare Interpretation zuzulassen | a clareza, a univocidade
+das Rechtsgeschäft~Handlung aus einer oder mehreren Willenserklärungen, die eine rechtliche Wirkung herbeiführen soll | o negócio jurídico
+die Willenserklärung~Äußerung eines Willens, die auf eine rechtliche Wirkung gerichtet ist | a declaração de vontade
+der Tatbestand~Gesamtheit der tatsächlichen Voraussetzungen, an die eine Rechtsnorm eine Folge knüpft | o fato típico
+die Rechtsfolge~rechtliche Wirkung, die bei Erfüllung bestimmter Voraussetzungen eintritt | o efeito jurídico
+das Schuldverhältnis~rechtliche Beziehung, durch die eine Person von einer anderen eine Leistung verlangen kann | a relação obrigacional
+der Schadensersatz~Ausgleich für einen rechtlich zurechenbaren Schaden, häufig durch Geldzahlung | a indenização
+die Anfechtung~rechtliches Vorgehen, um die Wirksamkeit einer Erklärung oder Entscheidung zu beseitigen | a anulação
+die Verjährung~Ablauf einer gesetzlichen Frist, nach dem die Durchsetzung eines Anspruchs verweigert werden kann | a prescrição
+der Straftatbestand~gesetzliche Beschreibung der Merkmale eines strafbaren Verhaltens | o tipo penal
+die Fahrlässigkeit~Außerachtlassen der erforderlichen Sorgfalt | a negligência
+der Vorsatz~Wissen und Wollen der Verwirklichung einer strafbaren Handlung | o dolo
+rechtskräftig~mit ordentlichen Rechtsmitteln nicht mehr anfechtbar und verbindlich | transitado em julgado
+das Sprachgebiet~deutschsprachiges Gebiet | a área linguística
+die Standardvarietät~normierte Form einer Sprache, die in einer Region oder einem Staat als Standard gilt | a variedade padrão
+der Helvetismus~für das Schweizer Standarddeutsch charakteristische sprachliche Besonderheit | o helvetismo
+das Binnendeutsch~in Deutschland gebräuchliches Standarddeutsch | o alemão da Alemanha
+der Austriazismus~österreichische Spracheigenheit | o austriacismo
+das Goethe-Institut~deutsche Kulturorganisation, die weltweit Sprachkurse und kulturellen Austausch fördert | o Instituto Goethe
+die Minderheitensprache~Sprache einer ethnischen Minderheit | a língua minoritária
+der Dialektraum~geografischer Bereich eines Dialekts | a área dialetal
+die Plurizentrik~Eigenschaft einer Sprache, mehrere gleichberechtigte Standardvarietäten zu besitzen | a pluricentralidade
+die Arbeitssprache~Sprache, in der die laufende Kommunikation einer Organisation stattfindet | a língua de trabalho
+die Sprachlernenden~Personen, die Kenntnisse und Fähigkeiten in einer Sprache erwerben | os aprendizes da língua
+der Anglizismus~aus dem Englischen entlehntes Wort | o anglicismo
+das Denglisch~Mischung aus Deutsch und Englisch | a mistura de alemão com inglês
+der Neologismus~sprachliche Neubildung | o neologismo
+die Sprachverarbeitung~computergestützte Analyse oder Erzeugung menschlicher Sprache | o processamento de linguagem
+das Sprachmodell~computergestütztes Modell sprachlicher Muster, das etwa Texte analysieren oder erzeugen kann | o modelo de linguagem
+die Datenhoheit~Kontrolle über die eigenen Daten | a soberania sobre os dados
+die maschinelle Übersetzung~automatische Übersetzung durch KI | a tradução automática
+die Soziolinguistik~Wissenschaft von den Zusammenhängen zwischen Sprache und Gesellschaft | a sociolinguística
+der Sprachpurismus~Bestreben, eine Sprache von Fremdwörtern rein zu halten | o purismo linguístico
+die Barrierefreiheit~Zugänglichkeit ohne Hindernisse | a acessibilidade
+der Hashtag~Schlagwort mit Rautezeichen | a hashtag
+gendergerecht~geschlechtergerecht formuliert | com linguagem de gênero inclusiva
+die Beweisführung~systematische Darlegung von Gründen und Belegen für eine Behauptung | a argumentação probatória
+der Trugschluss~Schlussfolgerung, die richtig erscheint, aber logisch nicht begründet ist | a falácia
+die Gegenposition~Standpunkt, der einer anderen vertretenen Auffassung widerspricht | a posição contrária
+der Diskurs~Diskurs, fachliches Gespräch | o discurso
+die Streitfrage~Frage, zu der unterschiedliche, gegensätzliche Auffassungen bestehen | a questão controversa
+die Dialektik~Denk- und Argumentationsweise, die Gegensätze untersucht und ihre Zusammenhänge herausarbeitet | a dialética
+die Erwiderung~Antwort auf eine Äußerung, häufig mit Widerspruch oder Verteidigung | a réplica
+die Argumentationskette~Folge logisch aufeinander aufbauender Begründungen | a cadeia argumentativa
+die Prämissen~vorausgesetzte Aussagen, von denen eine Schlussfolgerung ausgeht | as premissas
+die Stringenz~zwingender und widerspruchsfreier Aufbau einer Argumentation | o rigor lógico
+unhaltbar~unhaltbar, nicht zu vertreten | insustentável
+die Legislaturperiode~Zeitraum, für den ein Parlament gewählt wird | a legislatura
+die Gewaltenteilung~Aufteilung staatlicher Macht auf Gesetzgebung, Regierung und Rechtsprechung zur gegenseitigen Kontrolle | a separação de poderes
+der Föderalismus~staatliche Ordnung, in der Aufgaben und Befugnisse zwischen Gesamtstaat und Gliedstaaten verteilt sind | o federalismo
+die Grundgesetzänderung~Änderung des Wortlauts der deutschen Verfassung nach den dafür geltenden Regeln | a emenda à Lei Fundamental
+das Kabinett~Gesamtheit des Regierungschefs und der Minister | o gabinete
+der Vermittlungsausschuss~gemeinsames Gremium von Bundestag und Bundesrat zur Suche nach Kompromissen bei Gesetzen | a comissão de mediação
+das Hoheitsgebiet~räumlicher Bereich, in dem ein Staat seine Herrschaftsgewalt ausübt | o território soberano
+die Ratifizierung~förmliche Bestätigung eines internationalen Vertrags durch die zuständigen staatlichen Stellen | a ratificação
+der Demagoge~Demagoge als Volksverführer | o demagogo
+die Volksvertretung~von den Bürgern gewähltes Organ, das ihre Interessen politisch vertritt | a representação do povo
+die Verfassungsbeschwerde~Rechtsbehelf gegen eine behauptete Verletzung von Grundrechten durch staatliche Gewalt | a queixa constitucional
+die Exekutive~ausführende Staatsgewalt, insbesondere Regierung und Verwaltung | o poder executivo
+Das geschlossene deutsche Sprachgebiet erstreckt sich über mehrere Länder Mitteleuropas mit jeweils eigenen standardsprachlichen Besonderheiten. | A área contínua de língua alemã se estende por vários países da Europa Central, cada um com particularidades no padrão.
+Man kann nicht von dem einen Deutsch sprechen, sondern muss die Plurizentrik der deutschen Sprache anerkennen. | Não se pode falar de um único alemão: é preciso reconhecer a pluricentralidade da língua.
+Das Goethe-Institut fungiert als zentraler Akteur der auswärtigen Kultur- und Bildungspolitik und trägt maßgeblich zur internationalen Stellung des Deutschen bei. | O Instituto Goethe é um agente central da política externa de cultura e educação e contribui decisivamente para a posição internacional do alemão.
+Der Rat für deutsche Rechtschreibung wacht über die Einheitlichkeit der Orthografie im gesamten deutschen Sprachraum. | O Conselho de Ortografia Alemã zela pela uniformidade da grafia em todo o espaço de língua alemã.
+Die Frage der gendergerechten Sprache ist keine rein grammatische, sondern eine zutiefst gesellschaftspolitische. | A questão da linguagem inclusiva não é puramente gramatical, mas profundamente sociopolítica.
+Die zunehmende Durchdringung des Deutschen mit Anglizismen stellt keine akute Bedrohung, sondern vielmehr ein Symptom des globalen Sprachkontakts dar. | A crescente presença de anglicismos não é uma ameaça aguda, e sim um sintoma do contato global entre línguas.
+Die sozialen Medien fungieren als Katalysator für sprachliche Innovationen, deren Tempo in der Geschichte der deutschen Sprache beispiellos ist. | As redes sociais funcionam como catalisador de inovações linguísticas num ritmo sem precedentes na história do alemão.
+Dialekte sind kein defizitäres Deutsch, sondern eigenständige sprachliche Systeme mit historisch gewachsener Grammatik und Lexik. | Dialetos não são um alemão deficiente, mas sistemas autônomos com gramática e léxico formados historicamente.
+Deutsch ist zwar die meistgesprochene Muttersprache der EU, verliert aber in den EU-Institutionen zunehmend an Boden gegenüber dem Englischen. | O alemão é a língua materna mais falada na UE, mas perde terreno para o inglês nas instituições europeias.
+Die maschinelle Übersetzung hat enorme Fortschritte gemacht, doch bei idiomatischen und kulturell verankerten Ausdrücken stößt sie nach wie vor an ihre Grenzen. | A tradução automática avançou enormemente, mas ainda esbarra em limites nas expressões idiomáticas e culturais.
+Digitale Souveränität impliziert auch sprachliche Souveränität — ein Aspekt, der in der öffentlichen Debatte sträflich vernachlässigt wird. | A soberania digital implica também soberania linguística, um aspecto gravemente negligenciado no debate público.
+Zwischen starrem Sprachpurismus und bedenkenloser Übernahme von Anglizismen gilt es, einen pragmatischen Mittelweg zu finden. | Entre o purismo rígido e a adoção irrefletida de anglicismos, é preciso achar um meio-termo pragmático.
+die Synthese~Zusammenführung verschiedener Ansätze | a síntese
+der Sprachnachweis~offizieller Nachweis von Sprachkenntnissen | o certificado de proficiência
+das Fingerspitzengefühl~Feingefühl im sprachlichen Ausdruck | o tato
+die Ausdrucksfähigkeit~Fähigkeit, sich nuanciert auszudrücken | a capacidade de expressão
+die Sprachsicherheit~zuverlässige und selbstbewusste Verwendung sprachlicher Mittel | a segurança linguística
+der Feinschliff~letzte sprachliche Verfeinerung | o acabamento
+die Perfektionierung~fortgesetzte Verbesserung bis zu einem möglichst hohen Grad der Vollkommenheit | o aperfeiçoamento
+die Festigung~dauerhafte Sicherung von Kenntnissen oder Fähigkeiten durch Wiederholung und Anwendung | a consolidação
+die Abschlussprüfung~abschließende Prüfung auf C2-Niveau | o exame final
+die Kohärenz~innerer Zusammenhang und logische Stimmigkeit einzelner Teile | a coerência
+der Anspruch~Anforderung an die Qualität oder das Niveau einer Leistung | a exigência, a pretensão
+die Fehleranalyse~systematische Untersuchung von Fehlern und ihren Ursachen | a análise de erros
+der Feinschliff~abschließende Verbesserung kleiner Einzelheiten eines bereits ausgearbeiteten Werks | o acabamento
+die Vertiefung~Erweiterung und genauere Durchdringung bereits vorhandenen Wissens | o aprofundamento
+die Ausdrucksvielfalt~große Auswahl unterschiedlicher Wörter und Satzformen zur Vermittlung von Gedanken | a variedade de expressão
+souverän~sicher, selbstständig und gelassen handelnd | com pleno domínio
+Es wäre vermessen zu behaupten, dass... | Seria presunçoso afirmar que...
+Mit der gebotenen Vorsicht wäre anzumerken, dass... | Com a devida cautela, caberia observar que...
+Das greift zu kurz. | Isso é insuficiente.
+Ich möchte keinesfalls den Eindruck erwecken, dass... | De modo algum quero dar a impressão de que...
+Es handelt sich hierbei um eine durchaus ambivalente Entwicklung. | Trata-se de um desenvolvimento bastante ambivalente.
+Nicht von der Hand zu weisen ist jedoch... | Não se pode, porém, descartar que...
+Unter diesem Gesichtspunkt betrachtet... | Visto sob esse ângulo...
+Ich erlaube mir, eine Gegenposition zu formulieren. | Permito-me formular uma posição contrária.
+Wohlwollend könnte man unterstellen, dass... | Com boa vontade, poder-se-ia supor que...
+Dies bedarf einer erheblichen Differenzierung. | Isso requer uma diferenciação considerável.
+Ohne der Sache vorgreifen zu wollen... | Sem querer me antecipar ao assunto...
+Die Welt, wie wir sie kannten, versank in den Fluten der Zeit. | O mundo, como o conhecíamos, afundou nas torrentes do tempo.
+Sein Blick verfinsterte sich schlagartig. | Seu olhar se obscureceu de repente.
+In den Dämmerstunden des Lebens... | No crepúsculo da vida...
+Eine unerklärliche Schwermut hatte sich ihrer bemächtigt. | Uma melancolia inexplicável havia se apoderado dela.
+Das Zwielicht warf gespenstische Schatten an die Wand. | A penumbra lançava sombras fantasmagóricas na parede.
+Von einer unbändigen Sehnsucht getrieben... | Impelido por um anseio indomável...
+So vergingen die Tage, einer wie der andere. | E assim passavam os dias, um igual ao outro.
+Welch ein unbeschreiblicher Anblick! | Que visão indescritível!
+Die Vergänglichkeit allen Seins lastete schwer auf ihm. | A transitoriedade de tudo o que existe pesava sobre ele.
+Ein Schauer der Erinnerung durchfuhr sie. | Um arrepio de lembrança a percorreu.
+Es liegt ein Zauber in diesen Worten. | Há um encanto nestas palavras.
+Wenn ich Sie richtig verstehe, geht es Ihnen vor allem um... | Se entendo bem, o que mais importa ao senhor é...
+Darf ich kurz zusammenfassen, was Sie gesagt haben? | Posso resumir brevemente o que o senhor disse?
+Auf Deutsch würde man das so ausdrücken: ... | Em alemão se diria assim: ...
+Das ist schwer zu übersetzen, aber sinngemäß bedeutet es... | É difícil de traduzir, mas significa mais ou menos...
+Der Unterton suggeriert, dass... | O subtom sugere que...
+Im Deutschen sagt man dazu: "...". | Em alemão se diz para isso: "...".
+Diese Redewendung hat im Deutschen keine eins-zu-eins-Entsprechung. | Essa expressão não tem correspondente exato em alemão.
+Gemeint ist damit... | O que se quer dizer é...
+Lassen Sie mich das näher ausführen. | Deixe-me explicar isso melhor.
+Um auf den Kern der Aussage zurückzukommen... | Para voltar ao cerne da afirmação...
+Zwischen den Zeilen lese ich heraus, dass... | Nas entrelinhas, leio que...
+Gemäß § 433 BGB ist der Verkäufer verpflichtet, ... | Nos termos do § 433 do BGB, o vendedor é obrigado a ....
+Dies stellt einen Verstoß gegen die guten Sitten dar (§ 138 BGB). | Isso constitui violação dos bons costumes (§ 138 BGB).
+Der Kläger beantragt, den Beklagten zu verurteilen. | O autor requer que o réu seja condenado.
+Die Diagnose lautet auf eine akute Appendizitis. | O diagnóstico é de apendicite aguda.
+Der Patient ist über die Risiken des Eingriffs aufgeklärt worden. | O paciente foi informado sobre os riscos do procedimento.
+Bescheid ergeht gebührenfrei. | A decisão é emitida sem cobrança de taxas.
+Die zuständige Behörde hat den Antrag abschlägig beschieden. | A autoridade competente indeferiu o pedido.
+Gegen diesen Bescheid kann innerhalb eines Monats Widerspruch eingelegt werden. | Contra esta decisão cabe recurso no prazo de um mês.
+Die Eintragung erfolgt von Amts wegen. | O registro é feito de ofício.
+Im Eilverfahren wurde eine einstweilige Verfügung erlassen. | No processo de urgência, foi concedida uma liminar.
+Die Befundung ergab keinerlei Auffälligkeiten. | O laudo não revelou nenhuma alteração.
+Ich möchte dem Hohen Hause zu bedenken geben, dass... | Gostaria de propor à Casa a seguinte reflexão: ...
+Die Position der Bundesregierung lässt sich wie folgt skizzieren: ... | A posição do governo federal pode ser esboçada assim: ...
+Es herrscht ein breiter parteiübergreifender Konsens. | Há um amplo consenso suprapartidário.
+Diese Entwicklung ist mit großer Sorge zu betrachten. | Esse desenvolvimento deve ser visto com grande preocupação.
+Ich möchte der Gegenseite keinesfalls die Worte im Munde herumdrehen. | De modo algum quero distorcer as palavras da parte contrária.
+Es geht hier nicht um Parteipolitik, sondern um das Gemeinwohl. | Não se trata de política partidária, mas do bem comum.
+Das wäre ein Präzedenzfall mit unabsehbaren Konsequenzen. | Isso seria um precedente de consequências imprevisíveis.
+Meiner Überzeugung nach ist der einzig gangbare Weg, ... | A meu ver, o único caminho viável é ....
+Die Bedenken der Abgeordneten sind durchaus nachvollziehbar. | As ressalvas dos deputados são perfeitamente compreensíveis.
+Das verstieße eklatant gegen den Geist des Grundgesetzes. | Isso violaria flagrantemente o espírito da Lei Fundamental.
+Ein Abwägen der widerstreitenden Interessen ergibt, dass... | Ponderando os interesses conflitantes, conclui-se que...

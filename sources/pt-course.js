@@ -51,7 +51,8 @@ function addLectures(units){
   // Prefere a lição de gramática com poucas questões objetivas (senão o superteste da unidade não fecha).
   const grammarLessons=unit?.lessons.filter(l=>l.sourceRef?.kind==='grammar')||[];
   const short=l=>l.exercises.filter(q=>['type','order','choice','listen','read','dialogue'].includes(q.type)&&q.answer&&!q.id.startsWith(l.id+'-lect')).length<4;
-  const lesson=grammarLessons.find(short)||grammarLessons[0];if(!lesson)throw Error(`Texto sem unidade: ${lecture.id}`);
+  const lesson=grammarLessons.find(short)||grammarLessons[0]||unit?.lessons[0];// unidades sem gramática usam a primeira lição
+  if(!lesson)throw Error(`Texto sem unidade: ${lecture.id}`);
   if(lesson.exercises.some(q=>q.id.startsWith(lesson.id+'-lect')))continue;
   lesson.exercises.push(...lecture.questions.map((q,i)=>({type:lecture.dialogue?'dialogue':'read',id:`${lesson.id}-lect${i+1}`,prompt:q.prompt,...(lecture.dialogue?{turns:lecture.turns}:{passage:lecture.passage}),choices:[q.answer,...q.wrong],answer:q.answer,tip:`O trecho que mostra isso: “${q.proof}”`})));
  }

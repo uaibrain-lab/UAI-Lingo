@@ -13,7 +13,7 @@ assert.ok(cut('function renderRun()','function renderRunReview').includes('run-s
 assert.equal(app.split('class="run-support"').length,2);
 assert.ok(cut('function renderRun()','function renderRunReview').includes('promptText('));
 let total=0,extras=0;
-for(const [id,levels] of Object.entries(PT_PACKS).filter(([id])=>!['es-pt-a1','it-pt-a1'].includes(id)))for(const level of levels){
+for(const [id,levels] of Object.entries(PT_PACKS).filter(([id])=>!['es-pt-a1','it-pt-a1','de-pt-a1'].includes(id)))for(const level of levels){
  const file=`content/pt/${id}-${level.toLowerCase()}.json`,pack=JSON.parse(read(file));
  const course=JSON.parse(zlib.gunzipSync(read(`content/${id}-${level.toLowerCase()}.json.gz`)));course.id=id;
  const original=course.units.flatMap(u=>u.lessons).map(l=>l.exercises.map(e=>e.id));
@@ -35,7 +35,7 @@ for(const [id,levels] of Object.entries(PT_PACKS).filter(([id])=>!['es-pt-a1','i
 }
 // Espanhol e italiano: todo vocabulário e frase importados têm significado em português, sem perder exercícios.
 let spanish=0;
-for(const id of ['es-pt-a1','it-pt-a1'])for(const level of PT_PACKS[id]){
+for(const id of ['es-pt-a1','it-pt-a1','de-pt-a1'])for(const level of PT_PACKS[id]){
  const pack=JSON.parse(read(`content/pt/${id}-${level.toLowerCase()}.json`)),course=JSON.parse(zlib.gunzipSync(read(`content/${id}-${level.toLowerCase()}.json.gz`)));course.id=id;
  const lessons=course.units.flatMap(u=>u.lessons),original=lessons.map(l=>l.exercises.map(e=>e.id));
  await ensurePt(id,level,course,async url=>{assert.match(String(url),/content\/pt\//);return {ok:true,json:async()=>pack};});
@@ -47,7 +47,7 @@ for(const id of ['es-pt-a1','it-pt-a1'])for(const level of PT_PACKS[id]){
    if(e.prompt.startsWith('O que significa?'))assert.equal(promptText(id,e.prompt,'pt'),e.prompt);}
  });
 }
-assert.ok(spanish>3000,String(spanish));assert.equal(translation('it-pt-a1','madre'),'mãe');
+assert.ok(spanish>3000,String(spanish));assert.equal(translation('it-pt-a1','madre'),'mãe');assert.equal(translation('de-pt-a1','die Mutter'),'a mãe');
 assert.equal(translation('es-pt-a1','madre'),'mãe');
 assert.equal(translation('fl-ja-jp','水'),'água');
 assert.equal(promptText('fl-ja-jp','Qual?\n飲み物としての水。','pt'),'Qual?\nÁgua para beber.');

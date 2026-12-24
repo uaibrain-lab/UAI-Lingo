@@ -1,0 +1,462 @@
+@a1-1-T
+Ich heiße Sophie und bin zwanzig Jahre alt. Ich komme aus Bremen, aber ich studiere in Köln. Morgens grüße ich meinen Nachbarn, Herrn Weber, und er sagt immer freundlich guten Morgen.
+? De que cidade Sophie é? | De Bremen | De Colônia | De Berlim | De Bonn => Ich komme aus Bremen
+? Quem ela cumprimenta de manhã? | O vizinho | O professor | O irmão | O chefe => grüße ich meinen Nachbarn
+@a1-1-D
+Rezeptionist: Guten Abend. Ihr Name, bitte?
+Gast: Guten Abend. Ich heiße Peter Sala.
+Rezeptionist: Wie schreibt man das?
+Gast: S, A, L, A. Ich komme aus der Schweiz.
+? Quando a conversa acontece? | No fim do dia | De manhã cedo | Ao meio-dia | De madrugada => Guten Abend. Ihr Name
+? De onde é o hóspede? | Da Suíça | Da Áustria | Da Alemanha | Da Itália => Ich komme aus der Schweiz
+@a1-2-T
+Das ist Paul. Er ist Mexikaner und arbeitet als Ingenieur. Er spricht Spanisch und ein bisschen Englisch, und jetzt lernt er Deutsch. Seine Freundin ist Französin.
+? Qual é a profissão de Paul? | Engenheiro | Professor | Médico | Advogado => arbeitet als Ingenieur
+? Que língua ele está aprendendo agora? | Alemão | Francês | Italiano | Português => jetzt lernt er Deutsch
+@a1-2-D
+Elisa: Bist du Engländer?
+Tom: Nein, ich bin Ire. Und du?
+Elisa: Ich bin Österreicherin, aus Graz. Was machst du beruflich?
+Tom: Ich bin Journalist.
+? Qual é a nacionalidade de Tom? | Irlandesa | Inglesa | Austríaca | Americana => ich bin Ire
+? Com o que Tom trabalha? | É jornalista | É estudante | É cozinheiro | É policial => Ich bin Journalist
+@a1-3-T
+Mein Bruder Andreas ist schlank und hat schwarze Haare. Er hat einen Hund, der Bello heißt. Meine Eltern wohnen in einem kleinen Haus am Meer.
+? Como são os cabelos de Andreas? | Pretos | Loiros | Ruivos | Brancos => hat schwarze Haare
+? Onde os pais moram? | Perto do mar | Na montanha | No centro | No exterior => am Meer
+@a1-3-D
+Nina: Wer ist der Mann auf dem Foto?
+Karl: Das ist mein Onkel. Er ist sehr groß, oder?
+Nina: Ja. Und die Frau mit der Brille?
+Karl: Das ist seine Frau, meine Tante Teresa.
+? Quem é o homem da foto? | O tio de Karl | O pai de Karl | O avô de Nina | O irmão de Karl => Das ist mein Onkel
+? Quem usa óculos? | A tia Teresa | Nina | A avó | A mãe de Karl => die Frau mit der Brille
+@a1-4-T
+Am Samstag wache ich spät auf, gegen zehn Uhr. Ich dusche, esse etwas und gehe dann mit dem Hund spazieren. Um acht esse ich zu Abend und um Mitternacht gehe ich ins Bett.
+? A que horas a pessoa acorda no sábado? | Por volta das dez | Às sete | Às oito | Ao meio-dia => gegen zehn Uhr
+? A que horas vai dormir? | À meia-noite | Às oito | Às dez | Às onze => um Mitternacht gehe ich ins Bett
+@a1-4-D
+Jonas: Frühstückst du zu Hause?
+Mia: Nein, ich trinke einen Kaffee bei der Arbeit.
+Jonas: Wann beginnst du?
+Mia: Um neun. Ich fahre mit dem Bus.
+? Onde Mia toma café? | No trabalho | Em casa | No ônibus | Na padaria => einen Kaffee bei der Arbeit
+? Como ela vai trabalhar? | De ônibus | De carro | A pé | De bicicleta => Ich fahre mit dem Bus
+@a1-5-T
+Meine Hobbys sind Kochen und Wandern. Am Sonntag gehe ich mit Freunden in die Berge. Fußball mag ich nicht, aber ich schwimme sehr gern.
+? O que a pessoa faz no domingo? | Vai à montanha com amigos | Joga futebol | Cozinha para a família | Dorme => mit Freunden in die Berge
+? De que ela não gosta? | De futebol | De nadar | De cozinhar | De caminhar => Fußball mag ich nicht
+@a1-5-D
+Ben: Was machst du gern am Abend?
+Clara: Ich lese gern. Und du?
+Ben: Ich höre lieber Musik oder gehe ins Kino.
+Clara: Ins Kino gehe ich auch gern!
+? O que Clara gosta de fazer à noite? | Ler | Cozinhar | Dançar | Ver futebol => Ich lese gern
+? De que os dois gostam? | De ir ao cinema | De nadar | De viajar | De correr => Ins Kino gehe ich auch gern
+@a1-6-T
+Unsere Wohnung liegt in der Nähe vom Bahnhof. Gegenüber ist ein Supermarkt und neben dem Haus gibt es eine Bäckerei. Zur Schule gehe ich zu Fuß.
+? O que há em frente ao apartamento? | Um supermercado | Uma padaria | Uma escola | Um banco => Gegenüber ist ein Supermarkt
+? Como a pessoa vai à escola? | A pé | De trem | De ônibus | De carro => Zur Schule gehe ich zu Fuß
+@a1-6-D
+Mann: Wie komme ich zum Museum?
+Frau: Nehmen Sie die Straßenbahn bis zum Marktplatz.
+Mann: Und dann?
+Frau: Dann gehen Sie links. Das Museum ist hinter der Kirche.
+? Que transporte o homem deve pegar? | O bonde | O metrô | Um táxi | O trem => Nehmen Sie die Straßenbahn
+? Onde fica o museu? | Atrás da igreja | Ao lado do mercado | Em frente à estação | Dentro da igreja => hinter der Kirche
+@a1-7-T
+Morgen ist Samstag. Zuerst will ich einkaufen und dann meine Oma besuchen. Wenn das Wetter schön ist, machen wir einen Spaziergang im Park.
+? O que a pessoa quer fazer primeiro? | Fazer compras | Visitar a avó | Passear | Estudar => Zuerst will ich einkaufen
+? Quando vão passear? | Se o tempo estiver bom | Se chover | Antes das compras | À noite => Wenn das Wetter schön ist
+@a1-7-D
+Sara: Was machst du im Juli?
+Max: Ich fahre nach Wien. Und du?
+Sara: Ich muss im Juli arbeiten. Ich habe im August Urlaub.
+Max: Dann treffen wir uns im September.
+? Quando Sara tem férias? | Em agosto | Em julho | Em setembro | Em junho => im August Urlaub
+? Para onde Max vai? | Para Viena | Para Berlim | Para Zurique | Para Roma => Ich fahre nach Wien
+@a2-1-T
+Letztes Wochenende sind wir nach Dresden gefahren. Wir haben die Altstadt besichtigt und viele Fotos gemacht. Am Sonntag hat es geregnet, deshalb sind wir ins Museum gegangen.
+? Para onde foram? | Para Dresden | Para Leipzig | Para Hamburgo | Para Viena => nach Dresden gefahren
+? Por que foram ao museu? | Porque choveu | Porque era de graça | Porque o centro fechou | Porque estavam com frio => Am Sonntag hat es geregnet
+@a2-1-D
+Kim: Hast du gestern den Film gesehen?
+Ole: Nein, ich bin früh eingeschlafen.
+Kim: Warst du so müde?
+Ole: Ja, ich habe den ganzen Tag beim Umzug geholfen.
+? Por que Ole não viu o filme? | Adormeceu cedo | Estava trabalhando | Saiu com amigos | A televisão quebrou => ich bin früh eingeschlafen
+? O que ele fez o dia todo? | Ajudou numa mudança | Estudou | Viajou | Fez compras => beim Umzug geholfen
+@a2-2-T
+Früher gab es in unserem Dorf nur eine kleine Schule. Die Kinder gingen zu Fuß dorthin und spielten nachmittags im Wald. Ein Telefon hatten wenige Familien.
+? Como as crianças iam à escola? | A pé | De ônibus | De bicicleta | De trem => gingen zu Fuß dorthin
+? Onde brincavam à tarde? | Na floresta | Na rua principal | Em casa | No rio => im Wald
+@a2-2-D
+Enkelin: Oma, wo hast du als Kind gewohnt?
+Oma: In Leipzig, in einer kleinen Wohnung.
+Enkelin: Hattest du ein eigenes Zimmer?
+Oma: Nein, ich schlief mit meinen zwei Schwestern in einem Raum.
+? Onde a avó morava quando criança? | Em Leipzig | Em Dresden | No campo | Em Berlim => In Leipzig
+? Com quem ela dividia o quarto? | Com as duas irmãs | Com a mãe | Sozinha | Com o irmão => mit meinen zwei Schwestern
+@a2-3-T
+Zum Geburtstag schenke ich meiner Freundin ein Buch. Meinem Bruder gebe ich einen Gutschein, weil er immer alles umtauscht. Meinen Eltern schicke ich eine Karte.
+? O que o irmão recebe? | Um vale-presente | Um livro | Um cartão | Um cachecol => einen Gutschein
+? Por que ele recebe isso? | Porque sempre troca tudo | Porque pediu | Porque é barato | Porque mora longe => weil er immer alles umtauscht
+@a2-3-D
+Kundin: Ich möchte diese Jacke umtauschen. Sie ist mir zu klein.
+Verkäufer: Haben Sie die Quittung?
+Kundin: Ja, hier. Haben Sie sie eine Nummer größer?
+Verkäufer: Leider nur in Schwarz.
+? Qual é o problema da jaqueta? | Está pequena | Está rasgada | É cara demais | A cor desbotou => Sie ist mir zu klein
+? Que cor há no tamanho maior? | Preta | Azul | Vermelha | Branca => nur in Schwarz
+@a2-4-T
+Mein neuer Arbeitsweg ist kürzer als der alte. Mit dem Fahrrad brauche ich nur zwölf Minuten. Am meisten freut mich, dass ich jetzt länger schlafen kann.
+? Como é o novo caminho? | Mais curto | Mais longo | Igual | Mais perigoso => kürzer als der alte
+? O que mais agrada à pessoa? | Poder dormir mais | Ganhar mais | Ir de carro | Ter novos colegas => dass ich jetzt länger schlafen kann
+@a2-4-D
+Tim: Welches Hotel nehmen wir?
+Eva: Das am Bahnhof ist billiger.
+Tim: Aber das am See ist viel schöner.
+Eva: Stimmt, und so viel teurer ist es auch nicht.
+? Que vantagem tem o hotel da estação? | É mais barato | É mais bonito | É maior | É mais silencioso => ist billiger
+? O que Eva acha do preço do hotel no lago? | Não é muito mais caro | É um absurdo | É igual | É mais barato => so viel teurer ist es auch nicht
+@a2-5-T
+Auf dem Flohmarkt habe ich eine alte Lampe gekauft. Sie hat einen grünen Schirm und einen schweren Fuß aus Metall. Jetzt steht sie neben meinem bequemen Sessel.
+? De que cor é a cúpula da luminária? | Verde | Vermelha | Branca | Amarela => einen grünen Schirm
+? Onde ela está agora? | Ao lado da poltrona | Na cozinha | Sobre a mesa | No quarto de hóspedes => neben meinem bequemen Sessel
+@a2-5-D
+Ida: Wer ist denn der junge Mann mit dem roten Pullover?
+Rolf: Mein neuer Kollege.
+Ida: Und die Frau im blauen Kleid?
+Rolf: Das ist unsere nette Chefin.
+? O que o rapaz está vestindo? | Um pulôver vermelho | Um terno azul | Uma camisa branca | Um casaco preto => mit dem roten Pullover
+? Quem é a mulher de vestido azul? | A chefe | A esposa de Rolf | A irmã de Ida | Uma cliente => unsere nette Chefin
+@a2-6-T
+Ich lerne Deutsch, weil ich in Österreich arbeiten möchte. Wenn ich abends Zeit habe, höre ich Radio. Obwohl ich noch nicht alles verstehe, macht es mir Spaß.
+? Por que a pessoa estuda alemão? | Porque quer trabalhar na Áustria | Porque vai casar | Por causa da escola | Para ler romances => weil ich in Österreich arbeiten möchte
+? O que ela sente mesmo sem entender tudo? | Diversão | Cansaço | Raiva | Vergonha => macht es mir Spaß
+@a2-6-D
+Lea: Kommst du heute mit?
+Finn: Ich weiß noch nicht, ob ich kann.
+Lea: Musst du arbeiten?
+Finn: Ja, aber ich rufe dich an, sobald ich fertig bin.
+? Por que Finn não tem certeza? | Precisa trabalhar | Está doente | Não gosta do programa | Não tem dinheiro => Musst du arbeiten
+? Quando ele vai ligar? | Assim que terminar | Amanhã cedo | Antes de sair de casa | Não vai ligar => sobald ich fertig bin
+@a2-7-T
+Das ist das Café, in dem ich meine Frau kennengelernt habe. Der Kellner, der uns damals bediente, arbeitet immer noch dort. Der Tisch, den wir so mochten, steht am Fenster.
+? O que aconteceu nesse café? | O narrador conheceu a esposa | Ele trabalhou como garçom | Houve um incêndio | Ele pediu demissão => ich meine Frau kennengelernt habe
+? Onde fica a mesa preferida? | Junto à janela | Perto da porta | No jardim | No balcão => steht am Fenster
+@a2-7-D
+Uwe: Ist das die Frau, die bei euch wohnt?
+Pia: Nein, das ist die Lehrerin, der ich Blumen geschenkt habe.
+Uwe: Und wo ist eure Mitbewohnerin?
+Pia: Sie ist gerade in Spanien.
+? Quem é a mulher vista por Uwe? | A professora que ganhou flores | A colega de apartamento | A irmã de Pia | Uma vizinha => die Lehrerin, der ich Blumen geschenkt habe
+? Onde está a colega de apartamento? | Na Espanha | Em casa | Na escola | Na Itália => gerade in Spanien
+@b1-1-T
+An deiner Stelle würde ich mit der Chefin sprechen. Sie ist strenger, als sie aussieht, aber sie hört zu. Wäre ich du, würde ich allerdings bis Freitag warten.
+? Que conselho se dá? | Conversar com a chefe | Pedir demissão | Escrever ao sindicato | Esperar um ano => mit der Chefin sprechen
+? Até quando seria melhor esperar? | Até sexta-feira | Até segunda | Até o fim do mês | Até as férias => bis Freitag warten
+@b1-1-D
+Ali: Könntest du mir dein Auto leihen?
+Bea: Gern, wenn es nicht in der Werkstatt wäre.
+Ali: Schade. Hättest du vielleicht ein Fahrrad?
+Bea: Ja, das würde ich dir sofort geben.
+? Por que Bea não empresta o carro? | Ele está na oficina | Ela precisa dele | Ali não sabe dirigir | O carro foi vendido => in der Werkstatt
+? O que ela pode emprestar na hora? | Uma bicicleta | Uma moto | Dinheiro para o táxi | Um carro pequeno => Hättest du vielleicht ein Fahrrad
+@b1-2-T
+In diesem Werk werden jeden Tag tausend Fahrräder produziert. Die Rahmen werden von Robotern geschweißt. Am Ende wird jedes Rad von einem Menschen geprüft.
+? Quem solda os quadros? | Robôs | Os operários mais velhos | Outra fábrica | Os clientes => von Robotern geschweißt
+? Quem faz a verificação final? | Uma pessoa | Um robô | Uma câmera | Ninguém => von einem Menschen geprüft
+@b1-2-D
+Herr Kurz: Ist mein Antrag schon bearbeitet worden?
+Beamtin: Noch nicht. Zuerst muss das Formular unterschrieben werden.
+Herr Kurz: Das wurde mir nicht gesagt.
+Beamtin: Hier, dann wird es heute noch erledigt.
+? O que falta no pedido? | A assinatura do formulário | O pagamento | Uma foto | O endereço => das Formular unterschrieben werden
+? Quando será resolvido? | Ainda hoje | Na próxima semana | Em um mês | Nunca => heute noch erledigt
+@b1-3-T
+Als wir am Kino ankamen, hatte der Film schon begonnen. Wir hatten die Uhrzeit verwechselt. Darum sind wir in eine Kneipe gegangen, in der wir noch nie gewesen waren.
+? O que tinha acontecido quando chegaram? | O filme já tinha começado | O cinema tinha fechado | Os ingressos esgotaram | A sessão foi cancelada => hatte der Film schon begonnen
+? Qual foi o erro? | Confundiram o horário | Erraram o cinema | Esqueceram o dinheiro | Pegaram o ônibus errado => die Uhrzeit verwechselt
+@b1-3-D
+Kai: Warum warst du gestern so schlecht gelaunt?
+Jule: Ich hatte meinen Schlüssel verloren.
+Kai: Und hast du ihn gefunden?
+Jule: Ja, nachdem ich zwei Stunden gesucht hatte. Er war im Kühlschrank.
+? Por que Jule estava de mau humor? | Tinha perdido a chave | Tinha brigado | Estava com fome | O trabalho atrasou => meinen Schlüssel verloren
+? Onde a chave estava? | Na geladeira | No carro | Na bolsa | Na fechadura => Er war im Kühlschrank
+@b1-4-T
+Seit Januar versuche ich, früher ins Bett zu gehen. Es fällt mir schwer, das Handy wegzulegen. Ohne auf den Bildschirm zu schauen, schlafe ich aber viel schneller ein.
+? O que é difícil para a pessoa? | Largar o celular | Acordar cedo | Ler na cama | Fazer esporte => das Handy wegzulegen
+? O que acontece quando não olha a tela? | Adormece bem mais rápido | Fica acordada | Lê mais | Sonha menos => schlafe ich aber viel schneller ein
+@b1-4-D
+Chefin: Vergessen Sie nicht, die Kunden anzurufen.
+Praktikant: Ich habe schon angefangen, eine Liste zu machen.
+Chefin: Gut. Es ist wichtig, freundlich zu bleiben.
+Praktikant: Ich werde versuchen, alle bis Mittag zu erreichen.
+? O que o estagiário já começou a fazer? | Uma lista | As ligações de ontem | Um relatório | Um convite => eine Liste zu machen
+? Até quando tentará falar com todos? | Até o meio-dia | Até sexta | Até o fim do mês | Até as três => bis Mittag zu erreichen
+@b1-5-T
+Die Wohnung meiner Schwester liegt außerhalb der Stadt. Wegen der hohen Mieten ist sie dorthin gezogen. Trotz des langen Weges zur Arbeit ist sie zufrieden.
+? Por que a irmã se mudou? | Por causa dos aluguéis altos | Para ficar perto do trabalho | Por causa do barulho | Para morar com os pais => Wegen der hohen Mieten
+? Como ela se sente? | Satisfeita, apesar do trajeto | Arrependida | Cansada da casa | Com saudade do centro => ist sie zufrieden
+@b1-5-D
+Fahrgast: Fährt der Zug heute nicht?
+Schaffnerin: Wegen eines Sturms ist die Strecke gesperrt.
+Fahrgast: Und während der Sperrung?
+Schaffnerin: Statt der Bahn fahren Busse.
+? Por que a linha está interditada? | Por causa de uma tempestade | Por uma greve | Por obras | Por um acidente de carro => Wegen eines Sturms
+? O que substitui o trem? | Ônibus | Táxis | Barcos | Nada => Statt der Bahn fahren Busse
+@b1-6-T
+Der Arzt erklärte, Bewegung sei für alle wichtig. Schon eine halbe Stunde am Tag könne helfen. Er selbst habe früher wenig Sport getrieben.
+? Quanto de movimento pode ajudar? | Meia hora por dia | Duas horas por dia | Uma hora por semana | Só aos domingos => eine halbe Stunde am Tag
+? O que o médico diz sobre si mesmo? | Antes praticava pouco esporte | Sempre foi atleta | Não gosta de andar | Deixou o esporte agora => habe früher wenig Sport getrieben
+@b1-6-D
+Ina: Hast du mit Marco gesprochen?
+Sven: Ja. Er sagt, er komme erst am Montag zurück.
+Ina: Und das Protokoll?
+Sven: Er meinte, er habe es schon geschickt.
+? Quando Marco volta? | Só na segunda | Hoje | Na sexta | Já voltou => erst am Montag zurück
+? Segundo Marco, o que houve com a ata? | Já foi enviada | Será feita na segunda | Sumiu | Não era tarefa dele => habe es schon geschickt
+@b1-7-T
+Unser Verein sucht nicht nur Spieler, sondern auch Trainer. Weder das Alter noch die Erfahrung spielen eine große Rolle. Entweder kommt man dienstags vorbei, oder man schreibt uns eine Nachricht.
+? Quem o clube procura? | Jogadores e também treinadores | Apenas jogadores | Apenas treinadores | Patrocinadores => sondern auch Trainer
+? Qual é a importância da idade? | Pouca | Decisiva | Só para treinadores | Só para crianças => Weder das Alter noch die Erfahrung
+@b1-7-D
+Rita: Die Reise war zwar teuer, aber sie hat sich gelohnt.
+Jan: Ich dachte, es hat ständig geregnet.
+Rita: Sowohl in Porto als auch in Lissabon. Trotzdem war es schön.
+Jan: Dann fahre ich vielleicht auch.
+? O que Rita diz sobre o preço? | Foi cara, mas valeu a pena | Foi barata | Não valeu o dinheiro | Foi de graça => zwar teuer, aber sie hat sich gelohnt
+? Onde choveu? | Nas duas cidades | Só no Porto | Só em Lisboa | Não choveu => Sowohl in Porto als auch in Lissabon
+@b2-1-T
+Wäre der Wecker nicht ausgefallen, hätte ich den Flug erreicht. So aber musste ich eine Nacht in Frankfurt bleiben. Im Nachhinein war das ein Glück, denn dort traf ich eine alte Freundin.
+? Por que a pessoa perdeu o voo? | O despertador falhou | O trânsito parou | O voo saiu antes | Ela se perdeu => Wäre der Wecker nicht ausgefallen
+? Por que acabou sendo sorte? | Encontrou uma velha amiga | Ganhou um bilhete | Economizou dinheiro | Conheceu o piloto => traf ich eine alte Freundin
+@b2-1-D
+Mara: Hättest du an meiner Stelle abgelehnt?
+Theo: Ich hätte zumindest um Bedenkzeit gebeten.
+Mara: Dann wäre das Angebot vielleicht weg gewesen.
+Theo: Wer gute Leute will, hätte eine Woche gewartet.
+? O que Theo teria feito? | Pedido tempo para pensar | Aceitado na hora | Recusado sem explicar | Pedido mais salário => um Bedenkzeit gebeten
+? O que Mara temia? | Que a oferta desaparecesse | Que o salário caísse | Que Theo aceitasse | Que a semana fosse curta => wäre das Angebot vielleicht weg gewesen
+@b2-2-T
+Die Brücke ist seit März gesperrt und kann vorerst nicht repariert werden. Zunächst muss geprüft werden, wie groß der Schaden ist. Den Anwohnern wurde ein kostenloser Fährdienst angeboten.
+? O que precisa ser feito primeiro? | Avaliar o dano | Demolir a ponte | Construir outra | Cobrar pedágio => muss geprüft werden, wie groß der Schaden ist
+? O que foi oferecido aos moradores? | Balsa gratuita | Desconto no ônibus | Novas casas | Uma indenização => ein kostenloser Fährdienst
+@b2-2-D
+Gast: Das Zimmer ist noch nicht gereinigt worden.
+Empfang: Entschuldigung, das lässt sich sofort ändern.
+Gast: Und die Heizung?
+Empfang: Die ist schon gemeldet worden und wird gerade überprüft.
+? Qual é a primeira reclamação? | O quarto não foi limpo | A conta está errada | Há barulho | A cama é pequena => noch nicht gereinigt worden
+? Em que situação está o aquecimento? | Está sendo verificado | Já foi consertado | Ninguém avisou | Será trocado no verão => wird gerade überprüft
+@b2-3-T
+Nach der Bekanntgabe der Ergebnisse herrschte große Erleichterung. Die Verbesserung der Luftqualität ist vor allem auf den Ausbau des Nahverkehrs zurückzuführen. Eine weitere Senkung der Fahrpreise wird geprüft.
+? A que se atribui o ar melhor? | À ampliação do transporte público | Ao fechamento de fábricas | À chuva | À proibição de carros => auf den Ausbau des Nahverkehrs
+? O que está sendo estudado? | Baixar mais as passagens | Aumentar os ônibus de turismo | Vender o metrô | Criar um imposto => Eine weitere Senkung der Fahrpreise
+@b2-3-D
+Jury: Warum haben Sie dieses Thema gewählt?
+Studentin: Die Beobachtung meiner eigenen Lerngewohnheiten hat mein Interesse geweckt.
+Jury: Und was war die größte Schwierigkeit?
+Studentin: Die Auswahl der Teilnehmer.
+? O que despertou o interesse dela? | Observar os próprios hábitos de estudo | Um livro famoso | A sugestão do professor | Uma notícia => Die Beobachtung meiner eigenen Lerngewohnheiten
+? Qual foi a maior dificuldade? | Escolher os participantes | Pagar o estudo | Escrever o resumo | Achar o tema => Die Auswahl der Teilnehmer
+@b2-4-T
+Die in den Alpen lebenden Steinböcke waren fast ausgerottet. Dank eines sorgfältig geplanten Programms gibt es heute wieder Tausende. Das zu schützende Gebiet bleibt dennoch empfindlich.
+? O que quase aconteceu com os íbex? | Foram exterminados | Migraram para o mar | Viraram animais domésticos | Multiplicaram-se demais => fast ausgerottet
+? Como está a situação hoje? | Há milhares novamente | Restam poucos | Só há em zoológicos | Ninguém sabe => heute wieder Tausende
+@b2-4-D
+Kurator: Sehen Sie den schlafenden Hund links?
+Besucher: Den hatte ich übersehen.
+Kurator: Und das halb geöffnete Fenster?
+Besucher: Es wirkt wie eine versteckte Einladung.
+? O que o visitante não tinha notado? | O cachorro dormindo | A janela | A assinatura | Um retrato => den schlafenden Hund links
+? Como o visitante interpreta a janela? | Como um convite oculto | Como um erro | Como sinal de perigo | Como mera decoração => eine versteckte Einladung
+@b2-5-T
+Die Miete ist gestiegen, sodass Familie Braun umziehen muss. Zwar gibt es günstigere Wohnungen, allerdings liegen sie weit draußen. Folglich müsste die Tochter die Schule wechseln.
+? Por que a família precisa se mudar? | O aluguel subiu | O prédio será demolido | O pai mudou de emprego | A filha pediu => Die Miete ist gestiegen
+? Que consequência haveria para a filha? | Trocar de escola | Deixar os estudos | Morar com os avós | Trabalhar => die Schule wechseln
+@b2-5-D
+Olga: Du willst wirklich kündigen, obwohl du gut verdienst?
+Pit: Ja, denn mir fehlt die Zeit für alles andere.
+Olga: Dennoch wäre Teilzeit eine Möglichkeit.
+Pit: Stimmt, daran habe ich noch gar nicht gedacht.
+? Por que Pit quer sair? | Falta-lhe tempo para o resto | Ganha pouco | Brigou com o chefe | Vai se mudar => mir fehlt die Zeit
+? O que Olga sugere? | Trabalhar em meio período | Pedir aumento | Tirar férias | Mudar de cidade => Teilzeit eine Möglichkeit
+@b2-6-T
+Die Erzählung spielt in einem Grenzdorf kurz nach dem Krieg. Der Erzähler ist ein Kind, das vieles hört und wenig versteht. Gerade dadurch begreift der Leser mehr als die Hauptfigur.
+? Quem narra a história? | Uma criança | Um soldado | O prefeito | Um narrador onisciente => Der Erzähler ist ein Kind
+? Qual é o efeito disso? | O leitor entende mais que o personagem | O leitor fica sem saber nada | A criança explica tudo | A guerra desaparece da história => begreift der Leser mehr als die Hauptfigur
+@b2-6-D
+Buchhändlerin: Suchen Sie etwas Spannendes?
+Kunde: Eher etwas Ruhiges. Krimis lese ich im Urlaub genug.
+Buchhändlerin: Dann vielleicht diese Familiengeschichte über drei Generationen.
+Kunde: Klingt gut, solange sie nicht zu traurig ist.
+? O que o cliente procura agora? | Algo tranquilo | Um policial | Um guia de viagem | Poesia => Eher etwas Ruhiges
+? Qual é a condição dele? | Que não seja triste demais | Que seja curto | Que seja barato | Que tenha figuras => solange sie nicht zu traurig ist
+@b2-7-T
+Die Zeitung hat ihre Meldung am Abend korrigiert. Die genannte Zahl stammte aus einer alten Studie. Kritiker loben die schnelle Reaktion, fragen aber, warum niemand vorher nachgeprüft habe.
+? De onde vinha o número? | De um estudo antigo | De uma pesquisa de rua | De um boato | De um erro de digitação => aus einer alten Studie
+? O que os críticos elogiam? | A reação rápida | O título | O silêncio do jornal | A nova pesquisa => loben die schnelle Reaktion
+@b2-7-D
+Nora: Hast du gelesen, dass das Freibad schließt?
+Emil: Wo stand das?
+Nora: In einer Nachricht, die jemand weitergeleitet hat.
+Emil: Dann warte lieber, bis die Stadt es bestätigt.
+? Onde Nora leu a notícia? | Numa mensagem encaminhada | No site da cidade | No jornal impresso | No rádio => die jemand weitergeleitet hat
+? O que Emil recomenda? | Esperar a confirmação da prefeitura | Protestar logo | Repassar a mensagem | Ligar para o jornal => bis die Stadt es bestätigt
+@c1-1-T
+Die Kollegin dürfte inzwischen in Tokio gelandet sein. Sie soll dort einen wichtigen Vertrag abschließen. Unser Praktikant will sie am Flughafen gesehen haben, doch das kann nicht stimmen, denn er war den ganzen Tag hier.
+? Quão certo é que ela já pousou? | É provável | É absolutamente certo | É impossível | Foi confirmado por ela => dürfte inzwischen in Tokio gelandet sein
+? Por que a alegação do estagiário não procede? | Ele esteve ali o dia todo | Ele não a conhece | O voo foi cancelado | Ela não viajou => er war den ganzen Tag hier
+@c1-1-D
+Frau Lenz: Der Nachbar soll sein Haus verkauft haben.
+Herr Lenz: Das mag sein, aber das Schild hängt noch.
+Frau Lenz: Dann muss der Käufer erst vor Kurzem unterschrieben haben.
+Herr Lenz: Oder jemand will sich nur wichtigmachen.
+? De onde vem a informação da venda? | De terceiros, não confirmada | Do contrato, que ela leu | Do próprio comprador | De um anúncio oficial => soll sein Haus verkauft haben
+? O que o marido observa? | A placa ainda está lá | A casa está vazia | O comprador chegou | O preço subiu => das Schild hängt noch
+@c1-2-T
+Sehr geehrte Mieterinnen und Mieter, wir bitten um Verständnis, dass die Wasserversorgung am Dienstag vorübergehend unterbrochen wird. Kurz gesagt: Füllen Sie vorher ein paar Flaschen. Für Rückfragen stehen wir Ihnen gern zur Verfügung.
+? O que vai ocorrer na terça? | Falta temporária de água | Corte de luz | Visita do proprietário | Aumento do aluguel => die Wasserversorgung am Dienstag vorübergehend unterbrochen
+? Que conselho prático é dado? | Encher garrafas antes | Sair do prédio | Ligar para os bombeiros | Desligar o gás => Füllen Sie vorher ein paar Flaschen
+@c1-2-D
+Chef: Wir sollten die Zusammenarbeit neu bewerten.
+Mitarbeiter: Heißt das, wir kündigen dem Lieferanten?
+Chef: So direkt würde ich es nicht formulieren.
+Mitarbeiter: Aber im Grunde läuft es darauf hinaus.
+? Como o chefe prefere falar? | De modo indireto | Com toda franqueza | Por escrito apenas | Com piadas => So direkt würde ich es nicht formulieren
+? O que o funcionário conclui? | Que no fundo é encerrar o contrato | Que nada muda | Que o fornecedor pediu demissão | Que haverá aumento => im Grunde läuft es darauf hinaus
+@c1-3-T
+Aus dem Adjektiv frei entsteht durch eine Nachsilbe die Freiheit. Aus befreien wird die Befreiung. Wer solche Muster kennt, errät viele unbekannte Wörter, ohne ein Wörterbuch aufzuschlagen.
+? Que substantivo se forma de befreien? | Befreiung | Freiheit | Freizeit | Freund => die Befreiung
+? Qual é a vantagem de conhecer os padrões? | Deduzir palavras desconhecidas | Pronunciar melhor | Escrever mais rápido | Decorar o dicionário => errät viele unbekannte Wörter
+@c1-3-D
+Schüler: Was bedeutet zerreden?
+Lehrerin: Denken Sie an die Vorsilbe zer.
+Schüler: Etwas geht kaputt, also so lange reden, bis die Idee zerstört ist?
+Lehrerin: Genau, Sie haben das Wort selbst erschlossen.
+? Que ideia o prefixo zer- transmite? | Destruição | Começo | Repetição agradável | Distância => Etwas geht kaputt
+? Como o aluno chegou ao sentido? | Deduzindo pela formação | Consultando o dicionário | Perguntando a um colega | Lendo a tradução => Sie haben das Wort selbst erschlossen
+@c1-4-T
+Der neue Flughafen wurde mit nur neun Jahren Verspätung eröffnet. Die Verantwortlichen sprachen von einem großen Erfolg. Man habe schließlich bewiesen, dass es nicht zehn werden mussten.
+? Qual é o tom do texto? | Irônico | Elogioso com sinceridade | Triste | Puramente técnico => mit nur neun Jahren Verspätung
+? Como os responsáveis chamaram a inauguração? | Um grande sucesso | Um desastre | Um engano | Uma surpresa => von einem großen Erfolg
+@c1-4-D
+Paula: Und, wie war das Essen bei Dirk?
+Arno: Sagen wir so: Der Salat war wirklich frisch.
+Paula: Oh. Und der Braten?
+Arno: Er hatte Charakter. Man musste lange mit ihm verhandeln.
+? O que Arno insinua sobre a refeição? | Que não foi boa | Que foi excelente | Que não houve salada | Que chegou atrasado => Der Salat war wirklich frisch
+? O que quer dizer sobre o assado? | Que estava duro | Que era caríssimo | Que estava cru demais | Que sobrou muito => Man musste lange mit ihm verhandeln
+@c1-5-T
+Erstens kostet der Ausbau weniger als jahrelange Reparaturen. Zweitens entlastet er die Innenstadt. Und wer drittens einwendet, niemand fahre Rad, der sei an die vollen Wege der Nachbarstadt erinnert.
+? O que se defende? | A ampliação de ciclovias | Mais estacionamentos | O fim do transporte público | Reparos anuais nas ruas => niemand fahre Rad
+? Como o autor rebate a objeção? | Citando as vias cheias da cidade vizinha | Ignorando-a | Concordando | Falando de preços de carros => die vollen Wege der Nachbarstadt
+@c1-5-D
+Rednerin: Sie sagen, das Projekt sei zu teuer. Verglichen womit?
+Gegner: Mit dem, was wir haben.
+Rednerin: Was wir haben, kostet jährlich mehr und leistet weniger.
+Gegner: Dann legen Sie die Zahlen offen.
+? Que estratégia a oradora usa primeiro? | Pergunta pelo termo de comparação | Muda de assunto | Ataca a pessoa | Desiste do projeto => Verglichen womit
+? O que o opositor exige no fim? | Que os números sejam mostrados | Que o projeto comece | Que ela se cale | Que haja um voto => legen Sie die Zahlen offen
+@c1-6-T
+In Bayern wünscht man sich Grüß Gott, an der Küste genügt ein Moin, und zwar den ganzen Tag. Wer als Zugezogener die falsche Formel wählt, erntet höchstens ein Lächeln. Verstanden wird er trotzdem.
+? O que se diz o dia inteiro no litoral? | Moin | Grüß Gott | Servus | Grüezi => an der Küste genügt ein Moin
+? O que acontece com quem escolhe a saudação errada? | No máximo recebe um sorriso | É corrigido com dureza | Não é entendido | É multado => erntet höchstens ein Lächeln
+@c1-6-D
+Wienerin: Geht sich das bis acht aus?
+Berliner: Was soll ausgehen?
+Wienerin: Ob wir es rechtzeitig schaffen.
+Berliner: Ach so! Ja, das passt.
+? O que a vienense queria saber? | Se daria tempo | Se ele sairia à noite | Se a luz apagaria | Se o bar abria => Ob wir es rechtzeitig schaffen
+? Qual foi a reação inicial do berlinense? | Não entendeu a expressão | Recusou o convite | Ficou ofendido | Respondeu em dialeto => Was soll ausgehen
+@c1-7-T
+Der Bericht stellt fest, dass viele Jugendliche weniger lesen. Er unterschlägt allerdings, dass nur gedruckte Bücher gezählt wurden. Die Schlussfolgerung ist daher zumindest voreilig.
+? O que o relatório omite? | Que só livros impressos foram contados | Que os jovens leem mais | Que não houve amostra | Que o autor é jovem => nur gedruckte Bücher gezählt wurden
+? Como o texto julga a conclusão? | Precipitada | Sólida | Irrelevante | Definitiva => zumindest voreilig
+@c1-7-D
+Dozent: Was leistet Ihre Zusammenfassung?
+Studentin: Ich habe beide Positionen wiedergegeben.
+Dozent: Aber wo stehen sie zueinander?
+Studentin: Sie widersprechen sich nur scheinbar, weil sie verschiedene Zeiträume betrachten.
+? O que o professor cobra? | A relação entre as posições | Mais citações literais | A opinião da aluna sobre os autores | Um texto mais curto => wo stehen sie zueinander
+? Por que a contradição é só aparente? | Os períodos analisados são diferentes | Os autores são a mesma pessoa | Um deles errou a conta | As línguas diferem => verschiedene Zeiträume betrachten
+@c2-1-T
+Hätte man die Warnungen ernst genommen, so wäre der Schaden, von dem nun alle reden, vermutlich zu verhindern gewesen. Dass niemand zuständig gewesen sein will, überrascht wenig. Zu klären bleibt, wer es hätte sein müssen.
+? O que o texto lamenta? | Que os alertas não foram levados a sério | Que o dano foi pequeno | Que ninguém fala do caso | Que houve alertas demais => Hätte man die Warnungen ernst genommen
+? O que ainda precisa ser esclarecido? | Quem deveria ter sido responsável | Quanto custou | Quando houve o alerta | Se o dano existe => wer es hätte sein müssen
+@c2-1-D
+Anwältin: Sie behaupten, der Brief sei nie angekommen?
+Zeuge: Ich behaupte, ich hätte ihn nie gesehen.
+Anwältin: Ein feiner Unterschied.
+Zeuge: Aber ein wichtiger. Jemand anderes kann ihn angenommen haben.
+? O que exatamente a testemunha afirma? | Que nunca viu a carta | Que a carta não chegou | Que jogou a carta fora | Que a escreveu => ich hätte ihn nie gesehen
+? Que possibilidade ela levanta? | Outra pessoa pode ter recebido | A advogada mentiu | O correio fechou | A carta era falsa => Jemand anderes kann ihn angenommen haben
+@c2-2-T
+Der Autor schreibt Sätze wie Treppen ohne Geländer. Man steigt, hält inne, schaut zurück und steigt weiter. Wer Bequemlichkeit sucht, wird das Buch verfluchen; wer lesen will, kaum aus der Hand legen.
+? A que se comparam as frases do autor? | A escadas sem corrimão | A rios calmos | A estradas retas | A muros altos => wie Treppen ohne Geländer
+? Quem vai amaldiçoar o livro? | Quem busca comodidade | Quem quer ler | Os críticos todos | O próprio autor => Wer Bequemlichkeit sucht
+@c2-2-D
+Lektorin: Ihr erster Absatz ertrinkt in Adjektiven.
+Autor: Ich wollte, dass man den Garten sieht.
+Lektorin: Man sieht ihn besser, wenn ein Tor quietscht.
+Autor: Weniger beschreiben, um mehr zu zeigen?
+? Qual é a crítica da editora? | Há adjetivos demais | O texto é curto | Falta um jardim | A trama é confusa => ertrinkt in Adjektiven
+? O que ela propõe? | Um detalhe concreto, como um portão rangendo | Mais adjetivos | Cortar o jardim | Mudar o narrador => wenn ein Tor quietscht
+@c2-3-T
+Ein Vertrag verträgt keine Eleganz auf Kosten der Genauigkeit, ein Werbespruch keine Genauigkeit auf Kosten des Klangs. Übersetzen heißt also zuerst entscheiden, was nicht verloren gehen darf. Alles Weitere folgt daraus.
+? O que um contrato não admite? | Elegância à custa de precisão | Precisão excessiva | Qualquer tradução | Frases longas => keine Eleganz auf Kosten der Genauigkeit
+? Qual é o primeiro passo ao traduzir? | Decidir o que não pode se perder | Contar as palavras | Procurar rimas | Traduzir literalmente => entscheiden, was nicht verloren gehen darf
+@c2-3-D
+Arzt: Sagen Sie dem Patienten, der Befund sei unauffällig.
+Dolmetscherin: Soll ich sagen, dass alles in Ordnung ist?
+Arzt: Nicht ganz. Nur, dass wir bisher nichts gefunden haben.
+Dolmetscherin: Gut, dann behalte ich diese Einschränkung bei.
+? Que ressalva o médico faz? | Só que até agora nada foi achado | Que está tudo certo | Que há uma doença grave | Que o exame falhou => dass wir bisher nichts gefunden haben
+? O que a intérprete decide? | Manter a ressalva | Simplificar para tranquilizar | Não traduzir | Pedir outro exame => behalte ich diese Einschränkung bei
+@c2-4-T
+Vieles, was heute als korrekt gilt, wurde einst als Unsitte beklagt. Die Grammatiker des 18. Jahrhunderts stritten über Formen, die niemand mehr bemerkt. Sprachgeschichte lehrt deshalb vor allem Gelassenheit.
+? O que aconteceu com formas hoje corretas? | Já foram criticadas como maus hábitos | Sempre foram aceitas | Foram proibidas por lei | Vieram do inglês => einst als Unsitte beklagt
+? O que a história da língua ensina? | Serenidade | Rigor absoluto | Desconfiança dos jovens | Que nada muda => vor allem Gelassenheit
+@c2-4-D
+Enkel: Warum steht im alten Brief daß mit diesem Zeichen?
+Großmutter: So haben wir es gelernt, vor der Reform.
+Enkel: Hast du dich umgestellt?
+Großmutter: Beim Schreiben ja. Beim Lesen stolpere ich noch manchmal über die neue Form.
+? Por que a carta usa daß? | Era a regra antes da reforma | Foi um erro | É dialeto | A avó inventou => vor der Reform
+? Onde a avó ainda tropeça? | Ao ler a forma nova | Ao escrever | Ao falar | Ao ouvir => Beim Lesen stolpere ich noch manchmal
+@c2-5-T
+Ein gelungener Vortrag beginnt nicht mit der Gliederung, sondern mit einer Frage, die den Saal wach macht. Die Gliederung folgt, sobald jemand wissen will, wohin die Reise geht. Wer umgekehrt verfährt, redet leicht ins Leere.
+? Como deve começar uma boa palestra? | Com uma pergunta que desperte a sala | Com o sumário | Com um agradecimento longo | Com dados em tabela => mit einer Frage, die den Saal wach macht
+? O que pode acontecer com quem inverte a ordem? | Falar para o vazio | Terminar cedo | Receber aplausos | Esquecer a pergunta => redet leicht ins Leere
+@c2-5-D
+Betreuer: Ihr Fazit behauptet mehr, als Ihre Daten tragen.
+Doktorandin: Ich wollte die Bedeutung der Arbeit zeigen.
+Betreuer: Das gelingt besser, wenn Sie die Grenzen offen benennen.
+Doktorandin: Dann schreibe ich beweisen zu nahelegen um.
+? Qual é o problema da conclusão? | Afirma mais do que os dados sustentam | É curta demais | Não cita autores | Repete a introdução => mehr, als Ihre Daten tragen
+? Que mudança a doutoranda fará? | Trocar provar por sugerir | Apagar o resultado | Acrescentar dados inventados | Mudar o título => beweisen zu nahelegen
+@c2-6-T
+Meisterschaft zeigt sich weniger im seltenen Wort als im richtigen. Sie weiß, wann ein doch genügt und wann ein dennoch nötig ist. Und sie erlaubt sich, einfach zu sprechen, ohne platt zu werden.
+? Onde se vê o domínio da língua? | Na palavra certa, mais que na rara | Em frases longas | Em termos técnicos | Na velocidade => weniger im seltenen Wort als im richtigen
+? O que o domínio permite? | Falar simples sem ser raso | Nunca errar | Evitar partículas | Usar só o registro culto => einfach zu sprechen, ohne platt zu werden
+@c2-6-D
+Kandidat: Ich habe alle Listen gelernt.
+Prüferin: Und können Sie damit widersprechen, ohne zu verletzen?
+Kandidat: Das muss ich wohl eher üben als lernen.
+Prüferin: Eine sehr kluge Unterscheidung.
+? O que a examinadora pergunta? | Se ele sabe discordar sem ofender | Quantas listas decorou | Se conhece a gramática | Se morou fora => widersprechen, ohne zu verletzen
+? Que distinção o candidato faz? | Entre praticar e apenas estudar | Entre falar e escrever | Entre ler e ouvir | Entre alemão e inglês => eher üben als lernen
+@c2-7-T
+Zwischen Kiel und Bozen wird Deutsch gesprochen, aber nirgends genau gleich. Jede Standardvarietät hat ihre eigenen Wörterbücher und Gewohnheiten. Einheit entsteht hier nicht durch Gleichförmigkeit, sondern durch gegenseitiges Verstehen.
+? O que caracteriza o alemão nessa área? | Não é igual em lugar nenhum | É idêntico em toda parte | Só existe em dialeto | Não é entendido no sul => nirgends genau gleich
+? De onde vem a unidade? | Da compreensão mútua | Da uniformidade | De uma única academia | Da televisão => durch gegenseitiges Verstehen
+@c2-7-D
+Reporter: Braucht Europa eine einzige Arbeitssprache?
+Abgeordnete: Praktisch wäre das, demokratisch nicht.
+Reporter: Weil nicht alle sie gleich gut beherrschen?
+Abgeordnete: Eben. Wer in der fremden Sprache streitet, streitet oft mit einer Hand.
+? Qual é a opinião da deputada? | Seria prático, mas não democrático | Seria ótimo em todos os sentidos | É impraticável | Já existe => Praktisch wäre das, demokratisch nicht
+? O que significa discutir numa língua estrangeira, segundo ela? | Estar em desvantagem | Ser mais claro | Ganhar prestígio | Evitar conflitos => streitet oft mit einer Hand

@@ -1,0 +1,159 @@
+@grammar-modalverben-subjektiv
+# Modais subjetivos (C1)
+**muss** (dedução), **dürfte** (provável), **mag** (pode ser), **soll** (terceiros dizem), **will** (o sujeito alega).
+! Er will krank sein. (dizem os outros) → Er soll krank sein.
+= Der Chef muss Bescheid wissen. | O chefe com certeza está sabendo.
+= Der Angeklagte soll das Geld gestohlen haben. | Dizem que o réu roubou o dinheiro.
+= Sie will bereits dreimal in Japan gewesen sein. | Ela alega já ter ido três vezes ao Japão.
+= Das dürfte die Lösung unseres Problems sein. | Essa deve ser a solução do nosso problema.
+= Das mag ja alles stimmen, aber was hilft uns das? | Pode até ser verdade, mas em que nos ajuda?
+@grammar-konnotationen
+# Conotações
+Sinônimos carregam juízo: *schlank* (elogio) x *dünn*; *preiswert* x *billig*; *behaupten* sugere dúvida.
+! Meine Chefin ist ein dünnes Weib. → Meine Chefin ist eine schlanke Frau.
+= Sie hat eine schlanke Figur. | Ela tem um corpo esbelto.
+= Das ist ein sehr preiswertes Hotel. | É um hotel com ótimo preço.
+= Er äußerte Bedenken gegen den Plan. | Ele manifestou ressalvas ao plano.
+= Sie behauptete, ihn zu kennen. | Ela alegou conhecê-lo.
+= Diese Ansicht ist obsolet. | Essa visão está superada.
+@grammar-argumentation
+# Argumentação
+Tese, justificativa, concessão (*zwar… allerdings*) e conclusão (*daraus folgt*).
+! Behauptung ohne Begründung. → Immer eine Begründung mit weil oder denn liefern.
+= Einerseits bietet die Digitalisierung viele Chancen. Andererseits birgt sie Risiken. | Por um lado a digitalização oferece chances; por outro, riscos.
+= Es stimmt zwar, dass die Mieten steigen. Allerdings muss man auch die Einkommensentwicklung berücksichtigen. | É verdade que os aluguéis sobem, mas é preciso considerar a renda.
+= Daraus folgt, dass wir unser Verhalten ändern müssen. | Disso se segue que precisamos mudar.
+= Zusammenfassend lässt sich feststellen, dass beide Ansätze ihre Berechtigung haben. | Em resumo, as duas abordagens se justificam.
+@grammar-reformulierung
+# Reformulação
+*Das heißt…, anders formuliert…, man könnte auch sagen…*, sem mudar o sentido.
+! Eine Reformulierung, die die Bedeutung verändert. → Eine Reformulierung, die den Inhalt genau bewahrt.
+= Die Inflation steigt rapide an. Das heißt, das Geld verliert schnell an Wert. | A inflação dispara; ou seja, o dinheiro perde valor.
+= Man könnte auch sagen, dass diese Maßnahme kontraproduktiv ist. | Poderíamos dizer também que a medida é contraproducente.
+= Anders formuliert: Wir brauchen eine grundlegende Neuausrichtung. | Em outras palavras: precisamos de uma reorientação.
+@grammar-gehobene-sprache
+# Linguagem elevada
+*Es ist darauf hinzuweisen…, angesichts, es gilt … zu*. Não misture registros.
+! Bezüglich deiner Anfrage sag ich mal so: Nee. → Bezüglich Ihrer Anfrage müssen wir leider absagen.
+= Es ist darauf hinzuweisen, dass die Frist morgen endet. | Cumpre lembrar que o prazo termina amanhã.
+= Bezüglich Ihrer Anfrage teilen wir Ihnen mit, dass... | Em resposta à sua consulta, informamos que...
+= Der Minister äußerte, er sei zuversichtlich. | O ministro declarou estar confiante.
+= Angesichts der Umstände bleibt uns keine andere Wahl. | Diante das circunstâncias, não há escolha.
+= Es gilt, die richtigen Schlüsse zu ziehen. | Cabe tirar as conclusões certas.
+@grammar-nominalstil
+# Estilo nominal
+Substantivos e atributos condensam informação; em excesso, o texto fica pesado.
+! Die Durchführung der Überprüfung der Unterlagen erfolgt. → Wir prüfen die Unterlagen.
+= Die zunehmende Digitalisierung der Arbeitswelt | a crescente digitalização do trabalho
+= trotz der schwierigen wirtschaftlichen Rahmenbedingungen | apesar das difíceis condições econômicas
+= nach Abschluss der seit Monaten andauernden Verhandlungen | após o fim das negociações que duravam meses
+= Die Durchführung des Projekts erfolgte planmäßig. | O projeto foi executado conforme o planejado.
+@grammar-funktionsverbgefuege
+# Verbos-suporte
+*in Betracht ziehen, zur Anwendung bringen, zur Verfügung stehen, zur Rechenschaft ziehen*.
+! in Betracht nehmen → in Betracht ziehen
+! zur Verfügung bringen → zur Verfügung stellen
+= Wir müssen diese Möglichkeit in Betracht ziehen. | Temos que considerar essa possibilidade.
+= Das neue Verfahren wurde zur Anwendung gebracht. | O novo método foi aplicado.
+= Diese Behauptung muss ich in Zweifel ziehen. | Tenho que pôr essa afirmação em dúvida.
+= Stehen Ihnen die Unterlagen zur Verfügung? | O senhor dispõe dos documentos?
+= Das Komitee traf eine einstimmige Entscheidung. | O comitê decidiu por unanimidade.
+= Er wurde für den Schaden zur Rechenschaft gezogen. | Ele foi responsabilizado pelo dano.
+@grammar-orthotypographie
+# Ortografia e pontuação
+Aspas alemãs **„…“**; travessão entre orações; genitivo de nome sem apóstrofo (*Peters*); apóstrofo só na contração (*geht's*).
+! Peter's Auto → Peters Auto
+= Er sagte: „Ich komme morgen." | Ele disse: "Venho amanhã."
+= Die Straße ist lang. — Der Fluss ist kurz. | A rua é longa; o rio é curto.
+= Peters Auto, nicht: Peter's Auto | o carro de Peter, sem apóstrofo
+= Wie geht's dir? | Como vai?
+@grammar-praefixe
+# Prefixos verbais
+**be-** torna transitivo, **ver-** (erro ou mudança), **zer-** (destruição), **ent-**, **miss-**. São inseparáveis.
+! Ich antworte die Frage. → Ich beantworte die Frage.
+= Er beantwortete die Frage. | Ele respondeu à pergunta.
+= Ich habe mich im Wald verlaufen. | Me perdi na floresta.
+= Das Glas zerbrach in tausend Stücke. | O copo se quebrou em mil pedaços.
+= Kolumbus entdeckte Amerika. | Colombo descobriu a América.
+= Du hast mich missverstanden. | Você me entendeu mal.
+@grammar-wortbildung
+# Formação de palavras
+Composição e derivação; o **último** elemento define o gênero.
+! Der Wortbildung → Die Wortbildung
+= die Haustür = das Haus + die Tür | a porta de casa
+= die Kindheit = das Kind + -heit | a infância
+= das Essen (vom Verb essen) | a comida (do verbo comer)
+= unmöglich = un- + möglich | impossível
+= das Autobahnkreuz = Auto + Bahn + Kreuz | o trevo da autoestrada
+@grammar-wissenschaftssprache
+# Linguagem científica
+Impessoal e cautelosa: *Die Ergebnisse legen nahe…*, *lässt sich festhalten*.
+! Die Ergebnisse beweisen eindeutig alles. → Die Ergebnisse weisen darauf hin.
+= Es konnte gezeigt werden, dass die Hypothese zutrifft. | Foi possível mostrar que a hipótese se confirma.
+= Die Ergebnisse legen nahe, dass ein Zusammenhang besteht. | Os resultados sugerem que há relação.
+= Zusammenfassend lässt sich festhalten, dass die These bestätigt wurde. | Em suma, a tese foi confirmada.
+= Dem ist entgegenzuhalten, dass die Stichprobe klein war. | Pode-se objetar que a amostra era pequena.
+@grammar-ironie
+# Ironia
+Elogio invertido, lítotes (*nicht ganz langweilig*) e sugestões suavizadas. Em e-mail formal, evite.
+! Ironie in einer formellen E-Mail ohne Kontext. → In formellen Kontexten Ironie vermeiden.
+= Das hast du ja mal wieder super hingekriegt! | Você arrasou de novo, hein!
+= Der Vortrag war nicht ganz langweilig. | A palestra não foi de todo chata.
+= Du könntest vielleicht beim nächsten Mal etwas pünktlicher sein. | Quem sabe da próxima vez um pouco mais pontual.
+= Ach, wirklich? Das hätte ich ja nie gedacht! | Ah, é? Jamais teria imaginado!
+@grammar-rhetorische-mittel
+# Recursos retóricos
+Antítese, paralelismo, pergunta retórica, hipérbole, personificação, cada um com função.
+! Stilmittel um ihrer selbst willen einsetzen. → Jedes Stilmittel soll eine Funktion haben.
+= Das ist der Anfang vom Ende. | É o começo do fim.
+= Reden ist Silber, Schweigen ist Gold. | Falar é prata, calar é ouro.
+= Wer ist schon perfekt? | E quem é perfeito?
+= Das habe ich dir schon hundertmal gesagt! | Já te disse isso cem vezes!
+= Der Himmel weinte. | O céu chorava.
+@grammar-redewendungen
+# Expressões idiomáticas
+São fixas: não troque as palavras.
+! Du hast den Hammer auf den Nagel getroffen. → Du hast den Nagel auf den Kopf getroffen.
+= Du hast den Nagel auf den Kopf getroffen! | Você acertou em cheio!
+= Ich habe die Nase voll von dieser Diskussion. | Estou de saco cheio dessa discussão.
+= Er nimmt kein Blatt vor den Mund. | Ele não tem papas na língua.
+= Wir müssen Nägel mit Köpfen machen. | Precisamos fazer a coisa direito e decidir.
+= Nach der Wanderung fühle ich mich wie gerädert. | Depois da trilha estou moído.
+@grammar-oesterreich-schweiz
+# Áustria e Suíça
+Variedades padrão: *Semmel, Sackerl, Velo, Trottoir*; a Suíça não usa **ß**; no sul, *bin gesessen*.
+! Schweizer schreiben falsch, weil sie kein ß verwenden. → Schweizer Standarddeutsch verwendet kein ß, und das ist korrekt.
+= Ich kaufe eine Semmel und ein Sackerl. | Compro um pãozinho e uma sacola (Áustria).
+= Er fährt mit dem Velo auf dem Trottoir. | Ele anda de bicicleta na calçada (Suíça).
+= Das ist eine grosse Strasse. | É uma rua grande (grafia suíça).
+= Ich bin am Sofa gesessen. | Fiquei sentado no sofá (uso do sul).
+= Das ist der Mann, welcher das gesagt hat. | Esse é o homem que disse isso.
+@grammar-regionale-unterschiede
+# Diferenças regionais
+*Brötchen/Semmel, Grüß Gott/Moin, Samstag/Sonnabend*. Nenhuma é erro.
+! Semmel ist ein Fehler für Brötchen. → Semmel ist in Süddeutschland und Österreich korrekt.
+= Ich möchte ein Brötchen / eine Semmel. | Quero um pãozinho.
+= Grüß Gott! (Süd) / Moin! (Nord) / Tach! (West) | saudações do sul, norte e oeste
+= Samstag / Sonnabend | duas palavras para sábado
+= ein Viertel vor acht (allg.) / drei Viertel acht (Ost) | 7h45, no padrão e no leste
+@grammar-textanalyse
+# Análise de texto
+Descreva gênero, argumentação e estilo sem dar opinião; opinião cabe em comentário.
+! Eigene Meinung in die Analyse einfließen lassen. → Die Analyse bleibt sachlich.
+= Der Artikel ist im Stil eines Kommentars verfasst. | O artigo é escrito como comentário.
+= Der Autor argumentiert auf zwei Ebenen: emotional und sachlich. | O autor argumenta em dois planos: emocional e objetivo.
+= Die sprachliche Gestaltung ist durch den Nominalstil geprägt. | A linguagem é marcada pelo estilo nominal.
+@grammar-synthese
+# Síntese de fontes
+Parafraseie de verdade e articule autores: *laut, während, übereinstimmend*.
+! Paraphrase mit denselben Satzstrukturen. → Wortwahl und Satzbau grundlegend verändern.
+= Laut Müller stellt der Klimawandel die größte Herausforderung dar. | Segundo Müller, o clima é o maior desafio.
+= Während Autor A die Vorteile betont, hebt Autor B die Kosten hervor. | Enquanto A destaca vantagens, B realça custos.
+= Die Ergebnisse beider Studien deuten übereinstimmend darauf hin, dass... | Os dois estudos indicam que...
+@grammar-fachsprache
+# Linguagem técnica
+Termos precisos da medicina, do direito e das finanças, usados quando o leitor os entende.
+! Fachwörter ungeprüft in Alltagstexten verwenden. → Fachsprache an das Publikum anpassen.
+= Die Anamnese ergab keine relevanten Vorerkrankungen. | A anamnese não revelou doenças prévias relevantes.
+= Der Beklagte legte Revision gegen das Urteil ein. | O réu recorreu da sentença.
+= Die Liquiditätskennzahlen weisen auf eine stabile Finanzlage hin. | Os índices de liquidez indicam finanças estáveis.

@@ -1,0 +1,414 @@
+A~Der Buchstabe A; er heißt A. | a letra A
+B~Der Buchstabe B; er heißt Be. | a letra B
+C~Der Buchstabe C; er heißt Ce. | a letra C
+D~Der Buchstabe D; er heißt De. | a letra D
+E~Der Buchstabe E; er heißt E. | a letra E
+F~Der Buchstabe F; er heißt Ef. | a letra F
+G~Der Buchstabe G; er heißt Ge. | a letra G
+H~Der Buchstabe H; er heißt Ha. | a letra H
+I~Der Buchstabe I; er heißt I. | a letra I
+J~Der Buchstabe J; er heißt Jot. | a letra J
+K~Der Buchstabe K; er heißt Ka. | a letra K
+L~Der Buchstabe L; er heißt El. | a letra L
+M~Der Buchstabe M; er heißt Em. | a letra M
+N~Der Buchstabe N; er heißt En. | a letra N
+O~Der Buchstabe O; er heißt O. | a letra O
+P~Der Buchstabe P; er heißt Pe. | a letra P
+Q~Der Buchstabe Q; er heißt Ku. | a letra Q
+R~Der Buchstabe R; er heißt Er. | a letra R
+S~Der Buchstabe S; er heißt Es. | a letra S
+T~Der Buchstabe T; er heißt Te. | a letra T
+U~Der Buchstabe U; er heißt U. | a letra U
+V~Der Buchstabe V; er heißt Vau. | a letra V
+W~Der Buchstabe W; er heißt We. | a letra W
+X~Der Buchstabe X; er heißt Ix. | a letra X
+Y~Der Buchstabe Y; er heißt Ypsilon. | a letra Y
+Z~Der Buchstabe Z; er heißt Zett. | a letra Z
+Ä~Der Umlaut Ä; er klingt ähnlich wie ein offenes E. | a letra Ä (A com trema)
+Ö~Der Umlaut Ö; ein gerundeter Vokal. | a letra Ö (O com trema)
+Ü~Der Umlaut Ü; ein gerundeter I-Laut. | a letra Ü (U com trema)
+ß~Das Eszett steht für einen stimmlosen s-Laut nach langem Vokal oder Diphthong. | a letra ß (esse duro)
+null~Die Zahl 0. | zero
+eins~Die Zahl 1. | um
+zwei~Die Zahl 2. | dois
+drei~Die Zahl 3. | três
+vier~Die Zahl 4. | quatro
+fünf~Die Zahl 5. | cinco
+sechs~Die Zahl 6. | seis
+sieben~Die Zahl 7. | sete
+acht~Die Zahl 8. | oito
+neun~Die Zahl 9. | nove
+zehn~Die Zahl 10. | dez
+elf~Die Zahl 11. | onze
+zwölf~Die Zahl 12. | doze
+dreizehn~Die Zahl 13. | treze
+vierzehn~Die Zahl 14. | catorze
+fünfzehn~Die Zahl 15. | quinze
+sechzehn~Die Zahl 16. | dezesseis
+siebzehn~Die Zahl 17. | dezessete
+achtzehn~Die Zahl 18. | dezoito
+neunzehn~Die Zahl 19. | dezenove
+zwanzig~Die Zahl 20. | vinte
+das Buch~Seiten zum Lesen. | o livro
+das Heft~Heft zum Schreiben von Notizen. | o caderno
+der Kugelschreiber~Gegenstand zum Schreiben mit Tinte. | a caneta
+der Bleistift~Gegenstand zum Schreiben oder Zeichnen. | o lápis
+die Seite~Eine Seite in einem Buch. | a página
+das Wort~Einheit der Sprache mit Bedeutung. | a palavra
+der Satz~Gruppe von Wörtern mit Sinn. | a frase
+die Frage~Etwas, das man fragt. | a pergunta
+die Antwort~Reaktion auf eine Frage. | a resposta
+die Übung~Aufgabe zum Üben. | o exercício
+hallo~informeller Gruß | olá
+guten Tag~formelle Tagesgrußformel | bom dia / boa tarde
+tschüss~informelle Verabschiedung | tchau
+auf Wiedersehen~formelle Verabschiedung | até logo
+guten Morgen~Gruß am Morgen | bom dia (de manhã)
+guten Abend~Gruß am Abend | boa noite (ao chegar)
+gute Nacht~Abschiedsgruß vor dem Schlafengehen | boa noite (ao se despedir)
+danke~Ausdruck des Dankes | obrigado
+bitte~höfliche Bitte oder Erwiderung auf Dank | por favor
+ja~Zustimmung oder Bejahung | sim
+nein~Verneinung oder Ablehnung | não
+Entschuldigung~höfliche Entschuldigung oder Bitte um Aufmerksamkeit | desculpe
+wie geht's~informelle Frage nach dem Befinden | como vai?
+ich heiße~Selbstvorstellung mit dem eigenen Namen | eu me chamo
+willkommen~Begrüßung oder Empfang von Gästen | bem-vindo
+der Name~Bezeichnung einer Person | o nome
+der Vorname~persönlicher Name, zum Beispiel Anna oder Thomas | o primeiro nome
+der Nachname~Familienname | o sobrenome
+das Alter~Anzahl der Lebensjahre | a idade
+heißen~mit einem Namen benannt sein | chamar-se
+sein~existieren oder einen Zustand beschreiben | ser
+wohnen~an einem Ort sein Zuhause haben | morar
+kommen aus~Herkunft aus einem Ort oder Land angeben | vir de
+die Stadt~größere Siedlung mit städtischer Verwaltung | a cidade
+sprechen~eine Sprache mündlich verwenden | falar
+lernen~sich Wissen oder Fähigkeiten aneignen | aprender
+die Sprache~System der verbalen Kommunikation | a língua
+angenehm~erfreut über das Kennenlernen | agradável
+deutsch~aus Deutschland stammend | alemão
+österreichisch~aus Österreich stammend | austríaco
+schweizerisch~aus der Schweiz stammend | suíço
+englisch~aus England stammend | inglês
+französisch~aus Frankreich stammend | francês
+spanisch~aus Spanien stammend | espanhol
+italienisch~aus Italien stammend | italiano
+türkisch~aus der Türkei stammend | turco
+polnisch~aus Polen stammend | polonês
+russisch~aus Russland stammend | russo
+das Land~geografisches Territorium mit eigener Regierung | o país
+die Nationalität~Zugehörigkeit zu einem Staat | a nacionalidade
+die Herkunft~Ort, Land oder Gemeinschaft, aus der jemand stammt | a origem
+aus~Ursprungsort angebend | de (origem)
+der Arzt~männliche medizinische Fachkraft | o médico
+die Ärztin~weibliche medizinische Fachkraft | a médica
+der Lehrer~männliche Lehrperson | o professor
+die Lehrerin~weibliche Lehrperson | a professora
+der Student~männliche Person, die studiert | o estudante
+die Studentin~weibliche Person, die studiert | a estudante
+der Ingenieur~männlicher technischer Fachmann | o engenheiro
+die Ingenieurin~weibliche technische Fachfrau | a engenheira
+der Koch~männlicher Speisenzubereiter | o cozinheiro
+die Köchin~weibliche Speisenzubereiterin | a cozinheira
+der Verkäufer~Mann, der Kunden Waren anbietet und verkauft | o vendedor
+die Verkäuferin~Frau, die Kunden Waren anbietet und verkauft | a vendedora
+der Kellner~männlicher Bediener im Restaurant | o garçom
+die Kellnerin~weibliche Bedienerin im Restaurant | a garçonete
+der Polizist~männlicher Ordnungshüter | o policial
+die Polizistin~weibliche Ordnungshüterin | a policial
+der Fahrer~männlicher Fahrzeuglenker | o motorista
+die Fahrerin~weibliche Fahrzeuglenkerin | a motorista
+die Mutter~weibliches Elternteil | a mãe
+der Vater~männliches Elternteil | o pai
+die Schwester~weibliches Geschwisterkind | a irmã
+der Bruder~männliches Geschwisterkind | o irmão
+die Tochter~weiblicher Nachkomme | a filha
+der Sohn~männlicher Nachkomme | o filho
+die Frau~erwachsene weibliche Person oder Ehefrau | a mulher, esposa
+der Mann~erwachsene männliche Person oder Ehemann | o homem, marido
+das Kind~junge Person oder Nachkomme | a criança
+die Eltern~Vater und Mutter | os pais
+die Großeltern~Eltern der Eltern | os avós
+die Oma~Großmutter, familiär | a vovó
+der Opa~Großvater, familiär | o vovô
+der Onkel~Bruder eines Elternteils | o tio
+die Tante~Schwester eines Elternteils | a tia
+der Cousin~männliches Kind von Onkel oder Tante | o primo
+groß~von großer Größe oder Höhe | grande, alto
+klein~von geringer Größe oder Höhe | pequeno
+jung~von geringem Alter | jovem
+alt~von hohem Alter | velho
+schön~angenehm für das Auge oder angenehm | bonito
+hässlich~unangenehm für das Auge | feio
+nett~freundlich und sympathisch | gentil
+freundlich~wohlwollend und höflich | simpático
+dick~von großer Breite oder Körpermasse | gordo
+dünn~von geringer Breite oder Körpermasse | magro
+stark~körperlich oder geistig kräftig | forte
+schwach~von geringer Kraft | fraco
+traurig~traurig oder unglücklich gestimmt | triste
+glücklich~freudig und zufrieden gestimmt | feliz
+müde~erschöpft und schläfrig | cansado
+rot~Farbe wie eine reife Tomate. | vermelho
+blau~Farbe wie ein klarer Himmel. | azul
+grün~Farbe wie Gras. | verde
+gelb~Farbe wie die Sonne oder eine Zitrone. | amarelo
+schwarz~Sehr dunkle Farbe. | preto
+weiß~Farbe wie Schnee. | branco
+grau~Farbe zwischen weiß und schwarz. | cinza
+braun~Farbe wie Holz oder Schokolade. | marrom
+orange~Farbe wie eine Orange. | laranja
+rosa~Helle Farbe zwischen rot und weiß. | rosa
+der Kopf~Oberer Teil des Körpers. | a cabeça
+das Gesicht~Vorderer Teil des Kopfes. | o rosto
+das Auge~Organ zum Sehen. | o olho
+das Ohr~Körperteil zum Hören. | a orelha
+die Nase~Teil des Gesichts zum Riechen. | o nariz
+der Mund~Teil des Gesichts zum Sprechen und Essen. | a boca
+die Hand~Teil am Ende des Arms. | a mão
+der Arm~Körperteil von der Schulter bis zur Hand. | o braço
+das Bein~Körperteil zum Gehen. | a perna
+der Fuß~Teil am Ende des Beins. | o pé
+das Hemd~Kleidungsstück für den Oberkörper. | a camisa
+das T-Shirt~Informelles Kleidungsstück für den Oberkörper. | a camiseta
+die Hose~Kleidungsstück für die Beine. | a calça
+das Kleid~Einteiliges Kleidungsstück. | o vestido
+der Rock~Kleidungsstück von der Taille abwärts. | a saia
+die Schuhe~Kleidung für die Füße. | os sapatos
+der Mantel~Warmes Kleidungsstück für draußen. | o sobretudo
+die Jacke~Leichtes Kleidungsstück für draußen. | a jaqueta
+der Hut~Kleidung für den Kopf. | o chapéu
+die Socken~Kleidung für die Füße im Schuh. | as meias
+aufstehen~das Bett morgens verlassen | levantar-se
+frühstücken~die erste Mahlzeit des Tages essen | tomar café da manhã
+arbeiten~beruflich tätig sein | trabalhar
+lernen~sich Wissen aneignen oder üben | aprender
+einkaufen~Waren in Geschäften kaufen | fazer compras
+kochen~Speisen zubereiten | cozinhar
+essen~Nahrung zu sich nehmen | comer
+trinken~Flüssigkeit zu sich nehmen | beber
+schlafen~im Schlafzustand ruhen | dormir
+fernsehen~Fernsehprogramme ansehen | ver televisão
+lesen~geschriebenen Text erfassen | ler
+duschen~sich unter fließendem Wasser waschen | tomar banho
+sich anziehen~Kleidung anlegen | vestir-se
+putzen~Schmutz entfernen und Ordnung schaffen | limpar
+die Uhr~Zeitmessgerät oder Uhrzeitangabe | o relógio
+die Stunde~Zeiteinheit von 60 Minuten | a hora
+die Minute~Zeiteinheit von 60 Sekunden | o minuto
+die Sekunde~Zeiteinheit: Eine Minute hat 60 davon | o segundo
+morgens~am Morgen, in den Vormittagsstunden | de manhã
+vormittags~in der Zeit zwischen Morgen und Mittag | antes do almoço
+mittags~um die Mittagszeit | ao meio-dia
+nachmittags~in den Nachmittagsstunden | à tarde
+abends~in den Abendstunden | à noite (até dormir)
+nachts~in der Nacht | de madrugada
+heute~am heutigen Tag | hoje
+morgen~am nächsten Tag | amanhã
+gestern~am vorherigen Tag | ontem
+spät~nach der erwarteten Zeit | tarde
+früh~vor der erwarteten Zeit | cedo
+das Kino~Gebäude zum Ansehen von Filmen | o cinema
+die Musik~Kunstform der Klänge und Melodien | a música
+der Sport~körperliche Betätigung und Wettkampf | o esporte
+das Lesen~Tätigkeit, geschriebene Wörter zu erkennen und ihren Sinn zu verstehen | a leitura
+das Tanzen~rhythmische Bewegung zu Musik | a dança
+das Reisen~unterwegs sein zu anderen Orten | as viagens
+das Kochen~Zubereitung von Speisen | a culinária
+der Fußball~Ballsportart mit elf Spielern pro Team | o futebol
+das Schwimmen~Fortbewegung im Wasser | a natação
+das Wandern~längeres Gehen in der Natur zur Erholung | a caminhada
+das Fahrrad~zweirädriges Fahrzeug mit Pedalantrieb | a bicicleta
+das Joggen~Ausdauerlauf in gemäßigtem Tempo | a corrida
+das Brot~gebackenes Getreideprodukt | o pão
+die Butter~fetthaltiges Milchprodukt als Brotaufstrich | a manteiga
+der Käse~Milchprodukt in fester Form | o queijo
+die Milch~weiße, nährstoffreiche Flüssigkeit von Tieren | o leite
+das Wasser~klare, farblose Flüssigkeit zum Trinken | a água
+der Kaffee~heißes Getränk aus gerösteten Bohnen | o café
+der Tee~heißes Getränk aus Blättern oder Kräutern | o chá
+das Bier~alkoholisches Getränk aus Hopfen und Malz | a cerveja
+der Wein~alkoholisches Getränk aus vergorenen Trauben | o vinho
+der Saft~flüssiger Extrakt aus Obst oder Gemüse | o suco
+die Nudeln~Teigwaren aus Mehl und Wasser | o macarrão
+der Reis~gekochtes Getreidekorn als Grundnahrungsmittel | o arroz
+das Fleisch~weiche Teile eines Tierkörpers, die man als Nahrung verwendet | a carne
+der Fisch~Wassertier als Nahrungsmittel | o peixe
+das Gemüse~essbare Pflanzenteile | os legumes
+das Obst~essbare Früchte von Pflanzen | as frutas
+die Bäckerei~Geschäft für Brot und Gebäck | a padaria
+die Apotheke~Geschäft für Medikamente | a farmácia
+der Supermarkt~großes Lebensmittelgeschäft | o supermercado
+die Post~Dienststelle für Brief- und Paketversand | o correio
+die Bank~Finanzinstitut für Geldgeschäfte | o banco
+die Schule~Bildungseinrichtung für Kinder | a escola
+das Restaurant~Betrieb zum Essen und Trinken | o restaurante
+das Café~Lokal für Kaffee und kleine Speisen | o café (lugar)
+das Hotel~Beherbergungsbetrieb für Gäste | o hotel
+das Krankenhaus~medizinische Einrichtung für Kranke | o hospital
+der Bahnhof~Ort für Ankunft und Abfahrt von Zügen | a estação
+der Flughafen~Ort, an dem Flugzeuge starten und landen und Reisende einsteigen | o aeroporto
+der Park~grüne, öffentliche Erholungsfläche | o parque
+die Kirche~Gebäude für religiöse Andachten | a igreja
+geradeaus~direkt nach vorne | em frente, reto
+rechts~rechte Richtung oder Seite | à direita
+links~linke Richtung oder Seite | à esquerda
+neben~direkt an der Seite von jemandem oder etwas | ao lado
+gegenüber~auf der anderen Seite, mit der Vorderseite zu jemandem oder etwas gerichtet | em frente a
+in der Nähe~nicht weit entfernt | perto
+weit weg~weit entfernt | longe
+vor~an der Vorderseite von jemandem oder etwas | na frente de
+hinter~rückseitig gelegen | atrás de
+zwischen~im Raum zwischen zwei Dingen | entre
+hier~an diesem Ort | aqui
+dort~an jenem Ort | ali
+das Haus~Ort, an dem eine Person oder Familie wohnt. | a casa
+die Wohnung~Wohnraum in einem Gebäude. | o apartamento
+das Zimmer~Raum in einem Haus oder einer Wohnung. | o cômodo
+die Küche~Raum zum Kochen. | a cozinha
+das Bad~Raum zum Waschen. | o banheiro
+das Wohnzimmer~Raum zum Ausruhen oder für Gäste. | a sala de estar
+das Schlafzimmer~Raum zum Schlafen. | o quarto
+der Tisch~Möbelstück mit flacher Oberfläche. | a mesa
+der Stuhl~Möbelstück zum Sitzen. | a cadeira
+das Bett~Möbelstück zum Schlafen. | a cama
+das Auto~Kraftfahrzeug mit vier Rädern | o carro
+der Bus~öffentliches Verkehrsmittel für mehrere Personen | o ônibus
+der Zug~Schienenfahrzeug für Personen- und Gütertransport | o trem
+das Flugzeug~Fluggerät für den Luftverkehr | o avião
+die U-Bahn~unterirdische Stadtschnellbahn | o metrô
+das Taxi~Mietauto mit Fahrer | o táxi
+zu Fuß~zu Fuß gehend | a pé
+die Fahrkarte~Fahrschein für Bus oder Bahn | o bilhete
+die Haltestelle~Ort, an dem Busse oder Straßenbahnen zum Ein- und Aussteigen halten | o ponto, a parada
+die Straßenbahn~öffentliches Fahrzeug, das in der Stadt auf Schienen fährt | o bonde
+der Führerschein~amtliche Fahrerlaubnis | a carteira de motorista
+schön~angenehmes und schönes Wetter | bonito (tempo)
+schlecht~von schlechter Qualität oder Zustand | ruim
+warm~von höherer Temperatur | quente
+kalt~von niedriger Temperatur | frio
+bewölkt~von Wolken bedeckt | nublado
+sonnig~von der Sonne beschienen | ensolarado
+regnerisch~von Regen gekennzeichnet | chuvoso
+windig~von Wind geprägt | ventoso
+die Sonne~leuchtender Himmelskörper | o sol
+der Regen~Niederschlag in Form von Wassertropfen | a chuva
+der Wind~bewegte Luft in der Atmosphäre | o vento
+der Schnee~Niederschlag in Form von Eiskristallen | a neve
+das Gewitter~Unwetter, bei dem es blitzt und donnert | o temporal
+die Wolke~Ansammlung von Wassertropfen am Himmel | a nuvem
+Montag~Erster Arbeitstag der Woche. | segunda-feira
+Dienstag~Tag nach Montag. | terça-feira
+Mittwoch~Tag zwischen Dienstag und Donnerstag. | quarta-feira
+Donnerstag~Tag nach Mittwoch. | quinta-feira
+Freitag~Tag vor Samstag. | sexta-feira
+Samstag~Tag am Wochenende. | sábado
+Sonntag~Letzter Tag der Woche. | domingo
+Januar~Erster Monat des Jahres. | janeiro
+Februar~Zweiter Monat des Jahres. | fevereiro
+März~Dritter Monat des Jahres. | março
+April~Vierter Monat des Jahres. | abril
+Mai~Fünfter Monat des Jahres. | maio
+Juni~Sechster Monat des Jahres. | junho
+Juli~Siebter Monat des Jahres. | julho
+August~Achter Monat des Jahres. | agosto
+September~Neunter Monat des Jahres. | setembro
+Oktober~Zehnter Monat des Jahres. | outubro
+November~Elfter Monat des Jahres. | novembro
+Dezember~Zwölfter Monat des Jahres. | dezembro
+heute~Der aktuelle Tag. | hoje
+morgen~Der Tag nach heute. | amanhã
+gestern~Der Tag vor heute. | ontem
+das Datum~Tag, Monat und Jahr eines Ereignisses. | a data
+die Familie~Gruppe aus Eltern und Kindern | a família
+das Haus~Gebäude zum Wohnen | a casa
+gehen~sich zu Fuß fortbewegen | ir
+kommen~sich zu einem Ort begeben | vir
+machen~eine Handlung ausführen | fazer
+haben~besitzen oder verfügen über | ter
+gut~von positiver Qualität | bom, bem
+viel~große Menge oder Anzahl | muito
+Hallo! | Olá!
+Guten Tag! | Bom dia!
+Guten Morgen! | Bom dia! (de manhã)
+Guten Abend! | Boa noite!
+Wie geht's? | Como vai?
+Wie geht es Ihnen? | Como vai o senhor?
+Danke, gut. | Bem, obrigado.
+Und Ihnen? | E o senhor?
+Und dir? | E você?
+Tschüss! | Tchau!
+Auf Wiedersehen! | Até logo!
+Ich heiße... | Eu me chamo...
+Wie heißen Sie? | Como o senhor se chama?
+Freut mich. | Muito prazer.
+Woher kommen Sie? | De onde o senhor é?
+Ich komme aus... | Eu venho de...
+Bis bald! | Até breve!
+Mach's gut! | Se cuida!
+Bitte. | Por favor. / De nada.
+Danke schön. | Muito obrigado.
+Vielen Dank. | Muito obrigado mesmo.
+Gern geschehen. | De nada, com prazer.
+Entschuldigung. | Desculpe.
+Es tut mir leid. | Sinto muito.
+Kein Problem. | Sem problema.
+In Ordnung. | Tudo bem.
+Ja, gerne. | Sim, com prazer.
+Nein, danke. | Não, obrigado.
+Vielleicht. | Talvez.
+Nichts zu danken. | Não há de quê.
+Bitte schön. | Por nada.
+Darf ich? | Posso?
+Verzeihung. | Perdão.
+Keine Ursache. | Não foi nada.
+Wie alt sind Sie? | Quantos anos o senhor tem?
+Ich bin ... Jahre alt. | Tenho ... anos.
+Wo wohnen Sie? | Onde o senhor mora?
+Ich wohne in... | Eu moro em...
+Was machen Sie beruflich? | O que o senhor faz profissionalmente?
+Ich bin... von Beruf. | Sou ... de profissão.
+Sprechen Sie Deutsch? | O senhor fala alemão?
+Ich spreche ein bisschen Deutsch. | Falo um pouco de alemão.
+Ich verstehe nicht. | Não entendo.
+Können Sie das wiederholen? | Pode repetir?
+Langsamer bitte. | Mais devagar, por favor.
+Sind Sie verheiratet? | O senhor é casado?
+Haben Sie Kinder? | O senhor tem filhos?
+Ich lerne Deutsch. | Estou aprendendo alemão.
+Wie bitte? | Como disse?
+Was bedeutet das? | O que isso significa?
+Können Sie mir helfen? | Pode me ajudar?
+Wie spät ist es? | Que horas são?
+Es ist ... Uhr. | São ... horas.
+Ich stehe um ... auf. | Eu me levanto às ....
+Ich frühstücke. | Eu tomo café da manhã.
+Ich gehe zur Arbeit. | Vou para o trabalho.
+Ich esse zu Mittag. | Eu almoço.
+Ich komme nach Hause. | Chego em casa.
+Ich sehe fern. | Eu vejo televisão.
+Ich gehe um ... schlafen. | Vou dormir às ....
+Ich arbeite von zu Hause. | Trabalho em casa.
+Ich mache Sport. | Eu faço esporte.
+Ich koche das Abendessen. | Eu preparo o jantar.
+Ich gehe einkaufen. | Vou fazer compras.
+Ich treffe Freunde. | Encontro amigos.
+Ich lese ein Buch. | Leio um livro.
+Was kostet das? | Quanto custa isso?
+Wie viel kostet...? | Quanto custa...?
+Ich möchte... | Eu gostaria de...
+Ich suche... | Estou procurando...
+Haben Sie...? | Vocês têm...?
+Das ist zu teuer. | Isso é caro demais.
+Ich nehme... | Vou levar...
+Sonst noch etwas? | Mais alguma coisa?
+Das ist alles. | É só isso.
+Bar oder mit Karte? | Em dinheiro ou cartão?
+Die Quittung bitte. | O recibo, por favor.
+Welche Größe ist das? | Que tamanho é este?
+Haben Sie das in einer anderen Farbe? | Vocês têm isso em outra cor?
+Ich möchte das umtauschen. | Eu queria trocar isso.
+Ich bezahle bar. | Pago em dinheiro.
+Danke, ich schaue mich nur um. | Obrigado, estou só olhando.
+Wo ist die Umkleidekabine? | Onde fica o provador?

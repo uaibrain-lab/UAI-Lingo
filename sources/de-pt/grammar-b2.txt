@@ -1,0 +1,195 @@
+@grammar-konjunktiv-ii-vergangenheit
+# Konjunktiv II no passado
+**hätte/wäre** + Partizip II = "teria feito". Com modal: *hätte … anrufen sollen*.
+! Wenn ich das gewusst würde, wäre ich zu Hause geblieben. → Wenn ich das gewusst hätte, wäre ich zu Hause geblieben.
+= Ich hätte gern mehr Zeit gehabt. | Eu gostaria de ter tido mais tempo.
+= Wenn ich das gewusst hätte, wäre ich zu Hause geblieben. | Se soubesse, teria ficado em casa.
+= Du hättest mich anrufen sollen! | Você deveria ter me ligado!
+= Er tat so, als wäre nichts passiert. | Ele agiu como se nada tivesse acontecido.
+= Wir hätten früher losfahren müssen. | Deveríamos ter saído mais cedo.
+= Das hätte ich nicht besser machen können. | Eu não teria feito melhor.
+@grammar-irreale-bedingungen
+# Condições irreais
+*Wenn* + Konjunktiv II, ou sem *wenn* com o verbo na frente: *Hätte ich…*.
+! Wenn ich du wäre, würde ich das mache. → Wenn ich du wäre, würde ich das machen.
+! Wenn ich Zeit hätte, ich würde kommen. → Wenn ich Zeit hätte, würde ich kommen.
+= Wenn ich mehr Geld hätte, würde ich reisen. | Se tivesse mais dinheiro, viajaria.
+= Hätte ich mehr gelernt, hätte ich die Prüfung bestanden. | Se tivesse estudado mais, teria passado.
+= Wenn du mich gefragt hättest, hätte ich dir geholfen. | Se tivesse me pedido, eu teria ajudado.
+= An deiner Stelle würde ich das Angebot annehmen. | No seu lugar eu aceitaria a oferta.
+= Wäre das Wetter besser, könnten wir rausgehen. | Se o tempo estivesse melhor, poderíamos sair.
+= Wenn er kommen würde, wäre ich sehr froh. | Se ele viesse, eu ficaria muito feliz.
+@grammar-subjektive-modalverben
+# Modais subjetivos
+**muss** (certeza deduzida), **dürfte** (provável), **soll** (dizem), **will** (afirma sobre si).
+! Er muss reich sein, sagen die Leute. → Er soll reich sein. Boato usa sollen.
+= Er soll sehr reich sein. | Dizem que ele é muito rico.
+= Sie will den berühmten Schauspieler getroffen haben. | Ela alega ter conhecido o ator famoso.
+= Er muss den Zug verpasst haben. | Ele deve ter perdido o trem.
+= Das dürfte die Lösung sein. | Essa deve ser a solução.
+@grammar-textkonnektoren
+# Conectores de texto
+**allerdings, folglich, dennoch, trotzdem, nichtsdestoweniger** são advérbios: ocupam a 1ª posição e o verbo vem em seguida.
+! Es regnet, trotzdem ich gehe spazieren. → Es regnet. Trotzdem gehe ich spazieren.
+= Der Test war schwer. Allerdings hatten alle genug Zeit. | A prova foi difícil. Porém todos tiveram tempo.
+= Er hat wenig gelernt. Folglich hat er die Prüfung nicht bestanden. | Estudou pouco. Logo, não passou.
+= Das Projekt ist riskant. Dennoch sollten wir es versuchen. | O projeto é arriscado. Mesmo assim, vamos tentar.
+= Das Wetter war schlecht. Nichtsdestoweniger gingen wir spazieren. | O tempo estava ruim. Ainda assim passeamos.
+@grammar-passiv-erweitert
+# Passiva avançada
+Perfekt *ist … worden*; passiva impessoal sem sujeito (*Es wurde gelacht*); o dativo se mantém (*Ihm ist geholfen worden*).
+! Es ist gemacht geworden. → Es ist gemacht worden.
+= Das Haus ist letztes Jahr gebaut worden. | A casa foi construída ano passado.
+= Das Projekt war bereits abgeschlossen worden. | O projeto já tinha sido concluído.
+= Es wurde viel gelacht und getanzt. | Riu-se e dançou-se muito.
+= Am Sonntag wird nicht gearbeitet. | Domingo não se trabalha.
+= Ihm ist von allen Seiten geholfen worden. | Ele foi ajudado por todos.
+= Die Arbeit wird bis morgen erledigt worden sein. | Até amanhã o trabalho terá sido feito.
+@grammar-passiv-ersatz
+# Substitutos da passiva
+**sein … zu** + infinitivo, **sich lassen**, adjetivos em **-bar/-lich**, *bekommen* + particípio.
+! Die Aufgabe ist bis morgen erledigen. → Die Aufgabe ist bis morgen zu erledigen.
+= Die Aufgabe ist bis morgen zu erledigen. | A tarefa deve ser feita até amanhã.
+= Dieses Problem lässt sich leicht lösen. | Este problema se resolve fácil.
+= Der Text ist kaum lesbar. | O texto mal se lê.
+= Die Fehler sind unvermeidlich. | Os erros são inevitáveis.
+= Er bekam ein Buch geschenkt. | Ele ganhou um livro.
+= Das gehört sofort erledigt! | Isso tem que ser feito já!
+@grammar-nominalisierung
+# Nominalização
+Verbos viram substantivos com preposição e genitivo: *nach seiner Ankunft* (depois que chegou). Estilo formal.
+! Wegen des schlechtes Wetter → Wegen des schlechten Wetters
+! Die Besprechung von die Lösung → Die Besprechung der Lösung
+= wegen des schlechten Wetters | por causa do mau tempo
+= nach seiner Ankunft | depois da chegada dele
+= Die Entwicklung der Sprache dauert Jahrhunderte. | O desenvolvimento da língua leva séculos.
+= vor der Entscheidung des Gerichts | antes da decisão do tribunal
+= trotz der Schwierigkeiten bei der Umsetzung | apesar das dificuldades de execução
+= Die Richtigkeit der Aussage wurde bezweifelt. | A veracidade da afirmação foi posta em dúvida.
+@grammar-verbalisierung
+# Verbalização
+O caminho inverso: o substantivo vira oração com verbo, mais clara na fala: *nach der Unterschrift → nachdem er unterschrieben hatte*.
+! Nach er unterschrieben hatte, ging er. → Nachdem er unterschrieben hatte, ging er.
+= Nachdem er den Vertrag unterschrieben hatte... | Depois que assinou o contrato...
+= Wir müssen das Problem lösen. | Precisamos resolver o problema.
+= Das neue Gesetz wurde eingeführt. | A nova lei foi introduzida.
+= Er bewies seine Unschuld. | Ele provou sua inocência.
+@grammar-praepositionen-rektion
+# Regência das preposições
+Cada preposição ou verbo pede um caso: *für* + ac., *bei* + dat., *wegen* + gen., *warten auf* + ac.
+! Trotz das Wetter gingen wir raus. → Trotz des Wetters gingen wir raus.
+= Das Geschenk ist für meinen Bruder. | O presente é para meu irmão.
+= Ich warte auf den Bus. | Espero o ônibus.
+= Er wohnt bei seinen Großeltern. | Ele mora com os avós.
+= Wegen des Staus kamen wir zu spät. | Atrasamos por causa do trânsito.
+@grammar-partizip-i-adj
+# Partizip I como adjetivo
+Infinitivo + **-d** (ação em curso), declinado: *das lachende Kind*.
+! der singene Mann → der singende Mann
+= Das lachende Kind spielt im Garten. | A criança que ri brinca no jardim.
+= Eine wachsende Zahl von Menschen lernt Deutsch. | Um número crescente de pessoas aprende alemão.
+= Er verließ singend das Haus. | Saiu de casa cantando.
+= Die kommenden Wochen werden anstrengend. | As próximas semanas serão puxadas.
+= Der Reisende wartet auf den Zug. | O viajante espera o trem.
+@grammar-partizip-ii-adj
+# Partizip II como adjetivo
+Ação concluída, com declinação: *der geschrieb**ene** Brief*.
+! der geschriebt Brief → der geschriebene Brief
+= der geschriebene Brief | a carta escrita
+= das verlassene Haus | a casa abandonada
+= der eingeschlafene Patient | o paciente que adormeceu
+= Der Verletzte wurde ins Krankenhaus gebracht. | O ferido foi levado ao hospital.
+= die gerade angekommene E-Mail | o e-mail recém-chegado
+@grammar-partizipialattribute
+# Atributos participiais
+Os complementos vêm **antes** do particípio, entre o artigo e o substantivo.
+! Die steigenden seit Jahren Preise. → Die seit Jahren steigenden Preise.
+= der gestern in der Zeitung veröffentlichte Artikel | o artigo publicado ontem no jornal
+= die seit Jahren steigenden Mieten | os aluguéis que sobem há anos
+= das von der Regierung geplante Gesetz | a lei planejada pelo governo
+= Die im letzten Jahr stark gestiegenen Kosten... | Os custos que subiram muito no ano passado...
+@grammar-relativsaetze-erweitert
+# Relativas avançadas
+Preposição antes do pronome; **dessen** (masc./neutro) e **deren** (fem./plural) = cujo; **wovon, was** para coisas indefinidas.
+! Die Frau, dessen Tasche gestohlen wurde... → Die Frau, deren Tasche gestohlen wurde...
+= Der Mann, mit dem ich gesprochen habe, ist mein Chef. | O homem com quem falei é meu chefe.
+= Das Projekt, an dem wir arbeiten, ist fast fertig. | O projeto em que trabalhamos está quase pronto.
+= Der Autor, dessen Buch ich gelesen habe, kommt aus Österreich. | O autor cujo livro li é austríaco.
+= Das ist etwas, wovon ich nichts wusste. | É algo de que eu não sabia.
+@grammar-nomen-verb-verbindungen
+# Locuções nome + verbo
+Combinações fixas: *in Kauf nehmen, zur Verfügung stellen, in Frage stellen, eine Entscheidung treffen*.
+! in Anspruch ziehen → in Anspruch nehmen
+= Wir müssen die Kosten in Kauf nehmen. | Temos que arcar com os custos.
+= Die Firma stellt neue Software zur Verfügung. | A empresa disponibiliza um novo software.
+= Der Plan wurde in Frage gestellt. | O plano foi questionado.
+= Er nahm von seinen Freunden Abschied. | Ele se despediu dos amigos.
+= Das Komitee traf eine schnelle Entscheidung. | O comitê tomou uma decisão rápida.
+@grammar-literarische-erzaehlung
+# Narrativa escrita
+**Präteritum** para os fatos, **Plusquamperfekt** para o anterior, e marcadores como *zuerst, dann, schließlich*.
+! Er ist nach Hause gegangen und hat ein Geräusch gehört. → Er ging nach Hause und hörte ein Geräusch.
+= Es war ein dunkler und stürmischer Abend. Plötzlich klopfte es an der Tür. | Era uma noite escura e tempestuosa. De repente bateram à porta.
+= Sie hatte das ganze Haus durchsucht, aber den Schlüssel nicht gefunden. | Ela tinha revirado a casa, mas não achara a chave.
+= Zuerst frühstückte er, dann las er die Zeitung, schließlich ging er zur Arbeit. | Primeiro tomou café, depois leu o jornal e por fim foi trabalhar.
+@grammar-n-deklination
+# Declinação em -n
+Alguns masculinos (*Junge, Student, Löwe, Herr*) ganham **-(e)n** fora do nominativo.
+! Ich sehe der Junge. → Ich sehe den Jungen.
+= Ich kenne den Jungen. | Conheço o menino.
+= Er spricht mit dem Studenten. | Ele fala com o estudante.
+= Der Löwe schläft. Ich füttere den Löwen. | O leão dorme. Eu o alimento.
+= Das ist das Haus des Herrn Müller. | É a casa do senhor Müller.
+@grammar-medien-presse
+# Linguagem da imprensa
+Konjunktiv I para declarações, passiva e preposições com genitivo.
+! Der Minister erklärte, dass die Lage ist unter Kontrolle. → Der Minister erklärte, die Lage sei unter Kontrolle.
+= Der Minister erklärte, die Situation sei unter Kontrolle. | O ministro declarou que a situação está sob controle.
+= Das Gesetz wurde mit großer Mehrheit verabschiedet. | A lei foi aprovada por ampla maioria.
+= Aufgrund der angespannten Lage wurde der Flughafen gesperrt. | O aeroporto foi fechado pela situação tensa.
+@grammar-indirekte-rede-b2
+# Discurso indireto avançado
+Konjunktiv I; quando coincide com o indicativo, use Konjunktiv II (*sie hätten*). Ordens: *sollen*.
+! Er sagte, dass er kommt morgen. → Er sagte, dass er morgen komme.
+! Sie sagten, sie haben keine Zeit. → Sie sagten, sie hätten keine Zeit.
+= Der Sprecher erklärte, die Verhandlungen seien erfolgreich verlaufen. | O porta-voz disse que as negociações tiveram êxito.
+= Sie sagte, sie habe den Brief bereits abgeschickt. | Ela disse que já tinha enviado a carta.
+= Er fragte, ob wir am nächsten Tag Zeit hätten. | Ele perguntou se teríamos tempo no dia seguinte.
+= Der Chef befahl, alle sollten sofort mit der Arbeit beginnen. | O chefe mandou todos começarem já.
+@grammar-zweiteilige-konnektoren-b2
+# Conectores duplos (B2)
+Depois de **weder** vem **noch**; **einerseits…andererseits** contrapõe.
+! Ich habe weder Zeit und Geld. → Ich habe weder Zeit noch Geld.
+! Nicht nur er spricht Deutsch, sondern auch Französisch. → Er spricht nicht nur Deutsch, sondern auch Französisch.
+= Er spricht sowohl Deutsch als auch Englisch fließend. | Ele fala alemão e inglês com fluência.
+= Ich habe weder das Buch gelesen noch den Film gesehen. | Não li o livro nem vi o filme.
+= Entweder wir fahren mit dem Zug, oder wir nehmen das Auto. | Ou vamos de trem ou de carro.
+= Das Projekt ist nicht nur pünktlich fertig geworden, sondern auch unter dem Budget geblieben. | O projeto saiu no prazo e abaixo do orçamento.
+= Einerseits möchte ich reisen, andererseits muss ich sparen. | Por um lado quero viajar, por outro preciso poupar.
+@grammar-vergleichssaetze
+# Orações comparativas
+**(genau)so … wie**, comparativo + **als**, **je …, desto …**, **als ob** + Konjunktiv II.
+! Er ist größer wie sein Bruder. → Er ist größer als sein Bruder.
+! Je mehr du lernst, mehr verstehst du. → Je mehr du lernst, desto mehr verstehst du.
+= Er ist genauso alt wie meine Schwester. | Ele tem a mesma idade da minha irmã.
+= Je länger ich darüber nachdenke, desto unsicherer werde ich. | Quanto mais penso, menos certeza tenho.
+= Sie tut so, als ob sie den Mann nie zuvor gesehen hätte. | Ela age como se nunca tivesse visto o homem.
+= Das Wetter war besser, als wir erwartet hatten. | O tempo foi melhor do que esperávamos.
+@grammar-infinitivkonstruktionen
+# Construções com infinitivo
+**um…zu** (para), **ohne…zu** (sem), **anstatt…zu** (em vez de).
+! Ich gehe in die Bibliothek, um lernen. → Ich gehe in die Bibliothek, um zu lernen.
+! Er ging, ohne dass zu bezahlen. → Er ging, ohne zu bezahlen.
+= Er fuhr nach München, um seine Eltern zu besuchen. | Foi a Munique visitar os pais.
+= Sie verließ das Zimmer, ohne ein Wort zu sagen. | Saiu do quarto sem dizer palavra.
+= Anstatt den Bus zu nehmen, ging er zu Fuß. | Em vez de pegar o ônibus, foi a pé.
+= Ich habe vor, im Sommer einen Sprachkurs in Wien zu machen. | Pretendo fazer um curso em Viena no verão.
+@grammar-temporale-nebensaetze-b2
+# Subordinadas temporais
+**nachdem** (tempo anterior), **während**, **bevor**, **als**, **sobald**.
+! Wenn ich 10 Jahre alt war, sind wir nach Berlin gezogen. → Als ich 10 Jahre alt war, sind wir nach Berlin gezogen.
+= Nachdem wir gefrühstückt hatten, machten wir uns auf den Weg. | Depois do café, pusemo-nos a caminho.
+= Während er das Abendessen kochte, deckte sie den Tisch. | Enquanto ele cozinhava, ela punha a mesa.
+= Bevor du eine Entscheidung triffst, solltest du alle Optionen prüfen. | Antes de decidir, avalie todas as opções.
+= Als ich ein Kind war, wohnten wir in Hamburg. | Quando eu era criança, morávamos em Hamburgo.
+= Sobald die Sonne untergeht, wird es kühler. | Assim que o sol se põe, esfria.

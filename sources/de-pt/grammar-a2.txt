@@ -1,0 +1,261 @@
+@grammar-modalverben
+# Verbos modais
+**können, wollen, müssen, dürfen, sollen, möchten**: modal conjugado em 2ª posição e infinitivo sem *zu* no fim. *ich kann, er kann*.
+! Ich muss zu arbeiten. → Ich muss arbeiten.
+! Er kannt gut kochen. → Er kann gut kochen.
+= Ich kann gut schwimmen. | Sei nadar bem.
+= Willst du mitkommen? | Quer vir junto?
+= Er muss morgen früh aufstehen. | Ele tem que acordar cedo amanhã.
+= Hier darf man nicht parken. | Aqui não se pode estacionar.
+= Du solltest mehr schlafen. | Você deveria dormir mais.
+= Ich möchte eine Cola, bitte. | Eu queria uma Coca, por favor.
+@grammar-perfekt-mit-haben
+# Perfekt com haben
+**haben** + Partizip II no fim. É o passado da conversa e vale para a maioria dos verbos.
+! Ich habe gegangen. → Ich bin gegangen.
+! Ich habe gestern Fußball gespielen. → Ich habe gestern Fußball gespielt.
+= Ich habe gestern Fußball gespielt. | Ontem joguei futebol.
+= Hast du den Film gesehen? | Você viu o filme?
+= Er hat lange geschlafen. | Ele dormiu muito.
+= Wir haben im Restaurant gegessen. | Comemos no restaurante.
+= Sie hat mir nicht geantwortet. | Ela não me respondeu.
+= Habt ihr die Hausaufgaben gemacht? | Vocês fizeram a lição?
+@grammar-perfekt-mit-sein
+# Perfekt com sein
+Usa **sein** com deslocamento (*gehen, fahren*), mudança de estado (*aufwachen, werden*), *bleiben* e *passieren*.
+! Ich habe nach Hause gegangen. → Ich bin nach Hause gegangen.
+! Er hat Arzt geworden. → Er ist Arzt geworden.
+= Ich bin gestern nach Hamburg gefahren. | Ontem fui a Hamburgo.
+= Bist du mit dem Zug gekommen? | Você veio de trem?
+= Er ist um 6 Uhr aufgewacht. | Ele acordou às 6.
+= Wir sind zu Hause geblieben. | Ficamos em casa.
+= Was ist passiert? | O que aconteceu?
+= Sie sind schnell gewachsen. | Eles cresceram depressa.
+@grammar-partizip-ii
+# Partizip II
+Regulares: **ge-…-t** (*gemacht*); irregulares: **ge-…-en** (*gesehen*). Separáveis: *auf**ge**standen*. Sem *ge-*: *be-, ver-…* e **-ieren**.
+! Ich habe gestudiert. → Ich habe studiert.
+! Ich habe die Tür aufgegemacht. → Ich habe die Tür aufgemacht.
+= machen → gemacht | fazer → feito
+= sehen → gesehen | ver → visto
+= aufstehen → aufgestanden | levantar → levantado
+= besuchen → besucht | visitar → visitado
+= studieren → studiert | estudar → estudado
+= bringen → gebracht | trazer → trazido
+@grammar-perfekt-vs-praeteritum
+# Perfekt ou Präteritum
+Na fala usa-se o **Perfekt**; na escrita narrativa, o **Präteritum**. *sein, haben* e os modais usam o Präteritum também na fala.
+! Gestern bin ich ein Film gesehen. → Gestern habe ich einen Film gesehen.
+! Er machte die Tür auf und geht rein. → Er machte die Tür auf und ging rein.
+= Gestern habe ich einen Film gesehen. | Ontem vi um filme.
+= Gestern sah ich einen Film. | Ontem vi um filme (escrito).
+= Ich war müde. | Eu estava cansado.
+= Sie hatte keine Zeit. | Ela não tinha tempo.
+= Er konnte nicht kommen. | Ele não pôde vir.
+= Letzten Sommer fuhren wir nach Italien. | No verão passado fomos à Itália.
+@grammar-praeteritum-sein-haben
+# Präteritum de sein e haben
+**war, warst, war, waren, wart, waren**; **hatte, hattest, hatte, hatten, hattet, hatten**.
+! Gestern ich war im Kino. → Gestern war ich im Kino.
+! Ich war keine Zeit. → Ich hatte keine Zeit.
+= Gestern war ich im Kino. | Ontem estive no cinema.
+= Warst du schon in Berlin? | Você já esteve em Berlim?
+= Ich hatte einen anstrengenden Tag. | Tive um dia cansativo.
+= Wir waren letzte Woche im Urlaub. | Semana passada estávamos de férias.
+= Er hatte kein Geld dabei. | Ele não tinha dinheiro consigo.
+= Wart ihr schon essen? | Vocês já foram comer?
+@grammar-praeteritum-modalverben
+# Präteritum dos modais
+**konnte, wollte, musste, durfte, sollte, mochte**: sem trema.
+! Ich könnte gestern nicht kommen. → Ich konnte gestern nicht kommen.
+! Wir mussten gestern gearbeitet. → Wir mussten gestern arbeiten.
+= Ich konnte gestern nicht zur Party kommen. | Ontem não pude ir à festa.
+= Als Kind durfte ich nicht so lange aufbleiben. | Quando criança eu não podia ficar acordado até tarde.
+= Er musste am Wochenende arbeiten. | Ele teve que trabalhar no fim de semana.
+= Wir wollten eigentlich wandern gehen. | Na verdade queríamos fazer trilha.
+= Als Kind sollte ich jeden Abend um acht im Bett sein. | Quando criança eu tinha que estar na cama às oito.
+= Ich mochte die Schule nicht. | Eu não gostava da escola.
+@grammar-indirekte-fragen
+# Perguntas indiretas
+Palavra interrogativa (ou **ob**, se) e o verbo no fim.
+! Ich weiß nicht, wo wohnt er. → Ich weiß nicht, wo er wohnt.
+! Ich weiß nicht, ob dass er kommt. → Ich weiß nicht, ob er kommt.
+= Ich weiß nicht, wo er wohnt. | Não sei onde ele mora.
+= Weißt du, ob der Supermarkt noch geöffnet ist? | Sabe se o mercado ainda está aberto?
+= Kannst du mir sagen, wie spät es ist? | Pode me dizer que horas são?
+= Ich frage mich, warum er nicht geantwortet hat. | Me pergunto por que ele não respondeu.
+= Sie möchte wissen, wann der nächste Zug fährt. | Ela quer saber quando sai o próximo trem.
+= Hast du eine Ahnung, ob das Konzert morgen stattfindet? | Tem ideia se o show é amanhã?
+@grammar-dativ-objekt
+# Objeto no dativo
+A pessoa que recebe vai no dativo (**dem, der, dem**; **mir, dir, ihm**). *helfen, danken, gefallen, gehören* pedem dativo.
+! Ich helfe dich. → Ich helfe dir.
+! Sie gibt den Mann das Buch. → Sie gibt dem Mann das Buch.
+= Ich gebe dem Mann das Buch. | Dou o livro ao homem.
+= Kannst du mir helfen? | Pode me ajudar?
+= Das Kleid gefällt ihr. | Ela gosta do vestido.
+= Ich danke dir für das Geschenk. | Agradeço-lhe o presente.
+= Gehört das Auto ihm? | O carro é dele?
+= Die Musik ist zu laut. Sie stört mich. | A música está alta demais. Me incomoda.
+@grammar-wechselpraepositionen
+# Preposições de duplo caso
+**Wo?** (posição) → dativo; **Wohin?** (direção) → acusativo: *im Garten / in den Garten*.
+! Ich gehe in dem Supermarkt. → Ich gehe in den Supermarkt.
+! Das Buch liegt auf den Tisch. → Das Buch liegt auf dem Tisch.
+= Ich bin im Garten. | Estou no jardim.
+= Ich gehe in den Garten. | Vou para o jardim.
+= Das Bild hängt an der Wand. | O quadro está na parede.
+= Ich hänge das Bild an die Wand. | Penduro o quadro na parede.
+= Die Katze springt auf den Tisch. | O gato pula na mesa.
+= Die Katze sitzt auf dem Tisch. | O gato está sentado na mesa.
+@grammar-personalpronomen-akk-dat
+# Pronomes no acusativo e dativo
+| nom. | ac. | dat. |
+|---|---|---|
+| ich | mich | mir |
+| du | dich | dir |
+| er | ihn | ihm |
+| sie | sie | ihr |
+| wir | uns | uns |
+| ihr | euch | euch |
+| Sie | Sie | Ihnen |
+! Ich helfe dich. → Ich helfe dir.
+! Das ist für dir. → Das ist für dich.
+= Ich sehe dich. | Estou te vendo.
+= Kannst du mir helfen? | Pode me ajudar?
+= Das Geschenk ist für ihn. | O presente é para ele.
+= Ich fahre mit ihr nach Berlin. | Vou a Berlim com ela.
+= Wir warten auf euch. | Estamos esperando vocês.
+= Ich möchte Ihnen danken. | Quero lhe agradecer.
+@grammar-komparativ
+# Comparativo
+Adjetivo + **-er** + **als**; alguns ganham trema (*größer, älter*). *gut → besser*.
+! Berlin ist größer wie München. → Berlin ist größer als München.
+! Mein Auto ist mehr schnell als deins. → Mein Auto ist schneller als deins.
+= Mein Auto ist schneller als deins. | Meu carro é mais rápido que o seu.
+= Berlin ist größer als München. | Berlim é maior que Munique.
+= Meine Schwester ist jünger als ich. | Minha irmã é mais nova que eu.
+= Dieses Buch ist besser als das andere. | Este livro é melhor que o outro.
+= Der Sommer ist wärmer als der Frühling. | O verão é mais quente que a primavera.
+= Sie spricht schneller Deutsch als ich. | Ela fala alemão mais rápido que eu.
+@grammar-superlativ
+# Superlativo
+**am …-sten** (depois do verbo) ou **der/die/das …-ste** (antes do substantivo).
+! Er ist der am schnellsten Läufer. → Er ist der schnellste Läufer.
+! Das ist das am beste Restaurant. → Das ist das beste Restaurant.
+= Usain Bolt ist der schnellste Läufer der Welt. | Usain Bolt é o corredor mais rápido do mundo.
+= Dieses Restaurant ist am besten. | Este restaurante é o melhor.
+= Der Mount Everest ist der höchste Berg. | O Everest é a montanha mais alta.
+= Am liebsten trinke ich Wasser. | O que mais gosto de beber é água.
+= Das ist das teuerste Hotel der Stadt. | É o hotel mais caro da cidade.
+= Er spricht am schnellsten von allen. | Ele é o que fala mais rápido.
+@grammar-vergleich-als-wie
+# als e wie
+Igualdade: **so … wie**. Diferença: comparativo + **als**. *je …, desto …* = quanto mais…, mais….
+! Sie ist so intelligent als ihr Bruder. → Sie ist so intelligent wie ihr Bruder.
+! Er ist besser wie ich. → Er ist besser als ich.
+= Sie ist so intelligent wie ihr Bruder. | Ela é tão inteligente quanto o irmão.
+= Deutsch ist nicht so schwer wie Chinesisch. | Alemão não é tão difícil quanto chinês.
+= Dieses Auto ist teurer als jenes. | Este carro é mais caro que aquele.
+= Je mehr du übst, desto besser wirst du. | Quanto mais você pratica, melhor fica.
+= Ich bin so müde wie gestern. | Estou tão cansado quanto ontem.
+= Er läuft schneller als ich. | Ele corre mais rápido que eu.
+@grammar-adjektivdeklination-best
+# Declinação depois de artigo definido
+Depois de **der/die/das**: **-e** no nominativo singular (e no acusativo feminino e neutro); **-en** no masculino acusativo, no dativo e no plural.
+! der großer Hund → der große Hund
+! Ich sehe der große Hund. → Ich sehe den großen Hund.
+= der große Hund | o cachorro grande
+= Ich kaufe den roten Pullover. | Compro o suéter vermelho.
+= die nette Kellnerin | a garçonete simpática
+= mit dem alten Auto | com o carro velho
+= die kleinen Kinder | as crianças pequenas
+= in der großen Stadt | na cidade grande
+@grammar-adjektivdeklination-unbest
+# Declinação depois de ein, mein, kein
+Onde o artigo não marca o gênero, o adjetivo marca: *ein groß**er** Hund, ein neu**es** Buch*; acusativo masculino e dativo: **-en**.
+! Das ist ein interessante Buch. → Das ist ein interessantes Buch.
+! Ich habe einen neue Computer. → Ich habe einen neuen Computer.
+= Das ist ein interessantes Buch. | É um livro interessante.
+= Ich habe einen neuen Computer. | Tenho um computador novo.
+= Sie wohnt in einer kleinen Wohnung. | Ela mora num apartamento pequeno.
+= Mein alter Freund wohnt in Berlin. | Meu velho amigo mora em Berlim.
+= Kein gutes Restaurant hat heute geöffnet. | Nenhum restaurante bom abriu hoje.
+= Er fährt mit seinem neuen Auto. | Ele anda com o carro novo.
+@grammar-adjektivdeklination-null
+# Declinação sem artigo
+O adjetivo leva a terminação do artigo: *gut**er** Wein, kalt**es** Bier, groß**em** Interesse*. Depois de *etwas*, vira substantivo: *etwas Neues*.
+! Gut Wein ist teuer. → Guter Wein ist teuer.
+! Ich habe etwas altes gefunden. → Ich habe etwas Altes gefunden.
+= Guter Wein ist teuer. | Vinho bom é caro.
+= Ich trinke gern kaltes Bier. | Gosto de cerveja gelada.
+= Sie hat große blaue Augen. | Ela tem olhos azuis grandes.
+= Mit großem Interesse habe ich den Vortrag gehört. | Ouvi a palestra com grande interesse.
+= Viele junge Leute wohnen in dieser Gegend. | Muitos jovens moram nesta região.
+= Hast du etwas Neues gehört? | Ouviu alguma novidade?
+@grammar-nebensatz-dass
+# Orações com dass
+**dass** (que) leva o verbo conjugado para o fim.
+! Ich weiß, dass er kommt heute. → Ich weiß, dass er heute kommt.
+! Ich weiß, das du recht hast. → Ich weiß, dass du recht hast.
+= Ich weiß, dass du recht hast. | Sei que você tem razão.
+= Sie sagt, dass sie keine Zeit hat. | Ela diz que não tem tempo.
+= Ich hoffe, dass es morgen schönes Wetter gibt. | Espero que amanhã faça tempo bom.
+= Es ist wichtig, dass du genug schläfst. | É importante que você durma bem.
+= Er glaubt, dass der Test einfach ist. | Ele acha que a prova é fácil.
+= Ich finde, dass dieser Film sehr interessant ist. | Acho este filme muito interessante.
+@grammar-nebensatz-weil
+# Orações com weil
+**weil** (porque) leva o verbo para o fim.
+! Ich bleibe zu Hause, weil ich bin krank. → Ich bleibe zu Hause, weil ich krank bin.
+! Ich bleibe zu Hause, weil krank. → Ich bleibe zu Hause, weil ich krank bin.
+= Ich lerne Deutsch, weil ich in Berlin studieren möchte. | Aprendo alemão porque quero estudar em Berlim.
+= Er kommt zu spät, weil sein Bus Verspätung hat. | Ele se atrasa porque o ônibus está atrasado.
+= Wir können nicht kommen, weil wir arbeiten müssen. | Não podemos ir porque temos que trabalhar.
+= Sie ist glücklich, weil sie die Prüfung bestanden hat. | Ela está feliz porque passou na prova.
+= Ich bleibe im Bett, weil ich krank bin. | Fico na cama porque estou doente.
+= Warum trinkst du keinen Kaffee? — Weil ich lieber Tee mag. | Por que não toma café? — Porque prefiro chá.
+@grammar-nebensatz-wenn
+# wenn, als e ob
+**wenn**: se ou quando (repetido ou futuro); **als**: um único momento no passado; **ob**: se (pergunta indireta).
+! Wenn ich habe Zeit, lese ich. → Wenn ich Zeit habe, lese ich.
+! Als ich nach Hause komme, koche ich. → Wenn ich nach Hause komme, koche ich.
+= Wenn es regnet, bleibe ich zu Hause. | Se chove, fico em casa.
+= Immer wenn ich Kaffee trinke, werde ich wach. | Sempre que tomo café, desperto.
+= Ich freue mich, wenn du kommst. | Fico feliz se você vier.
+= Wenn du Hilfe brauchst, ruf mich an. | Se precisar de ajuda, me ligue.
+= Weißt du, ob er heute kommt? | Sabe se ele vem hoje?
+= Als ich klein war, wohnte ich auf dem Land. | Quando eu era pequeno, morava no campo.
+@grammar-nebensatz-obwohl
+# Orações com obwohl
+**obwohl** (embora) leva o verbo para o fim. Se a subordinada vem primeiro, a principal começa pelo verbo.
+! Obwohl es regnet, ich bleibe zu Hause. → Obwohl es regnet, bleibe ich zu Hause.
+! Obwohl er ist krank, geht er arbeiten. → Obwohl er krank ist, geht er arbeiten.
+= Er geht zur Arbeit, obwohl er krank ist. | Ele vai trabalhar embora esteja doente.
+= Obwohl es regnet, gehen wir spazieren. | Embora chova, vamos passear.
+= Sie hat die Prüfung bestanden, obwohl sie wenig gelernt hat. | Ela passou, embora tenha estudado pouco.
+= Obwohl das Restaurant teuer ist, ist es immer voll. | Embora caro, o restaurante está sempre cheio.
+= Ich mag ihn, obwohl er manchmal nervig ist. | Gosto dele, embora às vezes irrite.
+= Obwohl ich müde bin, kann ich nicht schlafen. | Embora cansado, não consigo dormir.
+@grammar-wortstellung-nebensatz
+# Ordem na subordinada
+Na subordinada o verbo conjugado vai ao fim, com o separável inteiro (*aufsteht*) e o auxiliar por último.
+! Ich weiß, dass er ist krank. → Ich weiß, dass er krank ist.
+! Ich weiß, dass er steht um 7 Uhr auf. → Ich weiß, dass er um 7 Uhr aufsteht.
+= Ich bleibe zu Hause, weil ich krank bin. | Fico em casa porque estou doente.
+= Ich weiß, dass er gestern ins Kino gegangen ist. | Sei que ele foi ao cinema ontem.
+= Sie sagt, dass sie um 7 Uhr aufsteht. | Ela diz que levanta às 7.
+= Weil ich krank bin, bleibe ich zu Hause. | Como estou doente, fico em casa.
+= Ich hoffe, dass du morgen kommen kannst. | Espero que você possa vir amanhã.
+= Er fragt, ob wir mitkommen wollen. | Ele pergunta se queremos ir junto.
+@grammar-relativsaetze
+# Orações relativas
+O pronome (**der, die, das**) tem o gênero do antecedente e o caso da função na relativa; verbo no fim.
+! Der Film, der wir gesehen haben, ist gut. → Der Film, den wir gesehen haben, ist gut.
+! Das Buch, das ich lese es, ist spannend. → Das Buch, das ich lese, ist spannend.
+= Der Mann, der dort steht, ist mein Onkel. | O homem que está ali é meu tio.
+= Der Film, den wir gestern gesehen haben, war super. | O filme que vimos ontem foi ótimo.
+= Die Frau, die hier wohnt, ist sehr nett. | A mulher que mora aqui é muito gentil.
+= Das Buch, das auf dem Tisch liegt, gehört mir. | O livro que está na mesa é meu.
+= Die Kinder, die im Garten spielen, sind meine Neffen. | As crianças brincando no jardim são meus sobrinhos.
+= Kennst du den Mann, den Petra geheiratet hat? | Conhece o homem com quem Petra se casou?

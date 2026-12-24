@@ -1,0 +1,220 @@
+@grammar-konjunktiv-ii-wuerde
+# Konjunktiv II com würde
+**würde** + infinitivo = "faria". Na oração com *wenn* use *hätte/wäre*, sem *würde*.
+! Ich würde arbeiten, wenn ich würde mehr Zeit haben. → Ich würde arbeiten, wenn ich mehr Zeit hätte.
+= Ich würde gern nach Berlin reisen. | Eu gostaria de viajar a Berlim.
+= Würdest du mir bitte helfen? | Você me ajudaria, por favor?
+= An deiner Stelle würde ich mehr lernen. | No seu lugar eu estudaria mais.
+= Wir würden gern einen Tisch reservieren. | Gostaríamos de reservar uma mesa.
+= Was würden Sie tun? | O que o senhor faria?
+= Ich würde sagen, das ist richtig. | Eu diria que está certo.
+@grammar-konjunktiv-ii-haette-waere
+# hätte, wäre, könnte, sollte
+Formas próprias, sem *würde*: **hätte** (teria), **wäre** (seria/estaria), **könnte**, **sollte** (deveria).
+! Ich würde gern mehr Zeit haben. → Ich hätte gern mehr Zeit.
+! Du musstest mehr lernen. → Du solltest mehr lernen. Conselho usa sollte.
+= Ich wäre gern in Urlaub. | Eu queria estar de férias.
+= Hättest du morgen Zeit? | Você teria tempo amanhã?
+= Das könnte schwierig werden. | Isso pode ficar difícil.
+= Du solltest mehr Wasser trinken. | Você deveria beber mais água.
+= Ich möchte gern bezahlen. | Eu queria pagar.
+= An deiner Stelle wäre ich vorsichtiger. | No seu lugar eu seria mais cuidadoso.
+@grammar-konjunktiv-ii-hoeflichkeit
+# Cortesia
+Peça com **Könnten Sie…?**, **Ich hätte gern…**, **Dürfte ich…?**. *Ich will* soa rude.
+! Ich will einen Kaffee, bitte. → Ich hätte gern einen Kaffee.
+= Könnten Sie mir bitte helfen? | O senhor poderia me ajudar?
+= Ich hätte gern ein Glas Wasser. | Eu queria um copo de água.
+= Würdest du bitte das Fenster schließen? | Você fecharia a janela, por favor?
+= Dürfte ich kurz stören? | Posso interromper um instante?
+= Das wäre alles, danke. | Seria só isso, obrigado.
+= Könnten Sie das bitte wiederholen? | Poderia repetir, por favor?
+@grammar-konjunktiv-ii-wunsch
+# Desejos e hipóteses irreais
+*Wenn ich … hätte, würde ich …*; *Ich wünschte, …*; *Hätte ich doch…!*; *als ob* + Konjunktiv II.
+! Wenn ich reich bin, würde ich reisen. → Wenn ich reich wäre, würde ich reisen.
+! Ich wünsche, ich habe mehr Zeit. → Ich wünschte, ich hätte mehr Zeit.
+= Wenn ich mehr Zeit hätte, würde ich reisen. | Se eu tivesse mais tempo, viajaria.
+= Ich wünschte, ich könnte fliegen. | Queria poder voar.
+= Hätte ich doch auf meine Eltern gehört! | Se eu tivesse ouvido meus pais!
+= Wäre es doch schon Sommer! | Quem dera já fosse verão!
+= Er tut so, als ob er alles wüsste. | Ele age como se soubesse tudo.
+= Wenn ich du wäre, würde ich den Job annehmen. | Se eu fosse você, aceitaria o emprego.
+@grammar-passiv-werden
+# Passiva de ação
+**werden** + Partizip II. Presente *wird gebaut*; passado *wurde gebaut*; Perfekt *ist gebaut **worden***.
+! Das Haus ist gebaut geworden. → Das Haus ist gebaut worden.
+! Mein Auto ist gestohlen. → Mein Auto ist gestohlen worden.
+= Das Haus wird gerade gebaut. | A casa está sendo construída.
+= Mein Fahrrad wurde gestern gestohlen. | Minha bicicleta foi roubada ontem.
+= Die Rechnung ist schon bezahlt worden. | A conta já foi paga.
+= Das Museum wird von vielen Touristen besucht. | O museu é visitado por muitos turistas.
+= Die Stadt wurde durch ein Erdbeben zerstört. | A cidade foi destruída por um terremoto.
+= Hier wird Deutsch gesprochen. | Aqui se fala alemão.
+@grammar-passiv-zustand
+# Passiva de estado
+**sein** + Partizip II descreve o resultado: *Die Tür ist geöffnet* (está aberta) x *wird geöffnet* (está sendo aberta).
+! Die Tür wird geöffnet. (estado) → Die Tür ist geöffnet.
+= Die Tür ist geschlossen. | A porta está fechada.
+= Das Geschäft war gestern geschlossen. | A loja estava fechada ontem.
+= Die Hausaufgaben sind gemacht. | A lição está feita.
+= Ist der Tisch schon reserviert? | A mesa já está reservada?
+= Alle Probleme sind gelöst. | Todos os problemas estão resolvidos.
+= Das Auto ist repariert. | O carro está consertado.
+@grammar-passiv-modalverben
+# Passiva com modais
+Modal conjugado + Partizip II + **werden** no fim.
+! Das Auto muss repariert wird. → Das Auto muss repariert werden.
+! Das Auto muss werden repariert. → Das Auto muss repariert werden.
+= Das Auto muss repariert werden. | O carro precisa ser consertado.
+= Der Termin kann verschoben werden. | O horário pode ser adiado.
+= Hier darf nicht geraucht werden. | É proibido fumar aqui.
+= Die Rechnung soll bis Freitag bezahlt werden. | A conta deve ser paga até sexta.
+= Ich weiß, dass der Fehler korrigiert werden muss. | Sei que o erro precisa ser corrigido.
+= Die Fenster können nicht geöffnet werden. | As janelas não podem ser abertas.
+@grammar-temporale-konnektoren
+# Conectores de tempo
+**als** (uma vez no passado), **wenn**, **nachdem** (depois que, com tempo anterior), **bevor**, **während**, **seitdem**.
+! Als ich nach Hause komme, koche ich. → Wenn ich nach Hause komme, koche ich.
+! Nachdem ich esse, sehe ich fern. → Nachdem ich gegessen habe, sehe ich fern.
+= Als ich ein Kind war, wohnte ich in Köln. | Quando eu era criança, morava em Colônia.
+= Wenn ich nach Berlin komme, besuche ich dich. | Quando for a Berlim, te visito.
+= Nachdem sie gefrühstückt hatte, ging sie zur Arbeit. | Depois de tomar café, ela foi trabalhar.
+= Bevor du gehst, mach bitte das Fenster zu. | Antes de ir, feche a janela.
+= Während ich koche, kannst du den Tisch decken. | Enquanto cozinho, você pode pôr a mesa.
+= Seitdem er in Berlin wohnt, ist er glücklicher. | Desde que mora em Berlim, está mais feliz.
+@grammar-plusquamperfekt
+# Mais-que-perfeito
+**hatte/war** + Partizip II: ação anterior a outra no passado.
+! Nachdem ich gegessen habe, ging ich ins Kino. → Nachdem ich gegessen hatte, ging ich ins Kino.
+= Nachdem ich gegessen hatte, ging ich ins Kino. | Depois de ter comido, fui ao cinema.
+= Er war schon gegangen, als ich ankam. | Ele já tinha saído quando cheguei.
+= Ich hatte den Film schon gesehen, deshalb bin ich nicht mitgekommen. | Eu já tinha visto o filme, por isso não fui.
+= Bevor sie nach Berlin zog, hatte sie in München gewohnt. | Antes de ir para Berlim, ela tinha morado em Munique.
+= Wir hatten die Tickets schon gekauft, als das Konzert abgesagt wurde. | Já tínhamos comprado os ingressos quando o show foi cancelado.
+= Nachdem er das Buch gelesen hatte, schrieb er eine Rezension. | Depois de ler o livro, escreveu uma resenha.
+@grammar-infinitiv-mit-zu
+# Infinitivo com zu
+Depois de *versuchen, hoffen, vergessen, es ist wichtig* usa-se **zu** + infinitivo no fim; com separável: *auf**zu**stehen*.
+! Ich muss zu gehen. → Ich muss gehen.
+! Ich versuche, aufzustehen um 7 Uhr. → Ich versuche, um 7 Uhr aufzustehen.
+= Ich versuche, mehr zu schlafen. | Tento dormir mais.
+= Es ist wichtig, jeden Tag zu üben. | É importante praticar todo dia.
+= Er hat vergessen, die Tür zuzumachen. | Ele esqueceu de fechar a porta.
+= Ich hoffe, dich bald wiederzusehen. | Espero te rever em breve.
+= Sie bat mich, das Fenster zu öffnen. | Ela me pediu para abrir a janela.
+= Es freut mich, dich kennenzulernen. | Prazer em te conhecer.
+@grammar-indirekte-rede
+# Discurso indireto
+Formal: **Konjunktiv I** (*er sei, sie habe*); na fala, indicativo ou *würde*.
+! Er sagte, dass er ist krank. → Er sagte, dass er krank sei.
+! Sie fragte, ob er kommt. → Sie fragte, ob er komme.
+= Er sagt, er sei müde. | Ele diz que está cansado.
+= Sie fragte, ob ich kommen könne. | Ela perguntou se eu podia ir.
+= Der Chef meinte, wir sollten mehr arbeiten. | O chefe achou que deveríamos trabalhar mais.
+= Er wollte wissen, wo ich wohne. | Ele queria saber onde eu morava.
+= Sie behauptet, sie habe ihn nicht gesehen. | Ela afirma que não o viu.
+= Der Arzt riet ihm, er solle mit dem Rauchen aufhören. | O médico o aconselhou a parar de fumar.
+@grammar-final-um-zu
+# Finalidade: um…zu e damit
+Mesmo sujeito: **um … zu**; sujeitos diferentes: **damit** + verbo no fim.
+! Ich lerne Deutsch, damit in Berlin zu arbeiten. → Ich lerne Deutsch, um in Berlin zu arbeiten.
+= Ich lerne Deutsch, um in Berlin zu arbeiten. | Aprendo alemão para trabalhar em Berlim.
+= Er spart Geld, damit seine Kinder studieren können. | Ele poupa para os filhos estudarem.
+= Sie macht Sport, um fit zu bleiben. | Ela se exercita para ficar em forma.
+= Ich schreibe es auf, damit du es nicht vergisst. | Anoto para você não esquecer.
+= Wir fahren früher los, um den Stau zu vermeiden. | Saímos cedo para evitar o trânsito.
+= Er erklärt alles langsam, damit alle ihn verstehen. | Ele explica devagar para todos entenderem.
+@grammar-brauchen-zu
+# nicht brauchen zu
+**nicht/kein/nur** + brauchen + zu = "não precisa / basta". Em frase afirmativa sem *nur*, use *müssen*.
+! Du brauchst zu kommen. → Du musst kommen.
+! Du brauchst nicht das machen. → Du brauchst das nicht zu machen.
+= Du brauchst heute nicht zu arbeiten. | Você não precisa trabalhar hoje.
+= Ihr braucht keine Angst zu haben. | Vocês não precisam ter medo.
+= Er braucht nicht mitzukommen. | Ele não precisa vir junto.
+= Sie brauchen nur den Knopf zu drücken. | Basta apertar o botão.
+= Das brauchst du nicht zu verstehen. | Você não precisa entender isso.
+= Wir brauchen uns nicht zu beeilen. | Não precisamos nos apressar.
+@grammar-lassen
+# lassen
+Deixar, mandar fazer ou "dá para" (*lässt sich*). Infinitivo sem *zu*.
+! Ich lasse mein Auto zu reparieren. → Ich lasse mein Auto reparieren.
+! Er hat sein Auto reparieren gelassen. → Er hat sein Auto reparieren lassen.
+= Meine Eltern lassen mich lange aufbleiben. | Meus pais me deixam ficar acordado.
+= Ich lasse mein Auto reparieren. | Mando consertar o carro.
+= Lass mich in Ruhe! | Me deixe em paz!
+= Das Problem lässt sich leicht lösen. | O problema se resolve fácil.
+= Hast du deine Tasche im Zug gelassen? | Você deixou a bolsa no trem?
+= Er hat sich einen neuen Anzug machen lassen. | Ele mandou fazer um terno novo.
+@grammar-genitiv
+# Genitivo
+Posse: **des** + nome-(e)s (masc./neutro), **der** (fem./plural).
+! Das Auto von meines Bruders. → Das Auto meines Bruders.
+! Wegen dem Regen bleiben wir zu Hause. → Wegen des Regens bleiben wir zu Hause.
+= Das Auto meines Bruders ist kaputt. | O carro do meu irmão está quebrado.
+= Die Farbe des Himmels ist blau. | A cor do céu é azul.
+= Wegen des Regens bleiben wir zu Hause. | Por causa da chuva ficamos em casa.
+= Die Hauptstadt Deutschlands ist Berlin. | A capital da Alemanha é Berlim.
+= Das Fahrrad der Nachbarin wurde gestohlen. | A bicicleta da vizinha foi roubada.
+= Trotz der Kälte gingen wir spazieren. | Apesar do frio fomos passear.
+@grammar-genitiv-praepositionen
+# Preposições com genitivo
+**wegen, trotz, während, statt, innerhalb, aufgrund**.
+! Wegen dem Stau kam ich zu spät. → Wegen des Staus kam ich zu spät.
+! Trotz das Wetter gingen wir raus. → Trotz des Wetters gingen wir raus.
+= Wegen des Wetters fällt das Fest aus. | A festa é cancelada por causa do tempo.
+= Trotz der Kälte gingen sie schwimmen. | Apesar do frio foram nadar.
+= Während des Films bitte nicht sprechen. | Não fale durante o filme.
+= Statt eines Autos kaufte er ein Fahrrad. | Em vez de um carro, comprou uma bicicleta.
+= Innerhalb eines Jahres hat sie Deutsch gelernt. | Em um ano ela aprendeu alemão.
+= Aufgrund der hohen Nachfrage ist das Produkt ausverkauft. | O produto esgotou pela alta procura.
+@grammar-artikel-deklination
+# Declinação dos artigos
+| | masc. | neut. | fem. | plural |
+|---|---|---|---|---|
+| nom. | der | das | die | die |
+| ac. | den | das | die | die |
+| dat. | dem | dem | der | den (+n) |
+| gen. | des | des | der | der |
+! Das Buch des Lehrer ist langweilig. → Das Buch des Lehrers ist langweilig.
+! Ich fahre mit meiner Freunden. → Ich fahre mit meinen Freunden.
+= Ich gebe dem Mann den Schlüssel. | Dou a chave ao homem.
+= Das Auto meines Vaters ist neu. | O carro do meu pai é novo.
+= Ich habe keinen Hunger und keine Zeit. | Não tenho fome nem tempo.
+= Sie spricht mit ihren Kindern. | Ela fala com os filhos.
+= Wegen eines Unfalls kam es zu Verspätungen. | Houve atrasos por um acidente.
+= Zu Beginn des Jahres fahren wir in Urlaub. | No começo do ano saímos de férias.
+@grammar-reflexivverben
+# Verbos reflexivos
+**mich, dich, sich, uns, euch, sich**; se há outro objeto, o reflexivo vai no dativo (*mir, dir*).
+! Ich wasche mich die Hände. → Ich wasche mir die Hände.
+! Er freut über das Geschenk. → Er freut sich über das Geschenk.
+= Ich freue mich auf den Urlaub. | Estou ansioso pelas férias.
+= Er interessiert sich für Geschichte. | Ele se interessa por história.
+= Ich wasche mir die Hände. | Lavo as mãos.
+= Kannst du dir das vorstellen? | Você consegue imaginar?
+= Wir haben uns gestern im Park getroffen. | Nos encontramos ontem no parque.
+= Beeil dich! Der Bus kommt gleich. | Depressa! O ônibus já vem.
+@grammar-konjunktiv-i
+# Konjunktiv I
+Radical + **-e**: *er sei, habe, komme, lese*. É o discurso relatado da imprensa.
+! Er sagt, er ist krank. → Er sagt, er sei krank.
+! Sie sagte, sie machet das. → Sie sagte, sie mache das.
+= Er sagte, er sei krank. | Ele disse que estava doente.
+= Sie behauptet, sie habe nichts gewusst. | Ela afirma que não sabia de nada.
+= Der Politiker erklärte, die Lage sei stabil. | O político declarou que a situação estava estável.
+= Man sagt, er lese viel. | Dizem que ele lê muito.
+= Der Arzt sagte, ich solle mehr Sport machen. | O médico disse que eu deveria me exercitar.
+= Sie meint, das Wetter werde besser. | Ela acha que o tempo vai melhorar.
+@grammar-zweiteilige-konnektoren
+# Conectores duplos
+**sowohl…als auch**, **entweder…oder**, **weder…noch**, **zwar…aber**, **nicht nur…sondern auch**, **je…desto**.
+! Ich mag sowohl Hunde und Katzen. → Ich mag sowohl Hunde als auch Katzen.
+! Weder habe ich Zeit noch Geld. → Ich habe weder Zeit noch Geld.
+= Er spricht sowohl Deutsch als auch Französisch. | Ele fala alemão e também francês.
+= Du kannst entweder mit dem Bus oder mit der Bahn fahren. | Você pode ir de ônibus ou de trem.
+= Ich trinke weder Kaffee noch Alkohol. | Não bebo café nem álcool.
+= Sie ist zwar klein, aber sehr stark. | Ela é pequena, mas muito forte.
+= Das Konzert war nicht nur laut, sondern auch unglaublich gut. | O show não foi só alto, foi ótimo.
+= Je mehr ich lerne, desto sicherer werde ich. | Quanto mais aprendo, mais seguro fico.

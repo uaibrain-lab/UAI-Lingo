@@ -1,0 +1,195 @@
+@a1-1
+Lena: Hallo! Ich bin Lena. Wie heißt du?
+Tom: Ich heiße Tom. Freut mich.
+Lena: Kommst du aus Berlin?
+Tom: Nein, ich komme aus Hamburg, aber jetzt wohne ich hier.
+? De onde Tom vem? | De Hamburgo | De Berlim | De Munique | De Viena => ich komme aus Hamburg
+? Onde Tom mora agora? | Na cidade onde conversam | Em Hamburgo | Com Lena | Em outro país => jetzt wohne ich hier
+@a1-2
+Ich heiße Ana und komme aus Brasilien. Ich bin Ärztin und arbeite in einem Krankenhaus. Mein Mann ist Österreicher. Er ist Koch in einem Restaurant.
+? Qual é a profissão de Ana? | Médica | Cozinheira | Professora | Enfermeira => Ich bin Ärztin
+? De onde é o marido de Ana? | Da Áustria | Do Brasil | Da Alemanha | Da Suíça => Mein Mann ist Österreicher
+@a1-3
+In meiner Familie sind wir fünf. Mein Vater ist groß und hat braune Haare. Meine Mutter ist klein und sehr nett. Meine kleine Schwester ist blond wie meine Oma.
+? Quantas pessoas há na família? | Cinco | Quatro | Três | Seis => sind wir fünf
+? Com quem a irmã mais nova se parece no cabelo? | Com a avó | Com a mãe | Com o pai | Com o narrador => blond wie meine Oma
+@a1-4
+Paula: Wann stehst du auf?
+Luis: Ich stehe um sieben auf und frühstücke zu Hause.
+Paula: Und arbeitest du am Nachmittag?
+Luis: Nein, ich arbeite vormittags. Am Nachmittag lerne ich Englisch.
+? A que horas Luis se levanta? | Às sete | Às seis | Às oito | Ao meio-dia => Ich stehe um sieben auf
+? O que Luis faz à tarde? | Estuda inglês | Trabalha | Toma café da manhã | Dorme => Am Nachmittag lerne ich Englisch
+@a1-5
+Ich mag Musik sehr und am Wochenende tanze ich gern. Mein Bruder tanzt nicht gern: Er liest lieber zu Hause. Wir beide lieben Filme.
+? O que o irmão prefere fazer? | Ler em casa | Dançar | Ouvir música | Sair no fim de semana => Er liest lieber zu Hause
+? Do que os dois gostam? | De filmes | De dançar | De ler | De esportes => Wir beide lieben Filme
+@a1-6
+Tourist: Entschuldigung, wo ist die Apotheke?
+Frau: Sie ist in der Schillerstraße, neben der Bank.
+Tourist: Ist es weit?
+Frau: Nein, es ist ganz nah. Gehen Sie geradeaus und dann rechts.
+? Ao lado do que fica a farmácia? | Do banco | Do museu | Da estação | Do mercado => neben der Bank
+? Como o turista deve ir? | Em frente e depois à direita | À esquerda e depois em frente | De metrô | De ônibus => Gehen Sie geradeaus und dann rechts
+@a1-7
+Im Sommer fahre ich mit zwei Freundinnen nach Griechenland. Wir wollen die Hauptstadt besuchen und dann am Meer bleiben. Ein Auto mieten wir nicht.
+? Com quem a pessoa vai viajar? | Com duas amigas | Sozinha | Com a família | Com o marido => mit zwei Freundinnen
+? O que elas não vão fazer? | Alugar um carro | Visitar a capital | Ficar no mar | Viajar no verão => Ein Auto mieten wir nicht
+@a2-1
+Gestern bin ich spät aufgestanden. Ich habe schnell einen Kaffee getrunken und bin zum Bahnhof gelaufen, aber der Zug war schon weg. Deshalb habe ich ein Taxi genommen.
+? Por que a pessoa pegou um táxi? | Porque o trem já tinha partido | Porque estava chovendo | Porque estava doente | Porque o ônibus quebrou => der Zug war schon weg
+? O que ela bebeu antes de sair? | Um café | Um chá | Um suco | Água => einen Kaffee getrunken
+@a2-2
+Als ich ein Kind war, wohnte ich in einem kleinen Dorf. Jeden Sommer besuchte ich meine Großeltern. Mein Opa erzählte mir abends Märchen, und ich schlief oft dabei ein.
+? Onde a pessoa morava quando criança? | Em uma pequena aldeia | Em uma cidade grande | No litoral | Com os avós => in einem kleinen Dorf
+? O que o avô fazia à noite? | Contava contos de fadas | Cozinhava | Lia o jornal | Tocava música => erzählte mir abends Märchen
+@a2-3
+Verkäuferin: Kann ich Ihnen helfen?
+Kunde: Ja, ich suche ein Geschenk für meinen Vater.
+Verkäuferin: Wie wäre es mit diesem Schal?
+Kunde: Gut, den nehme ich. Können Sie ihn mir einpacken?
+? Para quem é o presente? | Para o pai do cliente | Para a mãe | Para um amigo | Para o próprio cliente => ein Geschenk für meinen Vater
+? O que o cliente pede no fim? | Que embrulhem o cachecol | Um desconto | Outra cor | A troca do produto => Können Sie ihn mir einpacken
+@a2-4
+Berlin ist größer als München, aber München ist teurer. Am schönsten finde ich Hamburg, weil es am Wasser liegt. Im Winter ist es dort allerdings kälter als im Süden.
+? Qual cidade é mais cara? | Munique | Berlim | Hamburgo | Todas iguais => München ist teurer
+? Por que a pessoa acha Hamburgo a mais bonita? | Porque fica junto à água | Porque é a maior | Porque é barata | Porque é quente => weil es am Wasser liegt
+@a2-5
+Ich suche eine helle Wohnung mit einem kleinen Balkon. Die alte Wohnung liegt an einer lauten Straße, und ich kann schlecht schlafen. Die neue soll in einem ruhigen Viertel sein.
+? Qual é o problema da moradia atual? | A rua é barulhenta | É muito escura | É muito cara | Fica longe do trabalho => an einer lauten Straße
+? O que a pessoa quer na nova moradia? | Uma pequena sacada | Um jardim | Uma garagem | Dois banheiros => mit einem kleinen Balkon
+@a2-6
+Arzt: Was fehlt Ihnen?
+Patientin: Ich habe Husten und fühle mich schlecht, weil ich Fieber habe.
+Arzt: Sie sollten im Bett bleiben und viel trinken.
+Patientin: Muss ich ein Medikament nehmen?
+Arzt: Nur wenn das Fieber steigt.
+? O que o médico aconselha primeiro? | Ficar na cama e beber bastante | Tomar antibiótico | Ir ao hospital | Voltar a trabalhar => im Bett bleiben und viel trinken
+? Quando ela deve tomar remédio? | Somente se a febre subir | Três vezes ao dia | Imediatamente | Nunca => Nur wenn das Fieber steigt
+@a2-7
+Der Mann, der neben mir wohnt, ist Musiker. Er hat ein Instrument, das sehr alt ist. Abends spielt er oft, und die Kinder, die im Hof spielen, hören ihm zu.
+? Qual é a profissão do vizinho? | Músico | Professor | Médico | Pintor => ist Musiker
+? Quem o escuta? | As crianças que brincam no pátio | Os pais dele | A polícia | Os colegas => die im Hof spielen
+@b1-1
+Wenn ich mehr Zeit hätte, würde ich ein Instrument lernen. Außerdem würde ich jeden Morgen joggen. Leider arbeite ich so viel, dass mir abends nur noch die Energie fürs Sofa bleibt.
+? O que a pessoa faria se tivesse mais tempo? | Aprenderia um instrumento | Mudaria de emprego | Viajaria | Dormiria mais => würde ich ein Instrument lernen
+? Por que ela não faz isso? | Porque trabalha muito | Porque não tem dinheiro | Porque está doente | Porque não gosta => Leider arbeite ich so viel
+@b1-2
+Das alte Rathaus wurde im Jahr 1890 gebaut. Im Krieg wurde es stark beschädigt. Heute wird das Gebäude renoviert, und im nächsten Jahr soll dort ein Museum eröffnet werden.
+? O que aconteceu com a prefeitura na guerra? | Foi muito danificada | Foi demolida | Virou hospital | Foi vendida => wurde es stark beschädigt
+? O que deve funcionar ali no ano que vem? | Um museu | Um teatro | Uma escola | Um hotel => soll dort ein Museum eröffnet werden
+@b1-3
+Nachdem ich die Prüfung bestanden hatte, rief ich meine Eltern an. Sie hatten den ganzen Vormittag auf meinen Anruf gewartet. Am Abend haben wir zusammen gefeiert.
+? Quando a pessoa ligou para os pais? | Depois de passar na prova | Antes da prova | No dia seguinte | Durante a festa => Nachdem ich die Prüfung bestanden hatte
+? O que os pais tinham feito? | Esperado a ligação a manhã toda | Viajado | Preparado um jantar | Esquecido da prova => auf meinen Anruf gewartet
+@b1-4
+Viele Menschen versuchen, weniger Plastik zu benutzen. Es ist nicht schwer, eine Tasche zum Einkaufen mitzunehmen. Um die Umwelt zu schützen, muss aber auch die Industrie etwas tun.
+? Que exemplo fácil o texto dá? | Levar uma sacola para as compras | Andar de bicicleta | Comer menos carne | Separar o vidro => eine Tasche zum Einkaufen mitzunehmen
+? Quem mais precisa agir? | A indústria | Somente as famílias | As escolas | Os turistas => auch die Industrie etwas tun
+@b1-5
+Trotz des schlechten Wetters sind wir in die Berge gefahren. Wegen des Nebels konnten wir fast nichts sehen. Während der Pause haben wir in einer Hütte heiße Suppe gegessen.
+? Por que quase não se via nada? | Por causa da neblina | Porque era noite | Por causa da neve | Porque estavam na cabana => Wegen des Nebels
+? O que comeram na pausa? | Sopa quente | Pão com queijo | Bolo | Salada => heiße Suppe gegessen
+@b1-6
+Moderator: Was hat die Bürgermeisterin gesagt?
+Reporterin: Sie sagte, die Stadt habe nicht genug Geld für ein neues Schwimmbad. Man wolle aber das alte reparieren.
+Moderator: Und wann?
+Reporterin: Sie meinte, die Arbeiten könnten im Frühling beginnen.
+? O que a prefeita disse sobre uma piscina nova? | Que não há dinheiro suficiente | Que abre na primavera | Que já está em obras | Que ninguém a quer => nicht genug Geld
+? Quando as obras poderiam começar? | Na primavera | No verão | Neste mês | No ano passado => im Frühling beginnen
+@b1-7
+Einerseits arbeite ich gern von zu Hause, weil ich keine Zeit im Verkehr verliere. Andererseits fehlen mir die Kollegen. Je länger ich allein bin, desto schwerer fällt mir die Konzentration.
+? Qual vantagem do trabalho em casa o texto cita? | Não perder tempo no trânsito | Ganhar mais | Acordar mais tarde todo dia | Ter mais colegas => keine Zeit im Verkehr verliere
+? O que acontece quanto mais tempo a pessoa fica sozinha? | Fica mais difícil se concentrar | Trabalha melhor | Sente menos falta dos outros | Dorme mais => desto schwerer fällt mir die Konzentration
+@b2-1
+Hätte ich den Vertrag genauer gelesen, wäre mir das nicht passiert. Die Kündigungsfrist stand auf der letzten Seite. Wenn ich nachgefragt hätte, hätte ich jetzt nicht drei Monate doppelt Miete zahlen müssen.
+? Onde estava o prazo de rescisão? | Na última página | Em um anexo perdido | Na primeira página | Não constava => auf der letzten Seite
+? Qual foi a consequência? | Pagar aluguel em dobro por três meses | Perder o apartamento | Pagar uma multa única | Ir ao tribunal => drei Monate doppelt Miete
+@b2-2
+Die neue Regelung muss bis Ende des Jahres umgesetzt werden. Viele Fragen lassen sich allerdings noch nicht beantworten. Betroffen sind vor allem kleine Betriebe, denen bisher kaum geholfen worden ist.
+? Até quando a regra precisa ser aplicada? | Até o fim do ano | Em três meses | Até o verão | Não há prazo => bis Ende des Jahres
+? Quem é mais afetado? | Pequenas empresas | Grandes bancos | Estudantes | O governo => vor allem kleine Betriebe
+@b2-3
+Die Einführung der Viertagewoche wird in vielen Firmen diskutiert. Befürworter erwarten eine Steigerung der Zufriedenheit. Kritiker befürchten dagegen eine Verdichtung der Arbeit.
+? O que os defensores esperam? | Mais satisfação | Salários menores | Mais horas de trabalho | Menos empresas => eine Steigerung der Zufriedenheit
+? O que os críticos temem? | Trabalho mais intenso | Mais férias | Demissão dos defensores | Queda dos aluguéis => eine Verdichtung der Arbeit
+@b2-4
+Die seit Jahren sinkende Zahl der Bienen beunruhigt die Forschung. Ein in der Schweiz durchgeführtes Projekt zeigt jedoch, dass blühende Wiesen helfen. Die daran beteiligten Bauern sind zufrieden.
+? O que preocupa os pesquisadores? | O número de abelhas em queda | O preço do mel | A falta de agricultores | O clima na Suíça => sinkende Zahl der Bienen
+? O que o projeto mostrou que ajuda? | Campos floridos | Mais colmeias importadas | Menos chuva | Estufas => blühende Wiesen helfen
+@b2-5
+Obwohl das Homeoffice viele Vorteile bietet, wünschen sich zahlreiche Angestellte feste Bürotage. Sie fahren also nicht aus Pflicht ins Büro, sondern weil der Austausch dort leichter gelingt. Infolgedessen planen einige Firmen gemeinsame Tage.
+? Por que os funcionários vão ao escritório? | Porque a troca ali é mais fácil | Porque são obrigados | Porque em casa não há internet | Porque pagam melhor => der Austausch dort leichter gelingt
+? O que algumas empresas planejam? | Dias em comum | O fim do trabalho remoto | Escritórios menores | Menos funcionários => gemeinsame Tage
+@b2-6
+Der Roman beginnt in einer kalten Novembernacht. Eine junge Frau kehrt nach zwanzig Jahren in ihr Heimatdorf zurück, doch niemand scheint sie zu erkennen. Erst der alte Briefträger nennt sie beim Namen.
+? Depois de quanto tempo a mulher volta? | Vinte anos | Dois anos | Um mês | Cinquenta anos => nach zwanzig Jahren
+? Quem a chama pelo nome? | O velho carteiro | A mãe | O padeiro | Ninguém => der alte Briefträger
+@b2-7
+Sprecherin: Wie informieren Sie sich?
+Gast: Meistens online. Allerdings prüfe ich jede Meldung in mindestens zwei Quellen.
+Sprecherin: Vertrauen Sie den sozialen Medien?
+Gast: Kaum. Dort verbreiten sich Gerüchte schneller als Korrekturen.
+? O que o convidado faz com cada notícia? | Verifica em pelo menos duas fontes | Compartilha na hora | Ignora | Lê só o título => mindestens zwei Quellen
+? Por que ele desconfia das redes sociais? | Boatos se espalham mais rápido que correções | São pagas | Têm poucas notícias | São censuradas => Gerüchte schneller als Korrekturen
+@c1-1
+Mein Nachbar will früher Profiboxer gewesen sein. Seine Frau soll ihn deswegen auslachen. Er muss aber wirklich einmal Sport getrieben haben, denn er läuft die fünf Stockwerke, ohne zu keuchen.
+? Quem afirma que o vizinho foi boxeador? | O próprio vizinho | A esposa dele | O narrador, com certeza | Um jornal => will früher Profiboxer gewesen sein
+? O que o narrador deduz com segurança? | Que ele de fato já praticou esporte | Que ele mente sobre tudo | Que a esposa boxeia | Que ele mora no térreo => muss aber wirklich einmal Sport getrieben haben
+@c1-2
+Angesichts der angespannten Haushaltslage sieht sich die Verwaltung gezwungen, die Öffnungszeiten zu kürzen. Unter Kollegen hieße das schlicht: Wir haben kein Geld mehr. Der amtliche Ton mildert die Botschaft, ohne sie zu ändern.
+? O que a administração vai reduzir? | O horário de funcionamento | Os salários | O número de prédios | As taxas => die Öffnungszeiten zu kürzen
+? Qual é o efeito do tom oficial? | Suaviza a mensagem sem mudá-la | Torna a notícia falsa | Deixa o texto mais curto | Elimina o problema => mildert die Botschaft, ohne sie zu ändern
+@c1-3
+Das Wort Fernweh lässt sich kaum übersetzen. Es ist aus zwei Teilen zusammengesetzt und bildet das Gegenstück zum Heimweh. Gerade solche Zusammensetzungen zeigen, wie beweglich die deutsche Wortbildung ist.
+? Qual palavra é o oposto de Fernweh? | Heimweh | Kopfweh | Fernseher | Heimat => das Gegenstück zum Heimweh
+? O que esses compostos mostram? | A flexibilidade da formação de palavras | A pobreza do vocabulário | A origem latina | A dificuldade da pronúncia => wie beweglich die deutsche Wortbildung ist
+@c1-4
+Chef: Na, wieder pünktlich wie ein Schweizer Uhrwerk!
+Angestellter: Die Bahn hatte eben eine ihrer berühmten Sternstunden.
+Chef: Verstehe. Vielleicht stellen Sie Ihren Wecker trotzdem einmal probeweise früher.
+? O que o chefe quer dizer com o elogio inicial? | Que o funcionário chegou atrasado | Que ele é muito pontual | Que gosta de relógios | Que o trem é suíço => wieder pünktlich wie ein Schweizer Uhrwerk
+? O que o chefe sugere, com delicadeza? | Acordar mais cedo | Comprar um carro | Trabalhar de casa | Ficar até mais tarde => Wecker trotzdem einmal probeweise früher
+@c1-5
+Wer behauptet, Bibliotheken seien überflüssig, der irrt. Zwar findet man vieles im Netz, doch Ruhe, Beratung und freien Zugang bietet kein Suchfeld. Sparen wir hier, so sparen wir an der Zukunft.
+? Qual afirmação o autor rejeita? | Que bibliotecas são supérfluas | Que há muito na internet | Que o acesso deve ser livre | Que é preciso silêncio => Bibliotheken seien überflüssig
+? Que concessão ele faz? | Que muita coisa se acha na internet | Que as bibliotecas são caras demais | Que ninguém lê | Que a consultoria é inútil => Zwar findet man vieles im Netz
+@c1-6
+Wer in Wien ein Sackerl verlangt, bekommt an der Kasse ganz selbstverständlich eine Tüte. In Zürich parkiert man sein Velo, und nirgends steht ein scharfes S. Falsch ist nichts davon: Deutsch hat mehrere Standardformen.
+? O que é um Sackerl em Viena? | Uma sacola | Um pão | Uma bicicleta | Uma caixa registradora => ein Sackerl verlangt, bekommt an der Kasse ganz selbstverständlich eine Tüte
+? Qual é a tese do texto? | O alemão tem várias formas padrão | Só o alemão da Alemanha é correto | Os suíços escrevem errado | Os dialetos vão desaparecer => Deutsch hat mehrere Standardformen
+@c1-7
+Während die erste Studie einen klaren Nutzen des Mittagsschlafs sieht, äußert sich die zweite zurückhaltender. Übereinstimmend halten beide fest, dass zu langes Schlafen die Konzentration eher schwächt. Ein direkter Vergleich bleibt schwierig.
+? Em que os dois estudos concordam? | Dormir demais enfraquece a concentração | A soneca não tem efeito | Todos devem dormir à tarde | A soneca substitui a noite => zu langes Schlafen die Konzentration eher schwächt
+? Como o segundo estudo se posiciona? | De forma mais reservada | Com mais entusiasmo | Contra qualquer descanso | Não se manifesta => äußert sich die zweite zurückhaltender
+@c2-1
+Er sei, so ließ der Sprecher verlauten, von den Vorgängen nicht unterrichtet gewesen. Wäre er es gewesen, hätte er unverzüglich gehandelt. Man beachte den Modus: Die Redaktion gibt wieder, ohne sich zu verbürgen.
+? O que o porta-voz alega? | Que não tinha sido informado | Que agiu na hora | Que assume a culpa | Que a redação mentiu => nicht unterrichtet gewesen
+? O que o modo verbal sinaliza? | A redação relata sem garantir | A redação confirma os fatos | É uma ordem | É uma receita => ohne sich zu verbürgen
+@c2-2
+Der Abend kam nicht, er sickerte. Zwischen den Dächern hing ein Licht, das nicht wusste, ob es bleiben durfte. Sie stand am Fenster und zählte, was fehlte: ein Mantel am Haken, eine Stimme im Flur.
+? Como o texto descreve a chegada da noite? | Como algo que se infiltra aos poucos | Como um golpe repentino | Como uma festa | Como uma tempestade => er sickerte
+? O que ela percebe que falta? | Um casaco no gancho e uma voz no corredor | A luz da cozinha | As chaves | Um quadro na parede => ein Mantel am Haken, eine Stimme im Flur
+@c2-3
+Wer Feierabend mit Ende der Arbeitszeit übersetzt, hat nichts Falsches gesagt und doch das Wesentliche verfehlt. Das Wort meint auch die Erleichterung danach. Gute Sprachmittlung überträgt deshalb die Wirkung, nicht bloß die Bedeutung.
+? O que a tradução literal deixa escapar? | O alívio que vem depois | A hora exata | O nome do emprego | A gramática => die Erleichterung danach
+? Segundo o texto, a boa mediação transmite o quê? | O efeito, não só o significado | Palavra por palavra | A pronúncia | A ordem das frases => die Wirkung, nicht bloß die Bedeutung
+@c2-4
+Als Luther die Bibel übertrug, wollte er den Leuten aufs Maul schauen. Er suchte eine Form, die man in Nord und Süd verstehen konnte. Seine Übersetzung hat die spätere Standardsprache stärker geprägt als jede Akademie.
+? O que Luther queria? | Observar como o povo realmente falava | Escrever apenas em latim | Criar uma academia | Manter só o dialeto do sul => den Leuten aufs Maul schauen
+? Qual foi o efeito da tradução? | Moldou fortemente a língua padrão | Não teve influência | Foi proibida para sempre | Criou o alemão suíço => die spätere Standardsprache stärker geprägt
+@c2-5
+Die vorliegende Arbeit fragt, inwiefern kurze Pausen die Fehlerquote senken. Die Daten legen einen Zusammenhang nahe, belegen jedoch keine Ursache. Angesichts der kleinen Stichprobe wäre jede weitergehende Folgerung verfrüht.
+? O que os dados permitem afirmar? | Há indício de relação, mas não de causa | As pausas causam a queda | Não há relação alguma | A amostra é enorme => belegen jedoch keine Ursache
+? Por que não se deve concluir mais? | Porque a amostra é pequena | Porque o autor não quer | Porque as pausas são longas | Porque faltam perguntas => Angesichts der kleinen Stichprobe
+@c2-6
+Moderatorin: Verroht die Sprache durch das Netz?
+Linguist: Das hat man schon beim Telegramm befürchtet. Jugendliche wechseln sehr wohl zwischen Chat und Aufsatz.
+Moderatorin: Also kein Grund zur Sorge?
+Linguist: Sorge bereitet mir eher, wenn jemand nur ein einziges Register beherrscht.
+? O que já se temia na época do telegrama? | A degradação da língua | O fim das cartas em papel | O preço das mensagens | O desemprego => Das hat man schon beim Telegramm befürchtet
+? O que realmente preocupa o linguista? | Alguém dominar um só registro | O uso de chats | Redações longas demais | Os anglicismos => nur ein einziges Register beherrscht
+@c2-7
+In der Lausitz stehen Ortsschilder in zwei Sprachen. Das Sorbische ist geschützt, doch ein Recht auf dem Papier schafft noch keine Sprecher. Entscheidend bleibt, ob Kinder die Sprache zu Hause und in der Schule tatsächlich benutzen.
+? O que há nas placas da Lusácia? | Duas línguas | Só alemão | Três alfabetos | Apenas sorábio => Ortsschilder in zwei Sprachen
+? O que é decisivo para a língua? | Que as crianças a usem de fato | Que haja mais placas | Que a lei seja mais longa | Que os adultos a esqueçam => ob Kinder die Sprache zu Hause und in der Schule tatsächlich benutzen

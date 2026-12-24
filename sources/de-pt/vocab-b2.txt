@@ -1,0 +1,254 @@
+die Sehnsucht~starkes Verlangen nach einer Person, einem Ort oder einem unerfüllten Wunsch | a saudade, o anseio
+die Zuneigung~warmes Gefühl von Sympathie und Verbundenheit mit jemandem | a afeição
+die Verzweiflung~Verzweiflung, Hoffnungslosigkeit | o desespero
+die Geborgenheit~Geborgenheit, sicheres Gefühl | o aconchego, a segurança
+die Dankbarkeit~Gefühl der Wertschätzung für eine Hilfe oder eine gute Erfahrung | a gratidão
+die Erleichterung~angenehmes Gefühl, wenn eine Sorge oder Belastung nachlässt | o alívio
+der Neid~Unzufriedenheit darüber, dass andere etwas besitzen oder erreichen, das man selbst möchte | a inveja
+die Reue~Bedauern über einen eigenen Fehler oder eine schlechte Handlung | o remorso
+die Verachtung~Verachtung, Geringschätzung | o desprezo
+die Gelassenheit~ruhige Haltung auch in schwierigen oder aufregenden Situationen | a serenidade
+ergreifend~ergreifend, emotional bewegend | comovente
+erhebend~erhebend, die Stimmung hebend | edificante
+die Hypothese~vorläufige Erklärung oder Annahme, die wissenschaftlich geprüft werden kann | a hipótese
+die Annahme~Annahme, vermuteter Sachverhalt | a suposição
+die Vermutung~Gedanke darüber, was wahr sein könnte, ohne es sicher zu wissen | a conjectura
+die Spekulation~Spekulation, Mutmaßung | a especulação
+voraussetzen~voraussetzen, als Grundlage annehmen | pressupor
+unterstellen~unterstellen, eine Annahme zuschreiben | insinuar, imputar
+in Betracht ziehen~in Betracht ziehen, berücksichtigen | levar em conta
+vorstellbar~vorstellbar, denkbar | imaginável
+denkbar~denkbar, möglich | concebível
+unwahrscheinlich~mit geringer Aussicht darauf, tatsächlich einzutreten oder wahr zu sein | improvável
+höchstwahrscheinlich~mit sehr großer, aber nicht vollständiger Sicherheit | muito provavelmente
+es sei denn~es sei denn, außer wenn | a não ser que
+vorausgesetzt~vorausgesetzt, unter der Bedingung dass | desde que
+die Forschung~systematische wissenschaftliche Arbeit, um neue Kenntnisse zu gewinnen | a pesquisa
+die Untersuchung~genaue und systematische Prüfung eines Gegenstands oder einer Frage | a investigação
+die Studie~wissenschaftliche Untersuchung zu einer bestimmten Frage | o estudo
+der Nachweis~Beleg dafür, dass eine Aussage zutrifft oder etwas vorhanden ist | a comprovação
+das Verfahren~Verfahren oder Methode | o procedimento
+die Methode~planmäßige Art, eine Aufgabe zu lösen oder etwas zu untersuchen | o método
+belegen~belegen, nachweisen | comprovar
+widerlegen~widerlegen, als falsch erweisen | refutar
+auswerten~Daten prüfen und ordnen, um daraus Erkenntnisse zu gewinnen | avaliar (dados)
+die Auswertung~Prüfung und Deutung von Daten, um daraus Erkenntnisse zu gewinnen | a avaliação (de dados)
+das Ergebnis~das, was bei einer Untersuchung oder Tätigkeit herauskommt | o resultado
+die Schlussfolgerung~Aussage, die man aus vorhandenen Informationen logisch ableitet | a conclusão
+die Mitbestimmung~Recht oder Möglichkeit, an gemeinsamen Entscheidungen mitzuwirken | a cogestão
+die Teilhabe~Möglichkeit, am gesellschaftlichen Leben aktiv beteiligt zu sein | a participação
+die Inklusion~gleichberechtigte Beteiligung aller Menschen ohne Ausgrenzung | a inclusão
+die Integration~Einbeziehung von Menschen oder Gruppen in eine größere Gemeinschaft | a integração
+die Chancengleichheit~gleiche Möglichkeiten für alle, unabhängig von Herkunft oder persönlichen Merkmalen | a igualdade de oportunidades
+die Gleichberechtigung~Zustand, in dem Menschen dieselben Rechte haben | a igualdade de direitos
+der Sozialstaat~Staat, der Menschen gegen soziale Risiken absichert und bei Bedürftigkeit unterstützt | o Estado social
+die Solidarität~gegenseitige Unterstützung aus einem Gefühl der Verbundenheit | a solidariedade
+der Zusammenhalt~Verbundenheit und gegenseitige Unterstützung innerhalb einer Gemeinschaft | a coesão
+die Kluft~großer Unterschied oder tiefe Trennung zwischen Gruppen oder Positionen | o abismo, o fosso
+die Ungleichheit~ungleiche Verteilung von Mitteln, Rechten oder Möglichkeiten | a desigualdade
+der Wertewandel~Veränderung dessen, was eine Gesellschaft für wichtig und richtig hält | a mudança de valores
+die Gewohnheit~Verhaltensweise, die durch häufige Wiederholung selbstverständlich geworden ist | o hábito
+die Angewohnheit~erworbenes, regelmäßig wiederkehrendes Verhalten, oft als störend empfunden | a mania, o costume
+die Routine~Routine als täglicher Ablauf | a rotina
+das Ritual~Ritual, fester Ablauf | o ritual
+sich aneignen~durch Lernen oder Üben neue Kenntnisse oder Fähigkeiten erwerben | apropriar-se de, aprender
+abgewöhnen~dafür sorgen, dass ein bisher übliches Verhalten aufhört | perder o hábito
+pflegen~pflegen, erhalten | cultivar
+der Lebensstil~Lebensstil, Art zu leben | o estilo de vida
+der Tagesablauf~zeitliche Reihenfolge der Tätigkeiten an einem Tag | a rotina diária
+regelmäßig~regelmäßig, wiederholt | regular, regularmente
+gelegentlich~gelegentlich, manchmal | de vez em quando
+sich gewöhnen an~mit etwas durch wiederholte Erfahrung vertraut werden | acostumar-se a
+die Veränderung~Vorgang, durch den etwas anders wird als zuvor | a alteração
+der Wandel~Wandel, tiefgreifende Veränderung | a transformação
+der Umbruch~Umbruch, radikaler Wandel | a ruptura
+die Wende~Wende, entscheidender Punkt | a virada
+umstellen~umstellen, ändern | mudar, reorganizar
+anpassen~so verändern, dass etwas zu neuen Bedingungen passt | adaptar
+die Anpassung~Veränderung des Verhaltens oder einer Sache passend zu neuen Bedingungen | a adaptação
+umgewöhnen~sich auf andere Abläufe oder Lebensbedingungen einstellen | reacostumar-se
+der Übergang~Wechsel von einem Zustand, Bereich oder Lebensabschnitt in einen anderen | a transição
+grundlegend~grundlegend, fundamental | fundamental
+allmählich~allmählich, Schritt für Schritt | aos poucos
+schleichend~schleichend, langsam fortschreitend | insidioso, lento
+die Einleitung~erster Teil eines Textes, der in das Thema einführt | a introdução
+der Hauptteil~mittlerer und umfangreichster Teil eines Textes, der das Thema ausführt | o desenvolvimento (do texto)
+der Schluss~Schluss als Textabschluss | a conclusão (do texto)
+die These~These als zentrale Aussage | a tese
+das Zitat~wörtlich übernommene Aussage mit Hinweis auf ihre Herkunft | a citação
+die Quelle~Person, Dokument oder Medium, aus dem eine Information stammt | a fonte
+darlegen~darlegen, ausführen | expor
+erörtern~erörtern, diskutieren | discutir a fundo
+zusammenfassen~zusammenfassen, das Wichtigste nennen | resumir
+hervorheben~hervorheben, betonen | destacar
+der Absatz~durch einen Zeilenwechsel abgegrenzter Abschnitt eines Textes | o parágrafo
+der Aufsatz~Aufsatz als geschriebener Text | a redação, o ensaio
+die Gattung~Gruppe literarischer Werke mit gemeinsamen Merkmalen, etwa Lyrik oder Drama | o gênero
+die Epoche~Zeitraum mit gemeinsamen kulturellen oder literarischen Merkmalen | a época
+der Roman~Roman als lange Erzählung | o romance
+die Erzählung~Erzählung als kurze Geschichte | o conto, a narrativa
+die Handlung~Abfolge der Ereignisse in einer Geschichte | o enredo
+der Schauplatz~Ort, an dem die Ereignisse einer Geschichte stattfinden | o cenário
+die Metapher~Metapher als sprachliches Bild | a metáfora
+das Motiv~Motiv oder wiederkehrendes Thema | o motivo
+die Perspektive~Blickwinkel, aus dem eine Geschichte erzählt wird | a perspectiva
+die Symbolik~Verwendung von Zeichen oder Bildern mit übertragener Bedeutung | o simbolismo
+die Stilrichtung~Stilrichtung oder Strömung | a corrente estilística
+das Werk~künstlerische oder wissenschaftliche Schöpfung, etwa ein Roman oder ein Gemälde | a obra
+das Brauchtum~Brauchtum, kulturelle Traditionen | os costumes
+das Erbe~aus früheren Generationen überlieferte Werke, Kenntnisse und Traditionen | a herança
+die Sitte~Sitte oder gesellschaftliche Norm | o costume
+der Brauch~überlieferte Handlung, die eine Gemeinschaft zu bestimmten Anlässen wiederholt | o costume, a tradição
+die Bräuche~Bräuche, kulturelle Gepflogenheiten | os costumes (plural)
+die Folklore~Volkskultur und Überlieferungen | o folclore
+das Kulturgut~Gegenstand, Werk oder Tradition von kulturellem Wert | o bem cultural
+die Denkmalpflege~Erhaltung und Schutz historisch bedeutender Bauten und Gegenstände | a preservação do patrimônio
+die Veranstaltung~Veranstaltung oder Ereignis | o evento
+die Aufführung~Darbietung eines Theaterstücks oder Musikwerks vor Publikum | a apresentação
+der Austausch~wechselseitiges Kennenlernen und Teilen von Ideen, Erfahrungen oder Traditionen | a troca
+die Vielfalt~Vorhandensein vieler unterschiedlicher Formen, Menschen oder Lebensweisen | a diversidade
+das Kind beim Namen nennen~etwas direkt beim Namen nennen | dar nome aos bois
+den Nagel auf den Kopf treffen~den Kern der Sache treffen | acertar em cheio
+ins Schwarze treffen~genau das Richtige treffen | acertar na mosca
+aus allen Wolken fallen~völlig überrascht sein | cair das nuvens
+jemandem auf den Zahn fühlen~jemanden aushorchen | sondar alguém
+sich die Zähne ausbeißen an~mit etwas schwer kämpfen | quebrar a cabeça com
+die Katze im Sack kaufen~etwas ungesehen kaufen | comprar gato por lebre
+das Tüpfelchen auf dem i~die Krönung von etwas | o toque final
+unter vier Augen~zu zweit und ohne weitere Zuhörer; vertraulich | a sós
+auf die leichte Schulter nehmen~etwas nicht ernst genug nehmen | não levar a sério
+sich aus dem Staub machen~sich schnell davonmachen | sumir de fininho
+die Nase voll haben~genug haben von etwas | estar de saco cheio
+abwägen~Vor- und Nachteile sorgfältig vergleichen, bevor man entscheidet | ponderar
+entkräften~entkräften, widerlegen | enfraquecer (um argumento)
+unterstreichen~unterstreichen, hervorheben | sublinhar
+untermauern~untermauern, beweisen | fundamentar
+die Stellungnahme~schriftliche oder mündliche Äußerung der eigenen Position zu einer Frage | o posicionamento
+die Auseinandersetzung~gründliche Beschäftigung mit einem Thema oder Streit über unterschiedliche Ansichten | o debate, o confronto
+der Einwand~Äußerung, die gegen eine Behauptung oder einen Vorschlag spricht | a objeção
+einwenden~Einspruch erheben | objetar
+das Für und Wider~die Argumente für und gegen eine Sache | os prós e contras
+die Gegenüberstellung~direkter Vergleich zweier Positionen, um Gemeinsamkeiten und Unterschiede zu zeigen | a contraposição
+der Standpunkt~Position oder Sichtweise, die jemand zu einer Frage vertritt | o ponto de vista
+die Überzeugungskraft~Fähigkeit von Aussagen, andere zur Zustimmung zu bewegen | o poder de persuasão
+die Lektüre~Lektüre als Lesematerial | a leitura
+der Lesestoff~Bücher, Zeitschriften oder andere Texte, die man lesen kann | o material de leitura
+die Buchbesprechung~Buchbesprechung oder Rezension | a resenha
+der Verlag~Unternehmen, das Bücher oder andere Medien herausgibt | a editora
+die Auflage~Gesamtheit der Exemplare eines Buches, die in einem Druckvorgang hergestellt werden | a tiragem, edição
+der Bestseller~Bestseller, sehr erfolgreiches Buch | o best-seller
+der Buchrücken~schmale Außenseite eines Buches, an der die Seiten zusammengebunden sind | a lombada
+das Vorwort~einleitender Text vor dem eigentlichen Inhalt eines Buches | o prefácio
+das Nachwort~Nachwort oder Epilog | o posfácio
+der Textabschnitt~zusammenhängender Teil eines längeren geschriebenen Textes | o trecho do texto
+das Inhaltsverzeichnis~Liste der Kapitel oder Abschnitte eines Buches mit Seitenangaben | o sumário
+das Kapitel~größerer, meist nummerierter oder betitelter Abschnitt eines Buches | o capítulo
+der Leitartikel~Leitartikel als Hauptkommentar | o editorial
+die Berichterstatterin~Journalistin, die über Ereignisse informiert | a repórter
+der Korrespondent~Journalist, der für ein Medium regelmäßig aus einer anderen Region berichtet | o correspondente
+die Korrespondentin~Journalistin, die für ein Medium regelmäßig aus einer anderen Region berichtet | a correspondente
+die Redaktion~Team, das Beiträge für ein Medium auswählt, bearbeitet und veröffentlicht | a redação (equipe)
+der Chefredakteur~Journalist, der die redaktionelle Arbeit eines Mediums leitet | o editor-chefe
+die Ausgabe~zu einem bestimmten Zeitpunkt veröffentlichte Fassung einer Zeitung oder Zeitschrift | a edição
+die Tageszeitung~Zeitung, die täglich oder an den meisten Tagen der Woche erscheint | o jornal diário
+die Wochenzeitung~Zeitung, die einmal pro Woche erscheint | o jornal semanal
+veröffentlichen~veröffentlichen, publizieren | publicar
+die Pressemitteilung~schriftliche Information einer Organisation für die Medien | o comunicado de imprensa
+die Berichterstattung~journalistische Darstellung und Vermittlung aktueller Ereignisse | a cobertura jornalística
+die Pressefreiheit~Recht der Medien, ohne staatliche Zensur Informationen und Meinungen zu veröffentlichen | a liberdade de imprensa
+der Rundfunk~Verbreitung von Hörfunk- und Fernsehprogrammen an die Öffentlichkeit | a radiodifusão
+die Übertragung~Ausstrahlung einer Sendung | a transmissão
+der Kommentar~journalistischer Beitrag, der Ereignisse bewertet und eine Meinung vertritt | o comentário (opinativo)
+die Dokumentation~Film oder Sendung, die tatsächliche Ereignisse oder Sachverhalte darstellt | o documentário
+die Talkshow~Sendung, in der eine moderierende Person mit Gästen über Themen spricht | o programa de entrevistas
+das Programm~Gesamtheit oder zeitliche Folge der ausgestrahlten Sendungen | o programa
+die Einschaltquote~Maß dafür, wie viele Menschen eine Sendung verfolgen | a audiência
+die Manipulation~gezielte, oft verdeckte Beeinflussung von Meinungen oder Verhalten | a manipulação
+letztendlich~letztendlich, am Ende | no fim das contas
+schließlich~schließlich, nach allem | por fim
+ausschließlich~ausschließlich, nur | exclusivamente
+demnächst~demnächst, bald | em breve
+inzwischen~in der Zwischenzeit | enquanto isso
+keineswegs~keineswegs, absolut nicht | de modo algum
+überwiegend~überwiegend, hauptsächlich | predominantemente
+zunehmend~zunehmend, immer mehr | cada vez mais
+weitgehend~weitgehend, größtenteils | em grande parte
+hiermit~hiermit, auf diesem Wege | por meio desta
+insofern~insofern, was das betrifft | nesse sentido
+folglich~folglich, daher | consequentemente
+Zunächst einmal ist festzuhalten, dass... | Antes de tudo, cabe registrar que...
+Dem lässt sich entgegenhalten, dass... | A isso se pode objetar que...
+Ein weiterer Aspekt, der berücksichtigt werden muss, ist... | Outro aspecto a considerar é...
+Man darf nicht außer Acht lassen, dass... | Não se pode ignorar que...
+Diese Schlussfolgerung ist nicht zwingend. | Essa conclusão não é necessária.
+Das führt uns zu der Frage, ob... | Isso nos leva à questão de se...
+Aus diesem Grund bin ich der festen Überzeugung, dass... | Por essa razão, estou firmemente convencido de que...
+Hierbei handelt es sich um eine gravierende Vereinfachung. | Trata-se aqui de uma simplificação grave.
+Ich möchte noch einen Punkt ins Feld führen. | Quero ainda trazer um ponto.
+Das ist insofern problematisch, als... | Isso é problemático na medida em que...
+Es wäre verfehlt, daraus zu schließen, dass... | Seria um erro concluir daí que...
+Nicht zuletzt spricht dafür, dass... | Não menos importante, a favor disso está o fato de que...
+Zusammenfassend lässt sich sagen, dass... | Em resumo, pode-se dizer que...
+Die Kehrseite der Medaille ist jedoch... | O outro lado da moeda, porém, é...
+Das wirft ein ganz anderes Licht auf die Sache. | Isso lança uma luz totalmente diferente sobre o caso.
+Die aktuelle Studienlage belegt eindeutig, dass... | Os estudos atuais comprovam claramente que...
+Sehr geehrte Damen und Herren, | Prezados senhores e senhoras,
+Sehr geehrter Herr ..., | Prezado senhor ...,
+ich wende mich an Sie bezüglich... | dirijo-me ao senhor a respeito de...
+Vielen Dank für Ihre Rückmeldung. | Muito obrigado pelo seu retorno.
+Ich nehme Bezug auf Ihr Schreiben vom... | Refiro-me à sua carta de...
+Bezug nehmend auf unser Telefonat... | Em referência à nossa conversa por telefone...
+Anbei finden Sie die angeforderten Dokumente. | Em anexo seguem os documentos solicitados.
+Für Rückfragen stehe ich Ihnen gerne zur Verfügung. | Fico à disposição para esclarecer dúvidas.
+Ich bitte um Verständnis für die Verspätung. | Peço compreensão pelo atraso.
+Mit freundlichen Grüßen, | Atenciosamente,
+Ich möchte einen Termin vereinbaren. | Gostaria de marcar um horário.
+Vielen Dank im Voraus für Ihre Bemühungen. | Agradeço antecipadamente o empenho.
+Leider muss ich Ihnen mitteilen, dass... | Infelizmente, devo informar que...
+Ich hoffe auf eine positive Rückmeldung. | Aguardo um retorno positivo.
+Ich wäre Ihnen dankbar, wenn Sie... | Eu ficaria grato se o senhor...
+Das ist nicht ganz falsch, aber... | Isso não está de todo errado, mas...
+Es kommt auf den Zusammenhang an. | Depende do contexto.
+So pauschal kann man das nicht sagen. | Não se pode generalizar assim.
+Ich würde das etwas differenzierter betrachten. | Eu veria isso de forma mais matizada.
+Grundsätzlich stimme ich zu, jedoch... | Em princípio concordo, porém...
+Man muss zwischen ... und ... unterscheiden. | É preciso distinguir entre ... e ....
+Unter bestimmten Umständen mag das zutreffen. | Em certas circunstâncias, isso pode valer.
+Das ist eine Frage der Perspektive. | É uma questão de perspectiva.
+Auf den ersten Blick scheint es so, aber... | À primeira vista parece que sim, mas...
+Das ist nur die halbe Wahrheit. | Isso é só meia verdade.
+Nicht unbedingt. | Não necessariamente.
+Es wäre übertrieben zu behaupten, dass... | Seria exagero afirmar que...
+Gewissermaßen ja, aber... | De certo modo sim, mas...
+Man sollte die Kirche im Dorf lassen. | Não convém exagerar.
+Das ist Ansichtssache. | Isso é questão de opinião.
+Ich möchte nicht in Abrede stellen, dass..., aber... | Não quero negar que..., mas...
+Laut einem Bericht der... | Segundo uma reportagem da...
+In den Nachrichten wurde berichtet, dass... | Nas notícias foi informado que...
+Die Schlagzeilen heute Morgen besagen, dass... | As manchetes de hoje de manhã dizem que...
+Das ist eine vertrauenswürdige Quelle. | É uma fonte confiável.
+In den sozialen Medien geht gerade das Gerücht um, dass... | Está correndo nas redes sociais o boato de que...
+Der Artikel stellt die Fakten verdreht dar. | O artigo distorce os fatos.
+Ich lese regelmäßig die Online-Ausgabe der... | Leio com frequência a edição on-line do...
+Was hältst du von der Berichterstattung über...? | O que você acha da cobertura sobre...?
+Das wurde von den Medien völlig aufgebauscht. | Isso foi totalmente inflado pela mídia.
+Man sollte immer mehrere Quellen prüfen. | Deve-se sempre checar várias fontes.
+Die Sendung läuft jeden Donnerstag um 20:15 Uhr. | O programa vai ao ar toda quinta às 20h15.
+Ich habe das im Radio gehört. | Ouvi isso no rádio.
+Da gab es eine interessante Dokumentation über... | Havia um documentário interessante sobre...
+Der Kommentar war sehr einseitig. | O comentário foi muito parcial.
+Fake News sind ein zunehmendes Problem. | As notícias falsas são um problema crescente.
+Da ist der Wurm drin. | Tem coelho nesse mato.
+Ich drücke dir die Daumen! | Estou torcendo por você!
+Das ist nicht mein Bier. | Isso não é problema meu.
+Da haben wir den Salat. | Agora deu ruim.
+Das Leben ist kein Ponyhof. | A vida não é um mar de rosas.
+In der Kürze liegt die Würze. | Quanto mais curto, melhor.
+Alles in Butter. | Tudo em ordem.
+Ich verstehe nur Bahnhof. | Não estou entendendo nada.
+Das ist mir Wurst. | Para mim tanto faz.
+Jetzt mal Butter bei die Fische. | Agora vamos ao que interessa.
+Da liegt der Hund begraben. | Aí está o xis da questão.
+Aus der Haut fahren. | Perder as estribeiras.
+Das Kind beim Namen nennen. | Dar nome aos bois.
+Etwas auf die lange Bank schieben. | Empurrar algo com a barriga.
