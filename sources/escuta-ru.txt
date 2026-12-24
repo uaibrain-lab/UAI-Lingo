@@ -1,0 +1,61 @@
+@ chisla | A1 | palavras | Числа | C | https://commons.wikimedia.org/wiki/Category:Russian_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ Ru-один.ogg | один | um | dois, três, filho | autor na página do arquivo · CC BY 2.0 FR
+♪ Ru-два.ogg | два | dois | três, filho, filha | Shtooka Project · CC BY 2.0 FR
+♪ Ru-три.ogg | три | três | filho, filha, um | Gulnara Streit · CC BY 2.0 FR
+♪ Ru-сын.ogg | сын | filho | filha, um, dois | autor na página do arquivo · CC BY 2.0 FR
+♪ Ru-дочь.ogg | дочь | filha | um, dois, três | autor na página do arquivo · CC BY 2.0 FR
+text:
+
+@ semya | A1 | palavras | Семья и еда | C | https://commons.wikimedia.org/wiki/Category:Russian_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ Ru-отец.ogg | отец | pai | mãe, irmão, irmã | autor na página do arquivo · CC BY 2.0 FR
+♪ Ru-мать.ogg | мать | mãe | irmão, irmã, água | autor na página do arquivo · CC BY 2.0 FR
+♪ Ru-брат.ogg | брат | irmão | irmã, água, pão | Сергей Сахно, Vion Nicolas · CC BY 3.0 US
+♪ Ru-сестра.ogg | сестра | irmã | água, pão, pai | autor na página do arquivo · CC BY 2.0 FR
+♪ Ru-вода.ogg | вода | água | pão, pai, mãe | Alexander Mikhalenko · CC BY-SA 3.0
+♪ Ru-хлеб.ogg | хлеб | pão | pai, mãe, irmão | autor na página do arquivo · CC BY 2.0 FR
+text:
+
+@ dubrovsky | B2 | historia | Дубровский | A:dubrovsky_1411_librivox/dubrovsky_01_pushkin_128kb.mp3 | https://archive.org/details/dubrovsky_1411_librivox
+credit: Aleksandr Púchkin, voluntários do LibriVox · domínio público
+intro: A abertura do romance. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? Когда это было? | Несколько лет тому назад | Вчера | Сто веков назад | В будущем
+= “Несколько лет тому назад”.
+? Где жил барин? | В одном из своих поместий | В Петербурге | За границей | В монастыре
+= “в одном из своих поместий”.
+? Как звали барина? | Кирила Петрович Троекуров | Андрей Гаврилович | Владимир Андреевич | Иван Петрович Белкин
+= “Кирила Петрович Троекуров”.
+? Что давало ему большой вес? | Богатство, знатный род и связи | Его стихи | Военные победы | Его скромность
+= “Его богатство, знатный род и связи”.
+_ Несколько лет тому [назад]
+_ старинный русский [барин]
+_ знатный род и [связи]
+* поместье = propriedade rural
+* барин = senhor
+* губерния = província
+text:
+Несколько лет тому назад в одном из своих поместий жил старинный русский барин, Кирила Петрович Троекуров. Его богатство, знатный род и связи давали ему большой вес в губерниях, где находилось его имение.
+
+@ belye-nochi | C1 | historia | Белые ночи | A:white_nights_librivox/1-fm-dostoevsky-belye-nochi-night1_64kb.mp3 | https://archive.org/details/white_nights_librivox
+credit: Fiódor Dostoiévski, voluntários do LibriVox · domínio público
+intro: O começo da primeira noite. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? Какая была ночь? | Чудная | Дождливая | Холодная | Тёмная
+= “Была чудная ночь”.
+? Когда такая ночь может быть? | Когда мы молоды | Только зимой | Когда мы стары | Никогда
+= “когда мы молоды, любезный читатель”.
+? Каким было небо? | Звёздным и светлым | Чёрным | Серым от туч | Красным
+= “Небо было такое звездное, такое светлое небо”.
+? К кому обращается рассказчик? | К читателю | К своей матери | К царю | К врачу
+= “любезный читатель”.
+_ Была чудная [ночь]
+_ когда мы [молоды]
+_ любезный [читатель]
+* чудный = maravilhoso
+* любезный = amável, caro
+* звёздный = estrelado
+text:
+Была чудная ночь, такая ночь, которая разве только и может быть тогда, когда мы молоды, любезный читатель. Небо было такое звездное, такое светлое небо, что, взглянув на него, невольно нужно было спросить себя: неужели же могут жить под таким небом разные сердитые и капризные люди?
+

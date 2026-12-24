@@ -1,0 +1,51 @@
+@ parole-casa | A1 | palavras | Parole di casa | C | https://commons.wikimedia.org/wiki/Category:Italian_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ It-uno.ogg | uno | um | água, pão, leite | Accurimbono · CC BY-SA 3.0
+♪ It-acqua.ogg | acqua | água | pão, leite, pai | Accurimbono · CC BY-SA 3.0
+♪ It-pane.ogg | pane | pão | leite, pai, filho | Accurimbono · CC BY-SA 3.0
+♪ It-latte.ogg | latte | leite | pai, filho, um | Accurimbono · CC BY-SA 3.0
+♪ It-padre.ogg | padre | pai | filho, um, água | Accurimbono · CC BY-SA 3.0
+♪ It-figlio.ogg | figlio | filho | um, água, pão | Accurimbono · CC BY-SA 3.0
+text:
+
+@ pinocchio-legno | B1 | historia | C’era una volta… | A:avventure_pinocchio_librivox/avventurepinocchio_01_collodi_64kb.mp3 | https://archive.org/details/avventure_pinocchio_librivox
+credit: Carlo Collodi, voluntários do LibriVox · domínio público
+intro: O começo de Pinóquio. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? Che cosa pensano subito i piccoli lettori? | Che c’era un re | Che c’era un burattino | Che c’era una fata | Che c’era un gatto
+= “Un re! – diranno subito”.
+? Che cosa c’era, invece? | Un pezzo di legno | Un principe | Una casa | Un sacco d’oro
+= “C’era una volta un pezzo di legno”.
+? Era un legno di lusso? | No, un semplice pezzo da catasta | Sì, molto prezioso | Sì, per fare un trono | No, era di ferro
+= “Non era un legno di lusso”.
+? A che cosa serve d’inverno? | Ad accendere il fuoco | A costruire navi | A fare giocattoli | A coprire il tetto
+= “per accendere il fuoco e per riscaldare le stanze”.
+_ C’era una volta un [pezzo] di legno
+_ per accendere il [fuoco]
+_ per riscaldare le [stanze]
+* il legno = a madeira
+* la catasta = a pilha de lenha
+* la stufa = o aquecedor
+text:
+C’era una volta… – Un re! – diranno subito i miei piccoli lettori. No, ragazzi, avete sbagliato. C’era una volta un pezzo di legno. Non era un legno di lusso, ma un semplice pezzo da catasta, di quelli che d’inverno si mettono nelle stufe e nei caminetti per accendere il fuoco e per riscaldare le stanze.
+
+@ pinocchio-ciliegia | B2 | historia | Maestro Ciliegia | A:avventure_pinocchio_librivox/avventurepinocchio_01_collodi_64kb.mp3 | https://archive.org/details/avventure_pinocchio_librivox
+credit: Carlo Collodi, voluntários do LibriVox · domínio público
+intro: Continuação do primeiro capítulo: quem encontrou o pedaço de madeira. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? Dove capitò il pezzo di legno? | Nella bottega di un vecchio falegname | Nella casa di un re | In una scuola | In un bosco
+= “nella bottega di un vecchio falegname”.
+? Come si chiamava il falegname? | Mastr’Antonio | Geppetto | Mangiafoco | Lucignolo
+= “aveva nome mastr’Antonio”.
+? Perché lo chiamavano maestro Ciliegia? | Per la punta del suo naso | Perché vendeva frutta | Perché era giovane | Per il suo vestito rosso
+= “per via della punta del suo naso”.
+? Com’era la punta del naso? | Lustra e paonazza | Piccola e bianca | Lunga e storta | Verde
+= “lustra e paonazza, come una ciliegia matura”.
+_ nella bottega di un vecchio [falegname]
+_ la punta del suo [naso]
+_ come una ciliegia [matura]
+* la bottega = a oficina
+* il falegname = o carpinteiro
+* paonazzo = arroxeado
+text:
+Non so come andasse, ma il fatto gli è che un bel giorno questo pezzo di legno capitò nella bottega di un vecchio falegname, il quale aveva nome mastr’Antonio, se non che tutti lo chiamavano maestro Ciliegia, per via della punta del suo naso, che era sempre lustra e paonazza, come una ciliegia matura.
+

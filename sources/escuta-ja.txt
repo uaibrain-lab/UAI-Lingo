@@ -1,0 +1,80 @@
+@ kazoku | A1 | palavras | 家族と水 | C | https://commons.wikimedia.org/wiki/Category:Japanese_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ LL-Q5287 (jpn)-Fukujinzuke-父.wav | 父/ちち/おとうさん/とうさん | pai | mãe, irmão mais velho, irmã mais velha | Fukujinzuke · CC BY 4.0
+♪ LL-Q5287 (jpn)-Fukujinzuke-母.wav | 母/はは/おかあさん/かあさん | mãe | irmão mais velho, irmã mais velha, água | Fukujinzuke · CC BY 4.0
+♪ LL-Q5287 (jpn)-Fukujinzuke-兄.wav | 兄/あに/おにいさん/にいさん | irmão mais velho | irmã mais velha, água, pai | Fukujinzuke · CC BY 4.0
+♪ LL-Q5287 (jpn)-Fukujinzuke-姉.wav | 姉/あね/おねえさん/ねえさん | irmã mais velha | água, pai, mãe | Fukujinzuke · CC BY 4.0
+♪ LL-Q5287 (jpn)-Fukujinzuke-水.wav | 水/みず | água | pai, mãe, irmão mais velho | Fukujinzuke · CC BY 4.0
+text:
+
+@ kihon | A1 | palavras | 基本の言葉 | C | https://commons.wikimedia.org/wiki/Category:Japanese_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ LL-Q5287 (jpn)-Fukujinzuke-一.wav | 一/いち | um | três, chá, cachorro | Fukujinzuke · CC BY 4.0
+♪ LL-Q5287 (jpn)-Fukujinzuke-三.wav | 三/さん | três | chá, cachorro, gato | Fukujinzuke · CC BY 4.0
+♪ LL-Q5287 (jpn)-Fukujinzuke-お茶.wav | お茶/おちゃ | chá | cachorro, gato, um | Fukujinzuke · CC BY 4.0
+♪ LL-Q5287 (jpn)-Fukujinzuke-犬.wav | 犬/いぬ | cachorro | gato, um, três | Fukujinzuke · CC BY 4.0
+♪ Ja-neko.ogg | 猫/ねこ | gato | um, três, chá | FreeMediaKid! · CC0
+text:
+
+@ toshishun | B1 | historia | 杜子春 | A:toshisyun_um_librivox/toshisyun_01_akutagawa.mp3 | https://archive.org/details/toshisyun_um_librivox
+credit: Ryūnosuke Akutagawa, voluntários do LibriVox · domínio público
+intro: O começo do conto. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? 季節はいつですか。 | 春 | 夏 | 秋 | 冬
+= “或春の日暮です”.
+? 一日のいつごろですか。 | 日暮れ | 朝 | 真昼 | 真夜中
+= “春の日暮”.
+? 場所はどこですか。 | 唐の都洛陽の西の門の下 | 京都の寺 | 東京の駅 | 海の近くの村
+= “洛陽の西の門の下に”.
+? 若者は何をしていましたか。 | ぼんやり空を仰いでいました | 本を読んでいました | 歌を歌っていました | 走っていました
+= “ぼんやり空を仰いでいる”.
+_ 或春の[日暮/ひぐれ]です
+_ 西の[門/もん]の下に
+_ ぼんやり[空/そら]を仰いでいる
+* 都 = capital
+* 若者 = jovem
+* 仰ぐ = olhar para o alto
+text:
+或春の日暮です。唐の都洛陽の西の門の下に、ぼんやり空を仰いでいる、一人の若者がありました。
+
+@ botchan | B2 | historia | 坊っちゃん | A:botchan_1310_librivox/botchan_01_natsume_64kb.mp3 | https://archive.org/details/botchan_1310_librivox
+credit: Natsume Sōseki, voluntários do LibriVox · domínio público
+intro: As primeiras frases do romance. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? 語り手の性格は何ですか。 | 無鉄砲 | 慎重 | 静か | 臆病
+= “親譲りの無鉄砲で”.
+? その性格はどこから来ましたか。 | 親から | 先生から | 友達から | 本から
+= “親譲り”: herdado dos pais.
+? 子供の時から何ばかりしていましたか。 | 損 | 勉強 | 旅行 | 掃除
+= “損ばかりしている”.
+? 小学校で何をしましたか。 | 二階から飛び降りた | 先生を助けた | 川で泳いだ | 絵を描いた
+= “学校の二階から飛び降りて”.
+_ 親譲りの[無鉄砲/むてっぽう]で
+_ [損/そん]ばかりしている
+_ 二階から[飛び降り/とびおり]て
+* 無鉄砲 = imprudência
+* 損 = prejuízo
+* 腰を抜かす = não conseguir ficar de pé
+text:
+親譲りの無鉄砲で小供の時から損ばかりしている。小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
+
+@ kokoro | C1 | historia | こころ | A:kokoro_natsume_um_librivox/kokoro_001_natsume_128kb.mp3 | https://archive.org/details/kokoro_natsume_um_librivox
+credit: Natsume Sōseki, voluntários do LibriVox · domínio público
+intro: A abertura de Kokoro. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? 語り手はその人を何と呼んでいましたか。 | 先生 | 先輩 | 社長 | 兄
+= “常に先生と呼んでいた”.
+? ここで打ち明けないものは何ですか。 | 本名 | 年齢 | 住所 | 職業
+= “本名は打ち明けない”.
+? なぜですか。 | その方が自然だから | 名前を忘れたから | 法律で禁じられているから | 恥ずかしいから
+= “その方が私にとって自然だからである”.
+? 遠慮するのは何を憚るためではありませんか。 | 世間 | 家族 | 学校 | 神
+= “世間を憚かる遠慮というよりも”.
+_ 常に[先生/せんせい]と呼んでいた
+_ [本名/ほんみょう]は打ち明けない
+_ 私にとって[自然/しぜん]だから
+* 打ち明ける = revelar
+* 憚る = recear
+* 遠慮 = reserva, cerimônia
+text:
+私はその人を常に先生と呼んでいた。だからここでもただ先生と書くだけで本名は打ち明けない。これは世間を憚かる遠慮というよりも、その方が私にとって自然だからである。
+

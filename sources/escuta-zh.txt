@@ -1,0 +1,82 @@
+@ shuzi | A1 | palavras | 数字 | C | https://commons.wikimedia.org/wiki/Category:Mandarin_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ Zh-yī.ogg | 一 | um | dois, três, quatro | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+♪ Zh-èr.ogg | 二 | dois | três, quatro, cinco | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+♪ Zh-sān.ogg | 三 | três | quatro, cinco, seis | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+♪ Zh-sì.ogg | 四 | quatro | cinco, seis, um | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+♪ Zh-wǔ.ogg | 五 | cinco | seis, um, dois | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+♪ Zh-liù.ogg | 六 | seis | um, dois, três | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+text:
+
+@ jiali | A1 | palavras | 家里 | C | https://commons.wikimedia.org/wiki/Category:Mandarin_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ Zh-bàba.ogg | 爸爸 | papai | mamãe, água, chá | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+♪ Zh-māma.ogg | 妈妈 | mamãe | água, chá, arroz cozido | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+♪ Zh-shuǐ.ogg | 水 | água | chá, arroz cozido, leite | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+♪ Zh-chá.ogg | 茶 | chá | arroz cozido, leite, papai | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+♪ Zh-mǐfàn.ogg | 米饭 | arroz cozido | leite, papai, mamãe | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+♪ Zh-niúnǎi.ogg | 牛奶 | leite | papai, mamãe, água | Wei Gao, Vion Nicolas · CC BY 2.0 FR
+text:
+
+@ xiaoshi | B1 | historia | 一件小事 | A:call_to_arms_jl_librivox/calltoarms_06_lu.mp3 | https://archive.org/details/call_to_arms_jl_librivox
+credit: Lu Xun, voluntários do LibriVox · domínio público
+intro: O começo do conto "Um pequeno incidente". A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? 叙述者从哪里来到京城？ | 乡下 | 国外 | 海边 | 学校
+= “我从乡下跑进京城里”。
+? 过了多少年？ | 六年 | 两年 | 十年 | 二十年
+= “一转眼已经六年了”。
+? 他听过很多什么？ | 国家大事 | 流行歌曲 | 童话故事 | 天气消息
+= “耳闻目睹的所谓国家大事”。
+? 这些大事在他心里怎么样？ | 不留什么痕迹 | 让他很高兴 | 他都记得很清楚 | 改变了他的生活
+= “在我心里，都不留什么痕迹”。
+_ 我从[乡下]跑进京城里
+_ 一转眼已经[六年]了
+_ 所谓国家[大事]
+* 京城 = capital
+* 一转眼 = num piscar de olhos
+* 痕迹 = marca, vestígio
+text:
+我从乡下跑进京城里，一转眼已经六年了。其间耳闻目睹的所谓国家大事，算起来也很不少；但在我心里，都不留什么痕迹。
+
+@ kongyiji | B2 | historia | 孔乙己 | A:call_to_arms_jl_librivox/calltoarms_03_lu.mp3 | https://archive.org/details/call_to_arms_jl_librivox
+credit: Lu Xun, voluntários do LibriVox · domínio público
+intro: O começo do conto "Kong Yiji". A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? 故事在哪里开始？ | 鲁镇的酒店 | 北京的学校 | 乡下的庙 | 上海的码头
+= “鲁镇的酒店的格局”。
+? 柜台是什么形状？ | 曲尺形 | 圆形 | 正方形 | 三角形
+= “当街一个曲尺形的大柜台”。
+? 柜里预备着什么？ | 热水 | 茶叶 | 书 | 药
+= “柜里面预备着热水”。
+? 热水用来做什么？ | 温酒 | 洗衣服 | 泡茶 | 做饭
+= “可以随时温酒”。
+_ 鲁镇的[酒店]的格局
+_ 曲尺形的大[柜台]
+_ 可以随时[温酒]
+* 格局 = disposição
+* 柜台 = balcão
+* 预备 = preparar
+text:
+鲁镇的酒店的格局，是和别处不同的：都是当街一个曲尺形的大柜台，柜里面预备着热水，可以随时温酒。
+
+@ guxiang | C1 | historia | 故乡 | A:call_to_arms_jl_librivox/calltoarms_09_lu.mp3 | https://archive.org/details/call_to_arms_jl_librivox
+credit: Lu Xun, voluntários do LibriVox · domínio público
+intro: A abertura de "Terra natal". A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? 天气怎么样？ | 很冷 | 很热 | 很舒服 | 下大雨
+= “我冒了严寒”。
+? 故乡有多远？ | 二千余里 | 二百里 | 二十里 | 两万里
+= “相隔二千余里”。
+? 他离开故乡多久了？ | 二十余年 | 两年 | 五年 | 五十年
+= “别了二十余年的故乡”。
+? 叙述者正在做什么？ | 回故乡 | 离开故乡 | 找工作 | 上大学
+= “回到…故乡去”。
+_ 我冒了[严寒]
+_ 相隔二千余[里]
+_ 别了二十余年的[故乡]
+* 严寒 = frio intenso
+* 相隔 = distante
+* 故乡 = terra natal
+text:
+我冒了严寒，回到相隔二千余里，别了二十余年的故乡去。
+

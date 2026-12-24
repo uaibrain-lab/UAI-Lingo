@@ -55,5 +55,5 @@ prog.waivers.push({courseId:english.id,unitId:u.id,lessonIds:u.lessons.map(l=>l.
 assert.equal(completedMap([],english.id,prog.waivers).size,3);
 assert.equal(completedMap([],english.id,sanitizeState(mergeProgress(blank(),prog)).waivers).size,3);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v669-read-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v670-escuta-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
 console.log(`PASS: ${newIndependentUnitIds.length} unidades inéditas, ${newIndependentScenarios.length} cenários de leitura e escuta, ${count} questões, revisão, progresso e PWA.`);

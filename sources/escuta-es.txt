@@ -1,0 +1,61 @@
+@ numeros | A1 | palavras | Los números | C | https://commons.wikimedia.org/wiki/Category:Spanish_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ LL-Q1321 (spa)-Rodelar-uno.wav | uno | um | dois, três, quatro | Rodelar · CC BY-SA 4.0
+♪ LL-Q1321 (spa)-Elxavovel-dos.wav | dos | dois | três, quatro, cinco | Elxavovel · CC BY 4.0
+♪ LL-Q1321 (spa)-Elxavovel-tres.wav | tres | três | quatro, cinco, um | Elxavovel · CC BY 4.0
+♪ LL-Q1321 (spa)-Elxavovel-cuatro.wav | cuatro | quatro | cinco, um, dois | Elxavovel · CC BY 4.0
+♪ LL-Q1321 (spa)-Elxavovel-cinco.wav | cinco | cinco | um, dois, três | Elxavovel · CC BY 4.0
+text:
+
+@ casa | A1 | palavras | En casa | C | https://commons.wikimedia.org/wiki/Category:Spanish_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ LL-Q1321 (spa)-Elxavovel-madre.wav | madre | mãe | pai, irmã, filho | Elxavovel · CC BY 4.0
+♪ LL-Q1321 (spa)-Anonymât (Kvardek du)-padre.wav | padre | pai | irmã, filho, água | Anonymât (Kvardek du) · CC BY-SA 4.0
+♪ LL-Q1321 (spa)-AdrianAbdulBaha-hermana.wav | hermana | irmã | filho, água, leite | AdrianAbdulBaha · CC BY-SA 4.0
+♪ LL-Q1321 (spa)-AdrianAbdulBaha-hijo.wav | hijo | filho | água, leite, mãe | AdrianAbdulBaha · CC BY-SA 4.0
+♪ LL-Q1321 (spa)-Rodelar-agua.wav | agua | água | leite, mãe, pai | Rodelar · CC BY-SA 4.0
+♪ LL-Q1321 (spa)-Julie Samothrace-leche.wav | leche | leite | mãe, pai, irmã | Julie Samothrace · CC BY-SA 4.0
+text:
+
+@ platero | B1 | historia | Platero | A:plateroyyo_1505_librivox/plateroyyo_01_jimenez_64kb.mp3 | https://archive.org/details/plateroyyo_1505_librivox
+credit: Juan Ramón Jiménez, voluntários do LibriVox · domínio público
+intro: O primeiro retrato do burrinho Platero. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? ¿Cómo es Platero? | Pequeño, peludo y suave | Grande, negro y fuerte | Viejo y triste | Alto y delgado
+= “Platero es pequeño, peludo, suave”.
+? Parece que es todo de… | algodón | piedra | madera | hierro
+= “que se diría todo de algodón”.
+? ¿Qué son duros como el cristal? | Sus ojos | Sus huesos | Sus orejas | Sus dientes
+= “Sólo los espejos de azabache de sus ojos son duros”.
+? ¿Adónde va cuando lo dejan suelto? | Al prado | Al río | A la iglesia | Al mercado
+= “Lo dejo suelto, y se va al prado”.
+_ Platero es pequeño, peludo, [suave]
+_ todo de [algodón]
+_ y se va al [prado]
+* peludo = peludo
+* el algodón = o algodão
+* el hocico = o focinho
+text:
+Platero es pequeño, peludo, suave; tan blando por fuera, que se diría todo de algodón, que no lleva huesos. Sólo los espejos de azabache de sus ojos son duros cual dos escarabajos de cristal negro. Lo dejo suelto, y se va al prado, y acaricia tibiamente con su hocico, rozándolas apenas, las florecillas rosas, celestes y gualdas.
+
+@ quijote | C1 | historia | En un lugar de la Mancha | A:don_quijote_vol1_0706_librivox/quijote_vol1_03_cervantes_64kb.mp3 | https://archive.org/details/don_quijote_vol1_0706_librivox
+credit: Miguel de Cervantes, voluntários do LibriVox · domínio público
+intro: A abertura do capítulo I do Quixote. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? ¿Quiere el narrador recordar el nombre del lugar? | No | Sí, y lo dice | Lo olvidó el protagonista | Dice que es Toledo
+= “de cuyo nombre no quiero acordarme”.
+? ¿Qué clase de hombre vivía allí? | Un hidalgo | Un rey | Un fraile | Un marinero
+= “vivía un hidalgo”.
+? ¿Dónde tenía la lanza? | En astillero | En la cama | En el río | En la iglesia
+= “de los de lanza en astillero”.
+? ¿Cómo era su caballo (rocín)? | Flaco | Gordo | Joven | Blanco
+= “rocín flaco y galgo corredor”.
+_ En un lugar de la [Mancha]
+_ no quiero [acordarme]
+_ vivía un [hidalgo]
+* el hidalgo = o fidalgo
+* la adarga = o escudo de couro
+* el rocín = o pangaré
+text:
+En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor.
+

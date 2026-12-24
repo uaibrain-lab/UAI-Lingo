@@ -1,0 +1,92 @@
+@ zahlen | A1 | palavras | Die Zahlen | C | https://commons.wikimedia.org/wiki/Category:German_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ De-eins.ogg | eins | um | dois, três, quatro | autor na página do arquivo · CC BY-SA 3.0
+♪ De-zwei.ogg | zwei | dois | três, quatro, cinco | joni · CC BY-SA 3.0
+♪ De-drei.ogg | drei | três | quatro, cinco, seis | joni · CC BY-SA 3.0
+♪ De-vier.ogg | vier | quatro | cinco, seis, um | joni · CC BY-SA 3.0
+♪ De-fünf.ogg | fünf | cinco | seis, um, dois | joni · CC BY-SA 3.0
+♪ De-sechs.ogg | sechs | seis | um, dois, três | joni · CC BY-SA 3.0
+text:
+
+@ familie | A1 | palavras | Die Familie | C | https://commons.wikimedia.org/wiki/Category:German_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ De-Vater.ogg | Vater | pai | mãe, irmão, irmã | Jeuwre · CC BY-SA 4.0
+♪ De-Mutter.ogg | Mutter | mãe | irmão, irmã, filho | Kampy · CC BY-SA 3.0
+♪ De-Bruder.ogg | Bruder | irmão | irmã, filho, filha | joni · CC BY-SA 3.0
+♪ De-Schwester.ogg | Schwester | irmã | filho, filha, pai | joni · CC BY-SA 3.0
+♪ De-Sohn.ogg | Sohn | filho | filha, pai, mãe | Jeuwre · CC BY-SA 4.0
+♪ De-Tochter.ogg | Tochter | filha | pai, mãe, irmão | Jeuwre · CC BY-SA 4.0
+text:
+
+@ essen | A1 | palavras | Essen und Trinken | C | https://commons.wikimedia.org/wiki/Category:German_pronunciation
+credit: Vozes de voluntários no Wikimedia Commons; autor e licença de cada áudio aparecem depois das respostas
+intro: Uma palavra por vez, dita por uma pessoa. Toque para ouvir, escolha o significado e depois escreva a palavra.
+♪ De-Wasser.ogg | Wasser | água | pão, leite, queijo | Tosca · CC BY-SA 3.0
+♪ De-Brot.ogg | Brot | pão | leite, queijo, maçã | Kampy · CC BY-SA 3.0
+♪ De-Milch.ogg | Milch | leite | queijo, maçã, água | Kampy · CC BY-SA 3.0
+♪ De-Käse.ogg | Käse | queijo | maçã, água, pão | Bleibein · CC BY-SA 3.0
+♪ De-Apfel.ogg | Apfel | maçã | água, pão, leite | Kampy · CC BY-SA 3.0
+text:
+
+@ froschkoenig | B1 | historia | Der Froschkönig | A:maerchen_grimm_1406_librivox/grimm_01_froschkoenig_64kb.mp3 | https://archive.org/details/maerchen_grimm_1406_librivox
+credit: Irmãos Grimm, voluntários do LibriVox · domínio público
+intro: O começo do conto do príncipe sapo. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? Wer war besonders schön? | Die jüngste Tochter | Die älteste Tochter | Die Königin | Die Sonne
+= “die jüngste war so schön”: a filha mais nova.
+? Wer wunderte sich über ihre Schönheit? | Die Sonne | Der König | Der Frosch | Der Wald
+= “daß die Sonne selber … sich verwunderte”.
+? Was lag nahe beim Schloss? | Ein großer dunkler Wald | Ein See mit Schiffen | Eine Stadt | Ein hoher Berg
+= “lag ein großer dunkler Wald”.
+? Was war unter einer alten Linde? | Ein Brunnen | Ein Schatz | Ein Haus | Ein Pferd
+= “unter einer alten Linde … war ein Brunnen”.
+_ die jüngste war so [schön]
+_ lag ein großer dunkler [Wald]
+_ war ein [Brunnen]
+* der Brunnen = o poço, a fonte
+* die Linde = a tília
+* sich verwundern = admirar-se
+text:
+In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön, aber die jüngste war so schön, daß die Sonne selber, die doch so vieles gesehen hat, sich verwunderte, so oft sie ihr ins Gesicht schien. Nahe bei dem Schlosse des Königs lag ein großer dunkler Wald, und in dem Walde unter einer alten Linde war ein Brunnen.
+
+@ rapunzel | B2 | historia | Rapunzel | A:maerchen_grimm_1406_librivox/grimm_03_rapunzel_64kb.mp3 | https://archive.org/details/maerchen_grimm_1406_librivox
+credit: Irmãos Grimm, voluntários do LibriVox · domínio público
+intro: A abertura de Rapunzel. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? Was wünschten sich Mann und Frau? | Ein Kind | Ein Haus | Einen Garten | Geld
+= “wünschten sich schon lange … ein Kind”.
+? Was hatten die Leute in ihrem Hinterhaus? | Ein kleines Fenster | Eine große Tür | Einen Brunnen | Einen Turm
+= “ein kleines Fenster”.
+? Was konnte man von dort sehen? | Einen prächtigen Garten | Das Meer | Das Schloss des Königs | Einen dunklen Wald
+= “in einen prächtigen Garten”.
+? Warum wagte niemand, hineinzugehen? | Er gehörte einer Zauberin | Die Mauer war kaputt | Dort lebte ein Wolf | Der König verbot es
+= “weil er einer Zauberin gehörte”.
+_ ein Mann und eine [Frau]
+_ ein kleines [Fenster]
+_ in einen prächtigen [Garten]
+* vergeblich = em vão
+* die Zauberin = a feiticeira
+* prächtig = magnífico
+text:
+Es war einmal ein Mann und eine Frau, die wünschten sich schon lange vergeblich ein Kind, endlich machte sich die Frau Hoffnung, der liebe Gott werde ihren Wunsch erfüllen. Die Leute hatten in ihrem Hinterhaus ein kleines Fenster, daraus konnte man in einen prächtigen Garten sehen, der voll der schönsten Blumen und Kräuter stand; er war aber von einer hohen Mauer umgeben, und niemand wagte hineinzugehen, weil er einer Zauberin gehörte.
+
+@ verwandlung | C1 | historia | Die Verwandlung | A:verwandlung_mw_0811_librivox/verwandlung_01_kafka_64kb.mp3 | https://archive.org/details/verwandlung_mw_0811_librivox
+credit: Franz Kafka, voluntários do LibriVox · domínio público
+intro: As primeiras frases da novela. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? Wann findet Gregor die Verwandlung vor? | Beim Erwachen am Morgen | Beim Abendessen | Auf der Arbeit | Auf einer Reise
+= “Als Gregor Samsa eines Morgens … erwachte”.
+? Was waren seine Träume? | Unruhig | Angenehm | Kurz | Lustig
+= “aus unruhigen Träumen”.
+? Worin hat er sich verwandelt? | In ein ungeheueres Ungeziefer | In einen Hund | In einen Vogel | In ein Kind
+= “zu einem ungeheueren Ungeziefer verwandelt”.
+? Worauf lag er? | Auf seinem panzerartig harten Rücken | Auf seinem weichen Bauch | Auf dem Boden | Auf der linken Seite
+= “auf seinem panzerartig harten Rücken”.
+_ aus unruhigen [Träumen] erwachte
+_ in seinem [Bett]
+_ harten [Rücken]
+* das Ungeziefer = o inseto, o bicho nocivo
+* verwandeln = transformar
+* der Panzer = a carapaça
+text:
+Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt. Er lag auf seinem panzerartig harten Rücken und sah, wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen geteilten Bauch.
+
