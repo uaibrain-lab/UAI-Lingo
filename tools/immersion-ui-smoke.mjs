@@ -1,6 +1,7 @@
 // Real app handlers/rendering on minimal DOM; no physical browser or microphone.
 import assert from 'node:assert/strict';
-import {sampleCourses} from '../data.js';
+import {sampleCourses,ensureAllBuiltInLevels} from '../data.js';
+for(const c of sampleCourses)if(c.coverage==='immersion')await ensureAllBuiltInLevels(c.id);
 const fields=new Map(),handlers={},storage=new Map(),utterances=[];
 const main={innerHTML:'',addEventListener(){}},tutor={innerHTML:'',querySelector(){return null;}},toast={textContent:'',className:'',classList:{add(){},remove(){}}};
 const answerInput={value:'',listeners:{},addEventListener(name,cb){this.listeners[name]=cb;}};
@@ -12,14 +13,14 @@ globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.
 globalThis.SpeechSynthesisUtterance=class {constructor(text){this.text=text;}};
 globalThis.speechSynthesis={cancel(){},getVoices(){return sampleCourses.map(c=>({lang:c.locale}));},speak(utter){utterances.push(utter);}};
 window.speechSynthesis=speechSynthesis;
-await import('../app.js');await new Promise(r=>setTimeout(r,20));
+await import('../app.js');await new Promise(r=>setTimeout(r,3));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,12));};
 const saved=()=>JSON.parse(storage.get('uaibrain-linguas-local'));
 assert.match(main.innerHTML,/Um mundo de idiomas/);
-assert.equal((main.innerHTML.match(/data-action="select-course"/g)||[]).length,11);
+assert.equal((main.innerHTML.match(/data-action="select-course"/g)||[]).length,8);
 assert.doesNotMatch(main.innerHTML,/AINDA SEM CONTEÚDO/);
 let n=0;
-for(const c of sampleCourses.filter(c=>c.coverage==='immersion')){
+for(const c of sampleCourses.filter(c=>c.coverage==='immersion'&&!c.merged)){
  await act('select-course',{id:c.id});
  for(let i=0;i<80&&!main.innerHTML.includes('As instruções dos exercícios são sempre em português');i++)await new Promise(r=>setTimeout(r,10));
  assert.match(main.innerHTML,/As instruções dos exercícios são sempre em português/);assert.equal(document.documentElement.dataset.courseLocale,c.locale);
@@ -38,7 +39,7 @@ for(const c of sampleCourses.filter(c=>c.coverage==='immersion')){
  }
  assert(main.innerHTML.includes(l.exercises.length+'/'+l.exercises.length));assert.equal(saved().sessions.length,++n);assert.equal(saved().sessions.at(-1).courseId,c.id);
  assert.equal(Object.keys(saved().mastery[c.id]).length,1);
- await act('finish-return');await act('nav',{route:'cursos'});assert.match(main.innerHTML,/Imersão · 6 variantes/);
+ await act('finish-return');await act('nav',{route:'cursos'});assert.match(main.innerHTML,/Imersão · 3 variantes/);
 }
-assert.equal(Object.keys(saved().courseOnboarding).length,6);assert.equal(saved().sessions.length,6);
+assert.equal(Object.keys(saved().courseOnboarding).length,3);assert.equal(saved().sessions.length,3);
 console.log('PASS real handlers: catalog, onboarding, theory/voice locale, first lesson completed with full score in every immersion variant, isolated progress');

@@ -1,6 +1,7 @@
 // Real app handlers/rendering on minimal DOM; no physical browser or microphone.
 import assert from 'node:assert/strict';
-import {sampleCourses} from '../data.js';
+import {sampleCourses,ensureAllBuiltInLevels} from '../data.js';
+for(const id of ['es-pt-a1','it-pt-a1','de-pt-a1'])await ensureAllBuiltInLevels(id);
 const fields=new Map(),handlers={},storage=new Map(),utterances=[];
 const main={innerHTML:'',addEventListener(){}},tutor={innerHTML:'',querySelector(){return null;}},toast={textContent:'',className:'',classList:{add(){},remove(){}}};
 const answerInput={value:'',listeners:{},addEventListener(name,cb){this.listeners[name]=cb;}};
@@ -16,13 +17,13 @@ await import('../app.js');await new Promise(r=>setTimeout(r,20));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,8));};
 const saved=()=>JSON.parse(storage.get('uaibrain-linguas-local'));
 assert.match(main.innerHTML,/Um mundo de idiomas/);
-assert.equal((main.innerHTML.match(/data-action="select-course"/g)||[]).length,11);
+assert.equal((main.innerHTML.match(/data-action="select-course"/g)||[]).length,8);
 assert.doesNotMatch(main.innerHTML,/AINDA SEM CONTEÚDO/);
 let n=0;
-for(const c of sampleCourses.filter(c=>c.coverage==='starter')){
- await act('select-course',{id:c.id});assert.match(main.innerHTML,/trilha inicial de A1/);assert.match(main.innerHTML,/três perguntas/);
- await act('begin-placement');assert.match(main.innerHTML,/três perguntas do nível disponível/);assert.doesNotMatch(main.innerHTML,/data-level="B1"/);await act('placement-cancel');
- await act('begin-zero');assert.match(main.innerHTML,/A1 inicial/);assert.equal(document.documentElement.dataset.courseLocale,c.locale);
+for(const c of sampleCourses.filter(c=>c.merged)){
+ await act('select-course',{id:c.id});assert.match(main.innerHTML,/Você já sabe um pouco de/);
+ 
+ await act('begin-zero');assert.match(main.innerHTML,/A1/);assert.equal(document.documentElement.dataset.courseLocale,c.locale);
  await act('nav',{route:'inicio'});assert(main.innerHTML.includes(c.greeting));assert.doesNotMatch(main.innerHTML,/data-route="acervo"/); // no English/French-only links
  await act('nav',{route:'ajustes'});assert(main.innerHTML.includes('Testar áudio de '+c.language));await act('test-voice');assert.equal(utterances.at(-1).lang,c.locale);assert.equal(utterances.at(-1).text,c.voiceSample);
  await act('nav',{route:'tutor'});fields.set('#tutor-input',{value:'Como digo bom dia em '+c.language+'?'});await act('tutor-send');

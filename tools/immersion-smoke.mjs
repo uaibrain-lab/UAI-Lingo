@@ -8,10 +8,10 @@ import {createPlacement,gradePlacement} from '../placement.js';
 import {tutorMaterial,lookupCoursePhrase} from '../tutor-course.js';
 import {blank,completedMap,mergeProgress,recordReview} from '../store.js';
 import {sessionShards} from '../account-sync-model.js';
-const locales=['de-DE','es-ES','it-IT','ja-JP','ru-RU','zh-CN'];
+const locales=['es-ES','it-IT','de-DE','ja-JP','ru-RU','zh-CN'];
 const levels=['A1','A2','B1','B2','C1','C2'], courses=sampleCourses.filter(c=>c.coverage==='immersion');
 assert.deepEqual(courses.map(c=>c.locale),locales);
-assert.equal(sampleCourses.length,11);assert.equal(Object.keys(courseManifest.packs).length,51);
+assert.equal(sampleCourses.length,8);assert.equal(Object.keys(courseManifest.packs).length,48);
 const stats={lessons:0,exercises:0,words:0,phrases:0,bank:0,units:0,grammar:0};
 const state=blank(),allIds=new Set();
 for(const c of courses){
@@ -28,7 +28,9 @@ for(const c of courses){
  }
  await ensureAllBuiltInLevels(c.id);
  assert(levels.every(l=>isBuiltInLevelLoaded(c.id,l)));
- const lessons=allLessons(c),questions=lessons.flatMap(l=>l.exercises);
+ // Espanhol, italiano e alemão abrem com 9 lições autorais em português; o restante é o material importado.
+ const own=allLessons(c).filter(l=>!l.sourceRef);assert.equal(own.length,c.merged?9:0);
+ const lessons=allLessons(c).filter(l=>l.sourceRef),questions=lessons.flatMap(l=>l.exercises);
  const grammar=lessons.filter(l=>l.sourceRef.kind==='grammar');
  assert.equal(grammar.length,c.source.stats.grammarTopics);
  assert.equal(questions.filter(q=>q.upstreamQuestionId).length,c.source.stats.bankQuestions);

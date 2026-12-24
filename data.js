@@ -4,23 +4,23 @@ import {courseManifest} from './course-manifest.js';
 const isNode=typeof process!=='undefined' && Boolean(process.versions?.node);
 const deepClone=x=>JSON.parse(JSON.stringify(x));
 let english, frenchPreview, additionalCourses;
+const fromManifest=()=>Object.entries(courseManifest.courses).filter(([id])=>!['en-pt-a1','fr-pt-a1'].includes(id)).map(([,value])=>deepClone(value));
 if(isNode){
  const source=await import('./data-source.js');
  english=source.english;
  ({frenchCourse:frenchPreview}=await import('./francais-a1.js'));
- ({starterCourses:additionalCourses}=await import('./sources/starter-courses.js'));
- additionalCourses=[...additionalCourses,...Object.values(courseManifest.courses).filter(c=>c.coverage==='immersion').map(deepClone)];
+ additionalCourses=fromManifest();
  const {readFileSync}=await import('node:fs');
  for(const c of additionalCourses)if(c.outline)c.units=JSON.parse(readFileSync(new URL(c.outline.file,import.meta.url),'utf8')).units;
 }else{
  english=deepClone(courseManifest.courses['en-pt-a1']);
  frenchPreview=deepClone(courseManifest.courses['fr-pt-a1']);
- additionalCourses=Object.entries(courseManifest.courses).filter(([id])=>!['en-pt-a1','fr-pt-a1'].includes(id)).map(([,value])=>deepClone(value));
+ additionalCourses=fromManifest();
 }
 export {english,frenchPreview};
 export const sampleCourses=[english,frenchPreview,...additionalCourses];
 export {courseManifest};
-const loaded=new Set(isNode?Object.keys(courseManifest.packs).filter(key=>!key.startsWith('fl-')):[]);
+const loaded=new Set(isNode?Object.keys(courseManifest.packs).filter(key=>courseManifest.courses[key.split(':')[0]].coverage!=='immersion'):[]);
 const defaultFetcher=isNode?async (url)=>new Response(await (await import('node:fs/promises')).readFile(url)):fetch;
 const pending=new Map();
 const builtin=id=>sampleCourses.find(c=>c.id===id)||null;

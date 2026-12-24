@@ -5,10 +5,12 @@ export const cardKey=(courseId,source)=>`${courseId}:cartao-${hash(source)}`;
 export function collectWords(lessons,completed,{guide,translate=()=>null,reading=()=>null,immersion=false,courseId=''}={}){
  const seen=new Map();
  for(const l of lessons){if(!completed.has(l.id))continue;const kind=l.sourceRef?.kind;
-  if(immersion&&!['vocabulary','phrasebook'].includes(kind))continue;
+  // Nos cursos unificados só as lições importadas são de imersão; as autorais já trazem o português.
+  const imm=immersion&&(l.theory?.kind?l.theory.kind==='immersion':Boolean(l.sourceRef));
+  if(imm&&!['vocabulary','phrasebook'].includes(kind))continue;
   for(const e of (guide?.(l)?.examples||[])){const source=String(e?.source||'').trim();if(!source||seen.has(source))continue;
-   const translated=translate(source),meaning=immersion?(translated||e.definition||e.context||''):String(e.target||'');if(!meaning||meaning===source)continue;
-   seen.set(source,{key:cardKey(courseId,source),source,meaning,native:!immersion||Boolean(translated),reading:reading(source)||'',usage:e.usage||'',usageMeaning:e.usage?translate(e.usage)||'':'',usageReading:e.usage?reading(e.usage)||'':'',lessonId:l.id,lesson:l.title,phrase:immersion?kind==='phrasebook':/\s/.test(source)});}}
+   const translated=translate(source),meaning=imm?(translated||e.definition||e.context||''):String(e.target||'');if(!meaning||meaning===source)continue;
+   seen.set(source,{key:cardKey(courseId,source),source,meaning,native:!imm||Boolean(translated),reading:reading(source)||'',usage:e.usage||'',usageMeaning:e.usage?translate(e.usage)||'':'',usageReading:e.usage?reading(e.usage)||'':'',lessonId:l.id,lesson:l.title,phrase:immersion?kind==='phrasebook':/\s/.test(source)});}}
  return [...seen.values()];
 }
 // Vocabulário por tema (inglês e francês): fica fora da trilha e usa os mesmos cartões.

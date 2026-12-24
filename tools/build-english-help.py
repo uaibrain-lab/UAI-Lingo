@@ -5,6 +5,7 @@ import subprocess,ast,re,json,collections,sys,os,gzip,glob
 from wordfreq import zipf_frequency as z
 R=sys.argv[1];ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEEP=('fl-de-de','fl-es-es','fl-it-it')
+MERGED={'fl-de-de':'de-pt-a1','fl-es-es':'es-pt-a1','fl-it-it':'it-pt-a1'} # IDs dos cursos unificados
 g=lambda *a:subprocess.run(['git','-C',R,*a],capture_output=True,text=True).stdout
 L={'cs':'fl-cs-cz','da':'fl-da-dk','de':'fl-de-de','es':'fl-es-es','fi':'fl-fi-fi','fr':'fl-fr-fr','hr':'fl-hr-hr','it':'fl-it-it','ja':'fl-ja-jp','ko':'fl-ko-kr','nl':'fl-nl-nl','pl':'fl-pl-pl','pt':'fl-pt-pt','pt_BR':'fl-pt-br','ro':'fl-ro-ro','ru':'fl-ru-ru','sv':'fl-sv-se','zh':'fl-zh-cn'}
 raw=g('log','--format=','--raw','--no-abbrev','--no-renames','--','backend/app/data','frontend/src/data')
@@ -49,7 +50,7 @@ def ok(e,lang,kind):
     return sum(sc)/len(sc)>(.4 if len(ws)>1 else .5) and bad==0 or (kind=='tr' and sum(sc)/len(sc)>.4)
 for cid,d in M.items():
     lang=cid[3:5];pos=collections.defaultdict(set);cur=collections.defaultdict(set)
-    for f in glob.glob(f'{ROOT}/content/{cid}-??.json.gz'):
+    for f in glob.glob(f'{ROOT}/content/{MERGED.get(cid,cid)}-??.json.gz'):
         o=json.loads(gzip.open(f).read())
         for u in o['units']:
             for l in u['lessons']:
@@ -78,4 +79,4 @@ for cid,r in T.items():
                 clean=re.sub(r"['\"‘“«(].*?['\"’”»)]",' ',e)
                 if level not in ls or MIXED.match(e) or (kind=='ctx' and any(z(w.lower(),'en')<1.2 for w in re.findall(r"[^\W\d_]+",clean))):continue
                 t[('@' if kind=='ctx' else '')+s]=e # "@frase" = situação de uso; sem prefixo = significado
-        if t:json.dump({'schemaVersion':1,'courseId':cid,'level':level,'lang':'en','t':t,'r':{},'w':{},'x':{}},open(f'{ROOT}/content/en/{cid}-{level.lower()}.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+        if t:json.dump({'schemaVersion':1,'courseId':MERGED.get(cid,cid),'level':level,'lang':'en','t':t,'r':{},'w':{},'x':{}},open(f'{ROOT}/content/en/{MERGED.get(cid,cid)}-{level.lower()}.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))

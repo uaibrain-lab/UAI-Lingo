@@ -1,6 +1,6 @@
 # UAI-Lingo v0.61.0 — 20 variantes de imersão (A1–C2)
 
-> Atualização: o app tem 11 cursos. Os cursos importados de inglês (britânico e americano), francês, português (Brasil e Portugal), coreano, polonês, holandês, sueco, dinamarquês, finlandês, tcheco, croata e romeno foram removidos. Números de versões anteriores abaixo podem contar com eles.
+> Atualização: o app tem 8 cursos. Espanhol, italiano e alemão agora são um curso só por idioma (9 lições em português seguidas do material do A1 ao C2); o progresso salvo é migrado. Os cursos importados de inglês (britânico e americano), francês, português (Brasil e Portugal), coreano, polonês, holandês, sueco, dinamarquês, finlandês, tcheco, croata e romeno foram removidos. Números de versões anteriores abaixo podem contar com eles.
 
 O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://github.com/ArtCC/freelingo) (revisão `3eb525375ca7285c8443dc1fd66bd39321332970`) sob a licença AGPL-3.0, autorizada pelo proprietário do projeto.
 

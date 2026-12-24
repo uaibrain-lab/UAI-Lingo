@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-import {sampleCourses,courseManifest,validateCourse,allLessons,isCorrectForLocale} from '../data.js';
+import {sampleCourses,courseManifest,validateCourse,allLessons,isCorrectForLocale,ensureAllBuiltInLevels} from '../data.js';
 import {starterCourses} from '../sources/starter-courses.js';
 import {unitTestQuestions,scoreUnitTest} from '../learning.js';
 import {createPlacement} from '../placement.js';
@@ -11,16 +11,18 @@ import {dueReviewItems} from '../review-queue.js';
 import {sessionShards} from '../account-sync-model.js';
 import {savePlan,readPlan,planLevels,buildStudyPlan} from '../study-plan.js';
 import {matchingVoices} from '../speech.js';
-assert.equal(sampleCourses.length,11);
+assert.equal(sampleCourses.length,8);
 const fixtures=[['es-pt-a1','es-ES','Espanhol','Buenos días.'],['it-pt-a1','it-IT','Italiano','Buongiorno.'],['de-pt-a1','de-DE','Alemão','Guten Morgen']];
 const state=blank(),allIds=new Set();
 for(const [id,locale,language,greeting] of fixtures){
- const c=sampleCourses.find(c=>c.id===id);assert.equal(c.locale,locale);assert.equal(c.coverage,'starter');assert.equal(c.units.length,3);assert.equal(validateCourse(c),c);
- const lessons=allLessons(c);assert.equal(lessons.length,9);
- const pack=courseManifest.packs[id+':A1'],buf=fs.readFileSync(new URL('../'+pack.file,import.meta.url));
- assert.equal(pack.bytes,buf.length);assert.equal(crypto.createHash('sha256').update(buf).digest('hex'),pack.sha256);
- assert.deepEqual(JSON.parse(buf).units,starterCourses.find(s=>s.id===id).units);assert.equal(pack.exercises,63);
- assert.equal(Object.keys(courseManifest.packs).filter(k=>k.startsWith(id+':')).length,1);
+ const full=sampleCourses.find(c=>c.id===id);await ensureAllBuiltInLevels(id);
+ assert.equal(full.locale,locale);assert.equal(full.coverage,'immersion');assert.equal(full.merged,true);for(const u of full.units)assert(u.lessons.length>0);
+ // As três primeiras unidades são as autorais em português; o material importado vem depois.
+ const c={...full,units:full.units.slice(0,3)},lessons=allLessons(c);assert.equal(lessons.length,9);
+ assert(allLessons(full).slice(9).every(l=>l.sourceRef&&l.theory.kind==='immersion'));
+ const own=starterCourses.find(s=>s.id===id).units;assert.deepEqual(c.units.map(u=>u.lessons),own.map(u=>u.lessons));
+ for(const level of ['A1','A2','B1','B2','C1','C2']){const pack=courseManifest.packs[id+':'+level],buf=fs.readFileSync(new URL('../'+pack.file,import.meta.url));
+  assert.equal(pack.bytes,buf.length);assert.equal(crypto.createHash('sha256').update(buf).digest('hex'),pack.sha256);}
  for(const l of lessons){
   assert.match(l.id,new RegExp('^'+locale.slice(0,2)+'-'));assert(!allIds.has(l.id));allIds.add(l.id);
   assert.deepEqual(l.exercises.map(q=>q.type),['choice','match','order','listen','type','speak','dialogue']);
@@ -34,7 +36,7 @@ for(const [id,locale,language,greeting] of fixtures){
   }
  }
  for(const u of c.units){const qs=unitTestQuestions(u,'skip');assert.equal(qs.length,12);assert(scoreUnitTest(u,qs.map(q=>({questionId:q.id,correct:true}))).pass);}
- assert.equal(createPlacement(c,'A1').questions.length,3);
+ assert(createPlacement(full,'A1').questions.length>=3);
  assert.deepEqual(planLevels(c,c.units[0].id),['A1']);
  state.settings=savePlan(c,state.settings,{version:1,startUnit:c.units[0].id,targetLevel:'A1',startDate:'2026-12-16',weeks:4,minutes:25,days:5});
  assert.equal(buildStudyPlan(c,readPlan(c,state.settings),{today:'2026-12-16'}).total,9);
@@ -55,19 +57,19 @@ assert(isCorrectForLocale({answer:'Bitte schön!'},'bitte scho\u0308n','de-DE'))
 const voices=[{lang:'en-US',localService:true},{lang:'es-ES',localService:false},{lang:'es-MX',localService:true},{lang:'es-ES',localService:true}];
 assert.deepEqual(matchingVoices(voices,'es-ES').map(v=>[v.lang,v.localService]),[['es-ES',true],['es-MX',true],['es-ES',false]]);
 assert.equal(matchingVoices(voices,'de-DE').length,0);
-const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');for(const [id] of fixtures)assert(sw.includes('./content/'+id+'-a1.json'));
-// Verify browser registry path with actual lazy reader, without using Node's authored import.
+const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');for(const [id] of fixtures)assert(!sw.includes('./content/'+id),'pacotes comprimidos são baixados sob demanda');
+// Caminho do navegador: índice e nível são baixados só quando o curso é aberto.
 const savedProcess=globalThis.process;
 try{
  globalThis.process=undefined;
  const runtime=await import('../data.js?browser-starter-test');
- assert.equal(runtime.sampleCourses.length,11);
+ assert.equal(runtime.sampleCourses.length,8);
  for(const [id] of fixtures){
-  const c=runtime.sampleCourses.find(c=>c.id===id);assert.equal(c.units[0].lessons[0].exercises.length,0);
-  let requests=0;const fetcher=async url=>{requests++;return new Response(fs.readFileSync(url,'utf8'))};
+  const c=runtime.sampleCourses.find(c=>c.id===id);assert(runtime.needsOutline(c));
+  let requests=0;const fetcher=async url=>{requests++;return new Response(fs.readFileSync(url))};
   const [a,b]=await Promise.all([runtime.ensureBuiltInLevel(id,'A1',fetcher),runtime.ensureBuiltInLevel(id,'A1',fetcher)]);
-  assert.equal(a,b);assert.equal(requests,1);assert.equal(a.units[0].lessons[0].exercises.length,7);
-  await runtime.ensureBuiltInLevel(id,'A1',fetcher);assert.equal(requests,1);
+  assert.equal(a,b);assert.equal(requests,2);assert.equal(a.units[0].lessons[0].exercises.length,7);
+  await runtime.ensureBuiltInLevel(id,'A1',fetcher);assert.equal(requests,2);
  }
 }finally{globalThis.process=savedProcess;}
-console.log('PASS 3 authored starters / 27 lessons / 189 exercises, hashes, lazy browser registry, A1 tests, isolated review/plan/sessions, locale grading and tutor');
+console.log('PASS 3 merged courses / 27 authored lessons first, hashes, lazy browser registry, A1 tests, isolated review/plan/sessions, locale grading and tutor');

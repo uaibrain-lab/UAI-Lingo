@@ -13,7 +13,13 @@ const root=fileURLToPath(new URL('../',import.meta.url));
 const dir=path.join(root,'content');
 const levels=['A1','A2','B1','B2','C1','C2'];
 const immersion=JSON.parse(execFileSync(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),[path.join(root,'tools/build-immersion.py')],{encoding:'utf8',maxBuffer:128*1024*1024}));
-const models=[english,frenchCourse,...starterCourses,...immersion];
+// Espanhol, italiano e alemão: um curso só. As lições autorais em português abrem a trilha e o material
+// importado segue até o C2, mantendo os IDs para não perder o progresso de ninguém.
+const merged=starterCourses.map(own=>{const base=immersion.find(c=>c.locale===own.locale);if(!base)return own;
+ return {...base,...own,coverage:'immersion',merged:true,level:'Iniciante ao avançado',
+  description:`Primeiros passos em português e trilha do A1 ao C2 em ${own.language.toLowerCase()}.`,
+  units:[...own.units.map(u=>({...u,level:u.level||'A1'})),...base.units].map((u,i)=>({...u,number:i+1}))};});
+const models=[english,frenchCourse,...merged,...immersion.filter(c=>!starterCourses.some(s=>s.locale===c.locale))];
 const manifest={schemaVersion:1,courses:{},packs:{}};
 const out=new Map();
 const encode=(obj)=>JSON.stringify(obj)+'\n';
