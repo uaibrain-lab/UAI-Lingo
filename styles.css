@@ -828,3 +828,16 @@ html[data-theme="light"] .muted.small,html[data-theme="light"] .muted{color:#566
 .real-words{display:grid;gap:8px;margin:12px 0 18px}.real-words>div{display:flex;gap:12px;flex-wrap:wrap;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}.real-words dt{font-weight:750}.real-words dd{margin:0;color:var(--muted)}.real-text{margin:0 0 18px}.real-text summary{cursor:pointer;padding:12px 0;font-weight:650;min-height:44px}.real-text p{margin:0 0 6px;line-height:1.7;font-size:17px}.real-text p:empty{height:14px}
 .real-clip{margin:0 0 10px}.real-gap-row .real-clip{margin:0 0 4px}.real-words a{font-size:14px}.reading-option.real-wrong{border-color:var(--red);box-shadow:inset 3px 0 var(--red)}.page-heading .btn.text+.eyebrow{display:block;margin-top:8px}
 .original-theory{margin-top:14px}.original-theory summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--muted);font-weight:600}
+
+/* Auditoria UI/UX (celular): texto mínimo de 11–12px, cabeçalho em uma linha e alvos de toque de 44px. */
+@media(max-width:760px){
+ .crumb{font-size:0;white-space:nowrap;min-width:0}.crumb span{display:none}.crumb strong{font-size:12px}
+ .avatar{width:44px;height:44px}
+ summary{min-height:44px;align-content:center}
+ .form-label{font-size:13px;margin-bottom:6px}
+ .eyebrow,.section-eyebrow,.pill-intro,.question-count,.section-title small,.unit-band small,.next-details small{font-size:11px}
+ .metric>div>small,.metric>div>span,.stat-block>span,.stat-block>small,.heading-count span,.lesson-meta,.activity-day small,.course-progress,.level-tag,.soon-tag{font-size:11px}
+ .panel-head,.panel-head>span,.panel-head>.muted,.foot-note,.level-tab small,.study-top span,.lesson-context span,.footer-count,.tiny-progress-label{font-size:11px}
+ .journey-panel .panel-head span,.journey-panel .panel-head .muted,.foot-note span,.level-tabs button small,header.study-top span,.lesson-context>span,.run-footer .footer-count{font-size:11px}
+}
+@media(max-width:480px){.page-heading{flex-wrap:wrap}.page-heading>div:first-child{flex:1 1 100%}.page-heading .heading-count{flex-direction:row;align-items:baseline;gap:8px}}
