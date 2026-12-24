@@ -18861,8 +18861,1908 @@
       "level": "C1"
     },
     {
-      "id": "c2-u1",
+      "id": "c1-u5",
       "number": "51",
+      "title": "Argumenter avec finesse",
+      "subtitle": "Concessão, cautela e refutação",
+      "color": "#4f7cff",
+      "icon": "⚖️",
+      "level": "C1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "c1-concession-soutenue",
+          "title": "Quoi que, quelque… que",
+          "description": "Concessão soutenida",
+          "goal": "Conceder com construções formais",
+          "theory": {
+            "concept": "O francês formal tem concessivas que generalizam a ideia cedida.",
+            "rule": "Quoi que + subj. (o que quer que); quoique + subj. (embora). Quelque + adjetivo + que + subj.; si + adjetivo + que + subj.; quel(le) que + être; avoir beau + infinitivo + indicativo na outra oração.",
+            "examples": [
+              {
+                "source": "Quoi qu’il dise, je reste sceptique.",
+                "target": "Diga o que disser, continuo cético."
+              },
+              {
+                "source": "Si habile qu’il soit, il a échoué.",
+                "target": "Por mais hábil que seja, fracassou."
+              },
+              {
+                "source": "Quelles que soient vos raisons, c’est trop tard.",
+                "target": "Sejam quais forem seus motivos, é tarde."
+              }
+            ],
+            "mistake": "Quoi que em duas palavras não é quoique: o primeiro significa “o que quer que”.",
+            "practice": "Transforme três frases com “mais” em concessivas."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “___ que soient les obstacles, nous avancerons.”",
+              "choices": [
+                "Quel",
+                "Quels",
+                "Quoi",
+                "Quelque"
+              ],
+              "answer": "Quels",
+              "tip": "Obstacles é masculino plural.",
+              "id": "c1-concession-soutenue-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Il a beau ___, personne ne l’écoute.”",
+              "choices": [
+                "crie",
+                "crié",
+                "criant",
+                "crier"
+              ],
+              "answer": "crier",
+              "tip": "Avoir beau + infinitivo.",
+              "id": "c1-concession-soutenue-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "quoique",
+                  "embora"
+                ],
+                [
+                  "quoi que",
+                  "o que quer que"
+                ],
+                [
+                  "avoir beau",
+                  "por mais que"
+                ],
+                [
+                  "quelle que soit",
+                  "seja qual for"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Concessivas.",
+              "id": "c1-concession-soutenue-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Por mais rico que ele seja, não é feliz.”",
+              "tokens": [
+                "riche",
+                "soit",
+                "n’est",
+                "heureux",
+                "Si",
+                "qu’il",
+                "il",
+                "pas"
+              ],
+              "answer": "Si riche qu’il soit il n’est pas heureux",
+              "tip": "Si… que + subjonctif.",
+              "id": "c1-concession-soutenue-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que se afirma?",
+              "speech": "Quoi qu’on en pense, la mesure est appliquée",
+              "choices": [
+                "ninguém pensa na medida",
+                "a medida foi suspensa",
+                "a medida vale independentemente das opiniões",
+                "todos aprovam a medida"
+              ],
+              "answer": "a medida vale independentemente das opiniões",
+              "tip": "Quoi qu’on en pense.",
+              "id": "c1-concession-soutenue-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Embora esteja cansada, ela continua.”",
+              "answer": "Quoiqu’elle soit fatiguée, elle continue",
+              "tip": "Quoique + subjonctif.",
+              "id": "c1-concession-soutenue-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Seja qual for a decisão, avisem-me.”",
+              "answer": "Quelle que soit la décision, prévenez-moi",
+              "tip": "Concorda com décision.",
+              "id": "c1-concession-soutenue-q7"
+            }
+          ]
+        },
+        {
+          "id": "c1-conditionnel-journalistique",
+          "title": "Il aurait déclaré…",
+          "description": "Condicional de cautela",
+          "goal": "Relatar informação não confirmada",
+          "theory": {
+            "concept": "O condicional jornalístico marca que o autor não assume a informação.",
+            "rule": "Condicional presente para fato atual não verificado; condicional passado para fato anterior: le ministre aurait démissionné. Reforços: selon nos sources, d’après, à en croire, il semblerait que.",
+            "examples": [
+              {
+                "source": "L’accord serait signé demain.",
+                "target": "O acordo seria assinado amanhã (segundo se diz)."
+              },
+              {
+                "source": "Le témoin aurait changé d’avis.",
+                "target": "A testemunha teria mudado de opinião."
+              },
+              {
+                "source": "À en croire la rumeur, il vendrait tout.",
+                "target": "A se acreditar no boato, ele venderia tudo."
+              }
+            ],
+            "mistake": "Não leia esse condicional como hipótese: é reserva sobre a fonte.",
+            "practice": "Reescreva três afirmações como informação não confirmada."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual frase mostra que o jornalista não confirma o fato?",
+              "choices": [
+                "Le PDG a vendu ses actions.",
+                "Le PDG aurait vendu ses actions.",
+                "Le PDG vend ses actions.",
+                "Le PDG vendit ses actions."
+              ],
+              "answer": "Le PDG aurait vendu ses actions.",
+              "tip": "Condicional passado.",
+              "id": "c1-conditionnel-journalistique-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “D’après un témoin, le feu ___ parti de la cave.”",
+              "choices": [
+                "soit",
+                "sera-t",
+                "fût-ce",
+                "serait"
+              ],
+              "answer": "serait",
+              "tip": "Condicional passado com être.",
+              "id": "c1-conditionnel-journalistique-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "selon",
+                  "segundo"
+                ],
+                [
+                  "à en croire",
+                  "a se acreditar em"
+                ],
+                [
+                  "une rumeur",
+                  "um boato"
+                ],
+                [
+                  "démentir",
+                  "desmentir"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Atribuição de fontes.",
+              "id": "c1-conditionnel-journalistique-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Segundo fontes próximas, o ministro pensaria em renunciar.”",
+              "tokens": [
+                "des",
+                "proches,",
+                "ministre",
+                "de",
+                "Selon",
+                "sources",
+                "le",
+                "envisagerait",
+                "démissionner"
+              ],
+              "answer": "Selon des sources proches, le ministre envisagerait de démissionner",
+              "tip": "Condicional.",
+              "id": "c1-conditionnel-journalistique-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é o grau de certeza?",
+              "speech": "L’usine fermerait en juin, selon le syndicat",
+              "choices": [
+                "fato confirmado",
+                "ordem da direção",
+                "informação atribuída e não confirmada",
+                "hipótese sobre o passado"
+              ],
+              "answer": "informação atribuída e não confirmada",
+              "tip": "Fermerait.",
+              "id": "c1-conditionnel-journalistique-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “A empresa desmentiu a informação.”",
+              "answer": "L’entreprise a démenti l’information",
+              "tip": "Démentir.",
+              "id": "c1-conditionnel-journalistique-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Ao que parece, ninguém teria sido ferido.”",
+              "answer": "Il semblerait que personne n’ait été blessé",
+              "tip": "Il semblerait que + subjonctif.",
+              "id": "c1-conditionnel-journalistique-q7"
+            }
+          ]
+        },
+        {
+          "id": "c1-refutation",
+          "title": "Réfuter sans caricaturer",
+          "description": "Refutação",
+          "goal": "Responder a uma tese com precisão",
+          "theory": {
+            "concept": "Refutar bem começa por reformular fielmente a posição contrária.",
+            "rule": "On objecte souvent que… Or… Cet argument repose sur… Loin de…, … Il n’en demeure pas moins que… Cela revient à confondre… Force est de constater que…",
+            "examples": [
+              {
+                "source": "Or, les faits disent le contraire.",
+                "target": "Ora, os fatos dizem o contrário."
+              },
+              {
+                "source": "Il n’en demeure pas moins que le coût est réel.",
+                "target": "Ainda assim o custo é real."
+              },
+              {
+                "source": "Cela revient à confondre cause et corrélation.",
+                "target": "Isso equivale a confundir causa e correlação."
+              }
+            ],
+            "mistake": "Or introduz um dado que contradiz; não significa “ou”.",
+            "practice": "Refute uma tese em quatro frases sem distorcê-la."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual conector introduz o fato que derruba a tese?",
+              "choices": [
+                "De plus",
+                "Or",
+                "Par exemple",
+                "De même"
+              ],
+              "answer": "Or",
+              "tip": "Or marca a virada.",
+              "id": "c1-refutation-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Cet argument ___ sur une hypothèse fragile.”",
+              "choices": [
+                "pose à",
+                "dépose",
+                "se repose de",
+                "repose"
+              ],
+              "answer": "repose",
+              "tip": "Reposer sur.",
+              "id": "c1-refutation-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "or",
+                  "ora, acontece que"
+                ],
+                [
+                  "force est de",
+                  "é preciso"
+                ],
+                [
+                  "revenir à",
+                  "equivaler a"
+                ],
+                [
+                  "un raccourci",
+                  "uma simplificação"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Refutação.",
+              "id": "c1-refutation-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Longe de resolver o problema, a medida o agrava.”",
+              "tokens": [
+                "de",
+                "le",
+                "la",
+                "l’aggrave",
+                "Loin",
+                "résoudre",
+                "problème,",
+                "mesure"
+              ],
+              "answer": "Loin de résoudre le problème, la mesure l’aggrave",
+              "tip": "Loin de + infinitivo.",
+              "id": "c1-refutation-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a crítica?",
+              "speech": "Votre raisonnement confond la cause et l’effet",
+              "choices": [
+                "ignora os efeitos",
+                "não tem conclusão",
+                "confunde causa e efeito",
+                "repete a tese"
+              ],
+              "answer": "confunde causa e efeito",
+              "tip": "Confondre.",
+              "id": "c1-refutation-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “É preciso reconhecer que faltam provas.”",
+              "answer": "Force est de constater que les preuves manquent",
+              "tip": "Force est de.",
+              "id": "c1-refutation-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Essa objeção não resiste a um exame.”",
+              "answer": "Cette objection ne résiste pas à l’examen",
+              "tip": "Résister à.",
+              "id": "c1-refutation-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-u6",
+      "number": "52",
+      "title": "Grammaire soutenue",
+      "subtitle": "Particípios, subjuntivo literário e expletivos",
+      "color": "#57c7c1",
+      "icon": "🎓",
+      "level": "C1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "c1-participe-absolu",
+          "title": "La nuit tombée…",
+          "description": "Proposição participial",
+          "goal": "Condensar circunstâncias em um grupo participial",
+          "theory": {
+            "concept": "A proposição participial tem sujeito próprio e exprime tempo ou causa.",
+            "rule": "La nuit tombée, nous sommes rentrés. Le travail terminé, … Le temps pressant, … O sujeito do particípio difere do sujeito principal; o particípio passado concorda com o seu.",
+            "examples": [
+              {
+                "source": "La séance levée, chacun est parti.",
+                "target": "Encerrada a sessão, todos saíram."
+              },
+              {
+                "source": "Les preuves manquant, l’affaire fut classée.",
+                "target": "Faltando provas, o caso foi arquivado."
+              },
+              {
+                "source": "Une fois la lettre postée, il regretta.",
+                "target": "Depois de postar a carta, arrependeu-se."
+              }
+            ],
+            "mistake": "Se os sujeitos forem iguais, use gérondif ou particípio aposto, não a absoluta.",
+            "practice": "Condense três subordinadas em proposições participiais."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “La réunion ___, ils sont sortis.”",
+              "choices": [
+                "terminé",
+                "terminée",
+                "terminer",
+                "terminant à"
+              ],
+              "answer": "terminée",
+              "tip": "Concorda com réunion.",
+              "id": "c1-participe-absolu-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Qual frase usa corretamente a absoluta?",
+              "choices": [
+                "Le dîner finir, on a débarrassé.",
+                "Fini le dîner a, on débarrasse.",
+                "Le dîner finie, on a débarrassé.",
+                "Le dîner fini, on a débarrassé."
+              ],
+              "answer": "Le dîner fini, on a débarrassé.",
+              "tip": "Sujeito + particípio.",
+              "id": "c1-participe-absolu-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "cela fait",
+                  "feito isso"
+                ],
+                [
+                  "vu",
+                  "tendo em vista"
+                ],
+                [
+                  "étant donné",
+                  "dado que"
+                ],
+                [
+                  "une fois",
+                  "uma vez"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Condensadores.",
+              "id": "c1-participe-absolu-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Chegada a primavera, as ruas se enchem.”",
+              "tokens": [
+                "printemps",
+                "les",
+                "se",
+                "Le",
+                "venu,",
+                "rues",
+                "remplissent"
+              ],
+              "answer": "Le printemps venu, les rues se remplissent",
+              "tip": "Venu concorda com printemps.",
+              "id": "c1-participe-absolu-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a circunstância?",
+              "speech": "La grève aidant, les commerces sont restés vides",
+              "choices": [
+                "a greve encheu as lojas",
+                "os lojistas ajudaram a greve",
+                "a greve contribuiu para o comércio vazio",
+                "a greve terminou"
+              ],
+              "answer": "a greve contribuiu para o comércio vazio",
+              "tip": "Aidant = contribuindo.",
+              "id": "c1-participe-absolu-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Encerrados os debates, passou-se à votação.”",
+              "answer": "Les débats clos, on passa au vote",
+              "tip": "Clos concorda com débats.",
+              "id": "c1-participe-absolu-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Deus ajudando, conseguiremos.”",
+              "answer": "Dieu aidant, nous réussirons",
+              "tip": "Sujeito próprio.",
+              "id": "c1-participe-absolu-q7"
+            }
+          ]
+        },
+        {
+          "id": "c1-subj-imparfait-lecture",
+          "title": "Qu’il fût, qu’il eût",
+          "description": "Ler o subjuntivo literário",
+          "goal": "Reconhecer o imparfait e o plus-que-parfait do subjuntivo",
+          "theory": {
+            "concept": "Nos textos literários, o passado do subjuntivo tem formas próprias que convém reconhecer.",
+            "rule": "Imparfait du subjonctif: qu’il fût, eût, fît, vînt, chantât (com acento circunflexo na 3ª pessoa). Plus-que-parfait: qu’il eût dit, qu’il fût parti. Na fala atual usa-se o presente ou o passado do subjuntivo.",
+            "examples": [
+              {
+                "source": "Il fallait qu’il partît.",
+                "target": "Era preciso que ele partisse."
+              },
+              {
+                "source": "Bien qu’elle fût malade, elle vint.",
+                "target": "Embora estivesse doente, ela veio."
+              },
+              {
+                "source": "On eût dit un rêve.",
+                "target": "Dir-se-ia um sonho."
+              }
+            ],
+            "mistake": "Il fut (passé simple) não tem acento; qu’il fût (subjuntivo) tem.",
+            "practice": "Reescreva três frases literárias no registro atual."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual forma é subjuntivo imperfeito?",
+              "choices": [
+                "il vint",
+                "qu’il vînt",
+                "il viendra",
+                "qu’il vienne"
+              ],
+              "answer": "qu’il vînt",
+              "tip": "Circunflexo na 3ª pessoa.",
+              "id": "c1-subj-imparfait-lecture-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete (literário): “Elle craignait qu’il ne ___ trop tard.”",
+              "choices": [
+                "fut",
+                "sera",
+                "serait-il",
+                "fût"
+              ],
+              "answer": "fût",
+              "tip": "Subjuntivo após craindre.",
+              "id": "c1-subj-imparfait-lecture-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "qu’il eût",
+                  "que ele tivesse"
+                ],
+                [
+                  "qu’il fût",
+                  "que ele fosse"
+                ],
+                [
+                  "qu’il fît",
+                  "que ele fizesse"
+                ],
+                [
+                  "qu’il pût",
+                  "que ele pudesse"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Formas literárias.",
+              "id": "c1-subj-imparfait-lecture-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Era preciso que ele fizesse uma escolha.”",
+              "tokens": [
+                "fallait",
+                "fît",
+                "choix",
+                "Il",
+                "qu’il",
+                "un"
+              ],
+              "answer": "Il fallait qu’il fît un choix",
+              "tip": "Forma literária.",
+              "id": "c1-subj-imparfait-lecture-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é o equivalente atual?",
+              "speech": "Il voulait qu’on le suivît",
+              "choices": [
+                "Il voulait qu’on le suivra.",
+                "Il voulait le suivre.",
+                "Il voulait qu’on le suive.",
+                "Il veut qu’on l’a suivi."
+              ],
+              "answer": "Il voulait qu’on le suive.",
+              "tip": "Presente do subjuntivo.",
+              "id": "c1-subj-imparfait-lecture-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Embora tivesse tudo, queixava-se.”",
+              "answer": "Bien qu’il eût tout, il se plaignait",
+              "tip": "Eût.",
+              "id": "c1-subj-imparfait-lecture-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Parecia um quadro.”",
+              "answer": "On eût dit un tableau",
+              "tip": "On eût dit = dir-se-ia.",
+              "id": "c1-subj-imparfait-lecture-q7"
+            }
+          ]
+        },
+        {
+          "id": "c1-dont-ou-quoi",
+          "title": "Ce à quoi, ce dont",
+          "description": "Relativas com antecedente neutro",
+          "goal": "Retomar ideias com preposição",
+          "theory": {
+            "concept": "Quando o antecedente é uma ideia, a preposição do verbo aparece em ce à quoi, ce dont, ce sur quoi.",
+            "rule": "Ce dont (verbo com de), ce à quoi (verbo com à), ce sur quoi, ce pour quoi. Também quoi após preposição depois de rien, quelque chose: rien à quoi se raccrocher. Ce qui, sujeito; ce que, objeto.",
+            "examples": [
+              {
+                "source": "Ce dont je doute, c’est de sa sincérité.",
+                "target": "O de que duvido é da sinceridade dele."
+              },
+              {
+                "source": "Voilà ce à quoi je m’attendais.",
+                "target": "Eis o que eu esperava."
+              },
+              {
+                "source": "Il n’y a rien sur quoi s’appuyer.",
+                "target": "Não há nada em que se apoiar."
+              }
+            ],
+            "mistake": "Retome a preposição depois: ce à quoi je pense, c’est à…",
+            "practice": "Destaque três preocupações com ce dont, ce à quoi."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “___ j’ai besoin, c’est de calme.”",
+              "choices": [
+                "Ce que",
+                "Ce dont",
+                "Ce qui",
+                "Ce à quoi"
+              ],
+              "answer": "Ce dont",
+              "tip": "Avoir besoin de.",
+              "id": "c1-dont-ou-quoi-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Voici ce ___ nous nous opposons.”",
+              "choices": [
+                "dont",
+                "que",
+                "qui",
+                "à quoi"
+              ],
+              "answer": "à quoi",
+              "tip": "S’opposer à.",
+              "id": "c1-dont-ou-quoi-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "ce dont",
+                  "aquilo de que"
+                ],
+                [
+                  "ce à quoi",
+                  "aquilo a que"
+                ],
+                [
+                  "ce sur quoi",
+                  "aquilo sobre o que"
+                ],
+                [
+                  "ce qui",
+                  "o que (sujeito)"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Retomadas neutras.",
+              "id": "c1-dont-ou-quoi-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “O que me espanta é a rapidez.”",
+              "tokens": [
+                "qui",
+                "c’est",
+                "rapidité",
+                "Ce",
+                "m’étonne,",
+                "la"
+              ],
+              "answer": "Ce qui m’étonne, c’est la rapidité",
+              "tip": "Sujeito: ce qui.",
+              "id": "c1-dont-ou-quoi-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a preocupação?",
+              "speech": "Ce à quoi je tiens, c’est à mon indépendance",
+              "choices": [
+                "recusar a independência",
+                "depender de alguém",
+                "dar valor à independência",
+                "perder o emprego"
+              ],
+              "answer": "dar valor à independência",
+              "tip": "Tenir à = prezar.",
+              "id": "c1-dont-ou-quoi-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “É exatamente disso que se trata.”",
+              "answer": "C’est précisément ce dont il s’agit",
+              "tip": "S’agir de.",
+              "id": "c1-dont-ou-quoi-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Não há nada com que se preocupar.”",
+              "answer": "Il n’y a rien de quoi s’inquiéter",
+              "tip": "De quoi.",
+              "id": "c1-dont-ou-quoi-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-u7",
+      "number": "53",
+      "title": "Médias et données",
+      "subtitle": "Editorial, números e certeza",
+      "color": "#ffb56b",
+      "icon": "📊",
+      "level": "C1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "c1-editorial",
+          "title": "Lire un éditorial",
+          "description": "Editorial",
+          "goal": "Identificar tese, tom e implícito",
+          "theory": {
+            "concept": "O editorial assume uma posição e a conduz por escolhas de palavras.",
+            "rule": "Repérer la thèse, les concessions, l’ironie, les questions rhétoriques, les termes connotés. Marques d’opinion: hélas, sans vergogne, prétendu, soi-disant, à juste titre.",
+            "examples": [
+              {
+                "source": "La prétendue réforme ne réforme rien.",
+                "target": "A suposta reforma não reforma nada."
+              },
+              {
+                "source": "Faut-il vraiment s’en étonner ?",
+                "target": "É mesmo de se espantar?"
+              },
+              {
+                "source": "Les élus, à juste titre, s’inquiètent.",
+                "target": "Os eleitos se preocupam, com razão."
+              }
+            ],
+            "mistake": "Prétendu e soi-disant marcam descrédito do autor.",
+            "practice": "Destaque cinco marcas de opinião de um editorial."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual palavra revela desconfiança do autor?",
+              "choices": [
+                "annuel",
+                "prétendu",
+                "municipal",
+                "récent"
+              ],
+              "answer": "prétendu",
+              "tip": "Prétendu = suposto.",
+              "id": "c1-editorial-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Les habitants protestent, et à juste ___.”",
+              "choices": [
+                "terme",
+                "tort de",
+                "cause",
+                "titre"
+              ],
+              "answer": "titre",
+              "tip": "À juste titre.",
+              "id": "c1-editorial-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "un parti pris",
+                  "um viés"
+                ],
+                [
+                  "une question rhétorique",
+                  "uma pergunta retórica"
+                ],
+                [
+                  "le ton",
+                  "o tom"
+                ],
+                [
+                  "sous-entendre",
+                  "subentender"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Leitura crítica.",
+              "id": "c1-editorial-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “O autor denuncia uma hipocrisia.”",
+              "tokens": [
+                "dénonce",
+                "hypocrisie",
+                "L’auteur",
+                "une"
+              ],
+              "answer": "L’auteur dénonce une hypocrisie",
+              "tip": "Dénoncer.",
+              "id": "c1-editorial-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é o tom?",
+              "speech": "Quelle belle victoire : trois ans de travaux pour un banc !",
+              "choices": [
+                "elogioso",
+                "neutro",
+                "irônico",
+                "didático"
+              ],
+              "answer": "irônico",
+              "tip": "Desproporção.",
+              "id": "c1-editorial-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Ninguém é ingênuo.”",
+              "answer": "Personne n’est dupe",
+              "tip": "Être dupe = deixar-se enganar.",
+              "id": "c1-editorial-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Essa decisão levanta mais perguntas do que respostas.”",
+              "answer": "Cette décision soulève plus de questions que de réponses",
+              "tip": "Soulever.",
+              "id": "c1-editorial-q7"
+            }
+          ]
+        },
+        {
+          "id": "c1-chiffres",
+          "title": "Commenter des chiffres",
+          "description": "Dados e gráficos",
+          "goal": "Descrever evolução sem exagerar",
+          "theory": {
+            "concept": "Comentar dados exige distinguir proporção, variação e causa.",
+            "rule": "S’élever à, atteindre, représenter, un tiers, la moitié. Augmenter de 10 %, passer de… à…, quasiment stable, en points de pourcentage. Ces chiffres suggèrent / ne permettent pas de conclure.",
+            "examples": [
+              {
+                "source": "Le taux est passé de 8 à 10 %, soit deux points de plus.",
+                "target": "A taxa foi de 8 a 10%, dois pontos a mais."
+              },
+              {
+                "source": "Un Français sur trois est concerné.",
+                "target": "Um em cada três franceses é afetado."
+              },
+              {
+                "source": "La courbe stagne depuis 2022.",
+                "target": "A curva está estagnada desde 2022."
+              }
+            ],
+            "mistake": "De 8 % para 10 % são 2 pontos, mas 25 % de aumento.",
+            "practice": "Comente um gráfico em cinco frases cautelosas."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "De 20 % para 30 %, há um aumento de:",
+              "choices": [
+                "dix pour cent exactement de hausse relative",
+                "dix points",
+                "trente points",
+                "deux points"
+              ],
+              "answer": "dix points",
+              "tip": "Diferença em pontos.",
+              "id": "c1-chiffres-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Les ventes ont chuté ___ 15 %.”",
+              "choices": [
+                "à",
+                "en",
+                "par à",
+                "de"
+              ],
+              "answer": "de",
+              "tip": "Chuter de.",
+              "id": "c1-chiffres-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "la hausse",
+                  "a alta"
+                ],
+                [
+                  "la baisse",
+                  "a queda"
+                ],
+                [
+                  "stagner",
+                  "estagnar"
+                ],
+                [
+                  "doubler",
+                  "dobrar"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Evolução.",
+              "id": "c1-chiffres-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “O número de inscritos triplicou.”",
+              "tokens": [
+                "nombre",
+                "a",
+                "Le",
+                "d’inscrits",
+                "triplé"
+              ],
+              "answer": "Le nombre d’inscrits a triplé",
+              "tip": "Tripler.",
+              "id": "c1-chiffres-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a proporção?",
+              "speech": "Trois quarts des sondés se disent satisfaits",
+              "choices": [
+                "34%",
+                "25%",
+                "75%",
+                "30%"
+              ],
+              "answer": "75%",
+              "tip": "Trois quarts.",
+              "id": "c1-chiffres-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Esses dados não permitem concluir.”",
+              "answer": "Ces données ne permettent pas de conclure",
+              "tip": "Permettre de.",
+              "id": "c1-chiffres-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “O desemprego recuou um ponto.”",
+              "answer": "Le chômage a reculé d’un point",
+              "tip": "Reculer de.",
+              "id": "c1-chiffres-q7"
+            }
+          ]
+        },
+        {
+          "id": "c1-certitude",
+          "title": "Sans doute, sûrement, peut-être",
+          "description": "Graus de certeza",
+          "goal": "Graduar afirmações com precisão",
+          "theory": {
+            "concept": "Algumas expressões enganam: sans doute exprime probabilidade, não certeza.",
+            "rule": "Sans aucun doute (certeza); sans doute (provavelmente); il se peut que + subj.; il est probable que + indic.; il est peu probable que + subj.; nul doute que + subj. ou indic.",
+            "examples": [
+              {
+                "source": "Il viendra sans doute.",
+                "target": "Ele provavelmente virá."
+              },
+              {
+                "source": "Il se peut qu’elle ait oublié.",
+                "target": "Pode ser que ela tenha esquecido."
+              },
+              {
+                "source": "Il est peu probable qu’ils acceptent.",
+                "target": "É pouco provável que aceitem."
+              }
+            ],
+            "mistake": "Il est probable que pede indicativo; il est possible que, subjuntivo.",
+            "practice": "Gradue uma previsão em quatro níveis de certeza."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual expressão exprime certeza total?",
+              "choices": [
+                "sans doute",
+                "sans aucun doute",
+                "peut-être",
+                "il se peut"
+              ],
+              "answer": "sans aucun doute",
+              "tip": "Aucun reforça.",
+              "id": "c1-certitude-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Il est probable qu’il ___.”",
+              "choices": [
+                "pleuve à",
+                "pleuvoir",
+                "plût-il",
+                "pleuvra"
+              ],
+              "answer": "pleuvra",
+              "tip": "Indicativo.",
+              "id": "c1-certitude-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "sans doute",
+                  "provavelmente"
+                ],
+                [
+                  "il se peut que",
+                  "pode ser que"
+                ],
+                [
+                  "nul doute",
+                  "não há dúvida"
+                ],
+                [
+                  "vraisemblablement",
+                  "ao que tudo indica"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Modalização.",
+              "id": "c1-certitude-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Pode ser que tenhamos errado.”",
+              "tokens": [
+                "se",
+                "que",
+                "nous",
+                "trompés",
+                "Il",
+                "peut",
+                "nous",
+                "soyons"
+              ],
+              "answer": "Il se peut que nous nous soyons trompés",
+              "tip": "Subjuntivo passado.",
+              "id": "c1-certitude-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é o grau de certeza?",
+              "speech": "Il a dû manquer son train",
+              "choices": [
+                "obrigação",
+                "certeza de que não perdeu",
+                "suposição forte sobre o passado",
+                "intenção"
+              ],
+              "answer": "suposição forte sobre o passado",
+              "tip": "Devoir de probabilidade.",
+              "id": "c1-certitude-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “É pouco provável que o projeto avance.”",
+              "answer": "Il est peu probable que le projet avance",
+              "tip": "Subjuntivo.",
+              "id": "c1-certitude-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Ela deve estar no escritório.”",
+              "answer": "Elle doit être au bureau",
+              "tip": "Devoir de suposição.",
+              "id": "c1-certitude-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-u8",
+      "number": "54",
+      "title": "Vie professionnelle avancée",
+      "subtitle": "Diplomacia, síntese e entrevista",
+      "color": "#eb81ae",
+      "icon": "🏛️",
+      "level": "C1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "c1-diplomatie",
+          "title": "Dire non avec tact",
+          "description": "Diplomacia profissional",
+          "goal": "Recusar e criticar sem ferir",
+          "theory": {
+            "concept": "A crítica diplomática usa condicional, litote e reconhecimento do mérito.",
+            "rule": "Je me demande s’il ne serait pas préférable de… Ce n’est pas sans intérêt, mais… J’aurais quelques réserves. Sauf erreur de ma part… Si je puis me permettre…",
+            "examples": [
+              {
+                "source": "J’aurais une petite réserve sur le calendrier.",
+                "target": "Teria uma pequena ressalva sobre o cronograma."
+              },
+              {
+                "source": "Sauf erreur de ma part, ce point manque.",
+                "target": "Salvo engano meu, falta este item."
+              },
+              {
+                "source": "Ne serait-il pas préférable d’attendre ?",
+                "target": "Não seria melhor esperar?"
+              }
+            ],
+            "mistake": "A litote pas mauvais pode significar bastante bom.",
+            "practice": "Critique uma proposta mantendo a relação."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual formulação é mais diplomática?",
+              "choices": [
+                "Ce point est nul.",
+                "Ne serait-il pas préférable de revoir ce point ?",
+                "Refaites tout ça.",
+                "Vous n’avez rien compris."
+              ],
+              "answer": "Ne serait-il pas préférable de revoir ce point ?",
+              "tip": "Pergunta no condicional.",
+              "id": "c1-diplomatie-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Sauf ___ de ma part, la date a changé.”",
+              "choices": [
+                "faute à",
+                "tort",
+                "faux pas de",
+                "erreur"
+              ],
+              "answer": "erreur",
+              "tip": "Sauf erreur.",
+              "id": "c1-diplomatie-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "une réserve",
+                  "uma ressalva"
+                ],
+                [
+                  "nuancer",
+                  "matizar"
+                ],
+                [
+                  "ménager",
+                  "poupar, tratar com tato"
+                ],
+                [
+                  "une suggestion",
+                  "uma sugestão"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Diplomacia.",
+              "id": "c1-diplomatie-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Se me permite, há um risco.”",
+              "tokens": [
+                "je",
+                "me",
+                "il",
+                "a",
+                "risque",
+                "Si",
+                "puis",
+                "permettre,",
+                "y",
+                "un"
+              ],
+              "answer": "Si je puis me permettre, il y a un risque",
+              "tip": "Je puis = je peux formal.",
+              "id": "c1-diplomatie-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que o colega quer dizer?",
+              "speech": "C’est une idée intéressante, mais sans doute un peu prématurée",
+              "choices": [
+                "aprova para já",
+                "acha a ideia inútil",
+                "acha que não é o momento",
+                "pede aplicação imediata"
+              ],
+              "answer": "acha que não é o momento",
+              "tip": "Prématurée.",
+              "id": "c1-diplomatie-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Eu teria algumas ressalvas.”",
+              "answer": "J’aurais quelques réserves",
+              "tip": "Condicional.",
+              "id": "c1-diplomatie-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Talvez fosse bom ouvir a equipe.”",
+              "answer": "Il serait peut-être bon de consulter l’équipe",
+              "tip": "Il serait bon de.",
+              "id": "c1-diplomatie-q7"
+            }
+          ]
+        },
+        {
+          "id": "c1-synthese-note",
+          "title": "La note de synthèse",
+          "description": "Síntese profissional",
+          "goal": "Reunir documentos em uma nota objetiva",
+          "theory": {
+            "concept": "A nota de síntese organiza ideias por tema, sem opinião pessoal.",
+            "rule": "Introduction: contexte et problématique. Plan par idées, non par documents. Reformuler, hiérarchiser, attribuer. Sans commentaire personnel. Connecteurs: à cet égard, par ailleurs, en définitive.",
+            "examples": [
+              {
+                "source": "Les trois documents s’accordent sur ce point.",
+                "target": "Os três documentos concordam nisso."
+              },
+              {
+                "source": "À cet égard, les chiffres divergent.",
+                "target": "Nesse aspecto, os números divergem."
+              },
+              {
+                "source": "En définitive, la question reste ouverte.",
+                "target": "Em definitivo, a questão segue aberta."
+              }
+            ],
+            "mistake": "Não resuma documento por documento nem acrescente sua opinião.",
+            "practice": "Sintetize duas fontes em um parágrafo temático."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "O que se deve evitar numa síntese?",
+              "choices": [
+                "reformular",
+                "dar a própria opinião",
+                "hierarquizar",
+                "atribuir as ideias"
+              ],
+              "answer": "dar a própria opinião",
+              "tip": "Síntese é objetiva.",
+              "id": "c1-synthese-note-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Les auteurs s’___ sur l’urgence.”",
+              "choices": [
+                "accordent de",
+                "accrochent",
+                "accommodent",
+                "accordent"
+              ],
+              "answer": "accordent",
+              "tip": "S’accorder sur.",
+              "id": "c1-synthese-note-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "une problématique",
+                  "uma questão central"
+                ],
+                [
+                  "hiérarchiser",
+                  "hierarquizar"
+                ],
+                [
+                  "par ailleurs",
+                  "além disso"
+                ],
+                [
+                  "en définitive",
+                  "em definitivo"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Organização.",
+              "id": "c1-synthese-note-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “As opiniões divergem quanto ao financiamento.”",
+              "tokens": [
+                "avis",
+                "quant",
+                "financement",
+                "Les",
+                "divergent",
+                "au"
+              ],
+              "answer": "Les avis divergent quant au financement",
+              "tip": "Quant à.",
+              "id": "c1-synthese-note-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a instrução?",
+              "speech": "Dégagez les idées principales sans recopier le texte",
+              "choices": [
+                "copiar os trechos",
+                "opinar sobre o texto",
+                "extrair ideias sem copiar",
+                "traduzir o texto"
+              ],
+              "answer": "extrair ideias sem copiar",
+              "tip": "Dégager.",
+              "id": "c1-synthese-note-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “O primeiro texto trata das causas.”",
+              "answer": "Le premier texte traite des causes",
+              "tip": "Traiter de.",
+              "id": "c1-synthese-note-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Em resumo, nenhuma solução se impõe.”",
+              "answer": "En somme, aucune solution ne s’impose",
+              "tip": "S’imposer.",
+              "id": "c1-synthese-note-q7"
+            }
+          ]
+        },
+        {
+          "id": "c1-entretien-avance",
+          "title": "Défendre son parcours",
+          "description": "Entrevista avançada",
+          "goal": "Responder a perguntas difíceis em entrevista",
+          "theory": {
+            "concept": "Uma boa resposta liga experiência concreta, aprendizado e projeto.",
+            "rule": "Mon parcours m’a amené à… J’ai été confronté à… J’en ai tiré… Je dirais que mon point d’amélioration est… C’est précisément ce qui motive ma candidature.",
+            "examples": [
+              {
+                "source": "J’ai été amenée à diriger une petite équipe.",
+                "target": "Acabei dirigindo uma pequena equipe."
+              },
+              {
+                "source": "J’en ai tiré des enseignements précieux.",
+                "target": "Tirei disso lições valiosas."
+              },
+              {
+                "source": "Je m’efforce de déléguer davantage.",
+                "target": "Esforço-me para delegar mais."
+              }
+            ],
+            "mistake": "Candidature é a inscrição; candidat é a pessoa.",
+            "practice": "Responda a “quel est votre principal défaut ?” com um exemplo."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “J’ai été ___ à coordonner le projet.”",
+              "choices": [
+                "emporté",
+                "amené",
+                "apporté",
+                "mené de"
+              ],
+              "answer": "amené",
+              "tip": "Être amené à.",
+              "id": "c1-entretien-avance-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "O que significa “mes atouts”?",
+              "choices": [
+                "minhas dívidas",
+                "meus defeitos",
+                "meus estudos",
+                "meus pontos fortes"
+              ],
+              "answer": "meus pontos fortes",
+              "tip": "Atout = trunfo.",
+              "id": "c1-entretien-avance-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "un parcours",
+                  "uma trajetória"
+                ],
+                [
+                  "un atout",
+                  "um ponto forte"
+                ],
+                [
+                  "une lacune",
+                  "uma lacuna"
+                ],
+                [
+                  "s’investir",
+                  "dedicar-se"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Entrevista.",
+              "id": "c1-entretien-avance-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Essa experiência me ensinou a ouvir.”",
+              "tokens": [
+                "expérience",
+                "appris",
+                "écouter",
+                "Cette",
+                "m’a",
+                "à"
+              ],
+              "answer": "Cette expérience m’a appris à écouter",
+              "tip": "Apprendre à.",
+              "id": "c1-entretien-avance-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que o recrutador pergunta?",
+              "speech": "Comment gérez-vous les désaccords au sein d’une équipe ?",
+              "choices": [
+                "quanto quer ganhar",
+                "por que saiu",
+                "como lida com desacordos",
+                "quando pode começar"
+              ],
+              "answer": "como lida com desacordos",
+              "tip": "Désaccord.",
+              "id": "c1-entretien-avance-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Estou pronto para assumir mais responsabilidades.”",
+              "answer": "Je suis prêt à assumer davantage de responsabilités",
+              "tip": "Davantage de.",
+              "id": "c1-entretien-avance-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Foi o que me levou a me candidatar.”",
+              "answer": "C’est ce qui m’a poussé à postuler",
+              "tip": "Pousser à.",
+              "id": "c1-entretien-avance-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-u9",
+      "number": "55",
+      "title": "Le français tel qu’il se parle",
+      "subtitle": "Oralidade, expressões e registros",
+      "color": "#9274fb",
+      "icon": "🎙️",
+      "level": "C1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "c1-oral-spontane",
+          "title": "Chais pas, t’as vu ?",
+          "description": "Fala espontânea",
+          "goal": "Compreender as reduções da fala corrente",
+          "theory": {
+            "concept": "Na conversa, sons e palavras desaparecem sem que a frase seja “errada”.",
+            "rule": "Queda do ne (je sais pas); tu → t’ (t’as); il y a → y a; je ne sais pas → chais pas; queda do e (p’tit). Entenda, mas não escreva assim em textos formais.",
+            "examples": [
+              {
+                "source": "Y a personne.",
+                "target": "Não tem ninguém."
+              },
+              {
+                "source": "T’as pas vu mes clés ?",
+                "target": "Você não viu minhas chaves?"
+              },
+              {
+                "source": "Chuis crevé.",
+                "target": "Tô morto de cansaço."
+              }
+            ],
+            "mistake": "Reconhecer a redução não é obrigar-se a usá-la.",
+            "practice": "Reescreva cinco frases faladas no registro padrão."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "“Y a pas de souci” em registro padrão é:",
+              "choices": [
+                "Il a pas des soucis.",
+                "Il n’y a pas de souci.",
+                "Ils ont pas de souci.",
+                "Il n’y a pas le soin."
+              ],
+              "answer": "Il n’y a pas de souci.",
+              "tip": "Y a = il y a.",
+              "id": "c1-oral-spontane-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "“T’es où ?” equivale a:",
+              "choices": [
+                "Où est-il ?",
+                "Tu vas où avec qui ?",
+                "Es-tu doux ?",
+                "Où es-tu ?"
+              ],
+              "answer": "Où es-tu ?",
+              "tip": "T’es = tu es.",
+              "id": "c1-oral-spontane-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "chais pas",
+                  "je ne sais pas"
+                ],
+                [
+                  "chuis",
+                  "je suis"
+                ],
+                [
+                  "y a",
+                  "il y a"
+                ],
+                [
+                  "p’tit",
+                  "petit"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Reduções.",
+              "id": "c1-oral-spontane-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Não tem problema. (registro padrão)”",
+              "tokens": [
+                "n’y",
+                "pas",
+                "problème",
+                "Il",
+                "a",
+                "de"
+              ],
+              "answer": "Il n’y a pas de problème",
+              "tip": "Forma completa.",
+              "id": "c1-oral-spontane-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que a pessoa quer dizer?",
+              "speech": "J’sais pas, j’verrai",
+              "choices": [
+                "já viu tudo",
+                "não quer ver",
+                "não sabe e vai ver",
+                "sabe muito bem"
+              ],
+              "answer": "não sabe e vai ver",
+              "tip": "J’sais = je sais.",
+              "id": "c1-oral-spontane-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Você não entendeu nada. (registro padrão)”.",
+              "answer": "Tu n’as rien compris",
+              "tip": "Com ne.",
+              "id": "c1-oral-spontane-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Não se preocupe. (registro padrão)”",
+              "answer": "Ne t’en fais pas",
+              "tip": "S’en faire.",
+              "id": "c1-oral-spontane-q7"
+            }
+          ]
+        },
+        {
+          "id": "c1-idiomes",
+          "title": "Avoir le cafard",
+          "description": "Expressões idiomáticas",
+          "goal": "Entender e usar imagens correntes",
+          "theory": {
+            "concept": "Expressões idiomáticas não se traduzem palavra por palavra.",
+            "rule": "Avoir le cafard (estar para baixo), poser un lapin (dar o bolo), tomber dans les pommes (desmaiar), coûter les yeux de la tête, mettre les pieds dans le plat (dar um fora), avoir un chat dans la gorge.",
+            "examples": [
+              {
+                "source": "Il m’a posé un lapin.",
+                "target": "Ele me deu o bolo."
+              },
+              {
+                "source": "Ce sac coûte les yeux de la tête.",
+                "target": "Essa bolsa custa os olhos da cara."
+              },
+              {
+                "source": "J’ai un chat dans la gorge.",
+                "target": "Estou rouco."
+              }
+            ],
+            "mistake": "Não invente traduções literais de expressões brasileiras.",
+            "practice": "Conte um episódio usando três expressões."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "“Poser un lapin” significa:",
+              "choices": [
+                "cozinhar um coelho",
+                "faltar a um encontro",
+                "fazer uma pergunta",
+                "contar uma mentira"
+              ],
+              "answer": "faltar a um encontro",
+              "tip": "Dar o bolo.",
+              "id": "c1-idiomes-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle est tombée dans les ___.” (desmaiou)",
+              "choices": [
+                "poires",
+                "prunes",
+                "pêches",
+                "pommes"
+              ],
+              "answer": "pommes",
+              "tip": "Expressão fixa.",
+              "id": "c1-idiomes-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "avoir la flemme",
+                  "ter preguiça"
+                ],
+                [
+                  "avoir le trac",
+                  "ter nervosismo de palco"
+                ],
+                [
+                  "donner un coup de main",
+                  "dar uma mão"
+                ],
+                [
+                  "être dans la lune",
+                  "estar no mundo da lua"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Imagens do cotidiano.",
+              "id": "c1-idiomes-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Você pode me dar uma mãozinha?”",
+              "tokens": [
+                "peux",
+                "donner",
+                "coup",
+                "main",
+                "Tu",
+                "me",
+                "un",
+                "de"
+              ],
+              "answer": "Tu peux me donner un coup de main",
+              "tip": "Coup de main.",
+              "id": "c1-idiomes-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que a pessoa sente?",
+              "speech": "J’ai un peu le cafard en ce moment",
+              "choices": [
+                "viu uma barata",
+                "está com fome",
+                "está um pouco para baixo",
+                "está com pressa"
+              ],
+              "answer": "está um pouco para baixo",
+              "tip": "Cafard = tristeza.",
+              "id": "c1-idiomes-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Isso custou os olhos da cara.”",
+              "answer": "Ça a coûté les yeux de la tête",
+              "tip": "Yeux de la tête.",
+              "id": "c1-idiomes-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Ele está sempre no mundo da lua.”",
+              "answer": "Il est toujours dans la lune",
+              "tip": "Dans la lune.",
+              "id": "c1-idiomes-q7"
+            }
+          ]
+        },
+        {
+          "id": "c1-registres-argot",
+          "title": "Boulot, bouquin, bagnole",
+          "description": "Vocabulário familiar",
+          "goal": "Alternar entre registro padrão e familiar",
+          "theory": {
+            "concept": "Muitas palavras têm par familiar, adequado só entre próximos.",
+            "rule": "Travail → boulot; livre → bouquin; voiture → bagnole; argent → fric; manger → bouffer; homme → mec; fille → nana; vêtements → fringues; fatigué → crevé. Verlan: meuf, ouf, relou.",
+            "examples": [
+              {
+                "source": "J’ai trop de boulot.",
+                "target": "Tenho trabalho demais."
+              },
+              {
+                "source": "Il est sympa, ce mec.",
+                "target": "Esse cara é legal."
+              },
+              {
+                "source": "C’est relou !",
+                "target": "Que saco!"
+              }
+            ],
+            "mistake": "Numa entrevista ou carta, use a palavra padrão.",
+            "practice": "Transforme um recado familiar em e-mail formal."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "O equivalente padrão de “bouquin” é:",
+              "choices": [
+                "voiture",
+                "livre",
+                "travail",
+                "argent"
+              ],
+              "answer": "livre",
+              "tip": "Bouquin = livro.",
+              "id": "c1-registres-argot-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete em registro familiar: “J’ai plus de ___.” (dinheiro)",
+              "choices": [
+                "frac",
+                "froc à part",
+                "friche",
+                "fric"
+              ],
+              "answer": "fric",
+              "tip": "Fric.",
+              "id": "c1-registres-argot-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "le boulot",
+                  "o trabalho"
+                ],
+                [
+                  "la bagnole",
+                  "o carro"
+                ],
+                [
+                  "les fringues",
+                  "as roupas"
+                ],
+                [
+                  "bouffer",
+                  "comer"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Familiar.",
+              "id": "c1-registres-argot-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Ele está exausto. (familiar)”",
+              "tokens": [
+                "est",
+                "Il",
+                "crevé"
+              ],
+              "answer": "Il est crevé",
+              "tip": "Crevé.",
+              "id": "c1-registres-argot-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Em registro padrão, o que se diz?",
+              "speech": "J’me suis acheté une bagnole",
+              "choices": [
+                "que comprou uma bolsa",
+                "que alugou uma casa",
+                "que comprou um carro",
+                "que vendeu o carro"
+              ],
+              "answer": "que comprou um carro",
+              "tip": "Bagnole = carro.",
+              "id": "c1-registres-argot-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Gostaria de falar do meu trabalho. (formal)”.",
+              "answer": "Je souhaiterais parler de mon travail",
+              "tip": "Registro formal.",
+              "id": "c1-registres-argot-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Que saco, perdi o ônibus. (familiar)”",
+              "answer": "C’est relou, j’ai raté le bus",
+              "tip": "Relou é verlan de lourd.",
+              "id": "c1-registres-argot-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-u1",
+      "number": "56",
       "title": "Précision",
       "subtitle": "Valores dos tempos, concordância e ritmo",
       "color": "#4f7cff",
@@ -19239,7 +21139,7 @@
     },
     {
       "id": "c2-u2",
-      "number": "52",
+      "number": "57",
       "title": "Lexique fin",
       "subtitle": "Parônimos, provérbios e evolução da língua",
       "color": "#57c7c1",
@@ -19615,7 +21515,7 @@
     },
     {
       "id": "c2-u3",
-      "number": "53",
+      "number": "58",
       "title": "Discours",
       "subtitle": "Retórica, tradução e crítica",
       "color": "#ffb56b",
@@ -19998,7 +21898,7 @@
     },
     {
       "id": "c2-u4",
-      "number": "54",
+      "number": "59",
       "title": "Maîtrise",
       "subtitle": "Registro, ortografia e preparação final",
       "color": "#eb81ae",

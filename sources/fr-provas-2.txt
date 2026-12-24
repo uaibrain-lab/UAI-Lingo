@@ -944,3 +944,122 @@ Le nombre d’inscrits a doublé. | Le nombre d’inscrits a douté. | Le nombre
 Nem todos têm as mesmas oportunidades. | Tous n’ont pas les mêmes chances. | Tous ont pas les mêmes de chances. | Ni tous ont les mêmes chances. | Pas tous avoir même chance.
 Il importe que l’école ___ à chacun. | s’adapte | adapte-t | s’adaptera | s’adapter
 La formation continue se développe. | La formation continue se dégrade. | La fondation continue se développe. | La formation commune se développe.
+@c1-concession-soutenue
+Si étrange que cela ___, c’est exact. | paraisse | paraît | paraîtra | paraîtrait
+___ talentueuse qu’elle soit, elle doit travailler. | Quelque | Quoique | Quelle | Quoi
+Quoi qu’il arrive, je serai là. | Quoi qu’il advienne, je serai là. | Quoiqu’il arrive tard, je serai là. | Quoi qu’il arrive, je serai las.
+Por mais que eu releia, não entendo. | J’ai beau relire, je ne comprends pas. | J’ai beau que je relise, je ne comprends pas. | J’ai bien relu, je ne comprends pas. | Beau que je relis, je comprends pas.
+___ que fût son mérite, il resta modeste. | Quel | Quelle | Quels | Quoi
+Quelles que soient les critiques, il persiste. | Quelles que soient les crises, il persiste. | Quelle que soit la critique, il persiste. | Quelles que soient les critiques, il hésite.
+
+@c1-conditionnel-journalistique
+Le chanteur ___ hospitalisé hier soir, à confirmer. | aurait été | a été sans doute pas | ait été | eût-il
+___ les premières estimations, le bilan s’alourdirait. | D’après | Après que | Auprès | À travers de
+Le gouvernement préparerait une réforme. | Le gouvernement préparait une réforme. | Le gouvernement préparera une réforme. | Le gouvernement présenterait une réforme.
+O acusado teria mentido. | L’accusé aurait menti. | L’accusé avait menti. | L’accusé aura à mentir. | L’accusé aurait mentir.
+Cette information reste à ___. | vérifier | vérifié | vérification | vérifiant
+Selon la police, il n’y aurait aucune victime. | Selon la police, il n’y avait aucune victime. | Selon la presse, il n’y aurait aucune victime. | Selon la police, il y aurait une victime.
+
+@c1-refutation
+Il n’en ___ pas moins que la question se pose. | demeure | demeurera-t | reste de | tient à
+Ce serait aller un peu vite en ___. | besogne | travail | œuvre | tâche
+Rien ne prouve que ce soit le cas. | Rien ne prouve que ce soit la cause. | Tout prouve que c’est le cas. | Rien ne trouve que ce soit le cas.
+Essa tese é sedutora, mas contestável. | Cette thèse est séduisante, mais contestable. | Cette thèse est séduite, mais contestée de. | Ce thèse est séduisant, mais contestable. | Cette thèse séduit mais contestant.
+On ne ___ réduire le débat à un chiffre. | saurait | saura-t | sache pas | savait-on
+Votre exemple ne vaut pas règle générale. | Votre exemple ne veut pas de règle générale. | Votre exemple vaut règle générale. | Notre exemple ne vaut pas règle générale.
+
+@c1-participe-absolu
+Les formalités ___, vous pourrez embarquer. | accomplies | accomplis | accompli | accomplir
+___ son âge, on lui a offert un siège. | Vu | Voyant de | Vue à | Voir
+Le calme revenu, la séance reprit. | Le calme revint, la séance reprit. | Le calme revenu, la scène reprit. | Le calme revenu, la séance prit fin.
+Feitas as contas, sobra pouco. | Les comptes faits, il reste peu. | Les comptes fait, il reste peu. | Faisant les comptes à, reste peu. | Les comptes faire, il reste peu.
+L’hiver ___, le col sera fermé. | approchant | approché à | approche à | approchait
+Toutes choses égales d’ailleurs, le prix monte. | Toutes choses égales d’ailleurs, le prix baisse. | Toutes les choses étaient égales ailleurs. | Toutes choses égales par ailleurs, le pli monte.
+
+@c1-subj-imparfait-lecture
+Il aurait voulu que nous ___ présents. (literário) | fussions | fûmes | serons | serions-nous
+Qu’il l’___ voulu ou non, le fait était là. | eût | eut | ait été | avait-il
+Il fallait qu’elle se tût. | Il fallait qu’elle se tînt. | Il fallait qu’elle se taise ou parte. | Il fallait qu’elle sût tout.
+Dir-se-ia uma criança. | On eût dit un enfant. | On eut dit un enfant à. | On dirait-il enfant un. | On eût dire un enfant.
+Sans qu’il s’en ___, la nuit était venue. (literário) | aperçût | aperçut | apercevra | apercevrait
+Nul n’eût imaginé pareille fin. | Nul n’eût imaginé pareille faim. | Nul n’a imaginé pareille fin. | Nul n’eût imaginé pareil lien.
+
+@c1-dont-ou-quoi
+Ce ___ nous rêvons, c’est d’une maison. | dont | que | à quoi | qui
+Ce ___ je réfléchis le plus, c’est au départ. | à quoi | dont | que | qui
+Ce qui compte, c’est le résultat. | Ce qu’il compte, c’est le résultat. | Ce qui compte, c’est le résumé. | Ce que je compte, c’est le résultat.
+Era aquilo que eu temia. | C’était ce que je redoutais. | C’était ce dont je redoutais. | C’était ce qui je redoutais. | C’était à quoi je redoutais.
+Il m’a tout avoué, ce à quoi je ne m’___ pas. | attendais | entendais | étendais | attardais
+Voilà de quoi réfléchir. | Voilà de quoi rafraîchir. | Voilà de qui réfléchir. | Voilà le droit de réfléchir.
+
+@c1-editorial
+Ce ___ « progrès » coûte cher aux habitants. | soi-disant | soit disant | soi-disent | en disant
+L’éditorialiste ne mâche pas ses ___. | mots | maux | mets | mois
+La mesure fait l’unanimité contre elle. | La mesure fait l’unanimité pour elle. | La mesure fait l’humanité contre elle. | La mesure a l’unanimité contre elle.
+Como se não bastasse, os preços subiram. | Comme si cela ne suffisait pas, les prix ont augmenté. | Comme si ça ne suffit, les prix augmenter. | Comme il n’est pas assez, les prix montaient. | Comme si cela n’était suffisant pas les prix.
+L’auteur prend clairement ___ pour les riverains. | parti | part | partie | partage
+Il y a de quoi s’interroger. | Il y a de quoi s’interrompre. | Il a de quoi s’interroger. | Il y a des lois à s’interroger.
+
+@c1-chiffres
+Le budget s’élève ___ deux millions. | à | de | en | par
+___ un cinquième des élèves est absent. | Près d’ | Près à | Auprès d’ | Après d’
+Les prix ont doublé en dix ans. | Les prix ont triplé en dix ans. | Les prix ont doublé en deux ans. | Les frais ont doublé en dix ans.
+Mais da metade dos entrevistados discorda. | Plus de la moitié des sondés désapprouve. | Plus que moitié des sondés désapprouve. | La plus moitié des sondés désapprouve. | Plus de demi sondés désapprouve.
+Cette corrélation n’implique pas un lien de ___ à effet. | cause | chose | case | causer
+La tendance s’est inversée au printemps. | La tendance s’est inventée au printemps. | La tendance s’est confirmée au printemps. | La tendance s’est inversée à temps.
+
+@c1-certitude
+Il se peut qu’il ___ raison. | ait | a | aura-t | avait
+Tu ___ te tromper : vérifie. (possibilidade) | peux | dois de | sais à | pourrais à
+Elle aura oublié notre rendez-vous. | Elle avait oublié notre rendez-vous. | Elle aurait oublié notre rendez-vous. | Elle aura oublié votre rendez-vous.
+Não há dúvida de que ele sabia. | Nul doute qu’il savait. | Nul doute de qu’il savait. | Sans doute qu’il ne sut pas. | Aucune doute il savait.
+Il est peu probable qu’elle ___ à temps. | arrive | arrivera | arrivait | arrivée
+Il y a fort à parier qu’il refusera. | Il y a fort à parler quand il refusera. | Il y a fort à parier qu’il refusa. | Il y a tort à parier qu’il refusera.
+
+@c1-diplomatie
+Permettez-moi de ___ légèrement ce constat. | nuancer | nuage de | nuire | nouer
+Je ne suis pas ___ fait convaincu. | tout à | à tout | du tout | tout de
+Ce n’est pas une mauvaise piste. | Ce n’est pas une mauvaise pioche. | C’est une très mauvaise piste. | Ce n’est pas ma mauvaise piste.
+Receio não poder aceitar. | Je crains de ne pas pouvoir accepter. | Je crains ne pas accepter pouvoir. | J’ai peur que je peux pas accepter. | Je crains de pas je puisse accepter.
+Nous gagnerions ___ en reparler. | à | de | pour | que
+Je partage votre avis, à une nuance près. | Je partage votre avis, à une nuance prête. | Je partage votre avis sans nuance. | Je partage votre avion, à une nuance près.
+
+@c1-synthese-note
+Le rapport ___ l’accent sur la prévention. | met | fait | donne | porte
+Il convient de citer les sources ___ de paraphraser. | plutôt que | plus tôt de | au lieu que | à la place
+La synthèse doit rester neutre. | La synthèse doit être neuve. | La synthèse doit rester nette. | La syntaxe doit rester neutre.
+Os dois autores chegam à mesma conclusão. | Les deux auteurs aboutissent à la même conclusion. | Les deux auteurs aboutissent de même conclusion. | Les deux auteurs arrivent la conclusion même. | Les deux auteurs aboutent à même.
+Ce phénomène est ___ à plusieurs facteurs. | imputable | imputé de | imputant | impute
+Les documents se complètent utilement. | Les documents se contredisent utilement. | Les documents se complètent inutilement. | Les documents se complaisent utilement.
+
+@c1-entretien-avance
+Je souhaite mettre mes compétences au ___ de votre équipe. | service | serveur | servi | sévice
+Il m’est arrivé ___ commettre des erreurs. | de | à | que | pour
+Mon expérience à l’étranger est un véritable atout. | Mon expérience à l’étranger est un véritable ajout. | Mon expérience étrange est un véritable atout. | Son expérience à l’étranger est un véritable atout.
+Tenho tendência a querer fazer tudo sozinho. | J’ai tendance à vouloir tout faire seul. | J’ai tendance de vouloir faire tout seul à. | Je tends vouloir tout faire seul de. | J’ai une tendance que je veux tout seul.
+Je reste à l’___ des critiques. | écoute | écouter | écoutant | écoutée
+Qu’est-ce qui vous distingue des autres candidats ? | Qu’est-ce qui vous dérange des autres candidats ? | Qu’est-ce qui vous distingue des autres candidatures ? | Qu’est-ce que vous distinguez des autres ?
+
+@c1-oral-spontane
+Forma escrita de “faut pas” : « Il ne faut ___. » | pas | point de pas | rien pas | non
+“Ça roule ?” significa: “Tudo ___?” | bem | rodando de carro | girando | na estrada
+Y a plus de café. | Y a plein de café. | Il y avait du café. | Y a pas de cave.
+Deixa pra lá. (familiar) | Laisse tomber. | Laisse tomber à. | Fais tomber. | Laisse-le tombé de.
+« T’inquiète » veut dire : ne t’inquiète ___. | pas | plus rien de | point de | jamais plus
+Tu peux pas savoir à quel point ! | Tu peux pas savoir à quelle heure ! | Tu veux pas savoir à quel point ! | Tu peux pas voir à quel point !
+
+@c1-idiomes
+J’ai la ___ de sortir ce soir : je reste au lit. | flemme | flamme | femme | ferme
+Ne tourne pas autour du ___ : dis-le. | pot | puits | pont | port
+Il a un poil dans la main. | Il a un pli dans la main. | Il a un poil dans le main de thé. | Elle a un poil dans la main.
+Chega de rodeios. | Arrête de tourner autour du pot. | Arrête de tourner le pot autour. | Cesse tourner au pot. | Arrête des ronds du pot.
+C’est la goutte d’eau qui fait déborder le ___. | vase | verre de vase | vaisselle | vague
+On a eu une peur bleue. | On a eu une peau bleue. | On a eu une fleur bleue. | On a eu une heure bleue.
+
+@c1-registres-argot
+“Une meuf” é, em verlan, uma ___. | femme | ferme | fête | mère de famille
+Dans une lettre, on écrit « enfants » et non « ___ ». | gosses | gousses | gorges | gaz
+Il bosse dans une petite boîte. | Il bosse dans une petite botte. | Il brosse une petite boîte. | Elle bosse dans une petite boîte.
+Esse filme é incrível. (familiar) | Ce film est ouf. | Ce film est œuf. | Ce film est ouvre. | Ce film est à fou de.
+“Piger” signifie ___. (entender) | comprendre | comprimer | complaire | compter
+Passe-moi tes notes, s’il te plaît. | Passe-moi tes bottes, s’il te plaît. | Passe-moi ta note, s’il te plaît. | Passez-moi vos notes, s’il vous plaît.

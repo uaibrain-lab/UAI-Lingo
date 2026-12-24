@@ -609,3 +609,78 @@ Depuis qu’elle travaille à distance, Claire gagne deux heures par jour. Elle 
 Une enquête récente montre que le décrochage touche surtout les lycéens qui travaillent. Plusieurs établissements proposent désormais des horaires aménagés, avec des résultats encourageants.
 ? Quem é mais afetado pela evasão? | Alunos do ensino médio que trabalham | Alunos do fundamental | Professores | Universitários => surtout les lycéens qui travaillent
 ? Que solução é testada? | Horários adaptados | Turmas maiores | Menos matérias | Bolsas em dinheiro => des horaires aménagés
+
+@c1-concession-soutenue
+Le maire a beau multiplier les promesses, les riverains demeurent méfiants. Si séduisant que paraisse le projet, ils en réclament d’abord le chiffrage, quitte à retarder les travaux.
+? Como estão os moradores? | Continuam desconfiados | Totalmente convencidos | Indiferentes | Mudaram-se => les riverains demeurent méfiants
+? O que exigem antes de tudo? | O cálculo dos custos | O início das obras | Mais promessas | A renúncia do prefeito => ils en réclament d’abord le chiffrage
+
+@c1-conditionnel-journalistique
+Selon un quotidien régional, la direction envisagerait de supprimer quarante postes. Des réunions auraient déjà eu lieu. Interrogée, l’entreprise n’a ni confirmé ni démenti.
+? O que a empresa respondeu? | Não confirmou nem negou | Confirmou os cortes | Negou tudo | Anunciou contratações => n’a ni confirmé ni démenti
+? Quantos postos seriam cortados? | Quarenta | Catorze | Quatrocentos | Nenhum => supprimer quarante postes
+
+@c1-refutation
+On prétend que la gratuité des transports viderait les routes. Or, dans plusieurs villes, elle a surtout attiré d’anciens piétons. L’idée n’est pas absurde, mais elle ne suffit pas sans une offre plus dense.
+? Segundo o texto, quem a gratuidade atraiu? | Antigos pedestres | Motoristas | Turistas | Ciclistas apenas => d’anciens piétons
+? Qual é a conclusão? | A ideia precisa de mais oferta para funcionar | A ideia é absurda | Basta a gratuidade | As estradas ficaram vazias => elle ne suffit pas sans une offre plus dense
+
+@c1-participe-absolu
+La marée descendue, les pêcheurs gagnèrent les rochers. Le vent se levant, les plus prudents rebroussèrent chemin, leurs paniers à moitié vides.
+? Quando os pescadores foram às rochas? | Depois que a maré baixou | Antes da maré | Durante a tempestade | À noite => La marée descendue
+? Por que alguns voltaram? | O vento começou a soprar | Os cestos estavam cheios | A maré subiu | Anoiteceu => Le vent se levant
+
+@c1-subj-imparfait-lecture
+Le vieux notaire exigea qu’on fermât les volets avant qu’il ne parlât. Quoiqu’il fût affaibli, sa voix demeurait nette, et nul n’eût osé l’interrompre.
+? O que o notário exigiu primeiro? | Que fechassem as venezianas | Que saíssem | Que o interrompessem | Que abrissem as janelas => exigea qu’on fermât les volets
+? Como era sua voz? | Clara apesar da fraqueza | Fraca e confusa | Ausente | Alta e irritada => sa voix demeurait nette
+
+@c1-dont-ou-quoi
+La directrice a exposé ce sur quoi porterait l’audit. Ce dont les salariés se plaignent depuis des mois, à savoir le manque d’effectifs, n’y figurait pas, ce qui a déclenché un tollé.
+? O que ficou fora da auditoria? | A falta de pessoal | Os salários | Os horários | O orçamento => le manque d’effectifs, n’y figurait pas
+? Qual foi a reação? | Indignação geral | Aplausos | Indiferença | Alívio => ce qui a déclenché un tollé
+
+@c1-editorial
+On nous promettait une ville apaisée. Nous voici avec des rues barrées, des commerces étranglés et, cerise sur le gâteau, une concertation organisée après les travaux. Qui peut encore parler de dialogue ?
+? O que o autor ironiza? | A consulta feita depois das obras | A limpeza das ruas | O sucesso do comércio | A calma da cidade => une concertation organisée après les travaux
+? Qual é a função da pergunta final? | Negar que tenha havido diálogo | Pedir informação | Elogiar o diálogo | Convidar para uma reunião => Qui peut encore parler de dialogue
+
+@c1-chiffres
+En cinq ans, la part des logements vacants est passée de 6 à 9 %. La hausse est nette, mais elle se concentre dans deux quartiers. Il serait hasardeux d’en tirer une règle pour toute la ville.
+? Qual foi a variação em pontos? | Três | Cinquenta | Seis | Nove => de 6 à 9 %
+? Por que é arriscado generalizar? | A alta se concentra em dois bairros | Os dados são antigos | A alta é pequena demais | Faltam cinco anos => elle se concentre dans deux quartiers
+
+@c1-certitude
+La lettre n’est pas signée ; elle émane vraisemblablement d’un proche. Il se peut que l’auteur ait voulu se protéger. Rien, toutefois, ne permet de l’affirmer.
+? De quem provavelmente vem a carta? | De alguém próximo | De um desconhecido | Da polícia | Do próprio destinatário => vraisemblablement d’un proche
+? O autor do texto afirma a intenção como certa? | Não | Sim, com provas | Sim, pela assinatura | Sim, por confissão => Rien, toutefois, ne permet de l’affirmer
+
+@c1-diplomatie
+Votre rapport est très complet et l’analyse du marché convainc. Je me demande toutefois si les hypothèses de recrutement ne sont pas un peu optimistes. Pourriez-vous les étayer ?
+? Qual é a ressalva? | Previsões de contratação otimistas | Análise de mercado fraca | Relatório incompleto | Atraso na entrega => les hypothèses de recrutement ne sont pas un peu optimistes
+? O que se pede? | Que fundamente as hipóteses | Que refaça tudo | Que retire a análise | Que contrate já => Pourriez-vous les étayer
+
+@c1-synthese-note
+Les deux études constatent un recul de la lecture chez les adolescents. La première l’impute aux écrans ; la seconde souligne surtout le manque de temps. Toutes deux recommandent d’associer les familles.
+? Em que os estudos concordam? | No recuo da leitura | Na causa do recuo | No papel das telas | Na falta de tempo => constatent un recul de la lecture
+? O que ambos recomendam? | Envolver as famílias | Proibir telas | Aumentar as aulas | Fechar bibliotecas => recommandent d’associer les familles
+
+@c1-entretien-avance
+Lorsqu’on m’a confié le service, deux collègues ne se parlaient plus. Plutôt que de trancher, j’ai organisé des entretiens séparés, puis une réunion commune. En trois mois, le climat s’est apaisé.
+? Qual era o problema? | Dois colegas não se falavam | Faltava orçamento | O serviço ia fechar | Havia atrasos => deux collègues ne se parlaient plus
+? O que a pessoa fez primeiro? | Conversas separadas | Uma reunião com o chefe | Demitiu um deles | Decidiu quem tinha razão => j’ai organisé des entretiens séparés
+
+@c1-oral-spontane
+« Salut, t’es dispo ce soir ? On se fait un ciné ? — Chais pas trop, chuis crevée. — Allez, y a le nouveau film de Klapisch ! — Bon, OK, mais pas la dernière séance. »
+? Por que ela hesita? | Está muito cansada | Não gosta de cinema | Não tem dinheiro | Vai trabalhar => chuis crevée
+? Que condição ela impõe? | Não ir à última sessão | Escolher o filme | Ir de carro | Jantar antes => mais pas la dernière séance
+
+@c1-idiomes
+Avant l’oral, Inès avait un trac fou et un chat dans la gorge. Son examinateur a mis les pieds dans le plat en citant sa note précédente, mais elle ne s’est pas démontée.
+? Como Inès estava antes da prova? | Muito nervosa e rouca | Calma | Com sono | Com fome => un trac fou et un chat dans la gorge
+? Qual foi a reação dela à gafe? | Não se abalou | Desmaiou | Foi embora | Chorou => elle ne s’est pas démontée
+
+@c1-registres-argot
+Texto a um amigo : « Désolé, j’peux pas passer, j’ai un boulot de dingue. » Texto ao chefe : « Je vous prie de m’excuser : une charge de travail imprévue me retient. »
+? O que muda entre as duas mensagens? | O registro | A informação principal | O idioma | O destinatário é o mesmo => Je vous prie de m’excuser
+? Por que a pessoa não pode ir ao encontro do amigo? | Tem muito trabalho | Está doente | Vai viajar | Perdeu o ônibus => j’ai un boulot de dingue
