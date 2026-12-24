@@ -1,0 +1,27 @@
+// Gera content/oficinas/<idioma>.json a partir de sources/oficinas/. Uso: node tools/build-oficinas.mjs [--check]
+import fs from 'node:fs';
+const root=new URL('../',import.meta.url),read=p=>fs.readFileSync(new URL(p,root),'utf8'),check=process.argv.includes('--check');
+export const LANGS=['es','it','de','ru','ja','zh'];
+const rows=raw=>raw.split('\n').filter(l=>l&&!l.startsWith('# '));
+const fields=(line,n)=>{const f=line.split('|').map(x=>x.trim());if(f.length!==n)throw Error(`Esperava ${n} campos: ${line.slice(0,60)}`);return f;};
+const talks=[],tasks=[];
+{const lines=rows(read('sources/oficinas/base.txt'));
+ for(let i=0;i<lines.length;i++){const l=lines[i];
+  if(l[0]==='@'){const [id,level,title,setting,objective,partner,role]=fields(l.slice(1),7);
+   talks.push({id,level,title,setting,objective,partner,role,turns:lines.slice(i+1,i+4).map(x=>{const [task,tip,linePt,answerPt]=fields(x,4);return {task,tip,linePt,answerPt};})});i+=3;}
+  else if(l[0]==='#'){const [id,level,title,genre,situation,task,plan,criteria,min]=fields(l.slice(1),9);
+   tasks.push({id,level,title,genre,situation,task,plan:plan.split(';'),criteria:criteria.split(';'),min:Number(min),modelPt:lines[++i]});}
+  else throw Error('Linha inesperada: '+l.slice(0,60));}}
+let changed=0;
+for(const lang of LANGS){
+ const east=lang==='ja'||lang==='zh',blocks=new Map(read(`sources/oficinas/${lang}.txt`).split(/^(?=[@#])/m).filter(Boolean).map(b=>{const [head,...rest]=b.trimEnd().split('\n');return [head,rest];}));
+ if(blocks.size!==talks.length+tasks.length)throw Error(`${lang}: ${blocks.size} blocos`);
+ const get=(key,n)=>{const b=blocks.get(key);if(b?.length!==n)throw Error(`${lang} ${key}: bloco incompleto`);return b;};
+ const conversations=talks.map(c=>({...c,turns:get('@'+c.id,3).map((line,i)=>{const f=fields(line,east?5:3),[said,saidReading,answer,answerReading,keys]=east?f:[f[0],'',f[1],'',f[2]];
+  return {...c.turns[i],line:said,...(saidReading&&{lineReading:saidReading}),answer,...(answerReading&&{answerReading}),keys:keys.split(';')};})}));
+ const writing=tasks.map(t=>{const f=fields(get('#'+t.id,1)[0],east?3:2),[model,reading,keys]=east?f:[f[0],'',f[1]];return {...t,model,...(reading&&{modelReading:reading}),keys:keys.split(';')};});
+ const file=new URL(`content/oficinas/${lang}.json`,root),out=JSON.stringify({schemaVersion:1,lang,conversations,writing})+'\n';
+ if((fs.existsSync(file)?fs.readFileSync(file,'utf8'):'')!==out){changed++;if(!check){fs.mkdirSync(new URL('content/oficinas/',root),{recursive:true});fs.writeFileSync(file,out);}}
+}
+if(check&&changed){console.error(`oficinas desatualizadas: ${changed}`);process.exit(1);}
+console.log(`oficinas ok: ${talks.length} conversas e ${tasks.length} propostas em ${LANGS.length} idiomas; ${changed} mudanças.`);

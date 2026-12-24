@@ -1,0 +1,72 @@
+@greet
+Hallo! Willkommen. Wie heißt du? | Hallo! Ich heiße Ana. Freut mich. | ich heiße;freut mich
+Freut mich auch! Woher kommst du? | Ich komme aus Brasilien und wohne in Belo Horizonte. | ich komme aus;wohne
+Prima! Bis morgen. | Danke! Bis morgen. Tschüss! | danke;bis morgen
+@cafe
+Guten Morgen! Was möchten Sie? | Guten Morgen! Ich hätte gern einen Tee und ein Sandwich, bitte. | ich hätte gern;bitte
+Gern. Sonst noch etwas? | Nein, danke. Was macht das? | nein, danke;was macht
+Das macht sieben Euro. Schönen Tag noch! | Danke! Ihnen auch einen schönen Tag. | danke;auch
+@station
+Guten Tag, wie kann ich Ihnen helfen? | Ich habe meinen Zug verpasst. Fährt heute Nachmittag noch einer? | verpasst;noch
+Der nächste fährt um vier. Passt Ihnen das? | Um vier passt mir gut. Von welchem Gleis fährt er? | passt;gleis
+Gleis drei. Bitte kommen Sie zehn Minuten früher. | Ich komme zehn Minuten früher zum Gleis drei. Danke! | zehn minuten;gleis drei
+@invite
+Möchtest du am Samstag ins Museum gehen? | Sehr gern. Um wie viel Uhr treffen wir uns? | gern;um wie viel uhr
+Wie wäre es um neun Uhr morgens? | Können wir uns um elf treffen? Ich habe früh Unterricht. | können wir;ich habe
+Elf passt gut. Wo treffen wir uns? | Treffen wir uns um elf am Haupteingang. | treffen wir uns;haupteingang
+@doctor
+Guten Tag. Was führt Sie zu mir? | Ich habe seit drei Tagen Halsschmerzen und etwas Fieber. | seit;schmerzen
+Haben Sie schon etwas eingenommen? | Gestern Abend habe ich eine Schmerztablette genommen, aber es ist nicht besser geworden. | genommen;aber
+Ruhen Sie sich aus und trinken Sie viel. Kommen Sie wieder, wenn das Fieber bleibt. | In Ordnung, ich ruhe mich aus und trinke viel. Darf ich morgen arbeiten? | ich ruhe;darf ich
+@rent
+Das ist das Zimmer. Nachts ist es sehr ruhig. | Das Zimmer gefällt mir. Sind Nebenkosten und Internet in der Miete enthalten? | gefällt mir;enthalten
+Internet ist dabei, Strom nicht. Und was machst du? | Ich bin Student und den ganzen Tag an der Uni. Darf ich Besuch bekommen? | ich bin;besuch
+Ja, aber ohne Lärm. Nimmst du das Zimmer? | Es klingt gut, aber ich muss noch überlegen. Kann ich dir bis Freitag Bescheid geben? | überlegen;bis freitag
+@interview
+Erzählen Sie ein wenig von Ihrer Erfahrung. | Ich habe zwei Jahre im Kundenkontakt gearbeitet und dazu beigetragen, die Wartezeit zu verkürzen. | gearbeitet;verkürzen
+Was ist Ihre größte Schwäche? | Es fällt mir schwer zu delegieren, deshalb plane ich die Aufgaben inzwischen mit dem Team. | es fällt mir schwer;deshalb
+Haben Sie Fragen an uns? | Ja. Welche Einarbeitung gibt es in den ersten Monaten? | einarbeitung;ersten monaten
+@complaint
+Kundendienst, wie kann ich Ihnen helfen? | Ich habe vor zwei Wochen einen Computer gekauft, und der Bildschirm funktioniert schon nicht mehr. | gekauft;nicht mehr
+Wir können ihn reparieren, aber das dauert einen Monat. | Ich verstehe, aber ich kann nicht einen Monat darauf verzichten, weil ich ihn zum Arbeiten brauche. | ich verstehe;weil
+Was schlagen Sie vor? | Ich schlage vor, dass Sie ihn noch diese Woche gegen einen neuen tauschen. Können Sie mir das per E-Mail bestätigen? | ich schlage vor;bestätigen
+@remote
+Wir wollen, dass alle ins Büro zurückkehren. Was meinst du? | Ich verstehe das Ziel, glaube aber, dass ein hybrides Modell die Konzentration sichern würde, ohne den Kontakt zu verlieren. | glaube aber;hybrid
+Manche sagen, Homeoffice schwäche das Team. | Zwar erschwert die Distanz den Zusammenhalt, doch regelmäßige, gut geplante Treffen gleichen das weitgehend aus. | zwar;doch
+Woran würden wir erkennen, ob es funktioniert hat? | Wir könnten es drei Monate lang testen und Termintreue, Fluktuation und Zufriedenheit im Team vergleichen. | wir könnten;vergleichen
+@city
+Ist es eine gute Idee, die Innenstadt für Autos zu sperren? | Grundsätzlich ja, denn es verbessert Luft und Sicherheit, sofern vorher der Nahverkehr ausgebaut wird. | grundsätzlich;sofern
+Die Händler fürchten, Kunden zu verlieren. Was sagen Sie ihnen? | Die Sorge ist berechtigt; deshalb sollte die Umstellung schrittweise erfolgen, mit Zufahrt für Lieferungen und Hilfen für kleine Läden. | berechtigt;sollte
+Zum Schluss, in einem Satz? | Eine Stadt für Menschen lohnt sich, solange niemand ohne Möglichkeit bleibt, sie zu erreichen. | lohnt sich;solange
+@ethics
+Wenn der Algorithmus auf Mathematik beruht, ist er doch neutral, oder? | Das würde ich nicht sagen: Die Rechnung kann exakt sein und dennoch die Verzerrungen in den Daten und in den Entscheidungen der Entwickler reproduzieren. | würde ich nicht;dennoch
+Aber Menschen sind auch voreingenommen. | Zweifellos; der Unterschied ist, dass man eine menschliche Entscheidung anfechten kann, während sich die automatische oft hinter scheinbarer Objektivität verbirgt. | zweifellos;während
+Sollten wir solche Systeme also verbieten? | Nicht unbedingt; daraus folgt jedoch, dass Entscheidungen über Rechte erklärbar, anfechtbar und von einer verantwortlichen Person geprüft sein müssen. | nicht unbedingt;daraus folgt
+@negotiate
+Entweder wir starten im März, oder ich steige aus. | Wenn ich dich richtig verstehe, sorgst du dich vor allem, das Zeitfenster am Markt zu verpassen, und diese Sorge teile ich. | wenn ich dich richtig verstehe;teile
+Warum willst du dann verschieben? | Ich könnte beim März bleiben, vorausgesetzt, wir bringen eine reduzierte Version heraus und heben den Rest für den Sommer auf. | ich könnte;vorausgesetzt
+Eine reduzierte Version könnte funktionieren. | Dann halten wir fest: Ich erstelle bis Freitag die Liste des Wesentlichen, und du prüfst in der Woche darauf das Budget. | halten wir fest;budget
+#meet
+Hallo! Ich heiße Ana und wohne in Belo Horizonte. Morgens lerne ich und abends lese ich. Ich mag Musik und Fußball. Und was magst du? | ich heiße;ich mag
+#note
+Hallo Lukas! Ich bin in der Bibliothek. Ich komme um neun zurück. In der Küche gibt es Suppe und Brot. Bis später! Ana | ich bin;zurück
+#change
+Hallo Sam! Es tut mir leid, aber am Samstag kann ich dich nicht treffen, weil ich meine Großeltern besuchen muss. Sehen wir uns am Sonntag um drei? Wir könnten ins neue Café gehen. Sag mir, ob es dir passt. Liebe Grüße! | es tut mir leid;weil;wir könnten
+#trip
+Letzten Monat bin ich mit dem Bus in eine Kleinstadt gefahren. Zuerst bin ich an der falschen Haltestelle ausgestiegen. Dann habe ich einen Fahrer um Hilfe gebeten. Er hat mir die richtige Straße gezeigt, und ich bin zu Fuß zum Hotel gegangen. Ich bin spät angekommen, aber ich war froh, es gefunden zu haben. | zuerst;dann;angekommen
+#opinion
+Meiner Meinung nach braucht unser Viertel einen Zebrastreifen in der Nähe der Schule. Jeden Morgen gehen dort viele Kinder entlang, und die Autos fahren viel zu schnell. Ein Zebrastreifen würde die Familien schützen und mehr Menschen zum Gehen anregen. Das kann teuer sein, aber die Stadt könnte mit Schildern beginnen. Ich hoffe, dass Sie diesen Vorschlag prüfen. | meiner meinung nach;aber;könnte
+#mail
+Sehr geehrte Damen und Herren, ich bin Studentin und interessiere mich für den Sommerkurs. Ich wüsste gern, wann er beginnt, wie viel er kostet und ob es eine Unterkunft gibt. Außerdem möchte ich wissen, welches Sprachniveau verlangt wird. Vielen Dank im Voraus für Ihre Antwort. Mit freundlichen Grüßen, Ana Souza | sehr geehrte;ich wüsste gern;mit freundlichen grüßen
+#refund
+Sehr geehrter Herr Direktor, vom 3. bis 5. Mai habe ich in Ihrem Hotel übernachtet. Obwohl die Anzeige ein ruhiges Zimmer mit Frühstück versprach, lag das Zimmer an einer Baustelle, und das Frühstück wurde extra berechnet. Deshalb konnte ich mich vor einer wichtigen Besprechung nicht ausruhen. Ich bitte Sie, mir das Frühstück und eine Übernachtung innerhalb von vierzehn Tagen zu erstatten. Ich freue mich auf Ihre Antwort. Mit freundlichen Grüßen | obwohl;deshalb;ich bitte
+#essay
+Ein Handyverbot im Unterricht halte ich für vernünftig, sofern es Ausnahmen gibt. Erstens unterbrechen Benachrichtigungen die Aufmerksamkeit, und sie wiederzufinden braucht Zeit. Außerdem fördert eine Pause ohne Bildschirme das Gespräch. Manche meinen, das Gerät sei ein Lernwerkzeug. Das stimmt; allerdings kann man es benutzen, wenn die Lehrkraft darum bittet. Folglich sollte die Regel die Ablenkung begrenzen, ohne das Lernen zu verhindern. | erstens;allerdings;folglich
+#proposal
+In den letzten Monaten haben Besprechungen fast ein Drittel der Arbeitswoche des Teams eingenommen, oft ohne Tagesordnung und ohne festgehaltene Beschlüsse. Ich schlage vor, zwei Vormittage ohne Besprechungen einzuplanen und für jedes Treffen eine schriftliche Tagesordnung zu verlangen. Es besteht die Gefahr, dass sich dringende Fragen stauen; um das zu vermeiden, würden wir einen Kanal für kurze Rückfragen beibehalten. Nach zwei Monaten würden wir die eingehaltenen Fristen und die Einschätzung des Teams auswerten. Sollte sich nichts verbessern, kann die Maßnahme überprüft werden. | ich schlage vor;die gefahr;sollte
+#review
+Der Film begleitet drei Generationen einer Familie, die beschließt, das Haus zu verkaufen, in dem alle aufgewachsen sind. Seine größte Stärke liegt in der Zurückhaltung: Die Konflikte entstehen aus kleinen Gesten, etwa einem Stuhl, den niemand mitnehmen will. Der dritte Akt dagegen überstürzt sich und löst in wenigen Sätzen Spannungen auf, die eine Stunde lang aufgebaut wurden. Dennoch empfehle ich ihn allen, die Geschichten mögen, in denen das Schweigen so viel sagt wie der Dialog. | stärke;dagegen;dennoch
+#column
+Oft wird gefragt, wozu man studieren solle, was sich nicht in Gehalt verwandeln lässt. Die Frage klingt vernünftig, enthält aber schon die Antwort: Wert hätte nur, wofür man Geld verlangen kann. Nun entstand aber die Mathematik, die heute unsere Passwörter schützt, als Neugier ohne Käufer. Es geht nicht darum, den Lebensunterhalt geringzuschätzen, ohne den niemand philosophiert. Es geht darum, daran zu erinnern, dass eine Gesellschaft, die nur finanziert, was sie schon zu nutzen weiß, am Ende nicht entdeckt, was sie noch nicht kennt. | nun;es geht nicht darum;am ende
+#reply
+Sehr geehrte Redaktion, der Artikel der vergangenen Woche behauptet, junge Menschen läsen nicht mehr, weil sie weniger Bücher kaufen. Dieser Schluss ist voreilig: Wer nicht mehr kauft, hört nicht zwangsläufig auf zu lesen, denn es gibt Bibliotheken, Ausleihen und Bildschirme. Gewiss konkurriert das lange Lesen mit unaufhörlichen Reizen, und das verdient Beachtung. Doch wer einen Wechsel des Mediums mit dem Ende einer Gewohnheit verwechselt, verstellt den Blick auf das Problem, das tatsächlich besteht. | behauptet;denn;gewiss

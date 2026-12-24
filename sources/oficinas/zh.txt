@@ -1,0 +1,72 @@
+@greet
+你好！欢迎。你叫什么名字？ | Nǐ hǎo! Huānyíng. Nǐ jiào shénme míngzi? | 你好！我叫安娜。很高兴认识你。 | Nǐ hǎo! Wǒ jiào Ānnà. Hěn gāoxìng rènshi nǐ. | 我叫;认识你
+认识你很高兴！你是哪国人？ | Rènshi nǐ hěn gāoxìng! Nǐ shì nǎ guó rén? | 我是巴西人，住在贝洛奥里藏特。 | Wǒ shì Bāxī rén, zhù zài Bèiluò'àolǐzàngtè. | 我是;住在
+太好了！明天见。 | Tài hǎo le! Míngtiān jiàn. | 谢谢！明天见。再见！ | Xièxie! Míngtiān jiàn. Zàijiàn! | 谢谢;明天见
+@cafe
+早上好！您想喝点儿什么？ | Zǎoshang hǎo! Nín xiǎng hē diǎnr shénme? | 早上好！请给我一杯茶和一个三明治。 | Zǎoshang hǎo! Qǐng gěi wǒ yì bēi chá hé yí ge sānmíngzhì. | 请;一杯
+好的。还要别的吗？ | Hǎo de. Hái yào biéde ma? | 不要了，谢谢。多少钱？ | Bú yào le, xièxie. Duōshao qián? | 不要;多少钱
+一共七十块。祝您愉快！ | Yígòng qīshí kuài. Zhù nín yúkuài! | 谢谢！也祝您愉快。 | Xièxie! Yě zhù nín yúkuài. | 谢谢;也
+@station
+您好，有什么可以帮您？ | Nín hǎo, yǒu shénme kěyǐ bāng nín? | 我没赶上火车。今天下午还有别的车吗？ | Wǒ méi gǎnshàng huǒchē. Jīntiān xiàwǔ hái yǒu biéde chē ma? | 没赶上;还有
+下一班四点开。您看可以吗？ | Xià yì bān sì diǎn kāi. Nín kàn kěyǐ ma? | 四点可以。在几号站台上车？ | Sì diǎn kěyǐ. Zài jǐ hào zhàntái shàng chē? | 可以;站台
+三号站台。请提前十分钟到。 | Sān hào zhàntái. Qǐng tíqián shí fēnzhōng dào. | 我会提前十分钟到三号站台。谢谢！ | Wǒ huì tíqián shí fēnzhōng dào sān hào zhàntái. Xièxie! | 提前;三号
+@invite
+星期六想去博物馆吗？ | Xīngqīliù xiǎng qù bówùguǎn ma? | 很想去。我们几点见面？ | Hěn xiǎng qù. Wǒmen jǐ diǎn jiànmiàn? | 想去;几点
+早上九点怎么样？ | Zǎoshang jiǔ diǎn zěnmeyàng? | 十一点见可以吗？因为我早上有课。 | Shíyī diǎn jiàn kěyǐ ma? Yīnwèi wǒ zǎoshang yǒu kè. | 可以吗;因为
+十一点很好。在哪儿见？ | Shíyī diǎn hěn hǎo. Zài nǎr jiàn? | 我们十一点在正门见吧。 | Wǒmen shíyī diǎn zài zhèngmén jiàn ba. | 正门;见吧
+@doctor
+下午好。您哪儿不舒服？ | Xiàwǔ hǎo. Nín nǎr bù shūfu? | 我嗓子疼，有点儿发烧，已经三天了。 | Wǒ sǎngzi téng, yǒudiǎnr fāshāo, yǐjīng sān tiān le. | 疼;三天
+您吃过什么药吗？ | Nín chīguo shénme yào ma? | 昨天晚上我吃了止痛药，可是还是疼。 | Zuótiān wǎnshang wǒ chīle zhǐtòngyào, kěshì háishi téng. | 吃了;可是
+好好休息，多喝水。如果还发烧，再来看看。 | Hǎohāo xiūxi, duō hē shuǐ. Rúguǒ hái fāshāo, zài lái kànkan. | 好的，我会多休息、多喝水。明天可以上班吗？ | Hǎo de, wǒ huì duō xiūxi, duō hē shuǐ. Míngtiān kěyǐ shàngbān ma? | 我会;可以
+@rent
+就是这个房间。晚上很安静。 | Jiù shì zhège fángjiān. Wǎnshang hěn ānjìng. | 房间不错。房租里包括水电费和网费吗？ | Fángjiān búcuò. Fángzū lǐ bāokuò shuǐdiànfèi hé wǎngfèi ma? | 房租;包括
+包网费，不包电费。你是做什么的？ | Bāo wǎngfèi, bù bāo diànfèi. Nǐ shì zuò shénme de? | 我是学生，白天都在学校。可以请朋友来吗？ | Wǒ shì xuésheng, báitiān dōu zài xuéxiào. Kěyǐ qǐng péngyou lái ma? | 学生;朋友
+可以，但不要太吵。这个房间你要吗？ | Kěyǐ, dàn búyào tài chǎo. Zhège fángjiān nǐ yào ma? | 听起来很好，不过我得考虑一下。星期五以前答复您可以吗？ | Tīng qǐlái hěn hǎo, búguò wǒ děi kǎolǜ yíxià. Xīngqīwǔ yǐqián dáfù nín kěyǐ ma? | 考虑;以前
+@interview
+请简单介绍一下您的经验。 | Qǐng jiǎndān jièshào yíxià nín de jīngyàn. | 我做过两年客服工作，帮助缩短了顾客的等候时间。 | Wǒ zuòguo liǎng nián kèfú gōngzuò, bāngzhù suōduǎnle gùkè de děnghòu shíjiān. | 做过;缩短
+您觉得自己最大的缺点是什么？ | Nín juéde zìjǐ zuì dà de quēdiǎn shì shénme? | 我不太善于把工作交给别人，所以现在常和团队一起制定计划。 | Wǒ bú tài shànyú bǎ gōngzuò jiāo gěi biérén, suǒyǐ xiànzài cháng hé tuánduì yìqǐ zhìdìng jìhuà. | 不太善于;所以
+您有什么问题要问我们吗？ | Nín yǒu shénme wèntí yào wèn wǒmen ma? | 有。头几个月会安排什么样的培训？ | Yǒu. Tóu jǐ ge yuè huì ānpái shénme yàng de péixùn? | 培训;什么样
+@complaint
+客服中心，请问有什么可以帮您？ | Kèfú zhōngxīn, qǐngwèn yǒu shénme kěyǐ bāng nín? | 我两个星期前买了一台电脑，现在屏幕已经坏了。 | Wǒ liǎng ge xīngqī qián mǎile yì tái diànnǎo, xiànzài píngmù yǐjīng huài le. | 买了;已经
+我们可以修，不过需要一个月。 | Wǒmen kěyǐ xiū, búguò xūyào yí ge yuè. | 我理解，可是我工作要用，不能一个月没有电脑。 | Wǒ lǐjiě, kěshì wǒ gōngzuò yào yòng, bù néng yí ge yuè méiyǒu diànnǎo. | 理解;可是
+那您希望怎么处理？ | Nà nín xīwàng zěnme chǔlǐ? | 我建议本周内给我换一台新的。能不能发邮件确认一下？ | Wǒ jiànyì běn zhōu nèi gěi wǒ huàn yì tái xīn de. Néng bu néng fā yóujiàn quèrèn yíxià? | 建议;确认
+@remote
+我们希望大家都回办公室上班。你怎么看？ | Wǒmen xīwàng dàjiā dōu huí bàngōngshì shàngbān. Nǐ zěnme kàn? | 我理解这个目标，但我认为混合办公既能保证专注，又不会失去交流。 | Wǒ lǐjiě zhège mùbiāo, dàn wǒ rènwéi hùnhé bàngōng jì néng bǎozhèng zhuānzhù, yòu bú huì shīqù jiāoliú. | 我认为;既能
+有人认为远程办公会削弱团队。 | Yǒu rén rènwéi yuǎnchéng bàngōng huì xuēruò tuánduì. | 距离确实让融入变得更难；不过，安排得当的定期会面可以在很大程度上弥补。 | Jùlí quèshí ràng róngrù biànde gèng nán; búguò, ānpái dédàng de dìngqī huìmiàn kěyǐ zài hěn dà chéngdù shàng míbǔ. | 确实;不过
+我们怎么知道效果好不好？ | Wǒmen zěnme zhīdào xiàoguǒ hǎo bu hǎo? | 不妨试行三个月，比较按时完成率、人员流动和团队满意度。 | Bùfáng shìxíng sān ge yuè, bǐjiào ànshí wánchénglǜ, rényuán liúdòng hé tuánduì mǎnyìdù. | 不妨;比较
+@city
+市中心禁止汽车通行，是个好主意吗？ | Shì zhōngxīn jìnzhǐ qìchē tōngxíng, shì ge hǎo zhǔyi ma? | 原则上是好的，空气和安全都会改善，前提是先加强公共交通。 | Yuánzé shàng shì hǎo de, kōngqì hé ānquán dōu huì gǎishàn, qiántí shì xiān jiāqiáng gōnggòng jiāotōng. | 原则上;前提
+商户担心失去顾客，您怎么回应？ | Shānghù dānxīn shīqù gùkè, nín zěnme huíyìng? | 这种担心是有道理的，所以应该逐步推进，保留送货通道，并扶持小商户。 | Zhè zhǒng dānxīn shì yǒu dàolǐ de, suǒyǐ yīnggāi zhúbù tuījìn, bǎoliú sònghuò tōngdào, bìng fúchí xiǎo shānghù. | 有道理;逐步
+最后，请用一句话总结。 | Zuìhòu, qǐng yòng yí jù huà zǒngjié. | 只要不让任何人无法到达，以人为本的城市就是值得的。 | Zhǐyào bú ràng rènhé rén wúfǎ dàodá, yǐ rén wéi běn de chéngshì jiù shì zhíde de. | 只要;值得
+@ethics
+算法是数学，所以它是中立的，对吧？ | Suànfǎ shì shùxué, suǒyǐ tā shì zhōnglì de, duì ba? | 我不这么认为：计算可以很精确，却仍然会复制数据和设计者选择中的偏见。 | Wǒ bú zhème rènwéi: jìsuàn kěyǐ hěn jīngquè, què réngrán huì fùzhì shùjù hé shèjìzhě xuǎnzé zhōng de piānjiàn. | 不这么认为;仍然
+可是人也有偏见啊。 | Kěshì rén yě yǒu piānjiàn a. | 诚然如此；区别在于，人的决定可以质疑，而自动决定往往躲在客观的外表后面。 | Chéngrán rúcǐ; qūbié zàiyú, rén de juédìng kěyǐ zhìyí, ér zìdòng juédìng wǎngwǎng duǒ zài kèguān de wàibiǎo hòumiàn. | 诚然;区别在于
+那么应该禁止这类系统吗？ | Nàme yīnggāi jìnzhǐ zhè lèi xìtǒng ma? | 未必；由此只能得出：影响权利的决定必须能够解释、可以申诉，并由负责人复核。 | Wèibì; yóucǐ zhǐ néng déchū: yǐngxiǎng quánlì de juédìng bìxū nénggòu jiěshì, kěyǐ shēnsù, bìng yóu fùzérén fùhé. | 未必;由此
+@negotiate
+要么三月发布，要么我退出项目。 | Yàome sān yuè fābù, yàome wǒ tuìchū xiàngmù. | 如果我理解得没错，你最担心的是错过市场时机，这一点我也有同感。 | Rúguǒ wǒ lǐjiě de méi cuò, nǐ zuì dānxīn de shì cuòguò shìchǎng shíjī, zhè yì diǎn wǒ yě yǒu tónggǎn. | 如果我理解;同感
+那你为什么想推迟？ | Nà nǐ wèishénme xiǎng tuīchí? | 三月不变也可以，条件是先发布精简版，其余的留到夏天。 | Sān yuè bú biàn yě kěyǐ, tiáojiàn shì xiān fābù jīngjiǎnbǎn, qíyú de liú dào xiàtiān. | 条件是;精简
+精简版也许行得通。 | Jīngjiǎnbǎn yěxǔ xíngdetōng. | 那就这么定了：我星期五前列出必备清单，你下周重新审核预算。 | Nà jiù zhème dìng le: wǒ xīngqīwǔ qián lièchū bìbèi qīngdān, nǐ xià zhōu chóngxīn shěnhé yùsuàn. | 这么定了;预算
+#meet
+你好！我叫安娜，住在贝洛奥里藏特。我早上学习，晚上看书。我喜欢音乐和足球。你喜欢什么？ | Nǐ hǎo! Wǒ jiào Ānnà, zhù zài Bèiluò'àolǐzàngtè. Wǒ zǎoshang xuéxí, wǎnshang kàn shū. Wǒ xǐhuan yīnyuè hé zúqiú. Nǐ xǐhuan shénme? | 我叫;喜欢
+#note
+小卢：我在图书馆，九点回来。厨房里有汤和面包。回头见！安娜 | Xiǎo Lú: Wǒ zài túshūguǎn, jiǔ diǎn huílái. Chúfáng lǐ yǒu tāng hé miànbāo. Huítóu jiàn! Ānnà | 我在;回来
+#change
+小山：不好意思，星期六我不能跟你见面了，因为要去看爷爷奶奶。星期天三点怎么样？我们可以去那家新开的咖啡馆。你方便的话告诉我一声。 | Xiǎo Shān: Bù hǎoyìsi, xīngqīliù wǒ bù néng gēn nǐ jiànmiàn le, yīnwèi yào qù kàn yéye nǎinai. Xīngqītiān sān diǎn zěnmeyàng? Wǒmen kěyǐ qù nà jiā xīn kāi de kāfēiguǎn. Nǐ fāngbiàn de huà gàosu wǒ yì shēng. | 不好意思;因为;怎么样
+#trip
+上个月，我坐公共汽车去一个小城。先是下错了站，然后向司机求助。他给我指了路，我走到了旅馆。虽然到得很晚，但找到了地方，我很高兴。 |  | 先是;然后;虽然
+#opinion
+我认为我们小区需要在学校附近画一条斑马线。每天早上很多孩子从那里经过，而汽车开得太快。斑马线能保护家庭，也会鼓励大家步行。这也许要花不少钱，但政府可以先从设置标志开始。希望你们考虑这个建议。 |  | 我认为;也许;建议
+#mail
+尊敬的老师：您好！我是一名学生，对暑期课程很感兴趣。请问课程什么时候开始、费用是多少、是否提供住宿？另外，想了解对语言水平有什么要求。期待您的回复。此致敬礼！安娜·索萨 |  | 尊敬的;请问;此致
+#refund
+尊敬的经理：我于五月三日至五日入住贵酒店。广告承诺房间安静并含早餐，可是房间正对着工地，早餐还另外收费。因此我在重要会议前没能休息好。请在两周内退还早餐费和一晚房费。期待您的答复。 |  | 可是;因此;请
+#essay
+在允许例外的前提下，禁止在课堂上使用手机是合理的。首先，消息提醒会打断注意力，而重新集中需要时间。此外，没有屏幕的课间更利于交谈。有人认为手机是学习工具。诚然如此，但可以在老师要求时使用。因此，规定应当限制干扰，而不妨碍学习。 |  | 首先;诚然;因此
+#proposal
+近几个月，会议几乎占用了团队每周三分之一的时间，而且常常没有议程，也没有记录决定。我建议每周留出两个上午不开会，并要求每次会议事先提交书面议程。这样做可能导致紧急问题积压；为此，我们可以保留快速咨询的渠道。两个月后评估按时完成情况和团队反馈；若无改善，再作调整。 |  | 我建议;可能导致;若无
+#review
+这部影片讲述了一个家庭三代人决定出售他们从小长大的房子。它最大的优点在于克制：冲突源自细微的动作，比如一把谁也不愿带走的椅子。然而第三幕过于仓促，用几句台词就化解了铺垫一小时的张力。尽管如此，喜欢让沉默与对白同样有力的故事的观众，我仍然推荐。 |  | 优点;然而;尽管如此
+#column
+常有人问：学那些换不来工资的东西有什么用？这个问题看似合理，却已经暗含了答案：只有能收费的东西才有价值。然而，如今保护我们密码的数学，当初不过是无人问津的好奇心。这并非要轻视生计，没有生计，谁也谈不上哲学。只是想提醒：一个只资助已知用途的社会，终将无法发现自己尚不知道的东西。 |  | 然而;并非;终将
+#reply
+编辑先生：上周的文章认为，年轻人买书少了，就说明他们放弃了阅读。这一推论过于草率：不买书未必就不读书，因为还有图书馆、借阅和屏幕。长时间阅读确实要与层出不穷的刺激争夺注意力，这值得重视。但把载体的变化当成习惯的消亡，只会妨碍我们认清真正存在的问题。 |  | 认为;未必;确实

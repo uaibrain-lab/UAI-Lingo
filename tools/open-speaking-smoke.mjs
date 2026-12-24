@@ -36,6 +36,6 @@ assert.equal(restored.writing[retryKey],state.writing[retryKey]);
 assert.deepEqual(cleanOpenChecks(restored.writing[checksKey]),[true,false,true]);
 const comparison=oralComparison(restored.writing[key],restored.writing[retryKey]);assert.equal(comparison.changed,true);
 assert.ok(!('speaking:en-pt-a1:greet-a1' in restored.writing));
-const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/speaking-challenges\.js/);assert.match(sw,/v672-frases/);assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
+const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/speaking-challenges\.js/);assert.match(sw,/v673-oficinas/);assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');for(const action of ['challenge-open','challenge-save','challenge-save-retry','challenge-check','challenge-mic','challenge-record','challenge-hear','challenge-next'])assert.ok(app.includes(`'${action}'`),action);
 console.log('PASS open speaking: 24 original open prompts, 6 CEFR levels, source distinction, local state/backup, sanitization, voice and offline pre-cache.');

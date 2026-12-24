@@ -1,0 +1,72 @@
+@greet
+¡Hola! Bienvenido. ¿Cómo te llamas? | ¡Hola! Me llamo Ana. Mucho gusto. | me llamo;mucho gusto
+¡Encantado! ¿De dónde eres? | Soy de Brasil y vivo en Belo Horizonte. | soy de;vivo en
+¡Genial! Hasta mañana. | ¡Gracias! Hasta mañana. ¡Adiós! | gracias;hasta mañana
+@cafe
+¡Buenos días! ¿Qué va a tomar? | ¡Buenos días! Quisiera un té y un bocadillo, por favor. | quisiera;por favor
+Muy bien. ¿Algo más? | No, gracias. ¿Cuánto es? | no, gracias;cuánto
+Son siete euros. ¡Que tenga un buen día! | ¡Gracias! Que tenga un buen día usted también. | gracias;también
+@station
+Hola, ¿en qué puedo ayudarle? | He perdido mi tren. ¿Hay otro esta tarde? | he perdido;otro
+El próximo sale a las cuatro. ¿Le viene bien? | A las cuatro me viene bien. ¿De qué andén sale? | me viene bien;andén
+Andén tres. Llegue diez minutos antes, por favor. | Llegaré diez minutos antes al andén tres. ¡Gracias! | llegaré;andén tres
+@invite
+¿Quieres ir al museo el sábado? | Me encantaría ir. ¿A qué hora quedamos? | me encantaría;a qué hora
+¿Qué tal a las nueve de la mañana? | ¿Podemos quedar a las once? Tengo clase temprano. | podemos;tengo
+Las once está perfecto. ¿Dónde quedamos? | Quedamos en la entrada principal a las once. | quedamos en;entrada
+@doctor
+Buenas tardes. ¿Qué le trae por aquí? | Me duele la garganta y tengo un poco de fiebre desde hace tres días. | me duele;desde hace
+¿Ha tomado algún medicamento? | Anoche tomé un analgésico, pero no se me ha quitado el dolor. | tomé;pero
+Descanse y beba mucho líquido. Vuelva si sigue la fiebre. | De acuerdo, voy a descansar y beber líquido. ¿Puedo trabajar mañana? | voy a;puedo
+@rent
+Esta es la habitación. Por la noche es muy tranquila. | Me gusta la habitación. ¿Los gastos e internet están incluidos en el alquiler? | gastos;incluidos
+Internet está incluido, la luz no. ¿Y tú a qué te dedicas? | Soy estudiante y paso el día en la universidad. ¿Puedo recibir visitas? | soy estudiante;visitas
+Puedes, pero sin ruido. ¿Te quedas con la habitación? | Tiene buena pinta, pero necesito pensarlo. ¿Puedo contestarte antes del viernes? | pensarlo;antes del
+@interview
+Hábleme un poco de su experiencia. | He trabajado dos años en atención al público y ayudé a reducir el tiempo de espera. | he trabajado;reducir
+¿Cuál es su principal punto débil? | Me cuesta delegar, por eso he empezado a planificar las tareas con el equipo. | me cuesta;por eso
+¿Tiene alguna pregunta para nosotros? | Sí. ¿Qué formación se ofrece durante los primeros meses? | formación;primeros meses
+@complaint
+Atención al cliente, ¿en qué puedo ayudarle? | Compré un ordenador hace dos semanas y la pantalla ya no funciona. | compré;hace
+Podemos repararlo, pero tardaremos un mes. | Lo entiendo, pero no puedo estar un mes sin él porque lo necesito para trabajar. | lo entiendo;porque
+¿Qué propone usted? | Propongo que me lo cambien por uno nuevo esta semana. ¿Puede confirmármelo por correo? | propongo que;confirm
+@remote
+Queremos que todos vuelvan a la oficina. ¿Qué opinas? | Entiendo el objetivo, pero creo que un modelo híbrido preservaría la concentración sin perder el contacto. | creo que;híbrido
+Algunos dicen que el teletrabajo debilita al equipo. | Es cierto que la distancia dificulta la integración; sin embargo, unas reuniones periódicas bien planificadas lo compensan en buena parte. | es cierto que;sin embargo
+¿Cómo sabríamos si ha funcionado? | Podríamos probarlo durante tres meses y comparar los plazos, la rotación y la satisfacción del equipo. | podríamos;comparar
+@city
+¿Cerrar el centro a los coches es buena idea? | En principio sí, porque mejora el aire y la seguridad, siempre que antes se refuerce el transporte público. | en principio;siempre que
+Los comerciantes temen perder clientes. ¿Qué les dice? | Es una preocupación legítima; por eso el cambio debería ser gradual, con acceso para el reparto y apoyo al pequeño comercio. | legítima;debería
+Para terminar, ¿en una frase? | Una ciudad para las personas merece la pena, con tal de que nadie se quede sin medios para llegar a ella. | merece la pena;con tal de que
+@ethics
+Si el algoritmo es matemático, es neutral, ¿no? | Yo no diría eso: el cálculo puede ser exacto y, aun así, reproducir los sesgos de los datos y de las decisiones de quien lo diseñó. | no diría;aun así
+Pero las personas también tienen prejuicios. | Sin duda; la diferencia es que una decisión humana puede cuestionarse, mientras que la automática suele ampararse en una apariencia de objetividad. | sin duda;mientras que
+Entonces, ¿deberíamos prohibir estos sistemas? | No necesariamente; lo que se deduce es que las decisiones que afectan a derechos deben ser explicables, recurribles y revisadas por un responsable. | no necesariamente;deben ser
+@negotiate
+O lanzamos en marzo o dejo el proyecto. | Si te entiendo bien, lo que más te preocupa es perder la oportunidad del mercado, y esa preocupación la comparto. | si te entiendo;comparto
+Entonces, ¿por qué quieres aplazarlo? | Podría mantener marzo, siempre que lancemos una versión reducida y dejemos el resto para el verano. | podría;siempre que
+Una versión reducida quizá funcione. | Entonces quedamos así: yo preparo la lista de lo esencial para el viernes y tú revisas el presupuesto la semana siguiente. | quedamos así;presupuesto
+#meet
+¡Hola! Me llamo Ana y vivo en Belo Horizonte. Por la mañana estudio y por la noche leo. Me gustan la música y el fútbol. Y a ti, ¿qué te gusta? | me llamo;me gusta
+#note
+¡Hola, Lucas! Estoy en la biblioteca. Vuelvo a las nueve. Hay sopa y pan en la cocina. ¡Hasta luego! Ana | estoy en;vuelvo
+#change
+¡Hola, Sam! Lo siento, pero no puedo quedar contigo el sábado porque tengo que visitar a mis abuelos. ¿Nos vemos el domingo a las tres? Podríamos ir a la cafetería nueva. Dime si te viene bien. ¡Un abrazo! | lo siento;porque;podríamos
+#trip
+El mes pasado fui en autobús a un pueblo. Primero me bajé en la parada equivocada. Después le pedí ayuda a un conductor. Me indicó la calle correcta y fui andando hasta el hotel. Llegué tarde, pero me alegré de encontrarlo. | primero;después;llegué
+#opinion
+En mi opinión, nuestro barrio necesita un paso de peatones cerca del colegio. Muchos niños pasan por allí cada mañana y los coches van demasiado rápido. Un paso protegería a las familias y animaría a la gente a caminar. Puede resultar caro, pero el ayuntamiento podría empezar con señales. Espero que tengan en cuenta esta propuesta. | en mi opinión;pero;podría
+#mail
+Estimados señores: Soy estudiante y me interesa el curso de verano. Querría saber cuándo empieza, cuánto cuesta y si hay alojamiento. También me gustaría saber qué nivel de idioma se exige. Les agradezco de antemano su respuesta. Atentamente, Ana Souza. | estimados;querría;atentamente
+#refund
+Estimado señor director: Me alojé en su hotel del 3 al 5 de mayo. Aunque el anuncio prometía una habitación tranquila y desayuno incluido, la habitación daba a unas obras y el desayuno se cobró aparte. Por ello no pude descansar antes de una reunión importante. Solicito el reembolso del desayuno y de una noche en un plazo de quince días. Quedo a la espera de su respuesta. Atentamente. | aunque;por ello;solicito
+#essay
+Prohibir el móvil en clase me parece razonable, siempre que haya excepciones. En primer lugar, las notificaciones rompen la atención, y recuperarla lleva tiempo. Además, un recreo sin pantallas favorece la conversación. Hay quien sostiene que el aparato es una herramienta de estudio. Es cierto; no obstante, puede usarse cuando el profesor lo pida. Por lo tanto, la norma debería limitar la distracción sin eliminar el aprendizaje. | en primer lugar;no obstante;por lo tanto
+#proposal
+En los últimos meses, las reuniones han llegado a ocupar casi un tercio de la semana del equipo, a menudo sin orden del día ni decisiones registradas. Propongo reservar dos mañanas sin reuniones y exigir un orden del día por escrito para cada una. Existe el riesgo de que se acumulen las dudas urgentes; para evitarlo, mantendríamos un canal de consultas rápidas. Pasados dos meses, evaluaríamos los plazos cumplidos y la percepción del equipo. De no haber mejoría, la medida podrá revisarse. | propongo;el riesgo de que;de no haber
+#review
+La película sigue a tres generaciones de una familia que decide vender la casa donde todos crecieron. Su mayor mérito está en la contención: los conflictos surgen de gestos mínimos, como una silla que nadie quiere llevarse. El tercer acto, en cambio, se precipita y resuelve en pocas frases tensiones construidas durante una hora. Aun así, la recomiendo a quien aprecie las historias en las que el silencio dice tanto como el diálogo. | mérito;en cambio;aun así
+#column
+Se pregunta a menudo para qué sirve estudiar aquello que no se convierte en sueldo. La pregunta parece sensata, pero ya lleva dentro la respuesta: solo valdría lo que puede cobrarse. Ahora bien, las matemáticas que hoy protegen nuestras contraseñas nacieron como una curiosidad sin comprador. No se trata de despreciar el sustento, sin el cual nadie filosofa. Se trata de recordar que una sociedad que solo financia lo que ya sabe usar acaba por no descubrir lo que todavía ignora. | ahora bien;no se trata de;acaba por
+#reply
+Señor director: El artículo de la semana pasada sostiene que los jóvenes han abandonado la lectura porque compran menos libros. La inferencia es precipitada: quien deja de comprar no necesariamente deja de leer, pues existen bibliotecas, préstamos y pantallas. Es cierto que la lectura larga compite con estímulos incesantes, y eso merece atención. Pero confundir un cambio de soporte con el fin de un hábito impide comprender el problema que sí existe. | sostiene que;pues;es cierto que

@@ -1,0 +1,72 @@
+@greet
+こんにちは！ようこそ。お名前は何ですか。 | Konnichiwa! Yōkoso. O-namae wa nan desu ka. | こんにちは。アナと申します。よろしくお願いします。 | Konnichiwa. Ana to mōshimasu. Yoroshiku onegai shimasu. | 申します;よろしく
+よろしくお願いします。どちらから来ましたか。 | Yoroshiku onegai shimasu. Dochira kara kimashita ka. | ブラジルから来ました。ベロオリゾンテに住んでいます。 | Burajiru kara kimashita. Berorizonte ni sunde imasu. | から来ました;住んで
+いいですね。では、また明日。 | Ii desu ne. Dewa, mata ashita. | ありがとうございます。また明日。失礼します。 | Arigatō gozaimasu. Mata ashita. Shitsurei shimasu. | ありがとう;また明日
+@cafe
+おはようございます。ご注文は何になさいますか。 | Ohayō gozaimasu. Go-chūmon wa nani ni nasaimasu ka. | おはようございます。お茶とサンドイッチをお願いします。 | Ohayō gozaimasu. O-cha to sandoitchi o onegai shimasu. | お願いします;と
+かしこまりました。ほかにご注文はありますか。 | Kashikomarimashita. Hoka ni go-chūmon wa arimasu ka. | いいえ、大丈夫です。いくらですか。 | Iie, daijōbu desu. Ikura desu ka. | 大丈夫;いくら
+七百円です。よい一日を。 | Nanahyaku-en desu. Yoi ichinichi o. | ありがとうございます。いい一日を。 | Arigatō gozaimasu. Ii ichinichi o. | ありがとう;一日
+@station
+いらっしゃいませ。どうされましたか。 | Irasshaimase. Dō saremashita ka. | 電車に乗り遅れました。今日の午後、ほかの電車はありますか。 | Densha ni noriokuremashita. Kyō no gogo, hoka no densha wa arimasu ka. | 乗り遅れ;ほかの
+次は四時です。よろしいですか。 | Tsugi wa yo-ji desu. Yoroshii desu ka. | 四時で大丈夫です。何番線から出ますか。 | Yo-ji de daijōbu desu. Nanbansen kara demasu ka. | 大丈夫;何番線
+三番線です。十分前に来てください。 | Sanbansen desu. Juppun mae ni kite kudasai. | 十分前に三番線に来ます。ありがとうございます。 | Juppun mae ni sanbansen ni kimasu. Arigatō gozaimasu. | 十分前;三番線
+@invite
+土曜日、美術館に行かない？ | Doyōbi, bijutsukan ni ikanai? | ぜひ行きたい。何時に会う？ | Zehi ikitai. Nan-ji ni au? | ぜひ;何時
+朝の九時はどう？ | Asa no ku-ji wa dō? | 十一時に会える？朝は授業があるから。 | Jūichi-ji ni aeru? Asa wa jugyō ga aru kara. | 会える;から
+十一時、いいよ。どこで会う？ | Jūichi-ji, ii yo. Doko de au? | 十一時に正面の入口で会おう。 | Jūichi-ji ni shōmen no iriguchi de aō. | 入口;会おう
+@doctor
+こんにちは。今日はどうしましたか。 | Konnichiwa. Kyō wa dō shimashita ka. | 三日前からのどが痛くて、少し熱があります。 | Mikka mae kara nodo ga itakute, sukoshi netsu ga arimasu. | 前から;痛
+何か薬は飲みましたか。 | Nani ka kusuri wa nomimashita ka. | 昨夜、痛み止めを飲みましたが、痛みは治まりませんでした。 | Sakuya, itamidome o nomimashita ga, itami wa osamarimasen deshita. | 飲みました;が
+よく休んで、水分をたくさんとってください。熱が続いたら、また来てください。 | Yoku yasunde, suibun o takusan totte kudasai. Netsu ga tsuzuitara, mata kite kudasai. | 分かりました。ゆっくり休みます。明日、仕事に行ってもいいですか。 | Wakarimashita. Yukkuri yasumimasu. Ashita, shigoto ni itte mo ii desu ka. | 分かりました;てもいいですか
+@rent
+こちらがお部屋です。夜はとても静かですよ。 | Kochira ga o-heya desu. Yoru wa totemo shizuka desu yo. | いい部屋ですね。家賃に光熱費とインターネットは含まれていますか。 | Ii heya desu ne. Yachin ni kōnetsuhi to intānetto wa fukumarete imasu ka. | 家賃;含まれ
+インターネットは込みですが、電気代は別です。お仕事は何ですか。 | Intānetto wa komi desu ga, denkidai wa betsu desu. O-shigoto wa nan desu ka. | 学生で、昼間は大学にいます。友達を呼んでもいいですか。 | Gakusei de, hiruma wa daigaku ni imasu. Tomodachi o yonde mo ii desu ka. | 学生;もいいですか
+静かにしてもらえればいいですよ。このお部屋にしますか。 | Shizuka ni shite moraereba ii desu yo. Kono o-heya ni shimasu ka. | とてもいいと思いますが、少し考えさせてください。金曜日までにお返事してもいいですか。 | Totemo ii to omoimasu ga, sukoshi kangaesasete kudasai. Kin'yōbi made ni o-henji shite mo ii desu ka. | 考えさせて;までに
+@interview
+これまでのご経験を教えてください。 | Kore made no go-keiken o oshiete kudasai. | 二年間接客の仕事をして、待ち時間の短縮に貢献しました。 | Ni-nenkan sekkyaku no shigoto o shite, machijikan no tanshuku ni kōken shimashita. | 二年間;貢献
+ご自分の短所は何だと思いますか。 | Go-jibun no tansho wa nan da to omoimasu ka. | 人に仕事を任せるのが苦手なので、チームと一緒に計画を立てるようにしています。 | Hito ni shigoto o makaseru no ga nigate na node, chīmu to issho ni keikaku o tateru yō ni shite imasu. | 苦手;ようにしています
+何か質問はありますか。 | Nani ka shitsumon wa arimasu ka. | はい。入社後の数か月は、どのような研修がありますか。 | Hai. Nyūsha-go no sūkagetsu wa, dono yō na kenshū ga arimasu ka. | 研修;どのような
+@complaint
+お客様サポートです。どのようなご用件でしょうか。 | Okyakusama sapōto desu. Dono yō na go-yōken deshō ka. | 二週間前にパソコンを買ったのですが、もう画面が映りません。 | Nishūkan mae ni pasokon o katta no desu ga, mō gamen ga utsurimasen. | 二週間前;のですが
+修理はできますが、一か月かかります。 | Shūri wa dekimasu ga, ikkagetsu kakarimasu. | 事情は分かりますが、仕事で使うので、一か月も待つのは困ります。 | Jijō wa wakarimasu ga, shigoto de tsukau node, ikkagetsu mo matsu no wa komarimasu. | 分かりますが;困ります
+どのような対応をご希望ですか。 | Dono yō na taiō o go-kibō desu ka. | 今週中に新品と交換していただけないでしょうか。メールでご確認もお願いします。 | Konshū-chū ni shinpin to kōkan shite itadakenai deshō ka. Mēru de go-kakunin mo onegai shimasu. | いただけないでしょうか;お願いします
+@remote
+全員にオフィスへ戻ってもらいたいと考えています。どう思いますか。 | Zen'in ni ofisu e modotte moraitai to kangaete imasu. Dō omoimasu ka. | 狙いは理解できますが、ハイブリッド型なら、つながりを保ちつつ集中力も守れると考えます。 | Nerai wa rikai dekimasu ga, haiburiddo-gata nara, tsunagari o tamochitsutsu shūchūryoku mo mamoreru to kangaemasu. | 理解できますが;と考えます
+在宅勤務はチームを弱めるという声もあります。 | Zaitaku kinmu wa chīmu o yowameru to iu koe mo arimasu. | 確かに距離があると一体感は生まれにくいです。とはいえ、計画的な定例の場でかなり補えるはずです。 | Tashika ni kyori ga aru to ittaikan wa umarenikui desu. To wa ie, keikakuteki na teirei no ba de kanari oginaeru hazu desu. | 確かに;とはいえ
+うまくいったかどうかは、どう判断しますか。 | Umaku itta ka dō ka wa, dō handan shimasu ka. | 三か月試して、納期の遵守率、離職率、満足度を比較してはいかがでしょうか。 | Sankagetsu tameshite, nōki no junshuritsu, rishokuritsu, manzokudo o hikaku shite wa ikaga deshō ka. | 比較;いかがでしょうか
+@city
+中心部への車の乗り入れ禁止は、いい考えでしょうか。 | Chūshinbu e no kuruma no noriire kinshi wa, ii kangae deshō ka. | 原則としては賛成です。空気と安全が改善します。ただし、先に公共交通を充実させることが条件です。 | Gensoku to shite wa sansei desu. Kūki to anzen ga kaizen shimasu. Tadashi, saki ni kōkyō kōtsū o jūjitsu saseru koto ga jōken desu. | 原則;ただし
+商店主は客が減ることを心配しています。どう答えますか。 | Shōtenshu wa kyaku ga heru koto o shinpai shite imasu. Dō kotaemasu ka. | もっともな懸念です。だからこそ、搬入の通路を確保し、小規模店を支援しながら段階的に進めるべきです。 | Mottomo na kenen desu. Dakara koso, hannyū no tsūro o kakuho shi, shōkibo-ten o shien shinagara dankaiteki ni susumeru beki desu. | だからこそ;べき
+最後に一言でお願いします。 | Saigo ni hitokoto de onegai shimasu. | 誰も行く手段を失わない限り、人が中心の街には価値があると思います。 | Dare mo iku shudan o ushinawanai kagiri, hito ga chūshin no machi ni wa kachi ga aru to omoimasu. | 限り;価値
+@ethics
+アルゴリズムは数学なのだから、中立ですよね。 | Arugorizumu wa sūgaku na no dakara, chūritsu desu yo ne. | そうとは言い切れません。計算が正確であっても、データや設計者の判断に含まれる偏りを再生産しうるからです。 | Sō to wa iikiremasen. Keisan ga seikaku de atte mo, dēta ya sekkeisha no handan ni fukumareru katayori o saiseisan shiuru kara desu. | 言い切れません;であっても
+しかし、人間にも偏見はあります。 | Shikashi, ningen ni mo henken wa arimasu. | おっしゃるとおりです。違うのは、人の判断には異議を唱えられるのに対し、自動の判断は客観性の装いに隠れがちな点です。 | Ossharu tōri desu. Chigau no wa, hito no handan ni wa igi o tonaerareru no ni taishi, jidō no handan wa kyakkansei no yosooi ni kakuregachi na ten desu. | おっしゃるとおり;のに対し
+では、そうした仕組みは禁止すべきですか。 | Dewa, sō shita shikumi wa kinshi subeki desu ka. | 必ずしもそうではありません。言えるのは、権利に関わる決定は説明でき、異議を申し立てられ、責任者が確認すべきだということです。 | Kanarazushimo sō de wa arimasen. Ieru no wa, kenri ni kakawaru kettei wa setsumei deki, igi o mōshitaterare, sekininsha ga kakunin subeki da to iu koto desu. | 必ずしも;ということです
+@negotiate
+三月に発売するか、私がこの企画を降りるかです。 | San-gatsu ni hatsubai suru ka, watashi ga kono kikaku o oriru ka desu. | つまり、一番心配なのは市場の好機を逃すことですね。その懸念は私も同じです。 | Tsumari, ichiban shinpai na no wa shijō no kōki o nogasu koto desu ne. Sono kenen wa watashi mo onaji desu. | つまり;同じです
+では、なぜ延期したいのですか。 | Dewa, naze enki shitai no desu ka. | 機能を絞った版を出し、残りは夏に回すという条件なら、三月のままでも構いません。 | Kinō o shibotta han o dashi, nokori wa natsu ni mawasu to iu jōken nara, san-gatsu no mama de mo kamaimasen. | 条件;構いません
+絞った版なら、うまくいくかもしれません。 | Shibotta han nara, umaku iku kamo shiremasen. | では、こうしましょう。私が金曜日までに必須項目の一覧を作り、翌週に予算を見直していただけますか。 | Dewa, kō shimashō. Watashi ga kin'yōbi made ni hissu kōmoku no ichiran o tsukuri, yokushū ni yosan o minaoshite itadakemasu ka. | こうしましょう;予算
+#meet
+はじめまして。アナと申します。ベロオリゾンテに住んでいます。朝は勉強して、夜は本を読みます。音楽とサッカーが好きです。あなたは何が好きですか。 | Hajimemashite. Ana to mōshimasu. Berorizonte ni sunde imasu. Asa wa benkyō shite, yoru wa hon o yomimasu. Ongaku to sakkā ga suki desu. Anata wa nani ga suki desu ka. | 申します;好き
+#note
+ルカスへ。図書館にいます。九時に帰ります。台所にスープとパンがあります。またね。アナより | Rukasu e. Toshokan ni imasu. Ku-ji ni kaerimasu. Daidokoro ni sūpu to pan ga arimasu. Mata ne. Ana yori | にいます;帰ります
+#change
+サムさん、ごめんなさい。祖父母を訪ねることになったので、土曜日は会えなくなりました。日曜日の三時はどうですか。新しいカフェに行きませんか。都合を教えてください。 | Samu-san, gomen nasai. Sofubo o tazuneru koto ni natta node, doyōbi wa aenaku narimashita. Nichiyōbi no san-ji wa dō desu ka. Atarashii kafe ni ikimasen ka. Tsugō o oshiete kudasai. | ごめんなさい;ので;どうですか
+#trip
+先月、バスで小さな町へ行きました。まず、違う停留所で降りてしまいました。それから運転手さんに助けを求めました。正しい道を教えてもらい、歩いてホテルまで行きました。着くのは遅くなりましたが、見つかってうれしかったです。 |  | まず;それから;うれしかった
+#opinion
+私は、学校の近くに横断歩道が必要だと思います。毎朝たくさんの子どもがそこを通りますが、車が速すぎます。横断歩道があれば家族を守れますし、歩く人も増えるでしょう。費用はかかるかもしれませんが、まず標識から始められると思います。ぜひご検討ください。 |  | と思います;かもしれません;ご検討
+#mail
+拝啓　夏期講座に関心のある学生です。開講日、受講料、宿泊施設の有無を教えていただけますでしょうか。また、必要な語学レベルについてもお伺いしたく存じます。お返事をお待ちしております。敬具　アナ・ソウザ |  | 拝啓;いただけますでしょうか;敬具
+#refund
+支配人様　五月三日から五日まで貴ホテルに宿泊いたしました。広告には静かな客室と朝食付きとありましたが、部屋は工事現場に面し、朝食は別料金でした。そのため、大事な会議の前に休むことができませんでした。二週間以内に朝食代と一泊分の返金をお願いいたします。ご回答をお待ちしております。 |  | ましたが;そのため;お願いいたします
+#essay
+例外を設けるのであれば、授業中の携帯電話の禁止は妥当だと考える。第一に、通知は集中を途切れさせ、取り戻すには時間がかかる。さらに、画面のない休み時間は会話を促す。端末は学習の道具だという意見もある。確かにそうだが、教師が指示したときに使えばよい。したがって、規則は学びを妨げずに、気を散らすものを制限すべきである。 |  | 第一に;確かに;したがって
+#proposal
+ここ数か月、会議がチームの週の三分の一近くを占め、議題も決定の記録もないことが多くなっています。週に二回の午前は会議を入れず、すべての会議に書面の議題を求めることを提案します。急ぎの疑問がたまる恐れがありますが、簡単に相談できる窓口を残すことで防げます。二か月後に納期の遵守状況とチームの意見を評価し、改善が見られなければ見直します。 |  | 提案します;恐れ;見直します
+#review
+この映画は、皆が育った家を売ると決めた家族の三世代を描く。最大の長所は抑制にある。誰も持ち帰ろうとしない椅子のような小さな仕草から対立が生まれるのだ。一方、第三幕は急ぎすぎて、一時間かけて積み上げた緊張を数言で片づけてしまう。それでも、沈黙が対話と同じほど語る物語を好む人には薦めたい。 |  | 長所;一方;それでも
+#column
+給料にならないことを学んで何の役に立つのか、とよく問われる。もっともらしい問いだが、そこにはすでに答えが含まれている。お金を取れるものだけに価値がある、というのだ。ところが、今日パスワードを守っている数学は、買い手のいない好奇心から生まれた。生計を軽んじよというのではない。それなしに哲学する者はいない。すでに使い方を知っているものにしか資金を出さない社会は、まだ知らないものを発見できなくなる、ということを思い出したいのである。 |  | ところが;というのではない;のである
+#reply
+編集部御中　先週の記事は、若者が本を買わなくなったから読書を捨てたと主張しています。しかし、この推論は早計です。買わなくなった人が読まなくなったとは限りません。図書館も貸し借りも画面もあるからです。長い読書が絶え間ない刺激と競い合っているのは事実で、注意が必要です。けれども、媒体の変化を習慣の終わりと取り違えれば、本当にある問題が見えなくなります。 |  | 主張しています;とは限りません;けれども
