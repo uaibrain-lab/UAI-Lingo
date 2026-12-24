@@ -9,7 +9,7 @@ export function parseGrammar(raw){
 }
 export const grammar=new Map(['a1','a2','b1','b2','c1','c2'].flatMap(level=>{const url=new URL(`./grammar-${level}.txt`,import.meta.url);return existsSync(url)?[...parseGrammar(readFileSync(url,'utf8'))]:[];}));
 // Itens do material original que marcavam como erro uma frase correta.
-const WRONG_ITEMS=['Vamos a la playa mañana.'];
+const WRONG_ITEMS=['Vamos a la playa mañana.','Tú tienes razón, más yo no.','Si yo fuera tú, estudiaba más.'];
 export function addSpanishGrammar(units){
  for(const lesson of units.flatMap(u=>u.lessons)){
   const key=lesson.id.match(/^fl-es-es-(grammar-.+)-[0-9a-f]{12}$/)?.[1],pt=key&&grammar.get(key);if(!pt)continue;

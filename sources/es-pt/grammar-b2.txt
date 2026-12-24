@@ -1,0 +1,309 @@
+@grammar-subjuntivo-imperfecto
+# O imperfeito do subjuntivo: formas em -ra e -se.
+Parte-se da 3ª pessoa do plural do indefinido, tira-se **-ron** e junta-se **-ra** ou **-se** (equivalentes).
+
+| Pessoa | hablar (-ra) | comer (-se) |
+|---|---|---|
+| yo | hablara | comiese |
+| tú | hablaras | comieses |
+| él/ella | hablara | comiese |
+| nosotros | habláramos | comiésemos |
+| vosotros | hablarais | comieseis |
+| ellos | hablaran | comiesen |
+
+Irregulares: *tuvieron → tuviera, hicieron → hiciera, dijeron → dijera, pidieron → pidiera, durmieron → durmiera*.
+
+Usa-se em hipóteses, depois de *ojalá* e no discurso indireto. A forma *-ra* é a mais falada; cuidado, pois em português "falara" é mais-que-perfeito.
+! Si tendría tiempo, viajaría. → Si tuviera/tuviese tiempo, viajaría.
+! Me pidió que hable más despacio. → Me pidió que hablara/hablase más despacio.
+= Si tuviera/tuviese más tiempo, viajaría más. | Se eu tivesse mais tempo, viajaria mais.
+= Me pidió que hablara/hablase más despacio. | Ele me pediu que falasse mais devagar.
+= Ojalá lloviera/lloviese mañana. | Tomara que chovesse amanhã.
+= Era importante que llegáramos/llegásemos a tiempo. | Era importante que chegássemos a tempo.
+@grammar-subjuntivo-pluscuamperfecto
+# Hubiera + particípio: o passado que não aconteceu.
+**hubiera** ou **hubiese** + particípio.
+
+- Hipótese no passado: *Si hubiera estudiado, habría aprobado.* (também *hubiera aprobado*)
+- Desejo não realizado: *Ojalá hubiera ido.*
+- Lamento ou reclamação: *¡Ojalá me hubieras avisado!*
+
+Corresponde ao nosso "tivesse estudado".
+! Si habría sabido, habría ido. → Si hubiera/hubiese sabido, habría ido.
+! Ojalá he ido al concierto. → Ojalá hubiera/hubiese ido al concierto.
+= Si hubiera sabido que venías, te habría esperado. | Se eu soubesse que você vinha, teria te esperado.
+= Ojalá hubiera estudiado español de niño. | Quem me dera ter estudado espanhol quando criança.
+= Me habría gustado que hubieras venido a la boda. | Eu teria gostado que você tivesse vindo ao casamento.
+= Si no hubiese llovido, habríamos ido a la playa. | Se não tivesse chovido, teríamos ido à praia.
+@grammar-concordancia-temporal
+# Que tempo do subjuntivo usar.
+| Principal | Subordinada | Exemplo |
+|---|---|---|
+| presente | presente | *Quiero que vengas.* |
+| presente | perfeito | *No creo que haya venido.* |
+| passado | imperfeito | *Quería que vinieras.* |
+| passado | mais-que-perfeito | *No creía que hubiera venido.* |
+
+Não é automático: *No creo que viniera ayer* (passado fechado); *Me pidió que vaya mañana* (ainda vale). O condicional pede imperfeito: *Me gustaría que vinieras.*
+! Quería que tú viniera. → Quería que tú vinieras.
+! No creía que ellos hubiera terminado. → No creía que ellos hubieran terminado.
+= Quiero que termines el trabajo hoy. | Quero que você termine o trabalho hoje.
+= Quería que terminaras el trabajo aquel día. | Eu queria que você terminasse o trabalho naquele dia.
+= No creo que haya llegado todavía. | Não acho que já tenha chegado.
+= No creía que hubiera llegado todavía. | Eu não achava que já tivesse chegado.
+@grammar-perifrasis-aspectuales
+# Locuções verbais: começar, continuar, terminar, repetir.
+**Começo**: *empezar a, ponerse a, echarse a* + infinitivo: *Se echó a reír.*
+
+**Em curso**: *estar, seguir, llevar, andar* + gerúndio: *Llevo tres horas estudiando.* (estudo há três horas)
+
+**Fim ou iminência**:
+- *acabar de* + infinitivo: acabar de (*Acabo de llegar*)
+- *dejar de*: parar de
+- *estar a punto de*: estar prestes a
+- *volver a*: fazer de novo (*Volví a llamar*)
+- *tener* + particípio: resultado acumulado (*Tengo leídos tres libros*)
+! Acabo llegar. → Acabo de llegar.
+! Empecé estudiar. → Empecé a estudiar.
+! Anda decir mentiras. → Anda diciendo mentiras.
+= Acabo de enterarme de la noticia. | Acabei de saber da notícia.
+= Llevamos dos horas esperando. | Estamos esperando há duas horas.
+= Sigue trabajando en el mismo sitio. | Continua trabalhando no mesmo lugar.
+= Está a punto de empezar la película. | O filme está prestes a começar.
+@grammar-perifrasis-modales
+# Obrigação, suposição e capacidade.
+- **tener que** + infinitivo: obrigação pessoal
+- **hay que**: obrigação geral ("é preciso")
+- **hace falta**: é necessário
+- **deber**: dever (obrigação)
+- **deber de**: suposição (*Deben de ser las diez*); *deber* sem *de* também é usado assim
+- **poder**: capacidade e permissão, sem preposição
+! Hay que reciclamos. → Hay que reciclar.
+! Deben de están dormidos. → Deben de estar dormidos.
+= Tienes que ver esta película, es genial. | Você tem que ver este filme, é ótimo.
+= Hay que reciclar para proteger el medio ambiente. | É preciso reciclar para proteger o meio ambiente.
+= Deben de estar dormidos, no contestan. | Devem estar dormindo, não respondem.
+= No hace falta que vengas tan temprano. | Não precisa vir tão cedo.
+@grammar-dejar-de-seguir
+# Parar de e continuar.
+- **dejar de + infinitivo**: parar de: *Dejé de fumar.*
+- **no dejes de + infinitivo**: não deixe de: *No dejes de llamarme.*
+- **seguir / continuar + gerúndio**: continuar: *Sigo viviendo aquí.*
+- **dejar + infinitivo** (sem *de*): permitir: *Déjame hablar.*
+
+Diferente do português, **seguir** não leva *a*: *sigo trabajando*.
+! Dejé fumar. → Dejé de fumar.
+! Sigo a trabajar aquí. → Sigo trabajando aquí.
+= Dejé de comer carne hace un año. | Parei de comer carne há um ano.
+= Sigo pensando que tienes razón. | Continuo achando que você tem razão.
+= No dejes de practicar español todos los días. | Não deixe de praticar espanhol todos os dias.
+= Continuaron hablando hasta muy tarde. | Continuaram conversando até muito tarde.
+@grammar-conectores-avanzados
+# Conectivos formais.
+- **Adição**: *asimismo, igualmente, es más*
+- **Contraste**: *no obstante, en cambio, por el contrario, ahora bien, con todo, aun así*
+- **Consequência**: *por consiguiente, en consecuencia, de modo que, así pues*
+- **Explicação**: *en efecto, es decir, o sea, esto es, a saber*
+- **Organização**: *en primer lugar, por último, en resumen*
+
+Costumam vir entre vírgulas. *No obstante* = no entanto; para "apesar de" + substantivo use **a pesar de**.
+! No obstante, de la lluvia, salimos. → A pesar de la lluvia, salimos.
+= El proyecto es ambicioso; no obstante, confiamos en su éxito. | O projeto é ambicioso; no entanto, confiamos no sucesso.
+= A mí me encanta el campo. Mi hermana, en cambio, prefiere la ciudad. | Adoro o campo. Minha irmã, por outro lado, prefere a cidade.
+= No se presentaron pruebas; por consiguiente, el caso fue desestimado. | Não foram apresentadas provas; por conseguinte, o caso foi arquivado.
+= Los resultados han sido positivos. En efecto, hemos superado las expectativas. | Os resultados foram positivos. De fato, superamos as expectativas.
+@grammar-cohesion-textual
+# Ligar as partes de um texto.
+- **Anáfora**: pronome que retoma: *María llegó tarde. **Ella** siempre lo hace.*
+- **Catáfora**: anuncia o que vem: *Te lo digo: esto no funciona.*
+- **Substituição**: sinônimos ou termos gerais: *el presidente… el mandatario*
+- **Elipse**: omitir o que está claro: *—¿Quieres café? —Sí, quiero.*
+- **Conectivos**: mostram a relação entre as ideias.
+
+Evite pronomes ambíguos: se há duas pessoas, repita o nome.
+! María y Ana fueron. Ella llegó tarde. → María y Ana fueron. María/Ana llegó tarde.
+= Compré un libro. Lo estoy leyendo ahora. | Comprei um livro. Estou lendo agora.
+= Te lo repito: no voy a ir. | Repito: não vou.
+= El león es un felino. Este animal vive en la sabana. | O leão é um felino. Esse animal vive na savana.
+= — ¿Vas a venir? — Sí. | — Você vem? — Sim.
+@grammar-registro-formal
+# Formal e coloquial.
+**Formal**: *usted/ustedes*, vocabulário preciso, frases completas, estruturas impessoais, pedidos no condicional (*¿Podría decirme…?*).
+
+**Coloquial**: *tú/vos*, marcadores como *bueno, pues, o sea, ¿vale?*, expressões feitas, frases incompletas, diminutivos (*cafecito*).
+
+A escolha depende da situação e da relação. O uso de *tú* e *usted* varia de país para país.
+! ¿Puedes decirme la hora, señor director? → ¿Podría decirme la hora, señor director?
+= ¿Podría indicarme dónde está la estación? | O senhor poderia me indicar onde fica a estação?
+= Oye, ¿sabes dónde está la estación? | Ei, sabe onde fica a estação?
+= Le agradecería que me enviara la documentación. | Eu agradeceria se me enviasse a documentação.
+= Mándame los papeles cuando puedas. | Me manda os papéis quando der.
+@grammar-puntuacion-avanzada
+# Pontuação que organiza o argumento.
+- **Vírgula**: apostos, vocativos e conectivos (*Sin embargo, no basta.*)
+- **Ponto e vírgula**: orações relacionadas e autônomas (*El plan es viable; falta financiación.*)
+- **Dois-pontos**: explicação, lista ou citação (*Hay una conclusión clara: debemos actuar.*)
+
+Não separe sujeito e verbo por vírgula.
+! Sin embargo no basta con eso. → Sin embargo, no basta con eso.
+! El comité, aprobó el texto final. → El comité aprobó el texto final.
+= A mi juicio, la propuesta es útil, pero incompleta. | A meu ver, a proposta é útil, mas incompleta.
+= Hay avances relevantes; no obstante, persisten problemas estructurales. | Há avanços relevantes; no entanto, persistem problemas estruturais.
+= El informe concluye algo esencial: la medida debe aplicarse gradualmente. | O relatório conclui algo essencial: a medida deve ser aplicada aos poucos.
+= María, ven un momento, por favor. | María, venha um instante, por favor.
+@grammar-c-s-z
+# Escrever c, s e z.
+Na maior parte da América, **s, z** e **c** (antes de *e/i*) soam igual; na escrita não.
+
+- **-ción**: muitos derivados de verbos em *-ar*: *informar → información*
+- **-sión**: *división, expresión*
+- Verbos em **-cer/-cir** fazem **-zco**: *conozco, traduzco*
+- **z → c** antes de *e*: *luz → luces*
+
+Atenção às diferenças do português: *decisión* (decisão), *conozco* (conheço).
+! La desicion final depende del contexto. → La decisión final depende del contexto.
+! Yo conosco esa norma. → Yo conozco esa norma.
+= La información no coincide con la versión oficial. | A informação não bate com a versão oficial.
+= Conozco bien esa legislación. | Conheço bem essa legislação.
+= La decisión exige precisión. | A decisão exige precisão.
+= Traduzco textos técnicos cada semana. | Traduzo textos técnicos toda semana.
+@grammar-modismos-comunes
+# Expressões idiomáticas.
+- *costar un ojo de la cara*: custar os olhos da cara
+- *no tener pelos en la lengua*: não ter papas na língua
+- *echar una mano*: dar uma mão
+- *meter la pata*: pisar na bola
+- *estar hasta las narices*: estar de saco cheio
+- *estar como una cabra*: estar maluco
+- *pagar el pato*: pagar o pato
+- *ser pan comido*: ser moleza
+- *dar calabazas*: dar um fora
+- *ponerse como un tomate*: ficar vermelho
+
+Não se alteram as palavras da expressão, e muitas variam entre países.
+! Esa casa cuesta un ojo. → Esa casa cuesta un ojo de la cara.
+! Puse la pata. → Metí la pata.
+= Ese coche cuesta un ojo de la cara. | Esse carro custa os olhos da cara.
+= Metí la pata al decirle su edad. | Pisei na bola ao dizer a idade dela.
+= El examen fue pan comido. | A prova foi moleza.
+= ¿Me echas una mano con las cajas? | Me dá uma mão com as caixas?
+@grammar-expresiones-coloquiales
+# A conversa informal.
+**Para ganhar tempo ou confirmar**: *pues, bueno, o sea, ¿vale?, ¿sabes?, en plan* (tipo), *venga, vamos*.
+
+**Reações**: *¡Qué fuerte!* (que absurdo), *¡Anda!, ¡Vaya!* (nossa), *¡Qué rollo!* (que chato).
+
+**"Que legal"** muda conforme o país: *¡Qué guay!* (Espanha), *¡Qué padre!* (México), *¡Qué chévere!* (vários países).
+= Pues... no sé qué decirte. | Bom... não sei o que dizer.
+= O sea, que al final no vienes. | Ou seja, no fim você não vem.
+= ¡Qué guay! Me encanta tu casa nueva. | Que legal! Adorei sua casa nova.
+= Estaba en plan "no me hables" y yo en plan "pues vale". | Ela estava tipo "não fala comigo" e eu tipo "então tá".
+@grammar-refranes
+# Provérbios.
+- *A quien madruga, Dios le ayuda*: Deus ajuda quem cedo madruga
+- *No por mucho madrugar amanece más temprano*: a pressa não adianta
+- *Al mal tiempo, buena cara*
+- *Más vale pájaro en mano que ciento volando*: mais vale um pássaro na mão
+- *A caballo regalado no le mires el diente*: a cavalo dado não se olham os dentes
+- *El que mucho abarca, poco aprieta*
+- *Dime con quién andas y te diré quién eres*
+- *En boca cerrada no entran moscas*
+
+São fórmulas fixas, de uso informal.
+! Más vale pájaro que cien volando. → Más vale pájaro en mano que ciento volando.
+= A quien madruga, Dios le ayuda. | Deus ajuda quem cedo madruga.
+= Más vale tarde que nunca. | Antes tarde do que nunca.
+= No hay mal que por bien no venga. | Há males que vêm para o bem.
+= En boca cerrada no entran moscas. | Em boca fechada não entra mosca.
+@grammar-estructura-argumentativa
+# Organizar um texto argumentativo.
+1. **Introdução**: tema e tese: *En mi opinión…*
+2. **Desenvolvimento**: um argumento por parágrafo, com dados e exemplos: *En primer lugar… Además…*
+3. **Contra-argumentação**: antecipar objeções: *Algunos sostienen que…; sin embargo…*
+4. **Conclusão**: retomar a tese sem ideias novas: *En conclusión…*
+= En mi opinión, estudiar idiomas desde pequeños es fundamental. En primer lugar, los niños tienen mayor plasticidad cerebral. Además, adquirir una segunda lengua favorece el desarrollo cognitivo. | Na minha opinião, estudar idiomas desde cedo é fundamental. Primeiro, as crianças têm mais plasticidade cerebral. Além disso, aprender uma segunda língua favorece o desenvolvimento cognitivo.
+= Hay quienes opinan que la tecnología aísla a las personas. No obstante, bien utilizada, facilita la comunicación y acerca a quienes están lejos. | Há quem ache que a tecnologia isola. No entanto, bem usada, ela facilita a comunicação e aproxima quem está longe.
+@grammar-contraargumentacion
+# Responder a objeções.
+1. **Conceder**: *Es cierto que…, Admito que…*
+2. **Objetar**: *Sin embargo, hay que tener en cuenta que…*
+3. **Refutar** com fatos: *Los datos indican lo contrario.*
+
+Conectivos: *si bien, a pesar de que, aunque, con todo, aun así, pese a que, por más que, ahora bien*.
+= Aunque es cierto que las redes sociales pueden ser adictivas, su uso responsable ofrece grandes beneficios educativos y sociales. | Embora seja verdade que as redes podem viciar, o uso responsável traz grandes benefícios educativos e sociais.
+= Reconozco que la medida es costosa. Sin embargo, los beneficios a largo plazo justifican la inversión. | Reconheço que a medida é cara. Porém, os benefícios de longo prazo justificam o investimento.
+@grammar-matizadores
+# Suavizar ou reforçar o que se diz.
+**Atenuar**: *quizás, a lo mejor, en cierto modo, hasta cierto punto, me parece que, diría que, más bien*.
+
+**Intensificar**: *sin duda, es evidente que, está claro que, desde luego, por supuesto*.
+
+Em textos acadêmicos prefira atenuar (*parece que*); só use *sin duda* com certeza real.
+= Quizás deberíamos considerar otras opciones. | Talvez devêssemos considerar outras opções.
+= Sin duda, este es el mejor restaurante de la ciudad. | Sem dúvida, este é o melhor restaurante da cidade.
+= Me parece que no es la mejor solución. | Acho que não é a melhor solução.
+= Está claro que tenemos que actuar ya. | Está claro que temos que agir já.
+@grammar-tiempos-narrativos
+# Combinar tempos numa história.
+- **Presente histórico**: dá vivacidade: *Colón llega a América en 1492.*
+- **Imperfeito**: cenário: *Era una noche lluviosa.*
+- **Indefinido**: acontecimentos: *De pronto, la puerta chirrió.*
+- **Mais-que-perfeito**: o que veio antes: *Nunca había sentido tanto miedo.*
+- **Perfeito**: comentário de hoje: *Es la historia más aterradora que he vivido.*
+= Era una noche oscura. El viento soplaba con fuerza. De repente, escuché un ruido. Alguien había entrado en la casa. | Era uma noite escura. O vento soprava forte. De repente, ouvi um barulho. Alguém tinha entrado na casa.
+= Napoleón nace en Córcega en 1769. A los dieciséis años ingresa en la academia militar. | Napoleão nasce na Córsega em 1769. Aos dezesseis anos entra na academia militar.
+@grammar-descripcion-literaria
+# Descrever criando impressões.
+- **Adjetivos**: antes do substantivo, costumam ser valorativos; depois, distinguem.
+- **Sentidos**: visão, som, cheiro, tato, sabor.
+- **Comparação e metáfora**: *Sus ojos eran como dos luceros. El mar era un espejo.*
+- **Enumeração**: *un pueblo pequeño, tranquilo, casi deshabitado.*
+
+Verbos típicos no imperfeito: *era, estaba, había, parecía, se alzaba*.
+= El sol se ocultaba tras las montañas, tiñendo el cielo de tonos anaranjados y violetas. Una brisa cálida mecía las hojas de las palmeras. | O sol se escondia atrás das montanhas, tingindo o céu de laranja e violeta. Uma brisa quente balançava as folhas das palmeiras.
+= Era una mujer alta, de andar pausado y mirada serena. Su voz, grave y melodiosa, inspiraba confianza. | Era uma mulher alta, de andar calmo e olhar sereno. Sua voz, grave e melodiosa, inspirava confiança.
+@grammar-metaforas
+# Figuras de linguagem.
+- **Comparação**, com *como*: *Duerme como un lirón.* (dorme como uma pedra)
+- **Metáfora**, sem conectivo: *Tus ojos son dos estrellas.*
+- **Personificação**: *El viento susurraba.*
+- **Hipérbole**: *Me muero de hambre.*
+- **Metonímia**: *Se bebió una botella.*
+
+Metáforas já incorporadas: *romper el hielo, lluvia de ideas, el tiempo vuela*.
+= Está que echa chispas. | Está soltando faísca (furioso).
+= El tiempo es oro. | Tempo é ouro.
+= Eres más lento que una tortuga. | Você é mais lento que uma tartaruga.
+= Las estrellas nos miraban desde el cielo. | As estrelas nos olhavam do céu.
+@grammar-lenguaje-periodistico
+# A linguagem jornalística.
+- Frases curtas, uma ideia por parágrafo.
+- Impessoalidade: 3ª pessoa, passiva, *se*.
+- **Pirâmide invertida**: o mais importante primeiro.
+- Fontes: *según, de acuerdo con, al parecer*.
+
+A notícia informa; a opinião fica no editorial e na coluna.
+= Aprobada la nueva ley de educación tras un intenso debate parlamentario. | Aprovada a nova lei de educação após intenso debate parlamentar.
+= Según fuentes cercanas al gobierno, la medida se anunciará la próxima semana. | Segundo fontes próximas ao governo, a medida será anunciada na semana que vem.
+@grammar-titulares
+# A gramática das manchetes.
+- Sem artigos: *Gobierno anuncia medidas.*
+- Particípio sem auxiliar (passiva): *Hallado el montañero.*
+- Presente para passado ou futuro: *Fallece el actor.*
+- Infinitivo para o que virá: *Abrir un hospital…*
+- Frase nominal: *Protestas en la capital.*
+- Dois-pontos: tema e comentário.
+= Rescatados diez inmigrantes en la costa de Almería. | Dez imigrantes resgatados na costa de Almería.
+= Sanidad: la espera media para una operación baja a 90 días. | Saúde: espera média por cirurgia cai para 90 dias.
+= Aumentar el salario mínimo un 5% el próximo año. | Salário mínimo deve subir 5% no ano que vem.
+@grammar-discurso-reportado
+# Atribuir falas na imprensa.
+- Neutros: *decir, declarar, señalar, indicar, afirmar*
+- Ênfase: *recalcar, subrayar, hacer hincapié en*
+- Sugestão: *apuntar, insinuar, dar a entender*
+- Oposição: *replicar, rebatir, objetar*
+
+Citação direta vai entre aspas; na indireta, *afirmó que…* ou *según el presidente…*. Variar os verbos evita repetir *dijo que*.
+= El ministro aseguró que las medidas "darán resultados en el corto plazo". | O ministro garantiu que as medidas "darão resultado no curto prazo".
+= Según testigos presenciales, el incendio comenzó sobre las tres de la madrugada. | Segundo testemunhas, o incêndio começou por volta das três da manhã.
+= "No vamos a tolerar la violencia", recalcó el alcalde. | "Não vamos tolerar a violência", frisou o prefeito.

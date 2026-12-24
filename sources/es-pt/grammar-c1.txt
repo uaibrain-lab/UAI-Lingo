@@ -1,0 +1,230 @@
+@grammar-subjuntivo-concesivo
+# Concessivas: "embora", "por mais que".
+Expressam um obstáculo que não impede a ação.
+
+- **Indicativo**: fato real e conhecido: *Aunque llueve, saldré.*
+- **Subjuntivo**: hipótese, ou fato irrelevante: *Aunque llueva, saldré.*
+
+Conectivos: *aunque, a pesar de que, pese a que, si bien, aun cuando, por más que, por mucho que*. **Por muy + adjetivo + que** pede subjuntivo.
+
+Em português "embora" sempre leva subjuntivo; em espanhol *aunque* admite os dois modos.
+! Por muy difícil que es, lo intentaré. → Por muy difícil que sea, lo intentaré.
+= Aunque no estés de acuerdo, respeto tu opinión. | Mesmo que você não concorde, respeito sua opinião.
+= Por más que se lo explico, no lo entiende. | Por mais que eu explique, não entende.
+= Por muy cansado que esté, siempre ayuda a los demás. | Por mais cansado que esteja, sempre ajuda os outros.
+= Aunque me lo hubieras dicho antes, no habría podido ir. | Mesmo que você tivesse me avisado antes, eu não teria podido ir.
+@grammar-subjuntivo-final
+# Finalidade: para que + subjuntivo.
+- Sujeitos diferentes: *Te llamo para que vengas.*
+- Mesmo sujeito: infinitivo: *Voy al gimnasio para estar en forma.*
+
+Também: *a fin de que, con el objeto de que*; **con tal de que** (contanto que); **no sea que** (para evitar que): *Lleva el paraguas, no sea que llueva.*
+
+Com a principal no passado, usa-se o imperfeito: *Fui para que me vieras.*
+! Te llamo para que vienes. → Te llamo para que vengas.
+! Fui para que me veas. → Fui para que me vieras.
+= Te lo explico para que lo entiendas mejor. | Explico para que você entenda melhor.
+= Habla más alto para que todos te oigan. | Fale mais alto para que todos te ouçam.
+= Salí temprano a fin de que no me pillara el tráfico. | Saí cedo para não pegar trânsito.
+= Lleva el abrigo, no sea que haga frío. | Leve o casaco, caso faça frio.
+@grammar-subjuntivo-relativo
+# Subjuntivo nas relativas.
+- Antecedente **conhecido**: indicativo: *Busco al profesor que habla japonés.*
+- Antecedente **qualquer ou hipotético**: subjuntivo: *Busco un profesor que hable japonés.*
+- Antecedente **negado**: *No hay nadie que sepa la respuesta.*
+- Depois de superlativo ou *único*, o subjuntivo é comum: *el mejor libro que haya leído*.
+
+Lembre-se do **a** antes de pessoa: *busco a alguien*.
+! Busco alguien que habla inglés. → Busco a alguien que hable inglés.
+! No hay nadie que sabe la respuesta. → No hay nadie que sepa la respuesta.
+= Busco una casa que tenga jardín. | Procuro uma casa que tenha jardim.
+= Busco la casa que tiene la puerta azul. | Procuro a casa que tem a porta azul.
+= No hay nadie que sepa tocar el piano aquí. | Não há ninguém aqui que saiba tocar piano.
+= Es lo mejor que me haya pasado en la vida. | É a melhor coisa que já me aconteceu.
+@grammar-pasiva-refleja
+# Passiva com se em nível avançado.
+O verbo concorda com o sujeito: *Se analizaron los datos.* É a passiva preferida no texto acadêmico e jornalístico: *se observó, se comenta que, se oyeron disparos*.
+
+Com pessoa precedida de **a**, o verbo fica no singular: *Se busca a los responsables.*
+
+Verbos que já são pronominais não aceitam outro *se*: usa-se *uno* (*Uno se arrepiente*).
+= Se analizaron más de mil muestras en el laboratorio. | Mais de mil amostras foram analisadas no laboratório.
+= Se espera que las temperaturas bajen en los próximos días. | Espera-se que as temperaturas caiam nos próximos dias.
+= En esta revista se publican artículos de divulgación científica. | Nesta revista se publicam artigos de divulgação científica.
+@grammar-nominalizacion
+# Transformar ações em substantivos.
+Sufixos: *-ción/-sión* (construcción, decisión), *-miento* (pensamiento), *-dad/-tad* (bondad, libertad), *-eza* (tristeza), *-ancia/-encia* (tolerancia), *-ismo*.
+
+Condensa a informação e dá tom formal. Em excesso, pesa: *proceder a la realización de un estudio* = *estudiar*.
+= La destrucción del hábitat natural es una amenaza grave. | A destruição do habitat natural é uma ameaça grave.
+= Se ha producido un aumento significativo de la demanda. | Houve um aumento significativo da demanda.
+= La falta de comunicación fue la causa del conflicto. | A falta de comunicação foi a causa do conflito.
+@grammar-impersonalidad
+# Falar sem apontar quem.
+- **se**: *Se recomienda reservar.*
+- **uno**: *Uno no sabe qué hacer.*
+- **passiva**: *Los resultados fueron analizados.*
+- **nominalização**: *La implementación se llevará a cabo…*
+- **3ª plural**: *Dicen que va a nevar.*
+- **infinitivo**: *Prohibido fumar.*
+= Se ha demostrado que el ejercicio regular mejora la salud mental. | Demonstrou-se que o exercício regular melhora a saúde mental.
+= Cuando uno aprende un idioma, descubre otra cultura. | Quando a gente aprende um idioma, descobre outra cultura.
+= Dicen que el precio de la vivienda va a bajar. | Dizem que o preço dos imóveis vai cair.
+@grammar-ortotipografia-academica
+# Apresentação formal do texto.
+- Meses, dias e gentílicos em **minúscula**.
+- Aspas preferidas na edição formal: **« »**.
+- **Itálico** para estrangeirismos e títulos de obras.
+- Sigla desenvolvida na primeira vez.
+
+O essencial é manter o mesmo critério no texto todo.
+! En Abril, El Ministerio publicó datos. → En abril, el ministerio publicó datos.
+! El informe afirma "La medida es eficaz'. → El informe afirma: «La medida es eficaz».
+= Según el Instituto Nacional de Estadística (INE), la tendencia se mantiene estable. | Segundo o Instituto Nacional de Estatística (INE), a tendência segue estável.
+= El concepto de *feedback* se ha integrado en la didáctica actual. | O conceito de *feedback* foi incorporado à didática atual.
+= La autora sostiene: «El cambio no es opcional, sino imprescindible». | A autora afirma: «A mudança não é opcional, mas imprescindível».
+= En abril se publicará un nuevo informe sobre educación superior. | Em abril será publicado um novo relatório sobre o ensino superior.
+@grammar-campos-semanticos
+# Palavras próximas, sentidos diferentes.
+- **Andar**: *caminar* (neutro), *deambular* (sem rumo), *desfilar* (em formação)
+- **Falar**: *susurrar* (baixinho), *vociferar* (gritando com raiva), *balbucear*
+- **Olhar**: *contemplar* (admirando), *escrutar* (analisando), *vislumbrar* (entrever)
+- **Temperatura**: *tibio* (morno), *cálido*, *gélido* (gelado)
+= No es lo mismo decir "hace frío" que "hace un frío gélido". La segunda opción intensifica. | Dizer "faz frio" não é o mesmo que "faz um frio de rachar". A segunda intensifica.
+= En el artículo el periodista no "dice", sino que "sostiene" o "argumenta". | No artigo, o jornalista não "diz": ele "sustenta" ou "argumenta".
+@grammar-derivacion
+# Formar palavras.
+**Prefixos**: *re-* (de novo), *des-, in-* (negação), *pre-* (antes), *sobre-* (excesso), *sub-* (abaixo), *inter-, anti-*.
+
+**Sufixos**: *-ble* (possibilidade), *-dor* (agente), *-ería* (loja), **-azo** (golpe ou aumentativo: *portazo*, batida de porta; *golazo*), *-ito/-illo* (diminutivo).
+= Es imposible predecir el resultado con exactitud. | É impossível prever o resultado com exatidão.
+= Tendrás que reescribir el informe porque está incompleto. | Você vai ter que reescrever o relatório porque está incompleto.
+= ¡Menudo golazo marcó en el último minuto! | Que golaço ele fez no último minuto!
+@grammar-precision-lexica
+# Trocar palavras genéricas por precisas.
+- *cosa* → elemento, factor, cuestión, asunto
+- *hacer* → realizar, elaborar, ejecutar
+- *tener* → disponer de, contar con, presentar
+- *decir* → afirmar, sostener, apuntar
+
+Não confunda: **escuchar/oír** (escutar/ouvir), **mirar/ver**, **pedir/preguntar** (pedir/perguntar), **conocer/saber**.
+= El gobierno implementó nuevas medidas para paliar la crisis. | O governo implementou novas medidas para amenizar a crise.
+= Escucho música mientras trabajo, pero oigo el ruido del tráfico de fondo. | Escuto música enquanto trabalho, mas ouço o barulho do trânsito ao fundo.
+@grammar-ironia
+# Dizer o contrário do que se pensa.
+A ironia depende do contraste entre as palavras e o contexto: *¡Qué listo eres!* (depois de um erro). Pistas: entonação, elogio fora de lugar, **menudo** e **vaya** (*¡Menudo negocio!* = que belo negócio…).
+
+Evite em textos formais.
+= ¡Qué bien! Justo lo que necesitaba. | Que ótimo! Era só o que me faltava.
+= Menudo amigo estás hecho. | Belo amigo você, hein.
+= Claro, tú siempre tienes razón. | Claro, você sempre tem razão.
+@grammar-sarcasmo
+# Sarcasmo: ironia que quer ferir.
+Usa falso elogio, exagero e tom cortante: *No te esfuerces demasiado* (a quem não faz nada). Diferente da ironia, que pode ser afetuosa, tem carga negativa. A percepção varia entre países.
+= No, si tú eres muy listo. | Não, porque você é muito esperto, né.
+= Sí, claro, ahora mismo lo hago. | Ah, claro, vou fazer agora mesmo.
+@grammar-doble-sentido
+# Duplo sentido.
+Nasce de:
+- **palavras com mais de um sentido**: *banco* (assento/instituição), *gato* (animal/macaco de carro)
+- **ambiguidade da frase**: *Vi a tu hermano con prismáticos.* (quem estava com o binóculo?)
+- **trocadilhos**: *es coja / escoja*
+= Como siempre, llega a la hora. | Como sempre, chega na hora (pode ser irônico).
+= Se venden calcetines para caballeros de lana. | "Vendem-se meias para cavalheiros de lã" (ambíguo: quem é de lã?).
+@grammar-recursos-retoricos
+# Técnicas de persuasão no estilo.
+- **Pergunta retórica**: não espera resposta.
+- **Anáfora**: repetir o começo: *Queremos justicia, queremos paz.*
+- **Paralelismo**: *Sin esfuerzo no hay éxito; sin riesgo no hay gloria.*
+- **Antítese**: contraste.
+- **Regra de três**: três elementos.
+= ¿Cuántas veces tenemos que repetir lo mismo? | Quantas vezes temos que repetir a mesma coisa?
+= Trabajamos sin descanso, luchamos sin tregua, soñamos sin límites. | Trabalhamos sem descanso, lutamos sem trégua, sonhamos sem limites.
+= Es la peor de las soluciones, pero es la única que tenemos. | É a pior das soluções, mas é a única que temos.
+@grammar-persuasion
+# Convencer: razão, emoção e credibilidade.
+- **Logos**: dados e argumentos.
+- **Pathos**: emoção, empatia.
+- **Ethos**: confiança em quem fala.
+
+Recursos: o "nós" inclusivo (*Tenemos que actuar*), exemplos próximos e resposta antecipada a objeções.
+= Todos sabemos que el cambio climático es real. Como sociedad, tenemos la responsabilidad de actuar. No podemos mirar hacia otro lado. | Todos sabemos que a mudança climática é real. Como sociedade, temos a responsabilidade de agir. Não podemos fingir que não vemos.
+= Según los últimos datos del INE, la pobreza infantil ha aumentado un 12%. Detrás de cada cifra hay un niño que no tiene para comer. | Segundo os últimos dados do INE, a pobreza infantil subiu 12%. Atrás de cada número há uma criança sem ter o que comer.
+@grammar-figuras-literarias
+# Figuras literárias.
+- **Metáfora**: *La vida es un río.*
+- **Metonímia**: *Bebió una copa.*
+- **Sinédoque**: a parte pelo todo.
+- **Sinestesia**: *un silencio amargo*
+- **Hipérbato**: ordem invertida
+- **Aliteração**: sons repetidos
+- **Polissíndeto** (muitos *y*, desacelera) e **assíndeto** (sem conectivo, acelera)
+= Y los niños corren, y los perros ladran, y los coches pitan, y el mundo sigue girando. | E as crianças correm, e os cães latem, e os carros buzinam, e o mundo continua girando.
+= Llegué, vi, vencí. | Vim, vi, venci.
+= El dulce sonido del silencio. | O doce som do silêncio.
+@grammar-espanol-latinoamerica
+# O espanhol da América.
+Não é "erro", são normas cultas diferentes.
+- **Seseo**: *casa* e *caza* soam igual.
+- **Yeísmo**: *ll* e *y* iguais (no Rio da Prata, som próximo de "j/ch").
+- **Ustedes** para todo plural.
+- **Voseo** em várias regiões: *vos tenés*.
+- Vocabulário: *carro/coche/auto, computadora, celular*.
+= Ustedes tienen razón. | Vocês têm razão.
+= Vos sabés lo que hiciste. | Você sabe o que fez.
+= Ahorita te llamo. | Já já te ligo.
+@grammar-diferencias-regionales
+# Variação entre países.
+- *coche/carro/auto*, *ordenador/computadora*, *móvil/celular*, *patata/papa*
+- **Coger** é neutro na Espanha e vulgar no México e na Argentina (diga *tomar* ou *agarrar*).
+- **Leísmo** (*A Juan le vi*) é aceito só para homem no singular.
+- O uso de *usted* e *tú* muda de lugar para lugar.
+
+Escolha uma variedade-alvo e reconheça as outras.
+= Voy a coger el autobús. | Vou pegar o ônibus (Espanha).
+= Manejo hasta tu casa en media hora. | Dirijo até sua casa em meia hora (América).
+= ¿Me pasas la papa, por favor? | Me passa a batata, por favor?
+@grammar-voseo
+# Vos no lugar de tú.
+Culto na Argentina, no Uruguai e no Paraguai; comum na América Central.
+
+| Verbo | Presente | Imperativo |
+|---|---|---|
+| tener | vos tenés | tené |
+| querer | vos querés | queré |
+| poder | vos podés | podé |
+| ser | vos sos | sé |
+| ir | vos vas | andá |
+
+Usa **te** e **tu/tuyo**: *Vos te llamás…* O imperativo perde o *-d* de *vosotros*.
+= Vos tenés que venir a conocer Buenos Aires. | Você tem que vir conhecer Buenos Aires.
+= ¿De dónde sos? | De onde você é?
+= Hablá más fuerte que no te escucho. | Fala mais alto que não te escuto.
+@grammar-sintesis-textual
+# Resumir bem.
+1. Separar a ideia principal das secundárias.
+2. Cortar exemplos e repetições.
+3. Agrupar detalhes.
+4. Parafrasear sem mudar o sentido.
+
+Verbos: *el autor sostiene, cuestiona, propone*. Fecho: *en resumen, en definitiva*. Sem opinião própria e citando a fonte.
+= En resumen, el artículo plantea que el bilingüismo aporta beneficios cognitivos medibles, aunque advierte de la necesidad de más estudios longitudinales. | Em resumo, o artigo propõe que o bilinguismo traz benefícios cognitivos mensuráveis, mas alerta para a necessidade de mais estudos longitudinais.
+@grammar-critica-constructiva
+# Criticar sem atacar.
+- Atenuar: *Quizás se podría…, Me pregunto si no sería mejor…*
+- Falar do problema, não da pessoa: *El informe contiene errores.*
+- Propor alternativa: *Una alternativa sería…*
+- Usar condicional: *Convendría revisar esta sección.*
+
+Comece por um ponto positivo.
+= Me ha gustado mucho tu presentación. Quizás podrías añadir más ejemplos para hacerla aún más clara. | Gostei muito da sua apresentação. Talvez você possa acrescentar exemplos para deixá-la ainda mais clara.
+= Entiendo tu enfoque, pero me pregunto si no sería mejor considerar otras opciones. | Entendo sua abordagem, mas me pergunto se não seria melhor considerar outras opções.
+@grammar-reformulacion
+# Dizer de novo, melhor.
+- **Explicar**: *es decir, o sea, esto es, en otras palabras*
+- **Corrigir**: *mejor dicho, más bien, quiero decir*
+- **Resumir**: *en definitiva, total* (coloquial: resumindo)
+- **Matizar**: *en cualquier caso, de todas formas*
+= El proyecto es viable, es decir, contamos con los recursos necesarios para llevarlo a cabo. | O projeto é viável, ou seja, temos os recursos necessários para realizá-lo.
+= No me gusta la idea. Mejor dicho, me parece terrible. | Não gosto da ideia. Melhor dizendo, acho péssima.
+= No estudié nada, llovió todo el día y encima perdí el tren. Total, un desastre de día. | Não estudei nada, choveu o dia todo e ainda perdi o trem. Resumindo: um desastre de dia.

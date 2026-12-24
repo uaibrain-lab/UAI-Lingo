@@ -37,5 +37,5 @@ assert.match(app,/author-mode-input/);assert.match(app,/state.settings.authorMod
 assert.doesNotMatch(app,/unidades em desenvolvimento|cobertura estrutural completa|versão inicial/);
 assert.match(css,/\.level-tabs/);assert.match(css,/\.run-footer,\.exam-footer/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/en-pt-a1-a1\.json/);assert.match(sw,/uaibrain-linguas-v648-es-20261222-r1/);
+assert.match(sw,/en-pt-a1-a1\.json/);assert.match(sw,/uaibrain-linguas-v649-es-20261222-r1/);
 console.log(`PASS: UI focada no aluno; autoria opcional; 8 provas inéditas, ${count} questões, ${Math.round(87/87*1000)/10}% das unidades com avaliações independentes.`);

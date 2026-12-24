@@ -52,5 +52,5 @@ assert.equal(wordCount('I have two ideas.'),4);
 assert.equal(wordCount('  '),0);
 const old=blank();old.waivers.push({courseId:english.id,unitId:'u20',lessonIds:['u20-trajetos'],kind:'skip',score:95,timestamp:1});
 const migrated=sanitizeState(old);assert.equal(migrated.waivers[0].lessonIds.length,1);
-const cache=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(cache,/uaibrain-linguas-v648-es-20261222-r1/);assert.match(cache,/en-pt-a1-a1\.json/);assert.match(cache,/writing-rubrics\.js/);
+const cache=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(cache,/uaibrain-linguas-v649-es-20261222-r1/);assert.match(cache,/en-pt-a1-a1\.json/);assert.match(cache,/writing-rubrics\.js/);
 console.log(`PASS: ${newLabUnitIds.length} oficinas, ${practCount} atividades, ${examCount} itens de prova inéditos, 6 rubricas, progresso e cache.`);
