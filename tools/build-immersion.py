@@ -22,25 +22,11 @@ SRC = ROOT / "sources" / "freelingo"
 REV = "3eb525375ca7285c8443dc1fd66bd39321332970"
 LEVELS = "A1 A2 B1 B2 C1 C2".split()
 LANGS = {
-    "cs": ("cs-CZ", "Tcheco", "República Tcheca", "🇨🇿"),
-    "da": ("da-DK", "Dinamarquês", "Dinamarca", "🇩🇰"),
     "de": ("de-DE", "Alemão", "Alemanha", "🇩🇪"),
-    "en_GB": ("en-GB", "Inglês britânico", "Reino Unido", "🇬🇧"),
-    "en_US": ("en-US", "Inglês americano", "Estados Unidos", "🇺🇸"),
     "es": ("es-ES", "Espanhol", "Espanha", "🇪🇸"),
-    "fi": ("fi-FI", "Finlandês", "Finlândia", "🇫🇮"),
-    "fr": ("fr-FR", "Francês", "França", "🇫🇷"),
-    "hr": ("hr-HR", "Croata", "Croácia", "🇭🇷"),
     "it": ("it-IT", "Italiano", "Itália", "🇮🇹"),
     "ja": ("ja-JP", "Japonês", "Japão", "🇯🇵"),
-    "ko": ("ko-KR", "Coreano", "Coreia do Sul", "🇰🇷"),
-    "nl": ("nl-NL", "Holandês", "Países Baixos", "🇳🇱"),
-    "pl": ("pl-PL", "Polonês", "Polônia", "🇵🇱"),
-    "pt": ("pt-PT", "Português europeu", "Portugal", "🇵🇹"),
-    "pt_BR": ("pt-BR", "Português brasileiro", "Brasil", "🇧🇷"),
-    "ro": ("ro-RO", "Romeno", "Romênia", "🇷🇴"),
     "ru": ("ru-RU", "Russo", "Rússia", "🇷🇺"),
-    "sv": ("sv-SE", "Sueco", "Suécia", "🇸🇪"),
     "zh": ("zh-CN", "Mandarim", "China · simplificado", "🇨🇳"),
 }
 

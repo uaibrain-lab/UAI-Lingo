@@ -1,5 +1,7 @@
 # UAI-Lingo v0.61.0 — 20 variantes de imersão (A1–C2)
 
+> Atualização: o app tem 11 cursos. Os cursos importados de inglês (britânico e americano), francês, português (Brasil e Portugal), coreano, polonês, holandês, sueco, dinamarquês, finlandês, tcheco, croata e romeno foram removidos. Números de versões anteriores abaixo podem contar com eles.
+
 O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://github.com/ArtCC/freelingo) (revisão `3eb525375ca7285c8443dc1fd66bd39321332970`) sob a licença AGPL-3.0, autorizada pelo proprietário do projeto.
 
 - **20 variantes / 18 idiomas**, 120 pacotes de nível, 960 unidades originais + 120 unidades de revisão, 6.334 lições e 70.946 exercícios do adaptador (incluem 2.595 questões do banco original).

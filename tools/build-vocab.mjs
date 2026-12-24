@@ -1,6 +1,6 @@
 // Gera content/vocab/<curso>.json: palavras, IPA e frases do FreeLingo (AGPL-3.0) + traduções autorais de sources/vocab-*.txt.
 // Uso: node tools/build-vocab.mjs [--check]
-import fs from 'node:fs';import {gunzipSync} from 'node:zlib';
+import fs from 'node:fs';
 const root=new URL('../',import.meta.url),read=f=>fs.readFileSync(new URL(f,root));let bad=0;
 // Correção de fato no exemplo original (Edimburgo não fica no norte).
 const FIX={'Edinburgh is in the north of Scotland.':'Inverness is in the north of Scotland.',
@@ -11,11 +11,10 @@ const FIX={'Edinburgh is in the north of Scotland.':'Inverness is in the north o
  "Son style fleurdelisé n'est pas du goût de tous.":'Le drapeau fleurdelisé est celui du Québec.',
  'Le polysyndète ralentit le rythme de la phrase.':'La polysyndète ralentit le rythme de la phrase.'};
 const WORD={'le polysyndète':'la polysyndète'};
-for(const [course,source,file] of [['fr-pt-a1','fl-fr-fr','vocab-fr'],['en-pt-a1','fl-en-us','vocab-en']]){
+for(const [course,file] of [['fr-pt-a1','vocab-fr'],['en-pt-a1','vocab-en']]){
  const seen=new Set(),words=[];
- for(const level of ['A1','A2','B1','B2','C1','C2'])for(const l of JSON.parse(gunzipSync(read(`content/${source}-${level.toLowerCase()}.json.gz`))).units.flatMap(u=>u.lessons)){
-  const title=l.title.replace(/ · \d+\/\d+$/,'');if(l.sourceRef.kind!=='vocabulary'||/alphabet/i.test(title))continue;
-  for(const e of l.theory.examples)if(!seen.has(e.source)){seen.add(e.source);words.push({level,title,e});}}
+ for(const l of JSON.parse(read(`sources/${file}-base.json`))){const {level}=l,title=l.title.replace(/ · \d+\/\d+$/,'');if(/alphabet/i.test(title))continue;
+  for(const e of l.examples)if(!seen.has(e.source)){seen.add(e.source);words.push({level,title,e});}}
  const phrases=new Map(read(`sources/${file}-frases.txt`).toString().trim().split('\n').map(l=>{const i=l.indexOf('|');return [l.slice(0,i),l.slice(i+1).split(' / ')];}));
  const rows=read(`sources/${file}.txt`).toString().trim().split('\n').map(r=>r.split('|')),themes=[];
  rows.forEach(([at,name,list],i)=>{const from=Number(at),to=i+1<rows.length?Number(rows[i+1][0]):words.length,part=words.slice(from,to),pt=list.split(';');

@@ -16,7 +16,7 @@ await import('../app.js');await new Promise(r=>setTimeout(r,20));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,12));};
 const saved=()=>JSON.parse(storage.get('uaibrain-linguas-local'));
 assert.match(main.innerHTML,/Um mundo de idiomas/);
-assert.equal((main.innerHTML.match(/data-action="select-course"/g)||[]).length,25);
+assert.equal((main.innerHTML.match(/data-action="select-course"/g)||[]).length,11);
 assert.doesNotMatch(main.innerHTML,/AINDA SEM CONTEÚDO/);
 let n=0;
 for(const c of sampleCourses.filter(c=>c.coverage==='immersion')){
@@ -38,7 +38,7 @@ for(const c of sampleCourses.filter(c=>c.coverage==='immersion')){
  }
  assert(main.innerHTML.includes(l.exercises.length+'/'+l.exercises.length));assert.equal(saved().sessions.length,++n);assert.equal(saved().sessions.at(-1).courseId,c.id);
  assert.equal(Object.keys(saved().mastery[c.id]).length,1);
- await act('finish-return');await act('nav',{route:'cursos'});assert.match(main.innerHTML,/Imersão · 20 variantes/);
+ await act('finish-return');await act('nav',{route:'cursos'});assert.match(main.innerHTML,/Imersão · 6 variantes/);
 }
-assert.equal(Object.keys(saved().courseOnboarding).length,20);assert.equal(saved().sessions.length,20);
+assert.equal(Object.keys(saved().courseOnboarding).length,6);assert.equal(saved().sessions.length,6);
 console.log('PASS real handlers: catalog, onboarding, theory/voice locale, first lesson completed with full score in every immersion variant, isolated progress');

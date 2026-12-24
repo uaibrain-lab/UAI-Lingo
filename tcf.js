@@ -1,6 +1,6 @@
 // Simulado no formato do TCF tout public. Questões originais do projeto; não é o exame oficial nem tem vínculo com ele.
 // Carregado só na página "tcf" dos cursos de francês. O estado em andamento fica neste aparelho; os resultados vão ao histórico.
-export const TCF_COURSES=['fr-pt-a1','fl-fr-fr'];
+export const TCF_COURSES=['fr-pt-a1'];
 export const SETS=[1,2,3];
 export const CANADA=['ca1','ca2'];
 export const SECTIONS={co:{name:'Compréhension orale',pt:'Compreensão oral',count:29,minutes:25},st:{name:'Maîtrise des structures',pt:'Estruturas da língua',count:18,minutes:15},ce:{name:'Compréhension écrite',pt:'Compreensão escrita',count:29,minutes:45}};

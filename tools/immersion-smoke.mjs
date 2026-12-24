@@ -1,4 +1,4 @@
-// Validate all 120 real packs and the same lazy browser loader, not synthetic data.
+// Validate all 36 real packs and the same lazy browser loader, not synthetic data.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
@@ -8,10 +8,10 @@ import {createPlacement,gradePlacement} from '../placement.js';
 import {tutorMaterial,lookupCoursePhrase} from '../tutor-course.js';
 import {blank,completedMap,mergeProgress,recordReview} from '../store.js';
 import {sessionShards} from '../account-sync-model.js';
-const locales=['cs-CZ','da-DK','de-DE','en-GB','en-US','es-ES','fi-FI','fr-FR','hr-HR','it-IT','ja-JP','ko-KR','nl-NL','pl-PL','pt-PT','pt-BR','ro-RO','ru-RU','sv-SE','zh-CN'];
+const locales=['de-DE','es-ES','it-IT','ja-JP','ru-RU','zh-CN'];
 const levels=['A1','A2','B1','B2','C1','C2'], courses=sampleCourses.filter(c=>c.coverage==='immersion');
 assert.deepEqual(courses.map(c=>c.locale),locales);
-assert.equal(sampleCourses.length,25);assert.equal(Object.keys(courseManifest.packs).length,135);
+assert.equal(sampleCourses.length,11);assert.equal(Object.keys(courseManifest.packs).length,51);
 const stats={lessons:0,exercises:0,words:0,phrases:0,bank:0,units:0,grammar:0};
 const state=blank(),allIds=new Set();
 for(const c of courses){
@@ -56,7 +56,7 @@ for(const c of courses){
  assert.deepEqual([...completedMap(state.sessions,c.id)],[l.id]);
  stats.lessons+=lessons.length;stats.exercises+=questions.length;stats.words+=c.source.stats.words;stats.phrases+=c.source.stats.phrases;stats.bank+=c.source.stats.bankQuestions;stats.units+=c.source.stats.curriculumUnits;stats.grammar+=grammar.length;
 }
-assert.equal(sessionShards(state).flat().length,20);assert.equal(mergeProgress(blank(),state).sessions.length,20);assert.equal(completedMap(state.sessions,'en-pt-a1').size,0);
+assert.equal(sessionShards(state).flat().length,6);assert.equal(mergeProgress(blank(),state).sessions.length,6);assert.equal(completedMap(state.sessions,'en-pt-a1').size,0);
 assert(!isCorrectForLocale({answer:'ば'},'は','ja-JP'));
 assert(!isCorrectForLocale({answer:'ма́ма'},'мама','ru-RU'));
 assert(!isCorrectForLocale({answer:'łódź'},'lodz','pl-PL'));
@@ -81,5 +81,5 @@ try {
 }finally{globalThis.process=processBackup;}
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert(sw.includes('fl-[a-z]{2,3}-[a-z]{2}')&&sw.includes('\\.gz'));
-assert(!sw.includes('./content/fl-')); // all 120 compressed packs are lazy, no install bulk download
-console.log('PASS 20 variants / 120 verified level packs / native script grading, source bank diagnostics, isolated progress, browser gzip/tamper tests:',JSON.stringify(stats));
+assert(!sw.includes('./content/fl-')); // all 36 compressed packs are lazy, no install bulk download
+console.log('PASS 6 variants / 36 verified level packs / native script grading, source bank diagnostics, isolated progress, browser gzip/tamper tests:',JSON.stringify(stats));

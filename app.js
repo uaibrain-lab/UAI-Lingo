@@ -117,7 +117,7 @@ function needsOptional(pageName){return pageName==='fontes'||(pageName==='tcf'&&
 
 let charLab=null;
 // Simulado TCF: só nos cursos de francês, carregado quando aberto.
-let tcf=null;const hasTcf=()=>['fr-pt-a1','fl-fr-fr'].includes(course().id);
+let tcf=null;const hasTcf=()=>course().id==='fr-pt-a1';
 const tcfHost={esc:v=>esc(v),btn:(...a)=>btn(...a),render:()=>{if(page==='tcf')render();},notify:(m,e)=>notify(m,e),confirm:(t,d,f)=>confirmBox(t,d,f),writing:()=>state.writing||{},voice:()=>voiceStatus('fr-FR'),stop:()=>cleanup(),
  play:turns=>{try{speakConversation(turns,'fr-FR',.92);}catch(e){notify(e.message,true);}},record:done=>startRecording(done),
  save:(key,value,result)=>{state.writing={...(state.writing||{}),[key]:value};if(result)state.sessions.push({id:crypto.randomUUID?.()||`${Date.now()}-${Math.random()}`,timestamp:Date.now(),courseId:course().id,lessonId:'tcf',correct:result.correct,total:result.total,xp:Math.min(60,result.correct),mode:'review',details:[]});persist();}};
@@ -1771,7 +1771,7 @@ async function keepOffline(urls){if(!globalThis.caches||!navigator.serviceWorker
  const name=(await caches.keys()).filter(k=>k.startsWith('uaibrain-linguas-')).pop();if(!name)return 0;const cache=await caches.open(name);let added=0;
  for(const u of new Set(urls))if(!await cache.match(u)){await cache.add(u);added++;}return added;}
 function courseFiles(id){const levels=['A1','A2','B1','B2','C1','C2'],list=levels.map(l=>courseManifest.packs[`${id}:${l}`]?.file),help=PT_PACKS[id]?'pt':'en';
- list.push(courseManifest.courses[id]?.outline?.file,THEME_COURSES.includes(id)?`content/vocab/${id}.json`:null,...(['fr-pt-a1','fl-fr-fr'].includes(id)?['tcf.js','content/tcf/1.json','content/tcf/2.json','content/tcf/3.json']:[]),...(/^en|^fr|fl-(en|fr)-/.test(id)?['escuta-real.js',`content/real/${/^en|fl-en/.test(id)?'en':'fr'}.json`]:[]),...helpLevels(id).map(l=>`content/${help}/${id}-${l.toLowerCase()}.json`));return list.filter(Boolean).map(f=>'./'+f);}
+ list.push(courseManifest.courses[id]?.outline?.file,THEME_COURSES.includes(id)?`content/vocab/${id}.json`:null,...(id==='fr-pt-a1'?['tcf.js','content/tcf/1.json','content/tcf/2.json','content/tcf/3.json']:[]),...(/^en|^fr|fl-(en|fr)-/.test(id)?['escuta-real.js',`content/real/${/^en|fl-en/.test(id)?'en':'fr'}.json`]:[]),...helpLevels(id).map(l=>`content/${help}/${id}-${l.toLowerCase()}.json`));return list.filter(Boolean).map(f=>'./'+f);}
 const offlineCourses=()=>{try{const v=JSON.parse(lsGet('uai-offline')||'[]');return Array.isArray(v)?v.filter(id=>courseManifest.courses[id]):[];}catch{return [];}};
 // Sem alarde: guarda o que já foi aberto nesta visita e repõe os cursos baixados depois de uma atualização do app.
 async function refreshOffline(){if(navigator.onLine===false||!navigator.serviceWorker||!globalThis.caches)return;try{

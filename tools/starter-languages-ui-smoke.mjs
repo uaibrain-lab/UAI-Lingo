@@ -16,7 +16,7 @@ await import('../app.js');await new Promise(r=>setTimeout(r,20));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,8));};
 const saved=()=>JSON.parse(storage.get('uaibrain-linguas-local'));
 assert.match(main.innerHTML,/Um mundo de idiomas/);
-assert.equal((main.innerHTML.match(/data-action="select-course"/g)||[]).length,25);
+assert.equal((main.innerHTML.match(/data-action="select-course"/g)||[]).length,11);
 assert.doesNotMatch(main.innerHTML,/AINDA SEM CONTEÚDO/);
 let n=0;
 for(const c of sampleCourses.filter(c=>c.coverage==='starter')){

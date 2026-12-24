@@ -4,7 +4,7 @@ e grava content/en/<curso>-<nivel>.json. Uso: pip install wordfreq; python3 tool
 import subprocess,ast,re,json,collections,sys,os,gzip,glob
 from wordfreq import zipf_frequency as z
 R=sys.argv[1];ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KEEP=('fl-de-de','fl-fr-fr','fl-es-es','fl-it-it','fl-ko-kr')
+KEEP=('fl-de-de','fl-es-es','fl-it-it')
 g=lambda *a:subprocess.run(['git','-C',R,*a],capture_output=True,text=True).stdout
 L={'cs':'fl-cs-cz','da':'fl-da-dk','de':'fl-de-de','es':'fl-es-es','fi':'fl-fi-fi','fr':'fl-fr-fr','hr':'fl-hr-hr','it':'fl-it-it','ja':'fl-ja-jp','ko':'fl-ko-kr','nl':'fl-nl-nl','pl':'fl-pl-pl','pt':'fl-pt-pt','pt_BR':'fl-pt-br','ro':'fl-ro-ro','ru':'fl-ru-ru','sv':'fl-sv-se','zh':'fl-zh-cn'}
 raw=g('log','--format=','--raw','--no-abbrev','--no-renames','--','backend/app/data','frontend/src/data')
