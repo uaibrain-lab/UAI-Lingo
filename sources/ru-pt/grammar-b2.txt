@@ -1,0 +1,126 @@
+@grammar-ru-active-present-b2
+# Particípio ativo presente
+**работающий** = que trabalha. Vem de verbos imperfectivos: читать → читающий, говорить → говорящий (-ущ/-ющ na 1ª conjugação, -ащ/-ящ na 2ª). Concorda como adjetivo.
+! Нам нужен сотрудник, говорющий по-русски. → Нам нужен сотрудник, говорящий по-русски. 2ª conjugação: -ящ-.
+= Нам нужен специалист, владеющий русским и китайским языками. | Precisamos de um especialista que domine russo e chinês.
+= Коллега, занимающийся закупками, сегодня работает из дома. | O colega que cuida das compras hoje trabalha de casa.
+@grammar-ru-active-past-b2
+# Particípio ativo passado
+**работавший** (que trabalhava), **подготовивший** (que preparou). Usa -вш- após vogal e -ш- após consoante (нёсший). Há formas especiais, como прийти → пришедший.
+! Коллега, пришёвший раньше, открыл кабинет. → Коллега, пришедший раньше, открыл кабинет. A forma é пришедший.
+= Кандидат, работавший в небольшой компании, привык к разным задачам. | O candidato que trabalhou numa empresa pequena está habituado a tarefas variadas.
+= Сотрудница, подготовившая смету, объяснила расчёты. | A funcionária que preparou o orçamento explicou os cálculos.
+@grammar-ru-participle-agreement-b2
+# Concordância do particípio
+O particípio longo concorda em **gênero, número e caso** com o substantivo: с коллегой, ведущей проект. Os complementos formam uma locução que acompanha o nome.
+! Я написал сотруднице, отвечающий за обучение. → Я написал сотруднице, отвечающей за обучение. Dativo feminino.
+= Я поговорил с сотрудницей, отвечающей за обучение. | Conversei com a funcionária responsável pelo treinamento.
+= Работающие по вечерам сотрудники могут выбрать другой курс. | Os funcionários que trabalham à noite podem escolher outro curso.
+@grammar-ru-passive-full-b2
+# Particípio passivo longo
+**обсуждаемый** (que está sendo discutido), **подписанный** (assinado). Vem de verbos transitivos. Quem faz a ação vai no **instrumental**.
+! Мы получили письмо, отправленное секретарь. → Мы получили письмо, отправленное секретарём. O agente vai no instrumental.
+= Предлагаемые условия подходят обеим сторонам. | As condições propostas servem para ambas as partes.
+= Мы получили договор, подписанный директором. | Recebemos o contrato assinado pelo diretor.
+@grammar-ru-passive-short-b2
+# Particípio passivo curto
+**подготовлен, принята, отправлено, проверены**: funciona como predicado e varia em gênero e número, não em caso. Passado e futuro usam был / будет.
+! Все документы была проверена. → Все документы были проверены. Plural.
+= Изменения согласованы, но договор ещё не подписан. | As mudanças foram aprovadas, mas o contrato ainda não foi assinado.
+= Заявка будет рассмотрена до пятницы. | A solicitação será analisada até sexta.
+@grammar-ru-passive-sya-b2
+# Passiva com -ся
+**Заявки рассматриваются комиссией**: o sujeito sofre a ação. Usa-se em geral com o imperfectivo, para processos e rotinas. Para o resultado, use o particípio curto.
+! Заявки рассматривается комиссией. → Заявки рассматриваются комиссией. Sujeito plural.
+= Оборудование проверяется специалистом раз в месяц. | O equipamento é verificado por um especialista uma vez por mês.
+= Вопрос ещё обсуждается; окончательное решение не принято. | A questão ainda está em discussão; não há decisão final.
+@grammar-ru-gerund-imperfective-b2
+# Gerúndio imperfectivo
+**читая, говоря, занимаясь**: ação que acompanha a principal. É invariável e tem o **mesmo sujeito** da oração principal.
+! Обсуждая бюджет, у меня появился вопрос. → Когда я обсуждал бюджет, у меня появился вопрос. O sujeito seria "a pergunta"; use когда.
+= Обсуждая график, мы учитывали время на дорогу. | Ao discutir o cronograma, levamos em conta o tempo de deslocamento.
+= Готовясь к встрече, я выписываю спорные вопросы. | Ao me preparar para a reunião, anoto os pontos polêmicos.
+@grammar-ru-gerund-perfective-b2
+# Gerúndio perfectivo
+**прочитав, решив, вернувшись** (também придя): ação concluída antes da principal. Não indica tempo gramatical por si.
+! Проверив адрес, письмо было отправлено мной. → Проверив адрес, я отправил письмо. Quem verificou deve ser o sujeito.
+= Убедившись в точности расчётов, мы отправили предложение. | Depois de confirmar os cálculos, enviamos a proposta.
+= Получив ответ, я свяжусь с остальными участниками. | Assim que receber a resposta, falo com os outros participantes.
+@grammar-ru-gerund-subject-b2
+# O sujeito do gerúndio
+Na frase pessoal, quem faz o gerúndio é o sujeito: **Вернувшись, Анна позвонила**. Se os sujeitos diferem, reescreva com **когда**.
+! Закончив обсуждение, у участников остались вопросы. → Когда участники закончили обсуждение, у них остались вопросы. O sujeito "perguntas" não termina discussões.
+= Сравнивая предложения, нужно учитывать стоимость доставки. | Ao comparar propostas, é preciso considerar o frete.
+= Когда мы закончили обсуждение, секретарь разослал протокол. | Quando terminamos a discussão, o secretário enviou a ata.
+@grammar-ru-aspect-negation-b2
+# Aspecto na negação
+**не читал** nega o próprio fato de ler; **не прочитал** nega o resultado (pode ter começado). O contexto esclarece.
+! Я не буду прочитать отчёт сегодня. → Я не прочитаю отчёт сегодня. Perfectivo não leva буду, mesmo negado.
+= Я читал отчёт в поезде, но до конца его не прочитал. | Li o relatório no trem, mas não terminei.
+= Она не стала спорить: решение уже приняли. | Ela não quis discutir: a decisão já estava tomada.
+@grammar-ru-imperative-aspect-b2
+# Aspecto em pedidos e proibições
+Perfectivo = tarefa única com resultado (проверьте). Imperfectivo = convite, continuação ou rotina (проходите, проверяйте). **не** + imperfectivo proíbe.
+! Пожалуйста, не забудьте отправите подтверждение. → Пожалуйста, не забудьте отправить подтверждение. A segunda ação vai no infinitivo.
+= Проверьте, пожалуйста, адрес перед отправкой. | Confira o endereço antes de enviar, por favor.
+= Не открывайте вложение и не забудьте сообщить о письме специалисту. | Não abra o anexo e não esqueça de avisar o especialista sobre o e-mail.
+@grammar-ru-modal-infinitive-b2
+# Não precisa, não pode, tive de
+**не нужно** dispensa (não proíbe); **нельзя** proíbe ou indica impossibilidade; **удалось / пришлось** levam a pessoa no dativo.
+! Я пришлось задержаться на работе. → Мне пришлось задержаться на работе. A pessoa vai no dativo.
+= Вам не нужно приезжать: подпись можно поставить электронно. | O senhor não precisa vir: a assinatura pode ser eletrônica.
+= Нам пришлось перенести встречу, но удалось сохранить состав участников. | Tivemos de remarcar, mas conseguimos manter os participantes.
+@grammar-ru-cause-consequence-b2
+# Causa em registro formal
+**поскольку** (visto que); **благодаря** + dativo; **из-за, вследствие, в связи с** (+ genitivo, genitivo e instrumental).
+! Благодаря поддержки коллег мы успели. → Благодаря поддержке коллег мы успели. благодаря pede dativo.
+= Благодаря помощи коллег мы завершили проверку раньше. | Com a ajuda dos colegas, terminamos a verificação antes.
+= В связи с ремонтом вход перенесли во двор. | Por causa da reforma, a entrada passou para o pátio.
+@grammar-ru-concession-b2
+# Concessão: хотя, несмотря на, даже если
+**хотя** + oração; **несмотря на** + acusativo (antes de oração: несмотря на то что); **даже если** = mesmo que.
+! Несмотря на задержке, встреча состоялась. → Несмотря на задержку, встреча состоялась. Acusativo.
+= Несмотря на возражения, стороны продолжили переговоры. | Apesar das objeções, as partes continuaram negociando.
+= Даже если доставка задержится, мы сможем начать подготовку. | Mesmo que a entrega atrase, podemos começar a preparação.
+@grammar-ru-negotiated-conditions-b2
+# Condições de um acordo
+**при условии что** (desde que); **если не…, то…**; para hipótese: **если бы** + passado, **бы** + passado.
+! Если бы у нас будет больше времени, мы обсудили бы детали. → Если бы у нас было больше времени, мы обсудили бы детали. Com бы: было.
+= Мы готовы снизить цену, при условии что объём заказа увеличится. | Baixamos o preço desde que o volume do pedido aumente.
+= Если бы встречу перенесли на завтра, я смог бы участвовать. | Se a reunião passasse para amanhã, eu poderia participar.
+@grammar-ru-indirect-statements-b2
+# Discurso indireto: fonte e certeza
+**сказал, что…** ajusta pronomes e referências de tempo conforme quem relata; não há recuo obrigatório de tempo. Preserve o grau de certeza (возможно).
+! Анна сказала, что она отправлю договор. → Анна сказала, что она отправит договор. Com она: отправит.
+= Ирина сказала, что, возможно, присоединится после обеда. | Irina disse que talvez participe depois do almoço.
+= В понедельник он сообщил, что приедет на следующий день. | Na segunda ele avisou que chegaria no dia seguinte.
+@grammar-ru-indirect-requests-b2
+# Perguntas e pedidos indiretos
+Pergunta com interrogativo mantém a palavra; pergunta de sim/não usa **ли**. Pedido: **попросить** + infinitivo, ou **чтобы** + passado.
+! Она попросила меня, что я позвонил клиенту. → Она попросила меня позвонить клиенту. Pedido com infinitivo.
+= Он уточнил, сможем ли мы закончить проверку сегодня. | Ele perguntou se conseguiríamos terminar a verificação hoje.
+= Коллега попросила, чтобы я переслал ей окончательную версию. | A colega pediu que eu lhe reenviasse a versão final.
+@grammar-ru-information-order-b2
+# Ordem das palavras e foco
+O conhecido tende a vir antes e o **novo no fim**: Отчёт подготовила Анна (quem?). A função é marcada pelo caso, não pela posição.
+! Анне написал Игоря. → Анне написал Игорь. O sujeito vai no nominativo.
+= Смету проверила Ольга, а договор — Максим. | O orçamento foi Olga que conferiu; o contrato, Maksim.
+= Только Анна получила приглашение; остальные ещё ждут. | Só Anna recebeu o convite; os outros ainda esperam.
+@grammar-ru-professional-nominalization
+# Substantivos de ação no estilo formal
+согласовать → **согласование** условий; проверить → **проверка** данных. O objeto vai ao genitivo, mas algumas regências se mantêm (управление проектом, участие **в**).
+! Спасибо за участие на обсуждении. → Спасибо за участие в обсуждении. A regência é участие в.
+= После согласования условий мы подготовим окончательный договор. | Acertadas as condições, prepararemos o contrato final.
+= За управление проектом отвечает наш отдел. | Nosso setor responde pela gestão do projeto.
+@grammar-ru-negation-scope-b2
+# Alcance da negação
+**не все** согласились = nem todos (podem ter só se abstido). **никто не** = ninguém: em russo a dupla negação é obrigatória.
+! Никто из участников согласился с переносом. → Никто из участников не согласился с переносом. Com никто é preciso не.
+= Не все возражения касаются цены; часть связана со сроками. | Nem todas as objeções são sobre o preço; parte é sobre prazos.
+= Я не совсем согласен: цель разумная, но срок слишком короткий. | Não concordo totalmente: o objetivo é sensato, mas o prazo é curto demais.
+@grammar-ru-argument-organization-b2
+# Organizar uma argumentação
+Proposta, razão, limite, próximo passo. Use **во-первых / во-вторых**, **с одной стороны / с другой стороны**, **таким образом**. Mantenha o paralelismo (dois infinitivos).
+! Нужно не только согласовать бюджет, но и назначение ответственного. → Нужно не только согласовать бюджет, но и назначить ответственного. Dois infinitivos.
+= С одной стороны, цена ниже; с другой стороны, доставка займёт дольше. | Por um lado o preço é menor; por outro, a entrega demora mais.
+= Нужно не только согласовать бюджет, но и назначить ответственного. | É preciso não só aprovar o orçamento, mas também designar um responsável.

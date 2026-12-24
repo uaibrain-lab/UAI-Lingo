@@ -12,6 +12,8 @@ export function parseGrammar(raw){
 }
 export function ptCourse({dir,courseId,keyPattern,lang,languageName,wrongItems=[],packLevels=[]}){
  const read=name=>{const url=new URL(name,dir);return existsSync(url)?readFileSync(url,'utf8'):'';};
+ // Títulos originais -> português ("original|tradução"); o sufixo " · 1/2" é reaproveitado.
+ const titles=new Map(read('titles.txt').split('\n').filter(Boolean).map(l=>l.split('|')));
  const grammar=new Map(LEVELS.flatMap(level=>[...parseGrammar(read(`grammar-${level}.txt`))]));
 function addGrammar(units){
  for(const lesson of units.flatMap(u=>u.lessons)){
@@ -41,6 +43,12 @@ function ptPack(level,units){
  }
  // Curso de imersão: o título das lições já explicadas em português também aparece traduzido.
  if(packLevels.length)for(const lesson of units.flatMap(u=>u.lessons))if(lesson.sourceRef?.kind==='grammar'&&lesson.theory.lang==='pt')t[lesson.title.trim()]=lesson.theory.concept;
+ for(const item of units.flatMap(u=>[u,...u.lessons])){
+  const [,base,suffix='']=item.title.trim().match(/^(.*?)( · \d+\/\d+)?$/)||[],found=titles.get(base);
+  if(found)t[item.title.trim()]??=found+suffix;
+  const about=titles.get(item.description?.trim());
+  if(about)t[item.description.trim()]??=about;
+ }
  if(missing.length)throw Error(`Sem tradução (${level}): ${missing.slice(0,8).join(', ')}`);
  return {schemaVersion:1,courseId,level:level.toUpperCase(),t,r:{},w:{}};
 }

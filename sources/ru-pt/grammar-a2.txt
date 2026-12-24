@@ -1,0 +1,147 @@
+@grammar-ru-subject-agreement-a2
+# Nominativo e concordância
+O **nominativo** indica quem age: сосед работает, соседи работают. O adjetivo concorda (новый сосед, новая соседка, новые соседи). No presente o verbo muda por pessoa; no passado, por gênero e número.
+! Мои соседи работает дома. → Мои соседи работают дома. Соседи é plural: работают.
+= Мои соседи живут на втором этаже. | Meus vizinhos moram no segundo andar.
+= Вчера новая соседка работала дома. | Ontem a nova vizinha trabalhou em casa.
+= У моей сестры есть большая комната. | Minha irmã tem um quarto grande.
+@grammar-ru-place-topic-a2
+# Preposicional: onde e sobre o quê
+**в / на** respondendo "onde?" e **о / об** ("sobre") pedem o preposicional. Final comum **-е** (в квартире, о семье); palavras em -ия, -ие, -ий fazem **-и** (в России, в общежитии).
+! Мы говорим о работа. → Мы говорим о работе. O assunto depois de о vai no preposicional.
+= Мы говорили о новой квартире. | Falamos sobre o apartamento novo.
+= Ключи лежат на полу. | As chaves estão no chão.
+= Она живёт в общежитии и учится в университете. | Ela mora no alojamento e estuda na universidade.
+@grammar-ru-genitive-a2
+# Genitivo: de quem e o que falta
+O genitivo indica o dono (ключ соседа) e acompanha **нет** (нет ключа). Finais: стол → стола, книга → книги, дверь → двери. As preposições **у, без, для** também o pedem.
+! В квартире нет балкон. → В квартире нет балкона. Depois de нет vai o genitivo.
+= У соседки нет запасного ключа. | A vizinha não tem chave reserva.
+= Это подарок для брата. | É um presente para o irmão.
+= Я пью чай без сахара. | Tomo chá sem açúcar.
+@grammar-ru-accusative-animate-a2
+# Acusativo de seres animados
+Depois de видеть, встречать, покупать usa-se o acusativo. No masculino, **coisas** não mudam (вижу стол), mas **pessoas e animais** ganham -а/-я (вижу соседа, встречаю брата).
+! Я вижу мой брат. → Я вижу моего брата. Pessoa no masculino: моего брата.
+= В магазине я встретил знакомого продавца. | Na loja encontrei um vendedor conhecido.
+= Она выбирает новую куртку. | Ela está escolhendo uma jaqueta nova.
+= Мы ждём друзей у входа. | Esperamos os amigos na entrada.
+@grammar-ru-adjective-cases-a2
+# O adjetivo nos casos
+O adjetivo segue gênero, número e **caso**: новая куртка, покупаю новую куртку, без новой куртки, в новой куртке. No masculino e neutro: genitivo **-ого/-его**, preposicional **-ом/-ем**.
+! Я покупаю новая сумку. → Я покупаю новую сумку. O adjetivo concorda com сумку.
+= У вас нет этой синей куртки? | Vocês não têm aquela jaqueta azul?
+= Я думаю о новом телефоне. | Estou pensando num telefone novo.
+= В её сумке лежат мои ключи. | Minhas chaves estão na bolsa dela.
+@grammar-ru-quantities-a2
+# Contar coisas
+**один/одна/одно** concorda (один пакет, одна бутылка). Depois de **2, 3, 4**: genitivo singular (два пакета, три яблока; feminino usa **две**). De **5** em diante e com много/мало: genitivo plural ou de massa (пять яблок, мало соли).
+! Я купила пять яблока. → Я купила пять яблок. Depois de пять, genitivo plural.
+= Мне нужны две бутылки воды и три банана. | Preciso de duas garrafas de água e três bananas.
+= В пакете двадцать одно яблоко. | No saco há vinte e uma maçãs.
+= В супе мало соли. | A sopa está com pouco sal.
+@grammar-ru-dative-a2
+# Dativo: a quem
+O dativo marca quem recebe e vem com помогать e звонить: помогаю брату, звоню сестре. Finais: врач → врачу, мама → маме, дочь → дочери; adjetivos: новому врачу, младшей сестре.
+! Я помогаю моя сестра. → Я помогаю моей сестре. Помогать pede dativo.
+= Я звоню моему врачу. | Estou ligando para o meu médico.
+= Моей младшей сестре сегодня плохо. | Minha irmã mais nova está passando mal hoje.
+= Нашим соседям нравится этот район. | Nossos vizinhos gostam deste bairro.
+@grammar-ru-instrumental-a2
+# Instrumental: com quem, com quê, como quem
+Com **с** indica companhia (с другом). Sem preposição indica o instrumento (писать ручкой) e a profissão (работает врачом). Finais: братом, сестрой, друзьями.
+! Я говорю с мой врач. → Я говорю с моим врачом. Conversar com alguém pede instrumental.
+= Она работает медсестрой. | Ela trabalha como enfermeira.
+= Я занимаюсь спортом с хорошим другом. | Faço esporte com um bom amigo.
+= Заполните анкету синей ручкой. | Preencha o formulário com caneta azul.
+@grammar-ru-personal-pronouns-a2
+# Pronomes pessoais nos casos
+я: меня, мне, мной; ты: тебя, тебе, тобой. Plural: нас, нам, нами; вас, вам, вами; их, им, ими. Depois de preposição, os de 3ª pessoa ganham **н-**: к нему, с ней.
+! Я говорю с ей. → Я говорю с ней. Depois de с: ней, com н.
+= Это мой врач. Завтра я иду к нему. | Este é meu médico. Amanhã vou até ele.
+= Маша дома. Я звоню ей каждый вечер. | Macha está em casa. Ligo para ela toda noite.
+= У нас есть лекарства. Они в шкафу. | Temos remédios. Eles estão no armário.
+@grammar-ru-aspect-past-a2
+# Aspecto no passado
+O **imperfectivo** indica atividade, repetição ou o simples fato (я читал). O **perfectivo** apresenta a ação concluída, com resultado (я прочитал). Aprenda em pares: читать/прочитать, готовить/приготовить, писать/написать.
+! Вчера она написал письмо. → Вчера она написала письмо. Com она, forma feminina.
+= Весь вечер я готовила, а брат слушал музыку. | Passei a noite cozinhando e meu irmão ouvindo música.
+= Я приготовила суп. Можно обедать. | Fiz a sopa. Podemos almoçar.
+= Ты читал эту книгу? Как она тебе? | Você leu este livro? O que achou?
+@grammar-ru-aspect-future-a2
+# Dois futuros
+**буду + infinitivo imperfectivo** = atividade ou repetição (буду читать). O **perfectivo conjugado** = resultado (прочитаю, напишем) e nunca leva буду.
+! Завтра я буду прочитать письмо. → Завтра я прочитаю письмо. Perfectivo não leva буду.
+= Завтра весь день буду работать дома. | Amanhã vou trabalhar em casa o dia todo.
+= Вечером я напишу тебе адрес. | À noite escrevo o endereço para você.
+= На этой неделе мы будем часто встречаться. | Nesta semana vamos nos ver com frequência.
+@grammar-ru-reflexive-a2
+# Verbos em -ся
+**-ся** vem depois de consoante, **-сь** depois de vogal: одевается, одеваюсь. O infinitivo tem **-ться** (заниматься); a forma de ele/ela não tem ь (занимается).
+! Она учиться вечером. → Она учится вечером. Forma conjugada: sem ь.
+= По утрам я умываюсь и одеваюсь. | De manhã lavo o rosto e me visto.
+= Мы встречаемся с друзьями по субботам. | Encontramos os amigos aos sábados.
+= Моя сестра интересуется музыкой. | Minha irmã se interessa por música.
+@grammar-ru-walking-a2
+# Ir a pé: идти e ходить
+**идти** é ir a pé num só sentido, agora: иду, идёшь, идут. **ходить** é hábito, repetição ou ida e volta: хожу, ходишь. Passado de идти: шёл, шла, шли.
+! Вчера она шёл домой. → Вчера она шла домой. Feminino: шла.
+= Я сейчас иду к остановке. | Estou indo para o ponto.
+= По понедельникам мы ходим в бассейн. | Às segundas vamos à piscina.
+= Вчера я ходила в библиотеку, а вечером была дома. | Ontem fui à biblioteca e à noite fiquei em casa.
+@grammar-ru-transport-a2
+# Ir de veículo: ехать e ездить
+**ехать**: um sentido, agora (еду, едешь, едут). **ездить**: repetição ou ida e volta (езжу, ездишь, ездят). O meio de transporte vai com **на**: на автобусе.
+! Мы едут на автобусе. → Мы едем на автобусе. Com мы: едем.
+= Мы сейчас едем в центр на трамвае. | Estamos indo ao centro de bonde.
+= Мой брат каждый день ездит на работу на велосипеде. | Meu irmão vai de bicicleta ao trabalho todo dia.
+= В выходные я ездила к подруге в другой город. | No fim de semana fui visitar uma amiga em outra cidade.
+@grammar-ru-destinations-a2
+# Onde, para onde, de onde
+Onde: **в/на** + preposicional (в школе). Para onde: **в/на** + acusativo (в школу). De onde: **из/с** + genitivo (из школы, с работы). Com pessoas: к врачу (ir ao), у врача (estar no), от врача (vir do).
+! После работы я иду к друга. → После работы я иду к другу. к pede dativo.
+= Я еду из центра на вокзал. | Vou do centro para a estação.
+= После работы мы идём к друзьям. | Depois do trabalho vamos à casa de amigos.
+= Она сейчас у врача, потом идёт домой. | Ela está no médico, depois vai para casa.
+@grammar-ru-imperative-a2
+# Imperativo: pedidos e instruções
+Para "você": скажи, покажи, читай, пиши. Para "вы" acrescente **-те**: скажите, повторите. Algumas formas são irregulares (дать → дайте). Pedido negativo: не спешите.
+! Повторитьте, пожалуйста. → Повторите, пожалуйста. -те se junta a повтори, não ao infinitivo.
+= Повторите адрес, пожалуйста. | Repita o endereço, por favor.
+= Не спешите, у нас ещё есть время. | Não se apresse, ainda temos tempo.
+= Не забудь паспорт! | Não esqueça o passaporte!
+@grammar-ru-modals-a2
+# Pode, precisa, não pode
+**можно** + infinitivo = é permitido ou possível; **нужно / надо** = é preciso (мне нужно); **нельзя** = proibido ou impossível. O verbo **мочь** se conjuga: могу, можешь, может, могут.
+! Она могу помочь. → Она может помочь. Com она: может.
+= Можно перенести встречу на среду? | Dá para remarcar o encontro para quarta?
+= Мне нужно записаться к врачу. | Preciso marcar consulta.
+= Вы можете заполнить анкету дома; сейчас это делать не нужно. | O senhor pode preencher o formulário em casa; não precisa fazer agora.
+@grammar-ru-dates-a2
+# Datas
+"Que dia é hoje?": ordinal **neutro** + mês no genitivo (первое мая). "Quando?": o ordinal também vai para o genitivo (первого мая).
+! Мы встречаемся пять марта. → Мы встречаемся пятого марта. Data de um evento: ordinal no genitivo.
+= Сегодня двадцать первое ноября. | Hoje é 21 de novembro.
+= Запись к врачу на двадцать второе ноября. | A consulta está marcada para 22 de novembro.
+= Мы встречаемся третьего мая, в среду. | Vamos nos encontrar no dia 3 de maio, quarta.
+@grammar-ru-comparison-a2
+# Comparações
+Comparativo simples, invariável: удобнее, быстрее, дороже, лучше, хуже. "Do que" é **чем** (ou genitivo). Superlativo: **самый** + adjetivo. Não junte более com o comparativo simples.
+! Этот маршрут более удобнее. → Этот маршрут удобнее. Use só удобнее (ou более удобный).
+= Этот парк ближе, чем музей. | Este parque é mais perto que o museu.
+= Поездка на автобусе дешевле поездки на такси. | Ir de ônibus é mais barato que de táxi.
+= Это самое тихое кафе в нашем районе. | Este é o café mais tranquilo do bairro.
+@grammar-ru-reasons-content-a2
+# "Que" e "porque"
+**что** liga o pensamento ao conteúdo (думаю, что…); **потому что** dá a causa; **поэтому** dá a consequência. Há vírgula antes deles, e o verbo de cada parte concorda com o seu próprio sujeito.
+! Я думаю, что он живёшь рядом. → Я думаю, что он живёт рядом. O verbo concorda com он.
+= Я думаю, что этот фильм интереснее. | Acho que este filme é mais interessante.
+= Мы выбираем это кафе, потому что оно ближе. | Escolhemos este café porque é mais perto.
+= Музей закрыт, поэтому мы идём в парк. | O museu está fechado, por isso vamos ao parque.
+@grammar-ru-time-clauses-a2
+# Orações com когда
+**когда** (quando) abre uma oração de tempo. No hábito, as duas partes ficam no presente; no passado, ambas concordam; no futuro, usa-se o **futuro** também depois de когда (когда узнаю).
+! Когда мы жил в центре, мы часто гуляли. → Когда мы жили в центре, мы часто гуляли. Com мы: жили.
+= Когда на улице тепло, мы обедаем на балконе. | Quando faz calor, almoçamos na varanda.
+= Когда я ехала домой, мне позвонила сестра. | Quando eu voltava para casa, minha irmã ligou.
+= Я куплю билеты, когда узнаю дату отпуска. | Vou comprar as passagens quando souber a data das férias.

@@ -1,0 +1,83 @@
+@grammar-ru-commitment-c2
+# Grau de compromisso
+**я берусь** (assumo) difere de **обещать** (prometer). **не исключаем** = não descartamos, o que não é aceitar.
+= Я берусь за проверку, но пока не могу обещать, что закончу к среде. | Assumo a verificação, mas não posso prometer que termino até quarta.
+= Мы не исключаем продления; решение будет после обсуждения бюджета. | Não descartamos a prorrogação; a decisão vem após discutir o orçamento.
+@grammar-ru-scope-c2
+# Alcance com precisão
+Dê os números quando **не все** for ambíguo. **можете, но не обязаны** separa permissão de obrigação.
+= Не все участники возражали: двое поддержали предложение, трое воздержались. | Nem todos foram contra: dois apoiaram e três se abstiveram.
+= Ответить вы можете, но не обязаны; запрета на ответ нет. | O senhor pode responder, mas não é obrigado; não há proibição.
+@grammar-ru-presupposition-c2
+# Pressupostos
+**снова** pressupõe que já houve antes; **помощь** pode pressupor mais do que se ofereceu. Conteste o pressuposto antes de responder.
+= Прежде чем обсуждать, почему я снова отказался: раньше такой просьбы не было. | Antes de discutir por que recusei "de novo": nunca me tinham pedido isso.
+= Если под помощью вы понимаете полное ведение проекта, это нужно обсудить отдельно. | Se por ajuda o senhor entende conduzir o projeto, isso se discute à parte.
+@grammar-ru-ambiguity-c2
+# Desfazer ambiguidades
+Pergunte nomeando as leituras possíveis: **вы имеете в виду… или…?**, **речь об… или о…?**
+= Под готовым макетом вы имеете в виду файл для обсуждения или версию для печати? | Por "layout pronto" quer dizer o arquivo para discutir ou a versão de impressão?
+= Вы сказали, что её пригласили. Речь об Ольге или о её сестре? | O senhor disse que a convidaram. Trata-se de Olga ou da irmã?
+@grammar-ru-ellipsis-c2
+# Elipse segura
+Omite-se o verbo repetido (**а Ирина — к пятнице**). Dois verbos com regências diferentes não dividem o mesmo complemento.
+! Мы заинтересовались проектом и обсудили о нём. → Мы заинтересовались проектом и обсудили его. обсудить pede acusativo, sem о.
+= Я подготовлю смету к четвергу, а Ирина — к пятнице. | Eu apronto o orçamento até quinta; Irina, até sexta.
+= Мы заинтересовались проектом и подробно его обсудили. | Interessamo-nos pelo projeto e o discutimos em detalhe.
+@grammar-ru-quotation-c2
+# Citar
+Citação direta: verbo + **двоеточие** + «…», sem что. A paráfrase não vai entre aspas e deve manter as condições.
+! Марина сказала, что: «Я отвечу завтра». → Марина сказала: «Я отвечу завтра». Com citação direta não se usa что.
+= Марина сказала: «Я поддержу план, если сохранят вечерний приём». | Marina disse: "Apoio o plano se mantiverem o atendimento noturno".
+= Марина согласилась поддержать план при условии сохранения вечернего приёма. | Marina aceitou apoiar o plano desde que se mantenha o atendimento noturno.
+@grammar-ru-voices-c2
+# Várias vozes
+Atribua cada posição a quem a tem (**Илья считает; Ольга опасается**). **мол** indica a fala de outro, com distância.
+= Илья считает срок достаточным; Ольга опасается, что проверку придётся сократить. | Ilia acha o prazo suficiente; Olga teme que se tenha de encurtar a verificação.
+= Он отмахнулся: времени, мол, ещё полно. | Ele desdenhou: disse que ainda havia tempo de sobra.
+@grammar-ru-free-indirect-c2
+# Discurso indireto livre
+O narrador assume os pensamentos do personagem sem "ele pensou": **Неужели опять опоздал?** O leitor distingue voz e fato pelo contexto.
+= Сергей посмотрел на пустую платформу. Неужели опять опоздал? Но часы ещё не били семь. | Serguei olhou a plataforma vazia. Atrasado de novo? Mas ainda não tinham batido as sete.
+= Вера усомнилась, можно ли назвать это заботой, и подумала, что сейчас отвечать нельзя. | Vera duvidou que aquilo fosse cuidado e achou que não devia responder agora.
+@grammar-ru-narrative-rhythm-c2
+# Ritmo da narrativa
+**тогда я ещё не знал** antecipa; **а пока** volta à cena; **так вот** retoma o fio.
+= Тогда я ещё не знал, что ключ лежал у соседки. А пока мы ждали мастера. | Eu ainda não sabia que a chave estava com a vizinha. Por ora, esperávamos o chaveiro.
+= Так вот, возвращаюсь к тому вечеру: свет погас как раз перед последней репликой. | Pois bem, voltando àquela noite: a luz apagou logo antes da última fala.
+@grammar-ru-faithful-reformulation-c2
+# Reformular sem distorcer
+Não troque "não provado" por "falso". Use **иными словами** e mantenha condições. **согласно** pede dativo.
+! Согласно полученного разъяснения, срок можно продлить. → Согласно полученному разъяснению, срок можно продлить. Dativo.
+= Пока не доказано, что задержка вызвана обновлением; это не исключает такой причины. | Não está provado que o atraso venha da atualização; isso não descarta essa causa.
+= Иными словами, заявление можно подать сейчас, но решение примут после проверки. | Em outras palavras, pode-se pedir agora, mas a decisão sai após a verificação.
+@grammar-ru-source-synthesis-c2
+# Sintetizar fontes
+Separe o que está confirmado do que segue aberto e onde as versões divergem.
+= Отправка подтверждена, но дата получения пока неизвестна; срок ремонта ещё открыт. | O envio está confirmado, mas não a data de recebimento; o prazo do conserto segue aberto.
+= Оба соседа согласны снизить шум, но время окончания работ понимают по-разному. | Os dois vizinhos aceitam reduzir o barulho, mas entendem de modo diferente o horário de parar.
+@grammar-ru-diplomatic-conditions-c2
+# Condições diplomáticas
+**если и…, то** (se for para…, que seja); **при условии что** fixa o que não se negocia.
+= Если и переносить встречу, то с согласия обеих сторон, а не по решению одной. | Se for para adiar, que seja com acordo das duas partes, não de uma só.
+= Мы готовы изменить порядок этапов при условии, что проверка сохранится в полном объёме. | Aceitamos mudar a ordem das etapas desde que a verificação seja integral.
+@grammar-ru-refusal-repair-c2
+# Recusar e reparar
+Agradeça, recuse com clareza e dê o motivo. Para reparar, diga **o que** você critica e o que não critica.
+= Спасибо, что предложили. На этот проект я не соглашусь: не смогу обеспечить нужный объём участия. | Obrigado pelo convite. Não vou aceitar o projeto: não posso dar a dedicação necessária.
+= Я выразился резко. Возражение касается срока проверки, а не вашей добросовестности. | Fui ríspido. Minha objeção é ao prazo da verificação, não à sua seriedade.
+@grammar-ru-mediation-c2
+# Mediar
+Nomeie o interesse comum, delimite a divergência e confirme se a proposta resolve.
+= Вы оба хотите сохранить встречу; спор пока о том, можно ли сократить её до часа. | Vocês dois querem manter a reunião; a disputa é se dá para reduzi-la a uma hora.
+= Анна готова перенести начало. Павел, это решает вашу проблему или остаётся ещё одно ограничение? | Anna aceita adiar o início. Pavel, isso resolve ou há outra restrição?
+@grammar-ru-contextual-humour-c2
+# Humor em contexto
+O humor nasce do contraste (**железный / бумажный**). Se ferir, reconheça o efeito sem se justificar demais.
+= Мой план был железный. Вот только зонт оказался бумажный. | Meu plano era à prova de tudo. Só o guarda-chuva que era de papel.
+= Кажется, шутка вышла неудачной. Я не хотел обесценить вашу работу и вижу, что так прозвучало. | A piada não foi boa. Não quis desmerecer seu trabalho e vejo que soou assim.
+@grammar-ru-register-adaptation-c2
+# Adaptar ao interlocutor
+Expressões idiomáticas (**рубить с плеча**, decidir no impulso) servem entre amigos; em contexto formal, diga o sentido diretamente.
+= Давай не будем рубить с плеча: сначала послушаем вторую сторону. | Não vamos decidir no impulso: primeiro ouvimos o outro lado.
+= Предлагаю отложить окончательное решение, пока не выслушаем вторую сторону. | Proponho adiar a decisão final até ouvirmos a outra parte.

@@ -1,0 +1,147 @@
+@grammar-ru-narrative-aspect-b1
+# Aspecto na narrativa: cenário e acontecimento
+O **imperfectivo** pinta o cenário (шёл дождь, люди ждали). O **perfectivo** marca o acontecimento que muda a situação (автобус приехал). A escolha não depende só de a ação ser longa ou curta.
+! Пока мы ждали автобус, началась дождь. → Пока мы ждали автобус, начался дождь. Дождь é masculino: начался.
+= Пока мы искали адрес, начался дождь. | Enquanto procurávamos o endereço, começou a chover.
+= Я открыл альбом, увидел знакомое лицо и вспомнил старого друга. | Abri o álbum, vi um rosto conhecido e lembrei de um velho amigo.
+= Мы прожили в этом доме пять лет, а потом переехали. | Moramos nesta casa por cinco anos e depois nos mudamos.
+@grammar-ru-duration-result-b1
+# Duração e resultado
+**писал два часа** = duração, sem dizer se terminou. **написал за два часа** = tempo gasto até o resultado (за + acusativo). Não mencionar o resultado não significa que ele não existiu.
+! Я написал отчёт за двух часов. → Я написал отчёт за два часа. за pede acusativo.
+= Мы обсуждали фильм полчаса, но так и не поняли его финал. | Discutimos o filme por meia hora e não entendemos o final.
+= Мастер заменил замок за двадцать минут. | O técnico trocou a fechadura em vinte minutos.
+= Обычно она заполняет эту анкету за пять минут. | Ela costuma preencher este formulário em cinco minutos.
+@grammar-ru-experience-result-b1
+# Experiência ou resultado
+**Вы читали…?** pergunta pela experiência, mesmo que o livro tenha sido lido inteiro. **Вы прочитали…?** pergunta se está pronto. O aspecto depende do objetivo da pergunta.
+! Вы когда-нибудь читали этот книга? → Вы когда-нибудь читали эту книгу? Objeto direto no acusativo.
+= — Вы когда-нибудь готовили борщ? — Да, несколько раз. | — Você já fez borsch? — Sim, algumas vezes.
+= Я читал этот роман, но уже плохо помню конец. | Li este romance, mas já não lembro bem o final.
+= Я ещё не прочитал инструкцию до конца. Подожди немного. | Ainda não terminei de ler as instruções. Espere um pouco.
+@grammar-ru-motion-arrival-departure-b1
+# Chegar e sair: при- e у-
+**при-** = chegada (прийти, приехать); **у-** = partida (уйти, уехать). O radical mostra o modo: -йти a pé, -ехать de veículo.
+! Она пришёл на встречу вовремя. → Она пришла на встречу вовремя. Feminino de прийти: пришла.
+= Я приехал в Казань утром, а вечером уехал в Самару. | Cheguei a Kazan de manhã e à noite parti para Samara.
+= Когда вы обычно уходите с работы? | Quando o senhor costuma sair do trabalho?
+= К тебе приходил сосед. Он сказал, что позвонит позже. | O vizinho veio procurar você. Disse que liga depois.
+@grammar-ru-motion-route-b1
+# Prefixos do trajeto
+**во-йти** entrar, **вы-йти** sair, **пере-йти** atravessar, **до-йти** chegar até (até + genitivo), **за-йти** dar uma passada.
+! Дойдите до остановку. → Дойдите до остановки. Depois de до, genitivo.
+= Выйдите из метро, перейдите улицу и дойдите до аптеки. | Saia do metrô, atravesse a rua e vá até a farmácia.
+= По дороге домой я зашёл в булочную. | No caminho de casa passei na padaria.
+= Мы доехали до станции, а дальше пошли пешком. | Fomos de veículo até a estação e dali seguimos a pé.
+@grammar-ru-carry-bring-b1
+# Levar e trazer
+**нести** é carregar consigo (a pé); **везти** é transportar em veículo. С при-: принести / привезти (trazer); с от-: отнести / отвезти (levar).
+! Сестра привёз мне чемодан. → Сестра привезла мне чемодан. Sujeito feminino: привезла.
+= Принеси, пожалуйста, документы из соседней комнаты. | Traga, por favor, os documentos da sala ao lado.
+= Завтра я отвезу бабушку на вокзал. | Amanhã levo a vovó à estação.
+= Курьер привёз шкаф на машине, а коробку с книгами принёс сосед. | O entregador trouxe o armário de carro, e a caixa de livros foi o vizinho que trouxe.
+@grammar-ru-verb-case-patterns-b1
+# O caso que o verbo pede
+Aprenda o verbo junto com o caso: доверять, мешать, советовать + **dativo**; пользоваться, интересоваться, заниматься + **instrumental**.
+! Я пользуюсь это приложение. → Я пользуюсь этим приложением. пользоваться pede instrumental.
+= Я доверяю этому врачу, потому что он всё объясняет. | Confio neste médico porque ele explica tudo.
+= Шум мешает соседям работать. | O barulho atrapalha o trabalho dos vizinhos.
+= Можно пользоваться вашей стиральной машиной? | Posso usar sua máquina de lavar?
+@grammar-ru-prepositional-government-b1
+# Verbos com preposição fixa
+зависеть **от** + genitivo; обратиться **к** + dativo; рассчитывать **на** e отвечать **за** + acusativo; речь **о** + preposicional. Não traduza a preposição do português.
+! Всё зависит от погоду. → Всё зависит от погоды. Depois de от, genitivo.
+= Стоимость ремонта зависит от состояния машины. | O custo do conserto depende do estado do carro.
+= Я обратился к администратору за помощью. | Recorri ao administrador pedindo ajuda.
+= Кто отвечает за доставку? | Quem é responsável pela entrega?
+@grammar-ru-relative-kotory-b1
+# O relativo который
+**который** toma **gênero e número** da palavra a que se refere, e o **caso** da função que exerce na oração dele: книга, которую я читаю; о которой мы говорили.
+! Это соседка, которому я помог. → Это соседка, которой я помог. Feminino (соседка) e dativo (помог).
+= Это квартира, в которой мы жили раньше. | Este é o apartamento onde morávamos.
+= Вот сотрудник, к которому нужно обратиться. | Este é o funcionário a quem se deve recorrer.
+= Я нашёл документы, которые ты искала. | Achei os documentos que você procurava.
+@grammar-ru-cause-consequence-b1
+# Causa e consequência
+**потому что** (porque), **поэтому** (por isso), **так как** (já que). **из-за** + genitivo = por culpa de; **благодаря** + **dativo** = graças a.
+! Благодаря вашего совета я сэкономил время. → Благодаря вашему совету я сэкономил время. благодаря pede dativo.
+= Из-за сильного ветра рейс задержали. | Atrasaram o voo por causa do vento forte.
+= Благодаря соседу мы быстро нашли нужный адрес. | Graças ao vizinho achamos logo o endereço.
+= Так как встречу перенесли, я успею закончить отчёт. | Como adiaram a reunião, vou conseguir terminar o relatório.
+@grammar-ru-concession-b1
+# Concessão
+**хотя** (embora) + oração; **несмотря на** + substantivo no **acusativo** (apesar de); **всё равно** = mesmo assim.
+! Несмотря на усталости, мы продолжили путь. → Несмотря на усталость, мы продолжили путь. Acusativo.
+= Хотя наши мнения о спектакле разошлись, разговор был интересным. | Embora discordássemos sobre a peça, a conversa foi interessante.
+= Несмотря на усталость, она внимательно выслушала гостя. | Apesar do cansaço, ela ouviu o convidado com atenção.
+= Билеты дорогие, но я всё равно поеду. | As passagens são caras, mas vou mesmo assim.
+@grammar-ru-purpose-b1
+# Finalidade com чтобы
+Mesmo sujeito: **чтобы + infinitivo**. Sujeitos diferentes: **чтобы + passado** (вы нашли), que aqui não indica tempo passado. Não acrescente бы.
+! Я отправлю адрес, чтобы вы нашли бы офис. → Я отправлю адрес, чтобы вы нашли офис. чтобы já contém бы.
+= Мы встретились, чтобы вместе подготовиться к экзамену. | Nos encontramos para estudar juntos para a prova.
+= Я отправлю схему, чтобы вы нашли вход. | Vou mandar o mapa para vocês acharem a entrada.
+= Возьми зарядку, чтобы телефон не разрядился. | Leve o carregador para o celular não descarregar.
+@grammar-ru-conditional-by-b1
+# Condição real e imaginada
+**Если** + futuro = possibilidade real. **Если бы** + passado, … **бы** + passado = situação imaginada, que pode se referir a hoje, amanhã ou ontem.
+! Если бы у меня было время, я бы приеду. → Если бы у меня было время, я бы приехал. Depois de бы vai a forma de passado.
+= Если бы я жил ближе, я бы ходил на работу пешком. | Se eu morasse mais perto, iria a pé ao trabalho.
+= Если бы у нас завтра была машина, мы бы отвезли вас на дачу. | Se tivéssemos carro amanhã, levaríamos vocês à casa de campo.
+= Если бы я увидела сообщение раньше, я бы ответила. | Se eu tivesse visto a mensagem antes, teria respondido.
+@grammar-ru-polite-requests-b1
+# Pedidos e conselhos gentis
+**Не могли бы вы + infinitivo?** (poderia…?). **Я хотел(а) бы** (eu gostaria). **На вашем месте я бы…** (no seu lugar).
+! Не могли бы вы повторите вопрос? → Не могли бы вы повторить вопрос? Depois de могли vai o infinitivo.
+= Не могли бы вы перенести запись на пятницу? | Poderia passar a consulta para sexta?
+= Я хотела бы обсудить тему своего выступления. | Eu gostaria de discutir o tema da minha apresentação.
+= На твоём месте я бы сначала проверила расписание. | No seu lugar, eu primeiro conferiria o horário.
+@grammar-ru-necessity-circumstances-b1
+# Tive de, consegui, vale a pena
+Construções impessoais com a pessoa no **dativo**: мне пришлось (tive de), мне удалось (consegui), вам стоит (vale a pena). No passado, o verbo fica no neutro.
+! Она удалось найти мастера. → Ей удалось найти мастера. A pessoa vai no dativo: ей.
+= Из-за отмены рейса нам пришлось остаться ещё на день. | Com o voo cancelado, tivemos de ficar mais um dia.
+= Ей удалось убедить коллег попробовать новый способ работы. | Ela conseguiu convencer os colegas a testar um novo método.
+= Перед выступлением вам стоит немного отдохнуть. | Vale a pena descansar um pouco antes de se apresentar.
+@grammar-ru-reported-statements-b1
+# Discurso indireto
+**Он сказал, что…** Os pronomes mudam conforme quem fala, mas o russo **não recua o tempo**: сказал, что придёт.
+! Анна сказала, что она живут рядом. → Анна сказала, что она живёт рядом. Com она: живёт.
+= Олег сказал, что он уже прочитал книгу для нашего обсуждения. | Oleg disse que já tinha lido o livro para a nossa discussão.
+= Мастер объяснил, что ремонт займёт два дня. | O técnico explicou que o conserto levaria dois dias.
+= Она сказала, что, возможно, присоединится к нам позже. | Ela disse que talvez se junte a nós mais tarde.
+@grammar-ru-indirect-questions-b1
+# Perguntas indiretas
+A palavra interrogativa se mantém (я спросил, где офис). Sem ela, use **ли** depois da palavra em foco (есть ли, можно ли). Não acrescente что.
+! Я спросил, что где находится офис. → Я спросил, где находится офис. где já introduz a pergunta.
+= Подскажите, пожалуйста, когда заканчивается регистрация. | Pode me dizer quando termina a inscrição?
+= Я спросил, можно ли оплатить картой. | Perguntei se dava para pagar com cartão.
+= Она хотела узнать, нужна ли ей запись. | Ela queria saber se precisava marcar horário.
+@grammar-ru-reported-requests-b1
+# Pedidos relatados
+**попросить + pessoa no acusativo + infinitivo** (попросил меня позвонить) ou **чтобы + passado** (попросил, чтобы мы принесли). Com советовать a pessoa vai no dativo.
+! Он попросил мне подождать. → Он попросил меня подождать. Depois de попросил, acusativo.
+= Сосед попросил меня не шуметь после десяти. | O vizinho me pediu para não fazer barulho depois das dez.
+= Преподаватель попросил, чтобы мы принесли любимые книги. | O professor pediu que levássemos livros favoritos.
+= Врач посоветовал мне больше отдыхать. | O médico me aconselhou a descansar mais.
+@grammar-ru-active-participle-recognitio
+# Particípio ativo: quem faz
+O particípio ativo equivale a "que + verbo": пассажир, **ожидающий** поезд = пассажир, который ожидает. Presente em -щий; passado em -вший.
+! Пассажиры, ожидающий поезд, стоят у табло. → Пассажиры, ожидающие поезд, стоят у табло. Concorda no plural.
+= Пассажиры, ожидающие поезд, могут пройти в зал. | Os passageiros que esperam o trem podem entrar no salão.
+= Я поговорил с соседкой, живущей этажом выше. | Conversei com a vizinha que mora no andar de cima.
+= Студенты, подготовившие доклады, выступят после перерыва. | Os alunos que prepararam trabalhos vão apresentar depois do intervalo.
+@grammar-ru-passive-participle-recogniti
+# Particípio passivo: o que foi feito
+**заказанный билет** = bilhete que alguém encomendou. A forma curta (закрыт, заняты) funciona como predicado e concorda em gênero e número.
+! Все места занято. → Все места заняты. Plural: заняты.
+= Заказанные книги можно получить на первом этаже. | Os livros encomendados podem ser retirados no primeiro andar.
+= Вход со двора закрыт. Пройдите к главному входу. | A entrada pelo pátio está fechada. Vá à entrada principal.
+= Все места у окна заняты. | Todos os lugares na janela estão ocupados.
+@grammar-ru-gerund-recognition-b1
+# Gerúndio: ação secundária
+**читая** = enquanto lê (simultâneo); **прочитав** = depois de ler (anterior). Quem faz o gerúndio deve ser o **mesmo sujeito** da oração principal.
+! Закончив работу, у Павла зазвонил телефон. → Когда Павел закончил работу, у него зазвонил телефон. O sujeito seria o telefone; use когда.
+= Слушая рассказ, дети задавали вопросы. | Ouvindo a história, as crianças faziam perguntas.
+= Закончив работу, Павел выключил компьютер. | Ao terminar o trabalho, Pavel desligou o computador.
+= Открыв приложение, выберите раздел «Мои заказы». | Depois de abrir o aplicativo, escolha a seção "Meus pedidos".
