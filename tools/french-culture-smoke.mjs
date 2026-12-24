@@ -7,12 +7,12 @@ import {grammarRecommendations} from '../francais-grammaire-parcours.js';
 import {blank,sanitizeState} from '../store.js';
 import {writingShards,mergeWriting} from '../account-sync-model.js';
 const index=courseManifest.courses['fr-pt-a1'].units.flatMap(u=>u.lessons.map(l=>({id:l.id,level:u.level})));
-assert.equal(index.length,105);
+assert.equal(index.length,120);
 assert.equal(validateCulture(index),true);
 assert.equal(frenchCultureModules.length,13);
 assert.equal(frenchCultureModules.reduce((n,m)=>n+m.questions.length,0),39);
 assert.deepEqual([...new Set(frenchCultureModules.map(m=>m.lessonId))].sort(),Object.keys(FRENCH_CULTURE_LINKS).sort());
-assert.equal(index.filter(l=>grammarRecommendations(l.id).length>0).length,89);
+assert.equal(index.filter(l=>grammarRecommendations(l.id).length>0).length,96);
 assert.equal(index.filter(l=>grammarRecommendations(l.id).length===0 && cultureForLesson(l.id)).length,13);
 for(const m of frenchCultureModules){
  assert.equal(cultureById(m.id),m);
@@ -35,7 +35,7 @@ assert.equal(mergeWriting(blank(),{[key]:{text:state.writing[key],at:42}}).writi
 assert.equal(cultureById('inexistent'),null);
 assert.equal(cultureForLesson('a1-etre'),null);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/v641-fra1/);assert.match(sw,/francais-lexique-culture\.js/);assert.match(sw,/francais-culture-parcours\.js/);
+assert.match(sw,/v642-fra2/);assert.match(sw,/francais-lexique-culture\.js/);assert.match(sw,/francais-culture-parcours\.js/);
 const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
 for(const action of ['lesson-culture-open','culture-return-lesson','culture-grade','culture-save','culture-export','captureCultureProduction'])assert.ok(app.includes(action),action);
 assert.ok(app.indexOf('1. Leia antes de responder')<app.indexOf('2. Agora responda'));

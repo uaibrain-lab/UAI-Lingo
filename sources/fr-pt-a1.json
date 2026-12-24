@@ -3742,8 +3742,758 @@
       "added": true
     },
     {
-      "id": "a2-u1",
+      "id": "a1-u11",
       "number": "11",
+      "title": "Dates et pays",
+      "subtitle": "Datas, perguntas e países",
+      "color": "#75b9f6",
+      "icon": "📅",
+      "level": "A1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "a1-dates",
+          "title": "Quelle est la date ?",
+          "description": "Meses e datas",
+          "goal": "Dizer datas e aniversários",
+          "theory": {
+            "concept": "O francês usa números cardinais nas datas, menos no primeiro dia do mês.",
+            "rule": "Le premier mai, le deux mai, le trois mai. Meses: janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre. Antes do mês usa-se en: en juin.",
+            "examples": [
+              {
+                "source": "Nous sommes le premier avril.",
+                "target": "Hoje é primeiro de abril."
+              },
+              {
+                "source": "Mon anniversaire est le 13 avril.",
+                "target": "Meu aniversário é 13 de abril."
+              },
+              {
+                "source": "Les cours commencent en septembre.",
+                "target": "As aulas começam em setembro."
+              }
+            ],
+            "mistake": "Não há “de” entre o dia e o mês: le cinq mars.",
+            "practice": "Diga a data de hoje e a do seu aniversário."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Como se diz “1º de junho”?",
+              "choices": [
+                "le un juin",
+                "le premier juin",
+                "le premier de juin",
+                "le juin un"
+              ],
+              "answer": "le premier juin",
+              "tip": "O dia um é premier.",
+              "id": "a1-dates-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Je pars ___ juillet.”",
+              "choices": [
+                "au",
+                "à",
+                "le",
+                "en"
+              ],
+              "answer": "en",
+              "tip": "Antes de mês: en.",
+              "id": "a1-dates-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "janvier",
+                  "janeiro"
+                ],
+                [
+                  "août",
+                  "agosto"
+                ],
+                [
+                  "juin",
+                  "junho"
+                ],
+                [
+                  "avril",
+                  "abril"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Meses do ano.",
+              "id": "a1-dates-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Hoje é dia três de maio.”",
+              "tokens": [
+                "nous",
+                "le",
+                "mai",
+                "Aujourd’hui",
+                "sommes",
+                "trois"
+              ],
+              "answer": "Aujourd’hui nous sommes le trois mai",
+              "tip": "Le + número + mês.",
+              "id": "a1-dates-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a data da festa?",
+              "speech": "La fête est le douze octobre",
+              "choices": [
+                "2 de outubro",
+                "12 de agosto",
+                "12 de outubro",
+                "10 de outubro"
+              ],
+              "answer": "12 de outubro",
+              "tip": "Douze = 12.",
+              "id": "a1-dates-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Meu aniversário é em março.”.",
+              "answer": "Mon anniversaire est en mars",
+              "tip": "En + mês.",
+              "id": "a1-dates-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Que dia é hoje?”",
+              "answer": "Quelle est la date aujourd’hui",
+              "tip": "Quelle concorda com date.",
+              "id": "a1-dates-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-quel",
+          "title": "Quel, quand, pourquoi",
+          "description": "Palavras interrogativas",
+          "goal": "Fazer perguntas com palavras interrogativas",
+          "theory": {
+            "concept": "Cada palavra interrogativa pede um tipo de informação; quel concorda com o substantivo.",
+            "rule": "Où (onde), quand (quando), comment (como), pourquoi (por quê), combien (quanto), qui (quem), que/qu’est-ce que (o quê). Quel, quelle, quels, quelles + substantivo. Resposta a pourquoi: parce que.",
+            "examples": [
+              {
+                "source": "Quelle langue parlez-vous ?",
+                "target": "Que língua você fala?"
+              },
+              {
+                "source": "Pourquoi tu pars ? Parce que je travaille.",
+                "target": "Por que você vai embora? Porque trabalho."
+              },
+              {
+                "source": "Quand est-ce que le train arrive ?",
+                "target": "Quando o trem chega?"
+              }
+            ],
+            "mistake": "Pourquoi pergunta; parce que responde.",
+            "practice": "Faça cinco perguntas a um colega imaginário."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “___ est votre adresse ?”",
+              "choices": [
+                "Quel",
+                "Quelle",
+                "Quels",
+                "Qu’est"
+              ],
+              "answer": "Quelle",
+              "tip": "Adresse é feminino.",
+              "id": "a1-quel-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Qual palavra pergunta o motivo?",
+              "choices": [
+                "parce que",
+                "combien",
+                "comment",
+                "pourquoi"
+              ],
+              "answer": "pourquoi",
+              "tip": "Pourquoi = por quê.",
+              "id": "a1-quel-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "où",
+                  "onde"
+                ],
+                [
+                  "quand",
+                  "quando"
+                ],
+                [
+                  "comment",
+                  "como"
+                ],
+                [
+                  "qui",
+                  "quem"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Interrogativos.",
+              "id": "a1-quel-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “O que você faz hoje à noite?”",
+              "tokens": [
+                "que",
+                "fais",
+                "soir",
+                "Qu’est-ce",
+                "tu",
+                "ce"
+              ],
+              "answer": "Qu’est-ce que tu fais ce soir",
+              "tip": "Qu’est-ce que + sujeito + verbo.",
+              "id": "a1-quel-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que se pergunta?",
+              "speech": "Où est-ce que vous habitez ?",
+              "choices": [
+                "onde a pessoa trabalha",
+                "quando a pessoa chega",
+                "onde a pessoa mora",
+                "como a pessoa se chama"
+              ],
+              "answer": "onde a pessoa mora",
+              "tip": "Habiter = morar.",
+              "id": "a1-quel-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Por que você estuda francês?”.",
+              "answer": "Pourquoi tu étudies le français",
+              "tip": "Pourquoi + sujeito + verbo.",
+              "id": "a1-quel-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Que horas são?”",
+              "answer": "Quelle heure est-il",
+              "tip": "Heure é feminino.",
+              "id": "a1-quel-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-pays",
+          "title": "En France, au Brésil",
+          "description": "Países e nacionalidades",
+          "goal": "Dizer onde se mora e para onde se vai",
+          "theory": {
+            "concept": "A preposição antes do país depende do gênero e do número do nome.",
+            "rule": "En + país feminino ou começado por vogal (en France, en Italie, en Iran); au + masculino (au Brésil, au Portugal); aux + plural (aux États-Unis). À + cidade (à Lyon). Para origem: de, du, des.",
+            "examples": [
+              {
+                "source": "J’habite au Brésil.",
+                "target": "Moro no Brasil."
+              },
+              {
+                "source": "Elle va en Allemagne.",
+                "target": "Ela vai à Alemanha."
+              },
+              {
+                "source": "Nous venons des États-Unis.",
+                "target": "Viemos dos Estados Unidos."
+              }
+            ],
+            "mistake": "Não diga “dans le Brésil” para dizer onde mora: au Brésil.",
+            "practice": "Diga onde mora, de onde vem e um país que quer visitar."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Il travaille ___ Canada.”",
+              "choices": [
+                "en",
+                "au",
+                "à la",
+                "aux"
+              ],
+              "answer": "au",
+              "tip": "Canada é masculino.",
+              "id": "a1-pays-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Je voudrais aller ___ Espagne.”",
+              "choices": [
+                "au",
+                "aux",
+                "à le",
+                "en"
+              ],
+              "answer": "en",
+              "tip": "Espagne é feminino.",
+              "id": "a1-pays-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "l’Angleterre",
+                  "a Inglaterra"
+                ],
+                [
+                  "le Japon",
+                  "o Japão"
+                ],
+                [
+                  "les Pays-Bas",
+                  "os Países Baixos"
+                ],
+                [
+                  "la Chine",
+                  "a China"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Países com seus artigos.",
+              "id": "a1-pays-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Moramos em Paris, na França.”",
+              "tokens": [
+                "habitons",
+                "Paris",
+                "France",
+                "Nous",
+                "à",
+                "en"
+              ],
+              "answer": "Nous habitons à Paris en France",
+              "tip": "À + cidade, en + país feminino.",
+              "id": "a1-pays-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Para onde ele vai?",
+              "speech": "Il part au Mexique lundi",
+              "choices": [
+                "ao Marrocos",
+                "à Bélgica",
+                "ao México",
+                "à Suíça"
+              ],
+              "answer": "ao México",
+              "tip": "Mexique = México.",
+              "id": "a1-pays-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Eu sou do Brasil.”.",
+              "answer": "Je viens du Brésil",
+              "tip": "Venir de + le = du.",
+              "id": "a1-pays-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Ela fala alemão e italiano.”",
+              "answer": "Elle parle allemand et italien",
+              "tip": "Língua sem artigo depois de parler é comum.",
+              "id": "a1-pays-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-u12",
+      "number": "12",
+      "title": "Les gens et la ville",
+      "subtitle": "Pessoas e deslocamentos",
+      "color": "#9274fb",
+      "icon": "🧍",
+      "level": "A1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "a1-portrait",
+          "title": "Les yeux bleus",
+          "description": "Descrição física",
+          "goal": "Descrever a aparência de alguém",
+          "theory": {
+            "concept": "Para partes do corpo o francês usa avoir + artigo definido.",
+            "rule": "Il a les yeux verts; elle a les cheveux longs/courts, bruns, blonds, roux. Être grand, petit, mince. Porter des lunettes, avoir une barbe.",
+            "examples": [
+              {
+                "source": "Elle a les cheveux noirs.",
+                "target": "Ela tem cabelo preto."
+              },
+              {
+                "source": "Il porte des lunettes.",
+                "target": "Ele usa óculos."
+              },
+              {
+                "source": "Mon oncle est grand et mince.",
+                "target": "Meu tio é alto e magro."
+              }
+            ],
+            "mistake": "Cheveux é plural em francês: les cheveux sont courts.",
+            "practice": "Descreva uma pessoa que você conhece."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle a ___ yeux marron.”",
+              "choices": [
+                "des",
+                "les",
+                "ses de",
+                "la"
+              ],
+              "answer": "les",
+              "tip": "Artigo definido com partes do corpo.",
+              "id": "a1-portrait-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Ses cheveux sont ___.” (curtos)",
+              "choices": [
+                "court",
+                "courte",
+                "courtes",
+                "courts"
+              ],
+              "answer": "courts",
+              "tip": "Cheveux é masculino plural.",
+              "id": "a1-portrait-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "brun",
+                  "moreno"
+                ],
+                [
+                  "blond",
+                  "loiro"
+                ],
+                [
+                  "roux",
+                  "ruivo"
+                ],
+                [
+                  "chauve",
+                  "careca"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Cabelos.",
+              "id": "a1-portrait-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Ele tem barba.”",
+              "tokens": [
+                "a",
+                "barbe",
+                "Il",
+                "une"
+              ],
+              "answer": "Il a une barbe",
+              "tip": "Barbe é feminino.",
+              "id": "a1-portrait-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Como ela é?",
+              "speech": "C’est une femme blonde avec des lunettes",
+              "choices": [
+                "morena de óculos",
+                "loira sem óculos",
+                "loira de óculos",
+                "ruiva de óculos"
+              ],
+              "answer": "loira de óculos",
+              "tip": "Blonde = loira.",
+              "id": "a1-portrait-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Meu irmão é alto.”.",
+              "answer": "Mon frère est grand",
+              "tip": "Être + adjetivo.",
+              "id": "a1-portrait-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Ela tem cabelo comprido.”",
+              "answer": "Elle a les cheveux longs",
+              "tip": "Avoir les cheveux + adjetivo.",
+              "id": "a1-portrait-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-metiers",
+          "title": "C’est ou il est ?",
+          "description": "Profissões",
+          "goal": "Falar de profissões",
+          "theory": {
+            "concept": "C’est e il est apresentam pessoas de formas diferentes.",
+            "rule": "Il/elle est + profissão sem artigo (Elle est médecin). C’est + artigo + nome (C’est un médecin; c’est une bonne professeure). Femininos: vendeur/vendeuse, infirmier/infirmière, acteur/actrice.",
+            "examples": [
+              {
+                "source": "Il est ingénieur.",
+                "target": "Ele é engenheiro."
+              },
+              {
+                "source": "C’est une excellente avocate.",
+                "target": "É uma excelente advogada."
+              },
+              {
+                "source": "Qu’est-ce que vous faites dans la vie ?",
+                "target": "O que você faz da vida?"
+              }
+            ],
+            "mistake": "Não diga “il est un professeur”: use il est professeur ou c’est un professeur.",
+            "practice": "Apresente a profissão de três pessoas."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “___ est infirmière.”",
+              "choices": [
+                "C’",
+                "Elle",
+                "Ça",
+                "C’est une"
+              ],
+              "answer": "Elle",
+              "tip": "Sem artigo: elle est.",
+              "id": "a1-metiers-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “___ un très bon cuisinier.”",
+              "choices": [
+                "Il est",
+                "Elle est",
+                "Ils sont",
+                "C’est"
+              ],
+              "answer": "C’est",
+              "tip": "Com artigo: c’est.",
+              "id": "a1-metiers-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "boulanger",
+                  "padeiro"
+                ],
+                [
+                  "avocat",
+                  "advogado"
+                ],
+                [
+                  "infirmière",
+                  "enfermeira"
+                ],
+                [
+                  "vendeuse",
+                  "vendedora"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Profissões.",
+              "id": "a1-metiers-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Minha mãe é professora.”",
+              "tokens": [
+                "mère",
+                "professeure",
+                "Ma",
+                "est"
+              ],
+              "answer": "Ma mère est professeure",
+              "tip": "Profissão sem artigo.",
+              "id": "a1-metiers-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a profissão?",
+              "speech": "Mon voisin est boulanger",
+              "choices": [
+                "açougueiro",
+                "bombeiro",
+                "padeiro",
+                "motorista"
+              ],
+              "answer": "padeiro",
+              "tip": "Boulanger = padeiro.",
+              "id": "a1-metiers-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Sou estudante.”.",
+              "answer": "Je suis étudiant",
+              "tip": "Sem artigo.",
+              "id": "a1-metiers-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “É um ator famoso.”",
+              "answer": "C’est un acteur célèbre",
+              "tip": "C’est + artigo.",
+              "id": "a1-metiers-q7"
+            }
+          ]
+        },
+        {
+          "id": "a1-transports",
+          "title": "En bus, à vélo",
+          "description": "Meios de transporte",
+          "goal": "Dizer como se desloca",
+          "theory": {
+            "concept": "A preposição depende de se entrar no veículo ou montar nele.",
+            "rule": "En para veículos em que se entra (en bus, en métro, en voiture, en train, en avion); à para montar ou ir a pé (à vélo, à moto, à pied). Prendre + artigo: je prends le bus.",
+            "examples": [
+              {
+                "source": "Je vais au travail en métro.",
+                "target": "Vou ao trabalho de metrô."
+              },
+              {
+                "source": "Il rentre à pied.",
+                "target": "Ele volta a pé."
+              },
+              {
+                "source": "Le train part de la gare à midi.",
+                "target": "O trem sai da estação ao meio-dia."
+              }
+            ],
+            "mistake": "En pied não existe: diga à pied.",
+            "practice": "Explique como você vai a três lugares."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Nous partons ___ avion.”",
+              "choices": [
+                "à",
+                "en",
+                "au",
+                "sur"
+              ],
+              "answer": "en",
+              "tip": "Entra-se no avião: en.",
+              "id": "a1-transports-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle va à l’école ___ pied.”",
+              "choices": [
+                "en",
+                "au",
+                "de",
+                "à"
+              ],
+              "answer": "à",
+              "tip": "À pied.",
+              "id": "a1-transports-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "la gare",
+                  "a estação de trem"
+                ],
+                [
+                  "un arrêt",
+                  "um ponto"
+                ],
+                [
+                  "un billet",
+                  "uma passagem"
+                ],
+                [
+                  "le quai",
+                  "a plataforma"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Vocabulário de transporte.",
+              "id": "a1-transports-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Eu vou de bicicleta.”",
+              "tokens": [
+                "vais",
+                "vélo",
+                "J’y",
+                "à"
+              ],
+              "answer": "J’y vais à vélo",
+              "tip": "Y = para lá; à vélo.",
+              "id": "a1-transports-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "De onde sai o ônibus?",
+              "speech": "Le bus part devant la poste",
+              "choices": [
+                "de trás do correio",
+                "da estação",
+                "da frente do correio",
+                "da praça"
+              ],
+              "answer": "da frente do correio",
+              "tip": "Devant = na frente.",
+              "id": "a1-transports-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Onde é o ponto de ônibus?”.",
+              "answer": "Où est l’arrêt de bus",
+              "tip": "Arrêt = ponto.",
+              "id": "a1-transports-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Uma passagem de ida e volta.”",
+              "answer": "Un billet aller-retour",
+              "tip": "Aller-retour.",
+              "id": "a1-transports-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-u1",
+      "number": "13",
       "title": "Raconter le passé",
       "subtitle": "Contar o que aconteceu",
       "color": "#4f7cff",
@@ -4119,7 +4869,7 @@
     },
     {
       "id": "a2-u2",
-      "number": "12",
+      "number": "14",
       "title": "Routine et devoirs",
       "subtitle": "Rotina e obrigações",
       "color": "#57c7c1",
@@ -4493,7 +5243,7 @@
     },
     {
       "id": "a2-u3",
-      "number": "13",
+      "number": "15",
       "title": "Gens et souvenirs",
       "subtitle": "Pessoas, comparações e memórias",
       "color": "#ffb56b",
@@ -4868,7 +5618,7 @@
     },
     {
       "id": "a2-u4",
-      "number": "14",
+      "number": "16",
       "title": "Projets",
       "subtitle": "Planos e convites",
       "color": "#eb81ae",
@@ -5246,7 +5996,7 @@
     },
     {
       "id": "a2-u5",
-      "number": "15",
+      "number": "17",
       "title": "Voyager et se soigner",
       "subtitle": "Viagem, saúde e restaurantes",
       "color": "#75b9f6",
@@ -5624,7 +6374,7 @@
     },
     {
       "id": "a2-u6",
-      "number": "16",
+      "number": "18",
       "title": "Maison et travail",
       "subtitle": "Casa, trabalho e instruções",
       "color": "#9274fb",
@@ -5998,8 +6748,1142 @@
       "level": "A2"
     },
     {
+      "id": "a2-u7",
+      "number": "19",
+      "title": "En ce moment",
+      "subtitle": "Ações em curso, recentes e duração",
+      "color": "#4f7cff",
+      "icon": "⏳",
+      "level": "A2",
+      "added": true,
+      "lessons": [
+        {
+          "id": "a2-en-train",
+          "title": "Être en train de",
+          "description": "Ação em andamento",
+          "goal": "Dizer o que está acontecendo agora",
+          "theory": {
+            "concept": "O presente francês já cobre o agora; être en train de insiste que a ação está em curso.",
+            "rule": "Être conjugado + en train de (d’) + infinitivo: je suis en train de lire. Com verbo pronominal, o pronome concorda com o sujeito: je suis en train de me préparer.",
+            "examples": [
+              {
+                "source": "Je suis en train de cuisiner.",
+                "target": "Estou cozinhando."
+              },
+              {
+                "source": "Ils sont en train de dormir.",
+                "target": "Eles estão dormindo."
+              },
+              {
+                "source": "Qu’est-ce que tu es en train de faire ?",
+                "target": "O que você está fazendo?"
+              }
+            ],
+            "mistake": "En train de não tem nada a ver com trem. E não se usa o gerúndio depois de être.",
+            "practice": "Narre o que três pessoas estão fazendo agora."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Nous ___ en train de manger.”",
+              "choices": [
+                "avons",
+                "sommes",
+                "allons",
+                "faisons"
+              ],
+              "answer": "sommes",
+              "tip": "Être en train de.",
+              "id": "a2-en-train-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle est en train ___ écrire.”",
+              "choices": [
+                "de",
+                "à",
+                "que",
+                "d’"
+              ],
+              "answer": "d’",
+              "tip": "De vira d’ antes de vogal.",
+              "id": "a2-en-train-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "lire",
+                  "ler"
+                ],
+                [
+                  "ranger",
+                  "arrumar"
+                ],
+                [
+                  "se doucher",
+                  "tomar banho"
+                ],
+                [
+                  "attendre",
+                  "esperar"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Ações do dia a dia.",
+              "id": "a2-en-train-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Estou procurando minhas chaves.”",
+              "tokens": [
+                "suis",
+                "train",
+                "chercher",
+                "clés",
+                "Je",
+                "en",
+                "de",
+                "mes"
+              ],
+              "answer": "Je suis en train de chercher mes clés",
+              "tip": "En train de + infinitivo.",
+              "id": "a2-en-train-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que ele está fazendo?",
+              "speech": "Il est en train de réparer son vélo",
+              "choices": [
+                "vendendo a bicicleta",
+                "andando de bicicleta",
+                "consertando a bicicleta",
+                "lavando o carro"
+              ],
+              "answer": "consertando a bicicleta",
+              "tip": "Réparer = consertar.",
+              "id": "a2-en-train-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Estamos trabalhando.”.",
+              "answer": "Nous sommes en train de travailler",
+              "tip": "Sommes en train de.",
+              "id": "a2-en-train-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Ela está se vestindo.”",
+              "answer": "Elle est en train de s’habiller",
+              "tip": "Pronome se antes do infinitivo.",
+              "id": "a2-en-train-q7"
+            }
+          ]
+        },
+        {
+          "id": "a2-venir-de",
+          "title": "Je viens de finir",
+          "description": "Passado recente",
+          "goal": "Contar o que acabou de acontecer",
+          "theory": {
+            "concept": "Venir de + infinitivo indica que a ação acabou de acontecer.",
+            "rule": "Je viens de, tu viens de, il vient de, nous venons de, vous venez de, ils viennent de + infinitivo. Equivale a “acabar de”. Não se usa o passé composé aqui.",
+            "examples": [
+              {
+                "source": "Je viens de manger.",
+                "target": "Acabei de comer."
+              },
+              {
+                "source": "Le bus vient de passer.",
+                "target": "O ônibus acabou de passar."
+              },
+              {
+                "source": "Nous venons d’arriver.",
+                "target": "Acabamos de chegar."
+              }
+            ],
+            "mistake": "Não traduza “acabar de” com finir de: finir de manger é terminar de comer.",
+            "practice": "Conte três coisas que você acabou de fazer."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle ___ de sortir.”",
+              "choices": [
+                "va",
+                "vient",
+                "est",
+                "a"
+              ],
+              "answer": "vient",
+              "tip": "Venir de = acabar de.",
+              "id": "a2-venir-de-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Ils ___ de téléphoner.”",
+              "choices": [
+                "venons",
+                "vient",
+                "venez",
+                "viennent"
+              ],
+              "answer": "viennent",
+              "tip": "Ils viennent.",
+              "id": "a2-venir-de-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "je viens de",
+                  "acabei de"
+                ],
+                [
+                  "nous venons de",
+                  "acabamos de"
+                ],
+                [
+                  "vous venez de",
+                  "vocês acabaram de"
+                ],
+                [
+                  "il vient de",
+                  "ele acabou de"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Venir de conjugado.",
+              "id": "a2-venir-de-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “O filme acabou de começar.”",
+              "tokens": [
+                "film",
+                "de",
+                "Le",
+                "vient",
+                "commencer"
+              ],
+              "answer": "Le film vient de commencer",
+              "tip": "Vient de + infinitivo.",
+              "id": "a2-venir-de-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que aconteceu?",
+              "speech": "Mon frère vient de trouver un travail",
+              "choices": [
+                "o irmão vai procurar emprego",
+                "o irmão acabou de perder o emprego",
+                "o irmão acabou de achar um emprego",
+                "o irmão está procurando emprego"
+              ],
+              "answer": "o irmão acabou de achar um emprego",
+              "tip": "Trouver = encontrar.",
+              "id": "a2-venir-de-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Acabei de acordar.”.",
+              "answer": "Je viens de me réveiller",
+              "tip": "Me antes do infinitivo.",
+              "id": "a2-venir-de-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Você acabou de chegar?”",
+              "answer": "Tu viens d’arriver",
+              "tip": "D’ antes de vogal.",
+              "id": "a2-venir-de-q7"
+            }
+          ]
+        },
+        {
+          "id": "a2-depuis",
+          "title": "Depuis, pendant, pour",
+          "description": "Duração",
+          "goal": "Dizer há quanto tempo e por quanto tempo",
+          "theory": {
+            "concept": "Cada preposição de tempo olha para a duração de um jeito.",
+            "rule": "Depuis: começou no passado e continua (verbo no presente). Pendant: duração fechada ou em geral. Pour: duração prevista no futuro. Il y a + tempo: há quanto tempo algo aconteceu.",
+            "examples": [
+              {
+                "source": "J’habite ici depuis trois ans.",
+                "target": "Moro aqui há três anos."
+              },
+              {
+                "source": "J’ai travaillé pendant deux heures.",
+                "target": "Trabalhei durante duas horas."
+              },
+              {
+                "source": "Elle part pour une semaine.",
+                "target": "Ela vai viajar por uma semana."
+              }
+            ],
+            "mistake": "Com depuis, o francês usa o presente, não o passé composé, se a ação continua.",
+            "practice": "Diga desde quando você estuda francês."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “J’apprends le français ___ six mois.” (e continuo)",
+              "choices": [
+                "pendant",
+                "depuis",
+                "pour",
+                "il y a"
+              ],
+              "answer": "depuis",
+              "tip": "Ação que continua: depuis.",
+              "id": "a2-depuis-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Hier, j’ai dormi ___ dix heures.”",
+              "choices": [
+                "depuis",
+                "dans",
+                "il y a",
+                "pendant"
+              ],
+              "answer": "pendant",
+              "tip": "Duração terminada: pendant.",
+              "id": "a2-depuis-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "depuis",
+                  "desde, há"
+                ],
+                [
+                  "pendant",
+                  "durante"
+                ],
+                [
+                  "il y a",
+                  "atrás"
+                ],
+                [
+                  "dans",
+                  "daqui a"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Expressões de tempo.",
+              "id": "a2-depuis-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Trabalho aqui desde janeiro.”",
+              "tokens": [
+                "travaille",
+                "depuis",
+                "Je",
+                "ici",
+                "janvier"
+              ],
+              "answer": "Je travaille ici depuis janvier",
+              "tip": "Presente + depuis.",
+              "id": "a2-depuis-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Há quanto tempo ela espera?",
+              "speech": "Elle attend depuis une heure",
+              "choices": [
+                "por duas horas",
+                "daqui a uma hora",
+                "há uma hora",
+                "uma hora atrás"
+              ],
+              "answer": "há uma hora",
+              "tip": "Depuis une heure.",
+              "id": "a2-depuis-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Cheguei há dois dias.”.",
+              "answer": "Je suis arrivé il y a deux jours",
+              "tip": "Il y a = atrás.",
+              "id": "a2-depuis-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “O trem parte daqui a cinco minutos.”",
+              "answer": "Le train part dans cinq minutes",
+              "tip": "Dans = daqui a.",
+              "id": "a2-depuis-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-u8",
+      "number": "20",
+      "title": "Communiquer",
+      "subtitle": "Mensagens, telefone e convites",
+      "color": "#57c7c1",
+      "icon": "📱",
+      "level": "A2",
+      "added": true,
+      "lessons": [
+        {
+          "id": "a2-coi",
+          "title": "Lui et leur",
+          "description": "Pronomes indiretos",
+          "goal": "Falar a alguém sem repetir o nome",
+          "theory": {
+            "concept": "Lui e leur substituem à + pessoa e vêm antes do verbo.",
+            "rule": "Lui = a ele ou a ela; leur = a eles ou elas. Me, te, nous, vous também servem. Verbos com à: parler à, téléphoner à, écrire à, répondre à, donner à. Negação: Je ne lui parle pas. Passé composé: Je lui ai écrit.",
+            "examples": [
+              {
+                "source": "Je lui téléphone ce soir.",
+                "target": "Ligo para ele hoje à noite."
+              },
+              {
+                "source": "Nous leur avons envoyé une carte.",
+                "target": "Enviamos um cartão a eles."
+              },
+              {
+                "source": "Tu peux me répondre ?",
+                "target": "Você pode me responder?"
+              }
+            ],
+            "mistake": "Leur pronome nunca leva -s: je leur parle. Só o possessivo tem leurs.",
+            "practice": "Reescreva três frases trocando o nome por lui ou leur."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Tu écris à Marie ? — Oui, je ___ écris.”",
+              "choices": [
+                "la",
+                "lui",
+                "leur",
+                "le"
+              ],
+              "answer": "lui",
+              "tip": "Écrire à pede indireto.",
+              "id": "a2-coi-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Il parle à ses amis : il ___ parle.”",
+              "choices": [
+                "leurs",
+                "les",
+                "lui",
+                "leur"
+              ],
+              "answer": "leur",
+              "tip": "Plural indireto: leur.",
+              "id": "a2-coi-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "répondre à",
+                  "responder a"
+                ],
+                [
+                  "envoyer à",
+                  "enviar a"
+                ],
+                [
+                  "demander à",
+                  "pedir a"
+                ],
+                [
+                  "offrir à",
+                  "presentear"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Verbos com pessoa indireta.",
+              "id": "a2-coi-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Eu vou ligar para ela.”",
+              "tokens": [
+                "vais",
+                "téléphoner",
+                "Je",
+                "lui"
+              ],
+              "answer": "Je vais lui téléphoner",
+              "tip": "Lui antes do infinitivo.",
+              "id": "a2-coi-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que ele fez?",
+              "speech": "Je leur ai prêté ma voiture",
+              "choices": [
+                "emprestou o carro a ela",
+                "vendeu o carro a eles",
+                "emprestou o carro a eles",
+                "pegou o carro deles"
+              ],
+              "answer": "emprestou o carro a eles",
+              "tip": "Prêter = emprestar.",
+              "id": "a2-coi-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Não respondo a ele.”.",
+              "answer": "Je ne lui réponds pas",
+              "tip": "Ne + lui + verbo + pas.",
+              "id": "a2-coi-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Ela me deu um presente.”",
+              "answer": "Elle m’a offert un cadeau",
+              "tip": "M’ antes de vogal.",
+              "id": "a2-coi-q7"
+            }
+          ]
+        },
+        {
+          "id": "a2-telephone",
+          "title": "Allô, c’est de la part de qui ?",
+          "description": "Ligações e recados",
+          "goal": "Atender e deixar recado",
+          "theory": {
+            "concept": "O telefone tem fórmulas fixas e educadas.",
+            "rule": "Allô ? Bonjour, je voudrais parler à… C’est de la part de qui ? Ne quittez pas. Il n’est pas là. Voulez-vous laisser un message ? Pouvez-vous rappeler ? Je vous entends mal.",
+            "examples": [
+              {
+                "source": "Je voudrais parler à madame Roux.",
+                "target": "Gostaria de falar com a senhora Roux."
+              },
+              {
+                "source": "Ne quittez pas, je vous la passe.",
+                "target": "Aguarde na linha, vou passar para ela."
+              },
+              {
+                "source": "Je rappellerai plus tard.",
+                "target": "Ligo de novo mais tarde."
+              }
+            ],
+            "mistake": "Ne quittez pas quer dizer “não desligue”, não “não saia”.",
+            "practice": "Simule uma ligação e deixe um recado."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Como se pergunta quem está ligando?",
+              "choices": [
+                "C’est à qui le tour ?",
+                "C’est de la part de qui ?",
+                "Vous partez avec qui ?",
+                "Qui est la partie ?"
+              ],
+              "answer": "C’est de la part de qui ?",
+              "tip": "Fórmula do telefone.",
+              "id": "a2-telephone-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Voulez-vous laisser un ___ ?”",
+              "choices": [
+                "messager",
+                "mot de passe",
+                "courrier de voix",
+                "message"
+              ],
+              "answer": "message",
+              "tip": "Laisser un message.",
+              "id": "a2-telephone-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "rappeler",
+                  "ligar de volta"
+                ],
+                [
+                  "raccrocher",
+                  "desligar"
+                ],
+                [
+                  "décrocher",
+                  "atender"
+                ],
+                [
+                  "le répondeur",
+                  "a secretária eletrônica"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Vocabulário de ligação.",
+              "id": "a2-telephone-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Posso falar com o Marc?”",
+              "tokens": [
+                "que",
+                "peux",
+                "à",
+                "Est-ce",
+                "je",
+                "parler",
+                "Marc"
+              ],
+              "answer": "Est-ce que je peux parler à Marc",
+              "tip": "Parler à.",
+              "id": "a2-telephone-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que se pede?",
+              "speech": "Pouvez-vous rappeler dans une heure ?",
+              "choices": [
+                "ligar há uma hora",
+                "esperar uma hora na linha",
+                "ligar de volta em uma hora",
+                "ligar amanhã"
+              ],
+              "answer": "ligar de volta em uma hora",
+              "tip": "Rappeler = ligar de novo.",
+              "id": "a2-telephone-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Ele não está.”.",
+              "answer": "Il n’est pas là",
+              "tip": "Là.",
+              "id": "a2-telephone-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “A ligação está ruim, eu o ouço mal.”",
+              "answer": "Je vous entends mal",
+              "tip": "Entendre = ouvir.",
+              "id": "a2-telephone-q7"
+            }
+          ]
+        },
+        {
+          "id": "a2-invitations",
+          "title": "Ça te dit ?",
+          "description": "Convites",
+          "goal": "Convidar, aceitar e recusar",
+          "theory": {
+            "concept": "Um convite informal pode usar ça te dit ; a recusa educada vem com desculpa.",
+            "rule": "Ça te dit de + infinitivo ? Tu veux venir ? Avec plaisir ! Volontiers. Désolé, je ne peux pas : j’ai… Une autre fois. On se retrouve où ?",
+            "examples": [
+              {
+                "source": "Ça te dit d’aller au cinéma ?",
+                "target": "Topa ir ao cinema?"
+              },
+              {
+                "source": "Avec plaisir, à quelle heure ?",
+                "target": "Com prazer, a que horas?"
+              },
+              {
+                "source": "Désolée, je suis prise samedi.",
+                "target": "Desculpe, estou ocupada no sábado."
+              }
+            ],
+            "mistake": "Uma recusa seca soa rude: acrescente désolé e um motivo.",
+            "practice": "Convide alguém, aceite e depois recuse outro convite."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Ça te dit ___ dîner chez moi ?”",
+              "choices": [
+                "à",
+                "de",
+                "pour",
+                "que"
+              ],
+              "answer": "de",
+              "tip": "Ça te dit de.",
+              "id": "a2-invitations-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Qual resposta recusa com educação?",
+              "choices": [
+                "Non, je ne veux rien.",
+                "Jamais de la vie.",
+                "Laisse-moi tranquille.",
+                "C’est gentil, mais je ne peux pas."
+              ],
+              "answer": "C’est gentil, mais je ne peux pas.",
+              "tip": "Agradeça e explique.",
+              "id": "a2-invitations-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "volontiers",
+                  "com prazer"
+                ],
+                [
+                  "une autre fois",
+                  "outro dia"
+                ],
+                [
+                  "être pris",
+                  "estar ocupado"
+                ],
+                [
+                  "se retrouver",
+                  "encontrar-se"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Fórmulas de convite.",
+              "id": "a2-invitations-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Você quer vir à minha festa?”",
+              "tokens": [
+                "veux",
+                "à",
+                "fête",
+                "Tu",
+                "venir",
+                "ma"
+              ],
+              "answer": "Tu veux venir à ma fête",
+              "tip": "Vouloir + venir.",
+              "id": "a2-invitations-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Onde vão se encontrar?",
+              "speech": "On se retrouve devant la gare à vingt heures",
+              "choices": [
+                "dentro da estação",
+                "na frente do cinema",
+                "na frente da estação",
+                "na casa dela"
+              ],
+              "answer": "na frente da estação",
+              "tip": "Devant la gare.",
+              "id": "a2-invitations-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Com prazer!”.",
+              "answer": "Avec plaisir",
+              "tip": "Fórmula de aceitação.",
+              "id": "a2-invitations-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Desculpe, tenho que trabalhar.”",
+              "answer": "Désolé, je dois travailler",
+              "tip": "Devoir + infinitivo.",
+              "id": "a2-invitations-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-u9",
+      "number": "21",
+      "title": "Choisir et préciser",
+      "subtitle": "Superlativo, saber e negações",
+      "color": "#ffb56b",
+      "icon": "🎯",
+      "level": "A2",
+      "added": true,
+      "lessons": [
+        {
+          "id": "a2-superlatif",
+          "title": "Le plus, le moins",
+          "description": "Superlativo",
+          "goal": "Dizer qual é o maior ou o melhor",
+          "theory": {
+            "concept": "O superlativo é o comparativo precedido de artigo definido.",
+            "rule": "Le/la/les plus ou moins + adjetivo + de: la plus grande ville du pays. Irregulares: bon → le meilleur; bien → le mieux. Adjetivo que vem depois do nome repete o artigo: la ville la plus chère.",
+            "examples": [
+              {
+                "source": "C’est le plus grand musée de la ville.",
+                "target": "É o maior museu da cidade."
+              },
+              {
+                "source": "Julie est la meilleure élève.",
+                "target": "Julie é a melhor aluna."
+              },
+              {
+                "source": "C’est le film le moins intéressant.",
+                "target": "É o filme menos interessante."
+              }
+            ],
+            "mistake": "Não diga “le plus bon”: é le meilleur.",
+            "practice": "Aponte o melhor, o maior e o menos caro do seu bairro."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “C’est ___ restaurant du quartier.” (o melhor)",
+              "choices": [
+                "le plus bon",
+                "le meilleur",
+                "le mieux",
+                "la meilleure"
+              ],
+              "answer": "le meilleur",
+              "tip": "Restaurant é masculino.",
+              "id": "a2-superlatif-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle chante ___ de tous.” (melhor)",
+              "choices": [
+                "le meilleur",
+                "la meilleure",
+                "le plus bien",
+                "le mieux"
+              ],
+              "answer": "le mieux",
+              "tip": "Advérbio: le mieux.",
+              "id": "a2-superlatif-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "le plus cher",
+                  "o mais caro"
+                ],
+                [
+                  "le moins cher",
+                  "o mais barato"
+                ],
+                [
+                  "le meilleur",
+                  "o melhor"
+                ],
+                [
+                  "le pire",
+                  "o pior"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Superlativos.",
+              "id": "a2-superlatif-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “É a cidade mais bonita da região.”",
+              "tokens": [
+                "la",
+                "belle",
+                "de",
+                "région",
+                "C’est",
+                "plus",
+                "ville",
+                "la"
+              ],
+              "answer": "C’est la plus belle ville de la région",
+              "tip": "Belle vem antes do nome.",
+              "id": "a2-superlatif-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que se diz do hotel?",
+              "speech": "C’est l’hôtel le moins cher de la rue",
+              "choices": [
+                "é o mais caro da rua",
+                "é o melhor da rua",
+                "é o mais barato da rua",
+                "é o menor da rua"
+              ],
+              "answer": "é o mais barato da rua",
+              "tip": "Moins cher = mais barato.",
+              "id": "a2-superlatif-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “É o dia mais longo do ano.”.",
+              "answer": "C’est le jour le plus long de l’année",
+              "tip": "Artigo repetido.",
+              "id": "a2-superlatif-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Ela é a melhor amiga dele.”",
+              "answer": "C’est sa meilleure amie",
+              "tip": "Possessivo substitui o artigo.",
+              "id": "a2-superlatif-q7"
+            }
+          ]
+        },
+        {
+          "id": "a2-savoir-connaitre",
+          "title": "Savoir ou connaître ?",
+          "description": "Saber e conhecer",
+          "goal": "Escolher entre savoir e connaître",
+          "theory": {
+            "concept": "Savoir vale para informações e habilidades; connaître, para pessoas, lugares e obras.",
+            "rule": "Savoir + infinitivo, que, où, quand: je sais nager. Connaître + substantivo: je connais Paris. Savoir: je sais, tu sais, il sait, nous savons, vous savez, ils savent. Connaître: je connais, il connaît, nous connaissons, ils connaissent.",
+            "examples": [
+              {
+                "source": "Je sais conduire.",
+                "target": "Sei dirigir."
+              },
+              {
+                "source": "Tu connais mon frère ?",
+                "target": "Você conhece meu irmão?"
+              },
+              {
+                "source": "Elle sait où il habite.",
+                "target": "Ela sabe onde ele mora."
+              }
+            ],
+            "mistake": "Não use connaître antes de uma oração: je sais que…, nunca je connais que.",
+            "practice": "Diga duas coisas que você sabe fazer e dois lugares que conhece."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Vous ___ cette chanson ?”",
+              "choices": [
+                "savez",
+                "connaissez",
+                "sachez",
+                "connaître"
+              ],
+              "answer": "connaissez",
+              "tip": "Obra: connaître.",
+              "id": "a2-savoir-connaitre-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Il ne ___ pas cuisiner.”",
+              "choices": [
+                "connaît",
+                "sais",
+                "connais",
+                "sait"
+              ],
+              "answer": "sait",
+              "tip": "Habilidade: savoir.",
+              "id": "a2-savoir-connaitre-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "je sais",
+                  "eu sei"
+                ],
+                [
+                  "je connais",
+                  "eu conheço"
+                ],
+                [
+                  "nous savons",
+                  "nós sabemos"
+                ],
+                [
+                  "ils connaissent",
+                  "eles conhecem"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Formas principais.",
+              "id": "a2-savoir-connaitre-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Você sabe a que horas começa?”",
+              "tokens": [
+                "sais",
+                "quelle",
+                "ça",
+                "Tu",
+                "à",
+                "heure",
+                "commence"
+              ],
+              "answer": "Tu sais à quelle heure ça commence",
+              "tip": "Savoir + pergunta indireta.",
+              "id": "a2-savoir-connaitre-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que ela diz?",
+              "speech": "Je connais bien cette région",
+              "choices": [
+                "sabe o caminho",
+                "nunca foi à região",
+                "conhece bem a região",
+                "quer conhecer a região"
+              ],
+              "answer": "conhece bem a região",
+              "tip": "Connaître = conhecer.",
+              "id": "a2-savoir-connaitre-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Não sei.”.",
+              "answer": "Je ne sais pas",
+              "tip": "Savoir.",
+              "id": "a2-savoir-connaitre-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Conhecemos uma boa padaria.”",
+              "answer": "Nous connaissons une bonne boulangerie",
+              "tip": "Connaître + substantivo.",
+              "id": "a2-savoir-connaitre-q7"
+            }
+          ]
+        },
+        {
+          "id": "a2-negations",
+          "title": "Plus, jamais, rien, personne",
+          "description": "Outras negações",
+          "goal": "Negar com sentidos diferentes",
+          "theory": {
+            "concept": "Ne combina com várias palavras, e cada uma muda o sentido; pas sai.",
+            "rule": "Ne… plus (não mais), ne… jamais (nunca), ne… rien (nada), ne… personne (ninguém), ne… que (só). Rien e personne também podem ser sujeito: Personne n’est venu. Na fala, o ne costuma cair.",
+            "examples": [
+              {
+                "source": "Je ne fume plus.",
+                "target": "Não fumo mais."
+              },
+              {
+                "source": "Il n’y a rien dans le frigo.",
+                "target": "Não há nada na geladeira."
+              },
+              {
+                "source": "Personne ne répond.",
+                "target": "Ninguém responde."
+              }
+            ],
+            "mistake": "Não junte pas com jamais, rien ou personne.",
+            "practice": "Responda negativamente a quatro perguntas."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Je n’ai ___ vu la mer.” (nunca)",
+              "choices": [
+                "pas jamais",
+                "jamais",
+                "plus rien",
+                "personne"
+              ],
+              "answer": "jamais",
+              "tip": "Jamais sem pas.",
+              "id": "a2-negations-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Il ___ reste que deux places.” (só)",
+              "choices": [
+                "n’y",
+                "pas",
+                "ni",
+                "ne"
+              ],
+              "answer": "ne",
+              "tip": "Ne… que = só.",
+              "id": "a2-negations-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "ne… plus",
+                  "não mais"
+                ],
+                [
+                  "ne… jamais",
+                  "nunca"
+                ],
+                [
+                  "ne… rien",
+                  "nada"
+                ],
+                [
+                  "ne… personne",
+                  "ninguém"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Negações.",
+              "id": "a2-negations-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Não entendo nada.”",
+              "tokens": [
+                "ne",
+                "rien",
+                "Je",
+                "comprends"
+              ],
+              "answer": "Je ne comprends rien",
+              "tip": "Ne + verbo + rien.",
+              "id": "a2-negations-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que se afirma?",
+              "speech": "Elle n’habite plus ici",
+              "choices": [
+                "ela nunca morou aqui",
+                "ela ainda mora aqui",
+                "ela não mora mais aqui",
+                "ninguém mora aqui"
+              ],
+              "answer": "ela não mora mais aqui",
+              "tip": "Plus = não mais.",
+              "id": "a2-negations-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Não conheço ninguém.”.",
+              "answer": "Je ne connais personne",
+              "tip": "Personne depois do verbo.",
+              "id": "a2-negations-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Nada mudou.”",
+              "answer": "Rien n’a changé",
+              "tip": "Rien como sujeito.",
+              "id": "a2-negations-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "b1-u1",
-      "number": "17",
+      "number": "22",
       "title": "Récits",
       "subtitle": "Narrar com clareza",
       "color": "#4f7cff",
@@ -6373,7 +8257,7 @@
     },
     {
       "id": "b1-u2",
-      "number": "18",
+      "number": "23",
       "title": "Opinions",
       "subtitle": "Opinião, relativos e pronomes",
       "color": "#57c7c1",
@@ -6753,7 +8637,7 @@
     },
     {
       "id": "b1-u3",
-      "number": "19",
+      "number": "24",
       "title": "Hypothèses",
       "subtitle": "Condicional, hipóteses e gerúndio",
       "color": "#ffb56b",
@@ -7127,7 +9011,7 @@
     },
     {
       "id": "b1-u4",
-      "number": "20",
+      "number": "25",
       "title": "Subjonctif",
       "subtitle": "Subjuntivo em uso",
       "color": "#eb81ae",
@@ -7508,7 +9392,7 @@
     },
     {
       "id": "b1-u5",
-      "number": "21",
+      "number": "26",
       "title": "Société",
       "subtitle": "Voz passiva, discurso indireto e causa",
       "color": "#75b9f6",
@@ -7890,7 +9774,7 @@
     },
     {
       "id": "b1-u6",
-      "number": "22",
+      "number": "27",
       "title": "Vie professionnelle",
       "subtitle": "E-mails, entrevistas e debates",
       "color": "#9274fb",
@@ -8278,7 +10162,7 @@
     },
     {
       "id": "b2-u1",
-      "number": "23",
+      "number": "28",
       "title": "Argumenter",
       "subtitle": "Argumentar com nuance",
       "color": "#4f7cff",
@@ -8664,7 +10548,7 @@
     },
     {
       "id": "b2-u2",
-      "number": "24",
+      "number": "29",
       "title": "Temps avancés",
       "subtitle": "Tempos e modos avançados",
       "color": "#57c7c1",
@@ -9038,7 +10922,7 @@
     },
     {
       "id": "b2-u3",
-      "number": "25",
+      "number": "30",
       "title": "Structures",
       "subtitle": "Estruturas e estilo",
       "color": "#ffb56b",
@@ -9418,7 +11302,7 @@
     },
     {
       "id": "b2-u4",
-      "number": "26",
+      "number": "31",
       "title": "Société et langue",
       "subtitle": "Atualidade, registros e expressões",
       "color": "#eb81ae",
@@ -9794,7 +11678,7 @@
     },
     {
       "id": "b2-u5",
-      "number": "27",
+      "number": "32",
       "title": "Écrire et débattre",
       "subtitle": "Texto argumentativo e debate",
       "color": "#75b9f6",
@@ -10169,7 +12053,7 @@
     },
     {
       "id": "c1-u1",
-      "number": "28",
+      "number": "33",
       "title": "Style et nuance",
       "subtitle": "Estilo, inversão e subjuntivo refinado",
       "color": "#4f7cff",
@@ -10550,7 +12434,7 @@
     },
     {
       "id": "c1-u2",
-      "number": "29",
+      "number": "34",
       "title": "Lexique et sens",
       "subtitle": "Léxico, falsos cognatos e ironia",
       "color": "#57c7c1",
@@ -10927,7 +12811,7 @@
     },
     {
       "id": "c1-u3",
-      "number": "30",
+      "number": "35",
       "title": "Textes et discours",
       "subtitle": "Análise, escrita acadêmica e exposição oral",
       "color": "#ffb56b",
@@ -11301,7 +13185,7 @@
     },
     {
       "id": "c1-u4",
-      "number": "31",
+      "number": "36",
       "title": "Cultures francophones",
       "subtitle": "Francofonia, literatura e debate de ideias",
       "color": "#eb81ae",
@@ -11687,7 +13571,7 @@
     },
     {
       "id": "c2-u1",
-      "number": "32",
+      "number": "37",
       "title": "Précision",
       "subtitle": "Valores dos tempos, concordância e ritmo",
       "color": "#4f7cff",
@@ -12064,7 +13948,7 @@
     },
     {
       "id": "c2-u2",
-      "number": "33",
+      "number": "38",
       "title": "Lexique fin",
       "subtitle": "Parônimos, provérbios e evolução da língua",
       "color": "#57c7c1",
@@ -12440,7 +14324,7 @@
     },
     {
       "id": "c2-u3",
-      "number": "34",
+      "number": "39",
       "title": "Discours",
       "subtitle": "Retórica, tradução e crítica",
       "color": "#ffb56b",
@@ -12823,7 +14707,7 @@
     },
     {
       "id": "c2-u4",
-      "number": "35",
+      "number": "40",
       "title": "Maîtrise",
       "subtitle": "Registro, ortografia e preparação final",
       "color": "#eb81ae",

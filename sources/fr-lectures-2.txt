@@ -297,3 +297,88 @@ Patient: Un peu, oui.
 Docteur: Reposez-vous et buvez beaucoup d’eau.
 ? Desde quando ele sente dor? | Desde ontem | Desde hoje cedo | Há uma semana | Há um mês => depuis hier
 ? O que o médico recomenda? | Repousar e beber muita água | Fazer exercício | Voltar amanhã | Tomar um antibiótico => Reposez-vous et buvez beaucoup d’eau
+
+@a1-dates
+Dans ma famille, on fête beaucoup d’anniversaires. Ma mère est née le premier février et mon père le vingt août. Moi, je fête le mien en novembre.
+? Quando a mãe nasceu? | Em 1º de fevereiro | Em 20 de agosto | Em novembro | Em 1º de agosto => le premier février
+? Quando a pessoa faz aniversário? | Em novembro | Em fevereiro | Em agosto | Em dezembro => je fête le mien en novembre
+
+@a1-quel
+Inès: Tu fais quoi samedi ?
+Hugo: Je vais à un concert.
+Inès: Où ça ?
+Hugo: Au parc, à vingt heures. Pourquoi tu demandes ?
+Inès: Parce que je voudrais venir !
+? Onde é o show? | No parque | No teatro | Na escola | Na casa de Hugo => Au parc
+? Por que Inès pergunta? | Porque quer ir | Porque vai tocar | Porque não gosta de shows | Porque precisa estudar => Parce que je voudrais venir
+
+@a1-pays
+Marta est portugaise, mais elle habite en Suisse. Son mari est japonais. Cet été, ils vont au Portugal pour voir sa famille.
+? Onde Marta mora? | Na Suíça | Em Portugal | No Japão | Na França => elle habite en Suisse
+? Qual é a nacionalidade do marido? | Japonesa | Portuguesa | Suíça | Chinesa => Son mari est japonais
+
+@a1-portrait
+Je cherche mon ami Théo. Il est assez petit et il a les cheveux roux. Il porte des lunettes et un pull vert.
+? Qual é a cor do cabelo de Théo? | Ruivo | Loiro | Castanho | Preto => les cheveux roux
+? O que Théo veste? | Um pulôver verde | Uma camisa verde | Um casaco preto | Um pulôver vermelho => un pull vert
+
+@a1-metiers
+Voici mes voisins. Paul est pompier. Sa femme, Nora, est dentiste. C’est une personne très gentille. Leur fille veut être pilote.
+? O que Paul faz? | É bombeiro | É dentista | É piloto | É padeiro => Paul est pompier
+? O que a filha quer ser? | Pilota | Dentista | Bombeira | Professora => veut être pilote
+
+@a1-transports
+Camille habite loin du bureau. Le matin, elle prend le train puis elle marche dix minutes. Le soir, son collègue la ramène en voiture.
+? Como Camille vai de manhã? | De trem e depois a pé | De carro | De bicicleta | De ônibus e metrô => elle prend le train puis elle marche
+? Quem a traz à noite? | Um colega, de carro | O irmão, de moto | Um táxi | Ela volta de trem => son collègue la ramène en voiture
+
+@a2-en-train
+Il est sept heures. Papa est en train de préparer le petit-déjeuner. Ma sœur est en train de se doucher et moi, je suis en train de chercher mes chaussures.
+? O que o pai está fazendo? | Preparando o café da manhã | Tomando banho | Procurando os sapatos | Lendo o jornal => préparer le petit-déjeuner
+? Quem está no banho? | A irmã | O pai | Quem narra | A mãe => Ma sœur est en train de se doucher
+
+@a2-venir-de
+Lucie est fatiguée parce qu’elle vient de courir dix kilomètres. Maintenant, elle est en train de boire de l’eau. Son frère vient de partir au travail.
+? Por que Lucie está cansada? | Acabou de correr dez quilômetros | Acabou de trabalhar | Dormiu pouco | Vai correr => vient de courir dix kilomètres
+? O que o irmão acabou de fazer? | Sair para o trabalho | Voltar do trabalho | Beber água | Correr => vient de partir au travail
+
+@a2-depuis
+Karim vit à Nantes depuis 2020. Avant, il a habité à Lyon pendant cinq ans. Il a changé de travail il y a un mois.
+? Desde quando Karim mora em Nantes? | Desde 2020 | Há cinco anos apenas em Lyon | Há um mês | Desde 2015 => depuis 2020
+? Quando ele mudou de emprego? | Há um mês | Há cinco anos | Em 2020 | Daqui a um mês => il y a un mois
+
+@a2-coi
+C’est l’anniversaire de ma grand-mère. Je lui offre des fleurs et mes cousins lui préparent un gâteau. Elle nous remercie et elle nous embrasse.
+? O que a pessoa dá à avó? | Flores | Um bolo | Um livro | Um cartão => Je lui offre des fleurs
+? Quem prepara o bolo? | Os primos | A avó | Quem narra | Os pais => mes cousins lui préparent un gâteau
+
+@a2-telephone
+Secrétaire: Cabinet du docteur Faure, bonjour.
+M. Petit: Bonjour, je voudrais parler au docteur.
+Secrétaire: Il est en consultation. Voulez-vous laisser un message ?
+M. Petit: Oui, demandez-lui de me rappeler avant midi.
+? Por que o médico não atende? | Está em consulta | Saiu para almoçar | Está de férias | Está em outra ligação => Il est en consultation
+? O que o senhor Petit pede? | Que o médico ligue antes do meio-dia | Marcar para amanhã | Esperar na linha | Falar com outro médico => de me rappeler avant midi
+
+@a2-invitations
+Sarah: Salut Tom ! Ça te dit de faire un pique-nique dimanche ?
+Tom: Dimanche, je ne peux pas, je vais chez mes parents. Et samedi ?
+Sarah: Samedi, c’est parfait. On se retrouve au parc à midi ?
+Tom: Ça marche !
+? Por que Tom recusa o domingo? | Vai à casa dos pais | Vai trabalhar | Vai viajar | Está doente => je vais chez mes parents
+? Quando e onde se encontram? | Sábado ao meio-dia no parque | Domingo no parque | Sábado à noite no cinema | Domingo na casa dele => On se retrouve au parc à midi
+
+@a2-superlatif
+Nous avons visité trois villes. Annecy est la plus jolie, Grenoble est la plus grande et Chambéry est la plus calme des trois.
+? Qual é a maior? | Grenoble | Annecy | Chambéry | Nenhuma => Grenoble est la plus grande
+? Como é descrita Annecy? | A mais bonita | A maior | A mais calma | A mais cara => Annecy est la plus jolie
+
+@a2-savoir-connaitre
+Marie connaît très bien Bruxelles parce qu’elle y a étudié. Elle sait parler néerlandais, mais elle ne sait pas où est le nouveau musée.
+? Por que Marie conhece Bruxelas? | Estudou lá | Nasceu lá | Trabalha lá | Passou férias lá => elle y a étudié
+? O que ela não sabe? | Onde fica o museu novo | Falar holandês | O nome da cidade | Como voltar => elle ne sait pas où est le nouveau musée
+
+@a2-negations
+Le village est très tranquille. Il n’y a plus de boulangerie et les jeunes ne restent jamais. Le soir, on ne voit personne dans les rues.
+? O que já não existe na vila? | A padaria | A escola | As ruas | A praça => Il n’y a plus de boulangerie
+? Como ficam as ruas à noite? | Vazias | Cheias de jovens | Barulhentas | Cheias de turistas => on ne voit personne dans les rues

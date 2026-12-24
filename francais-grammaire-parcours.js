@@ -12,6 +12,13 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a1-futur-proche": ["futur-proche-simple"],
   "a1-corps": ["pontes-avoir-expressions"],
   "a1-maison": ["articles-contexte"],
+  "a1-dates": ["pontes-heure-frequence"],
+  "a1-quel": ["fondations-questions"],
+  "a1-pays": ["pontes-lieux-orientation"],
+  "a1-transports": ["pontes-lieux-orientation"],
+  "a2-coi": ["fondations-cod-coi"],
+  "a2-superlatif": ["fondations-comparatifs"],
+  "a2-negations": ["negation-articles"],
   "a1-salut": [
     "etre-identite"
   ],

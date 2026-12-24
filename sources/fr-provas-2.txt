@@ -492,3 +492,122 @@ Elle a un gros rhume. | Elle a un gros rhum. | Il a un gros rhume. | Elle a une 
 Sinto-me mal. | Je me sens mal. | Je me sens mauvais. | Je sens du mal à. | Je me suis mal.
 Vous avez mal ___ bras ? | au | à la | aux le | de le
 J’ai mal aux yeux. | J’ai mal aux œufs. | J’ai mal au nez. | Tu as mal aux yeux.
+@a1-dates
+Le musée ferme le ___ mai. | premier | un | une | première
+Mon frère est né ___ décembre. | en | à la | au | dans le
+On se voit le quinze mars. | On se voit le cinq mars. | On se voit le quinze mai. | On se boit le quinze mars.
+Estamos em julho. | Nous sommes en juillet. | Nous sommes au juillet. | Nous avons en juillet. | Nous sommes en juin.
+Quelle est la date de ton ___ ? | anniversaire | année | âge de jour | annuel
+Les vacances commencent en août. | Les vacances commencent en avril. | Les vacances commencent en juin. | Les finances commencent en août.
+
+@a1-quel
+___ sont tes films préférés ? | Quels | Quelles | Quel | Quelle
+___ coûte ce billet ? | Combien | Comment | Quand | Quel
+Comment tu viens ? | Quand tu viens ? | Comment tu vas ? | Comment tu tiens ?
+Quem é? | C’est qui ? | C’est quoi ? | C’est où ? | C’est quand ?
+Tu rentres ___ ? — À minuit. | quand | où | qui | combien
+Où est-ce qu’il travaille ? | Où est-ce qu’elle travaille ? | Où est-ce qu’il voyage ? | Quand est-ce qu’il travaille ?
+
+@a1-pays
+Ils habitent ___ Pays-Bas. | aux | au | en | à la
+Tokyo est ___ Japon. | au | en | à | aux
+Elle vient de Belgique. | Elle vit en Belgique. | Elle vient de Bulgarie. | Elle tient à la Belgique.
+Vou a Lyon. | Je vais à Lyon. | Je vais en Lyon. | Je vais au Lyon. | Je vais dans Lyon de.
+Mon amie est ___. (francesa) | française | français | France | françaises
+Ils vont en Italie. | Ils vont en Inde. | Il va en Italie. | Ils vont à la mairie.
+
+@a1-portrait
+Mon grand-père est ___ : il n’a plus de cheveux. | chauve | roux | frisé | barbu
+Ma sœur ___ les yeux bleus. | a | est | porte à | fait
+Il a les cheveux courts. | Il a les cheveux lourds. | Il a les chevaux courts. | Elle a les cheveux courts.
+Ela usa óculos. | Elle porte des lunettes. | Elle porte des lunes. | Elle a porté lunettes. | Elle met de lunette.
+Sophie est ___ et mince. | grande | grand | grands | grandes
+Cet homme est très grand. | Cet homme est très gros. | Cette femme est très grande. | Cet homme est très blanc.
+
+@a1-metiers
+Elle est ___ dans un grand magasin. | vendeuse | vendeur | vente | vendre
+Regarde, ___ mon professeur. | c’est | il est | elle est | ils sont
+Elle est actrice. | Elle est directrice. | Il est acteur. | Elle est à Nice.
+Ele é médico. | Il est médecin. | Il est un médecin. | Il a médecin. | C’est médecin.
+Qu’est-ce que tu fais dans la ___ ? | vie | ville | vue | voie
+Mon père est avocat. | Mon père est à côté. | Mon frère est avocat. | Mon père est avare.
+
+@a1-transports
+Il préfère voyager ___ train. | en | à | par le | sur
+Je ___ le métro à la station Opéra. | prends | vais | monte à | pars
+Le train part du quai trois. | Le train part du quai treize. | Le train part du quai dix. | Le vin part du quai trois.
+Ele vai de moto. | Il y va à moto. | Il y va au moto. | Il y va dans moto. | Il y va à mot.
+Un billet ___-retour pour Lille, s’il vous plaît. | aller | allé | venir | partir
+Nous rentrons en taxi. | Nous rentrons à midi. | Vous rentrez en taxi. | Nous entrons en taxi.
+
+@a2-en-train
+Chut ! Le bébé est en ___ de dormir. | train | temps | trait | tram
+Vous êtes en train ___ regarder un film ? | de | à | pour | en
+Je suis en train de lire. | Je suis en train de rire. | Je suis dans le train de Lille. | Tu es en train de lire.
+Eles estão jogando. | Ils sont en train de jouer. | Ils ont en train de jouer. | Ils sont en train jouant. | Ils vont en train de jouer.
+Tu es en train de ___ tes devoirs ? | faire | fais | fait | faisant
+Elle est en train de partir. | Elle vient de partir. | Elle est en train de parler. | Elles sont en train de partir.
+
+@a2-venir-de
+Nous ___ de recevoir votre message. | venons | venez | allons de | sommes
+Je viens ___ voir Paul dans la rue. | de | à | pour | que
+Ils viennent de déménager. | Ils vont déménager. | Il vient de déménager. | Ils viennent de démarrer.
+Ela acabou de ligar. | Elle vient d’appeler. | Elle finit d’appeler. | Elle va d’appeler. | Elle vient appeler de.
+Le magasin vient de ___. | fermer | fermé | ferme | fermant
+Tu viens de rentrer ? | Tu viens de rentrer ! Entre. | Tu veux rentrer ? | Tu viens de chanter ?
+
+@a2-depuis
+Il pleut ___ ce matin. | depuis | pendant | pour | dans
+Nous allons à Rome ___ trois jours. | pour | depuis | il y a | de
+Je le connais depuis dix ans. | Je le connais depuis deux ans. | Je les connais depuis dix ans. | Je le connais depuis dimanche.
+Daqui a uma semana. | dans une semaine | il y a une semaine | depuis une semaine | pendant une semaine
+Elle a commencé ___ y a deux ans. | il | elle | ça | on
+J’ai attendu pendant une heure. | J’ai entendu pendant une heure. | J’attends depuis une heure. | J’ai attendu pendant neuf heures.
+
+@a2-coi
+Mes parents sont loin ; je ___ écris souvent. | leur | les | lui | leurs
+Paul attend ta réponse. Réponds-___ ! | lui | le | la | leur à
+Je lui ai tout raconté. | Je lui ai tout rapporté. | Je l’ai tout raconté. | Je leur ai tout raconté.
+Vou escrever a vocês. | Je vais vous écrire. | Je vous vais écrire. | Je vais écrire vous. | Je vais à vous écrire.
+Elle demande de l’aide à son voisin : elle ___ demande de l’aide. | lui | le | leur | en
+Tu leur as dit merci ? | Tu lui as dit merci ? | Tu leur as dit mardi ? | Tu leur dis merci ?
+
+@a2-telephone
+Ne ___ pas, je vérifie. | quittez | laissez | partez | sortez
+Il n’est pas disponible ; pouvez-vous ___ demain ? | rappeler | rappelez | répondeur | raccrocher au
+Je vais vous passer le directeur. | Je vais vous présenter le directeur. | Je vais vous passer la directrice. | Je viens de vous passer le directeur.
+Pode falar mais alto? | Pouvez-vous parler plus fort ? | Pouvez-vous parler plus fortement ? | Pouvez-vous dire plus haut ? | Pouvez-vous parler moins fort ?
+Je suis tombé sur son ___. | répondeur | réponse | répondant de voix | répondu
+Je vous rappelle ce soir. | Je vous appelle ce matin. | Je vous rappelle ce matin. | Je nous rappelle ce soir.
+
+@a2-invitations
+Merci pour l’invitation, je viens avec ___ ! | plaisir | joie de | heureux | contente
+Samedi, je ne suis pas libre : je suis déjà ___. | pris | prendre | prenant | prise de temps
+Tu es libre vendredi soir ? | Tu es libre jeudi soir ? | Il est libre vendredi soir ? | Tu es ivre vendredi soir ?
+Fica para outra vez. | Ce sera pour une autre fois. | C’est pour un autre foie. | Ce sera à un autre temps. | C’est pour l’autre heure.
+Ça vous ___ de prendre un verre ? | dit | parle | raconte | demande
+On se retrouve où ? | On se retrouve quand ? | On se trouve où ? | Où est-ce qu’on travaille ?
+
+@a2-superlatif
+Le mont Blanc est ___ haut sommet des Alpes. | le plus | la plus | plus le | le mieux
+Ce sont les ___ crêpes de Bretagne. | meilleures | meilleurs | mieux | bonnes plus
+C’est la plus vieille église de la région. | C’est la plus belle église de la région. | C’est une vieille église de la région. | C’est la plus vieille école de la région.
+O pior momento. | le pire moment | le plus mal moment | le mauvais plus moment | le moins pire moment
+C’est la ville la plus peuplée ___ pays. | du | dans le | à le | de le
+Voici le modèle le plus léger. | Voici le modèle le plus cher. | Voici la modèle la plus légère. | Voici le modèle le moins léger.
+
+@a2-savoir-connaitre
+Je ___ que tu as raison. | sais | connais | sait | connaît
+Est-ce que tu ___ les parents de Nina ? | connais | sais | savez | connaît
+Elle sait jouer aux échecs. | Elle aime jouer aux échecs. | Elle sait jouer aux cartes. | Elles savent jouer aux échecs.
+Ele conhece o bairro. | Il connaît le quartier. | Il sait le quartier. | Il connaisse le quartier. | Il peut le quartier.
+Nous ne ___ pas la réponse. (saber) | savons | savez | connaissez | savent
+Vous connaissez le chemin ? | Vous connaissez le médecin ? | Tu connais le chemin ? | Vous choisissez le chemin ?
+
+@a2-negations
+___ n’a téléphoné ce matin. | Personne | Jamais | Plus | Que
+Depuis son régime, il ne mange ___ de sucre. | plus | rien | personne | ni
+Je n’ai rien acheté. | Je n’ai rien cherché. | J’ai tout acheté. | Tu n’as rien acheté.
+Ela só bebe água. | Elle ne boit que de l’eau. | Elle ne boit pas de l’eau que. | Elle boit seulement pas l’eau. | Elle ne boit plus d’eau.
+Tu as vu quelqu’un ? — Non, je n’ai vu ___. | personne | rien de gens | jamais quelqu’un | aucun gens
+Il ne vient jamais le lundi. | Il ne vient jamais le mardi. | Il vient toujours le lundi. | Il ne vient plus le lundi.

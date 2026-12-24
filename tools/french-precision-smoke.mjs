@@ -30,7 +30,7 @@ for(const module of precisionGrammarModules){
 }
 const c=courseManifest.courses['fr-pt-a1'];const lessons=c.units.flatMap(u=>u.lessons.map(l=>({id:l.id,level:u.level})));
 const summary=validateGrammarPathway(lessons,grammarModules);
-assert.deepEqual([summary.lessons,summary.linkedLessons,summary.unlinkedLessons.length,summary.links],[105,89,16,104]);
+assert.deepEqual([summary.lessons,summary.linkedLessons,summary.unlinkedLessons.length,summary.links],[120,96,24,111]);
 const oldKey=grammarKey('etre-identite','production'), newKey=grammarKey('precision-accord-participe','production');
 const original='Je suis étudiant et je prépare mon examen de français.';
 const newer='Les lettres que nous avons écrites montrent cette difficulté.';
@@ -40,6 +40,6 @@ assert.ok(writingShards(state).some(shard=>newKey in shard));
 const merged=mergeWriting(blank(),{[newKey]:{text:newer,at:44}});
 assert.equal(merged.writing[newKey],newer);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v641-fra1-20261222-r1/);
+assert.match(sw,/uaibrain-linguas-v642-fra2-20261222-r1/);
 assert.match(sw,/\.\/francais-grammaire-precision\.js/);
 console.log('PASS 9 oficinas autorais, 27 questões, 9 links pertinentes, 13 lacunas deliberadas, persistência legado/novo, offline.');
