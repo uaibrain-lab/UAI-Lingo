@@ -489,3 +489,63 @@ Salut Nadia ! Merci pour ton message. Moi, ça va : j’ai commencé un stage da
 Le 14 Juillet est la fête nationale française. Le matin, on regarde le défilé à Paris. Le soir, beaucoup de villes organisent un bal et un feu d’artifice.
 ? O que se vê de manhã? | O desfile | Os fogos | O baile | A ceia => Le matin, on regarde le défilé
 ? O que muitas cidades organizam à noite? | Baile e fogos | Um mercado | Um desfile | Uma corrida => un bal et un feu d’artifice
+
+@b1-futur-si
+La mairie annonce un projet : si les habitants utilisent davantage le vélo, la ville créera de nouvelles pistes l’an prochain. Les travaux commenceront quand le budget sera voté.
+? Qual é a condição para criar ciclovias? | Que os moradores usem mais a bicicleta | Que o orçamento dobre | Que os carros sejam proibidos | Que chova menos => si les habitants utilisent davantage le vélo
+? Quando começam as obras? | Quando o orçamento for votado | Já começaram | No mês que vem | Depois do verão => quand le budget sera voté
+
+@b1-adverbes
+Pour rester en forme, Inès marche régulièrement et mange lentement. Récemment, elle a également réduit le sucre. Elle dort nettement mieux.
+? Como Inès come? | Devagar | Depressa | Raramente | Demais => mange lentement
+? Que resultado ela notou? | Dorme bem melhor | Come mais | Caminha menos | Não mudou nada => Elle dort nettement mieux
+
+@b1-medias
+Deux journaux parlent de la grève. Celui du matin donne des chiffres précis ; celui du soir publie surtout des témoignages. Les lecteurs pressés préfèrent le premier.
+? O que o jornal da manhã oferece? | Números precisos | Depoimentos | Fotos | Opiniões => Celui du matin donne des chiffres précis
+? Quem prefere o primeiro? | Leitores com pressa | Grevistas | Jornalistas | Estudantes => Les lecteurs pressés préfèrent le premier
+
+@b1-reclamation
+Madame, Monsieur, le 3 mars, j’ai commandé une lampe sur votre site. Elle est arrivée cassée. Je vous demande de la remplacer sous quinze jours ou de me rembourser.
+? O que aconteceu com a luminária? | Chegou quebrada | Não chegou | Veio na cor errada | Veio em dobro => Elle est arrivée cassée
+? Que prazo é dado? | Quinze dias | Três dias | Um mês | Uma semana => sous quinze jours
+
+@b1-pronoms-possessifs
+Au marché de l’occasion, chacun compare. « Mon appareil photo marche encore bien », dit Paul. « Le mien aussi, mais le tien est plus léger », répond Zoé.
+? Qual aparelho é mais leve? | O de Paul | O de Zoé | Os dois pesam igual | Nenhum => le tien est plus léger
+? O que os dois aparelhos têm em comum? | Funcionam bem | São novos | São da mesma cor | Custaram igual => Le mien aussi
+
+@b1-indefinis
+Pour la fête des voisins, tout le monde a apporté un plat. Certains ont préparé des salades, d’autres des gâteaux. Personne n’a pensé aux boissons !
+? O que todos levaram? | Um prato | Uma bebida | Uma cadeira | Um presente => tout le monde a apporté un plat
+? O que foi esquecido? | As bebidas | Os bolos | As saladas | Os pratos => Personne n’a pensé aux boissons
+
+@b1-avant-apres
+Avant de partir en voyage, Lucas vérifie son passeport. Après avoir réservé le billet, il cherche un logement. Il fait sa valise au dernier moment.
+? O que Lucas verifica antes de viajar? | O passaporte | A mala | O clima | O dinheiro => il vérifie son passeport
+? Quando procura hospedagem? | Depois de reservar a passagem | Antes da passagem | No último momento | Ao chegar => Après avoir réservé le billet
+
+@b1-souhaits
+Pour l’année prochaine, Sonia aimerait changer de métier. Son compagnon voudrait qu’elle prenne le temps de réfléchir. Elle espère qu’il comprendra sa décision.
+? O que Sonia quer? | Mudar de profissão | Mudar de cidade | Parar de trabalhar | Voltar a estudar só => aimerait changer de métier
+? O que o companheiro deseja? | Que ela pense com calma | Que ela decida logo | Que ela não mude nunca | Que ela viaje => qu’elle prenne le temps de réfléchir
+
+@b1-critique
+Ce long métrage suit une infirmière qui déménage dans un village isolé. Les paysages sont magnifiques et l’actrice principale est remarquable. Seul bémol : le rythme ralentit au milieu.
+? Quem é acompanhada pelo filme? | Uma enfermeira | Uma atriz | Uma agricultora | Uma professora => suit une infirmière
+? Qual é a única ressalva? | O ritmo cai no meio | As paisagens | A atuação | O final => le rythme ralentit au milieu
+
+@b1-malentendu
+Hugo pensait que Léa avait oublié son anniversaire. En fait, elle préparait une surprise et ne voulait rien dire. Quand il a compris, il s’est excusé de sa mauvaise humeur.
+? O que Hugo pensava? | Que Léa tinha esquecido o aniversário | Que ela estava doente | Que ela viajara | Que ela sabia da surpresa => Léa avait oublié son anniversaire
+? Por que Léa não dizia nada? | Preparava uma surpresa | Estava com raiva | Não sabia a data | Estava ocupada no trabalho => elle préparait une surprise
+
+@b1-colocation
+Dans leur appartement, Malik, Jade et Tom ont fixé des règles : le loyer est divisé en trois, le ménage a lieu le samedi et les invités doivent partir avant minuit en semaine.
+? Quando é a faxina? | No sábado | No domingo | Na sexta | Todo dia => le ménage a lieu le samedi
+? Qual é a regra para visitas durante a semana? | Sair antes da meia-noite | Não podem vir | Dormir se quiserem | Chegar após meia-noite => les invités doivent partir avant minuit en semaine
+
+@b1-etudes
+Après le bac, Yasmine voulait devenir vétérinaire. Elle a échoué une première fois au concours, puis elle a changé de méthode : des fiches courtes et des révisions régulières. L’année suivante, elle a réussi.
+? O que aconteceu na primeira tentativa? | Não passou | Passou em primeiro | Não se inscreveu | Mudou de curso => Elle a échoué une première fois
+? O que ela mudou? | O método de estudo | A profissão desejada | A cidade | A escola => elle a changé de méthode

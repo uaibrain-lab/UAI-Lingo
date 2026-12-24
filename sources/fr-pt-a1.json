@@ -12426,8 +12426,1521 @@
       "level": "B1"
     },
     {
-      "id": "b2-u1",
+      "id": "b1-u7",
       "number": "34",
+      "title": "Santé et planète",
+      "subtitle": "Condições, modo e médias",
+      "color": "#4f7cff",
+      "icon": "🌱",
+      "level": "B1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "b1-futur-si",
+          "title": "Si nous agissons…",
+          "description": "Si + presente, futuro",
+          "goal": "Falar de consequências prováveis",
+          "theory": {
+            "concept": "Uma condição provável leva si com presente e a consequência no futuro.",
+            "rule": "Si + presente → futuro, presente ou imperativo. Nunca futuro depois do si de condição. Quand, ao contrário, pede o futuro quando se fala do futuro: quand j’aurai le temps.",
+            "examples": [
+              {
+                "source": "Si nous trions les déchets, nous polluerons moins.",
+                "target": "Se separarmos o lixo, poluiremos menos."
+              },
+              {
+                "source": "Si tu as froid, ferme la fenêtre.",
+                "target": "Se estiver com frio, feche a janela."
+              },
+              {
+                "source": "Quand il pleuvra, l’herbe reverdira.",
+                "target": "Quando chover, a grama vai reverdecer."
+              }
+            ],
+            "mistake": "Não diga “si j’aurai”: o certo é si j’ai.",
+            "practice": "Formule três consequências sobre o meio ambiente."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Si vous ___ le métro, vous arriverez plus vite.”",
+              "choices": [
+                "prendrez",
+                "prenez",
+                "preniez à",
+                "prendre"
+              ],
+              "answer": "prenez",
+              "tip": "Si + presente.",
+              "id": "b1-futur-si-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Si on continue ainsi, l’eau ___.”",
+              "choices": [
+                "manquerait hier",
+                "manquant",
+                "manquer",
+                "manquera"
+              ],
+              "answer": "manquera",
+              "tip": "Consequência no futuro.",
+              "id": "b1-futur-si-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "les déchets",
+                  "o lixo"
+                ],
+                [
+                  "le tri",
+                  "a separação"
+                ],
+                [
+                  "gaspiller",
+                  "desperdiçar"
+                ],
+                [
+                  "la pollution",
+                  "a poluição"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Vocabulário ambiental.",
+              "id": "b1-futur-si-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Se chover, ficaremos em casa.”",
+              "tokens": [
+                "pleut",
+                "resterons",
+                "la",
+                "S’il",
+                "nous",
+                "à",
+                "maison"
+              ],
+              "answer": "S’il pleut nous resterons à la maison",
+              "tip": "S’il = si + il.",
+              "id": "b1-futur-si-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que acontecerá?",
+              "speech": "Si on plante des arbres, il fera moins chaud",
+              "choices": [
+                "fará mais frio do que nunca",
+                "não mudará nada",
+                "fará menos calor",
+                "choverá mais"
+              ],
+              "answer": "fará menos calor",
+              "tip": "Moins chaud.",
+              "id": "b1-futur-si-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Se eu puder, ajudarei você.”",
+              "answer": "Si je peux, je t’aiderai",
+              "tip": "Aiderai é futuro.",
+              "id": "b1-futur-si-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Desligue a luz quando sair.”",
+              "answer": "Éteins la lumière quand tu sortiras",
+              "tip": "Quand + futuro.",
+              "id": "b1-futur-si-q7"
+            }
+          ]
+        },
+        {
+          "id": "b1-adverbes",
+          "title": "Lentement, vraiment",
+          "description": "Advérbios em -ment",
+          "goal": "Descrever como uma ação é feita",
+          "theory": {
+            "concept": "Muitos advérbios de modo nascem do feminino do adjetivo mais -ment.",
+            "rule": "Lent → lente → lentement; heureux → heureusement. Adjetivos em -ent/-ant: prudent → prudemment, constant → constamment. Irregulares: bon → bien, mauvais → mal, meilleur → mieux. No passé composé, advérbios curtos vão antes do particípio.",
+            "examples": [
+              {
+                "source": "Il conduit prudemment.",
+                "target": "Ele dirige com prudência."
+              },
+              {
+                "source": "J’ai bien dormi.",
+                "target": "Dormi bem."
+              },
+              {
+                "source": "Elle parle couramment trois langues.",
+                "target": "Ela fala três línguas fluentemente."
+              }
+            ],
+            "mistake": "Prudemment se escreve com emm e soa como “prudamã”.",
+            "practice": "Descreva como você estuda, dorme e come."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual é o advérbio de “heureux”?",
+              "choices": [
+                "heureument",
+                "heureusement",
+                "heureuxment",
+                "heureusment"
+              ],
+              "answer": "heureusement",
+              "tip": "Parte do feminino heureuse.",
+              "id": "b1-adverbes-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle a ___ travaillé.”",
+              "choices": [
+                "beaucoupment",
+                "très de",
+                "bonne",
+                "beaucoup"
+              ],
+              "answer": "beaucoup",
+              "tip": "Advérbio curto antes do particípio.",
+              "id": "b1-adverbes-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "couramment",
+                  "fluentemente"
+                ],
+                [
+                  "souvent",
+                  "com frequência"
+                ],
+                [
+                  "vraiment",
+                  "realmente"
+                ],
+                [
+                  "lentement",
+                  "lentamente"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Advérbios frequentes.",
+              "id": "b1-adverbes-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Ele responde educadamente.”",
+              "tokens": [
+                "répond",
+                "Il",
+                "poliment"
+              ],
+              "answer": "Il répond poliment",
+              "tip": "Poli → poliment.",
+              "id": "b1-adverbes-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Como ela canta?",
+              "speech": "Elle chante remarquablement bien",
+              "choices": [
+                "muito mal",
+                "devagar",
+                "muitíssimo bem",
+                "raramente"
+              ],
+              "answer": "muitíssimo bem",
+              "tip": "Remarquablement bien.",
+              "id": "b1-adverbes-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Fale mais claramente.”",
+              "answer": "Parlez plus clairement",
+              "tip": "Clair → claire → clairement.",
+              "id": "b1-adverbes-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Entendi perfeitamente a explicação.”",
+              "answer": "J’ai parfaitement compris l’explication",
+              "tip": "Advérbio antes do particípio.",
+              "id": "b1-adverbes-q7"
+            }
+          ]
+        },
+        {
+          "id": "b1-medias",
+          "title": "Celui-ci, celle que…",
+          "description": "Pronomes demonstrativos",
+          "goal": "Retomar algo sem repetir o nome",
+          "theory": {
+            "concept": "Celui e suas formas substituem um nome já citado e precisam de complemento.",
+            "rule": "Celui (masc.), celle (fem.), ceux (masc. pl.), celles (fem. pl.), seguidos de -ci/-là, de, qui, que ou où. Ce qui e ce que retomam uma ideia.",
+            "examples": [
+              {
+                "source": "Ce journal est celui de mon père.",
+                "target": "Este jornal é o do meu pai."
+              },
+              {
+                "source": "Je préfère celle qui passe le soir.",
+                "target": "Prefiro a que passa à noite."
+              },
+              {
+                "source": "Ceux-ci sont gratuits, pas ceux-là.",
+                "target": "Estes são gratuitos, aqueles não."
+              }
+            ],
+            "mistake": "Celui não fica sozinho: celui-ci, celui de, celui qui.",
+            "practice": "Compare dois programas usando celui e celle."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Quelle émission ? — ___ que tu regardes.”",
+              "choices": [
+                "Celui",
+                "Celle",
+                "Ceux",
+                "Cela de"
+              ],
+              "answer": "Celle",
+              "tip": "Émission é feminino.",
+              "id": "b1-medias-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Ces articles sont ___ de Léa.”",
+              "choices": [
+                "celles",
+                "celui",
+                "ce",
+                "ceux"
+              ],
+              "answer": "ceux",
+              "tip": "Article é masculino plural.",
+              "id": "b1-medias-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "un reportage",
+                  "uma reportagem"
+                ],
+                [
+                  "une émission",
+                  "um programa"
+                ],
+                [
+                  "les informations",
+                  "o noticiário"
+                ],
+                [
+                  "un abonnement",
+                  "uma assinatura"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Vocabulário de mídia.",
+              "id": "b1-medias-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Meu site preferido é o que você me mostrou.”",
+              "tokens": [
+                "site",
+                "est",
+                "que",
+                "m’as",
+                "Mon",
+                "préféré",
+                "celui",
+                "tu",
+                "montré"
+              ],
+              "answer": "Mon site préféré est celui que tu m’as montré",
+              "tip": "Site é masculino.",
+              "id": "b1-medias-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual rádio ela escuta?",
+              "speech": "J’écoute celle qui diffuse du jazz",
+              "choices": [
+                "a que dá notícias",
+                "a que toca rock",
+                "a que toca jazz",
+                "a da universidade"
+              ],
+              "answer": "a que toca jazz",
+              "tip": "Diffuser = transmitir.",
+              "id": "b1-medias-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Estas fotos são as do repórter.”",
+              "answer": "Ces photos sont celles du journaliste",
+              "tip": "Photo é feminino.",
+              "id": "b1-medias-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Não entendo o que ele diz.”",
+              "answer": "Je ne comprends pas ce qu’il dit",
+              "tip": "Ce que.",
+              "id": "b1-medias-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-u8",
+      "number": "35",
+      "title": "Consommer",
+      "subtitle": "Reclamações, posse e indefinidos",
+      "color": "#57c7c1",
+      "icon": "🛍️",
+      "level": "B1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "b1-reclamation",
+          "title": "Je voudrais me plaindre",
+          "description": "Reclamar e pedir solução",
+          "goal": "Fazer uma reclamação educada e firme",
+          "theory": {
+            "concept": "Uma reclamação eficaz expõe o problema, a data e o que se deseja.",
+            "rule": "Je vous appelle au sujet de… L’appareil ne fonctionne plus / est abîmé. J’aimerais un remboursement / un échange. Pourriez-vous… ? Il est encore sous garantie.",
+            "examples": [
+              {
+                "source": "L’écran est cassé depuis la livraison.",
+                "target": "A tela está quebrada desde a entrega."
+              },
+              {
+                "source": "J’aimerais être remboursé.",
+                "target": "Gostaria de ser reembolsado."
+              },
+              {
+                "source": "Pourriez-vous m’envoyer un autre modèle ?",
+                "target": "Poderia me enviar outro modelo?"
+              }
+            ],
+            "mistake": "Demander um remboursement é pedir reembolso; não diga “demander pour”.",
+            "practice": "Reclame de um produto com data, defeito e pedido."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual frase pede reembolso com polidez?",
+              "choices": [
+                "Rends l’argent tout de suite !",
+                "J’aimerais être remboursé, s’il vous plaît.",
+                "Je veux pas ça.",
+                "C’est nul chez vous."
+              ],
+              "answer": "J’aimerais être remboursé, s’il vous plaît.",
+              "tip": "Condicional de polidez.",
+              "id": "b1-reclamation-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Mon four est encore sous ___.”",
+              "choices": [
+                "garant",
+                "garage",
+                "gage",
+                "garantie"
+              ],
+              "answer": "garantie",
+              "tip": "Sous garantie.",
+              "id": "b1-reclamation-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "un remboursement",
+                  "um reembolso"
+                ],
+                [
+                  "un échange",
+                  "uma troca"
+                ],
+                [
+                  "la livraison",
+                  "a entrega"
+                ],
+                [
+                  "le reçu",
+                  "o recibo"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Vocabulário de reclamação.",
+              "id": "b1-reclamation-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “O pacote chegou danificado.”",
+              "tokens": [
+                "colis",
+                "arrivé",
+                "Le",
+                "est",
+                "abîmé"
+              ],
+              "answer": "Le colis est arrivé abîmé",
+              "tip": "Abîmé = danificado.",
+              "id": "b1-reclamation-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é o problema?",
+              "speech": "La machine à laver fuit depuis hier",
+              "choices": [
+                "a máquina não liga",
+                "a máquina faz barulho",
+                "a máquina de lavar está vazando",
+                "a máquina sumiu"
+              ],
+              "answer": "a máquina de lavar está vazando",
+              "tip": "Fuir = vazar.",
+              "id": "b1-reclamation-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Eu gostaria de falar com o responsável.”",
+              "answer": "Je souhaiterais parler au responsable",
+              "tip": "Condicional.",
+              "id": "b1-reclamation-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Vocês podem trocar este produto?”",
+              "answer": "Pourriez-vous échanger ce produit",
+              "tip": "Pourriez-vous.",
+              "id": "b1-reclamation-q7"
+            }
+          ]
+        },
+        {
+          "id": "b1-pronoms-possessifs",
+          "title": "Le mien, la tienne",
+          "description": "Pronomes possessivos",
+          "goal": "Comparar o que é de cada um",
+          "theory": {
+            "concept": "O pronome possessivo substitui possessivo mais nome e leva artigo.",
+            "rule": "Le mien, la mienne, les miens, les miennes; le tien, le sien; le/la nôtre, le/la vôtre, le/la leur. Concorda com a coisa possuída. Com à e de há contração: au mien, du tien.",
+            "examples": [
+              {
+                "source": "Ton vélo est neuf, le mien est vieux.",
+                "target": "Sua bicicleta é nova, a minha é velha."
+              },
+              {
+                "source": "Sa maison est plus grande que la nôtre.",
+                "target": "A casa dele é maior que a nossa."
+              },
+              {
+                "source": "Je pense à mes parents, et toi aux tiens.",
+                "target": "Penso nos meus pais, e você nos seus."
+              }
+            ],
+            "mistake": "Nôtre e vôtre pronomes levam acento circunflexo; os adjetivos notre e votre não.",
+            "practice": "Compare seus objetos com os de um colega."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “J’ai mes clés ; as-tu ___ ?”",
+              "choices": [
+                "les tiens",
+                "les tiennes",
+                "la tienne",
+                "tes"
+              ],
+              "answer": "les tiennes",
+              "tip": "Clé é feminino plural.",
+              "id": "b1-pronoms-possessifs-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Votre avis est différent ___.” (do meu)",
+              "choices": [
+                "de le mien",
+                "du mon",
+                "de mien",
+                "du mien"
+              ],
+              "answer": "du mien",
+              "tip": "De + le = du.",
+              "id": "b1-pronoms-possessifs-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "le mien",
+                  "o meu"
+                ],
+                [
+                  "la tienne",
+                  "a sua"
+                ],
+                [
+                  "les siens",
+                  "os dele"
+                ],
+                [
+                  "la nôtre",
+                  "a nossa"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Possessivos.",
+              "id": "b1-pronoms-possessifs-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Meu telefone está sem bateria, me empreste o seu.”",
+              "tokens": [
+                "téléphone",
+                "plus",
+                "batterie,",
+                "le",
+                "Mon",
+                "n’a",
+                "de",
+                "prête-moi",
+                "tien"
+              ],
+              "answer": "Mon téléphone n’a plus de batterie, prête-moi le tien",
+              "tip": "Téléphone é masculino.",
+              "id": "b1-pronoms-possessifs-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "De quem é o carro azul?",
+              "speech": "La voiture bleue, c’est la leur",
+              "choices": [
+                "dele só",
+                "nossa",
+                "deles",
+                "sua"
+              ],
+              "answer": "deles",
+              "tip": "La leur = a deles.",
+              "id": "b1-pronoms-possessifs-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “A sua ideia é melhor que a minha.”",
+              "answer": "Ton idée est meilleure que la mienne",
+              "tip": "Idée é feminino.",
+              "id": "b1-pronoms-possessifs-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Nossos resultados são bons; e os de vocês?”",
+              "answer": "Nos résultats sont bons ; et les vôtres",
+              "tip": "Les vôtres.",
+              "id": "b1-pronoms-possessifs-q7"
+            }
+          ]
+        },
+        {
+          "id": "b1-indefinis",
+          "title": "Quelqu’un, chacun, aucun",
+          "description": "Indefinidos",
+          "goal": "Falar de pessoas e coisas não identificadas",
+          "theory": {
+            "concept": "Os indefinidos indicam quantidade ou identidade vaga e definem a concordância.",
+            "rule": "Quelqu’un, quelque chose, chacun(e), tout le monde (verbo no singular), aucun(e)… ne, plusieurs, certains. Com adjetivo: quelqu’un de gentil, quelque chose d’intéressant.",
+            "examples": [
+              {
+                "source": "Quelqu’un a sonné.",
+                "target": "Alguém tocou a campainha."
+              },
+              {
+                "source": "Chacun paie sa part.",
+                "target": "Cada um paga a sua parte."
+              },
+              {
+                "source": "Aucun magasin n’est ouvert.",
+                "target": "Nenhuma loja está aberta."
+              }
+            ],
+            "mistake": "Tout le monde pede singular: tout le monde est là.",
+            "practice": "Fale de uma festa usando cinco indefinidos."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Tout le monde ___ content.”",
+              "choices": [
+                "sont",
+                "est",
+                "êtes",
+                "sommes"
+              ],
+              "answer": "est",
+              "tip": "Singular.",
+              "id": "b1-indefinis-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “J’ai vu quelque chose ___ bizarre.”",
+              "choices": [
+                "à",
+                "que",
+                "très de",
+                "de"
+              ],
+              "answer": "de",
+              "tip": "Quelque chose de + adjetivo.",
+              "id": "b1-indefinis-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "chacun",
+                  "cada um"
+                ],
+                [
+                  "aucun",
+                  "nenhum"
+                ],
+                [
+                  "plusieurs",
+                  "vários"
+                ],
+                [
+                  "certains",
+                  "alguns"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Indefinidos.",
+              "id": "b1-indefinis-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Há várias soluções.”",
+              "tokens": [
+                "y",
+                "plusieurs",
+                "Il",
+                "a",
+                "solutions"
+              ],
+              "answer": "Il y a plusieurs solutions",
+              "tip": "Plusieurs não muda.",
+              "id": "b1-indefinis-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que se afirma?",
+              "speech": "Aucun client ne s’est plaint",
+              "choices": [
+                "todos reclamaram",
+                "um cliente reclamou",
+                "nenhum cliente reclamou",
+                "vários reclamaram"
+              ],
+              "answer": "nenhum cliente reclamou",
+              "tip": "Aucun + ne.",
+              "id": "b1-indefinis-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Preciso de alguém competente.”",
+              "answer": "J’ai besoin de quelqu’un de compétent",
+              "tip": "Quelqu’un de.",
+              "id": "b1-indefinis-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Cada um deve levar alguma coisa.”",
+              "answer": "Chacun doit apporter quelque chose",
+              "tip": "Chacun.",
+              "id": "b1-indefinis-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-u9",
+      "number": "36",
+      "title": "Temps et projets",
+      "subtitle": "Ordem das ações e desejos",
+      "color": "#ffb56b",
+      "icon": "🗺️",
+      "level": "B1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "b1-avant-apres",
+          "title": "Avant de, après avoir",
+          "description": "Antes e depois",
+          "goal": "Ordenar ações do mesmo sujeito",
+          "theory": {
+            "concept": "Antes pede infinitivo presente; depois pede infinitivo passado.",
+            "rule": "Avant de + infinitivo. Après + avoir ou être + particípio: après avoir mangé, après être parti(e), après m’être levé(e). O sujeito é o mesmo nas duas partes.",
+            "examples": [
+              {
+                "source": "Avant de partir, ferme la porte.",
+                "target": "Antes de sair, feche a porta."
+              },
+              {
+                "source": "Après avoir dîné, nous avons marché.",
+                "target": "Depois de jantar, caminhamos."
+              },
+              {
+                "source": "Après être rentrée, elle a téléphoné.",
+                "target": "Depois de voltar, ela ligou."
+              }
+            ],
+            "mistake": "Não diga “après manger” no registro cuidado: après avoir mangé.",
+            "practice": "Narre sua manhã com avant de e après."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Après ___ fini, je suis sorti.”",
+              "choices": [
+                "être",
+                "avoir",
+                "de",
+                "a"
+              ],
+              "answer": "avoir",
+              "tip": "Finir usa avoir.",
+              "id": "b1-avant-apres-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Avant ___ dormir, je lis.”",
+              "choices": [
+                "que de",
+                "à",
+                "pour",
+                "de"
+              ],
+              "answer": "de",
+              "tip": "Avant de + infinitivo.",
+              "id": "b1-avant-apres-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "avant de",
+                  "antes de"
+                ],
+                [
+                  "après avoir",
+                  "depois de ter"
+                ],
+                [
+                  "ensuite",
+                  "em seguida"
+                ],
+                [
+                  "pendant que",
+                  "enquanto"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Sequência.",
+              "id": "b1-avant-apres-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Depois de chegar, ela tomou um banho.”",
+              "tokens": [
+                "être",
+                "elle",
+                "pris",
+                "douche",
+                "Après",
+                "arrivée,",
+                "a",
+                "une"
+              ],
+              "answer": "Après être arrivée, elle a pris une douche",
+              "tip": "Être: concorda com o sujeito.",
+              "id": "b1-avant-apres-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que ele fez primeiro?",
+              "speech": "Après avoir payé, il est parti",
+              "choices": [
+                "saiu",
+                "pediu a conta",
+                "pagou",
+                "voltou"
+              ],
+              "answer": "pagou",
+              "tip": "Après avoir payé.",
+              "id": "b1-avant-apres-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Pense antes de responder.”",
+              "answer": "Réfléchis avant de répondre",
+              "tip": "Avant de.",
+              "id": "b1-avant-apres-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Depois de ter estudado, dormimos.”",
+              "answer": "Après avoir étudié, nous avons dormi",
+              "tip": "Infinitivo passado.",
+              "id": "b1-avant-apres-q7"
+            }
+          ]
+        },
+        {
+          "id": "b1-souhaits",
+          "title": "J’aimerais que tu viennes",
+          "description": "Desejos e vontades",
+          "goal": "Exprimir o que se quer de outra pessoa",
+          "theory": {
+            "concept": "Quando o sujeito muda, a vontade pede que mais subjonctif.",
+            "rule": "Je veux que, je voudrais que, j’aimerais que, je souhaite que + subjonctif. Mesmo sujeito: infinitivo (j’aimerais venir). Espérer que pede indicativo, em geral futuro.",
+            "examples": [
+              {
+                "source": "J’aimerais que tu sois là.",
+                "target": "Eu gostaria que você estivesse aí."
+              },
+              {
+                "source": "Il veut que nous fassions attention.",
+                "target": "Ele quer que tenhamos cuidado."
+              },
+              {
+                "source": "J’espère que vous viendrez.",
+                "target": "Espero que vocês venham."
+              }
+            ],
+            "mistake": "Espérer não pede subjonctif na afirmativa.",
+            "practice": "Diga três desejos para você e três para outros."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Je voudrais que tu ___ avec nous.”",
+              "choices": [
+                "viens",
+                "viennes",
+                "viendras",
+                "venir"
+              ],
+              "answer": "viennes",
+              "tip": "Subjonctif de venir.",
+              "id": "b1-souhaits-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “J’espère qu’il ___ beau demain.”",
+              "choices": [
+                "fasse",
+                "ferait-il",
+                "faire",
+                "fera"
+              ],
+              "answer": "fera",
+              "tip": "Espérer + futuro.",
+              "id": "b1-souhaits-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "souhaiter",
+                  "desejar"
+                ],
+                [
+                  "espérer",
+                  "esperar, torcer"
+                ],
+                [
+                  "exiger",
+                  "exigir"
+                ],
+                [
+                  "préférer que",
+                  "preferir que"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Verbos de vontade.",
+              "id": "b1-souhaits-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Quero que você saiba a verdade.”",
+              "tokens": [
+                "veux",
+                "tu",
+                "la",
+                "Je",
+                "que",
+                "saches",
+                "vérité"
+              ],
+              "answer": "Je veux que tu saches la vérité",
+              "tip": "Saches é subjonctif.",
+              "id": "b1-souhaits-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que se deseja?",
+              "speech": "Mes parents aimeraient que je revienne",
+              "choices": [
+                "que a pessoa parta",
+                "que os pais voltem",
+                "que a pessoa volte",
+                "que a pessoa ligue"
+              ],
+              "answer": "que a pessoa volte",
+              "tip": "Revenir = voltar.",
+              "id": "b1-souhaits-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Gostaríamos de visitar a Bélgica.”",
+              "answer": "Nous aimerions visiter la Belgique",
+              "tip": "Mesmo sujeito: infinitivo.",
+              "id": "b1-souhaits-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Prefiro que você não fume aqui.”",
+              "answer": "Je préfère que tu ne fumes pas ici",
+              "tip": "Que + subjonctif.",
+              "id": "b1-souhaits-q7"
+            }
+          ]
+        },
+        {
+          "id": "b1-critique",
+          "title": "Raconter un film",
+          "description": "Resumir e recomendar",
+          "goal": "Contar o enredo sem estragar e dar uma opinião",
+          "theory": {
+            "concept": "Um resumo usa o presente; a apreciação traz razões e recomendação.",
+            "rule": "Le film raconte… Il s’agit de… L’histoire se passe à… Ce qui m’a plu, c’est… En revanche… Je vous le recommande / déconseille.",
+            "examples": [
+              {
+                "source": "Le film raconte l’enfance d’un musicien.",
+                "target": "O filme conta a infância de um músico."
+              },
+              {
+                "source": "Il s’agit d’une comédie dramatique.",
+                "target": "Trata-se de uma comédia dramática."
+              },
+              {
+                "source": "Ce qui m’a touché, c’est la fin.",
+                "target": "O que me tocou foi o final."
+              }
+            ],
+            "mistake": "Il s’agit de é impessoal: não diga “le film s’agit de”.",
+            "practice": "Apresente um filme em oito frases sem revelar o fim."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual frase está correta?",
+              "choices": [
+                "Ce roman s’agit d’une famille.",
+                "Dans ce roman, il s’agit d’une famille.",
+                "Ce roman il agit une famille.",
+                "Il s’agit ce roman famille."
+              ],
+              "answer": "Dans ce roman, il s’agit d’une famille.",
+              "tip": "Il s’agit de é impessoal.",
+              "id": "b1-critique-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Ce qui m’a plu, ___ la musique.”",
+              "choices": [
+                "il est",
+                "qui est",
+                "est-ce",
+                "c’est"
+              ],
+              "answer": "c’est",
+              "tip": "Ce qui…, c’est.",
+              "id": "b1-critique-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "l’intrigue",
+                  "o enredo"
+                ],
+                [
+                  "le réalisateur",
+                  "o diretor"
+                ],
+                [
+                  "un personnage",
+                  "um personagem"
+                ],
+                [
+                  "le dénouement",
+                  "o desfecho"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Vocabulário de cinema.",
+              "id": "b1-critique-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “A história se passa em Marselha.”",
+              "tokens": [
+                "se",
+                "à",
+                "L’histoire",
+                "passe",
+                "Marseille"
+              ],
+              "answer": "L’histoire se passe à Marseille",
+              "tip": "Se passer = acontecer.",
+              "id": "b1-critique-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a opinião?",
+              "speech": "Les acteurs sont excellents, mais le film est trop long",
+              "choices": [
+                "atores ruins",
+                "filme curto",
+                "bons atores, filme longo demais",
+                "sem opinião"
+              ],
+              "answer": "bons atores, filme longo demais",
+              "tip": "Trop long.",
+              "id": "b1-critique-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Eu recomendo muito este documentário.”",
+              "answer": "Je vous recommande vivement ce documentaire",
+              "tip": "Vivement = muito.",
+              "id": "b1-critique-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “O final me surpreendeu.”",
+              "answer": "La fin m’a surpris",
+              "tip": "Surprendre → surpris.",
+              "id": "b1-critique-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-u10",
+      "number": "37",
+      "title": "Vivre ensemble",
+      "subtitle": "Conflitos, convivência e estudos",
+      "color": "#eb81ae",
+      "icon": "🤝",
+      "level": "B1",
+      "added": true,
+      "lessons": [
+        {
+          "id": "b1-malentendu",
+          "title": "Il y a un malentendu",
+          "description": "Resolver um mal-entendido",
+          "goal": "Esclarecer e pedir desculpas",
+          "theory": {
+            "concept": "Resolver um mal-entendido pede reformular e reconhecer a própria parte.",
+            "rule": "Ce n’est pas ce que je voulais dire. Je me suis mal exprimé. Si j’ai bien compris… Je suis désolé de t’avoir blessé. Je n’ai pas fait exprès. On en parle ?",
+            "examples": [
+              {
+                "source": "Ce n’est pas ce que je voulais dire.",
+                "target": "Não era isso que eu queria dizer."
+              },
+              {
+                "source": "Je suis désolée de t’avoir vexé.",
+                "target": "Desculpe por ter te chateado."
+              },
+              {
+                "source": "Il ne l’a pas fait exprès.",
+                "target": "Ele não fez de propósito."
+              }
+            ],
+            "mistake": "Désolé de + infinitivo passado para o que já aconteceu.",
+            "practice": "Simule um pedido de desculpas e uma resposta."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Je suis désolé de t’___ fait attendre.”",
+              "choices": [
+                "être",
+                "avoir",
+                "a",
+                "as"
+              ],
+              "answer": "avoir",
+              "tip": "Infinitivo passado com avoir.",
+              "id": "b1-malentendu-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "O que significa “Je n’ai pas fait exprès”?",
+              "choices": [
+                "Não fiz depressa",
+                "Não me expressei",
+                "Não fiz nada",
+                "Não fiz de propósito"
+              ],
+              "answer": "Não fiz de propósito",
+              "tip": "Exprès = de propósito.",
+              "id": "b1-malentendu-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "un malentendu",
+                  "um mal-entendido"
+                ],
+                [
+                  "vexer",
+                  "chatear, ofender"
+                ],
+                [
+                  "s’excuser",
+                  "desculpar-se"
+                ],
+                [
+                  "se réconcilier",
+                  "reconciliar-se"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Relações.",
+              "id": "b1-malentendu-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Eu me expressei mal.”",
+              "tokens": [
+                "me",
+                "mal",
+                "Je",
+                "suis",
+                "exprimé"
+              ],
+              "answer": "Je me suis mal exprimé",
+              "tip": "Pronominal com être.",
+              "id": "b1-malentendu-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que a pessoa faz?",
+              "speech": "Excuse-moi, j’aurais dû te prévenir",
+              "choices": [
+                "acusa o outro",
+                "nega o problema",
+                "reconhece que devia ter avisado",
+                "pede para ser avisada"
+              ],
+              "answer": "reconhece que devia ter avisado",
+              "tip": "Prévenir = avisar.",
+              "id": "b1-malentendu-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Se entendi bem, você está chateado.”",
+              "answer": "Si j’ai bien compris, tu es fâché",
+              "tip": "Si j’ai bien compris.",
+              "id": "b1-malentendu-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Não fique com raiva de mim.”",
+              "answer": "Ne m’en veux pas",
+              "tip": "En vouloir à = guardar rancor.",
+              "id": "b1-malentendu-q7"
+            }
+          ]
+        },
+        {
+          "id": "b1-colocation",
+          "title": "La vie en colocation",
+          "description": "Regras e convivência",
+          "goal": "Negociar tarefas e regras de convivência",
+          "theory": {
+            "concept": "Negociar combina proposta, condição e concessão simples.",
+            "rule": "Et si on… + imparfait ? On pourrait… Ça te va ? À condition de + infinitivo. Chacun son tour. C’est à toi de faire la vaisselle.",
+            "examples": [
+              {
+                "source": "Et si on faisait un planning ?",
+                "target": "E se fizéssemos um cronograma?"
+              },
+              {
+                "source": "C’est à moi de sortir les poubelles.",
+                "target": "É minha vez de levar o lixo."
+              },
+              {
+                "source": "D’accord, mais chacun son tour.",
+                "target": "Certo, mas cada um na sua vez."
+              }
+            ],
+            "mistake": "Et si on… pede imperfeito, não presente condicional.",
+            "practice": "Proponha três regras para dividir uma casa."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Et si on ___ les courses ensemble ?”",
+              "choices": [
+                "fera",
+                "faisait",
+                "ferait-on",
+                "fasse"
+              ],
+              "answer": "faisait",
+              "tip": "Et si + imparfait.",
+              "id": "b1-colocation-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “C’est ___ toi de nettoyer.”",
+              "choices": [
+                "de",
+                "pour",
+                "chez",
+                "à"
+              ],
+              "answer": "à",
+              "tip": "C’est à toi de.",
+              "id": "b1-colocation-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "le loyer",
+                  "o aluguel"
+                ],
+                [
+                  "les charges",
+                  "as despesas"
+                ],
+                [
+                  "le ménage",
+                  "a faxina"
+                ],
+                [
+                  "un colocataire",
+                  "um colega de casa"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Moradia compartilhada.",
+              "id": "b1-colocation-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Poderíamos dividir as despesas.”",
+              "tokens": [
+                "pourrait",
+                "les",
+                "On",
+                "partager",
+                "charges"
+              ],
+              "answer": "On pourrait partager les charges",
+              "tip": "Partager = dividir.",
+              "id": "b1-colocation-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a regra?",
+              "speech": "Pas de musique après vingt-deux heures",
+              "choices": [
+                "sem música antes das 22h",
+                "música liberada",
+                "sem música após 22h",
+                "silêncio o dia todo"
+              ],
+              "answer": "sem música após 22h",
+              "tip": "Vingt-deux.",
+              "id": "b1-colocation-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “É a sua vez de cozinhar.”",
+              "answer": "C’est ton tour de cuisiner",
+              "tip": "Tour = vez.",
+              "id": "b1-colocation-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Posso convidar amigos, contanto que avise.”",
+              "answer": "Je peux inviter des amis à condition de prévenir",
+              "tip": "À condition de.",
+              "id": "b1-colocation-q7"
+            }
+          ]
+        },
+        {
+          "id": "b1-etudes",
+          "title": "Réussir ses études",
+          "description": "Estudos e orientação",
+          "goal": "Falar de formação, métodos e objetivos",
+          "theory": {
+            "concept": "O vocabulário escolar tem falsos amigos que convém fixar.",
+            "rule": "Passer un examen é prestar a prova; réussir é passar; rater/échouer é não passar. S’inscrire, une bourse, un stage, la fac, les cours, réviser.",
+            "examples": [
+              {
+                "source": "Je passe mon examen lundi.",
+                "target": "Faço minha prova na segunda."
+              },
+              {
+                "source": "Elle a réussi son concours.",
+                "target": "Ela passou no concurso."
+              },
+              {
+                "source": "Il a obtenu une bourse.",
+                "target": "Ele conseguiu uma bolsa."
+              }
+            ],
+            "mistake": "Passer un examen não significa ser aprovado.",
+            "practice": "Descreva seu curso e seu método de revisão."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "O que significa “J’ai passé l’examen”?",
+              "choices": [
+                "Fui aprovado",
+                "Fiz a prova",
+                "Fui reprovado",
+                "Faltei à prova"
+              ],
+              "answer": "Fiz a prova",
+              "tip": "Passer = prestar.",
+              "id": "b1-etudes-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle s’est ___ à la faculté de médecine.”",
+              "choices": [
+                "inscrit à elle",
+                "inscrire",
+                "inscrivant",
+                "inscrite"
+              ],
+              "answer": "inscrite",
+              "tip": "Particípio concorda.",
+              "id": "b1-etudes-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "réviser",
+                  "revisar"
+                ],
+                [
+                  "échouer",
+                  "fracassar"
+                ],
+                [
+                  "une bourse",
+                  "uma bolsa de estudos"
+                ],
+                [
+                  "un stage",
+                  "um estágio"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Vida de estudante.",
+              "id": "b1-etudes-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Preciso revisar antes da prova.”",
+              "tokens": [
+                "dois",
+                "avant",
+                "Je",
+                "réviser",
+                "l’examen"
+              ],
+              "answer": "Je dois réviser avant l’examen",
+              "tip": "Réviser.",
+              "id": "b1-etudes-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual foi o resultado?",
+              "speech": "Il a raté son permis de conduire",
+              "choices": [
+                "passou na habilitação",
+                "perdeu a carteira",
+                "não passou na habilitação",
+                "desistiu"
+              ],
+              "answer": "não passou na habilitação",
+              "tip": "Rater = falhar.",
+              "id": "b1-etudes-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Faço um estágio de seis meses.”",
+              "answer": "Je fais un stage de six mois",
+              "tip": "Stage.",
+              "id": "b1-etudes-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Se você revisar um pouco todo dia, vai passar.”",
+              "answer": "Si tu révises un peu chaque jour, tu réussiras",
+              "tip": "Si + presente, futuro.",
+              "id": "b1-etudes-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-u1",
+      "number": "38",
       "title": "Argumenter",
       "subtitle": "Argumentar com nuance",
       "color": "#4f7cff",
@@ -12813,7 +14326,7 @@
     },
     {
       "id": "b2-u2",
-      "number": "35",
+      "number": "39",
       "title": "Temps avancés",
       "subtitle": "Tempos e modos avançados",
       "color": "#57c7c1",
@@ -13187,7 +14700,7 @@
     },
     {
       "id": "b2-u3",
-      "number": "36",
+      "number": "40",
       "title": "Structures",
       "subtitle": "Estruturas e estilo",
       "color": "#ffb56b",
@@ -13567,7 +15080,7 @@
     },
     {
       "id": "b2-u4",
-      "number": "37",
+      "number": "41",
       "title": "Société et langue",
       "subtitle": "Atualidade, registros e expressões",
       "color": "#eb81ae",
@@ -13943,7 +15456,7 @@
     },
     {
       "id": "b2-u5",
-      "number": "38",
+      "number": "42",
       "title": "Écrire et débattre",
       "subtitle": "Texto argumentativo e debate",
       "color": "#75b9f6",
@@ -14318,7 +15831,7 @@
     },
     {
       "id": "c1-u1",
-      "number": "39",
+      "number": "43",
       "title": "Style et nuance",
       "subtitle": "Estilo, inversão e subjuntivo refinado",
       "color": "#4f7cff",
@@ -14699,7 +16212,7 @@
     },
     {
       "id": "c1-u2",
-      "number": "40",
+      "number": "44",
       "title": "Lexique et sens",
       "subtitle": "Léxico, falsos cognatos e ironia",
       "color": "#57c7c1",
@@ -15076,7 +16589,7 @@
     },
     {
       "id": "c1-u3",
-      "number": "41",
+      "number": "45",
       "title": "Textes et discours",
       "subtitle": "Análise, escrita acadêmica e exposição oral",
       "color": "#ffb56b",
@@ -15450,7 +16963,7 @@
     },
     {
       "id": "c1-u4",
-      "number": "42",
+      "number": "46",
       "title": "Cultures francophones",
       "subtitle": "Francofonia, literatura e debate de ideias",
       "color": "#eb81ae",
@@ -15836,7 +17349,7 @@
     },
     {
       "id": "c2-u1",
-      "number": "43",
+      "number": "47",
       "title": "Précision",
       "subtitle": "Valores dos tempos, concordância e ritmo",
       "color": "#4f7cff",
@@ -16213,7 +17726,7 @@
     },
     {
       "id": "c2-u2",
-      "number": "44",
+      "number": "48",
       "title": "Lexique fin",
       "subtitle": "Parônimos, provérbios e evolução da língua",
       "color": "#57c7c1",
@@ -16589,7 +18102,7 @@
     },
     {
       "id": "c2-u3",
-      "number": "45",
+      "number": "49",
       "title": "Discours",
       "subtitle": "Retórica, tradução e crítica",
       "color": "#ffb56b",
@@ -16972,7 +18485,7 @@
     },
     {
       "id": "c2-u4",
-      "number": "46",
+      "number": "50",
       "title": "Maîtrise",
       "subtitle": "Registro, ortografia e preparação final",
       "color": "#eb81ae",

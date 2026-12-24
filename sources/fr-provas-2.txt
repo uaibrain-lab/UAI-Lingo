@@ -754,3 +754,98 @@ On se réunit chaque année pour Noël. | On se réunit chaque année pour Pâqu
 Parabéns pelo bebê! | Félicitations pour le bébé ! | Facilitations pour le bébé ! | Félicités du bébé à toi ! | Parabien pour le bébé !
 Qu’est-ce qu’on ___ ce soir ? Un anniversaire ? | fête | fait fête de | faîte | fêtes
 Bon courage pour ton examen ! | Bon courage pour ton exposé ! | Beau courage pour ton examen ! | Bon voyage pour ton examen !
+@b1-futur-si
+Si tu te ___ plus tôt, tu seras en forme. | couches | coucheras | couchais-tu | coucher
+Quand nous ___ à Paris, nous t’appellerons. | arriverons | arrivons si | arrivions | arriver
+Si tu veux, nous irons à pied. | Si tu veux, nous irions à pied. | Si tu peux, nous irons à pied. | Si tu veux, vous irez à pied.
+Se você não se apressar, vai perder o trem. | Si tu ne te dépêches pas, tu rateras le train. | Si tu ne te dépêcheras pas, tu rates le train. | Si tu te dépêches pas tu aurais raté le train. | Quand tu ne te dépêches, tu raterais le train.
+Appelle-moi dès que tu ___ fini. | auras | aurais-tu | avais à | ayez
+Nous prendrons le vélo s’il fait beau. | Nous prendrons le vélo s’il fait chaud. | Nous prendrions le vélo s’il faisait beau. | Nous prenons le vélo quand il fait beau.
+
+@b1-adverbes
+Il attend ___ depuis une heure. (paciente) | patiemment | patientement | patientment | patiente
+Nous nous voyons ___. (raramente) | rarement | raremment | rarment | rare de
+Elle a gentiment accepté. | Elle a poliment accepté. | Elle a gentiment refusé. | Il a gentiment accepté.
+Felizmente, ninguém se feriu. | Heureusement, personne n’a été blessé. | Heureux, personne a blessé. | Heureusement, quelqu’un a été blessé. | Bonheurement, personne ne blessa.
+Tu joues ___ que moi. (melhor) | mieux | meilleur | plus bien | bonnement plus
+Il agit prudemment. | Il agit rapidement. | Il agit imprudemment. | Elle agit prudemment.
+
+@b1-medias
+De ces deux chaînes, ___ est la plus regardée ? | laquelle | lequel | lesquels | lesquelles
+Mes résultats sont meilleurs que ___ de l’an dernier. | ceux | celui | celles | ce
+Je lis celui que tu m’as prêté. | Je lis celle que tu m’as prêtée. | Je lis celui que tu m’as présenté. | Je lie celui que tu m’as prêté.
+O que me interessa é a cultura. | Ce qui m’intéresse, c’est la culture. | Ce que m’intéresse, c’est la culture. | Celui m’intéresse est la culture. | Qu’est qui intéresse la culture.
+Voici deux versions : ___-ci est plus courte. | celle | celui | cette | cela
+C’est celui de ma voisine. | C’est celle de ma voisine. | C’est celui de mon voisin. | Ce sont ceux de ma voisine.
+
+@b1-reclamation
+Je vous écris au ___ d’une commande. | sujet | objet de cause | motif à | propos que
+Si le produit est défectueux, vous avez droit à un ___. | échange | changement de | échangeur | écart
+Ma commande n’est toujours pas arrivée. | Ma commande est toujours arrivée. | Ma commande n’est pas encore partie. | Sa commande n’est toujours pas arrivée.
+Guardei o comprovante. | J’ai gardé le reçu. | J’ai regardé le reçu. | J’ai gardé le rêve. | J’ai gagné le reçu.
+Nous attendons une réponse de votre ___. | part | partie | parti | départ
+Le service client n’a pas répondu. | Le service client a tout répondu. | Le service client ne répondra pas. | Le serveur n’a pas répondu.
+
+@b1-pronoms-possessifs
+Ses enfants et ___ jouent ensemble. (os nossos) | les nôtres | les notres de | nos | le nôtre
+Ta chambre est claire ; ___ est sombre. (a minha) | la mienne | le mien | ma | la mien
+J’ai pris mon manteau et le tien. | J’ai pris mon manteau et le sien. | J’ai pris ton manteau et le mien. | J’ai pris mon marteau et le tien.
+O problema deles é o mesmo que o nosso. | Leur problème est le même que le nôtre. | Leur problème est le même que notre. | Le leur problème même que nôtre. | Leurs problème est même à nous.
+Mon opinion ? Elle rejoint ___. (a de vocês) | la vôtre | le vôtre | votre | les vôtres
+Ce sont les siennes. | Ce sont les miennes. | C’est la sienne. | Ce sont les siens.
+
+@b1-indefinis
+___ des voisins a une clé. (cada um) | Chacun | Chaque | Tous | Plusieurs
+Il n’y a ___ problème. | aucun | aucuns de | chacun | certain de
+Quelqu’un vous attend en bas. | Quelqu’un nous attend en bas. | Quelqu’un vous entend en bas. | Personne ne vous attend en bas.
+Não há nada de novo. | Il n’y a rien de nouveau. | Il n’y a rien nouveau de. | Il y a rien à nouveau pas. | Il n’y a aucune nouveau.
+Plusieurs de mes amis ___ à l’étranger. | habitent | habite | habites | habitons
+Certains préfèrent payer en espèces. | Certains préfèrent payer par carte. | Certaines préfèrent manger des épices. | Aucun ne préfère payer en espèces.
+
+@b1-avant-apres
+Après ___ levés, nous avons déjeuné. | nous être | avoir nous | être nous | nous avoir
+Lave-toi les mains avant de ___ à table. | passer | passé | passes | passant
+Après avoir lu le contrat, il a signé. | Après avoir lu le contrat, il a saigné. | Avant de lire le contrat, il a signé. | Après avoir relu le contrat, il a signé.
+Antes de comprar, compare os preços. | Avant d’acheter, compare les prix. | Avant acheter, compare les prix. | Avant que acheter, compare les prix. | Devant d’acheter, compare les prix.
+Elle est partie sans ___ au revoir. | dire | dit | disant | dise
+Après être sortis, ils ont pris un taxi. | Après être sortis, ils ont pris un train. | Avant de sortir, ils ont pris un taxi. | Après être sorties, elles ont pris un taxi.
+
+@b1-souhaits
+Il faut que nous ___ là à huit heures. | soyons | sommes | serons | être
+Elle souhaite ___ médecin. | devenir | qu’elle devienne | devient | devenu de
+Je voudrais que vous m’écoutiez. | Je voudrais que vous m’écriviez. | Je voulais que vous m’écoutiez. | Il voudrait que vous m’écoutiez.
+Espero que você possa vir. | J’espère que tu pourras venir. | J’espère que tu puisses à venir. | J’attends que tu peux venir. | J’espère de tu venir.
+Nous exigeons que le travail ___ terminé. | soit | est | sera-t-il | être
+Il veut que je parte. | Il veut que je dorme. | Il veut partir. | Ils veulent que je parte.
+
+@b1-critique
+L’action ___ passe pendant l’été. | se | s’y il | ce | ça
+C’est un film à ne pas ___. | manquer | manqué | manque | manquant
+Le personnage principal est attachant. | Le personnage principal est attaché. | Les personnages principaux sont attachants. | Le personnage secondaire est attachant.
+O que eu não gostei foi do final. | Ce que je n’ai pas aimé, c’est la fin. | Ce qui je n’ai pas aimé, c’est la fin. | Que je n’ai aimé pas est la fin. | Ce que je n’aimais à la fin.
+Je te ___ de le voir : tu vas t’ennuyer. | déconseille | conseille vivement | recommande | prie instamment
+La réalisatrice a reçu un prix. | La réalisatrice a reçu un prêt. | Le réalisateur a reçu un prix. | La réalisation a reçu un prix.
+
+@b1-malentendu
+Je regrette de ne pas ___ venu. | être | avoir | suis | ai
+Il m’en ___ encore. | veut | vaut | voit | va
+Je ne voulais pas te blesser. | Je ne voulais pas te laisser. | Je ne voulais pas me blesser. | Je voulais te blesser.
+Vamos esclarecer isso. | Mettons les choses au clair. | Mettons les choses à la clé. | Mettons les clairs au chose. | Faisons clair de les choses.
+Ne t’inquiète pas, ce n’est pas ___. | grave | gravé | gré | grève
+Nous nous sommes réconciliés. | Vous vous êtes réconciliés. | Nous nous sommes rencontrés. | Nous ne nous sommes pas réconciliés.
+
+@b1-colocation
+On pourrait se répartir les ___. | tâches | taches d’encre | taxes de tour | tasses de travail
+Et si on ___ un chat ? | adoptait | adoptera | adopte-t-il | adopterait-on de
+La salle de bains est occupée. | La salle de bains est occultée. | La salle à manger est occupée. | La salle de bains est inoccupée.
+Isso está bom para você? | Ça te va ? | Ça te vient de ? | Tu vas ça ? | C’est bien à toi aller ?
+Il faut respecter le ___ des autres. | sommeil | sommet | soleil | semis
+Le loyer augmente en janvier. | Le loyer augmente en juin. | Le loyer diminue en janvier. | Le voyage augmente en janvier.
+
+@b1-etudes
+Il faut s’___ avant le 30 juin. | inscrire | inscrit | inscription | inscrive
+Elle suit des ___ de chimie. | cours | courses | cour | coup
+Les résultats sortiront vendredi. | Les résultats sortiront samedi. | Les résultats sont sortis vendredi. | Le résultat sortirait vendredi.
+Fui aprovado na prova. | J’ai réussi l’examen. | J’ai passé l’examen. | J’ai réussir l’examen. | J’ai réuni l’examen.
+Sans travail, on risque d’___. | échouer | échoué | échec | échange
+Il prépare sa licence à Lyon. | Il prépare sa licence à Dijon. | Il prépare sa valise à Lyon. | Elle prépare sa licence à Lyon.
