@@ -1,0 +1,171 @@
+@grammar-ru-cyrillic
+# O alfabeto cirílico
+O russo tem 33 letras. Algumas parecem latinas e soam diferente: **В** = v, **Н** = n, **Р** = r, **С** = s, **У** = u. **Ё** é sempre tônica ("io"), **й** é um i curto e **ъ** separa a consoante da vogal seguinte. Nomes próprios começam com maiúscula. O sinal de acento (´) só aparece em material didático.
+! Это анна. → Это Анна. Nome de pessoa começa com maiúscula.
+! Маи. → Май. No nome do mês, a última letra é й.
+= Это Анна. | Esta é Anna.
+= Вот дом. | Eis a casa.
+= Май. Мой дом. | Maio. Minha casa.
+= Е́ль. Ёлка. Юг. Я. | Abeto. Árvore de Natal. Sul. Eu.
+= Моя́ семья́. | Minha família.
+= Съе́зд. | Congresso.
+@grammar-ru-stress-reduction
+# Acento e redução das vogais
+O acento é livre e muda a pronúncia: fora da sílaba tônica, **о** soa como "a" e **е** soa como "i". A **escrita não muda**: вода se pronuncia "vadá", mas se escreve com о. Aprenda cada palavra já com a sílaba forte.
+! вада → вода A vogal átona não muda a grafia do о.
+! малако → молоко As duas vogais átonas são escritas com о.
+= Это вода́. | Isto é água.
+= Вот мо́ре. | Eis o mar.
+= Молоко́. | Leite.
+@grammar-ru-hard-soft
+# Consoantes duras e moles
+Quase toda consoante tem versão **dura** e **mole** (palatalizada). A moleza vem das vogais **я, е, ё, ю, и** ou do sinal **ь**: лук (cebola) e люк (alçapão). Atenção à regra de grafia: depois de **ж** e **ш** escreve-se **и**, nunca ы.
+! машына → машина A combinação ши se escreve com и.
+! Число 7: сем. → Число 7: семь. O sinal ь marca o м mole.
+= Это лук. Это люк. | Isto é cebola. Isto é um alçapão.
+= Вот день. Вот дом. | Eis o dia. Eis a casa.
+= Это машина. | Isto é um carro.
+= Хлеб. Друг. Город. | Pão. Amigo. Cidade.
+@grammar-ru-introductions
+# Apresentar-se
+No presente, o verbo "ser" não aparece: **Я студент** (sou estudante). Para dizer o nome: **Меня зовут…** (literalmente "me chamam"). Para perguntar: **Как вас зовут?** (formal) ou **Как тебя зовут?** (informal).
+! Я зовут Анна. → Меня зовут Анна. Nesta frase se usa a forma меня.
+! Как вы зовут? → Как вас зовут? Na pergunta sobre o nome usa-se вас.
+= Я Олег. Я студент. | Eu sou Oleg. Sou estudante.
+= Это Ирина. Она врач. | Esta é Irina. Ela é médica.
+= Здравствуйте! Как вас зовут? | Olá! Como o senhor se chama?
+@grammar-ru-basic-questions
+# Perguntas básicas
+**Кто это?** (quem é?), **Что это?** (o que é?), **Где?** (onde?). Para sim ou não, a frase fica igual à afirmação e só a **entonação** sobe: Это школа? Responda com **Да** ou **Нет**.
+! Как вас зовут. → Как вас зовут? Pergunta direta termina com ponto de interrogação.
+= Кто это? — Это Иван. | Quem é este? — É o Ivan.
+= Где Анна? — Она здесь. | Onde está Anna? — Ela está aqui.
+= Это школа? — Да. | Isto é uma escola? — Sim.
+@grammar-ru-noun-gender
+# Gênero dos substantivos
+Três gêneros, visíveis no final: consoante = **masculino** (дом), -а/-я = **feminino** (книга), -о/-е = **neutro** (окно). Os pronomes acompanham: **он, она, оно**. Exceções de sentido: **папа** e **дедушка** são masculinos.
+! Это мой сестра. → Это моя сестра. Сестра é feminino.
+! Это моя папа. → Это мой папа. Папа é masculino, apesar do а.
+= Это дом. Он здесь. | Isto é uma casa. Ela está aqui.
+= Это окно. Оно там. | Isto é uma janela. Ela está ali.
+= Это папа. Он врач. | Este é o papai. Ele é médico.
+@grammar-ru-noun-plural
+# Plural
+Regra geral: masculino ganha **-ы** (стол → столы), feminino troca -а por **-ы**, neutro troca -о por **-а** (окно → окна). Depois de **к, г, х, ж, ш, щ, ч** escreve-se **-и** (книги). Há plurais próprios, como друг → друзья.
+! книгы → книги Depois de г se escreve и.
+! мамаы → мамы A terminação а é substituída por ы.
+= Это стол. Это столы. | Isto é uma mesa. Isto são mesas.
+= Вот окно. Вот окна. | Eis uma janela. Eis as janelas.
+= Это мой друг. Это мои друзья. | Este é meu amigo. Estes são meus amigos.
+@grammar-ru-adjective-agreement
+# Concordância do adjetivo
+O adjetivo segue o gênero e o número: **новый** дом (m.), **новая** книга (f.), **новое** окно (n.), **новые** книги (pl.). Com "ser" omitido, o adjetivo pode vir depois: Море тёплое.
+! Это новый книга. → Это новая книга. Книга é feminino.
+! Это большие окно. → Это большое окно. É uma janela só, neutro.
+= Это маленькая комната. | Este é um quarto pequeno.
+= Море тёплое. | O mar está morno.
+= Это хорошие книги. | Estes são bons livros.
+@grammar-ru-possessives
+# Possessivos
+**мой / моя / моё / мои** (meu) e **ваш / ваша / ваше / ваши** (seu) concordam com o objeto possuído. **его** (dele), **её** (dela) e **их** (deles) nunca mudam. Para perguntar de quem é: **чей / чья / чьё / чьи**.
+! Это мой книги. → Это мои книги. Книги está no plural.
+! Эта окно моё. → Это окно моё. Antes de окно vai a forma neutra.
+= Это моя сестра. Это её телефон. | Esta é minha irmã. Este é o telefone dela.
+= Чьё это письмо? — Моё. | De quem é esta carta? — Minha.
+= Эти вещи ваши? | Estas coisas são suas?
+@grammar-ru-present-first
+# Presente: 1ª conjugação
+Retire -ть e junte as terminações: я чита**ю**, ты чита**ешь**, он чита**ет**, мы чита**ем**, вы чита**ете**, они чита**ют**. Há um só presente, que vale para "leio" e "estou lendo".
+! Я читать. → Я читаю. É preciso a forma do presente para я.
+! Ты читаеш. → Ты читаешь. Na terminação ешь se escreve ь.
+= Утром я работаю. | De manhã eu trabalho.
+= Вы читаете? — Да, читаю. | O senhor está lendo? — Sim, estou.
+= Сейчас дети играют. | Agora as crianças estão brincando.
+@grammar-ru-present-second
+# Presente: 2ª conjugação
+Verbos como говорить: я говор**ю**, ты говор**ишь**, он говор**ит**, мы говор**им**, вы говор**ите**, они говор**ят**. Alguns ganham **л** só em "я": люблю. Verbos reflexivos terminam em **-ся / -сь**: учусь, учится.
+! Мы говорит. → Мы говорим. Com мы a terminação é им.
+! Я любю читать. → Я люблю читать. Na forma люблю aparece л.
+= Мы говорим по-русски. | Nós falamos russo.
+= Я учусь. Мой брат тоже учится. | Eu estudo. Meu irmão também estuda.
+= Вы говорите медленно. | O senhor fala devagar.
+@grammar-ru-negation
+# Negação
+**не** vem antes da palavra negada e se escreve separado do verbo: Я не работаю. **Нет** é a resposta "não" (e também "não há"). Para corrigir: **не X, а Y** (não é X, mas Y).
+! Я нет работаю. → Я не работаю. Antes do verbo vai не.
+! Мы неработаем. → Мы не работаем. Не se escreve separado do verbo.
+= Это ваш телефон? — Нет, не мой. | Este é o seu telefone? — Não, não é meu.
+= Сегодня мы не работаем. | Hoje não trabalhamos.
+= Это не школа, а магазин. | Isto não é uma escola, e sim uma loja.
+@grammar-ru-time-numbers
+# Horas, dias e números
+Depois de 1 use **час**, depois de 2, 3 e 4 **часа**, e de 5 em diante **часов**. "Às": **в** пять часов. Dias com **в**: в понедельник, в среду. Partes do dia vão sem preposição: **утром, днём, вечером, ночью**.
+! Урок в три часов. → Урок в три часа. Depois de три a forma é часа.
+! Мы работаем в утром. → Мы работаем утром. Com утром não se usa в.
+= Сегодня среда. Урок в пять часов. | Hoje é quarta. A aula é às cinco.
+= В понедельник я работаю. | Na segunda-feira eu trabalho.
+= Сейчас два часа. Мы читаем. | Agora são duas horas. Estamos lendo.
+@grammar-ru-accusative-object
+# Acusativo: o objeto direto
+O russo marca a função pelo final da palavra (casos). No objeto direto, feminino **-а → -у** e **-я → -ю** (книгу). Masculino de **pessoa ou animal** ganha **-а** (брата); masculino de coisa e neutro não mudam (хлеб).
+! Я читаю книга. → Я читаю книгу. Книга é o objeto: а vira у.
+! Она видит брат. → Она видит брата. Брат é uma pessoa.
+= Я читаю книгу. | Estou lendo um livro.
+= Мы покупаем хлеб и воду. | Compramos pão e água.
+= Она слушает новую песню. | Ela ouve uma música nova.
+@grammar-ru-genitive-basics
+# Genitivo: ter, não ter e posse
+"Eu tenho" se diz **у меня есть** (junto a mim há). Para "não ter": **нет** + genitivo (нет молока). O genitivo também indica posse: телефон сестры (o telefone da irmã). Pronomes: у меня, у тебя, у него, у неё, у нас, у вас.
+! У я есть чай. → У меня есть чай. Depois de у vai a forma меня.
+! У нас нет молоко. → У нас нет молока. Depois de нет a forma é молока.
+= У меня есть брат. У него есть машина. | Tenho um irmão. Ele tem um carro.
+= У нас нет молока. | Não temos leite.
+= Это телефон сестры. | Este é o telefone da irmã.
+@grammar-ru-location
+# Onde: caso preposicional
+Para lugar, use **в** (em, dentro) ou **на** (em, sobre) + final **-е**: в Москв**е**, на стол**е**, в сумк**е**. Palavras como метро e кино não mudam. **Дома** (em casa) já dispensa preposição.
+! Я живу в Москва. → Я живу в Москве. Depois de в, indicando lugar, a forma é Москве.
+! Мама в дома. → Мама дома. Com o advérbio дома não se usa preposição.
+= Я живу в Москве. | Moro em Moscou.
+= Книга на столе, а телефон в сумке. | O livro está na mesa e o telefone, na bolsa.
+= Сейчас мы в метро. | Agora estamos no metrô.
+@grammar-ru-direction
+# Para onde: direção
+**Где?** (onde) usa o preposicional (в школе). **Куда?** (para onde) usa o **acusativo** (в школу). Advérbios de direção vão sem preposição: **домой** (para casa). Идти é ir a pé; ехать, de veículo.
+! Я иду в школа. → Я иду в школу. Para onde? а vira у.
+! Мы идём в домой. → Мы идём домой. Домой não pede в.
+= Сейчас я иду в школу. Мой брат уже в школе. | Agora estou indo para a escola. Meu irmão já está na escola.
+= Мы едем в Москву. | Estamos indo para Moscou.
+= Ты идёшь домой? | Você está indo para casa?
+@grammar-ru-dative-age-likes
+# Dativo: idade e gostos
+Para idade: **мне двадцать лет** (a mim vinte anos). Use год (1), года (2–4), лет (5+). Para gostar: **мне нравится** + coisa no singular, **мне нравятся** + plural. Formas: мне, тебе, ему, ей, нам, вам, им.
+! Я двадцать лет. → Мне двадцать лет. A idade pede a forma мне.
+! Мне нравится эти фильмы. → Мне нравятся эти фильмы. Фильмы está no plural.
+= Сколько вам лет? — Мне тридцать один год. | Quantos anos o senhor tem? — Tenho trinta e um.
+= Ей нравится этот город. | Ela gosta desta cidade.
+= Нам нравятся эти книги. | Gostamos destes livros.
+@grammar-ru-instrumental-company
+# Instrumental: companhia
+**с** (com) pede o instrumental: feminino **-ой / -ей** (с сестрой), masculino e neutro **-ом / -ем** (с молоком). "Comigo" é **со мной**, "contigo" **с тобой**.
+! Я гуляю с сестра. → Я гуляю с сестрой. Depois de с, neste sentido, a forma é сестрой.
+! Кофе с молоко. → Кофе с молоком. O acompanhamento recebe a forma молоком.
+= Я гуляю с подругой. | Passeio com uma amiga.
+= Ты идёшь со мной? | Você vem comigo?
+= Я пью чай с лимоном. | Tomo chá com limão.
+@grammar-ru-past
+# Passado
+Troque -ть por **-л** (ele), **-ла** (ela), **-ло** (neutro), **-ли** (plural). O passado concorda com **gênero e número**, não com a pessoa: я читал (homem), я читала (mulher).
+! Анна вчера читал. → Анна вчера читала. Anna é mulher: читала.
+! Мы был дома. → Мы были дома. Com мы vai o plural.
+= Вчера Олег работал, а Анна отдыхала. | Ontem Oleg trabalhou e Anna descansou.
+= Утром мы были в музее. | De manhã estivemos no museu.
+= Радио работало весь вечер. | O rádio ficou ligado a noite toda.
+@grammar-ru-future
+# Futuro
+Dois jeitos. Ação em andamento ou repetida: **буду** + infinitivo (я буду читать). Ação concluída: o verbo perfectivo conjugado como presente (я **куплю** = vou comprar). Nunca junte буду com verbo já conjugado.
+! Я буду читаю. → Я буду читать. Depois de буду vai o infinitivo.
+! Я буду куплю хлеб. → Я куплю хлеб. Куплю já indica futuro.
+= Завтра мы будем гулять с друзьями. | Amanhã vamos passear com os amigos.
+= В субботу я буду дома. | No sábado estarei em casa.
+= Завтра я куплю билет. | Amanhã vou comprar a passagem.

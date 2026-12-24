@@ -39,6 +39,8 @@ function ptPack(level,units){
    else if(kind==='grammar'&&lesson.theory.lang==='pt'&&e.target)t[source]??=e.target;
   }
  }
+ // Curso de imersão: o título das lições já explicadas em português também aparece traduzido.
+ if(packLevels.length)for(const lesson of units.flatMap(u=>u.lessons))if(lesson.sourceRef?.kind==='grammar'&&lesson.theory.lang==='pt')t[lesson.title.trim()]=lesson.theory.concept;
  if(missing.length)throw Error(`Sem tradução (${level}): ${missing.slice(0,8).join(', ')}`);
  return {schemaVersion:1,courseId,level:level.toUpperCase(),t,r:{},w:{}};
 }
@@ -114,5 +116,5 @@ function addReview(units){
 }
 
  return {courseId,packLevels,grammar,lectures,unitTests,ptPack,apply(units){addGrammar(units);addLectures(units);addTests(units);addReview(units);},
-  applyTexts(units){addLectures(units);addTests(units);addReview(units);}};
+  applyTexts(units){addGrammar(units);addLectures(units);addTests(units);addReview(units);}};
 }

@@ -27,7 +27,7 @@ for(const c of sampleCourses.filter(c=>c.coverage==='immersion'&&!c.merged)){
  await act('begin-zero');await act('nav',{route:'aprender'});
  const l=c.units[0].lessons[0];
  await act('start-lesson',{id:l.id});assert.match(main.innerHTML,/ENTENDA O CONCEITO/);
- assert.match(main.innerHTML,/não são necessariamente traduções/);
+ if(l.theory.lang!=='pt')assert.match(main.innerHTML,/não são necessariamente traduções/);
  await act('theory-audio',{text:l.theory.examples[0].source});assert.equal(utterances.at(-1).lang,c.locale);
  await act('theory-to-practice');
  for(const q of l.exercises){
