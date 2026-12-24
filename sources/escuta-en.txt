@@ -518,3 +518,64 @@ And so, my fellow Americans: ask not what your country can do for you -- ask wha
 My fellow citizens of the world: ask not what America will do for you, but what together we can do for the freedom of man.
 
 Finally, whether you are citizens of America or citizens of the world, ask of us the same high standards of strength and sacrifice which we ask of you. With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+@ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
+credit: Jane Austen, voluntários do LibriVox · domínio público
+intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? What is “universally acknowledged”? | A rich single man must want a wife | Rich men never marry | Every family needs a fortune | Neighbours should not gossip
+= “must be in want of a wife”.
+? How well do the neighbours know such a man at first? | Hardly at all | Very well | Since childhood | Through his letters
+= “However little known the feelings or views”.
+? How do the families see him? | As the rightful property of one of their daughters | As a dangerous stranger | As a poor relation | As their new landlord
+= “the rightful property of some one or other of their daughters”.
+? What is the narrator’s tone? | Ironic | Tragic | Angry | Purely informative
+= A frase diz o contrário do que acontece: são as famílias que querem o marido.
+_ in possession of a good [fortune]
+_ must be in want of a [wife]
+_ on his first entering a [neighbourhood]
+* acknowledged = reconhecida
+* in want of = precisando de
+* rightful = legítima
+text:
+It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
+
+@ gettysburg | C2 | discurso | The Gettysburg Address | A:gettysburg_johng_librivox/gettysburg_address_64kb.mp3 | https://archive.org/details/gettysburg_johng_librivox
+credit: Abraham Lincoln (texto), leitura gravada, voluntários do LibriVox · domínio público
+intro: O começo do discurso de 1863. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? How long ago was the nation founded, in the speaker’s count? | Four score and seven years | Forty-seven years | Seven years | Four hundred years
+= “Four score and seven years ago”: 4 × 20 + 7 = 87.
+? In what was the nation conceived? | Liberty | War | Trade | Monarchy
+= “conceived in Liberty”.
+? To what proposition was it dedicated? | That all men are created equal | That the union is profitable | That the war was over | That laws never change
+= “all men are created equal”.
+? What is being tested by the civil war? | Whether such a nation can long endure | Whether the army is large enough | Whether the president will be re-elected | Whether the borders are correct
+= “can long endure”.
+_ conceived in [Liberty]
+_ all men are created [equal]
+_ can long [endure]
+* score = vintena
+* conceived = concebida
+* to endure = durar, resistir
+text:
+Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal. Now we are engaged in a great civil war, testing whether that nation, or any nation so conceived and so dedicated, can long endure.
+
+@ two-cities | C2 | historia | A Tale of Two Cities: the opening | A:tale_two_cities_librivox/tale_of_two_cities_01_dickens_64kb.mp3 | https://archive.org/details/tale_two_cities_librivox
+credit: Charles Dickens, voluntários do LibriVox · domínio público
+intro: A abertura, construída só com contrastes. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? How is the period described? | With pairs of opposites | As simply peaceful | Only as terrible | With exact dates
+= “best of times … worst of times”.
+? Besides wisdom, what was it the age of? | Foolishness | Science | Silence | Commerce
+= “it was the age of foolishness”.
+? Which season stands against hope? | Winter | Autumn | Summer | Spring
+= “the spring of hope … the winter of despair”.
+? What did “we” have before us? | Both everything and nothing | A clear plan | Only good things | A long war
+= “we had everything before us, we had nothing before us”.
+_ it was the age of [wisdom]
+_ it was the season of [Darkness]
+_ it was the winter of [despair]
+* belief = crença
+* incredulity = descrença
+* despair = desespero
+text:
+It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us.
+

@@ -840,3 +840,64 @@ Qui se mettent à geindre opiniâtrement.
 Défilent lentement dans mon âme ; l’Espoir,
 Vaincu, pleure, et l’Angoisse atroce, despotique,
 Sur mon crâne incliné plante son drapeau noir.
+
+@ bovary | C1 | historia | Madame Bovary : le nouveau | A:madame_bovary_neb_librivox/madamebovary_01_flaubert_64kb.mp3 | https://archive.org/details/madame_bovary_neb_librivox
+credit: Gustave Flaubert, voluntários do LibriVox · domínio público
+intro: A primeira frase do romance: a chegada de um aluno novo. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? Où étaient les narrateurs ? | À l’Étude | Dans la cour | Au marché | Chez le médecin
+= « Nous étions à l’Étude ».
+? Qui entra ? | Le Proviseur | Le maire | Une dame | Un soldat
+= « quand le Proviseur entra ».
+? Comment le nouveau était-il habillé ? | En bourgeois | En uniforme | En costume de fête | En haillons
+= « un nouveau habillé en bourgeois ».
+? Que portait le garçon de classe ? | Un grand pupitre | Des livres | Une lampe | Un tableau
+= « qui portait un grand pupitre ».
+_ Nous étions à l’[Étude]
+_ habillé en [bourgeois]
+_ qui portait un grand [pupitre]
+* le proviseur = o diretor do liceu
+* le pupitre = a carteira escolar
+* surpris = apanhado de surpresa
+text:
+Nous étions à l’Étude, quand le Proviseur entra, suivi d’un nouveau habillé en bourgeois et d’un garçon de classe qui portait un grand pupitre. Ceux qui dormaient se réveillèrent, et chacun se leva comme surpris dans son travail.
+
+@ candide | C1 | historia | Candide : au château | A:candide_ou_loptimisme_b_librivox/candide_01_voltaire_64kb.mp3 | https://archive.org/details/candide_ou_loptimisme_b_librivox
+credit: Voltaire, voluntários do LibriVox · domínio público
+intro: O começo do conto filosófico. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? Où se passe le début ? | En Vestphalie | À Paris | En Italie | En Amérique
+= « Il y avait en Vestphalie ».
+? Dans quel château ? | Celui de M. le baron de Thunder-ten-tronckh | Celui du roi | Celui d’un marquis français | Celui de Pangloss
+= « dans le château de M. le baron ».
+? Qu’est-ce que la nature avait donné au jeune garçon ? | Les mœurs les plus douces | Une grande fortune | Un caractère violent | Une belle voix
+= « les mœurs les plus douces ».
+? Que révélait sa physionomie ? | Son âme | Son âge | Son métier | Sa richesse
+= « Sa physionomie annonçait son âme ».
+_ Il y avait en [Vestphalie]
+_ les mœurs les plus [douces]
+_ Sa physionomie annonçait son [âme]
+* les mœurs = os modos, os costumes
+* annoncer = revelar
+* doux = brando
+text:
+Il y avait en Vestphalie, dans le château de M. le baron de Thunder-ten-tronckh, un jeune garçon à qui la nature avait donné les mœurs les plus douces. Sa physionomie annonçait son âme.
+
+@ goriot | C2 | historia | Le Père Goriot : la pension | A:le_pere_goriot_bnd_0808_librivox/leperegoriot_01_balzac_64kb.mp3 | https://archive.org/details/le_pere_goriot_bnd_0808_librivox
+credit: Honoré de Balzac, voluntários do LibriVox · domínio público
+intro: A abertura, que apresenta a pensão da senhora Vauquer. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? Comment est présentée Mme Vauquer ? | Une vieille femme qui tient une pension | Une jeune actrice | Une riche comtesse | Une institutrice
+= « est une vieille femme qui … tient à Paris une pension ».
+? Depuis combien de temps tient-elle la pension ? | Quarante ans | Quatre ans | Quatorze ans | Un siècle
+= « depuis quarante ans ».
+? Quel est son nom de jeune fille ? | De Conflans | De Vauquer | De Goriot | De Nucingen
+= « née de Conflans ».
+? Qui la pension reçoit-elle ? | Des hommes et des femmes, des jeunes gens et des vieillards | Seulement des étudiants | Uniquement des femmes | Des soldats
+= « des hommes et des femmes, des jeunes gens et des vieillards ».
+_ est une vieille [femme]
+_ depuis [quarante] ans
+_ des jeunes gens et des [vieillards]
+* née = nascida (nome de solteira)
+* une pension bourgeoise = uma pensão familiar
+* la médisance = a maledicência
+text:
+Madame Vauquer, née de Conflans, est une vieille femme qui, depuis quarante ans, tient à Paris une pension bourgeoise établie rue Neuve-Sainte-Geneviève, entre le quartier latin et le faubourg Saint-Marceau. Cette pension, connue sous le nom de la maison Vauquer, admet également des hommes et des femmes, des jeunes gens et des vieillards, sans que jamais la médisance ait attaqué les mœurs de ce respectable établissement.
+
