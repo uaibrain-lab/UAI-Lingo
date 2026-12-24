@@ -3,6 +3,7 @@
 import {english} from '../data-source.js';
 import {frenchCourse} from '../francais-a1.js';
 import {starterCourses} from '../sources/starter-courses.js';
+import {addSpanishGrammar} from '../sources/es-pt/index.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -19,6 +20,7 @@ const merged=starterCourses.map(own=>{const base=immersion.find(c=>c.locale===ow
  return {...base,...own,coverage:'immersion',merged:true,level:'Iniciante ao avançado',
   description:`Primeiros passos em português e trilha do A1 ao C2 em ${own.language.toLowerCase()}.`,
   units:[...own.units.map(u=>({...u,level:u.level||'A1'})),...base.units].map((u,i)=>({...u,number:i+1}))};});
+for(const c of merged)if(c.id==='es-pt-a1')addSpanishGrammar(c.units);
 const models=[english,frenchCourse,...merged,...immersion.filter(c=>!starterCourses.some(s=>s.locale===c.locale))];
 const manifest={schemaVersion:1,courses:{},packs:{}};
 const out=new Map();

@@ -1,0 +1,425 @@
+@grammar-ser
+# Os usos básicos de ser: identidade, origem, profissão e características.
+O verbo **ser** serve para expressar:
+
+- **Identidade**: *Yo soy Ana.*
+- **Origem ou nacionalidade**: *Él es de México. / Somos españoles.*
+- **Características**: *La casa es grande. / Mi hermana es alta.*
+- **Profissão**: *Ella es médica.*
+- **Posse**: *El libro es de Juan.*
+- **Hora e data**: *Son las tres. / Hoy es lunes.*
+- **Material**: *La mesa es de madera.*
+
+yo soy · tú eres · él/ella/usted es · nosotros/as somos · vosotros/as sois · ellos/ellas/ustedes son
+
+Como em português, o pronome sujeito costuma ser omitido: *Soy profesor*. Ele aparece para contraste ou ênfase: *Yo soy profesor y ella es médica*. Para só informar a profissão, não se usa artigo; ao caracterizar, sim: *Es una profesora excelente*.
+
+A diferença entre *ser* e *estar* nem sempre é "permanente x passageiro": *Soy joven* usa *ser*.
+! Estoy de Madrid. → Soy de Madrid. Origem se diz com *ser de*.
+! Yo es profesor. → Yo soy profesor. O verbo concorda com o sujeito.
+= Soy estudiante de español. | Sou estudante de espanhol.
+= ¿Eres de Argentina? | Você é da Argentina?
+= Somos hermanos. | Somos irmãos.
+= Son las dos y media. | São duas e meia.
+@grammar-tener
+# Tener para posse, idade e sensações.
+**Tener** é irregular (e → ie) e muito frequente. Além de posse, expressa:
+
+- **Posse**: *Tengo un coche nuevo.*
+- **Idade**: *Tengo 25 años.*
+- **Sensações físicas**: *Tengo hambre / sed / frío / calor / sueño.* (fome, sede, frio, calor, sono)
+- **Estados**: *Tengo miedo / prisa / suerte / razón.* (medo, pressa, sorte, razão)
+
+yo tengo · tú tienes · él tiene · nosotros tenemos · vosotros tenéis · ellos tienen
+
+A primeira pessoa é irregular: *yo tengo*. **Tener que + infinitivo** indica obrigação: *Tengo que estudiar* (tenho que estudar).
+! Soy 20 años. → Tengo 20 años. Idade usa *tener*.
+! Soy hambre. → Tengo hambre. Sensações físicas usam *tener* + substantivo.
+= Tengo dos hermanos. | Tenho dois irmãos.
+= ¿Cuántos años tienes? | Quantos anos você tem?
+= Tenemos hambre. | Estamos com fome.
+= Tienes razón. | Você tem razão.
+@grammar-pronombres-sujeto
+# Os pronomes que indicam quem faz a ação.
+Os **pronomes sujeito** podem ser **omitidos** quando a conjugação e o contexto já mostram a pessoa.
+
+| Singular | Plural |
+|----------|--------|
+| yo (eu) | nosotros / nosotras (nós) |
+| tú · usted · vos | vosotros/as · ustedes |
+| él · ella (ele, ela) | ellos · ellas (eles, elas) |
+
+*Tú* é informal e *usted* é formal. Na Argentina e no Uruguai se usa *vos* no lugar de *tú*.
+
+Na América Latina e nas Canárias, **ustedes** serve para formal e informal. Em boa parte da Espanha, *vosotros/as* é informal e *ustedes* é formal.
+
+*Nosotras* e *vosotras* valem quando todo o grupo é feminino. **Ello** é neutro, fala de ideias e quase só aparece em registro formal.
+! El es de México. → Él es de México. O pronome *él* tem acento; o artigo *el* não.
+! Tú eres de España? → ¿Tú eres de España? Não esqueça o ponto de interrogação invertido.
+= Yo vivo en Barcelona. | Eu moro em Barcelona.
+= ¿Tú qué opinas? | E você, o que acha?
+= Ustedes son muy amables. | Vocês são muito gentis.
+= Vosotros tenéis razón. | Vocês têm razão.
+@grammar-articulos-definidos
+# El, la, los, las: quando usar o artigo definido.
+Os artigos definidos acompanham um substantivo já conhecido ou já mencionado.
+
+**el** (masc. sing.) · **la** (fem. sing.) · **los** (masc. pl.) · **las** (fem. pl.)
+
+Usos:
+- **Algo específico**: *El coche de Juan es rojo.*
+- **Generalizações**: *Los perros son leales.*
+
+O artigo neutro **lo** transforma adjetivos em ideias: *lo bueno* (o que é bom), *lo malo*. Ele não acompanha substantivos.
+
+Contrações obrigatórias: **a + el → al** (*Voy al parque*) e **de + el → del** (*La casa del profesor*).
+
+Antes de substantivo feminino que começa com *a* ou *ha* tônico se usa *el*: *el agua, el águila*. Com nomes de pessoas, o artigo normalmente não aparece.
+! La agua está frío. → El agua está fría. *Agua* é feminino, apesar de usar *el*.
+! Voy a el colegio. → Voy al colegio. A contração é obrigatória.
+= El libro está en la mesa. | O livro está na mesa.
+= Los niños juegan en el parque. | As crianças brincam no parque.
+= Voy al cine los sábados. | Vou ao cinema aos sábados.
+= Lo difícil es empezar. | O difícil é começar.
+@grammar-signos-interrogacion-exclamacio
+# Perguntas e exclamações têm sinal de abertura e de fechamento.
+Em espanhol, perguntas e exclamações levam **dois sinais**:
+
+- abertura: **¿** e **¡**
+- fechamento: **?** e **!**
+
+Assim o leitor sabe o tom desde o começo: *¿Cómo te llamas? ¡Qué bien!*
+
+Numa frase maior, só o trecho interrogativo é marcado: *No sé, ¿qué quieres?* Já a pergunta **indireta** não leva sinais: *No sé qué quieres.*
+! Como te llamas? → ¿Cómo te llamas? Falta o sinal de abertura e o acento.
+! ¡Que bien. → ¡Qué bien! A exclamação fecha com !, não com ponto.
+= ¿De dónde eres? | De onde você é?
+= ¡Qué frío hace hoy! | Que frio faz hoje!
+= Perdona, ¿a qué hora empieza la clase? | Com licença, a que horas começa a aula?
+= Me pregunto qué hora es. | Fico me perguntando que horas são.
+@grammar-ser-nacionalidad
+# Ser para dizer origem e nacionalidade.
+Há duas estruturas:
+
+1. **ser + de + lugar**: *Soy de Colombia. / Somos de Barcelona.*
+2. **ser + adjetivo de nacionalidade**: *Es mexicana. / Son franceses.*
+
+O adjetivo concorda em gênero e número: *español / española*, *italianos / italianas*. Os padrões mais comuns são -o/-a, consoante + a e -és/-esa.
+
+Os adjetivos de nacionalidade se escrevem com **minúscula**. Para só informar, não se usa artigo: *Es española.* Ao caracterizar, pode usar: *Es una española muy simpática.*
+! Estoy de Francia. → Soy de Francia. *Estar de* não indica origem.
+! Soy Española. → Soy española. Nacionalidade vai em minúscula.
+= Soy de Perú. | Sou do Peru.
+= Ella es inglesa. | Ela é inglesa.
+= Nosotros somos alemanes. | Nós somos alemães.
+= ¿De dónde eres? | De onde você é?
+@grammar-genero-sustantivos
+# Todo substantivo em espanhol é masculino ou feminino.
+**Costumam ser masculinos**: terminados em **-o** (*el libro*), **-or** (*el amor*; exceção: *la flor*), **-aje** (*el viaje*), e os dias da semana.
+
+**Costumam ser femininos**: terminados em **-a** (*la casa*), **-ción, -sión, -dad, -tad, -tud** (*la canción*), e as letras (*la a*).
+
+Há exceções importantes: *el día, el mapa, la mano, la radio*. Muitos terminados em **-ma** de origem grega são masculinos (*el problema, el sistema*), mas não todos (*la crema*). Os terminados em **-ista** servem aos dois: *el/la dentista*.
+
+Atenção para quem fala português: vários mudam de gênero, como *el puente* (a ponte), *la leche* (o leite) e *el árbol* (a árvore). Aprenda o artigo junto com a palavra.
+! La problema. → El problema.
+! El día es bonita. → El día es bonito. O adjetivo concorda com o masculino.
+= El coche rojo. | O carro vermelho.
+= La canción es bonita. | A canção é bonita.
+= El problema es grave. | O problema é grave.
+= La mano izquierda. | A mão esquerda.
+@grammar-articulos-indefinidos
+# Un, una, unos, unas.
+Acompanham substantivos ainda não identificados.
+
+| | Singular | Plural |
+|---|---|---|
+| Masculino | un libro | unos libros |
+| Feminino | una casa | unas casas |
+
+Usos:
+- **Primeira menção**: *Hay un gato en el jardín.*
+- **Quantidade aproximada**: *Tiene unos treinta años.*
+- **Algo não específico**: *Busco un trabajo.*
+
+Depois de *ser*, ao só informar profissão, nacionalidade ou religião, não se usa: *Es profesor.* Ao caracterizar, usa-se: *Es un profesor excelente.*
+
+Antes de feminino com *a* tônico vai *un*: *un águila*.
+! Es una profesor excelente. → Es un profesor excelente.
+! Una agua fría. → Un agua fría. O adjetivo continua no feminino.
+= Necesito un bolígrafo. | Preciso de uma caneta.
+= Hay una farmacia cerca. | Há uma farmácia perto.
+= Tiene unas ideas muy buenas. | Tem umas ideias muito boas.
+= Es una arquitecta famosa. | Ela é uma arquiteta famosa.
+@grammar-adjetivos-posesivos
+# Mi, tu, su, nuestro, vuestro.
+Ficam **antes** do substantivo e concordam com a coisa possuída. Só *nuestro* e *vuestro* mudam também no gênero.
+
+| Possuidor | Singular | Plural |
+|---|---|---|
+| yo | mi | mis |
+| tú | tu | tus |
+| él/ella/usted | su | sus |
+| nosotros/as | nuestro/a | nuestros/as |
+| vosotros/as | vuestro/a | vuestros/as |
+| ellos/ellas/ustedes | su | sus |
+
+**Su/sus** pode ser dele, dela, do senhor, deles ou de vocês. Se houver dúvida, use *de + pronome*: *el libro de él*.
+
+Diferente do português, não se usa artigo antes: *mi libro* (e não "el mi libro").
+! La mi mochila. → Mi mochila.
+! Sus libro. → Su libro. / Sus libros. Concorde com o objeto.
+= Mi casa es pequeña. | Minha casa é pequena.
+= ¿Dónde están tus llaves? | Onde estão suas chaves?
+= Nuestra profesora es de Chile. | Nossa professora é do Chile.
+= Sus hijos son muy educados. | Os filhos dele são muito educados.
+@grammar-adjetivos-descriptivos
+# O adjetivo concorda com o substantivo e costuma vir depois dele.
+Concordam em **gênero e número**: *el libro interesante, los libros interesantes*.
+
+- Terminados em **-o** fazem o feminino em **-a**: *alto → alta*.
+- Terminados em **-e** ou consoante geralmente não mudam no gênero: *inteligente, feliz*.
+- Plural com **-s**, ou **-es** depois de consoante.
+
+Formas curtas: *bueno* e *malo* antes de masculino singular (*un buen amigo, un mal día*); *grande* vira **gran** antes de qualquer substantivo singular (*un gran día, una gran idea*).
+
+Vários adjetivos seguidos concordam todos: *una casa grande y luminosa*.
+! La casa blanco. → La casa blanca.
+! Un grande problema. → Un gran problema.
+= Un perro negro. | Um cachorro preto.
+= Una chica inteligente. | Uma menina inteligente.
+= Los edificios altos. | Os prédios altos.
+= Es un buen amigo. | É um bom amigo.
+@grammar-demostrativos
+# Este, ese, aquel: mostrar a distância.
+- **Este/esta/estos/estas**: perto de quem fala (*aquí*).
+- **Ese/esa/esos/esas**: perto de quem ouve ou a meia distância (*ahí*).
+- **Aquel/aquella/aquellos/aquellas**: longe dos dois (*allí*).
+
+As formas neutras **esto, eso, aquello** servem para ideias ou quando o objeto não é nomeado: *¿Qué es esto?*
+
+Antes do substantivo concordam com ele (*este coche, estas flores*); sozinhos, substituem-no: *—¿Qué camiseta quieres? —Esta.*
+
+Desde 2010, a Real Academia recomenda **não acentuar** os demonstrativos.
+! La este calle es muy ancha. → Esta calle es muy ancha. Não vai artigo antes.
+! No me gusta este. → No me gusta esto. Para uma situação, use o neutro.
+! Éste es mi coche. → Este es mi coche.
+= Este libro es muy interesante. | Este livro é muito interessante.
+= Esa casa de ahí es de mi tía. | Essa casa aí é da minha tia.
+= Aquel edificio es el más alto de la ciudad. | Aquele prédio é o mais alto da cidade.
+= ¿Qué es esto? | O que é isto?
+= Eso que me cuentas es increíble. | Isso que você me conta é incrível.
+@grammar-presente-regular
+# O presente dos verbos em -ar, -er e -ir.
+Usa-se para hábitos, fatos gerais e descrições, e também para pedidos (*¿Me pasas la sal?*) e futuro próximo (*Mañana te llamo*).
+
+| Pessoa | hablar | comer | vivir |
+|---|---|---|---|
+| yo | hablo | como | vivo |
+| tú | hablas | comes | vives |
+| él/ella/usted | habla | come | vive |
+| nosotros/as | hablamos | comemos | vivimos |
+| vosotros/as | habláis | coméis | vivís |
+| ellos/ellas/ustedes | hablan | comen | viven |
+
+*-er* e *-ir* só se diferenciam em *nosotros* (-emos / -imos) e *vosotros* (-éis / -ís). Negativas e perguntas não pedem verbo auxiliar: *No hablo francés. ¿Comes carne?*
+! Yo habla español. → Yo hablo español. A primeira pessoa termina em -o.
+! Nosotros comemos juntos? → ¿Nosotros comemos juntos?
+= Hablo español e inglés. | Falo espanhol e inglês.
+= ¿Comes en casa hoy? | Você vai comer em casa hoje?
+= Vivimos en el centro. | Moramos no centro.
+= Mis padres no trabajan los fines de semana. | Meus pais não trabalham nos fins de semana.
+@grammar-verbos-reflexivos
+# Levantarse, llamarse: verbos com me, te, se.
+O sujeito faz e recebe a ação. O pronome vem **antes** do verbo conjugado.
+
+| Pronome | levantarse |
+|---|---|
+| yo | me levanto |
+| tú | te levantas |
+| él/ella/usted | se levanta |
+| nosotros/as | nos levantamos |
+| vosotros/as | os levantáis |
+| ellos/ellas/ustedes | se levantan |
+
+No infinitivo e no gerúndio o pronome pode ir grudado no fim: *levantarme, levantándose*.
+
+Alguns verbos mudam de sentido: *llamar* (chamar, ligar) x *llamarse* (chamar-se); *ir* x *irse* (ir embora). Outros só parecem reflexivos, como *quejarse* (reclamar).
+
+No Brasil é comum omitir o pronome ("eu levanto cedo"); em espanhol ele é obrigatório.
+! Levanto a las siete. → Me levanto a las siete.
+! Se llamo Juan. → Me llamo Juan. O pronome concorda com o sujeito.
+= Me levanto a las siete. | Levanto às sete.
+= ¿A qué hora te acuestas? | A que horas você vai dormir?
+= Nos duchamos por la mañana. | Tomamos banho de manhã.
+= Ella se llama Carmen. | Ela se chama Carmen.
+@grammar-horas
+# Perguntar e dizer as horas.
+Pergunta: **¿Qué hora es?** (em partes da América, *¿Qué horas son?*).
+
+Resposta:
+- **Es la una** (só para 1h).
+- **Son las dos, tres, cuatro…**
+
+Minutos: *y cinco, y diez, y cuarto, y media* e *menos diez, menos cuarto*. Ex.: *Son las dos menos cuarto* (1h45).
+
+Para o horário de um evento: **a la una**, **a las dos**. Meio-dia e meia-noite: *Es mediodía / Es medianoche*, sem artigo. Em muitos lugares também se diz *Son las tres quince*.
+! Son la una y media. → Es la una y media.
+! A las una. → A la una.
+= ¿Qué hora es? — Son las tres y media. | Que horas são? — Três e meia.
+= La clase empieza a las nueve. | A aula começa às nove.
+= Son las dos menos cuarto. | São quinze para as duas.
+= Es la una en punto. | É uma em ponto.
+@grammar-gustar
+# Gustar funciona ao contrário de "gostar".
+Em *Me gusta el café*, o sujeito é **o café**: ele "agrada a mim". O verbo concorda com a coisa de que se gosta.
+
+| Pronome | Quem gosta |
+|---|---|
+| me | a mí |
+| te | a ti |
+| le | a él / ella / usted |
+| nos | a nosotros/as |
+| os | a vosotros/as |
+| les | a ellos / ellas / ustedes |
+
+- **Gusta**: coisa no singular ou verbo no infinitivo: *Me gusta bailar.*
+- **Gustan**: coisa no plural: *Me gustan los perros.*
+
+Não há "de" como em português. **A mí, a ti…** é opcional, para ênfase. Funcionam igual: *encantar, interesar, doler, importar*.
+! Yo gusto el café. → Me gusta el café.
+! Me gustan bailar. → Me gusta bailar. Com infinitivo, singular.
+= Me gusta el café. | Gosto de café.
+= ¿Te gustan las películas de terror? | Você gosta de filmes de terror?
+= A ella le gusta viajar. | Ela gosta de viajar.
+= Nos encanta la música latina. | Adoramos música latina.
+@grammar-tambien-tampoco
+# También (também) e tampoco (tampouco, também não).
+- **También**: concorda ou acrescenta em frase **afirmativa**: *— Me gusta el fútbol. — A mí también.*
+- **Tampoco**: concorda em frase **negativa**: *— No me gusta el frío. — A mí tampoco.*
+
+*Tampoco* já traz a negação, então antes do verbo não se acrescenta *no*: *Yo tampoco lo sé.* Se vier depois do verbo, aí sim: *No lo sé tampoco.*
+! Yo no tampoco voy. → Yo tampoco voy.
+! — No me gusta. — Yo también. → — A mí tampoco.
+= — Me gusta leer. — A mí también. | — Gosto de ler. — Eu também.
+= — No he ido al cine. — Yo tampoco. | — Não fui ao cinema. — Eu também não.
+= Ella también habla francés. | Ela também fala francês.
+= Él tampoco sabe la respuesta. | Ele também não sabe a resposta.
+@grammar-muy-mucho
+# Muy (muito) com adjetivo; mucho com substantivo e verbo.
+- **Muy**, invariável, antes de **adjetivos** e **advérbios**: *Es muy alto. Habla muy rápido.*
+- **Mucho/a/os/as** antes de **substantivos**, concordando: *mucho dinero, mucha gente, muchas horas*.
+- **Mucho** depois de **verbos**, invariável: *Trabaja mucho.*
+
+Exceção: diante de comparativos se usa *mucho*: *mucho mejor, mucho peor, mucho mayor, mucho menor*.
+
+Em português "muito" faz os dois papéis, por isso a confusão é comum.
+! Estoy mucho cansado. → Estoy muy cansado.
+! Tengo muy dinero. → Tengo mucho dinero.
+= La película es muy interesante. | O filme é muito interessante.
+= Tengo mucha hambre. | Estou com muita fome.
+= Estudia mucho todos los días. | Estuda muito todos os dias.
+= Este diccionario es mucho mejor. | Este dicionário é muito melhor.
+@grammar-estar
+# Estar: lugar, estados e ações em andamento.
+- **Lugar** de pessoas e coisas: *Estoy en casa. El banco está en la plaza.*
+- **Estados e resultados**: *Estoy cansado. La puerta está abierta.*
+- **Ação em andamento**: *estar* + gerúndio: *Estoy estudiando. Está lloviendo.*
+
+yo estoy · tú estás · él está · nosotros estamos · vosotros estáis · ellos están
+
+Gerúndio: -ar → **-ando** (*hablando*); -er/-ir → **-iendo** (*comiendo*). Irregulares comuns: *leyendo, durmiendo, diciendo*.
+
+Origem usa *ser* (*Soy de Madrid*), e o local de um **evento** também: *La reunión es en el salón.* A oposição não é sempre "permanente x passageiro": *Madrid está en España* e *Soy joven*.
+! Soy en la oficina. → Estoy en la oficina.
+! Estoy estudiar español. → Estoy estudiando español.
+= ¿Dónde está el supermercado? | Onde fica o supermercado?
+= Estoy muy contento hoy. | Estou muito contente hoje.
+= Estamos aprendiendo español. | Estamos aprendendo espanhol.
+= La puerta está abierta. | A porta está aberta.
+@grammar-hay
+# Hay: "há", "tem".
+**Hay** é a forma impessoal de *haber* no presente e **não muda** no plural:
+
+- *Hay un gato en el jardín.*
+- *Hay tres libros en la mesa.*
+
+Negativa: *No hay leche.* Pergunta: *¿Hay un banco cerca?* No passado usa-se **había / hubo** e no futuro **habrá**.
+
+Vai com artigo indefinido, número ou sem artigo (*Hay gente*). Com artigo definido usa-se *estar*: *El libro está en la mesa.*
+
+Não confunda **hay** (há), **ahí** (aí) e **ay** (ai!).
+! Hayn muchos coches. → Hay muchos coches.
+! Ahí un problema. → Hay un problema.
+= Hay una farmacia en la esquina. | Há uma farmácia na esquina.
+= ¿Hay leche en la nevera? | Tem leite na geladeira?
+= No hay muchas opciones. | Não há muitas opções.
+= En el parque hay niños jugando. | No parque há crianças brincando.
+@grammar-preposiciones-lugar
+# Dizer onde algo está.
+| Preposição | Sentido | Exemplo |
+|---|---|---|
+| en | em, dentro, sobre | en la mesa |
+| sobre / encima de | em cima | sobre la mesa |
+| debajo de | embaixo | debajo de la cama |
+| al lado de | ao lado | al lado del banco |
+| delante de | na frente | delante del edificio |
+| detrás de | atrás | detrás de la puerta |
+| entre | entre | entre la farmacia y el bar |
+| dentro de / fuera de | dentro / fora | dentro del armario |
+| cerca de / lejos de | perto / longe | lejos del centro |
+
+As compostas levam **de** (e *de + el* vira **del**). **Entre** não leva *de*.
+! Está al lado la puerta. → Está al lado de la puerta.
+= El gato está debajo de la mesa. | O gato está embaixo da mesa.
+= Hay un parque detrás del colegio. | Há um parque atrás da escola.
+= Mi casa está entre la farmacia y el banco. | Minha casa fica entre a farmácia e o banco.
+= Las llaves están dentro del bolso. | As chaves estão dentro da bolsa.
+@grammar-ir-a-futuro
+# Ir a + infinitivo: planos e futuro próximo.
+É a forma mais comum de falar de **planos**, **intenções** e previsões com sinais no presente (*Va a llover*).
+
+| Pessoa | viajar |
+|---|---|
+| yo | voy a viajar |
+| tú | vas a viajar |
+| él/ella/usted | va a viajar |
+| nosotros/as | vamos a viajar |
+| vosotros/as | vais a viajar |
+| ellos/ellas/ustedes | van a viajar |
+
+É mais coloquial que o futuro simples (*viajaré*). Em português dizemos "vou viajar", sem preposição; em espanhol o **a** é obrigatório.
+! Voy estudiar. → Voy a estudiar.
+= Voy a estudiar medicina. | Vou estudar medicina.
+= ¿Vas a venir a la fiesta? | Você vai vir à festa?
+= Ellos van a viajar a México este verano. | Eles vão viajar ao México neste verão.
+= Va a llover, mira las nubes. | Vai chover, olha as nuvens.
+@grammar-querer-poder
+# Querer e poder, seguidos de infinitivo.
+**Querer** (e → ie), desejo: quiero, quieres, quiere, queremos, queréis, quieren.
+
+**Poder** (o → ue), capacidade ou permissão: puedo, puedes, puede, podemos, podéis, pueden.
+
+*Nosotros* e *vosotros* não mudam a vogal. Os dois vêm seguidos do infinitivo **sem preposição**: *Quiero salir. ¿Puedo entrar?* *Querer* também aceita substantivo: *Quiero agua.*
+! Quiero a comer. → Quiero comer.
+! ¿Puedo de entrar? → ¿Puedo entrar?
+= Quiero viajar a Argentina. | Quero viajar para a Argentina.
+= ¿Puedes ayudarme? | Você pode me ajudar?
+= No podemos salir esta noche. | Não podemos sair esta noite.
+= Ella quiere ser profesora. | Ela quer ser professora.
+@grammar-dias-semana
+# Dias da semana e expressões de tempo.
+*lunes, martes, miércoles, jueves, viernes, sábado, domingo* — todos **masculinos** e em **minúscula**, assim como os meses.
+
+- **el + dia**: um dia específico: *El lunes voy al médico.*
+- **los + dia**: rotina: *Los sábados juego al tenis.*
+
+De *lunes* a *viernes* o plural não muda: *los lunes*.
+
+Outras expressões: *por la mañana / la tarde / la noche; hoy, ayer, mañana, pasado mañana; esta semana, el mes que viene, el año pasado.*
+! En lunes voy al gimnasio. → El lunes voy al gimnasio.
+! Trabajo los Martes. → Trabajo los martes.
+= El martes tengo una reunión. | Na terça tenho uma reunião.
+= Los domingos descansamos. | Aos domingos descansamos.
+= Mi cumpleaños es en abril. | Meu aniversário é em abril.
+= Estudio español por las mañanas. | Estudo espanhol de manhã.

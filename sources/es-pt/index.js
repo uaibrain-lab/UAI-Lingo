@@ -1,0 +1,22 @@
+// Explicações de gramática do espanhol em português (sources/es-pt/grammar-<nível>.txt).
+// Formato: @chave, "# conceito", regra em markdown, "! errado → certo. nota" e "= exemplo | tradução".
+import {readFileSync,existsSync} from 'node:fs';
+export function parseGrammar(raw){
+ return new Map(raw.split(/^@/m).slice(1).map(block=>{const [key,...lines]=block.trimEnd().split('\n');
+  const concept=lines.filter(l=>l.startsWith('# ')).map(l=>l.slice(2)).join(' '),mistakes=lines.filter(l=>l.startsWith('! ')).map(l=>l.slice(2)),
+   examples=lines.filter(l=>l.startsWith('= ')).map(l=>{const [source,target]=l.slice(2).split(' | ');return {source,target};});
+  const rule=lines.filter(l=>!/^(# |! |= )/.test(l)).join('\n').trim();return [key.trim(),{concept,rule,mistakes,examples}];}));
+}
+export const grammar=new Map(['a1','a2','b1','b2','c1','c2'].flatMap(level=>{const url=new URL(`./grammar-${level}.txt`,import.meta.url);return existsSync(url)?[...parseGrammar(readFileSync(url,'utf8'))]:[];}));
+// Itens do material original que marcavam como erro uma frase correta.
+const WRONG_ITEMS=['Vamos a la playa mañana.'];
+export function addSpanishGrammar(units){
+ for(const lesson of units.flatMap(u=>u.lessons)){
+  const key=lesson.id.match(/^fl-es-es-(grammar-.+)-[0-9a-f]{12}$/)?.[1],pt=key&&grammar.get(key);if(!pt)continue;
+  const old=lesson.theory;
+  lesson.goal=lesson.description=pt.concept;
+  lesson.theory={...old,lang:'pt',concept:pt.concept,rule:pt.rule,mistake:pt.mistakes.join('\n\n'),examples:pt.examples,original:{concept:old.concept,rule:old.rule,mistake:old.mistake}};
+  lesson.exercises=lesson.exercises.filter(q=>!(q.id.includes('-mistake-')&&q.choices?.some(c=>WRONG_ITEMS.includes(c))));
+  for(const q of lesson.exercises){if(!q.id.includes('-mistake-'))continue;const note=pt.mistakes.find(m=>m.includes('→ '+q.answer));if(note)q.tip=note.replace(/\*/g,'');}
+ }
+}
