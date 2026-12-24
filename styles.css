@@ -841,3 +841,8 @@ html[data-theme="light"] .muted.small,html[data-theme="light"] .muted{color:#566
  .journey-panel .panel-head span,.journey-panel .panel-head .muted,.foot-note span,.level-tabs button small,header.study-top span,.lesson-context>span,.run-footer .footer-count{font-size:11px}
 }
 @media(max-width:480px){.page-heading{flex-wrap:wrap}.page-heading>div:first-child{flex:1 1 100%}.page-heading .heading-count{flex-direction:row;align-items:baseline;gap:8px}}
+
+/* Teoria em etapas. */
+[hidden]{display:none!important}
+.theory-steps{display:flex;gap:8px;margin:18px 0}.theory-tab{flex:1;min-height:44px;border:0;border-bottom:3px solid var(--border);background:none;color:var(--muted);font-weight:800;font-size:12px}.theory-tab[aria-current=step]{color:var(--text);border-bottom-color:var(--purple)}
+@media(max-width:850px){.theory-actions.theory-dock{flex-direction:row;flex-wrap:wrap;align-items:stretch}.theory-actions.theory-dock>.btn{flex:1 1 40%;width:auto;order:0}.theory-actions.theory-dock>.btn.primary{flex-basis:100%;order:1}}

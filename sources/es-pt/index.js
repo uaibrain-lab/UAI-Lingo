@@ -68,3 +68,26 @@ export function addSpanishTests(units){
   unit.transferAssessment={skip:[...t,...d],placement:[t[0],d[0]]};
  }
 }
+
+// Partes curtas de "Expressões e revisão" (uma frase só): acrescenta questões objetivas para o superteste fechar.
+export function addSpanishReview(units){
+ const gloss=new Map(LEVELS.flatMap(l=>readFileSync(new URL(`./vocab-${l}.txt`,import.meta.url),'utf8').split('\n').filter(Boolean).map(line=>line.split(' | '))));
+ const objective=q=>['type','order','choice','listen','read','dialogue'].includes(q.type)&&q.answer;
+ for(const unit of units){
+  const phrases=unit.lessons.filter(l=>l.sourceRef?.kind==='phrasebook').flatMap(l=>(l.theory?.examples||[]).map(e=>e.source.trim()));
+  const level=unit.id.match(/-(?:unit|review)-([a-c][12])-/)?.[1];if(!level)continue;
+  const pool=[...new Set([...phrases,...units.filter(u=>u.id.includes(`-review-${level}-`)).flatMap(u=>u.lessons).filter(l=>l.sourceRef?.kind==='phrasebook').flatMap(l=>(l.theory?.examples||[]).map(e=>e.source.trim()))])];
+  for(const lesson of unit.lessons){
+   if(lesson.sourceRef?.kind!=='phrasebook'||lesson.exercises.filter(objective).length>=4)continue;
+   const phrase=lesson.theory?.examples?.[0]?.source.trim(),meaning=gloss.get(phrase);if(!phrase||!meaning)continue;
+   const others=pool.filter(x=>x!==phrase&&gloss.get(x)&&gloss.get(x)!==meaning).slice(0,3);if(others.length<3)continue;
+   const id=n=>`${lesson.id}-rev${n}`,tokens=phrase.split(' ');
+   const mixed=[...tokens].sort((a,b)=>a.localeCompare(b,'es'));if(mixed.join(' ')===phrase)mixed.reverse();
+   lesson.exercises.push(
+    {type:'choice',id:id(1),prompt:`Como se diz em espanhol: “${meaning}”?`,answer:phrase,choices:[phrase,...others],tip:`${phrase} = ${meaning}`,exactChoice:true},
+    {type:'choice',id:id(2),prompt:`O que significa?\n${phrase}`,answer:meaning,choices:[meaning,...others.map(x=>gloss.get(x))],tip:`${phrase} = ${meaning}`},
+    {type:'listen',id:id(3),prompt:'Ouça e selecione a expressão exata.',answer:phrase,speech:phrase,choices:[phrase,...others],tip:`Transcrição: ${phrase}`,exactChoice:true},
+    ...(tokens.length>1?[{type:'order',id:id(4),prompt:`Organize a expressão: “${meaning}”`,answer:phrase,tokens:mixed,tip:`Modelo: ${phrase}`}]:[]));
+  }
+ }
+}

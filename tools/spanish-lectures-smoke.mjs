@@ -15,3 +15,5 @@ for(const l of lectures){
  for(const q of l.questions){const options=[q.answer,...q.wrong];assert.equal(options.length,4,l.id);assert.equal(new Set(options).size,4,l.id);assert.ok(text.includes(q.proof),`${l.id}: ${q.proof}`);}
 }
 console.log('spanish-lectures-smoke ok: 42 textos de prática + 84 de prova');
+// Todo superteste do espanhol precisa abrir, inclusive nas unidades de revisão.
+for(const level of ['a1','a2','b1','b2','c1','c2'])for(const u of JSON.parse(gunzipSync(readFileSync(new URL(`../content/es-pt-a1-${level}.json.gz`,import.meta.url)))).units)for(const kind of ['skip','placement'])assert.ok(unitTestQuestions(u,kind).length,`${u.id} ${kind}`);
