@@ -51,7 +51,9 @@ export function unitTestQuestions(unit,kind='skip'){
  });
  if(pools.some(p=>p.length<required))return [];
  const questions=[];for(let i=0;i<required;i++)for(const pool of pools)questions.push(pool[i]);
- return questions;
+ // Textos inéditos somados à prova (espanhol): ampliam, sem substituir a cobertura por lição.
+ const extra=(unit.transferAssessment?.[kind]||[]).filter(q=>unit.lessons.some(l=>l.id===q.lessonId));
+ return [...questions,...extra.map(q=>({...q}))];
 }
 export function scoreUnitTest(unit,answers,kind='skip'){
  const qs=unitTestQuestions(unit,kind);

@@ -47,8 +47,24 @@ export const lectures=parseLectures(readFileSync(new URL('./lectures.txt',import
 export function addSpanishLectures(units){
  for(const lecture of lectures){
   const [level,n]=lecture.id.split('-'),unit=units.find(u=>u.id.includes(`-unit-${level}-unit-${n}-`));
-  const lesson=unit?.lessons.find(l=>l.sourceRef?.kind==='grammar');if(!lesson)throw Error(`Texto sem unidade: ${lecture.id}`);
+  // Prefere a lição de gramática com poucas questões objetivas (senão o superteste da unidade não fecha).
+  const grammarLessons=unit?.lessons.filter(l=>l.sourceRef?.kind==='grammar')||[];
+  const short=l=>l.exercises.filter(q=>['type','order','choice','listen','read','dialogue'].includes(q.type)&&q.answer&&!q.id.startsWith(l.id+'-lect')).length<4;
+  const lesson=grammarLessons.find(short)||grammarLessons[0];if(!lesson)throw Error(`Texto sem unidade: ${lecture.id}`);
   if(lesson.exercises.some(q=>q.id.startsWith(lesson.id+'-lect')))continue;
   lesson.exercises.push(...lecture.questions.map((q,i)=>({type:lecture.dialogue?'dialogue':'read',id:`${lesson.id}-lect${i+1}`,prompt:q.prompt,...(lecture.dialogue?{turns:lecture.turns}:{passage:lecture.passage}),choices:[q.answer,...q.wrong],answer:q.answer,tip:`O trecho que mostra isso: “${q.proof}”`})));
+ }
+}
+
+// Prova inédita (sources/es-pt/tests.txt): não repete textos da prática; soma-se às questões por lição.
+export const unitTests=parseLectures(readFileSync(new URL('./tests.txt',import.meta.url),'utf8'));
+export function addSpanishTests(units){
+ for(const unit of units){
+  const [,level,n]=unit.id.match(/-unit-([a-c][12])-unit-(\d+)-/)||[];if(!level)continue;
+  const banks=['T','D'].map(k=>unitTests.find(t=>t.id===`${level}-${n}-${k}`));if(banks.some(b=>!b))continue;
+  const lessonId=(unit.lessons.find(l=>l.sourceRef?.kind==='grammar')||unit.lessons[0]).id;
+  const make=b=>b.questions.map((q,i)=>({type:b.dialogue?'dialogue':'read',id:`${unit.id}-prova-${b.id.slice(-1)}${i+1}`,lessonId,prompt:q.prompt,...(b.dialogue?{turns:b.turns}:{passage:b.passage}),choices:[q.answer,...q.wrong],answer:q.answer}));
+  const [t,d]=banks.map(make);
+  unit.transferAssessment={skip:[...t,...d],placement:[t[0],d[0]]};
  }
 }

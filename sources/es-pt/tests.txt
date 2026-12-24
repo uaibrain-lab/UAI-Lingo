@@ -1,0 +1,440 @@
+@a1-1-T
+Me llamo Sofía y tengo veinte años. Soy de Valparaíso, en Chile, pero estudio en Santiago. Por las mañanas saludo a mi vecino, don Raúl, y él siempre me dice buenos días con una sonrisa.
+? De que cidade Sofía é? | De Valparaíso | De Santiago | De Lima | De Córdoba => Soy de Valparaíso
+? Quem ela cumprimenta de manhã? | O vizinho | O professor | O irmão | O chefe => saludo a mi vecino
+@a1-1-D
+Recepcionista: Buenas tardes. ¿Su nombre, por favor?
+Huésped: Buenas tardes. Me llamo Pedro Salas.
+Recepcionista: ¿Cómo se escribe su apellido?
+Huésped: Ese, a, ele, a, ese. Soy de Perú.
+? Quando a conversa acontece? | À tarde | De manhã | À noite | De madrugada => Buenas tardes
+? De que país é o hóspede? | Do Peru | Do Chile | Do México | Da Espanha => Soy de Perú
+@a1-2-T
+Mi amigo Kenji es japonés y vive en Barcelona desde enero. Es arquitecto y trabaja en una oficina pequeña. Su novia es francesa y da clases de música en una escuela.
+? Qual é a profissão de Kenji? | Arquiteto | Professor de música | Médico | Engenheiro => Es arquitecto
+? O que a namorada dele faz? | Dá aulas de música | Desenha casas | Estuda japonês | Trabalha num hospital => da clases de música
+@a1-2-D
+Laura: ¿Eres italiano?
+Marco: No, soy brasileño. Mis abuelos son italianos.
+Laura: ¿Y a qué te dedicas?
+Marco: Soy periodista.
+? Qual é a nacionalidade de Marco? | Brasileira | Italiana | Argentina | Portuguesa => soy brasileño
+? No que ele trabalha? | É jornalista | É professor | É cozinheiro | É estudante => Soy periodista
+@a1-3-T
+Esta es una foto de mi familia. El hombre con gafas es mi tío Andrés, que es muy gracioso. La chica alta de pelo largo es mi prima Inés. Mis abuelos están sentados delante.
+? Quem usa óculos? | O tio | O avô | A prima | O narrador => El hombre con gafas es mi tío Andrés
+? Onde estão os avós? | Sentados na frente | Em pé atrás | Fora da foto | Ao lado da prima => Mis abuelos están sentados delante
+@a1-3-D
+Nico: ¿Tienes hermanos?
+Vera: Sí, un hermano mayor. Se llama Hugo.
+Nico: ¿Cómo es?
+Vera: Es delgado, moreno y un poco tímido.
+? Quantos irmãos Vera menciona? | Um irmão mais velho | Duas irmãs | Um irmão mais novo | Nenhum => un hermano mayor
+? Como é Hugo? | Magro e um pouco tímido | Alto e loiro | Gordo e falante | Baixo e ruivo => Es delgado, moreno y un poco tímido
+@a1-4-T
+Los lunes me despierto temprano, me ducho y salgo de casa sin desayunar. Como en la universidad con mis compañeros y por la noche preparo una sopa. Me acuesto antes de las once.
+? O que a pessoa não faz antes de sair? | Tomar café da manhã | Tomar banho | Acordar | Vestir-se => salgo de casa sin desayunar
+? Onde ela almoça? | Na universidade | Em casa | Num restaurante | No trabalho => Como en la universidad
+@a1-4-D
+Jefe: ¿A qué hora empiezas a trabajar?
+Empleada: Empiezo a las nueve y termino a las cinco.
+Jefe: ¿Comes en la oficina?
+Empleada: No, como en casa porque vivo cerca.
+? A que horas ela termina? | Às cinco | Às nove | Às três | Às seis => termino a las cinco
+? Por que almoça em casa? | Porque mora perto | Porque a comida é cara | Porque não tem pausa | Porque cozinha para os filhos => porque vivo cerca
+@a1-5-T
+A Clara le gustan los animales y le encanta caminar por el parque. No le gusta el fútbol. Los domingos cocina para sus amigos, porque disfruta mucho probando recetas nuevas.
+? Do que Clara não gosta? | De futebol | De animais | De caminhar | De cozinhar => No le gusta el fútbol
+? O que ela faz aos domingos? | Cozinha para os amigos | Joga futebol | Trabalha no parque | Cuida de animais => cocina para sus amigos
+@a1-5-D
+Teo: ¿Te gusta el café?
+Ada: No mucho. Prefiero el té.
+Teo: A mí me encanta, sobre todo por la mañana.
+? O que Ada prefere? | Chá | Café | Suco | Leite => Prefiero el té
+? Quando Teo mais gosta de café? | De manhã | À noite | Depois do almoço | No fim de semana => sobre todo por la mañana
+@a1-6-T
+Mi casa está en una calle tranquila. Delante hay un parque y detrás hay una escuela. La parada del autobús está a dos minutos, junto a la panadería de la esquina.
+? O que há na frente da casa? | Um parque | Uma escola | Uma padaria | Um banco => Delante hay un parque
+? Onde fica o ponto de ônibus? | Ao lado da padaria | Atrás da escola | Dentro do parque | Longe do bairro => junto a la panadería
+@a1-6-D
+Chico: ¿Hay un supermercado por aquí?
+Chica: Sí, hay uno enfrente de la estación.
+Chico: ¿Cómo voy?
+Chica: Toma la segunda calle a la izquierda.
+? Onde fica o supermercado? | Em frente à estação | Atrás do banco | Ao lado do hospital | Na praça => enfrente de la estación
+? Que rua ele deve pegar? | A segunda à esquerda | A primeira à direita | A terceira à esquerda | A avenida principal => la segunda calle a la izquierda
+@a1-7-T
+Mañana por la mañana voy a estudiar para el examen. Por la tarde voy a ir al dentista y por la noche voy a quedarme en casa. El sábado voy a celebrar con mis amigos.
+? O que a pessoa fará à tarde? | Ir ao dentista | Estudar | Ficar em casa | Comemorar => voy a ir al dentista
+? Quando vai comemorar? | No sábado | Amanhã à noite | No domingo | Depois do dentista => El sábado voy a celebrar
+@a1-7-D
+Rita: ¿Qué vas a hacer en las vacaciones?
+Saúl: Voy a visitar a mis tíos en Cuzco.
+Rita: ¿Vas a ir en avión?
+Saúl: No, voy a viajar en autobús.
+? Quem Saúl vai visitar? | Os tios | Os avós | Um amigo | Os pais => visitar a mis tíos
+? Como vai viajar? | De ônibus | De avião | De trem | De carro => voy a viajar en autobús
+@a2-1-T
+El domingo pasado nos levantamos tarde y salimos a andar en bicicleta. Empezó a llover, así que volvimos pronto. Mi hermana hizo chocolate caliente y vimos una película antigua.
+? Por que voltaram cedo? | Começou a chover | A bicicleta quebrou | Estavam com fome | Ficou escuro => Empezó a llover
+? O que a irmã fez? | Chocolate quente | Um bolo | O jantar | Pipoca => Mi hermana hizo chocolate caliente
+@a2-1-D
+Ana: ¿Dónde estuviste ayer?
+Beto: Estuve en el museo con mi clase.
+Ana: ¿Viste la exposición nueva?
+Beto: No pude; cerraron la sala a las dos.
+? Onde Beto esteve? | No museu | Na biblioteca | No cinema | Em casa => Estuve en el museo
+? Por que não viu a exposição? | Fecharam a sala | Não tinha ingresso | Chegou tarde de ônibus | Não quis => cerraron la sala a las dos
+@a2-2-T
+Antes mi barrio era muy silencioso. Había huertas y pocas casas. Los niños íbamos a la escuela caminando y los vecinos se conocían por el nombre. Ahora todo es distinto.
+? O que havia no bairro antes? | Hortas e poucas casas | Prédios altos | Muitas lojas | Uma estação => Había huertas y pocas casas
+? Como as crianças iam à escola? | A pé | De ônibus | De carro | De bicicleta => íbamos a la escuela caminando
+@a2-2-D
+Nieta: Abuela, ¿qué hacías de joven?
+Abuela: Trabajaba en una tienda y los sábados bailaba.
+Nieta: ¿Tenías televisión?
+Abuela: No, escuchábamos la radio.
+? Onde a avó trabalhava? | Numa loja | Numa rádio | Numa escola | Numa fábrica => Trabajaba en una tienda
+? O que usavam em vez de televisão? | O rádio | O jornal | O cinema | O telefone => escuchábamos la radio
+@a2-3-T
+Mi compañera me pidió los apuntes de historia. Se los mandé por correo anoche. También me preguntó por el diccionario, pero no lo tengo: se lo presté a Julián la semana pasada.
+? O que foi enviado à colega? | As anotações de história | O dicionário | Um livro de arte | Uma foto => Se los mandé por correo anoche
+? Com quem está o dicionário? | Com Julián | Com a colega | Com o narrador | Na biblioteca => se lo presté a Julián
+@a2-3-D
+Cliente: Quiero estos zapatos. ¿Me los puedo probar?
+Vendedor: Claro. Se los traigo en su número.
+Cliente: Si me quedan bien, me los llevo.
+? O que o cliente quer experimentar? | Sapatos | Uma camisa | Um casaco | Um chapéu => Quiero estos zapatos
+? Em que condição vai levar? | Se servirem bem | Se houver desconto | Se forem pretos | Se o amigo gostar => Si me quedan bien
+@a2-4-T
+Comparé dos hoteles para el viaje. El primero es tan caro como el segundo, pero está más cerca de la playa. El segundo tiene peores desayunos, así que reservé el primero.
+? Os preços dos hotéis são: | Iguais | O primeiro é mais caro | O segundo é mais caro | Não informados => es tan caro como el segundo
+? Por que o primeiro foi escolhido? | Fica mais perto da praia e o café é melhor | É mais barato | Tem piscina maior | Fica no centro => está más cerca de la playa
+@a2-4-D
+Olga: ¿Cuál de los dos móviles te gusta?
+Iker: El negro. Es menos pesado que el azul.
+Olga: Pero el azul tiene la mejor cámara.
+? Por que Iker gosta do preto? | É menos pesado | É mais barato | Tem câmera melhor | É maior => Es menos pesado que el azul
+? Que vantagem tem o azul? | A melhor câmera | Mais bateria | Menor preço | Tela maior => el azul tiene la mejor cámara
+@a2-5-T
+Para dormir mejor, sigue estos consejos. Apaga el móvil una hora antes de acostarte. No bebas café por la tarde. Abre la ventana un rato y procura levantarte siempre a la misma hora.
+? O que fazer uma hora antes de deitar? | Desligar o celular | Tomar café | Fazer exercício | Comer bem => Apaga el móvil una hora antes
+? O que evitar à tarde? | Café | Água | Abrir a janela | Caminhar => No bebas café por la tarde
+@a2-5-D
+Hijo: Estoy muy cansado y tengo examen mañana.
+Padre: Entonces no estudies toda la noche. Cena algo ligero y acuéstate temprano.
+Hijo: Vale, repaso media hora y me voy a la cama.
+? O que o pai desaconselha? | Estudar a noite toda | Jantar | Dormir cedo | Revisar => no estudies toda la noche
+? Quanto tempo o filho vai revisar? | Meia hora | Duas horas | A noite toda | Nada => repaso media hora
+@a2-6-T
+En el futuro viviremos en casas que gastarán menos energía. Habrá más árboles en las calles y mucha gente irá al trabajo en bicicleta. Quizá los coches ya no harán ruido.
+? O que haverá nas ruas? | Mais árvores | Mais carros | Menos bicicletas | Mais lojas => Habrá más árboles
+? Como muitos irão ao trabalho? | De bicicleta | De avião | De carro barulhento | A cavalo => irá al trabajo en bicicleta
+@a2-6-D
+Gema: ¿Te gustaría trabajar en otro país?
+Raúl: Sí, me encantaría. Primero mejoraré mi inglés.
+Gema: ¿Y adónde irías?
+Raúl: Iría a Canadá.
+? O que Raúl fará primeiro? | Melhorar o inglês | Comprar a passagem | Pedir demissão | Estudar francês => Primero mejoraré mi inglés
+? Para onde iria? | Para o Canadá | Para a Austrália | Para a Irlanda | Para o Japão => Iría a Canadá
+@a2-7-T
+Era una noche de invierno y nevaba mucho. Estábamos cenando cuando alguien llamó a la puerta. Era un viajero que había perdido el camino. Le dimos sopa y una manta.
+? O que faziam quando bateram à porta? | Jantavam | Dormiam | Liam | Saíam => Estábamos cenando
+? Quem era? | Um viajante perdido | Um vizinho | O carteiro | Um parente => un viajero que había perdido el camino
+@a2-7-D
+Lola: No sabes lo que me pasó. Perdí el último tren.
+Dani: ¿Y qué hiciste?
+Lola: Llamé a mi prima, que vivía cerca, y dormí en su sofá.
+? O que Lola perdeu? | O último trem | A carteira | O celular | As chaves => Perdí el último tren
+? Onde dormiu? | No sofá da prima | Na estação | Num hotel | No trem => dormí en su sofá
+@b1-1-T
+El profesor nos pide que entreguemos el trabajo el viernes. Prefiere que lo hagamos en parejas y no quiere que copiemos de internet. Espero que mi compañero tenga tiempo el miércoles.
+? Como o professor prefere o trabalho? | Em duplas | Individual | Em grupos grandes | Oral => que lo hagamos en parejas
+? O que ele proíbe? | Copiar da internet | Entregar antes | Usar livros | Pedir ajuda => no quiere que copiemos de internet
+@b1-1-D
+Carla: Necesito que me ayudes con la cena.
+Omar: Claro. ¿Quieres que pique las cebollas?
+Carla: Sí, y que no pongas demasiada sal.
+? O que Omar se oferece para fazer? | Picar as cebolas | Lavar a louça | Comprar pão | Pôr a mesa => que pique las cebollas
+? O que Carla pede sobre o sal? | Que não ponha demais | Que compre mais | Que não use nada | Que ponha no fim => no pongas demasiada sal
+@b1-2-T
+Me alegra que hayas aprobado. Es normal que estés cansado después de tantos meses. Te aconsejo que descanses unos días antes de que empiecen las prácticas en la empresa.
+? Por que a pessoa está contente? | O outro foi aprovado | Vai viajar | Conseguiu emprego | Terminou o estágio => Me alegra que hayas aprobado
+? Que conselho dá? | Descansar antes do estágio | Estudar mais | Desistir do estágio | Procurar outra empresa => que descanses unos días
+@b1-2-D
+Pili: Dudo que el autobús llegue a tiempo.
+Quim: Es posible que haya atasco. ¿Tomamos el metro?
+Pili: Buena idea, para que no perdamos la función.
+? Do que Pili duvida? | Que o ônibus chegue a tempo | Que o metrô funcione | Que haja ingresso | Que Quim venha => Dudo que el autobús llegue a tiempo
+? Por que pegar o metrô? | Para não perder o espetáculo | Por ser mais barato | Porque chove | Para passear => para que no perdamos la función
+@b1-3-T
+Cuando llegamos al cine, la película ya había empezado. Nunca me había pasado algo así. Desde entonces he aprendido a salir con tiempo y no he vuelto a llegar tarde.
+? O que tinha acontecido quando chegaram? | O filme já tinha começado | O cinema tinha fechado | Os ingressos acabaram | O filme fora cancelado => la película ya había empezado
+? O que mudou desde então? | Passou a sair com antecedência | Deixou de ir ao cinema | Comprou um carro | Chega sempre tarde => he aprendido a salir con tiempo
+@b1-3-D
+Nuria: ¿Ya has leído el informe?
+Sergio: Todavía no. Cuando abrí el correo, ya lo habían borrado.
+Nuria: Qué raro. Yo lo he reenviado hoy.
+? Sergio já leu o relatório? | Ainda não | Sim, ontem | Sim, duas vezes | Não pretende => Todavía no
+? O que Nuria fez hoje? | Reenviou o relatório | Apagou o correio | Escreveu outro | Ligou para Sergio => lo he reenviado hoy
+@b1-4-T
+En este pueblo se celebra una feria cada otoño. Las calles son decoradas por los propios vecinos y se venden productos locales. El año pasado fue visitada por miles de personas.
+? Quem decora as ruas? | Os próprios moradores | A prefeitura | Uma empresa | Os turistas => decoradas por los propios vecinos
+? O que se vende? | Produtos locais | Roupas importadas | Carros | Livros antigos => se venden productos locales
+@b1-4-D
+Vecino: ¿Se sabe cuándo abrirán el puente?
+Vecina: Se dice que en junio. Fue cerrado por razones de seguridad.
+Vecino: Entonces habrá que seguir dando la vuelta.
+? Por que a ponte foi fechada? | Por segurança | Por falta de dinheiro | Por uma festa | Pela chuva de ontem => cerrado por razones de seguridad
+? Quando dizem que abrirá? | Em junho | Amanhã | Em janeiro | Nunca => Se dice que en junio
+@b1-5-T
+La profesora que me enseñó a leer se llamaba Amparo. La escuela donde trabajaba ya no existe, pero conservo el cuaderno en el que ella escribió una frase de ánimo.
+? O que já não existe? | A escola | O caderno | A frase | A lembrança => La escuela donde trabajaba ya no existe
+? Onde está a frase de incentivo? | Num caderno | Numa carta | Numa parede | Num diploma => el cuaderno en el que ella escribió
+@b1-5-D
+Fede: ¿Conoces a la chica con la que habla Tomás?
+Sol: Sí, es la vecina cuyo coche siempre está mal aparcado.
+Fede: Ah, la que trabaja en la farmacia.
+? Quem é a moça? | A vizinha do carro mal estacionado | A irmã de Tomás | A professora de Sol | A chefe de Fede => la vecina cuyo coche siempre está mal aparcado
+? Onde ela trabalha? | Na farmácia | No estacionamento | Na escola | No banco => trabaja en la farmacia
+@b1-6-T
+Si hiciera buen tiempo, iríamos a la montaña. Si sigue lloviendo, nos quedaremos en casa y jugaremos a las cartas. Yo que tú traería un paraguas, por si acaso.
+? O que farão se continuar chovendo? | Ficarão em casa jogando cartas | Irão à montanha | Voltarão amanhã | Irão ao cinema => nos quedaremos en casa
+? O que o narrador recomenda? | Levar um guarda-chuva | Levar cartas | Não sair nunca | Comprar botas => Yo que tú traería un paraguas
+@b1-6-D
+Ema: ¿Qué harías si ganaras la lotería?
+Leo: Pagaría la casa de mis padres.
+Ema: Yo, si pudiera, viajaría un año entero.
+? O que Leo faria? | Pagaria a casa dos pais | Viajaria um ano | Compraria um carro | Pararia de estudar => Pagaría la casa de mis padres
+? O que Ema faria? | Viajaria por um ano | Abriria um negócio | Guardaria o dinheiro | Compraria uma casa => viajaría un año entero
+@b1-7-T
+El director anunció que la biblioteca cerraría en agosto. Explicó que iban a cambiar las ventanas. Sin embargo, aseguró que los préstamos seguirían funcionando desde la escuela.
+? Quando a biblioteca fechará? | Em agosto | Em junho | Já fechou | No ano que vem => cerraría en agosto
+? O que continuará funcionando? | Os empréstimos | As aulas na biblioteca | A sala de leitura | O café => los préstamos seguirían funcionando
+@b1-7-D
+Iris: ¿Qué te dijo el mecánico?
+Paco: Que el coche no estaría listo hasta el lunes.
+Iris: ¿Y por qué?
+Paco: Me explicó que faltaba una pieza; por eso tardará.
+? Quando o carro ficará pronto? | Não antes de segunda | Hoje | Sábado | Em um mês => no estaría listo hasta el lunes
+? Por que a demora? | Falta uma peça | Falta pagamento | O mecânico viajou | A oficina fecha => faltaba una pieza
+@b2-1-T
+Ojalá el ayuntamiento hubiera consultado a los vecinos antes de talar los árboles. Aunque hubiera tenido razones técnicas, no creo que la gente lo hubiera recibido sin protestar.
+? O que o autor lamenta? | Não terem consultado os moradores | Terem plantado árvores | O preço da obra | O protesto => hubiera consultado a los vecinos
+? Mesmo com razões técnicas, a reação: | Provavelmente incluiria protestos | Seria de apoio total | Seria indiferente | Não aconteceria => no creo que la gente lo hubiera recibido sin protestar
+@b2-1-D
+Gala: Me extrañó que no vinieras anoche.
+Ciro: Habría ido si me hubieran avisado a tiempo.
+Gala: Te mandé un mensaje para que confirmaras.
+? Por que Ciro não foi? | Não avisaram a tempo | Estava doente | Não quis | Estava viajando => si me hubieran avisado a tiempo
+? Para que Gala mandou mensagem? | Para ele confirmar | Para cancelar | Para pedir dinheiro | Para se desculpar => para que confirmaras
+@b2-2-T
+Desde que empecé a correr, vengo durmiendo mucho mejor. Al principio acababa agotado y estuve a punto de dejarlo. Ahora llevo seis meses entrenando y sigo mejorando.
+? O que quase aconteceu no começo? | Desistir | Lesionar-se | Ganhar uma prova | Mudar de esporte => estuve a punto de dejarlo
+? Há quanto tempo treina? | Seis meses | Um ano | Seis semanas | Dois meses => llevo seis meses entrenando
+@b2-2-D
+Jefa: ¿Cómo va el informe?
+Técnico: Llevo escritas veinte páginas y acabo de revisar los datos.
+Jefa: ¿Vas a terminar hoy?
+Técnico: Me pongo a redactar las conclusiones ahora mismo.
+? Quantas páginas já escreveu? | Vinte | Doze | Duas | Nenhuma => Llevo escritas veinte páginas
+? O que vai fazer agora? | Começar as conclusões | Revisar os dados | Ir embora | Apresentar o relatório => Me pongo a redactar las conclusiones
+@b2-3-T
+La medida reduciría la contaminación. Ahora bien, afectaría a quienes no tienen otra forma de desplazarse. De ahí que varios barrios pidan más autobuses antes de aplicarla.
+? O que os bairros pedem? | Mais ônibus antes da medida | O cancelamento definitivo | Mais estacionamentos | Menos ônibus => pidan más autobuses antes de aplicarla
+? A expressão “ahora bien” introduz: | Uma ressalva | Um exemplo | Uma conclusão final | Uma causa => Ahora bien, afectaría
+@b2-3-D
+Lina: El proyecto salió bien, a pesar de los retrasos.
+Manu: Sí. Además, gastamos menos de lo previsto.
+Lina: En resumen, podemos repetir la experiencia.
+? O que atrapalhou o projeto? | Atrasos | Falta de verba | Poucas pessoas | Erros graves => a pesar de los retrasos
+? Sobre os gastos: | Foram menores que o previsto | Estouraram o orçamento | Foram iguais | Não se sabe => gastamos menos de lo previsto
+@b2-4-T
+Mi abuelo decía que no hay que tirar la toalla. Cuando cerró su taller, en vez de quedarse de brazos cruzados, empezó de cero vendiendo muebles restaurados en el mercado.
+? O que o avô aconselhava? | Não desistir | Não gastar | Não mudar de cidade | Não vender móveis => no hay que tirar la toalla
+? Depois de fechar a oficina, ele: | Recomeçou do zero | Ficou sem fazer nada | Aposentou-se | Abriu um banco => empezó de cero
+@b2-4-D
+Ali: ¿Vienes a la fiesta?
+Bea: Ni hablar. Estoy hecha polvo.
+Ali: Venga, no me dejes plantado.
+Bea: Vale, pero me voy en un abrir y cerrar de ojos.
+? Como Bea está? | Exausta | Animada | Irritada com Ali | Com fome => Estoy hecha polvo
+? O que Ali pede? | Que não o deixe na mão | Que leve comida | Que chegue tarde | Que durma => no me dejes plantado
+@b2-5-T
+Defender que los libros en papel van a desaparecer es precipitado. Es verdad que la lectura digital crece; no obstante, muchos lectores alternan ambos formatos según la ocasión.
+? Qual é a posição do autor? | É precipitado prever o fim do papel | O papel já acabou | Só o digital presta | Ninguém lê mais => es precipitado
+? O que muitos leitores fazem? | Alternam os dois formatos | Abandonam o papel | Rejeitam o digital | Leem menos => alternan ambos formatos
+@b2-5-D
+Vito: A mi juicio, los deberes no sirven para nada.
+Noa: No estoy del todo de acuerdo. Depende de cómo sean.
+Vito: ¿Por ejemplo?
+Noa: Leer en casa ayuda; copiar diez veces, no.
+? Noa concorda com Vito? | Não totalmente | Totalmente | Não quer opinar | Concorda depois de pensar => No estoy del todo de acuerdo
+? Que tarefa ela considera útil? | Ler em casa | Copiar dez vezes | Decorar listas | Nenhuma => Leer en casa ayuda
+@b2-6-T
+Nadie en el puerto recordaba un invierno tan largo. El viejo pescador miraba el horizonte como quien espera una carta. Al amanecer, por fin, asomó una vela blanca.
+? O que o pescador faz? | Olha o horizonte à espera | Escreve uma carta | Conserta a rede | Dorme no porto => miraba el horizonte como quien espera una carta
+? O que aparece ao amanhecer? | Uma vela branca | Uma carta | Uma tempestade | Um farol => asomó una vela blanca
+@b2-6-D
+Niña: ¿Y qué pasó con el zorro?
+Abuelo: Esperó a que todos durmieran y entró en el gallinero.
+Niña: ¿Lo pillaron?
+Abuelo: El perro, que no dormía, empezó a ladrar.
+? Quando a raposa entrou? | Quando achou que dormiam | Ao meio-dia | Antes do jantar | Com a porta trancada => Esperó a que todos durmieran
+? Quem deu o alarme? | O cachorro | O avô | A menina | As galinhas => El perro, que no dormía
+@b2-7-T
+Según un estudio difundido ayer, el consumo de agua en la ciudad habría bajado un diez por ciento. Fuentes municipales advierten, no obstante, que las cifras aún son provisionales.
+? O uso de “habría bajado” indica: | Informação não confirmada | Certeza absoluta | Uma ordem | Um desejo => habría bajado
+? O que dizem as fontes municipais? | Os números são provisórios | O consumo subiu | O estudo é falso | Haverá multa => las cifras aún son provisionales
+@b2-7-D
+Locutor: ¿Qué opina de la nueva ley?
+Portavoz: Valoramos el objetivo, pero nadie nos ha consultado.
+Locutor: ¿Presentarán cambios?
+Portavoz: Entregaremos nuestras propuestas la próxima semana.
+? Qual é a queixa? | Não foram consultados | O objetivo é ruim | A lei é antiga | Falta divulgação => nadie nos ha consultado
+? O que farão? | Entregar propostas na semana que vem | Ir à Justiça hoje | Apoiar sem mudanças | Fazer greve => Entregaremos nuestras propuestas la próxima semana
+@c1-1-T
+Quienquiera que lea el contrato advertirá que la garantía es limitada. Sea cual sea la interpretación de la empresa, el cliente conserva sus derechos mientras no los ceda por escrito.
+? O que qualquer leitor notará? | A garantia é limitada | O preço é alto | O prazo venceu | Não há contrato => la garantía es limitada
+? Até quando o cliente mantém os direitos? | Enquanto não os ceder por escrito | Por um ano | Até reclamar | Nunca os tem => mientras no los ceda por escrito
+@c1-1-D
+Delia: No porque lo diga el jefe tenemos que aceptarlo.
+Iván: Puede que tenga razón, por poco que nos guste.
+Delia: Que la tenga o no, quiero ver los números.
+? O que Delia quer antes de aceitar? | Ver os números | Falar com o chefe | Mais prazo | Um aumento => quiero ver los números
+? Iván admite que o chefe: | Talvez tenha razão | Está certamente errado | Não sabe nada | Vai desistir => Puede que tenga razón
+@c1-2-T
+El presente documento tiene por objeto informar a los usuarios de la interrupción del servicio. Se ruega disculpen las molestias. Las solicitudes pendientes se tramitarán a partir del lunes.
+? Para que serve o documento? | Informar a interrupção do serviço | Cobrar uma dívida | Anunciar vagas | Encerrar contratos => informar a los usuarios de la interrupción
+? Os pedidos pendentes: | Serão processados a partir de segunda | Foram cancelados | Devem ser refeitos | Já foram concluídos => se tramitarán a partir del lunes
+@c1-2-D
+Tutora: Su resumen afirma que el método es infalible.
+Alumno: ¿Es demasiado fuerte?
+Tutora: Sí. Convendría decir que ofrece resultados prometedores.
+Alumno: Lo reformularé.
+? Qual é o problema apontado? | A afirmação é categórica demais | O resumo é curto | Faltam autores | Há erros de ortografia => el método es infalible
+? O que a orientadora propõe? | Falar em resultados promissores | Apagar o resumo | Trocar de método | Acrescentar gráficos => resultados prometedores
+@c1-3-T
+En economía se habla de inflación cuando los precios suben de forma general y sostenida. Que un solo producto se encarezca un mes no basta: hace falta que la subida se extienda y persista.
+? Quando há inflação? | Alta geral e persistente dos preços | Um produto encarece | Os salários sobem | Há promoções => de forma general y sostenida
+? Um único produto mais caro num mês: | Não basta | Já é inflação | Indica crise | É deflação => no basta
+@c1-3-D
+Abogada: La cláusula es nula de pleno derecho.
+Cliente: ¿Eso qué quiere decir, en cristiano?
+Abogada: Que no produce ningún efecto, como si no existiera.
+? O que o cliente pede? | Uma explicação simples | Um desconto | Outra advogada | Uma cópia => en cristiano
+? O que significa a cláusula ser nula? | Não produz efeito | Deve ser paga | Vale por um ano | Pode ser renovada => no produce ningún efecto
+@c1-4-T
+La empresa anunció con orgullo su gran apuesta por la conciliación: a partir de ahora, los empleados podrán responder correos también desde la playa. Un avance conmovedor, sin duda.
+? Qual é o tom do texto? | Irônico | Celebrativo sincero | Neutro técnico | Nostálgico => Un avance conmovedor, sin duda
+? O que a medida realmente implica? | Trabalhar até nas férias | Mais folgas | Férias na praia pagas | Menos e-mails => responder correos también desde la playa
+@c1-4-D
+Kike: He aparcado solo en cinco maniobras.
+Mara: Un récord. Llamo a la prensa.
+Kike: Ríete, pero no he tocado ninguna farola.
+? A resposta de Mara é: | Uma brincadeira irônica | Um convite a jornalistas | Uma crítica séria | Um elogio técnico => Llamo a la prensa
+? Do que Kike se orgulha? | De não bater em nenhum poste | De estacionar numa manobra | De sair no jornal | De ter carro novo => no he tocado ninguna farola
+@c1-5-T
+Imaginen una biblioteca abierta de noche. Imaginen al estudiante que en casa no tiene silencio. No hablamos de un lujo, sino de una oportunidad. Apoyen la propuesta: cuesta poco y cambia mucho.
+? Que recurso abre o texto? | Repetir “imaginen” para envolver o público | Citar estatísticas | Contar uma piada | Atacar um adversário => Imaginen al estudiante
+? Como o orador define a biblioteca noturna? | Uma oportunidade, não um luxo | Um gasto inútil | Um luxo necessário | Uma obrigação legal => No hablamos de un lujo, sino de una oportunidad
+@c1-5-D
+Concejal: Ese parque costaría demasiado.
+Vecina: Entiendo su preocupación. ¿Y cuánto cuesta un barrio sin sombra?
+Concejal: No lo había planteado así.
+? Que estratégia a moradora usa? | Reconhece a objeção e a reformula | Ignora o vereador | Ameaça protestar | Muda de assunto => Entiendo su preocupación
+? Como o vereador reage? | Admite um ângulo novo | Recusa de vez | Aprova a obra | Fica ofendido => No lo había planteado así
+@c1-6-T
+En gran parte de América Latina se dice «ustedes» también entre amigos, mientras que en España se reserva «vosotros» para la confianza. Ninguna forma es más correcta: responden a normas distintas.
+? Em muita da América Latina, entre amigos se usa: | Ustedes | Vosotros | Usted no plural só formal | Tú no plural => se dice «ustedes»
+? O que o texto conclui? | Nenhuma forma é mais correta | A da Espanha é melhor | A americana é erro | “Vosotros” desapareceu => Ninguna forma es más correcta
+@c1-6-D
+Mexicana: ¿Me prestas tu pluma? Ahorita te la devuelvo.
+Español: ¿La pluma? Ah, el boli. Toma, y no tengas prisa.
+Mexicana: Gracias, qué padre.
+? Que palavra o espanhol usa para a caneta? | Boli | Pluma | Lapicera | Lápiz => el boli
+? “Qué padre” expressa: | Entusiasmo ou agrado | Uma pergunta sobre o pai | Irritação | Pressa => qué padre
+@c1-7-T
+El autor sostiene que las redes nos aíslan, pero solo aporta anécdotas propias. Su tesis quizá sea cierta; sin embargo, con esos ejemplos no queda demostrada, y conviene distinguir ambas cosas.
+? Qual é a fragilidade apontada? | Só há relatos pessoais | A tese é absurda | O texto é longo | Faltam opiniões => solo aporta anécdotas propias
+? O crítico afirma que a tese: | Pode ser verdadeira, mas não foi demonstrada | É falsa | Está provada | Não importa => quizá sea cierta
+@c1-7-D
+Profe: Resuma el artículo en una frase.
+Alumna: Propone ampliar el horario escolar.
+Profe: ¿Y su reserva principal?
+Alumna: Que no explica quién pagará las horas extra.
+? O que o artigo propõe? | Ampliar a jornada escolar | Reduzir as aulas | Pagar menos | Trocar professores => ampliar el horario escolar
+? Qual é a ressalva? | Não diz quem pagará | Não tem resumo | É antigo | Ignora os alunos => no explica quién pagará
+@c2-1-T
+Por más que se hubiera advertido del riesgo, pocos habrían imaginado que el río crecería tanto. Quien hoy asegure haberlo previsto todo quizá esté confundiendo la memoria con el deseo.
+? Poucos teriam imaginado: | Que o rio subiria tanto | Que haveria aviso | Que o rio secaria | Que alguém previra => que el río crecería tanto
+? O autor sugere que quem diz ter previsto tudo: | Talvez se engane | Diz a verdade | Deve ser premiado | Causou a cheia => confundiendo la memoria con el deseo
+@c2-1-D
+Aro: De habérmelo pedido, te habría prestado el coche.
+Nela: Lo di por imposible, como andabas tan liado...
+Aro: Para la próxima, pregunta, no vaya a ser que te equivoques otra vez.
+? Aro teria emprestado o carro se: | Ela tivesse pedido | Não estivesse ocupado | Ela pagasse | Fosse outro dia => De habérmelo pedido
+? Por que Nela não pediu? | Supôs que era impossível | Não sabe dirigir | Já tinha carro | Aro recusou antes => Lo di por imposible
+@c2-2-T
+No diré que la casa estaba vacía: la habitaban el polvo, los relojes parados y esa luz oblicua que entra sin permiso. Vacíos, lo que se dice vacíos, solo estábamos nosotros.
+? O que “habitava” a casa? | Poeira, relógios parados e luz | A família | Animais | Ninguém nem nada => el polvo, los relojes parados
+? Quem estava de fato vazio? | As pessoas que narram | A casa | Os relógios | A rua => solo estábamos nosotros
+@c2-2-D
+Editora: Ha escrito «lluvia mojada».
+Autor: Es deliberado; quiero que el lector tropiece.
+Editora: Entonces que tropiece una vez, no en cada página.
+? Por que o autor usou a redundância? | De propósito, para chamar atenção | Por descuido | Para encurtar | Por regra gramatical => quiero que el lector tropiece
+? O que a editora recomenda? | Usar o efeito com parcimônia | Proibir o efeito | Repetir em toda página | Trocar o título => que tropiece una vez
+@c2-3-T
+Traducir «sobremesa» por «dessert» sería un error: designa el rato de conversación que sigue a la comida. Cuando no existe un término equivalente, el mediador explica la costumbre en lugar de forzarla.
+? O que “sobremesa” designa em espanhol? | A conversa depois da refeição | O doce final | A toalha de mesa | O aperitivo => el rato de conversación
+? Sem termo equivalente, o mediador: | Explica o costume | Inventa uma palavra sem explicar | Omite | Traduz como “dessert” => explica la costumbre
+@c2-3-D
+Turista: ¿Qué le ha dicho el vendedor?
+Guía: Literalmente, que se lo deja por ser usted. Quiere decir que le hace una rebaja.
+Turista: ¿Y debo aceptar?
+Guía: Puede regatear sin ofenderle.
+? O que a frase do vendedor quer dizer? | Que oferece um desconto | Que não vende | Que o item é do turista de graça | Que o conhece => le hace una rebaja
+? O guia diz que pechinchar: | Não ofende | É proibido | É grosseiro | É obrigatório => sin ofenderle
+@c2-4-T
+La primera gramática del castellano la publicó Antonio de Nebrija en 1492. Hasta entonces, se consideraba que solo lenguas como el latín merecían reglas escritas; las habladas se aprendían sin ellas.
+? Quem publicou a primeira gramática castelhana? | Antonio de Nebrija | Cervantes | Alfonso X | Andrés Bello => Antonio de Nebrija
+? Antes, pensava-se que mereciam regras: | Línguas como o latim | Todas as línguas faladas | Só o árabe | Nenhuma => solo lenguas como el latín
+@c2-4-D
+Alumno: ¿Por qué en algunos países se dice «carro» y en otros «coche»?
+Profesora: Cada región eligió entre palabras que ya existían.
+Alumno: ¿Entonces ninguna es un error?
+Profesora: Ninguna: es historia, no descuido.
+? Como a professora explica a diferença? | Cada região escolheu palavras existentes | Um erro de tradução | Influência recente do inglês | Uma lei => Cada región eligió
+? Há forma errada? | Não | Sim, “carro” | Sim, “coche” | Depende do professor => es historia, no descuido
+@c2-5-T
+Un buen divulgador no empieza por la fórmula, sino por la pregunta que la hizo necesaria. Solo después, cuando el lector ya quiere saber, le entrega el nombre técnico y el dato exacto.
+? Por onde começa o bom divulgador? | Pela pergunta que motivou a fórmula | Pela fórmula | Pelo nome técnico | Pelos dados => por la pregunta que la hizo necesaria
+? Quando entrega o termo técnico? | Quando o leitor já quer saber | No título | Nunca | Antes de tudo => cuando el lector ya quiere saber
+@c2-5-D
+Productora: El guion explica demasiado.
+Guionista: Temo que el público se pierda.
+Productora: Muéstralo: que ella cierre la maleta y ya sabremos que se va.
+? Qual é a crítica ao roteiro? | Explica demais | É curto | Não tem personagens | É confuso de propósito => explica demasiado
+? Qual é a sugestão? | Mostrar com ação em vez de dizer | Acrescentar um narrador | Cortar a personagem | Explicar no final => que ella cierre la maleta
+@c2-6-T
+Tras años de estudio, uno descubre que dominar una lengua no consiste en no equivocarse, sino en saber rectificar con gracia, callar a tiempo y entender lo que no se ha dicho.
+? Dominar uma língua, segundo o texto: | Inclui corrigir-se e entender o implícito | É nunca errar | É falar sem pausas | É decorar regras => saber rectificar con gracia
+? O que se descobre com os anos? | Que errar não é o ponto central | Que é impossível aprender | Que basta a gramática | Que calar é ruim => no consiste en no equivocarse
+@c2-6-D
+Jurado: ¿Querría matizar lo que acaba de afirmar?
+Candidata: Con mucho gusto. Dije «siempre» donde debí decir «con frecuencia».
+Jurado: La precisión le honra.
+? O que a candidata corrige? | Troca “sempre” por “com frequência” | Retira toda a tese | Muda a data | Corrige um nome => donde debí decir «con frecuencia»
+? Como o avaliador reage? | Elogia a precisão | Reprova | Interrompe | Ri da candidata => La precisión le honra
+@c2-7-T
+El español no tiene un solo centro. Se escribe en Bogotá, se canta en San Juan, se discute en Madrid y se renueva en los barrios de Los Ángeles, donde convive a diario con el inglés.
+? Qual é a ideia central? | O espanhol tem vários centros | Madri comanda a língua | O inglês substituiu o espanhol | A língua não muda => no tiene un solo centro
+? Onde convive diariamente com o inglês? | Em Los Angeles | Em Bogotá | Em San Juan apenas | Em Madri => en los barrios de Los Ángeles
+@c2-7-D
+Locutora: ¿Se siente menos hispana por mezclar idiomas?
+Escritor: Al contrario. Esa mezcla cuenta de dónde vengo.
+Locutora: Hay quien la considera pobreza.
+Escritor: Pobreza sería tener que esconder una de mis voces.
+? Como o escritor vê a mistura? | Como parte de sua origem | Como defeito | Como moda | Como erro a corrigir => cuenta de dónde vengo
+? Para ele, pobreza seria: | Ter de esconder uma de suas vozes | Misturar idiomas | Não escrever | Falar só um dialeto => tener que esconder una de mis voces
