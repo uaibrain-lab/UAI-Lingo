@@ -52,7 +52,7 @@ function ptPack(level,units){
  if(missing.length)throw Error(`Sem tradução (${level}): ${missing.slice(0,8).join(', ')}`);
  // Leituras (romaji/pinyin) do vocabulário e das frases: "original|leitura" em readings.txt.
  const readings=new Map(read('readings.txt').split('\n').filter(Boolean).map(l=>l.split('|'))),r={};
- for(const e of units.flatMap(u=>u.lessons).flatMap(l=>l.theory?.examples||[])){const k=e.source?.trim();if(readings.has(k))r[k]=readings.get(k);}
+ for(const e of units.flatMap(u=>u.lessons).flatMap(l=>l.theory?.examples||[]))for(const k of [e.source?.trim(),e.usage?.trim()])if(readings.has(k))r[k]=readings.get(k);
  return {schemaVersion:1,courseId,level:level.toUpperCase(),t,r,w:{}};
 }
 

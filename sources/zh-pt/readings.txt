@@ -1,20 +1,462 @@
+昨天|zuótiān
+昨天我看了电影。|Zuótiān wǒ kàn le diànyǐng.
+火车|huǒchē
+我们坐火车去上海。|Wǒmen zuòhuǒchē qù shànghǎi.
+周末|zhōumò
+周末你想做什么？|Zhōumò nǐ xiǎng zuò shénme?
 可以换一个房间吗？|Kěyǐ huàn yígè fángjiān ma?
 空调不太好用。|Kōngtiáo bùtàihǎo yòng.
 请多给我一条毛巾。|Qǐng duō gěi wǒ yītiáo máojīn.
 早餐从几点开始？|Zǎocān cóng jǐdiǎn kāishǐ?
 我想知道退房时间。|Wǒ xiǎng zhīdào tuìfáng shíjiān.
+打算|dǎsuàn
+我打算明天去图书馆。|Wǒ dǎsuàn míngtiān qù túshūguǎn.
+预约|yùyuē
+我预约了下午三点看医生。|Wǒ yùyuē le xiàwǔ sāndiǎn kàn yīshēng.
+日历|rìlì
+日历上写着今天有会议。|Rìlì shàng xiě zhe jīntiān yǒu huìyì.
 我想预约明天下午。|Wǒ xiǎng yùyuē míngtiān xiàwǔ.
 可以改预约时间吗？|Kěyǐ gǎi yùyuē shíjiān ma?
 请发一条确认短信。|Qǐng fā yītiáo quèrèn duǎnxìn.
 我可能会晚一点到。|Wǒ kěnéng huì wǎnyìdiǎn dào.
 如果取消，要怎么做？|Rúguǒ qǔxiāo, yào zěnme zuò?
 我确认以后再告诉你。|Wǒ quèrèn yǐhòu zài gàosù nǐ.
+因为|yīnwèi
+因为下雨，所以我坐地铁。|Yīnwèi xiàyǔ, suǒyǐ wǒ zuòdìtiě.
+高兴|gāoxìng
+见到朋友我很高兴。|Jiàndào péngyǒu wǒ hěn gāoxìng.
+医生|yīshēng
+医生说我要多休息。|Yīshēng shuō wǒ yào duō xiūxī.
 我有点儿不舒服。|Wǒ yǒudiǎn'ér bù shūfú.
 我觉得头疼。|Wǒ juéde tóuténg.
 我需要看医生。|Wǒ xūyào kàn yīshēng.
 我有点发烧。|Wǒ yǒudiǎn fāshāo.
 这个药什么时候吃？|Zhège yào shénme shíhòu chī?
 一天吃几次？|Yītiān chī jǐcì?
+规定|guīdìng
+这里的规定是不能吸烟。|Zhèlǐ de guīdìng shì bùnéng xīyān.
+图书馆|túshūguǎn
+我周末常去图书馆。|Wǒ zhōumò cháng qù túshūguǎn.
+办公室|bàngōngshì
+老师在办公室等你。|Lǎoshī zài bàngōngshì děng nǐ.
+更好|gèng hǎo
+这个办法更好。|Zhège bànfǎ gènghǎo.
+选择|xuǎnzé
+你可以选择坐地铁或者打车。|Nǐ kěyǐ xuǎnzé zuòdìtiě huòzhě dǎchē.
+味道|wèidào
+这家店的味道很好。|Zhèjiā diàn de wèidào hěn hǎo.
+运动|yùndòng
+我每周运动三次。|Wǒ měizhōu yùndòng sāncì.
+打扫|dǎsǎo
+周末我要打扫房间。|Zhōumò wǒ yào dǎsǎo fángjiān.
+手机|shǒujī
+我的手机没电了。|Wǒ de shǒujī méi diàn le.
+路口|lùkǒu
+请在前面的路口右转。|Qǐng zài qiánmiàn de lùkǒu yòuzhuǎn.
+服务台|fúwùtái
+请去服务台问一下。|Qǐng qù fúwùtái wèn yīxià.
+换乘|huànchéng
+你需要在人民广场换乘。|Nǐ xūyào zài rénmínguǎngchǎng huànchéng.
+复习|fùxí
+考试前我要复习生词。|Kǎoshì qián wǒ yào fùxí shēngcí.
+机场|jīchǎng
+我坐出租车去机场。|Wǒ zuò chūzūchē qù jīchǎng.
+行李|xíngli
+我的行李很重。|Wǒ de xínglǐ hěn zhòng.
+酒店|jiǔdiàn
+我们订了一家酒店。|Wǒmen dìng le yījiā jiǔdiàn.
+车票|chēpiào
+请给我一张去上海的车票。|Qǐng gěi wǒ yīzhāng qù shànghǎi de chēpiào.
+护照|hùzhào
+出国要带护照。|Chūguó yào dài hùzhào.
+地图|dìtú
+我看看地图怎么走。|Wǒ kànkàn dìtú zěnme zǒu.
+旅客|lǚkè
+机场里有很多旅客。|Jīchǎng lǐ yǒu hěnduō lǚkè.
+出发|chūfā
+我们明天早上出发。|Wǒmen míngtiān zǎoshàng chūfā.
+到达|dàodá
+火车下午三点到达。|Huǒchē xiàwǔ sāndiǎn dàodá.
+航班|hángbān
+这个航班晚点了。|Zhège hángbān wǎndiǎn le.
+司机|sījī
+出租车司机很友好。|Chūzūchē sījī hěn yǒuhǎo.
+座位|zuòwèi
+请找自己的座位。|Qǐng zhǎo zìjǐ de zuòwèi.
+加油站|jiāyóuzhàn
+前面有一个加油站。|Qiánmiàn yǒu yígè jiāyóuzhàn.
+高速|gāosù
+我们走高速去北京。|Wǒmen zǒu gāosù qù běijīng.
+停车场|tíngchēchǎng
+停车场在商场后面。|Tíngchēchǎng zài shāngchǎng hòumiàn.
+行李箱|xínglǐxiāng
+我的行李箱是黑色的。|Wǒ de xínglǐxiāng shì hēisè de.
+导游|dǎoyóu
+导游给我们介绍了历史。|Dǎoyóu gěi wǒmen jièshào le lìshǐ.
+观光|guānguāng
+我们在北京观光了两天。|Wǒmen zài běijīng guānguāng le liǎngtiān.
+预订|yùdìng
+我在网上预订了酒店。|Wǒ zài wǎngshàng yùdìng le jiǔdiàn.
+退房|tuìfáng
+中午十二点前要退房。|Zhōngwǔ shí'èrdiǎn qián yào tuìfáng.
+晚点|wǎndiǎn
+火车晚点了半个小时。|Huǒchē wǎndiǎn le bàngè xiǎoshí.
+安全|ānquán
+坐飞机很安全。|Zuòfēijī hěn ānquán.
+路上|lùshang
+路上小心。|Lùshàng xiǎoxīn.
+风景|fēngjǐng
+这里的风景很美。|Zhèlǐ de fēngjǐng hěn měi.
+海边|hǎibiān
+夏天我们去海边玩。|Xiàtiān wǒmen qù hǎibiān wán.
+医院|yīyuàn
+我去医院看医生。|Wǒ qù yīyuàn kàn yīshēng.
+药|yào
+记得按时吃药。|Jìde ànshí chīyào.
+头疼|tóuténg
+我今天头疼，想休息。|Wǒ jīntiān tóuténg, xiǎng xiūxī.
+感冒|gǎnmào
+我感冒了，一直咳嗽。|Wǒ gǎnmào le, yìzhí késòu.
+发烧|fāshāo
+孩子发烧了，快去医院。|Háizi fāshāo le, kuài qù yīyuàn.
+咳嗽|késou
+他感冒咳嗽得很厉害。|Tā gǎnmào késòu de hěn lìhài.
+累|lèi
+我今天工作很累。|Wǒ jīntiān gōngzuò hěn lèi.
+舒服|shūfu
+这张床很舒服。|Zhè zhāng chuáng hěn shūfú.
+疼|téng
+我的牙很疼。|Wǒ de yá hěn téng.
+身体|shēntǐ
+运动对身体好。|Yùndòng duì shēntǐ hǎo.
+头|tóu
+我的头有点晕。|Wǒ de tóu yǒudiǎn yūn.
+手|shǒu
+请洗一下手。|Qǐng xǐ yīxiàshǒu.
+眼睛|yǎnjing
+你的眼睛很漂亮。|Nǐ de yǎnjīng hěnpiàoliàng.
+耳朵|ěrduo
+我耳朵有点不舒服。|Wǒ ěrduǒ yǒudiǎn bù shūfú.
+嘴|zuǐ
+张嘴让医生看看。|Zhāngzuǐ ràng yīshēng kànkàn.
+肚子|dùzi
+我肚子饿了。|Wǒ dùzi'è le.
+牙|yá
+我每天刷两次牙。|Wǒ měitiān shuā liǎngcì yá.
+休息|xiūxi
+你看起来很累，好好休息。|Nǐ kànqǐlái hěn lèi, hǎohǎo xiūxī.
+看病|kànbìng
+我明天要去医院看病。|Wǒ míngtiān yào qù yīyuàn kànbìng.
+健康|jiànkāng
+祝你身体永远健康。|Zhù nǐ shēntǐ yǒngyuǎn jiànkāng.
+锻炼|duànliàn
+我每天锻炼半小时。|Wǒ měitiān duànliàn bànxiǎoshí.
+生病|shēngbìng
+他生病了，不能来上课。|Tā shēngbìng le, bùnéng lái shàngkè.
+检查|jiǎnchá
+医生给我做了检查。|Yīshēng gěi wǒ zuò le jiǎnchá.
+救护车|jiùhùchē
+快叫救护车！|Kuài jiào jiùhùchē!
+药房|yàofáng
+药房在医院对面。|Yàofáng zài yīyuàn duìmiàn.
+老板|lǎobǎn
+我老板让我加班。|Wǒ lǎobǎn ràng wǒ jiābān.
+同事|tóngshì
+我的同事都很友好。|Wǒ de tóngshì dōu hěn yǒuhǎo.
+工资|gōngzī
+我的工资不高。|Wǒ de gōngzī bù gāo.
+上班|shàngbān
+我每天早上八点上班。|Wǒ měitiān zǎoshàng bādiǎn shàngbān.
+下班|xiàbān
+我下午五点下班。|Wǒ xiàwǔ wǔdiǎn xiàbān.
+作业|zuòyè
+今天作业很多。|Jīntiān zuòyè hěnduō.
+考试|kǎoshì
+下星期有一次考试。|Xiàxīngqī yǒu yīcì kǎoshì.
+成绩|chéngjì
+他这次考试成绩很好。|Tā zhècì kǎoshìchéngjì hěn hǎo.
+课本|kèběn
+请打开课本第十页。|Qǐng dǎkāi kèběn dìshí yè.
+笔记|bǐjì
+上课时要记笔记。|Shàngkèshí yào jìbǐjì.
+留学|liúxué
+他明年要去中国留学。|Tā míngnián yào qù zhōngguó liúxué.
+专业|zhuānyè
+我的专业是计算机。|Wǒ de zhuānyè shì jìsuànjī.
+毕业|bìyè
+我明年大学毕业。|Wǒ míngnián dàxuébìyè.
+面试|miànshì
+我明天有一个工作面试。|Wǒ míngtiān yǒu yígè gōngzuò miànshì.
+申请|shēnqǐng
+我申请了那所大学。|Wǒ shēnqǐng le nà suǒ dàxué.
+简历|jiǎnlì
+请发一份简历给我。|Qǐng fā yīfèn jiǎnlì gěi wǒ.
+会议|huìyì
+下午两点有一个会议。|Xiàwǔ liǎngdiǎn yǒu yígè huìyì.
+加班|jiābān
+我今天晚上要加班。|Wǒ jīntiān wǎnshàng yào jiābān.
+请假|qǐngjià
+我感冒了，想请假一天。|Wǒ gǎnmào le, xiǎng qǐngjià yītiān.
+复印|fùyìn
+请帮我把这份文件复印一下。|Qǐng bāng wǒ bǎ zhèfèn wénjiàn fùyìn yīxià.
+任务|rènwù
+这周的任务很多。|Zhè zhōu de rènwù hěnduō.
+计划|jìhuà
+你有什么计划？|Nǐ yǒu shénme jìhuà?
+努力|nǔlì
+他学习很努力。|Tā xuéxí hěn nǔlì.
+讨论|tǎolùn
+我们讨论了一下这个问题。|Wǒmen tǎolùn le yīxià zhège wèntí.
+培训|péixùn
+公司提供免费培训。|Gōngsī tígōng miǎnfèi péixùn.
+开心|kāixīn
+今天我很开心。|Jīntiān wǒ hěn kāixīn.
+难过|nánguò
+听到这个消息我很难过。|Tīngdào zhège xiāoxī wǒ hěn nánguò.
+生气|shēngqì
+别生气，他不是故意的。|Biéshēngqì, tā búshìgùyì de.
+害怕|hàipà
+我害怕一个人走夜路。|Wǒ hàipà yígè rén zǒu yèlù.
+担心|dānxīn
+妈妈总是担心我的身体。|Māmā zǒngshì dānxīn wǒ de shēntǐ.
+紧张|jǐnzhāng
+考试前我很紧张。|Kǎoshì qián wǒ hěn jǐnzhāng.
+感动|gǎndòng
+这部电影让我很感动。|Zhèbù diànyǐng ràng wǒ hěn gǎndòng.
+满意|mǎnyì
+我对这个结果很满意。|Wǒ duì zhège jiéguǒ hěn mǎnyì.
+失望|shīwàng
+我对他的表现很失望。|Wǒ duì tā de biǎoxiàn hěn shīwàng.
+感谢|gǎnxiè
+非常感谢你的帮助。|Fēichánggǎnxiè nǐ de bāngzhù.
+信任|xìnrèn
+我很信任我的同事。|Wǒ hěn xìnrèn wǒ de tóngshì.
+尊重|zūnzhòng
+我们要尊重别人的习惯。|Wǒmen yào zūnzhòng biérén de xíguàn.
+约会|yuēhuì
+今天晚上我有一个约会。|Jīntiān wǎnshàng wǒ yǒu yígè yuēhuì.
+邀请|yāoqǐng
+我邀请你来我的生日派对。|Wǒ yāoqǐng nǐ lái wǒ de shēngrìpàiduì.
+聚会|jùhuì
+周末我们有一个聚会。|Zhōumò wǒmen yǒu yígè jùhuì.
+礼物|lǐwù
+这是我送你的礼物。|Zhè shì wǒ sòng nǐ de lǐwù.
+道歉|dàoqiàn
+我向你道歉。|Wǒ xiàng nǐ dàoqiàn.
+原谅|yuánliàng
+请原谅我迟到了。|Qǐngyuánliàng wǒ chídào le.
+帮助|bāngzhù
+谢谢你帮助我。|Xièxiè nǐ bāngzhù wǒ.
+照顾|zhàogù
+我会照顾好自己的。|Wǒ huì zhàogù hǎo zìjǐ de.
+理解|lǐjiě
+我理解你的感受。|Wǒ lǐjiě nǐ de gǎnshòu.
+分享|fēnxiǎng
+谢谢你跟我分享你的故事。|Xièxiè nǐ gēn wǒ fēnxiǎng nǐ de gùshì.
+支持|zhīchí
+谢谢你的支持。|Xièxiè nǐ de zhīchí.
+聊天|liáotiān
+我们经常在网上聊天。|Wǒmen jīngcháng zài wǎngshàngliáotiān.
+关系|guānxi
+我们的关系很好。|Wǒmen de guānxì hěn hǎo.
+厨房|chúfáng
+妈妈在厨房做饭。|Māmā zài chúfáng zuòfàn.
+卧室|wòshì
+我的卧室不大但很舒服。|Wǒ de wòshì bù dà dàn hěn shūfú.
+客厅|kètīng
+我们在客厅看电视。|Wǒmen zài kètīng kàndiànshì.
+卫生间|wèishēngjiān
+卫生间在走廊尽头。|Wèishēngjiān zài zǒuláng jìntóu.
+窗户|chuānghu
+请打开窗户透透气。|Qǐng dǎkāi chuānghù tòutòuqì.
+门|mén
+请关上门。|Qǐng guānshàngmén.
+桌子|zhuōzi
+书在桌子上。|Shū zài zhuōzi shàng.
+椅子|yǐzi
+请坐这把椅子。|Qǐng zuò zhè bǎ yǐzi.
+床|chuáng
+我累了，想上床睡觉。|Wǒ lèi le, xiǎng shàngchuángshuìjiào.
+冰箱|bīngxiāng
+冰箱里有很多水果。|Bīngxiāng lǐ yǒu hěnduō shuǐguǒ.
+洗衣机|xǐyījī
+把衣服放进洗衣机。|Bǎ yīfú fàngjìn xǐyījī.
+空调|kōngtiáo
+夏天太热，开空调吧。|Xiàtiān tài rè, kāi kōngtiáo ba.
+电视|diànshì
+晚上我们看电视。|Wǎnshàng wǒmen kàndiànshì.
+电脑|diànnǎo
+我用电脑工作。|Wǒ yòng diànnǎo gōngzuò.
+做饭|zuòfàn
+我会做饭。|Wǒ huì zuòfàn.
+洗衣服|xǐ yīfu
+我周末洗衣服。|Wǒ zhōumò xǐyīfú.
+我每天打扫房间。|Wǒ měitiān dǎsǎo fángjiān.
+修理|xiūlǐ
+他会修理电脑。|Tā huì xiūlǐ diànnǎo.
+钥匙|yàoshi
+我找不到钥匙了。|Wǒ zhǎo búdào yàoshi le.
+垃圾|lājī
+请把垃圾拿到外面。|Qǐng bǎ lājī nádào wàimiàn.
+停电|tíngdiàn
+昨晚上停电了。|Zuówǎn shàng tíngdiàn le.
+搬家|bānjiā
+下个月我们要搬家。|Xiàgèyuè wǒmen yào bānjiā.
+房东|fángdōng
+房东人很好。|Fángdōng rén hěn hǎo.
+房租|fángzū
+这里的房租很贵。|Zhèlǐ de fángzū hěn guì.
+邻居|línjū
+我的邻居很安静。|Wǒ de línjū hěn ānjìng.
+超市|chāoshì
+我去超市买菜。|Wǒ qù chāoshì mǎicài.
+商场|shāngchǎng
+周末我们去商场逛逛。|Zhōumò wǒmen qù shāngchǎng guàngguàng.
+市场|shìchǎng
+早上的菜市场很热闹。|Zǎoshàng de càishìchǎng hěn rènào.
+收据|shōujù
+请保留收据。|Qǐng bǎoliú shōujù.
+退货|tuìhuò
+这件衣服不合适，我想退货。|Zhèjiàn yīfú bù héshì, wǒ xiǎng tuìhuò.
+打折|dǎzhé
+这件衣服打八折。|Zhèjiàn yīfú dǎ bāzhé.
+现金|xiànjīn
+你付现金还是刷卡？|Nǐ fùxiànjīn háishì shuākǎ?
+信用卡|xìnyòngkǎ
+可以用信用卡付款吗？|Kěyǐ yòng xìnyòngkǎ fùkuǎn ma?
+菜单|càidān
+请把菜单给我。|Qǐng bǎ càidān gěi wǒ.
+点菜|diǎncài
+我已经点菜了。|Wǒ yǐjīng diǎncài le.
+服务员|fúwùyuán
+服务员，买单。|Fúwùyuán, mǎidān.
+小费|xiǎofèi
+在中国一般不给小费。|Zài zhōngguó yìbān bù gěi xiǎofèi.
+邮局|yóujú
+我去邮局寄一封信。|Wǒ qù yóujú jì yīfēngxìn.
+包裹|bāoguǒ
+我有一个包裹到了。|Wǒ yǒu yígè bāoguǒ dào le.
+信封|xìnfēng
+请给我一个信封。|Qǐng gěi wǒ yígè xìnfēng.
+表格|biǎogé
+请填写这张表格。|Qǐng tiánxiě zhè zhāng biǎogé.
+签名|qiānmíng
+请在这里签名。|Qǐng zài zhèlǐ qiānmíng.
+排队|páiduì
+请排队买票。|Qǐng páiduì mǎipiào.
+看病需要提前预约。|Kànbìng xūyào tíqián yùyuē.
+取钱|qǔqián
+我去银行取钱。|Wǒ qù yínháng qǔ qián.
+存钱|cúnqián
+我去银行存钱。|Wǒ qù yínháng cúnqián.
+发票|fāpiào
+请给我开发票。|Qǐng gěi wǒ kāifāpiào.
+会员|huìyuán
+我是这家店的会员。|Wǒ shì zhèjiā diàn de huìyuán.
+换钱|huànqián
+哪里可以换钱？|Nǎlǐ kěyǐ huànqián?
+汇率|huìlǜ
+今天美元汇率是多少？|Jīntiān měiyuánhuìlǜ shì duōshǎo?
+音乐|yīnyuè
+我喜欢听中国音乐。|Wǒ xǐhuān tīng zhōngguó yīnyuè.
+歌|gē
+这首歌很好听。|Zhè shǒugē hěn hǎotīng.
+上网|shàngwǎng
+我每天都上网。|Wǒ měitiān dōu shàngwǎng.
+拍照|pāizhào
+这里风景很好，我们拍张照吧。|Zhèlǐ fēngjǐng hěn hǎo, wǒmen pāi zhāng zhào ba.
+照片|zhàopiàn
+这张照片很好看。|Zhè zhāng zhàopiān hěn hǎokàn.
+电影|diànyǐng
+我们周末去看电影吧。|Wǒmen zhōumò qù kàn diànyǐngba.
+电影票|diànyǐngpiào
+我在网上买了电影票。|Wǒ zài wǎngshàng mǎi le diànyǐngpiào.
+跑步|pǎobù
+我每天早上跑步。|Wǒ měitiān zǎoshàng pǎobù.
+游泳|yóuyǒng
+夏天我喜欢游泳。|Xiàtiān wǒ xǐhuān yóuyǒng.
+踢足球|tī zúqiú
+放学后我们踢足球。|Fàngxué hòu wǒmen tīzúqiú.
+健身房|jiànshēnfáng
+我每周去三次健身房。|Wǒ měizhōu qù sāncì jiànshēnfáng.
+看电视|kàn diànshì
+晚上我喜欢看电视。|Wǎnshàng wǒ xǐhuān kàndiànshì.
+新闻|xīnwén
+我每天看新闻。|Wǒ měitiān kàn xīnwén.
+节目|jiémù
+这个节目很有意思。|Zhège jiémù hěn yǒuyìsi.
+游戏|yóuxì
+孩子们喜欢玩游戏。|Háizi men xǐhuān wányóuxì.
+假期|jiàqī
+假期你打算去哪里？|Jiàqī nǐ dǎsuàn qù nǎlǐ?
+博物馆|bówùguǎn
+这个博物馆免费参观。|Zhège bówùguǎn miǎnfèicānguān.
+电影院|diànyǐngyuàn
+电影院在商场五楼。|Diànyǐngyuàn zài shāngchǎng wǔ lóu.
+门票|ménpiào
+门票多少钱一张？|Ménpiào duōshǎo qián yīzhāng?
+散步|sànbù
+晚饭后我们去散步。|Wǎnfàn hòu wǒmen qù sànbù.
+爱好|àihào
+你的爱好是什么？|Nǐ de àihào shì shénme?
+小说|xiǎoshuō
+我喜欢看小说。|Wǒ xǐhuān kàn xiǎoshuō.
+杂志|zázhì
+我在看一本杂志。|Wǒ zài kàn yīběn zázhì.
+广播|guǎngbō
+我早上听广播。|Wǒ zǎoshàng tīng guǎngbō.
+故事|gùshi
+爷爷给我讲了一个故事。|Yéyé gěi wǒ jiǎng le yígè gùshì.
+告诉|gàosu
+请告诉我你的名字。|Qǐng gàosù wǒ nǐ de míngzì.
+问|wèn
+我可以问你一个问题吗？|Wǒ kěyǐ wèn nǐ yígè wèntí ma?
+回答|huídá
+请回答我的问题。|Qǐng huídá wǒ de wèntí.
+介绍|jièshào
+我给你介绍一下我的朋友。|Wǒ gěi nǐ jièshào yīxià wǒ de péngyǒu.
+解释|jiěshì
+你能解释一下这个词的意思吗？|Nǐ néng jiěshìyīxià zhège cí de yìsi ma?
+同意|tóngyì
+我同意你的看法。|Wǒ tóngyì nǐ de kànfǎ.
+反对|fǎnduì
+他反对这个计划。|Tā fǎnduì zhège jìhuà.
+比较|bǐjiào
+比较一下这两个手机。|Bǐjiào yīxià zhè liǎnggè shǒujī.
+认为|rènwéi
+我认为这个主意不错。|Wǒ rènwéi zhège zhǔyì bùcuò.
+觉得|juéde
+我觉得今天很冷。|Wǒ juéde jīntiān hěn lěng.
+希望|xīwàng
+我希望明天不要下雨。|Wǒ xīwàng míngtiān búyào xiàyǔ.
+可能|kěnéng
+明天可能会下雨。|Míngtiān kěnéng huì xiàyǔ.
+必须|bìxū
+你必须按时完成。|Nǐ bìxū ànshí wánchéng.
+应该|yīnggāi
+你应该多休息。|Nǐ yīnggāi duō xiūxī.
+一直|yīzhí
+我一直在等你。|Wǒ yìzhí zài děng nǐ.
+已经|yǐjīng
+我已经吃过饭了。|Wǒ yǐjīng chīguòfàn le.
+还是|háishì
+你喝茶还是咖啡？|Nǐ hēchá háishì kāfēi?
+但是|dànshì
+我想去，但是没有时间。|Wǒ xiǎng qù, dànshì méiyǒu shíjiān.
+所以|suǒyǐ
+下雨了，所以我们不出去了。|Xiàyǔ le, suǒyǐ wǒmen bù chūqù le.
+虽然|suīrán
+虽然很远，但是我还是想去。|Suīrán hěn yuǎn, dànshì wǒ háishì xiǎng qù.
+然后|ránhòu
+先吃饭，然后去看电影。|Xiān chīfàn, ránhòu qù kàn diànyǐng.
+先|xiān
+你先说。|Nǐ xiān shuō.
+一起|yīqǐ
+我们一起去看电影吧。|Wǒmen yìqǐ qù kàn diànyǐngba.
+马上|mǎshàng
+我马上就来。|Wǒ mǎshàng jiù lái.
+差不多|chàbuduō
+这两个差不多一样大。|Zhè liǎnggè chàbuduō yīyàng dà.
 我需要填这个表吗？|Wǒ xūyào tián zhège biǎo ma?
 需要身份证吗？|Xūyào shēnfènzhèng ma?
 我想改地址。|Wǒ xiǎng gǎi dìzhǐ.
@@ -37,24 +479,217 @@
 可以寄存行李吗？|Kěyǐ jìcún xínglǐ ma?
 我想买往返票。|Wǒ xiǎng mǎi wǎngfǎnpiào.
 下一班火车几点？|Xià yībān huǒchē jǐdiǎn?
-我认为这个办法比较合适。|Wǒ rènwéi zhège bànfǎ bǐjiào héshì.
+我昨天看了电影。|Wǒ zuótiān kàn le diànyǐng.
+我去过北京。|Wǒ qùguò běijīng.
+我先吃饭，然后去上课。|Wǒ xiān chīfàn, ránhòu qù shàngkè.
+我明天要去医院。|Wǒ míngtiān yào qù yīyuàn.
+他会说中文。|Tā huì shuō zhōngwén.
+我打算周末休息。|Wǒ dǎsuàn zhōumò xiūxī.
+因为下雨，所以我不出门。|Yīnwèi xiàyǔ, suǒyǐ wǒ bù chūmén.
+这家店贵，但是很好吃。|Zhèjiā diàn guì, dànshì hěn hǎochī.
+这里可以拍照吗？|Zhèlǐ kěyǐ pāizhào ma?
+这里不能吸烟。|Zhèlǐ bùnéng xīyān.
+我得早点走。|Wǒ de zǎodiǎn zǒu.
+上海比这里大。|Shànghǎi bǐ zhèlǐ dà.
+这个颜色跟那个一样好看。|Zhège yánsè gēn nàge yīyàng hǎokàn.
+这家店最好。|Zhèjiā diàn zuìhǎo.
+我正在写作业。|Wǒ zhèngzài xiě zuòyè.
+门开着。|Mén kāi zhe.
+天气冷了。|Tiānqì lěng le.
+我走到车站。|Wǒ zǒu dào chēzhàn.
+请等一下。|Qǐngděngyíxià.
+你试试看。|Nǐ shìshìkàn.
+看法|kànfǎ
+你对这个计划有什么看法？|Nǐ duì zhège jìhuà yǒu shénme kànfǎ?
+理由|lǐyóu
 我的理由有两个。|Wǒ de lǐyóu yǒu liǎnggè.
+我每天早上看新闻。|Wǒ měitiān zǎoshàng kàn xīnwén.
+信息|xìnxī
+网上有大量信息需要筛选。|Wǎngshàng yǒu dàliàng xìnxī xūyào shāixuǎn.
+网络|wǎngluò
+网络改变了人们的交流方式。|Wǎngluò gǎibiàn le rénmen de jiāoliú fāngshì.
+软件|ruǎnjiàn
+这个软件很好用。|Zhège ruǎnjiàn hěn hǎo yòng.
+设备|shèbèi
+实验室的设备很先进。|Shíyànshì de shèbèi hěn xiānjìn.
+更新|gēngxīn
+请把软件更新到最新版本。|Qǐng bǎ ruǎnjiàn gēngxīn dào zuìxīn bǎnběn.
+我认为这个办法比较合适。|Wǒ rènwéi zhège bànfǎ bǐjiào héshì.
 我同意一部分，但还有一个问题。|Wǒ tóngyì yībùfèn, dàn háiyǒu yígè wèntí.
 比如，有这样的情况。|Bǐrú, yǒu zhèyàng de qíngkuàng.
 我部分同意这个看法。|Wǒ bùfèn tóngyì zhège kànfǎ.
 我们还应该同时看优点和缺点。|Wǒmen hái yīnggāi tóngshí kàn yōudiǎn hé quēdiǎn.
+经历|jīnglì
+这次经历让我学到了很多。|Zhècì jīnglì ràngwǒxué dào le hěnduō.
+他去年大学毕业。|Tā qùnián dàxuébìyè.
+朋友|péngyou
+我周末和朋友见面。|Wǒ zhōumò hé péngyǒu jiànmiàn.
+经验|jīngyàn
+他有丰富的教学经验。|Tā yǒu fēngfù de jiàoxué jīngyàn.
+能力|nénglì
+这个工作需要很强的沟通能力。|Zhège gōngzuò xūyào hěn qiáng de gōutōng nénglì.
+负责|fùzé
+他负责这个项目。|Tā fùzé zhège xiàngmù.
+我想申请这个职位。|Wǒ xiǎng shēnqǐng zhège zhíwèi.
+明天有一个工作面试。|Míngtiān yǒu yígè gōngzuò miànshì.
+妈妈总是担心我的安全。|Māmā zǒngshì dānxīn wǒ de ānquán.
+老板对这次的结果很满意。|Lǎobǎn duì zhècì de jiéguǒ hěn mǎnyì.
+这次考试让我很失望。|Zhècì kǎoshì ràng wǒ hěn shīwàng.
+这个故事让我非常感动。|Zhège gùshì ràng wǒ fēicháng gǎndòng.
+自信|zìxìn
+面试的时候要自信一点。|Miànshì de shíhòu yào zìxìn yìdiǎn.
+性格|xìnggé
+他的性格很开朗|tā de xìnggé hěn kāilǎng
+态度|tàidù
+态度决定一切|tàidù juédìng yīqiè
+周末你有什么计划|zhōumò nǐ yǒu shénme jìhuà
+安排|ānpái
+我已经安排好了行程|wǒ yǐjīng ānpái hǎo le xíngchéng
+建议|jiànyì
+谢谢你的建议，我会考虑。|Xièxiè nǐ de jiànyì, wǒ huì kǎolǜ.
+今天的任务比较多。|Jīntiān de rènwù bǐjiào duō.
+压力|yālì
+考试前我有一点压力。|Kǎoshì qián wǒ yǒu yìdiǎn yālì.
+健康比财富更重要。|Jiànkāng bǐ cáifù gèng zhòngyào.
+放松|fàngsōng
+周末我想在家放松一下。|Zhōumò wǒ xiǎng zàijiā fàngsōng yīxià.
+饮食|yǐnshí
+健康的饮食很重要。|Jiànkāng de yǐnshí hěn zhòngyào.
+适应|shìyìng
+新来的同事还在适应环境。|Xīn lái de tóngshì hái zài shìyìnghuánjìng.
+积极|jījí
+要保持积极的心态|yào bǎochí jījí de xīntài
+有效|yǒuxiào
+这个方法非常有效|zhège fāngfǎ fēicháng yǒuxiào
+充分|chōngfèn
+准备工作做得很充分|zhǔnbèi gōngzuò zuò de hěn chōngfèn
+如果|rúguǒ
+如果明天下雨，我们就不去。|Rúguǒ míngtiān xiàyǔ, wǒmen jiù bù qù.
+困难|kùnnán
+学习中遇到困难很正常。|Xuéxí zhōng yùdàokùnnán hěn zhèngcháng.
+暴雨|bàoyǔ
+因为暴雨，活动取消了。|Yīnwèi bàoyǔ, huódòng qǔxiāo le.
+原因|yuányīn
+失败的真正原因是什么？|Shībài de zhēnzhèng yuányīn shì shénme?
+结果|jiēguǒ
+努力总会有好结果。|Nǔlì zǒnghuì yǒu hǎo jiéguǒ.
+改变|gǎibiàn
+我想改变现在的生活方式。|Wǒ xiǎng gǎibiàn xiànzài de shēnghuó fāngshì.
+遇到困难不要轻易放弃。|Yùdàokùnnán búyào qīngyì fàngqì.
+感谢大家的支持。|Gǎnxiè dàjiā de zhīchí.
+提供|tígōng
+学校为学生提供了良好的环境|xuéxiào wèi xuéshēng tígōng le liánghǎo de huánjìng
+减少|jiǎnshǎo
+我们应该减少浪费|wǒmen yīnggāi jiǎnshǎo làngfèi
+增加|zēngjiā
+人口还在持续增加|rénkǒu hái zài chíxù zēngjiā
+麻烦|máfan
 麻烦你帮我看一下。|Máfán nǐ bāng wǒ kàn yīxià.
+拒绝|jùjué
+他委婉地拒绝了邀请。|Tā wěiwǎn dì jùjué le yāoqǐng.
+客服|kèfú
+我联系了客服解决问题。|Wǒ liánxì le kèfú jiějuéwèntí.
+服务|fúwù
+这家店的服务很好。|Zhèjiā diàn de fúwù hěn hǎo.
+质量|zhìliàng
+我们保证产品质量。|Wǒmen bǎozhèng chǎnpǐnzhìliàng.
+价格|jiàgé
+最近蔬菜价格涨了。|Zuìjìn shūcài jiàgé zhǎng le.
+优惠|yōuhuì
+会员有特别优惠。|Huìyuán yǒu tèbié yōuhuì.
+退换|tuìhuàn
+如果有问题可以退换。|Rúguǒ yǒu wèntí kěyǐ tuìhuàn.
+避免|bìmiǎn
+开车要避免疲劳驾驶|kāichē yào bìmiǎn píláo jiàshǐ
+耽误|dānwù
+对不起，耽误你时间了|duìbùqǐ, dānwù nǐ shíjiān le
+接受|jiēshòu
+我接受你的道歉|wǒ jiēshòu nǐ de dàoqiàn
+他拒绝了我的邀请|tā jùjué le wǒ de yāoqǐng
+出门在外要注意安全|chūménzàiwài yào zhùyì'ānquán
 恐怕我今天不太方便。|Kǒngpà wǒ jīntiān bù tài fāngbiàn.
 能不能再给我一点时间？|Néng bùnéng zài gěi wǒ yìdiǎn shíjiān?
-非常感谢你的帮助。|Fēichánggǎnxiè nǐ de bāngzhù.
 我想听听其他人的想法。|Wǒ xiǎng tīngtīng qítārén de xiǎngfǎ.
 也请您理解我们的情况。|Yě qǐng nín lǐjiě wǒmen de qíngkuàng.
+节日|jiérì
+春节是重要的传统节日。|Chūnjié shì zhòngyào de chuántǒngjiérì.
+习惯|xíguàn
+我已经习惯早起了。|Wǒ yǐjīng xíguàn zǎoqǐ le.
+周末我们有一个朋友聚会。|Zhōumò wǒmen yǒu yígè péngyǒu jùhuì.
+庆祝|qìngzhù
+我们一起庆祝新年。|Wǒmen yìqǐ qìngzhù xīnnián.
+这是他送给我的生日礼物。|Zhè shì tā sònggěi wǒ de shēngrìlǐwù.
+他们邀请我参加婚礼。|Tāmen yāoqǐng wǒ cānjiā hūnlǐ.
+周末有个同学聚会。|Zhōumò yǒu gè tóngxuéjùhuì.
+祝福|zhùfú
+请接受我最真诚的祝福。|Qǐng jiēshòu wǒ zuì zhēnchéng de zhùfú.
+丰富|fēngfù
+这家店的选择很丰富|zhèjiā diàn de xuǎnzé hěn fēngfù
+普遍|pǔbiàn
+手机已经很普遍了|shǒujī yǐjīng hěn pǔbiàn le
+流传|liúchuán
+这个故事流传了很久|zhège gùshì liúchuán le hěn jiǔ
+反映|fǎnyìng
+这部作品反映了社会现实|zhèbù zuòpǐn fǎnyìng le shèhuì xiànshí
+合理|hélǐ
+这个价格很合理|zhège jiàgé hěn hélǐ
+办法|bànfǎ
+我们一起想办法吧。|Wǒmen yìqǐ xiǎng bànfǎ ba.
+租房|zūfáng
+他在学校附近租房。|Tā zài xuéxiào fùjìn zūfáng.
+维修|wéixiū
+电脑坏了，需要联系维修。|Diànnǎo huài le, xūyào liánxì wéixiū.
+环境|huánjìng
+保护环境人人有责。|Bǎohùhuánjìng rénrényǒuzé.
+交通|jiāotōng
+早上的交通很堵。|Zǎoshàng de jiāotōng hěn dǔ.
+能源|néngyuán
+太阳能是一种清洁能源。|Tàiyángnéng shì yīzhǒng qīngjié néngyuán.
+资源|zīyuán
+地球的资源是有限的。|Dìqiú de zīyuán shì yǒuxiàn de.
+污染|wūrǎn
+空气污染是一个全球问题。|Kōngqìwūrǎn shì yígè quánqiú wèntí.
+解决|jiějué
+我们一定能解决这个问题|wǒmen yídìng néng jiějué zhège wèntí
+措施|cuòshī
+政府采取了一系列措施|zhèngfǔ cǎiqǔ le yīxìliè cuòshī
+推广|tuīguǎng
+新技术需要时间推广|xīn jìshù xūyào shíjiān tuīguǎng
+宣传|xuānchuán
+做好产品宣传很重要|zuòhǎo chǎnpǐn xuānchuán hěn zhòngyào
+方便|fāngbiàn
+网上购物很方便|wǎngshàng gòuwù hěn fāngbiàn
 问题可能出在网络上。|Wèntí kěnéng chū zài wǎngluò shàng.
 我们可以先试试这个方法。|Wǒmen kěyǐ xiān shìshì zhège fāngfǎ.
 如果还不行，我再联系维修。|Rúguǒ hái bùxíng, wǒ zài liánxì wéixiū.
 首先要确认原因。|Shǒuxiān yào quèrèn yuányīn.
 我们一起找解决办法吧。|Wǒmen yìqǐ zhǎo jiějuébànfǎ ba.
 如果分工合作，会更好。|Rúguǒ fēngōnghézuò, huì gènghǎo.
+观点|guāndiǎn
+每个人都有自己的观点。|Měigè rén dōu yǒu zìjǐ de guāndiǎn.
+我们下午开会讨论这个问题。|Wǒmen xiàwǔ kāihuìtǎolùn zhège wèntí.
+赞成|zànchéng
+我完全赞成你的建议。|Wǒ wánquán zànchéng nǐ de jiànyì.
+有人反对这个计划。|Yǒurén fǎnduì zhège jìhuà.
+立场|lìchǎng
+在这个问题上我的立场很明确。|Zài zhège wèntí shàng wǒ de lìchǎng hěn míngquè.
+传统|chuántǒng
+春节是中国的传统节日。|Chūnjié shì zhōngguó de chuántǒngjiérì.
+现代|xiàndài
+现代科技改变了我们的生活。|Xiàndàikējì gǎibiàn le wǒmen de shēnghuó.
+发展|fāzhǎn
+这个城市发展得很快。|Zhège chéngshì fāzhǎn de hěnkuài.
+机会|jīhuì
+这是一次难得的学习机会。|Zhè shì yīcì nándé de xuéxí jīhuì.
+我们应该尊重不同的文化。|Wǒmen yīnggāi zūnzhòng bùtóng de wénhuà.
+你有什么好的建议吗？|Nǐ yǒu shénme hǎo de jiànyì ma?
+提醒|tíxǐng
+谢谢你的提醒。|Xièxiè nǐ de tíxǐng.
+你能再解释一下吗？|Nǐ néng zài jiěshìyīxià ma?
+确认|quèrèn
+请确认一下你的航班信息。|Qǐng quèrèn yīxià nǐ de hángbānxìnxī.
+沟通|gōutōng
+有效的沟通很重要。|Yǒuxiào de gōutōng hěn zhòngyào.
 一开始很难，但后来习惯了。|Yī kāishǐ hěn nán, dàn hòulái xíguàn le.
 通过这次经历，我学到了很多。|Tōngguò zhècì jīnglì, wǒ xuédào le hěnduō.
 我也有类似的经历。|Wǒ yě yǒu lèisì de jīnglì.
@@ -73,6 +708,203 @@
 这一部分我再说明一下。|Zhè yībùfèn wǒ zài shuōmíng yīxià.
 请先确认资料。|Qǐng xiān quèrèn zīliào.
 我基本理解你的说明了。|Wǒ jīběn lǐjiě nǐ de shuōmíng le.
+我认为这个办法很好。|Wǒ rènwéi zhège bànfǎ hěn hǎo.
+对我来说，学习很重要。|Duì wǒ láishuō, xuéxí hěn zhòngyào.
+这里方便，而且不贵。|Zhèlǐ fāngbiàn, érqiě bù guì.
+他一边听音乐，一边做饭。|Tā yībiān tīng yīnyuè, yībiān zuòfàn.
+我先洗衣服，然后做饭。|Wǒ xiān xǐyīfú, ránhòu zuòfàn.
+我上大学的时候学过中文。|Wǒ shàng dàxué de shíhòu xué guò zhōngwén.
+你应该早点休息。|Nǐ yīnggāi zǎodiǎn xiūxī.
+你最好提前预约。|Nǐ zuìhǎo tíqián yùyuē.
+我们坐地铁或者打车。|Wǒmen zuòdìtiě huòzhě dǎchē.
+要是你有时间，就给我打电话。|Yàoshì nǐ yǒu shíjiān, jiù gěi wǒ dǎdiànhuà.
+他可能迟到。|Tā kěnéng chídào.
+你能不能帮我一下？|Nǐ néng bùnéng bāng wǒ yīxià?
+麻烦你帮我打印一下。|Máfán nǐ bāng wǒ dǎyìn yīxià.
+恐怕我今天不能参加。|Kǒngpà wǒ jīntiān bùnéng cānjiā.
+虽然很累，但是我很高兴。|Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.
+天气越来越热。|Tiānqì yuèláiyuè rè.
+请把门关上。|Qǐng bǎmén guānshàng.
+我的手机被他拿走了。|Wǒ de shǒujī bèi tā názǒu le.
+我把作业写完了。|Wǒ bǎ zuòyè xiě wán le.
+为了健康，我每天运动。|Wèile jiànkāng, wǒ měitiān yùndòng.
+在这个问题上，他的立场很明确。|Zài zhège wèntí shàng, tā de lìchǎng hěn míngquè.
+数据|shùjù
+这个结论需要更多数据支持。|Zhège jiélùn xūyào gèng duō shùjù zhīchí.
+社区|shèqū
+社区里有很多公共服务。|Shèqū lǐ yǒu hěnduō gōnggòngfúwù.
+品牌|pǐnpái
+消费者越来越重视品牌|xiāofèizhě yuèláiyuè zhòngshì pǐnpái
+竞争|jìngzhēng
+行业竞争越来越激烈|hángyè jìngzhēng yuèláiyuè jīliè
+方案|fāng'àn
+我们提出了几个可行方案|wǒmen tíchū le jǐgè kěxíng fāng'àn
+策略|cèlüè
+我们需要调整营销策略|wǒmen xūyào tiáozhěng yíngxiāo cèlüè
+新产品即将进入市场|xīn chǎnpǐn jíjiāng jìnrù shìchǎng
+机遇|jīyù
+这是一次难得的机遇|zhè shì yīcì nándé de jīyù
+挑战|tiǎozhàn
+我们面临新的挑战|wǒmen miànlín xīn de tiǎozhàn
+合理利用自然资源|hélǐ lìyòng zìránzīyuán
+潜力|qiánlì
+这个市场还有很大潜力|zhège shìchǎng háiyǒu hěndà qiánlì
+汇报|huìbào
+下午我要向经理汇报进展。|Xiàwǔ wǒ yào xiàng jīnglǐ huìbào jìnzhǎn.
+会议将在三点开始。|Huìyì jiāng zài sāndiǎn kāishǐ.
+议程|yìchéng
+请先看一下今天的议程。|Qǐng xiān kàn yīxià jīntiān de yìchéng.
+制度|zhìdù
+公司有一套完善的奖惩制度|gōngsī yǒu yītào wánshàn de jiǎngchéngzhìdù
+执行|zhíxíng
+我们必须严格执行这个计划|wǒmen bìxū yángézhíxíng zhège jìhuà
+流程|liúchéng
+我们需要优化工作流程|wǒmen xūyào yōuhuà gōngzuò liúchéng
+反馈|fǎnkuì
+请及时反馈你的意见|qǐng jíshí fǎnkuì nǐ de yìjiàn
+分配|fēnpèi
+资源分配要公平合理|zīyuánfēnpèi yào gōngpínghélǐ
+规范|guīfàn
+行业规范需要进一步完善|hángyè guīfàn xūyào jìnyíbù wánshàn
+运营|yùnyíng
+公司运营状况良好|gōngsī yùnyíng zhuàngkuàngliánghǎo
+扶持|fúchí
+政府扶持中小企业发展|zhèngfǔ fúchí zhōngxiǎoqǐyè fāzhǎn
+整合|zhěnghé
+整合资源提高效率|zhěnghé zīyuán tígāoxiàolǜ
+推断|tuīduàn
+这个推断还需要证据。|Zhège tuīduàn hái xūyào zhèngjù.
+报道|bàodào
+据报道，项目将在下月启动。|Jù bàodào, xiàngmù jiāng zài xià yuè qǐdòng.
+趋势|qūshì
+价格呈现上升趋势。|Jiàgé chéngxiàn shàngshēng qūshì.
+法律|fǎlǜ
+每个公民都应该遵守法律|měigè gōngmín dōu yīnggāi zūnshǒu fǎlǜ
+权利|quánlì
+消费者有知情权|xiāofèizhě yǒu zhīqíngquán
+责任|zérèn
+保护环境是每个人的责任|bǎohùhuánjìng shì měigè rén de zérèn
+公平|gōngpíng
+每个人都希望得到公平对待|měigè rén dōu xīwàng dédào gōngpíng duìdài
+保障|bǎozhàng
+法律保障公民的基本权利|fǎlǜ bǎozhàng gōngmín de jīběnquánlì
+评估|pínggū
+在投资前要对风险进行评估|zài tóuzī qián yào duì fēngxiǎn jìnxíng pínggū
+市场呈现上升趋势|shìchǎng chéngxiàn shàngshēng qūshì
+稳定|wěndìng
+物价保持稳定|wùjià bǎochíwěndìng
+监督|jiāndū
+政府要加强市场监管|zhèngfǔ yào jiāqiáng shìchǎngjiānguǎn
+维护|wéihù
+维护消费者权益|wéihù xiāofèizhě quányì
+颁布|bānbù
+新法律将于明年颁布|xīn fǎlǜ jiāng yú míngnián bānbù
+影响|yǐngxiǎng
+这个政策对企业产生了影响。|Zhège zhèngcè duì qǐyè chǎnshēng le yǐngxiǎng.
+政府采取了新的环保措施。|Zhèngfǔ cǎiqǔ le xīn de huánbǎo cuòshī.
+空气污染会影响健康。|Kōngqìwūrǎn huì yǐngxiǎng jiànkāng.
+技术|jìshù
+人工智能技术正在快速发展|réngōngzhìnéng jìshù zhèngzài kuàisù fāzhǎn
+研究|yánjiū
+科学家正在研究这种新病毒|kēxuéjiā zhèngzài yánjiū zhèzhǒng xīnbìngdú
+创新|chuàngxīn
+企业需要不断创新才能生存|qǐyè xūyào bùduànchuàngxīn cáinéng shēngcún
+结论|jiélùn
+我们还需要更多数据才能下结论|wǒmen hái xūyào gèng duō shùjù cáinéng xiàjiélùn
+效果|xiàoguǒ
+新政策的效果还需要时间检验|xīn zhèngcè de xiàoguǒ hái xūyào shíjiān jiǎnyàn
+突破|tūpò
+这项技术取得了重大突破|zhèxiàng jìshù qǔdé le zhòngdàtūpò
+实验|shíyàn
+实验结果支持了我们的假设|shíyàn jiéguǒ zhīchí le wǒmen de jiǎshè
+风险|fēngxiǎn
+任何投资都有风险|rènhé tóuzī dōu yǒu fēngxiǎn
+调整|tiáozhěng
+根据反馈我们调整了方案|gēnjù fǎnkuì wǒmen tiáozhěng le fāng'àn
+缓解|huǎnjiě
+新政策缓解了交通压力|xīn zhèngcè huǎnjiě le jiāotōng yālì
+素质|sùzhì
+国民素质不断提高|guómínsùzhì bùduàn tígāo
+排放|páifàng
+减少二氧化碳排放|jiǎnshǎo èryǎnghuàtàn páifàng
+机制|jīzhì
+完善市场机制|wánshàn shìchǎngjīzhì
+冲突|chōngtū
+双方需要通过协商解决冲突。|Shuāngfāng xūyào tōngguò xiéshāng jiějué chōngtū.
+我担心时间不够。|Wǒ dānxīn shíjiān bùgòu.
+协商|xiéshāng
+我们可以再协商一下。|Wǒmen kěyǐ zài xiéshāng yīxià.
+国际|guójì
+这是一次重要的国际会议|zhè shì yīcì zhòngyào de guójì huìyì
+合作|hézuò
+两国的经济合作日益密切|liǎng guó de jīngjì hézuò rìyì mìqiè
+交流|jiāoliú
+文化交流促进了互相理解|wénhuàjiāoliú cùjìn le hùxiānglǐjiě
+协调|xiétiáo
+不同部门之间需要协调|bùtóng bùmén zhījiān xūyào xiétiáo
+预算|yùsuàn
+今年的预算已经批下来了|jīnnián de yùsuàn yǐjīng pīxiàlái le
+推进|tuījìn
+我们要按计划推进这个项目|wǒmen yào ànjìhuà tuījìn zhège xiàngmù
+危机|wēijī
+金融危机影响了很多国家|jīnróngwēijī yǐngxiǎng le hěnduō guójiā
+矛盾|máodùn
+双方矛盾越来越深|shuāngfāng máodùn yuèláiyuè shēn
+妥协|tuǒxié
+双方最终达成了妥协|shuāngfāng zuìzhōng dáchéng le tuǒxié
+概念|gàiniàn
+这个概念需要解释清楚。|Zhège gàiniàn xūyào jiěshì qīngchǔ.
+调查|diàochá
+根据调查，很多人支持这个做法。|Gēnjù diàochá, hěnduō rén zhīchí zhège zuòfǎ.
+课程|kèchéng
+这门课程很实用。|Zhè mén kèchéng hěn shíyòng.
+目标|mùbiāo
+我们今年的销售目标是一百万|wǒmen jīnnián de xiāoshòu mùbiāo shì yìbǎiwàn
+决策|juécè
+重大决策需要集体讨论|zhòngdà juécè xūyào jítǐ tǎolùn
+平衡|pínghéng
+要学会平衡工作和生活|yào xuéhuì pínghéng gōngzuò hé shēnghuó
+优先|yōuxiān
+安全问题应优先考虑|ānquán wèntí yīng yōuxiān kǎolǜ
+分析|fēnxī
+我们需要认真分析这个问题|wǒmen xūyào rènzhēn fēnxī zhège wèntí
+依据|yījù
+你的结论有什么依据？|Nǐ de jiélùn yǒu shénme yījù?
+显著|xiǎnzhù
+这个季度的增长很显著|zhège jìdù de zēngzhǎng hěn xiǎnzhù
+理论|lǐlùn
+理论与实践要相结合|lǐlùn yǔ shíjiàn yào xiāngjiéhé
+实践|shíjiàn
+理论需要在实践中检验|lǐlùn xūyào zàishíjiànzhōng jiǎnyàn
+课题|kètí
+这是一个重要的研究课题|zhè shì yígè zhòngyào de yánjiūkètí
+贡献|gòngxiàn
+他为科学事业做出了重要贡献|tā wèi kēxuéshìyè zuòchū le zhòngyào gòngxiàn
+事实|shìshí
+要区分事实和观点。|Yào qūfēn shìshí hé guāndiǎn.
+评论|pínglùn
+网上的评论不一定都可靠。|Wǎngshàng de pínglùn bù yídìng dōu kěkào.
+优势|yōushì
+我们的优势在于技术领先|wǒmen de yōushì zàiyú jìshù lǐngxiān
+对比|duìbǐ
+对比去年的数据，今年增长明显|duìbǐ qùnián de shùjù, jīnnián zēngzhǎng míngxiǎn
+效率|xiàolǜ
+新技术大大提高了工作效率|xīn jìshù dàdàtígāo le gōngzuòxiàolǜ
+成果|chéngguǒ
+多年的研究终于取得了成果|duōnián de yánjiū zhōngyú qǔdé le chéngguǒ
+改进|gǎijìn
+我们不断改进产品质量|wǒmen bùduàngǎijìn chǎnpǐnzhìliàng
+媒体报道了这件事|méitǐbàodào le zhèjiàn shì
+传播|chuánbō
+信息传播的速度越来越快|xìnxī chuánbō de sùdù yuèláiyuèkuài
+舆论|yúlùn
+舆论的力量不可忽视|yúlùn de lìliàng bùkě hūshì
+经济|jīngjì
+经济发展带来了生活水平的提高|jīngjì fāzhǎn dàilái le shēnghuó shuǐpíng de tígāo
+投资|tóuzī
+投资前要做好充分调研|tóuzī qián yào zuòhǎo chōngfèn diàoyán
+管理|guǎnlǐ
+他负责管理一个十人的团队|tā fùzéguǎnlǐ yígè shí rén de tuánduì
 我们需要根据目前的情况来判断。|Wǒmen xūyào gēnjù mùqián de qíngkuàng lái pànduàn.
 解读统计数据时要注意方法。|Jiědú tǒngjìshùjù shí yào zhùyì fāngfǎ.
 核心信息最好放在前面。|Héxīn xìnxī zuìhǎo fàngzài qiánmiàn.
@@ -101,25 +933,166 @@
 这篇文章的立场比较明显。|Zhè piānwénzhāng de lìchǎng bǐjiào míngxiǎn.
 这一变化对公众生活产生了影响。|Zhè yī biànhuà duì gōngzhòng shēnghuó chǎnshēng le yǐngxiǎng.
 还需要确认专家的意见。|Hái xūyào quèrèn zhuānjiā de yìjiàn.
-要区分事实和观点。|Yào qūfēn shìshí hé guāndiǎn.
 对不同群体的影响不一样。|Duì bùtóng qúntǐ de yǐngxiǎng bù yīyàng.
+从长期来看，这个决定有积极意义。|Cóng chángqī láikàn, zhège juédìng yǒu jījíyìyì.
+由于天气原因，活动取消了。|Yóuyú tiānqì yuányīn, huódòng qǔxiāo le.
+这个方案可行，并且成本较低。|Zhège fāng'àn kěxíng, bìngqiě chéngběn jiào dī.
+请您确认相关信息。|Qǐng nín quèrèn xiāngguān xìnxī.
+对于这个问题，我们需要进一步讨论。|Duìyú zhège wèntí, wǒmen xūyào jìnyíbù tǎolùn.
+我们正在进行调查。|Wǒmen zhèngzài jìnxíng diàochá.
+看来会议要推迟了。|Kànlái huìyì yào tuīchí le.
+恐怕这个时间不太合适。|Kǒngpà zhège shíjiān bù tài héshì.
+需求增加，因此价格上涨。|Xūqiú zēngjiā, yīncǐ jiàgéshàngzhǎng.
+政策对企业产生了明显影响。|Zhèngcè duì qǐyè chǎnshēng le míngxiǎn yǐngxiǎng.
+他不仅会写，而且说得也很流利。|Tā bùjǐn huì xiě, érqiě shuō de yě hěn liúlì.
+第一次演讲难免紧张。|Dìyīcì yǎnjiǎng nánmiǎn jǐnzhāng.
+他好像有点失望。|Tā hǎoxiàng yǒudiǎn shīwàng.
+休息以后，他反而更累了。|Xiūxī yǐhòu, tā fǎn'ér gènglèi le.
+所谓效率，是指用较少资源完成目标。|Suǒwèi xiàolǜ, shì zhǐ yòng jiào shǎo zīyuán wánchéng mùbiāo.
+这一变化值得关注。|Zhè yī biànhuà zhíde guānzhù.
+计划很好，然而执行并不容易。|Jìhuà hěn hǎo, rán'ér zhíxíng bìng bù róngyì.
+从环保立场看，这个方案更合理。|Cóng huánbǎo lìchǎng kàn, zhège fāng'àn gèng hélǐ.
+论证|lùnzhèng
+这个论证还需要更多证据。|Zhège lùnzhèng hái xūyào gèng duō zhèngjù.
+前提|qiántí
+在下结论之前，要先确认前提。|Zài xiàjiélùn zhīqián, yào xiān quèrèn qiántí.
+称呼|chēnghu
+正式邮件中称呼要得体。|Zhèngshì yóujiàn zhōng chēnghū yào détǐ.
+逻辑|luóji
+这个论证的逻辑有漏洞|zhège lùnzhèng de luójí yǒu lòudòng
+推理|tuīlǐ
+侦探通过线索推理出凶手|zhēntàn tōngguò xiànsuǒ tuīlǐ chū xiōngshǒu
+归纳|guīnà
+从这些案例中可以归纳出几个共同点|cóng zhèxiē ànlì zhōng kěyǐ guīnà chū jǐgè gòngtóngdiǎn
+悖论|bèilùn
+这是一个著名的哲学悖论|zhè shì yígè zhùmíng de zhéxué bèilùn
+演绎|yǎnyì
+他从基本原理出发演绎出一套理论|tā cóng jīběnyuánlǐ chūfā yǎnyìchū yītào lǐlùn
+变量|biànliàng
+混淆变量可能影响实验结果的准确性|hùnxiáo biànliàng kěnéng yǐngxiǎng shíyàn jiéguǒ de zhǔnquèxìng
+假设|jiǎshè
+我们的假设还需要实验验证|wǒmen de jiǎshè hái xūyào shíyàn yànzhèng
+框架|kuàngjià
+我们需要一个清晰的分析框架|wǒmen xūyào yígè qīngxī de fēnxī kuāngjià
+办理|bànlǐ
+办理签证需要准备材料。|Bànlǐ qiānzhèng xūyào zhǔnbèi cáiliào.
+身份|shēnfèn
+请先确认申请人的身份。|Qǐng xiān quèrèn shēnqǐngrén de shēnfèn.
+摘要|zhāiyào
+论文开头通常有摘要。|Lùnwén kāitóu tōngcháng yǒu zhāiyào.
+遗产|yíchǎn
+故宫是世界文化遗产|gùgōng shì shìjiè wénhuàyíchǎn
+传承|chuánchéng
+我们要把传统文化传承下去|wǒmen yào bǎ chuántǒng wénhuà chuánchéng xiàqù
+根源|gēnyuán
+要解决问题必须找到其根源|yào jiějuéwèntí bìxū zhǎodào qí gēnyuán
+演变|yǎnbiàn
+汉字经历了漫长的演变过程|hànzì jīnglì le màncháng de yǎnbiàn guòchéng
+变迁|biànqiān
+改革开放以来中国经历了巨大变迁|gǎigékāifàng yǐlái zhōngguó jīnglì le jùdà biànqiān
+出处|chūchù
+引用文献时要注明出处。|Yǐnyòng wénxiàn shí yào zhùmíng chūchǔ.
+方法|fāngfǎ
+这个研究方法有几个限制。|Zhège yánjiū fāngfǎ yǒu jǐgè xiànzhì.
+议题|yìtí
+会议的核心议题是成本控制。|Huìyì de héxīn yìtí shì chéngběn kòngzhì.
+认知|rènzhī
+认知能力会随年龄变化|rènzhī nénglì huì suí niánlíng biànhuà
+倾向|qīngxiàng
+这届年轻人有更强的环保倾向|zhè jiè niánqīngrén yǒu gèng qiáng de huánbǎo qīngxiàng
+心态|xīntài
+面对挑战要保持积极心态|miànduì tiǎozhàn yào bǎochí jījí xīntài
+话语|huàyǔ
+公共话语对舆论有引导作用|gōnggòng huàyǔ duì yúlùn yǒu yǐndǎo zuòyòng
+建构|jiàngòu
+语言在建构社会现实中起重要作用|yǔyán zài jiàngòu shèhuì xiànshí zhōng qǐ zhòngyào zuòyòng
+解构|jiěgòu
+评论家对传统观念进行了深刻解构|pínglùnjiā duì chuántǒngguānniàn jìnxíng le shēnkè jiěgòu
+潜意识|qiányìshí
+潜意识对我们的行为有很大影响|qiányìshí duì wǒmen de xíngwéi yǒu hěndà yǐngxiǎng
+政策|zhèngcè
+这项政策对企业影响很大。|Zhèxiàng zhèngcè duì qǐyè yǐngxiǎng hěndà.
+样本|yàngběn
+样本范围有限，结论要谨慎。|Yàngběn fànwéi yǒuxiàn, jiélùn yào jǐnshèn.
+体裁|tǐcái
+报告和评论属于不同体裁。|Bàogào hé pínglùn shǔyú bùtóng tǐcái.
+象征|xiàngzhēng
+鸽子是和平的象征|gēzi shì hépíng de xiàngzhēng
+讽刺|fěngcì
+这部小说讽刺了社会的虚伪|zhèbù xiǎoshuō fěngcì le shèhuì de xūwěi
+主题|zhǔtí
+这部电影的主题是爱与牺牲|zhèbù diànyǐng de zhǔtí shì ài yǔ xīshēng
+叙事|xùshì
+小说的叙事结构很独特|xiǎoshuō de xùshì jiégòu hěn dútè
+审美|shěnměi
+每个人的审美标准都不太一样|měigè rén de shěnměi biāozhǔn dōu bù tài yīyàng
+隐喻|yǐnyù
+作者用战争隐喻商场上的竞争|zuòzhě yòng zhànzhēng yǐnyù shāngchǎng shàng de jìngzhēng
+段落|duànluò
+这一段落缺少过渡。|Zhè yīduànluò quēshǎo guòdù.
+意象|yìxiàng
+这个意象暗示人物的孤独。|Zhège yìxiàng ànshì rénwù de gūdú.
+文章的主题并不只是城市交通。|Wénzhāng de zhǔtí bìng bù zhǐshì chéngshìjiāotōng.
+偏见|piānjiàn
+我们应该消除性别偏见|wǒmen yīnggāi xiāochú xìngbié piānjiàn
+价值观|jiàzhíguān
+不同文化有不同的价值观|bùtóng wénhuà yǒu bùtóng de jiàzhíguān
+伦理|lúnlǐ
+这个实验存在伦理争议|zhège shíyàn cúnzài lúnlǐ zhēngyì
+道德|dàodé
+科技发展不能违背道德底线|kējì fāzhǎn bùnéng wéibèi dàodé dǐxiàn
+正义|zhèngyì
+人们渴望社会充满正义|rénmen kěwàng shèhuì chōngmǎn zhèngyì
+自由|zìyóu
+自由和秩序需要平衡|zìyóu hé zhìxù xūyào pínghéng
+意识形态|yìshíxíngtài
+每个社会都有其主流意识形态|měigè shèhuì dōu yǒu qí zhǔliú yìshíxíngtài
+主流|zhǔliú
+这种观点已成为学术界的主流|zhèzhǒng guāndiǎn yǐ chéngwéi xuéshùjiè de zhǔliú
+边缘化|biānyuánhuà
+少数群体的声音容易被边缘化|shǎoshù qúntǐ de shēngyīn róngyì bèi biānyuánhuà
+平等|píngděng
+法律面前人人平等|fǎlǜ miànqián rénrénpíngděng
+条件|tiáojiàn
+结论最好以有条件的方式提出。|Jiélùn zuìhǎo yǐ yǒu tiáojiàn de fāngshì tíchū.
+这部小说使用了大量象征。|Zhèbù xiǎoshuō shǐyòng le dàliàng xiàngzhēng.
+传统和现代价值观有时会发生冲突。|Chuántǒng hé xiàndài jiàzhíguān yǒushí huì fāshēngchōngtū.
+外交|wàijiāo
+两国的外交关系持续改善|liǎng guó de wàijiāoguānxì chíxù gǎishàn
+战略|zhànlüè
+公司的长期战略是开拓海外市场|gōngsī de chángqī zhànlüè shì kāituò hǎiwài shìchǎng
+主权|zhǔquán
+每个国家都有维护领土主权的权利|měigè guójiā dōu yǒu wéihù lǐngtǔ zhǔquán de quánlì
+谈判|tánpàn
+劳资双方正在进行谈判|láozīshuāngfāng zhèngzài jìnxíngtánpàn
+制裁|zhìcái
+经济制裁对该国产生了重大影响|jīngjìzhìcái duì gāiguó chǎnshēng le zhòngdà yǐngxiǎng
 这个担心有道理，不过我们可以先小范围试行。|Zhège dānxīn yǒu dàolǐ, bùguò wǒmen kěyǐ xiān xiǎo fànwéi shìxíng.
 如果条件允许，我建议把期限延后一周。|Rúguǒ tiáojiàn yǔnxǔ, wǒ jiànyì bǎ qīxiàn yánhòu yīzhōu.
 我们的目标是在质量和效率之间取得平衡。|Wǒmen de mùbiāo shì zài zhìliàng hé xiàolǜ zhījiān qǔdé pínghéng.
 我们充分理解对方的担忧。|Wǒmen chōngfèn lǐjiě duìfāng de dānyōu.
 但也必须考虑现实限制。|Dàn yě bìxū kǎolǜ xiànshí xiànzhì.
 我希望找到双方都能接受的方案。|Wǒ xīwàng zhǎodào shuāngfāng dōu néng jiēshòu de fāng'àn.
+含义|hányì
+这句话的含义需要结合语境理解。|Zhè jù huà de hányì xūyào jiéhé yǔjìng lǐjiě.
+回复|huífù
+您是否方便明天再回复？|Nín shìfǒu fāngbiàn míngtiān zài huífù?
 这个比喻暗示人物内心的矛盾。|Zhège bǐyù ànshì rénwù nèixīn de máodùn.
 这里的典故需要结合历史背景理解。|Zhèlǐ de diǎngù xūyào jiéhé lìshǐbèijǐng lǐjiě.
 作者没有明说，但语气中带有批评意味。|Zuòzhě méiyǒu míngshuō, dàn yǔqì zhōng dàiyǒu pīpíng yìwèi.
 这种表达在不同语境中可能有不同解释。|Zhèzhǒng biǎodá zài bùtóng yǔjìng zhōng kěnéng yǒu bùtóng jiěshì.
 用更委婉的方式表达会更合适。|Yòng gèng wěiwǎn de fāngshì biǎodá huì gèng héshì.
 这个说法可能显得过于直接。|Zhège shuōfǎ kěnéng xiǎnde guòyú zhíjiē.
+试行一个月后再评估效果。|Shìxíng yígèyuè hòu zài pínggū xiàoguǒ.
+综述|zōngshù
+这篇文献综述涵盖了近十年的研究|zhè piān wénxiàn zōngshù hángài le jìnshínián de yánjiū
+数据表明这个趋势可能持续|shùjù biǎomíng zhège qūshì kěnéng chíxù
+文献|wénxiàn
+引用文献时要注明出处|yǐnyòng wénxiàn shí yào zhùmíng chūchǔ
 在下结论之前，我想确认前提。|Zài xiàjiélùn zhīqián, wǒ xiǎng quèrèn qiántí.
 我们先定义术语，再开始讨论。|Wǒmen xiān dìngyì shùyǔ, zài kāishǐ tǎolùn.
 关键是区分原因和结果。|Guānjiàn shì qūfēn yuányīn hé jiéguǒ.
 我们先区分事实和评价。|Wǒmen xiān qūfēn shìshí hé píngjià.
-结论最好以有条件的方式提出。|Jiélùn zuìhǎo yǐ yǒu tiáojiàn de fāngshì tíchū.
 我们需要避免过度概括。|Wǒmen xūyào bìmiǎn guòdù gàikuò.
 这个选择合理，但需要管理风险。|Zhège xuǎnzé hélǐ, dàn xūyào guǎnlǐ fēngxiǎn.
 不能只根据短期利益来判断。|Bùnéng zhǐ gēnjù duǎnqī lìyì lái pànduàn.
@@ -133,24 +1106,142 @@
 调查方法有几个限制。|Diàochá fāngfǎ yǒu jǐgè xiànzhì.
 解释结果时需要谨慎。|Jiěshì jiéguǒ shí xūyào jǐnshèn.
 也要保留其他解释的可能性。|Yě yào bǎoliú qítā jiěshì de kěnéngxìng.
+这个判断需要更多证据支持。|Zhège pànduàn xūyào gèng duō zhèngjù zhīchí.
+即使条件有限，也可以继续推进。|Jíshǐ tiáojiàn yǒuxiàn, yě kěyǐ jìxù tuījìn.
+他说'再看看'，可能表示还没有同意。|Tā shuō ' zài kànkàn ', kěnéng biǎoshì hái méiyǒu tóngyì.
+正式场合可以说'烦请您确认'。|Zhèngshì chǎnghé kěyǐ shuō ' fánqǐng nín quèrèn '.
+哪里哪里，您过奖了。|Nǎlǐ nǎlǐ, nín guòjiǎng le.
+因此，这一现象值得进一步研究。|Yīncǐ, zhè yī xiànxiàng zhíde jìnyíbù yánjiū.
+根据调查结果，受访者态度有所变化。|Gēnjù diàochájiéguǒ, shòufǎngzhě tàidù yǒusuǒ biànhuà.
+文章主要讨论城市交通的长期影响。|Wénzhāng zhǔyào tǎolùn chéngshìjiāotōng de chángqī yǐngxiǎng.
+媒体把这个问题描述为公共安全议题。|Méitǐ bǎ zhège wèntí miáoshù wèi gōnggòng'ānquán yìtí.
+值得注意的是，数据并不完全一致。|Zhídezhùyì de shì, shùjù bìng bù wánquányízhì.
+我们先明确讨论范围，再比较方案。|Wǒmen xiān míngquè tǎolùn fànwéi, zài bǐjiào fāng'àn.
+报告通常先说明背景，再列出发现。|Bàogào tōngcháng xiān shuōmíng bèijǐng, zài lièchū fāxiàn.
+该措施有助于改善资源配置。|Gāi cuòshī yǒuzhùyú gǎishàn zīyuánpèizhì.
+城市化带来了新的挑战。|Chéngshìhuà dàilái le xīn de tiǎozhàn.
+我们的目标是降低成本，同时保证质量。|Wǒmen de mùbiāo shì jiàngdīchéngběn, tóngshí bǎozhèngzhìliàng.
+这个担心有道理，不过风险可以控制。|Zhège dānxīn yǒu dàolǐ, bùguò fēngxiǎn kěyǐ kòngzhì.
+我建议先试行一个月，再评估效果。|Wǒ jiànyì xiān shìxíng yígèyuè, zài pínggū xiàoguǒ.
+这座城市像一本打开的书。|Zhè zuò chéngshì xiàng yīběn dǎkāi de shū.
+看完以后，觉得很受启发。|Kàn wán yǐhòu, juéde hěn shòu qǐfā.
+他说'纸上谈兵'，是在批评方案脱离实际。|Tā shuō ' zhǐshàngtánbīng ', shì zài pīpíng fāng'àn tuōlíshíjì.
+差别|chābié
+这两个词的语气有细微差别。|Zhè liǎnggè cí de yǔqì yǒu xìwēichābié.
+语气|yǔqì
+这个说法语气偏强，需要缓和。|Zhège shuōfǎ yǔqì piān qiáng, xūyào huǎnhé.
+术语|shùyǔ
+面对非专业读者要解释术语。|Miànduì fēizhuānyè dúzhě yào jiěshì shùyǔ.
+微妙|wēimiào
+文化差异带来的微妙之处往往被忽略|wénhuàchāyì dàilái de wēimiào zhī chù wǎngwǎng bèi hūlüè
+权衡|quánhéng
+我们需要在利弊之间做出权衡|wǒmen xūyào zài lìbì zhījiān zuòchū quánhéng
+定量|dìngliàng
+定量分析提供了客观的数据支持|dìngliàngfēnxī tígōng le kèguān de shùjù zhīchí
+范式|fànshì
+这一发现改变了原有的研究范式|zhè yī fāxiàn gǎibiàn le yuányǒu de yánjiū fànshì
 这个词在这里不只是描述事实，还带有评价意味。|Zhège cí zài zhèlǐ bù zhǐshì miáoshù shìshí, hái dàiyǒu píngjià yìwèi.
 为了避免歧义，可以把条件说得更具体。|Wèile bìmiǎn qíyì, kěyǐ bǎ tiáojiàn shuō de gèng jùtǐ.
 这个说法语气偏强，可能需要缓和。|Zhège shuōfǎ yǔqì piān qiáng, kěnéng xūyào huǎnhé.
 严格来说，需要区分两个条件。|Yángé lái shuō, xūyào qūfēn liǎnggè tiáojiàn.
 不能混淆相关关系和因果关系。|Bùnéng hùnxiáo xiāngguān guānxì hé yīnguǒguānxì.
 这个概念需要更清晰的边界。|Zhège gàiniàn xūyào gèng qīngxī de biānjiè.
+这个概念需要重新解释。|Zhège gàiniàn xūyào chóngxīn jiěshì.
+领域|lǐngyù
+不同领域对这个词的理解不同。|Bùtóng lǐngyù duì zhège cí de lǐjiě bùtóng.
+评价|píngjià
+批判评价要同时指出价值和局限。|Pīpàn píngjià yào tóngshí zhǐchū jiàzhí hé júxiàn.
+这个观点假设资源是相同的。|Zhège guāndiǎn jiǎshè zīyuán shì xiāngtóng de.
+证据|zhèngjù
+仅凭这些证据还不能断定。|Jǐnpíng zhèxiē zhèngjù hái bùnéng duàndìng.
+译文|yìwén
+原文和译文的效果并不完全相同。|Yuánwén hé yìwén de xiàoguǒ bìng bù wánquánxiāngtóng.
+客观性|kèguānxìng
+新闻的客观性是一个重要的职业道德|xīnwén de kèguānxìng shì yígè zhòngyào de zhíyèdàodé
+权威|quánwēi
+我们应该质疑而不是盲目服从权威|wǒmen yīnggāi zhìyí ér búshì mángmùfúcóng quánwēi
+衡量|héngliáng
+用什么标准来衡量成功？|Yòng shénme biāozhǔn lái héngliáng chénggōng?
+审视|shěnshì
+我们需要重新审视现有的政策|wǒmen xūyào chóngxīn shěnshì xiànyǒu de zhèngcè
+相关性|xiāngguānxìng
+这两组数据的相关性很高|zhè liǎngzǔ shùjù de xiāngguānxìng hěn gāo
+方法论|fāngfǎlùn
+研究方法论的选择决定了研究的质量|yánjiū fāngfǎlùn de xuǎnzé juédìng le yánjiū de zhìliàng
+因果关系|yīnguǒguānxì
+相关关系不等于因果关系|xiāngguān guānxì bù děngyú yīnguǒguānxì
+意图|yìtú
+理解意图比逐字翻译更重要。|Lǐjiě yìtú bǐ zhúzì fānyì gèng zhòngyào.
+背景|bèijǐng
+补充背景后，读者更容易理解典故。|Bǔchōng bèijǐng hòu, dúzhě gèng róngyì lǐjiě diǎngù.
+比喻|bǐyù
+这个比喻让抽象观点更具体。|Zhège bǐyù ràng chōuxiàng guāndiǎn gèng jùtǐ.
+诠释|quánshì
+不同学者对这个理论有不同诠释|bùtóng xuézhě duì zhège lǐlùn yǒu bùtóng quánshì
+张力|zhānglì
+这个故事充满了戏剧张力|zhège gùshì chōngmǎn le xìjù zhāng lì
 直译不自然，所以采用了功能上接近的表达。|Zhíyì bù zìrán, suǒyǐ cǎiyòng le gōngnéng shàng jiējìn de biǎodá.
 文体和礼貌程度也需要一起转化。|Wéntǐ hé lǐmào chéngdù yě xūyào yìqǐ zhuǎnhuà.
 补充文化背景后，意思会更清楚。|Bǔchōng wénhuàbèijǐng hòu, yìsi huì gèng qīngchǔ.
-原文和译文的效果并不完全相同。|Yuánwén hé yìwén de xiàoguǒ bìng bù wánquánxiāngtóng.
 我在不损害原文含义的范围内进行了重构。|Wǒ zài bù sǔnhài yuánwén hányì de fànwéi nèi jìnxíng le chónggòu.
 我们需要同时考虑语言效果和事实准确性。|Wǒmen xūyào tóngshí kǎolǜ yǔyán xiàoguǒ hé shìshí zhǔnquèxìng.
-这段话的信息顺序需要重新安排。|Zhèduànhuà de xìnxī shùnxù xūyào chóngxīn'ānpái.
-前后段之间缺少清楚的过渡。|Qiánhòu duàn zhījiān quēshǎo qīngchǔ de guòdù.
-可以删去重复内容，让论证更集中。|Kěyǐ shānqù chóngfù nèiróng, ràng lùnzhèng gèng jízhōng.
+论点|lùndiǎn
 重新排列论点会更有说服力。|Chóngxīnpáiliè lùndiǎn huì gèng yǒu shuōfúlì.
+社论|shèlùn
+这篇社论的立场比较鲜明。|Zhè piān shèlùn de lìchǎng bǐjiào xiānmíng.
+词义会随着社会变化而演变。|Cíyì huì suízhe shèhuì biànhuà ér yǎnbiàn.
+话语权|huàyǔquán
+谁掌握话语权谁就能影响舆论|shuí zhǎngwò huàyǔquán shuí jiù néng yǐngxiǎng yúlùn
+霸权|bàquán
+语言霸权影响着小语种的生存|yǔyán bàquán yǐngxiǎng zhe xiǎo yǔzhǒng de shēngcún
+认同|rèntóng
+移民往往面临文化认同的问题|yímín wǎngwǎng miànlín wénhuà rèntóng de wèntí
+底蕴|dǐyùn
+中华文明有着深厚的文化底蕴|zhōnghuáwénmíng yǒuzhe shēnhòu de wénhuàdǐyùn
+殖民|zhímín
+文化殖民的影响至今仍然存在|wénhuà zhímín de yǐngxiǎng zhìjīn réngrán cúnzài
+他者|tāzhě
+文学中常探讨自我与他者的关系|wénxué zhōngcháng tàntǎo zìwǒ yǔ tā zhě de guānxì
+意识形态影响着人们的判断|yìshíxíngtài yǐngxiǎng zhe rénmen de pànduàn
+借词|jiècí
+有些借词保留了外来文化色彩。|Yǒuxiē jiècí bǎoliú le wàiláiwénhuà sècǎi.
+变体|biàntǐ
+地区变体会影响词语选择。|Dìqū biàn tǐhuì yǐngxiǎng cíyǔ xuǎnzé.
+修改|xiūgǎi
+这段话需要整体修改。|Zhèduànhuà xūyào zhěngtǐ xiūgǎi.
+可持续|kěchíxù
+可持续发展是全球共识|kě chíxù fāzhǎn shì quánqiú gòngshí
+生态|shēngtài
+经济发展不能以破坏生态为代价|jīngjì fāzhǎn bùnéng yǐ pòhuài shēngtài wèi dàijià
+治理|zhìlǐ
+全球治理需要各国共同努力|quánqiú zhìlǐ xūyào gèguó gòngtóngnǔlì
+气候变化是全人类面临的危机|qìhòubiànhuà shì quánrénlèi miànlín de wēijī
+转型|zhuǎnxíng
+中国经济正在经历转型|zhōngguó jīngjì zhèngzài jīnglì zhuǎnxíng
+阶层|jiēcéng
+社会阶层的流动是重要议题|shèhuìjiēcéng de liúdòng shì zhòngyào yìtí
+思潮|sīcháo
+后现代主义思潮影响了许多领域|hòuxiàndàizhǔyì sīcháo yǐngxiǎng le xǔduō lǐngyù
+共识|gòngshí
+建立社会共识需要充分的对话|jiànlì shèhuì gòngshí xūyào chōngfèn de duìhuà
+多元|duōyuán
+多元文化是我们社会的特点|duōyuán wénhuà shì wǒmen shèhuì de tèdiǎn
+分化|fēnhuà
+贫富分化是一个全球性问题|pínfù fēnhuà shì yígè quánqiúxìng wèntí
+契机|qìjī
+这次危机也可能成为改革的契机|zhècì wēijī yě kěnéng chéngwéi gǎigé de qìjī
+过渡|guòdù
+前后段之间缺少清楚的过渡。|Qiánhòu duàn zhījiān quēshǎo qīngchǔ de guòdù.
+润色|rùnsè
+这篇摘要还需要进一步润色。|Zhè piān zhāiyào hái xūyào jìnyíbù rùnsè.
+这段话的信息顺序需要重新安排。|Zhèduànhuà de xìnxī shùnxù xūyào chóngxīn'ānpái.
+可以删去重复内容，让论证更集中。|Kěyǐ shānqù chóngfù nèiróng, ràng lùnzhèng gèng jízhōng.
 降低表达强度会显得更平衡。|Jiàngdī biǎodá qiángdù huì xiǎnde gèng pínghéng.
 我会把讨论重构得更精确。|Wǒ huì bǎ tǎolùn chónggòu de gèng jīngquè.
+定性|dìngxìng
+我们采用了定性和定量相结合的方法|wǒmen cǎiyòng le dìngxìng hé dìngliàng xiāngjiéhé de fāngfǎ
+实证|shízhèng
+这个理论缺乏实证支持|zhège lǐlùn quēfá shízhèng zhīchí
 整合多个立场后，可以得出不同结论。|Zhěnghé duōgè lìchǎng hòu, kěyǐ déchū bùtóng jiélùn.
 这个主张的前提还没有充分验证。|Zhège zhǔzhāng de qiántí hái méiyǒu chōngfèn yànzhèng.
 加入反证案例后，结论会更加有限。|Jiārù fǎnzhèng ànlì hòu, jiélùn huì gèngjiā yǒuxiàn.
@@ -163,3 +1254,24 @@
 我会避开专业术语重新解释。|Wǒ huì bìkāi zhuānyèshùyǔ chóngxīn jiěshì.
 补充背景知识后更容易理解。|Bǔchōng bèijǐng zhīshí hòu gèng róngyì lǐjiě.
 说明方式需要根据听众调整。|Shuōmíng fāngshì xūyào gēnjù tīngzhòng tiáozhěng.
+'可能'和'或许'的语气强度不完全相同。|' kěnéng ' hé ' huòxǔ ' de yǔqì qiángdù bù wánquánxiāngtóng.
+'倒是'常带有转折或重新评价的意味。|' dào shì ' cháng dàiyǒu zhuǎnzhé huò chóngxīn píngjià de yìwèi.
+'协助'比'帮忙'更正式。|' xiézhù ' bǐ ' bāngmáng ' gèng zhèngshì.
+换句话说，这个模型是在预测趋势。|Huànjùhuàshuō, zhège móxíng shì zài yùcè qūshì.
+也就是说，问题不在速度，而在稳定性。|Yějiùshìshuō, wèntí bù zài sùdù, ér zài wěndìngxìng.
+如果面对初学者，需要先解释基本概念。|Rúguǒ miànduì chūxuézhě, xūyào xiān jiěshì jīběngàiniàn.
+这个结论有价值，但样本范围有限。|Zhège jiélùn yǒu jiàzhí, dàn yàngběn fànwéi yǒuxiàn.
+这个观点假设所有人都有同样的资源。|Zhège guāndiǎn jiǎshè suǒyǒurén dōu yǒu tóngyàng de zīyuán.
+这种说法忽略了长期成本。|Zhèzhǒng shuōfǎ hūlüè le chángqī chéngběn.
+有些表达不能只按字面翻译。|Yǒuxiē biǎodá bùnéng zhǐ àn zìmiàn fānyì.
+'有空再说'有时表示委婉拒绝。|' yǒukòng zàishuō ' yǒushí biǎoshì wěiwǎn jùjué.
+需要先说明背景，读者才能理解典故。|Xūyào xiān shuōmíng bèijǐng, dúzhě cáinéng lǐjiě diǎngù.
+先提出问题，再用对比增强说服力。|Xiān tíchū wèntí, zài yòng duìbǐ zēngqiáng shuōfúlì.
+过度强调可能让语气显得生硬。|Guòdù qiángdiào kěnéng ràng yǔqì xiǎnde shēngyìng.
+作者把读者放在共同思考的位置。|Zuòzhě bǎ dúzhě fàngzài gòngtóng sīkǎo de wèizhì.
+有些词保留了古汉语色彩。|Yǒuxiē cí bǎoliú le gǔhànyǔ sècǎi.
+正式演讲中使用成语可以增强凝练感。|Zhèngshì yǎnjiǎng zhōng shǐyòng chéngyǔ kěyǐ zēngqiáng níngliàn gǎn.
+词义会随着社会变化而扩展。|Cíyì huì suízhe shèhuì biànhuà ér kuòzhǎn.
+这段话需要删去重复信息。|Zhèduànhuà xūyào shānqù chóngfù xìnxī.
+前后段需要更清楚的过渡。|Qiánhòu duàn xūyào gèng qīngchǔ de guòdù.
+把口语化表达改成正式书面语。|Bǎ kǒuyǔhuà biǎodá gǎichéng zhèngshì shūmiànyǔ.
