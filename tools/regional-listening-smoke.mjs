@@ -65,5 +65,5 @@ assert.match(app,/archive-provenance/);
 assert.match(app,/\['C1','C2'\]\.includes\(e\.level\)/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/regional-listening\.js/);
-assert.match(sw,/uaibrain-linguas-v642-fra2-20261222-r1/);
+assert.match(sw,/uaibrain-linguas-v643-fra3-20261222-r1/);
 console.log('PASS v35: 4 sourced recordings, 16 original questions, 40 archive resources, 108 listening questions, rubric validated, export/backup, source-only rights and cache.');

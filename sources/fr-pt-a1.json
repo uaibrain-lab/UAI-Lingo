@@ -5507,7 +5507,7 @@
           "goal": "Escrever uma mensagem curta de viagem",
           "theory": {
             "concept": "Uma mensagem curta segue saudação, notícias, impressão e despedida.",
-            "rule": "Cher / Chère… Salut ! Nous sommes à… Il fait beau. La ville est magnifique. À bientôt, bisous, amitiés.",
+            "rule": "Cher / Chère… Salut ! Nous sommes à… Il fait beau. La ville est magnifique. À bientôt, bisous, amitiés. Num cartão postal, o texto é curto: saudação, onde se está, o tempo que faz, uma impressão e a despedida.",
             "examples": [
               {
                 "source": "Chère Julie, bonjour de Marseille !",
@@ -9410,7 +9410,7 @@
           "goal": "Entender e explicar regras",
           "theory": {
             "concept": "Il faut é impessoal e serve para qualquer pessoa em regras gerais.",
-            "rule": "Il faut + infinitivo; il ne faut pas + infinitivo (não se deve); il est interdit de…; on a le droit de…; vous devez…",
+            "rule": "Il faut + infinitivo; il ne faut pas + infinitivo (não se deve); il est interdit de…; on a le droit de…; vous devez… Cuidado: il ne faut pas exprime proibição, não falta de necessidade.",
             "examples": [
               {
                 "source": "Il faut attacher sa ceinture.",
@@ -9532,7 +9532,7 @@
           "goal": "Aconselhar com delicadeza",
           "theory": {
             "concept": "O condicional de devoir suaviza o conselho.",
-            "rule": "Tu devrais / vous devriez + infinitivo. Tu pourrais… À ta place, je + condicional. Pourquoi tu ne… pas ? Essaie de… !",
+            "rule": "Tu devrais / vous devriez + infinitivo. Tu pourrais… À ta place, je + condicional. Pourquoi tu ne… pas ? Essaie de… ! O condicional deixa o conselho mais gentil que o imperativo.",
             "examples": [
               {
                 "source": "Tu devrais dormir plus.",
@@ -9908,7 +9908,7 @@
           "goal": "Escrever um e-mail contando novidades e pedindo resposta",
           "theory": {
             "concept": "Um e-mail amigável retoma a mensagem anterior, conta e pergunta.",
-            "rule": "Salut…, Merci pour ton message. Je t’écris pour… Tu sais, … Et toi, quoi de neuf ? Réponds-moi vite. Bises.",
+            "rule": "Salut…, Merci pour ton message. Je t’écris pour… Tu sais, … Et toi, quoi de neuf ? Réponds-moi vite. Bises. Entre amigos usa-se tu do começo ao fim, sem fórmulas formais.",
             "examples": [
               {
                 "source": "Merci pour ton message !",

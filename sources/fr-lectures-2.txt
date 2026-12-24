@@ -522,7 +522,7 @@ Pour la fête des voisins, tout le monde a apporté un plat. Certains ont prépa
 
 @b1-avant-apres
 Avant de partir en voyage, Lucas vérifie son passeport. Après avoir réservé le billet, il cherche un logement. Il fait sa valise au dernier moment.
-? O que Lucas verifica antes de viajar? | O passaporte | A mala | O clima | O dinheiro => il vérifie son passeport
+? O que Lucas verifica antes de viajar? | O passaporte | A mala | O clima | O dinheiro => Lucas vérifie son passeport
 ? Quando procura hospedagem? | Depois de reservar a passagem | Antes da passagem | No último momento | Ao chegar => Après avoir réservé le billet
 
 @b1-souhaits

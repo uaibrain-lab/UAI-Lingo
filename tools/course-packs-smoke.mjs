@@ -7,7 +7,7 @@ import {frenchCourse} from '../francais-a1.js';
 import {createPlacement} from '../placement.js';
 const totals={
  'en-pt-a1':{units:87,lessons:192,exercises:1423,levels:[16,15,14,14,14,14]},
- 'fr-pt-a1':{units:40,lessons:120,exercises:1080,levels:[12,9,6,5,4,4]},
+ 'fr-pt-a1':{units:64,lessons:192,exercises:1728,levels:[15,12,10,9,9,9]},
 };
 const levels=['A1','A2','B1','B2','C1','C2'];
 for(const source of [english,frenchCourse]){
@@ -54,4 +54,4 @@ assert.doesNotMatch(sw,/['"]\.\/content\/fr-pt-a1-c2\.json['"]/); // C2 is truly
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/placementPicker=true;render\(\);return;/);
 assert.doesNotMatch(app,/módulo complementar A1|desta prévia|Testar conhecimentos A1/);
-console.log('PASS: 2 courses, all 12 packs byte-for-byte faithful to authored content; full French A1–C2 (40/120/1080), level-specific 9-item placement, hashes, identities, optional French caching.');
+console.log('PASS: 2 courses, all 12 packs byte-for-byte faithful to authored content; full French A1–C2 (64/192/1728), level-specific 9-item placement, hashes, identities, optional French caching.');
