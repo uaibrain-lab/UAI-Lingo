@@ -382,3 +382,110 @@ Marie connaît très bien Bruxelles parce qu’elle y a étudié. Elle sait parl
 Le village est très tranquille. Il n’y a plus de boulangerie et les jeunes ne restent jamais. Le soir, on ne voit personne dans les rues.
 ? O que já não existe na vila? | A padaria | A escola | As ruas | A praça => Il n’y a plus de boulangerie
 ? Como ficam as ruas à noite? | Vazias | Cheias de jovens | Barulhentas | Cheias de turistas => on ne voit personne dans les rues
+
+@a1-classe
+Le professeur entre et dit : « Fermez vos téléphones, ouvrez vos cahiers et notez la date. Ensuite, nous allons écouter un dialogue. »
+? O que os alunos devem fazer com o celular? | Desligar ou fechar | Usar para gravar | Entregar ao professor | Deixar na mesa => Fermez vos téléphones
+? O que vem depois? | Escutar um diálogo | Fazer uma prova | Ler um livro | Sair da sala => nous allons écouter un dialogue
+
+@a1-epeler
+Employé: Votre nom, s’il vous plaît ?
+Mme Leroy: Leroy.
+Employé: Ça s’écrit avec quelles lettres ?
+Mme Leroy: L, E, R, O, Y. Avec un y à la fin.
+Employé: Et votre adresse électronique ?
+Mme Leroy: claire point leroy arobase courriel point fr.
+? Qual é a última letra do sobrenome? | Y | I | E | X => Avec un y à la fin
+? Que segundo dado o funcionário pede? | O e-mail | O telefone | O endereço de casa | A data de nascimento => Et votre adresse électronique
+
+@a1-comprendre
+Élève: Excusez-moi, je ne comprends pas le mot « quai ».
+Professeure: C’est l’endroit où on attend le train.
+Élève: Ah ! Et comment ça s’écrit ?
+Professeure: Q, U, A, I.
+? Que palavra o aluno não entende? | quai | train | endroit | attendre => le mot « quai »
+? Como a professora explica? | É onde se espera o trem | É um tipo de trem | É uma passagem | É uma estação de ônibus => où on attend le train
+
+@a1-pharmacie
+Client: Bonjour, j’ai mal à la gorge.
+Pharmacienne: Voici des pastilles. Sucez-en quatre par jour, pas plus. Si ça continue trois jours, allez voir un médecin.
+? Qual é o limite de pastilhas por dia? | Quatro | Três | Duas | Seis => quatre par jour, pas plus
+? Quando deve ir ao médico? | Se continuar por três dias | Hoje mesmo | Só se tiver febre | Depois de quatro dias => Si ça continue trois jours
+
+@a1-poste-banque
+La poste ouvre à neuf heures et ferme à dix-sept heures. Le samedi, elle ferme à midi. Devant la porte, il y a un distributeur de billets.
+? A que horas o correio fecha no sábado? | Ao meio-dia | Às 17h | Às 9h | Não abre => Le samedi, elle ferme à midi
+? O que há em frente à porta? | Um caixa eletrônico | Uma caixa de correio | Um guichê | Uma banca => il y a un distributeur de billets
+
+@a1-hotel
+Réceptionniste: Bienvenue ! Vous restez combien de nuits ?
+M. Alves: Quatre nuits.
+Réceptionniste: Très bien. Le petit-déjeuner est servi de sept heures à dix heures. L’ascenseur est à gauche.
+? Quantas noites o senhor fica? | Quatro | Três | Sete | Dez => Quatre nuits
+? Até que horas há café da manhã? | Até as dez | Até as sete | Até as nove | Até o meio-dia => de sept heures à dix heures
+
+@a1-gouts
+Je m’appelle Nina. J’aime beaucoup les animaux, surtout les chevaux. J’aime bien cuisiner, mais je déteste faire la vaisselle.
+? Quais animais Nina prefere? | Os cavalos | Os cães | Os gatos | Os pássaros => surtout les chevaux
+? O que ela detesta? | Lavar louça | Cozinhar | Andar a cavalo | Limpar a casa => je déteste faire la vaisselle
+
+@a1-formulaire
+Pour vous inscrire à la bibliothèque, remplissez la fiche, apportez une photo et un justificatif de domicile. L’inscription est gratuite pour les étudiants.
+? Para quem a inscrição é gratuita? | Estudantes | Idosos | Crianças | Todos => gratuite pour les étudiants
+? Além da foto, o que se deve levar? | Um comprovante de residência | Um diploma | Um extrato bancário | Uma receita => un justificatif de domicile
+
+@a1-carte-postale
+Salut Léo ! Je suis à Québec avec ma sœur. Il neige beaucoup, mais la vieille ville est superbe. Nous rentrons vendredi. Bises, Ana.
+? Com quem Ana viaja? | Com a irmã | Com Léo | Sozinha | Com os pais => avec ma sœur
+? Quando elas voltam? | Na sexta-feira | No sábado | Amanhã | Em um mês => Nous rentrons vendredi
+
+@a2-deja
+Hugo a beaucoup voyagé : il est déjà allé au Japon et au Canada. En revanche, il n’a jamais visité le Brésil. Il n’a pas encore acheté son billet.
+? Que país Hugo nunca visitou? | Brasil | Japão | Canadá | França => il n’a jamais visité le Brésil
+? Ele já comprou a passagem? | Ainda não | Sim, já | Nunca vai comprar | Comprou e devolveu => Il n’a pas encore acheté son billet
+
+@a2-pc-questions
+Maman: Tu as fait tes devoirs ?
+Paul: J’ai fini les maths, mais je n’ai pas commencé l’histoire.
+Maman: Et tu es sorti ?
+Paul: Non, je ne suis pas sorti, il a plu tout l’après-midi.
+? Qual dever Paul não começou? | História | Matemática | Francês | Ciências => je n’ai pas commencé l’histoire
+? Por que ele não saiu? | Choveu a tarde toda | Estava doente | A mãe proibiu | Tinha muito dever => il a plu tout l’après-midi
+
+@a2-recit
+Hier soir, je rentrais à pied. Il faisait froid. Tout à coup, un chien a couru vers moi. J’ai eu peur, mais il voulait seulement jouer.
+? Como estava o tempo? | Frio | Quente | Chuvoso | Com neve => Il faisait froid
+? O que o cachorro queria? | Brincar | Morder | Comida | Fugir => il voulait seulement jouer
+
+@a2-il-faut
+À la piscine municipale, le bonnet est obligatoire. Il est interdit de courir autour du bassin et de manger dans les vestiaires. Les enfants doivent être accompagnés.
+? O que é obrigatório? | A touca | Os óculos | O chinelo | O exame médico => le bonnet est obligatoire
+? O que vale para crianças? | Devem estar acompanhadas | Não podem entrar | Entram de graça | Só nadam à tarde => Les enfants doivent être accompagnés
+
+@a2-conseils
+Lina: Je suis stressée, j’ai trois examens.
+Marc: Tu devrais faire un planning. À ta place, je commencerais par le plus difficile. Et n’oublie pas de dormir !
+? O que Marc sugere fazer primeiro? | Um planejamento | Uma festa | Uma viagem | Um esporte => Tu devrais faire un planning
+? Por qual prova ele começaria? | Pela mais difícil | Pela mais fácil | Pela primeira da semana | Por nenhuma => je commencerais par le plus difficile
+
+@a2-emotions
+Après les résultats, Emma était ravie : elle avait réussi. Son ami Louis, lui, était déçu à cause de sa note en physique. Emma l’a encouragé.
+? Por que Emma estava feliz? | Tinha passado | Ganhou um presente | Louis passou | Não teve prova => elle avait réussi
+? O que decepcionou Louis? | A nota de física | A reação de Emma | O horário | A nota de matemática => à cause de sa note en physique
+
+@a2-opinion
+Chloé: Je trouve que la ville est trop bruyante.
+Samir: Je ne suis pas d’accord. Le centre est bruyant, mais mon quartier est très calme.
+Chloé: Ça, c’est vrai.
+? O que Chloé acha da cidade? | Barulhenta demais | Muito calma | Cara | Suja => la ville est trop bruyante
+? Onde Samir diz que há calma? | No bairro dele | No centro | No parque | Na escola => mon quartier est très calme
+
+@a2-courriel
+Salut Nadia ! Merci pour ton message. Moi, ça va : j’ai commencé un stage dans un hôpital. L’équipe est sympa. Tu viens me voir en avril ? Bises, Julien.
+? O que Julien começou? | Um estágio num hospital | Um curso de francês | Um emprego numa escola | Férias => j’ai commencé un stage dans un hôpital
+? Que convite ele faz? | Que Nadia o visite em abril | Que trabalhe com ele | Que escreva em maio | Que vá ao hospital => Tu viens me voir en avril
+
+@a2-fetes
+Le 14 Juillet est la fête nationale française. Le matin, on regarde le défilé à Paris. Le soir, beaucoup de villes organisent un bal et un feu d’artifice.
+? O que se vê de manhã? | O desfile | Os fogos | O baile | A ceia => Le matin, on regarde le défilé
+? O que muitas cidades organizam à noite? | Baile e fogos | Um mercado | Um desfile | Uma corrida => un bal et un feu d’artifice

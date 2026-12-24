@@ -611,3 +611,146 @@ Je n’ai rien acheté. | Je n’ai rien cherché. | J’ai tout acheté. | Tu n
 Ela só bebe água. | Elle ne boit que de l’eau. | Elle ne boit pas de l’eau que. | Elle boit seulement pas l’eau. | Elle ne boit plus d’eau.
 Tu as vu quelqu’un ? — Non, je n’ai vu ___. | personne | rien de gens | jamais quelqu’un | aucun gens
 Il ne vient jamais le lundi. | Il ne vient jamais le mardi. | Il vient toujours le lundi. | Il ne vient plus le lundi.
+@a1-classe
+___ le tableau, s’il vous plaît. | Regardez | Regarder | Regardes | Regardé
+Je n’ai pas de ___ pour écrire. | stylo | tableau | chaise | porte
+Écrivez votre prénom sur la feuille. | Écrivez votre nom sous la feuille. | Décrivez votre prénom sur la feuille. | Écrivez votre prénom sur la fenêtre.
+Fechem os livros. | Fermez les livres. | Ferme les livres à vous. | Fermer les livres vous. | Fermons-vous les livres.
+Travaillez par ___ de deux. | groupes | gros | grappes | grades
+Ouvrez la fenêtre. | Couvrez la fenêtre. | Ouvrez la fontaine. | Ouvrez la première.
+
+@a1-epeler
+Mon numéro est le zéro six, douze, et mon adresse finit par point ___. | fr | fer | faire | frais
+Dans « élève », le premier accent est ___. | aigu | grave | circonflexe | tréma
+Ça s’écrit avec deux m. | Ça s’écrit avec deux n. | Ça se crie avec deux m. | Ça s’écrit avec douze m.
+Soletre o seu sobrenome, por favor. | Épelez votre nom de famille, s’il vous plaît. | Appelez votre nom de famille, s’il vous plaît. | Épelez vous le nom de la famille. | Lettrez votre famille, s’il vous plaît.
+Jean commence par la lettre ___. | J | G | Y | H
+Vous pouvez épeler, s’il vous plaît ? | Vous pouvez appeler, s’il vous plaît ? | Vous pouvez répéter, s’il vous plaît ? | Tu peux épeler, s’il te plaît ?
+
+@a1-comprendre
+Je suis désolé, je n’ai pas ___. | compris | comprendre | comprends | comprise de
+Parlez plus ___, s’il vous plaît. | lentement | lent de | lentille | long temps
+Que veut dire ce panneau ? | Que veut lire ce panneau ? | Que veut dire ce piano ? | Qui veut dire ce panneau ?
+Pode escrever a palavra? | Pouvez-vous écrire le mot ? | Pouvez-vous crier le mot ? | Pouvez-vous le mot écrire vous ? | Savez-vous le mot à écrit ?
+Vous pouvez m’___ ce que ça veut dire ? | expliquer | explique | expliqué | explication
+Plus fort, s’il vous plaît. | Plus tard, s’il vous plaît. | Plus court, s’il vous plaît. | C’est fort, s’il vous plaît.
+
+@a1-pharmacie
+Je voudrais une boîte de ___ pour la fièvre. | comprimés | comprimer | compris | compresse-moi
+Prenez ce sirop avant de ___. | dormir | dormez | dort | dormi
+Une cuillère trois fois par jour. | Une cuillère trois fois par nuit. | Une cuillère treize fois par jour. | Une bouteille trois fois par jour.
+Tem um curativo? | Vous avez un pansement ? | Vous êtes un pansement ? | Avez-vous pansé un ? | Il y a-t-on pansement ?
+Je suis allergique ___ l’aspirine. | à | de | par | avec
+Il me faut du sirop. | Il me faut du savon. | Il me faut un stylo. | Il lui faut du sirop.
+
+@a1-poste-banque
+Pour envoyer cette lettre, il faut un ___. | timbre | timide | tambour | ticket de métro
+Vous pouvez signer ___, s’il vous plaît ? | ici | hier | ça de | où
+Je voudrais retirer de l’argent. | Je voudrais déposer de l’argent. | Je voudrais retirer des gants. | Il voudrait retirer de l’argent.
+Onde fica o correio? | Où se trouve la poste ? | Où est le poste de télé ? | Quand se trouve la poste ? | Où trouve-t-on le postier mort ?
+La carte est restée dans le ___. | distributeur | distribuer | distraction | disque dur de poche
+Le colis arrive lundi. | Le colis arrive mardi. | Le colis part lundi. | La colle arrive lundi.
+
+@a1-hotel
+J’ai une réservation au ___ de Lima. | nom | non | numéro | mot
+La chambre donne ___ la mer. | sur | sous le | dans de | chez
+Il n’y a plus de chambres libres. | Il y a plus de chambres libres. | Il n’y a plus de chaises libres. | Il n’y a plus de chambres chères.
+Posso deixar a mala aqui? | Je peux laisser ma valise ici ? | Je peux lasser ma valise ici ? | Je sais quitter ma valise ici ? | Je peux partir ma valise ici ?
+Nous partons demain ; à quelle heure faut-il ___ la chambre ? | libérer | libre | liberté | libère
+La clé est à la réception. | La clé est à la direction. | La clé est dans la réception. | Le café est à la réception.
+
+@a1-gouts
+Mes enfants adorent ___ glaces. | les | des | de | aux
+J’aime ___ au soleil. | marcher | marche | marchons | marché de
+Il préfère le thé au café. | Il préfère le café au thé. | Il préfère le thé au lait. | Elle préfère le thé au café.
+Não gosto de acordar cedo. | Je n’aime pas me lever tôt. | Je n’aime pas de lever tôt. | J’aime pas que lever tôt moi. | Je ne aime pas me lever tard.
+Qu’est-ce que tu aimes ___ le week-end ? | faire | fais | fait | faisant
+Nous détestons la pluie. | Nous détestons la nuit. | Nous adorons la pluie. | Vous détestez la pluie.
+
+@a1-formulaire
+Nom : DUPONT. ___ : Marie. | Prénom | Surnom | Pronom | Renom
+Elle est ___ depuis juin : voici son mari. | mariée | marier | mariage | marie-toi
+Indiquez votre lieu de naissance. | Indiquez votre date de naissance. | Indiquez votre lieu de résidence. | Indiquez votre lien de naissance.
+Preencha a ficha. | Remplissez la fiche. | Remplacez la fiche. | Rempliez le fichier vous. | Faites plein la feuille.
+J’habite au numéro huit, ___ de la Paix. | rue | roue | route de la porte | rose
+Je suis né en mille neuf cent quatre-vingt-dix. | Je suis né en mille neuf cent quatre-vingt-dix-neuf. | Je suis né en deux mille dix. | Il est né en mille neuf cent quatre-vingt-dix.
+
+@a1-carte-postale
+Nous passons de très bonnes ___. | vacances | vacance de | vaches | vagues de temps
+___ Sophie, merci pour ta carte. | Chère | Cher | Chers | Chair
+Tout le monde vous dit bonjour. | Tout le monde vous dit bonsoir. | Tout le monde nous dit bonjour. | Tout le monde veut du jambon.
+Escreva-me logo. | Écris-moi vite. | Écris-je vite. | Tu écris à moi vite-toi. | Écrivez-me bientôt.
+On se voit à mon ___. | retour | retourner | tour de rond | revenu
+La mer est magnifique. | La mer est magnétique. | La mère est magnifique ici. | La mer est dramatique.
+
+@a2-deja
+Est-ce que vous avez ___ goûté ce fromage ? | déjà | jamais ne | encore pas | toujours de
+Il n’a ___ fait de ski. | jamais | toujours | déjà | souvent
+J’ai toujours voulu voir Venise. | J’ai toujours voulu voir Vienne. | J’ai trois jours pour voir Venise. | J’ai toujours voulu avoir Venise.
+Ainda não jantei. | Je n’ai pas encore dîné. | Je n’ai encore pas de dîner fait. | J’ai encore dîné. | Je ne dîne pas déjà.
+C’est la première ___ que je viens ici. | fois | foi de | foie | voix
+Tu as déjà fait du cheval ? | Tu as déjà fait du chevalet ? | Tu as déjà vu un cheval ? | Il a déjà fait du cheval ?
+
+@a2-pc-questions
+___ vous avez bien voyagé ? | Est-ce que | Qu’est-ce que | Est que | Qui est-ce
+Nous ne ___ pas partis. | sommes | avons | ont | êtes
+À quelle heure es-tu rentré ? | À quelle heure es-tu entré ? | À quelle heure est-il rentré ? | À quelle heure as-tu dîné ?
+Não entendi nada. | Je n’ai rien compris. | Je n’ai compris rien pas. | Je ai rien compris pas. | Je n’ai pas compris quelque chose de rien.
+Il n’a pas ___ le bus. | pris | prendre | prend | prenu
+Elle n’a pas répondu. | Elle n’a pas répandu. | Elle n’a pas entendu. | Ils n’ont pas répondu.
+
+@a2-recit
+Au début, je ne ___ rien voir. (imperfeito) | pouvais | ai pouvoir | pourrai | puisse
+___, nous avons trouvé la sortie. | Finalement | Final | Fin de | À fini
+Il faisait beau ce jour-là. | Il faisait beau ce soir-là. | Il fait beau ce jour-là. | Il faisait chaud ce jour-là.
+Eu estava lendo quando ela chegou. | Je lisais quand elle est arrivée. | J’ai lu quand elle arrivait. | Je lis quand elle est arrivée. | Je lisais quand elle a arrivé.
+Tout à coup, la porte s’est ___. | ouverte | ouvrir | ouvrait | ouvrie
+Elle a eu très peur. | Elle a eu très chaud. | Elle avait très peur. | Ils ont eu très peur.
+
+@a2-il-faut
+Il ___ respecter les horaires. | faut | faux | fait | faudre
+Vous n’avez pas le droit ___ entrer sans badge. | d’ | de le | à | pour
+Il est interdit de stationner devant le garage. | Il est interdit de stationner derrière le garage. | Il est permis de stationner devant le garage. | Il est interdit de sonner devant le garage.
+Não é preciso pagar. | Ce n’est pas la peine de payer. | Il ne faut pas payer. | Il est interdit de payer. | On ne doit pas payer.
+Qui roule trop vite risque une ___. | amende | amande douce | entente | attente de prix
+Il faut se laver les mains. | Il faut se lever demain. | Il faut se laver les pieds. | Il faut leur laver les mains.
+
+@a2-conseils
+Vous ___ consulter un spécialiste. (conselho) | devriez | devez hier | devrais | devront-on
+Pourquoi tu ___ prends pas le train ? | ne | n’y pas | non | pas
+Tu devrais prendre des vacances. | Tu devais prendre des vacances. | Tu devrais prendre des vitamines. | Il devrait prendre des vacances.
+Cuidado, a rua está molhada. | Fais attention, la rue est mouillée. | Fais tension, la rue est mouillée. | Prête garde toi la rue d’eau. | Attention à faire la rue mouillée.
+Essaie ___ rester calme. | de | à | pour | que
+Ce serait mieux d’attendre. | Ce sera mieux d’attendre. | Ce serait mieux d’entendre. | Ce serait pire d’attendre.
+
+@a2-emotions
+J’en ai ___ de la pluie ! | marre | mare d’eau | mal | mer
+Ils sont fâchés ___ moi. | contre | de chez | à cause | sur de
+Je me sens très seul ici. | Je me sens très sale ici. | Je me sens très seul aussi. | Il se sent très seul ici.
+Sinto sua falta. | Tu me manques. | Je te manque. | Je manque de toi à moi. | Tu manques à je.
+Elle a ___ de parler en public : elle rougit. | honte | honteux | hanté | haute
+Il est très heureux pour toi. | Il est très sérieux pour toi. | Il est très heureux sans toi. | Elle est très heureuse pour toi.
+
+@a2-opinion
+À mon ___, il faut partir tôt. | avis | avion | avril | vis
+Il pense ___ le prix est correct. | que | qui | quoi | dont
+Tu as tout à fait raison. | Tu as tout à fait tort. | Tu as tout fait pour la raison. | Il a tout à fait raison.
+Acho este livro interessante. | Je trouve ce livre intéressant. | Je trouve que ce livre intéressant. | Je retrouve ce livre intéressé. | Je trouve à ce livre intéressant.
+Je ne ___ pas que ce soit grave. | crois | croix | croître | cru
+C’est une très bonne idée. | C’est une très bonne idole. | C’est une très mauvaise idée. | C’est ma très bonne idée.
+
+@a2-courriel
+Tu trouveras le programme en pièce ___. | jointe | joint | jeune | jolie
+Donne-moi de tes ___ ! | nouvelles | nouveaux | neufs | neveux
+J’ai bien reçu ton courriel. | J’ai bien relu ton courriel. | J’ai bien reçu ton colis. | Il a bien reçu ton courriel.
+Responda-me quando puder. | Réponds-moi quand tu peux. | Réponds-je quand tu peux. | Tu réponds à me quand peux-tu. | Répondez-me quand vous pouvez.
+Ça m’a fait plaisir de ___ lire. | te | tu | toi à | ta
+Je dois te laisser, à bientôt ! | Je dois te laver, à bientôt ! | Je dois te laisser, à tantôt ! | Je vais te laisser, à bientôt !
+
+@a2-fetes
+Bonne ___ et meilleurs vœux ! | année | an | anneau | âne
+Nous offrons des ___ aux enfants. | cadeaux | cadeaus | cadres de fête | cadenas
+On se réunit chaque année pour Noël. | On se réunit chaque année pour Pâques. | On se réunit chaque soirée pour Noël. | On se réunit chaque année sans Noël.
+Parabéns pelo bebê! | Félicitations pour le bébé ! | Facilitations pour le bébé ! | Félicités du bébé à toi ! | Parabien pour le bébé !
+Qu’est-ce qu’on ___ ce soir ? Un anniversaire ? | fête | fait fête de | faîte | fêtes
+Bon courage pour ton examen ! | Bon courage pour ton exposé ! | Beau courage pour ton examen ! | Bon voyage pour ton examen !
