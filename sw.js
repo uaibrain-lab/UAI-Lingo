@@ -1,5 +1,5 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v662-voc-20261222-r1';
+const CACHE='uaibrain-linguas-v663-voc-20261222-r1';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 // Módulo de caracteres (kana, kanji, hanzi): baixado sob demanda e mantido offline depois.
 const CHARACTER_ASSETS=/\/(?:content\/(?:(?:chars|pt|en|vocab|tcf|real)\/|outline-)[a-z0-9-]+\.json|open-media-catalog\.js|tcf\.js|escuta-real\.js|vendor\/hanzi-writer\.esm\.js|character-(?:lab|data|art)\.js)$/;

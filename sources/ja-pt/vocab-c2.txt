@@ -1,0 +1,226 @@
+精度~測定や判断の正確さの度合いを表し、数値やデータの信頼性を左右する概念。 | a precisão
+整合性~複数の要素や主張の間に矛盾がなく、論理的に首尾一貫している性質。 | a coerência
+妥当性~ある判断や方法が目的や状況に照らして適切であり、十分な根拠を持つこと。 | a validade
+洗練~無駄が取り除かれ、質的に高度で優雅な状態にまで高められていること。 | o refinamento
+文語~主に書き言葉として用いられる、古典文法に基づいた格式の高い言語形式。 | a língua literária
+口語~日常的な会話で用いられる話し言葉であり、文語に比べて文法や語彙が簡略化されている。 | a língua falada
+格式~社会的に定められた礼儀作法や形式の高さを表し、場面に応じたふさわしさを指す。 | o formato, o registro cerimonioso
+語調~話し手の態度や感情がにじみ出る言葉の調子、すなわち文体上のニュアンス。 | o tom
+文体~作家の個性が色濃く表れる言語表現の様式であり、語彙選択から構文までを含む総体。 | o estilo
+語り手~物語を読者に伝える役割を担う架空の存在で、その信頼性や視点が作品の解釈を左右する。 | o narrador
+描写~情景や人物の内面を、読者の五感に直接訴えかけるように言語化する技法。 | a descrição
+伏線~後の展開に備えて、あらかじめさりげなく配置される暗示的要素。 | o prenúncio narrativo
+象徴~具体的な事物を通して、抽象的・普遍的な概念を暗示的に表現する手法。 | o símbolo
+余韻~作品を読み終えた後も読者の心に残り続ける、言葉にできない情感の響き。 | a ressonância que fica
+語感~語が聞き手や読み手に与える感覚的・情緒的な印象であり、辞書的意味とは異なる層をなす。 | o senso da língua
+修辞~表現の説得力や美的効果を高めるため、言語を技巧的に操作する技法の総称。 | a retórica
+対比~相反する要素を並置することで、それぞれの特質を際立たせる文学技法。 | o contraste
+解釈~テクストの意味を、読者自身の知識や経験を媒介として能動的に構成する知的営為。 | a interpretação
+描く~言葉によって人物や情景を生き生きと表現し、読者の想像力の中に像を結ばせること。 | descrever, retratar
+読み取る~行間や表象の背後に隠された書き手の意図を、批判的かつ想像力豊かに解釈すること。 | depreender
+際立たせる~ある要素を周囲との対比によって顕著にし、受け手の意識に強く刻みつけること。 | fazer sobressair
+暗示する~直接的に言明せず、状況や象徴を通して間接的に意味を伝えること。 | insinuar
+再構成する~既存の素材を異なる枠組みで組み直し、新たな意味や構造を創出すること。 | reconstruir
+専門用語~特定の学問分野や職業領域でのみ通用する、厳密に定義された語彙。 | o termo técnico
+前提~議論や理論が成立するために、あらかじめ認められている条件や仮定。 | a premissa
+含意~文章や発言に明示されていないが、論理的に導き出される意味内容。 | a implicação
+限界~ある方法論や理論が適用可能な範囲の境界、もしくは能力の上限。 | o limite
+要点~議論や文章の核心をなす、最も重要な部分を簡潔にまとめたもの。 | os pontos essenciais
+圧縮~情報の本質を損なわずに、表現を簡潔にし分量を減らす操作。 | a compressão
+再構成~元の情報を別の視点や順序で組み直し、新たな意味づけを行うこと。 | a reconstrução
+中立~特定の立場や利害に偏らず、公平な視点を保つこと。 | a neutralidade
+訳語~原文のある単語や表現に対応させるために選ばれた、訳文側の語。 | a tradução do termo
+等価~翻訳において、原文と訳文とが意味的にも機能的にも同等の価値を持つこと。 | a equivalência
+文脈~語や文の意味を決定づける、前後の文章や状況の総体。 | o contexto
+原文~翻訳や引用の対象となる、もとの言語で書かれた文章。 | o texto original
+仲介~二者または複数者の間に立ち、情報伝達や利害調整を行って合意形成を促す行為。 | a mediação
+説明~複雑な事象や概念を、相手の知識水準に合わせてわかりやすく伝えること。 | a explicação
+調整~複数の要素や利害の間でバランスを取り、最適な状態に近づけること。 | o ajuste
+橋渡し~異なる分野や立場の間に連絡路を作り、交流や協力を可能にすること。 | a ponte entre as partes
+直訳~原文の語順や構文をできるだけ保持したまま、一語一語を機械的に対応させる翻訳手法。 | a tradução literal
+意訳~原文の字句よりも、伝えようとする内容や効果を優先し、自然な訳文を志向する翻訳手法。 | a tradução livre
+訳語~翻訳の際に、起点言語のある語に対応させるために選ばれる目標言語の語彙。 | a tradução do termo
+語調~原文の持つ文体上のトーンや雰囲気であり、翻訳でも可能な限り再現すべき要素。 | o tom
+原文~翻訳の起点となる言語で書かれた、手を加えられていない最初の文章。 | o texto original
+訳文~原文を別の言語に翻訳した結果として生成された文章。 | o texto traduzido
+同時通訳~話者の発話とほぼ並行して訳出を行う、高度な集中力と瞬発力を要する通訳形態。 | a interpretação simultânea
+逐次通訳~話者が一定のまとまりで発言を区切り、その都度通訳者が訳出する方式。 | a interpretação consecutiva
+専門用語~特定分野の概念を厳密に指し示すために定義された語彙群。 | o termo técnico
+文化差~言語間の翻訳において、語彙の対応以上に障壁となりうる慣習や価値観の相違。 | a diferença cultural
+訳す~ある言語で表現された内容を、別の言語を用いて等価的に再表現すること。 | traduzir
+補う~不足している情報を付け加えて、理解の欠落や誤解を防ぐこと。 | complementar
+省く~重複や冗長な部分を取り除き、表現をより端的にすること。 | omitir
+調整する~目標言語の自然さと原文への忠実さの間で最適な均衡点を見つけること。 | ajustar
+置き換える~ある要素を異なる要素で代替すること。翻訳では文化的等価物への差し替えを意味する。 | substituir
+この表現は直訳すると不自然になります。 | Traduzida literalmente, esta expressão soa artificial.
+文脈に合わせて語調を調整する必要があります。 | É preciso ajustar o tom conforme o contexto.
+原文の曖昧さをあえて残しています。 | Mantive de propósito a ambiguidade do original.
+専門用語は読者層に合わせて言い換えました。 | Reformulei os termos técnicos conforme o público.
+この比喩は文化的背景を補う必要があります。 | Esta metáfora exige complementar o contexto cultural.
+要点だけを抽出して伝えると、こうなります。 | Transmitindo só o essencial, fica assim.
+発言の意図を損なわないように訳しました。 | Traduzi de modo a não prejudicar a intenção da fala.
+二つの解釈が可能なので、補足が必要です。 | Como há duas interpretações possíveis, é preciso um complemento.
+説得~論理や感情に訴えかけて、相手の考えや行動を意図した方向へ変えさせること。 | a persuasão
+強調~特定の要素を際立たせて提示し、受け手の注意を集中的に向けさせる技法。 | a ênfase
+対比~二つの事象を並べて示し、類似点や相違点を浮き彫りにする修辞技法。 | o contraste
+譲歩~相手の主張の一部を認めた上で自説を展開し、議論に柔軟性と信頼性を与える戦略。 | a concessão
+聴衆~講演や演説を聴くために集まった人々の集合体。 | o auditório
+演説~公の場で、特定の主題について聴衆を前にして行う体系的な口頭発表。 | o discurso
+訴え~話し手が聴き手に対して、共感や行動を呼びかける核心的メッセージ。 | o apelo
+構成~演説や文章の各部分を、意図した効果が最大限発揮されるよう配置すること。 | a estrutura
+存在~何かが「ある」という根本的事態を指し、哲学の中心問題の一つ。 | a existência
+認識~人間が外界や自己を知的に捉える働きであり、その成立条件や限界を問うのが認識論である。 | a cognição
+倫理~人間の行為の善悪や正邪を判断する規範の体系であり、社会生活の基盤をなす。 | a ética
+価値~物事に内在する、または付与される重要性や望ましさの度合い。 | o valor
+主体~認識や行為を自立的に行う存在であり、客体と対置される概念。 | o sujeito
+客観~個人の主観や感情に左右されない、誰から見ても妥当と認められる視点や判断。 | o objetivo (imparcial)
+普遍~あらゆる時代や場所を超えて成立する、共通かつ不変の性質。 | o universal
+相対~事物が他のものとの関係においてのみ意味や性質を持ち、絶対的な基準を持たないこと。 | o relativo
+矛盾~二つの命題や事態が同時に成立しえない状態。論理学の基本概念であると同時に現実の dynamism の源泉でもある。 | a contradição
+概念~事物の本質的特徴を抽象化し、思考の単位として用いられる表象。 | o conceito
+問い直す~自明視されている前提や常識を根本から再検討し、新たな視座を獲得すること。 | questionar novamente
+位置づける~対象をより大きな文脈の中に置き、他の要素との関係性を明確にすること。 | situar
+前提とする~ある議論の出発点として、特定の条件や仮定を予め認めた上で推論を進めること。 | pressupor
+抽象化する~具体的な事例から共通の性質やパターンを抽出し、より高次の概念を形成すること。 | abstrair
+批判する~対象の前提や論理構造を分析し、その妥当性や限界を根拠に基づいて評価すること。 | criticar
+倒置~通常の語順を意図的に逆転させ、特定の語句を強調する修辞技法。 | a inversão
+反復~同一の語や句を意識的に繰り返すことで、リズムを作り出し主張を印象づける技法。 | a repetição
+省筆~読者の想像力に委ねるために、あえて描写を控えることで余白の効果を生む技法。 | a elipse
+婉曲法~直接的な表現を避け、遠回しで柔らかな言い回しを用いて伝える修辞技法。 | o eufemismo
+対句~二つの句を対応させて配置し、対照や均衡の美を生み出す修辞技法。 | o paralelismo
+含蓄~表現の背後に込められた深い意味や味わいであり、読者の解釈を誘発する余白。 | a sugestividade
+文脈依存~表現の意味や効果が、それが置かれた言語的・状況的環境によって変動する性質。 | a dependência do contexto
+読後感~作品を読み終えた後に読者の中に残る、知的・情緒的な総合的印象。 | a sensação após a leitura
+響かせる~言葉によって聞き手や読み手の心の奥底にまで届く共鳴を引き起こすこと。 | fazer ressoar
+際立つ~周囲との差異によって、ひときわ目立ち際だって見えること。 | destacar-se
+古語~現代では日常的に用いられなくなった、過去の時代の語彙や文法形式。 | a palavra arcaica
+変化~言語が時代とともに音韻・文法・語彙の面で変容していく現象。 | a mudança
+音韻~言語の音声を体系的に捉えたもの、または音声の面から見た言語の姿。 | a fonologia
+文法史~言語の文法構造が通時的にどのように変遷してきたかを跡づける学問領域。 | a história da gramática
+漢字~中国で発生し日本語に取り入れられた表語文字で、音読みと訓読みの二層構造を持つ。 | os kanji
+仮名~漢字を簡略化して作られた日本語固有の表音文字体系で、平仮名と片仮名からなる。 | os kana
+表記~言語を文字によって視覚的に記録する方法、およびその体系。 | a escrita
+字体~文字の視覚的な形状の類型であり、同じ文字でも明朝体と筆写体では字体が異なる。 | a forma do caractere
+仮説~観察された現象を説明するために立てられる、検証可能な暫定的命題。 | a hipótese
+実験~仮説の真偽を検証するために、条件を制御して行われる体系的な観察や操作。 | o experimento
+観察~対象を客観的かつ系統的に捉え、データとして記録する科学的方法の基礎。 | a observação
+測定~対象の量的属性を基準となる単位と比較し、数値として表現すること。 | a medição
+誤差~測定値と真の値との間に生じるずれであり、系統誤差と偶然誤差に大別される。 | a margem de erro
+変数~実験や分析において、操作または観測される対象のうち値が変化しうる要素。 | a variável
+相関~二つの変数の間に見られる統計的な関連性であり、因果関係の存在は保証しない。 | a correlação
+因果関係~ある事象が別の事象の直接的な原因となっている関係を指し、相関とは厳密に区別される。 | a relação de causa e efeito
+再現性~同じ条件で実験を繰り返した際に、同様の結果が得られる度合いであり、科学の信頼性の根幹をなす。 | a reprodutibilidade
+専門領域~高度に細分化された学問の一分野であり、固有の方法論と知識体系を有する。 | a área de especialidade
+測定する~計器や基準を用いて、対象の物理的または抽象的な量を数値化すること。 | medir
+観察する~対象の状態や変化を、体系的な方法で注意深く捉え記録すること。 | observar
+比較検討する~複数の選択肢や理論を対照し、それぞれの長所短所を体系的に評価すること。 | comparar e examinar
+実証する~仮説や理論の正しさを、実験や観察による客観的データを通して証明すること。 | comprovar
+反証する~ある仮説が誤りであることを、実験や論理によって示すこと。 | refutar
+専門性~特定分野において蓄積された高度な知識と実践的能力の総体。 | a especialização
+学際性~複数の学問分野にまたがり、それぞれの方法論を統合して新たな知見を創出する性質。 | a interdisciplinaridade
+応用~基礎研究で得られた理論的知見を、実践的な課題解決に転用すること。 | a aplicação
+理論~観察された現象を体系的に説明し、予測を可能にする概念的枠組み。 | a teoria
+実践~理論や計画を現実の場面で具体的に実行し、その有効性を検証する活動。 | a prática
+枠組み~複雑な現象を理解するための概念的構造物であり、何を重視し何を捨象するかを決定づける。 | o quadro conceitual
+精度~測定や分析における数値の確からしさや、結果の再現性の高さを表す指標。 | a precisão
+限界~方法論や理論が有効に機能する範囲の境界線。 | o limite
+応用する~理論や知見を具体的な問題解決のために実地に活用すること。 | aplicar
+体系化する~断片的な知識を整理統合し、首尾一貫した学問的システムにまとめ上げること。 | sistematizar
+専門外の方にも分かるように説明します。 | Vou explicar de modo que quem não é da área entenda.
+この概念は、簡単に言えば仕組みの土台です。 | Este conceito é, em termos simples, a base do mecanismo.
+厳密には、二つの条件を区別する必要があります。 | A rigor, é preciso distinguir duas condições.
+例外的なケースもありますが、原則は同じです。 | Há casos excepcionais, mas o princípio é o mesmo.
+因果関係と相関関係を混同しないことが重要です。 | É importante não confundir causalidade com correlação.
+このデータだけでは断定できません。 | Só com estes dados não se pode afirmar.
+背景知識を補うと、理解しやすくなります。 | Complementando o conhecimento de fundo, fica mais fácil entender.
+結論を一文でまとめると、次の通りです。 | Resumindo a conclusão em uma frase, é o seguinte.
+描写~言葉によって情景や人物、心理状態をありありと写し出す表現技法。 | a descrição
+語り~物語を読者に伝えるための視点や声のあり方であり、一人称や三人称などの技法を含む。 | a narração
+リズム~文の長短や音の配置によって生み出される、言語表現の音楽的側面。 | o ritmo
+文体~作家固有の言葉遣いや構文の特徴の総体であり、作品の個性を決定づける要素。 | o estilo
+推敲~文章をより良くするために、語句の選択や構成を繰り返し練り直す作業。 | a revisão do texto
+冗長~必要以上に表現が長く、内容の伝達効率が低下している状態。 | a redundância
+一貫性~文章全体を通じて、主張や用語の使い方、論理展開にぶれがないこと。 | a consistência
+明瞭さ~読者にとって意味が明確で、誤解の余地がなく伝わる度合い。 | a clareza
+協定~国家や組織の間で締結される、特定の事項に関する正式な合意文書。 | o acordo (tratado)
+譲歩~交渉において、合意に達するために自らの要求の一部を取り下げる戦略的行為。 | a concessão
+仲裁~第三者として紛争当事者の間に立ち、対話の促進と解決案の提示を行う活動。 | a arbitragem
+声明~政府や国際機関が公式の立場や意思を公に表明する文書。 | a declaração
+制裁~国際法違反や規範逸脱に対し、経済的・外交的手段を用いて加えられる強制措置。 | a sanção
+合意形成~利害の異なる当事者間で、対話を通じて全員が受け入れ可能な結論を導くプロセス。 | a construção de consenso
+利害関係~個人や組織の間に存在する、利益や損失をめぐる相互依存的なつながり。 | os interesses envolvidos
+相互理解~異なる立場や文化を持つ者同士が、相手の視点や価値観を尊重しながら共通認識を築くこと。 | a compreensão mútua
+摩擦~国家や組織間の利害衝突によって生じる緊張状態や対立。 | o atrito
+妥結~互いに譲歩した上で最終的な合意に達すること。 | o acordo final
+譲歩する~自らの立場や要求の一部を引き下げ、交渉相手との均衡点を模索すること。 | ceder
+仲裁する~第三者として紛争に介入し、当事者間の対話を促進して解決に導くこと。 | arbitrar
+調停する~対立する当事者の間に立って話し合いを促進し、自発的な合意形成を支援すること。 | mediar
+表明する~自らの立場や意見を、公の場で明確に宣言すること。 | manifestar
+合意に至る~意見の相違を乗り越え、関係者全員が受け入れ可能な結論に到達すること。 | chegar a um acordo
+社会課題~社会全体が直面している構造的な問題であり、複数の要因が絡み合って生じる。 | a questão social
+地域~地理的・文化的・行政的なまとまりを持つ一定の範囲。 | a região
+技術~科学的知識を実用に応用する手段や方法の体系。 | a tecnologia
+世代~同じ時代に生まれ、共通の社会経験や価値観を共有する人々のまとまり。 | a geração
+専門性~特定分野において高度な知識と技能を有し、非専門家には困難な判断を下せる能力。 | a especialização
+反証~ある仮説や主張が誤りであることを示す証拠や論理。 | a contraprova
+論証~根拠を示しながら論理的に結論を導き出し、主張の正しさを証明するプロセス。 | a demonstração lógica
+評価~対象の価値を多角的に分析し、一定の基準に照らして判断を下すこと。 | a avaliação
+論拠~主張の正しさを支える根拠や理由づけであり、議論の説得力を決定づける要素。 | o fundamento do argumento
+反証~ある仮説や命題が偽であることを示す証拠や事例。 | a contraprova
+飛躍~論理的なつながりを欠いたまま、前提から結論へと性急に移行してしまう誤謬。 | o salto lógico
+偏見~客観的根拠に基づかずに形成された、特定の集団や事象に対する固定的な先入観。 | o preconceito
+前提条件~議論や理論が成立するために、論証以前に満たされていなければならない基礎的条件。 | a condição prévia
+検証可能性~主張が観察や実験を通じて真偽を確認できる性質を持っていること。 | a verificabilidade
+整合性~情報や主張の間に矛盾がなく、全体として筋が通っていること。 | a coerência
+妥協点~互いの要求を部分的に満たしつつ、衝突を回避できる均衡の取れた解決位置。 | o ponto de acordo
+代替案~既存の選択肢に代わる、別の解決策や方針。 | a alternativa
+結論づけ~提示された論拠や証拠に基づいて、最終的な判断を導き出すこと。 | tirar a conclusão
+見抜く~表面的な情報に惑わされず、隠された本質や真意を察知すること。 | perceber, desmascarar
+問いかける~相手の思考を促したり前提を揺さぶったりするために、深い思索を誘発する質問を投げかけること。 | interpelar
+掘り下げる~表面的な理解にとどまらず、より深い層へと分析を進めていくこと。 | aprofundar
+組み立て直す~既存の論理構成を解体し、より強固で説得力のある構造に再構築すること。 | reorganizar
+精査する~対象を細部にわたって丹念に調べ、誤りや問題点がないか徹底的に検証すること。 | examinar minuciosamente
+公共性~私的な利害を超えて、社会全体の利益に関わる性質や価値。 | o caráter público
+正当性~行為や制度が、法的・道徳的・社会的な規範に照らして正しいと認められる根拠。 | a legitimidade
+透明性~意思決定のプロセスや情報が外部から検証可能な状態で公開されていること。 | a transparência
+説明責任~自らの行為や決定について、関係者に対して合理的な説明を果たすべき責務。 | a prestação de contas
+公平性~特定の個人や集団を不当に優遇または差別せず、平等に扱うこと。 | a equidade
+合意~複数の当事者が対話を通じて到達する、共通の了解や取り決め。 | o acordo
+利害~ある事柄から個人や組織が受ける利益と損失の総体。 | os interesses
+葛藤~相反する価値や欲求の間で、どちらを選択すべきか心理的に揺れ動く状態。 | o dilema
+正当化する~ある行為や判断が正しかったことを、論理的または道徳的な根拠を示して弁明すること。 | justificar
+再考する~一度下した判断を保留し、新たな視点や情報を加味して検討し直すこと。 | reconsiderar
+精密さ~細部に至るまで注意が行き届き、誤差や曖昧さを極限まで排除した状態。 | a precisão rigorosa
+要約~元の情報の本質を損なわずに、簡潔にまとめ直したもの。 | o resumo
+仲介~対立する二者の間に立って、相互理解と合意形成を支援する役割。 | a mediação
+批判的評価~対象の長所と短所を客観的に分析し、根拠に基づいた総合的な価値判断を下すプロセス。 | a avaliação crítica
+専門用語を避けて言い換えると、次のようになります。 | Reformulando sem termos técnicos, fica assim.
+原文のニュアンスを保つなら、この表現が近いです。 | Para manter a nuance do original, esta expressão é a mais próxima.
+この議論の前提には、二つの価値判断があります。 | Na premissa deste debate há dois juízos de valor.
+複数の資料を照合すると、異なる結論が見えてきます。 | Cotejando várias fontes, aparecem conclusões diferentes.
+この表現は読者に強い印象を与えます。 | Esta expressão causa forte impressão no leitor.
+主張自体は妥当ですが、根拠の示し方に課題があります。 | A tese em si é válida, mas há um problema no modo de apresentar as evidências.
+反証を踏まえると、結論はより限定的に述べるべきです。 | Considerando a contraprova, a conclusão deve ser formulada de modo mais restrito.
+文体を少し抑えることで、説得力が増します。 | Moderar um pouco o estilo aumenta o poder de persuasão.
+論点は明確ですが、根拠の提示が弱いです。 | O ponto em debate é claro, mas as evidências são fracas.
+前提そのものを問い直す必要があります。 | É preciso questionar a própria premissa.
+この反論は一部にしか当てはまりません。 | Esta objeção só se aplica em parte.
+結論を支えるには追加の証拠が必要です。 | Para sustentar a conclusão são necessárias mais provas.
+表現は巧みですが、論理に飛躍があります。 | A expressão é hábil, mas há um salto lógico.
+別の価値観に立つと評価が変わります。 | Partindo de outros valores, a avaliação muda.
+読者に与える印象も考慮すべきです。 | Deve-se considerar também a impressão causada no leitor.
+議論をより精密に組み立て直しましょう。 | Vamos reorganizar o debate com mais precisão.
+公共性の観点から再検討する必要があります。 | É preciso reexaminar do ponto de vista do interesse público.
+透明性を確保しなければ信頼は得られません。 | Sem garantir transparência não se obtém confiança.
+公平性と効率性の間に緊張関係があります。 | Há uma tensão entre equidade e eficiência.
+当事者の声を議論に組み込むべきです。 | Deve-se incluir no debate a voz dos diretamente envolvidos.
+その判断を正当化する根拠が問われます。 | Cobra-se o fundamento que justifique essa decisão.
+短期的な成果と長期的な責任を分けて考えます。 | Vou separar os resultados de curto prazo da responsabilidade de longo prazo.
+合意形成には十分な説明が不可欠です。 | Para construir consenso é indispensável explicar bem.
+価値判断を明示すると議論が整理されます。 | Explicitar os juízos de valor organiza o debate.
+複数の立場を統合すると、別の結論が導けます。 | Integrando várias posições, chega-se a outra conclusão.
+この議論は用語の定義から見直す必要があります。 | É preciso rever este debate desde a definição dos termos.
+専門的な精度を保ちながら、表現を平易にします。 | Vou simplificar a expressão mantendo a precisão técnica.
+原文の含意を損なわない範囲で再構成しました。 | Reconstruí dentro de limites que não prejudicam a implicação do original.
+反対意見を組み込むことで、主張が強くなります。 | Incorporar as objeções fortalece a tese.
+結論は断定せず、条件付きで提示するのが適切です。 | O adequado é não afirmar a conclusão, mas apresentá-la com condições.

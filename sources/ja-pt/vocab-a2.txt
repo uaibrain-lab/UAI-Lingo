@@ -1,0 +1,227 @@
+旅行~他の町や国へ行って、観光したり休んだりすること。 | a viagem
+経験~自分で実際に見たり、聞いたり、したりしたこと。 | a experiência
+一度~一回。何かが一回だけ起こること。 | uma vez
+まだ~今の時点では、その状態が続いている、または実現していないこと。 | ainda (não)
+空港~飛行機が出発したり到着したりする場所。 | o aeroporto
+ホテル~旅行の時などに泊まる、お金を払って利用する宿泊施設。 | o hotel
+予約~ホテルや席などを、前もって使えるようにしておくこと。 | a reserva
+観光~有名な場所や美しい景色などを見に行くこと。 | o turismo
+電車~電気で動く鉄道車両。通勤や通学、移動によく使われる交通手段。 | o trem
+地下鉄~都市の地下を走る鉄道。渋滞がなくて便利な交通機関。 | o metrô
+バス~道路を走る、たくさんの人が乗れる大型の乗り物。 | o ônibus
+タクシー~目的地まで個人で利用できる有料の自動車。 | o táxi
+新幹線~日本の都市間を結ぶ高速鉄道。とても速くて快適な移動手段。 | o trem-bala
+乗り換え~一つの電車やバスから別の路線に移ること。 | a baldeação
+出口~駅や建物などから外へ出るための場所。 | a saída
+入口~駅や建物などに入るための場所。 | a entrada
+改札~駅で切符を入れたり、ICカードをタッチしたりするゲート。 | a catraca
+片道~行きだけ、または帰りだけの一方の移動。 | só ida
+往復~行きと帰りの両方の移動。 | ida e volta
+遅れる~予定の時刻より後になること。 | atrasar-se
+到着する~目的地に着くこと。 | chegar
+出発する~目的地に向かって出かけること。 | partir
+予約する~前もって席や券などを確保すること。 | reservar
+この電車は東京駅に行きますか。 | Este trem vai para a estação de Tóquio?
+次の電車は何時ですか。 | A que horas é o próximo trem?
+どこで乗り換えればいいですか。 | Onde devo fazer baldeação?
+片道切符を一枚ください。 | Uma passagem só de ida, por favor.
+遅延していますか。 | Está atrasado?
+この席は空いていますか。 | Este assento está livre?
+出口はどちらですか。 | Qual é a saída?
+タクシー乗り場はどこですか。 | Onde é o ponto de táxi?
+料理~食べ物を材料から作ること。また、作った食べ物自体も指す。 | a comida, a culinária
+散歩~運動や気分転換のために、ゆっくり歩くこと。 | o passeio a pé
+買い物~店で必要な物を買うこと。 | as compras
+勉強~知識や技術を身につけるために学ぶこと。 | o estudo
+許可~何かをしてもいいと認めること。 | a permissão
+禁止~ある行為をしてはいけないと決めること。 | a proibição
+大丈夫~問題がない、安全である、という意味の表現。 | tudo bem, sem problema
+使ってもいいです~相手に何かを使う許可を与える丁寧な表現。 | pode usar
+台所~家の中で料理をする部屋。キッチン。 | a cozinha
+浴室~体を洗ったり、お風呂に入ったりする部屋。 | o banheiro (banho)
+玄関~家や建物に入る正面の出入り口。 | o hall de entrada
+寝室~寝るための部屋。ベッドルーム。 | o quarto de dormir
+庭~家の周りにある、草花を植えたりする屋外のスペース。 | o jardim
+洗濯~汚れた衣類などを水と洗剤で洗うこと。 | lavar roupa
+掃除~部屋や場所をきれいにすること。 | a limpeza
+片付ける~散らかった物を整理して、きちんとした状態にすること。 | arrumar
+洗う~水や洗剤を使って汚れを落とすこと。 | lavar
+乾かす~濡れた物の水分を取り除いて、乾いた状態にすること。 | secar
+捨てる~いらなくなった物をゴミとして出すこと。 | jogar fora
+直す~壊れたり悪くなったりしたものを、もとの良い状態に戻すこと。 | consertar
+借りる~他の人から物やお金を一時的に使わせてもらうこと。 | pegar emprestado
+貸す~自分の持っている物やお金を、他の人に一時的に使わせること。 | emprestar
+家賃~借りている家や部屋に対して毎月払うお金。 | o aluguel
+管理人~アパートやマンションの管理や清掃を担当する人。 | o zelador
+電気~照明や家電製品などを動かすために必要なエネルギー。 | a eletricidade
+水道~飲み水や生活用水を家まで送る設備。 | a água encanada
+ガス~料理やお風呂を沸かす時に使う燃料。都市ガスやプロパンガスがある。 | o gás
+故障~機械や設備が壊れて正常に動かなくなること。 | o defeito
+修理~壊れたものを直すこと。 | o conserto
+契約~二人以上の人の間で、お互いの約束を文書で取り決めること。 | o contrato
+壊れる~物がこわれて、正常に機能しなくなること。 | quebrar-se
+申し込む~希望や申請を、決められた方法で相手に伝えること。 | inscrever-se, solicitar
+予定~前もって決めておいた計画やスケジュール。 | o plano
+週末~一週間の終わり。一般的に土曜日と日曜日を指す。 | o fim de semana
+来月~今の月の次の月。 | o mês que vem
+約束~人と会うことや、すると決めたことを守るという取り決め。 | o compromisso (promessa)
+目標~達成しようと目指すものや状態。 | o objetivo
+練習~上手になるために、同じことを何度も繰り返して行うこと。 | o treino
+試験~知識や能力の程度を調べるためのテスト。 | a prova
+上達~技術や能力が以前より上手になること。 | a melhora, o progresso
+会議~複数の人が集まって、特定のテーマについて話し合うこと。 | a reunião
+締め切り~提出や完了をしなければならない最終の期日。 | o prazo final
+資料~会議や研究などで使うための参考になる文書やデータ。 | o material
+メール~インターネットを使ってメッセージを送受信する仕組み。電子郵便。 | o e-mail
+電話~声を電気信号に変えて、遠くの人と話すことができる機器。 | o telefone
+同僚~同じ職場で一緒に働いている人。 | o colega de trabalho
+上司~職場で自分より上の立場の人。 | o chefe
+出張~仕事のために、普段の職場から別の場所へ出かけること。 | a viagem a trabalho
+残業~決められた勤務時間を超えて働くこと。 | a hora extra
+確認する~情報や事実が正しいかどうかを調べて確かめること。 | confirmar
+連絡する~情報や用件を相手に伝えること。 | avisar, contatar
+説明する~相手が理解できるように、詳しく内容を伝えること。 | explicar
+相談する~問題や悩みについて、誰かと話し合うこと。 | consultar, conversar
+準備する~必要なものをあらかじめ整えておくこと。 | preparar
+祭り~伝統や宗教に基づいて、地域で定期的に行われる特別な行事。 | o festival
+招待~人をパーティーや行事などに招くこと。 | o convite
+集合~決められた時間や場所に人々が集まること。 | a concentração, o ponto de encontro
+開始~行事や活動などが始まること。 | o início
+終了~行事や活動などが終わること。 | o fim
+場所~何かが行われたり、あったりする特定のところ。 | o lugar
+参加費~イベントや活動に参加するために払うお金。 | a taxa de participação
+都合~その人の予定や事情。 | a disponibilidade, a conveniência
+誘う~一緒に何かをしようと相手に声をかけること。 | convidar, chamar
+集まる~複数の人が一つの場所に来ること。 | reunir-se
+週末に京都へ行くつもりです。 | Pretendo ir a Kyoto no fim de semana.
+日本語をもっと話せるようになりたいです。 | Quero conseguir falar mais japonês.
+来週、会議の予定があります。 | Tenho uma reunião marcada na semana que vem.
+今日は早く帰りたいです。 | Hoje quero voltar cedo.
+明日の予約を取りたいです。 | Quero fazer uma reserva para amanhã.
+予約を変更できますか。 | Posso mudar a reserva?
+三時は空いていますか。 | Três horas está livre?
+少し遅れます。 | Vou me atrasar um pouco.
+キャンセルしたいです。 | Quero cancelar.
+確認メールを送ってください。 | Envie um e-mail de confirmação, por favor.
+来週の同じ時間でお願いします。 | No mesmo horário na semana que vem, por favor.
+都合が悪くなりました。 | Surgiu um imprevisto.
+より~二つの物を比べる時に使う助詞。比較の基準を示す。 | do que (comparação)
+ほう~二つを比べて、どちらか一方を指す時に使う言葉。 | o lado, a opção
+いちばん~たくさんある中で、最も程度が高いことを表す言葉。 | o mais
+同じ~二つ以上の物が違いなく、等しい状態。 | o mesmo
+品質~品物の良し悪しの程度や性質。 | a qualidade
+色~赤や青など、目で見て区別できる物の様子。 | a cor
+サイズ~服や靴などの大きさを表す基準。 | o tamanho
+安い~値段が低くて、お金があまりかからない様子。 | barato
+売り場~商品が売られている場所やコーナー。 | o setor de vendas
+試着室~服を買う前に、着てみてサイズや似合うかどうかを確認する小さな部屋。 | o provador
+値段~商品を買うときに払うお金の額。 | o preço
+割引~商品の値段を通常より安くすること。 | o desconto
+領収書~商品を買った証明として店が発行する紙。レシート。 | o recibo
+返品~買った商品を店に返すこと。 | a devolução
+交換~買った物を別の物と取り替えること。 | a troca
+現金~実際に手で持って使えるお金。紙幣や硬貨。 | o dinheiro vivo
+探す~見つけようとして、あちこちを見たり調べたりすること。 | procurar
+選ぶ~たくさんの中から、自分が欲しいものや良いものを決めること。 | escolher
+払う~商品やサービスに対してお金を渡すこと。 | pagar
+比べる~二つ以上の物の違いや良さを確かめること。 | comparar
+注文する~商品や食事などを依頼して、届けてもらうこと。 | pedir (fazer pedido)
+申込書~何かに申し込む時に記入する用紙。 | o formulário de inscrição
+番号~順序や識別のためにつけられる数字。 | o número
+住所~人が住んでいる場所を表す、都道府県や市区町村、番地などの情報。 | o endereço
+氏名~名字と名前。フルネーム。 | o nome completo
+印鑑~正式な書類に押す、個人や会社の印。日本ではサインの代わりによく使われる。 | o carimbo pessoal
+口座~銀行などでお金の管理をするために作る個人口座。 | a conta bancária
+手数料~サービスを受ける時にかかるお金。 | a taxa
+支払い~代金を払うこと。また、その金額。 | o pagamento
+記入する~書類の空いているところに、必要なことを書くこと。 | preencher
+受け取る~相手から差し出された物をもらうこと。 | receber, retirar
+この用紙に記入すればいいですか。 | Posso preencher este formulário?
+身分証明書が必要ですか。 | É necessário documento de identidade?
+番号札を取って待てばいいですか。 | É só pegar a senha e esperar?
+手数料はいくらですか。 | Quanto é a taxa?
+今日中に受け取れますか。 | Posso receber ainda hoje?
+住所を変更したいです。 | Quero mudar o endereço.
+コピーは必要ですか。 | É necessária uma cópia?
+どこに提出すればいいですか。 | Onde devo entregar?
+理由~あることが起こったり、ある行動をとったりするわけ。 | o motivo
+原因~ある出来事や状態を引き起こしたもとになること。 | a causa
+だから~前に述べた理由から、後の結果を導く接続詞。 | por isso
+ので~原因や理由を丁寧に説明する時に使う助詞。 | porque (ので)
+頭~首から上の部分。考える働きをする器官がある場所。 | a cabeça
+お腹~体の胸より下の部分で、食べ物を消化する器官があるところ。 | a barriga
+薬~病気やけがを治すために飲んだり塗ったりするもの。 | o remédio
+病院~病気やけがの診察や治療をする施設。 | o hospital
+熱~体温が普段よりも高くなること。発熱。 | a febre
+咳~のどや気管が刺激されて、急に息を吐き出す症状。 | a tosse
+風邪~ウイルスによって起こる、熱や咳、のどの痛みなどの症状が出る病気。 | o resfriado
+医者~病気やけがの診察や治療を専門に行う人。 | o médico
+保険証~健康保険に加入していることを証明するカード。 | a carteirinha do seguro
+予約~前もって日時を決めて、場所やサービスを確保すること。 | a reserva
+症状~病気やけがの時に現れる体の状態や変化。 | o sintoma
+痛い~体のある部分に苦しさや不快感を感じる状態。 | dolorido
+眠い~寝たいという強い気持ちがある状態。 | com sono
+疲れる~体や心の力を使い果たして、元気がなくなること。 | cansar-se
+治る~病気やけががよくなって、健康な状態に戻ること。 | curar-se, sarar
+診察する~医者が患者の体の状態を調べて、病気やけがの様子を判断すること。 | examinar (médico)
+休憩する~仕事や勉強の間に、少しの間、体を休めること。 | fazer uma pausa
+運動する~健康のために体を動かすこと。 | fazer exercício
+能力~何かを行うことができる力や才能。 | a capacidade
+運転~車やバイクなどを操作して動かすこと。 | a direção (de carro)
+会話~二人以上の人が話をすること。 | a conversa
+スマホ~携帯電話の一種で、インターネットやアプリが使える多機能な端末。 | o smartphone
+アプリ~スマホやパソコンで使う特定の機能を持ったソフトウェア。 | o aplicativo
+写真~カメラで写して記録した画像。 | a foto
+充電~電池に電気をためること。 | a recarga
+映画~スクリーンに映して見せる、動く映像による物語や記録。 | o filme
+音楽~リズムやメロディーを使って表現する芸術。 | a música
+小説~作者が想像して書いた長い物語の本。 | o romance
+新聞~社会の出来事やニュースを伝えるために毎日発行される印刷物。 | o jornal
+番組~テレビやラジオで放送される、それぞれの内容にまとまったもの。 | o programa
+記事~新聞やインターネットに載っている、出来事を伝える文章。 | a reportagem
+動画~動いている映像。ビデオ。 | o vídeo
+趣味~仕事や勉強とは別に、楽しみとしてしていること。 | o passatempo
+楽しむ~何かをして、心から喜びや満足を感じること。 | aproveitar, divertir-se
+続ける~何かをやめずに、ずっと行うこと。 | continuar
+集める~たくさんの物を一つの場所にまとめること。 | juntar, colecionar
+参加する~行事や活動に加わること。 | participar
+紹介する~人や物を他の人に知らせること。 | apresentar
+助言~相手のためになるように、意見やアドバイスを伝えること。 | o conselho
+休む~仕事や勉強などを一時的にやめて、体や心を楽にすること。 | descansar
+相談~困っていることや悩みについて、誰かと話し合うこと。 | a consulta, a conversa
+無理をしない~自分の体や心に負担をかけすぎないようにするという意味の表現。 | não se esforçar demais
+規則~集団や社会の中で、守らなければならない決まり。 | a regra
+入口~建物や部屋などに入るための場所やドア。 | a entrada
+禁煙~たばこを吸ってはいけないこと。または、その場所を示す表示。 | proibido fumar
+静かに~音をあまり立てないで、落ち着いた状態で行動する様子。 | em silêncio
+比較~二つ以上の物の違いや共通点を調べること。 | a comparação
+予約を確認したいです。 | Quero confirmar a reserva.
+駅までどう行けばいいですか。 | Como faço para ir até a estação?
+写真を撮ってもいいですか。 | Posso tirar foto?
+どちらがおすすめですか。 | Qual você recomenda?
+頭が痛いです。 | Estou com dor de cabeça.
+病院に行ったほうがいいです。 | É melhor ir ao hospital.
+薬を飲まなければなりません。 | Tenho que tomar o remédio.
+ここで電話してはいけません。 | Não se pode telefonar aqui.
+道に迷いました。 | Eu me perdi.
+財布をなくしました。 | Perdi a carteira.
+警察に連絡したほうがいいですか。 | É melhor avisar a polícia?
+ここで待っていてもいいですか。 | Posso esperar aqui?
+日本語がまだ上手ではありません。 | Ainda não falo bem japonês.
+英語で説明できますか。 | Pode explicar em inglês?
+もう少し簡単に言ってください。 | Diga de um jeito um pouco mais simples, por favor.
+助けてくれてありがとうございます。 | Obrigado por me ajudar.
+この商品を返品したいです。 | Quero devolver este produto.
+別のサイズはありますか。 | Tem outro tamanho?
+試着してもいいですか。 | Posso experimentar?
+領収書をいただけますか。 | Pode me dar o recibo?
+部屋の電気がつきません。 | A luz do quarto não acende.
+修理をお願いできますか。 | Pode fazer o conserto?
+明日までに必要です。 | Preciso até amanhã.
+時間を変更してもらえますか。 | Pode mudar o horário?
+参加費はいくらですか。 | Quanto é a taxa de participação?
+友だちを連れて行ってもいいですか。 | Posso levar um amigo?
+この薬は一日何回飲みますか。 | Quantas vezes por dia se toma este remédio?
+保険証を忘れました。 | Esqueci a carteirinha do seguro.
+もう少し詳しく説明してください。 | Explique com um pouco mais de detalhes, por favor.
+確認してから連絡します。 | Vou confirmar e depois aviso.

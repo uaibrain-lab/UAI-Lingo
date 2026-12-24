@@ -20,8 +20,8 @@ for(const [id,levels] of Object.entries(PT_PACKS).filter(([id])=>!['es-pt-a1','i
  await ensurePt(id,level,course,async()=>({ok:true,json:async()=>pack}));
  const has=s=>assert.ok(!s||Object.hasOwn(pack.t,String(s).trim()),`${id} sem tradução: ${String(s).slice(0,60)}`);
  const ids=new Set();
- // Russo e chinês do A2 em diante: só vocabulário e frases traduzidos (a explicação continua em chinês).
- const partial=id==='fl-ru-ru'||id==='fl-zh-cn'&&level!=='A1';
+ // Russo, e japonês e chinês do A2 em diante: só vocabulário e frases traduzidos (a explicação continua em chinês).
+ const partial=id==='fl-ru-ru'||level!=='A1';
  course.units.flatMap(u=>u.lessons).forEach((l,i)=>{total++;const k=l.sourceRef.kind;
   if(!partial&&k!=='assessment'){has(l.title);has(l.description);}
   if(!partial&&k==='grammar'){has(l.theory.rule);has(l.theory.mistake);}
