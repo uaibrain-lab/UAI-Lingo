@@ -1,0 +1,174 @@
+@grammar-plain-form-system
+# O sistema da forma simples
+A **forma simples** vale para verbos, adjetivos e substantivos. Usa-se com íntimos, em diários e dentro de citações (〜と思う, 〜と言う). Não misture です・ます e forma simples no mesmo texto. Substantivo e adjetivo な terminam em **だ**, muitas vezes omitido na fala.
+! 明日は雨が降りますと思う。 → 明日は雨が降ると思う。 Antes de と思う vai a forma simples.
+= 明日は雨が降ると思う。 | Acho que vai chover amanhã.
+= 昨日見た映画はとてもおもしろかった。 | O filme que vi ontem foi muito interessante.
+= 彼は学生だ。私は会社員だ。 | Ele é estudante. Eu trabalho numa empresa.
+= この店のラーメン、おいしい？ | O lámen daqui é bom?
+= 日本語は難しくないが、毎日勉強すれば上手になる。 | Japonês não é difícil, mas só se melhora estudando todo dia.
+@grammar-da-copula
+# A cópula だ
+**だ** é o "ser" informal (です é polido; である, escrito). Passado **だった**, negação **ではない / じゃない**; **んだ** explica.
+! これは日本語の辞書なだ。 → これは日本語の辞書だ。 な só aparece antes de substantivo.
+= これは日本の伝統工芸だ。 | Isto é artesanato tradicional japonês.
+= 彼の説明はとてもわかりやすかったんだ。 | É que a explicação dele foi muito clara.
+= この問題は簡単ではない。 | Este problema não é simples.
+= あの人は先生じゃない？ | Aquela pessoa não é professor?
+@grammar-to-iu-quotation
+# Citar e nomear: という
+**と言う** cita (direta ou indiretamente). **XというN** = N chamado X. **というのは…という意味だ** define. **ということだ** repassa informação.
+! 彼は行くを言いました。 → 彼は行くと言いました。 A citação leva と.
+= 先生は「明日までにレポートを出してください」と言った。 | O professor disse: "Entreguem o relatório até amanhã".
+= 鈴木という人がロビーで待っています。 | Um tal Suzuki está esperando no saguão.
+= 「灯台下暗し」というのは、身近なことには気づきにくいという意味だ。 | "Embaixo do farol é escuro" quer dizer que não notamos o que está perto.
+= 来月からバスの運賃が上がるということだ。 | Dizem que a passagem de ônibus sobe a partir do mês que vem.
+= お金があれば幸せになれるというものではない。 | Não é porque se tem dinheiro que se é feliz.
+@grammar-tame-ni-purpose
+# Finalidade: ために
+Verbo voluntário (dicionário) + **ために** = para. Substantivo + **のために** = em prol de. Para estados que não se controlam, use ように.
+! 日本語を勉強するのために、辞書を買った。 → 日本語を勉強するために、辞書を買った。 Depois de verbo não há の.
+= 留学するために、アルバイトをしてお金を貯めている。 | Faço bico e junto dinheiro para estudar fora.
+= 健康のために、毎朝ジョギングをしている。 | Corro toda manhã pela saúde.
+= 試験に合格するための勉強法を教えてください。 | Ensine-me um método de estudo para passar na prova.
+= これは子どものために書かれた本です。 | Este é um livro escrito para crianças.
+@grammar-you-ni-purpose
+# Para que: ように
+Potencial, verbo não voluntário ou negativo + **ように** = para que (se consiga / não aconteça). **ようにする** = procurar fazer.
+! 日本語が話せるために、毎日練習している。 → 日本語が話せるように、毎日練習している。 O potencial pede ように.
+= 日本語のニュースがわかるように、毎日ラジオを聞いている。 | Ouço rádio todo dia para entender o noticiário em japonês.
+= 後ろの席の人にも聞こえるように、大きい声で話してください。 | Fale alto para quem está atrás também ouvir.
+= 大切な予定を忘れないように、カレンダーに書いておく。 | Anoto no calendário para não esquecer compromissos.
+= 毎日復習するようにしている。 | Procuro revisar todo dia.
+@grammar-tara-conditional
+# Condicional たら
+Passado simples + **ら**: se / quando (行ったら, 高かったら, 学生だったら). Serve para hipóteses, para "depois que" e para descobertas; **たら…のに** lamenta o que não houve.
+! 家に着くたら、電話してください。 → 家に着いたら、電話してください。 たら parte da forma た.
+= 安かったら、たくさん買います。 | Se estiver barato, compro bastante.
+= 駅に着いたら、連絡してください。 | Quando chegar à estação, avise.
+= 外に出たら、雨が降っていた。 | Quando saí, estava chovendo.
+= もし時間があったら、旅行に行きたい。 | Se eu tiver tempo, quero viajar.
+= もっと勉強していたら、合格できたのに。 | Se tivesse estudado mais, teria passado.
+@grammar-you-ni-naru
+# Mudança: ようになる
+Potencial, dicionário ou negativo + **ようになる** = passar a (conseguir, fazer ou não fazer).
+! （新しい習慣ではなく、話す能力を得たと伝える課題で）日本語を話すようになりました。 → 日本語が話せるようになりました。 Para capacidade nova, use o potencial.
+= 毎日練習したので、漢字が読めるようになった。 | Pratiquei todo dia e passei a conseguir ler kanji.
+= 健康のために、毎朝早起きするようになった。 | Pela saúde, passei a acordar cedo.
+= 子どもが生まれてから、外でお酒を飲まないようになった。 | Desde que a criança nasceu, deixei de beber fora.
+= 最近、日本語のニュースがわかるようになってきた。 | Ultimamente comecei a entender o noticiário em japonês.
+@grammar-koto-ni-suru
+# Decisões: ことにする e ことになる
+**ことにする**: eu decido. **ことになる**: ficou decidido por circunstâncias ou por outros. **ことにしている** = hábito que me impus; **ことになっている** = regra.
+! 電車が遅れたから、遅刻することにした。 → 電車が遅れたから、遅刻することになった。 Não foi escolha sua.
+= 健康のために、毎日歩くことにした。 | Pela saúde, decidi caminhar todo dia.
+= 会社の方針で、来月から在宅勤務になることになった。 | Por política da empresa, ficou decidido o trabalho remoto a partir do mês que vem.
+= 寝る前にスマホを見ないことにしている。 | Tenho por regra não olhar o celular antes de dormir.
+= この学校では、毎週テストがあることになっている。 | Nesta escola há prova toda semana, é a regra.
+= 急な出張で、明日の会議には出席できないことになりました。 | Por uma viagem de última hora, não poderei ir à reunião de amanhã.
+@grammar-te-aru-te-oku
+# Preparativos: ておく e てある
+**ておく**: fazer de antemão ou deixar como está (coloquial: とく). **てある**: estado resultante de algo que alguém preparou; usa verbo transitivo.
+! 壁に絵が掛かってある。 → 壁に絵が掛けてある。（掛ける＋てある） てある pede o transitivo.
+= 旅行の前に、ホテルを予約しておいた。 | Reservei o hotel antes da viagem.
+= 机の上に辞書が置いてある。 | Há um dicionário (deixado) sobre a mesa.
+= 会議の資料、印刷しといてくれる？ | Pode já imprimir o material da reunião?
+= 暑いから、窓を開けておこう。 | Está quente, vamos deixar a janela aberta.
+@grammar-ageru-kureru-morau
+# Dar e receber
+**あげる**: eu (ou o meu lado) dou a outro. **くれる**: outro dá a mim. **もらう**: recebo de alguém (に/から). Com superiores: さしあげる, くださる, いただく.
+! 田中さんは私に本をあげた。 → 田中さんは私に本をくれた。 Para mim usa-se くれる.
+= 私は妹に誕生日プレゼントをあげた。 | Dei um presente de aniversário à minha irmã mais nova.
+= 友達が（私に）お土産をくれた。 | Um amigo me deu uma lembrança de viagem.
+= 私は先生に推薦状を書いていただいた。 | O professor teve a gentileza de me escrever uma carta de recomendação.
+= 母は近所の人に手作りのお菓子をあげた。 | Minha mãe deu doces caseiros a um vizinho.
+@grammar-te-ageru-kureru-morau
+# Favores: てあげる, てくれる, てもらう
+Forma て + verbo de dar/receber indica quem se beneficia. **てあげる** pode soar condescendente; com superiores use お〜する.
+! 先生、荷物を持ってあげましょうか。 → 先生、荷物をお持ちしましょうか。 Ao professor use a forma humilde.
+= 友達が引っ越しを手伝ってくれた。 | Um amigo me ajudou na mudança.
+= わからない漢字を日本人の友達に教えてもらった。 | Um amigo japonês me ensinou os kanji que eu não sabia.
+= 課長にレポートをチェックしていただきました。 | O chefe fez o favor de revisar meu relatório.
+= 道に迷っている外国人に道を教えてあげた。 | Indiquei o caminho a um estrangeiro perdido.
+@grammar-benefactive-perspective
+# Ponto de vista no dar e receber
+Tudo parte de quem fala e do seu grupo (**ウチ**) frente aos de fora (**ソト**). Para dentro: くれる; para fora: あげる; como receptor: もらう.
+! （山田さんは話し手の身内ではなく、どちらにも視点を置かない第三者同士の授受として）鈴木さんは山田さんに本をくれました。 → 鈴木さんは山田さんに本をあげました。 Entre terceiros neutros usa-se あげる.
+= 母はお客さんにお茶を出してあげた。 | Minha mãe serviu chá à visita.
+= 隣の人が母におすそわけをくれた。 | A vizinha dividiu algo com minha mãe.
+= 山田さんは鈴木さんに結婚祝いをあげたそうだ。 | Parece que Yamada deu um presente de casamento a Suzuki.
+= 先輩が後輩に仕事のコツを教えてくれたのを見て、いい職場だと思った。 | Ao ver um veterano ensinar os truques ao novato, achei o lugar bom de trabalhar.
+@grammar-passive-form
+# Voz passiva
+Grupo 2: **られる**; grupo 1: vogal **a** + **れる** (書かれる); する→される; 来る→来られる. O agente leva **に**. Também há a passiva em que algo seu sofre a ação (足を踏まれた).
+! この本は山田先生によって書くられた。 → この本は山田先生によって書かれた。 Passiva de 書く: 書かれる.
+= 私は先生に作文をほめられた。 | O professor elogiou minha redação.
+= 電車の中で、隣の人に足を踏まれた。 | Pisaram no meu pé no trem.
+= この建物は有名な建築家によって設計された。 | Este prédio foi projetado por um arquiteto famoso.
+= 日本では古くから、桜は春の象徴だと思われている。 | No Japão a cerejeira é vista há muito como símbolo da primavera.
+@grammar-indirect-passive
+# Passiva de incômodo
+Alguém é afetado, em geral mal, por algo que não fez: 雨に降られた. Vale até para verbos intransitivos. O causador leva **に**.
+! （歓迎した訪問を、迷惑の含みなく伝える場面で）昨日、友達に来られて、一緒に映画を見た。 → 昨日、友達が来て、一緒に映画を見た。 来られた diria que a visita incomodou.
+= 買い物に行く途中で、突然雨に降られた。 | Indo às compras, peguei uma chuva de repente.
+= 大事な会議の前に、部下に休まれて困った。 | Um subordinado faltou antes de uma reunião importante e me complicou.
+= 隣の人に朝までカラオケで騒がれて、全然眠れなかった。 | O vizinho fez karaokê até de manhã e não dormi nada.
+= 小さい頃に父に死なれて、苦労した。 | Perdi meu pai cedo e passei dificuldades.
+@grammar-ni-yotte-agent
+# Os usos de によって
+Escrito e formal: 1) agente da passiva, sobretudo em criação e descoberta; 2) causa objetiva; 3) meio; 4) "conforme varia" (国によって).
+! お腹が痛いのは、昨日の食べ過ぎによってです。 → お腹が痛いのは、昨日の食べ過ぎのせいです。 Queixa pessoal usa せい ou から.
+= 「源氏物語」は紫式部によって書かれた。 | O "Genji Monogatari" foi escrito por Murasaki Shikibu.
+= 昨夜の台風によって、多くの家が倒壊した。 | O tufão de ontem à noite derrubou muitas casas.
+= SNSによって、情報の伝わるスピードが格段に速くなった。 | Com as redes sociais, a informação passou a circular muito mais rápido.
+= 文化や習慣は国によって大きく異なる。 | Cultura e costumes variam muito de país para país.
+@grammar-sou-appearance
+# Aparência: そうだ
+Radical do verbo ou adjetivo + **そうだ** = parece (pelo que vejo): おいしそう, 降りそう. Irregulares: いい→**よさそう**, ない→**なさそう**.
+! このラーメンはいいそうだ。 → このラーメンはおいしそうだ。 A aparência de いい é よさそうだ.
+= このケーキ、すごくおいしそう！ | Este bolo parece uma delícia!
+= 彼は最近元気そうだね。 | Ele tem parecido bem disposto, né?
+= この空模様だと、午後は雨が降りそうだ。 | Com esse céu, parece que vai chover à tarde.
+= この問題は難しくなさそうだ。 | Este problema não parece difícil.
+= 彼女は嬉しそうにプレゼントを開けた。 | Ela abriu o presente com ar contente.
+@grammar-rashii-hearsay
+# らしい: ouvi dizer e típico
+Forma simples + **らしい** = ao que consta (informação de fora). Substantivo + **らしい** = próprio de, típico (夏らしい).
+! 天気予報によると、明日は雨が降りますらしい。 → 天気予報によると、明日は雨が降るらしい。 Antes vem a forma simples.
+= 来週、新しい先生が来るらしいよ。 | Parece que semana que vem chega um professor novo.
+= 彼は病気で今日は休むらしい。 | Parece que ele está doente e falta hoje.
+= 彼女の部屋はいつもきれいで、とても女性らしい空間だ。 | O quarto dela está sempre arrumado, um espaço bem feminino.
+= 夏らしい天気になってきたね。 | O tempo está com cara de verão, né?
+= あの人は日本人ではないらしい。 | Ao que parece, aquela pessoa não é japonesa.
+@grammar-darou-probability
+# Suposição: だろう / でしょう
+Forma simples + **だろう / でしょう** = deve, provavelmente. Substantivo entra sem だ. Com entonação ascendente, pede concordância.
+! 明日は雨が降りますだろう。 → 明日は雨が降るだろう。 Antes vem a forma simples.
+= 明日はきっと晴れるだろう。 | Amanhã com certeza fará sol.
+= この問題は少し難しいかもしれませんが、努力すれば解決できるでしょう。 | O problema talvez seja difícil, mas com esforço se resolve.
+= このケーキ、おいしいでしょう？私が作ったんです。 | O bolo está bom, não está? Fui eu que fiz.
+= こんなに遅くまでどこに行っていたんだろうか。 | Onde será que foi até tão tarde?
+@grammar-keredomo-contrast
+# Mas: けれども
+**けれども > けれど > けど** (do formal ao coloquial) liga ideias que contrastam; no fim da frase, deixa o pedido suave.
+! 一生懸命勉強したをけれども、合格できなかった。 → 一生懸命勉強したけれども、合格できなかった。 Liga direto ao predicado.
+= このアパートは駅に近いけれども、家賃が高い。 | O apartamento é perto da estação, mas o aluguel é caro.
+= 申し訳ありませんけど、明日は都合が悪いんです。 | Sinto muito, mas amanhã não me é possível.
+= 兄はスポーツが得意だけど、私は全然できない。 | Meu irmão é bom em esportes, mas eu não sei nada.
+= あの、ちょっとお願いしたいことがあるんですけど... | É que eu queria lhe pedir uma coisa…
+@grammar-noni-although
+# Apesar de: のに
+**のに** une um fato a um resultado inesperado, com surpresa ou queixa (substantivo e adjetivo な: **なのに**). No fim da frase, expressa pena.
+! 彼は日本人なのに、英語が上手だ。 → 彼は英語が上手だ。 A frase com のに supõe que japoneses falam mal inglês; evite o preconceito.
+= あのレストラン、高いのに、あまりおいしくなかった。 | Aquele restaurante é caro e nem assim era muito bom.
+= もう少し早く出発していたら、渋滞に巻き込まれなかったのに。 | Se tivéssemos saído um pouco antes, não pegaríamos o engarrafamento.
+= 彼が時間通りに来てくれればいいのに。 | Bem que ele podia chegar na hora.
+= せっかく料理を作ったのに、誰も食べてくれなかった。 | Tive o trabalho de cozinhar e ninguém comeu.
+@grammar-node-formal-cause
+# Causa polida: ので
+**ので** apresenta a causa como fato, sem impor; é o usual em avisos, desculpas e pedidos. Substantivo e adjetivo な: **なので**.
+! お腹が痛いので、だって昨日アイスを食べすぎた。 → お腹が痛いんです。昨日アイスを食べすぎたからです。 Não combine ので com だって.
+= 台風が接近しているので、明日のイベントは中止になりました。 | Com o tufão chegando, o evento de amanhã foi cancelado.
+= すみません、急用ができたので、今日は早退させていただけませんか。 | Surgiu uma urgência; posso sair mais cedo hoje?
+= この資料は重要なので、なくさないようにしてください。 | Este documento é importante, cuidado para não perder.
+= エアコンが故障しているので、少し暑いかもしれません。 | O ar-condicionado está quebrado, talvez faça um pouco de calor.

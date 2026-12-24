@@ -1,0 +1,206 @@
+@grammar-sonkeigo-basics
+# Keigo de respeito (尊敬語)
+Eleva a ação **do outro**: **お + radical + になる**, forma passiva (読まれる) ou verbos próprios (いらっしゃる, おっしゃる, 召し上がる, ご覧になる). Nunca para si.
+! 部長はお読みになられました。 → 部長はお読みになりました。 Não acumule duas marcas de respeito.
+= 部長はもうお帰りになりました。 | O chefe já foi embora.
+= お客様がロビーでお待ちです。 | O cliente está esperando no saguão.
+= 社長は来週アメリカへいらっしゃいます。 | O presidente vai aos Estados Unidos semana que vem.
+= 何とおっしゃいましたか。 | Como disse?
+= 先生はこの本を読まれました。 | O professor leu este livro.
+@grammar-kenjougo-basics
+# Keigo humilde (謙譲語)
+Abaixa a **própria** ação: **お/ご + radical + する (いたす)** ou verbos próprios (参る, 伺う, 申す, 拝見する, いただく).
+! お客様が参りましたので、少々お待ちください。 → お客様がいらっしゃいましたので、少々お待ちください。 参る é humilde: não vale para o cliente.
+= 資料は後ほどお送りいたします。 | Enviarei o material mais tarde.
+= 明日10時に伺います。 | Irei (visitá-lo) amanhã às dez.
+= 私は山田と申します。 | Chamo-me Yamada.
+= お手紙を拝見しました。 | Li a sua carta.
+@grammar-teineigo-control
+# Polidez na medida (丁寧語)
+**です・ます・でございます** são polidez com o ouvinte. Evite excessos e fórmulas de balconista (よろしかったでしょうか).
+! こちらはコーヒーでございますです。 → こちらはコーヒーでございます。 Um só final.
+= 本日はお忙しいところ、お越しいただきましてありがとうございます。 | Obrigado por vir hoje apesar de tão ocupado.
+= 先日お送りした資料ですが、ご確認いただけましたか。 | Quanto ao material enviado outro dia, chegou a conferir?
+= 明日の会議は10時からです。場所は第一会議室です。 | A reunião de amanhã começa às dez, na sala 1.
+= こちらでよろしかったでしょうか。（レジにて） | "Seria este?" (no caixa)
+= その件につきましては、明日改めてご連絡差し上げます。 | Sobre esse assunto, entraremos em contato amanhã.
+@grammar-causative-form
+# Causativo (使役)
+Grupo 2: **させる**; grupo 1: vogal **a** + **せる**; する→させる; 来る→来させる. Significa mandar ou deixar fazer, ou provocar emoção.
+! 子供を学校に行くらせた。 → 子供を学校に行かせた。 行く → 行かせる.
+= 先生は学生に例文を暗記させた。 | O professor fez os alunos decorarem as frases.
+= 子供を外で遊ばせた。 | Deixei as crianças brincarem lá fora.
+= 部長は田中さんに新企画の提案書を書かせた。 | O chefe mandou Tanaka escrever a proposta do novo projeto.
+= 彼のスピーチは聴衆を感動させた。 | O discurso dele emocionou o público.
+= もう少し考えさせてください。 | Deixe-me pensar um pouco mais.
+@grammar-causative-passive
+# Causativo passivo
+Ser **obrigado** a fazer: **させられる**; no grupo 1 costuma contrair em **される** (待たされる; verbos em す não contraem).
+! 友達に宿題を手伝わさせられた。 → 友達に宿題を手伝わされた。 Sem sílaba a mais.
+= 会議で一時間も立たされた。 | Fizeram-me ficar de pé uma hora na reunião.
+= 苦手な納豆を無理やり食べさせられた。 | Forçaram-me a comer natto, que detesto.
+= 部長に休日出勤をさせられた。 | O chefe me obrigou a trabalhar na folga.
+= 彼の誠実な人柄に深く感動させられた。 | A sinceridade dele me comoveu muito.
+= 毎日同じ作業をやらされて、うんざりだ。 | Estou farto de me mandarem fazer a mesma coisa todo dia.
+@grammar-permission-causative
+# Pedir licença com o causativo
+**させてください / させていただく** = deixe-me, permita-me. Use só quando há permissão ou favor envolvido.
+! 私は毎日ジョギングをさせていただいています。 → 私は毎日ジョギングをしています。 Ninguém precisa autorizar.
+= 本日はお忙しい中、発表の機会をいただきありがとうございます。それでは発表させていただきます。 | Obrigado pela oportunidade. Com sua licença, vou apresentar.
+= この資料、コピーさせてもらってもいい？ | Posso tirar cópia disto?
+= 来週の水曜日、有給休暇を取らせていただけないでしょうか。 | Eu poderia tirar folga remunerada na quarta que vem?
+= すみません、ちょっと通らせてください。 | Com licença, deixe-me passar.
+= 先に意見を言わせてもらうと、この計画はリスクが大きすぎる。 | Se me permitem opinar primeiro, o plano é arriscado demais.
+@grammar-no-koto-nominalization
+# Substantivar: の e こと
+**の** para o que se percebe (ver, ouvir) e experiências concretas; **こと** para ideias, decisões e com ができる, にする e antes de だ.
+! 日本語を話すのをできます。 → 日本語を話すことができます。 ができる pede こと.
+= 隣の部屋で誰かが泣いているのが聞こえた。 | Ouvi alguém chorando no quarto ao lado.
+= 来年留学することを決めた。 | Decidi estudar fora ano que vem.
+= 大切なのは、毎日継続することだ。 | O importante é continuar todos os dias.
+= 日本語を教えることが私の仕事です。 | Ensinar japonês é o meu trabalho.
+= 彼が急に怒り出したのには驚いた。 | Surpreendi-me quando ele se zangou de repente.
+@grammar-wake-da
+# Conclusão: わけだ
+**わけだ**: é por isso, ou seja. **わけではない**: não quer dizer que. **というわけで**: de modo que.
+! 今日は休みをわけだ。 → 今日は休みというわけだ。 Substantivo entra com という.
+= 彼女はイタリアで育った。だからイタリア語が話せるわけだ。 | Ela cresceu na Itália; por isso fala italiano.
+= 来月から消費税が上がる。つまり、物価がさらに高くなるわけだ。 | O imposto sobe mês que vem; ou seja, tudo ficará mais caro.
+= 電車が遅れたというわけで、少し遅刻してしまいました。 | O trem atrasou, de modo que cheguei um pouco tarde.
+= お金があれば幸せになれるわけではない。 | Ter dinheiro não significa ser feliz.
+= 毎日遅くまで働いている。だから疲れているわけだ。 | Trabalha até tarde todo dia; então está aí o cansaço.
+@grammar-hazu-da
+# Expectativa: はずだ
+**はずだ**: deve ser (com base em razões). **はずがない**: não pode ser. Substantivo: のはず; adjetivo な: なはず. Sem fundamento, use かもしれない.
+! 明日雨が降るはずだ。（天気予報も見ずに） → 明日雨が降るかもしれない。 Sem base não se usa はず.
+= 田中さんは毎日ジムに通っているから、体力があるはずだ。 | Tanaka vai à academia todo dia; deve ter fôlego.
+= この薬を飲めば、明日には熱が下がるはずです。 | Tomando este remédio, a febre deve baixar até amanhã.
+= 確かにここに置いたはずなのに、見つからない。 | Tenho certeza de que deixei aqui, mas não acho.
+= 彼女がそんなことを言うはずがない。 | É impossível que ela tenha dito isso.
+= あのレストランは人気だから、予約でいっぱいのはずだ。 | O restaurante é disputado; deve estar lotado de reservas.
+@grammar-ba-conditional
+# Condicional ば
+Verbo: vogal **e** + **ば** (行けば); adjetivo い: **ければ**; substantivo e な: **なら(ば)**. Condição geral ou necessária; **ば…ほど** = quanto mais… mais.
+! 安いければ、買ってください。 → 安ければ、買ってください。 Tire o い.
+= 春が来れば、桜が咲きます。 | Quando vem a primavera, as cerejeiras florescem.
+= この道をまっすぐ行けば、駅に着きます。 | Seguindo reto por aqui, chega à estação.
+= 安ければ、私も買いたいです。（やや不自然） | Se for barato, também quero comprar. (soa um pouco artificial)
+= よろしければ、こちらにご署名をお願いします。 | Se estiver de acordo, assine aqui, por favor.
+= 練習すればするほど、日本語が上手になる。 | Quanto mais se pratica, melhor fica o japonês.
+@grammar-nara-conditional
+# Condicional なら
+**なら** retoma o que o outro disse ou o tema: "se é o caso de…". Bom para conselhos. Não serve para consequências naturais.
+! 春になるなら、桜が咲きます。 → 春になれば／なったら、桜が咲きます。 Fato natural pede ば ou たら.
+= A: 明日ハイキングに行くんだ。 B: ハイキングに行くなら、雨具を持って行ったほうがいいよ。 | — Amanhã vou fazer trilha. — Se vai, leve capa de chuva.
+= 日本語を勉強するなら、ひらがなから始めたほうがいいです。 | Se vai estudar japonês, comece pelo hiragana.
+= 彼なら、この問題を解決できると思う。 | Ele, sim, acho que resolve este problema.
+= 忙しいなら、後で電話してもいいですよ。 | Se está ocupado, pode ligar depois.
+= 値段が高いなら買わない。安いなら買う。 | Se for caro, não compro; se for barato, compro.
+@grammar-to-conditional
+# Condicional と
+Forma de dicionário + **と**: sempre que A, acontece B (leis, caminhos, hábitos, descobertas). O resultado não pode ser pedido nem vontade.
+! 安いと、買ってください。 → 安かったら、買ってください。 Antes de um pedido use たら.
+= この交差点を右に曲がると、すぐ左手に郵便局があります。 | Virando à direita no cruzamento, o correio fica logo à esquerda.
+= 私は毎朝起きると、まずコーヒーを飲む。 | Toda manhã, ao levantar, bebo café.
+= 窓を開けると、冷たい風が入ってきた。 | Quando abri a janela, entrou um vento frio.
+= 早く出発しないと、渋滞に巻き込まれるよ。 | Se não sairmos cedo, vamos pegar engarrafamento.
+= この材料は100度以上になると溶けてしまう。 | Este material derrete acima de cem graus.
+@grammar-tokoro-ga
+# Reviravolta: ところが
+**ところが** (início de frase) = só que, contra o esperado. **たところが** = fui fazer e deu em. Não precede pedidos.
+! 暑いところが、エアコンをつけてください。 → 暑いので、エアコンをつけてください。 Para pedidos use ので ou が.
+= 確かに地図を見て行った。ところが、道に迷ってしまった。 | Fui olhando o mapa; mesmo assim me perdi.
+= 彼は絶対に来ると約束した。ところが、当日になって急病だと言って来なかった。 | Prometeu vir sem falta, mas no dia disse que adoeceu e não veio.
+= 急いで会場に行ったところが、すでに終わっていた。 | Corri até o local e já tinha acabado.
+= 私は運動が苦手だ。ところが、不思議なことに、その日は調子がよかった。 | Sou ruim em esportes, mas naquele dia, curiosamente, fui bem.
+= この問題は簡単そうに見えた。ところが、実際に解いてみると非常に難しかった。 | Parecia fácil; na hora de resolver, era dificílimo.
+@grammar-ni-kanshite
+# Formal: に関して
+**に関して** = no que diz respeito a; antes de substantivo, **に関する**. Mais formal que について.
+! 昨日の映画を関して、どう思った？ → 昨日の映画に関して、どう思った？ A partícula é に.
+= 本件に関して、来週中にご回答をお願いいたします。 | Sobre este caso, pedimos resposta até a semana que vem.
+= 私は日本文化に関する論文を書いています。 | Escrevo um artigo sobre a cultura japonesa.
+= 環境問題に関しまして、いくつか提案がございます。 | No tocante ao meio ambiente, temos algumas propostas.
+= この点に関しては、後ほど詳しくご説明いたします。 | Quanto a este ponto, explicarei em detalhe mais adiante.
+= 安全性に関しての調査結果がまとまりました。 | Os resultados do estudo sobre segurança estão prontos.
+@grammar-ni-tsuite
+# Sobre: について
+**について** = sobre (assunto de falar, pensar, pesquisar); antes de substantivo, **についての**. Atitude dirigida a alguém usa **に対して**.
+! 私は彼について感謝しています。 → 私は彼に対して感謝しています。 Gratidão dirige-se a alguém.
+= 今日は日本の食文化についてお話しします。 | Hoje falarei sobre a cultura alimentar japonesa.
+= 昨日、将来のキャリアについて友達と話し合った。 | Ontem conversei com um amigo sobre a carreira.
+= この本は人工知能についての入門書です。 | Este é um livro introdutório sobre inteligência artificial.
+= 発音について言えば、日本語は比較的簡単だと思う。 | Quanto à pronúncia, acho o japonês relativamente fácil.
+= イベントの詳細については、後日メールでお知らせします。 | Os detalhes do evento serão enviados por e-mail.
+@grammar-ue-de
+# Depois de / para: 上で
+**た + 上で** = só depois de fazer. **dicionário + 上で** = no processo de, para.
+! 内容を確認します上で、署名してください。 → 内容を確認した上で、署名してください。 "Depois de" pede a forma た.
+= 内容をよく確認した上で、契約書にサインしてください。 | Confira bem o conteúdo e só então assine o contrato.
+= 審査の結果を踏まえた上で、最終的な判断をいたします。 | Decidiremos após considerar o resultado da análise.
+= 海外で働く上で、語学力は非常に重要だ。 | Para trabalhar fora, o idioma é muito importante.
+= 子供を育てる上で大切なことは、愛情と忍耐だ。 | Na criação dos filhos, o essencial é amor e paciência.
+= 十分に話し合った上で、結論を出しましょう。 | Vamos concluir depois de discutir o suficiente.
+@grammar-ni-chigai-nai
+# Certeza: に違いない
+Forma simples + **に違いない** = só pode ser; convicção forte de quem fala. Substantivo sem だ.
+! 明日雨が降りますに違いない。 → 明日雨が降るに違いない。 Antes vem a forma simples.
+= 彼女は毎日12時間勉強している。きっと合格するに違いない。 | Ela estuda doze horas por dia; com certeza vai passar.
+= この指輪は彼からのプレゼントに違いない。 | Este anel só pode ser presente dele.
+= あの雲の様子だと、もうすぐ雨が降るに違いない。 | Por aquelas nuvens, vai chover já.
+= 彼が犯人に違いありません。証拠は揃っています。 | Só pode ser ele o culpado; há provas.
+= 長年の経験から言って、この方法が一番効果的に違いない。 | Pela experiência, este é sem dúvida o método mais eficaz.
+@grammar-kamoshirenai
+# Talvez: かもしれない
+**かもしれない** = pode ser (possibilidade em aberto); coloquial: **かも**. Não combina com 絶対に.
+! 絶対に彼が優勝するかもしれない。 → 彼が優勝するかもしれない。 Escolha: certeza (に違いない) ou possibilidade.
+= 明日は台風が接近するかもしれない。 | Pode ser que um tufão se aproxime amanhã.
+= そのセーター、ちょっとサイズが小さいかもしれない。試着してみたら？ | O suéter talvez esteja pequeno. Que tal provar?
+= 私の記憶違いかもしれないが、彼は去年も同じことを言っていたと思う。 | Posso estar enganado, mas acho que ele disse o mesmo ano passado.
+= この計画には問題があるかもしれない。もう一度見直そう。 | O plano pode ter problemas. Vamos rever.
+= あの人、田中さんじゃない？ - うん、そうかも。 | — Não é o Tanaka? — É, pode ser.
+@grammar-beki-da
+# Dever moral: べきだ
+Dicionário + **べきだ** = deve-se (juízo moral ou de bom senso); **べきではない**; **べきだった** = devia ter. Para conselhos banais use ほうがいい.
+! もう12時だ。ご飯を食べるべきだ。 → もう12時だ。ご飯を食べたほうがいい。 Fome não é dever.
+= 学生は勉学に励むべきだ。 | O estudante deve dedicar-se aos estudos.
+= もっと早く医者に行くべきだった。（後悔） | Eu devia ter ido ao médico antes.
+= どんな理由があっても、暴力を振るうべきではない。 | Por nenhum motivo se deve usar de violência.
+= この問題は、もう一度よく考えるべきだと思う。 | Acho que devemos pensar melhor nesta questão.
+= 親は子供に正しいことを教えるべきです。 | Os pais devem ensinar o que é certo aos filhos.
+@grammar-mono-da
+# ものだ: natureza e saudade
+1) Verdade geral (人間は…ものだ). 2) **た + ものだ**: lembrança saudosa de um hábito. 3) Emoção: 感動したものだ.
+! 子供の頃、毎日プールに行くものだ。 → 子供の頃、毎日プールに行ったものだ。 Lembrança pede a forma た.
+= 人間は失敗から学ぶものだ。 | O ser humano aprende com os erros.
+= 学生時代はよく図書館で夜遅くまで勉強したものだ。 | Nos tempos de estudante eu ficava na biblioteca até tarde.
+= 初めて富士山を見たときは、本当に感動したものだ。 | Como me emocionei ao ver o Fuji pela primeira vez!
+= 年を取ると、時間が経つのが早く感じられるものだ。 | Com a idade, o tempo parece mesmo passar mais depressa.
+= うそはいつかばれるものだ。 | Mentira um dia se descobre.
+@grammar-written-style-da-de-aru
+# Estilo escrito: だ e である
+Relatórios e artigos usam a forma simples; **である** é o tom acadêmico. Não misture com です・ます.
+! （常体で統一するという指定のレポートで）私は毎日勉強しました。 → 私は毎日勉強した。 Mantenha um só estilo.
+= 本研究では、日本語学習者の作文における誤用の傾向を分析した。その結果、助詞の誤用が最も多いことが明らかになった。 | Este estudo analisou os erros em redações de aprendizes; os de partículas foram os mais frequentes.
+= 近年、AI技術の進歩は目覚ましい。しかし、倫理的な課題も指摘されている。 | O avanço recente da IA é notável, mas apontam-se desafios éticos.
+= まず材料を水で洗い、次に適当な大きさに切る。その後、鍋に入れて中火で加熱する。 | Primeiro lavam-se os ingredientes, depois se cortam; em seguida vão à panela em fogo médio.
+= この結果から言えることは、事前準備が成功の鍵を握るということである。 | O que o resultado mostra é que a preparação é a chave do sucesso.
+= これは単なる偶然ではない。データが示す明確な事実なのである。 | Não é mera coincidência: é um fato claro nos dados.
+@grammar-formal-connectors
+# Conectivos formais
+**しかし** (porém), **したがって** (portanto), **一方** (por outro lado), **さらに** (além disso), **すなわち** (isto é), **第一に** (em primeiro lugar).
+! 一生懸命勉強した。でも、試験に落ちた。（レポートで） → 一生懸命勉強した。しかし、試験に落ちた。 でも é coloquial.
+= 今年度の売上は前年比120％となった。したがって、売上は前年より20％増加したと言える。 | As vendas foram 120% das do ano anterior; portanto cresceram 20%.
+= この案には利点が多い。一方、コスト面での課題も残る。 | A proposta tem muitas vantagens; por outro lado, resta o custo.
+= この製品は軽量である。さらに、防水機能も備えている。 | O produto é leve e, além disso, à prova d'água.
+= 第一に、安全性を確保する。第二に、コストを削減する。最後に、納期を守る。 | Primeiro, garantir a segurança; segundo, cortar custos; por fim, cumprir o prazo.
+= 彼は無罪を主張している。すなわち、事件とは無関係だということだ。 | Ele se declara inocente, isto é, sem relação com o caso.
+@grammar-citation-to
+# Relatar informação formalmente
+**と言う / との連絡があった / と報告されている / とのことだ / とされている**: cada um indica a origem da informação.
+! 会議が中止だとそうだ。 → 会議が中止だそうだ。／会議が中止とのことだ。 Não junte と com そうだ.
+= 彼はすぐに戻ると言って、部屋を出ていった。 | Ele disse que voltava logo e saiu da sala.
+= 本日の会議は中止になったとの連絡がありました。 | Avisaram que a reunião de hoje foi cancelada.
+= 今回の地震による被害は軽微だったと報告されている。 | Segundo os relatos, os danos do terremoto foram leves.
+= 社長は来週海外出張に出られるとのことです。 | Consta que o presidente viaja ao exterior semana que vem.
+= この建築様式は江戸時代中期のものとされている。 | Atribui-se este estilo arquitetônico a meados do período Edo.

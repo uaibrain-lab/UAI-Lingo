@@ -1,0 +1,212 @@
+@grammar-plain-past
+# Passado na forma simples
+A **forma simples** (普通形) é a informal, para amigos e família. Negativo: grupo 1 troca o som final para **a** + ない (書く→書かない; terminados em う viram わない; ある→ない); grupo 2 tira る + ない; する→しない, 来る→来ない (こない).
+Passado: **た / だ** (食べる→食べた, 読む→読んだ); negativo passado **なかった**. Adjetivo い: **かった**; adjetivo な e substantivo: **だった**.
+! 食べる→食べった → 食べる→食べた. Grupo 2 só troca る por た; っ é do grupo 1.
+! 美味しい→美味しいかった → 美味しい→美味しかった. Tire o い antes de かった.
+= 昨日、映画を見た。面白かった。 | Ontem vi um filme. Foi divertido.
+= 先週は忙しくて、全然寝なかった。 | Semana passada foi corrida e não dormi nada.
+= 子どものとき、東京に住んでいた。 | Quando criança, eu morava em Tóquio.
+= 昨日のテストは簡単じゃなかった。 | A prova de ontem não foi fácil.
+= 日曜日はどこも行かなかった。 | No domingo não fui a lugar nenhum.
+@grammar-polite-past
+# Passado na forma polida
+Verbos: **ます → ました**, **ません → ませんでした**.
+Adjetivo い: **大きかったです**, 大きくなかったです. Adjetivo な e substantivo: **静かでした**, 静かじゃありませんでした.
+! 食べるでした／食べるませんでした → 食べました／食べませんでした. Conjugue o ます, não a forma de dicionário.
+! 大きいでした → 大きかったです. Adjetivo い não leva でした.
+= 昨日は何を食べましたか。 | O que você comeu ontem?
+= すみません、先週は来ませんでした。 | Desculpe, não vim semana passada.
+= 十年前、ここはとても静かでした。 | Há dez anos aqui era muito tranquilo.
+= 子どものとき、野菜があまり好きじゃありませんでした。 | Quando criança eu não gostava muito de verduras.
+= パーティーはとても楽しかったです。 | A festa foi muito divertida.
+@grammar-ta-koto-ga-arimasu
+# Já ter feito: たことがあります
+Forma **た** + **ことがあります** = já tive a experiência de. Negativo: ことがありません (nunca). Não use com um momento específico como "ontem".
+! 昨日、すしを食べたことがあります。 → 昨日、すしを食べました。 Fato pontual usa passado simples.
+! 日本に行きたことがあります。 → 日本に行ったことがあります。 A forma た de 行く é 行った.
+= 私は日本に行ったことがあります。 | Já estive no Japão.
+= 納豆を食べたことがありますか。 | Você já comeu natto?
+= 富士山に登ったことがありません。ぜひ登りたいです。 | Nunca subi o monte Fuji. Quero muito subir.
+= 一度だけ相撲を見たことがあります。 | Vi sumô uma única vez.
+= 日本語で手紙を書いたことがありますか。 | Você já escreveu uma carta em japonês?
+@grammar-te-form-sequence
+# Ações em sequência com て
+Ligue ações com a forma **て**; só o último verbo leva o tempo (ます/ました). Também indica meio (バスに乗って行く) e causa leve. Adjetivo い: **くて**; adjetivo な e substantivo: **で**.
+! 朝起きて、顔を洗いました、朝ご飯を食べました。 → 朝起きて、顔を洗って、朝ご飯を食べました。 No meio da frase use て.
+! 静かくて → 静かで → この町は静かで、住みやすいです。 Adjetivo な liga com で.
+= 朝六時に起きて、ジョギングをして、シャワーを浴びました。 | Levantei às seis, corri e tomei banho.
+= 昨日はデパートに行って、服を見て、コーヒーを飲みました。 | Ontem fui à loja, olhei roupas e tomei café.
+= このりんごは大きくて、甘くて、おいしいです。 | Esta maçã é grande, doce e gostosa.
+= 駅まで歩いて、電車に乗って、会社に行きます。 | Vou a pé até a estação, pego o trem e vou à empresa.
+= 田中さんは親切で、明るくて、面白い人です。 | Tanaka é uma pessoa gentil, alegre e divertida.
+@grammar-te-imasu-progressive
+# ています: ação em curso e estado
+Forma て + **います**: 1) ação acontecendo agora (食べています); 2) estado que resulta (住んでいます, 知っています); 3) hábito (毎朝聞いています). Atenção: "não sei" é **知りません**.
+! 今、勉強します。 → 今、勉強しています。 Ação em curso pede ています.
+! 私は東京に住みます。 → 私は東京に住んでいます。 Onde se mora é estado.
+= 今、何をしていますか。 | O que você está fazendo?
+= 雨が降っていますから、傘を持って行ってください。 | Está chovendo, leve o guarda-chuva.
+= 私は大阪に住んでいます。 | Moro em Osaka.
+= 毎朝、ラジオで日本語を聞いています。 | Toda manhã ouço japonês no rádio.
+= すみません、そのことを知りませんでした。 | Desculpe, eu não sabia disso.
+@grammar-te-mo-ii-desu
+# Permissão: てもいいです
+Forma て + **もいいです** = pode. Pergunta: **てもいいですか** (posso?). Recusa suave: すみません、ちょっと…
+! ここに座るもいいですか。 → ここに座ってもいいですか。 Antes de も vem a forma て.
+! ここに座ってもいいますか。 → ここに座ってもいいですか。 いい é adjetivo: usa です.
+= すみません、ここに座ってもいいですか。 | Com licença, posso me sentar aqui?
+= はい、どうぞ座ってもいいですよ。 | Sim, pode se sentar.
+= この本を借りてもいいですか。 | Posso pegar este livro emprestado?
+= 写真を撮ってもいいですか。→ すみません、ここはちょっと... | Posso tirar foto? — Desculpe, aqui é meio complicado…
+= もう帰ってもいいですか。 | Já posso ir embora?
+@grammar-tai-form
+# Querer fazer: たいです
+Radical do ます + **たいです** (食べたいです). Conjuga como adjetivo い: たくないです, たかったです. Serve para o próprio desejo; para terceiros use と言っています ou たがっています.
+! 田中さんは「日本に行きたいます」と言っています。 → 田中さんは「日本に行きたいです」と言っています。 たい não leva ます.
+! 食べるたい→食べりたい → 食べたい. Use o radical do ます.
+= 私は日本に行きたいです。 | Quero ir ao Japão.
+= のどが渇きました。水が飲みたいです。 | Estou com sede. Quero beber água.
+= 子どものとき、パイロットになりたかったです。 | Quando criança eu queria ser piloto.
+= 今日はあまり外に出たくないです。 | Hoje não estou com muita vontade de sair.
+= 夏休みにどこか旅行に行きたいと思っています。 | Estou pensando em viajar para algum lugar nas férias.
+@grammar-tsumori
+# Intenção: つもりです
+Forma de dicionário ou ない + **つもりです** = pretendo (não) fazer. É uma decisão pessoal firme.
+! 明日行きますつもりです。 → 明日行くつもりです。 Antes de つもり vem a forma simples.
+! 行かませんつもりです。 → 行かないつもりです。 Negativo com ない.
+= 来年、日本に留学するつもりです。 | Pretendo estudar no Japão ano que vem.
+= 今日はもうお酒を飲まないつもりです。 | Não pretendo beber mais hoje.
+= 大学を卒業したら、就職するつもりです。 | Quando me formar, pretendo trabalhar.
+= そんなことを言うつもりはありませんでした。 | Não era minha intenção dizer isso.
+= 来月、引っ越すつもりなので、準備で忙しいです。 | Vou me mudar mês que vem, então estou ocupado com os preparativos.
+@grammar-yotei
+# Programação: 予定です
+Forma de dicionário + **予定です**, ou substantivo + **の予定です**: algo agendado, mais objetivo que つもり. Só para planos de pessoas.
+! 明日は雨が降る予定です。 → 明日は雨が降るそうです／雨の予報です。 Chuva não se agenda.
+! 行くの予定です。 → 行く予定です。 Depois de verbo não há の.
+= 明日の会議は三時からの予定です。 | A reunião de amanhã está marcada para as três.
+= 来月、大阪支社に行く予定です。 | Está previsto eu ir à filial de Osaka mês que vem.
+= 今日は特に予定がありません。 | Hoje não tenho nada marcado.
+= 社長は十一時にお戻りになる予定です。 | O presidente deve voltar às onze.
+= 発表は十五分程度の予定です。 | A apresentação deve durar uns quinze minutos.
+@grammar-comparatives-yori
+# Comparar com より
+**A は B より** + adjetivo = A é mais … que B. より marca o termo de comparação. **A の方が** dá ênfase. O adjetivo não muda.
+! 東京は大阪より大きいなです。 → 東京は大阪より大きいです。 Adjetivo い não leva な.
+! より東京は大阪大きい。 → 東京は大阪より大きい。／大阪より東京が大きい。 より vem depois do termo comparado.
+= 東京は大阪より人が多いです。 | Tóquio tem mais gente que Osaka.
+= このカバンよりあのカバンの方が安いです。 | Aquela bolsa é mais barata que esta.
+= 思ったより日本語の文法は難しくなかったです。 | A gramática japonesa foi menos difícil do que eu pensava.
+= 今日は昨日よりずっと涼しいですね。 | Hoje está bem mais fresco que ontem, né?
+= バスより電車で行った方が早いと思います。 | Acho que de trem é mais rápido que de ônibus.
+@grammar-hou-ga
+# Preferir: のほうが
+**A のほうが** + adjetivo = A é mais …. Pergunta: **A と B とどちらが…か**. Com substantivo, ponha の antes de ほう.
+! 紅茶のほうを好きです。 → 紅茶のほうが好きです。 好き pede が.
+! コーヒーほうが紅茶より好きです。 → コーヒーのほうが紅茶より好きです。 Falta の.
+= コーヒーと紅茶とどちらが好きですか。→ 紅茶のほうが好きです。 | Prefere café ou chá? — Prefiro chá.
+= 犬より猫のほうが静かだと思います。 | Acho gato mais quieto que cachorro.
+= 歩くより自転車のほうが速いです。 | De bicicleta é mais rápido que a pé.
+= 昨日より今日のほうが調子がいいです。 | Hoje estou melhor que ontem.
+= どちらの方が安いですか。→ こちらの方が安いです。 | Qual é mais barato? — Este.
+@grammar-ichiban
+# Superlativo: いちばん
+Grupo + **で** (ou の中で) + **いちばん** + adjetivo = o mais …. Perguntas: 何／どれ／いつがいちばん…
+! 日本にいちばん高い山は富士山です。 → 日本でいちばん高い山は富士山です。 O âmbito leva で.
+! 私のいちばん好き食べ物はラーメンです。 → 私のいちばん好きな食べ物はラーメンです。 好き é adjetivo な.
+= 日本でいちばん高い山は富士山です。 | A montanha mais alta do Japão é o Fuji.
+= 私がいちばん好きな季節は秋です。 | Minha estação preferida é o outono.
+= クラスの中で彼女がいちばん日本語が上手です。 | Ela é quem melhor fala japonês na turma.
+= 一年でいつがいちばん暑いですか。 | Qual é a época mais quente do ano?
+= 僕は三人兄弟のいちばん下です。 | Sou o caçula de três irmãos.
+@grammar-kara-node
+# Motivo: から e ので
+**から**: motivo na opinião de quem fala, comum antes de pedidos e convites. **ので**: mais suave e polido, apresenta um fato. Antes de ので, substantivo e adjetivo な levam **な**; antes de から, levam **だ**.
+! 寒いなので、窓を閉めてください。 → 寒いので、窓を閉めてください。 Adjetivo い liga direto.
+! 学生ので、アルバイトを探しています。 → 学生なので、アルバイトを探しています。 Substantivo pede なので.
+= 寒いから、コートを着ます。 | Está frio, por isso vou de casaco.
+= 明日は休みなので、ゆっくり寝ます。 | Amanhã é folga, então vou dormir à vontade.
+= 電車が遅れたので、少し遅れます。すみません。 | O trem atrasou, vou me atrasar um pouco. Desculpe.
+= お腹が空いたから、何か食べましょう。 | Estou com fome, vamos comer algo.
+= ここは静かなので、勉強しやすいです。 | Aqui é quieto, então é fácil estudar.
+@grammar-n-desu
+# Explicar e perguntar: んです
+Forma simples + **んです** dá ou pede explicação. Substantivo e adjetivo な: **なんです**. Também suaviza pedidos (お願いがあるんですが).
+! 行きますんです → 行くんです. Antes de んです não vai ます.
+! 静かんです → 静かなんです. Falta な.
+= どうして昨日休んだんですか。→ 熱があったんです。 | Por que você faltou ontem? — É que tive febre.
+= すみません、ちょっとお願いがあるんですが... | Com licença, é que eu queria lhe pedir uma coisa…
+= あ、そうだったんですか。知りませんでした。 | Ah, então foi isso? Eu não sabia.
+= 今日はちょっと早く帰りたいんです。 | É que hoje eu queria sair um pouco mais cedo.
+= この辺りは静かなんですね。 | Então esta região é tranquila, né?
+@grammar-adjective-noun-modification
+# Modificar substantivos
+Adjetivo い vai direto (大きい家); adjetivo な leva **な** (静かな町); verbo na forma simples também modifica (昨日買った本, あそこにいる人).
+! きれい部屋 → きれいな部屋 → きれいな部屋. きれい é adjetivo な.
+! 買いました本 → 買った本 → 昨日買った本. Antes do substantivo vai a forma simples.
+= 昨日、面白い映画を見ました。 | Ontem vi um filme interessante.
+= 駅の近くに静かなカフェがあります。 | Há um café tranquilo perto da estação.
+= 明るくて広い部屋がほしいです。 | Quero um quarto claro e espaçoso.
+= あそこにいる人は私の友達です。 | A pessoa que está ali é meu amigo.
+= 昨日買ったりんごはとても甘かったです。 | As maçãs que comprei ontem estavam muito doces.
+@grammar-potential-form
+# Forma potencial
+Conseguir/poder. Grupo 1: som final em **e** + る (書く→書ける, 読む→読める). Grupo 2: tira る + **られる** (食べられる). する→**できる**, 来る→**来られる** (こられる).
+! 話す→話せれる／話せられる → 話す→話せる. No grupo 1 basta a vogal e + る.
+! 食べる→食べられれる → 食べる→食べられる. Um só られる; 食べれる é coloquial.
+= 私は日本語が少し話せます。 | Falo um pouco de japonês.
+= この漢字が読めますか。 | Consegue ler este kanji?
+= 納豆は食べられますか。→ はい、食べられます。 | Você consegue comer natto? — Sim.
+= 日曜日は早く来られますか。 | Consegue vir cedo no domingo?
+= 田中さんは中国語も話せます。 | Tanaka também fala chinês.
+@grammar-dekiru
+# Os usos de できる
+1) Poder/saber: substantivo + **ができる** ou verbo + **ことができる**. 2) Ficar pronto ou surgir (晩ご飯ができた). 3) Passar a ter (友達ができた, 時間ができる).
+! 料理をするができる。 → 料理ができる。／料理をすることができる。 Verbo precisa de こと.
+! 友達をできた。 → 友達ができた。 できる pede が.
+= 私は車の運転ができます。 | Sei dirigir.
+= 日本語で簡単な会話をすることができます。 | Consigo ter uma conversa simples em japonês.
+= 晩ご飯ができましたよ。 | O jantar está pronto!
+= 日本に来て、たくさん友達ができました。 | Vim ao Japão e fiz muitos amigos.
+= 週末に時間ができたら、映画を見に行きませんか。 | Se sobrar tempo no fim de semana, vamos ao cinema?
+@grammar-ga-potential-particle
+# が com o potencial
+Com o potencial, o objeto costuma levar **が** (日本語が話せます), pois descreve uma capacidade. **を** continua possível, e é o normal em **ことができる** (日本語を話すことができる).
+! 日本語が話すことができる。 → 日本語を話すことができる。／日本語が話せる。 O verbo antes de こと mantém を.
+! 刺身は食べるられますか。 → 刺身は食べられますか。 Forma correta: 食べられる.
+= 私は日本語が話せます。 | Falo japonês.
+= あなたは納豆が食べられますか。 | Você consegue comer natto?
+= 田中さんは英語も中国語もできます。 | Tanaka sabe inglês e chinês.
+= このピアノ、誰が弾けるの？ | Quem sabe tocar este piano?
+= 私は車を運転することができます。 | Sei dirigir.
+@grammar-hou-ga-ii
+# Conselho: ほうがいい
+Afirmativo: forma **た** + ほうがいい (早く寝たほうがいい). Negativo: forma **ない** + ほうがいい. É um conselho direto; suavize com と思います.
+! 早く寝ますほうがいい。 → 早く寝たほうがいい。 Não se usa ます antes de ほうがいい.
+! 食べるないほうがいい → 食べないほうがいい → 食べないほうがいい. Negativo é a forma ない.
+= 風邪をひいているなら、早く寝たほうがいいですよ。 | Se está resfriado, é melhor dormir cedo.
+= このケーキ、明日までに食べたほうがいいです。 | É melhor comer este bolo até amanhã.
+= 遅いから、タクシーで帰ったほうがいいと思う。 | Está tarde, acho melhor voltar de táxi.
+= そんなに高いものを買わないほうがいいですよ。 | É melhor não comprar algo tão caro.
+= もっと野菜を食べたほうがいいです。 | Seria bom comer mais verduras.
+@grammar-nakereba-naranai
+# Obrigação: なければなりません
+Forma ない sem い + **ければなりません** (食べなければ) = tem de. Coloquial: **なきゃ**, **なくちゃ**.
+! 行かなければです。 → 行かなければなりません。／行かなければならないです。 Falta なりません.
+! 行かないければ→行かなければ → 行かなければ. Tire o い de ない.
+= 明日は朝早く起きなければなりません。 | Amanhã tenho de acordar cedo.
+= レポートを金曜日までに出さなければなりません。 | O relatório tem de ser entregue até sexta.
+= 外国に行くときは、パスポートを持っていなければなりません。 | No exterior é preciso andar com o passaporte.
+= もう時間だ。そろそろ帰らなきゃ。 | Já deu a hora. Preciso ir.
+= 日本では、玄関で靴を脱がなければなりません。 | No Japão é preciso tirar os sapatos na entrada.
+@grammar-te-wa-ikenai
+# Proibição: てはいけません
+Forma て + **はいけません** = não pode. Coloquial: **ちゃいけない / じゃいけない**.
+! ここで食べるはいけません。 → ここで食べてはいけません。 Antes de は vem a forma て.
+! 食べてはいけますか。 → 食べてもいいですか。 Para pedir permissão use てもいいですか.
+= 美術館の中で写真を撮ってはいけません。 | Não é permitido fotografar no museu.
+= ここに車を止めてはいけません。 | Não é permitido estacionar aqui.
+= 人の悪口を言ってはいけません。 | Não se deve falar mal dos outros.
+= もう遅いから、ゲームをしちゃいけません。 | Já é tarde, nada de jogar.
+= この部屋に入ってはいけませんか。 | Não se pode entrar nesta sala?

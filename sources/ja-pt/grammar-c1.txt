@@ -1,0 +1,236 @@
+@grammar-advanced-keigo
+# Keigo avançado
+Combine respeito (para o outro) e humildade (para si) na mesma frase sem trocar os papéis. Ao falar a alguém de fora, sua própria empresa é tratada com humildade, mesmo o chefe.
+! 部長がご覧になられましたか。 → 部長がご覧になりましたか。 Evite duplo respeito.
+= 部長はただいま外出しておりまして、戻り次第こちらからご連絡いたします。 | O gerente saiu; assim que voltar, entraremos em contato.
+= 先方から、弊社の提案についてお褒めの言葉をいただきました。 | O cliente elogiou a nossa proposta.
+= 本件につきましては、来週中に改めてご説明に伺います。 | Sobre este assunto, irei explicar pessoalmente na próxima semana.
+= 課長がおっしゃった内容を、私が会議で報告させていただきます。 | Relatarei na reunião o que o chefe disse.
+= 先日のご依頼につきまして、検討のうえ折り返しご返信申し上げます。 | Quanto ao pedido, analisaremos e responderemos.
+@grammar-honorific-humble-contrast
+# Respeito × humildade
+**お〜になる / なさる**: ação do outro. **お〜する / させていただく**: a sua, em favor dele. Trocar os dois é o erro mais comum.
+! 先生が私のレポートをお読みして、コメントをくださいました。 → 先生が私のレポートをお読みになって、コメントをくださいました。 Ação do professor pede forma de respeito.
+= 社長は明日の会議にご出席なさいますが、私は欠席させていただきます。 | O presidente participará amanhã; eu, com sua licença, não.
+= お客様が弊社の新製品をお手に取ってご覧になりました。 | O cliente pegou e examinou o nosso novo produto.
+= 先生が研究室にお戻りになるまで、こちらでお待ちしております。 | Aguardarei aqui até o professor voltar ao laboratório.
+= 部長がお読みになった資料を、私が会議でご説明申し上げます。 | Explicarei na reunião o material que o gerente leu.
+= 先方の担当者が弊社の提案内容をお尋ねでしたので、詳しくご案内いたしました。 | O responsável deles perguntou sobre a proposta, e expliquei em detalhe.
+@grammar-business-register
+# Registro comercial
+Cartas e e-mails usam fórmulas (**平素より…**), amortecedores (**恐れ入りますが**) e recusas indiretas (**見送らせていただく**).
+! 先日の件、ダメでした。また今度お願いします。 → 先日ご提案いただきました件につきましては、今回は採用を見送らせていただきました。またの機会にぜひご相談させてください。
+= 平素より格別のご高配を賜り、厚く御礼申し上げます。さて、このたび下記の要領にて新製品発表会を開催する運びとなりました。 | Agradecemos a constante consideração. Realizaremos a apresentação de um novo produto conforme abaixo.
+= 恐れ入りますが、ご依頼いただきました納期につきましては、現在の生産体制では対応が難しく、一週間の延伸をお願いしたく存じます。 | Lamentamos, mas não conseguimos cumprir o prazo pedido; solicitamos uma semana a mais.
+= 本会議では、まず前回議事録の確認を行い、次に各部署からの進捗報告、最後に次期予算案の審議に移ります。 | Nesta reunião: primeiro a ata anterior, depois o andamento de cada setor e, por fim, o orçamento.
+= 下記の通り、来月より勤務時間を変更いたします。つきましては、関係各所への周知徹底をお願いいたします。 | O horário muda a partir do mês que vem, conforme abaixo. Pedimos que avisem todos os setores.
+= 先日ご提案いただきました件、社内にて慎重に検討いたしました結果、このたびは見送らせていただく判断となりました。何卒ご了承のほどお願い申し上げます。 | Após análise cuidadosa, decidimos não avançar desta vez com a proposta. Pedimos a sua compreensão.
+@grammar-argument-structure
+# Estrutura do argumento
+Anuncie o plano (**本稿では**), conceda (**確かに…しかしながら**), justifique (**なぜなら…からである**), exemplifique e conclua (**したがって**).
+! この問題は重要だ。なぜなら多くの人が困っている。だから対策が必要である。 → この問題は、多くの人が困っているという点で重要であり、対策が必要だと考える。 Ligue a razão e mostre evidências.
+= 本稿では、まず現行制度の課題を整理し、次に海外の先行事例と比較したうえで、三つの改革案を提示する。 | Este texto organiza os problemas atuais, compara com casos estrangeiros e propõe três reformas.
+= 確かに、短期的にはコスト増が懸念される。しかしながら、長期的な視点に立てば、この投資は業務効率の大幅な改善につながると考えられる。 | De fato há custo no curto prazo; no longo, porém, o investimento deve melhorar muito a eficiência.
+= 以上の分析から、現行の評価制度には抜本的な見直しが必要であると結論づけられる。なぜなら、現行制度では社員の多様な貢献を十分に評価できていないからである。 | Conclui-se que a avaliação precisa de revisão profunda, pois não reconhece as várias contribuições.
+= 環境規制の強化は産業界に負担を強いるという批判がある。だが、規制が技術革新を促進した歴史的事例は数多い。例えば、1970年代の排ガス規制は日本の自動車産業の国際競争力を高める契機となった。 | Critica-se o peso das normas ambientais, mas muitas vezes elas impulsionaram inovação, como as de emissões nos anos 1970.
+= したがって、人口減少社会における地方活性化策としては、大規模開発よりも、地域資源を活かした小規模分散型のアプローチが有効であると言えよう。 | Portanto, para revitalizar o interior, ações pequenas e locais parecem mais eficazes que grandes obras.
+@grammar-contrastive-connectors
+# Contraste no discurso formal
+**一方で / 他方で** (dois lados), **しかしながら** (porém), **とはいえ** (ainda assim), **もっとも** (ressalva). Não encadeie contrastes sem relação.
+! A案はコストが低い。一方でB案は質が高い。しかしながらC案もある。 → A案はコストが低く、B案は質が高い。また、C案もある。 Acrescentar não é contrastar.
+= 都市部では人口が増加傾向にある。一方で、地方では過疎化が加速度的に進行している。 | Nas cidades a população cresce; no interior, o esvaziamento se acelera.
+= この政策には確かに経済的効果が期待できる。しかしながら、環境への負荷という観点からは慎重な検討が必要である。 | A política promete efeito econômico; contudo, o impacto ambiental exige cautela.
+= AI技術は目覚ましい進歩を遂げている。とはいえ、人間の創造性を完全に代替する段階には至っていない。 | A IA avançou muito; ainda assim, não substitui a criatividade humana.
+= 在宅勤務には通勤時間の削減という利点がある。他方で、社員間のコミュニケーション不足という新たな課題も浮上している。 | O trabalho remoto poupa deslocamento; por outro lado, traz falta de comunicação.
+= 新制度の導入は概ね順調に進んでいる。もっとも、一部の部署では運用マニュアルの不備が指摘されている。 | A implantação vai bem, embora alguns setores apontem falhas no manual.
+@grammar-implicit-subjects
+# Sujeito subentendido
+O japonês omite o que o contexto, o keigo e verbos como くれる já indicam. Não omita quando a referência ainda não foi estabelecida.
+! 昨日、新しい車を買ったと聞きました。 → 昨日、彼が新しい車を買ったと聞きました。 Sem menção anterior, diga quem.
+= 部長に新プロジェクトの概要を説明したところ、とても興味を持ってくださった。 | Expliquei o projeto ao gerente e (ele) se interessou muito.
+= 先方から見積書を送っていただいたので、内容を確認した上で、できるだけ早く回答するように言われた。 | Eles mandaram o orçamento, e (me) disseram para conferir e responder logo.
+= この現象については、従来の理論では十分に説明できないと考えられている。 | Considera-se que as teorias tradicionais não explicam bem este fenômeno.
+= 駅まで迎えに来てくれたので、とても助かった。 | (Alguém) foi me buscar na estação, o que ajudou muito.
+= 本社から監査が入ることになった。先週通知があったが、まだ準備が整っていない。 | Haverá auditoria da matriz. O aviso veio semana passada, mas não estamos prontos.
+@grammar-ni-okeru
+# Em, no âmbito de: における
+**における** + substantivo, ou **において** + verbo: versão formal de で para lugar, época ou área.
+! 会議をおける議論を記録した。 → 会議における議論を記録した。 A partícula é に.
+= 現代社会における情報格差は、経済格差と密接に関連している。 | Na sociedade atual, a desigualdade de informação liga-se à econômica.
+= 江戸時代における商業の発展は、後の近代化の基盤を形成した。 | O comércio no período Edo preparou a modernização.
+= 当社における人材育成方針は、長期的視点に立った能力開発を重視している。 | A nossa política de formação prioriza o desenvolvimento a longo prazo.
+= 発展途上国における環境問題は、経済成長との両立が最大の課題となっている。 | Nos países em desenvolvimento, o desafio é conciliar ambiente e crescimento.
+= 平安文学における「もののあはれ」の概念は、日本的美意識の根源とされる。 | O "mono no aware" da literatura Heian é tido como raiz da estética japonesa.
+@grammar-ni-totte
+# Para (alguém): にとって
+**Xにとって** = do ponto de vista de X, seguido de avaliação (importante, difícil). Não marca o destinatário de uma ação.
+! 彼にとって私がプレゼントをあげた。 → 彼に（対して）私がプレゼントをあげた。 Destinatário usa に.
+= 少子高齢化は、日本の社会保障制度にとって深刻な脅威である。 | O envelhecimento é grave ameaça para a previdência japonesa.
+= この経験は、私にとってかけがえのない財産となった。 | Para mim, esta experiência virou um tesouro.
+= AIの発展は、労働市場にとって短期的な混乱要因となる一方、長期的には生産性向上の起爆剤となりうる。 | Para o mercado de trabalho, a IA pode desorganizar no curto prazo e elevar a produtividade no longo.
+= 地球温暖化対策は、発展途上国にとっては経済成長の制約となりかねないが、先進国にとっては新たな産業機会でもある。 | O combate ao aquecimento pode frear países em desenvolvimento, mas abre oportunidades aos ricos.
+= この判決は、今後の類似訴訟にとって重要な先例となるであろう。 | A sentença será um precedente importante para casos semelhantes.
+@grammar-to-shite
+# Na qualidade de: として
+**として** = como, no papel de. **一つとして…ない** = nem um sequer.
+! 彼は会議として重要な意見を言っていた。 → 彼は会議で重要な意見を言っていた。 Lugar leva で; として é papel.
+= 私は一個人としてではなく、地域コミュニティの代表として発言している。 | Falo não como indivíduo, mas como representante da comunidade.
+= この制度は理念としては優れているが、実効性の面では課題が多い。 | Como ideia o sistema é bom, mas na prática há muitos problemas.
+= 彼は経営者としては一流だが、家庭人としては失格だと言わざるを得ない。 | Como empresário é de primeira; como homem de família, é preciso dizer que falha.
+= 環境問題は、もはや一国の問題として捉えることはできない。 | Já não se pode tratar o ambiente como assunto de um só país.
+= ここにある資料のうち、一つとして不要なものはない。 | Destes documentos, não há um sequer que seja dispensável.
+@grammar-formal-nominal-style
+# Estilo nominal
+O texto formal prefere substantivos (**実施に際しては**), mas muitos の seguidos cansam: troque alguns por orações com verbo.
+! 環境保護の重要性の認識の不足が問題の解決の遅れの原因になっている。 → 環境保護の重要性が十分に認識されていないことが、問題解決の遅れにつながっている。 Desfaça a fileira de の.
+= 本プロジェクトの実施に際しては、事前のリスク評価と関係部署との調整が不可欠である。 | Para executar o projeto, são indispensáveis a avaliação de risco e a coordenação.
+= 少子化の加速は、労働力人口の減少のみならず、社会保障制度の持続可能性に対する根本的脅威である。 | A queda da natalidade reduz a mão de obra e ameaça a previdência.
+= 温暖化対策の遅れは、国際社会における日本の信頼低下を招く要因となる。 | O atraso climático pode abalar a credibilidade do Japão.
+= 本研究の目的は、高齢者の社会参加が健康寿命に及ぼす影響の定量的分析である。 | O objetivo é quantificar o efeito da participação social dos idosos na vida saudável.
+= 企業の社会的責任（CSR）の遂行は、短期的利益の追求ではなく、長期的企業価値の向上を目指す経営戦略の一環である。 | A responsabilidade social é estratégia de valor de longo prazo, não busca de lucro imediato.
+@grammar-hedging-expressions
+# Atenuação
+**〜と思われます, 〜ではないかと存じます, 余地がある, 幾分**: baixam a certeza e evitam o confronto, sem esconder o ponto.
+! あなたの意見は完全に間違っています。 → 貴重なご意見をありがとうございます。ただ、異なる見方もあるように思われます。
+= この施策は、短期的には一定の効果をもたらすものと思われますが、持続可能性の観点からは、なお検討の余地があると考えられます。 | A medida deve ter algum efeito imediato, mas a sustentabilidade ainda merece estudo.
+= ご提案いただいたスケジュールについては、現在のリソースではやや厳しい面があるのではないかと存じます。 | O cronograma proposto talvez seja um tanto apertado para os recursos atuais.
+= この仮説は、現時点で入手可能なデータに基づく限り、概ね妥当であると言えるが、さらなる検証が求められることは言うまでもない。 | Com os dados atuais a hipótese é em geral válida, mas precisa de mais verificação.
+= 一概にどちらが優れているとは申せませんが、費用対効果の面から見ますと、B案の方に幾分かの優位性が認められるように思われます。 | Não se pode dizer qual é melhor, mas em custo-benefício o plano B parece ter alguma vantagem.
+= おっしゃることはごもっともですが、別の角度から見ますと、いくつか懸念すべき点もございます。 | O senhor tem razão, mas por outro ângulo há algumas preocupações.
+@grammar-indirect-refusal
+# Recusa indireta
+Agradeça, mostre pesar, dê um motivo geral e, se possível, uma alternativa. **難しい** já significa "não".
+! 無理です。忙しいのでできません。 → 大変申し訳ございません。複数の案件を抱えており、十分な時間を割くことが難しい状況です。
+= せっかくのお誘い、ありがとうございます。大変心ひかれるのですが、あいにくその日は先約がございまして、今回は泣く泣く見送らせていただきます。またぜひお声がけください。 | Obrigado pelo convite. Adoraria, mas já tenho compromisso nesse dia. Convide-me de novo.
+= ご提案いただき、誠にありがとうございます。非常に興味深く拝見いたしました。ただ、現在の弊社の事業方針とはやや方向性が異なるところもあり、今回は見送らせていただければと存じます。 | Obrigado pela proposta, muito interessante; como diverge um pouco da nossa linha, vamos declinar.
+= お気持ちは大変ありがたく頂戴いたします。ただ、現在は目の前の仕事に専念したいと考えておりまして、新しい役割をお引き受けする余裕がございません。 | Agradeço a confiança, mas quero focar no trabalho atual e não posso assumir outra função.
+= ぜひご一緒したいのはやまやまなのですが、今月はどうしても外せない用件が続いておりまして、来月以降で改めてご相談させていただけませんでしょうか。 | Gostaria muito, mas este mês está tomado. Podemos conversar a partir do próximo?
+= 申し訳ございません。現状のリソースを鑑みますと、ご要望に沿うことはなかなか厳しい状況でございます。つきましては、代替案としてB案はいかがでしょうか。 | Com os recursos atuais é difícil atender. Que tal o plano B como alternativa?
+@grammar-pragmatic-implicature
+# O que fica implícito
+Muito se diz sem dizer: **それはちょっと…** recusa; **前向きに検討します** pode não comprometer; um comentário sobre o calor pode pedir que abram a janela.
+! 「それはちょっと...」を「少しだけ」と解釈する。 → 「それは難しい」という含意と理解し、追及しない。
+= A: 今夜飲みに行きませんか。 | — Vamos beber hoje à noite?
+= B: 今日はちょっと... | — Hoje é meio… (= não)
+= （会議で）「その案も面白いとは思いますが、予算の面で少し厳しいかもしれませんね。」 | "A ideia é interessante, mas talvez o orçamento aperte." (= não)
+= （窓を指して）「今日は少し蒸し暑いですね。」 | "Está um pouco abafado hoje." (= abra a janela)
+= 「前向きに検討させていただきます。」 | "Vamos analisar com bons olhos." (sem promessa)
+= （部下が提出した資料を見て上司が）「ずいぶん時間をかけたんだね。」 | "Você levou bastante tempo nisto, hein." (elogio ou crítica, conforme o tom)
+@grammar-media-discourse
+# Linguagem da imprensa
+Observe o que a manchete omite, quem é citado (**関係者によると**), o que é média e o que ficou sem explicação.
+! 見出しに「経済は回復」とあるので、良くなっていると思う。 → 本文には留保がある。見出しと本文を読み比べる必要がある。
+= 「景気は回復基調」政府はそう強調するが、実質賃金が前年同月比で11ヶ月連続のマイナスとなっていることには、十分な説明がなされていない。 | O governo fala em recuperação, mas não explica bem os onze meses de queda do salário real.
+= 関係者によると、合併交渉は最終段階にあるとされるが、独占禁止法上の問題がクリアされておらず、予断を許さない状況という。 | Segundo fontes, a fusão está na fase final, mas a questão antitruste deixa o desfecho incerto.
+= 都心のマンション価格が高騰している。もっとも、この数字は超高額物件に引っ張られた平均値であり、一般的なファミリー向け物件の値動きとは異なる。 | Os apartamentos do centro encareceram; a média, porém, é puxada pelos de luxo.
+= 改革案を「時代に逆行する」と批判する声がある一方で、現場からは「待望の施策」と評価する意見も出ている。 | Uns criticam a reforma como retrocesso; quem está na ponta a vê como esperada.
+= この問題については、専門家の間でも意見が分かれており、統一的な見解はいまだ示されていない。 | Os especialistas divergem e não há posição unificada.
+@grammar-quotation-framing
+# Enquadrar citações
+**指摘している, 主張している, 述べた, 示唆した**: o verbo de relato já avalia. Não diga **証明されている** sem ter conferido a fonte.
+! 調査によって、AIに仕事が奪われると証明されている。 → AIが雇用に影響するという見方があるが、根拠となる調査は確認できていない。
+= 山田（2023）は、SNSの過剰利用が若年層の自己肯定感に悪影響を及ぼすと指摘している。一方で、田中（2024）は、SNSの利用方法次第でむしろ社会的つながりが強化されると主張しており、両者の見解は対立している。 | Yamada (2023) aponta dano à autoestima dos jovens; Tanaka (2024) sustenta que o uso pode fortalecer laços. As visões se opõem.
+= 首相は記者会見で「経済対策は予定通り実行する」と述べたが、これに対して野党側は「具体性に欠ける」と批判している。 | O premiê disse que o pacote será executado como previsto; a oposição o acha vago.
+= 本件について、業界関係者は匿名を条件に「現時点ではコメントできない」としながらも、水面下で調整が進んでいることを示唆した。 | Uma fonte anônima não quis comentar, mas sugeriu que há acertos nos bastidores.
+= 環境省の統計（2022）によれば、国内のプラスチックごみ排出量は前年比で3%減少した。しかし、この数字には海外に輸出された廃プラスチックが含まれていないことに留意する必要がある。 | Os dados de 2022 mostram queda de 3% no lixo plástico, mas não incluem o exportado.
+= 井上（2021）が「敬語の乱れは日本語の衰退ではなく変化である」と述べているように、言語変化を一概に「乱れ」と断じることはできない。 | Como diz Inoue (2021), nem toda mudança no keigo é decadência.
+@grammar-stance-markers
+# Marcar posição
+**確かに** (concedo), **興味深いことに**, **残念ながら**, **むしろ**, **要するに**, **いわば**: mostram a atitude do autor. Evite certezas absolutas.
+! この理論は完全に正しい。絶対に間違いない。 → 現時点の知見に基づけば、妥当性が高いと考えられる。
+= 確かに、リモートワークには通勤時間の削減という明確な利点がある。しかし、対面コミュニケーションの減少が組織の一体感を損なっていることもまた事実である。 | O remoto poupa deslocamento, mas é fato que menos contato enfraquece a coesão.
+= 興味深いことに、この二つの無関係に見える現象には共通の構造が見られる。 | Curiosamente, os dois fenômenos têm estrutura comum.
+= 言うまでもなく、気候変動対策は一国のみで完結する問題ではない。しかし残念ながら、国際的な協調体制はいまだ十分に機能しているとは言い難い。 | O clima não se resolve num só país; infelizmente a cooperação ainda falha.
+= この政策は、むしろ逆効果をもたらす可能性が高い。少なくとも現段階のデータからは、そのように解釈せざるを得ない。 | A política pode ser contraproducente; é o que os dados atuais obrigam a concluir.
+= 要するに、今回の改革案の本質は、単なる制度変更ではなく、組織文化そのものの転換を意図したものである。いわば、企業のDNAを組み換えようという壮大な試みなのである。 | Em suma, a reforma quer mudar a cultura da empresa, por assim dizer, o seu DNA.
+@grammar-presentation-structure
+# Estrutura de uma apresentação
+Abertura e plano, sinalizações (**では次に**), leitura guiada de gráficos, síntese e respostas (**〜と承りました**).
+! えー、これが売上グラフで、上がってて… → まず、こちらのグラフをご覧ください。横軸は過去5年間の推移を示しております。
+= 本日はお忙しい中、お集まりいただきありがとうございます。私は営業部の田中と申します。これより、来期の販売戦略について、三つの柱に沿ってご説明いたします。 | Obrigado por virem. Sou Tanaka, de vendas. Explicarei a estratégia em três pilares.
+= ここまで、市場環境の変化についてお話しいたしました。では次に、これらの変化を受けて当社が取るべき具体的施策についてご提案させていただきます。 | Falei das mudanças do mercado. A seguir, proponho as ações da empresa.
+= 以上の分析から、来期の重点施策としては、①オンライン販路の拡大、②商品ラインナップの若年層向け刷新、③物流コストの10%削減、の三点が柱になると考えております。 | As prioridades são: vender mais on-line, renovar a linha para jovens e cortar 10% da logística.
+= ただいまのご質問は、新規事業の収益化時期についてと承りました。現時点では3年目での黒字化を目標としておりますが、市場動向によって前後する可能性がございますことをご了承ください。 | Sobre quando haverá lucro: a meta é o terceiro ano, podendo variar com o mercado.
+= 僭越ではございますが、私から補足させていただきます。先ほどのご説明に加えまして、もう一点、慎重に検討すべき項目がございます。 | Se me permitem um complemento: há mais um ponto a considerar com cuidado.
+@grammar-turn-taking
+# Tomar e passar a palavra
+Espere a pausa e sinalize (**一点補足させていただいてもよろしいでしょうか**); ao terminar, passe a vez (**ご見解をお聞かせください**).
+! （部長の話の途中で）あ、それ私も思ってました！ → 部長が先ほどおっしゃったことに関して、私も同じように考えておりました。
+= （会議で）ただいま部長がおっしゃった点に関連して、私から一点補足させていただいてもよろしいでしょうか。 | Sobre o que o gerente disse, posso acrescentar um ponto?
+= 恐れ入ります。ただいまご説明いただいている途中で大変申し訳ございませんが、緊急のご連絡が入りまして、少々お時間をいただけますでしょうか。 | Desculpe interromper: chegou um aviso urgente; preciso de um momento.
+= ありがとうございます。続けまして、もう一点だけお伝えしたいのですが、先ほどのご意見に対して別のデータもご紹介させてください。 | Obrigado. Só mais um ponto: deixe-me mostrar outros dados.
+= ここで一旦私からは以上です。この件について、山田様のご見解をお聞かせいただけますでしょうか。 | Por ora é isso. Gostaria de ouvir a opinião do senhor Yamada.
+= （議論が白熱してきた場面で）少々、よろしいでしょうか。皆様のおっしゃることもごもっともですが、議論を整理させていただくために、これまでの論点を簡単にまとめさせてください。 | Um momento: todos têm razão, mas deixem-me resumir os pontos para organizar.
+@grammar-counterargument
+# Contra-argumentar
+Reconheça o mérito, delimite a discordância e traga dado ou exemplo (**具体的には**). Feche com proposta.
+! その意見は間違っています。私の考えは全然違います。 → ご意見ありがとうございます。ただ、見解が異なる点がありますので、私の考えも述べさせてください。
+= ご提案の内容、コスト削減の観点からは非常に有効だと私も考えます。ただ、品質への影響という別の観点から見ますと、現在の品質管理体制では対応しきれない懸念がございます。具体的には、過去に同様のコスト削減を実施した際、不良品率が2%から5%に上昇した事例がございます。 | Para cortar custos é eficaz, mas pode afetar a qualidade: num corte parecido, os defeitos subiram de 2% para 5%.
+= おっしゃる通り、確かに短期的な利益は限定的かもしれません。しかしながら、長期的なブランド価値の向上という視点に立てば、初期投資として十分に見合うものと考えます。 | O ganho imediato é limitado, mas para a marca o investimento compensa.
+= 前提とされている市場成長率5%については、やや楽観的に過ぎるのではないでしょうか。直近四半期のデータを見ますと、同業他社はいずれも2〜3%の成長にとどまっており、5%を前提とした事業計画はリスキーであると考えます。 | Os 5% de crescimento parecem otimistas: os concorrentes ficaram em 2 a 3%.
+= 部長のお考えはよく理解できます。ただ、一点だけ情報を補足させてください。実は先週、取引先から仕様変更の打診がありまして、現在のスケジュールではその対応が難しい状況です。この点を踏まえて、再度スケジュールを検討いただけませんでしょうか。 | Entendo, mas o cliente sondou uma mudança de especificação; podemos rever o cronograma?
+= A案の優位性は認めますが、実施可能性の面ではB案に分があると思います。というのも、A案では新規システムの導入が前提となっており、少なくとも半年の準備期間を要します。一方でB案は既存の仕組みを活用できるため、来月からでも着手可能です。 | O plano A é bom, mas o B é mais viável: A exige seis meses de preparo; B começa no mês que vem.
+@grammar-literary-style
+# Estilo literário
+A literatura usa frases curtas, personificação, onomatopeias e o passado em **であった**. Leia a imagem como metáfora, não ao pé da letra.
+! 「夜の底」は夜という物体の底面を指すだけだ。 → 夜を奥行きのある空間のように捉える隠喩として読める。
+= 国境の長いトンネルを抜けると雪国であった。夜の底が白くなった。 | Passado o longo túnel da divisa, era o país da neve. O fundo da noite branqueou.
+= 吾輩は猫である。名前はまだない。 | Eu sou um gato. Nome ainda não tenho.
+= 風がどうっと吹き、草はざわざわ、枯れ葉はかさかさと鳴った。 | O vento soprou de golpe; o capim farfalhou e as folhas secas estalaram.
+= 空は青く、海はもっと青く、そしてその青さはどこまでも静かであった。 | O céu era azul, o mar mais azul, e esse azul era calmo até onde ia.
+= 彼は窓の外を見た。雨。いつまで降るのだろう。あの人はもう来ない。そう思うと、なぜか少しほっとした。 | Ele olhou pela janela. Chuva. Até quando? Ela não viria mais. A ideia, sem saber por quê, o aliviou.
+@grammar-metaphor-idiom
+# Metáforas e expressões
+Muitas usam o corpo: **口が固い** (sabe guardar segredo), **腹が黒い** (mal-intencionado), **腹が据わる** (ter sangue-frio).
+! 「腹が黒い」は落ち着いて動じないという意味だ。 → 悪事をたくらむ性質をいう。動じない様子は「腹が据わっている」。
+= 彼の言葉は、まるでナイフのように私の胸に突き刺さった。 | As palavras dele me cravaram o peito como faca.
+= 人生は旅である。ときに迷い、ときに出会い、そして必ず終わりがある。 | A vida é uma viagem: perde-se, encontra-se, e sempre termina.
+= 部長に企画書を提出したら、頭から湯気が出るほど怒られてしまった。 | Entreguei a proposta e o gerente ficou soltando fumaça de raiva.
+= 彼は口が固いので、大事な相談でも安心して話せる。 | Ele guarda segredo; pode-se falar de coisas sérias sem medo.
+= このプロジェクトは、いわば大海原に漕ぎ出す小舟のようなもので、先行きはまったく見えない。 | O projeto é um barquinho em alto-mar: não se vê o rumo.
+@grammar-ellipsis-in-prose
+# Elipse no texto
+Repetir **私は / それは** soa artificial: estabeleça o tema uma vez e omita enquanto não mudar.
+! 私は昨日映画を見ました。私はそれがとても面白かったです。私はそれを見て感動しました。 → 昨日映画を見た。とても面白くて感動した。
+= 先日、久しぶりに古本屋を訪れた。（私は）店の奥で、昔読んだ小説を見つけた。（その小説は）表紙は色褪せていたが、（私は）ページをめくると、あの頃の記憶がよみがえってきた。 | Voltei a um sebo e achei um romance que lera; a capa desbotada, mas as páginas trouxeram de volta aquele tempo.
+= 会議は三時間に及んだ。しかし（会議の）結論は出なかった。（出席者たちは）疲れ果てて、（出席者たちは）それぞれ無言で席を立った。 | A reunião durou três horas sem conclusão; exaustos, levantaram-se calados.
+= 彼は海外赴任を命じられた。（彼は）家族と相談し、（彼は）悩んだ末に、（彼は）それを受けることにした。 | Foi mandado para o exterior; consultou a família, hesitou e aceitou.
+= 言葉は要らない。ただ、その手を握った。それだけで十分だった。 | Não eram precisas palavras. Só apertei aquela mão. Bastou.
+= 改革が必要なのは明らかだ。しかし（改革の）スピード感が問われる。（拙速は禁物だが、）遅きに失してもならない。 | A reforma é necessária; a questão é o ritmo: sem afobação, mas sem chegar tarde.
+@grammar-wa-ga-discourse
+# は e が no discurso
+**が** apresenta o que é novo ou responde "quem?"; **は** retoma o tema conhecido ou contrasta.
+! 窓を開けると、富士山は見えた。 → 窓を開けると、富士山が見えた。 Cena nova, sem contraste: が.
+= 昔々、あるところにおじいさんとおばあさんが住んでいました。おじいさんは山へ芝刈りに、おばあさんは川へ洗濯に行きました。 | Era uma vez um velho e uma velha. O velho foi à montanha juntar lenha; a velha, ao rio lavar.
+= この問題が解決されない限り、真の改革は実現しないだろう。 | Enquanto este problema não se resolver, não haverá reforma de verdade.
+= A: 誰がこの書類を作成したのですか。 | — Quem preparou este documento?
+= B: 私が作成しました。 | — Fui eu.
+= この店のラーメンはおいしい。けれども値段は高い。量は少ない。 | O lámen daqui é bom; já o preço é alto e a porção, pequena.
+= 先日面接した応募者のなかで、山田さんが最も経験豊富だった。彼は前職で海外プロジェクトを統括していた。 | Entre os entrevistados, Yamada era o mais experiente; chefiara projetos no exterior.
+@grammar-koso-emphasis
+# Ênfase: こそ
+**こそ** destaca: este, sim. **からこそ** = justamente porque; **てこそ** = só fazendo se consegue.
+! 彼こそが犯人だ。なぜなら指紋が一致した。 → 彼こそが犯人だ。指紋の一致という決定的な証拠があるからだ。
+= これこそ私が長年探していた本です。 | Este, sim, é o livro que procurei por anos.
+= 困難を乗り越えたからこそ、今日の私たちがあるのだと思います。 | É justamente por termos superado dificuldades que somos o que somos.
+= 実際に体験してこそ、その土地の文化の深さがわかるというものだ。 | Só vivendo se entende a profundidade da cultura local.
+= 年こそ若いが、彼の判断力はベテラン社員にも引けを取らない。 | Jovem ele é, mas seu juízo não perde para o dos veteranos.
+= この改革案に反対の声が多いのは承知している。だが、今こそ変革の時ではないだろうか。 | Sei que há muita oposição; mas não é agora a hora de mudar?
+@grammar-sae-sura
+# Até, nem sequer: さえ e すら
+**さえ / すら** apontam o caso extremo (nem hiragana). **さえ…ば** = basta que. すら é mais escrito.
+! 毎日すら練習しているから、上手になった。 → 毎日練習しているから、上手になった。 "Todo dia" não é caso extremo aqui.
+= ひらがなさえ読めないのに、漢字の勉強をするのはまだ早い。 | Se nem hiragana lê, é cedo para kanji.
+= 専門家ですらその現象を説明できなかったのだから、我々に理解できるはずがない。 | Se nem os especialistas explicaram, não seremos nós a entender.
+= 努力しさえすれば、必ず道は開けると信じている。 | Creio que basta esforçar-se para o caminho se abrir.
+= あの厳しい監督でさえ彼の才能を認めたのだ。 | Até aquele técnico exigente reconheceu o talento dele.
+= 水さえあれば、この砂漠でも三日間は生き延びられる。 | Havendo água, dá para sobreviver três dias neste deserto.
+@grammar-zuni-negation
+# Sem fazer: ずに
+Verbo na base negativa + **ずに** = sem fazer (する→**せずに**). Mesmo sujeito e ação voluntária; para causa use なくて.
+! 電車が遅れずに、早く着いた。 → 電車が遅れず、定刻通りに着いた。
+= 朝ご飯を食べずに学校に行った。 | Fui à escola sem tomar café.
+= 彼は誰にも相談せずに、一人で問題を解決してしまった。 | Resolveu o problema sozinho, sem consultar ninguém.
+= この美しい景色を見ずに死ねるか。 | Como morrer sem ver esta paisagem?
+= 資料を十分に確認せずに契約書にサインした結果、後々大きなトラブルになった。 | Assinou sem conferir os documentos e depois teve grandes problemas.
+= 彼女の話を聞いて、涙をこらえずにいられなかった。 | Ouvindo a história dela, não consegui segurar as lágrimas.

@@ -1,0 +1,226 @@
+@grammar-precision-grammar
+# Gramática de precisão
+No texto formal, cada ligação precisa dizer a relação certa: **したがって** (consequência), **なぜなら…からだ** (causa), **がために**, **に起因する**, **所存である** (firme intenção).
+! この問題については前章で述べた。なぜなら、ここでは詳述しない。 → この問題については前章で述べた。したがって、ここでは詳述しない。 O que segue é consequência, não causa.
+= 本稿の執筆に際し、多くの方々から貴重な御助言を賜った。 | Ao escrever este texto, recebi conselhos valiosos de muitas pessoas.
+= 緊急事態に備えんがために、平時から綿密な訓練を積んでおく必要がある。 | Para estar preparado para emergências, é preciso treinar a fundo em tempos normais.
+= この現象は、社会構造の変容に起因するものと考えられる。 | Considera-se que o fenômeno decorre da transformação da estrutura social.
+= 両案を比較検討した結果、B案を採用すべきであると判断した。 | Comparados os dois planos, julgou-se que se deve adotar o B.
+= いかなる困難があろうとも、研究を継続する所存である。 | Sejam quais forem as dificuldades, pretendo continuar a pesquisa.
+@grammar-register-integration
+# Unidade de registro
+Não misture fala e escrita na mesma frase: troque **やっぱり, しっかり** por **なお, 慎重に**.
+! この件に関しては、しっかりと検討した上で、やっぱり問題があると思われる。 → この件に関しては、慎重に検討した上で、なお問題が残ると判断した。 Vocabulário escrito do começo ao fim.
+= 本研究は三年間にわたるフィールド調査に基づくものであり、以下にその成果を詳述する。 | Este estudo baseia-se em três anos de campo; a seguir detalham-se os resultados.
+= 以上の分析から、現行制度には抜本的な見直しが必要であると言わざるを得ない。 | Diante da análise, é forçoso dizer que o sistema exige revisão profunda.
+= この商品は、どなたにも使いやすいよう、操作性を徹底的に追求してまいりました。 | Aprimoramos ao máximo o manuseio para que qualquer pessoa use o produto com facilidade.
+= まず制度の沿革を概観し、次いで現行の課題を整理した上で、最後に改革案を提示する。 | Primeiro a história do sistema, depois os problemas atuais e, por fim, a proposta.
+= 率直に申し上げて、この施策が所期の成果をあげたとは評価しがたい。 | Francamente, é difícil avaliar que a medida tenha alcançado o esperado.
+@grammar-advanced-clause-linking
+# Ligação avançada de orações
+**にもかかわらず** (apesar de), **とはいえ** (ainda que), **以上** (já que), **いかんによって** (conforme), **ましてや** (quanto mais).
+! 努力したにもかかわらず、成功した。 → 努力したからこそ、成功したのである。 Resultado esperado não pede concessiva.
+= 徹底した調査が行われたにもかかわらず、根本的な原因は未だ特定されていない。 | Apesar da investigação minuciosa, a causa de fundo ainda não foi identificada.
+= 円高が輸出産業に打撃を与えたとはいえ、長期的には産業構造の転換を促す契機ともなった。 | Embora o iene forte tenha atingido os exportadores, no longo prazo impulsionou a mudança industrial.
+= 人口減少が避けられない以上、労働生産性の飛躍的向上こそが、今後の経済成長の鍵を握る。 | Já que a queda populacional é inevitável, a chave do crescimento é um salto de produtividade.
+= 災害復興には多額の財源が必要である。もっとも、単に予算を投入すればよいというものでもない。 | A reconstrução exige muitos recursos; mas não basta despejar verba.
+= 指導者の資質いかんによって、組織の命運は大きく左右される。ましてや危機的状況にあってはなおさらである。 | O destino de uma organização depende das qualidades do líder, ainda mais numa crise.
+@grammar-specialized-discourse
+# Discursos especializados
+Medicina, direito, estatística e economia têm fórmulas próprias (**認められた, と解される, 示唆された, 蓋然性**). Elas graduam a certeza.
+! AがBの原因だと証明された。 → AとBの関連が認められたが、因果関係は確認できていない。 Correlação não é causa.
+= 本症例においては、投薬後48時間以内に顕著な症状の改善が認められた。 | Neste caso, houve melhora acentuada dos sintomas em 48 horas após a medicação.
+= この規定は、公共の福祉による制約を妨げるものではないと解される。 | Entende-se que a norma não impede restrições em nome do bem público.
+= クロスセクションデータの分析からは、所得水準と健康指標の間に有意な正の相関が示唆された。 | A análise transversal sugere correlação positiva significativa entre renda e saúde.
+= 以上の知見を総合すると、当該遺伝子が発がんプロセスにおいて抑制的に機能している蓋然性が高い。 | Em conjunto, é provável que o gene atue como supressor na carcinogênese.
+= 所与の生産関数のもとでは、技術進歩率が長期的成長の唯一の源泉となる。 | Dada a função de produção, o progresso técnico é a única fonte de crescimento de longo prazo.
+@grammar-dense-nominalization
+# Nominalização densa
+Condensa informação, mas uma fileira de **の** fica ilegível: introduza verbos.
+! 社内コミュニケーションの活性化のための施策の実施の検討の依頼 → 社内コミュニケーションを活性化する施策の実施について、検討を依頼する
+= 高齢化の進展に伴う社会保障費の増大が、財政健全化の最大の阻害要因となっている。 | O aumento do gasto social com o envelhecimento é o maior entrave ao equilíbrio fiscal.
+= 経営陣の意思決定の迅速性と透明性の確保は、コーポレートガバナンス改革の中核をなす。 | Garantir decisões rápidas e transparentes da direção é o centro da reforma de governança.
+= 本研究の目的は、非正規雇用の拡大が若年層の結婚行動に与える影響の実証的検討にある。 | O objetivo é examinar empiricamente o efeito do emprego precário sobre o casamento dos jovens.
+= 温暖化対策の実効性を高めるためには、国際協調の枠組みの拘束力の強化が不可避である。 | Para que o combate ao aquecimento funcione, é inevitável tornar os acordos mais vinculantes.
+= 過度な規制緩和には慎重な姿勢が求められる一方、硬直的な制度維持もまた競争力の低下を招く。 | Desregular demais pede cautela, mas manter regras rígidas também reduz a competitividade.
+@grammar-summary-technique
+# Resumir
+Agrupe em categorias, conserve a tese e as ressalvas do autor; não transforme o resumo em lista.
+! 原因として、経済的不安、教育費の高騰、晩婚化、価値観の多様化、育児支援の不足などを挙げている。 → 少子化の原因を、主として経済的要因と社会的要因の二側面から分析している。
+= 著者は、少子化の主因を経済的不安に求めつつも、文化的要因の重要性を看過すべきではないと論じている。 | O autor vê a insegurança econômica como causa principal, sem desprezar a cultura.
+= 三つの事例研究を通じて、共通して浮かび上がるのは地方自治体の財政的自立性の欠如であり、この点が本報告の核心的主張である。 | Os três casos revelam falta de autonomia fiscal dos municípios: é a tese central.
+= 同書は明治期の教育制度を、単なる近代化の一環としてではなく、国家イデオロギー形成装置として批判的に再検討している。 | O livro reexamina a educação Meiji como aparelho de ideologia do Estado, não só modernização.
+= 実験群と統制群の比較から、介入には統計的に有意な効果が認められたが、その効果量は実用上の意義を問うには小さく、著者は慎重な解釈を促している。 | O efeito foi significativo, mas pequeno demais na prática; o autor pede cautela.
+= 要するに、この改革案は理念的には優れているものの、現場レベルでの実装可能性には多くの疑問が残ると、著者は結論づけている。 | Em suma: a reforma é boa na ideia, mas há muitas dúvidas sobre aplicá-la.
+@grammar-translation-equivalence
+# Equivalência na tradução
+Preserve o grau de certeza, a polidez e o alcance, não só as palavras.
+! 「間違っていると思う」を「間違っていると証明された」と言い換える。 → 「間違っていると考える」。 Opinião não vira prova.
+= The findings suggest that early intervention may mitigate long-term adverse outcomes. | Os achados sugerem que a intervenção precoce pode atenuar efeitos adversos de longo prazo.
+= ご多忙のところ恐れ入りますが、来週の会議の日程を再調整していただけないでしょうか。 | Sei que está muito ocupado, mas poderia remarcar a reunião da próxima semana?
+= Although the sample size was limited, the effect size was notable. | Embora a amostra fosse limitada, o tamanho do efeito foi notável.
+= この現象の背景には、明治以来の中央集権的行政システムが深く関わっている。 | Por trás do fenômeno está a administração centralizada herdada da era Meiji.
+= いわゆる「空気を読む」文化は、日本の組織行動を理解する上で不可欠の概念である。 | A cultura de "ler o ar" é essencial para entender as organizações japonesas.
+@grammar-cultural-mediation
+# Mediação cultural
+Explique a função social da expressão, não apenas a tradução literal.
+! 「申し訳ありません」は"I'm sorry"という意味です。 → "I'm sorry"よりはるかに強い謝罪と責任の承認を含む。
+= 日本語の「お疲れさまです」は、単なる労いの挨拶ではなく、職場における相互の存在承認と連帯感の表出として機能する。 | "Otsukaresama desu" não é só cumprimento: reconhece o outro e expressa solidariedade no trabalho.
+= 「それは難しいですね」という返答は、多くの場合、婉曲な拒否を意味する。直接「いいえ」と言わないことで相手の面子を保つ配慮が働いている。 | "Isso é difícil" costuma ser recusa suave, que preserva a imagem do outro.
+= 日本の「わび・さび」の美意識は、西洋の「ミニマリズム」に類似する面もあるが、不完全性や経年変化を積極的に評価する点で独自性をもつ。 | O "wabi-sabi" lembra o minimalismo, mas valoriza a imperfeição e a passagem do tempo.
+= 「根回し」とは、正式な会議の前に非公式に関係者と調整を行う慣行で、英語の"laying the groundwork"や"consensus-building behind the scenes"に近いが、上下関係の配慮を含む点でより複雑なプロセスである。 | "Nemawashi" é acertar informalmente antes da reunião, com atenção à hierarquia.
+= 初詣は宗教的行為というより、新年の節目に社会的な所属意識を確認する年中行事としての性格が強いとされる。 | A primeira visita ao santuário no ano é vista mais como rito social que religioso.
+@grammar-reformulation
+# Reformular
+Ajuste vocabulário e ponto de vista ao leitor sem mudar o conteúdo: taxa que sobe não é o mesmo que preço alto.
+! インフレ率が上昇している。→物価が高くなっている。 → 物価の上がり方を示す率が、以前より高くなっている。
+= （専門的）本薬剤は副作用の発現率を有意に低減する。 | (Técnico) O fármaco reduz significativamente a incidência de efeitos adversos.
+= （一般向け）この薬を使うと副作用が出る割合が下がり、統計的な検定では、その差は偶然のばらつきだけでは説明しにくいと判断されました。 | (Leigo) Com o remédio há menos efeitos colaterais, e a diferença dificilmente é acaso.
+= （因果関係の言い換え）円安→輸出増→景気回復 という経路で、金融緩和政策は実体経済に波及しつつある。 | Iene fraco → mais exportação → recuperação: assim a política monetária chega à economia real.
+= （視点の言い換え）政府が規制を強化した。→規制の強化が実施された。→規制が厳しくなった。 | O governo apertou as regras → o aperto foi implementado → as regras ficaram rígidas.
+= （婉曲化）この計画は失敗した。→この計画が所期の成果を達成するには至らなかった。→今後の改善に向けた貴重な教訓が得られた。 | O plano fracassou → não atingiu o esperado → deixou lições valiosas.
+@grammar-rhetorical-strategy
+# Estratégia retórica
+Conceda antes de rebater, use perguntas retóricas (**果たして…であろうか**) e reenquadre números.
+! AIは便利だ。だからもっと使うべきだ。 → 利便性は論を俟たないが、社会的影響を評価し、規制の枠組みとともに普及を進めるべきである。
+= 確かにAIによる自動化は雇用を脅かす側面がある。しかし、歴史を振り返れば、技術革新は常に新たな雇用を創出してきた。問題は変化の速度と、それに対応できる社会制度の整備にある。 | A automação ameaça empregos, mas a técnica sempre criou outros; o problema é o ritmo e as instituições.
+= 果たして、GDPの成長だけが国民の幸福を測る唯一の指標であろうか。 | Será o PIB a única medida do bem-estar?
+= 周知の通り、日本の財政状況は先進国中最悪の水準にある。にもかかわらず、この事実が政策論争において十分な重みを与えられているとは言いがたい。 | As contas do Japão são das piores entre os ricos; mesmo assim isso pesa pouco no debate.
+= ある試算によれば、再生可能エネルギーへの完全移行には約50兆円の投資が必要とされる。この数字は確かに巨額である。だが、気候変動による経済損失が年々拡大していることを考慮すれば、この投資は「コスト」ではなく「保険」と捉えるべきではないか。 | São 50 trilhões de ienes; muito, mas diante das perdas climáticas não seria seguro, e não custo?
+= 以上三つの論点を総合すれば、現行制度は早急な改革を要するという結論に到達せざるを得ない。 | Somados os três pontos, conclui-se que a reforma é urgente.
+@grammar-persuasive-style
+# Estilo persuasivo
+Convence quem mostra condições, dados e limites; superlativos sem prova afastam.
+! この商品は最高です！絶対に買うべきです！ → 本製品の購入をお勧めします。優れていると述べるには、比較の条件と結果を示す必要があります。
+= 本提案が、貴社の次期事業計画において一つの選択肢としてご検討いただければ、望外の喜びでございます。 | Ficaríamos muito felizes se a proposta fosse considerada no próximo plano.
+= 確かに初期投資は小さくない。しかし、3年目以降のコスト削減効果は、複数の導入事例において試算の1.4倍に達している。 | O investimento inicial pesa, mas do terceiro ano em diante a economia chegou a 1,4 vez o estimado.
+= 私は過去10年にわたり、のべ50社以上のコンプライアンス体制構築を支援してまいりました。その経験に照らして申し上げます。 | Há dez anos apoio programas de conformidade em mais de 50 empresas; falo com essa experiência.
+= このままのペースで少子化が進行すれば、20年後の社会保障制度は維持困難となり、その皺寄せは現在の若年世代に集中することになろう。 | Mantido o ritmo, em vinte anos a previdência será insustentável, e o peso cairá sobre os jovens de hoje.
+= 以上のデータはいずれも公開情報に基づいており、ご確認いただくことが可能です。ご不明の点がございましたら、いつでもご連絡ください。 | Os dados são públicos e podem ser conferidos. Em caso de dúvida, fale conosco.
+@grammar-audience-design
+# Escrever para o público
+Especialista, área vizinha e leigo pedem termos diferentes; explique o jargão sem perder a precisão.
+! （一般向けに）当該酵素は基質特異性が高く、至適pHは7.4である。 → この酵素は特定の物質に作用しやすく、弱いアルカリ性の環境で最もよく働きます。
+= （専門家向け）本稿では、BERTのfine-tuningにおける層凍結戦略の有効性を検証する。 | (Especialistas) Avaliamos o congelamento de camadas no fine-tuning do BERT.
+= （隣接分野向け）本稿では、大規模言語モデル（BERT）の追加学習において、一部の層のパラメータを固定する手法の有効性を検証する。 | (Área vizinha) Avaliamos fixar parâmetros de algumas camadas ao treinar mais um modelo de linguagem.
+= （一般向け）近年急速に発展しているAI技術の一つに、文章を理解する「言語モデル」がある。本研究では、その学習を効率化する新しい工夫について調べた。 | (Público geral) Há modelos de IA que entendem textos; estudamos um jeito de treiná-los melhor.
+= ご指摘の点はごもっともであり、私どもとしても鋭意改善に努めているところでございます。 | O senhor tem razão; estamos empenhados em melhorar.
+= 以下の三つの質問にお答えいただくだけで、あなたに最適なプランをご提案できます。所要時間は約1分です。 | Responda três perguntas e indicamos o melhor plano. Leva um minuto.
+@grammar-language-history
+# História do japonês
+Do chinês escrito aos silabários; o japonês clássico usa auxiliares (**けり, ず**) e o **係り結び** (こそ…已然形), que sobrevivem em expressões.
+! 「けり」は単なる過去で「〜た」である。 → 伝聞・詠嘆を含み、和歌では多く「〜したのだなあ」の意味。
+= （万葉仮名の仕組み）「安」で「あ」の音を表す。 | (Man'yōgana) O caractere 安 representa o som "a".
+= （古典文法の作例）月こそ明らかなれ。 | (Clássico) A lua, essa sim, está clara.
+= （古典文法の作例）雨降らずば、出でむ。 | (Clássico) Se não chover, sairei.
+= （文語文法の作例）人をして言はしむ。 | (Literário) Fazer alguém dizer.
+= （現代語の史的痕跡）雨降りて、風吹かば、いかがせん。（「雨が降って、風が吹いたらどうしよう」の文語的表現） | Se chover e ventar, que faremos? (forma antiga)
+@grammar-kanji-kana-development
+# Origem de kanji e kana
+**Man'yōgana**: kanji usados pelo som ou pela leitura japonesa. Deles vieram o **hiragana** (cursiva) e o **katakana** (partes de kanji).
+! ひらがなもカタカナも同じなので区別する意味はない。 → ひらがなは草書体、カタカナは漢字の一部分に由来し、現代では用途がおおむね異なる。
+= （万葉仮名・音仮名）安佐我保尓 奈都可思気久 於毛保由流（朝顔に なつかしく 思ほゆる） | (Leitura fonética) Sinto saudade como diante da flor da manhã.
+= （万葉仮名・訓仮名）山跡（やまと）、少女（をとめ） | (Leitura japonesa) Yamato; donzela.
+= （ひらがなの誕生）秋来ぬと目にはさやかに見えねども 風の音にぞおどろかれぬる（古今和歌集） | Poema do Kokin Wakashū: o outono não se vê, mas o som do vento o anuncia.
+= （カタカナの機能分化）コンピュータ・ネットワークにおけるTCP/IPプロトコルの実装 | Implementação do TCP/IP em redes de computadores (katakana em estrangeirismos).
+= （歴史的仮名遣い→現代仮名遣い）言ふ（いふ）→言う（いう）、用ゐる（もちゐる）→用いる（もちいる） | Ortografia histórica → atual.
+@grammar-modern-language-change
+# A língua em mudança
+**ら抜き言葉**, katakana de escritório, gíria de redes, falas de personagem e dialetos renovados: reconheça e escolha conforme a situação.
+! ら抜き言葉は間違いだから絶対に使うべきではない。 → 日常会話では広く使われる。公的な場面では「〜られる」が望ましい。
+= （ら抜き言葉）このデータ、明日までにまとめれる？（規範形：まとめられる） | Dá para consolidar os dados até amanhã? (norma: まとめられる)
+= （ビジネスカタカナ語）本件、来週までにアジェンダを共有の上、ブレストを実施したい。 | Quero compartilhar a pauta e fazer um brainstorming até semana que vem.
+= （SNS文体）わかりみがふかい。。。
+てかまじそれな〜 | Me identifico demais… Nossa, é isso mesmo! (gíria de redes)
+= （役割語）そうですわね、おほほほ。わたくしとしたことが、とんだ粗相をいたしましたわ。 | Pois é, ho ho! Que gafe a minha. (fala de "dama" da ficção)
+= （方言のネオ方言化）それ、めっちゃやばくない？（関西方言「めっちゃ」と若者ことば「やばい」の融合） | Isso não é muito louco? (Kansai + gíria jovem)
+@grammar-creative-style
+# Escrita criativa
+**体言止め** (terminar em substantivo), frases curtas, repetição e onomatopeias criam ritmo e emoção.
+! 「雪国であった」は体言止めである。 → 述語を伴う文。「窓の外は、一面の雪。」なら体言止め。
+= 国境の長いトンネルを抜けると雪国であった。夜の底が白くなった。（川端康成『雪国』） | Passado o longo túnel, era o país da neve. O fundo da noite branqueou. (Kawabata)
+= 私という人間は、結局のところ、取り替えのきく消耗品にすぎないのかもしれない。だとしたら、せめて最後まで静かに消耗しきってしまおう。 | Talvez eu seja só uma peça de reposição. Se for, que me gaste em silêncio até o fim.
+= ざわざわと木々が騒ぐ。いや、ざわめくというより、ささやきかけるようだ。梢のささやきが、耳の奥にこびりついて離れない。 | As árvores rumorejam, ou antes sussurram; o sussurro não me sai dos ouvidos.
+= 泣いた。ただもう声をあげて泣いた。（連続する短い文が感情の高まりを伝える） | Chorei. Só chorei alto. (frases curtas elevam a emoção)
+= 彼女の唇は熟れすぎた果実のように、今にも裂けてしまいそうにふるえていた。 | Os lábios dela tremiam como fruta madura demais, a ponto de se abrir.
+@grammar-editing-technique
+# Editar
+Corte redundâncias (**〜というのは, 〜ということができる**), junte ideias e encurte os finais.
+! 私は思うのだが、この問題というのは、要するに、コミュニケーションの不足が原因なのではないかと思うのである。 → この問題の要因は、コミュニケーション不足にあると考える。
+= （編集前）私は、この問題については、様々な観点から、検討を重ねてきたところであるが、結論としては、現時点では、実施は困難であるという判断に至った。 | (Antes) Frase longa e arrastada: examinamos de vários ângulos e concluímos que por ora é difícil.
+= （編集後）多角的に検討を重ねた結果、現時点での実施は困難と判断した。 | (Depois) Após análise, julgou-se inviável por ora.
+= （編集前）A案はコストが低いというメリットがあるが、しかしながら、長期的な持続可能性という観点から考えると、B案の方が優れているということができる。 | (Antes) A é barata; porém, pensando no longo prazo, pode-se dizer que B é melhor.
+= （編集後）A案は低コストだが、長期的な持続可能性ではB案が優れる。 | (Depois) A é barata; B é mais sustentável.
+= （編集前）基本的に、本プロジェクトの主たる目的は、地域コミュニティの活性化を図るということにあるといえる。 | (Antes) Basicamente, pode-se dizer que o objetivo principal é revitalizar a comunidade.
+@grammar-voice-and-tone
+# Voz e tom
+Analítico, empático, mordaz, espirituoso ou autoritativo: escolha um e mantenha.
+! まあ、とはいえ、人間って環境のことすぐ忘れちゃうんですけどね。（論説文で） → しかしながら、環境問題への関心は往々にして一過性に終わる傾向がある。
+= （冷静・分析的な声）データは明白である。しかし、その解釈には慎重を期さねばならない。 | (Analítico) Os dados são claros; a interpretação pede cuidado.
+= （共感的・寄り添う語調）そのお気持ち、痛いほどわかります。誰だって、いきなりそんなことを言われたら、戸惑うのが当然です。 | (Empático) Entendo demais. Qualquer um ficaria sem chão.
+= （辛辣・批判的な語調）なるほど、彼らの言い分は理解できなくもない。だが、それは結局のところ、現状維持の言い訳にすぎないのではないか。 | (Mordaz) Entende-se o argumento, mas não é desculpa para nada mudar?
+= （ウィットのある声）締切というものは、不思議なことに、いつも翌日である。 | (Espirituoso) Curiosamente, o prazo é sempre amanhã.
+= （権威的な声）筆者はこの分野において30年の経験を有する。その経験に照らして断言するが、本提言は決して楽観的観測に基づくものではない。 | (Autoritativo) Com trinta anos na área, afirmo que a proposta não é otimismo.
+@grammar-expert-discussion
+# Debate entre especialistas
+Cite estudos e seus limites, delimite o escopo (**射程外**) e marque a conclusão como provisória.
+! あの研究は間違っている。私の経験と合わないからだ。 → 経験と一致しない点があり、サンプルか方法の違いかは更なる検討を要する。
+= この点については、X（2020）の縦断研究が強いエビデンスを提供している一方、Y（2022）のメタ分析は交絡因子の制御が不十分であると批判している。 | O estudo longitudinal de X é forte evidência, mas a metanálise de Y critica o controle de confundidores.
+= 確かに当該政策には短期的な財政負担というデメリットが存在する。しかし、費用便益分析の枠組みで長期的に評価すれば、正味現在価値はプラスに転じるという試算がある。 | Há custo imediato; no longo prazo, estima-se valor presente líquido positivo.
+= 敷衍すると、この現象は単に一企業の問題ではなく、業界全体の構造的課題を反映していると考えられる。 | Ampliando: não é problema de uma empresa, mas do setor inteiro.
+= 本議論の射程外ではあるが、付言すれば、国際比較の観点からも類似のパターンが観察されている。 | Fora do escopo, acrescento que há padrão parecido em outros países.
+= 以上の議論を総合すると、A仮説が現時点では最も説明力が高い。ただし、この結論は既存データの制約内での暫定的判断であることを強調しておきたい。 | A hipótese A explica melhor por ora, conclusão provisória nos limites dos dados.
+@grammar-policy-analysis
+# Analisar políticas
+Exija indicadores, pressupostos explícitos, custo-benefício e registro das divergências.
+! この政策は良い。多くの国で実施されているからだ。 → 有効性を主張するには、導入国の具体的なデータを示す必要がある。
+= 同白書は「少子化対策の強化が必要」と繰り返すが、「強化」の具体的な指標や、既存施策の費用対効果分析は示されていない。 | O livro branco pede "reforço", sem indicadores nem custo-benefício.
+= 当該推計は、現在の出生率が今後50年間一定であるとの仮定に立っているが、この仮定自体が政策介入の効果を捨象しており、論点先取の感を否めない。 | A projeção supõe natalidade constante por 50 anos, o que já ignora o efeito das políticas.
+= 「地方創生」というスローガンの下で多様な事業が実施されているが、KPI（重要業績評価指標）の設定が不十分であり、政策効果の検証が事実上不可能になっている。 | Há muitos projetos de "revitalização", mas sem indicadores não se verifica o efeito.
+= 規制緩和によって経済成長に資するとの主張は、短期的なGDP押し上げ効果のみを論拠としており、長期的な社会的コスト（格差拡大・環境負荷）を外部化している。 | A defesa da desregulação olha só o PIB imediato e deixa de fora os custos sociais.
+= 本答申は「コンセンサスを得た」と述べているが、審議会の議事録を精査する限り、複数の委員から根本的な異論が出されており、「コンセンサス」の定義自体が問題となる。 | O parecer fala em consenso, mas as atas mostram objeções de fundo.
+@grammar-critical-evaluation
+# Avaliar criticamente
+Pergunte pela autoria, qualidade dos dados, financiamento, causalidade e contraprova.
+! この本に書いてあるから、正しい。 → 専門性・データの質・他の研究との整合性・反証の有無を検討する必要がある。
+= 著者はAとBの間に「相関がある」と述べているにもかかわらず、後続の章では両者の「因果関係」を前提とした政策提言を行っており、相関と因果の混同という初歩的誤りを犯している。 | O autor fala em correlação e depois propõe políticas como se fosse causa.
+= 当該調査は業界団体の資金提供を受けて実施されており、利益相反の可能性を排除できない。この点を明示しないまま「客観的データ」と称するのは、情報の透明性に欠けると言わざるを得ない。 | A pesquisa foi paga pelo setor; chamar de "objetiva" sem dizê-lo é falta de transparência.
+= 著者は「伝統的価値観の崩壊が少年犯罪を増加させている」と論じるが、少年犯罪の統計は90年代をピークに減少傾向にあり、著者の前提とする事実認識自体が誤っている。 | O autor culpa a perda de valores, mas o crime juvenil cai desde os anos 1990.
+= この言説が依拠するのは、一本の症例対照研究のみであり、より大規模なコホート研究やメタ分析による追試を経ていない。従って、現時点では示唆的知見にとどまり、確立したエビデンスとは言いがたい。 | A tese apoia-se num único estudo caso-controle: é indício, não evidência firmada.
+= 本論には妥当な指摘も多く含まれる。しかし、(1)標本の代表性、(2)因果推論の方法、(3)外的妥当性の三点において、なお解決すべき課題が残る。 | Há bons pontos, mas restam dúvidas sobre amostra, inferência causal e validade externa.
+@grammar-beki-obligation
+# べき: dever e juízo
+**べきだ / べきである** (escrito: **講ずべき**) julga o que é correto; **べきではない** reprova; previsão usa **はずだ**.
+! 明日は雨が降るべきだ。 → 明日は雨が降るはずだ。 Chuva não tem dever.
+= 環境問題について、我々はもっと真剣に考えるべきだ。 | Devemos pensar mais a sério no ambiente.
+= 政府は、この問題に対して速やかに対策を講ずべきである。 | O governo deve tomar medidas sem demora.
+= あの時、素直に謝るべきだったと、今でも後悔している。 | Ainda me arrependo de não ter pedido desculpas na hora.
+= 教育とは、単に知識を詰め込むことではなく、自ら考える力を育むものであるべきだ。 | Educar não é entupir de informação; deve formar quem pensa.
+= 企業は短期的利益のみを追求するべきではなく、長期的な社会的責任を果たすべきであろう。 | A empresa não deveria buscar só lucro imediato, mas cumprir a responsabilidade social.
+@grammar-mai-negative-intent
+# まい: negação literária
+**まい** = "não deve" (suposição) ou "não vou" (decisão de quem fala). **あるまい** é literário.
+! 「彼は来まい」は彼自身の決意を表す。 → 通常は「来ないだろう」という話し手の推量。
+= こんな時間に、まだ彼は来るまい。 | A esta hora, ele ainda não há de vir.
+= 彼はもう二度とこの地を訪れることはあるまい。 | Ele nunca mais há de voltar a esta terra.
+= 同じ過ちを繰り返すまいと心に誓った。 | Jurei a mim mesmo não repetir o erro.
+= この不況下で増収を見込める企業は、そう多くはあるまい。 | Nesta recessão não devem ser muitas as empresas que esperam crescer.
+= 相手を傷つけまいとして、かえって本当のことを言えなくなっている自分がいる。 | De tanto não querer ferir, acabo sem dizer a verdade.
+@grammar-wo-motte-formal
+# をもって: meio e data solene
+**をもって** = por meio de, ou a partir de (encerramentos oficiais). Só em contexto formal.
+! 明日をもって遊びに行く。 → 明日、遊びに行く。 Passeio não pede fórmula solene.
+= 本状をもって、退職のご挨拶を申し上げます。 | Por meio desta, despeço-me por ocasião da minha saída.
+= 本日をもって、当店は閉店させていただきます。長年にわたるご愛顧に心より感謝申し上げます。 | A partir de hoje a loja encerra. Agradecemos os anos de preferência.
+= この実験結果をもってすれば、仮説の正しさはほぼ疑いないと言える。 | Com este resultado, a hipótese quase não deixa dúvida.
+= 書面をもって正式にご通知申し上げます。口頭でのご連絡に代えさせていただきます。 | Notificamos formalmente por escrito, em substituição ao aviso oral.
+= 以上をもちまして、本日のプログラムはすべて終了いたしました。ご来場の皆様、誠にありがとうございました。 | Assim se encerra o programa de hoje. Obrigado a todos.
+@grammar-textual-cohesion-ja
+# Coesão avançada
+Varie os conectivos em vez de repetir **しかし**; use **すなわち, もっとも, そこで** e anuncie a ordem.
+! Aが良い。しかしBも良い。しかしCはもっと良い。しかしどれも高い。 → AもBも良いが、Cはさらに良い。ただし、いずれも高価である。
+= 第一に、経済的要因について検討する。具体的には、物価上昇率と実質賃金の推移を分析する。次に、社会的要因として少子高齢化の影響を論じる。最後に、これらの知見を総合して政策提言を行う。 | Primeiro a economia (preços e salários), depois o envelhecimento e, por fim, propostas.
+= この現象は、いわゆる「モラルハザード」にほかならない。すなわち、リスクが第三者に転嫁されることで、当事者の行動が非効率化する構造的欠陥である。 | É o "risco moral": transferido o risco, o agente age de forma ineficiente.
+= この改革案には確かに多くの利点がある。もっとも、実施コストが当初見積もりの三倍に膨らんだ前例を考慮すれば、楽観視は禁物である。 | Há vantagens, mas custos já triplicaram antes: nada de otimismo.
+= 以上のデータは、消費者の購買行動が根本的に変化したことを示唆している。したがって、従来型のマーケティング戦略は抜本的な見直しを迫られていると言わざるを得ない。 | Os dados sugerem mudança no consumo; o marketing tradicional precisa ser revisto.
+= 温暖化対策には国際協調が不可欠である。しかしながら、各国の利害は複雑に絡み合っている。そこで本稿では、ゲーム理論の枠組みを用いて、協調達成の条件を分析する。 | A cooperação é indispensável, mas os interesses se chocam; por isso usamos a teoria dos jogos.

@@ -23,7 +23,7 @@ for(const [id,levels] of Object.entries(PT_PACKS).filter(([id])=>!['es-pt-a1','i
  // Russo, e japonês e chinês do A2 em diante: só vocabulário e frases traduzidos (a explicação continua em chinês).
  const partial=id==='fl-ru-ru'||level!=='A1';
  course.units.flatMap(u=>u.lessons).forEach((l,i)=>{total++;const k=l.sourceRef.kind;
-  if(id==='fl-ru-ru'&&k!=='assessment'){has(l.title);if(k==='grammar')assert.equal(l.theory.lang,'pt',l.id);} // russo: títulos e gramática 100% em português
+  if(['fl-ru-ru','fl-ja-jp'].includes(id)&&level!=='A1'&&k!=='assessment'||id==='fl-ru-ru'&&k!=='assessment'){has(l.title);if(k==='grammar')assert.equal(l.theory.lang,'pt',l.id);} // russo e japonês: títulos e gramática em português
   if(!partial&&k!=='assessment'){has(l.title);has(l.description);}
   if(!partial&&k==='grammar'){has(l.theory.rule);has(l.theory.mistake);}
   for(const e of partial&&k!=='vocabulary'&&k!=='phrasebook'?[]:l.theory.examples){has(e.source);if(k==='vocabulary'){has(e.definition);has(partial?null:e.usage);}else has(partial?null:e.context||e.target);if(!partial&&/[ぁ-ヿ一-鿿]/.test(e.source))assert.ok(pack.r[e.source.trim()],'leitura '+e.source);}
