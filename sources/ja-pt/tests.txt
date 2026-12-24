@@ -1,0 +1,443 @@
+@a1-1-T
+はじめまして。わたしは たなかです。にほんじんです。しごとは いしゃです。どうぞ よろしく おねがいします。まいにち びょういんへ いきます。
+? Qual é a profissão de Tanaka? | Médico | Professor | Estudante | Cozinheiro => しごとは いしゃです
+? Aonde vai todo dia? | Ao hospital | À escola | Ao banco | À estação => びょういんへ いきます
+@a1-1-D
+リン: おはようございます。
+先生: おはよう。げんきですか。
+リン: はい、げんきです。先生、また あした。
+? Que cumprimento Lin usa no começo? | Bom dia | Boa noite | Até logo | Obrigado => おはようございます
+? O que diz ao se despedir? | Até amanhã | Boa viagem | Com licença | De nada => また あした
+@a1-2-T
+こちらはパクさんです。パクさんは韓国人です。会社員ではありません。大学院の学生です。趣味は写真です。来年、大阪の会社で働きます。
+? Park é funcionário de empresa? | Não, é pós-graduando | Sim | É professor | É aposentado => 会社員ではありません
+? Qual é o passatempo? | Fotografia | Música | Culinária | Futebol => 趣味は写真です
+@a1-2-D
+山本: お名前は何ですか。
+サラ: サラです。
+山本: お国はどちらですか。
+サラ: カナダです。英語の教師です。
+? De que país é Sara? | Canadá | Estados Unidos | Inglaterra | Austrália => カナダです
+? O que ela ensina? | Inglês | Japonês | Francês | Música => 英語の教師です
+@a1-3-T
+図書館は午前九時から午後八時までです。土曜日は五時までです。日曜日は休みです。わたしは月曜日と木曜日に行きます。
+? Até que horas abre no sábado? | Até as cinco | Até as oito | Até as nove | Não abre => 土曜日は五時まで
+? Quando fecha? | No domingo | Na segunda | No sábado | Na quinta => 日曜日は休みです
+@a1-3-D
+ミナ: テストはいつですか。
+ケン: 六月三日です。
+ミナ: 何時からですか。
+ケン: 十時半からです。
+? Quando é a prova? | 3 de junho | 6 de março | 3 de julho | 10 de junho => 六月三日です
+? A que horas começa? | Às dez e meia | Às dez | Às três | Às seis => 十時半からです
+@a1-4-T
+わたしの町には大きい公園があります。公園の中に池があります。池の近くに小さいカフェがあります。犬を連れた人がたくさんいます。
+? O que há dentro do parque? | Um lago | Uma escola | Um hospital | Uma estação => 公園の中に池があります
+? Onde fica o café? | Perto do lago | Fora da cidade | Na estação | No shopping => 池の近くに小さいカフェ
+@a1-4-D
+母: たろう、どこにいるの。
+たろう: 部屋にいるよ。
+母: 猫も一緒？
+たろう: ううん、猫はいすの下にいる。
+? Onde está Taro? | No quarto | Na cozinha | No jardim | Na escola => 部屋にいるよ
+? Onde está o gato? | Embaixo da cadeira | No colo de Taro | Na cama | Na janela => いすの下にいる
+@a1-5-T
+父は毎朝新聞を読みます。そして、コーヒーを飲みます。八時に電車で会社へ行きます。週末は料理をします。お酒は全然飲みません。
+? O que o pai faz toda manhã primeiro? | Lê o jornal | Cozinha | Corre | Vê TV => 毎朝新聞を読みます
+? O que ele nunca faz? | Beber álcool | Beber café | Cozinhar | Pegar trem => お酒は全然飲みません
+@a1-5-D
+ゆみ: 今日の夜、何をしますか。
+トム: 友だちと晩ご飯を食べます。
+ゆみ: どこで食べますか。
+トム: 駅の前の店で食べます。
+? Com quem Tom vai jantar? | Com um amigo | Sozinho | Com a família | Com Yumi => 友だちと晩ご飯
+? Onde? | Num lugar em frente à estação | Em casa | Na escola | Num hotel => 駅の前の店
+@a1-6-T
+この町の夏はとても暑いです。でも、海がきれいで、食べ物もおいしいです。わたしは魚が大好きです。冬はあまり寒くありません。
+? Como é o verão? | Muito quente | Frio | Chuvoso | Ameno => とても暑いです
+? Como é o inverno? | Não muito frio | Muito frio | Com muita neve | Seco e gelado => 冬はあまり寒くありません
+@a1-6-D
+あい: この映画はどうでしたか。面白い映画が好きですか。
+ボブ: はい、好きです。でも、怖い映画は嫌いです。
+あい: 私は歌が好きです。
+? De que Bob não gosta? | Filmes de terror | Comédias | Músicas | Filmes em geral => 怖い映画は嫌いです
+? Do que Ai gosta? | De canções | De terror | De esportes | De livros => 歌が好きです
+@a1-7-T
+郵便局へ行きました。切手を五枚買いました。それから、店で水とパンを買いました。全部で七百円でした。かばんに入れて帰りました。
+? Quantos selos comprou? | Cinco | Sete | Três | Um => 切手を五枚
+? Quanto deu tudo? | 700 ienes | 500 ienes | 1.000 ienes | 70 ienes => 全部で七百円
+@a1-7-D
+客: すみません、メニューを見せてください。
+店員: はい、どうぞ。
+客: お茶とすしをお願いします。
+店員: かしこまりました。
+? O que o cliente pede primeiro? | O cardápio | A conta | Água | Um garfo => メニューを見せてください
+? O que ele escolhe? | Chá e sushi | Café e bolo | Só água | Lámen => お茶とすし
+@a2-1-T
+子どもの時、北の町に住んでいました。冬は雪がたくさん降りました。一度も海を見たことがありませんでした。十八歳の時、初めて見て、泣きました。
+? Onde morava quando criança? | Numa cidade do norte | No litoral | Em Tóquio | No exterior => 北の町に住んでいました
+? Quando viu o mar pela primeira vez? | Aos dezoito anos | Aos cinco | Nunca viu | Aos trinta => 十八歳の時、初めて見て
+@a2-1-D
+なお: 富士山に登ったことがありますか。
+エリ: はい、去年登りました。
+なお: どうでしたか。
+エリ: 大変でしたが、朝日がきれいでした。
+? Quando Eri subiu o monte? | No ano passado | Ontem | Há dez anos | Nunca => 去年登りました
+? O que foi bonito? | O nascer do sol | A neve | As flores | As estrelas => 朝日がきれいでした
+@a2-2-T
+毎朝、窓を開けて、花に水をやります。それから、ラジオを聞きながら朝ご飯を作ります。食べてから、歯を磨いて、出かけます。今日はまだ寝ています。
+? O que faz logo depois de abrir a janela? | Rega as flores | Escova os dentes | Sai | Liga a TV => 花に水をやります
+? Quando escova os dentes? | Depois de comer | Antes de cozinhar | Ao acordar | No trabalho => 食べてから、歯を磨いて
+@a2-2-D
+店員: ここで写真を撮ってもいいですが、フラッシュは使わないでください。
+客: 荷物はここに置いてもいいですか。
+店員: すみません、ロッカーに入れてください。
+? O que é proibido? | Usar flash | Fotografar | Entrar | Falar => フラッシュは使わないで
+? Onde deixar a bagagem? | No armário | No chão | Na mesa | Com o atendente => ロッカーに入れてください
+@a2-3-T
+来月、引っ越すつもりです。新しい部屋は会社に近いです。週末に家具を買いに行こうと思っています。できれば大きい机が欲しいです。
+? Quando pretende se mudar? | No mês que vem | Nesta semana | No ano que vem | Já se mudou => 来月、引っ越すつもり
+? Que móvel quer muito? | Uma mesa grande | Uma cama | Um sofá | Uma estante => 大きい机が欲しい
+@a2-3-D
+部長: 明日の予定は。
+社員: 十時に会議があって、午後は大阪へ行く予定です。
+部長: 帰りは。
+社員: 夜の新幹線で帰るつもりです。
+? O que há às dez? | Uma reunião | Um voo | Um almoço | Uma prova => 十時に会議
+? Como pretende voltar? | De shinkansen à noite | De avião de manhã | De carro | Não vai voltar => 夜の新幹線で帰る
+@a2-4-T
+兄は私より背が高いですが、走るのは私のほうが速いです。家族の中で母が一番早く起きます。父はいつも一番遅く起きて、朝ご飯を急いで食べます。
+? Quem corre mais rápido? | Quem narra | O irmão | O pai | A mãe => 走るのは私のほうが速い
+? Quem acorda mais cedo? | A mãe | O pai | O irmão | Quem narra => 母が一番早く起きます
+@a2-4-D
+A: コーヒーと紅茶と、どちらがいいですか。
+B: 紅茶のほうがいいです。
+A: 砂糖は。
+B: 入れないでください。甘くないほうが好きです。
+? O que B prefere? | Chá preto | Café | Suco | Água => 紅茶のほうがいい
+? Como quer a bebida? | Sem açúcar | Bem doce | Com leite | Gelada => 甘くないほうが好き
+@a2-5-T
+バスが来なかったので、駅まで歩きました。それで授業に三十分遅れてしまいました。明日は早く家を出るようにします。先生は何も言いませんでした。
+? Por que foi a pé? | O ônibus não veio | Queria se exercitar | O trem parou | Estava perto => バスが来なかったので
+? Qual foi o resultado? | Atraso de trinta minutos | Perdeu a aula toda | Chegou cedo | Levou bronca => 三十分遅れて
+@a2-5-D
+先輩: どうして食べないんですか。
+後輩: 実は、歯が痛いんです。
+先輩: それは大変ですね。早く歯医者へ行ってください。
+? Por que o mais novo não come? | Dor de dente | Não tem fome | Comida ruim | Dieta => 歯が痛いんです
+? O que o veterano aconselha? | Ir logo ao dentista | Tomar um chá | Dormir | Comer devagar => 歯医者へ行ってください
+@a2-6-T
+来日した時は、ひらがなも読めませんでした。今は簡単な新聞が読めます。でも、電話で話すことはまだ難しいです。相手の顔が見えないからです。
+? O que consegue ler agora? | Jornais simples | Romances | Nada | Só hiragana => 簡単な新聞が読めます
+? Por que telefonar é difícil? | Não se vê o rosto do outro | A ligação é ruim | É caro | Não tem telefone => 顔が見えないから
+@a2-6-D
+客: この店でカードは使えますか。
+店員: 申し訳ありません、現金だけです。
+客: 近くに銀行はありますか。
+店員: あそこのコンビニでお金が下ろせます。
+? Como se paga na loja? | Só em dinheiro | Só com cartão | Pelo celular | Fiado => 現金だけです
+? Onde sacar dinheiro? | Na loja de conveniência | No banco em frente | Na estação | No correio => コンビニでお金が下ろせます
+@a2-7-T
+図書館では静かにしなければなりません。食べ物を持って入ってはいけません。本は二週間借りられます。返すのが遅れないように気をつけたほうがいいです。
+? O que não se pode levar? | Comida | Caderno | Celular | Mochila => 食べ物を持って入ってはいけません
+? Por quanto tempo se empresta um livro? | Duas semanas | Um mês | Três dias | Uma semana => 二週間借りられます
+@a2-7-D
+友人: 咳がひどいですね。
+ゆか: でも、今日は休めないんです。
+友人: せめてマスクをしたほうがいいですよ。
+ゆか: そうします。
+? O que o amigo aconselha? | Usar máscara | Ir embora | Tomar sorvete | Fumar menos => マスクをしたほうがいい
+? Por que Yuka não vai para casa? | Não pode faltar hoje | Não está doente | Perdeu a chave | Gosta da festa => 今日は休めないんです
+@b1-1-T
+きのう久しぶりに高校の友だちに会ったんだ。全然変わってなくて、びっくりしたよ。今は花屋で働いてるんだって。今度、店に遊びに行くつもり。
+? Como estava o amigo? | Sem nenhuma mudança | Muito diferente | Doente | Mais velho e cansado => 全然変わってなくて
+? Onde trabalha? | Numa floricultura | Num banco | Numa escola | Num café => 花屋で働いてる
+@b1-1-D
+まゆ: 宿題、もう終わった？
+しん: まだ。難しすぎる。
+まゆ: 一緒にやる？
+しん: 本当？助かる。
+? O que Mayu oferece? | Fazer a lição juntos | Fazer a lição por ele | Emprestar dinheiro | Sair para comer => 一緒にやる
+? Por que Shin não terminou? | É difícil demais | Esqueceu | Estava trabalhando | Não tinha o livro => 難しすぎる
+@b1-2-T
+健康のために、今年からたばこをやめました。お金が余れば、旅行に使おうと思います。ただ、ストレスがあると、つい甘い物を食べてしまいます。
+? Por que parou de fumar? | Pela saúde | Para viajar apenas | Por ordem da empresa | Porque ficou proibido => 健康のために
+? O que acontece quando está estressado? | Acaba comendo doce | Volta a fumar | Dorme | Gasta em viagens => つい甘い物を食べてしまいます
+@b1-2-D
+客: 予約をキャンセルしたら、お金は戻りますか。
+受付: 三日前までなら全額お返しします。
+客: 前の日だと。
+受付: 半分になってしまいます。
+? Até quando o reembolso é total? | Até três dias antes | Até a véspera | No mesmo dia | Nunca => 三日前までなら全額
+? Cancelando na véspera, quanto volta? | A metade | Tudo | Nada | Um terço => 半分になって
+@b1-3-T
+以前は朝が苦手でしたが、犬を飼い始めてから、六時に起きるようになりました。散歩のおかげで体も軽くなってきました。近所の知り合いも増えました。
+? O que fez a pessoa acordar cedo? | Ter começado a criar um cachorro | Um emprego novo | Um despertador | Uma mudança => 犬を飼い始めてから
+? Que outro efeito houve? | Passou a conhecer mais vizinhos | Engordou | Ficou doente | Mudou de casa => 知り合いも増えました
+@b1-3-D
+森: 日本の生活には慣れましたか。
+アナ: だいぶ慣れました。ごみの分け方も分かるようになりました。
+森: 漢字は。
+アナ: まだ苦労しています。
+? Que coisa Ana passou a entender? | Como separar o lixo | Todos os kanjis | Como dirigir | Os impostos => ごみの分け方
+? Com o que ainda sofre? | Kanji | Comida | Clima | Transporte => まだ苦労しています
+@b1-4-T
+道に迷っていたら、知らないおじいさんが駅まで案内してくれました。お礼にお菓子をあげようとしましたが、笑って受け取ってくれませんでした。
+? Quem ajudou? | Um senhor desconhecido | Um policial | Um colega | Uma atendente => 知らないおじいさん
+? O que aconteceu com o doce oferecido? | Ele não aceitou | Ele comeu na hora | Ele pediu mais | Ele deu a uma criança => 受け取ってくれませんでした
+@b1-4-D
+同僚: その時計、すてきですね。
+みき: 父にもらったんです。
+同僚: お誕生日に？
+みき: いいえ、就職のお祝いにくれました。
+? Quem deu o relógio? | O pai | A mãe | O colega | Ela mesma comprou => 父にもらった
+? Em que ocasião? | Para celebrar o emprego | No aniversário | No Natal | No casamento => 就職のお祝い
+@b1-5-T
+この寺は千年前に建てられました。多くの人に愛され、大切に守られてきました。去年、台風で屋根が壊されましたが、町の人の寄付で直されています。
+? Há quanto tempo foi construído o templo? | Mil anos | Cem anos | Dez anos | Um ano => 千年前に建てられました
+? Como está sendo consertado? | Com doações dos moradores | Com verba estrangeira | Pelos turistas | Não será consertado => 町の人の寄付
+@b1-5-D
+学生: どうしたんですか。元気がないですね。
+友人: 弟にケーキを食べられたんです。
+学生: 楽しみにしていたのに。
+友人: そうなんです。
+? O que deixou o amigo chateado? | O irmão comeu o bolo dele | O bolo estragou | A loja fechou | Brigou com o professor => 弟にケーキを食べられた
+? Como ele se sentia sobre o bolo antes? | Estava ansioso para comê-lo | Não gostava | Ia jogar fora | Ia vendê-lo => 楽しみにしていた
+@b1-6-T
+隣の部屋から音がしないので、田中さんは留守のようです。郵便受けに新聞がたまっています。旅行にでも行ったのかもしれません。管理人に聞いてみます。
+? O que parece? | Que Tanaka não está | Que Tanaka dorme | Que há uma festa | Que ele se mudou para ali => 留守のようです
+? Que hipótese é levantada? | Talvez tenha viajado | Foi preso | Está no hospital com certeza | Trabalha à noite => 旅行にでも行ったのかもしれません
+@b1-6-D
+A: このかばん、重そうですね。
+B: ええ、本がたくさん入っているんです。
+A: 一人で持てますか。
+B: ちょっと無理かもしれません。
+? Por que a bolsa pesa? | Tem muitos livros | Tem pedras | Tem um computador | Está molhada => 本がたくさん入っている
+? B consegue carregar sozinho? | Talvez não | Sim, fácil | Não quer tentar de modo algum | Já carregou => ちょっと無理かも
+@b1-7-T
+都会の生活は便利だと言われています。確かに店も病院も多いです。しかし、私は家賃の高さを考えると、地方のほうが暮らしやすいと思います。
+? O que se reconhece sobre a cidade grande? | Há muitas lojas e hospitais | É barata | É silenciosa | Não há trânsito => 店も病院も多いです
+? Por que prefere o interior? | Pelo aluguel caro na cidade | Pela falta de médicos | Pela família apenas | Pelo clima => 家賃の高さ
+@b1-7-D
+先生: スマホは学校で禁止するべきでしょうか。
+生徒: 授業中は禁止でもいいですが、休み時間は自由にしてほしいです。
+先生: 理由は。
+生徒: 家族と連絡する必要があるからです。
+? Qual é a opinião do aluno? | Proibir na aula, liberar no intervalo | Proibir sempre | Liberar sempre | Não tem opinião => 休み時間は自由に
+? Qual é a justificativa? | Precisa falar com a família | Quer jogar | É para estudar | Todos usam => 家族と連絡する必要
+@b2-1-T
+お客様にお知らせいたします。本日は大雪のため、当店は午後五時で閉店させていただきます。ご不便をおかけして申し訳ございません。明日は通常どおり営業いたします。
+? A que horas a loja fecha hoje? | Às cinco da tarde | Às nove | Ao meio-dia | Não abre => 午後五時で閉店
+? Por quê? | Muita neve | Reforma | Falta de funcionários | Feriado => 大雪のため
+@b2-1-D
+新人: 先生はもう資料を見ましたか。
+先輩: お客様や先生には「ご覧になりましたか」と言いましょう。
+新人: 失礼しました。私が拝見したのは昨日です。
+? Que forma o veterano recomenda? | A respeitosa de "ver" | A casual | A infantil | Não falar => ご覧になりましたか
+? Quando o novato viu o material? | Ontem | Hoje | Semana passada | Não viu => 拝見したのは昨日
+@b2-2-T
+部長は新人に毎朝の報告を書かせています。最初は皆嫌がっていましたが、仕事の流れが分かると言うようになりました。私も書かされた一人です。今では役に立ったと思います。
+? O que o chefe manda os novatos fazer? | Escrever um relatório matinal | Fazer café | Ficar até tarde | Ligar para clientes => 毎朝の報告を書かせています
+? Qual é a opinião atual do narrador? | Foi útil | Foi perda de tempo | Deve acabar | Não se lembra => 役に立ったと思います
+@b2-2-D
+子: お母さん、夏休みに一人で旅行させて。
+母: 中学生にはまだ早いんじゃない。
+子: じゃあ、おばあちゃんの家まで行かせてよ。
+母: それなら考えてもいい。
+? O que o filho pede primeiro? | Viajar sozinho | Ter um cachorro | Faltar à aula | Ganhar um celular => 一人で旅行させて
+? O que a mãe aceita considerar? | Ir até a casa da avó | A viagem sozinho para longe | Acampar | Nada => それなら考えてもいい
+@b2-3-T
+食品の廃棄を減らすことは、環境の保護だけでなく家計の節約にもつながる。まずは買う量の見直しから始めたい。冷蔵庫の中を確認する習慣が効果的だ。
+? Reduzir o desperdício ajuda em quê? | No ambiente e no orçamento | Só no ambiente | Só na saúde | Nas vendas => 家計の節約にもつながる
+? Qual hábito é eficaz? | Conferir a geladeira | Comprar em atacado | Comer fora | Jogar cedo => 冷蔵庫の中を確認する習慣
+@b2-3-D
+記者: 移住者が増えた理由は何でしょうか。
+町長: 子育て支援の充実が大きいと考えております。
+記者: 今後の課題は。
+町長: 雇用の確保です。
+? A que o prefeito atribui o aumento de moradores? | Ao apoio à criação de filhos | A novas fábricas | Ao turismo | Aos aluguéis altos => 子育て支援の充実
+? Qual é o desafio futuro? | Garantir empregos | Construir praias | Reduzir escolas | Atrair turistas => 雇用の確保
+@b2-4-T
+春になると、この川には多くの鳥が戻ってくる。水がきれいでさえあれば、魚も増える。もし工場ができていたら、この景色はなかったかもしれない。
+? Quando as aves voltam? | Na primavera | No inverno | No outono | Nunca => 春になると
+? O que poderia ter acabado com a paisagem? | A construção de uma fábrica | A chuva | Os peixes | Os turistas => もし工場ができていたら
+@b2-4-D
+A: パソコンを買うなら、どこがいいですか。
+B: 駅の南の店がいいですよ。
+A: 行けばすぐ分かりますか。
+B: 改札を出ると、正面に見えます。
+? Onde B recomenda comprar? | Na loja ao sul da estação | Pela internet | No shopping ao norte | Na universidade => 駅の南の店
+? Como achar a loja? | Ela aparece em frente ao sair da catraca | É preciso pegar um ônibus | Fica no subsolo | Só com mapa => 改札を出ると、正面に
+@b2-5-T
+彼は忙しいにもかかわらず、毎週ボランティアに参加している。それどころか、今年は代表まで引き受けた。一方、家族との時間も大切にしているという。
+? O que ele faz apesar de ocupado? | Trabalho voluntário semanal | Viagens | Um segundo emprego | Um curso noturno => 毎週ボランティアに参加
+? Que responsabilidade assumiu este ano? | A de representante | A de tesoureiro | A de professor | Nenhuma => 代表まで引き受けた
+@b2-5-D
+店長: 雨の日は客が減る。そこで割引を始めたい。
+店員: とはいえ、利益が下がるのでは。
+店長: だからこそ、時間を限って試してみよう。
+? O que o gerente propõe? | Desconto em dias de chuva | Fechar quando chove | Aumentar preços | Contratar gente => 割引を始めたい
+? Que receio o funcionário tem? | Queda do lucro | Falta de estoque | Mais trabalho | Reclamação dos vizinhos => 利益が下がるのでは
+@b2-6-T
+この店の料理は、値段の割においしいというより、高くても食べたくなる味だ。行列ができるのも無理はない。ただ、接客は好みが分かれそうだ。
+? Como é a comida? | Tão boa que se pagaria caro | Barata e sem graça | Cara e ruim | Apenas razoável => 高くても食べたくなる味
+? O que pode dividir opiniões? | O atendimento | O preço | A fila | O sabor => 接客は好みが分かれそう
+@b2-6-D
+刑事: 窓は内側から閉まっていました。
+助手: では、犯人は窓から出たはずがありませんね。
+刑事: そうとは限らない。古い鍵は外からも掛かることがある。
+? O que o assistente conclui? | Que o culpado não saiu pela janela | Que saiu pela janela | Que não houve crime | Que a porta estava aberta => 窓から出たはずがありません
+? O que o detetive objeta? | Trancas velhas podem fechar por fora | A janela é pequena | Há uma testemunha | A chave sumiu => 古い鍵は外からも掛かる
+@b2-7-T
+図表一は、過去十年間の読書時間の推移を示している。全体としては減少傾向にあるものの、六十代以上ではわずかに増加した。原因についてはさらに調査が必要である。
+? O que o gráfico mostra? | A evolução do tempo de leitura em dez anos | O preço dos livros | O número de bibliotecas | A venda de jornais => 読書時間の推移
+? Que grupo teve leve aumento? | Pessoas com 60 anos ou mais | Jovens | Crianças | Ninguém => 六十代以上ではわずかに増加
+@b2-7-D
+指導教員: この段落は感想になっていますね。
+学生: 「すごいと思った」は使えないでしょうか。
+指導教員: レポートでは、根拠となる数字を示して述べましょう。
+? Qual é o problema do parágrafo? | Virou impressão pessoal | É longo demais | Está em outra língua | Não tem título => 感想になっています
+? O que o orientador pede? | Apresentar números como base | Usar mais adjetivos | Apagar o relatório | Escrever à mão => 根拠となる数字
+@c1-1-T
+拝啓　時下ますますご清栄のこととお喜び申し上げます。さて、ご注文の品につきましては、生産の都合により発送が一週間ほど遅れる見込みでございます。何卒ご了承くださいますようお願い申し上げます。敬具
+? O que a carta comunica? | Atraso no envio de um pedido | Aumento de preço | Cancelamento da compra | Convite para um evento => 発送が一週間ほど遅れる
+? Qual é o motivo? | Questões de produção | Greve dos correios | Falta de pagamento | Endereço errado => 生産の都合により
+@c1-1-D
+受付: 恐れ入りますが、お約束はございますでしょうか。
+来客: いえ、近くまで参りましたので、ご挨拶だけでもと思いまして。
+受付: 左様でございますか。ただいま確認いたします。
+? O visitante tinha hora marcada? | Não, passava por perto | Sim | Veio cobrar uma dívida | Errou de prédio => 近くまで参りましたので
+? O que a recepção fará? | Verificar | Mandar embora | Fazê-lo entrar sem perguntar | Chamar a polícia => ただいま確認いたします
+@c1-2-T
+「役に立つ」学問ばかりが重んじられる風潮がある。だが、何が役立つかは後になって分かるものだ。短期の成果を求めるあまり、問いの芽を摘んでしまっては本末転倒ではないか。
+? O que o autor critica? | Valorizar só o saber de utilidade imediata | Estudar demais | A falta de universidades | O ensino de ciências => 「役に立つ」学問ばかりが重んじられる
+? Qual é o argumento central? | A utilidade só se revela depois | Toda pesquisa dá lucro rápido | Perguntas atrapalham | O passado não importa => 後になって分かる
+@c1-2-D
+A: 社説は原発に賛成なのかな。
+B: 「やむを得ない」と書きつつ、条件を三つも付けている。
+A: つまり、手放しの賛成ではないわけだ。
+? Como o editorial se posiciona? | Aceita com condições | Apoia sem reservas | Rejeita totalmente | Não menciona o tema => 条件を三つも付けている
+? O que A conclui? | Não é um apoio incondicional | É propaganda | B não leu | O texto é contra => 手放しの賛成ではない
+@c1-3-T
+技術の進歩は目覚ましい。とはいえ、それを扱う制度が追いついていないのが現状だ。いかに優れた道具であれ、使う側の合意なくしては社会に根づくまい。拙速な導入は避けるべきである。
+? O que não acompanhou o progresso? | As instituições | Os preços | Os engenheiros | As máquinas => 制度が追いついていない
+? Sem o que a ferramenta não se enraíza? | Sem o consenso dos usuários | Sem propaganda | Sem exportação | Sem patente => 使う側の合意なくしては
+@c1-3-D
+部下: 予算を削れば、品質が落ちかねません。
+上司: かといって、このままでは赤字になる一方だ。
+部下: 値上げを含めて再検討する余地があるかと。
+? Que risco o subordinado aponta? | Queda de qualidade | Demissões | Multa | Perda do prazo => 品質が落ちかねません
+? O que ele sugere? | Reconsiderar, inclusive subir o preço | Cortar tudo | Fechar a fábrica | Manter como está => 値上げを含めて再検討
+@c1-4-T
+京都では「ぶぶ漬けでもどうどす」が帰宅を促す言葉だという話がある。実際に使う人はまずいないそうだが、言葉の裏を読む文化の象徴として、今も好んで語られている。
+? O que a frase supostamente sugere? | Que é hora de ir embora | Que fiquem para dormir | Que paguem a conta | Que tragam comida => 帰宅を促す言葉
+? Ela é muito usada de fato? | Quase ninguém a usa | Todos os dias | Só por jovens | Só em restaurantes => 実際に使う人はまずいない
+@c1-4-D
+隣人: お子さん、ピアノが上手になりましたね。
+母親: あ、うるさくて申し訳ありません。
+隣人: いえいえ、そういうつもりでは。
+? Como a mãe interpretou o elogio? | Como reclamação de barulho | Como convite | Como oferta de aulas | Como pedido de silêncio para ela dormir => うるさくて申し訳ありません
+? O que o vizinho responde? | Que não era essa a intenção | Que o barulho é insuportável | Que vai chamar o síndico | Que também toca => そういうつもりでは
+@c1-5-T
+情報があふれる時代、見出しだけで判断する読者が増えている。発信者は目を引く言葉を競い、本文との食い違いも珍しくない。受け手には一次情報に当たる手間を惜しまない姿勢が求められる。
+? O que cresce entre os leitores? | Julgar só pela manchete | Ler livros | Assinar jornais | Escrever cartas => 見出しだけで判断する読者
+? O que se pede do público? | Buscar a fonte original | Compartilhar rápido | Confiar no título | Evitar toda notícia => 一次情報に当たる
+@c1-5-D
+司会: 祭りの担い手が減っていますね。
+住民: 伝統を守れと言うだけでは、若い人は来ません。
+司会: ではどうすれば。
+住民: 役割を任せて、変える自由も渡すことです。
+? O que não basta, segundo o morador? | Só mandar preservar a tradição | Pagar salário | Fazer propaganda | Mudar a data => 伝統を守れと言うだけでは
+? O que ele propõe? | Dar papéis e liberdade para mudar | Proibir mudanças | Contratar turistas | Acabar com o festival => 変える自由も渡す
+@c1-6-T
+ご清聴ありがとうございました。本日申し上げたかったのは一点に尽きます。防災は特別な行事ではなく、日々の暮らし方そのものだということです。どうか今夜、ご家族と避難先を確認してみてください。
+? Qual é a ideia principal da fala? | Prevenção de desastres é parte do dia a dia | É um evento anual | É tarefa só do governo | É impossível => 日々の暮らし方そのもの
+? O que o orador pede para hoje à noite? | Conferir com a família o local de refúgio | Comprar um rádio | Assistir ao jornal | Doar dinheiro => 避難先を確認して
+@c1-6-D
+参加者: ご指摘はもっともですが、前提が少し違うのではないでしょうか。
+発表者: と、おっしゃいますと。
+参加者: 調査の対象は学生に限られていたはずです。
+? Como o participante discorda? | Reconhece o ponto, mas questiona a premissa | Ataca o apresentador | Concorda totalmente | Muda de assunto => 前提が少し違うのでは
+? Qual é a limitação lembrada? | A pesquisa só incluía estudantes | Os dados eram falsos | A amostra era enorme | Não houve pesquisa => 対象は学生に限られていた
+@c1-7-T
+雨は音もなく降り続き、町は水底のように静まり返っていた。彼は傘もささず、閉ざされた写真館の前に立ち尽くした。色褪せた一枚の中で、若い母がまだ笑っている。
+? A que a cidade é comparada? | Ao fundo da água | A uma festa | A um deserto | A uma floresta => 町は水底のように
+? Quem aparece na foto desbotada? | A mãe jovem | O próprio homem | O fotógrafo | Um cachorro => 若い母がまだ笑っている
+@c1-7-D
+生徒: 「月がきれいですね」がどうして告白になるんですか。
+先生: 直接言わないところに味わいがあるという逸話です。
+生徒: 本当に漱石が言ったんですか。
+先生: それを裏づける記録はないんですよ。
+? Onde está o encanto, segundo o professor? | Em não dizer diretamente | Na lua em si | Na gramática difícil | No tom alto => 直接言わないところに味わい
+? A frase é comprovadamente de Sōseki? | Não há registro que confirme | Sim, está num romance | Sim, numa carta | É de outro país => 裏づける記録はない
+@c2-1-T
+「できないことはない」と「できる」は同じではない。前者には、条件次第だが気は進まないという含みがにじむ。文法上の否定の重ね方ひとつで、話し手の腰の引け具合まで伝わってしまうのである。
+? O que a dupla negação deixa transparecer? | Disposição hesitante e condicionada | Entusiasmo | Certeza absoluta | Ignorância => 気は進まないという含み
+? Qual é a tese? | A forma revela a atitude do falante | As duas frases são idênticas | Negar é sempre rude | Gramática não importa => 腰の引け具合まで伝わって
+@c2-1-D
+編集部: 「ら抜き」は直すべきですか。
+校閲: 地の文では直しますが、会話文なら人物の声として残します。
+編集部: 一律ではないんですね。
+? O que faz o revisor na narração? | Corrige | Mantém | Apaga o parágrafo | Traduz => 地の文では直します
+? E nas falas? | Mantém como voz do personagem | Corrige sempre | Corta | Põe nota => 人物の声として残します
+@c2-2-T
+筆者の主張を一言でまとめれば、効率化は目的ではなく手段だ、ということに尽きる。第二節の事例は一見反例のようだが、手段が目的化した失敗として読めば、むしろ論旨を補強している。
+? Qual é a tese resumida? | Eficiência é meio, não fim | Eficiência é o objetivo final | Eficiência é impossível | Não há tese => 効率化は目的ではなく手段だ
+? O que o aparente contraexemplo faz? | Reforça o argumento | Derruba o argumento | É irrelevante | Muda o tema => むしろ論旨を補強している
+@c2-2-D
+A: 要約に自分の意見を入れてもいい？
+B: それは要約じゃなくて書評になる。
+A: じゃあ、著者が触れていない反論も書けないね。
+B: 別の段落で、自分の名前で書けばいい。
+? Por que não pôr opinião no resumo? | Viraria resenha | Fica curto | É proibido por lei | O autor se ofende => 書評になる
+? Onde pôr a objeção? | Em outro parágrafo, assumida como sua | Dentro do resumo | No título | Em lugar nenhum => 自分の名前で書けば
+@c2-3-T
+通訳は言葉を置き換える機械ではない。沈黙の長さや言いよどみにも意味がある。それを勝手に整えてしまえば、聞き手は話し手の迷いを知らぬまま判断を下すことになる。
+? O que também carrega sentido? | Pausas e hesitações | A roupa | O microfone | A sala => 沈黙の長さや言いよどみ
+? Qual é o risco de "arrumar" a fala? | O ouvinte decide sem saber da dúvida de quem falou | A fala fica longa | O intérprete se cansa | Ninguém entende as palavras => 迷いを知らぬまま
+@c2-3-D
+依頼者: この「よろしくお願いします」は、何と訳しますか。
+翻訳者: 場面によります。初対面なら挨拶に、依頼の後なら感謝に近くなります。
+依頼者: 一つに決められないんですね。
+? Do que depende a tradução? | Da situação | Do tamanho do texto | Do preço | Do dicionário => 場面によります
+? Depois de um pedido, a expressão se aproxima de quê? | De um agradecimento | De uma despedida | De uma ordem | De uma desculpa => 依頼の後なら感謝に
+@c2-4-T
+数字は嘘をつかない、と人は言う。しかし、どの数字を選び、どこから数え始めるかを決めるのは人間だ。グラフの目盛りひとつで、緩やかな坂は断崖にも見える。問うべきは、誰がその線を引いたかである。
+? O que continua sendo escolha humana? | Quais números mostrar e de onde contar | O resultado das somas | A existência dos dados | A cor do papel => どこから数え始めるか
+? O que a escala de um gráfico pode fazer? | Transformar uma leve subida em precipício | Corrigir erros | Esconder o título | Criar novos dados => 緩やかな坂は断崖にも見える
+@c2-4-D
+弁士: 皆さん、この橋を渡らなかった日がありますか。
+聴衆: ありません。
+弁士: ならば、その橋の修理を他人事と呼べるでしょうか。
+? Que recurso o orador usa? | Perguntas retóricas | Estatísticas | Uma piada | Citação de lei => 他人事と呼べるでしょうか
+? Qual é o objetivo? | Fazer o público sentir o conserto como seu | Vender o pedágio | Demolir a ponte | Encerrar o discurso => 橋の修理を他人事
+@c2-5-T
+この批評家の文章は断定を避けるように見えて、その実、読点の置き方で読者を誘導している。肯定の節は長くゆったりと、批判は短く切る。結論を読む前に、判定はもう下っている。
+? Como o crítico conduz o leitor? | Pela pontuação e pelo ritmo | Com insultos | Com gráficos | Com notas de rodapé => 読点の置き方で読者を誘導
+? Como são escritas as críticas? | Curtas e cortadas | Longas e suaves | Em forma de pergunta | Em outra língua => 批判は短く切る
+@c2-5-D
+院生: この比喩は陳腐でしょうか。
+教授: 比喩そのものより、論証の穴を隠すために使っているのが気になります。
+院生: 外してみて、主張が立つか確かめます。
+? O que incomoda o professor? | A metáfora esconde uma falha do argumento | A metáfora é nova demais | O texto não tem metáforas | A letra é pequena => 論証の穴を隠すために
+? Que teste o aluno fará? | Tirar a metáfora e ver se a tese se sustenta | Acrescentar outra | Perguntar a um colega | Publicar assim => 外してみて、主張が立つか
+@c2-6-T
+初稿では説明しすぎた。主人公が寂しいと三度も書いていたのだ。改稿でその語をすべて削り、湯呑みを二つ出して片方をしまう仕草だけを残した。不思議なことに、寂しさは前より濃くなった。
+? O que havia no primeiro rascunho? | Explicação demais | Poucas páginas | Nenhum protagonista | Muitos diálogos => 説明しすぎた
+? O que ficou no lugar da palavra? | Um gesto com duas xícaras | Uma carta | Um poema | Uma foto => 湯呑みを二つ出して
+@c2-6-D
+作家: 結末を変えるべきか迷っています。
+編集者: 読者を安心させたいのか、考えさせたいのか、どちらですか。
+作家: それが決まれば、結末も決まりますね。
+? Que escolha o editor propõe? | Tranquilizar ou fazer pensar | Vender muito ou pouco | Escrever à mão ou no computador | Um ou dois volumes => 安心させたいのか、考えさせたいのか
+? O que o escritor percebe? | O final decorre dessa decisão | O final não importa | Deve desistir do livro | O editor está errado => 結末も決まりますね
+@c2-7-T
+過疎地の無人運転バスは、足を失った高齢者を救うと期待される。だが運転手が担っていた安否の声かけまでは、機械は引き継がない。移動手段を確保することと、孤立を防ぐことは別の課題なのである。
+? O que o ônibus sem motorista não assume? | A conversa que checava se os idosos estavam bem | O trajeto | A cobrança | A direção => 安否の声かけまでは
+? Qual é a conclusão? | Transporte e combate ao isolamento são problemas distintos | O ônibus resolve tudo | Não se deve automatizar nada | Idosos não precisam sair => 別の課題なのである
+@c2-7-D
+委員: データの利用には住民の同意が必要です。
+担当者: 匿名化すれば問題ないかと。
+委員: 小さな村では、年齢と職業だけで誰か分かってしまいます。
+? O que o responsável propõe como solução? | Anonimizar os dados | Vender os dados | Apagar tudo | Pedir voto => 匿名化すれば
+? Por que isso não basta? | Numa vila pequena dá para identificar a pessoa | A lei proíbe anonimizar | Os dados são falsos | Ninguém sabe a idade => 年齢と職業だけで誰か分かって

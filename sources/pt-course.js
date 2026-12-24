@@ -102,5 +102,6 @@ function addReview(units){
  }
 }
 
- return {courseId,grammar,lectures,unitTests,ptPack,apply(units){addGrammar(units);addLectures(units);addTests(units);addReview(units);}};
+ return {courseId,grammar,lectures,unitTests,ptPack,apply(units){addGrammar(units);addLectures(units);addTests(units);addReview(units);},
+  applyTexts(units){addLectures(units);addTests(units);}};
 }

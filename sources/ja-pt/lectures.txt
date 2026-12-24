@@ -1,0 +1,189 @@
+@a1-1
+あや: こんにちは。わたしは あやです。
+ジョアン: はじめまして。ジョアンです。よろしく おねがいします。
+あや: こちらこそ。ブラジルの かたですか。
+ジョアン: はい、そうです。
+? Quem se apresenta primeiro? | Aya | João | O professor | Ninguém => わたしは あやです
+? O que Aya pergunta? | Se João é brasileiro | Se João é estudante | Onde João mora | A idade de João => ブラジルの かたですか
+@a1-2
+はじめまして。マリアです。ブラジル人です。大学生です。専門は医学です。どうぞよろしくお願いします。
+? O que Maria é? | Universitária | Médica formada | Professora | Enfermeira => 大学生です
+? Qual é a área dela? | Medicina | Direito | Engenharia | Letras => 専門は医学です
+@a1-3
+わたしは毎朝七時に起きます。授業は九時からです。水曜日は午後三時にアルバイトがあります。
+? A que horas a pessoa acorda? | Às sete | Às nove | Às três | Às seis => 七時に起きます
+? Em que dia há o bico à tarde? | Quarta-feira | Segunda-feira | Sexta-feira | Domingo => 水曜日は午後三時にアルバイト
+@a1-4
+ゆき: すみません、図書館はどこですか。
+学生: 図書館は食堂のとなりにあります。
+ゆき: 本屋もありますか。
+学生: はい、二階にあります。
+? Onde fica a biblioteca? | Ao lado do refeitório | No segundo andar | Em frente à estação | Atrás da escola => 食堂のとなりにあります
+? Onde fica a livraria? | No segundo andar | Ao lado da biblioteca | No térreo | Fora do campus => 二階にあります
+@a1-5
+朝ご飯を食べます。それから、バスで学校へ行きます。夜はうちで日本語を勉強します。テレビはあまり見ません。
+? Como a pessoa vai à escola? | De ônibus | De trem | A pé | De bicicleta => バスで学校へ行きます
+? O que ela quase não faz? | Ver televisão | Estudar japonês | Tomar café | Ir à escola => テレビはあまり見ません
+@a1-6
+わたしの部屋は小さいですが、きれいです。静かなところが好きです。辛い食べ物はあまり好きじゃありません。
+? Como é o quarto? | Pequeno, mas limpo | Grande e barulhento | Pequeno e sujo | Grande e bonito => 小さいですが、きれいです
+? De que a pessoa não gosta muito? | Comida apimentada | Lugares calmos | O próprio quarto | Doces => 辛い食べ物はあまり好きじゃありません
+@a1-7
+店員: いらっしゃいませ。
+客: すみません、このりんごはいくらですか。
+店員: 一つ百五十円です。
+客: じゃあ、三つください。
+? Quanto custa uma maçã? | 150 ienes | 100 ienes | 300 ienes | 50 ienes => 一つ百五十円です
+? Quantas o cliente pede? | Três | Uma | Duas | Cinco => 三つください
+@a2-1
+先週、友だちと京都へ行きました。古いお寺を見ました。天気はあまりよくなかったですが、とても楽しかったです。
+? Com quem a pessoa foi a Quioto? | Com um amigo | Com a família | Sozinha | Com o chefe => 友だちと京都へ行きました
+? Como estava o tempo? | Não muito bom | Ótimo | Nevando | Muito quente => 天気はあまりよくなかったです
+@a2-2
+今朝は六時に起きて、公園を走って、シャワーを浴びました。今は朝ご飯を食べながら、ニュースを聞いています。
+? O que a pessoa fez logo depois de acordar? | Correu no parque | Tomou banho | Ouviu o rádio | Voltou a dormir => 起きて、公園を走って
+? O que está fazendo agora? | Comendo e ouvindo notícias | Correndo | Tomando banho | Trabalhando => 朝ご飯を食べながら、ニュースを聞いています
+@a2-3
+けん: 夏休みはどうするつもりですか。
+りな: 北海道へ行きたいと思っています。
+けん: いいですね。もうホテルを予約しましたか。
+りな: いいえ、まだです。
+? Para onde Rina quer ir? | Hokkaido | Okinawa | Quioto | Osaka => 北海道へ行きたい
+? O hotel já está reservado? | Ainda não | Sim | Ela vai acampar | O amigo reservou => いいえ、まだです
+@a2-4
+電車はバスより速いですが、値段が高いです。わたしはいつもバスに乗ります。窓から町を見るのが一番好きだからです。
+? Qual é a desvantagem do trem? | É mais caro | É mais lento | É lotado | Não tem janelas => 値段が高いです
+? Por que a pessoa usa o ônibus? | Gosta de ver a cidade pela janela | É mais rápido | Não há trem | Ganha desconto => 窓から町を見るのが一番好き
+@a2-5
+昨日は熱があったので、学校を休みました。薬を飲んで、一日中寝ていました。今日はもう元気です。
+? Por que faltou à escola? | Estava com febre | Estava chovendo | Perdeu o ônibus | Era feriado => 熱があったので
+? Como está hoje? | Já está bem | Pior | Ainda com febre | No hospital => 今日はもう元気です
+@a2-6
+母は料理が上手です。わたしは卵の料理しか作れません。でも、来年までに色々な料理ができるようになりたいです。
+? O que a pessoa consegue cozinhar? | Só pratos com ovo | Tudo | Nada | Só arroz => 卵の料理しか作れません
+? O que ela quer até o ano que vem? | Saber fazer vários pratos | Abrir um restaurante | Morar sozinha | Parar de cozinhar => 色々な料理ができるようになりたい
+@a2-7
+医者: 風邪ですね。今日はお風呂に入らないほうがいいですよ。
+患者: 仕事は休まなければなりませんか。
+医者: 無理をしなければ、行ってもいいです。
+? O que o médico desaconselha hoje? | Tomar banho de imersão | Dormir | Comer | Beber água => お風呂に入らないほうがいい
+? O paciente pode trabalhar? | Sim, se não exagerar | Não, de jeito nenhum | Só na semana que vem | Só de casa => 無理をしなければ、行ってもいい
+@b1-1
+ねえ、あした暇？映画を見に行かない？駅前に新しい映画館ができたんだ。チケットは私が予約しておくよ。
+? O que a pessoa propõe? | Ir ao cinema | Jantar | Estudar juntos | Viajar => 映画を見に行かない
+? Quem vai reservar os ingressos? | Quem está convidando | O convidado | O cinema | Ninguém => 私が予約しておくよ
+@b1-2
+日本の会社で働くために、毎晩日本語を勉強しています。雨が降っても、週に一回は会話のクラスに行くようにしています。
+? Para que estuda japonês? | Para trabalhar numa empresa japonesa | Para viajar | Para ver filmes | Para uma prova escolar => 日本の会社で働くために
+? O que faz mesmo se chover? | Vai à aula de conversação uma vez por semana | Fica em casa | Corre | Trabalha => 雨が降っても、週に一回は会話のクラス
+@b1-3
+日本に来てから三年になります。最初は納豆が食べられませんでしたが、今は毎朝食べるようになりました。
+? Há quanto tempo está no Japão? | Três anos | Um ano | Dez anos | Três meses => 三年になります
+? O que mudou? | Agora come natto toda manhã | Parou de comer natto | Aprendeu a cozinhar | Voltou para casa => 今は毎朝食べるようになりました
+@b1-4
+引っ越しの日、同僚が車を貸してくれました。荷物を運ぶのも手伝ってもらったので、お礼にケーキをあげました。
+? O que o colega fez? | Emprestou o carro | Vendeu o carro | Deu um bolo | Alugou um apartamento => 同僚が車を貸してくれました
+? Como a pessoa agradeceu? | Dando um bolo | Pagando o aluguel | Lavando o carro | Com uma carta => お礼にケーキをあげました
+@b1-5
+電車の中で財布をとられました。すぐに駅員に言いましたが、まだ見つかっていません。大切な写真も入っていたのに。
+? O que aconteceu no trem? | A carteira foi levada | A pessoa dormiu e passou do ponto | Perdeu o celular | O trem parou => 財布をとられました
+? O que mais havia na carteira? | Uma foto importante | As chaves | Um bilhete premiado | O passaporte => 大切な写真も入っていた
+@b1-6
+空が暗くなってきましたね。午後は雨が降りそうです。天気予報によると、夜には雪になるかもしれないそうです。
+? O que se espera para a tarde? | Parece que vai chover | Sol forte | Vento seco | Calor => 午後は雨が降りそうです
+? O que pode acontecer à noite, segundo a previsão? | Nevar | Fazer calor | Abrir o sol | Haver neblina => 夜には雪になるかもしれない
+@b1-7
+在宅勤務は便利だと思います。通勤しなくてもいいからです。一方で、人と話す機会が減るという問題もあります。
+? Por que o trabalho em casa é conveniente? | Não é preciso se deslocar | Paga mais | Há mais colegas | Trabalha-se menos => 通勤しなくてもいいから
+? Qual problema é citado? | Menos oportunidades de conversar | Internet lenta | Falta de espaço | Muitas reuniões => 人と話す機会が減る
+@b2-1
+秘書: 部長はいらっしゃいますか。
+社員: 申し訳ございません。ただいま外出しております。三時ごろ戻る予定でございます。
+秘書: では、また後ほど伺います。
+? Onde está o chefe do departamento? | Saiu | Em reunião na sala | De férias | Já foi embora => ただいま外出しております
+? O que o visitante fará? | Voltará mais tarde | Esperará na porta | Deixará um bilhete | Desistirá => また後ほど伺います
+@b2-2
+子どものころ、母は私に毎日ピアノを練習させました。当時は嫌でしたが、今では続けさせてもらえたことに感謝しています。
+? O que a mãe obrigava a fazer? | Praticar piano | Estudar inglês | Arrumar o quarto | Correr => ピアノを練習させました
+? Como a pessoa se sente hoje? | Grata | Arrependida | Com raiva | Indiferente => 感謝しています
+@b2-3
+高齢化の進展に伴い、介護する人の不足が深刻になっている。自治体は働きやすさの改善を急いでいる。
+? Que problema se agrava? | A falta de cuidadores | A falta de escolas | O preço das casas | O trânsito => 介護する人の不足が深刻
+? O que os municípios se apressam em fazer? | Melhorar as condições de trabalho | Construir estradas | Reduzir aposentadorias | Fechar asilos => 働きやすさの改善を急いでいる
+@b2-4
+時間があれば手伝います。春になったら一緒に花見をしましょう。京都へ行くなら、朝早く出たほうがいいですよ。
+? O que propõe para a primavera? | Ver as cerejeiras juntos | Mudar de casa | Estudar em Quioto | Plantar flores => 春になったら一緒に花見
+? Que conselho dá sobre ir a Quioto? | Sair cedo | Ir de avião | Não ir na primavera | Reservar um guia => 朝早く出たほうがいい
+@b2-5
+駅前の店は値段が安い上に、味もいい。そのため、昼はいつも混んでいる。にもかかわらず、店員は一人一人に丁寧だ。
+? Por que a loja fica cheia no almoço? | É barata e saborosa | É a única do bairro | Tem promoções de noite | Fica vazia à tarde => 値段が安い上に、味もいい
+? Como são os atendentes apesar do movimento? | Atenciosos com cada cliente | Apressados e rudes | Poucos e lentos | Ausentes => 一人一人に丁寧だ
+@b2-6
+窓の明かりが消えている。彼はもう帰ったに違いない。机の上に手紙があるところを見ると、急いでいたようだ。
+? O que o narrador conclui com segurança? | Que ele já foi para casa | Que ele está dormindo ali | Que ele foi demitido | Que ele vai voltar já => もう帰ったに違いない
+? O que sugere que estava com pressa? | A carta sobre a mesa | A luz acesa | A porta aberta | O casaco => 机の上に手紙があるところを見ると
+@b2-7
+本稿では、大学生の睡眠時間と成績の関係について述べる。調査の結果、睡眠が六時間未満の学生は成績が低い傾向が見られた。
+? Sobre o que é o texto? | Sono e notas de universitários | Alimentação e saúde | Trabalho e renda | Esporte e memória => 睡眠時間と成績の関係
+? Que tendência se observou? | Quem dorme menos de seis horas tem notas mais baixas | Quem dorme pouco estuda melhor | Não há relação | Todos dormem oito horas => 六時間未満の学生は成績が低い傾向
+@c1-1
+平素より格別のご高配を賜り、厚く御礼申し上げます。誠に勝手ながら、来週の打ち合わせの日程を変更させていただきたく存じます。
+? Qual é o pedido? | Mudar a data de uma reunião | Cancelar um contrato | Fazer um pagamento | Pedir um emprego => 打ち合わせの日程を変更
+? Qual é o registro do texto? | Muito formal, de correspondência comercial | Gíria entre amigos | Infantil | Narrativa literária => 厚く御礼申し上げます
+@c1-2
+便利さは必ずしも豊かさを意味しない。むしろ、待つ時間が失われたことで、私たちは考える余白を手放したのではないだろうか。
+? Qual é a tese? | Conveniência não significa necessariamente riqueza | A tecnologia deve ser proibida | Esperar é sempre ruim | Temos tempo demais => 便利さは必ずしも豊かさを意味しない
+? O que teríamos perdido junto com o tempo de espera? | Espaço para pensar | Dinheiro | Amigos | A saúde => 考える余白を手放した
+@c1-3
+景気は回復しつつあるものの、実感を伴っているとは言い難い。賃金が伸びない限り、消費の拡大は望めないだろう。
+? Como está a economia? | Em recuperação, mas pouco sentida | Em forte crise | Plenamente recuperada | Estagnada há um século => 回復しつつあるものの
+? De que depende o aumento do consumo? | De os salários crescerem | De baixar impostos apenas | Do clima | Das exportações => 賃金が伸びない限り
+@c1-4
+A: 今度の日曜日、引っ越しを手伝ってもらえないかな。
+B: 日曜はちょっと……。先約があって。
+A: そっか、急にごめんね。
+? Qual é a resposta real de B? | Uma recusa indireta | Um sim | Um pedido de dinheiro | Uma proposta de outra data => 日曜はちょっと
+? Qual é o motivo dado? | Já tem um compromisso | Está doente | Não gosta de A | Vai trabalhar fora do país => 先約があって
+@c1-5
+地方紙の廃刊が相次いでいる。身近な出来事を伝える担い手がいなくなれば、住民が行政を見守る目も弱まりかねない。
+? O que vem acontecendo? | Jornais locais estão fechando | Surgem muitos jornais | A TV local cresce | As prefeituras publicam menos leis => 地方紙の廃刊が相次いでいる
+? Que risco o texto aponta? | Enfraquecer a fiscalização da administração | Aumentar os impostos | Faltar papel | Crescer o turismo => 行政を見守る目も弱まりかねない
+@c1-6
+司会: 原発の話は置いておいて、まず節電の具体策を伺えますか。
+参加者: はい。一点目は、照明の交換です。二点目は、勤務時間の見直しです。
+? O que o mediador pede? | Deixar um tema de lado e falar de medidas concretas | Encerrar o debate | Votar já | Falar só de usinas => 節電の具体策を伺えますか
+? Qual é a segunda medida? | Rever o horário de trabalho | Trocar lâmpadas | Fechar a empresa | Comprar geradores => 勤務時間の見直し
+@c1-7
+祖母の庭は、主を失ってもなお季節を忘れなかった。梅が咲くたび、私は誰もいない縁側に向かって、ただいまと呟く。
+? O que continua mesmo sem a dona? | O jardim segue as estações | A casa é reformada | A avó escreve cartas | O narrador planta árvores => 主を失ってもなお季節を忘れなかった
+? O que o narrador faz quando a ameixeira floresce? | Murmura que chegou em casa | Colhe as frutas | Vende a casa | Chora na cozinha => ただいまと呟く
+@c2-1
+彼が行くわけがないとは言わないが、行くはずだと決めつけるのもどうかと思う。せめて本人に確かめてから話すべきだろう。
+? Qual é a posição do falante? | Não descarta nem presume que ele vá | Tem certeza de que vai | Tem certeza de que não vai | Não se importa => 決めつけるのもどうかと思う
+? O que recomenda? | Confirmar com a própria pessoa | Ir no lugar dele | Não falar mais | Perguntar ao chefe => 本人に確かめてから
+@c2-2
+本研究の意義は、結論そのものよりも、従来見過ごされてきた前提を問い直した点にある。ただし、対象が一地域に限られることは留意を要する。
+? Onde está o mérito do estudo? | Em questionar uma premissa ignorada | Na conclusão definitiva | No tamanho da amostra | No baixo custo => 見過ごされてきた前提を問い直した
+? Qual ressalva é feita? | Só abrange uma região | Não tem dados | É antigo | Foi mal traduzido => 対象が一地域に限られる
+@c2-3
+「いただきます」を外国語に訳すのは難しい。食事の開始を告げるだけでなく、作った人や命への感謝を含むからだ。
+? Por que a expressão é difícil de traduzir? | Inclui gratidão além de anunciar a refeição | É muito longa | É um nome próprio | Não se usa mais => 命への感謝を含むからだ
+? Quando se diz isso? | Ao começar a comer | Ao se despedir | Ao acordar | Ao pedir desculpa => 食事の開始を告げる
+@c2-4
+節水は誰かの我慢ではない。明日の子どもたちが蛇口をひねるとき、そこに水があるという約束なのだ。
+? Como o texto redefine economizar água? | Como uma promessa às crianças de amanhã | Como sacrifício inútil | Como obrigação legal | Como economia de dinheiro => そこに水があるという約束
+? Que ideia ele rejeita? | Que seja só privação para alguém | Que a água acabe | Que as crianças gastem | Que haja torneiras => 誰かの我慢ではない
+@c2-5
+この小説の語り手は饒舌だが、肝心なことは決して語らない。読者はその沈黙の形から、失われたものの輪郭を知ることになる。
+? Como é o narrador? | Fala muito, mas omite o essencial | Calado do começo ao fim | Totalmente confiável | Uma criança => 饒舌だが、肝心なことは決して語らない
+? Como o leitor entende o que foi perdido? | Pela forma do silêncio | Por uma explicação final | Pelo prefácio | Por outro narrador => 沈黙の形から
+@c2-6
+編集者: 三段落目は削ったほうが引き締まると思います。
+作家: あそこは一番苦労したんですが。
+編集者: 苦労の跡が見えるからこそ、です。
+? O que o editor sugere? | Cortar o terceiro parágrafo | Alongar o final | Mudar o título | Trocar o narrador => 三段落目は削ったほうが
+? Por que ele insiste? | Porque o esforço fica visível demais | Porque está mal impresso | Porque há erros de gramática | Porque é curto => 苦労の跡が見えるからこそ
+@c2-7
+生成技術の普及は、書く手間を減らす一方で、何を書くに値するかという判断をかえって人間に突きつけている。
+? Que efeito duplo o texto descreve? | Poupa esforço, mas cobra julgamento | Aumenta o esforço e o erro | Elimina a leitura | Substitui o julgamento humano => 書く手間を減らす一方で
+? Que decisão continua humana? | O que vale a pena escrever | Qual caneta usar | Quanto cobrar | Onde imprimir => 何を書くに値するかという判断

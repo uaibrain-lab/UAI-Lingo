@@ -3,7 +3,7 @@
 import {english} from '../data-source.js';
 import {frenchCourse} from '../francais-a1.js';
 import {starterCourses} from '../sources/starter-courses.js';
-import {PT_COURSES} from '../sources/pt-courses.js';
+import {PT_COURSES,PT_TEXTS} from '../sources/pt-courses.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -22,6 +22,7 @@ const merged=starterCourses.map(own=>{const base=immersion.find(c=>c.locale===ow
   units:[...own.units.map(u=>({...u,level:u.level||'A1'})),...base.units].map((u,i)=>({...u,number:i+1}))};});
 for(const c of merged)PT_COURSES.find(p=>p.courseId===c.id)?.apply(c.units);
 const models=[english,frenchCourse,...merged,...immersion.filter(c=>!starterCourses.some(s=>s.locale===c.locale))];
+for(const c of models)PT_TEXTS.find(p=>p.courseId===c.id)?.applyTexts(c.units);
 const manifest={schemaVersion:1,courses:{},packs:{}};
 const out=new Map();
 const encode=(obj)=>JSON.stringify(obj)+'\n';
