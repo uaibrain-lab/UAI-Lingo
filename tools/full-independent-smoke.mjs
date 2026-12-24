@@ -12,7 +12,7 @@ assert.equal(newIndependentUnitIds.length,28);
 assert.equal(newIndependentScenarios.length,40);
 assert.equal(english.units.length,87);
 assert.equal(allLessons(english).length,192);
-assert.equal(allLessons(english).reduce((sum,l)=>sum+l.exercises.length,0),1423);
+assert.equal(allLessons(english).reduce((sum,l)=>sum+l.exercises.length,0),1459);
 assert.equal(english.units.filter(u=>u.independentAssessment?.skip).length,87);
 const allIds=new Set(),passages=new Set(),dialogs=new Set();let count=0;
 for(const id of newIndependentUnitIds){
@@ -55,5 +55,5 @@ prog.waivers.push({courseId:english.id,unitId:u.id,lessonIds:u.lessons.map(l=>l.
 assert.equal(completedMap([],english.id,prog.waivers).size,3);
 assert.equal(completedMap([],english.id,sanitizeState(mergeProgress(blank(),prog)).waivers).size,3);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v645-one-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v646-read-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
 console.log(`PASS: ${newIndependentUnitIds.length} unidades inéditas, ${newIndependentScenarios.length} cenários de leitura e escuta, ${count} questões, revisão, progresso e PWA.`);

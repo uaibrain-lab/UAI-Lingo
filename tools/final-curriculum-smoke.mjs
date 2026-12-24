@@ -7,7 +7,7 @@ for(const u of english.units)counts[u.level]=(counts[u.level]||0)+1;
 assert.deepEqual(counts,expected);
 assert.equal(english.units.length,87);
 assert.equal(allLessons(english).length,192);
-assert.equal(allLessons(english).reduce((n,l)=>n+l.exercises.length,0),1423);
+assert.equal(allLessons(english).reduce((n,l)=>n+l.exercises.length,0),1459);
 assert.equal(finalEnglishUnits.length,23);
 assert.deepEqual(finalEnglishUnits.map(u=>u.id),Array.from({length:23},(_,i)=>`u${i+65}`));
 assert.equal(validateCourse(english),english);

@@ -1,0 +1,99 @@
+@name
+Sofia: Hello! I’m Sofia. What is your name?
+Daniel: My name is Daniel, but my friends call me Dan.
+Sofia: Nice to meet you, Dan.
+Daniel: Nice to meet you too. Is that your brother?
+Sofia: No, he is my classmate. His name is Peter.
+? Como os amigos chamam Daniel? | Dan | Daniel | Peter | Sofia => my friends call me Dan
+? Quem é Peter? | Um colega de turma de Sofia | O irmão de Sofia | Um amigo de infância de Daniel | O professor => he is my classmate
+@tobe
+Hi! My name is Carla and I am at home today. My parents are at work, and my little brother is at school. I am not sick. I am just tired. Our dog is in the garden, and he is very happy.
+? Onde estão os pais de Carla? | No trabalho | Em casa | Na escola | No jardim => My parents are at work
+? Como Carla está? | Cansada, mas não doente | Doente e na cama | Muito feliz no jardim | Na escola com o irmão => I am not sick. I am just tired.
+@likes
+I am Marcos. I like music and I love football. I play with my friends on Sundays. I don’t like coffee, but I like orange juice. My sister likes books. She doesn’t like football at all.
+? O que Marcos prefere não tomar? | Café | Suco de laranja | Leite | Chá => I don’t like coffee
+? O que a irmã de Marcos pensa sobre futebol? | Ela não gosta nada | Ela adora e joga aos domingos | Gosta um pouco | Prefere ao estudo => She doesn’t like football at all.
+@shopping
+Assistant: Good afternoon. Can I help you?
+Julia: Yes, please. How much is this jacket?
+Assistant: It is forty dollars.
+Julia: And how much are these socks?
+Assistant: They are five dollars.
+Julia: I will take the socks, not the jacket. Thank you.
+? Quanto custa a jaqueta? | 40 dólares | 5 dólares | 14 dólares | 45 dólares => It is forty dollars.
+? O que Julia decide levar? | Só as meias | Só a jaqueta | A jaqueta e as meias | Nada => I will take the socks, not the jacket.
+@plans
+Next weekend, my friends and I are going to visit a small town near the sea. We are going to travel by bus on Saturday morning. Lucas is not going to come because he is going to work. On Sunday, we are going to come back in the evening.
+? Como o grupo vai viajar? | De ônibus | De carro | De trem | De barco => We are going to travel by bus
+? Por que Lucas não vai? | Porque vai trabalhar | Porque não gosta do mar | Porque vai viajar no domingo | Porque está doente => because he is going to work
+@days
+Rita has a busy week. On Monday and Wednesday, she has English classes. On Friday, she plays volleyball. Her birthday is in August, and this year it is on a Saturday. In December, she always visits her grandmother.
+? Em que dias Rita tem aula de inglês? | Segunda e quarta | Terça e quinta | Sexta e sábado | Segunda e sexta => On Monday and Wednesday, she has English classes.
+? O que Rita faz sempre em dezembro? | Visita a avó | Comemora o aniversário | Joga vôlei | Começa um curso => In December, she always visits her grandmother.
+@colors
+This is my bedroom. The walls are white and the door is brown. I have a big blue bed and a small green chair. My bag is red. My old shoes are black, but my new shoes are yellow.
+? De que cor é a cadeira? | Verde | Azul | Marrom | Vermelha => a small green chair
+? Quais sapatos são amarelos? | Os novos | Os velhos | Os dois pares | Nenhum => my new shoes are yellow
+@thereis
+Welcome to our classroom. There are twelve desks and one big table. There is a clock on the wall, but there is no computer. There are two windows near the door. Is there a map? Yes, there is one behind the teacher.
+? O que não há na sala? | Computador | Relógio | Mapa | Janelas => there is no computer
+? Onde está o mapa? | Atrás do professor | Perto da porta | Na mesa grande | Ao lado do relógio => there is one behind the teacher
+@frequency
+Ben always gets up at six. He usually walks to work, but he sometimes takes the bus when it rains. He often has lunch with his colleagues. He is never late. At night, he rarely watches television because he prefers to read.
+? Quando Ben às vezes vai de ônibus? | Quando chove | Todas as manhãs | Quando está atrasado | Na hora do almoço => he sometimes takes the bus when it rains
+? Com que frequência ele assiste televisão à noite? | Raramente | Sempre | Geralmente | Muitas vezes => he rarely watches television
+@actions
+Mum: Where are you, Tom? What are you doing?
+Tom: I’m in the kitchen. I’m making a sandwich.
+Mum: And where is your sister?
+Tom: She is in the living room. She isn’t studying. She is dancing!
+Mum: Is the baby sleeping?
+Tom: No, he is watching her.
+? O que Tom está fazendo? | Um sanduíche | Dançando | Estudando | Dormindo => I’m making a sandwich.
+? O que o bebê está fazendo? | Olhando a irmã | Dormindo | Comendo | Dançando na cozinha => he is watching her
+@havehas
+My friend Nina has a small family. She has one brother, but she doesn’t have any sisters. Her brother has a motorbike. Nina has a bicycle. They don’t have a car. Do they have a pet? Yes, they have two cats.
+? Quem tem uma moto? | O irmão de Nina | Nina | O pai de Nina | Ninguém => Her brother has a motorbike.
+? Que animais a família tem? | Dois gatos | Um cachorro | Dois cachorros | Nenhum => they have two cats
+@feelings
+Ana: You look tired, Pedro. How do you feel?
+Pedro: I feel a bit sleepy, and I am very hungry.
+Ana: Did you have breakfast?
+Pedro: No, I didn’t. I have a test today and I’m nervous.
+Ana: Here is a banana. You will feel better.
+Pedro: Thank you! I’m happy you are here.
+? Por que Pedro está nervoso? | Porque tem uma prova hoje | Porque perdeu o ônibus | Porque brigou com Ana | Porque vai ao médico => I have a test today and I’m nervous.
+? O que Ana oferece? | Uma banana | Um café | Um sanduíche | Água => Here is a banana.
+@regularpast
+Yesterday was a quiet day. In the morning, I cleaned my apartment and washed some clothes. After lunch, I visited my uncle. We cooked soup together and talked about his garden. In the evening, I walked home and listened to music.
+? O que a pessoa fez depois do almoço? | Visitou o tio | Limpou o apartamento | Lavou roupa | Ouviu música em casa => After lunch, I visited my uncle.
+? Como ela voltou para casa? | A pé | De ônibus | De carro | De bicicleta => I walked home
+@didnot
+Lara had a difficult morning. Her alarm did not ring, so she did not have breakfast. She ran to the station, but she did not catch the first train. At work, she did not find her keys. Luckily, her boss did not get angry.
+? Por que Lara não tomou café da manhã? | Porque o despertador não tocou | Porque não tinha comida | Porque o chefe ligou | Porque perdeu as chaves => Her alarm did not ring, so she did not have breakfast.
+? Qual foi a reação do chefe? | Não ficou bravo | Ficou muito irritado | Mandou Lara para casa | Ajudou a procurar as chaves => her boss did not get angry
+@superlatives
+Our town has three schools. Green School is the oldest, because it opened in 1920. Hill School is the biggest, with nine hundred students. River School is the newest and the smallest, but many parents say it is the best for young children.
+? Qual escola é a mais antiga? | Green School | Hill School | River School | O texto não diz => Green School is the oldest
+? O que muitos pais dizem sobre a River School? | Que é a melhor para crianças pequenas | Que é a maior da cidade | Que é a mais antiga | Que é a mais cara => many parents say it is the best for young children
+@presentfuture
+Omar: Are you free on Friday evening?
+Helen: Sorry, I’m having dinner with my parents on Friday.
+Omar: What about Saturday?
+Helen: I’m seeing the dentist in the morning, but I’m not doing anything in the afternoon.
+Omar: Great. We are meeting at the park at three.
+? Por que Helen não pode na sexta à noite? | Vai jantar com os pais | Vai ao dentista | Vai viajar | Vai trabalhar => I’m having dinner with my parents on Friday.
+? Quando e onde eles vão se encontrar? | No sábado às três, no parque | Na sexta à noite, num restaurante | No sábado de manhã, no dentista | No domingo, na casa dos pais => We are meeting at the park at three.
+@justalready
+Dear Sam, we have just arrived at the hotel. I have already unpacked my bag, but I haven’t had a shower yet. Mike has already found a good restaurant. Have you watered my plants yet? Please send me a photo. Love, Kate.
+? O que Kate ainda não fez? | Tomar banho | Desfazer a mala | Chegar ao hotel | Escrever para Sam => I haven’t had a shower yet
+? O que Kate quer saber de Sam? | Se já regou as plantas | Se já jantou | Se já achou o restaurante | Se já chegou de viagem => Have you watered my plants yet?
+@opinions
+Teacher: Should students use phones in class?
+Leo: I think phones can be useful, because we can look up new words.
+Mia: I see your point, but I disagree. Many students play games.
+Leo: That’s true. However, we could use them only for some activities.
+Mia: I agree with that. Clear rules are a good idea.
+? Por que Leo acha os celulares úteis? | Dá para pesquisar palavras novas | Os alunos podem jogar | A escola não tem livros | O professor exige => we can look up new words
+? Em que os dois acabam concordando? | Em ter regras claras de uso | Em proibir totalmente os celulares | Em liberar o celular o tempo todo | Em usar celular só para jogar => Clear rules are a good idea.

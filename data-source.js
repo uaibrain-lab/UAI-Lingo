@@ -17,6 +17,7 @@ import {refineEnglish,mixTokens} from './sources/english-refine.js';
 import {attachAssessments} from './assessment-banks.js';
 import {englishExpansion} from './english-expansion.js';
 import {frenchPreview} from './francais-a1.js';
+import {addEnglishLectures} from './sources/english-lectures.js';
 // Conteúdo autoral inicial. Trilha introdutória A1 (não representa certificado ou A1 completo).
 const c=(prompt,choices,answer,tip)=>({type:'choice',prompt,choices,answer,tip});
 const o=(prompt,tokens,answer,tip)=>({type:'order',prompt,tokens,answer,tip});
@@ -166,7 +167,7 @@ english.units.push(...englishExpansion);
 const previous=english.units.slice();
 const withAssessments=attachAssessments(previous);
 english.units=applyCapstoneLabs(applyContextLabs(applyMasteryLabs(applyAppliedLabs(applySkillLabs(applyCompleteIndependent(applyIndependentA1Next(applyIndependentA1(applyAdvancedIndependent(applyIndependentFoundations(applyDeepening(['A1','A2','B1','B2','C1','C2'].flatMap(level=>[...withAssessments.filter(u=>u.level===level),...additionalUnits.filter(u=>u.level===level),...completionUnits.filter(u=>u.level===level),...finalEnglishUnits.filter(u=>u.level===level)]))))))))))));
-refineEnglish(english.units);mixTokens(english.units);
+refineEnglish(english.units);mixTokens(english.units);addEnglishLectures(english.units);
 for(const unit of english.units)for(const lesson of unit.lessons)if(!lesson.theory)lesson.theory=lessonGuide(lesson);
 english.title='Inglês para brasileiros';
 english.level='Iniciante ao avançado';
