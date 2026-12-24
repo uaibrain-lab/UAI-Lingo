@@ -23,10 +23,11 @@ for(const [id,levels] of Object.entries(PT_PACKS).filter(([id])=>!['es-pt-a1','i
  // Russo, e japonês e chinês do A2 em diante: só vocabulário e frases traduzidos (a explicação continua em chinês).
  const partial=id==='fl-ru-ru'||level!=='A1';
  course.units.flatMap(u=>u.lessons).forEach((l,i)=>{total++;const k=l.sourceRef.kind;
-  if(['fl-ru-ru','fl-ja-jp'].includes(id)&&level!=='A1'&&k!=='assessment'||id==='fl-ru-ru'&&k!=='assessment'){has(l.title);if(k==='grammar')assert.equal(l.theory.lang,'pt',l.id);} // russo e japonês: títulos e gramática em português
+  if(['fl-ru-ru','fl-ja-jp','fl-zh-cn'].includes(id)&&level!=='A1'&&k!=='assessment'||id==='fl-ru-ru'&&k!=='assessment'){has(l.title);if(k==='grammar')assert.equal(l.theory.lang,'pt',l.id);} // russo, japonês e chinês: títulos e gramática em português
   if(!partial&&k!=='assessment'){has(l.title);has(l.description);}
   if(!partial&&k==='grammar'){has(l.theory.rule);has(l.theory.mistake);}
   for(const e of partial&&k!=='vocabulary'&&k!=='phrasebook'?[]:l.theory.examples){has(e.source);if(k==='vocabulary'){has(e.definition);has(partial?null:e.usage);}else has(partial?null:e.context||e.target);if(!partial&&/[ぁ-ヿ一-鿿]/.test(e.source))assert.ok(pack.r[e.source.trim()],'leitura '+e.source);}
+  if(/^fl-(ja|zh)/.test(id)&&(k==='vocabulary'||k==='phrasebook'))for(const e of l.theory.examples)if(/[ぁ-ヿ一-鿿]/.test(e.source)&&!/[|\n]/.test(e.source))assert.ok(pack.r[e.source.trim()]||e.reading||e.ipa,id+' leitura '+e.source);
   // Todos os exercícios originais continuam lá, na mesma ordem.
   assert.deepEqual(l.exercises.filter(e=>!e.ptExtra).map(e=>e.id),original[i]);
   for(const e of l.exercises){assert.ok(!ids.has(e.id),'ID repetido '+e.id);ids.add(e.id);if(!e.ptExtra)continue;extras++;assert.ok(e.id.length<200);

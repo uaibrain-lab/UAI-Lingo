@@ -1,0 +1,105 @@
+@grammar-wo-renwei-opinion
+# Opinião: 我认为
+**我认为** + frase = na minha opinião; mais firme e formal que 我觉得.
+! 我认为这个办法很好认为。 → 我认为这个办法很好。 我认为 vai só no começo.
+= 我认为这个办法很好。 | Acho esta solução muito boa.
+@grammar-dui-topic
+# 对: para, em relação a
+**对** + pessoa ou assunto + 来说 = para…, do ponto de vista de….
+! 对我来说来说，学习很重要。 → 对我来说，学习很重要。 来说 não se repete.
+= 对我来说，学习很重要。 | Para mim, estudar é muito importante.
+@grammar-reason-erqie
+# 而且: e além disso
+**而且** acrescenta um argumento no mesmo sentido.
+! 这里方便，而且这里不贵。 → 这里方便，而且不贵。 Não repita o sujeito sem necessidade.
+= 这里方便，而且不贵。 | Aqui é prático e, além disso, não é caro.
+@grammar-yi-bian-yi-bian
+# 一边…一边: ao mesmo tempo
+**一边** A **一边** B = fazer A enquanto faz B (mesmo sujeito).
+! 他听音乐，一边做饭。 → 他一边听音乐，一边做饭。 一边 aparece antes dos dois verbos.
+= 他一边听音乐，一边做饭。 | Ele cozinha ouvindo música.
+@grammar-xian-ranhou
+# 先…然后: primeiro, depois
+**先** vai antes do primeiro verbo; **然后** abre a ação seguinte.
+! 我洗衣服，做饭然后。 → 我先洗衣服，然后做饭。 然后 vem no começo da segunda ação.
+= 我先洗衣服，然后做饭。 | Primeiro lavo a roupa, depois cozinho.
+@grammar-de-shihou
+# 的时候: quando
+Frase ou verbo + **的时候** = quando…, na época em que….
+! 我上大学的时学过中文。 → 我上大学的时候学过中文。 A expressão completa é 的时候.
+= 我上大学的时候学过中文。 | Quando estava na universidade, estudei chinês.
+@grammar-yinggai-advice
+# 应该: deveria
+**应该** + verbo dá conselho. O advérbio de tempo vem antes do verbo (早点休息).
+! 你应该休息早点。 → 你应该早点休息。 早点 vem antes de 休息.
+= 你应该早点休息。 | Você deveria descansar mais cedo.
+@grammar-zuihao-suggestion
+# 最好: é melhor
+**最好** depois do sujeito e antes do verbo = o ideal é.
+! 你预约最好提前。 → 你最好提前预约。 提前 vem antes do verbo.
+= 你最好提前预约。 | É melhor você marcar com antecedência.
+@grammar-huozhe-choice
+# 或者: ou
+**或者** liga opções em afirmações; em perguntas usa-se **还是**.
+! 我们坐地铁和打车。 → 我们坐地铁或者打车。 和 significa "e", não "ou".
+= 我们坐地铁或者打车。 | Vamos de metrô ou de táxi.
+@grammar-ruguo-jiu
+# 如果…就: se… então
+**如果** condição，sujeito + **就** + resultado.
+! 如果明天会下雨，我们就不去。 → 如果明天下雨，我们就不去。 Na condição não se usa 会.
+= 如果明天下雨，我们就不去。 | Se chover amanhã, não vamos.
+@grammar-yaoshi-condition
+# 要是: se (falado)
+**要是** é o 如果 coloquial; a consequência pede **就**.
+! 要是你有时间，给我打电话。 → 要是你有时间，就给我打电话。 Falta 就.
+= 要是你有时间，就给我打电话。 | Se você tiver tempo, me ligue.
+@grammar-keneng-maybe
+# 可能: talvez
+**可能** vem antes do verbo, depois do sujeito.
+! 他迟到可能。 → 他可能迟到。 可能 não vai no fim.
+= 他可能迟到。 | Ele talvez se atrase.
+@grammar-neng-buneng-request
+# 能不能: poderia?
+**能不能** + verbo pede um favor; não use 吗.
+! 你能不能帮我一下能不能？ → 你能不能帮我一下？ 能不能 aparece uma só vez.
+= 你能不能帮我一下？ | Pode me ajudar um instante?
+@grammar-mafan-ni
+# 麻烦你: por favor
+**麻烦你** + pedido = desculpe o incômodo, pode…? O **一下** vem depois do verbo.
+! 麻烦你帮我一下打印。 → 麻烦你帮我打印一下。 一下 segue o verbo 打印.
+= 麻烦你帮我打印一下。 | Pode imprimir isto para mim, por favor?
+@grammar-kongpa-refusal
+# 恐怕: receio que
+**恐怕** no começo suaviza uma recusa ou má notícia.
+! 恐怕我今天不能参加，恐怕。 → 恐怕我今天不能参加。 Não repita 恐怕.
+= 恐怕我今天不能参加。 | Receio que hoje não poderei participar.
+@grammar-suiran-danshi
+# 虽然…但是: embora… mas
+Em chinês usam-se os dois: **虽然** A，**但是** B.
+! 虽然我累，所以我很高兴。 → 虽然很累，但是我很高兴。 Contraste pede 但是, não 所以.
+= 虽然很累，但是我很高兴。 | Embora esteja cansado, estou feliz.
+@grammar-yue-lai-yue
+# 越来越: cada vez mais
+**越来越** + adjetivo + (了) = cada vez mais.
+! 天气越热。 → 天气越来越热。 A forma completa é 越来越.
+= 天气越来越热。 | Está cada vez mais quente.
+@grammar-ba-sentence-intro
+# Frase com 把
+Sujeito + **把** + objeto definido + verbo + resultado: diz o que se faz com o objeto. O verbo não pode ficar sozinho.
+! 我把饭吃在餐厅。 → 我在餐厅吃饭。 Sem resultado sobre o objeto, use a ordem normal.
+= 请把门关上。 | Feche a porta, por favor.
+@grammar-bei-passive-intro
+# Passiva com 被
+Paciente + **被** + agente + verbo + complemento, muitas vezes para algo indesejado.
+! 我的手机被他拿了走。 → 我的手机被他拿走了。 O complemento 走 se junta ao verbo.
+= 我的手机被他拿走了。 | Ele levou meu celular. (Meu celular foi levado por ele.)
+@grammar-ba-result
+# 把 com resultado
+**把** + objeto + verbo + resultado (完, 好, 到) + 了.
+! 我把作业写完把。 → 我把作业写完了。 O resultado 完 e 了 vêm depois do verbo.
+= 我把作业写完了。 | Terminei o dever.
+@grammar-weile-purpose
+# 为了: para
+**为了** + objetivo，sujeito + ação.
+! 为了健康，为了我每天运动。 → 为了健康，我每天运动。 为了 não se repete antes do sujeito.
+= 为了健康，我每天运动。 | Pela saúde, faço exercício todo dia.

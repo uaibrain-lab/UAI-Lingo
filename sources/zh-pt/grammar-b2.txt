@@ -1,0 +1,105 @@
+@grammar-cong-er-kan
+# 从…来看: do ponto de vista de
+**从** + ângulo + **来看** = considerando….
+! 从长期，这个决定有积极意义。 → 从长期来看，这个决定有积极意义。 Falta 来看.
+= 从长期来看，这个决定有积极意义。 | No longo prazo, a decisão é positiva.
+@grammar-youyu-cause
+# 由于: devido a
+**由于** + causa, formal. Aparece uma vez, no começo.
+! 由于天气原因，由于活动取消了。 → 由于天气原因，活动取消了。 由于 não se repete.
+= 由于天气原因，活动取消了。 | Devido ao tempo, o evento foi cancelado.
+@grammar-bingqie-addition
+# 并且: e também
+**并且** liga duas qualidades ou ações, em registro cuidado.
+! 这个方案可行，成本较低并且。 → 这个方案可行，并且成本较低。 并且 fica entre as duas partes.
+= 这个方案可行，并且成本较低。 | O plano é viável e de baixo custo.
+@grammar-formal-yuqi
+# Tom formal: 请您
+Em contexto formal use **请** e **您** em pedidos.
+! 你确认相关信息。 → 请您确认相关信息。 Sem 请您 soa como ordem.
+= 请您确认相关信息。 | Confirme, por favor, as informações.
+@grammar-dui-yu
+# 对于: quanto a
+**对于** + tema，comentário sobre ele.
+! 对于这个问题，很复杂。 → 对于这个问题，我们需要进一步讨论。 O tema precisa de um comentário claro.
+= 对于这个问题，我们需要进一步讨论。 | Quanto a este problema, precisamos discutir mais.
+@grammar-jinxing-formal-verb
+# 进行 + substantivo verbal
+**进行** + 调查, 讨论, 研究 = realizar; é estilo formal.
+! 我们正在调查进行。 → 我们正在进行调查。 进行 vem antes de 调查.
+= 我们正在进行调查。 | Estamos realizando uma investigação.
+@grammar-kan-lai-inference
+# 看来: pelo visto
+**看来** no começo da frase anuncia uma dedução.
+! 会议要推迟了看来。 → 看来会议要推迟了。 看来 abre a frase.
+= 看来会议要推迟了。 | Pelo visto a reunião vai ser adiada.
+@grammar-kongpa-concern
+# 恐怕: preocupação
+**恐怕** também exprime receio sobre um problema.
+! 这个时间不太合适恐怕。 → 恐怕这个时间不太合适。 恐怕 vem no começo.
+= 恐怕这个时间不太合适。 | Receio que este horário não seja adequado.
+@grammar-tendency-qushi
+# Tendências: 呈现…趋势
+**呈现** + direção + **趋势** = apresentar tendência de.
+! 价格呈现上升。 → 价格呈现上升趋势。 Falta o substantivo 趋势.
+= 价格呈现上升趋势。 | Os preços mostram tendência de alta.
+@grammar-yin-ci-result
+# 因此: por isso
+**因此** abre a consequência, em registro formal.
+! 需求增加，价格上涨因此。 → 需求增加，因此价格上涨。 因此 vem antes do resultado.
+= 需求增加，因此价格上涨。 | A procura aumentou; por isso o preço subiu.
+@grammar-dui-impact
+# 对…产生影响: impactar
+Agente + **对** + alvo + **产生了** + adjetivo + **影响**.
+! 政策产生对企业明显影响。 → 政策对企业产生了明显影响。 O alvo vem antes do verbo, com 对.
+= 政策对企业产生了明显影响。 | A política teve efeito claro sobre as empresas.
+@grammar-bujin-erqie
+# 不仅…而且: não só… mas também
+**不仅** A，**而且** B.
+! 他不仅会写，说得也很流利。 → 他不仅会写，而且说得也很流利。 Falta 而且.
+= 他不仅会写，而且说得也很流利。 | Ele não só escreve como fala com fluência.
+@grammar-nanmian-inevitable
+# 难免: é inevitável
+**难免** + o que acaba acontecendo (geralmente algo ruim).
+! 第一次演讲难免。 → 第一次演讲难免紧张。 难免 pede o complemento.
+= 第一次演讲难免紧张。 | No primeiro discurso é difícil não ficar nervoso.
+@grammar-haoxiang-appearance
+# 好像: parece que
+**好像** vem antes do predicado.
+! 他好像有点失望好像。 → 他好像有点失望。 Não repita 好像.
+= 他好像有点失望。 | Ele parece um pouco decepcionado.
+@grammar-faner-contrast
+# 反而: ao contrário do esperado
+**反而** depois do sujeito: o resultado foi o oposto do esperado.
+! 休息以后，他更累了。 → 休息以后，他反而更累了。 Sem 反而 perde-se a surpresa.
+= 休息以后，他反而更累了。 | Depois de descansar, ficou ainda mais cansado.
+@grammar-suowei-definition
+# 所谓: o chamado, entende-se por
+**所谓** X，**是指**… apresenta uma definição.
+! 所谓效率，指是用较少资源完成目标。 → 所谓效率，是指用较少资源完成目标。 A ordem é 是指.
+= 所谓效率，是指用较少资源完成目标。 | Por eficiência entende-se atingir o objetivo com menos recursos.
+@grammar-genju-basis
+# 根据: segundo
+**根据** + fonte vem no começo da frase.
+! 调查根据，很多人支持这个做法。 → 根据调查，很多人支持这个做法。 根据 é anteposto à fonte.
+= 根据调查，很多人支持这个做法。 | Segundo a pesquisa, muitos apoiam a prática.
+@grammar-zhe-yi-structure
+# 这一: este (formal)
+**这一** + substantivo retoma o que foi dito, no estilo escrito.
+! 这一值得关注变化。 → 这一变化值得关注。 这一 precisa do substantivo logo depois.
+= 这一变化值得关注。 | Esta mudança merece atenção.
+@grammar-ju-baodao
+# 据报道: segundo a imprensa
+**据报道** abre a notícia e atribui a informação.
+! 项目将在下月启动据报道。 → 据报道，项目将在下月启动。 A atribuição vem no começo.
+= 据报道，项目将在下月启动。 | Segundo noticiado, o projeto começa no mês que vem.
+@grammar-raner-contrast
+# 然而: contudo
+**然而** é o "mas" da escrita; abre a oração contrária.
+! 计划很好，执行并不容易然而。 → 计划很好，然而执行并不容易。 然而 vem antes do contraste.
+= 计划很好，然而执行并不容易。 | O plano é bom; contudo, executá-lo não é fácil.
+@grammar-lichang-stance
+# 从…立场看: do ponto de vista
+**从** + posição + **立场看** = da perspectiva de.
+! 从环保立场，这个方案更合理。 → 从环保立场看，这个方案更合理。 Falta 看.
+= 从环保立场看，这个方案更合理。 | Do ponto de vista ambiental, este plano é mais razoável.

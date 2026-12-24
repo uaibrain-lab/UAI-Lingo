@@ -1,0 +1,165 @@
+可以换一个房间吗？|Kěyǐ huàn yígè fángjiān ma?
+空调不太好用。|Kōngtiáo bùtàihǎo yòng.
+请多给我一条毛巾。|Qǐng duō gěi wǒ yītiáo máojīn.
+早餐从几点开始？|Zǎocān cóng jǐdiǎn kāishǐ?
+我想知道退房时间。|Wǒ xiǎng zhīdào tuìfáng shíjiān.
+我想预约明天下午。|Wǒ xiǎng yùyuē míngtiān xiàwǔ.
+可以改预约时间吗？|Kěyǐ gǎi yùyuē shíjiān ma?
+请发一条确认短信。|Qǐng fā yītiáo quèrèn duǎnxìn.
+我可能会晚一点到。|Wǒ kěnéng huì wǎnyìdiǎn dào.
+如果取消，要怎么做？|Rúguǒ qǔxiāo, yào zěnme zuò?
+我确认以后再告诉你。|Wǒ quèrèn yǐhòu zài gàosù nǐ.
+我有点儿不舒服。|Wǒ yǒudiǎn'ér bù shūfú.
+我觉得头疼。|Wǒ juéde tóuténg.
+我需要看医生。|Wǒ xūyào kàn yīshēng.
+我有点发烧。|Wǒ yǒudiǎn fāshāo.
+这个药什么时候吃？|Zhège yào shénme shíhòu chī?
+一天吃几次？|Yītiān chī jǐcì?
+我需要填这个表吗？|Wǒ xūyào tián zhège biǎo ma?
+需要身份证吗？|Xūyào shēnfènzhèng ma?
+我想改地址。|Wǒ xiǎng gǎi dìzhǐ.
+请问在哪里排队？|Qǐngwèn zài nǎlǐ páiduì?
+今天能办好吗？|Jīntiān néng bànhǎo ma?
+请问还需要什么材料？|Qǐngwèn hái xūyào shénme cáiliào?
+因为堵车，我迟到了。|Yīnwèi dǔchē, wǒ chídào le.
+我想退货。|Wǒ xiǎng tuìhuò.
+可以换货吗？|Kěyǐ huànhuò ma?
+请解释一下这一部分。|Qǐng jiěshìyīxià zhè yībùfèn.
+我理解得对吗？|Wǒ lǐjiě de duì ma?
+我可以试穿这件衣服吗？|Wǒ kěyǐ shìchuān zhèjiàn yīfú ma?
+有别的尺码吗？|Yǒu biéde chǐmǎ ma?
+我需要收据。|Wǒ xūyào shōujù.
+这个颜色有别的吗？|Zhège yánsè yǒu biéde ma?
+可以打折吗？|Kěyǐ dǎzhé ma?
+请问地铁站怎么走？|Qǐngwèn dìtiězhàn zěnme zǒu?
+我想买一张去上海的票。|Wǒ xiǎng mǎi yīzhāng qù shànghǎi de piào.
+我需要换乘吗？|Wǒ xūyào huànchéng ma?
+可以寄存行李吗？|Kěyǐ jìcún xínglǐ ma?
+我想买往返票。|Wǒ xiǎng mǎi wǎngfǎnpiào.
+下一班火车几点？|Xià yībān huǒchē jǐdiǎn?
+我认为这个办法比较合适。|Wǒ rènwéi zhège bànfǎ bǐjiào héshì.
+我的理由有两个。|Wǒ de lǐyóu yǒu liǎnggè.
+我同意一部分，但还有一个问题。|Wǒ tóngyì yībùfèn, dàn háiyǒu yígè wèntí.
+比如，有这样的情况。|Bǐrú, yǒu zhèyàng de qíngkuàng.
+我部分同意这个看法。|Wǒ bùfèn tóngyì zhège kànfǎ.
+我们还应该同时看优点和缺点。|Wǒmen hái yīnggāi tóngshí kàn yōudiǎn hé quēdiǎn.
+麻烦你帮我看一下。|Máfán nǐ bāng wǒ kàn yīxià.
+恐怕我今天不太方便。|Kǒngpà wǒ jīntiān bù tài fāngbiàn.
+能不能再给我一点时间？|Néng bùnéng zài gěi wǒ yìdiǎn shíjiān?
+非常感谢你的帮助。|Fēichánggǎnxiè nǐ de bāngzhù.
+我想听听其他人的想法。|Wǒ xiǎng tīngtīng qítārén de xiǎngfǎ.
+也请您理解我们的情况。|Yě qǐng nín lǐjiě wǒmen de qíngkuàng.
+问题可能出在网络上。|Wèntí kěnéng chū zài wǎngluò shàng.
+我们可以先试试这个方法。|Wǒmen kěyǐ xiān shìshì zhège fāngfǎ.
+如果还不行，我再联系维修。|Rúguǒ hái bùxíng, wǒ zài liánxì wéixiū.
+首先要确认原因。|Shǒuxiān yào quèrèn yuányīn.
+我们一起找解决办法吧。|Wǒmen yìqǐ zhǎo jiějuébànfǎ ba.
+如果分工合作，会更好。|Rúguǒ fēngōnghézuò, huì gènghǎo.
+一开始很难，但后来习惯了。|Yī kāishǐ hěn nán, dàn hòulái xíguàn le.
+通过这次经历，我学到了很多。|Tōngguò zhècì jīnglì, wǒ xuédào le hěnduō.
+我也有类似的经历。|Wǒ yě yǒu lèisì de jīnglì.
+这个经历对我很有帮助。|Zhège jīnglì duì wǒ hěn yǒu bāngzhù.
+下次我会准备得更好。|Xiàcì wǒ huì zhǔnbèi de gènghǎo.
+我以后还想继续练习。|Wǒ yǐhòu hái xiǎng jìxù liànxí.
+我们重新整理一下重点。|Wǒmen chóngxīnzhěnglǐ yīxià zhòngdiǎn.
+最后我总结一下重点。|Zuìhòu wǒ zǒngjié yīxià zhòngdiǎn.
+第一是时间问题。|Dìyī shì shíjiān wèntí.
+第二是费用问题。|Dì'èr shì fèiyòng wèntí.
+所以最好分阶段进行。|Suǒyǐ zuìhǎo fēnjiēduàn jìnxíng.
+如果有问题，请告诉我。|Rúguǒ yǒu wèntí, qǐng gàosù wǒ.
+可能有一些误会。|Kěnéng yǒu yīxiē wùhuì.
+也许是我理解错了。|Yěxǔ shì wǒ lǐjiě cuò le.
+我再确认一下。|Wǒ zài quèrèn yīxià.
+这一部分我再说明一下。|Zhè yībùfèn wǒ zài shuōmíng yīxià.
+请先确认资料。|Qǐng xiān quèrèn zīliào.
+我基本理解你的说明了。|Wǒ jīběn lǐjiě nǐ de shuōmíng le.
+我们需要根据目前的情况来判断。|Wǒmen xūyào gēnjù mùqián de qíngkuàng lái pànduàn.
+解读统计数据时要注意方法。|Jiědú tǒngjìshùjù shí yào zhùyì fāngfǎ.
+核心信息最好放在前面。|Héxīn xìnxī zuìhǎo fàngzài qiánmiàn.
+结论需要写得更清楚。|Jiélùn xūyào xiě de gèng qīngchǔ.
+也要考虑读者的反应。|Yě yào kǎolǜ dúzhě de fǎnyìng.
+这个表达需要更正式一些。|Zhège biǎodá xūyào gèng zhèngshì yīxiē.
+需要确认成本和效果的关系。|Xūyào quèrèn chéngběn hé xiàoguǒ de guānxì.
+风险因素应该提前分享。|Fēngxiǎn yīnsù yīnggāi tíqián fēnxiǎng.
+我建议先做小范围测试。|Wǒ jiànyì xiān zuò xiǎo fànwéi cèshì.
+这个政策需要逐步实施。|Zhège zhèngcè xūyào zhúbù shíshī.
+但是长期效果还不确定。|Dànshì chángqī xiàoguǒ hái bù quèdìng.
+我们可以保留这个替代方案。|Wǒmen kěyǐ bǎoliú zhège tìdài fāng'àn.
+从数据来看，这个结论还不够充分。|Cóng shùjù láikàn, zhège jiélùn hái bùgòu chōngfèn.
+我理解这个立场，然而风险也需要考虑。|Wǒ lǐjiě zhège lìchǎng, rán'ér fēngxiǎn yě xūyào kǎolǜ.
+不仅成本会增加，而且执行难度也会上升。|Bùjǐn chéngběn huì zēngjiā, érqiě zhíxíng nándù yě huì shàngshēng.
+这个观点有一定说服力。|Zhège guāndiǎn yǒu yídìng shuōfúlì.
+不过，它的前提还有点弱。|Bùguò, tā de qiántí hái yǒudiǎn ruò.
+如果加上具体例子会更好。|Rúguǒ jiāshàng jùtǐ lìzi huì gènghǎo.
+关于这个问题，我们正在进行评估。|Guānyú zhège wèntí, wǒmen zhèngzài jìnxíng pínggū.
+请您确认一下会议时间。|Qǐng nín quèrèn yīxià huìyì shíjiān.
+根据目前的信息，方案需要调整。|Gēnjù mùqián de xìnxī, fāng'àn xūyào tiáozhěng.
+我会和相关部门协调。|Wǒ huì hé xiāngguān bùmén xiétiáo.
+我会把共识写进会议记录。|Wǒ huì bǎ gòngshí xiě jìn huìyìjìlù.
+决定之前还需要进一步讨论。|Juédìng zhīqián hái xūyào jìnyíbù tǎolùn.
+据报道，相关部门已经回应。|Jù bàodào, xiāngguān bùmén yǐjīng huíyìng.
+这篇文章的立场比较明显。|Zhè piānwénzhāng de lìchǎng bǐjiào míngxiǎn.
+这一变化对公众生活产生了影响。|Zhè yī biànhuà duì gōngzhòng shēnghuó chǎnshēng le yǐngxiǎng.
+还需要确认专家的意见。|Hái xūyào quèrèn zhuānjiā de yìjiàn.
+要区分事实和观点。|Yào qūfēn shìshí hé guāndiǎn.
+对不同群体的影响不一样。|Duì bùtóng qúntǐ de yǐngxiǎng bù yīyàng.
+这个担心有道理，不过我们可以先小范围试行。|Zhège dānxīn yǒu dàolǐ, bùguò wǒmen kěyǐ xiān xiǎo fànwéi shìxíng.
+如果条件允许，我建议把期限延后一周。|Rúguǒ tiáojiàn yǔnxǔ, wǒ jiànyì bǎ qīxiàn yánhòu yīzhōu.
+我们的目标是在质量和效率之间取得平衡。|Wǒmen de mùbiāo shì zài zhìliàng hé xiàolǜ zhījiān qǔdé pínghéng.
+我们充分理解对方的担忧。|Wǒmen chōngfèn lǐjiě duìfāng de dānyōu.
+但也必须考虑现实限制。|Dàn yě bìxū kǎolǜ xiànshí xiànzhì.
+我希望找到双方都能接受的方案。|Wǒ xīwàng zhǎodào shuāngfāng dōu néng jiēshòu de fāng'àn.
+这个比喻暗示人物内心的矛盾。|Zhège bǐyù ànshì rénwù nèixīn de máodùn.
+这里的典故需要结合历史背景理解。|Zhèlǐ de diǎngù xūyào jiéhé lìshǐbèijǐng lǐjiě.
+作者没有明说，但语气中带有批评意味。|Zuòzhě méiyǒu míngshuō, dàn yǔqì zhōng dàiyǒu pīpíng yìwèi.
+这种表达在不同语境中可能有不同解释。|Zhèzhǒng biǎodá zài bùtóng yǔjìng zhōng kěnéng yǒu bùtóng jiěshì.
+用更委婉的方式表达会更合适。|Yòng gèng wěiwǎn de fāngshì biǎodá huì gèng héshì.
+这个说法可能显得过于直接。|Zhège shuōfǎ kěnéng xiǎnde guòyú zhíjiē.
+在下结论之前，我想确认前提。|Zài xiàjiélùn zhīqián, wǒ xiǎng quèrèn qiántí.
+我们先定义术语，再开始讨论。|Wǒmen xiān dìngyì shùyǔ, zài kāishǐ tǎolùn.
+关键是区分原因和结果。|Guānjiàn shì qūfēn yuányīn hé jiéguǒ.
+我们先区分事实和评价。|Wǒmen xiān qūfēn shìshí hé píngjià.
+结论最好以有条件的方式提出。|Jiélùn zuìhǎo yǐ yǒu tiáojiàn de fāngshì tíchū.
+我们需要避免过度概括。|Wǒmen xūyào bìmiǎn guòdù gàikuò.
+这个选择合理，但需要管理风险。|Zhège xuǎnzé hélǐ, dàn xūyào guǎnlǐ fēngxiǎn.
+不能只根据短期利益来判断。|Bùnéng zhǐ gēnjù duǎnqī lìyì lái pànduàn.
+这个决定关系到长期责任。|Zhège juédìng guānxì dào chángqī zérèn.
+责任范围需要以书面形式确认。|Zérèn fànwéi xūyào yǐ shūmiànxíngshì quèrèn.
+我会考虑对方的意图再回答。|Wǒ huì kǎolǜ duìfāng de yìtú zài huídá.
+等判断材料充分以后再决定。|Děng pànduàn cáiliào chōngfèn yǐhòu zài juédìng.
+本文主要讨论城市化带来的长期影响。|Běnwén zhǔyào tǎolùn chéngshìhuà dàilái de chángqī yǐngxiǎng.
+根据研究结果，这一趋势仍将持续。|Gēnjù yánjiū jiéguǒ, zhè yī qūshì réng jiāng chíxù.
+综上所述，问题的核心不只是成本。|Zōngshàngsuǒshù, wèntí de héxīn bù zhǐshì chéngběn.
+调查方法有几个限制。|Diàochá fāngfǎ yǒu jǐgè xiànzhì.
+解释结果时需要谨慎。|Jiěshì jiéguǒ shí xūyào jǐnshèn.
+也要保留其他解释的可能性。|Yě yào bǎoliú qítā jiěshì de kěnéngxìng.
+这个词在这里不只是描述事实，还带有评价意味。|Zhège cí zài zhèlǐ bù zhǐshì miáoshù shìshí, hái dàiyǒu píngjià yìwèi.
+为了避免歧义，可以把条件说得更具体。|Wèile bìmiǎn qíyì, kěyǐ bǎ tiáojiàn shuō de gèng jùtǐ.
+这个说法语气偏强，可能需要缓和。|Zhège shuōfǎ yǔqì piān qiáng, kěnéng xūyào huǎnhé.
+严格来说，需要区分两个条件。|Yángé lái shuō, xūyào qūfēn liǎnggè tiáojiàn.
+不能混淆相关关系和因果关系。|Bùnéng hùnxiáo xiāngguān guānxì hé yīnguǒguānxì.
+这个概念需要更清晰的边界。|Zhège gàiniàn xūyào gèng qīngxī de biānjiè.
+直译不自然，所以采用了功能上接近的表达。|Zhíyì bù zìrán, suǒyǐ cǎiyòng le gōngnéng shàng jiējìn de biǎodá.
+文体和礼貌程度也需要一起转化。|Wéntǐ hé lǐmào chéngdù yě xūyào yìqǐ zhuǎnhuà.
+补充文化背景后，意思会更清楚。|Bǔchōng wénhuàbèijǐng hòu, yìsi huì gèng qīngchǔ.
+原文和译文的效果并不完全相同。|Yuánwén hé yìwén de xiàoguǒ bìng bù wánquánxiāngtóng.
+我在不损害原文含义的范围内进行了重构。|Wǒ zài bù sǔnhài yuánwén hányì de fànwéi nèi jìnxíng le chónggòu.
+我们需要同时考虑语言效果和事实准确性。|Wǒmen xūyào tóngshí kǎolǜ yǔyán xiàoguǒ hé shìshí zhǔnquèxìng.
+这段话的信息顺序需要重新安排。|Zhèduànhuà de xìnxī shùnxù xūyào chóngxīn'ānpái.
+前后段之间缺少清楚的过渡。|Qiánhòu duàn zhījiān quēshǎo qīngchǔ de guòdù.
+可以删去重复内容，让论证更集中。|Kěyǐ shānqù chóngfù nèiróng, ràng lùnzhèng gèng jízhōng.
+重新排列论点会更有说服力。|Chóngxīnpáiliè lùndiǎn huì gèng yǒu shuōfúlì.
+降低表达强度会显得更平衡。|Jiàngdī biǎodá qiángdù huì xiǎnde gèng pínghéng.
+我会把讨论重构得更精确。|Wǒ huì bǎ tǎolùn chónggòu de gèng jīngquè.
+整合多个立场后，可以得出不同结论。|Zhěnghé duōgè lìchǎng hòu, kěyǐ déchū bùtóng jiélùn.
+这个主张的前提还没有充分验证。|Zhège zhǔzhāng de qiántí hái méiyǒu chōngfèn yànzhèng.
+加入反证案例后，结论会更加有限。|Jiārù fǎnzhèng ànlì hòu, jiélùn huì gèngjiā yǒuxiàn.
+仅凭这些资料还不能断定。|Jǐnpíng zhèxiē zīliào hái bùnéng duàndìng.
+纳入反对意见可以增强论证。|Nàrù fǎnduì yìjiàn kěyǐ zēngqiáng lùnzhèng.
+这只是多种解释中的一种。|Zhè zhǐshì duōzhǒng jiěshì zhōng de yīzhǒng.
+换句话说，这个模型关注的是变化趋势。|Huànjùhuàshuō, zhège móxíng guānzhù de shì biànhuàqūshì.
+如果面向非专业读者，需要先说明基本背景。|Rúguǒ miànxiàng fēizhuānyè dúzhě, xūyào xiān shuōmíng jīběn bèijǐng.
+直译能保留结构，但可能失去语用效果。|Zhíyì néng bǎoliú jiégòu, dàn kěnéng shīqù yǔyòng xiàoguǒ.
+我会避开专业术语重新解释。|Wǒ huì bìkāi zhuānyèshùyǔ chóngxīn jiěshì.
+补充背景知识后更容易理解。|Bǔchōng bèijǐng zhīshí hòu gèng róngyì lǐjiě.
+说明方式需要根据听众调整。|Shuōmíng fāngshì xūyào gēnjù tīngzhòng tiáozhěng.

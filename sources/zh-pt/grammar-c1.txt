@@ -1,0 +1,105 @@
+@grammar-lunzheng-structure
+# Estrutura do argumento
+Afirme, traga evidências e ordene-as com **首先…其次…**.
+! 我觉得这个对，因为我觉得是这样。 → 这个观点基于以下证据：首先......其次...... "Porque acho" não é evidência.
+= 这个判断需要更多证据支持。 | Este julgamento precisa de mais evidências.
+@grammar-jishi-ye-concession
+# 即使…也: mesmo que
+**即使** hipótese，sujeito + **也** + resultado que não muda.
+! 即使他有时间，不来。 → 即使他有时间，也不来。 Falta 也.
+= 即使条件有限，也可以继续推进。 | Mesmo com condições limitadas, dá para avançar.
+@grammar-han-yi-implication
+# Inferir o implícito
+**再看看, 再说** costumam adiar sem recusar; fale em possibilidade, não em certeza.
+! 他说'再看看'，意思是不同意。 → 他说'再看看'，可能表示还没有同意。 Não afirme mais do que a frase diz.
+= 他说'再看看'，可能表示还没有同意。 | Ele disse "vamos ver": talvez ainda não concorde.
+@grammar-register-control-zh
+# Controle de registro
+Com superiores use **您, 烦请, 申请**; com amigos, a forma direta.
+! 你跟老板说'喂，给我假期'。 → 您跟老板说'您好，我想申请休假'。 O registro íntimo ofende o chefe.
+= 正式场合可以说'烦请您确认'。 | Em situação formal pode-se dizer "peço a gentileza de confirmar".
+@grammar-weiwan-requests
+# Pedidos indiretos
+**您是否方便…？** (seria possível para o senhor…?) dá espaço para recusar.
+! 你明天回复。 → 您是否方便明天再回复？ A frase original soa como ordem.
+= 您是否方便明天再回复？ | Seria possível o senhor responder amanhã?
+@grammar-keqi-politeness
+# Modéstia cortês
+Diante de elogios: **哪里哪里, 您过奖了**.
+! 当然，我就是做得最好。 → 哪里哪里，您过奖了。 Aceitar o elogio gabando-se soa arrogante.
+= 哪里哪里，您过奖了。 | Que nada, o senhor é generoso demais.
+@grammar-academic-connectors-zh
+# Conectivos acadêmicos
+**然而** (contraste), **因此** (consequência), **此外** (acréscimo) tornam as relações visíveis.
+! 这个现象很重要。很多人研究。有不同看法。 → 这个现象很重要。然而，不同学者持不同看法。 Frases soltas não formam argumento.
+= 因此，这一现象值得进一步研究。 | Portanto, o fenômeno merece mais estudo.
+@grammar-yinwen-source
+# Citar a fonte
+**根据** + fonte e ano + dado.
+! 有人说大部分人都这样做。 → 根据2023年调查，65%的受访者表示支持该做法。 "Dizem que a maioria" não é fonte.
+= 根据调查结果，受访者态度有所变化。 | Segundo a pesquisa, a atitude dos entrevistados mudou.
+@grammar-gaikuo-summary
+# Sintetizar
+**文章主要讨论…** diz o tema central com precisão.
+! 文章说了很多东西。 → 文章主要讨论城市交通的长期影响。 "Falou muita coisa" não resume.
+= 文章主要讨论城市交通的长期影响。 | O artigo trata sobretudo do impacto de longo prazo do transporte urbano.
+@grammar-gonggong-huayu
+# Discurso público
+Observe o enquadramento: **把…描述为** (descreve como).
+! 媒体说这个不好。 → 媒体把这个问题描述为公共安全议题。 Diga como o tema foi enquadrado.
+= 媒体把这个问题描述为公共安全议题。 | A mídia apresenta o problema como questão de segurança pública.
+@grammar-taidu-biaoji
+# Marcadores de atitude
+**值得注意的是** (vale notar) chama atenção sem exagerar.
+! 数据是错的。 → 值得注意的是，数据并不完全一致。 Afirmação absoluta sem prova é arriscada.
+= 值得注意的是，数据并不完全一致。 | Vale notar que os dados não coincidem totalmente.
+@grammar-liucheng-framing
+# Enquadrar a discussão
+Combine antes o escopo e a ordem: **先…再…**.
+! 我们来讨论这个问题。 → 我们先明确讨论范围，再比较方案。 Anuncie o caminho.
+= 我们先明确讨论范围，再比较方案。 | Primeiro delimitamos o tema, depois comparamos os planos.
+@grammar-genre-conventions-zh
+# Convenções de gênero
+Relatórios costumam dar o contexto e depois os achados.
+! 报告开头就应该直接说发现了什么。 → 报告通常先说明背景，再列出发现。 Conheça o que o leitor espera do gênero.
+= 报告通常先说明背景，再列出发现。 | O relatório apresenta o contexto e depois lista os achados.
+@grammar-written-style-formal
+# Estilo escrito formal
+**该措施, 有助于, 资源配置**: vocabulário conciso substitui a fala.
+! 这个办法能帮我们把事情做得更好。 → 该措施有助于改善资源配置。 A frase original é coloquial.
+= 该措施有助于改善资源配置。 | A medida ajuda a melhorar a alocação de recursos.
+@grammar-nominalization-zh
+# Nominalização
+Sufixos como **化** (城市化) condensam processos em substantivos.
+! 城市变大了带来了新问题。 → 城市化带来了新的挑战。 Evite dois 了 numa frase vaga.
+= 城市化带来了新的挑战。 | A urbanização trouxe novos desafios.
+@grammar-xieshang-framing
+# Enquadrar a negociação
+Parta do objetivo comum: **我们的目标是…，同时…**.
+! 必须降低成本。 → 我们的目标是降低成本，同时保证质量。 Imposição fecha a conversa.
+= 我们的目标是降低成本，同时保证质量。 | Nosso objetivo é cortar custos mantendo a qualidade.
+@grammar-rangbu-counterpoint
+# Conceder e rebater
+**有道理，不过…**: reconheça antes de responder.
+! 你的担心不对。 → 这个担心有道理，不过风险可以控制。 Negar de cara soa agressivo.
+= 这个担心有道理，不过风险可以控制。 | A preocupação faz sentido, mas o risco é controlável.
+@grammar-tichu-fangan
+# Propor um plano
+**我建议** + ação concreta, prazo e avaliação.
+! 我们应该先试试。 → 我建议先试行一个月，再评估效果。 Seja específico.
+= 我建议先试行一个月，再评估效果。 | Sugiro testar por um mês e então avaliar.
+@grammar-xiuci-biyu
+# Comparação e metáfora
+**像…一样 / 像一本…** cria imagem.
+! 这座城市很大。 → 这座城市像一本打开的书。 Uma imagem diz mais que "grande".
+= 这座城市像一本打开的书。 | Esta cidade é como um livro aberto.
+@grammar-sheng-lue-subject
+# Omitir o sujeito
+Mantido o mesmo sujeito, omite-se; 我 no meio causaria confusão.
+! 看完以后，他觉得我很受启发。 → 看完以后，觉得很受启发。 O 我 muda quem se inspirou.
+= 看完以后，觉得很受启发。 | Depois de ler, sentiu-se muito inspirado.
+@grammar-wenhua-allusion
+# Alusões culturais
+**纸上谈兵** ("guerrear no papel") critica teoria sem prática.
+! 他说'纸上谈兵'是很厉害的意思。 → 他说'纸上谈兵'，是在批评方案脱离实际。 É crítica, não elogio.
+= 他说'纸上谈兵'，是在批评方案脱离实际。 | Ao dizer "guerra no papel", ele critica um plano fora da realidade.

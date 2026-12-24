@@ -1,0 +1,105 @@
+@grammar-semantic-precision-zh
+# Precisão de sentido
+**大概, 可能, 或许** graduam a certeza de modos diferentes.
+! 他可能来，或许不来。 → 他大概会来，但还不确定。 Escolha um grau e diga o que falta.
+= '可能'和'或许'的语气强度不完全相同。 | "可能" e "或许" não têm exatamente a mesma força.
+@grammar-xuci-nuance
+# Nuances das partículas
+**倒是…却** marca contraste ou reavaliação.
+! 他倒是来了，但是没有说话。 → 他倒是来了，却什么也没说。 却 realça o inesperado.
+= '倒是'常带有转折或重新评价的意味。 | "倒是" costuma trazer contraste ou reavaliação.
+@grammar-word-choice-register-zh
+# Vocabulário e registro
+**协助** é formal; **帮** é neutro; **哥们儿** é gíria.
+! 哥们儿，能否协助我一下？ → 请你帮我一下。 Não misture gíria e formalidade.
+= '协助'比'帮忙'更正式。 | "协助" é mais formal que "帮忙".
+@grammar-expert-mediation-zh
+# Mediar conteúdo técnico
+**换句话说** + explicação por exemplos, sem empilhar jargão.
+! 这个模型用了深度学习算法和神经网络技术。 → 换句话说，这个模型通过学习大量例子来找出规律。 O leigo precisa do mecanismo, não dos nomes.
+= 换句话说，这个模型是在预测趋势。 | Em outras palavras, o modelo prevê tendências.
+@grammar-reformulation-zh
+# Reformular
+**也就是说** esclarece; **不在…而在…** contrapõe com nitidez.
+! 问题不在速度，问题在稳定性。 → 也就是说，问题不在速度，而在稳定性。 Use 而 para ligar o contraste.
+= 也就是说，问题不在速度，而在稳定性。 | Ou seja, o problema não é a velocidade, e sim a estabilidade.
+@grammar-audience-adaptation-zh
+# Adaptar ao público
+Para iniciantes, comece pelos conceitos básicos.
+! 对所有人都用同样的方式解释。 → 如果面对初学者，需要先解释基本概念。 Um só jeito não serve a todos.
+= 如果面对初学者，需要先解释基本概念。 | Para iniciantes, é preciso explicar antes os conceitos.
+@grammar-critical-evaluation-zh
+# Avaliar criticamente
+Reconheça o valor e aponte o limite: **有价值，但…**.
+! 这个结论是对的。 → 这个结论有价值，但样本范围有限。 "Está certo" não avalia.
+= 这个结论有价值，但样本范围有限。 | A conclusão tem valor, mas a amostra é limitada.
+@grammar-qian-ti-analysis
+# Analisar pressupostos
+**这个观点假设…** expõe o que o argumento dá por certo.
+! 大家都应该这样做。 → 这个观点假设所有人都有同样的资源。 Questione o pressuposto.
+= 这个观点假设所有人都有同样的资源。 | A tese supõe que todos têm os mesmos recursos.
+@grammar-fanbo-structure
+# Estrutura da réplica
+**这种说法忽略了…** aponta o que foi deixado de fora.
+! 你说得不对，长期成本不高。 → 这种说法忽略了长期成本。 Rebata o ponto, não a pessoa.
+= 这种说法忽略了长期成本。 | Essa afirmação ignora o custo de longo prazo.
+@grammar-translation-equivalence-zh
+# Equivalência na tradução
+Busque equivalência de função, não palavra por palavra.
+! 把每个词都翻出来就行了。 → 有些表达不能只按字面翻译，要考虑功能对等。 Tradução literal pode falhar.
+= 有些表达不能只按字面翻译。 | Há expressões que não se traduzem ao pé da letra.
+@grammar-pragmatic-meaning-zh
+# Sentido pragmático
+**有空再说** pode ser uma recusa polida.
+! 他说有空再说的意思是之后会联系。 → '有空再说'有时表示委婉拒绝。 Não tome como promessa.
+= '有空再说'有时表示委婉拒绝。 | "Falamos quando der" às vezes é recusa suave.
+@grammar-cultural-transfer-zh
+# Transposição cultural
+Dê o contexto para que a alusão funcione.
+! 直接翻译成语就行了。 → 需要先说明背景，读者才能理解典故。 Sem contexto o leitor não entende.
+= 需要先说明背景，读者才能理解典故。 | Primeiro explique o contexto para o leitor captar a alusão.
+@grammar-rhetorical-strategy-zh
+# Estratégia retórica
+Levante a questão e use contraste para persuadir.
+! 直接把观点列出来就行了。 → 先提出问题，再用对比增强说服力。 Uma lista de opiniões não persuade.
+= 先提出问题，再用对比增强说服力。 | Apresente a pergunta e depois reforce com contraste.
+@grammar-emphasis-control-zh
+# Dosar a ênfase
+Uma marca de ênfase basta: **高度重视**.
+! 这个非常重要非常关键非常紧急。 → 这个问题需要高度重视。 Repetir 非常 enfraquece.
+= 过度强调可能让语气显得生硬。 | Ênfase demais deixa o tom rígido.
+@grammar-reader-positioning-zh
+# Posicionar o leitor
+**我们不妨…** convida o leitor a pensar junto.
+! 我来说说我的想法。 → 我们不妨一起来思考这个问题。 O convite aproxima.
+= 作者把读者放在共同思考的位置。 | O autor coloca o leitor como parceiro de reflexão.
+@grammar-language-history-zh
+# História da língua
+Palavras como **之, 其** sobrevivem do chinês clássico.
+! 古文和现在说的中文完全不一样。 → 有些词保留了古汉语色彩，如'之'、'其'等。 Há continuidade, não ruptura total.
+= 有些词保留了古汉语色彩。 | Algumas palavras conservam cor do chinês antigo.
+@grammar-chengyu-register
+# Registro dos chengyu
+Expressões de quatro caracteres condensam e elevam o tom; respeite o sentido (**画龙点睛** = toque final decisivo).
+! 我跟我朋友说得津津有味，真是画龙点睛。 → 他的演讲画龙点睛，给全场留下深刻印象。 Uso fora de contexto soa estranho.
+= 正式演讲中使用成语可以增强凝练感。 | Chengyu em discursos formais dão concisão.
+@grammar-diachronic-change-zh
+# Mudança ao longo do tempo
+O sentido das palavras varia com a sociedade (ex.: 小姐 conforme região e contexto).
+! '小姐'这个词一直是指年轻女性。 → '小姐'的意义随社会变化而改变，现在某些语境可能有其他含义。 Não presuma um sentido fixo.
+= 词义会随着社会变化而扩展。 | Os sentidos se ampliam com as mudanças sociais.
+@grammar-advanced-editing-zh
+# Edição avançada
+Corte repetições e preserve a tese.
+! 把长的句子删掉。 → 这段话需要删去重复信息，保留核心论点。 Tamanho não é o critério.
+= 这段话需要删去重复信息。 | Este trecho precisa perder a informação repetida.
+@grammar-cohesion-coherence-zh
+# Coesão e coerência
+Transições e conectivos mostram a relação entre parágrafos.
+! 前面说A，后面说B。 → 前后段需要更清楚的过渡，建议加入连接词。 Justapor não liga.
+= 前后段需要更清楚的过渡。 | Falta uma transição mais clara entre os trechos.
+@grammar-style-revision-zh
+# Revisar o estilo
+Troque a fala pela escrita formal em todo o texto, não só numa palavra.
+! 把'咱们'改成'我们'就行了。 → 把口语化表达改成正式书面语，调整整体语体。 Ajuste o registro inteiro.
+= 把口语化表达改成正式书面语。 | Transforme as expressões coloquiais em escrita formal.

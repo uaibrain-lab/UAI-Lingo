@@ -1,0 +1,105 @@
+@grammar-le-completed-action
+# 了: ação concluída
+**了** depois do verbo indica que a ação se completou (看了). Negativo: **没** + verbo, sem 了. Verbos como 见面 não levam objeto direto.
+! 我昨天见面了他。 → 我昨天跟他见面了。 "Encontrar com" usa 跟.
+= 我昨天看了电影。 | Ontem vi um filme.
+@grammar-guo-experience
+# 过: experiência já vivida
+Verbo + **过** = já fiz alguma vez. Negativo: **没** + verbo + **过**. Não leva 了 junto.
+! 我没去了过北京。 → 我没去过北京。
+= 我去过北京。 | Já estive em Pequim.
+@grammar-time-sequence
+# Ordem das ações: 先…然后
+**先** A，**然后** B = primeiro A, depois B.
+! 我吃饭，再然后去上课。 → 我先吃饭，然后去上课。
+= 我先吃饭，然后去上课。 | Primeiro como, depois vou à aula.
+@grammar-yao-future
+# 要: vou fazer
+**要** antes do verbo exprime intenção ou futuro próximo. A ordem é: tempo + 要 + 去 + lugar.
+! 我明天去要医院。 → 我明天要去医院。 要 vem antes do verbo.
+= 我明天要去医院。 | Amanhã vou ao hospital.
+@grammar-hui-ability-future
+# 会: saber fazer e previsão
+**会** + verbo = saber (habilidade aprendida) ou provavelmente vai (会下雨).
+! 他说中文。 → 他会说中文。 Para "sabe falar" use 会.
+= 他会说中文。 | Ele sabe falar chinês.
+@grammar-dasuan-plans
+# 打算: planos
+**打算** + verbo = pretendo. Como é plano, não leva 了.
+! 我打算了周末去旅行。 → 我打算周末去旅行。
+= 我打算周末休息。 | Pretendo descansar no fim de semana.
+@grammar-yinwei-suoyi
+# 因为…所以: porque…então
+O par aparece junto: **因为** causa，**所以** consequência. 所以 abre a segunda oração.
+! 因为下雨，我不出门所以。 → 因为下雨，所以我不出门。
+= 因为下雨，所以我不出门。 | Como está chovendo, não vou sair.
+@grammar-danshi-turn
+# 但是: mas
+**但是** (ou 可是) abre a oração que contrasta.
+! 这家店贵，很好吃但是。 → 这家店贵，但是很好吃。
+= 这家店贵，但是很好吃。 | Esta loja é cara, mas a comida é ótima.
+@grammar-feelings-with-jue-de
+# 觉得: achar, sentir
+**觉得** + opinião ou sensação. São duas sílabas; 觉 sozinho não serve.
+! 我觉今天很冷。 → 我觉得今天很冷。
+= 我觉得今天很冷。 | Acho que hoje está frio.
+@grammar-keyi-permission
+# 可以: permissão
+**可以** vem antes do verbo. Pergunta: …可以…吗？ ou 可不可以.
+! 这里拍照可以吗？ → 这里可以拍照吗？ (O original também se ouve na fala; o padrão do curso põe 可以 antes do verbo.)
+= 这里可以拍照吗？ | Pode-se tirar foto aqui?
+@grammar-bu-neng-prohibition
+# 不能: proibição
+**不能** + verbo = não se pode. 不 vem antes de 能, e ambos antes do verbo.
+! 这里吸不能烟。 → 这里不能吸烟。
+= 这里不能吸烟。 | Não se pode fumar aqui.
+@grammar-dei-must
+# 得 (děi): ter de
+**得** (lido děi) + verbo = preciso. O tempo vem antes dele. Negativo de obrigação: **不用**.
+! 我得早点走了明天。 → 我明天得早点走。 O tempo vem antes do verbo.
+= 我得早点走。 | Tenho de sair um pouco mais cedo.
+@grammar-bi-comparison
+# Comparar com 比
+A **比** B + adjetivo. Não use 很; para "muito mais": A 比 B 大得多.
+! 上海比这里很大。 → 上海比这里大。
+= 上海比这里大。 | Xangai é maior que aqui.
+@grammar-gen-yi-yang
+# Igualdade: 跟…一样
+A **跟** B **一样** (+ adjetivo) = tão … quanto. O adjetivo vem depois de 一样.
+! 这个颜色跟那个好看一样。 → 这个颜色跟那个一样好看。
+= 这个颜色跟那个一样好看。 | Esta cor é tão bonita quanto aquela.
+@grammar-zui-superlative
+# Superlativo: 最
+**最** + adjetivo = o mais. Não se põe 是 antes.
+! 这家店是最好吃。 → 这家店最好吃。
+= 这家店最好。 | Esta loja é a melhor.
+@grammar-zai-progressive
+# 正在: ação em curso
+**正在 / 在** + verbo = estar fazendo. Não leva 了.
+! 我正在写了作业。 → 我正在写作业。
+= 我正在写作业。 | Estou fazendo o dever.
+@grammar-zhe-duration-state
+# 着: estado que continua
+Verbo + **着** = permanece assim (门开着). Não se combina com 了.
+! 门开了着。 → 门开着。
+= 门开着。 | A porta está aberta.
+@grammar-le-change-of-state
+# 了 no fim: mudança
+**了** no fim da frase = agora é assim (antes não era).
+! 天气变冷。 → 天气冷了。
+= 天气冷了。 | O tempo esfriou.
+@grammar-dao-direction
+# 到: chegar até
+Verbo + **到** + lugar indica até onde se vai.
+! 我走车站到。 → 我走到车站。
+= 我走到车站。 | Vou a pé até a estação.
+@grammar-verb-yixia
+# 一下: um instante
+Verbo + **一下** = fazer rapidinho; suaviza o pedido.
+! 请等一下一下。 → 请等一下。
+= 请等一下。 | Espere um momento, por favor.
+@grammar-try-kan-kan
+# Experimentar: …看看
+Verbo repetido + **看** = tentar para ver (试试看, 尝尝看).
+! 你试看。 → 你试试看。
+= 你试试看。 | Experimente para ver.
