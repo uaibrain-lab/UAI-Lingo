@@ -15830,8 +15830,1521 @@
       "level": "B2"
     },
     {
-      "id": "c1-u1",
+      "id": "b2-u6",
       "number": "43",
+      "title": "Lier les idées",
+      "subtitle": "Tempo, condição e consequência",
+      "color": "#4f7cff",
+      "icon": "🔗",
+      "level": "B2",
+      "added": true,
+      "lessons": [
+        {
+          "id": "b2-temps-simultaneite",
+          "title": "Dès que, tandis que",
+          "description": "Relações de tempo",
+          "goal": "Situar ações umas em relação às outras",
+          "theory": {
+            "concept": "Cada conjunção temporal impõe um modo e um tempo.",
+            "rule": "Dès que, aussitôt que, une fois que + indicativo (muitas vezes futuro anterior). Pendant que, tandis que + indicativo. Avant que, jusqu’à ce que + subjonctif. Après que pede indicativo na norma.",
+            "examples": [
+              {
+                "source": "Dès que vous aurez signé, nous commencerons.",
+                "target": "Assim que assinarem, começaremos."
+              },
+              {
+                "source": "Attends jusqu’à ce qu’elle revienne.",
+                "target": "Espere até ela voltar."
+              },
+              {
+                "source": "Lui travaille tandis que son frère se repose.",
+                "target": "Ele trabalha enquanto o irmão descansa."
+              }
+            ],
+            "mistake": "Avant que pede subjonctif; après que, indicativo.",
+            "practice": "Encadeie cinco ações de um projeto."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Restez ici jusqu’à ce que je ___.”",
+              "choices": [
+                "reviens",
+                "revienne",
+                "reviendrai",
+                "revenir"
+              ],
+              "answer": "revienne",
+              "tip": "Jusqu’à ce que + subjonctif.",
+              "id": "b2-temps-simultaneite-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Une fois que tu ___ terminé, préviens-moi.”",
+              "choices": [
+                "aies",
+                "aurais-tu",
+                "avoir",
+                "auras"
+              ],
+              "answer": "auras",
+              "tip": "Futuro anterior.",
+              "id": "b2-temps-simultaneite-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "dès que",
+                  "assim que"
+                ],
+                [
+                  "tandis que",
+                  "enquanto, ao passo que"
+                ],
+                [
+                  "jusqu’à ce que",
+                  "até que"
+                ],
+                [
+                  "au moment où",
+                  "no momento em que"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Conjunções de tempo.",
+              "id": "b2-temps-simultaneite-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Parto antes que anoiteça.”",
+              "tokens": [
+                "pars",
+                "qu’il",
+                "nuit",
+                "Je",
+                "avant",
+                "fasse"
+              ],
+              "answer": "Je pars avant qu’il fasse nuit",
+              "tip": "Avant que + subjonctif.",
+              "id": "b2-temps-simultaneite-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Quando haverá a ligação?",
+              "speech": "Je vous appellerai aussitôt que j’aurai les résultats",
+              "choices": [
+                "antes dos resultados",
+                "se não houver resultados",
+                "assim que tiver os resultados",
+                "depois de um mês"
+              ],
+              "answer": "assim que tiver os resultados",
+              "tip": "Aussitôt que.",
+              "id": "b2-temps-simultaneite-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Enquanto você lê, eu preparo o jantar.”",
+              "answer": "Pendant que tu lis, je prépare le dîner",
+              "tip": "Pendant que + indicativo.",
+              "id": "b2-temps-simultaneite-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Assim que chegarmos, comeremos.”",
+              "answer": "Dès que nous serons arrivés, nous mangerons",
+              "tip": "Futuro anterior.",
+              "id": "b2-temps-simultaneite-q7"
+            }
+          ]
+        },
+        {
+          "id": "b2-condition",
+          "title": "Pourvu que, à moins que",
+          "description": "Condições e restrições",
+          "goal": "Impor condições e exceções",
+          "theory": {
+            "concept": "Várias locuções condicionais pedem subjonctif.",
+            "rule": "À condition que, pourvu que, à moins que (ne), en admettant que + subjonctif. Au cas où + condicional. Sauf si + indicativo. Com mesmo sujeito: à condition de + infinitivo.",
+            "examples": [
+              {
+                "source": "Je viendrai à condition que tu sois là.",
+                "target": "Irei com a condição de que você esteja."
+              },
+              {
+                "source": "Prends un pull au cas où il ferait froid.",
+                "target": "Leve um casaco caso faça frio."
+              },
+              {
+                "source": "À moins qu’il ne pleuve, nous irons à pied.",
+                "target": "A menos que chova, iremos a pé."
+              }
+            ],
+            "mistake": "O ne depois de à moins que não nega: é expletivo.",
+            "practice": "Crie regras de empréstimo de um carro."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Au cas où vous ___ un problème, appelez-nous.”",
+              "choices": [
+                "ayez",
+                "auriez",
+                "avez eu à",
+                "aurez-vous"
+              ],
+              "answer": "auriez",
+              "tip": "Au cas où + condicional.",
+              "id": "b2-condition-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Nous signerons à moins qu’il n’y ___ un imprévu.”",
+              "choices": [
+                "a",
+                "aura",
+                "aurait-il",
+                "ait"
+              ],
+              "answer": "ait",
+              "tip": "À moins que + subjonctif.",
+              "id": "b2-condition-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "pourvu que",
+                  "contanto que"
+                ],
+                [
+                  "à moins que",
+                  "a menos que"
+                ],
+                [
+                  "au cas où",
+                  "caso"
+                ],
+                [
+                  "sauf si",
+                  "exceto se"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Locuções de condição.",
+              "id": "b2-condition-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Aceito, contanto que o prazo seja respeitado.”",
+              "tokens": [
+                "pourvu",
+                "le",
+                "soit",
+                "J’accepte",
+                "que",
+                "délai",
+                "respecté"
+              ],
+              "answer": "J’accepte pourvu que le délai soit respecté",
+              "tip": "Pourvu que + subjonctif.",
+              "id": "b2-condition-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a ressalva?",
+              "speech": "Le musée est ouvert tous les jours, sauf s’il y a grève",
+              "choices": [
+                "abre só na greve",
+                "fecha todo dia",
+                "fecha em caso de greve",
+                "abre exceto domingo"
+              ],
+              "answer": "fecha em caso de greve",
+              "tip": "Sauf si.",
+              "id": "b2-condition-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Você pode sair, desde que volte cedo.”",
+              "answer": "Tu peux sortir à condition de rentrer tôt",
+              "tip": "Mesmo sujeito: à condition de.",
+              "id": "b2-condition-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Caso haja atraso, avisaremos.”",
+              "answer": "Au cas où il y aurait un retard, nous préviendrons",
+              "tip": "Condicional.",
+              "id": "b2-condition-q7"
+            }
+          ]
+        },
+        {
+          "id": "b2-consequence",
+          "title": "Si bien que, tellement que",
+          "description": "Consequência e intensidade",
+          "goal": "Ligar uma causa intensa ao resultado",
+          "theory": {
+            "concept": "A intensidade anuncia a consequência.",
+            "rule": "Si / tellement + adjetivo + que; tellement de / tant de + nome + que; si bien que, de sorte que + indicativo (resultado). De sorte que + subjonctif indica objetivo. Trop… pour (que).",
+            "examples": [
+              {
+                "source": "Il faisait si chaud que la route fondait.",
+                "target": "Fazia tanto calor que o asfalto derretia."
+              },
+              {
+                "source": "Elle a tant de travail qu’elle ne dort plus.",
+                "target": "Ela tem tanto trabalho que nem dorme."
+              },
+              {
+                "source": "C’est trop cher pour que j’achète.",
+                "target": "É caro demais para eu comprar."
+              }
+            ],
+            "mistake": "Tant modifica verbo ou nome; si modifica adjetivo ou advérbio.",
+            "practice": "Descreva três exageros do cotidiano."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Il a ___ plu que la rivière a débordé.”",
+              "choices": [
+                "si",
+                "tant",
+                "aussi de",
+                "très"
+              ],
+              "answer": "tant",
+              "tip": "Tant com verbo.",
+              "id": "b2-consequence-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Le film est trop long pour que les enfants le ___.”",
+              "choices": [
+                "suivront",
+                "suivaient-ils",
+                "suivre",
+                "suivent jusqu’au bout"
+              ],
+              "answer": "suivent jusqu’au bout",
+              "tip": "Pour que + subjonctif.",
+              "id": "b2-consequence-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "si bien que",
+                  "de modo que"
+                ],
+                [
+                  "tellement de",
+                  "tanto de"
+                ],
+                [
+                  "au point de",
+                  "a ponto de"
+                ],
+                [
+                  "par conséquent",
+                  "por consequência"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Consequência.",
+              "id": "b2-consequence-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Ela fala tão depressa que ninguém entende.”",
+              "tokens": [
+                "parle",
+                "vite",
+                "personne",
+                "comprend",
+                "Elle",
+                "si",
+                "que",
+                "ne"
+              ],
+              "answer": "Elle parle si vite que personne ne comprend",
+              "tip": "Si + advérbio.",
+              "id": "b2-consequence-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual foi o resultado?",
+              "speech": "Les billets se sont vendus si vite que le concert est complet",
+              "choices": [
+                "o show foi cancelado",
+                "sobraram ingressos",
+                "o show esgotou",
+                "os ingressos encareceram"
+              ],
+              "answer": "o show esgotou",
+              "tip": "Complet = esgotado.",
+              "id": "b2-consequence-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Há tanta gente que não dá para entrar.”",
+              "answer": "Il y a tant de monde qu’on ne peut pas entrer",
+              "tip": "Tant de.",
+              "id": "b2-consequence-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Ele perdeu o trem, de modo que chegou atrasado.”",
+              "answer": "Il a raté le train, si bien qu’il est arrivé en retard",
+              "tip": "Si bien que.",
+              "id": "b2-consequence-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-u7",
+      "number": "44",
+      "title": "Affiner la grammaire",
+      "subtitle": "Relativos compostos, negação e voz",
+      "color": "#57c7c1",
+      "icon": "🧩",
+      "level": "B2",
+      "added": true,
+      "lessons": [
+        {
+          "id": "b2-relatifs-composes",
+          "title": "Lequel, auquel, duquel",
+          "description": "Relativos compostos",
+          "goal": "Ligar frases com preposição",
+          "theory": {
+            "concept": "Depois de preposição, o francês usa lequel e suas formas.",
+            "rule": "Lequel, laquelle, lesquels, lesquelles. Com à: auquel, à laquelle, auxquels. Com de: duquel, de laquelle. Para pessoas, qui também serve: la personne à qui. Com locução: près duquel.",
+            "examples": [
+              {
+                "source": "La raison pour laquelle je pars.",
+                "target": "A razão pela qual vou embora."
+              },
+              {
+                "source": "Le projet auquel je participe.",
+                "target": "O projeto do qual participo."
+              },
+              {
+                "source": "Le parc au milieu duquel se trouve un lac.",
+                "target": "O parque no meio do qual há um lago."
+              }
+            ],
+            "mistake": "Com de simples, prefira dont; duquel aparece após locução prepositiva.",
+            "practice": "Defina cinco objetos com preposição + lequel."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “La table sur ___ j’écris est bancale.”",
+              "choices": [
+                "lequel",
+                "laquelle",
+                "lesquelles",
+                "dont"
+              ],
+              "answer": "laquelle",
+              "tip": "Table é feminino.",
+              "id": "b2-relatifs-composes-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Les débats ___ j’ai assisté étaient vifs.”",
+              "choices": [
+                "auquel",
+                "lesquels",
+                "dont",
+                "auxquels"
+              ],
+              "answer": "auxquels",
+              "tip": "Assister à + plural.",
+              "id": "b2-relatifs-composes-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "auquel",
+                  "ao qual"
+                ],
+                [
+                  "pour laquelle",
+                  "pela qual"
+                ],
+                [
+                  "parmi lesquels",
+                  "entre os quais"
+                ],
+                [
+                  "près duquel",
+                  "perto do qual"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Formas compostas.",
+              "id": "b2-relatifs-composes-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “É um problema no qual penso muito.”",
+              "tokens": [
+                "un",
+                "auquel",
+                "pense",
+                "C’est",
+                "problème",
+                "je",
+                "beaucoup"
+              ],
+              "answer": "C’est un problème auquel je pense beaucoup",
+              "tip": "Penser à.",
+              "id": "b2-relatifs-composes-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "A que se refere a frase?",
+              "speech": "L’entreprise pour laquelle il travaille ferme",
+              "choices": [
+                "ao patrão dele",
+                "ao salário",
+                "à empresa em que ele trabalha",
+                "à casa dele"
+              ],
+              "answer": "à empresa em que ele trabalha",
+              "tip": "Pour laquelle = para a qual.",
+              "id": "b2-relatifs-composes-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “A ferramenta com a qual trabalhamos é nova.”",
+              "answer": "L’outil avec lequel nous travaillons est neuf",
+              "tip": "Outil é masculino.",
+              "id": "b2-relatifs-composes-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Os colegas entre os quais me sinto bem.”",
+              "answer": "Les collègues parmi lesquels je me sens bien",
+              "tip": "Parmi lesquels.",
+              "id": "b2-relatifs-composes-q7"
+            }
+          ]
+        },
+        {
+          "id": "b2-negation-complexe",
+          "title": "Ni… ni, sans que",
+          "description": "Negações complexas",
+          "goal": "Negar duas coisas e usar o ne expletivo",
+          "theory": {
+            "concept": "Algumas negações coordenam elementos; outros ne não negam nada.",
+            "rule": "Ne… ni… ni (artigos indefinidos e partitivos somem): il n’a ni frère ni sœur. Sans que + subjonctif, sem pas. Ne expletivo depois de avant que, à moins que, de peur que e verbos de temor.",
+            "examples": [
+              {
+                "source": "Je ne bois ni café ni thé.",
+                "target": "Não bebo café nem chá."
+              },
+              {
+                "source": "Il est parti sans que personne le voie.",
+                "target": "Ele saiu sem que ninguém visse."
+              },
+              {
+                "source": "Je crains qu’il ne soit trop tard.",
+                "target": "Receio que seja tarde demais."
+              }
+            ],
+            "mistake": "Ne expletivo não se traduz: “je crains qu’il ne vienne” é temer que ele venha.",
+            "practice": "Negue pares de coisas em cinco frases."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle n’a ni le temps ___ l’envie.”",
+              "choices": [
+                "et",
+                "ni",
+                "ou pas",
+                "non plus de"
+              ],
+              "answer": "ni",
+              "tip": "Ni… ni.",
+              "id": "b2-negation-complexe-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "O que significa “Je crains qu’il ne pleuve”?",
+              "choices": [
+                "Receio que não chova",
+                "Não temo a chuva",
+                "Sei que não vai chover",
+                "Receio que chova"
+              ],
+              "answer": "Receio que chova",
+              "tip": "Ne expletivo.",
+              "id": "b2-negation-complexe-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "ni… ni",
+                  "nem… nem"
+                ],
+                [
+                  "sans que",
+                  "sem que"
+                ],
+                [
+                  "de peur que",
+                  "por medo de que"
+                ],
+                [
+                  "nullement",
+                  "de modo algum"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Negações.",
+              "id": "b2-negation-complexe-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Não temos nem tempo nem dinheiro.”",
+              "tokens": [
+                "n’avons",
+                "temps",
+                "argent",
+                "Nous",
+                "ni",
+                "ni"
+              ],
+              "answer": "Nous n’avons ni temps ni argent",
+              "tip": "Sem artigo.",
+              "id": "b2-negation-complexe-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que aconteceu?",
+              "speech": "Ni le directeur ni son adjoint n’étaient présents",
+              "choices": [
+                "só o diretor estava",
+                "os dois estavam",
+                "nenhum dos dois estava",
+                "só o adjunto estava"
+              ],
+              "answer": "nenhum dos dois estava",
+              "tip": "Ni… ni.",
+              "id": "b2-negation-complexe-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Ela fez tudo sem que eu pedisse.”",
+              "answer": "Elle a tout fait sans que je le demande",
+              "tip": "Sans que + subjonctif.",
+              "id": "b2-negation-complexe-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Ele não é de modo algum responsável.”",
+              "answer": "Il n’est nullement responsable",
+              "tip": "Ne… nullement.",
+              "id": "b2-negation-complexe-q7"
+            }
+          ]
+        },
+        {
+          "id": "b2-se-faire",
+          "title": "Se faire, se laisser",
+          "description": "Voz factitiva e pronominal",
+          "goal": "Dizer que se manda fazer ou que algo acontece a alguém",
+          "theory": {
+            "concept": "Faire e se faire + infinitivo mudam quem executa a ação.",
+            "rule": "Faire + infinitivo (mandar fazer): je fais réparer mon vélo. Se faire + infinitivo: il s’est fait voler. Se laisser + infinitivo. Pronominal de sentido passivo: ce vin se boit frais.",
+            "examples": [
+              {
+                "source": "Je me suis fait couper les cheveux.",
+                "target": "Cortei o cabelo (no salão)."
+              },
+              {
+                "source": "Elle s’est fait voler son sac.",
+                "target": "Roubaram a bolsa dela."
+              },
+              {
+                "source": "Ce plat se mange chaud.",
+                "target": "Este prato se come quente."
+              }
+            ],
+            "mistake": "Em se faire + infinitivo, o particípio fait não varia.",
+            "practice": "Conte três serviços que você contratou."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Nous avons fait ___ la chaudière.”",
+              "choices": [
+                "réparé",
+                "réparer",
+                "réparée",
+                "réparant"
+              ],
+              "answer": "réparer",
+              "tip": "Faire + infinitivo.",
+              "id": "b2-se-faire-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Elle s’est ___ inviter.”",
+              "choices": [
+                "faite",
+                "faits",
+                "fais",
+                "fait"
+              ],
+              "answer": "fait",
+              "tip": "Fait invariável antes de infinitivo.",
+              "id": "b2-se-faire-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "faire réparer",
+                  "mandar consertar"
+                ],
+                [
+                  "se faire voler",
+                  "ser roubado"
+                ],
+                [
+                  "se laisser convaincre",
+                  "deixar-se convencer"
+                ],
+                [
+                  "se vendre",
+                  "vender-se"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Construções.",
+              "id": "b2-se-faire-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Mandei pintar a cozinha.”",
+              "tokens": [
+                "fait",
+                "la",
+                "J’ai",
+                "peindre",
+                "cuisine"
+              ],
+              "answer": "J’ai fait peindre la cuisine",
+              "tip": "Faire + infinitivo.",
+              "id": "b2-se-faire-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que aconteceu com ele?",
+              "speech": "Il s’est fait renverser par une voiture",
+              "choices": [
+                "atropelou alguém",
+                "comprou um carro",
+                "foi atropelado",
+                "consertou o carro"
+              ],
+              "answer": "foi atropelado",
+              "tip": "Renverser = atropelar.",
+              "id": "b2-se-faire-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Não se deixe enganar.”",
+              "answer": "Ne te laisse pas tromper",
+              "tip": "Se laisser.",
+              "id": "b2-se-faire-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Esses livros se vendem muito bem.”",
+              "answer": "Ces livres se vendent très bien",
+              "tip": "Pronominal passivo.",
+              "id": "b2-se-faire-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-u8",
+      "number": "45",
+      "title": "Au travail",
+      "subtitle": "Reuniões, cartas e negociação",
+      "color": "#ffb56b",
+      "icon": "💼",
+      "level": "B2",
+      "added": true,
+      "lessons": [
+        {
+          "id": "b2-reunion",
+          "title": "Animer une réunion",
+          "description": "Reuniões",
+          "goal": "Abrir, conduzir e encerrar uma reunião",
+          "theory": {
+            "concept": "Cada momento de uma reunião tem fórmulas próprias.",
+            "rule": "L’ordre du jour est le suivant… Je vous propose de commencer par… Je donne la parole à… Si je peux me permettre… Récapitulons. Qui se charge de… ? Le compte rendu.",
+            "examples": [
+              {
+                "source": "Passons au point suivant.",
+                "target": "Passemos ao próximo ponto."
+              },
+              {
+                "source": "Permettez-moi de revenir en arrière.",
+                "target": "Permitam-me voltar um pouco."
+              },
+              {
+                "source": "Qui se charge du compte rendu ?",
+                "target": "Quem fica responsável pela ata?"
+              }
+            ],
+            "mistake": "Compte rendu é a ata ou relatório, não uma prestação de contas financeira.",
+            "practice": "Conduza uma reunião de cinco minutos em voz alta."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "O que é o “ordre du jour”?",
+              "choices": [
+                "a ordem do chefe",
+                "a pauta",
+                "o horário",
+                "a ata"
+              ],
+              "answer": "a pauta",
+              "tip": "Ordre du jour = pauta.",
+              "id": "b2-reunion-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Je donne la ___ à Mme Diallo.”",
+              "choices": [
+                "parlante",
+                "mot",
+                "voix de",
+                "parole"
+              ],
+              "answer": "parole",
+              "tip": "Donner la parole.",
+              "id": "b2-reunion-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "un compte rendu",
+                  "uma ata"
+                ],
+                [
+                  "un délai",
+                  "um prazo"
+                ],
+                [
+                  "reporter",
+                  "adiar"
+                ],
+                [
+                  "une échéance",
+                  "um vencimento"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Vocabulário de reunião.",
+              "id": "b2-reunion-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Vamos resumir as decisões.”",
+              "tokens": [
+                "les",
+                "Récapitulons",
+                "décisions"
+              ],
+              "answer": "Récapitulons les décisions",
+              "tip": "Récapituler.",
+              "id": "b2-reunion-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que será feito?",
+              "speech": "Nous reportons ce point à la semaine prochaine",
+              "choices": [
+                "votar o ponto hoje",
+                "cancelar a reunião",
+                "adiar o ponto",
+                "antecipar o ponto"
+              ],
+              "answer": "adiar o ponto",
+              "tip": "Reporter = adiar.",
+              "id": "b2-reunion-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Posso acrescentar uma observação?”",
+              "answer": "Puis-je ajouter une remarque",
+              "tip": "Puis-je.",
+              "id": "b2-reunion-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Cada um enviará suas propostas até sexta.”",
+              "answer": "Chacun enverra ses propositions d’ici vendredi",
+              "tip": "D’ici = até.",
+              "id": "b2-reunion-q7"
+            }
+          ]
+        },
+        {
+          "id": "b2-lettre-formelle",
+          "title": "La lettre formelle",
+          "description": "Carta formal",
+          "goal": "Redigir um pedido formal completo",
+          "theory": {
+            "concept": "A carta francesa formal tem abertura, exposição, pedido e fórmula final longa.",
+            "rule": "Objet : … Madame, Monsieur, / Je me permets de vous écrire afin de… / Suite à… / Je vous serais reconnaissant de bien vouloir… / Dans l’attente de votre réponse, veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.",
+            "examples": [
+              {
+                "source": "Suite à notre entretien, je vous adresse mon dossier.",
+                "target": "Após nossa entrevista, envio meu processo."
+              },
+              {
+                "source": "Je vous prie de bien vouloir m’excuser.",
+                "target": "Peço que me desculpe."
+              },
+              {
+                "source": "Veuillez trouver ci-joint mon curriculum vitae.",
+                "target": "Segue anexo meu currículo."
+              }
+            ],
+            "mistake": "Retome na fórmula final o mesmo tratamento da abertura.",
+            "practice": "Escreva um pedido de estágio em três parágrafos."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual é uma fórmula final formal?",
+              "choices": [
+                "Bisous et à plus !",
+                "Veuillez agréer, Madame, mes salutations distinguées.",
+                "Ciao, à la prochaine.",
+                "Allez, salut."
+              ],
+              "answer": "Veuillez agréer, Madame, mes salutations distinguées.",
+              "tip": "Fórmula consagrada.",
+              "id": "b2-lettre-formelle-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Veuillez trouver ___ les documents demandés.”",
+              "choices": [
+                "là-joint",
+                "joignant",
+                "avec-ci",
+                "ci-joint"
+              ],
+              "answer": "ci-joint",
+              "tip": "Ci-joint = em anexo.",
+              "id": "b2-lettre-formelle-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "suite à",
+                  "em decorrência de"
+                ],
+                [
+                  "dans l’attente de",
+                  "na expectativa de"
+                ],
+                [
+                  "ci-dessous",
+                  "abaixo"
+                ],
+                [
+                  "un dossier",
+                  "um processo"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Fórmulas escritas.",
+              "id": "b2-lettre-formelle-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Permito-me solicitar uma entrevista.”",
+              "tokens": [
+                "me",
+                "de",
+                "un",
+                "Je",
+                "permets",
+                "solliciter",
+                "entretien"
+              ],
+              "answer": "Je me permets de solliciter un entretien",
+              "tip": "Solliciter.",
+              "id": "b2-lettre-formelle-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que se pede?",
+              "speech": "Je vous serais reconnaissante de bien vouloir m’envoyer une attestation",
+              "choices": [
+                "um reembolso",
+                "uma entrevista",
+                "um atestado ou declaração",
+                "uma desculpa"
+              ],
+              "answer": "um atestado ou declaração",
+              "tip": "Attestation = declaração.",
+              "id": "b2-lettre-formelle-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Fico no aguardo de notícias suas.”",
+              "answer": "Dans l’attente de vous lire",
+              "tip": "Fórmula sem verbo.",
+              "id": "b2-lettre-formelle-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Peço que aceite minhas desculpas.”",
+              "answer": "Je vous prie d’accepter mes excuses",
+              "tip": "Prier de.",
+              "id": "b2-lettre-formelle-q7"
+            }
+          ]
+        },
+        {
+          "id": "b2-negociation",
+          "title": "Trouver un compromis",
+          "description": "Negociação",
+          "goal": "Propor, recusar parcialmente e fechar um acordo",
+          "theory": {
+            "concept": "Negociar alterna firmeza e abertura por meio do condicional.",
+            "rule": "Nous serions prêts à… à condition que… C’est difficilement envisageable. Qu’est-ce que vous proposez ? Coupons la poire en deux. Sommes-nous d’accord sur… ?",
+            "examples": [
+              {
+                "source": "Nous pourrions baisser le prix de cinq pour cent.",
+                "target": "Poderíamos baixar o preço em cinco por cento."
+              },
+              {
+                "source": "Ce délai me paraît difficile à tenir.",
+                "target": "Esse prazo me parece difícil de cumprir."
+              },
+              {
+                "source": "Coupons la poire en deux.",
+                "target": "Vamos meio a meio."
+              }
+            ],
+            "mistake": "Couper la poire en deux é ceder dos dois lados.",
+            "practice": "Negocie um prazo com um colega imaginário."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Qual resposta recusa sem romper?",
+              "choices": [
+                "Hors de question, au revoir.",
+                "Cela me semble difficile, mais voyons autre chose.",
+                "N’importe quoi.",
+                "Vous plaisantez, non ?"
+              ],
+              "answer": "Cela me semble difficile, mais voyons autre chose.",
+              "tip": "Recusa com abertura.",
+              "id": "b2-negociation-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “Nous serions prêts ___ réduire nos tarifs.”",
+              "choices": [
+                "de",
+                "pour que",
+                "en",
+                "à"
+              ],
+              "answer": "à",
+              "tip": "Prêt à.",
+              "id": "b2-negociation-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "un compromis",
+                  "um acordo mútuo"
+                ],
+                [
+                  "une remise",
+                  "um desconto"
+                ],
+                [
+                  "un devis",
+                  "um orçamento"
+                ],
+                [
+                  "une concession",
+                  "uma concessão"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Negociação.",
+              "id": "b2-negociation-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Qual seria o desconto possível?”",
+              "tokens": [
+                "remise",
+                "envisageable",
+                "Quelle",
+                "serait"
+              ],
+              "answer": "Quelle remise serait envisageable",
+              "tip": "Envisageable = viável.",
+              "id": "b2-negociation-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a proposta?",
+              "speech": "Nous vous offrons la livraison si vous commandez cent unités",
+              "choices": [
+                "desconto de cem por cento",
+                "entrega em cem dias",
+                "frete grátis acima de cem unidades",
+                "cem unidades grátis"
+              ],
+              "answer": "frete grátis acima de cem unidades",
+              "tip": "Offrir la livraison.",
+              "id": "b2-negociation-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “Estamos quase de acordo.”",
+              "answer": "Nous sommes presque d’accord",
+              "tip": "Presque.",
+              "id": "b2-negociation-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Se vocês pagarem à vista, faremos um desconto.”",
+              "answer": "Si vous payez comptant, nous ferons une remise",
+              "tip": "Comptant = à vista.",
+              "id": "b2-negociation-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-u9",
+      "number": "46",
+      "title": "Débats de société",
+      "subtitle": "Meio ambiente, digital e educação",
+      "color": "#eb81ae",
+      "icon": "🌍",
+      "level": "B2",
+      "added": true,
+      "lessons": [
+        {
+          "id": "b2-ecologie",
+          "title": "Transition écologique",
+          "description": "Debater o meio ambiente",
+          "goal": "Argumentar sobre medidas ambientais",
+          "theory": {
+            "concept": "Um argumento sólido une constatação, medida e efeito esperado.",
+            "rule": "Face à…, il devient urgent de… Cette mesure permettrait de… Encore faut-il que… Les enjeux, le réchauffement climatique, les énergies renouvelables, la sobriété.",
+            "examples": [
+              {
+                "source": "Face à la sécheresse, il faut économiser l’eau.",
+                "target": "Diante da seca, é preciso economizar água."
+              },
+              {
+                "source": "Cette taxe permettrait de financer les trains.",
+                "target": "Esse imposto permitiria financiar os trens."
+              },
+              {
+                "source": "Encore faut-il que les moyens suivent.",
+                "target": "Resta que haja recursos."
+              }
+            ],
+            "mistake": "Encore faut-il que pede subjonctif e inversão.",
+            "practice": "Defenda uma medida e antecipe uma objeção."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “Encore faut-il que chacun ___ sa part.”",
+              "choices": [
+                "fait",
+                "fasse",
+                "fera",
+                "faire"
+              ],
+              "answer": "fasse",
+              "tip": "Que + subjonctif.",
+              "id": "b2-ecologie-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "O que são “énergies renouvelables”?",
+              "choices": [
+                "energias renovadas uma vez",
+                "energias novas caras",
+                "combustíveis fósseis",
+                "energias renováveis"
+              ],
+              "answer": "energias renováveis",
+              "tip": "Sol, vento, água.",
+              "id": "b2-ecologie-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "un enjeu",
+                  "uma questão em jogo"
+                ],
+                [
+                  "la sécheresse",
+                  "a seca"
+                ],
+                [
+                  "les émissions",
+                  "as emissões"
+                ],
+                [
+                  "la sobriété",
+                  "a sobriedade no consumo"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Vocabulário ambiental.",
+              "id": "b2-ecologie-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Essa medida reduziria as emissões.”",
+              "tokens": [
+                "mesure",
+                "les",
+                "Cette",
+                "réduirait",
+                "émissions"
+              ],
+              "answer": "Cette mesure réduirait les émissions",
+              "tip": "Condicional.",
+              "id": "b2-ecologie-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é a posição?",
+              "speech": "Sans investissements, ces objectifs resteront des promesses",
+              "choices": [
+                "os objetivos já foram cumpridos",
+                "investir é inútil",
+                "sem investimento, não se cumprem",
+                "não há objetivos"
+              ],
+              "answer": "sem investimento, não se cumprem",
+              "tip": "Sans investissements.",
+              "id": "b2-ecologie-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “É urgente agir.”",
+              "answer": "Il est urgent d’agir",
+              "tip": "Il est urgent de.",
+              "id": "b2-ecologie-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Quanto mais esperarmos, mais caro será.”",
+              "answer": "Plus nous attendrons, plus ce sera cher",
+              "tip": "Plus…, plus….",
+              "id": "b2-ecologie-q7"
+            }
+          ]
+        },
+        {
+          "id": "b2-numerique",
+          "title": "La vie numérique",
+          "description": "Tecnologia e privacidade",
+          "goal": "Discutir usos e riscos da tecnologia",
+          "theory": {
+            "concept": "Para pesar prós e contras, conectores de concessão organizam o texto.",
+            "rule": "D’un côté… de l’autre… Certes… cependant… Les données personnelles, un logiciel, une mise à jour, le télétravail, l’intelligence artificielle, la désinformation.",
+            "examples": [
+              {
+                "source": "Mes données ont été divulguées.",
+                "target": "Meus dados foram vazados."
+              },
+              {
+                "source": "Le télétravail offre de la souplesse, mais isole.",
+                "target": "O trabalho remoto dá flexibilidade, mas isola."
+              },
+              {
+                "source": "N’oubliez pas la mise à jour.",
+                "target": "Não esqueça a atualização."
+              }
+            ],
+            "mistake": "Logiciel é software; ordinateur é computador.",
+            "practice": "Argumente sobre o uso do celular em aula."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "O que é uma “mise à jour”?",
+              "choices": [
+                "uma mudança de dia",
+                "uma atualização",
+                "um diário",
+                "uma senha"
+              ],
+              "answer": "uma atualização",
+              "tip": "Mise à jour = atualização.",
+              "id": "b2-numerique-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "Complete: “D’un côté, c’est pratique ; de l’___, c’est risqué.”",
+              "choices": [
+                "outre",
+                "autrui",
+                "un",
+                "autre"
+              ],
+              "answer": "autre",
+              "tip": "D’un côté… de l’autre.",
+              "id": "b2-numerique-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "un logiciel",
+                  "um programa"
+                ],
+                [
+                  "un mot de passe",
+                  "uma senha"
+                ],
+                [
+                  "les données",
+                  "os dados"
+                ],
+                [
+                  "le télétravail",
+                  "o trabalho remoto"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Vida digital.",
+              "id": "b2-numerique-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “É preciso proteger os dados pessoais.”",
+              "tokens": [
+                "faut",
+                "les",
+                "personnelles",
+                "Il",
+                "protéger",
+                "données"
+              ],
+              "answer": "Il faut protéger les données personnelles",
+              "tip": "Données é feminino plural.",
+              "id": "b2-numerique-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "Qual é o alerta?",
+              "speech": "Méfiez-vous des messages qui demandent votre mot de passe",
+              "choices": [
+                "trocar de computador",
+                "enviar a senha",
+                "desconfiar de pedidos de senha",
+                "apagar os programas"
+              ],
+              "answer": "desconfiar de pedidos de senha",
+              "tip": "Se méfier de.",
+              "id": "b2-numerique-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “As redes sociais mudaram a forma de se informar.”",
+              "answer": "Les réseaux sociaux ont changé la façon de s’informer",
+              "tip": "Façon de.",
+              "id": "b2-numerique-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “Quem controla essas informações?”",
+              "answer": "Qui contrôle ces informations",
+              "tip": "Qui.",
+              "id": "b2-numerique-q7"
+            }
+          ]
+        },
+        {
+          "id": "b2-education",
+          "title": "Repenser l’école",
+          "description": "Debater a educação",
+          "goal": "Discutir desigualdades e métodos de ensino",
+          "theory": {
+            "concept": "Falar de tendências pede verbos de variação e quantificadores.",
+            "rule": "La plupart des élèves + verbo no plural; une minorité de; de plus en plus de; les inégalités, l’échec scolaire, l’orientation, la formation continue.",
+            "examples": [
+              {
+                "source": "La plupart des élèves travaillent le soir.",
+                "target": "A maioria dos alunos estuda à noite."
+              },
+              {
+                "source": "De plus en plus d’adultes reprennent des études.",
+                "target": "Cada vez mais adultos voltam a estudar."
+              },
+              {
+                "source": "Les inégalités se creusent.",
+                "target": "As desigualdades aumentam."
+              }
+            ],
+            "mistake": "La plupart des + plural pede verbo no plural.",
+            "practice": "Proponha uma reforma e justifique com um dado."
+          },
+          "exercises": [
+            {
+              "type": "choice",
+              "prompt": "Complete: “La plupart des étudiants ___ favorables.”",
+              "choices": [
+                "est",
+                "sont",
+                "êtes",
+                "soit"
+              ],
+              "answer": "sont",
+              "tip": "Plural.",
+              "id": "b2-education-q1"
+            },
+            {
+              "type": "choice",
+              "prompt": "O que significa “les écarts se creusent”?",
+              "choices": [
+                "as diferenças somem",
+                "cavam-se buracos",
+                "os alunos se afastam da escola",
+                "as diferenças aumentam"
+              ],
+              "answer": "as diferenças aumentam",
+              "tip": "Se creuser = acentuar-se.",
+              "id": "b2-education-q2"
+            },
+            {
+              "type": "match",
+              "prompt": "Associe",
+              "pairs": [
+                [
+                  "de plus en plus",
+                  "cada vez mais"
+                ],
+                [
+                  "la scolarité",
+                  "a escolarização"
+                ],
+                [
+                  "le décrochage",
+                  "a evasão"
+                ],
+                [
+                  "l’apprentissage",
+                  "a aprendizagem"
+                ]
+              ],
+              "answer": "matched",
+              "tip": "Educação.",
+              "id": "b2-education-q3"
+            },
+            {
+              "type": "order",
+              "prompt": "Organize: “Cada vez menos jovens leem jornal.”",
+              "tokens": [
+                "moins",
+                "moins",
+                "jeunes",
+                "le",
+                "De",
+                "en",
+                "de",
+                "lisent",
+                "journal"
+              ],
+              "answer": "De moins en moins de jeunes lisent le journal",
+              "tip": "De moins en moins de.",
+              "id": "b2-education-q4"
+            },
+            {
+              "type": "listen",
+              "prompt": "O que se defende?",
+              "speech": "Il faudrait réduire le nombre d’élèves par classe",
+              "choices": [
+                "mais alunos por sala",
+                "menos aulas",
+                "turmas menores",
+                "escolas maiores"
+              ],
+              "answer": "turmas menores",
+              "tip": "Réduire le nombre.",
+              "id": "b2-education-q5"
+            },
+            {
+              "type": "speak",
+              "prompt": "Diga “A educação deveria ser acessível a todos.”",
+              "answer": "L’éducation devrait être accessible à tous",
+              "tip": "Devrait.",
+              "id": "b2-education-q6"
+            },
+            {
+              "type": "type",
+              "prompt": "Traduza: “As desigualdades começam antes da escola.”",
+              "answer": "Les inégalités commencent avant l’école",
+              "tip": "Avant l’école.",
+              "id": "b2-education-q7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-u1",
+      "number": "47",
       "title": "Style et nuance",
       "subtitle": "Estilo, inversão e subjuntivo refinado",
       "color": "#4f7cff",
@@ -16212,7 +17725,7 @@
     },
     {
       "id": "c1-u2",
-      "number": "44",
+      "number": "48",
       "title": "Lexique et sens",
       "subtitle": "Léxico, falsos cognatos e ironia",
       "color": "#57c7c1",
@@ -16589,7 +18102,7 @@
     },
     {
       "id": "c1-u3",
-      "number": "45",
+      "number": "49",
       "title": "Textes et discours",
       "subtitle": "Análise, escrita acadêmica e exposição oral",
       "color": "#ffb56b",
@@ -16963,7 +18476,7 @@
     },
     {
       "id": "c1-u4",
-      "number": "46",
+      "number": "50",
       "title": "Cultures francophones",
       "subtitle": "Francofonia, literatura e debate de ideias",
       "color": "#eb81ae",
@@ -17349,7 +18862,7 @@
     },
     {
       "id": "c2-u1",
-      "number": "47",
+      "number": "51",
       "title": "Précision",
       "subtitle": "Valores dos tempos, concordância e ritmo",
       "color": "#4f7cff",
@@ -17726,7 +19239,7 @@
     },
     {
       "id": "c2-u2",
-      "number": "48",
+      "number": "52",
       "title": "Lexique fin",
       "subtitle": "Parônimos, provérbios e evolução da língua",
       "color": "#57c7c1",
@@ -18102,7 +19615,7 @@
     },
     {
       "id": "c2-u3",
-      "number": "49",
+      "number": "53",
       "title": "Discours",
       "subtitle": "Retórica, tradução e crítica",
       "color": "#ffb56b",
@@ -18485,7 +19998,7 @@
     },
     {
       "id": "c2-u4",
-      "number": "50",
+      "number": "54",
       "title": "Maîtrise",
       "subtitle": "Registro, ortografia e preparação final",
       "color": "#eb81ae",

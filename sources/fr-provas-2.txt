@@ -849,3 +849,98 @@ Les résultats sortiront vendredi. | Les résultats sortiront samedi. | Les rés
 Fui aprovado na prova. | J’ai réussi l’examen. | J’ai passé l’examen. | J’ai réussir l’examen. | J’ai réuni l’examen.
 Sans travail, on risque d’___. | échouer | échoué | échec | échange
 Il prépare sa licence à Lyon. | Il prépare sa licence à Dijon. | Il prépare sa valise à Lyon. | Elle prépare sa licence à Lyon.
+@b2-temps-simultaneite
+Aussitôt qu’il ___ parti, le calme est revenu. | fut | soit | sera-t-il | être
+Tu peux rester jusqu’à ce que la pluie ___. | cesse | cessera | cesserait | cesser
+Dès que j’aurai fini, je vous écrirai. | Dès que j’ai fini, je vous écris. | Dès que j’aurai faim, je vous écrirai. | Dès que j’aurai fini, je vous le dirai.
+Enquanto uns aplaudem, outros protestam. | Tandis que les uns applaudissent, d’autres protestent. | Jusqu’à ce que les uns applaudissent, d’autres protestent. | Avant que les uns applaudissent, les autres protestent. | Tant les uns applaudissent que protestent.
+Préviens-moi avant que tu ___. | partes | pars | partiras | partir
+Après qu’il a parlé, la salle s’est vidée. | Après qu’il a pleuré, la salle s’est vidée. | Avant qu’il ait parlé, la salle s’est vidée. | Après qu’il a parlé, la salle s’est agitée.
+
+@b2-condition
+Vous serez remboursé à condition que vous ___ le reçu. | gardiez | gardez hier | garderez | garder
+Sauf si tu ___ un autre avis, je réserve. | as | aies à | auras-tu | avoir
+Pourvu qu’il fasse beau demain ! | Pourvu qu’il fasse chaud demain ! | Pourvu qu’il fasse beau dimanche ! | Pourvu qu’elle fasse beau demain !
+Irei, a não ser que esteja doente. | J’irai, à moins que je sois malade. | J’irai, au cas où je sois malade. | J’irai, pourvu que je sois malade. | J’irai, à moins que je serai malade.
+En admettant qu’il ___ raison, que fait-on ? | ait | a | aura | avait
+Emporte la clé au cas où je serais absent. | Emporte la clé au cas où je serais en retard. | Apporte la clé au cas où je serais absent. | Emporte la carte au cas où je serais absent.
+
+@b2-consequence
+Elle était ___ émue qu’elle n’a rien dit. | si | tant | tel | beaucoup
+Il y a eu tellement ___ pluie que la fête est annulée. | de | la | des | d’un
+Il est si fatigué qu’il s’endort debout. | Il est si fâché qu’il s’endort debout. | Il était si fatigué qu’il s’endormait debout. | Il est si fatigué qu’il s’endort à table.
+O som era tão alto que saímos. | Le son était si fort que nous sommes partis. | Le son était tant fort que nous sommes partis. | Le son était si fort pour que nous partons. | Le son était trop fort que nous sommes partis.
+Parlez de sorte que tous vous ___. (objetivo) | entendent | entendront | entendaient-ils | entendre
+Le sujet est trop vaste pour être traité ici. | Le sujet est très vaste et sera traité ici. | Le sujet est trop vague pour être traité ici. | Le projet est trop vaste pour être traité ici.
+
+@b2-relatifs-composes
+Le médecin à ___ je me suis adressé est absent. | qui | quoi | dont | que
+Voici les conditions sous ___ nous acceptons. | lesquelles | lesquels | laquelle | auxquelles
+C’est la ville à laquelle je pense. | C’est la ville dans laquelle je danse. | C’est la villa à laquelle je pense. | C’est le village auquel je pense.
+O motivo pelo qual liguei é simples. | La raison pour laquelle j’ai appelé est simple. | La raison pour lequel j’ai appelé est simple. | La raison dont j’ai appelé est simple. | La raison par quoi j’ai appelé est simple.
+Le pont près ___ nous habitons est fermé. | duquel | dont | auquel | lequel
+Les amis avec lesquels je voyage sont belges. | Les amis chez lesquels je voyage sont belges. | Les amis avec lesquels je voyageais sont belges. | L’ami avec lequel je voyage est belge.
+
+@b2-negation-complexe
+Il travaille sans que personne ___ l’aide. | ne soit là pour | est là pour | sera là pour | être là pour
+Je ne connais ni l’auteur ___ le titre. | ni | et | pas | ou
+Personne n’a rien dit. | Personne n’a rien fait. | Quelqu’un a tout dit. | Personne n’a rien lu.
+Nem um nem outro me convence. | Ni l’un ni l’autre ne me convainc. | Ni l’un ni l’autre me convainc pas. | L’un et l’autre ne pas convaincu. | Ni un ni autre convainquent je.
+Partez avant qu’il ne ___ trop tard. | soit | est | sera-t-il | être
+Il n’a pas plus d’idées que moi. | Il n’a plus d’idées, comme moi. | Il a plus d’idées que moi. | Il n’a pas plus de dés que moi.
+
+@b2-se-faire
+Il s’est fait ___ par son patron. | critiquer | critiqué | critiquait | critique de
+Cette expression ne ___ plus aujourd’hui. | s’emploie | se emploie-t | emploie soi | s’employer
+Je vais faire vérifier les freins. | Je vais vérifier les freins. | Je vais faire vérifier les pneus. | Je viens de faire vérifier les freins.
+Ela se fez entender. | Elle s’est fait comprendre. | Elle s’est faite comprendre. | Elle a fait se comprendre. | Elle s’est fait comprise.
+Les enfants, ça se ___ surveiller. | doit | devoir à | devant | dû
+Il s’est laissé convaincre. | Il s’est laissé vaincre. | Il a laissé convaincre. | Elle s’est laissé convaincre.
+
+@b2-reunion
+Pouvez-vous nous ___ un bref état des lieux ? | dresser | dessiner à | poser de | tirer
+Le point est reporté ___ de temps. | faute | faux | défaut à | manque
+La séance est levée. | La séance est élevée. | La séance est levée tôt. | La séance est ouverte.
+Alguém tem alguma objeção? | Quelqu’un a-t-il une objection ? | Quelqu’un a une objet ? | A-t-on quelqu’un d’objecter ? | Est-ce qu’aucun objecte pas ?
+Je vous propose ___ voter. | de | à | que | pour que
+Nous devons respecter le délai. | Nous devons respecter le détail. | Nous avons respecté le délai. | Vous devez respecter le délai.
+
+@b2-lettre-formelle
+Je me permets de vous écrire ___ solliciter un report. | afin de | afin que | pour que de | à fin
+Je reste à votre ___ pour toute question. | disposition | disposé | dispense | dépôt
+Je vous remercie de l’attention portée à ma demande. | Je vous remercie de l’attestation portée à ma demande. | Je vous remercie de l’attention portée à votre demande. | Je vous remercie de l’intention portée à ma demande.
+Em resposta à sua carta de 2 de maio. | En réponse à votre courrier du 2 mai. | À réponse de votre courrier en 2 mai. | En répondant votre courrier au 2 mai. | Suite de courir votre 2 mai.
+Je vous saurais gré de me ___ parvenir ce document. | faire | fait | fasse | fais
+Veuillez agréer mes sincères salutations. | Veuillez agréer mes sincères félicitations. | Veuillez accepter mes sincères excuses. | Voulez-vous agréer mes salutations ?
+
+@b2-negociation
+Pouvez-vous nous faire un ___ avant vendredi ? | devis | devise à | divise | devoir
+En ___ d’un paiement rapide, nous offrons 3 %. | échange | change de | retour à | prix
+Ce n’est pas négociable. | Ce n’est pas négligeable. | C’est négociable. | Ce n’est plus négociable.
+Precisamos de mais tempo para decidir. | Il nous faut plus de temps pour décider. | Il faut à nous plus temps de décider. | Nous faut plus de temps décider. | Il nous manque de décider le temps plus.
+Acceptez-vous de ___ un effort sur le délai ? | faire | donner | fait | ferai
+Nous restons ouverts à la discussion. | Nous restons ouverts à la discrétion. | Nous sommes restés ouverts à la discussion. | Vous restez ouverts à la discussion.
+
+@b2-ecologie
+Le réchauffement ___ est au cœur du débat. | climatique | climat de | climatisé | climatiquement
+Cette loi vise ___ limiter les déchets. | à | de | pour que | en
+Les émissions ont baissé de dix pour cent. | Les émissions ont monté de dix pour cent. | Les émissions ont baissé de deux pour cent. | Les missions ont baissé de dix pour cent.
+Não basta reciclar; é preciso consumir menos. | Recycler ne suffit pas ; il faut consommer moins. | Il ne suffit recycler ; il faut moins de consommer. | Recycler n’est pas assez de ; faut consommer moins que. | On ne suffit pas de recycler ; consommer faut moins.
+Plus on trie, ___ on jette. | moins | plus de | mieux de | peu
+C’est un enjeu majeur pour notre génération. | C’est un jeu majeur pour notre génération. | C’est un enjeu mineur pour notre génération. | C’est un enjeu majeur pour notre région.
+
+@b2-numerique
+Il est difficile de se passer ___ téléphone. | de son | à son | son de | par son
+Ce site collecte des ___ sans prévenir. | données | donneurs | dons de | dates de soi
+La connexion est très lente. | La connexion est très longue. | La collection est très lente. | La connexion était très lente.
+Ele passa horas diante da tela. | Il passe des heures devant l’écran. | Il passe des heures devant l’écrin. | Il passe les heures avant l’écran. | Il dépense heures à l’écran devant.
+Certes, l’outil est utile ; ___, il a des limites. | cependant | parce que | de sorte que | pourvu que
+Vérifiez la source avant de partager. | Vérifiez la souris avant de partager. | Vérifiez la source avant de partir. | Vérifie la source avant de partager.
+
+@b2-education
+Les résultats sont loin d’être à la ___ des attentes. | hauteur | haut de | hausse | haute
+De plus en plus ___ parents s’inquiètent. | de | des | les | à
+Le nombre d’inscrits a doublé. | Le nombre d’inscrits a douté. | Le nombre d’inscrits a diminué. | Le nom des inscrits a doublé.
+Nem todos têm as mesmas oportunidades. | Tous n’ont pas les mêmes chances. | Tous ont pas les mêmes de chances. | Ni tous ont les mêmes chances. | Pas tous avoir même chance.
+Il importe que l’école ___ à chacun. | s’adapte | adapte-t | s’adaptera | s’adapter
+La formation continue se développe. | La formation continue se dégrade. | La fondation continue se développe. | La formation commune se développe.

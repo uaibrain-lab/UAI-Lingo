@@ -549,3 +549,63 @@ Dans leur appartement, Malik, Jade et Tom ont fixé des règles : le loyer est d
 Après le bac, Yasmine voulait devenir vétérinaire. Elle a échoué une première fois au concours, puis elle a changé de méthode : des fiches courtes et des révisions régulières. L’année suivante, elle a réussi.
 ? O que aconteceu na primeira tentativa? | Não passou | Passou em primeiro | Não se inscreveu | Mudou de curso => Elle a échoué une première fois
 ? O que ela mudou? | O método de estudo | A profissão desejada | A cidade | A escola => elle a changé de méthode
+
+@b2-temps-simultaneite
+Le chantier avance par étapes. Une fois que les fondations auront séché, les maçons monteront les murs, tandis que les électriciens prépareront les plans. Rien ne sera livré avant que la sécurité ait été vérifiée.
+? O que os eletricistas farão enquanto sobem as paredes? | Preparar os planos | Instalar as tomadas | Verificar a segurança | Esperar a secagem => les électriciens prépareront les plans
+? Qual é a condição para a entrega? | A segurança ter sido verificada | As paredes prontas apenas | O pagamento | A aprovação dos pedreiros => avant que la sécurité ait été vérifiée
+
+@b2-condition
+La bibliothèque prête des ordinateurs aux étudiants, à condition qu’ils laissent une caution. Le prêt dure une semaine, à moins qu’un autre lecteur n’en fasse la demande avant.
+? O que o estudante precisa deixar? | Uma caução | Um documento original | O próprio computador | Uma carta => qu’ils laissent une caution
+? O que pode mudar o prazo de uma semana? | Outro leitor pedir antes | O estudante pedir extensão | Uma greve | A caução maior => à moins qu’un autre lecteur n’en fasse la demande
+
+@b2-consequence
+La demande a tellement augmenté que l’usine tourne jour et nuit. Les stocks restent pourtant insuffisants, si bien que les clients doivent patienter trois mois.
+? Por que a fábrica funciona dia e noite? | A procura aumentou muito | Os estoques sobram | Há uma greve | Os clientes cancelaram => La demande a tellement augmenté
+? Qual é a consequência para os clientes? | Esperar três meses | Pagar mais | Receber em uma semana | Mudar de fornecedor => les clients doivent patienter trois mois
+
+@b2-relatifs-composes
+Le colloque auquel participe Mme Roche porte sur l’eau. Plusieurs chercheurs, parmi lesquels deux Brésiliens, présenteront des études sans lesquelles le débat resterait théorique.
+? Sobre o que é o colóquio? | A água | A energia | O ensino | A saúde => porte sur l’eau
+? Que papel têm os estudos? | Impedem que o debate fique teórico | Encerram o debate | Criticam o colóquio | São apenas teóricos => sans lesquelles le débat resterait théorique
+
+@b2-negation-complexe
+La réforme a été votée sans que les usagers soient consultés. Ni les associations ni les syndicats n’ont été reçus, et l’on craint que la colère ne monte.
+? Os usuários foram consultados? | Não | Sim, todos | Só por meio das associações | Só os sindicalizados => sans que les usagers soient consultés
+? O que se teme? | Que a revolta cresça | Que a revolta acabe | Que a lei caia | Que os sindicatos aceitem => que la colère ne monte
+
+@b2-se-faire
+En rentrant de voyage, les Blanc ont découvert qu’ils s’étaient fait cambrioler. Ils ont fait changer la serrure le jour même et se sont fait aider par leurs voisins.
+? O que aconteceu na ausência da família? | A casa foi arrombada | O carro foi roubado | Os vizinhos se mudaram | A fechadura quebrou sozinha => ils s’étaient fait cambrioler
+? O que fizeram com a fechadura? | Mandaram trocar | Trocaram eles mesmos | Deixaram quebrada | Venderam => Ils ont fait changer la serrure
+
+@b2-reunion
+La réunion a commencé à neuf heures. Après un tour de table, l’équipe a examiné le budget, puis reporté la question des recrutements faute de temps. M. Sy rédigera le compte rendu.
+? Que assunto foi adiado? | As contratações | O orçamento | A ata | A pauta inteira => reporté la question des recrutements
+? Por que foi adiado? | Falta de tempo | Falta de dinheiro | Ausência do chefe | Desacordo => faute de temps
+
+@b2-lettre-formelle
+Objet : demande de stage. Madame, étudiante en troisième année, je souhaite effectuer un stage de deux mois dans votre service à partir de juin. Vous trouverez ci-joint mon CV. Je reste à votre disposition pour un entretien.
+? Qual é a duração do estágio pedido? | Dois meses | Três anos | Três meses | Seis meses => un stage de deux mois
+? O que vai anexo? | O currículo | A carta de recomendação | O histórico | O atestado => ci-joint mon CV
+
+@b2-negociation
+Le fournisseur refusait de baisser ses prix. L’acheteuse a alors proposé un contrat de deux ans en échange d’une remise. Après réflexion, il a accepté cinq pour cent.
+? O que a compradora ofereceu em troca do desconto? | Um contrato de dois anos | Pagamento à vista | Uma compra única maior | Propaganda => un contrat de deux ans en échange d’une remise
+? Qual foi o desfecho? | O fornecedor aceitou cinco por cento | Ele recusou tudo | Aceitou dez por cento | A negociação foi adiada => il a accepté cinq pour cent
+
+@b2-ecologie
+La ville veut bannir les voitures du centre. Ses partisans invoquent la qualité de l’air ; les commerçants, eux, redoutent une chute des ventes. Une période d’essai de six mois a été décidée.
+? O que os comerciantes temem? | Queda nas vendas | Ar mais poluído | Mais carros | Falta de estacionamento para eles => redoutent une chute des ventes
+? Que decisão foi tomada? | Um período de teste de seis meses | Proibição definitiva | Arquivamento do plano | Um plebiscito => Une période d’essai de six mois
+
+@b2-numerique
+Depuis qu’elle travaille à distance, Claire gagne deux heures par jour. Elle reconnaît pourtant que les échanges informels lui manquent et qu’elle a du mal à couper le soir.
+? O que ela ganha trabalhando de casa? | Duas horas por dia | Um salário maior | Mais colegas | Um computador => Claire gagne deux heures par jour
+? Qual é uma dificuldade? | Desligar-se à noite | Ligar o computador | Acordar cedo | Falar com clientes => elle a du mal à couper le soir
+
+@b2-education
+Une enquête récente montre que le décrochage touche surtout les lycéens qui travaillent. Plusieurs établissements proposent désormais des horaires aménagés, avec des résultats encourageants.
+? Quem é mais afetado pela evasão? | Alunos do ensino médio que trabalham | Alunos do fundamental | Professores | Universitários => surtout les lycéens qui travaillent
+? Que solução é testada? | Horários adaptados | Turmas maiores | Menos matérias | Bolsas em dinheiro => des horaires aménagés
