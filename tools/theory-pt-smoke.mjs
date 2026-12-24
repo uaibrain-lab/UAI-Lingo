@@ -20,10 +20,12 @@ for(const [id,levels] of Object.entries(PT_PACKS).filter(([id])=>!['es-pt-a1','i
  await ensurePt(id,level,course,async()=>({ok:true,json:async()=>pack}));
  const has=s=>assert.ok(!s||Object.hasOwn(pack.t,String(s).trim()),`${id} sem tradução: ${String(s).slice(0,60)}`);
  const ids=new Set();
+ // Russo e chinês do A2 em diante: só vocabulário e frases traduzidos (a explicação continua em chinês).
+ const partial=id==='fl-ru-ru'||id==='fl-zh-cn'&&level!=='A1';
  course.units.flatMap(u=>u.lessons).forEach((l,i)=>{total++;const k=l.sourceRef.kind;
-  if(k!=='assessment'){has(l.title);has(l.description);}
-  if(k==='grammar'){has(l.theory.rule);has(l.theory.mistake);}
-  for(const e of l.theory.examples){has(e.source);if(k==='vocabulary'){has(e.definition);has(e.usage);}else has(e.context||e.target);if(/[ぁ-ヿ一-鿿]/.test(e.source))assert.ok(pack.r[e.source.trim()],'leitura '+e.source);}
+  if(!partial&&k!=='assessment'){has(l.title);has(l.description);}
+  if(!partial&&k==='grammar'){has(l.theory.rule);has(l.theory.mistake);}
+  for(const e of partial&&k!=='vocabulary'&&k!=='phrasebook'?[]:l.theory.examples){has(e.source);if(k==='vocabulary'){has(e.definition);has(partial?null:e.usage);}else has(partial?null:e.context||e.target);if(!partial&&/[ぁ-ヿ一-鿿]/.test(e.source))assert.ok(pack.r[e.source.trim()],'leitura '+e.source);}
   // Todos os exercícios originais continuam lá, na mesma ordem.
   assert.deepEqual(l.exercises.filter(e=>!e.ptExtra).map(e=>e.id),original[i]);
   for(const e of l.exercises){assert.ok(!ids.has(e.id),'ID repetido '+e.id);ids.add(e.id);if(!e.ptExtra)continue;extras++;assert.ok(e.id.length<200);

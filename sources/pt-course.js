@@ -10,7 +10,7 @@ export function parseGrammar(raw){
    examples=lines.filter(l=>l.startsWith('= ')).map(l=>{const [source,target]=l.slice(2).split(' | ');return {source,target};});
   const rule=lines.filter(l=>!/^(# |! |= )/.test(l)).join('\n').trim();return [key.trim(),{concept,rule,mistakes,examples}];}));
 }
-export function ptCourse({dir,courseId,keyPattern,lang,languageName,wrongItems=[]}){
+export function ptCourse({dir,courseId,keyPattern,lang,languageName,wrongItems=[],packLevels=[]}){
  const read=name=>{const url=new URL(name,dir);return existsSync(url)?readFileSync(url,'utf8'):'';};
  const grammar=new Map(LEVELS.flatMap(level=>[...parseGrammar(read(`grammar-${level}.txt`))]));
 function addGrammar(units){
@@ -113,6 +113,6 @@ function addReview(units){
  }
 }
 
- return {courseId,grammar,lectures,unitTests,ptPack,apply(units){addGrammar(units);addLectures(units);addTests(units);addReview(units);},
+ return {courseId,packLevels,grammar,lectures,unitTests,ptPack,apply(units){addGrammar(units);addLectures(units);addTests(units);addReview(units);},
   applyTexts(units){addLectures(units);addTests(units);addReview(units);}};
 }
