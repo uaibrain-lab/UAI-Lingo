@@ -1,0 +1,165 @@
+@grammar-congiuntivo-imperfetto
+# Congiuntivo imperfetto
+É o "se eu fosse, se tivesse": hipóteses, depois de principal no passado e de *vorrei che*.
+
+parlassi, parlassi, parlasse, parlassimo, parlaste, parlassero (-ere: -essi; -ire: -issi). Essere: fossi, fossi, fosse, fossimo, foste, fossero.
+! Se potrei, viaggerei. → Se potessi, viaggerei.
+! Pensavo che tu eri partito. → Pensavo che tu fossi partito.
+= Se potessi, viaggerei in tutto il mondo. | Se eu pudesse, viajaria o mundo todo.
+= Pensavo che tu fossi già partito. | Achei que você já tivesse ido.
+= Vorrei che fosse sempre estate. | Queria que fosse sempre verão.
+@grammar-congiuntivo-trapassato
+# Congiuntivo trapassato
+**avessi / fossi + particípio**: "tivesse feito". Usa-se na hipótese irreal do passado e para o que era anterior a outro passado.
+! Se avrei saputo, sarei venuto. → Se avessi saputo, sarei venuto.
+! Credevo che hanno finito. → Credevo che avessero finito.
+= Se avessi saputo, sarei venuto prima. | Se eu tivesse sabido, teria vindo antes.
+= Credevo che fossero già partiti. | Achei que já tivessem ido embora.
+= Se avessi studiato, avresti passato l'esame. | Se tivesse estudado, teria passado na prova.
+@grammar-concordanza-congiuntivo
+# Concordância com o congiuntivo
+| principal | simultâneo | anterior |
+|---|---|---|
+| presente (penso) | sia / dica | abbia detto |
+| passado (pensavo) | fosse / dicesse | avesse detto |
+! Penso che lui dicano la verità. → Penso che lui dica la verità. Concorde com o sujeito.
+! Pensavo che lui dicessero la verità. → Pensavo che lui dicesse la verità.
+= Penso che lui dica la verità. | Acho que ele diz a verdade.
+= Penso che lui abbia detto la verità. | Acho que ele disse a verdade.
+= Pensavo che lui dicesse la verità. | Achei que ele dizia a verdade.
+= Pensavo che lui avesse detto la verità. | Achei que ele tinha dito a verdade.
+@grammar-andare-gerundio
+# Andare + gerúndio
+Processo gradual, como "vai melhorando": *La situazione va migliorando*. Diferente de *stare* + gerúndio, que mostra o instante, **andare** destaca a evolução.
+! Vado a migliorando. → Vado migliorando. Sem a.
+= La situazione va migliorando. | A situação vai melhorando.
+= Il tempo andava peggiorando. | O tempo ia piorando.
+@grammar-venire-gerundio
+# Venire + gerúndio
+"Venho fazendo": ação repetida ou contínua, com ênfase. É mais formal e menos frequente que no português.
+! Vengo a dicendo. → Vengo dicendo. Sem a.
+= Ti vengo dicendo da mesi di fare attenzione. | Há meses venho te dizendo para tomar cuidado.
+@grammar-connettivi-avanzati
+# Conectores avançados
+- **bensì**: mas sim (depois de negação);
+- **eppure**: e no entanto;
+- **anzi**: pelo contrário, aliás;
+- **ciononostante, nondimeno**: apesar disso;
+- **ovvero, ossia**: ou seja.
+! È rosso, bensì blu. → Non è rosso, bensì blu. Bensì exige negação antes.
+= Non è pigro, bensì molto metodico. | Ele não é preguiçoso, e sim muito metódico.
+= Avevo studiato molto, eppure non ho passato l'esame. | Estudei muito e mesmo assim não passei.
+= Non mi piace, anzi lo detesto. | Não gosto, aliás detesto.
+@grammar-coesione-testuale
+# Coesão textual
+- **anáfora**: retomar com pronome ou sinônimo;
+- **catáfora**: antecipar (*Lo vedo che sei triste*);
+- **elipse**: omitir o que se recupera;
+- **léxico e conectores**: ligam as frases.
+! Marco ha comprato un libro. Il quaderno era interessante. → Il libro era interessante. A retomada precisa apontar para a mesma coisa.
+= Ho comprato un libro. L'ho letto in due giorni. | Comprei um livro. Li em dois dias.
+@grammar-registro-formale
+# Registro formal
+Trate por **Lei** (verbo na 3ª pessoa), use o congiuntivo, evite gírias e use fórmulas como *La ringrazio*, *Distinti saluti*. Pronomes de cortesia podem vir com maiúscula (*La, Le, Sua*).
+! Ti ringrazio (in una mail formale). → La ringrazio.
+= La ringrazio per la Sua disponibilita. | Agradeço a sua disponibilidade.
+= Le sarei grato se volesse rispondermi. | Eu lhe ficaria grato se me respondesse.
+@grammar-modi-di-dire
+# Expressões idiomáticas
+- *In bocca al lupo!*: boa sorte (responde-se *Crepi!*);
+- *Acqua in bocca!*: bico calado;
+- *Essere al verde*: estar sem dinheiro;
+- *Non vedere l'ora*: mal poder esperar;
+- *Piovere a catinelle*: chover a cântaros.
+! In bocca di lupo! → In bocca al lupo!
+= In bocca al lupo per l'esame! | Boa sorte na prova!
+= Sono al verde questo mese. | Estou sem grana este mês.
+= Non vedo l'ora di vederti! | Não vejo a hora de te ver!
+@grammar-espressioni-colloquiali
+# Expressões coloquiais
+- *Dai!*: vamos! / não acredito!
+- *Figurati!*: imagina!
+- *Magari!*: quem me dera
+- *Boh!*: sei lá
+- *Mica male!*: nada mal
+- *Ci sta*: faz sentido
+! Figurati! (a un professore) → Si figuri! Forma respeitosa.
+! Magari piove. (per dire "forse") → Forse piove. Magari sobretudo expressa desejo.
+= Dai, andiamo al cinema! | Vamos, bora ao cinema!
+= Hai visto la partita? — Magari! Ero al lavoro. | Viu o jogo? — Quem dera! Eu estava no trabalho.
+= — Grazie mille! — Figurati! | — Muito obrigado! — Imagina!
+@grammar-proverbi-italiani
+# Provérbios
+- *Chi dorme non piglia pesci*: Deus ajuda quem cedo madruga;
+- *Chi va piano va sano e va lontano*: devagar se vai ao longe;
+- *Tra il dire e il fare c'è di mezzo il mare*: falar é fácil;
+- *Non tutto il male viene per nuocere*: há males que vêm para o bem;
+- *Paese che vai, usanza che trovi*: cada terra com seu uso.
+! Chi non dorme piglia pesci. → Chi dorme non piglia pesci. A forma é fixa.
+! Meglio mai che tardi. → Meglio tardi che mai.
+= Chi dorme non piglia pesci: alzati presto e mettiti a studiare! | Deus ajuda quem cedo madruga: levante e vá estudar!
+= Non preoccuparti: non tutto il male viene per nuocere. | Não se preocupe: há males que vêm para o bem.
+= Ho consegnato il progetto in ritardo, ma meglio tardi che mai! | Entreguei o projeto atrasado, mas antes tarde do que nunca!
+@grammar-struttura-argomentativa
+# Texto argumentativo
+1. tema e tese;
+2. argumentos com exemplos e dados;
+3. objeções;
+4. resposta às objeções;
+5. conclusão.
+
+Conectores: *innanzitutto, inoltre, infatti, d'altra parte, tuttavia, in conclusione*.
+! Saltare dalla tesi alla conclusione senza argomenti. → Sviluppare almeno due argomenti. A tese precisa de sustentação.
+= In questo saggio sosterrò che lo studio delle lingue straniere è fondamentale. Innanzitutto... Inoltre... Tuttavia alcuni obiettano che... Ma queste obiezioni non tengono conto di... | Neste ensaio defenderei que estudar línguas é fundamental. Primeiro... Além disso... Contudo, há quem objete... Mas essas objeções não consideram...
+@grammar-controargomentazione
+# Contra-argumentação
+Reconheça a objeção e responda: *È vero che..., tuttavia...*; *Si potrebbe obiettare che..., ma in realtà...* O tom continua respeitoso.
+! Ignorare le obiezioni. → Affrontarle e confutarle. Ignorar enfraquece a tese.
+= È vero che l'intelligenza artificiale può sostituire alcuni lavori, tuttavia ne creerà di nuovi. | É verdade que a inteligência artificial pode substituir alguns trabalhos, mas criará outros.
+@grammar-sfumature
+# Nuances entre sinônimos
+- *vedere / guardare / osservare*: ver, olhar, observar;
+- *dire / affermare / dichiarare*: cada vez mais formal;
+- *contento / felice / euforico*: cada vez mais intenso;
+- *casa / abitazione / dimora*: registro cada vez mais alto.
+! Ho visto il panorama con attenzione. → Ho osservato il panorama. Para atenção, osservare.
+= Ho osservato il quadro per ore. | Observei o quadro por horas.
+@grammar-tempi-narrativi
+# Tempos da narrativa
+- **imperfetto**: cenário;
+- **passato remoto**: fatos que fazem a história andar;
+- **trapassato**: o que veio antes.
+! Usare solo il passato prossimo per narrare. → Alternare imperfetto, passato remoto e trapassato. É o padrão literário.
+= Era una notte buia e tempestosa. All'improvviso, un lampo illuminò la stanza. Qualcuno era entrato. | Era uma noite escura e de tempestade. De repente, um relâmpago iluminou o quarto. Alguém tinha entrado.
+@grammar-descrizione-letteraria
+# Descrição literária
+Use os cinco sentidos, poucos adjetivos precisos, comparações, metáforas, personificação (*il vento sussurrava*) e sinestesia. **Mostre** em vez de só afirmar.
+! Era bello. → Colline verdi si estendevano a perdita d'occhio. Detalhe concreto descreve melhor.
+= Il sole al tramonto tingeva il cielo di arancione e viola. Un vento tiepido portava il profumo del mare. | O sol poente tingia o céu de laranja e roxo. Um vento morno trazia o cheiro do mar.
+@grammar-passato-remoto
+# Passato remoto
+O passado "literário", de fatos sem ligação com o presente.
+
+parlai, parlasti, parlò, parlammo, parlaste, parlarono. Irregulares frequentes: fui, ebbi, feci, dissi, scrissi, nacqui, lessi. No Norte fala-se mais o passato prossimo; no Sul o remoto é comum.
+! Ieri andiedi al cinema. → Ieri andai al cinema. Andare é regular: andai.
+= Dante nacque a Firenze nel 1265. | Dante nasceu em Florença em 1265.
+= Lessi quel libro l'estate scorsa. (Sud) | Li aquele livro no verão passado.
+= Fecero tutto il possibile per aiutarci. | Fizeram todo o possível para nos ajudar.
+@grammar-linguaggio-giornalistico
+# Linguagem jornalística
+Títulos sem artigo, estilo nominal (*Allarme per l'economia*), particípios absolutos (*Concluso il vertice, il premier ha parlato*) e vocabulário do setor (*vertice, manovra, decreto*).
+! Usare il linguaggio colloquiale in un articolo. → Mantenere un registro formale e oggettivo.
+= Crisi di governo: il Presidente sale al Quirinale. | Crise de governo: o Presidente vai ao Quirinal.
+= Firmato l'accordo, le parti hanno rilasciato dichiarazioni. | Assinado o acordo, as partes deram declarações.
+@grammar-titoli
+# Manchetes
+Curtas, muitas vezes sem artigo e sem verbo, ou no presente histórico (*Crolla il governo*). Podem usar metáforas e jogos de palavras.
+! Titolo lungo e descrittivo. → Titolo breve e incisivo. É o estilo de manchete.
+= Crolla la Borsa: persi 50 miliardi. | Bolsa despenca: 50 bilhões perdidos.
+= Mafia, maxi-operazione: 50 arresti. | Máfia: megaoperação prende 50.
+@grammar-discorso-riportato
+# Discurso relatado na imprensa
+O **condicional** marca informação não confirmada: *Il ministro avrebbe dichiarato* (teria declarado). Citação direta vai entre aspas. Verbos: affermare, dichiarare, sostenere, riferire.
+! Il ministro ha detto che si dimetterà. (non confermato) → Il ministro avrebbe detto che si dimetterà. O condicional mostra cautela.
+= Secondo fonti vicine al governo, il premier si dimetterebbe entro domani. | Segundo fontes próximas ao governo, o premiê renunciaria até amanhã.
+= "Non abbiamo nulla da nascondere", ha dichiarato il portavoce. | "Não temos nada a esconder", declarou o porta-voz.

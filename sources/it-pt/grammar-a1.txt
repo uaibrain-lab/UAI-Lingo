@@ -1,0 +1,311 @@
+@grammar-essere
+# O verbo essere (ser/estar)
+**Essere** descreve pessoas, lugares, coisas e estados: identidade (*Io sono Marco*), nacionalidade (*Lei è italiana*), profissão (*Lui è medico*) e estado de ânimo (*Siamo felici*).
+
+io sono · tu sei · lui/lei è · noi siamo · voi siete · loro sono
+
+É irregular e precisa ser memorizado. Antes de profissão sem adjetivo não se usa artigo.
+! Io sono medico. → Sono medico. O pronome sujeito costuma ser omitido.
+! Lui è un medico. → Lui è medico. Profissão vai sem artigo.
+= Io sono uno studente. | Eu sou estudante.
+= Lei è molto simpatica. | Ela é muito simpática.
+= Noi siamo a Roma. | Nós estamos em Roma.
+@grammar-avere
+# O verbo avere (ter)
+**Avere** indica posse, idade e sensações físicas (*Ho fame, sete, caldo, freddo, sonno*). Também é auxiliar do passado: *Ho mangiato*.
+
+io ho · tu hai · lui/lei ha · noi abbiamo · voi avete · loro hanno
+
+O **h** é mudo, mas obrigatório na escrita: *ho* (tenho) e *o* (ou) são diferentes.
+! Sono 20 anni. → Ho 20 anni. A idade se diz com avere.
+! O mangiato la pizza. → Ho mangiato la pizza. O verbo leva h.
+= Ho due fratelli. | Tenho dois irmãos.
+= Quanti anni hai? | Quantos anos você tem?
+= Ho fame. Andiamo a mangiare? | Estou com fome. Vamos comer?
+@grammar-pronomi-soggetto
+# Pronomes sujeito
+io · tu · lui/lei/Lei · noi · voi · loro
+
+Em geral são **omitidos**, porque a terminação do verbo já mostra a pessoa: *Parlo italiano*. Aparecem para contraste (*Io vado al cinema, tu resti a casa*) ou ênfase.
+
+**Lei** é o tratamento formal (o senhor, a senhora) e pede o verbo na 3ª pessoa do singular.
+! Io parlo italiano ogni volta. → Parlo italiano. Sem contraste, o pronome sobra.
+! Tu come ti chiami? (a un professore) → Lei come si chiama? Com desconhecidos e superiores usa-se Lei.
+= Parlo italiano. | Falo italiano.
+= Io preferisco il caffè, lei preferisce il tè. | Eu prefiro café, ela prefere chá.
+= Lei come si chiama? | Como o senhor (a senhora) se chama?
+@grammar-articoli-determinativi
+# Artigos definidos
+O artigo muda com o gênero, o número e **o som inicial** da palavra.
+
+| | singular | plural |
+|---|---|---|
+| masc. + consoante simples | il libro | i libri |
+| masc. + s+consoante, z, gn, ps, x, y | lo studente | gli studenti |
+| masc. + vogal | l'amico | gli amici |
+| femin. + consoante | la casa | le case |
+| femin. + vogal | l'amica | le amiche |
+! Il studente → Lo studente. Antes de s+consoante usa-se lo.
+! I amici → Gli amici. Antes de vogal o plural masculino é gli.
+= Il libro è sul tavolo. | O livro está na mesa.
+= Lo studente è italiano. | O estudante é italiano.
+= Gli amici arrivano domani. | Os amigos chegam amanhã.
+= L'amica di Maria è francese. | A amiga de Maria é francesa.
+@grammar-essere-nazionalita
+# Nacionalidade
+Usa-se **essere** + adjetivo de nacionalidade, que concorda com o sujeito e vai **sem artigo**: *Sono italiano*.
+
+italiano/a, spagnolo/a, tedesco/a, americano/a, brasiliano/a mudam no feminino. Os terminados em **-ese** (francese, inglese, cinese) são iguais nos dois gêneros.
+! Sono un italiano. → Sono italiano. Sem artigo.
+! Lei è francesa. → Lei è francese. Adjetivos em -ese não mudam.
+= Sono spagnolo. | Sou espanhol.
+= Lei è francese. | Ela é francesa.
+= Loro sono tedeschi. | Eles são alemães.
+@grammar-genere-nomi
+# Gênero dos substantivos
+- **-o**: em geral masculino (*il libro*); exceções: *la mano, la radio*.
+- **-a**: em geral feminino (*la casa*).
+- **-e**: pode ser masculino (*il fiore*) ou feminino (*la notte*).
+- **-tà, -tù, -zione, -sione**: femininos (*la città, la lezione*).
+- **-ore**: masculinos (*il colore*).
+- Gregos em **-ma** e **-ta**: masculinos (*il problema, il pianeta*).
+
+Atenção, brasileiros: *il latte, il sale, il miele, il naso* são masculinos.
+! La problema → Il problema. Palavra de origem grega.
+! Il mano → La mano. É feminino.
+= Il libro è interessante. | O livro é interessante.
+= La pizza è buona. | A pizza é boa.
+= Il problema è difficile. | O problema é difícil.
+@grammar-articoli-indeterminativi
+# Artigos indefinidos
+- **un**: masculino antes de consoante simples ou vogal (*un libro, un amico*).
+- **uno**: masculino antes de s+consoante, z, gn, ps, x, y (*uno studente, uno zaino*).
+- **una**: feminino antes de consoante (*una casa*).
+- **un'**: feminino antes de vogal (*un'amica*).
+
+O apóstrofo só aparece no feminino: *un amico*, mas *un'amica*.
+! Ho uno libro. → Ho un libro. Uno só antes de s+consoante, z etc.
+! Cerco una amica. → Cerco un'amica. Antes de vogal, un'.
+= Ho un cane. | Tenho um cachorro.
+= È uno studente bravo. | É um bom estudante.
+= Cerco un'amica per uscire. | Procuro uma amiga para sair.
+@grammar-aggettivi-possessivi
+# Possessivos
+mio, tuo, suo, nostro, vostro concordam com **a coisa possuída**; **loro** é invariável.
+
+Em geral vêm **com artigo**: *la mia casa*. O artigo cai com parente no singular sem adjetivo: *mio padre, tua madre*; mas *la loro madre, i miei genitori, la mia sorellina*.
+! Il mio padre è alto. → Mio padre è alto. Parente no singular vai sem artigo.
+! La sua sorella si chiama Anna. → Sua sorella si chiama Anna. Mesma regra.
+= La mia casa è grande. | A minha casa é grande.
+= Mio padre è medico. | Meu pai é médico.
+= Il loro cane è simpatico. | O cachorro deles é simpático.
+@grammar-aggettivi-descrittivi
+# Adjetivos
+Concordam em gênero e número: *bello, bella, belli, belle*. Os terminados em **-e** têm uma forma só no singular (*grande*) e outra no plural (*grandi*).
+
+Normalmente vêm **depois** do substantivo (*una casa rossa*); alguns comuns (bello, buono, grande, nuovo, vecchio) costumam vir antes: *un bel libro, una buona idea*.
+! Una casa bello. → Una casa bella. Casa é feminino.
+! Il cane simpatica. → Il cane simpatico. Cane é masculino.
+= Una casa bella e luminosa. | Uma casa bonita e iluminada.
+= Un buon ristorante. | Um bom restaurante.
+= Le macchine rosse sono veloci. | Os carros vermelhos são velozes.
+@grammar-dimostrativi
+# Demonstrativos
+- **questo/a/i/e**: perto de quem fala (este, esse).
+- **quello**: longe (aquele). Antes do substantivo segue o artigo: *quel libro, quello studente, quell'amico, quei libri, quegli zaini, quella casa*.
+- **ciò**: neutro, para ideias (*Ciò che dici è vero*: o que você diz é verdade).
+
+Como pronomes, substituem o nome: *—Quale vuoi? —Questa.*
+! Quello libro è interessante. → Quel libro è interessante. Antes de consoante simples, quel.
+! Questo è una bella idea. → Questa è una bella idea. Concorda com idea.
+! La questa casa è grande. → Questa casa è grande. Demonstrativo não leva artigo.
+= Questo libro è molto interessante. | Este livro é muito interessante.
+= Quella casa in fondo alla strada è di mia zia. | Aquela casa no fim da rua é da minha tia.
+= Ciò che mi hai detto è incredibile. | O que você me disse é incrível.
+= Quello studente è tedesco. | Aquele estudante é alemão.
+= Questi biscotti sono buonissimi. | Estes biscoitos são ótimos.
+@grammar-ce-ci-sono
+# C'è e ci sono (há, tem)
+- **c'è** + singular: *C'è un gatto in giardino.*
+- **ci sono** + plural: *Ci sono tre libri.*
+
+Negativa: *non c'è, non ci sono*. Pergunta: *C'è un bagno qui?* Não confunda *c'è* (existe) com *è* (é).
+! C'è tre libri. → Ci sono tre libri. Plural pede ci sono.
+! È un gatto. (per dire che esiste) → C'è un gatto. Para existência usa-se c'è.
+= C'è un gatto sul divano. | Tem um gato no sofá.
+= Ci sono molte persone in piazza. | Há muitas pessoas na praça.
+= Non c'è problema. | Não tem problema.
+@grammar-presente-are
+# Presente dos verbos em -are
+parlare: parlo, parli, parla, parliamo, parlate, parlano.
+
+- **-care/-gare** ganham h antes de i: *cerchi, cerchiamo, paghi*.
+- **-ciare/-giare** não dobram o i: *cominci, mangiamo*.
+
+O presente italiano vale para "falo" e também para "estou falando".
+! Io parla italiano. → Io parlo italiano. A 1ª pessoa termina em -o.
+! Noi cerciamo il libro. → Noi cerchiamo il libro. O h mantém o som de k.
+= Io parlo italiano. | Eu falo italiano.
+= Tu mangi la pizza? | Você come pizza?
+= Noi abitiamo a Milano. | Nós moramos em Milão.
+@grammar-presente-ere
+# Presente dos verbos em -ere
+leggere: leggo, leggi, legge, leggiamo, leggete, leggono.
+
+Comuns: scrivere, vivere, vedere, chiedere, prendere, rispondere, correre. Muitos têm particípio irregular (*scritto, visto, preso*).
+! Io legge un libro. → Io leggo un libro. 1ª pessoa em -o.
+! Voi leggi. → Voi leggete. A 2ª do plural termina em -ete.
+= Io leggo un libro. | Eu leio um livro.
+= Lui scrive una lettera. | Ele escreve uma carta.
+= Voi correte ogni mattina. | Vocês correm toda manhã.
+@grammar-presente-ire
+# Presente dos verbos em -ire
+Há dois grupos:
+- simples (dormire): dormo, dormi, dorme, dormiamo, dormite, dormono;
+- com **-isc-** (finire, capire, preferire): finisco, finisci, finisce, finiamo, finite, finiscono.
+
+O -isc- nunca aparece em noi e voi.
+! Io capo tutto. → Io capisco tutto. Capire usa -isc-.
+! Loro dormiscono. → Loro dormono. Dormire é do grupo simples.
+= Io dormo otto ore. | Eu durmo oito horas.
+= Lui capisce tutto. | Ele entende tudo.
+= Noi partiamo domani. | Nós partimos amanhã.
+@grammar-verbi-riflessivi
+# Verbos reflexivos
+Pronomes: **mi, ti, si, ci, vi, si**, antes do verbo: *mi lavo, ti alzi, si veste*.
+
+Com verbo modal o pronome pode ir antes ou colado ao infinitivo: *Mi devo alzare / Devo alzarmi*. No passado usam sempre **essere**: *Mi sono svegliato*.
+! Io lavo le mani. → Mi lavo le mani. Ação sobre si mesmo pede o pronome.
+! Chiamo Marco. (per presentarsi) → Mi chiamo Marco. Chamar-se é reflexivo.
+= Mi chiamo Marco. | Eu me chamo Marco.
+= A che ora ti alzi? | A que horas você se levanta?
+= Ci divertiamo molto. | Nós nos divertimos muito.
+@grammar-piacere
+# Piacere (gostar)
+Funciona ao contrário do português: **a coisa de que se gosta é o sujeito**. *Mi piace il gelato* = o sorvete me agrada.
+
+- **piace** + singular ou infinitivo;
+- **piacciono** + plural.
+
+A pessoa vem como pronome indireto: mi, ti, gli, le, ci, vi, gli. Não se usa "de".
+! Io piace la pizza. → Mi piace la pizza. A pessoa é mi, não io.
+! Mi piace i gatti. → Mi piacciono i gatti. Plural pede piacciono.
+= Mi piace la pizza. | Eu gosto de pizza.
+= Ti piacciono i gatti? | Você gosta de gatos?
+= Non ci piace aspettare. | Não gostamos de esperar.
+@grammar-verbi-modali
+# Verbos modais
+**dovere** (dever), **potere** (poder), **volere** (querer) + infinitivo, sem preposição.
+
+- devo, devi, deve, dobbiamo, dovete, devono
+- posso, puoi, può, possiamo, potete, possono
+- voglio, vuoi, vuole, vogliamo, volete, vogliono
+! Posso di entrare? → Posso entrare? Sem preposição.
+! Devo mi alzare. → Devo alzarmi. O pronome vai antes do modal ou colado ao infinitivo.
+= Devo andare al lavoro. | Tenho que ir ao trabalho.
+= Puoi aiutarmi? | Você pode me ajudar?
+= Voglio imparare l'italiano. | Quero aprender italiano.
+@grammar-anche-neanche
+# Anche e neanche (também e nem)
+**Anche** concorda com frase afirmativa (*Anch'io*); **neanche, nemmeno, neppure** com negativa (*Neanch'io*).
+
+Com pronome indireto use **a**: *anche a me, neanche a te*. Neanche já é negativo, não leva *non* na resposta curta.
+! Anche mi piace. → Anche a me piace. Depois de anche vem a me.
+! Non neanche io. → Neanche io. A negação já está em neanche.
+= Anch'io vado al cinema. | Eu também vou ao cinema.
+= Anche a me piace il mare. | Eu também gosto do mar.
+= Neanch'io lo so. | Eu também não sei.
+@grammar-preposizioni-luogo
+# Preposições de lugar
+- **a**: cidades e ilhas pequenas (*a Roma, a casa*).
+- **in**: países, regiões e muitos locais (*in Italia, in ufficio*).
+- **da**: na casa ou no consultório de alguém (*dal dottore*).
+- **su** (sobre), **sotto** (sob), **tra/fra** (entre).
+
+Meios de transporte: *in macchina, in treno*, mas *a piedi*.
+! Vivo in Roma. → Vivo a Roma. Cidade pede a.
+! Andiamo a Italia. → Andiamo in Italia. País pede in.
+= Vivo a Firenze. | Moro em Florença.
+= Andiamo in Spagna. | Vamos para a Espanha.
+= Il libro è sul tavolo. | O livro está sobre a mesa.
+= Vado dal dentista. | Vou ao dentista.
+@grammar-imperativo-informale
+# Imperativo informal
+| | -are | -ere | -ire |
+|---|---|---|---|
+| tu | parla | leggi | dormi / finisci |
+| noi | parliamo | leggiamo | dormiamo |
+| voi | parlate | leggete | dormite |
+
+A negativa de **tu** é *non* + infinitivo: *Non parlare!* Irregulares: *sii, abbi, sappi*.
+! Non parli così! → Non parlare così! Negativa de tu usa o infinitivo.
+! Guardi il film! (a un amico) → Guarda il film! Guardi é a forma formal.
+= Ascolta questa canzone! | Escute esta música!
+= Non parlare così in fretta! | Não fale tão depressa!
+= Finiamo il lavoro! | Terminemos o trabalho!
+@grammar-numeri-ordinali
+# Números ordinais
+primo, secondo, terzo, quarto, quinto, sesto, settimo, ottavo, nono, decimo. A partir de 11 acrescenta-se **-esimo**: *undicesimo, ventesimo*.
+
+Concordam como adjetivos (*la seconda porta*). Com reis e papas vão sem artigo: *Giovanni ventitreesimo*.
+! La uno volta → La prima volta. Ordem pede ordinal.
+! Abito al tre piano. → Abito al terzo piano. Andar usa ordinal.
+= È la prima volta che vengo in Italia. | É a primeira vez que venho à Itália.
+= Abito al terzo piano. | Moro no terceiro andar.
+= Il mio secondo figlio si chiama Luca. | Meu segundo filho se chama Luca.
+@grammar-futuro-semplice
+# Futuro simples
+Usado para planos, previsões, promessas e suposições (*Saranno le tre*).
+
+- -are e -ere: parlerò, leggerò
+- -ire: dormirò
+- terminações: -ò, -ai, -à, -emo, -ete, -anno
+- irregulares: sarò, avrò, andrò, farò, verrò, vorrò, potrò, dovrò, saprò, vedrò
+- -care/-gare: cercherò, pagherò
+! Domani parlarò con lui. → Domani parlerò con lui. O a vira e.
+! La settimana prossima vado al mare. → La settimana prossima andrò al mare. O presente também é comum na fala; aqui se pratica o futuro.
+= Domani parlerò con il direttore. | Amanhã vou falar com o diretor.
+= La prossima settimana andremo al mare. | Semana que vem iremos à praia.
+= Sarà molto felice di vederti. | Vai ficar muito feliz em te ver.
+@grammar-stare-per
+# Stare per + infinitivo
+Indica algo **prestes a acontecer**: *Sto per uscire* (estou para sair). No passado: *Stavo per chiamarti*.
+
+Não confunda com **stare + gerúndio**, a ação em andamento: *Sto mangiando*.
+! Sto per studiando. → Sto per studiare. Depois de per vem o infinitivo.
+! Sto per andare al cinema stasera. → Stasera vado al cinema. Stare per é para o que é imediato.
+= Sto per partire. | Estou de saída.
+= Il film sta per cominciare. | O filme está para começar.
+= Stavamo per arrivare quando si è rotta la macchina. | Estávamos quase chegando quando o carro quebrou.
+@grammar-giorni-settimana
+# Dias da semana
+lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica. São masculinos, menos **domenica**, e escritos com minúscula.
+
+- sem artigo: um dia específico (*Venerdì vado al cinema*);
+- com artigo: hábito (*Il lunedì vado in palestra*: às segundas).
+! Lunedì vado in palestra. (ogni settimana) → Il lunedì vado in palestra. O artigo marca o hábito.
+! Il domenica vado a messa. → La domenica vado a messa. Domenica é feminino.
+= Lunedì vado dal dentista. | Segunda vou ao dentista.
+= Il sabato dormo fino a tardi. | Aos sábados durmo até tarde.
+= La domenica andiamo a messa. | Aos domingos vamos à missa.
+@grammar-preposizioni-articolate
+# Preposições articuladas
+Preposição + artigo se juntam:
+
+| | il | lo | la | l' | i | gli | le |
+|---|---|---|---|---|---|---|---|
+| di | del | dello | della | dell' | dei | degli | delle |
+| a | al | allo | alla | all' | ai | agli | alle |
+| da | dal | dallo | dalla | dall' | dai | dagli | dalle |
+| in | nel | nello | nella | nell' | nei | negli | nelle |
+| su | sul | sullo | sulla | sull' | sui | sugli | sulle |
+
+*Con* + artigo (col, coi) é opcional e menos comum.
+! Vado a il cinema. → Vado al cinema. A + il = al.
+! Il libro di il ragazzo. → Il libro del ragazzo. Di + il = del.
+! Sono in la cucina. → Sono nella cucina. In + la = nella.
+= Il libro è sul tavolo. | O livro está sobre a mesa.
+= Andiamo al ristorante stasera. | Vamos ao restaurante hoje à noite.
+= Le chiavi sono nella borsa. | As chaves estão na bolsa.
+= Il cane dei vicini abbaia sempre. | O cachorro dos vizinhos late sempre.
+= La macchina è degli amici di Marco. | O carro é dos amigos de Marco.

@@ -1,0 +1,244 @@
+valigia~Bagaglio rigido o morbido per trasportare vestiti durante un viaggio. | mala
+passaporto~Documento di identità necessario per viaggiare all'estero. | passaporte
+prenotare~Riservare in anticipo un servizio. | reservar
+albergo~Struttura dove si può dormire pagando, hotel. | hotel
+camera~Stanza di un albergo o di una casa. | quarto
+chiave~Oggetto metallico per aprire e chiudere serrature. | chave
+turista~Persona che visita un luogo per piacere o cultura. | turista
+mappa~Rappresentazione grafica di un territorio. | mapa
+guida~Persona o libro che mostra e spiega luoghi di interesse. | guia
+souvenir~Oggetto comprato per ricordo di un viaggio. | lembrancinha
+partenza~Il momento in cui si parte per un viaggio. | partida
+arrivo~Il momento in cui si giunge a destinazione. | chegada
+esperienza~Conoscenza acquisita vivendo una situazione. | experiência
+occasione~Circostanza favorevole, opportunità. | ocasião
+avventura~Esperienza emozionante e imprevedibile. | aventura
+scoprire~Trovare qualcosa di nuovo o sconosciuto. | descobrir
+provare~Sperimentare, tentare qualcosa. | experimentar, tentar
+riuscire~Avere successo, raggiungere un obiettivo. | conseguir
+sbagliare~Commettere un errore. | errar
+imparare~Acquisire conoscenze o abilità nuove. | aprender
+dimenticare~Non ricordare più qualcosa. | esquecer
+ricordare~Avere presente nella memoria. | lembrar
+emozione~Stato d'animo intenso e coinvolgente. | emoção
+sensazione~Impressione percepita attraverso i sensi. | sensação
+giocattolo~Oggetto con cui giocano i bambini. | brinquedo
+elementare~Riferito alla scuola primaria, dai 6 agli 11 anni. | (escola) primária
+compagno~Persona che condivide un'attività, amico di scuola. | colega
+maestra~Insegnante della scuola primaria. | professora
+cortile~Spazio aperto dentro un edificio o una scuola. | pátio
+favola~Racconto fantastico per bambini. | fábula, conto de fadas
+disegnare~Rappresentare qualcosa con linee e colori. | desenhar
+crescere~Diventare più grande, svilupparsi. | crescer
+bambino~Persona di giovane età, figlio piccolo. | menino
+bambina~Persona di giovane età di sesso femminile. | menina
+gioco~Attività divertente non imposta da regole di lavoro. | jogo, brincadeira
+passato~Il tempo che è già trascorso. | passado
+racconto~Narrazione breve di fatti reali o immaginari. | relato, conto
+protagonista~Il personaggio principale di una storia. | protagonista
+inizio~Il principio, il momento in cui comincia qualcosa. | começo
+finale~La conclusione, come finisce una storia. | final
+avvenimento~Fatto o evento che accade. | acontecimento
+improvvisamente~In modo inaspettato, tutto a un tratto. | de repente
+misterioso~Che non si riesce a spiegare, enigmatico. | misterioso
+paura~Sensazione di timore o spavento. | medo
+coraggio~Forza d'animo per affrontare situazioni difficili. | coragem
+felice~Che prova gioia, contento. | feliz
+triste~Che prova malinconia o dispiacere. | triste
+sorpresa~Qualcosa di inaspettato che meraviglia. | surpresa
+negozio~Locale dove si vendono prodotti al pubblico. | loja
+cliente~Persona che compra in un negozio. | cliente
+vetrina~Spazio espositivo del negozio visibile dalla strada. | vitrine
+sconto~Riduzione del prezzo di un prodotto. | desconto
+saldi~Periodo in cui i negozi vendono a prezzi ribassati. | liquidação
+taglia~Misura di un capo di abbigliamento. | tamanho (roupa)
+costare~Avere un determinato prezzo. | custar
+caro~Che ha un prezzo alto, costoso. | caro
+economico~Che ha un prezzo basso, conveniente. | barato
+scontrino~Ricevuta fiscale di un acquisto. | recibo
+resto~Soldi che il venditore restituisce al compratore. | troco
+pagare~Dare denaro in cambio di un bene o servizio. | pagar
+regalo~Oggetto dato in dono per un'occasione speciale. | presente
+compleanno~Il giorno in cui si festeggia la propria nascita. | aniversário
+festa~Riunione di persone per celebrare o divertirsi. | festa
+incartare~Avvolgere un regalo nella carta. | embrulhar
+scartare~Togliere l'incarto da un regalo. | desembrulhar
+auguri~Espressione di buon auspicio per una ricorrenza. | parabéns, felicidades
+festeggiare~Celebrare con gioia un evento. | comemorar
+invitare~Chiedere a qualcuno di partecipare a un evento. | convidar
+ringraziare~Esprimere gratitudine a qualcuno. | agradecer
+pensiero~Piccolo regalo dato come gesto di affetto. | lembrança, pensamento
+gradire~Apprezzare, accettare volentieri. | gostar, apreciar
+sorpresa~Evento inaspettato che provoca meraviglia. | surpresa
+soldi~Mezzo usato per comprare cose. | dinheiro
+prezzo~Quantità di denaro che costa qualcosa. | preço
+euro~Moneta usata in Italia e in altri paesi europei. | euro
+pagare~Dare soldi per qualcosa. | pagar
+costare~Avere un prezzo. | custar
+economico~Che costa poco. | barato
+caro~Che costa molto. | caro
+carta~Carta bancaria per pagare. | cartão
+contanti~Soldi in monete o banconote. | dinheiro vivo
+resto~Soldi restituiti dopo un pagamento. | troco
+quartiere~Zona o parte di una città con caratteristiche proprie. | bairro
+centro storico~La parte più antica della città. | centro histórico
+monumento~Opera architettonica o scultorea di valore storico. | monumento
+fontana~Struttura artistica da cui scorre acqua. | fonte, chafariz
+palazzo~Edificio grande e spesso storico. | prédio, palácio
+ponte~Costruzione che collega due punti sopra un ostacolo. | ponte
+visitare~Andare a vedere un luogo di interesse. | visitar
+incantevole~Molto bello, affascinante. | encantador
+traffico~Circolazione intensa di veicoli sulle strade. | trânsito
+marciapiede~Parte della strada riservata ai pedoni. | calçada
+incrocio~Punto dove si intersecano due o più strade. | cruzamento
+panorama~Vista ampia e suggestiva di un paesaggio. | vista, panorama
+tradizione~Usanza tramandata nel tempo allinterno di una comunità. | tradição
+costume~Abitudine o usanza tipica di un popolo. | costume, traje
+sagra~Festa popolare con cibo tipico di un luogo. | festa popular
+mostra~Esposizione pubblica di opere d'arte o oggetti. | exposição
+concerto~Spettacolo musicale dal vivo. | show, concerto
+opera d'arte~Creazione artistica di valore estetico. | obra de arte
+artista~Persona che crea opere d'arte. | artista
+famoso~Conosciuto da molte persone. | famoso
+tipico~Caratteristico di un luogo o di una cultura. | típico
+locale~Proprio di un luogo specifico. | local
+evento~Avvenimento organizzato di interesse pubblico. | evento
+spettacolo~Rappresentazione pubblica di intrattenimento. | espetáculo
+cane~Animale domestico comune. | cachorro
+gatto~Animale domestico che spesso vive in casa. | gato
+uccello~Animale con ali e piume. | pássaro
+albero~Pianta grande con tronco e rami. | árvore
+fiore~Parte colorata di molte piante. | flor
+fiume~Corso naturale d'acqua. | rio
+montagna~Grande rilievo del terreno. | montanha
+spiaggia~Luogo con sabbia vicino al mare. | praia
+bosco~Luogo con molti alberi. | bosque
+mare~Grande massa d'acqua salata. | mar
+mal di testa~Dolore localizzato alla testa. | dor de cabeça
+febbre~Aumento della temperatura corporea oltre il normale. | febre
+tosse~Emissione daria rumorosa per irritazione delle vie respiratorie. | tosse
+raffreddore~Malattia comune con naso chiuso e starnuti. | resfriado
+medicina~Farmaco o rimedio per curare una malattia. | remédio
+ricetta~Prescrizione del medico per acquistare farmaci. | receita (médica)
+ambulatorio~Studio medico dove si visitano i pazienti. | consultório
+infermiera~Professionista che assiste il medico e i pazienti. | enfermeira
+cura~Terapia o trattamento per guarire. | tratamento
+guarire~Tornare in salute dopo una malattia. | sarar, curar-se
+stare bene~Essere in buona salute. | estar bem
+stare male~Essere in cattiva salute o sentirsi a disagio. | estar mal
+dovresti~Forma di condizionale del verbo dovere usata per dare consigli. | você deveria
+potresti~Forma di condizionale del verbo potere per suggerire possibilità. | você poderia
+suggerire~Consigliare, proporre un'idea. | sugerir
+consiglio~Raccomandazione data per aiutare qualcuno. | conselho
+secondo me~Espressione per introdurre la propria opinione. | na minha opinião
+è meglio~Espressione per indicare la scelta più conveniente. | é melhor
+bisogna~Verbo impersonale che esprime necessità o obbligo. | é preciso
+avere bisogno~Espressione che indica necessità. | precisar
+evitare~Cercare di non fare qualcosa. | evitar
+utile~Che serve a uno scopo, efficace. | útil
+importante~Di grande rilevanza o valore. | importante
+sbagliato~Non giusto, errato. | errado
+colloquio~Incontro tra candidato e datore di lavoro per una selezione. | entrevista (de emprego)
+curriculum~Documento che riassume studi e esperienze lavorative. | currículo
+stipendio~Retribuzione mensile per il lavoro svolto. | salário
+contratto~Accordo scritto che regola il rapporto di lavoro. | contrato
+collega~Persona che lavora nella stessa azienda. | colega
+capo~Persona che dirige e coordina il lavoro altrui. | chefe
+riunione~Incontro tra più persone per discutere questioni di lavoro. | reunião
+impiegato~Persona che lavora alle dipendenze di un'azienda o ente. | funcionário
+assumere~Prendere qualcuno alle proprie dipendenze. | contratar
+licenziare~Interrompere il rapporto di lavoro con un dipendente. | demitir
+promozione~Avanzamento di carriera, passaggio a un ruolo superiore. | promoção
+disoccupato~Senza lavoro. | desempregado
+prenotazione~Riserva anticipata di un servizio. | reserva
+disponibile~Libero, utilizzabile. | disponível
+confermare~Dare certezza a qualcosa già stabilito. | confirmar
+cancellare~Annullare una prenotazione o un appuntamento. | cancelar
+modulo~Documento prestampato da compilare. | formulário
+documento~Carta ufficiale che attesta identità o dati. | documento
+firmare~Apporre la propria firma su un documento. | assinar
+compilare~Riempire un modulo con i dati richiesti. | preencher
+richiedere~Chiedere ufficialmente qualcosa. | solicitar
+ottenere~Riuscire ad avere ciò che si è chiesto. | obter
+permesso~Autorizzazione a fare qualcosa. | permissão
+vietato~Non permesso, proibito. | proibido
+aneddoto~Breve racconto di un fatto curioso o divertente. | caso curioso, anedota
+buffo~Che fa ridere, comico. | engraçado, cômico
+divertente~Che diverte, piacevole, spassoso. | divertido
+strano~Fuori dal comune, insolito. | estranho
+capitare~Accadere, succedere per caso. | acontecer (por acaso)
+succedere~Accadere, verificarsi. | acontecer
+mentre~Congiunzione che indica contemporaneità. | enquanto
+purtroppo~Espressione di dispiacere, sfortunatamente. | infelizmente
+per fortuna~Espressione di sollievo per un esito positivo. | por sorte
+alla fine~Alla conclusione di una serie di eventi. | no fim
+ridere~Esprimere gioia o divertimento con suoni e movimenti del viso. | rir
+raccontare~Riferire fatti o storie a voce o per iscritto. | contar
+conversazione~Scambio verbale tra due o più persone. | conversa
+situazione~Insieme di circostanze in un dato momento. | situação
+soluzione~Risposta a un problema, via di uscita. | solução
+problema~Questione difficile da risolvere. | problema
+opinione~Giudizio personale su qualcosa. | opinião
+descrivere~Rappresentare a parole le caratteristiche di qualcosa. | descrever
+spiegare~Rendere chiaro, illustrare il funzionamento. | explicar
+chiedere~Rivolgere una domanda o una richiesta. | perguntar, pedir
+rispondere~Dare una risposta a una domanda. | responder
+ascoltare~Prestare attenzione a suoni o parole. | escutar
+comunicare~Trasmettere informazioni, idee o sentimenti. | comunicar
+esprimere~Manifestare pensieri o sentimenti con parole o gesti. | expressar
+Avete un tavolo per due? | Vocês têm uma mesa para dois?
+Ho prenotato a nome Rossi. | Reservei em nome de Rossi.
+Posso vedere il menù? | Posso ver o cardápio?
+Cosa mi consiglia? | O que o senhor me recomenda?
+Prendo gli spaghetti al pomodoro. | Vou querer o espaguete ao molho de tomate.
+Da bere prendo un'acqua naturale. | Para beber, uma água sem gás.
+Il conto, per favore. | A conta, por favor.
+È tutto buonissimo! | Está tudo uma delícia!
+Sono allergico/a a... | Sou alérgico/a a...
+Potrebbe portarmi dell'altro pane? | Poderia me trazer mais pão?
+Avete piatti vegetariani? | Vocês têm pratos vegetarianos?
+Il coperto è incluso? | O couvert está incluído?
+Possiamo dividere il conto? | Podemos dividir a conta?
+Un biglietto per Milano, per favore. | Um bilhete para Milão, por favor.
+Solo andata o andata e ritorno? | Só ida ou ida e volta?
+Da quale binario parte? | De que plataforma sai?
+Il treno è in ritardo. | O trem está atrasado.
+Dov'è la fermata dell'autobus? | Onde fica o ponto de ônibus?
+Quanto tempo ci vuole? | Quanto tempo leva?
+Vorrei noleggiare una macchina. | Eu queria alugar um carro.
+C'è un autobus per l'aeroporto? | Tem ônibus para o aeroporto?
+A che ora parte il prossimo treno? | A que horas sai o próximo trem?
+Devo cambiare treno? | Preciso trocar de trem?
+Dove posso comprare i biglietti? | Onde posso comprar os bilhetes?
+Che tempo fa oggi? | Como está o tempo hoje?
+C'è il sole. | Está fazendo sol.
+Sta piovendo. | Está chovendo.
+Fa molto caldo oggi. | Está muito quente hoje.
+Che freddo fa! | Que frio!
+È nuvoloso. | Está nublado.
+Che bella giornata! | Que dia lindo!
+Domani dovrebbe nevicare. | Amanhã deve nevar.
+C'è vento oggi. | Está ventando hoje.
+Che tempo fa domani? | Como vai estar o tempo amanhã?
+Sei libero stasera? | Você está livre hoje à noite?
+Ti va di andare al cinema? | Topa ir ao cinema?
+A che ora ci vediamo? | A que horas a gente se vê?
+Ci vediamo in piazza alle otto. | A gente se vê na praça às oito.
+Mi dispiace, non posso. | Sinto muito, não posso.
+Volentieri! / Con piacere! | Com prazer!
+Che ne dici di prendere un caffè? | Que tal tomarmos um café?
+Possiamo rimandare a domani? | Podemos adiar para amanhã?
+A più tardi! | Até mais tarde!
+Ti passo a prendere alle sette. | Passo para te buscar às sete.
+Dove ci incontriamo? | Onde a gente se encontra?
+Sono felice. | Estou feliz.
+Sono triste. | Estou triste.
+Sono stanco / stanca. | Estou cansado / cansada.
+Ho fame. | Estou com fome.
+Ho sete. | Estou com sede.
+Ho paura. | Estou com medo.
+Sono arrabbiato / arrabbiata. | Estou bravo / brava.
+Sono preoccupato / preoccupata. | Estou preocupado / preocupada.
+Sono emozionato / emozionata! | Estou empolgado / empolgada!
+Sono annoiato / annoiata. | Estou entediado / entediada.
+Che stress! | Que estresse!

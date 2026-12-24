@@ -1,9 +1,9 @@
 // Camada em português para os cursos de imersão: tradução, leitura (romaji/pinyin) e glosas.
 // Os pacotes originais em content/fl-*.json.gz não são alterados.
-export const PT_PACKS={'fl-ja-jp':['A1'],'fl-zh-cn':['A1'],'es-pt-a1':['A1','A2','B1','B2','C1','C2']};
+export const PT_PACKS={'fl-ja-jp':['A1'],'fl-zh-cn':['A1'],'es-pt-a1':['A1','A2','B1','B2','C1','C2'],'it-pt-a1':['A1','A2','B1','B2','C1','C2']};
 // Traduções em inglês do próprio FreeLingo, recuperadas do histórico (tools/build-english-help.py): palavras, frases e situações.
 const ALL_LEVELS=['A1','A2','B1','B2','C1','C2'];
-export const EN_PACKS={'de-pt-a1':ALL_LEVELS,'it-pt-a1':ALL_LEVELS};
+export const EN_PACKS={'de-pt-a1':ALL_LEVELS};
 export const isEnglishHelp=courseId=>!PT_PACKS[courseId]&&!!EN_PACKS[courseId];
 export const helpLevels=courseId=>PT_PACKS[courseId]||EN_PACKS[courseId]||[];
 export const READING_NAME={'fl-ja-jp':'romaji','fl-zh-cn':'pinyin'};

@@ -1,0 +1,213 @@
+speranza~Fiducia nel futuro, attesa di un esito positivo. | esperança
+delusione~Sentimento di amarezza per un'aspettativa non realizzata. | decepção
+orgoglio~Sentimento di soddisfazione per qualcosa di proprio. | orgulho
+vergogna~Sentimento di disagio per una situazione imbarazzante. | vergonha
+invidia~Sentimento di dispiacere per il successo altrui. | inveja
+gelosia~Paura di perdere l'affetto di qualcuno. | ciúme
+ansia~Stato di agitazione e preoccupazione. | ansiedade
+sollievo~Sensazione di liberazione dopo una preoccupazione. | alívio
+commuovere~Provocare un'emozione intensa fino alle lacrime. | comover
+arrabbiarsi~Provare rabbia, perdere la calma. | ficar bravo
+preoccupare~Causare ansia o inquietudine. | preocupar
+sorprendere~Causare meraviglia o stupore. | surpreender
+sbigottire~Causare stupore e sconcerto, lasciare senza parole. | espantar
+ritenere~Considerare, giudicare in base a una riflessione. | considerar, achar
+supporre~Immaginare qualcosa come probabile. | supor
+dubitare~Non essere sicuro, avere dubbi. | duvidar
+condividere~Avere la stessa opinione di qualcuno. | compartilhar
+approvare~Essere d'accordo, dare il proprio consenso. | aprovar
+criticare~Giudicare negativamente, evidenziare difetti. | criticar
+convincere~Persuadere qualcuno con argomenti validi. | convencer
+dimostrare~Provare con evidenze la verità di qualcosa. | demonstrar
+giudizio~Opinione espressa su persone o situazioni. | julgamento, juízo
+parere~Opinione personale su qualcosa. | parecer, opinião
+questione~Argomento o problema da discutere. | questão
+punto di vista~Modo personale di vedere una situazione. | ponto de vista
+carriera~Percorso professionale di crescita continua. | carreira
+responsabilità~Dovere di rispondere del proprio operato. | responsabilidade
+progetto~Piano di lavoro con obiettivi specifici. | projeto
+scadenza~Data limite entro cui completare qualcosa. | prazo
+competenza~Capacità acquisita in un determinato campo. | competência
+formazione~Percorso di studio e preparazione professionale. | formação
+dipendente~Persona che lavora alle dipendenze altrui. | empregado
+imprenditore~Persona che avvia e gestisce un'attività economica. | empresário
+guadagnare~Ottenere denaro in cambio di lavoro o investimenti. | ganhar (dinheiro)
+organizzare~Pianificare e coordinare attività o risorse. | organizar
+gestire~Amministrare, occuparsi di qualcosa. | gerir
+raggiungere~Arrivare a un obiettivo o a una meta. | alcançar
+materia~Disciplina di studio a scuola o università. | matéria
+esame~Prova ufficiale per verificare conoscenze. | prova, exame
+voto~Punteggio che valuta una prova. | nota
+laurea~Titolo conseguito al termine degli studi universitari. | diploma universitário
+ricerca~Indagine approfondita su un argomento. | pesquisa
+conoscenza~Insieme di informazioni apprese con lo studio. | conhecimento
+ripetere~Rivedere o studiare di nuovo per fissare nella memoria. | repetir, revisar
+approfondire~Studiare con maggiore dettaglio. | aprofundar
+superare~Passare un esame, ottenere un risultato positivo. | passar, superar
+frequentare~Partecipare regolarmente a un corso. | frequentar
+sostenere~Affrontare un esame o una prova. | prestar (uma prova), sustentar
+iscriversi~Registrarsi a un corso o istituzione. | matricular-se
+trasferirsi~Cambiare città o paese in cui si vive. | mudar-se
+adattarsi~Abituarsi a una nuova situazione. | adaptar-se
+affrontare~Fronteggiare una situazione difficile. | enfrentar
+superare~Vincere una difficoltà o una paura. | superar
+rinunciare~Abbandonare volontariamente qualcosa. | renunciar, desistir
+approfittare~Sfruttare un'occasione favorevole. | aproveitar
+sfida~Situazione difficile che mette alla prova. | desafio
+cambiamento~Modifica significativa di una situazione. | mudança
+risultato~Esito di un'azione o di uno sforzo. | resultado
+successo~Risultato positivo di un'impresa. | sucesso
+fallimento~Mancato raggiungimento di un obiettivo. | fracasso
+soddisfazione~Sentimento di appagamento per un risultato. | satisfação
+obiettivo~Traguardo che si intende raggiungere. | objetivo
+pianificare~Organizzare in anticipo fasi e tempi. | planejar
+realizzare~Concretizzare un'idea o un progetto. | realizar
+prevedere~Immaginare o anticipare eventi futuri. | prever
+rinviare~Spostare a una data successiva. | adiar
+impegnarsi~Dedicarsi con serietà a qualcosa. | empenhar-se
+intenzione~Proposito di fare qualcosa. | intenção
+proposito~Fermezza nel voler realizzare qualcosa. | propósito
+scopo~Fine ultimo per cui si fa qualcosa. | objetivo, finalidade
+strategia~Piano d'azione per raggiungere un obiettivo. | estratégia
+risorsa~Mezzo o strumento a disposizione. | recurso
+priorità~Ciò che ha maggiore importanza e urgenza. | prioridade
+notizia~Informazione su un fatto recente. | notícia
+giornale~Pubblicazione quotidiana con notizie e articoli. | jornal
+telegiornale~Programma televisivo di informazione. | telejornal
+cronaca~Racconto di fatti realmente accaduti. | noticiário, crônica
+intervista~Colloquio dove un giornalista fa domande. | entrevista
+articolo~Testo giornalistico su un argomento specifico. | artigo
+pubblicare~Rendere noto a tutti tramite i media. | publicar
+informare~Comunicare notizie o dati a qualcuno. | informar
+diffondere~Divulgare notizie a un vasto pubblico. | divulgar
+commentare~Esprimere la propria opinione su un fatto. | comentar
+annunciare~Comunicare ufficialmente una notizia. | anunciar
+smentire~Dichiarare falsa una notizia. | desmentir
+cittadino~Persona che appartiene a uno stato con diritti e doveri. | cidadão
+governo~Organo che dirige la politica di uno stato. | governo
+legge~Norma giuridica stabilita dallo stato. | lei
+diritto~Facoltà garantita dalla legge. | direito
+dovere~Obbligo morale o legale. | dever
+manifestazione~Raduno pubblico per esprimere un'opinione. | manifestação
+sciopero~Astensione dal lavoro per rivendicare diritti. | greve
+protestare~Esprimere pubblicamente dissenso. | protestar
+votare~Esprimere la propria preferenza in un elezione. | votar
+rispettare~Seguire le regole, mostrare considerazione. | respeitar
+diffendere~Proteggere da un attacco o da un'accusa. | defender
+migliorare~Rendere migliore, fare progressi. | melhorar
+aspetto~Caratteristica visibile di una persona o cosa. | aspecto
+carattere~Insieme di qualità psicologiche di una persona. | temperamento
+personalità~Complesso di tratti che distinguono una persona. | personalidade
+qualità~Caratteristica positiva o dote. | qualidade
+difetto~Imperfezione o lato negativo. | defeito
+pregio~Qualità positiva, merito. | mérito, qualidade
+elegante~Raffinato e di buon gusto. | elegante
+generoso~Disposto a dare senza riserve. | generoso
+timido~Che prova imbarazzo in situazioni sociali. | tímido
+ambizioso~Che ha grandi aspirazioni. | ambicioso
+sincero~Che dice sempre la verità. | sincero
+paziente~Che sa aspettare senza nervosismo. | paciente
+conoscente~Persona che si conosce ma non è un amico stretto. | conhecido
+fidanzato~Persona con cui si ha una relazione sentimentale. | noivo, namorado
+coinquilino~Persona che condivide la stessa casa. | colega de apartamento
+anziano~Persona di età avanzata. | idoso
+adolescente~Persona nella fase tra infanzia ed età adulta. | adolescente
+sconosciuto~Persona che non si conosce. | desconhecido
+rapporto~Relazione tra due o più persone. | relação
+legame~Vincolo affettivo o sentimentale. | laço, vínculo
+fidarsi~Avere fiducia in qualcuno. | confiar
+tradire~Venir meno alla fiducia di qualcuno. | trair
+sostenere~Aiutare o appoggiare qualcuno. | apoiar
+litigare~Avere un conflitto verbale con qualcuno. | brigar, discutir
+circostanza~Condizione o elemento che accompagna un evento. | circunstância
+occasione~Momento o situazione favorevole. | ocasião
+emergenza~Situazione critica che richiede intervento immediato. | emergência
+rischio~Possibilità di un danno o pericolo. | risco
+conflitto~Contrasto o scontro tra parti opposte. | conflito
+vantaggio~Condizione favorevole rispetto ad altri. | vantagem
+svantaggio~Condizione sfavorevole. | desvantagem
+conseguenza~Effetto o risultato di un'azione. | consequência
+causa~Motivo per cui accade qualcosa. | causa
+effetto~Conseguenza prodotta da una causa. | efeito
+imprevisto~Evento inaspettato che modifica i piani. | imprevisto
+reazione~Risposta a uno stimolo o a una situazione. | reação
+ipotesi~Supposizione non ancora verificata. | hipótese
+possibilità~Ciò che può accadere o realizzarsi. | possibilidade
+probabilità~Grado di certezza che un evento si verifichi. | probabilidade
+eventualità~Fatto che può verificarsi o meno. | eventualidade
+immaginare~Rappresentare mentalmente qualcosa di non reale. | imaginar
+presumere~Supporre con una certa sicurezza. | presumir
+azzardare~Proporre o tentare qualcosa di rischioso. | arriscar
+eventuale~Che può verificarsi in certe condizioni. | eventual
+probabile~Che ha buone possibilità di accadere. | provável
+improbabile~Che ha poche possibilità di verificarsi. | improvável
+certo~Sicuro, indubitabile. | certo
+possibile~Che può esistere o accadere. | possível
+dibattito~Discussione strutturata su un tema controverso. | debate
+argomento~Ragionamento usato per sostenere una tesi. | assunto, argumento
+tesi~Idea che si sostiene in una discussione. | tese
+obiezione~Argomento contrario a quanto affermato. | objeção
+dichiarazione~Affermazione pubblica e ufficiale. | declaração
+affermare~Sostenere con convinzione la verità di qualcosa. | afirmar
+negare~Dichiarare falso o inesistente. | negar
+ribattere~Rispondere contestando un'affermazione. | rebater
+tuttavia~Congiunzione avversativa, sinonimo di però. | no entanto
+inoltre~Congiunzione per aggiungere un argomento. | além disso
+perciò~Congiunzione che introduce una conclusione. | por isso
+poiché~Congiunzione causale, simile a perché. | já que
+riflessione~Atto di pensare profondamente a qualcosa. | reflexão
+argomentazione~Insieme di ragionamenti per sostenere una tesi. | argumentação
+confronto~Discussione tra posizioni diverse. | comparação, debate
+valutare~Giudicare il valore o la qualità. | avaliar
+analizzare~Esaminare in dettaglio per capire. | analisar
+riassumere~Esporre in breve i punti principali. | resumir
+confrontare~Mettere a paragone due o più elementi. | comparar
+dedurre~Arrivare a una conclusione logica. | deduzir
+sviluppare~Far progredire, ampliare. | desenvolver
+partecipare~Prendere parte attivamente a qualcosa. | participar
+coinvolgere~Far partecipare, includere attivamente. | envolver
+risolvere~Trovare una soluzione a un problema. | resolver
+Pronto? | Alô?
+Parlo con il signor Rossi? | Estou falando com o senhor Rossi?
+C'è Maria? | A Maria está?
+Un attimo, te la passo. | Um momento, vou passar para ela.
+Può richiamare più tardi? | O senhor pode ligar mais tarde?
+Non prende bene. | O sinal está ruim.
+Mi sente? | Está me ouvindo?
+Ha sbagliato numero. | Foi engano.
+Posso lasciare un messaggio? | Posso deixar um recado?
+La richiamo appena posso. | Retorno assim que puder.
+Pronto, chi parla? | Alô, quem fala?
+Buongiorno, ho un colloquio alle dieci. | Bom dia, tenho uma entrevista às dez.
+Ho studiato economia all'università. | Estudei economia na universidade.
+Ho esperienza nel settore. | Tenho experiência na área.
+Parlo tre lingue: italiano, inglese e spagnolo. | Falo três línguas: italiano, inglês e espanhol.
+Sono una persona precisa e affidabile. | Sou uma pessoa cuidadosa e confiável.
+Mi piace lavorare in gruppo. | Gosto de trabalhar em equipe.
+Quali sono gli orari di lavoro? | Qual é o horário de trabalho?
+Che tipo di contratto offrite? | Que tipo de contrato vocês oferecem?
+Quando saprò l'esito del colloquio? | Quando vou saber o resultado da entrevista?
+Grazie per l'opportunità. | Obrigado pela oportunidade.
+Com'è l'ambiente di lavoro qui? | Como é o ambiente de trabalho aqui?
+Secondo me è una buona idea. | Na minha opinião é uma boa ideia.
+Non sono d'accordo. | Não concordo.
+Hai ragione. | Você tem razão.
+Forse hai torto. | Talvez você esteja errado.
+Non ne sono sicuro/a. | Não tenho certeza.
+Dipende. | Depende.
+Dal mio punto di vista... | Do meu ponto de vista...
+Che ne pensi? | O que você acha?
+Cosa ne pensa? | O que o senhor acha?
+Sono assolutamente contrario/a. | Sou totalmente contra.
+In effetti, hai proprio ragione. | De fato, você tem toda a razão.
+Permettimi di dissentire. | Permita-me discordar.
+Vorrei prendere un appuntamento. | Eu queria marcar uma consulta.
+Ho mal di testa da due giorni. | Estou com dor de cabeça há dois dias.
+Mi fa male qui. | Dói aqui.
+Ho la febbre. | Estou com febre.
+Sono allergico/a alla penicillina. | Sou alérgico/a a penicilina.
+Devo fare una ricetta? | Preciso fazer uma receita?
+Prenda questa medicina due volte al giorno. | Tome este remédio duas vezes ao dia.
+Quando posso venire? | Quando posso vir?
+Ho bisogno di un certificato medico. | Preciso de um atestado médico.
+È urgente. | É urgente.

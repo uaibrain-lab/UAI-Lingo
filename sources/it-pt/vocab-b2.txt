@@ -1,0 +1,231 @@
+nostalgia~Sentimento di rimpianto per un tempo passato o una persona lontana. | saudade
+gratitudine~Sentimento di riconoscenza verso chi ha fatto del bene. | gratidão
+rassegnazione~Accettazione passiva di una situazione sfavorevole. | resignação
+risentimento~Sentimento duraturo di amarezza per un torto subito. | ressentimento
+inquietudine~Stato di agitazione e mancanza di pace interiore. | inquietação
+disprezzo~Sentimento di totale mancanza di stima. | desprezo
+compatire~Provare compassione per la sofferenza altrui. | compadecer-se
+struggersi~Consumarsi interiormente per un desiderio o dolore. | consumir-se (de angústia ou desejo)
+invidiare~Provare invidia per qualcuno. | invejar
+ammirare~Provare stima e apprezzamento sincero. | admirar
+commuoversi~Lasciarsi prendere da un'emozione profonda. | comover-se
+consolare~Dare conforto a chi soffre. | consolar
+commiserare~Provare compassione mescolata a disprezzo per qualcuno. | ter pena de
+congettura~Ipotesi basata su indizi ma non dimostrata. | conjectura
+presupposto~Condizione di partenza necessaria per un ragionamento. | pressuposto
+deduzione~Conclusione logica ricavata da premesse. | dedução
+speculazione~Riflessione teorica priva di basi concrete. | especulação
+presagire~Intuire in anticipo un evento futuro. | pressentir
+ipotizzare~Formulare un'ipotesi. | supor, levantar a hipótese
+desumere~Ricavare una conclusione da indizi. | inferir
+presumibilmente~Con ogni probabilità. | presumivelmente
+verosimile~Che appare vero o probabile. | verossímil
+plausibile~Accettabile, degno di essere creduto. | plausível
+inverosimile~Difficile da credere, improbabile. | inverossímil
+dedurre~Trarre una conclusione logica. | deduzir
+abitudine~Comportamento ripetuto regolarmente. | hábito
+routine~Sequenza abituale di azioni quotidiane. | rotina
+consuetudine~Usanza consolidata nel tempo. | costume
+dipendenza~Condizione di chi non può fare a meno di qualcosa. | dependência
+perseveranza~Costanza nel perseguire un obiettivo. | perseverança
+disciplina~Capacità di seguire regole e impegni. | disciplina
+abituarsi~Prendere labitudine a qualcosa. | habituar-se
+perseverare~Insistere con determinazione. | perseverar
+trascurare~Non dare la dovuta attenzione a qualcosa. | descuidar
+coltivare~Dedicarsi con cura a qualcosa. | cultivar
+radicato~Profondamente consolidato, difficile da cambiare. | arraigado
+trasformazione~Cambiamento profondo e radicale. | transformação
+evoluzione~Sviluppo graduale verso forme più complesse. | evolução
+rivoluzione~Cambiamento radicale e rapido. | revolução
+declino~Fase di decadenza o peggioramento. | declínio
+progresso~Avanzamento verso condizioni migliori. | progresso
+svolta~Momento decisivo che cambia il corso degli eventi. | virada
+adattare~Modificare qualcosa per renderlo adatto. | adaptar
+convertire~Trasformare in qualcosa di diverso. | converter
+modificare~Apportare cambiamenti parziali. | modificar
+sconvolgere~Cambiare radicalmente, sconquassare. | transtornar
+innovatore~Che introduce novità significative. | inovador
+irreversibile~Che non si può tornare indietro. | irreversível
+saggio~Testo argomentativo su un argomento specifico. | ensaio
+citazione~Riferimento testuale a un altro autore. | citação
+fonte~Origine di un'informazione o documento. | fonte
+bibliografia~Elenco delle opere consultate per uno studio. | bibliografia
+paragrafo~Sezione di un testo composta da più frasi. | parágrafo
+introduzione~Parte iniziale che presenta l'argomento. | introdução
+conclusione~Parte finale che riassume il ragionamento. | conclusão
+redigere~Scrivere un testo formale seguendo regole precise. | redigir
+attestare~Dichiarare ufficialmente, certificare. | atestar
+sostenere~Affermare con argomenti a supporto. | sustentar
+confutare~Dimostrare la falsità di un argomento. | refutar
+rielaborare~Rivedere e modificare un testo. | reelaborar
+ambito~Settore o campo specifico. | âmbito
+contesto~Insieme di circostanze che danno significato. | contexto
+paradigma~Modello di riferimento in un campo. | paradigma
+disciplina~Ramo del sapere o materia di studio. | disciplina
+criterio~Principio o regola per giudicare o scegliere. | critério
+metodologia~Insieme di metodi usati in una disciplina. | metodologia
+fattore~Elemento che contribuisce a un risultato. | fator
+cospicuo~Notevole per quantità o importanza. | considerável
+esauriente~Che affronta tutti gli aspetti, completo. | completo, satisfatório
+pertinente~Che riguarda direttamente l'argomento. | pertinente
+lacunoso~Che presenta mancanze, incompleto. | lacunoso
+peculiare~Caratteristico, proprio di qualcosa. | peculiar
+in bocca al lupo~Espressione di augurio, equivalente a buona fortuna. | boa sorte
+acqua in bocca~Invito a mantenere un segreto. | bico calado
+non vedere l'ora~Essere impaziente di fare qualcosa. | mal poder esperar
+essere al verde~Non avere più soldi, essere senza denaro. | estar sem dinheiro
+costare un occhio della testa~Essere molto costoso. | custar os olhos da cara
+prendere due piccioni con una fava~Raggiungere due obiettivi con una sola azione. | matar dois coelhos com uma cajadada
+avere le mani in pasta~Essere coinvolto in molti affari o progetti. | estar metido no assunto
+piangere sul latte versato~Lamentarsi di qualcosa che non si può più cambiare. | chorar sobre o leite derramado
+tagliare la testa al toro~Risolvere una questione in modo deciso. | cortar o mal pela raiz, decidir de vez
+avere la coda di paglia~Sentirsi in colpa e reagire in modo difensivo. | ter culpa no cartório
+fare il ponte~Prendere un giorno di ferie tra due festivi. | emendar o feriado
+meglio tardi che mai~Proverbio: è preferibile fare tardi che non fare affatto. | antes tarde do que nunca
+patrimonio~Insieme di beni culturali o materiali di valore. | patrimônio
+eredità~Ciò che si riceve dal passato. | herança
+capolavoro~Opera d'arte di eccezionale valore. | obra-prima
+rinascimento~Periodo storico di grande fioritura culturale in Italia. | renascimento
+affresco~Pittura murale realizzata su intonaco fresco. | afresco
+artigianato~Produzione manuale di oggetti di qualità. | artesanato
+gastronomia~L'arte della buona cucina. | gastronomia
+folclore~Insieme di tradizioni popolari di un luogo. | folclore
+tutelare~Proteggere e salvaguardare. | proteger
+valorizzare~Mettere in risalto il valore di qualcosa. | valorizar
+restaurare~Riparare un'opera danneggiata riportandola allo stato originale. | restaurar
+tramandare~Trasmettere alle generazioni future. | transmitir (às gerações)
+argomentare~Costruire un ragionamento logico per sostenere una tesi. | argumentar
+controargomentare~Rispondere con argomenti contrari. | contra-argumentar
+confutazione~Dimostrazione della falsità di un argomento. | refutação
+retorica~L'arte di persuadere con il discorso. | retórica
+sofisma~Argomento ingannevole che sembra logico. | sofisma
+dialettica~L'arte del confronto di idee opposte. | dialética
+dissertare~Discutere in modo approfondito su un tema. | dissertar
+polemizzare~Discutere in modo acceso e polemico. | polemizar
+replicare~Rispondere a un'accusa o a una critica. | replicar
+controverso~Che suscita opinioni contrastanti. | controverso
+inconfutabile~Che non si può contraddire o negare. | irrefutável
+disuguaglianza~Differenza ingiusta di condizioni tra persone. | desigualdade
+globalizzazione~Processo di integrazione economica mondiale. | globalização
+immigrazione~Movimento di persone verso un paese straniero. | imigração
+sostenibilità~Capacità di mantenere un equilibrio senza esaurire le risorse. | sustentabilidade
+parità~Uguaglianza di diritti e opportunità. | igualdade
+discriminazione~Trattamento ingiusto basato su pregiudizi. | discriminação
+emarginare~Escludere qualcuno dalla società. | marginalizar
+rivendicare~Chiedere con forza ciò che si considera un diritto. | reivindicar
+promuovere~Favorire lo sviluppo o la diffusione di qualcosa. | promover
+integrare~Inserire in un insieme più ampio. | integrar
+inevitabile~Che non si può evitare. | inevitável
+urgente~Che richiede intervento immediato. | urgente
+romanzo~Opera narrativa di ampio respiro. | romance
+poesia~Composizione in versi di valore artistico. | poesia
+autore~Chi ha scritto un'opera letteraria. | autor
+trama~L'intreccio degli eventi in una narrazione. | enredo
+personaggio~Figura fittizia di un'opera narrativa. | personagem
+metafora~Figura retorica che trasferisce il significato. | metáfora
+similitudine~Figura retorica che paragona due elementi. | comparação (símile)
+narratore~Voce che racconta la storia. | narrador
+capitolo~Sezione in cui è suddiviso un libro. | capítulo
+editore~Persona o azienda che pubblica libri. | editor
+pubblicare~Rendere disponibile al pubblico un'opera. | publicar
+ispirare~Stimolare la creatività o le emozioni. | inspirar
+interpretazione~Spiegazione del significato di un testo. | interpretação
+simbolismo~Uso di simboli per rappresentare idee astratte. | simbolismo
+allegoria~Rappresentazione di concetti astratti tramite immagini concrete. | alegoria
+genere~Categoria letteraria con caratteristiche comuni. | gênero
+stile~Modo caratteristico di scrivere di un autore. | estilo
+linguaggio~Uso specifico della lingua in un contesto. | linguagem
+analizzare~Esaminare in dettaglio gli elementi di un testo. | analisar
+commentare~Spiegare e valutare un testo. | comentar
+recensire~Scrivere una valutazione critica di un'opera. | resenhar
+sfogliare~Scorrere le pagine di un libro rapidamente. | folhear
+appassionare~Suscitare vivo interesse o entusiasmo. | apaixonar
+commovente~Che suscita forte emozione. | comovente
+redazione~Gruppo di giornalisti che lavorano per una testata. | redação (de jornal)
+inchiesta~Indagine giornalistica approfondita. | reportagem investigativa
+scoop~Notizia pubblicata in esclusiva prima degli altri. | furo de reportagem
+testata~Nome e titolo di un giornale o rivista. | veículo, jornal
+censura~Controllo che limita la diffusione di informazioni. | censura
+veridicità~Corrispondenza con la realtà dei fatti. | veracidade
+indagare~Condurre un'indagine approfondita. | investigar
+divulgare~Diffondere informazioni al pubblico. | divulgar
+trasmettere~Diffondere notizie tramite mezzi di comunicazione. | transmitir
+riportare~Riferire notizie o dichiarazioni. | noticiar
+imparziale~Che non favorisce nessuna parte, obiettivo. | imparcial
+attendibile~Degno di fiducia, affidabile. | confiável
+attualità~Insieme dei fatti e degli eventi del momento presente. | atualidade
+tendenza~Direzione verso cui evolve un fenomeno. | tendência
+fenomeno~Evento o fatto degno di attenzione. | fenômeno
+innovazione~Introduzione di novità che migliorano qualcosa. | inovação
+crisi~Momento di grave difficoltà. | crise
+riforma~Modifica legislativa per migliorare un sistema. | reforma
+emergere~Venire alla luce, diventare evidente. | emergir
+denunciare~Segnalare pubblicamente un fatto negativo. | denunciar
+dibattere~Discutere approfonditamente un tema. | debater
+influenzare~Esercitare un effetto determinante su qualcosa. | influenciar
+allarmante~Che desta preoccupazione. | alarmante
+significativo~Che ha importanza e rilevanza. | significativo
+approfondimento~Studio dettagliato di un argomento specifico. | aprofundamento
+comprensione~Capacità di capire a fondo. | compreensão
+padronanza~Conoscenza approfondita e sicura di qualcosa. | domínio
+eloquenza~Capacità di parlare in modo persuasivo ed elegante. | eloquência
+sintesi~Riassunto dei punti essenziali. | síntese
+espressione~Manifestazione di pensieri o sentimenti. | expressão
+padroneggiare~Conoscere o controllare con sicurezza. | dominar
+approfondire~Esaminare a fondo un argomento. | aprofundar
+interpretare~Attribuire un significato a qualcosa. | interpretar
+esporre~Presentare in modo chiaro e organizzato. | expor
+articolato~Complesso e ben strutturato. | articulado, elaborado
+esaustivo~Che tratta tutti gli aspetti, completo. | exaustivo, completo
+Gentile Dottor Rossi, | Prezado Dr. Rossi,
+Gentile Professoressa Bianchi, | Prezada Professora Bianchi,
+In allegato Le invio il documento richiesto. | Envio em anexo o documento solicitado.
+La ringrazio per la Sua disponibilità. | Agradeço a sua disponibilidade.
+Resto in attesa di un Suo gentile riscontro. | Aguardo o seu gentil retorno.
+Con riferimento alla Sua email del... | Com referência ao seu e-mail de...
+Le scrivo per richiedere informazioni riguardo a... | Escrevo para pedir informações sobre...
+Cordiali saluti, | Cordialmente,
+Distinti saluti, | Atenciosamente,
+La prego di scusarmi per il ritardo nella risposta. | Peço desculpas pela demora em responder.
+Mi permetto di sollecitare un riscontro. | Permito-me reiterar o pedido de retorno.
+Propongo un compromesso. | Proponho um meio-termo.
+Cerchiamo di trovare un accordo. | Vamos tentar chegar a um acordo.
+Qual è la vostra proposta? | Qual é a proposta de vocês?
+Mi sembra un'offerta ragionevole. | Parece-me uma oferta razoável.
+Purtroppo non possiamo accettare queste condizioni. | Infelizmente não podemos aceitar essas condições.
+Potremmo rivedere i termini del contratto? | Poderíamos rever os termos do contrato?
+Siamo disposti a trattare sul prezzo. | Estamos dispostos a negociar o preço.
+Vorrei avere il tempo di valutare. | Eu gostaria de ter tempo para avaliar.
+Possiamo trovare una soluzione vantaggiosa per entrambi. | Podemos achar uma solução vantajosa para os dois.
+Mettiamolo per iscritto. | Vamos pôr isso por escrito.
+Secondo la mia ricerca... | Segundo a minha pesquisa...
+Questo dato supporta l'ipotesi iniziale. | Este dado sustenta a hipótese inicial.
+Al contrario, gli studi di Rossi suggeriscono che... | Ao contrário, os estudos de Rossi sugerem que...
+È importante sottolineare che... | É importante ressaltar que...
+La metodologia utilizzata presenta alcuni limiti. | A metodologia utilizada tem algumas limitações.
+Questa conclusione è supportata da evidenze empiriche. | Esta conclusão é respaldada por evidências empíricas.
+Potrebbe chiarire meglio questo punto? | Poderia esclarecer melhor este ponto?
+L'argomento è stato ampiamente dibattuto in letteratura. | O assunto foi amplamente debatido na literatura.
+Ritengo che questa interpretazione sia discutibile. | Considero essa interpretação discutível.
+In sintesi, i risultati indicano che... | Em síntese, os resultados indicam que...
+Quali sono le implicazioni di questo studio? | Quais são as implicações deste estudo?
+Desidero presentare un reclamo formale riguardo al servizio ricevuto. | Desejo apresentar uma reclamação formal sobre o serviço recebido.
+Il prodotto è arrivato danneggiato e non conforme alla descrizione. | O produto chegou danificado e diferente da descrição.
+Potrei parlare con un responsabile, per favore? | Eu poderia falar com um responsável, por favor?
+Gradirei un rimborso completo entro i termini previsti. | Gostaria de um reembolso integral dentro do prazo previsto.
+In alternativa, accetterei una sostituzione immediata. | Como alternativa, aceitaria uma troca imediata.
+Le allego la ricevuta e la documentazione fotografica. | Anexo o recibo e as fotos.
+Resto in attesa di un riscontro entro cinque giorni lavorativi. | Aguardo um retorno em até cinco dias úteis.
+Vorrei capire come intendete procedere per risolvere la situazione. | Gostaria de entender como pretendem resolver a situação.
+Apprezzo la disponibilità, ma ho bisogno di una conferma scritta. | Agradeço a disposição, mas preciso de uma confirmação por escrito.
+Grazie per l'assistenza: il problema risulta finalmente risolto. | Obrigado pela assistência: o problema finalmente foi resolvido.
+Prima di iniziare, allineiamoci sugli obiettivi della riunione. | Antes de começar, vamos alinhar os objetivos da reunião.
+Propongo di dare priorità ai punti più urgenti dell'ordine del giorno. | Proponho priorizar os pontos mais urgentes da pauta.
+Mi sembra che ci sia un rischio operativo da mitigare subito. | Parece-me que há um risco operacional a mitigar já.
+Condivido in parte, ma suggerirei un approccio più graduale. | Concordo em parte, mas sugeriria uma abordagem mais gradual.
+Possiamo definire responsabilità e scadenze prima di chiudere? | Podemos definir responsáveis e prazos antes de encerrar?
+Mi incarico io della bozza e ve la inoltro entro domani. | Eu cuido do rascunho e envio a vocês até amanhã.
+Per evitare ambiguità, riepilogo brevemente le decisioni prese. | Para evitar ambiguidade, resumo brevemente as decisões tomadas.
+Se siete d'accordo, fissiamo già il prossimo punto di controllo. | Se concordarem, já marcamos o próximo acompanhamento.
+È un'osservazione pertinente: la includiamo nel piano d'azione. | É uma observação pertinente: vamos incluí-la no plano de ação.
+Chiuderei qui: grazie a tutti per il contributo. | Encerraria por aqui: obrigado a todos pela contribuição.

@@ -1,0 +1,229 @@
+@grammar-passato-prossimo-avere
+# Passato prossimo com avere
+Ação concluída no passado: **avere** no presente + particípio (-are → **-ato**, -ere → **-uto**, -ire → **-ito**).
+
+Vale para o "comi" do português: *Ho mangiato*. Com avere o particípio não muda, exceto quando vem antes um pronome **lo, la, li, le**: *L'ho vista*.
+! Io ho andato al cinema. → Sono andato al cinema. Andare usa essere.
+! Ho vista la ragazza. → Ho visto la ragazza. Sem pronome antes, não concorda.
+= Ho mangiato una pizza buonissima. | Comi uma pizza ótima.
+= Hai finito i compiti? | Você terminou o dever?
+= Abbiamo visitato Roma l'anno scorso. | Visitamos Roma ano passado.
+@grammar-passato-prossimo-essere
+# Passato prossimo com essere
+Usam **essere** os verbos de movimento (andare, venire, arrivare, partire), de estado (stare, restare), de mudança (nascere, morire, diventare), os reflexivos e *piacere, succedere*.
+
+O particípio **concorda com o sujeito**: *Lei è arrivata; noi siamo partiti*.
+! Ho andato a casa. → Sono andato a casa. Movimento pede essere.
+! Maria è arrivato. → Maria è arrivata. Concorda no feminino.
+= Sono andato al mercato. | Fui ao mercado.
+= Maria è arrivata ieri. | Maria chegou ontem.
+= Ci siamo alzati presto. | Levantamos cedo.
+@grammar-participi-irregolari
+# Particípios irregulares
+aperto (aprire), bevuto (bere), chiesto (chiedere), chiuso (chiudere), deciso (decidere), detto (dire), fatto (fare), letto (leggere), messo (mettere), morto (morire), nato (nascere), preso (prendere), rimasto (rimanere), risposto (rispondere), scritto (scrivere), visto (vedere), venuto (venire), vinto (vincere), vissuto (vivere).
+
+A maioria vem de verbos em -ere. Memorize junto com o infinitivo.
+! Ho leggito un libro. → Ho letto un libro.
+! Ho apruto la finestra. → Ho aperto la finestra.
+= Ho letto un bel libro. | Li um livro muito bom.
+= Hai visto quel film? | Você viu aquele filme?
+= Che cosa hai detto? | O que você disse?
+@grammar-imperfetto
+# Imperfetto
+Para hábitos (*Da bambino giocavo*), descrições (*La casa era grande*), idade, tempo e estados no passado.
+
+parlavo, parlavi, parlava, parlavamo, parlavate, parlavano (-ere: -evo; -ire: -ivo). **Essere**: ero, eri, era, eravamo, eravate, erano.
+! Ieri andavo al cinema. → Ieri sono andato al cinema. Fato pontual pede passato prossimo.
+! Eravamo andati a Roma. → Eravamo a Roma. Para "estávamos em Roma", basta o imperfeito.
+= Da piccola giocavo con le bambole. | Quando pequena, eu brincava de boneca.
+= Era una giornata bellissima. | Era um dia lindo.
+= Mentre studiavo, ha squillato il telefono. | Enquanto eu estudava, o telefone tocou.
+@grammar-passato-prossimo-vs-imperfetto
+# Passato prossimo ou imperfetto?
+Como em português: **passato prossimo** conta o que aconteceu (*comprei*); **imperfetto** mostra o cenário ou o hábito (*comprava*).
+
+*Mentre leggevo, è entrato mio padre.* Depois de *mentre* vem quase sempre o imperfeito.
+! Ieri mangiavo la pizza con gli amici. → Ieri ho mangiato la pizza con gli amici. Evento concluído.
+! Quando ero piccolo, ho giocato a calcio ogni giorno. → Quando ero piccolo, giocavo a calcio ogni giorno. Hábito.
+= Ieri ho visto un film bellissimo. | Ontem vi um filme lindo.
+= Da giovane andavo sempre al mare. | Na juventude eu sempre ia à praia.
+= Mentre pioveva, sono uscito. | Enquanto chovia, eu saí.
+@grammar-marcatori-temporali
+# Marcadores de tempo
+- passato prossimo: *ieri, due giorni fa, la settimana scorsa, poco fa, appena*;
+- imperfetto: *da bambino, da giovane, di solito, ogni giorno, sempre*;
+- futuro: *domani, dopodomani, la settimana prossima, tra poco*.
+
+**fa** vem depois do tempo: *due anni fa* (há dois anos).
+! Ieri andavo al supermercato. → Ieri sono andato al supermercato. Ieri marca fato pontual.
+! Da bambino ho giocato sempre fuori. → Da bambino giocavo sempre fuori. Hábito.
+= Due giorni fa ho visto Carlo. | Há dois dias vi o Carlo.
+= Negli anni '90 vivevo a Milano. | Nos anos 90 eu morava em Milão.
+= La settimana prossima andremo a Parigi. | Semana que vem iremos a Paris.
+@grammar-stare-gerundio
+# Stare + gerúndio
+Ação em andamento: *Sto leggendo*; *Stavo dormendo quando hai chiamato*.
+
+Gerúndio: -are → **-ando**; -ere e -ire → **-endo** (irregulares: facendo, dicendo, bevendo). Para hábitos use o presente simples.
+! Sto per mangiando. → Sto mangiando. Sem per; *sto per mangiare* quer dizer "vou comer já".
+! Sono mangiando. → Sto mangiando. O auxiliar é stare.
+= Sto leggendo un libro interessante. | Estou lendo um livro interessante.
+= Cosa stavi facendo quando ti ho chiamato? | O que você estava fazendo quando te liguei?
+= Stanno arrivando! | Estão chegando!
+@grammar-pronomi-diretti
+# Pronomes diretos
+mi, ti, **lo** (o), **la** (a), ci, vi, **li** (os), **le** (as). Vêm antes do verbo: *Lo vedo*. Com infinitivo podem colar no fim: *Voglio vederlo*.
+
+No passado o particípio concorda: *L'ho vista; le ho viste*.
+! Conosco lei. (in risposta a «Conosci Maria?») → La conosco. O italiano usa o pronome antes do verbo.
+! Le ragazze? Li ho viste. → Le ho viste. Feminino plural é le.
+= Conosci Luca? — Sì, lo conosco. | Você conhece o Luca? — Sim, conheço.
+= Hai visto la partita? — No, non l'ho vista. | Viu o jogo? — Não, não vi.
+= Dov'è il libro? — L'ho messo sul tavolo. | Cadê o livro? — Coloquei na mesa.
+@grammar-pronomi-indiretti
+# Pronomes indiretos
+Respondem a "a quem?": mi, ti, **gli** (a ele), **le** (a ela, à senhora), ci, vi, **gli** (a eles).
+
+*Do il libro a Marco → Gli do il libro.* São os mesmos usados com piacere.
+! Ho dato a lui il libro. → Gli ho dato il libro. O pronome é mais natural.
+! A Maria le ho detto tutto. → A Maria ho detto tutto. Evite repetir o destinatário na norma culta.
+= Gli ho dato il mio numero. | Dei meu número a ele.
+= Che cosa le hai detto? | O que você disse a ela?
+= Vi porto un regalo. | Levo um presente para vocês.
+@grammar-pronomi-combinati
+# Pronomes combinados
+Indireto + direto: **me lo, te la, ce li, ve le**. Com gli e le forma-se uma palavra só: **glielo, gliela, glieli**.
+
+No passado o particípio concorda com o direto: *Gliel'ho data*. No imperativo vão no fim: *Dammelo!*
+! Mi lo dai? → Me lo dai? Mi vira me.
+! Gli lo dico. → Glielo dico. Escreve-se junto.
+= Me lo presti il libro? | Você me empresta o livro?
+= Gliel'ho detto ieri. | Eu disse isso a ele ontem.
+= Ce li ha portati Maria. | Quem os trouxe para nós foi a Maria.
+@grammar-comparativi
+# Comparativos
+- **più / meno ... di**: antes de nome ou pronome (*più alto di Luca*);
+- **più / meno ... che**: entre duas qualidades, verbos ou expressões (*più bello che utile*);
+- igualdade: **come** ou **quanto** (*alto come te*).
+
+Formas especiais: migliore, peggiore, maggiore, minore.
+! Sono più alto che te. → Sono più alto di te. Antes de pronome usa-se di.
+! Lei è più buona di me. → Lei è migliore di me. Forma preferida para qualidade moral ou técnica.
+= Roma è più grande di Firenze. | Roma é maior que Florença.
+= È meno caro che veloce. | É menos caro do que rápido.
+= Sono alto come te. | Sou tão alto quanto você.
+@grammar-superlativi
+# Superlativos
+Relativo: **il più / il meno** + adjetivo + **di**: *il più alto della classe*.
+Absoluto: **-issimo** (*bellissimo*), *molto bello*, ou prefixos (*superveloce*).
+
+-co/-go ganham h: *stanchissimo*. Irregulares: ottimo, pessimo.
+! È il più migliore. → È il migliore. Migliore já é comparativo.
+! Questo caffè è molto ottimo. → Questo caffè è ottimo. Ottimo já é superlativo.
+= È il ristorante più famoso di Milano. | É o restaurante mais famoso de Milão.
+= Questo gelato è buonissimo! | Este sorvete está ótimo!
+= È la meno cara delle tre. | É a menos cara das três.
+@grammar-cosi-come
+# Igualdade: così... come, tanto... quanto
+Com adjetivos e advérbios: *(così) alto come me* ou *(tanto) alto quanto me*; così e tanto costumam ser omitidos.
+
+Com substantivos só **tanto... quanto**: *tanto lavoro quanto te*. Não misture os pares.
+! Sono alto tanto come te. → Sono alto come te. Tanto combina com quanto.
+! È bravo così quanto lui. → È bravo come lui. Così combina com come.
+= Sei intelligente come tua sorella. | Você é inteligente como sua irmã.
+= Ho tanto lavoro quanto te. | Tenho tanto trabalho quanto você.
+= Parla italiano bene quanto un madrelingua. | Fala italiano tão bem quanto um nativo.
+@grammar-imperativo-affermativo
+# Imperativo afirmativo
+- tu: *parla! leggi! dormi!*
+- Lei (formal): *parli! legga! dorma!* (vogais trocadas)
+- noi: *parliamo!*
+- voi: *parlate! leggete! dormite!*
+
+Irregulares de tu: sii, abbi, va', fa', di', da', sta'.
+! Scusa, dov'è il bagno? (a uno sconosciuto) → Scusi, dov'è il bagno? Com desconhecidos, forma Lei.
+= Parla più lentamente! | Fale mais devagar!
+= Scusi, dov'è la stazione? | Com licença, onde fica a estação?
+= Prendiamo un caffè! | Vamos tomar um café!
+@grammar-imperativo-negativo
+# Imperativo negativo
+- **tu**: non + infinitivo (*Non parlare!*);
+- **Lei, noi, voi**: non + a forma do imperativo (*Non parli! Non usciamo!*).
+
+Pronomes com tu: *Non farlo!* ou *Non lo fare!*
+! Non parli così! (a un amico) → Non parlare così! Para tu usa-se o infinitivo.
+! Non ti preoccupa! → Non preoccuparti! Também vale Non ti preoccupare.
+= Non preoccuparti! | Não se preocupe!
+= Non dite niente! | Não digam nada!
+= Signora, non si preoccupi! | Senhora, não se preocupe!
+@grammar-imperativo-pronomi
+# Imperativo com pronomes
+Com tu, noi e voi o pronome cola no fim: *Prendilo! Prendiamolo! Prendetelo!*
+
+Com da', di', fa', sta', va' a consoante dobra: *dammi, dimmi, fallo*. Com Lei o pronome vem antes: *Lo prenda!*
+! Da mi il libro. → Dammi il libro. Junta e dobra o m.
+! Prenda lo! → Lo prenda! Na forma formal o pronome vem antes.
+= Prendilo! | Pegue!
+= Dammi una mano! | Me dê uma mão!
+= Mangiamola subito! | Vamos comê-la já!
+= Signore, lo guardi! | Senhor, olhe para ele!
+@grammar-condizionale-presente
+# Condizionale presente
+É o futuro do pretérito: desejos, pedidos e conselhos.
+
+parlerei, parleresti, parlerebbe, parleremmo, parlereste, parlerebbero (-ere igual; -ire: dormirei). Irregulares: sarei, avrei, andrei, farei, dovrei, potrei, vorrei, saprei, vedrei.
+! Vorrei che tu mi aiuti. → Vorrei che tu mi aiutassi. Depois de vorrei che vem o subjuntivo imperfeito.
+! Io volerei un caffè. → Io vorrei un caffè. Volere é irregular.
+= Vorrei un caffè, per favore. | Eu queria um café, por favor.
+= Potresti chiudere la finestra? | Você poderia fechar a janela?
+= Mi piacerebbe visitare Venezia. | Eu gostaria de visitar Veneza.
+@grammar-condizionale-cortesia
+# Condizional de cortesia
+Suaviza pedidos e opiniões: *Vorrei...* (queria), *Potrebbe...?* (poderia), *Saprebbe dirmi...?*, *Ti andrebbe di...?* (você toparia...?), *Direi che...* (eu diria que).
+! Voglio un caffè. → Vorrei un caffè, per favore. Voglio soa brusco ao pedir.
+! Posso avere un caffè? → Potrei avere un caffè? Não é erro grave; o condicional é mais gentil.
+= Vorrei un tavolo per due, per favore. | Queria uma mesa para dois, por favor.
+= Mi potrebbe portare il conto? | O senhor poderia me trazer a conta?
+= Ti andrebbe di prendere un caffè? | Topa tomar um café?
+@grammar-vorrei
+# Vorrei
+- *vorrei* + nome: *Vorrei un gelato*;
+- + infinitivo: *Vorrei andare al mare*;
+- + **che** + subjuntivo imperfeito, quando o sujeito muda: *Vorrei che tu venissi*.
+
+Depois de *se* nunca vem condicional: *Se potessi, andrei*.
+! Vorrei che tu vieni. → Vorrei che tu venissi. Subjuntivo imperfeito.
+! Se vorrei, andrei. → Se volessi, andrei. Se pede subjuntivo.
+= Vorrei un bicchiere d'acqua. | Queria um copo de água.
+= Vorrei visitare Firenze un giorno. | Queria visitar Florença um dia.
+= Vorrei che facesse più caldo. | Queria que fizesse mais calor.
+@grammar-connettivi-narrativi
+# Conectores para contar histórias
+all'inizio (no começo), prima di (antes de), poi (depois), dopo (depois de), mentre (enquanto), quando, all'improvviso (de repente), infine (por fim).
+
+**prima di + infinitivo**; **dopo + nome** ou *dopo aver / essere + particípio*.
+! Prima uscire, mangio. → Prima di uscire, mangio.
+! Dopo ho mangiato, sono uscito. → Dopo aver mangiato, sono uscito.
+= Prima di uscire, ho chiuso tutte le finestre. | Antes de sair, fechei todas as janelas.
+= Siamo andati al ristorante e poi al cinema. | Fomos ao restaurante e depois ao cinema.
+= All'improvviso è apparso un gatto. | De repente apareceu um gato.
+@grammar-trapassato-prossimo
+# Trapassato prossimo
+O "tinha feito": ação anterior a outra também passada.
+
+**avevo / ero** + particípio: *Quando sono arrivato, Maria era già uscita*. Aparece muito com *già, non ancora, appena*.
+! Quando ho arrivato, il film era cominciato. → Quando sono arrivato, il film era cominciato. Arrivare usa essere.
+! Ero già mangiato. → Avevo già mangiato. Mangiare usa avere.
+= Quando sono arrivato, il film era già cominciato. | Quando cheguei, o filme já tinha começado.
+= Avevo già visto quel film. | Eu já tinha visto aquele filme.
+= Non avevamo mai mangiato la pizza prima di allora. | Nunca tínhamos comido pizza antes disso.
+@grammar-discorso-indiretto
+# Discurso indireto
+*Marco dice: «Vado al cinema»* → *Marco dice che va al cinema.*
+
+Com o verbo principal no presente, o tempo não muda. Ajustam-se pronomes e referências (*qui → lì*). Perguntas de sim ou não usam **se**: *Mi chiede se esco*.
+! Marco dice che va io al cinema. → Marco dice che va al cinema. A pessoa passa para a 3ª.
+! Lei dice che sono stanca. (parlando di sé) → Lei dice che è stanca.
+= Dice che è stanco. | Ele diz que está cansado.
+= Anna dice che domani partirà. | Anna diz que vai partir amanhã.
+= Mi ha chiesto se mi piaceva il film. | Ele me perguntou se eu estava gostando do filme.

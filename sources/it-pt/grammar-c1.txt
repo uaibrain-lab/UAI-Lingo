@@ -1,0 +1,133 @@
+@grammar-congiuntivo-concessivo
+# Concessivas
+**benché, sebbene, nonostante, malgrado + congiuntivo**. **anche se** + indicativo para um fato (*Anche se pioveva, uscimmo*); com congiuntivo, hipótese (*Anche se piovesse...*).
+! Benché era stanco, continuò. → Benché fosse stanco, continuò.
+! Anche se noi fossi stanchi, continueremmo. → Anche se noi fossimo stanchi, continueremmo.
+= Benché fosse stanco, continuò a lavorare. | Embora estivesse cansado, continuou trabalhando.
+= Nonostante abbia studiato molto, non ha passato l'esame. | Apesar de ter estudado muito, não passou.
+= Sebbene sia tardi, resto ancora un po'. | Embora seja tarde, fico mais um pouco.
+@grammar-congiuntivo-finale
+# Finalidade
+**affinché / perché + congiuntivo** quando os sujeitos diferem; com o mesmo sujeito, **per + infinitivo**. *Perché* com indicativo é "porque"; com congiuntivo, "para que".
+! Ti scrivo affinché sei informato. → Ti scrivo affinché tu sia informato.
+! Studio per che imparo. → Studio per imparare.
+= Ti scrivo affinché tu sia informato. | Escrevo para que você fique informado.
+= Parlo ad alta voce perché tutti sentano. | Falo alto para que todos ouçam.
+= Studio ogni giorno per migliorare. (stesso soggetto) | Estudo todo dia para melhorar.
+@grammar-congiuntivo-relativo
+# Congiuntivo em relativas
+Para algo **procurado ou hipotético** (*Cerco uno che parli...*), depois de superlativo (*il più bello che abbia visto*) e de negação (*Non c'è nessuno che possa*). Fato conhecido leva indicativo.
+! Cerco una persona che parla inglese. (non so se esista) → Cerco una persona che parli inglese.
+! È il più bello che io abbiano mai visto. → È il più bello che abbia mai visto.
+= Cerco un libro che spieghi bene la grammatica. (non so se esiste) | Procuro um livro que explique bem a gramática.
+= È il film più emozionante che io abbia mai visto. | É o filme mais emocionante que já vi.
+= Conosco un libro che spiega bene la grammatica. | Conheço um livro que explica bem a gramática.
+@grammar-nominalizzazione
+# Nominalização
+Verbo ou adjetivo vira substantivo: *costruire → costruzione; rapido → rapidità*. Dá concisão e formalidade, mas em excesso pesa o texto.
+! L'effettuazione della verifica della documentazione... → Verificare la documentazione...
+= L'analisi dei dati ha richiesto tre mesi. (invece di: Abbiamo analizzato i dati per tre mesi.) | A análise dos dados levou três meses.
+= La costruzione del ponte fu completata nel 2010. | A construção da ponte foi concluída em 2010.
+@grammar-impersonalita
+# Impessoalidade
+*Si ritiene che...*, *È stato dimostrato che...*, *Occorre...*, *Va notato che...* Em textos acadêmicos evita-se *io penso*.
+! Io penso che... (in un testo accademico) → Si ritiene che...
+= Si ritiene che la situazione sia migliorata. | Considera-se que a situação melhorou.
+= È stato osservato un aumento dei prezzi. | Observou-se um aumento dos preços.
+= Va notato che i risultati sono preliminari. | Cabe notar que os resultados são preliminares.
+@grammar-passivo-accademico
+# Passiva acadêmica
+**essere** (todos os tempos), **venire** (tempos simples), **andare + particípio** (deve ser) e **si passivante**, que concorda com o sujeito: *Si sono analizzati i dati*.
+! Abbiamo scoperto che il fenomeno è frequente. → È emerso che il fenomeno risulta frequente. Registro acadêmico.
+! Si è analizzato i dati. → Si sono analizzati i dati.
+= I dati sono stati raccolti mediante un questionario anonimo. | Os dados foram coletados por questionário anônimo.
+= Si è osservato un aumento significativo dei casi. | Observou-se um aumento significativo dos casos.
+= I risultati vanno interpretati alla luce del contesto storico. | Os resultados devem ser interpretados à luz do contexto histórico.
+= È emerso che la maggioranza degli intervistati preferisce... | Verificou-se que a maioria dos entrevistados prefere...
+@grammar-campi-semantici
+# Campos semânticos
+Palavras ligadas por um tema (tempo: pioggia, neve, vento; emoções: gioia, rabbia). Aprender em rede fixa melhor que em listas soltas.
+! Imparare liste di parole isolate. → Imparare parole per campi semantici.
+= Nel campo semantico del cibo: pasta, pizza, risotto, insalata, formaggio, vino. | No campo da comida: massa, pizza, risoto, salada, queijo, vinho.
+@grammar-derivazione
+# Derivação
+Prefixos: **ri-** (de novo), **s-, dis-** (contrário), **pre-** (antes). Sufixos: **-zione**, **-tore/-trice**, **-bile**, **-ezza/-ità**; alterativos **-ino, -one, -accio**.
+! Usare suffissi in modo arbitrario. → Conoscere i suffissi produttivi. Nem toda raiz aceita qualquer sufixo.
+= Rileggere il testo aiuta a trovare errori. | Reler o texto ajuda a achar erros.
+= La situazione è migliorabile. | A situação pode melhorar.
+@grammar-precisione-lessicale
+# Precisão lexical
+Troque *cosa, fare, bello* por termos específicos e use colocações (*adottare misure, compiere un gesto*).
+! Ho fatto una bella esperienza. → Ho vissuto un'esperienza formativa. Mais preciso.
+= Il governo ha adottato misure per contrastare l'inflazione. (non: ha fatto cose) | O governo adotou medidas contra a inflação.
+= Il tramonto dipingeva il cielo di sfumature purpuree. (non: era bello) | O pôr do sol pintava o céu de tons púrpura.
+@grammar-ironia-italiana
+# Ironia
+Antífrase (*Che bella giornata!* sob chuva), hipérbole e eufemismo. Contexto e tom mostram a intenção.
+! Prendere l'ironia alla lettera. → Riconoscerla dal contesto e dal tono.
+= Ma figurati, non vedevo l'ora di passare tre ore in coda alla posta! | Imagina, eu estava louco para passar três horas na fila do correio!
+= Ah, sei riuscito ad arrivare in orario! Miracolo! | Ah, você conseguiu chegar na hora! Milagre!
+@grammar-umorismo
+# Humor italiano
+Trocadilhos, *barzellette* (piadas), autoironia, sátira política e estereótipos regionais herdados da commedia dell'arte.
+! Non capire l'umorismo regionale. → Conoscere gli stereotipi regionali. Ajuda a entender piadas, sem tomá-los por verdade.
+= Non capisco perché tutti dicano che gli italiani gesticolano... (mentre gesticola vistosamente) | Não entendo por que dizem que italianos gesticulam... (gesticulando muito)
+= Il milanese e il napoletano si incontrano... (tipica barzelletta regionale) | Um milanês e um napolitano se encontram... (piada regional típica)
+@grammar-doppio-senso
+# Duplo sentido
+Homonímia (*riso*: arroz ou riso), polissemia (*chiave*) e ambiguidade sintática. Comum em publicidade, manchetes e piadas.
+! Non cogliere il doppio senso. → Considerare tutti i significati nel contesto.
+= Il riso abbonda sulla bocca degli sciocchi. (riso = ridere, ma anche cereale) | Muito riso, pouco siso (riso também significa arroz).
+= Ho lasciato la chiave sotto lo zerbino. (chiave fisica o soluzione?) | Deixei a chave debaixo do capacho.
+@grammar-figure-retoriche
+# Figuras de linguagem
+Metáfora (semelhança), metonímia (contiguidade: *bere un bicchiere*), sinédoque (parte pelo todo), hipérbole, lítotes (*non è male*) e eufemismo.
+! Confondere metonimia e metafora. → Metafora = somiglianza; metonimia = contiguità.
+= Ha un cuore d'oro. | Tem um coração de ouro.
+= Non è affatto stupido. (litote per: è molto intelligente) | Ele não é nada bobo.
+= Ci vediamo tra due secondi! (iperbole) | Até daqui a dois segundos!
+@grammar-persuasione
+# Persuasão
+**Ethos** (credibilidade), **pathos** (emoção), **logos** (dados e lógica), perguntas retóricas e anáfora.
+! Usare solo pathos senza dati. → Bilanciare ethos, pathos e logos.
+= Avete mai pensato a cosa significhi per i nostri figli crescere in un mondo senza rispetto per l'ambiente? | Já pensaram no que é para nossos filhos crescer num mundo sem respeito pelo ambiente?
+@grammar-tecniche-oratorie
+# Oratória
+Abertura que prende, argumentos, conclusão forte; pausas, variação de ritmo e grupos de três.
+! Leggere un discorso senza pause né enfasi. → Provare ad alta voce e segnare le pause.
+= Amici, romani, connazionali... prestatemi orecchio. (Shakespeare in italiano) | Amigos, romanos, compatriotas... ouçam-me.
+= Una domanda semplice: siete soddisfatti di come vanno le cose? (pausa) Io no. E credo nemmeno voi. | Uma pergunta simples: vocês estão satisfeitos com as coisas? Eu não. E acho que vocês também não.
+@grammar-italiano-regionale
+# Italiano regional
+Variam vocabulário (*anguria, cocomero*), pronúncia e usos (passato prossimo no Norte, remoto no Sul; *papà* ou *babbo*). São variedades legítimas.
+! Pensare che l'italiano sia uniforme. → Riconoscere le varietà regionali.
+= A Milano prendo un caffè, a Napoli prendo un caffè. (pronuncia e preparazione diversa) | Tomo um café em Milão, tomo um em Nápoles (pronúncia e preparo mudam).
+= Al Nord: 'Ho visto Marco ieri.' Al Sud: 'Vidi Marco ieri.' | No Norte e no Sul, "vi o Marco ontem" usa tempos diferentes.
+@grammar-dialetti
+# Dialetos
+São línguas irmãs do italiano, também vindas do latim, com gramática própria. O italiano padrão nasceu do florentino do século XIV.
+! Confondere dialetto con italiano sgrammaticato. → Il dialetto ha regole proprie.
+= In veneto: 'Come xeo che la va?' (Come va?) | Em vêneto: "Como vai?"
+= A Napoli: 'Sto buono, guaglio!' (Stai bene, ragazzo!) | Em Nápoles, saudação informal a um rapaz.
+@grammar-italiano-standard
+# Padrão e neopadrão
+O uso médio aceita *gli* para "a eles", *lui/lei* como sujeito, *che* polivalente e deslocamentos (*Il caffè, lo prendo dopo*). Na escrita formal, prefira a forma tradicional.
+! Considerare sempre errore le forme neostandard. → Distinguere i registri.
+= Standard: Ho telefonato loro. / Neostandard: Gli ho telefonato. | Duas formas de "telefonei para eles".
+= Standard: Il libro che ho comprato. / Neostandard: Il libro che l'ho comprato. | "O livro que comprei" (a segunda é só da fala).
+@grammar-sintesi-testuale
+# Resumo
+Identifique tese e argumentos, separe o essencial, reformule com suas palavras, corte exemplos repetidos e mantenha o sentido.
+! Copiare frasi intere dall'originale. → Riformulare condensando.
+= Riassunto di 300 parole: il testo originale analizza le cause del declino economico italiano identificando tre fattori: demografia, produttività e debito pubblico. | Resumo: o texto aponta três causas do declínio econômico italiano: demografia, produtividade e dívida pública.
+@grammar-critica-costruttiva
+# Crítica construtiva
+Suavize com condicional e perguntas (*Forse si potrebbe...*, *Hai considerato...?*), aponte o problema, não a pessoa, e proponha saída.
+! Questo lavoro è sbagliato. Devi rifarlo. → Questo lavoro ha alcuni punti da rivedere. Vediamoli insieme.
+= Il tuo lavoro è molto interessante. Forse si potrebbe approfondire la parte sui dati. Nel complesso, ottimo lavoro! | Seu trabalho é muito interessante. Talvez dê para aprofundar os dados. No geral, ótimo!
+= Hai considerato di strutturare diversamente questa sezione? Renderebbe il tutto più chiaro. | Já pensou em organizar esta seção de outro jeito? Ficaria mais claro.
+@grammar-riformulazione
+# Reformulação
+Sinônimos, mudança de classe (*analizzare → fare un'analisi*), voz passiva, generalização e definição, sem alterar o sentido.
+! Cambiare il significato riformulando. → Verificare che il messaggio resti.
+= Originale: La crisi economica ha colpito duramente le famiglie. Riformulato: I nuclei familiari hanno subito pesantemente gli effetti della recessione. | A mesma ideia: a crise pesou muito sobre as famílias.

@@ -1,0 +1,224 @@
+sfumatura~Differenza sottile di significato o colore. | nuance
+ambiguità~Possibilità di interpretare in più modi. | ambiguidade
+sottigliezza~Particolare fine e quasi impercettibile. | sutileza
+accezione~Significato specifico di una parola in un dato contesto. | acepção
+connotazione~Significato aggiuntivo oltre a quello letterale. | conotação
+polisemia~Fenomeno per cui una parola ha più significati. | polissemia
+alludere~Accennare implicitamente senza dire apertamente. | aludir
+implicare~Comportare come conseguenza logica. | implicar
+sottintendere~Lasciare intendere senza esprimere apertamente. | subentender
+sfumato~Non netto, dai contorni indefiniti. | matizado
+lapalissiano~Talmente ovvio da risultare inutile dirlo. | óbvio, evidente demais
+categorico~Che non ammette eccezioni o dubbi. | categórico
+registro~Livello di formalità del linguaggio usato in base al contesto. | registro
+allocutivo~Forma con cui ci si rivolge all'interlocutore. | de tratamento (vocativo)
+cortesia~Codice linguistico per mostrare rispetto e buona educazione. | cortesia
+convenevoli~Frasi di circostanza scambiate per educazione. | formalidades, amabilidades
+encomio~Discorso di elogio solenne. | louvor
+ossequio~Rispetto formale mostrato con atti o parole. | respeito reverente
+ossequiare~Trattare con grande deferenza e rispetto. | prestar homenagem
+riverire~Mostrare profondo rispetto e venerazione. | reverenciar
+aulico~Di registro elevato, solenne, letterario. | erudito, solene
+colloquiale~Proprio della conversazione informale. | coloquial
+deferente~Che mostra rispetto e sottomissione cortese. | deferente
+spregiativo~Che esprime disprezzo o denigrazione. | pejorativo
+dissertazione~Trattato scritto approfondito su un argomento accademico. | dissertação
+trattazione~Esposizione sistematica di un argomento. | tratamento (de um tema)
+corollario~Conseguenza logica che deriva da una dimostrazione. | corolário
+assioma~Principio indimostrabile assunto come vero. | axioma
+enunciato~Proposizione espressa in modo formale. | enunciado
+postulato~Principio non dimostrato che si assume come base. | postulado
+confutare~Dimostrare la falsità di una teoria. | refutar
+enunciare~Esprimere in modo formale e preciso. | enunciar
+postulare~Porre come principio indimostrato. | postular
+dedurre~Ricavare logicamente da premesse. | deduzir
+incontrovertibile~Che non può essere messo in discussione. | incontestável
+empirico~Basato sull'esperienza e l'osservazione diretta. | empírico
+indagine~Ricerca sistematica per accertare fatti o raccogliere dati. | pesquisa, levantamento
+campione~Gruppo rappresentativo selezionato per uno studio. | amostra
+variabile~Fattore che può variare in un esperimento. | variável
+parametro~Valore di riferimento per una misurazione. | parâmetro
+protocollo~Procedura standardizzata per un esperimento. | protocolo
+sperimentazione~Fase pratica di verifica di un'ipotesi scientifica. | experimentação
+rilevare~Registrare dati attraverso osservazione o misurazione. | medir, constatar
+verificare~Controllare l'esattezza di dati o ipotesi. | verificar
+dimostrare~Provare la validità di una tesi con prove. | demonstrar
+condurre~Dirigere e portare avanti una ricerca. | conduzir
+empirico~Fondato sull'esperienza e sui dati. | empírico
+statistico~Relativo all'elaborazione numerica dei dati. | estatístico
+committente~Persona o ente che affida un lavoro a un professionista. | contratante
+appaltatore~Impresa che assume l'incarico di eseguire un'opera. | empreiteiro
+consulente~Esperto che fornisce pareri professionali. | consultor
+mandato~Incarico formale conferito a un professionista. | mandato
+fatturato~Volume d'affari di un'azienda in un periodo. | faturamento
+bilancio~Documento contabile che riassume la situazione finanziaria. | balanço
+appaltare~Affidare un lavoro a terzi tramite contratto. | contratar (uma obra)
+subappaltare~Affidare parte di un lavoro a un'altra impresa. | subempreitar
+redigere~Compilare un documento formale. | redigir
+stipulare~Sottoscrivere un accordo formale. | celebrar (contrato)
+vincolante~Che impone un obbligo legale o morale. | vinculante
+revocabile~Che può essere annullato o ritirato. | revogável
+algoritmo~Procedura logica per risolvere un problema in passaggi definiti. | algoritmo
+interfaccia~Punto di interazione tra utente e sistema. | interface
+database~Raccolta strutturata di dati informatici. | banco de dados
+prototipo~Primo modello sperimentale di un prodotto. | protótipo
+brevetto~Diritto esclusivo di sfruttamento di un'invenzione. | patente
+collaudo~Verifica del funzionamento di un prodotto. | teste de aprovação
+implementare~Mettere in pratica, realizzare un progetto. | implementar
+ottimizzare~Rendere più efficiente o performante. | otimizar
+configurare~Impostare parametri per il funzionamento. | configurar
+elaborare~Trattare dati o materiali per ottenere un risultato. | processar
+all'avanguardia~Posizione di massimo avanzamento tecnologico. | de vanguarda
+obsoleto~Superato, non più usato perché vecchio. | obsoleto
+ironia~Figura retorica che esprime il contrario di ciò che si pensa. | ironia
+sarcasmo~Ironia tagliente e beffarda. | sarcasmo
+satira~Critica sociale attraverso l'umorismo e la derisione. | sátira
+parodia~Imitazione ironica di uno stile o di un'opera. | paródia
+comicità~Qualità di ciò che suscita il riso. | comicidade
+facezia~Battuta spiritosa, motto di spirito. | gracejo
+ironizzare~Esprimersi con ironia su qualcosa. | ironizar
+scherzare~Parlare o agire con leggerezza divertita. | brincar
+beffardo~Che deride con malignità e superiorità. | zombeteiro
+caustico~Mordace, tagliente nelle critiche. | cáustico
+esilarante~Estremamente divertente. | hilariante
+pungente~Che ferisce con parole taglienti ma sottili. | mordaz
+campanilismo~Attaccamento eccessivo alla propria città o regione. | bairrismo
+burocrazia~Sistema amministrativo complesso e spesso lento. | burocracia
+clientelismo~Sistema di favori basato su rapporti personali. | clientelismo
+bel paese~Espressione affettuosa per indicare l'Italia. | o belo país (a Itália)
+dolce vita~Stile di vita spensierato e raffinato, reso celebre dal film di Fellini. | doce vida
+made in Italy~Marchio che identifica prodotti italiani di qualità. | feito na Itália
+stereotipo~Idea semplificata e spesso imprecisa su un gruppo sociale. | estereótipo
+risorgimento~Periodo storico dell'unificazione italiana. | Ressurgimento (unificação italiana)
+emigrazione~Fenomeno dello spostamento di italiani all'estero. | emigração
+sovranità~Autorità suprema di uno stato sul proprio territorio. | soberania
+endemico~Diffuso stabilmente in un territorio. | endêmico
+radicato~Profondamente inserito nella cultura o nelle abitudini. | arraigado
+oratoria~L'arte di parlare in pubblico in modo persuasivo. | oratória
+retorica~L'arte della persuasione attraverso il linguaggio. | retórica
+eloquio~Modo di esprimersi oralmente. | modo de falar
+perorazione~Parte finale di un discorso con appello emotivo. | peroração
+arringa~Discorso appassionato, specialmente in ambito legale. | arenga, alegação oral
+invettiva~Discorso violento e accusatorio. | invectiva
+perorare~Sostenere con passione una causa. | defender (uma causa)
+declamare~Recitare in modo solenne o teatrale. | declamar
+incedere~Procedere con andatura solenne o decisa. | porte, andamento solene
+magniloquente~Che usa un linguaggio ampolloso e solenne. | grandiloquente
+laconico~Che si esprime in modo conciso, quasi scarno. | lacônico
+concitato~Agitato, eccitato, ricco di pathos. | agitado
+esposizione~Presentazione chiara e ordinata di un argomento. | exposição
+relatore~Persona che tiene un discorso in una conferenza. | palestrante
+uditorio~L'insieme delle persone che ascoltano. | plateia
+conferenza~Riunione formale con uno o più relatori. | conferência
+seminario~Incontro di studio interattivo su un tema specifico. | seminário
+convegno~Riunione di esperti per discutere un tema. | congresso
+illustrare~Spiegare con chiarezza, anche con esempi visivi. | ilustrar
+esporre~Presentare oralmente in modo strutturato. | expor
+interloquire~Partecipare attivamente a una discussione. | dialogar
+dissertare~Parlare in modo approfondito di un argomento. | dissertar
+persuasivo~Che convince efficacemente. | persuasivo
+carismatico~Dotato di fascino personale che attrae gli altri. | carismático
+dialetto~Varietà linguistica locale distinta dalla lingua standard. | dialeto
+idioma~Lingua propria di una comunità. | idioma
+vernacolo~Linguaggio popolare e locale di una zona. | vernáculo
+gergo~Linguaggio specialistico di un gruppo sociale o professionale. | gíria, jargão
+toscano~Varietà di italiano parlata in Toscana, base dell'italiano standard. | toscano
+neologismo~Parola o espressione di recente introduzione nella lingua. | neologismo
+mutuare~Prendere in prestito da un'altra lingua o varietà. | tomar emprestado
+contaminare~Mescolare elementi linguistici diversi. | contaminar
+consolidare~Rafforzare l'uso di una forma linguistica. | consolidar
+perpetuare~Far continuare nel tempo una tradizione linguistica. | perpetuar
+regionale~Proprio di una regione specifica. | regional
+desueto~Caduto in disuso, non più comune. | em desuso
+napolitano~Dialetto parlato a Napoli e in Campania. | napolitano
+siciliano~Dialetto parlato in Sicilia. | siciliano
+veneto~Dialetto parlato in Veneto. | vêneto
+romanesco~Dialetto parlato a Roma. | romanesco
+milanese~Dialetto parlato a Milano e in Lombardia. | milanês
+sardo~Lingua parlata in Sardegna, considerata lingua a sé. | sardo
+piemontese~Dialetto parlato in Piemonte. | piemontês
+fiorentino~Dialetto parlato a Firenze. | florentino
+bilingue~Che parla due lingue o varietà linguistiche. | bilíngue
+diglossia~Uso di due varietà linguistiche in contesti diversi. | diglossia
+minoritario~Parlato da una minoranza della popolazione. | minoritário
+autoctono~Originario del luogo in cui si trova. | autóctone
+analisi~Esame approfondito di un argomento scomponendolo in parti. | análise
+valutazione~Giudizio ponderato sul valore di qualcosa. | avaliação
+discernimento~Capacità di giudicare con equilibrio e saggezza. | discernimento
+acume~Prontezza e acutezza di giudizio. | agudeza
+sagacia~Capacità di comprendere rapidamente situazioni complesse. | sagacidade
+perizia~Competenza approfondita in un campo. | perícia
+vagliare~Esaminare attentamente per selezionare e valutare. | examinar a fundo
+scandagliare~Esaminare a fondo in ogni dettaglio. | sondar
+ponderare~Valutare con attenzione i pro e i contro. | ponderar
+perspicace~Dotato di grande acume e intuito. | perspicaz
+superficiale~Che non va in profondità, poco accurato. | superficial
+sintesi~Riassunto che coglie gli elementi essenziali. | síntese
+compendio~Sintesi completa ma concisa di un'opera o disciplina. | compêndio
+estratto~Parte selezionata di un testo più ampio. | extrato
+essenza~Il nucleo fondamentale di un concetto. | essência
+rielaborazione~Processo di riorganizzazione e modifica di un contenuto. | reelaboração
+astrazione~Processo di estrapolazione di un concetto generale. | abstração
+condensare~Ridurre mantenendo l'essenziale. | condensar
+epitomare~Rappresentare perfettamente lessenza di qualcosa. | resumir (em epítome)
+estrapolare~Ricavare dati o concetti da un insieme. | extrapolar
+cogliere~Afferrare il senso profondo di qualcosa. | captar
+laconico~Estremamente conciso. | lacônico
+esaustivo~Che copre ogni aspetto, completo. | exaustivo
+padronanza~Controllo sicuro e competenza approfondita. | domínio
+versatilità~Capacità di adattarsi a contesti linguistici diversi. | versatilidade
+fluidità~Scorrevolezza e naturalezza nell'espressione. | fluidez
+raffinatezza~Eleganza e precisione nel linguaggio. | refinamento
+eloquenza~Capacità di esprimersi con efficacia persuasiva. | eloquência
+competenza~Insieme di abilità e conoscenze in un ambito. | competência
+padroneggiare~Dominare con sicurezza e abilità. | dominar
+affinare~Rendere più preciso e raffinato. | aprimorar
+eccellere~Distinguersi per qualità superiore. | sobressair
+cimentarsi~Mettersi alla prova in qualcosa di difficile. | aventurar-se, pôr-se à prova
+ineccepibile~Perfetto, che non ammette critiche. | irrepreensível
+proficuo~Che produce buoni risultati, fruttuoso. | proveitoso
+Signore e signori, buongiorno. | Senhoras e senhores, bom dia.
+Oggi vorrei parlarvi di un tema che mi sta molto a cuore. | Hoje quero falar de um tema que me é muito caro.
+La mia presentazione si articola in tre parti. | Minha apresentação se divide em três partes.
+Come potete vedere da questa diapositiva... | Como podem ver neste slide...
+Per approfondire questo aspetto... | Para aprofundar este aspecto...
+Vorrei richiamare la vostra attenzione su questo grafico. | Gostaria de chamar sua atenção para este gráfico.
+Consentitemi di aprire una breve parentesi. | Permitam-me abrir um breve parêntese.
+In conclusione, ritengo fondamentale sottolineare che... | Para concluir, considero fundamental ressaltar que...
+Vi ringrazio per l'attenzione. | Obrigado pela atenção.
+Se ci sono domande, sono a vostra disposizione. | Se houver perguntas, estou à disposição.
+Per riassumere quanto detto finora... | Para resumir o que foi dito até aqui...
+Vorrei concludere con una citazione di... | Gostaria de concluir com uma citação de...
+Passo ora alla seconda parte. | Passo agora à segunda parte.
+Pur riconoscendo la validità delle sue osservazioni, dissentirei. | Embora reconheça a validade das suas observações, eu discordaria.
+È innegabile che i dati mostrino una tendenza preoccupante. | É inegável que os dados mostram uma tendência preocupante.
+Tuttavia, va considerato anche il contesto in cui questi eventi si sono verificati. | Contudo, é preciso considerar também o contexto em que esses fatos ocorreram.
+A mio avviso, il punto cruciale della questione risiede nel fatto che... | A meu ver, o ponto crucial da questão está no fato de que...
+Non si può prescindere dalle implicazioni etiche di questa scelta. | Não se pode deixar de lado as implicações éticas dessa escolha.
+Benché la proposta sia allettante, comporta dei rischi non trascurabili. | Embora a proposta seja atraente, ela traz riscos não desprezíveis.
+Si potrebbe obiettare che i costi siano eccessivi. | Poder-se-ia objetar que os custos são excessivos.
+Sarebbe riduttivo limitarsi a una sola interpretazione del fenomeno. | Seria reducionista limitar-se a uma única interpretação do fenômeno.
+La questione merita di essere esaminata da una prospettiva più ampia. | A questão merece ser examinada de uma perspectiva mais ampla.
+È una tesi affascinante, ma a mio parere non regge a un'analisi approfondita. | É uma tese fascinante, mas a meu ver não resiste a uma análise aprofundada.
+Se è vero che X, non ne consegue necessariamente Y. | Se X é verdade, não se segue necessariamente Y.
+Ritengo si tratti di una semplificazione eccessiva. | Considero que se trata de uma simplificação excessiva.
+Piacere di conoscerLa. Ho seguito con interesse il Suo lavoro. | Prazer em conhecê-lo. Acompanhei com interesse o seu trabalho.
+Sarei lieto/a di approfondire una possibile collaborazione. | Teria prazer em aprofundar uma possível colaboração.
+Opero nel settore da oltre dieci anni. | Atuo na área há mais de dez anos.
+Mi occupo prevalentemente di sviluppo internazionale. | Cuido principalmente de desenvolvimento internacional.
+Posso lasciarLe il mio biglietto da visita? | Posso lhe deixar meu cartão de visita?
+Sarebbe un piacere rimanere in contatto. | Seria um prazer manter contato.
+La nostra azienda è interessata a esplorare nuove partnership. | Nossa empresa tem interesse em explorar novas parcerias.
+Ho apprezzato molto il Suo intervento al convegno. | Apreciei muito a sua fala no congresso.
+Potremmo fissare un incontro per discuterne più a fondo. | Poderíamos marcar um encontro para discutir com mais calma.
+Se posso permettermi, Le suggerirei di contattare il nostro ufficio. | Se me permite, sugiro que contate o nosso escritório.
+Capisco il Suo punto di vista, ma vorrei chiarire meglio la nostra posizione. | Entendo o seu ponto de vista, mas gostaria de esclarecer melhor a nossa posição.
+È possibile che ci sia stato un malinteso. | É possível que tenha havido um mal-entendido.
+L'obiettivo comune dovrebbe essere trovare una soluzione che soddisfi entrambi. | O objetivo comum deveria ser achar uma solução que satisfaça os dois.
+Sono disposto/a a riconsiderare la mia posizione se... | Estou disposto/a a reconsiderar minha posição se...
+Ritengo che la trasparenza sia fondamentale per risolvere la questione. | Considero que a transparência é fundamental para resolver a questão.
+Non era mia intenzione mancare di rispetto. | Não foi minha intenção faltar com o respeito.
+Propongo di fare un passo indietro e ripartire dai punti su cui concordiamo. | Proponho dar um passo atrás e recomeçar pelos pontos em que concordamos.
+Sono certo/a che riusciremo a trovare un'intesa. | Tenho certeza de que chegaremos a um entendimento.
+Le chiedo scusa se le mie parole sono state fraintese. | Peço desculpas se minhas palavras foram mal interpretadas.
+Coinvolgiamo un mediatore se riteniamo di non riuscire a risolvere da soli. | Vamos envolver um mediador se acharmos que não conseguimos resolver sozinhos.

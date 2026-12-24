@@ -1,0 +1,252 @@
+eccellenza~Qualità superiore che supera i normali standard. | excelência
+virtuosismo~Abilità tecnica eccezionale in un campo. | virtuosismo
+meticolosità~Cura estrema dei dettagli, precisione maniacale. | meticulosidade
+perfezionismo~Ricerca costante della perfezione. | perfeccionismo
+scrupolo~Attenzione minuziosa e coscienziosa. | escrúpulo
+acribia~Precisione filologica e attenzione ai dettagli testuali. | rigor minucioso
+trascendere~Andare oltre i limiti ordinari. | transcender
+trasecolare~Restare sbalorditi, senza parole. | ficar pasmo
+sublime~Di bellezza e grandezza tali da ispirare ammirazione profonda. | sublime
+inappuntabile~Perfetto, senza il minimo difetto. | irrepreensível
+ineccepibile~Che non si può criticare o contestare. | impecável
+impeccabile~Privo di errori o imperfezioni. | impecável
+canone~Insieme di opere considerate fondamentali in una tradizione letteraria. | cânone
+ermetismo~Corrente poetica italiana del Novecento caratterizzata da linguaggio oscuro. | hermetismo
+verismo~Corrente letteraria italiana di fine Ottocento di ispirazione realista. | verismo (realismo italiano)
+neorealismo~Movimento letterario e cinematografico del secondo dopoguerra. | neorrealismo
+avanguardia~Movimento artistico che rompe con la tradizione. | vanguarda
+manoscritto~Testo scritto a mano, spesso antico. | manuscrito
+cesellare~Scrivere con estrema cura stilistica, cesellare le parole. | burilar
+verseggiare~Comporre versi poetici. | versejar
+prosastico~Simile alla prosa, privo di elevatezza poetica. | prosaico, em prosa
+aulico~Di tono elevato, solenne, letterario. | erudito, solene
+lirico~Che esprime sentimenti con linguaggio poetico. | lírico
+cacofonico~Sgradevole all'orecchio per suoni dissonanti. | cacofônico
+stilema~Elemento stilistico caratteristico di un autore. | traço de estilo
+ritmo~Cadenza e musicalità della prosa o della poesia. | ritmo
+pathos~Intensità emotiva suscitata da un testo. | pathos, emoção
+climax~Punto culminante di intensità in una narrazione. | clímax
+anticlimax~Caduta improvvisa di tensione dopo un momento intenso. | anticlímax
+dissolvenza~Sfumatura graduale di una scena o di un concetto. | fusão (de imagens), esvanecimento
+inzeppare~Riempire eccessivamente un testo di elementi superflui. | encher (linguiça)
+indugiare~Soffermarsi a lungo su un dettaglio nella narrazione. | demorar-se
+asciutto~Stile essenziale, privo di fronzoli. | enxuto, seco
+prolisso~Eccessivamente lungo e ricco di dettagli superflui. | prolixo
+ampolloso~Eccessivamente enfatico e ridondante nel linguaggio. | empolado
+equivalenza~Corrispondenza di significato tra due testi in lingue diverse. | equivalência
+calco~Parola creata traducendo letteralmente un termine straniero. | decalque
+prestito~Parola presa da un'altra lingua senza traduzione. | empréstimo
+falso amico~Parola simile in due lingue ma con significato diverso. | falso cognato
+intraducibile~Che non si può tradurre senza perdere significato. | intraduzível
+trasposizione~Adattamento di un testo a un diverso contesto culturale. | transposição
+tradurre~Trasporre un testo da una lingua a un'altra. | traduzir
+traslitterare~Trascrivere caratteri da un alfabeto a un altro. | transliterar
+parafrasare~Riformulare un testo con parole diverse. | parafrasear
+adattare~Modificare un testo per renderlo adatto al contesto di arrivo. | adaptar
+idiomatico~Proprio del modo di esprimersi caratteristico di una lingua. | idiomático
+letterale~Che segue parola per parola il testo originale. | literal
+mediazione~Attività di facilitazione della comunicazione tra culture diverse. | mediação
+interlocutore~Persona con cui si dialoga o interagisce. | interlocutor
+pragmatica~Ramo della linguistica che studia il linguaggio nel contesto d'uso. | pragmática
+registro~Varietà linguistica adeguata a un contesto sociale specifico. | registro
+deissi~Elementi linguistici il cui significato dipende dal contesto. | dêixis
+intercalare~Espressione usata frequentemente nel parlato. | bordão, expressão de apoio
+facilitare~Rendere più scorrevole la comunicazione. | facilitar
+interpretare~Tradurre oralmente da una lingua a un'altra. | interpretar
+riformulare~Esprimere di nuovo con parole diverse per maggiore chiarezza. | reformular
+chiarire~Rendere comprensibile ciò che è ambiguo o oscuro. | esclarecer
+contestuale~Legato al contesto specifico in cui avviene. | contextual
+culturale~Relativo alla cultura di un popolo o gruppo. | cultural
+volgare~Lingua parlata dal popolo nel Medioevo, da cui deriva l'italiano. | vulgar (língua do povo)
+latinismo~Parola o espressione derivata dal latino. | latinismo
+anglicismo~Parola o espressione presa in prestito dall'inglese. | anglicismo
+gallicismo~Parola o espressione presa in prestito dal francese. | galicismo
+etimologia~Studio dell'origine e dell'evoluzione delle parole. | etimologia
+filologia~Disciplina che studia i testi antichi per ricostruirne la forma originale. | filologia
+arcaico~Appartenente a un'epoca passata, non più in uso. | arcaico
+desueto~Non più usato, caduto in disuso. | em desuso
+diacronico~Che studia l'evoluzione di una lingua nel tempo. | diacrônico
+sincronico~Che studia una lingua in un determinato momento storico. | sincrônico
+normativo~Che stabilisce regole per l'uso corretto della lingua. | normativo
+descrittivo~Che descrive l'uso reale della lingua senza prescrizioni. | descritivo
+crusca~L'Accademia della Crusca, istituzione che studia e regola la lingua italiana. | Crusca (academia da língua)
+purismo~Dottrina che difende la lingua dalle influenze esterne. | purismo
+questione della lingua~Dibattito plurisecolare su quale fosse la lingua letteraria italiana ideale. | questão da língua
+unificazione~Processo storico che ha portato all'unità d'Italia. | unificação
+analfabetismo~Incapacità di leggere e scrivere. | analfabetismo
+scolarizzazione~Diffusione dell'istruzione scolastica tra la popolazione. | escolarização
+radiofonia~Trasmissione di contenuti sonori via radio. | radiodifusão
+televisione~Mezzo di comunicazione di massa che ha unificato la lingua parlata. | televisão
+identità~Consapevolezza di appartenere a una comunità culturale. | identidade
+poliedrico~Dalle molteplici sfaccettature. | multifacetado
+millenario~Che dura da migliaia di anni. | milenar
+autoctono~Originario del luogo, indigeno. | autóctone
+disuguaglianza~Differenza ingiusta di condizioni o opportunità tra persone o gruppi. | desigualdade
+globalizzazione~Processo di integrazione economica e culturale su scala mondiale. | globalização
+sostenibilità~Capacità di mantenere uno sviluppo che non comprometta le risorse future. | sustentabilidade
+immigrazione~Fenomeno di spostamento di persone verso un paese diverso dal proprio. | imigração
+integrazione~Processo di inserimento e partecipazione piena in una comunità. | integração
+emarginazione~Esclusione di un individuo o gruppo dalla piena partecipazione sociale. | marginalização
+polarizzazione~Divisione netta in posizioni opposte e conflittuali. | polarização
+urbanizzazione~Crescita e sviluppo delle aree urbane. | urbanização
+gentrificazione~Trasformazione di un quartiere popolare in area residenziale di pregio. | gentrificação
+precarietà~Condizione di instabilità e insicurezza, specialmente lavorativa. | precariedade
+welfare~Sistema di protezione sociale garantito dallo stato. | bem-estar social
+cittadinanza~Condizione giuridica di appartenenza a uno stato. | cidadania
+attivismo~Impegno attivo in cause sociali o politiche. | ativismo
+parità~Uguaglianza di diritti, trattamento e opportunità. | igualdade
+inclusione~Processo che garantisce a tutti la partecipazione alla vita sociale. | inclusão
+digitalizzazione~Processo di conversione al formato digitale di dati e servizi. | digitalização
+alfabetizzazione~Acquisizione delle competenze fondamentali di lettura e scrittura. | alfabetização
+sorveglianza~Controllo e monitoraggio sistematico di persone o attività. | vigilância
+censura~Limitazione o soppressione della libertà di espressione. | censura
+populismo~Movimento politico che contrappone il popolo alle élite. | populismo
+creatività~Capacità di creare contenuti originali. | criatividade
+inventiva~Facoltà di inventare e immaginare soluzioni originali. | inventividade
+estro~Ispirazione artistica, vena creativa. | veia criativa
+genio~Talento creativo eccezionale e fuori dal comune. | gênio
+ispirazione~Impulso creativo che suggerisce idee e immagini. | inspiração
+bozza~Versione preliminare e non definitiva di un testo. | rascunho
+abbozzare~Scrivere in forma preliminare e provvisoria. | esboçar
+plasmare~Modellare la lingua come fosse materia duttile. | moldar
+cesellare~Perfezionare un testo con cura minuziosa. | burilar
+forgiare~Creare con forza e abilità, come un fabbro. | forjar
+visionario~Capace di immaginare scenari innovativi e anticipatori. | visionário
+originale~Che non imita modelli esistenti, autentico e nuovo. | original
+redazione~Fase di revisione e correzione di un testo per la pubblicazione. | redação
+revisione~Controllo accurato di un testo prima della pubblicazione. | revisão
+impaginazione~Disposizione del testo e delle immagini nella pagina stampata. | diagramação
+tiratura~Numero di copie stampate di una pubblicazione. | tiragem
+prefazione~Testo introduttivo scritto dall'autore o da un esperto. | prefácio
+postfazione~Testo conclusivo aggiunto dopo il corpo principale. | posfácio
+correggere~Eliminare errori da un testo. | corrigir
+licenziare~Approvare definitivamente un testo per la stampa. | liberar para impressão, dispensar
+stampare~Produrre copie fisiche di un testo. | imprimir
+editoriale~Relativo all'attività di pubblicazione. | editorial
+postumo~Pubblicato dopo la morte dell'autore. | póstumo
+ipotesi~Proposizione provvisoria da verificare tramite esperimenti. | hipótese
+variabile~Fattore che può essere modificato o misurato in un esperimento. | variável
+metodologia~Insieme dei metodi e delle procedure di una ricerca. | metodologia
+campione~Gruppo rappresentativo selezionato per uno studio statistico. | amostra
+correlazione~Relazione reciproca tra due fenomeni o variabili. | correlação
+paradigma~Modello di riferimento o quadro teorico di una disciplina. | paradigma
+empirico~Basato sull'osservazione diretta e sull'esperienza. | empírico
+revisione~Esame critico e sistematico di un lavoro scientifico. | revisão
+pubblicazione~Diffusione ufficiale di risultati scientifici. | publicação
+citazione~Riferimento esplicito a un lavoro scientifico precedente. | citação
+protocollo~Procedura standardizzata per condurre un esperimento. | protocolo
+sperimentazione~Attività di verifica pratica di un'ipotesi scientifica. | experimentação
+riproducibilità~Possibilità di ottenere gli stessi risultati ripetendo un esperimento. | reprodutibilidade
+validazione~Conferma dell'accuratezza e affidabilità di un metodo. | validação
+falsificabilità~Possibilità che una teoria possa essere dimostrata falsa. | falseabilidade
+consenso~Accordo generale della comunità scientifica su una teoria. | consenso
+divulgazione~Diffusione della conoscenza scientifica al grande pubblico. | divulgação
+innovazione~Introduzione di nuove idee, metodi o tecnologie. | inovação
+brevetto~Diritto esclusivo concesso su un'invenzione. | patente
+scoperta~Ritrovamento o rivelazione di qualcosa precedentemente ignoto. | descoberta
+maestria~Abilità superiore frutto di lunga pratica e talento. | maestria
+magistero~Autorevolezza di chi è riconosciuto come maestro. | magistério
+autorevolezza~Credibilità e prestigio guadagnati con la competenza. | autoridade, credibilidade
+erudizione~Vasta conoscenza acquisita con lo studio. | erudição
+polimatia~Conoscenza approfondita in molteplici campi del sapere. | polimatia
+sapienza~Conoscenza profonda unita a saggezza. | sabedoria
+trascendere~Superare i limiti per raggiungere un livello superiore. | transcender
+primeggiare~Essere il migliore, distinguersi nettamente. | destacar-se acima de todos
+eccellere~Distinguersi per qualità superiori. | sobressair
+perfezionare~Portare al massimo livello possibile. | aperfeiçoar
+inarrivabile~Che nessuno può raggiungere o eguagliare. | inalcançável
+ineguagliabile~Che non ha pari, unico nel suo genere. | inigualável
+italofonia~Comunità globale dei parlanti di italiano nel mondo. | italofonia (comunidade de fala italiana)
+Crusca~Accademia della Crusca, la più antica accademia linguistica d'Europa. | Crusca (academia da língua)
+Dante Alighieri~Società Dante Alighieri, istituzione per la diffusione della lingua e cultura italiana. | Dante Alighieri (sociedade cultural)
+diglossia~Coesistenza di due varietà linguistiche con diverso prestigio sociale nella stessa comunità. | diglossia
+Svizzera italiana~Regione elvetica dove l'italiano è lingua ufficiale, comprendente Ticino e valli dei Grigioni. | Suíça italiana
+minoranza linguistica~Gruppo che parla una lingua diversa da quella maggioritaria, tutelato dalla legge 482/1999. | minoria linguística
+heritage language~Lingua ereditata dai discendenti di emigrati, spesso parlata in contesto domestico. | língua de herança
+diplomazia culturale~Uso della cultura e della lingua come strumento di influenza internazionale. | diplomacia cultural
+plurilinguismo~Compresenza e valorizzazione di più lingue in uno stesso territorio. | plurilinguismo
+autoctono~Originario del luogo, indigeno, non frutto di migrazione recente. | autóctone
+normativo~Che stabilisce regole, tendenzialmente vincolanti. | normativo
+diaspora~Dispersione di un popolo o comunità nel mondo, in particolare quella italiana tra Otto e Novecento. | diáspora
+neologismo~Parola o espressione di nuova creazione entrata nell'uso linguistico. | neologismo
+anglicismo~Parola o espressione presa in prestito dalla lingua inglese. | anglicismo
+social media~Piattaforme digitali di comunicazione e condivisione di contenuti. | redes sociais
+abbreviazione~Forma ridotta di una parola usata nella comunicazione digitale. | abreviação
+emoji~Pittogramma digitale usato per esprimere emozioni o concetti. | emoji
+googlare~Cercare informazioni su Internet usando un motore di ricerca. | pesquisar no Google
+postare~Pubblicare contenuti su un social network o piattaforma online. | postar
+taggare~Menziare o identificare qualcuno in un contenuto digitale. | marcar (alguém)
+algoritmo~Sequenza di istruzioni che regola il funzionamento dei sistemi digitali e dell'IA. | algoritmo
+intelligenza artificiale~Tecnologia che simula processi cognitivi umani, inclusa la generazione di linguaggio. | inteligência artificial
+sovranità digitale~Capacità di uno stato o comunità linguistica di mantenere il controllo sui propri dati e infrastrutture digitali. | soberania digital
+influencer~Persona capace di influenzare le opinioni e i comportamenti del proprio pubblico sui social media. | influenciador
+L'italofonia non si esaurisce nei confini nazionali: dalla Svizzera italiana all'Istria, dall'Argentina all'Australia, l'italiano è una lingua globale. | A italofonia não se esgota nas fronteiras nacionais: da Suíça italiana à Ístria, da Argentina à Austrália, o italiano é uma língua global.
+L'Accademia della Crusca, da custode della purezza linguistica, si è trasformata in osservatorio privilegiato dell'italiano contemporaneo. | A Accademia della Crusca, de guardiã da pureza linguística, passou a ser um observatório privilegiado do italiano contemporâneo.
+Non esiste un italiano, ma tanti italiani: dalle varietà regionali della penisola alle comunità italofone all'estero, ciascuna con le proprie norme endogene. | Não existe um italiano, mas muitos: das variedades regionais da península às comunidades no exterior, cada uma com suas próprias normas.
+La diglossia italiano-dialetto, lungi dall'essere un ostacolo, rappresenta un patrimonio culturale di inestimabile valore. | A diglossia italiano-dialeto, longe de ser um obstáculo, é um patrimônio cultural de valor inestimável.
+I social media stanno accelerando l'evoluzione lessicale dell'italiano a un ritmo senza precedenti nella storia della lingua. | As redes sociais estão acelerando a evolução do léxico italiano num ritmo sem precedentes na história da língua.
+Gli anglicismi nel linguaggio digitale non rappresentano una minaccia, ma un fenomeno fisiologico di contatto linguistico che l'italiano ha sempre saputo metabolizzare. | Os anglicismos na linguagem digital não são uma ameaça, mas um fenômeno natural de contato que o italiano sempre soube assimilar.
+La tutela delle minoranze linguistiche storiche, sancita dalla legge 482/1999, è un dovere costituzionale ancora parzialmente inattuato. | A proteção das minorias linguísticas históricas, prevista na lei 482/1999, é um dever constitucional ainda parcialmente não cumprido.
+Nell'era dell'intelligenza artificiale, la sovranità linguistica digitale dell'italiano diventa una questione di politica culturale. | Na era da inteligência artificial, a soberania linguística digital do italiano vira questão de política cultural.
+Tra purismo anacronistico e resa incondizionata all'inglese, esiste una terza via: un'apertura consapevole che arricchisca senza snaturare. | Entre o purismo anacrônico e a rendição incondicional ao inglês há uma terceira via: uma abertura consciente que enriqueça sem descaracterizar.
+La Società Dante Alighieri rappresenta il principale strumento di diplomazia culturale italiana, con oltre cinquecento comitati nel mondo. | A Società Dante Alighieri é o principal instrumento da diplomacia cultural italiana, com mais de quinhentos comitês no mundo.
+Non si può dissociare la lingua dai rapporti di potere che la attraversano: la politica linguistica è sempre politica tout court. | Não se pode separar a língua das relações de poder que a atravessam: política linguística é sempre política, sem mais.
+Le comunità italofone all'estero sono custodi di un italiano spesso più conservativo di quello parlato nella penisola. | As comunidades italófonas no exterior guardam um italiano muitas vezes mais conservador que o falado na península.
+apogeo~Punto più alto, culmine di un percorso o di uno sviluppo. | apogeu
+retrospettiva~Analisi e valutazione complessiva di un percorso passato. | retrospectiva
+bilancio~Valutazione complessiva e sintetica dei risultati raggiunti. | balanço
+sintesi~Composizione unitaria e coerente di elementi diversi. | síntese
+coronamento~Compimento perfetto, realizzazione piena di un percorso. | coroamento
+consolidamento~Rafforzamento e stabilizzazione delle competenze acquisite. | consolidação
+perfezionamento~Miglioramento continuo volto al raggiungimento dell'eccellenza. | aperfeiçoamento
+eloquenza~Capacità di esprimersi con efficacia, chiarezza e persuasione. | eloquência
+discernimento~Capacità di giudicare con acutezza e saggezza. | discernimento
+perspicacia~Acutezza di mente, capacità di comprendere le sfumature più sottili. | perspicácia
+versatilità~Capacità di adattarsi con facilità a contesti e registri diversi. | versatilidade
+parlante nativo~Persona che ha appreso una lingua come lingua madre fin dall'infanzia. | falante nativo
+Non vi è ombra di dubbio che le evidenze parlino da sole. | Não há sombra de dúvida de que as evidências falam por si.
+Chi oserebbe affermare il contrario? | Quem ousaria afirmar o contrário?
+È giunto il momento di affrontare la verità, per quanto scomoda possa essere. | Chegou a hora de encarar a verdade, por incômoda que seja.
+Non possiamo restare inerti di fronte a una simile ingiustizia. | Não podemos ficar inertes diante de tamanha injustiça.
+Le conseguenze di una mancata azione sarebbero catastrofiche. | As consequências de não agir seriam catastróficas.
+Invoco il vostro senso di responsabilità verso le generazioni future. | Apelo ao seu senso de responsabilidade para com as gerações futuras.
+Questa non è una questione di destra o di sinistra, ma di buonsenso. | Esta não é uma questão de direita ou de esquerda, mas de bom senso.
+Lasciate che vi racconti una storia che illustra meglio di mille parole ciò che intendo. | Permitam-me contar uma história que ilustra melhor que mil palavras o que quero dizer.
+Siamo a un bivio storico, e la scelta che faremo oggi definirà il nostro futuro. | Estamos numa encruzilhada histórica, e a escolha de hoje definirá o nosso futuro.
+Non illudiamoci: la strada è in salita, ma è percorribile. | Não nos iludamos: o caminho é íngreme, mas é possível.
+Chi non è parte della soluzione è parte del problema. | Quem não é parte da solução é parte do problema.
+Concedetemi di sognare per un istante un mondo in cui... | Permitam-me sonhar por um instante com um mundo em que...
+A mio modesto parere, la questione è assai più complessa di quanto appaia a prima vista. | Na minha modesta opinião, a questão é bem mais complexa do que parece à primeira vista.
+Non si può escludere a priori che vi siano state delle incomprensioni. | Não se pode descartar de antemão que tenha havido mal-entendidos.
+Tenderei a credere che le cose stiano diversamente, ma sono pronto/a a ricredermi. | Eu tenderia a crer que as coisas são diferentes, mas estou pronto/a a mudar de ideia.
+Sarebbe azzardato trarre conclusioni definitive sulla base dei dati attuali. | Seria arriscado tirar conclusões definitivas com base nos dados atuais.
+Per quanto mi riguarda, non vi sarebbero obiezioni di principio, ma andrebbero valutati i dettagli operativi. | Da minha parte, não haveria objeções de princípio, mas os detalhes práticos precisariam ser avaliados.
+Ammesso e non concesso che la premessa sia corretta, la conclusione non è scontata. | Supondo, sem admitir, que a premissa esteja correta, a conclusão não é óbvia.
+Non vorrei che le mie parole venissero interpretate come una critica, quanto piuttosto come uno spunto di riflessione. | Não queria que minhas palavras fossem lidas como crítica, mas como um convite à reflexão.
+È verosimile che la situazione evolva in una direzione diversa da quella prevista. | É provável que a situação evolua numa direção diferente da prevista.
+Lungi da me l'idea di voler imporre la mia visione. | Longe de mim querer impor a minha visão.
+Si potrebbe forse azzardare l'ipotesi che le cause siano più profonde. | Talvez se possa arriscar a hipótese de que as causas sejam mais profundas.
+È innegabilmente un passo avanti, benché permangano alcune criticità. | É inegavelmente um avanço, embora ainda haja alguns pontos críticos.
+Sarei cauto/a nell'attribuire tout court la responsabilità a un singolo fattore. | Eu teria cautela em atribuir a responsabilidade, sem mais, a um único fator.
+Ai sensi dell'articolo 3 del presente contratto, le parti convengono quanto segue. | Nos termos do artigo 3 do presente contrato, as partes convencionam o seguinte.
+Il presente accordo è regolato dalla legge italiana. | O presente acordo é regido pela lei italiana.
+Fatto salvo quanto previsto al comma precedente. | Ressalvado o disposto no parágrafo anterior.
+La presente scrittura costituisce l'intero accordo tra le parti. | O presente instrumento constitui o acordo integral entre as partes.
+Ogni modifica dovrà essere apportata per iscritto e sottoscritta da entrambe le parti. | Qualquer alteração deverá ser feita por escrito e assinada por ambas as partes.
+La parte inadempiente sarà tenuta al risarcimento del danno. | A parte inadimplente deverá indenizar o dano.
+Le parti eleggono domicilio presso le rispettive sedi legali. | As partes elegem domicílio nas respectivas sedes legais.
+Il contratto è nullo ove in contrasto con norme imperative. | O contrato é nulo quando contrariar normas imperativas.
+In fede, le parti sottoscrivono il presente atto. | E, por estarem de acordo, as partes assinam o presente instrumento.
+Il presente atto è soggetto a registrazione presso l'Agenzia delle Entrate. | Este ato está sujeito a registro na Agenzia delle Entrate (a receita italiana).
+Le controversie saranno deferite al foro competente di Roma. | As controvérsias serão submetidas ao foro competente de Roma.
+La società contemporanea si trova ad affrontare sfide senza precedenti. | A sociedade contemporânea enfrenta desafios sem precedentes.
+Il divario tra ricchi e poveri si sta ampliando in modo allarmante. | A distância entre ricos e pobres está aumentando de forma alarmante.
+È indispensabile un cambio di paradigma se vogliamo garantire un futuro sostenibile. | É indispensável uma mudança de paradigma se quisermos garantir um futuro sustentável.
+Non possiamo più permetterci di ignorare le conseguenze delle nostre azioni sul pianeta. | Não podemos mais nos dar ao luxo de ignorar as consequências dos nossos atos sobre o planeta.
+La crisi che stiamo attraversando non è solo economica, ma anche valoriale. | A crise que atravessamos não é só econômica, mas também de valores.
+Le nuove tecnologie offrono opportunità straordinarie, ma pongono anche interrogativi etici inquietanti. | As novas tecnologias oferecem oportunidades extraordinárias, mas também levantam questões éticas inquietantes.
+Assistiamo a una progressiva erosione della fiducia nelle istituzioni democratiche. | Assistimos a uma erosão progressiva da confiança nas instituições democráticas.
+È nostro dovere morale impegnarci per una società più giusta e inclusiva. | É nosso dever moral nos empenhar por uma sociedade mais justa e inclusiva.
+Il dibattito pubblico è stato inquinato da un'ondata di disinformazione senza precedenti. | O debate público foi contaminado por uma onda de desinformação sem precedentes.
+La cultura, intesa nel suo senso più ampio, è l'unico vero antidoto contro l'intolleranza. | A cultura, no sentido mais amplo, é o único verdadeiro antídoto contra a intolerância.
+Senza un'istruzione di qualità, ogni discorso sul progresso sociale è destinato a rimanere lettera morta. | Sem educação de qualidade, todo discurso sobre progresso social está fadado a virar letra morta.

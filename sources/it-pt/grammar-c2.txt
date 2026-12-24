@@ -1,0 +1,137 @@
+@grammar-ripasso-congiuntivo
+# Congiuntivo: domínio
+Além das subordinadas, aparece sozinho para voto e exortação (*Che la festa abbia inizio!*), em dúvida (*Che sia già partito?*) e em *come se*.
+! Evitare sempre il congiuntivo nel parlato. → Usarlo con naturalezza. Ele continua vivo na fala cuidada.
+= Che la forza sia con te! | Que a força esteja com você!
+= Non sapevo che avesse già pubblicato tre romanzi. | Não sabia que já tinha publicado três romances.
+= Comportati come se niente fosse successo. | Comporte-se como se nada tivesse acontecido.
+@grammar-ripasso-condizionale
+# Condizionale: usos avançados
+Notícia não confirmada, futuro visto do passado, extrema cortesia, modéstia (*Direi che...*) e o que não se realizou (*Avrei voluto*). Com essere o particípio concorda.
+! Ha detto che sarebbe venire. → Ha detto che sarebbe venuto.
+! Maria sarebbe dovuto andare. → Maria sarebbe dovuta andare.
+= Secondo indiscrezioni, il ministro rassegnerebbe le dimissioni. | Segundo rumores, o ministro renunciaria.
+= Avrei tanto voluto conoscerti prima. | Eu queria tanto ter te conhecido antes.
+= Promisero che avrebbero fatto tutto il possibile. | Prometeram que fariam todo o possível.
+@grammar-concordanza-di-genere
+# Casos difíceis de concordância
+Plurais duplos com sentidos diferentes (*i muri / le mura*), concordância pelo sentido (*la maggior parte... sono*), compostos (*capistazione*), auxiliar com modais (*sono dovuta andare*) e com **ne** (*ne ho comprate tre*).
+! I muri della città. → Le mura della città. Muralhas são le mura.
+! Non ho potuta andare. → Non sono potuta andare.
+= Le mura della città sono antiche. (mura = mura difensive) | As muralhas da cidade são antigas.
+= La maggior parte degli invitati erano contenti. (accordo a senso) | A maioria dos convidados estava contente.
+= Non sono potuta venire ieri. (femminile) | Não pude vir ontem.
+@grammar-stile-letterario
+# Estilo literário
+Períodos longos com muitas subordinadas, léxico raro, figuras e musicalidade. Referências: Dante, Boccaccio, Manzoni, Calvino, Eco.
+! Scrivere in modo artificiosamente complesso. → La complessità deve servire il significato.
+= Ed ecco, quasi al cominciar de l'erta, una lonza leggera e presta molto, che di pel macolato era coverta. (Dante) | Versos de Dante: no começo da subida surge uma onça ágil de pelo malhado.
+@grammar-voce-narrativa
+# Voz narrativa
+Ponto de vista (1ª ou 3ª pessoa), tom, distância e registro. Coerência nesses quatro é o que dá voz própria.
+! Cambiare punto di vista nello stesso testo. → Mantenere il punto di vista scelto.
+= Non so perché quel giorno decisi di prendere il treno invece dell'autobus. Forse fu il cielo grigio, forse la voglia di cambiare qualcosa, qualsiasi cosa. | Não sei por que naquele dia peguei o trem em vez do ônibus. Talvez o céu cinza, talvez a vontade de mudar alguma coisa.
+@grammar-figure-stilistiche
+# Figuras de estilo
+Anáfora, epífora, quiasmo (*mangio per vivere, non vivo per mangiare*), clímax, anticlímax, assíndeto e polissíndeto. Com moderação.
+! Abusare delle figure retoriche. → Usarle con parsimonia.
+= Non chiedermi di restare. Non chiedermi di capire. Non chiedermi niente. | Não me peça para ficar. Não me peça para entender. Não me peça nada.
+= Veni, vidi, vici. (asindeto) | Vim, vi, venci.
+@grammar-equivalenza
+# Equivalência na tradução
+Sentido, efeito e estilo. Quando a tradução literal falha, adapte ou compense.
+! Tradurre letteralmente le espressioni idiomatiche. → Cercare l'equivalente nella lingua d'arrivo.
+= EN: It's raining cats and dogs. IT: Piove a catinelle. (non: Piovono cani e gatti) | "Chove a cântaros": a imagem muda de uma língua para outra.
+@grammar-sfumature-traduzione
+# O que se perde ao traduzir
+tu/Lei, passato remoto, congiuntivo, diminutivos e regionalismos nem sempre têm par. Compense por outro meio.
+! Tradurre parola per parola. → Compensare le perdite con altre strategie.
+= IT: Ti presento la mia sorellina. EN: I'd like you to meet my little sister. | Quero te apresentar minha irmãzinha.
+= IT: Penso che sia vero. EN: I think it's true. (congiuntivo perso) | Acho que é verdade.
+@grammar-falsi-amici
+# Falsos cognatos
+Para brasileiros: *burro* (manteiga), *salire* (subir), *squisito* (delicioso), *caldo* (quente), *guardare* (olhar). Em relação ao inglês: *attualmente* (atualmente), *libreria* (livraria), *parenti* (parentes).
+! Tradurre attualmente con actually. → Attualmente = currently.
+= Actually, I disagree. ≠ Attualmente, non sono d'accordo. (SBAGLIATO: significa In realtà, non sono d'accordo.) | "Actually" é "na verdade", não "atualmente".
+= She is very sensible. ≠ Lei e molto sensibile. (SBAGLIATO: significa Lei e molto ragionevole.) | "Sensible" em inglês é sensata, não sensível.
+@grammar-evoluzione-linguistica
+# História da língua
+Latim vulgar → primeiro documento em vulgar (Placito Capuano, 960) → Dante e o florentino do século XIV → Bembo → Manzoni → difusão pela TV.
+! Pensare che l'italiano sia sempre stato uguale. → Conoscere le tappe principali.
+= Latino: Illa mulier pulchra est. Italiano: Quella donna e bella. | Do latim ao italiano: "Aquela mulher é bonita".
+= Dai Promessi Sposi: Quel ramo del lago di Como... (incipit celebre) | A famosa abertura de "Os noivos": "Aquele braço do lago de Como..."
+@grammar-latinismi
+# Latinismos
+*ex aequo* (empatados), *sui generis*, *ad hoc*, *in extremis*, *una tantum* (uma única vez), *pro capite*, *iter* (trâmite). Pronunciam-se à italiana.
+! Pronunciare i latinismi alla latina. → In italiano si pronunciano secondo la fonetica italiana.
+= Il candidato e stato assunto dopo un lungo iter burocratico. | O candidato foi contratado após um longo trâmite.
+= La riunione e stata aggiornata ad hoc per discutere l'emergenza. | A reunião foi convocada especialmente para tratar da emergência.
+@grammar-prestiti-linguistici
+# Empréstimos
+Do árabe (*zucchero*), do francês (*garage, menù*), do alemão (*strudel*), do japonês (*sushi*) e, hoje, do inglês (*computer, meeting*).
+! Usare anglicismi inutili. → Preferire l'equivalente italiano quando è naturale.
+= Ho comprato un computer nuovo. (nessun equivalente italiano accettato) | Comprei um computador novo.
+= Lo zucchero viene dall'arabo sukkar. | "Zucchero" (açúcar) vem do árabe sukkar.
+= C'e chi dice smart working e chi dice lavoro agile. | Há quem diga "smart working" e quem diga "trabalho ágil".
+@grammar-generi-testuali
+# Gêneros textuais
+Ensaio, relatório, artigo de opinião, resenha, carta formal e conto têm estrutura e registro próprios.
+! Mescolare le convenzioni di generi diversi. → Rispettare le caratteristiche di ogni genere.
+= Saggio: In questo saggio si intende dimostrare che... Relazione: Dati alla mano, si evince che... Recensione: L'ultimo film di Sorrentino e un capolavoro visivo... | Três aberturas típicas: de ensaio, de relatório e de resenha.
+@grammar-creativita-linguistica
+# Criatividade
+Neologismos que respeitam a morfologia, metáforas novas e jogos de palavras. Quebra-se a regra depois de dominá-la (*petaloso*, *buonista*).
+! Creare neologismi senza conoscere la formazione delle parole. → Rispettare la morfologia italiana.
+= Era un tramonto petaloso, di quelli che ti restano negli occhi per giorni. | Era um pôr do sol cheio de pétalas, daqueles que ficam dias nos olhos.
+= Le sue parole erano coltelli di vetro: trasparenti, affilati, invisibili fino al colpo. | As palavras dele eram facas de vidro: transparentes, afiadas, invisíveis até o golpe.
+@grammar-editing
+# Edição de texto
+Primeiro a estrutura, depois o estilo, a língua e por fim a formatação. Ler em voz alta e deixar o texto descansar ajudam.
+! Limitarsi a correggere i refusi. → Revisionare struttura, stile e lingua.
+= Prima: L'azienda ha fatto un sacco di cose per migliorare la situazione. Dopo: L'azienda ha implementato diverse strategie per ottimizzare i processi interni. | Antes e depois: de "fez um monte de coisas" para "adotou estratégias para otimizar processos".
+@grammar-revisione
+# Revisão
+Passadas separadas: conteúdo → coesão → registro → gramática → legibilidade. Uma ideia central por parágrafo.
+! Revisionare tutto in un unico passaggio. → Fare più passaggi, ognuno con un obiettivo.
+= Prima della revisione: Il progetto è importante. Avrà un impatto. Dobbiamo considerare molti fattori. | Antes da revisão: frases curtas, vagas e soltas.
+= Prima: La ricerca ha dimostrato che la gente mangia troppi zuccheri. | Antes: "a pesquisa mostrou que as pessoas comem açúcar demais".
+@grammar-espressione-sfumata
+# Expressão matizada
+Atenuadores (*forse, piuttosto, alquanto*), condicional, perguntas e formas de cautela (*a mio modesto parere*).
+! Questo è inaccettabile! (in contesto professionale) → Ho alcune perplessità. Potremmo valutare alternative?
+= Mi sembra che forse ci sia un piccolo margine di miglioramento in questa sezione. | Talvez haja uma pequena margem para melhorar esta seção.
+= Non è esattamente quello che avevamo in mente. (invece di: E completamente sbagliato.) | Não é bem o que tínhamos em mente.
+@grammar-integrazione-grammaticale
+# Integrar a gramática
+Combinar congiuntivo, condicional, hipóteses, pronomes combinados e deslocamentos com naturalidade, a serviço do sentido.
+! Evitare strutture complesse per paura. → Usarle con sicurezza; sbagliare a volte è normale.
+= Se avessi saputo che sarebbe stato così difficile, ci avrei pensato due volte prima di accettare, ma ormai quel che è fatto è fatto. | Se soubesse que seria tão difícil, teria pensado duas vezes, mas o que está feito está feito.
+= Benché non condivida pienamente la sua posizione, devo ammettere che le sue argomentazioni, per quanto provocatorie, non sono prive di fondamento. | Embora não concorde totalmente, admito que os argumentos, por provocadores que sejam, têm fundamento.
+@grammar-fluidita-nativa
+# Fluência
+Entender o implícito, reformular e ajustar o registro. Não é preciso perder o sotaque: o que sustenta a fluência é ler, ouvir e praticar.
+! Cercare la perfezione assoluta. → Cercare la naturalezza: anche i madrelingua sbagliano.
+= Mah, insomma, non è che mi entusiasmi l'idea, pero tutto sommato si potrebbe anche fare, dai. | Sei lá, a ideia não me empolga, mas no fim dá para fazer, vai.
+= Certe volte basta uno sguardo per capirsi, senza bisogno di tante parole. | Às vezes basta um olhar para se entender.
+@grammar-italofonia-contemporanea
+# O mundo italófono
+Cerca de 85 milhões de falantes: Itália, Suíça italiana, Ístria, Malta e diásporas no Brasil, Argentina e outros países. Destacam-se a Accademia della Crusca e a Società Dante Alighieri.
+! L'italofonia coincide con l'Italia. → Comprende Svizzera, Slovenia, Croazia, Malta e le diaspore.
+= In Argentina, si parla ancora di 'botiglia' per 'bottiglia', un tratto conservativo dell'italiano ottocentesco. | Na Argentina ainda se ouve "botiglia", um traço conservado.
+= Il Ticino ha una Radiotelevisione svizzera in lingua italiana (RSI) che produce contenuti per l'intera italofonia. | O Ticino tem uma rádio e TV em italiano (RSI).
+= La Dante Alighieri organizza corsi di italiano per oltre 200.000 studenti all'anno nel mondo. | A Dante Alighieri oferece cursos de italiano pelo mundo.
+@grammar-politica-linguistica-it
+# Política linguística
+A Itália não tem academia com poder de lei: a Crusca aconselha e descreve. A Constituição (art. 6) e a lei 482/1999 protegem doze minorias. Debates atuais: anglicismos, dialetos e femininos profissionais (*la ministra*).
+! La Crusca decide cosa è corretto. → Non ha potere vincolante: osserva e consiglia.
+! I dialetti sono forme scorrette. → Sono sistemi linguistici autonomi.
+= Art. 6 Costituzione: 'La Repubblica tutela con apposite norme le minoranze linguistiche.' | A Constituição determina a proteção das minorias linguísticas.
+= La Crusca ha riconosciuto 'petaloso' come neologismo corretto, mostrando il suo approccio descrittivo moderno. | A Crusca considerou "petaloso" bem formado, numa atitude descritiva.
+= Il sardo è riconosciuto come lingua minoritaria dalla legge 482/1999, insieme ad altre undici varietà. | O sardo é uma das doze línguas minoritárias reconhecidas.
+@grammar-evoluzione-digitale-it
+# Italiano digital
+Abreviações (*xké, nn, cmq, tvb*), emojis, hashtags, verbos novos (*googlare, taggare, spoilerare*) e muitos anglicismos. É um registro adequado ao meio, não um italiano "estragado".
+! L'italiano dei social è 'cattivo italiano'. → È una varietà legata alla situazione.
+= nn lo so xké nn me l'ha detto, cmq ci vediamo dopo | não sei pq não me disse, enfim, a gente se vê depois
+= Ho whatsappato a Maria e mi ha risposto con un vocale di tre minuti. | Mandei um zap para a Maria e ela respondeu com um áudio de três minutos.
+= Su Instagram ha postato un selfie che ha ricevuto mille like in un'ora. | Postou uma selfie que teve mil curtidas em uma hora.

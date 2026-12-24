@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {gunzipSync} from 'node:zlib';
+import {unitTestQuestions,scoreUnitTest} from '../learning.js';
+import {PT_COURSES} from '../sources/pt-courses.js';
+for(const {courseId,lectures,unitTests} of PT_COURSES){
+ const pack=level=>JSON.parse(gunzipSync(readFileSync(new URL(`../content/${courseId}-${level}.json.gz`,import.meta.url))));
+ for(const [list,size] of [[unitTests,84],[lectures,42]]){
+  assert.equal(list.length,size,courseId);assert.equal(new Set(list.map(l=>l.id)).size,size,courseId);
+  for(const t of list){const text=t.dialogue?t.turns.map(x=>x.text).join(' '):t.passage;assert.equal(t.questions.length,2,t.id);if(size===84)assert.ok(t.dialogue?t.turns.length>=2:text.length>=100,`${courseId} ${t.id}`);
+   for(const q of t.questions){assert.equal(new Set([q.answer,...q.wrong]).size,4,`${courseId} ${t.id}`);assert.ok(text.includes(q.proof),`${courseId} ${t.id}: ${q.proof}`);}}
+ }
+ let covered=0;
+ for(const level of ['a1','a2','b1','b2','c1','c2'])for(const u of pack(level).units){
+  if(u.transferAssessment)covered++;
+  // Todo superteste precisa abrir e poder ser aprovado, inclusive nas unidades de revisão.
+  if(!u.id.startsWith(`${courseId.slice(0,2)}-`))for(const kind of ['skip','placement']){const qs=unitTestQuestions(u,kind);assert.ok(qs.length,`${u.id} ${kind}`);assert.equal(new Set(qs.map(q=>q.id)).size,qs.length,u.id);assert.ok(scoreUnitTest(u,qs.map(q=>({questionId:q.id,correct:true})),kind).pass,u.id);}
+ }
+ assert.equal(covered,42,courseId);
+ console.log(`${courseId}: 42 textos de prática + 84 de prova ok`);
+}

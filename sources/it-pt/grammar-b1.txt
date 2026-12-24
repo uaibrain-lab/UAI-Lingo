@@ -1,0 +1,225 @@
+@grammar-congiuntivo-presente
+# Congiuntivo presente
+É o modo do desejo, da opinião e da dúvida.
+
+- parlare: parli, parli, parli, parliamo, parliate, parlino
+- leggere/dormire: -a, -a, -a, -iamo, -iate, -ano (finire: finisca)
+
+Irregulares: sia, abbia, vada, faccia, voglia, possa, debba, sappia, venga, dica, stia, dia. As três primeiras pessoas são iguais, por isso o pronome ajuda.
+! Penso che lui è bravo. → Penso che lui sia bravo. Opinião pede congiuntivo.
+! Credo che hai ragione. → Credo che tu abbia ragione.
+= Penso che lui sia bravissimo. | Acho que ele é muito bom.
+= Spero che tu possa venire alla festa. | Espero que você possa vir à festa.
+= È importante che voi parliate italiano. | É importante que vocês falem italiano.
+@grammar-verbi-opinione
+# Verbos de opinião
+pensare, credere, ritenere, sembrare, supporre + **che** + congiuntivo. Diferente do português, "acho que é" vira *penso che sia*.
+
+Com o mesmo sujeito usa-se **di + infinitivo**: *Penso di avere ragione*.
+! Penso di che tu abbia ragione. → Penso che tu abbia ragione.
+! Penso che io ho ragione. → Penso di avere ragione. Mesmo sujeito.
+= Penso che questo film sia molto bello. | Acho este filme muito bonito.
+= Credo di aver capito tutto. | Acho que entendi tudo.
+= Sembra che domani piova. | Parece que vai chover amanhã.
+@grammar-espressioni-impersonali
+# Expressões impessoais
+*È importante / necessario / possibile / meglio che, bisogna che, può darsi che* + **congiuntivo**.
+
+Já as de certeza (*è vero, è certo, è ovvio che*) levam indicativo. Sem sujeito específico, use o infinitivo: *È importante mangiare bene*.
+! È importante che tu mangia sano. → È importante che tu mangi sano.
+! È possibile che lui arriva tardi. → È possibile che lui arrivi tardi.
+= È importante che tu mangi sano. | É importante que você coma de forma saudável.
+= Bisogna che arriviamo in orario. | Precisamos chegar na hora.
+= Può darsi che loro non lo sappiano. | Pode ser que eles não saibam.
+@grammar-congiuntivo-volonta
+# Vontade e desejo
+volere, desiderare, preferire, esigere, sperare + **che** + congiuntivo quando os sujeitos são diferentes.
+
+Mesmo sujeito: infinitivo (*Voglio venire*). Sozinho, o congiuntivo exprime um voto: *Che tu possa essere felice!*
+! Voglio che tu vai. → Voglio che tu vada.
+! Voglio che io parto. → Voglio partire.
+= Voglio che tu sia felice. | Quero que você seja feliz.
+= Preferisco che andiamo domani. | Prefiro que a gente vá amanhã.
+= Spero che abbiate fatto buon viaggio. | Espero que tenham feito boa viagem.
+@grammar-congiuntivo-emozioni
+# Emoções
+*Sono contento/triste che, ho paura che, mi dispiace che, è un peccato che* + **congiuntivo**.
+
+Com o mesmo sujeito: **di + infinitivo** (*Sono felice di essere qui*). Na fala informal aparece o indicativo, mas não é o padrão.
+! Sono contento che tu sei qui. → Sono contento che tu sia qui.
+! Mi dispiace che non puoi venire. → Mi dispiace che tu non possa venire.
+= Sono felice che tu sia venuto. | Fico feliz que você tenha vindo.
+= Mi dispiace che non possiate restare. | Sinto muito que vocês não possam ficar.
+= Ho paura che lui si perda. | Tenho medo de que ele se perca.
+@grammar-congiuntivo-dubbi
+# Dúvida
+*Dubito che, non sono sicuro che, non credo che* + **congiuntivo**.
+
+Com certeza, indicativo: *So che è vero; sono sicuro che funziona*. Depois de *non so se* os dois aparecem.
+! Dubito che lui arriva. → Dubito che lui arrivi.
+! Non so se lui è a casa. (formale) → Non so se lui sia a casa.
+= Dubito che lui arrivi in orario. | Duvido que ele chegue na hora.
+= Non sono sicuro che questa sia la strada giusta. | Não tenho certeza de que este seja o caminho certo.
+= Non credo che loro vogliano venire. | Não acho que eles queiram vir.
+@grammar-trapassato-prossimo-b1
+# Trapassato prossimo: revisão
+**avevo / ero + particípio** para o que já tinha acontecido: *Era già uscito quando ho chiamato*.
+
+Nas hipóteses irreais do passado usa-se o congiuntivo trapassato: *Se avessi saputo, sarei venuto*. Com o mesmo sujeito: *dopo aver mangiato*.
+! Se avevo soldi, compravo la casa. → Se avessi avuto soldi, avrei comprato la casa. Forma padrão.
+! Dopo che ho mangiato, sono uscito. → Dopo aver mangiato, sono uscito. Mais natural.
+= Quando arrivai, erano già partiti tutti. | Quando cheguei, todos já tinham partido.
+= Se avessi studiato, avresti passato l'esame. | Se você tivesse estudado, teria passado na prova.
+= Non avevo mai visto niente di simile. | Eu nunca tinha visto nada parecido.
+@grammar-futuro-anteriore
+# Futuro anteriore
+**avrò / sarò + particípio**: ação futura concluída antes de outra: *Quando avrò finito, ti chiamerò*.
+
+Também exprime suposição sobre o passado: *Avrà dimenticato* (deve ter esquecido).
+! Quando finirò, ti chiamo. → Quando avrò finito, ti chiamerò. Primeiro termina, depois liga.
+! Sarà arrivato ieri, forse. → Sarà arrivato ieri. O futuro já indica a suposição.
+= Quando avrò finito i compiti, uscirò. | Quando eu terminar o dever, vou sair.
+= Saranno già partiti? Non rispondono. | Será que já saíram? Não respondem.
+= Avrà dimenticato l'appuntamento. | Deve ter esquecido o compromisso.
+@grammar-concordanza-tempi
+# Concordância dos tempos
+Principal no presente: *penso che sia / sia stato / sarà*.
+Principal no passado:
+- simultâneo → **imperfetto**: *Pensavo che fosse vero*;
+- anterior → **trapassato**: *che fosse stato*;
+- posterior → **condizionale passato**: *che sarebbe venuto*.
+! Pensavo che Marco sia malato. → Pensavo che Marco fosse malato.
+! Credevo che verrà. → Credevo che sarebbe venuto. Futuro visto do passado.
+= Penso che Marco sia malato. | Acho que Marco está doente.
+= Pensavo che Marco fosse malato. | Achei que Marco estivesse doente.
+= Speravo che sarebbe venuto. | Eu esperava que ele viesse.
+@grammar-forma-passiva
+# Voz passiva
+- **essere** + particípio (todos os tempos);
+- **venire** + particípio (só tempos simples);
+- **andare** + particípio = deve ser feito (*va fatto*).
+
+O particípio concorda com o sujeito; o agente vem com **da**.
+! La lettera ha stata spedita. → La lettera è stata spedita. Essere usa essere como auxiliar.
+! Il libro viene essendo letto. → Il libro viene letto.
+= La lettera è stata spedita ieri. | A carta foi enviada ontem.
+= Il museo viene visitato da molti turisti. | O museu é visitado por muitos turistas.
+= Queste regole vanno rispettate. | Estas regras devem ser respeitadas.
+@grammar-si-impersonale
+# Si impessoal
+Frases gerais: *In Italia si mangia bene* (come-se bem).
+
+Com verbo reflexivo vira **ci si**: *Ci si alza presto*. Com adjetivo, verbo no singular e adjetivo no plural: *Si è stanchi*.
+! Si mangiano bene in Italia. → In Italia si mangia bene. Sem objeto, singular.
+! Ci si alziamo presto. → Ci si alza presto. Sempre 3ª do singular.
+= In Italia si mangia bene. | Na Itália se come bem.
+= Come si dice "casa" in inglese? | Como se diz "casa" em inglês?
+= Quando si è giovani, si fanno molti errori. | Quando se é jovem, cometem-se muitos erros.
+@grammar-si-passivante
+# Si passivante
+Como "vendem-se livros": o verbo concorda com a coisa. *Si vende la casa; si vendono libri*.
+
+Muito usado em anúncios, regras e avisos.
+! Si vende libri. → Si vendono libri. Libri é plural.
+! Si affittano appartamento. → Si affitta appartamento. Singular.
+= Qui si vendono biglietti. | Vendem-se ingressos aqui.
+= Si affitta appartamento. | Aluga-se apartamento.
+= Non si accettano carte di credito. | Não aceitamos cartão de crédito.
+@grammar-che-relativo
+# O relativo che
+**che** substitui sujeito ou objeto, é invariável e **não pode ser omitido**.
+
+Depois de preposição não se usa che, e sim **cui**: *la ragazza con cui parlo*.
+! La ragazza con che parlo. → La ragazza con cui parlo.
+! Il film abbiamo visto era bello. → Il film che abbiamo visto era bello. O che é obrigatório.
+= La donna che parla è mia zia. | A mulher que está falando é minha tia.
+= Il film che abbiamo visto era bello. | O filme que vimos era bom.
+= La cosa che mi piace di più è viaggiare. | A coisa de que mais gosto é viajar.
+@grammar-cui
+# O relativo cui
+Depois de preposição: *a cui, di cui, con cui, in cui, da cui*.
+
+**il cui / la cui** = cujo, cuja: *la ragazza il cui padre è medico* (o artigo concorda com o que é possuído). Não confunda com *qui* (aqui).
+! La città in che vivo. → La città in cui vivo.
+! L'amico cui ti parlavo. → L'amico di cui ti parlavo. Parlare di.
+= La città in cui vivo è Roma. | A cidade em que moro é Roma.
+= L'amico di cui ti parlavo è arrivato. | O amigo de quem eu falava chegou.
+= La ragazza il cui fratello è attore si chiama Anna. | A moça cujo irmão é ator se chama Anna.
+@grammar-il-quale
+# Il quale
+**il quale, la quale, i quali, le quali** substitui che ou cui, sobretudo em registro formal ou para desfazer ambiguidade: *la madre di Marco, la quale insegna*.
+
+Com preposição articulada: *del quale, al quale, per i quali*.
+! La madre di Marco, che è insegnante... (ambiguo) → La madre di Marco, la quale è insegnante... O gênero mostra de quem se fala.
+! Il quale che ho visto. → Il quale ho visto. Não use os dois; na fala, prefira só che.
+= Il fratello di Maria, il quale vive a Londra, è medico. | O irmão de Maria, que mora em Londres, é médico.
+= La persona alla quale mi sono rivolto è stata gentile. | A pessoa à qual me dirigi foi gentil.
+= I motivi per i quali ho deciso di partire sono molti. | Os motivos pelos quais decidi partir são muitos.
+@grammar-periodo-ipotetico-1
+# Hipótese real (1º tipo)
+*Se piove, resto a casa*: **indicativo** nas duas partes (presente ou futuro), ou imperativo no resultado.
+
+Onde o português usa o futuro do subjuntivo ("se chover", "se tiver"), o italiano usa presente ou futuro: *Se avrò tempo...*
+! Se pioverei, resterei a casa. → Se piove, resto a casa. Depois de se não vai condicional.
+! Se piove, resterei a casa. → Se piove, resto a casa.
+= Se piove, resto a casa. | Se chover, fico em casa.
+= Se avrò tempo, ti aiuterò. | Se eu tiver tempo, vou te ajudar.
+= Se hai fame, prendi una mela. | Se estiver com fome, pegue uma maçã.
+@grammar-periodo-ipotetico-2
+# Hipótese possível (2º tipo)
+**se + congiuntivo imperfetto → condizionale presente**: *Se avessi soldi, comprerei una casa*.
+
+Nunca ponha condicional depois de se.
+! Se avrei soldi, comprerei una casa. → Se avessi soldi, comprerei una casa.
+! Se avessi soldi, compravo una casa. → Se avessi soldi, comprerei una casa. Padrão culto.
+= Se avessi tempo, viaggerei di più. | Se eu tivesse tempo, viajaria mais.
+= Se facesse bel tempo, andrei al mare. | Se fizesse tempo bom, eu iria à praia.
+= Se potessi parlare italiano, vivrei a Roma. | Se eu soubesse falar italiano, moraria em Roma.
+@grammar-se-congiuntivo
+# Se: condição ou pergunta?
+- 1º tipo: se + indicativo;
+- 2º tipo: se + congiuntivo imperfetto → condizionale presente;
+- 3º tipo: se + congiuntivo trapassato → condizionale passato.
+
+Quando **se** faz pergunta indireta, o condicional é correto: *Non so se verrebbe con noi*.
+! Se potrei, lo farei. → Se potessi, lo farei.
+! Se avrei saputo, sarei venuto. → Se avessi saputo, sarei venuto.
+= Se potessi, lo farei. | Se eu pudesse, faria isso.
+= Se avessi saputo, sarei venuto. | Se eu tivesse sabido, teria vindo.
+= Se vuoi, possiamo uscire. | Se quiser, podemos sair.
+@grammar-discorso-indiretto-passato
+# Discurso indireto no passado
+- presente → **imperfetto**: *Disse che era stanco*;
+- passato → **trapassato**: *che aveva mangiato*;
+- futuro → **condizionale passato**: *che sarebbe venuto*.
+
+Se a informação continua válida, o presente pode ficar: *Ha detto che è stanco*.
+! Ha detto che erano stanco. → Ha detto che era stanco. Sujeito singular.
+! Ha detto che sarebbe venire il giorno dopo. → Ha detto che sarebbe venuto il giorno dopo. Particípio.
+= Ha detto che era stanco. | Ele disse que estava cansado.
+= Disse che sarebbe arrivato il giorno dopo. | Disse que chegaria no dia seguinte.
+= Mi spiegò che aveva già finito il lavoro. | Ele me explicou que já tinha terminado o trabalho.
+@grammar-connettivi-argomentativi
+# Conectores argumentativos
+- causa: perché, siccome, dato che;
+- consequência: quindi, perciò, dunque;
+- contraste: ma, però, tuttavia, invece;
+- concessão: **benché, sebbene** + congiuntivo;
+- condição: **purché, a patto che** + congiuntivo.
+
+*Siccome* vem no início da frase.
+! Benché era tardi, siamo usciti. → Benché fosse tardi, siamo usciti.
+! Siccome pioveva, perciò siamo rimasti a casa. → Siccome pioveva, siamo rimasti a casa. Um conector basta.
+= Siccome pioveva, siamo rimasti a casa. | Como chovia, ficamos em casa.
+= Non ho studiato, quindi non ho passato l'esame. | Não estudei, por isso não passei na prova.
+= Benché fosse tardi, abbiamo continuato. | Embora fosse tarde, continuamos.
+@grammar-trasformazioni-temporali
+# Tempo e lugar no discurso indireto
+oggi → quel giorno; ieri → il giorno prima; domani → il giorno dopo; adesso → allora; qui → lì; questo → quello; ... fa → ... prima; la settimana prossima → la settimana seguente.
+
+Só mude quando a referência realmente mudou.
+! Disse che oggi era stanco. → Disse che quel giorno era stanco. Relato em outro dia.
+! Ieri ha detto che domani partirà. → Ieri ha detto che oggi sarebbe partito. O "amanhã" de ontem é hoje.
+= Disse che quel giorno era stanco. (oggi) | Disse que naquele dia estava cansado.
+= Mi disse che sarebbe partito il giorno dopo. (domani) | Ele me disse que partiria no dia seguinte.
+= Disse che era stato lì il giorno prima. (qui / ieri) | Disse que tinha estado lá no dia anterior.

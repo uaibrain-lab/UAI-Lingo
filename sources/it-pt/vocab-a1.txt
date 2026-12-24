@@ -1,0 +1,369 @@
+A~La lettera A; si chiama a. | a letra “a”
+B~La lettera B; si chiama bi. | a letra “bi”
+C~La lettera C; si chiama ci. | a letra “tchi”
+D~La lettera D; si chiama di. | a letra “di”
+E~La lettera E; si chiama e. | a letra “e”
+F~La lettera F; si chiama effe. | a letra “éffe”
+G~La lettera G; si chiama gi. | a letra “dji”
+H~La lettera H; si chiama acca e di solito non si pronuncia. | a letra “acca” (muda)
+I~La lettera I; si chiama i. | a letra “i”
+L~La lettera L; si chiama elle. | a letra “élle”
+M~La lettera M; si chiama emme. | a letra “émme”
+N~La lettera N; si chiama enne. | a letra “énne”
+O~La lettera O; si chiama o. | a letra “o”
+P~La lettera P; si chiama pi. | a letra “pi”
+Q~La lettera Q; si chiama cu. | a letra “cu”
+R~La lettera R; si chiama erre. | a letra “érre”
+S~La lettera S; si chiama esse. | a letra “ésse”
+T~La lettera T; si chiama ti. | a letra “ti”
+U~La lettera U; si chiama u. | a letra “u”
+V~La lettera V; si chiama vu o vi. | a letra “vu”
+Z~La lettera Z; si chiama zeta. | a letra “dzeta”
+J~La lettera J; si chiama i lunga ed è usata soprattutto in parole straniere. | a letra “i lunga” (jota)
+K~La lettera K; si chiama cappa ed è usata soprattutto in parole straniere. | a letra “cappa” (k)
+W~La lettera W; si chiama doppia vu ed è usata soprattutto in parole straniere. | a letra “doppia vu” (w)
+X~La lettera X; si chiama ics ed è usata soprattutto in parole straniere. | a letra “ics” (x)
+Y~La lettera Y; si chiama ipsilon ed è usata soprattutto in parole straniere. | a letra “ípsilon”
+zero~Il numero 0. | zero
+uno~Il numero 1. | um
+due~Il numero 2. | dois
+tre~Il numero 3. | três
+quattro~Il numero 4. | quatro
+cinque~Il numero 5. | cinco
+sei~Il numero 6. | seis
+sette~Il numero 7. | sete
+otto~Il numero 8. | oito
+nove~Il numero 9. | nove
+dieci~Il numero 10. | dez
+undici~Il numero 11. | onze
+dodici~Il numero 12. | doze
+tredici~Il numero 13. | treze
+quattordici~Il numero 14. | catorze
+quindici~Il numero 15. | quinze
+sedici~Il numero 16. | dezesseis
+diciassette~Il numero 17. | dezessete
+diciotto~Il numero 18. | dezoito
+diciannove~Il numero 19. | dezenove
+venti~Il numero 20. | vinte
+libro~Insieme di pagine da leggere. | livro
+quaderno~Oggetto per scrivere appunti. | caderno
+penna~Oggetto per scrivere con inchiostro. | caneta
+matita~Oggetto per scrivere o disegnare. | lápis
+pagina~Un lato di un foglio in un libro. | página
+parola~Unità di lingua con significato. | palavra
+frase~Gruppo di parole con senso. | frase
+domanda~Qualcosa che si chiede. | pergunta
+risposta~Replica a una domanda. | resposta
+esercizio~Attività per praticare. | exercício
+ciao~Saluto informale, si usa sia per incontrare sia per congedarsi. | oi / tchau
+buongiorno~Saluto formale usato al mattino e durante il giorno. | bom dia
+buonasera~Saluto formale usato nel pomeriggio e alla sera. | boa noite (ao chegar)
+arrivederci~Formula di congedo formale, significa "alla prossima volta". | até logo (formal)
+a presto~Formula di congedo informale che indica di rivedersi entro poco tempo. | até breve
+per favore~Espressione di cortesia per chiedere qualcosa. | por favor
+grazie~Parola per esprimere gratitudine. | obrigado
+prego~Risposta a un ringraziamento, significa "di nulla". | de nada
+scusa~Forma informale per chiedere scusa o attirare l'attenzione. | desculpa
+scusi~Forma formale per chiedere scusa o attirare l'attenzione. | desculpe (formal)
+buonanotte~Saluto che si usa prima di andare a dormire. | boa noite (ao se despedir)
+salve~Saluto formale di tono medio, adatto in ogni situazione. | olá
+benvenuto~Espressione di accoglienza per chi arriva. | bem-vindo
+nome~La parola che identifica una persona. | nome
+cognome~Il nome di famiglia, ereditato dai genitori. | sobrenome
+età~Il numero di anni di una persona. | idade
+nazionalità~Il paese di appartenenza legale di una persona. | nacionalidade
+chiamarsi~Verbo riflessivo usato per dire il proprio nome. | chamar-se
+essere~Verbo irregolare che indica esistenza o identità. | ser
+avere~Verbo irregolare che indica possesso o età. | ter
+vivere~Abitare in un luogo. | morar, viver
+presentare~Far conoscere una persona a un'altra. | apresentar
+piacere~Espressione usata quando si conosce qualcuno. | prazer
+abitare~Vivere stabilmente in un luogo. | morar
+di dove~Espressione per chiedere la provenienza. | de onde
+italiano~Persona originaria dell'Italia. | italiano
+inglese~Persona originaria dell'Inghilterra. | inglês
+francese~Persona originaria della Francia. | francês
+spagnolo~Persona originaria della Spagna. | espanhol
+tedesco~Persona originaria della Germania. | alemão
+americano~Persona originaria degli Stati Uniti d'America. | americano
+cinese~Persona originaria della Cina. | chinês
+giapponese~Persona originaria del Giappone. | japonês
+brasiliano~Persona originaria del Brasile. | brasileiro
+argentino~Persona originaria dellArgentina. | argentino
+straniero~Persona che proviene da un paese diverso. | estrangeiro
+europeo~Persona originaria dell'Europa. | europeu
+professore~Persona che insegna a scuola o all'università. | professor
+medico~Persona che cura le malattie, dottore. | médico
+ingegnere~Professionista che progetta e costruisce opere tecniche. | engenheiro
+avvocato~Professionista che difende o rappresenta persone in cause legali. | advogado
+infermiere~Persona che assiste i malati in ospedale. | enfermeiro
+cuoco~Persona che cucina professionalmente. | cozinheiro
+studente~Persona che studia a scuola o all'università. | estudante
+giornalista~Persona che scrive o riferisce notizie per i media. | jornalista
+commesso~Persona che lavora in un negozio e assiste i clienti. | vendedor, balconista
+architetto~Professionista che progetta edifici e spazi. | arquiteto
+poliziotto~Agente delle forze dell'ordine. | policial
+lavoro~Attività professionale o occupazione. | trabalho
+madre~La donna che ha generato uno o più figli, mamma. | mãe
+padre~Luomo che ha generato uno o più figli, papà. | pai
+fratello~Persona di sesso maschile nata dagli stessi genitori. | irmão
+sorella~Persona di sesso femminile nata dagli stessi genitori. | irmã
+figlio~Persona di sesso maschile rispetto ai genitori. | filho
+figlia~Persona di sesso femminile rispetto ai genitori. | filha
+nonno~Il padre del padre o della madre. | avô
+nonna~La madre del padre o della madre. | avó
+zio~Il fratello del padre o della madre. | tio
+zia~La sorella del padre o della madre. | tia
+cugino~Il figlio dello zio o della zia. | primo
+marito~Luomo sposato, rispetto alla moglie. | marido
+moglie~La donna sposata, rispetto al marito. | esposa
+famiglia~Insieme di persone legate da vincoli di parentela. | família
+genitori~Il padre e la madre, i genitori. | pais (pai e mãe)
+alto~Di statura elevata. | alto
+basso~Di statura ridotta. | baixo
+magro~Di corporatura snella, non grasso. | magro
+grasso~Di corporatura robusta, non magro. | gordo
+giovane~Di età non avanzata. | jovem
+anziano~Di età avanzata. | idoso
+bello~Esteticamente gradevole. | bonito
+brutto~Non bello, esteticamente sgradevole. | feio
+biondo~Di capelli di colore chiaro, giallo. | loiro
+moro~Di capelli di colore scuro, castano scuro. | moreno
+capelli~I peli che crescono sulla testa. | cabelos
+occhi~Gli organi della vista. | olhos
+simpatico~Piacevole, che suscita simpatia. | simpático, legal
+antipatico~Non piacevole, che suscita antipatia. | antipático
+rosso~Colore come il pomodoro maturo. | vermelho
+blu~Colore come il mare profondo. | azul
+verde~Colore come l'erba. | verde
+giallo~Colore come il sole o il limone. | amarelo
+nero~Colore molto scuro. | preto
+bianco~Colore come la neve. | branco
+grigio~Colore tra bianco e nero. | cinza
+marrone~Colore come il legno o il cioccolato. | marrom
+arancione~Colore come l'arancia. | laranja (cor)
+rosa~Colore chiaro tra rosso e bianco. | rosa
+testa~Parte superiore del corpo. | cabeça
+viso~Parte frontale della testa. | rosto
+occhio~Organo per vedere. | olho
+orecchio~Parte del corpo per sentire. | orelha
+naso~Parte del viso per sentire gli odori. | nariz
+bocca~Parte del viso per parlare e mangiare. | boca
+mano~Parte alla fine del braccio. | mão
+braccio~Parte del corpo dalla spalla alla mano. | braço
+gamba~Parte del corpo per camminare. | perna
+piede~Parte alla fine della gamba. | pé
+camicia~Indumento per la parte superiore del corpo. | camisa
+maglietta~Indumento informale a maniche corte o lunghe. | camiseta
+pantaloni~Indumento che copre le gambe. | calça
+vestito~Indumento intero, spesso femminile. | vestido, roupa
+gonna~Indumento dalla vita verso il basso. | saia
+scarpe~Indumento per i piedi. | sapatos
+cappotto~Indumento pesante per il freddo. | casaco, sobretudo
+giacca~Indumento esterno leggero. | jaqueta
+cappello~Indumento per coprire la testa. | chapéu
+calzini~Indumento per i piedi dentro le scarpe. | meias
+svegliarsi~Uscire dal sonno, smettere di dormire. | acordar
+alzarsi~Levarsi dal letto, mettersi in piedi. | levantar-se
+lavarsi~Pulirsi con acqua e sapone. | lavar-se
+fare colazione~Consumare il primo pasto della giornata. | tomar café da manhã
+pranzare~Consumare il pasto di mezzogiorno. | almoçar
+cenare~Consumare il pasto della sera. | jantar
+uscire~Andare fuori da un luogo chiuso. | sair
+tornare~Ritornare in un luogo da cui si era partiti. | voltar
+dormire~Essere nello stato di sonno, riposare. | dormir
+studiare~Imparare, applicarsi nello studio. | estudar
+lavorare~Svolgere un'attività professionale. | trabalhar
+leggere~Interpretare un testo scritto. | ler
+ora~Unità di misura del tempo pari a 60 minuti. | hora
+minuto~Unità di misura del tempo pari a 60 secondi. | minuto
+secondo~Unità di misura base del tempo. | segundo
+orologio~Strumento che misura e indica il tempo. | relógio
+mattina~La prima parte della giornata, dal sorgere del sole fino a mezzogiorno. | manhã
+pomeriggio~La parte della giornata tra mezzogiorno e la sera. | tarde
+sera~La parte finale della giornata, dopo il tramonto. | fim da tarde, noitinha
+notte~Il periodo di buio tra il tramonto e lalba. | noite
+mezzogiorno~Le dodici del giorno. | meio-dia
+mezzanotte~Le dodici della notte. | meia-noite
+presto~In anticipo, di buonora. | cedo
+tardi~Oltre lora prevista, in ritardo. | tarde (atrasado)
+sempre~In ogni momento, costantemente. | sempre
+mai~In nessun momento. | nunca
+spesso~Frequentemente, molte volte. | muitas vezes
+acqua~Liquido trasparente, essenziale per la vita. | água
+pane~Alimento cotto a base di farina, acqua e lievito. | pão
+latte~Liquido bianco prodotto dalle femmine dei mammiferi. | leite
+formaggio~Alimento solido prodotto dalla cagliatura del latte. | queijo
+carne~Alimento che proviene da animali come manzo, maiale o pollo. | carne
+pesce~Animale acquatico commestibile. | peixe
+frutta~Alimento dolce prodotto da piante e alberi. | fruta
+verdura~Ortaggi e piante commestibili. | verdura
+riso~Alimento in chicchi coltivato in acqua, base del risotto. | arroz
+vino~Bevanda alcolica ottenuta dalla fermentazione delluva. | vinho
+birra~Bevanda alcolica prodotta con malto d'orzo e luppolo. | cerveja
+uovo~Alimento di forma ovale prodotto dagli uccelli, specialmente galline. | ovo
+pasta~Alimento base della cucina italiana a base di semola e acqua. | massa
+pizza~Alimento tondo a base di pasta lievitata cotto al forno con vari condimenti. | pizza
+caffè~Bevanda calda ottenuta dai chicchi di caffè macinati. | café
+cinema~Luogo dove si proiettano film. | cinema
+teatro~Edificio dove si rappresentano spettacoli dal vivo. | teatro
+parco~Area verde pubblica per passeggiare e rilassarsi. | parque
+spiaggia~Zona di sabbia o sassi lungo il mare. | praia
+sport~Attività fisica praticata per svago o competizione. | esporte
+musica~Arte e suoni organizzati secondo ritmo, melodia e armonia. | música
+ballare~Muovere il corpo a ritmo di musica. | dançar
+correre~Andare velocemente a piedi. | correr
+nuotare~Muoversi nell'acqua usando braccia e gambe. | nadar
+viaggiare~Spostarsi da un luogo allaltro per turismo o lavoro. | viajar
+riposare~Recuperare le forze, smettere di lavorare. | descansar
+giocare~Svolgere un'attività per divertimento. | jogar, brincar
+supermercato~Grande negozio dove si comprano cibo e prodotti per la casa. | supermercado
+farmacia~Negozio dove si vendono medicinali. | farmácia
+ospedale~Edificio dove si curano i malati. | hospital
+banca~Istituto dove si depositano e prelevano soldi. | banco
+stazione~Edificio dove arrivano e partono treni o autobus. | estação
+aeroporto~Luogo dove partono e arrivano gli aerei. | aeroporto
+museo~Edificio che espone opere d'arte o reperti storici. | museu
+ristorante~Locale dove si mangiano pasti preparati da un cuoco. | restaurante
+biblioteca~Edificio che conserva libri per la consultazione e il prestito. | biblioteca
+chiesa~Edificio dedicato al culto religioso cristiano. | igreja
+piazza~Spazio aperto in una città, spesso circondato da edifici. | praça
+strada~Via asfaltata percorribile da veicoli e pedoni. | rua
+destra~La parte opposta alla sinistra. | direita
+sinistra~La parte opposta alla destra. | esquerda
+dritto~Senza cambiare direzione, diritto. | em frente, reto
+vicino~A poca distanza. | perto
+lontano~A grande distanza. | longe
+qui~In questo luogo, vicino a chi parla. | aqui
+lì~In quel luogo specifico, indicato da chi parla. | ali
+attraversare~Passare da una parte allaltra. | atravessar
+girare~Cambiare direzione. | virar
+seguire~Andare dietro o lungo qualcosa. | seguir
+angolo~Il punto di incontro di due strade. | esquina
+semaforo~Apparecchio luminoso che regola il traffico stradale. | semáforo
+casa~Luogo dove vive una persona o famiglia. | casa
+appartamento~Abitazione in un edificio. | apartamento
+stanza~Spazio dentro una casa. | cômodo, quarto
+cucina~Luogo dove si prepara il cibo. | cozinha
+bagno~Stanza per lavarsi. | banheiro
+soggiorno~Stanza per riposare o ricevere ospiti. | sala de estar
+camera da letto~Stanza per dormire. | quarto de dormir
+tavolo~Mobile con una superficie piana. | mesa
+sedia~Mobile per sedersi. | cadeira
+letto~Mobile per dormire. | cama
+macchina~Veicolo a quattro ruote per trasporto di persone, automobile. | carro
+autobus~Veicolo pubblico che trasporta molte persone in città. | ônibus
+treno~Mezzo di trasporto che viaggia su binari. | trem
+metropolitana~Treno sotterraneo che collega diverse zone di una città. | metrô
+aereo~Veicolo che vola nel cielo per trasporto di passeggeri. | avião
+bicicletta~Veicolo a due ruote mosso a pedali. | bicicleta
+taxi~Automobile pubblica con autista che si paga a corsa. | táxi
+barca~Imbarcazione di piccole o medie dimensioni. | barco
+guidare~Condurre un veicolo a motore. | dirigir
+volare~Muoversi nell'aria, andare in aereo. | voar
+biglietto~Documento che permette di viaggiare su un mezzo pubblico. | bilhete, passagem
+fermata~Luogo dove si ferma un mezzo pubblico per far salire e scendere. | ponto, parada
+sole~La stella che illumina e riscalda la Terra. | sol
+pioggia~Acqua che cade dal cielo in gocce. | chuva
+neve~Cristalli di ghiaccio che cadono dal cielo quando fa molto freddo. | neve
+vento~Aria in movimento nell'atmosfera. | vento
+nuvola~Massa visibile di gocce d'acqua sospese nel cielo. | nuvem
+caldo~Che ha temperatura elevata. | quente
+freddo~Che ha temperatura bassa. | frio
+temperatura~La misura del caldo o del freddo nell'aria. | temperatura
+primavera~La stagione tra inverno ed estate. | primavera
+estate~La stagione più calda dell'anno, dopo la primavera. | verão
+autunno~La stagione tra estate e inverno. | outono
+inverno~La stagione più fredda dell'anno. | inverno
+tempo~Le condizioni meteorologiche in un dato momento. | tempo (clima)
+lunedì~Primo giorno lavorativo della settimana. | segunda-feira
+martedì~Giorno dopo lunedì. | terça-feira
+mercoledì~Giorno tra martedì e giovedì. | quarta-feira
+giovedì~Giorno dopo mercoledì. | quinta-feira
+venerdì~Giorno prima del sabato. | sexta-feira
+sabato~Giorno del fine settimana. | sábado
+domenica~Ultimo giorno della settimana. | domingo
+gennaio~Primo mese dell'anno. | janeiro
+febbraio~Secondo mese dell'anno. | fevereiro
+marzo~Terzo mese dell'anno. | março
+aprile~Quarto mese dell'anno. | abril
+maggio~Quinto mese dell'anno. | maio
+giugno~Sesto mese dell'anno. | junho
+luglio~Settimo mese dell'anno. | julho
+agosto~Ottavo mese dell'anno. | agosto
+settembre~Nono mese dell'anno. | setembro
+ottobre~Decimo mese dell'anno. | outubro
+novembre~Undicesimo mese dell'anno. | novembro
+dicembre~Dodicesimo mese dell'anno. | dezembro
+oggi~Il giorno attuale. | hoje
+domani~Il giorno dopo oggi. | amanhã
+ieri~Il giorno prima di oggi. | ontem
+data~Giorno, mese e anno di un evento. | data
+persona~Un essere umano. | pessoa
+amico~Persona con cui si ha un rapporto di amicizia. | amigo
+casa~Edificio dove si abita. | casa
+scuola~Istituzione dove si studia e si impara. | escola
+tempo~La durata delle cose, il trascorrere di ore e giorni. | tempo (duração)
+soldi~Il denaro usato per comprare beni e servizi. | dinheiro
+comprare~Acquistare qualcosa pagando del denaro. | comprar
+parlare~Comunicare usando la voce e le parole. | falar
+capire~Comprendere, afferrare il significato di qualcosa. | entender
+scrivere~Tracciare lettere o parole su carta o dispositivo. | escrever
+mangiare~Ingerire cibo, nutrirsi. | comer
+dormire~Essere nello stato di sonno. | dormir
+Ciao! | Oi!
+Buongiorno. | Bom dia.
+Buon pomeriggio. | Boa tarde.
+Buonasera. | Boa noite.
+Come stai? | Como você está?
+Come sta? | Como o senhor está?
+Sto bene, grazie. E tu? | Estou bem, obrigado. E você?
+Sto bene, grazie. E Lei? | Estou bem, obrigado. E o senhor?
+Piacere di conoscerti. | Prazer em te conhecer.
+Piacere di conoscerLa. | Prazer em conhecê-lo.
+Mi chiamo Marco. | Meu nome é Marco.
+Di dove sei? | De onde você é?
+Sono italiano / italiana. | Sou italiano / italiana.
+Arrivederci! | Até logo!
+A presto! | Até breve!
+Per favore. | Por favor.
+Grazie. | Obrigado.
+Grazie mille! | Muito obrigado!
+Prego. | De nada.
+Scusa. | Desculpa.
+Mi scusi. | Desculpe-me.
+Mi dispiace. | Sinto muito.
+Non c'è problema. | Não tem problema.
+Puoi aiutarmi? | Você pode me ajudar?
+Può aiutarmi? | O senhor pode me ajudar?
+Posso...? | Posso...?
+Non capisco. | Não estou entendendo.
+Che ora è? | Que horas são?
+Sono le tre. | São três horas.
+È l'una. | É uma hora.
+Sono le tre e mezza. | São três e meia.
+Sono le quattro meno un quarto. | São quinze para as quatro.
+A che ora parte? | A que horas sai?
+Quanto costa? | Quanto custa?
+Costa dieci euro. | Custa dez euros.
+Quanti anni hai? | Quantos anos você tem?
+Che ora è? — Sono le [ora]. | Que horas são? — São [a hora].
+È troppo caro. | É caro demais.
+Avete qualcosa di più economico? | Vocês têm algo mais barato?
+Posso pagare con la carta? | Posso pagar com cartão?
+Pago in contanti. | Vou pagar em dinheiro.
+Mi dà uno scontrino, per favore? | Pode me dar o recibo, por favor?
+Che taglia porta? | Que tamanho o senhor usa?
+Posso provarlo? | Posso experimentar?
+Avete questo in un altro colore? | Vocês têm este em outra cor?
+Prendo questo, grazie. | Vou levar este, obrigado.
+Scusi, dov'è la stazione? | Com licença, onde fica a estação?
+È lontano? | É longe?
+È qui vicino. | É aqui perto.
+Gira a destra. | Vire à direita.
+Gira a sinistra. | Vire à esquerda.
+Va' sempre dritto. | Siga sempre em frente.
+È all'angolo. | Fica na esquina.
+Dov'è il bagno? | Onde fica o banheiro?
+C'è una farmacia qui vicino? | Tem uma farmácia aqui perto?
+Mi sono perso / persa. | Eu me perdi.

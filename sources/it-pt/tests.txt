@@ -1,0 +1,450 @@
+@a1-1-T
+Mi chiamo Sofia e ho vent'anni. Sono di Lecce, ma studio a Pisa. La mattina saluto il mio vicino, il signor Rossi, e lui mi dice sempre buongiorno con un sorriso.
+? De que cidade Sofia é? | De Lecce | De Pisa | De Roma | De Bari => Sono di Lecce
+? Quem ela cumprimenta de manhã? | O vizinho | O professor | O irmão | O chefe => saluto il mio vicino
+@a1-1-D
+Receptionist: Buonasera. Il suo nome, per favore?
+Ospite: Buonasera. Mi chiamo Pietro Sala.
+Receptionist: Come si scrive il cognome?
+Ospite: Esse, a, elle, a. Sono svizzero.
+? Quando a conversa acontece? | No fim do dia | De manhã cedo | Ao meio-dia | De madrugada => Buonasera. Il suo nome
+? Qual é a nacionalidade do hóspede? | Suíça | Italiana | Francesa | Espanhola => Sono svizzero
+@a1-2-T
+Questo è Paolo. È messicano e fa l'ingegnere. Parla spagnolo, un po' di inglese e adesso studia italiano. La sua ragazza è francese.
+? Qual é a profissão de Paolo? | Engenheiro | Professor | Médico | Advogado => fa l'ingegnere
+? Que língua ele está estudando agora? | Italiano | Francês | Alemão | Português => adesso studia italiano
+@a1-2-D
+Elisa: Sei inglese?
+Tom: No, sono irlandese. E tu?
+Elisa: Io sono italiana, di Torino. Che lavoro fai?
+Tom: Faccio il giornalista.
+? Qual é a nacionalidade de Tom? | Irlandesa | Inglesa | Italiana | Americana => sono irlandese
+? Com o que Tom trabalha? | É jornalista | É estudante | É cozinheiro | É policial => Faccio il giornalista
+@a1-3-T
+Mio fratello Andrea è magro e ha i capelli neri. Ha un cane che si chiama Fido. I miei genitori vivono in una casa piccola vicino al mare.
+? Como são os cabelos de Andrea? | Pretos | Loiros | Ruivos | Brancos => ha i capelli neri
+? Onde os pais moram? | Perto do mar | Na montanha | No centro | No exterior => vicino al mare
+@a1-3-D
+Nina: Chi è il signore nella foto?
+Carlo: È mio zio. È molto alto, vero?
+Nina: Sì. E la donna con gli occhiali?
+Carlo: È sua moglie, mia zia Teresa.
+? Quem é o homem da foto? | O tio de Carlo | O pai de Carlo | O avô de Nina | O irmão de Carlo => È mio zio
+? Quem usa óculos? | A tia Teresa | Nina | A avó | A mãe de Carlo => la donna con gli occhiali
+@a1-4-T
+Il sabato mi sveglio tardi, verso le dieci. Faccio la doccia, mangio qualcosa e poi esco con il cane. La sera ceno alle otto e vado a letto a mezzanotte.
+? A que horas a pessoa acorda no sábado? | Por volta das dez | Às sete | Às oito | Ao meio-dia => verso le dieci
+? A que horas vai dormir? | À meia-noite | Às oito | Às dez da noite | Às onze => vado a letto a mezzanotte
+@a1-4-D
+Madre: Che ore sono?
+Figlio: Sono le sette e mezza.
+Madre: Alzati, la scuola comincia alle otto e un quarto.
+Figlio: Ancora cinque minuti, per favore.
+? Que horas são? | Sete e meia | Sete e quinze | Oito e quinze | Seis e meia => Sono le sette e mezza
+? Quando começa a escola? | Às oito e quinze | Às oito e meia | Às sete e meia | Às nove => alle otto e un quarto
+@a1-5-T
+A Franco piace cucinare il riso con le verdure. Non gli piace la carne. La domenica mangia con gli amici e dopo vogliono giocare a calcio.
+? Do que Franco não gosta? | De carne | De arroz | De legumes | De futebol => Non gli piace la carne
+? O que fazem depois de comer no domingo? | Querem jogar futebol | Vão ao cinema | Dormem | Estudam => vogliono giocare a calcio
+@a1-5-D
+Cameriere: Che cosa volete bere?
+Lisa: Per me un succo d'arancia.
+Bruno: Io vorrei un caffè senza zucchero.
+Cameriere: Subito.
+? O que Lisa pede? | Suco de laranja | Café | Água | Chá => un succo d'arancia
+? Como Bruno quer o café? | Sem açúcar | Com leite | Gelado | Bem doce => un caffè senza zucchero
+@a1-6-T
+La mia camera è piccola ma luminosa. Il letto è accanto alla finestra e la scrivania è di fronte alla porta. Sopra la scrivania ci sono molti libri.
+? Onde está a cama? | Ao lado da janela | Em frente à porta | No meio do quarto | Atrás do armário => accanto alla finestra
+? O que há sobre a escrivaninha? | Muitos livros | Um computador | Roupas | Um gato => ci sono molti libri
+@a1-6-D
+Marta: Scusa, c'è una banca qui vicino?
+Vigile: Sì, in piazza Dante, dietro la chiesa.
+Marta: Si può andare a piedi?
+Vigile: Certo, sono solo tre minuti.
+? Onde fica o banco? | Atrás da igreja | Ao lado da estação | Em frente à escola | Dentro do mercado => dietro la chiesa
+? Quanto tempo leva a pé? | Três minutos | Dez minutos | Meia hora | Uma hora => solo tre minuti
+@a1-7-T
+Domani prenderò il treno per Firenze. Partirò alle nove e arriverò prima di pranzo. Se piove, visiteremo il museo invece di passeggiare.
+? Como a pessoa vai para Florença? | De trem | De ônibus | De avião | De carro => prenderò il treno
+? O que farão se chover? | Visitarão o museu | Voltarão para casa | Vão passear | Ficarão no hotel => visiteremo il museo
+@a1-7-D
+Gigi: Che cosa farai questo fine settimana?
+Mina: Andrò dai miei nonni in campagna.
+Gigi: In autobus?
+Mina: No, mi porterà mio padre in macchina.
+? Aonde Mina vai? | À casa dos avós no campo | À praia | À casa de Gigi | A um show => dai miei nonni in campagna
+? Como ela vai? | De carro, com o pai | De ônibus | De trem | De bicicleta => mi porterà mio padre in macchina
+@a2-1-T
+Due anni fa abbiamo visitato la Sardegna. Siamo partiti da Genova con il traghetto. L'albergo era pieno e abbiamo dormito in campeggio: è stata un'avventura bellissima.
+? Como partiram de Gênova? | De balsa | De avião | De trem | De carro => con il traghetto
+? Onde dormiram? | Num camping | No hotel | Na casa de amigos | No barco => abbiamo dormito in campeggio
+@a2-1-D
+Aldo: Sei mai stata in Giappone?
+Ivana: Sì, ci sono andata a marzo.
+Aldo: Che cosa ti è piaciuto di più?
+Ivana: I templi di Kyoto. Ho fatto mille foto.
+? Quando Ivana foi ao Japão? | Em março | Em maio | No verão passado | Há dez anos => ci sono andata a marzo
+? Do que mais gostou? | Dos templos de Kyoto | Da comida de Tóquio | Das montanhas | Das lojas => I templi di Kyoto
+@a2-2-T
+Quando ero piccolo, d'estate giocavo in cortile fino a tardi. Mia nonna ci raccontava favole sulla porta. Una notte è andata via la luce e abbiamo cantato al buio.
+? Quem contava histórias? | A avó | A mãe | O pai | A professora => Mia nonna ci raccontava favole
+? O que fizeram quando faltou luz? | Cantaram no escuro | Foram dormir | Acenderam uma fogueira | Saíram de carro => abbiamo cantato al buio
+@a2-2-D
+Rosa: Com'era la tua prima maestra?
+Ennio: Era severa, ma spiegava benissimo.
+Rosa: Ti ricordi il suo nome?
+Ennio: Certo: si chiamava Carla.
+? Como era a professora? | Severa, mas explicava muito bem | Carinhosa e confusa | Jovem e tímida | Sempre atrasada => Era severa, ma spiegava benissimo
+? Como ela se chamava? | Carla | Rosa | Maria | Anna => si chiamava Carla
+@a2-3-T
+Per il compleanno di Laura le abbiamo regalato una bicicletta. L'abbiamo nascosta in garage e gliel'abbiamo mostrata dopo la torta. Era felicissima.
+? Que presente deram? | Uma bicicleta | Um patinete | Um bolo | Um relógio => le abbiamo regalato una bicicletta
+? Onde o esconderam? | Na garagem | No quarto | No quintal | Na casa do vizinho => nascosta in garage
+@a2-3-D
+Cliente: Mi piacciono queste scarpe. Le posso provare?
+Commessa: Certo. Che numero porta?
+Cliente: Il trentotto. Quanto costano?
+Commessa: Sessanta euro, ma oggi c'è lo sconto del venti per cento.
+? Que número o cliente calça? | 38 | 36 | 40 | 42 => Il trentotto
+? Que vantagem há hoje? | 20% de desconto | Frete grátis | Um brinde | Parcelamento => lo sconto del venti per cento
+@a2-4-T
+Il nostro quartiere è meno elegante del centro, ma è più tranquillo. C'è un mercato ogni venerdì e la pizzeria all'angolo fa la pizza migliore della zona.
+? Como o bairro se compara ao centro? | É menos elegante e mais tranquilo | É mais elegante | É mais barulhento | É maior => meno elegante del centro, ma è più tranquillo
+? Quando há feira? | Às sextas | Aos sábados | Todos os dias | Aos domingos => un mercato ogni venerdì
+@a2-4-D
+Turista: Quale museo è più interessante, questo o quello sul fiume?
+Guida: Quello sul fiume è più piccolo, ma i quadri sono bellissimi.
+Turista: E costa di più?
+Guida: No, costa meno: cinque euro.
+? Como é o museu junto ao rio? | Menor, com belos quadros | Maior e vazio | Mais caro | Fechado => è più piccolo, ma i quadri sono bellissimi
+? Quanto custa? | Cinco euros | Quinze euros | Dez euros | É de graça => cinque euro
+@a2-5-T
+Per dormire meglio, segui questi consigli: non bere caffè dopo le quattro, spegni il telefono presto e fai una passeggiata la sera. Non mangiare troppo tardi.
+? Até que horas se pode tomar café? | Até as quatro | Até as oito | Até o meio-dia | A qualquer hora => non bere caffè dopo le quattro
+? O que se recomenda fazer à noite? | Caminhar | Comer bem tarde | Usar o telefone | Tomar café => fai una passeggiata la sera
+@a2-5-D
+Farmacista: Buongiorno, mi dica.
+Signora: Ho la tosse e non riesco a dormire.
+Farmacista: Prenda queste pastiglie, ma non più di quattro al giorno.
+Signora: Le devo prendere a stomaco pieno?
+Farmacista: Sì, meglio dopo i pasti.
+? Qual é o sintoma? | Tosse | Dor de cabeça | Febre alta | Dor nas costas => Ho la tosse
+? Qual é o limite diário? | Quatro pastilhas | Duas pastilhas | Seis pastilhas | Uma pastilha => non più di quattro al giorno
+@a2-6-T
+Gentile direttore, vorrei chiederle un giorno di permesso venerdì. Dovrei accompagnare mia madre in ospedale. Potrei recuperare le ore la settimana prossima.
+? O que a pessoa pede? | Um dia de folga na sexta | Aumento de salário | Férias de um mês | Mudança de setor => un giorno di permesso venerdì
+? Por que motivo? | Acompanhar a mãe ao hospital | Fazer uma prova | Viajar | Mudar de casa => accompagnare mia madre in ospedale
+@a2-6-D
+Impiegato: Buongiorno, posso aiutarla?
+Signore: Vorrei rinnovare il documento. Che cosa serve?
+Impiegato: Due foto e questo modulo compilato.
+Signore: Potrei pagare con la carta?
+Impiegato: Certamente.
+? O que o homem quer fazer? | Renovar um documento | Abrir uma conta | Fazer uma queixa | Comprar um bilhete => Vorrei rinnovare il documento
+? O que precisa levar? | Duas fotos e o formulário preenchido | Só o passaporte | Três fotos | Um comprovante de renda => Due foto e questo modulo
+@a2-7-T
+Stavo tornando a casa quando ha cominciato a piovere forte. Prima avevo lasciato le finestre aperte, così ho trovato il pavimento tutto bagnato. Alla fine ci abbiamo riso su.
+? O que tinha deixado aberto? | As janelas | A porta | A torneira | O portão => avevo lasciato le finestre aperte
+? Como terminou a história? | Com risadas | Com uma briga | Com um prejuízo enorme | Com uma mudança => Alla fine ci abbiamo riso su
+@a2-7-D
+Tina: Hai sentito di Giorgio?
+Remo: No, che cosa è successo?
+Tina: Dice che ha vinto un viaggio, però aveva perso il biglietto.
+Remo: E poi?
+Tina: L'ha ritrovato nel libro di cucina.
+? O que Giorgio ganhou? | Uma viagem | Um carro | Um livro | Um jantar => ha vinto un viaggio
+? Onde achou o bilhete? | No livro de receitas | No carro | No bolso do casaco | No lixo => nel libro di cucina
+@b1-1-T
+Temo che il concerto venga annullato: sembra che il cantante abbia la febbre. Spero comunque che gli organizzatori ci informino presto, perché bisogna che decidiamo se partire.
+? Por que o show pode ser cancelado? | O cantor parece estar com febre | Vai chover | Venderam poucos ingressos | O teatro fechou => il cantante abbia la febbre
+? O que precisam decidir? | Se vão viajar | Se vão vender os ingressos | Onde jantar | Quem vai cantar => bisogna che decidiamo se partire
+@b1-1-D
+Ugo: Credo che questo film sia sopravvalutato.
+Lia: Non penso che tu abbia ragione. Gli attori sono bravissimi.
+Ugo: Può darsi, ma la storia mi sembra lenta.
+? O que Ugo pensa do filme? | Que é superestimado | Que é excelente | Que é curto | Que é engraçado => sia sopravvalutato
+? O que Lia elogia? | Os atores | A história | A música | O ritmo => Gli attori sono bravissimi
+@b1-2-T
+I miei vogliono che io trovi un lavoro stabile. Io preferisco che mi lascino provare con la fotografia per un anno. Ho paura che non capiscano, ma sono felice che almeno mi ascoltino.
+? O que os pais querem? | Que ache um emprego estável | Que estude fotografia | Que se mude | Que pare de trabalhar => io trovi un lavoro stabile
+? Do que a pessoa fica feliz? | De ao menos ser ouvida | De ganhar uma câmera | De já ter emprego | De morar sozinha => che almeno mi ascoltino
+@b1-2-D
+Tutor: Voglio che tu ripeta la presentazione ad alta voce.
+Studente: Dubito che basti una volta.
+Tutor: Infatti. È meglio che tu la provi tre volte.
+? O que o tutor pede? | Repetir a apresentação em voz alta | Entregar por escrito | Cortar os slides | Ler outro livro => ripeta la presentazione ad alta voce
+? Quantas vezes é melhor ensaiar? | Três | Uma | Duas | Dez => la provi tre volte
+@b1-3-T
+Non avevo mai lavorato in un bar prima di quell'estate. Entro settembre avrò messo da parte abbastanza per il corso di lingue, e a ottobre comincerò le lezioni.
+? Qual era a experiência anterior em bar? | Nenhuma | Um ano | Vários verões | Só como cliente frequente => Non avevo mai lavorato in un bar
+? Para que é o dinheiro? | Um curso de línguas | Um carro | Uma viagem | O aluguel => per il corso di lingue
+@b1-3-D
+Ada: Quando avrai finito di studiare, che farai?
+Elio: Cercherò lavoro in un laboratorio.
+Ada: Avevi già fatto domanda da qualche parte?
+Elio: Sì, ne avevo mandate due, ma senza risposta.
+? Onde Elio quer trabalhar? | Num laboratório | Numa escola | Num hospital | Num banco => in un laboratorio
+? Quantas candidaturas tinha enviado? | Duas | Nenhuma | Cinco | Dez => ne avevo mandate due
+@b1-4-T
+In questa città si affittano poche case a prezzi ragionevoli. Ieri è stata approvata una norma che limita gli affitti brevi; si spera che i residenti possano tornare in centro.
+? O que a nova norma limita? | Os aluguéis de curta temporada | O trânsito no centro | O preço da comida | A construção de escolas => limita gli affitti brevi
+? O que se espera? | Que os moradores voltem ao centro | Que venham mais turistas | Que os preços subam | Que o centro feche => i residenti possano tornare in centro
+@b1-4-D
+Giornalista: Quando è stato scoperto il guasto?
+Tecnico: È stato segnalato ieri mattina.
+Giornalista: L'acqua si può bere?
+Tecnico: Sì, i controlli vengono fatti ogni due ore.
+? Quando o defeito foi informado? | Ontem de manhã | Hoje cedo | Há uma semana | Ontem à noite => ieri mattina
+? Com que frequência há controles? | A cada duas horas | Uma vez por dia | A cada semana | Nunca => ogni due ore
+@b1-5-T
+Il paese in cui sono cresciuto ha una piazza dove tutti si incontrano. C'è un barista, il quale conosce i segreti di tutti, e una fontana di cui i vecchi raccontano strane storie.
+? Quem conhece os segredos de todos? | O atendente do bar | O prefeito | O padre | O carteiro => un barista, il quale conosce i segreti
+? Sobre o que os velhos contam histórias? | Sobre uma fonte | Sobre uma torre | Sobre a escola | Sobre o rio => una fontana di cui i vecchi raccontano
+@b1-5-D
+Vera: Chi è il ragazzo con cui parlavi?
+Nico: È il collega che mi ha aiutato a traslocare.
+Vera: Quello la cui sorella insegna qui?
+Nico: Proprio lui.
+? Como o colega ajudou Nico? | Na mudança | Numa prova | Com um empréstimo | Na cozinha => mi ha aiutato a traslocare
+? O que se sabe da irmã dele? | Que ensina ali | Que mora fora | Que é médica | Que é vizinha de Vera => la cui sorella insegna qui
+@b1-6-T
+Se abitassi più vicino all'ufficio, ci andrei in bicicletta. Invece devo prendere due autobus. Se il comune costruisse una pista ciclabile, forse ci proverei lo stesso.
+? O que faria se morasse mais perto? | Iria de bicicleta | Compraria um carro | Trabalharia em casa | Iria a pé com colegas => ci andrei in bicicletta
+? Que obra poderia convencê-la? | Uma ciclovia | Uma estação de metrô | Um estacionamento | Uma ponte => una pista ciclabile
+@b1-6-D
+Leo: Se vincessi alla lotteria, smetteresti di lavorare?
+Pia: No, ma lavorerei meno.
+Leo: E se ti offrissero un posto all'estero?
+Pia: Se pagassero bene, partirei subito.
+? O que Pia faria se ganhasse na loteria? | Trabalharia menos | Pararia de trabalhar | Compraria uma casa | Estudaria => lavorerei meno
+? Em que condição partiria para fora? | Se pagassem bem | Se Leo fosse junto | Se fosse perto | Se fosse por um mês => Se pagassero bene
+@b1-7-T
+La portavoce ha spiegato che l'azienda stava valutando due sedi e che la decisione sarebbe stata presa entro giugno. Ha però precisato che nessun posto di lavoro era a rischio.
+? Quando a decisão seria tomada? | Até junho | No dia seguinte | Em dezembro | Já foi tomada antes => entro giugno
+? O que ela garantiu sobre os empregos? | Que nenhum estava em risco | Que alguns seriam cortados | Que haveria contratações | Que mudariam de país => nessun posto di lavoro era a rischio
+@b1-7-D
+Sandro: Che cosa ha detto il professore?
+Gaia: Ha detto che l'esame sarebbe stato scritto.
+Sandro: Anche orale?
+Gaia: Ha aggiunto che l'orale era facoltativo, tuttavia lo consigliava.
+? Como seria a prova? | Escrita | Só oral | Em grupo | Pela internet => l'esame sarebbe stato scritto
+? O que se diz do exame oral? | É opcional, mas recomendado | É obrigatório | Foi cancelado | Vale o dobro => l'orale era facoltativo
+@b2-1-T
+Credevo che il mio coinquilino fosse uscito, invece dormiva. Se avesse chiuso la porta a chiave, non mi sarei preoccupato. Avrei voluto che mi avesse avvisato.
+? O que o colega de apartamento estava fazendo? | Dormindo | Trabalhando fora | Cozinhando | Viajando => invece dormiva
+? O que a pessoa gostaria? | De ter sido avisada | De ter uma chave nova | De morar só | De ter saído junto => che mi avesse avvisato
+@b2-1-D
+Fabio: Vorrei che questa riunione finisse.
+Irene: Se avessimo preparato l'ordine del giorno, saremmo già fuori.
+Fabio: Pensavo che se ne occupasse Gino.
+? O que teria encurtado a reunião? | Preparar a pauta | Começar mais tarde | Chamar mais gente | Fazer um intervalo => Se avessimo preparato l'ordine del giorno
+? Quem Fabio achava que cuidaria disso? | Gino | Irene | O chefe | Ele mesmo => se ne occupasse Gino
+@b2-2-T
+Il nonno veniva ripetendo da anni che il fiume andava riprendendosi. All'inizio nessuno gli credeva; poi, con il tempo, sono tornati i pesci e la gente ha ricominciato a fare il bagno.
+? O que o avô repetia? | Que o rio estava se recuperando | Que o rio ia secar | Que os peixes sumiriam | Que a água era perigosa => il fiume andava riprendendosi
+? O que voltou primeiro, segundo o texto? | Os peixes | As fábricas | Os barcos | Os turistas => sono tornati i pesci
+@b2-2-D
+Sonia: Come va con la tesi?
+Dario: Vado scrivendo un capitolo al mese.
+Sonia: E lo stress?
+Dario: Va aumentando, soprattutto quando il relatore non risponde.
+? Qual é o ritmo de escrita? | Um capítulo por mês | Uma página por dia | Um capítulo por semana | Parou de escrever => un capitolo al mese
+? Quando o estresse mais cresce? | Quando o orientador não responde | Quando há aulas | Nos fins de semana | Quando falta dinheiro => quando il relatore non risponde
+@b2-3-T
+Innanzitutto, il rapporto descrive il problema dei rifiuti; in secondo luogo, confronta tre città. Ne emerge che la raccolta funziona dove i cittadini sono informati, mentre le multe da sole servono poco.
+? Quantas cidades o relatório compara? | Três | Duas | Cinco | Uma => confronta tre città
+? Onde a coleta funciona? | Onde os cidadãos são informados | Onde há multas altas | Nas cidades pequenas | Onde é privatizada => dove i cittadini sono informati
+@b2-3-D
+Redattrice: La bozza è buona, ma il registro è troppo informale.
+Autore: Intende le frasi all'inizio?
+Redattrice: Sì. Inoltre, manca un collegamento tra il secondo e il terzo paragrafo.
+? Qual é o problema de registro? | Está informal demais | Está rebuscado | Mistura idiomas | Está curto => il registro è troppo informale
+? O que falta? | Ligação entre o 2º e o 3º parágrafo | Uma conclusão | Um título | As fontes => un collegamento tra il secondo e il terzo paragrafo
+@b2-4-T
+Quando mio cugino ha aperto il forno, aveva le mani in pasta da mattina a sera, in tutti i sensi. Costava un occhio della testa, ma ha preso due piccioni con una fava: lavoro e casa nello stesso palazzo.
+? Que negócio o primo abriu? | Uma padaria | Uma livraria | Uma oficina | Um bar de praia => ha aperto il forno
+? Que dupla vantagem conseguiu? | Trabalho e moradia no mesmo prédio | Duas lojas | Dois sócios | Férias e lucro => lavoro e casa nello stesso palazzo
+@b2-4-D
+Zio: Allora, questo esame?
+Nipote: Ho la coda di paglia: non ho studiato molto.
+Zio: Inutile piangere sul latte versato. Hai ancora una settimana.
+Nipote: Meglio tardi che mai.
+? Por que o sobrinho se sente culpado? | Estudou pouco | Faltou à prova | Mentiu sobre a nota | Perdeu um livro => non ho studiato molto
+? Quanto tempo ainda tem? | Uma semana | Um dia | Um mês | Nenhum => ancora una settimana
+@b2-5-T
+Molti sostengono che vietare i telefoni a scuola risolva ogni distrazione. Eppure il divieto, da solo, non insegna a usarli. Sarebbe più utile affiancare regole chiare a un'educazione digitale.
+? Qual é a objeção à proibição? | Sozinha não ensina a usar o aparelho | É cara demais | Ninguém a cumpre | É ilegal => non insegna a usarli
+? Qual é a proposta? | Regras claras junto com educação digital | Liberar totalmente | Dar um tablet a cada um | Fechar mais cedo => regole chiare a un'educazione digitale
+@b2-5-D
+Presidente: Lei si oppone alla chiusura del centro alle auto?
+Consigliere: Non del tutto. Capisco le ragioni ambientali, tuttavia i negozianti temono di perdere clienti.
+Presidente: Proporrebbe una prova di sei mesi?
+Consigliere: Sì, con dati alla mano.
+? Que preocupação o conselheiro traz? | Os lojistas temem perder clientes | O ar vai piorar | Faltará transporte | A obra é cara => i negozianti temono di perdere clienti
+? Que solução aceita? | Um teste de seis meses com dados | Proibição imediata | Um plebiscito | Manter tudo igual => una prova di sei mesi
+@b2-6-T
+La stazione sembrava addormentata. Sotto l'unico lampione, una donna stringeva una valigia troppo leggera. Quando il treno arrivò, ella non salì: lo guardò ripartire e sorrise.
+? Como era a mala? | Leve demais | Muito pesada | Nova e vermelha | Aberta => una valigia troppo leggera
+? O que a mulher fez quando o trem chegou? | Não embarcou e sorriu | Entrou depressa | Chorou e correu | Deixou a mala no vagão => ella non salì
+@b2-6-D
+Insegnante: Perché l'autore usa il passato remoto?
+Allieva: Per mostrare fatti conclusi e lontani.
+Insegnante: E l'imperfetto nella prima riga?
+Allieva: Descrive lo sfondo, come una fotografia.
+? Para que serve o passato remoto aqui? | Mostrar fatos concluídos e distantes | Fazer perguntas | Falar do futuro | Dar ordens => fatti conclusi e lontani
+? O que faz o imperfetto? | Descreve o cenário | Marca uma ação súbita | Indica hipótese | Cita alguém => Descrive lo sfondo
+@b2-7-T
+Il governo avrebbe raggiunto un'intesa sulla riforma, secondo fonti non ufficiali. L'opposizione annuncia battaglia in Parlamento. Il testo definitivo, per ora, nessuno lo ha visto.
+? Por que se usa “avrebbe raggiunto”? | A informação não foi confirmada | É uma ordem | É um desejo do jornal | O acordo é no futuro => secondo fonti non ufficiali
+? O que se sabe do texto final? | Ninguém o viu ainda | Foi publicado | Foi rejeitado | É muito curto => nessuno lo ha visto
+@b2-7-D
+Conduttore: Alcuni parlano di censura. È così?
+Direttrice: No. Abbiamo aspettato di verificare la notizia con due fonti.
+Conduttore: Intanto altri l'hanno pubblicata.
+Direttrice: Preferiamo arrivare secondi che sbagliare.
+? Por que o jornal demorou? | Para verificar com duas fontes | Por censura do governo | Por falha técnica | Por falta de repórteres => verificare la notizia con due fonti
+? Qual é a prioridade da diretora? | Não errar, ainda que chegue depois | Publicar primeiro | Vender mais | Agradar o público => arrivare secondi che sbagliare
+@c1-1-T
+Sebbene il quartiere sia cambiato, non c'è abitante che non ricordi il vecchio cinema. L'associazione raccoglie fotografie perché i più giovani sappiano che cosa c'era prima del parcheggio.
+? O que todos os moradores lembram? | O antigo cinema | A antiga escola | Um mercado | Uma fábrica => ricordi il vecchio cinema
+? Para que se reúnem fotos? | Para os jovens saberem o que havia antes | Para vendê-las | Para reconstruir o estacionamento | Para um concurso => perché i più giovani sappiano
+@c1-1-D
+Preside: Autorizzo l'uscita, a patto che ci sia un secondo accompagnatore.
+Docente: Anche se la classe è piccola?
+Preside: Anche in quel caso. Che io sappia, il regolamento non prevede eccezioni.
+? Qual é a condição para o passeio? | Haver um segundo acompanhante | A turma ser pequena | Não chover | Os alunos pagarem => a patto che ci sia un secondo accompagnatore
+? O que significa “che io sappia”? | Até onde a diretora sabe | Ela tem certeza absoluta | Ela não quer saber | Ela pede que o docente saiba => il regolamento non prevede eccezioni
+@c1-2-T
+Il presente studio si propone di analizzare l'abbandono scolastico. La scelta di un approccio qualitativo consente di cogliere le motivazioni, pur non permettendo generalizzazioni statistiche.
+? Qual é o tema? | A evasão escolar | O salário dos professores | A merenda | O ensino a distância => analizzare l'abbandono scolastico
+? Qual é o limite do método? | Não permite generalizar estatisticamente | Não capta motivações | É caro | Não é científico => non permettendo generalizzazioni statistiche
+@c1-2-D
+Revisore: Nel testo scrive «io ho dimostrato». Lo cambierei.
+Autrice: Con «si è dimostrato»?
+Revisore: Meglio ancora «i risultati suggeriscono»: i dati non permettono di essere così categorici.
+? Que forma o revisor prefere? | “i risultati suggeriscono” | “io ho dimostrato” | “tutti sanno” | “è ovvio” => Meglio ancora
+? Por que evitar afirmação forte? | Os dados não permitem tanta certeza | A autora é iniciante | A revista proíbe verbos | O texto é longo => i dati non permettono di essere così categorici
+@c1-3-T
+Il contratto distingue tra «recesso», con cui una parte si ritira, e «risoluzione», che scioglie l'accordo per un inadempimento. Confondere i due termini può costare caro in tribunale.
+? O que é o “recesso”? | A retirada de uma das partes | A quebra por descumprimento | Uma multa | Uma renovação => con cui una parte si ritira
+? Qual é o risco de confundir os termos? | Pode sair caro no tribunal | Nenhum | O texto fica bonito | O contrato se renova => può costare caro in tribunale
+@c1-3-D
+Cliente: Il tecnico parla di «latenza» e «banda». Non sono la stessa cosa?
+Consulente: No: la banda è quanti dati passano, la latenza è quanto tardano a partire e arrivare.
+Cliente: Quindi per le videochiamate conta soprattutto la seconda.
+? O que é a “banda”? | A quantidade de dados que passa | O tempo de atraso | O preço do plano | O tipo de cabo => la banda è quanti dati passano
+? O que o cliente conclui sobre videochamadas? | Que a latência pesa mais | Que só a banda importa | Que nada importa | Que precisa de outro computador => conta soprattutto la seconda
+@c1-4-T
+Il mio gatto è un grande lavoratore: ha turni di sonno di diciotto ore e nelle pause controlla la qualità del divano. Peccato che il sindacato dei cani non riconosca i suoi diritti.
+? Onde está a ironia? | Chamam de trabalhador um gato que só dorme | O gato trabalha numa fábrica | O sofá é de qualidade ruim | Os cães latem muito => è un grande lavoratore
+? Quanto dura o “turno” de sono? | 18 horas | 8 horas | 24 horas | 2 horas => diciotto ore
+@c1-4-D
+Cuoco: Allora, com'è il risotto?
+Critico: Interessante. Ha il sapore di una domanda senza risposta.
+Cuoco: Sarebbe un complimento?
+Critico: Diciamo che il sale, stasera, è rimasto a casa.
+? O que o crítico quer dizer sobre o sal? | Que faltou sal | Que há sal demais | Que o sal é caro | Que o cozinheiro ficou em casa => il sale, stasera, è rimasto a casa
+? “Interessante” aqui é | um elogio duvidoso, quase crítica | um elogio entusiasmado | uma pergunta | um agradecimento => Ha il sapore di una domanda senza risposta
+@c1-5-T
+Immaginate una biblioteca che chiude, una piazza che si svuota, un ragazzo che parte. Non è il destino: è una scelta. E se è una scelta, possiamo farne un'altra.
+? Que recurso abre o discurso? | Uma enumeração de três imagens | Uma estatística | Uma definição de dicionário | Uma piada => una biblioteca che chiude, una piazza che si svuota
+? Qual é o argumento central? | Não é destino; dá para escolher diferente | Nada pode mudar | Os jovens erram | A biblioteca é antiga => Non è il destino: è una scelta
+@c1-5-D
+Studente: Come apro il mio intervento?
+Formatrice: Evita «oggi vi parlerò di». Parti da un fatto che riguardi chi ascolta.
+Studente: E la conclusione?
+Formatrice: Richiama l'inizio: il pubblico sentirà che il cerchio si chiude.
+? Como abrir a fala? | Com um fato que toque o público | Dizendo o tema formalmente | Com agradecimentos longos | Com o currículo => Parti da un fatto che riguardi chi ascolta
+? Que efeito tem retomar o início? | O público sente o círculo se fechar | A fala fica longa | O público se perde | Evita perguntas => il cerchio si chiude
+@c1-6-T
+L'italiano dei messaggi ammette «a me mi piace», il che polivalente e il «gli» per «loro». In un verbale di riunione, però, le stesse forme risulterebbero fuori posto.
+? Onde essas formas cabem? | Em mensagens informais | Numa ata | Numa lei | Numa tese => L'italiano dei messaggi ammette
+? O que diz sobre a ata? | Que ali soariam deslocadas | Que são obrigatórias | Que são preferidas | Que a ata não usa verbos => risulterebbero fuori posto
+@c1-6-D
+Milanese: Passami la schiumarola.
+Napoletano: La schiumarola? Ah, la «cucchiaia» bucata!
+Milanese: Vedi che ogni casa ha le sue parole.
+Napoletano: E per fortuna: a tavola ci capiamo lo stesso.
+? Que fenômeno o diálogo mostra? | Variação regional de vocabulário | Erro de gramática | Uso de língua estrangeira | Linguagem jurídica => ogni casa ha le sue parole
+? Eles conseguem se entender? | Sim, apesar das diferenças | Não, desistem | Só por gestos | Só em inglês => ci capiamo lo stesso
+@c1-7-T
+Il saggio propone di rendere gratuiti i trasporti. I dati sulle città piccole sono solidi; l'estensione alle metropoli, invece, è affermata più che dimostrata. Manca inoltre una stima dei costi.
+? Que parte do ensaio é sólida? | Os dados de cidades pequenas | A extensão às metrópoles | A estimativa de custos | A conclusão política => I dati sulle città piccole sono solidi
+? O que está ausente? | Uma estimativa de custos | Um tema | Exemplos de cidades | Um autor => Manca inoltre una stima dei costi
+@c1-7-D
+Collega: Riassumi il rapporto in una riga.
+Analista: Le vendite crescono, i margini no.
+Collega: E la causa?
+Analista: Secondo gli autori, gli sconti; io aggiungerei i costi di consegna, che il testo sottovaluta.
+? Qual é o resumo? | Vendas sobem, margens não | Vendas caem | Margens sobem | Nada mudou => Le vendite crescono, i margini no
+? O que o analista acrescenta? | Os custos de entrega | A publicidade | O câmbio | A concorrência => i costi di consegna
+@c2-1-T
+Si fosse trattato di un errore isolato, lo si sarebbe potuto archiviare. Ma che lo stesso refuso ricompaia in tre edizioni lascia supporre che nessuno abbia riletto le bozze.
+? O que teria permitido ignorar o caso? | Ser um erro isolado | Haver três edições | O autor pedir desculpas | O livro ser curto => Si fosse trattato di un errore isolato
+? O que a repetição leva a supor? | Que ninguém releu as provas | Que o erro é proposital | Que a gráfica fechou | Que há três autores => nessuno abbia riletto le bozze
+@c2-1-D
+Avvocato: Ove il cliente avesse firmato, la penale sarebbe dovuta.
+Socia: E avendo egli soltanto confermato a voce?
+Avvocato: Allora andrebbe provato l'accordo, il che è tutt'altro che scontato.
+? Quando a multa seria devida? | Se o cliente tivesse assinado | Em qualquer caso | Se pagasse à vista | Se desistisse por escrito => Ove il cliente avesse firmato
+? No caso de confirmação oral | seria preciso provar o acordo | a multa é automática | o contrato é nulo sem discussão | nada se discute => andrebbe provato l'accordo
+@c2-2-T
+«La città, di notte, ripassa la lezione»: l'immagine attribuisce alle strade un'ansia scolastica. Più avanti i periodi si accorciano, quasi a mimare il respiro di chi corre.
+? Que figura há na frase citada? | Personificação | Hipérbole numérica | Ironia política | Onomatopeia => attribuisce alle strade un'ansia scolastica
+? Que efeito têm os períodos curtos? | Imitar a respiração de quem corre | Explicar melhor | Deixar o texto formal | Encerrar o capítulo => mimare il respiro di chi corre
+@c2-2-D
+Editor: Questo aggettivo è splendido, ma qui canta da solo.
+Poeta: Vuole che lo tolga?
+Editor: Vorrei che il verso respirasse. Provi a leggerlo senza.
+? Qual é o problema do adjetivo? | Destaca-se demais do resto | Está errado | É repetido dez vezes | É estrangeiro => qui canta da solo
+? O que o editor sugere? | Ler o verso sem ele | Trocar o poema | Acrescentar outro | Pôr em maiúscula => Provi a leggerlo senza
+@c2-3-T
+L'interprete non traduce solo parole: quando l'ospite apre con una battuta intraducibile, può avvertire il pubblico che si tratta di un gioco di parole e salvare il clima della sala.
+? O que fazer com a piada intraduzível? | Avisar que é um jogo de palavras | Traduzir palavra por palavra | Ignorar o convidado | Inventar outra sem dizer nada => avvertire il pubblico
+? O que se preserva assim? | O clima da sala | A sintaxe original | O tempo exato | O sotaque => salvare il clima della sala
+@c2-3-D
+Cliente: La brochure dice «casa vacanze sensibile». Ho tradotto dall'inglese.
+Traduttrice: «Sensible» è un falso amico. Intende una soluzione sensata?
+Cliente: Sì, ragionevole.
+Traduttrice: Allora scriviamo «scelta sensata».
+? Qual é o problema? | Um falso cognato do inglês | Um erro de acento | Um plural errado | Uma gíria => «Sensible» è un falso amico
+? Que expressão vão usar? | “scelta sensata” | “casa sensibile” | “casa sensitiva” | “scelta sentita” => scriviamo «scelta sensata»
+@c2-4-T
+Parole come «zero», «zucchero» e «magazzino» ricordano i traffici del Mediterraneo: vengono dall'arabo. La lingua conserva le rotte dei mercanti anche quando la memoria le ha dimenticate.
+? De onde vêm essas palavras? | Do árabe | Do francês | Do grego | Do inglês => vengono dall'arabo
+? Que ideia o texto defende? | A língua guarda a história do comércio | O italiano não tem empréstimos | Os mercadores escreviam poemas | As rotas continuam iguais => La lingua conserva le rotte dei mercanti
+@c2-4-D
+Studentessa: Perché si dice che l'italiano sia nato a Firenze?
+Professore: Perché il prestigio di Dante, Petrarca e Boccaccio ne fece un modello. Ma per secoli fu soprattutto una lingua scritta.
+? Por que o florentino virou modelo? | Pelo prestígio de grandes autores | Por decreto | Por conquista militar | Por causa da televisão => il prestigio di Dante, Petrarca e Boccaccio
+? Como foi a língua por séculos? | Principalmente escrita | Falada por todos | Proibida | Só religiosa => fu soprattutto una lingua scritta
+@c2-5-T
+Un buon incipit fa una promessa, e il resto del testo deve mantenerla. Se si apre con un mistero, il lettore accetterà ritardi e digressioni, non che il mistero venga dimenticato.
+? O que um bom começo faz? | Uma promessa | Um resumo completo | Uma lista | Um agradecimento => Un buon incipit fa una promessa
+? O que o leitor não aceita? | Que o mistério seja esquecido | Digressões | Demora | Capítulos curtos => non che il mistero venga dimenticato
+@c2-5-D
+Autrice: Il redattore ha tagliato tutto il secondo capitolo.
+Amico: E tu?
+Autrice: All'inizio mi sono infuriata. Poi ho riletto: la storia cominciava davvero al terzo.
+? O que o editor cortou? | O segundo capítulo inteiro | O final | O título | O primeiro parágrafo => ha tagliato tutto il secondo capitolo
+? O que ela percebeu depois? | Que a história começava mesmo no terceiro | Que o corte estragou tudo | Que o editor não leu | Que faltava um capítulo => la storia cominciava davvero al terzo
+@c2-6-T
+Saper dire di no senza chiudere la porta: ecco una prova di competenza. «Per ora non vedo le condizioni» rifiuta, ma lascia intendere che domani le cose potrebbero cambiare.
+? O que a frase citada faz? | Recusa sem fechar a possibilidade | Aceita com entusiasmo | Ofende o interlocutor | Pede desculpas => lascia intendere che domani le cose potrebbero cambiare
+? O que isso demonstra? | Competência na língua | Falta de vocabulário | Timidez | Desinteresse total => una prova di competenza
+@c2-6-D
+Ospite: Spero di non aver disturbato.
+Padrona di casa: Figurati! Semmai ci hai salvati da una serata davanti alla televisione.
+Ospite: Allora torno per spirito di servizio.
+? O que significa a resposta da anfitriã? | A visita foi bem-vinda | A visita atrapalhou | Ela quer ver televisão | Ela não o conhece => ci hai salvati
+? Em que tom o convidado responde? | Brincalhão | Ofendido | Solene a sério | Indiferente => per spirito di servizio
+@c2-7-T
+Dire «la ministra» o «la sindaca» fa ancora discutere. La Crusca ricorda che il femminile è grammaticalmente regolare; l'abitudine, però, cambia più lentamente delle regole.
+? O que a Crusca lembra? | Que o feminino é gramaticalmente regular | Que é proibido | Que só vale na fala | Que não existe => il femminile è grammaticalmente regolare
+? O que muda mais devagar? | O hábito | A regra | A lei | O dicionário => l'abitudine, però, cambia più lentamente
+@c2-7-D
+Giornalista: L'intelligenza artificiale impoverirà l'italiano?
+Linguista: Il rischio di uniformare lo stile esiste, soprattutto se si accetta la prima proposta della macchina. Ma dipende da come la usiamo.
+? Que risco a linguista admite? | A uniformização do estilo | O fim do italiano em um ano | Que todos falem dialeto | Que os livros sumam => Il rischio di uniformare lo stile esiste
+? De que depende o resultado? | De como usamos a ferramenta | Do preço | Só do governo | Da sorte => dipende da come la usiamo
