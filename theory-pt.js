@@ -1,9 +1,9 @@
 // Camada em português para os cursos de imersão: tradução, leitura (romaji/pinyin) e glosas.
 // Os pacotes originais em content/fl-*.json.gz não são alterados.
-export const PT_PACKS={'fl-ja-jp':['A1'],'fl-zh-cn':['A1']};
+export const PT_PACKS={'fl-ja-jp':['A1'],'fl-zh-cn':['A1'],'es-pt-a1':['A1','A2','B1','B2','C1','C2']};
 // Traduções em inglês do próprio FreeLingo, recuperadas do histórico (tools/build-english-help.py): palavras, frases e situações.
 const ALL_LEVELS=['A1','A2','B1','B2','C1','C2'];
-export const EN_PACKS={'de-pt-a1':ALL_LEVELS,'es-pt-a1':ALL_LEVELS,'it-pt-a1':ALL_LEVELS};
+export const EN_PACKS={'de-pt-a1':ALL_LEVELS,'it-pt-a1':ALL_LEVELS};
 export const isEnglishHelp=courseId=>!PT_PACKS[courseId]&&!!EN_PACKS[courseId];
 export const helpLevels=courseId=>PT_PACKS[courseId]||EN_PACKS[courseId]||[];
 export const READING_NAME={'fl-ja-jp':'romaji','fl-zh-cn':'pinyin'};
@@ -49,7 +49,8 @@ export function meaningExercises(lesson,courseId,pack,pool){
  const kind=lesson.sourceRef?.kind,out=[];
  // Frases extras escritas na própria explicação em português desta lição.
  const extra=new Map((pack.x?.[String(lesson.theory?.rule||'').trim()]||[]).map(([s,r,pt,row])=>[s,{r,pt,row}]));
- const key=s=>String(s||'').trim(),tr=s=>pack.t[key(s)]||extra.get(key(s))?.pt,rd=s=>pack.r[key(s)]||extra.get(key(s))?.r,rowOf=s=>pack.w[key(s)]||extra.get(key(s))?.row.map(w=>[w]);
+ const key=s=>String(s||'').trim(),local=new Map((lesson.theory?.examples||[]).filter(e=>e.definition&&pack.t[key(e.definition)]).map(e=>[key(e.source),pack.t[key(e.definition)]]));
+ const tr=s=>local.get(key(s))||pack.t[key(s)]||extra.get(key(s))?.pt,rd=s=>pack.r[key(s)]||extra.get(key(s))?.r,rowOf=s=>pack.w[key(s)]||extra.get(key(s))?.row.map(w=>[w]);
  if(!['vocabulary','phrasebook','grammar'].includes(kind))return out;
  const seen=new Set(),items=[...(lesson.theory?.examples||[]).map(e=>e.source),...extra.keys()].filter(s=>tr(s)&&tr(s)!==s&&!seen.has(s)&&seen.add(s));
  const others=(source,pick)=>{const right=pick(source),used=new Set([right]),res=[];for(const s of [...seeded(items,source),...seeded(pool[kind]||[],source)]){const v=pick(s);if(s===source||tr(s)===tr(source)||!v||used.has(v)||pack.lang==='en'&&similar(tr(s),tr(source)))continue;used.add(v);res.push(v);if(res.length===3)break;}return res;};
@@ -91,11 +92,11 @@ export function examplesHTML(courseId,lesson,mode,locale){
  const lang=escapeHTML(locale),kind=lesson.sourceRef?.kind,ptOn=mode!=='orig',english=isEnglishHelp(courseId),origOn=mode!=='pt',en=english?' lang="en"':'';
  const line=(text,cls='')=>{const pt=translation(courseId,text);return `${ptOn&&pt?`<span class="${cls}">${escapeHTML(pt)}</span>`:''}${origOn||!pt?`<span class="pt-orig" lang="${lang}">${escapeHTML(text)}</span>`:''}`;};
  return `<div class="examples pt-examples">${(lesson.theory?.examples||[]).map(e=>{const r=reading(courseId,e.source);
-  if(kind==='vocabulary'){const ur=reading(courseId,e.usage),up=translation(courseId,e.usage);return `<article class="pt-word"><div class="pt-word-head"><div><strong lang="${lang}">${escapeHTML(e.source)}</strong>${r?`<em class="pt-reading">${escapeHTML(r)}</em>`:''}</div>${ptOn?`<b${en}>${escapeHTML(translation(courseId,e.source)||'')}</b>`:''}${audio(e.source,`Ouvir ${e.source}`)}</div>${e.definition?`<p class="pt-def">${line(e.definition)}</p>`:''}${e.usage?`<div class="pt-use"><div><span lang="${lang}" class="pt-sentence">${escapeHTML(e.usage)}</span>${ur?`<em class="pt-reading">${escapeHTML(ur)}</em>`:''}${ptOn&&up?`<span>${escapeHTML(up)}</span>`:''}</div>${audio(e.usage,'Ouvir a frase')}</div>`:''}</article>`;}
-  const row=words(courseId,e.source),note=e.context||(e.target===e.source||e.target==='Exemplo do material original.'?'':e.target),use=ptOn&&situation(courseId,e.source);
+  if(kind==='vocabulary'){const ur=reading(courseId,e.usage),up=translation(courseId,e.usage),dt=translation(courseId,e.definition),head=(!english&&dt)||translation(courseId,e.source)||'';return `<article class="pt-word"><div class="pt-word-head"><div><strong lang="${lang}">${escapeHTML(e.source)}</strong>${r?`<em class="pt-reading">${escapeHTML(r)}</em>`:''}</div>${ptOn?`<b${en}>${escapeHTML(head)}</b>`:''}${audio(e.source,`Ouvir ${e.source}`)}</div>${e.definition?`<p class="pt-def">${dt&&dt===head?`<span class="pt-orig" lang="${lang}">${escapeHTML(e.definition)}</span>`:line(e.definition)}</p>`:''}${e.usage?`<div class="pt-use"><div><span lang="${lang}" class="pt-sentence">${escapeHTML(e.usage)}</span>${ur?`<em class="pt-reading">${escapeHTML(ur)}</em>`:''}${ptOn&&up?`<span>${escapeHTML(up)}</span>`:''}</div>${audio(e.usage,'Ouvir a frase')}</div>`:''}</article>`;}
+  const row=words(courseId,e.source),raw=e.context||(e.target===e.source||e.target==='Exemplo do material original.'?'':e.target),note=raw===translation(courseId,e.source)?'':raw,use=ptOn&&situation(courseId,e.source);
   return `<article class="pt-word"><div class="pt-use pt-main"><div><strong lang="${lang}" class="pt-sentence">${escapeHTML(e.source)}</strong>${r?`<em class="pt-reading">${escapeHTML(r)}</em>`:''}${ptOn&&translation(courseId,e.source)?`<b${en}>${escapeHTML(translation(courseId,e.source))}</b>`:''}${use?`<b class="pt-situation" lang="en">${escapeHTML(use)}</b>`:''}</div>${audio(e.source,'Ouvir exemplo')}</div>${note?`<p class="pt-def">${line(note)}</p>`:''}${row?.length>1&&ptOn?`<details class="pt-gloss" ${mode==='both'?'open':''}><summary>Palavra por palavra</summary><div>${row.map(([w,rd,g])=>`<span><b lang="${lang}">${escapeHTML(w)}</b><i>${escapeHTML(rd)}</i><small>${escapeHTML(g)}</small></span>`).join('')}</div></details>`:''}</article>`;}).join('')}</div>`;
 }
 // Enunciados e dicas dos exercícios: traduz linha a linha; o texto que o aluno precisa ler no idioma permanece.
-export function promptText(courseId,text,mode){if(mode==='orig'||isEnglishHelp(courseId))return String(text??'');return String(text??'').split('\n').map(l=>{const pt=translation(courseId,l);return pt&&pt!==l?(mode==='both'?`${pt}\n${l}`:pt):l;}).join('\n');}
+export function promptText(courseId,text,mode){if(mode==='orig'||isEnglishHelp(courseId)||String(text??'').startsWith('O que significa?\n'))return String(text??'');return String(text??'').split('\n').map(l=>{const pt=translation(courseId,l);return pt&&pt!==l?(mode==='both'?`${pt}\n${l}`:pt):l;}).join('\n');}
 export function tipText(courseId,text,mode){if(mode==='orig')return String(text??'');return String(text??'').split('\n').map(l=>{const pt=translation(courseId,l),r=reading(courseId,l);if(!pt||pt===l)return l;if(isEnglishHelp(courseId))return `${l} = ${pt}`;return r?`${l} (${r}) = ${pt}`:pt;}).join('\n');}
 export function support(courseId,text){const r=reading(courseId,text),pt=translation(courseId,text);return [r,pt&&pt!==text?pt:null].filter(Boolean).join(' · ');}

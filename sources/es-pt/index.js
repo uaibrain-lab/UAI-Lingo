@@ -20,3 +20,23 @@ export function addSpanishGrammar(units){
   for(const q of lesson.exercises){if(!q.id.includes('-mistake-'))continue;const note=pt.mistakes.find(m=>m.includes('→ '+q.answer));if(note)q.tip=note.replace(/\*/g,'');}
  }
 }
+
+// Significados do vocabulário e das frases em português (sources/es-pt/vocab-<nível>.txt):
+// "palavra~definição | significado" ou "frase | tradução".
+const LEVELS=['a1','a2','b1','b2','c1','c2'];
+export function spanishPtPack(level,units){
+ // Um par já traduzido num nível anterior vale nos seguintes; o do próprio nível tem prioridade.
+ const gloss=new Map([...LEVELS.filter(l=>l!==level.toLowerCase()),level.toLowerCase()].flatMap(l=>readFileSync(new URL(`./vocab-${l}.txt`,import.meta.url),'utf8').split('\n').filter(Boolean).map(line=>line.split(' | '))));
+ const t={},missing=[];
+ for(const lesson of units.flatMap(u=>u.lessons)){
+  const kind=lesson.sourceRef?.kind;
+  for(const e of lesson.theory?.examples||[]){
+   const source=e.source.trim();
+   if(kind==='vocabulary'){const g=gloss.get(`${source}~${e.definition}`);if(!g){missing.push(source);continue;}t[source]??=g;t[e.definition.trim()]=g;}
+   else if(kind==='phrasebook'){const g=gloss.get(source);if(!g){missing.push(source);continue;}t[source]=g;}
+   else if(kind==='grammar'&&lesson.theory.lang==='pt'&&e.target)t[source]??=e.target;
+  }
+ }
+ if(missing.length)throw Error(`Sem tradução (${level}): ${missing.slice(0,8).join(', ')}`);
+ return {schemaVersion:1,courseId:'es-pt-a1',level:level.toUpperCase(),t,r:{},w:{}};
+}

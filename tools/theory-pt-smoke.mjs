@@ -13,7 +13,7 @@ assert.ok(cut('function renderRun()','function renderRunReview').includes('run-s
 assert.equal(app.split('class="run-support"').length,2);
 assert.ok(cut('function renderRun()','function renderRunReview').includes('promptText('));
 let total=0,extras=0;
-for(const [id,levels] of Object.entries(PT_PACKS))for(const level of levels){
+for(const [id,levels] of Object.entries(PT_PACKS).filter(([id])=>id!=='es-pt-a1'))for(const level of levels){
  const file=`content/pt/${id}-${level.toLowerCase()}.json`,pack=JSON.parse(read(file));
  const course=JSON.parse(zlib.gunzipSync(read(`content/${id}-${level.toLowerCase()}.json.gz`)));course.id=id;
  const original=course.units.flatMap(u=>u.lessons).map(l=>l.exercises.map(e=>e.id));
@@ -33,7 +33,23 @@ for(const [id,levels] of Object.entries(PT_PACKS))for(const level of levels){
  for(const row of Object.values(pack.w))for(const w of row)assert.ok(w[0]&&w[1]&&w[2]);
  for(const v of Object.values(pack.t))assert.ok(v&&!/[{}]/.test(v)&&(v.split('**').length%2===1));
 }
+// Espanhol: todo vocabulário e frase importados têm significado em português, sem perder exercícios.
+let spanish=0;
+for(const level of PT_PACKS['es-pt-a1']){
+ const pack=JSON.parse(read(`content/pt/es-pt-a1-${level.toLowerCase()}.json`)),course=JSON.parse(zlib.gunzipSync(read(`content/es-pt-a1-${level.toLowerCase()}.json.gz`)));course.id='es-pt-a1';
+ const lessons=course.units.flatMap(u=>u.lessons),original=lessons.map(l=>l.exercises.map(e=>e.id));
+ await ensurePt('es-pt-a1',level,course,async url=>{assert.match(String(url),/content\/pt\//);return {ok:true,json:async()=>pack};});
+ lessons.forEach((l,i)=>{const k=l.sourceRef?.kind;
+  if(k==='vocabulary'||k==='phrasebook')for(const e of l.theory.examples){assert.ok(pack.t[e.source.trim()],e.source);if(k==='vocabulary')assert.ok(pack.t[e.definition.trim()],e.definition);spanish++;}
+  assert.deepEqual(l.exercises.filter(e=>!e.ptExtra).map(e=>e.id),original[i]);const ids=new Set();
+  for(const e of l.exercises){assert.ok(!ids.has(e.id),e.id);ids.add(e.id);if(!e.ptExtra)continue;assert.ok(e.choices.includes(e.answer)&&new Set(e.choices).size===e.choices.length&&e.choices.length>=3,e.id);
+   // O enunciado de significado não pode trocar a palavra perguntada pela resposta.
+   if(e.prompt.startsWith('O que significa?'))assert.equal(promptText('es-pt-a1',e.prompt,'pt'),e.prompt);}
+ });
+}
+assert.ok(spanish>1500,String(spanish));
+assert.equal(translation('es-pt-a1','madre'),'mãe');
 assert.equal(translation('fl-ja-jp','水'),'água');
 assert.equal(promptText('fl-ja-jp','Qual?\n飲み物としての水。','pt'),'Qual?\nÁgua para beber.');
 assert.equal(promptText('fl-ja-jp','Qual?\n飲み物としての水。','orig'),'Qual?\n飲み物としての水。');
-console.log(`theory-pt-smoke ok: ${total} lições, ${extras} exercícios de significado`);
+console.log(`theory-pt-smoke ok: ${total} lições, ${extras} exercícios de significado, ${spanish} itens de espanhol em português`);

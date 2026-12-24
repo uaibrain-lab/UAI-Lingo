@@ -1,0 +1,208 @@
+atisbo~Indicio leve de algo | vislumbre
+soslayar~Evitar o esquivar un asunto | esquivar-se de, contornar
+conllevar~Implicar o suponer forzosamente | acarretar
+sesgo~Inclinación o tendencia que distorsiona | viés
+tangencial~Que trata un asunto de forma superficial | tangencial
+vislumbrar~Ver o intuir débilmente | vislumbrar
+ambivalencia~Coexistencia de sentimientos opuestos | ambivalência
+sutil~Delicado, fino, casi imperceptible | sutil
+entrañar~Contener o implicar en sí mismo | encerrar em si, implicar
+elocuente~Que expresa con claridad y fuerza | eloquente
+solemne~Que tiene formalidad grave y ceremonial | solene
+protocolo~Conjunto de reglas de cortesía formal | protocolo
+cortesía~Comportamiento educado y respetuoso | cortesia
+solemnidad~Cualidad de formal y ceremonial | solenidade
+decoro~Dignidad en el comportamiento | decoro
+distinguido~Elegante y refinado | distinto
+protocolario~Propio del protocolo | protocolar
+cordial~Afectuoso pero formal | cordial
+etiqueta~Conjunto de normas de comportamiento social | etiqueta
+venerar~Mostrar profundo respeto | venerar
+paradigma~Modelo o patrón teórico | paradigma
+axioma~Principio que se acepta sin demostración | axioma
+epistemología~Teoría del conocimiento | epistemologia
+disertación~Exposición oral o escrita sobre un tema | dissertação, exposição
+tratado~Obra que aborda un tema en profundidad | tratado
+postulado~Proposición que se toma como base | postulado
+empírico~Basado en la experiencia y observación | empírico
+catedrático~Profesor titular de universidad | professor catedrático
+monografía~Estudio detallado sobre un tema concreto | monografia
+escolástico~Propio de las escuelas medievales | escolástico
+indagar~Investigar a fondo | indagar, investigar
+escrutar~Examinar con atención minuciosa | escrutinar
+contrastar~Comparar para verificar | comparar para verificar
+corroborar~Confirmar con nuevas pruebas | corroborar
+refrendar~Respaldar con autoridad | referendar
+muestreo~Selección de una muestra representativa | amostragem
+variable~Factor que puede cambiar en un estudio | variável
+estadística~Ciencia que analiza datos numéricos | estatística
+rigor~Exactitud y precisión metodológica | rigor
+publicación~Difusión formal de un trabajo científico | publicação
+coloquial~Propio del lenguaje informal y cotidiano | coloquial
+formalidad~Cualidad de ser formal o protocolario | formalidade
+vulgarismo~Expresión impropia del lenguaje culto | vulgarismo
+tecnicismo~Término propio de una especialidad | tecnicismo
+neologismo~Palabra o expresión de nueva creación | neologismo
+arcaísmo~Palabra o expresión en desuso | arcaísmo
+eufemismo~Expresión suave para algo desagradable | eufemismo
+ironía~Expresión que significa lo contrario de lo dicho | ironia
+sarcasmo~Ironía cruel o mordaz | sarcasmo
+solemne~Formal, serio y con gravedad | solene, sério
+retórica~Arte de persuadir con la palabra | retórica
+elocuencia~Capacidad de hablar con fluidez y persuasión | eloquência
+verborrea~Abundancia excesiva de palabras | verborragia
+concisión~Brevedad y precisión al expresarse | concisão
+ambigüedad~Posibilidad de más de una interpretación | ambiguidade
+polisemia~Cualidad de una palabra con varios significados | polissemia
+pragmática~Estudio del lenguaje en su contexto de uso | pragmática
+discurso~Exposición oral o escrita sobre un tema | discurso
+encomienda~Encargo o tarea asignada | encargo, incumbência
+diligencia~Cuidado y prontitud al ejecutar algo | diligência, presteza
+prerrogativa~Derecho exclusivo de un cargo | prerrogativa
+adjudicar~Asignar o conceder algo | adjudicar, conceder
+comisionar~Encargar una misión a alguien | comissionar, incumbir
+expediente~Conjunto de documentos de un asunto | processo (autos)
+interinidad~Situación temporal de un puesto | interinidade
+cualificación~Conjunto de capacidades profesionales | qualificação
+proactivo~Que toma la iniciativa | proativo
+escalafón~Jerarquía dentro de una organización | hierarquia de cargos
+implementar~Poner en funcionamiento un sistema | implementar
+optimizar~Mejorar el rendimiento de algo | otimizar
+sincronizar~Coordinar para que ocurra a la vez | sincronizar
+compatibilidad~Capacidad de funcionar conjuntamente | compatibilidade
+rendimiento~Productividad de un sistema | desempenho
+parámetro~Valor que define una configuración | parâmetro
+algoritmo~Conjunto de reglas para resolver un problema | algoritmo
+interfaz~Sistema de comunicación usuario-máquina | interface
+escalabilidad~Capacidad de crecer sin perder eficiencia | escalabilidade
+depurar~Eliminar errores de un sistema | depurar
+ironía~Expresión que da a entender lo contrario de lo dicho | ironia
+mordaz~Crítico e hiriente con ingenio | mordaz
+sátira~Crítica humorística de la sociedad | sátira
+retranca~Segunda intención maliciosa (coloquial) | segunda intenção irônica
+chusco~Gracioso por lo extraño o peculiar | engraçado por ser esquisito
+chascarrillo~Anécdota breve y graciosa | piada, causo
+parodia~Imitación burlesca de algo | paródia
+socarronería~Ironía disimulada y burlona | zombaria disfarçada
+ocurrente~Que tiene ideas ingeniosas | espirituoso
+idiosincrasia~Rasgos propios de un pueblo o persona | idiossincrasia
+acervo~Conjunto de bienes culturales acumulados | acervo
+vanguardia~Movimiento artístico innovador | vanguarda
+mecenazgo~Protección económica de artistas | mecenato
+vernáculo~Propio del lugar o del país | vernáculo
+cosmopolita~Que integra influencias de muchos lugares | cosmopolita
+caligrafía~Arte de escribir a mano con belleza | caligrafia
+imaginería~Arte de tallar imágenes religiosas | arte de esculpir imagens sacras
+perenne~Que dura para siempre | perene
+alegoría~Representación simbólica de una idea | alegoria
+perorata~Discurso largo y aburrido | lenga-lenga, discurso enfadonho
+alocución~Discurso breve y solemne | alocução
+arenga~Discurso para enardecer a la gente | arenga (discurso inflamado)
+elocución~Manera de hablar en público | elocução
+proclama~Declaración pública solemne | proclamação
+perorar~Pronunciar un discurso | discursar
+declamar~Recitar con entonación dramática | declamar
+improvisar~Hablar sin un discurso preparado | improvisar
+estrado~Tarima desde donde se habla en público | estrado, palanque
+retórica~Arte de persuadir mediante el lenguaje | retórica
+diapositiva~Cada pantalla de una presentación | slide
+exordio~Introducción de un discurso | exórdio (abertura)
+epílogo~Conclusión de un discurso | epílogo
+infografía~Representación visual de datos | infográfico
+hincapié~Énfasis en un punto | ênfase
+ameno~Agradable y entretenido | agradável, interessante
+conciso~Breve y preciso | conciso
+audiovisual~Que combina sonido e imagen | audiovisual
+turno~Momento asignado para intervenir | vez de falar
+exposición~Presentación detallada de un tema | exposição
+ceceo~Pronunciación de s como z (rasgo dialectal) | ceceo (s pronunciado como o “th” inglês)
+seseo~Pronunciación de z/c como s | seseo (z/c pronunciados como s)
+voseo~Uso de vos en lugar de tú | voseo (uso de vos)
+leísmo~Uso de le en lugar de lo | leísmo
+laísmo~Uso de la en lugar de le | laísmo
+dialecto~Variedad regional de una lengua | dialeto
+jerga~Lenguaje especializado de un grupo | jargão
+argot~Lenguaje informal de un grupo social | gíria de grupo
+bilingüismo~Uso de dos lenguas | bilinguismo
+diglosia~Convivencia de dos lenguas con distinto prestigio | diglossia
+variante~Forma distinta de una misma lengua | variante
+modalidad~Variedad lingüística | modalidade, variedade
+castellano~Nombre del español en España | castelhano
+hispanohablante~Persona que habla español | falante de espanhol
+lusitanismo~Préstamo del portugués al español | lusitanismo
+anglicismo~Préstamo del inglés | anglicismo
+galicismo~Préstamo del francés | galicismo
+nahuatlismo~Préstamo del náhuatl | nahuatlismo
+quechuismo~Préstamo del quechua | quechuismo
+arabismo~Préstamo del árabe | arabismo
+desmenuzar~Analizar minuciosamente | esmiuçar
+disecar~Analizar en detalle | dissecar
+ponderar~Evaluar sopesando pros y contras | ponderar
+escrutinio~Examen cuidadoso y detallado | escrutínio
+discernimiento~Capacidad de distinguir y valorar | discernimento
+exhaustivo~Que agota todas las posibilidades | exaustivo
+pericial~Propio de un experto | pericial
+taxonomía~Clasificación sistemática | taxonomia
+concluyente~Que no deja lugar a dudas | conclusivo
+inferir~Deducir a partir de indicios | inferir
+compendiar~Resumir lo esencial | compendiar
+sintetizar~Reducir a lo fundamental | sintetizar
+esbozar~Trazar de forma esquemática | esboçar
+reformular~Expresar de otra manera | reformular
+parafrasear~Decir lo mismo con otras palabras | parafrasear
+esquematizar~Representar de forma esquemática | esquematizar
+extracto~Resumen de un texto | extrato, trecho
+sinopsis~Resumen muy breve | sinopse
+recapitular~Recordar ordenadamente lo dicho | recapitular
+glosar~Comentar y explicar un texto | glosar, comentar
+erudito~Que posee amplios conocimientos | erudito
+versado~Instruido en una materia | versado
+prolífico~Que produce abundantemente | prolífico
+aportación~Contribución valiosa | contribuição
+renombrado~De gran fama y prestigio | renomado
+consolidar~Afianzar lo aprendido | consolidar
+proeza~Acción que requiere gran esfuerzo | façanha
+competencia~Capacidad para desenvolverse en un ámbito | competência
+solvencia~Capacidad y seguridad al hacer algo | proficiência, segurança
+destreza~Habilidad adquirida con la práctica | destreza
+Señoras y señores, gracias por su asistencia. | Senhoras e senhores, obrigado pela presença.
+A continuación, pasaré a analizar... | A seguir, passarei a analisar...
+Como pueden observar en esta diapositiva... | Como podem observar neste slide...
+Me gustaría hacer hincapié en... | Eu gostaria de enfatizar...
+No quisiera extenderme demasiado en este punto. | Não quero me estender demais neste ponto.
+A modo de conclusión... | À guisa de conclusão...
+Si me permiten, quisiera añadir que... | Se me permitem, gostaria de acrescentar que...
+Para resumir lo expuesto... | Para resumir o que foi exposto...
+Ante todo, quisiera agradecer la oportunidad de estar aquí. | Antes de tudo, quero agradecer a oportunidade de estar aqui.
+Cabría preguntarse si realmente... | Caberia perguntar se realmente...
+Sin ánimo de polemizar, considero que... | Sem querer polemizar, considero que...
+Por más que se intente justificar, no cabe duda de que... | Por mais que se tente justificar, não há dúvida de que...
+Resulta cuanto menos sorprendente que... | É no mínimo surpreendente que...
+A este respecto, conviene matizar que... | A esse respeito, convém ressaltar que...
+No se trata tanto de... como de... | Não se trata tanto de... quanto de...
+Aunque pueda parecer lo contrario, los datos avalan... | Embora possa parecer o contrário, os dados sustentam...
+Subyace a este planteamiento la idea de que... | Por trás dessa abordagem está a ideia de que...
+Con ello no pretendo insinuar que... | Com isso não pretendo insinuar que...
+En última instancia, lo que está en juego es... | Em última instância, o que está em jogo é...
+Cabe señalar, sin embargo, que... | Cabe assinalar, porém, que...
+¿Puedo presentarme? Soy [nombre], de [empresa]. | Posso me apresentar? Sou [nome], da [empresa].
+He oído hablar muy bien de su empresa. | Ouvi falar muito bem da sua empresa.
+Me dedico a [sector/especialidad]. | Eu trabalho com [setor/especialidade].
+¿Me permite que le dé mi tarjeta? | Posso lhe dar meu cartão?
+Creo que podríamos colaborar en el futuro. | Acho que poderíamos colaborar no futuro.
+¿Le importaría ponerme en contacto con [persona]? | Se importaria de me colocar em contato com [pessoa]?
+Ha sido un placer conocerte. | Foi um prazer te conhecer.
+Estaremos en contacto. | Manteremos contato.
+¿Estáis en LinkedIn? | Vocês estão no LinkedIn?
+Me interesa mucho lo que estáis haciendo en [área]. | Tenho muito interesse no que vocês estão fazendo em [área].
+¿Os importaría si os envío un correo para seguir en contacto? | Se importam se eu mandar um e-mail para mantermos contato?
+Creo que ha habido un malentendido. | Acho que houve um mal-entendido.
+Lamento si mis palabras han podido ofender. | Lamento se minhas palavras ofenderam.
+Entiendo perfectamente su postura. | Entendo perfeitamente sua posição.
+Quizá podamos buscar una solución intermedia. | Talvez possamos buscar um meio-termo.
+No era esa mi intención. | Não era essa a minha intenção.
+Ambas partes tenemos parte de razón. | Os dois lados têm certa razão.
+Le propongo que aparquemos este asunto por ahora. | Proponho deixarmos este assunto de lado por enquanto.
+Para resolverlo, necesito que me aclare... | Para resolver, preciso que me esclareça...
+No quisiera que esto afectara nuestra relación profesional. | Não queria que isso afetasse nossa relação profissional.
+Cuente con mi disposición para solucionarlo. | Conte com minha disposição para resolver.

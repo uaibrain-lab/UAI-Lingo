@@ -1,0 +1,282 @@
+viaje~Traslado de un lugar a otro | viagem
+maleta~Equipaje de viaje | mala
+pasaporte~Documento de identidad internacional | passaporte
+hotel~Establecimiento de alojamiento | hotel
+reserva~Contratación anticipada de un servicio | reserva
+turista~Persona que visita un lugar por placer | turista
+mapa~Representación gráfica de un territorio | mapa
+excursión~Salida organizada para visitar un lugar | excursão, passeio
+alojamiento~Lugar donde hospedarse | hospedagem
+equipaje~Conjunto de maletas de un viajero | bagagem
+aduana~Control fronterizo de mercancías | alfândega
+vuelo~Trayecto en avión | voo
+experiencia~Conocimiento adquirido por la práctica | experiência
+recuerdo~Imagen del pasado en la memoria | lembrança
+anécdota~Relato breve de un suceso curioso | caso, história curiosa
+aventura~Suceso arriesgado y emocionante | aventura
+conocer~Tener información sobre algo por primera vez | conhecer
+descubrir~Encontrar algo desconocido | descobrir
+probar~Experimentar o degustar algo nuevo | provar, experimentar
+asistir~Estar presente en un evento | comparecer
+inesperado~Que no se esperaba | inesperado
+inolvidable~Que no se puede olvidar | inesquecível
+suceder~Ocurrir un hecho | acontecer
+vivencia~Experiencia personal vivida | vivência
+infancia~Período de la vida desde el nacimiento hasta la adolescencia | infância
+juguete~Objeto con el que juegan los niños | brinquedo
+niñez~Etapa de la vida del niño | meninice
+crecer~Aumentar de tamaño o edad | crescer
+jugar~Participar en un juego | brincar, jogar
+colegio~Establecimiento de enseñanza infantil | colégio
+patio~Espacio al aire libre de una casa o colegio | pátio, quintal
+cuento~Relato breve para niños | conto
+dibujar~Representar algo con líneas y colores | desenhar
+soñar~Tener imágenes durante el sueño o desear algo | sonhar
+travesura~Acción infantil que causa molestia leve | travessura
+recreo~Pausa escolar para jugar | recreio
+bonito~Agradable a la vista | bonito
+feo~Desagradable a la vista | feio
+grande~De tamaño considerable | grande
+pequeño~De tamaño reducido | pequeno
+nuevo~Recién hecho o adquirido | novo
+viejo~De mucha edad o uso | velho
+limpio~Sin suciedad | limpo
+sucio~Con suciedad | sujo
+rápido~Que se mueve con velocidad | rápido
+lento~Que se mueve con poca velocidad | lento
+barato~De precio bajo | barato
+caro~De precio elevado | caro
+tienda~Local donde se venden productos | loja
+precio~Cantidad de dinero que cuesta algo | preço
+descuento~Rebaja del precio | desconto
+talla~Medida de una prenda de vestir | tamanho (de roupa)
+probador~Habitación para probarse ropa | provador
+recibo~Comprobante de pago | recibo
+devolver~Regresar un producto a la tienda | devolver
+pagar~Dar dinero a cambio de algo | pagar
+tarjeta~Medio electrónico de pago | cartão
+efectivo~Dinero en billetes y monedas | dinheiro em espécie
+mercado~Lugar de compraventa de alimentos | mercado
+oferta~Producto a precio reducido | oferta, promoção
+regalo~Obsequio que se da a alguien | presente
+flores~Plantas ornamentales con pétalos | flores
+bombones~Dulces de chocolate rellenos | bombons
+sorpresa~Algo que no se espera | surpresa
+envolver~Cubrir con papel un objeto | embrulhar
+dedicar~Ofrecer algo a alguien | dedicar
+agradecer~Dar las gracias | agradecer
+detalle~Pequeño obsequio o atención | lembrancinha, gentileza
+envoltorio~Papel o material que envuelve algo | embrulho
+celebrar~Festejar un acontecimiento | comemorar
+invitar~Ofrecer a alguien que asista o participe | convidar
+tarjeta de felicitación~Tarjeta con mensaje de buenos deseos | cartão de felicitações
+dinero~Medio usado para comprar cosas. | dinheiro
+precio~Cantidad que cuesta algo. | preço
+euro~Moneda usada en España y otros países europeos. | euro
+pagar~Dar dinero por algo. | pagar
+costar~Tener un precio. | custar
+barato~Que cuesta poco dinero. | barato
+caro~Que cuesta mucho dinero. | caro
+tarjeta~Tarjeta bancaria para pagar. | cartão (do banco)
+efectivo~Dinero en monedas o billetes. | dinheiro vivo
+cambio~Dinero que se devuelve después de pagar. | troco
+ciudad~Población grande y desarrollada | cidade
+pueblo~Población pequeña | povoado, vila
+barrio~Zona dentro de una ciudad | bairro
+habitante~Persona que vive en un lugar | morador
+edificio~Construcción con varios pisos | prédio
+tráfico~Circulación de vehículos | trânsito
+contaminación~Suciedad en el aire o el ambiente | poluição
+transporte público~Medios de transporte colectivo | transporte público
+rascacielos~Edificio de gran altura | arranha-céu
+suburbio~Zona residencial en la periferia urbana | subúrbio
+ayuntamiento~Edificio del gobierno municipal | prefeitura
+peatonal~Zona destinada a los peatones | para pedestres
+arte~Expresión creativa humana | arte
+música~Arte de los sonidos | música
+baile~Movimiento rítmico del cuerpo | dança
+tradición~Costumbre transmitida entre generaciones | tradição
+fiesta~Celebración social | festa
+costumbre~Hábito arraigado en una comunidad | costume
+gastronomía~Arte culinario de una región | gastronomia
+patrimonio~Bienes culturales heredados | patrimônio
+folclore~Conjunto de tradiciones populares | folclore
+exposición~Muestra pública de obras de arte | exposição
+concierto~Espectáculo musical en vivo | show, concerto
+artesanía~Productos hechos a mano | artesanato
+perro~Animal doméstico común. | cachorro
+gato~Animal doméstico que suele vivir en casa. | gato
+pájaro~Animal con alas y plumas. | pássaro
+árbol~Planta grande con tronco y ramas. | árvore
+flor~Parte colorida de muchas plantas. | flor
+río~Corriente natural de agua. | rio
+montaña~Elevación grande de terreno. | montanha
+playa~Lugar con arena junto al mar. | praia
+bosque~Lugar con muchos árboles. | bosque, floresta
+mar~Gran masa de agua salada. | mar
+enfermo~Que padece una enfermedad | doente
+dolor~Sensación molesta en el cuerpo | dor
+fiebre~Aumento de la temperatura corporal | febre
+gripe~Infección respiratoria viral | gripe
+medicina~Sustancia para curar enfermedades | remédio
+receta~Documento médico para obtener fármacos | receita médica
+cita~Encuentro acordado con un profesional | consulta marcada
+consultorio~Lugar donde atiende un médico | consultório
+herida~Lesión en la piel | ferida
+curar~Sanar una enfermedad o herida | curar
+vacuna~Preparado que previene enfermedades | vacina
+descanso~Reposo para recuperar la salud | repouso
+consejo~Recomendación que se da a alguien | conselho
+deber~Expresar obligación o recomendación | dever (obrigação ou conselho)
+recomendar~Aconsejar algo a alguien | recomendar
+sugerir~Proponer una idea | sugerir
+mejor~De calidad superior | melhor
+importante~De gran relevancia | importante
+necesitar~Requerir algo indispensable | precisar
+cuidado~Atención y precaución | cuidado
+evitar~Impedir que algo suceda | evitar
+ayudar~Prestar asistencia | ajudar
+solución~Respuesta a un problema | solução
+opción~Alternativa entre la que elegir | opção
+empresa~Organización con fines comerciales | empresa
+oficina~Lugar donde se hacen tareas administrativas | escritório
+jefe~Persona con autoridad sobre empleados | chefe
+compañero~Persona con la que se trabaja | colega de trabalho
+reunión~Encuentro laboral para tratar asuntos | reunião
+horario~Distribución de las horas de trabajo | horário
+sueldo~Dinero que se recibe por trabajar | salário
+contrato~Acuerdo laboral por escrito | contrato
+currículum~Documento con la experiencia profesional | currículo
+entrevista~Conversación formal para un puesto | entrevista
+desempleado~Persona sin trabajo | desempregado
+jubilado~Persona que ha dejado de trabajar por edad | aposentado
+plan~Conjunto de acciones previstas | plano
+quedar~Citarse con alguien | marcar um encontro
+organizar~Planificar y ordenar algo | organizar
+futuro~Tiempo que está por venir | futuro
+proyecto~Plan detallado para lograr algo | projeto
+meta~Objetivo que se quiere alcanzar | meta, objetivo
+intención~Propósito de hacer algo | intenção
+preparar~Disponer lo necesario para algo | preparar
+decidir~Tomar una determinación | decidir
+cancelar~Anular algo planeado | cancelar
+pospuesto~Aplazado para más tarde | adiado
+comprometerse~Adquirir una obligación | comprometer-se
+primero~En primer lugar, antes que otra cosa | primeiro
+después~Más tarde, a continuación | depois
+luego~Más tarde en el tiempo | logo depois, mais tarde
+finalmente~Al final, por último | finalmente
+además~También, por añadidura | além disso
+también~Igualmente, de igual modo | também
+pero~Introduce una idea contraria | mas
+sin embargo~No obstante, a pesar de lo dicho | no entanto
+porque~Introduce una causa o razón | porque
+por eso~Por esa razón, como consecuencia | por isso
+aunque~A pesar de que, si bien | embora
+o sea~Es decir, en otras palabras | ou seja
+por ejemplo~Para ilustrar con un caso | por exemplo
+en cambio~Por el contrario, en contraste | já, por outro lado
+mientras~Durante el tiempo que, al mismo tiempo que | enquanto
+cuando~En el momento en que | quando
+si~Introduce una condición | se
+entonces~En ese caso, por lo tanto | então
+historia~Relato de hechos reales o ficticios | história
+personaje~Ser que aparece en una narración | personagem
+principio~Comienzo de algo | começo
+final~Término de algo | final
+ocurrir~Suceder un hecho | ocorrer
+contar~Narrar un suceso | contar
+acontecimiento~Hecho importante | acontecimento
+leyenda~Relato tradicional con elementos fantásticos | lenda
+misterio~Algo difícil de explicar | mistério
+narrador~Persona que cuenta una historia | narrador
+relatar~Contar un suceso detalladamente | relatar
+desenlace~Final de una narración | desfecho
+divertido~Que produce risa o alegría | divertido
+gracioso~Que hace reír | engraçado
+curioso~Que llama la atención por raro | curioso
+vergüenza~Sensación de incomodidad por una falta | vergonha
+equivocarse~Cometer un error | enganar-se
+reírse~Mostrar alegría con sonidos | rir
+suceso~Algo que ocurre | acontecimento, caso
+casualidad~Hecho que ocurre por azar | acaso, coincidência
+inesperado~Que sucede sin previo aviso | inesperado
+recordar~Traer a la memoria algo pasado | lembrar
+aprender~Adquirir conocimiento | aprender
+enseñar~Transmitir conocimiento | ensinar
+preguntar~Formular una cuestión | perguntar
+responder~Dar respuesta a una pregunta | responder
+explicar~Hacer entender algo | explicar
+repasar~Revisar de nuevo algo estudiado | revisar
+practicar~Ejercitar una habilidad | praticar
+conversación~Intercambio hablado entre personas | conversa
+pronunciación~Manera de articular los sonidos | pronúncia
+gramática~Conjunto de reglas de una lengua | gramática
+significado~Sentido de una palabra | significado
+diccionario~Libro con palabras y sus significados | dicionário
+Una mesa para [número] personas, por favor. | Uma mesa para [número] pessoas, por favor.
+¿Tienen mesa libre? | Tem mesa livre?
+Tenemos reserva a nombre de [nombre]. | Temos reserva em nome de [nome].
+¿Cuál es el plato del día? | Qual é o prato do dia?
+De primero quiero [plato]. | De entrada quero [prato].
+De segundo voy a tomar [plato]. | Como prato principal vou querer [prato].
+La cuenta, por favor. | A conta, por favor.
+¿Tienen opciones vegetarianas? | Vocês têm opções vegetarianas?
+¿Qué me recomienda? | O que você recomenda?
+Está muy bueno. | Está muito gostoso.
+Sin cebolla, por favor. | Sem cebola, por favor.
+Para beber, agua con gas. | Para beber, água com gás.
+¿Está incluida la propina? | A gorjeta está incluída?
+¿Cuál es la especialidad de la casa? | Qual é a especialidade da casa?
+Quiero un billete para [destino]. | Quero uma passagem para [destino].
+¿A qué hora sale el tren/avión? | A que horas sai o trem/avião?
+¿Cuánto tarda en llegar? | Quanto tempo leva para chegar?
+Ida y vuelta, por favor. | Ida e volta, por favor.
+Solo ida. | Só ida.
+¿De qué andén sale? | De que plataforma sai?
+¿Dónde está la parada del autobús? | Onde fica o ponto de ônibus?
+Querría reservar un hotel. | Eu queria reservar um hotel.
+¿Tienen habitaciones libres para esta noche? | Vocês têm quartos livres para esta noite?
+Quería alquilar un coche. | Eu queria alugar um carro.
+¿A qué hora es el check-in? | A que horas é o check-in?
+¿Está incluido el desayuno? | O café da manhã está incluído?
+Hace buen tiempo. | O tempo está bom.
+Hace mal tiempo. | O tempo está ruim.
+Hace sol. | Está fazendo sol.
+Está nublado. | Está nublado.
+Hace mucho calor. | Está muito calor.
+Hace bastante frío. | Está bem frio.
+Está lloviendo. | Está chovendo.
+Hace viento. | Está ventando.
+Va a llover. | Vai chover.
+¿Qué tiempo hace? | Como está o tempo?
+La temperatura es de [número] grados. | A temperatura é de [número] graus.
+Está nevando. | Está nevando.
+Mañana hará sol. | Amanhã vai fazer sol.
+¿Quedamos el [día]? | Vamos nos encontrar na [dia]?
+¿Te apetece tomar algo? | Quer tomar alguma coisa?
+¿Qué te parece el sábado? | O que você acha de sábado?
+Me viene bien a las [hora]. | Fica bom para mim às [hora].
+Lo siento, no puedo. | Desculpe, não posso.
+¿A qué hora quedamos? | A que horas a gente se encontra?
+Quedamos en [lugar]. | Encontramos em [lugar].
+Me encantaría ir. | Eu adoraria ir.
+¿Te recojo o quedamos allí? | Passo para te pegar ou nos encontramos lá?
+Otro día, ¿vale? | Outro dia, tá?
+He quedado con [persona] a las [hora]. | Marquei com [pessoa] às [hora].
+¿El viernes te va bien? | Sexta fica bom para você?
+¿Te viene bien quedar para cenar? | Fica bom para você jantar?
+Estoy contento/a. | Estou contente.
+Estoy triste. | Estou triste.
+Estoy cansado/a. | Estou cansado(a).
+Tengo hambre. | Estou com fome.
+Tengo sed. | Estou com sede.
+Tengo sueño. | Estou com sono.
+Estoy un poco preocupado/a. | Estou um pouco preocupado(a).
+Me da igual. | Tanto faz para mim.
+¡Qué alegría! | Que alegria!
+¡Qué pena! | Que pena!
+Me da mucha vergüenza. | Fico com muita vergonha.
+Estoy aburrido/a. | Estou entediado(a).
+Estoy nervioso/a. | Estou nervoso(a).
+¡Estoy ilusionado/a! | Estou animado(a)!

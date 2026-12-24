@@ -1,0 +1,224 @@
+angustia~Malestar intenso con sensación de ahogo | angústia
+desasosiego~Falta de tranquilidad interior | desassossego, inquietação
+estremecerse~Temblar por una emoción intensa | estremecer
+conmover~Provocar una emoción profunda | comover
+indignación~Enfado intenso ante una injusticia | indignação
+añoranza~Pena por la ausencia de algo o alguien | saudade
+plenitud~Estado de satisfacción total | plenitude
+sobrecogedor~Que impresiona profundamente | impressionante, arrebatador
+enternecer~Provocar ternura | enternecer
+desolación~Tristeza profunda y soledad | desolação
+suponer~Dar por cierto algo sin comprobarlo | supor
+deducir~Llegar a una conclusión por razonamiento | deduzir
+especular~Teorizar sin base firme | especular
+probabilidad~Posibilidad de que algo ocurra | probabilidade
+indicio~Señal que apunta a algo | indício
+presunción~Suposición basada en apariencias | presunção
+plausible~Que parece razonable o creíble | plausível
+improbable~Poco probable | improvável
+hipotético~Basado en una suposición | hipotético
+conjetura~Opinión basada en datos incompletos | conjectura
+costumbre~Práctica habitual adquirida | costume
+rutina~Secuencia de actividades repetidas | rotina
+arraigado~Muy establecido y difícil de cambiar | arraigado
+persistir~Mantenerse firme o continuar | persistir
+adquirir~Obtener o incorporar algo | adquirir
+incorporar~Añadir algo a lo existente | incorporar
+mantenerse~Conservarse en un estado | manter-se
+abandonar~Dejar una práctica o costumbre | abandonar
+frecuencia~Repetición periódica de algo | frequência
+rutinario~Que se hace por costumbre | rotineiro
+transformar~Cambiar de forma o naturaleza | transformar
+evolución~Cambio progresivo | evolução
+transición~Paso de un estado a otro | transição
+adaptarse~Acomodarse a nuevas condiciones | adaptar-se
+modificar~Alterar parcialmente algo | modificar
+drástico~Radical y repentino | drástico
+paulatinamente~De forma gradual | gradualmente
+reestructurar~Modificar la estructura de algo | reestruturar
+innovación~Introducción de novedades | inovação
+retroceso~Vuelta atrás en un proceso | retrocesso
+redactar~Escribir un texto ordenado | redigir
+estructura~Organización de las partes de un texto | estrutura
+introducción~Parte inicial de un texto | introdução
+desarrollo~Parte central donde se exponen los argumentos | desenvolvimento
+conclusión~Parte final que resume lo expuesto | conclusão
+fundamentar~Apoyar con razones o datos | fundamentar
+citar~Mencionar una fuente o autor | citar
+exponer~Presentar ideas de forma clara | expor
+coherencia~Conexión lógica entre las partes | coerência
+cohesión~Unión adecuada entre las partes de un texto | coesão
+disciplina~Área de estudio o conocimiento | disciplina, área de estudo
+investigación~Estudio sistemático de un tema | pesquisa
+metodología~Conjunto de métodos de investigación | metodologia
+fuente~Origen de información | fonte
+bibliografía~Lista de obras consultadas | bibliografia
+hipótesis~Suposición que se investiga | hipótese
+análisis~Examen detallado de algo | análise
+publicar~Difundir un trabajo académico | publicar
+tesis~Trabajo de investigación doctoral | tese
+ponencia~Presentación en un congreso | comunicação em congresso
+costar un ojo de la cara~Ser muy caro | custar os olhos da cara
+ponerse las pilas~Empezar a esforzarse o concentrarse | arregaçar as mangas, se ligar
+no tener pelos en la lengua~Hablar con franqueza sin importar las consecuencias | não ter papas na língua
+estar en las nubes~Estar distraído o despistado | estar no mundo da lua
+meter la pata~Cometer un error o decir algo inoportuno | pisar na bola
+ser pan comido~Ser muy fácil | ser moleza
+echar una mano~Ayudar a alguien | dar uma mão
+tirar la toalla~Rendirse, abandonar | jogar a toalha
+dar la talla~Estar a la altura esperada | dar conta do recado
+estar de mala leche~Estar de mal humor (coloquial) | estar de mau humor
+patrimonio~Conjunto de bienes culturales | patrimônio
+herencia~Legado cultural recibido | herança
+arraigo~Vinculación profunda con un lugar | enraizamento
+gastronomía~Cultura culinaria de una región | gastronomia
+festividad~Celebración tradicional | festividade
+artesanía~Producción manual de objetos | artesanato
+costumbrismo~Representación de las costumbres típicas | costumbrismo (retrato de costumes)
+multicultural~Que integra diversas culturas | multicultural
+identidad~Conjunto de rasgos propios | identidade
+tomar el pelo~Burlarse de alguien con bromas | zoar, tirar sarro
+estar en las nubes~Estar distraído o desconcentrado | estar distraído
+dar en el clavo~Acertar completamente | acertar em cheio
+meter la pata~Cometer un error o equivocación | dar uma mancada
+no tener ni idea~No saber nada sobre algo | não fazer a mínima ideia
+echar de menos~Sentir la ausencia de alguien o algo | sentir saudade
+ponerse las pilas~Empezar a trabajar con energía | arregaçar as mangas
+dar la lata~Molestar o insistir demasiado | encher o saco, incomodar
+tener ganas~Sentir deseo o apetencia por algo | estar com vontade
+hacer la vista gorda~Fingir que no se ve algo | fazer vista grossa
+estar al tanto~Estar informado de algo | estar por dentro
+llevar a cabo~Realizar o ejecutar algo | levar a cabo, realizar
+dar por sentado~Asumir algo como cierto sin verificar | dar por certo
+tener en cuenta~Considerar o tomar en consideración | levar em conta
+irse por las ramas~Desviarse del tema principal | fugir do assunto
+estar hasta las narices~Estar harto o cansado de algo | estar de saco cheio
+quedarse en blanco~No poder recordar o pensar en algo | dar um branco
+alegar~Exponer razones a favor | alegar
+contraargumentar~Responder con argumentos opuestos | contra-argumentar
+inferencia~Conclusión derivada de un razonamiento | inferência
+sesgo~Tendencia que distorsiona un juicio | viés
+objeciones~Razones en contra de una propuesta | objeções
+matizar~Precisar o suavizar una afirmación | matizar, ressalvar
+retórica~Arte de persuadir con el lenguaje | retórica
+falacia~Argumento incorrecto que parece válido | falácia
+solidez~Firmeza de un argumento | solidez
+concesión~Reconocimiento parcial del argumento ajeno | concessão
+desigualdad~Falta de igualdad social o económica | desigualdade
+sostenibilidad~Capacidad de mantenerse sin agotar recursos | sustentabilidade
+inclusión~Integración de todos sin excluir | inclusão
+brecha~Distancia entre dos realidades | abismo, desnível
+concienciar~Hacer tomar conciencia sobre algo | conscientizar
+globalización~Interconexión mundial de economías y culturas | globalização
+derechos humanos~Derechos fundamentales de toda persona | direitos humanos
+emigrar~Salir de un país para vivir en otro | emigrar
+censo~Registro estadístico de la población | censo
+paro~Situación de desempleo | desemprego
+narrativa~Género que relata una historia | narrativa
+argumento~Trama o historia de una obra | enredo
+protagonista~Personaje principal de una obra | protagonista
+desenlace~Final de una historia | desfecho
+narrador~Voz que cuenta la historia | narrador
+capítulo~División de una obra literaria | capítulo
+género~Categoría de obra literaria | gênero
+realismo~Corriente que representa la realidad | realismo
+metáfora~Figura que identifica dos conceptos distintos | metáfora
+verosímil~Que parece verdadero o creíble | verossímil
+interpretar~Atribuir un significado a un texto | interpretar
+entrelíneas~Lo que se deduce sin estar escrito | entrelinhas
+subrayar~Marcar lo importante en un texto | sublinhar, destacar
+resumen~Exposición breve de un texto | resumo
+reseña~Crítica breve de una obra | resenha
+prefacio~Texto introductorio de una obra | prefácio
+índice~Lista de contenidos de un libro | índice
+vocabulario~Conjunto de palabras de un texto | vocabulário
+contexto~Circunstancias que rodean un texto | contexto
+análisis~Estudio detallado de una obra | análise
+redacción~Equipo que elabora un medio | redação (equipe)
+corresponsal~Periodista destacado en el extranjero | correspondente
+editorial~Artículo de opinión del medio | editorial
+primicia~Noticia dada antes que por otros | furo de reportagem
+veracidad~Cualidad de ser veraz | veracidade
+fuente~Origen de la información | fonte
+manipulación~Distorsión interesada de la información | manipulação
+difamar~Dañar la reputación de alguien | difamar
+credibilidad~Capacidad de ser creído | credibilidade
+cobertura~Seguimiento que un medio da a un hecho | cobertura
+coyuntura~Situación temporal de un contexto | conjuntura
+panorama~Visión general de una situación | panorama
+controversia~Debate público con posturas enfrentadas | controvérsia
+tendencia~Dirección en que evoluciona algo | tendência
+auge~Momento de máximo desarrollo | auge
+declive~Fase de disminución o pérdida | declínio
+estancamiento~Falta de avance o progreso | estagnação
+acontecimiento~Hecho de relevancia social | acontecimento
+repercusión~Efecto o consecuencia de algo | repercussão
+inminente~Que está a punto de suceder | iminente
+sofisticado~Elegante y complejo | sofisticado
+precisión~Exactitud al expresar algo | precisão
+elocuencia~Capacidad de expresarse con fluidez | eloquência
+matiz~Detalle que aporta precisión | nuance
+argumentar~Razonar para defender una idea | argumentar
+discernir~Distinguir con claridad | discernir
+cuestionar~Poner en duda algo | questionar
+avanzado~De nivel superior | avançado
+perfeccionar~Mejorar hasta alcanzar la excelencia | aperfeiçoar
+autonomía~Capacidad de desenvolverse sin ayuda | autonomia
+Estimado/a Sr./Sra. [apellido]: | Prezado(a) Sr./Sra. [sobrenome],
+Me pongo en contacto con usted para... | Entro em contato para...
+En relación con su correo del [fecha]... | Em relação ao seu e-mail de [data]...
+Le escribo para solicitar información sobre... | Escrevo para solicitar informações sobre...
+Adjunto le envío [documento]. | Segue em anexo [documento].
+Quedo a la espera de su respuesta. | Aguardo sua resposta.
+Atentamente, | Atenciosamente,
+Le agradezco de antemano su atención. | Agradeço desde já pela atenção.
+Lamento las molestias ocasionadas. | Peço desculpas pelo transtorno.
+Aprovecho la ocasión para enviarle un cordial saludo. | Aproveito para enviar uma cordial saudação.
+Le ruego que me confirme la recepción. | Peço que confirme o recebimento.
+Vamos a tratar de llegar a un acuerdo. | Vamos tentar chegar a um acordo.
+Nuestra propuesta es la siguiente... | Nossa proposta é a seguinte...
+Entendemos su postura, pero nos gustaría... | Entendemos sua posição, mas gostaríamos...
+¿Qué margen de negociación tienen? | Que margem de negociação vocês têm?
+Creo que podemos llegar a un punto intermedio. | Acho que podemos chegar a um meio-termo.
+Me temo que eso no es viable. | Receio que isso não seja viável.
+Déjeme consultarlo con el equipo. | Deixe-me consultar a equipe.
+¿Le parece bien si lo cerramos así? | Podemos fechar assim?
+Ambas partes salimos ganando. | Os dois lados saem ganhando.
+Le damos una semana para estudiarlo. | Vocês têm uma semana para avaliar.
+En este trabajo se analiza [tema]. | Neste trabalho analisa-se [tema].
+Según el estudio de [autor]... | Segundo o estudo de [autor]...
+Cabe destacar que... | Vale destacar que...
+Por un lado... por otro lado... | Por um lado... por outro...
+No obstante, los datos sugieren que... | No entanto, os dados sugerem que...
+En conclusión, se puede afirmar que... | Em conclusão, pode-se afirmar que...
+Se trata de un tema complejo. | Trata-se de um tema complexo.
+Este aspecto merece un análisis más profundo. | Este aspecto merece uma análise mais profunda.
+Hay que tener en cuenta el contexto. | É preciso levar em conta o contexto.
+Desde una perspectiva académica... | De uma perspectiva acadêmica...
+¿Hay algún estudio que respalde esa afirmación? | Há algum estudo que sustente essa afirmação?
+Buenos días a todos y gracias por asistir. | Bom dia a todos e obrigado por virem.
+El objetivo de esta presentación es... | O objetivo desta apresentação é...
+Como pueden ver en esta diapositiva... | Como podem ver neste slide...
+Me gustaría profundizar en este punto. | Eu gostaria de aprofundar este ponto.
+Cabe preguntarse si... | Cabe perguntar se...
+Permítanme ilustrarlo con un ejemplo. | Permitam-me ilustrar com um exemplo.
+En resumidas cuentas... | Em resumo...
+Estoy a su disposición para cualquier pregunta. | Estou à disposição para qualquer pergunta.
+Si me permiten añadir algo más... | Se me permitem acrescentar algo...
+Para terminar, quiero agradecerles su atención. | Para terminar, quero agradecer a atenção.
+¿Alguna duda hasta ahora? | Alguma dúvida até agora?
+Me remito a los datos expuestos anteriormente. | Remeto aos dados expostos anteriormente.
+Me considero una persona proactiva y orientada a resultados. | Eu me considero uma pessoa proativa e voltada para resultados.
+Tengo experiencia en el sector de... | Tenho experiência no setor de...
+Uno de mis mayores logros fue... | Uma das minhas maiores conquistas foi...
+Me gustaría formar parte de un equipo como este porque... | Gostaria de fazer parte de uma equipe como esta porque...
+Me considero capaz de asumir nuevos retos. | Eu me considero capaz de assumir novos desafios.
+Entre mis puntos fuertes destacaría... | Entre os meus pontos fortes, destacaria...
+Un área en la que estoy trabajando es... | Uma área em que estou trabalhando é...
+¿Podría darme más detalles sobre las responsabilidades del puesto? | Poderia me dar mais detalhes sobre as responsabilidades do cargo?
+Estoy buscando un entorno donde pueda crecer profesionalmente. | Procuro um ambiente onde possa crescer profissionalmente.
+Agradezco la oportunidad de haber podido conversar con ustedes. | Agradeço a oportunidade de conversar com vocês.
+¿Cuál sería el siguiente paso en el proceso? | Qual seria o próximo passo do processo?
+Tengo un nivel avanzado de inglés y conocimientos de... | Tenho nível avançado de inglês e conhecimentos de...
+Me adapto con facilidad a nuevos entornos de trabajo. | Eu me adapto facilmente a novos ambientes de trabalho.
+En mi anterior puesto me encargaba de... | No meu emprego anterior eu cuidava de...

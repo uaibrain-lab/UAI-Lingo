@@ -53,6 +53,6 @@ assert.match(app,/fr-listen-open/);assert.match(app,/fr-library-media/);assert.m
 assert.match(app,/fr-sound-grade/);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/francais-escuta\.js/);
-assert.match(sw,/uaibrain-linguas-v649-es-20261222-r1/);
+assert.match(sw,/uaibrain-linguas-v650-es-20261222-r1/);
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 console.log('PASS 24 materiais oficiais (9 musicais), 24 oficinas, fonte/tarefa explícitas, gabarito e persistência.');

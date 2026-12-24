@@ -1,0 +1,226 @@
+pulcritud~Esmero y cuidado extremo | esmero, asseio extremo
+prolijidad~Minuciosidad y detalle exhaustivo | prolixidade, minúcia
+virtuosismo~Dominio técnico excepcional | virtuosismo
+magistral~Digno de un maestro | magistral
+impecable~Sin ningún error o defecto | impecável
+depurado~Refinado y perfeccionado | apurado, refinado
+exquisito~De calidad y gusto excelentes | requintado
+consumado~Que ha alcanzado la perfección | consumado
+insuperable~Que no puede ser superado | insuperável
+portentoso~Extraordinario por su magnitud | portentoso
+prosopopeya~Atribución de cualidades humanas a lo inanimado | prosopopeia
+sinécdoque~Designar una parte por el todo o viceversa | sinédoque
+pleonasmo~Redundancia expresiva con fines estilísticos | pleonasmo
+hipérbaton~Alteración del orden lógico de las palabras | hipérbato
+onomatopeya~Palabra que imita un sonido | onomatopeia
+estrofa~Conjunto de versos de un poema | estrofe
+prosaico~Falto de poesía o elevación | prosaico
+lírica~Género poético que expresa sentimientos | lírica
+elegía~Poema de lamento por una pérdida | elegia
+égloga~Poema pastoril idealizado | écloga
+preceptiva~Conjunto de normas de composición literaria | preceptiva (normas literárias)
+solecismo~Error gramatical o sintáctico | solecismo
+barbarismo~Uso incorrecto de una palabra extranjera | barbarismo
+cacofonía~Combinación desagradable de sonidos | cacofonia
+eufonía~Combinación agradable de sonidos | eufonia
+ampuloso~Exageradamente adornado | empolado
+lacónico~Breve y conciso al extremo | lacônico
+grandilocuente~Que habla con excesiva solemnidad | grandiloquente
+sublime~De extraordinaria elevación estética | sublime
+preciosista~Que busca excesivo refinamiento formal | preciosista
+equivalencia~Correspondencia de significado entre lenguas | equivalência
+intraducible~Que no puede traducirse exactamente | intraduzível
+calco~Traducción literal que resulta forzada | decalque
+matiz~Detalle sutil de significado | nuance
+transliterar~Representar los caracteres de un sistema en otro | transliterar
+vertir~Traducir a otra lengua | verter, traduzir
+fidelidad~Exactitud respecto al original | fidelidade
+adaptación~Ajuste cultural de una traducción | adaptação
+giro~Estructura idiomática propia de una lengua | expressão idiomática, construção
+traslación~Acción de trasladar un texto a otra lengua | translação, tradução
+intermediar~Actuar de puente entre dos partes | intermediar
+transigir~Ceder en parte para llegar a un acuerdo | transigir
+conciliador~Que busca poner de acuerdo | conciliador
+terciar~Intervenir para mediar en una discusión | intervir para mediar
+zanjarse~Darse por resuelto un asunto | dar-se por encerrado
+consensuar~Acordar por consenso | acordar por consenso
+saldar~Resolver definitivamente | liquidar, resolver
+disenso~Desacuerdo o discrepancia | dissenso
+avenencia~Acuerdo alcanzado tras negociación | acordo, entendimento
+mediador~Persona que facilita el entendimiento entre partes | mediador
+diacronía~Evolución de un fenómeno a lo largo del tiempo | diacronia
+sincronía~Estudio de una lengua en un momento dado | sincronia
+etimología~Origen y evolución de una palabra | etimologia
+latín vulgar~Variedad hablada del latín de donde derivan las lenguas romances | latim vulgar
+mozárabe~Lengua romance hablada en Al-Ándalus | moçárabe
+Alfonso X~Rey que impulsó la normalización del castellano | Afonso X, o Sábio
+Nebrija~Autor de la primera gramática castellana (1492) | Nebrija (primeiro gramático do castelhano)
+rae~Real Academia Española | RAE (Real Academia Espanhola)
+americanismo~Vocablo propio del español de América | americanismo
+arcaísmo~Palabra o expresión anticuada | arcaísmo
+hispanidad~Comunidad de pueblos de cultura hispánica | hispanidade
+mestizaje~Mezcla de culturas | mestiçagem
+casticismo~Defensa de lo genuinamente español | casticismo
+Generación del 98~Grupo de escritores tras el desastre de 1898 | Geração de 98
+Siglo de Oro~Período de máximo esplendor cultural español | Século de Ouro
+vanguardia~Movimientos artísticos de ruptura | vanguarda
+Quijote~Obra maestra de Cervantes | Dom Quixote
+flamenco~Expresión artística andaluza | flamenco
+iberoamérica~Conjunto de países americanos de habla hispana y portuguesa | Ibero-América
+cervantino~Relativo a Cervantes o a su obra | cervantino
+acuñar~Crear una expresión o término nuevo | cunhar (um termo)
+pergeñar~Bosquejar o idear un texto | engendrar, rascunhar um texto
+hilvanar~Enlazar ideas de forma coherente | alinhavar
+engarzar~Encadenar elementos de forma armoniosa | encadear, engastar
+pulir~Perfeccionar un texto | polir
+esbozo~Versión preliminar de una obra | esboço
+artificio~Recurso elaborado y no natural | artifício
+inusitado~Poco habitual, extraordinario | inusitado
+genuino~Auténtico, no copiado ni falso | genuíno
+plagiar~Copiar una obra ajena | plagiar
+edición~Proceso de preparar un texto para publicar | edição
+imprenta~Técnica de reproducción de textos | imprensa (técnica)
+manuscrito~Texto escrito a mano | manuscrito
+compilar~Reunir textos dispersos en una sola obra | compilar
+reeditar~Volver a publicar con cambios | reeditar
+difusión~Alcance de la distribución de una obra | difusão
+tiraje~Número de ejemplares impresos | tiragem
+prólogo~Texto introductorio de una obra | prólogo
+epílogo~Texto final que cierra una obra | epílogo
+autoedición~Publicación hecha por el propio autor | autopublicação
+gentrificación~Transformación urbana que desplaza a residentes originales | gentrificação
+precarización~Proceso de deterioro de las condiciones laborales | precarização
+brecha~Diferencia o distancia significativa entre grupos | brecha, abismo
+coyuntura~Conjunto de circunstancias del momento | conjuntura
+paradigma~Modelo o patrón de referencia | paradigma
+resiliencia~Capacidad de adaptarse a situaciones adversas | resiliência
+transversal~Que afecta a múltiples áreas o sectores | transversal
+coyuntural~Relativo a las circunstancias del momento | conjuntural
+endémico~Propio y exclusivo de un lugar o situación | endêmico
+mitigar~Reducir la intensidad o gravedad de algo | mitigar
+erradicar~Eliminar completamente algo negativo | erradicar
+fomentar~Promover o impulsar algo | fomentar
+visibilizar~Hacer visible o dar reconocimiento a algo | dar visibilidade
+empoderar~Dar poder o autonomía a un grupo | empoderar
+vulnerabilidad~Cualidad de ser susceptible a daño | vulnerabilidade
+inclusión~Acción de integrar a todos en la sociedad | inclusão
+equidad~Justicia e igualdad de oportunidades | equidade
+culmen~Punto más alto de perfección | auge, ápice
+cenit~Momento de máximo esplendor | zênite
+paradigmático~Que sirve de modelo o ejemplo | paradigmático
+cúspide~Parte más alta, cumbre | cúpula, topo
+plenitud~Estado de desarrollo completo | plenitude
+hito~Acontecimiento muy importante | marco
+consagrarse~Alcanzar reconocimiento definitivo | consagrar-se
+trascendencia~Importancia que va más allá de lo inmediato | transcendência
+sapiencia~Sabiduría profunda | sapiência
+erudición~Conocimiento amplio y profundo | erudição
+epistemología~Rama de la filosofía que estudia el conocimiento | epistemologia
+heurístico~Que sirve para descubrir o inventar | heurístico
+paradigma~Marco teórico de referencia en una disciplina | paradigma
+corroborar~Confirmar con pruebas o argumentos | corroborar
+refutar~Demostrar que algo es falso o incorrecto | refutar
+extrapolar~Aplicar conclusiones de un contexto a otro | extrapolar
+sesgo~Inclinación o distorsión en la interpretación | viés
+rigor~Exactitud y precisión en el método | rigor
+axioma~Proposición evidente que no requiere demostración | axioma
+postulado~Principio que se admite como base de razonamiento | postulado
+disonancia~Falta de armonía o coherencia | dissonância
+consenso~Acuerdo general entre especialistas | consenso
+disertación~Exposición razonada sobre un tema | dissertação, exposição
+escrutinio~Examen detallado y crítico | escrutínio
+verosímil~Que parece verdadero o posible | verossímil
+fidedigno~Digno de fe y crédito | fidedigno
+holístico~Que considera el todo y no solo las partes | holístico
+panhispanismo~Concepción del español como patrimonio común de todos los hispanohablantes | pan-hispanismo
+policéntrico~Que tiene varios centros normativos y no uno solo | policêntrico
+hispanohablante~Persona que tiene el español como lengua materna o habitual | falante de espanhol
+plurilingüismo~Coexistencia de varias lenguas en un mismo territorio | plurilinguismo
+lusofonía~Comunidad de hablantes de portugués | lusofonia
+diglosia~Situación en que dos lenguas coexisten con desigualdad de prestigio | diglossia
+hispanófilo~Persona que siente admiración por la cultura hispánica | hispanófilo
+academicismo~Ortodoxia basada en las normas de las academias de la lengua | academicismo
+demolingüística~Estudio estadístico y demográfico de las lenguas | demolinguística
+cooficialidad~Estatus jurídico de una lengua que es oficial junto con otra | cooficialidade
+normalización~Proceso de dotar a una lengua de presencia plena en todos los ámbitos | normalização
+iberófono~Que habla o pertenece a las lenguas ibéricas | iberófono
+ciberactivista~Persona que milita en causas sociales a través de internet | ciberativista
+hiperconectividad~Estado de conexión permanente a redes digitales | hiperconectividade
+infoxicación~Sobrecarga de información que dificulta el análisis crítico | sobrecarga de informação
+algoritmización~Proceso de someter decisiones a criterios algorítmicos | algoritmização
+posverdad~Distorsión deliberada donde las emociones priman sobre los hechos | pós-verdade
+netiqueta~Conjunto de normas de comportamiento en entornos digitales | netiqueta
+tuitear~Publicar un mensaje en la red social X (antes Twitter) | tuitar
+viralizarse~Difundirse masivamente y con rapidez en internet | viralizar
+hacker~Persona con altos conocimientos informáticos | hacker
+desinformación~Difusión intencionada de información falsa | desinformação
+criptomoneda~Moneda digital descentralizada basada en criptografía | criptomoeda
+ciberacoso~Acoso psicológico ejercido a través de medios digitales | cyberbullying
+taxonomía~Ciencia de la clasificación sistemática | taxonomia
+exhaustividad~Cualidad de completo y minucioso | exaustividade
+devenir~Proceso de cambio o transformación continua | devir
+cosmovisión~Concepción global del mundo y del ser humano | cosmovisão
+dialéctica~Arte de razonar mediante oposición de argumentos | dialética
+hermenéutica~Arte y teoría de la interpretación de textos | hermenêutica
+pormenorizado~Descrito con todo detalle | pormenorizado
+conmensurable~Que puede medirse o compararse | comensurável
+ineluctable~Inevitable, que no se puede eludir | inelutável, inevitável
+inmanente~Inherente, que permanece en la esencia de algo | imanente
+subyacer~Estar por debajo de algo como fundamento | subjazer
+discernir~Distinguir lo esencial de lo accesorio con juicio | discernir
+El español es una lengua policéntrica: ninguna variedad es intrínsecamente superior a otra. | O espanhol é uma língua policêntrica: nenhuma variedade é superior a outra.
+La RAE, en colaboración con la ASALE, vela por la unidad del idioma sin menoscabo de su diversidad. | A RAE, com a ASALE, zela pela unidade do idioma sem prejuízo da diversidade.
+La política lingüística de un país refleja, en última instancia, su modelo de convivencia. | A política linguística de um país reflete, em última instância, seu modelo de convivência.
+El bilingüismo no es un obstáculo, sino una ventaja cognitiva y cultural. | O bilinguismo não é um obstáculo, mas uma vantagem cognitiva e cultural.
+En la era digital, la lengua evoluciona a una velocidad sin precedentes. | Na era digital, a língua evolui numa velocidade sem precedentes.
+El Spanglish no es un error: es la manifestación de una identidad bicultural. | O Spanglish não é um erro: é a manifestação de uma identidade bicultural.
+La inteligencia artificial supone una oportunidad y un riesgo para la diversidad lingüística. | A inteligência artificial é uma oportunidade e um risco para a diversidade linguística.
+Conviene distinguir entre anglicismos funcionales y aquellos que desplazan equivalentes asentados. | Convém distinguir os anglicismos funcionais dos que deslocam equivalentes consolidados.
+La diglosia persiste en muchas comunidades indígenas pese a los avances legislativos. | A diglossia persiste em muitas comunidades indígenas apesar dos avanços legais.
+El futuro del español se dirime tanto en las aulas como en los algoritmos. | O futuro do espanhol se decide tanto nas salas de aula quanto nos algoritmos.
+No debemos confundir la evolución natural de la lengua con el deterioro por dejadez. | Não devemos confundir a evolução natural da língua com a deterioração por desleixo.
+Cada lengua que muere es un universo de conocimiento que desaparece. | Cada língua que morre é um universo de conhecimento que desaparece.
+¿Acaso no es evidente que...? | Acaso não é evidente que...?
+Permítanme esbozar a grandes rasgos... | Permitam-me esboçar em linhas gerais...
+No es baladí señalar que... | Não é irrelevante assinalar que...
+A fuer de ser sincero, he de reconocer que... | Para ser sincero, devo reconhecer que...
+Con ello no hago sino constatar lo que ya muchos advirtieron. | Com isso nada mais faço do que constatar o que muitos já advertiram.
+Este argumento, siendo sólido, adolece de... | Este argumento, embora sólido, carece de...
+Conviene no perder de vista el trasfondo de la cuestión. | Convém não perder de vista o pano de fundo da questão.
+Dicho de otro modo, estamos ante un callejón sin salida. | Em outras palavras, estamos num beco sem saída.
+La clave no reside tanto en... como en... | A chave não está tanto em... quanto em...
+En conciencia, no puedo sino disentir. | Em consciência, só posso discordar.
+De seguir así, las consecuencias serán irreversibles. | Se continuar assim, as consequências serão irreversíveis.
+Sin querer restar mérito a su propuesta... | Sem querer tirar o mérito da sua proposta...
+Me atrevería a aventurar que... | Eu me atreveria a arriscar que...
+No me corresponde a mí juzgar, pero... | Não me cabe julgar, mas...
+Todo apunta a que, en efecto... | Tudo indica que, de fato...
+Salvando las distancias, la situación recuerda a... | Guardadas as proporções, a situação lembra...
+Como bien ha apuntado el Sr. [apellido]... | Como bem assinalou o Sr. [sobrenome]...
+Soy consciente de que mi postura puede resultar controvertida. | Sei que minha posição pode ser controversa.
+Me limitaré a señalar que... | Vou me limitar a assinalar que...
+No sería del todo exacto afirmar que... | Não seria totalmente exato afirmar que...
+En honor a la verdad, debo reconocer que... | A bem da verdade, devo reconhecer que...
+Conviene ser cauto antes de extraer conclusiones precipitadas. | Convém ser cauteloso antes de tirar conclusões precipitadas.
+Las partes acuerdan lo dispuesto en las siguientes cláusulas. | As partes acordam o disposto nas cláusulas seguintes.
+En virtud de lo establecido en el artículo... | Nos termos do artigo...
+El presente documento surtirá efecto a partir de... | O presente documento produzirá efeitos a partir de...
+Queda expresamente prohibido... | Fica expressamente proibido...
+A tenor de lo expuesto, se resuelve... | À vista do exposto, resolve-se...
+En caso de litigio, las partes se someterán a... | Em caso de litígio, as partes se submeterão a...
+Se procederá conforme a derecho. | Proceder-se-á na forma da lei.
+Sin perjuicio de lo anterior... | Sem prejuízo do anterior...
+En cumplimiento de la normativa vigente... | Em cumprimento da legislação vigente...
+El incumplimiento de lo aquí estipulado dará lugar a... | O descumprimento do aqui estipulado implicará...
+A los efectos del presente acuerdo, se entenderá por... | Para os efeitos do presente acordo, entende-se por...
+Asistimos a un cambio de paradigma sin precedentes. | Assistimos a uma mudança de paradigma sem precedentes.
+Esta tendencia, lejos de ser coyuntural, refleja... | Essa tendência, longe de ser conjuntural, reflete...
+Con la debida cautela, podría afirmarse que... | Com a devida cautela, poderia afirmar-se que...
+La ciudadanía demanda, cada vez con más fuerza... | A população exige, cada vez com mais força...
+Se ha generado un debate en torno a la pertinencia de... | Gerou-se um debate sobre a pertinência de...
+Nos encontramos ante una encrucijada histórica. | Estamos diante de uma encruzilhada histórica.
+Convendría replantearse ciertas inercias arraigadas. | Conviria repensar certas inércias arraigadas.
+La sociedad española ha experimentado una evolución notable en... | A sociedade espanhola passou por uma evolução notável em...
+Es menester que reflexionemos sobre... | É necessário refletirmos sobre...
+No se trata de un fenómeno aislado, sino sistémico. | Não se trata de um fenômeno isolado, mas sistêmico.
+El tejido social se ha visto profundamente transformado por... | O tecido social foi profundamente transformado por...

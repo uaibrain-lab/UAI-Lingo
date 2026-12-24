@@ -1,0 +1,191 @@
+alegría~Sentimiento de felicidad o contento | alegria
+tristeza~Estado anímico de pena o aflicción | tristeza
+miedo~Sensación de temor ante un peligro | medo
+rabia~Enfado intenso o ira | raiva
+sorpresa~Reacción ante algo inesperado | surpresa
+vergüenza~Sentimiento de incomodidad o pudor | vergonha
+ilusión~Esperanza o emoción positiva | ilusão, empolgação
+ansiedad~Estado de inquietud o nerviosismo | ansiedade
+alivio~Sensación de tranquilidad tras un problema | alívio
+envidia~Pesar por el bien ajeno | inveja
+desear~Anhelar o querer algo con intensidad | desejar
+esperar~Tener esperanza o aguardar algo | esperar
+anhelar~Desear con vehemencia | ansiar, almejar
+sueño~Aspiración o meta deseada | sonho
+propósito~Intención firme de hacer algo | propósito
+ambición~Deseo intenso de lograr éxito | ambição
+ojalá~Expresión de deseo intenso | tomara
+confiar~Tener fe o seguridad en algo | confiar
+lograr~Conseguir lo que se pretende | conseguir, alcançar
+empresa~Organización dedicada a una actividad económica | empresa
+reunión~Encuentro para tratar un asunto | reunião
+jornada~Tiempo de trabajo diario | jornada de trabalho
+sueldo~Dinero que se cobra por trabajar | salário
+jefe~Persona que dirige a otros en el trabajo | chefe
+compañero~Persona con la que se comparte el trabajo | colega
+solicitar~Pedir formalmente algo | solicitar
+ascenso~Subida de categoría profesional | promoção (de cargo)
+renunciar~Dejar voluntariamente un puesto | pedir demissão
+carrera~Estudios universitarios | faculdade, curso superior
+asignatura~Materia de estudio | matéria, disciplina
+matricularse~Inscribirse en un curso | matricular-se
+beca~Ayuda económica para estudiar | bolsa de estudos
+examen~Prueba para evaluar conocimientos | prova, exame
+aprobar~Superar un examen con éxito | passar (numa prova)
+suspender~No superar un examen | reprovar, ser reprovado
+apuntes~Notas escritas durante el estudio | anotações
+formación~Proceso de adquirir conocimientos | formação
+investigar~Buscar información de forma sistemática | pesquisar
+vivencia~Experiencia personal significativa | vivência
+recuerdo~Memoria de algo vivido | lembrança
+etapa~Período de la vida | etapa, fase
+anecdota~Relato breve de un suceso curioso | história curiosa
+superar~Vencer un obstáculo o dificultad | superar
+fracasar~No conseguir el resultado esperado | fracassar
+arrepentirse~Lamentar haber hecho algo | arrepender-se
+acontecimiento~Suceso importante | acontecimento
+aprendizaje~Proceso de adquirir conocimiento | aprendizado
+cambio~Transformación o modificación | mudança
+éxito~Resultado positivo de una acción | sucesso
+triunfar~Alcanzar el éxito | triunfar
+mérito~Reconocimiento por un esfuerzo | mérito
+esfuerzo~Empleo de energía para lograr algo | esforço
+orgullo~Satisfacción por un logro propio o ajeno | orgulho
+reconocimiento~Aprecio público de un mérito | reconhecimento
+destacar~Sobresalir entre los demás | destacar-se
+superación~Acción de vencer dificultades | superação
+alcanzar~Llegar a conseguir algo | alcançar
+progresar~Avanzar o mejorar | progredir
+periódico~Publicación diaria con noticias | jornal
+reportaje~Trabajo periodístico extenso | reportagem
+titular~Título de una noticia | manchete
+entrevista~Conversación con preguntas a una persona | entrevista
+informar~Comunicar una noticia | informar
+publicar~Difundir una información | publicar
+difundir~Propagar una información | difundir
+acontecimiento~Suceso de relevancia | acontecimento
+rumor~Información no confirmada | boato
+portada~Primera página de una publicación | capa
+ciudadanía~Conjunto de ciudadanos de un país | cidadania (os cidadãos)
+derecho~Facultad reconocida por la ley | direito
+deber~Obligación moral o legal | dever
+convivencia~Vida en común con otros | convivência
+desigualdad~Falta de igualdad entre personas | desigualdade
+solidaridad~Apoyo a causas o personas necesitadas | solidariedade
+manifestación~Protesta colectiva en la calle | manifestação, protesto
+gobierno~Órgano que dirige un país | governo
+impuesto~Tributo que se paga al Estado | imposto
+inmigrante~Persona que llega a otro país para vivir | imigrante
+aspecto~Apariencia exterior de algo o alguien | aspecto, aparência
+rasgo~Característica distintiva | traço
+semejante~Parecido o similar | semelhante
+complexión~Constitución física de una persona | compleição física
+estatura~Altura de una persona | estatura
+personalidad~Conjunto de rasgos psicológicos | personalidade
+carácter~Forma de ser de una persona | temperamento, jeito de ser
+cualidad~Rasgo positivo de una persona | qualidade
+defecto~Imperfección o carencia | defeito
+parecerse~Tener semejanza con alguien | parecer-se
+conocido~Persona de trato superficial | conhecido
+colega~Compañero de profesión | colega de profissão
+pareja~Persona con la que se mantiene una relación | parceiro(a), casal
+vecino~Persona que vive cerca | vizinho
+amistad~Relación de afecto entre amigos | amizade
+confianza~Seguridad en una persona | confiança
+discutir~Debatir o pelear verbalmente | discutir, brigar
+reconciliarse~Restablecer una relación tras un conflicto | reconciliar-se
+apoyar~Brindar ayuda o respaldo | apoiar
+mudarse~Cambiar de vivienda | mudar de casa
+destino~Lugar al que se viaja | destino
+itinerario~Ruta o recorrido planificado | itinerário, roteiro
+equipaje~Maletas y bultos de viaje | bagagem
+aduanas~Control fronterizo | alfândega
+retraso~Demora en la salida o llegada | atraso
+cancelar~Anular una reserva | cancelar
+turista~Persona que viaja por placer | turista
+guía~Persona que orienta a los viajeros | guia
+aventura~Experiencia emocionante o arriesgada | aventura
+casualidad~Hecho fortuito o coincidencia | acaso, coincidência
+imprescindible~Absolutamente necesario | indispensável
+disponible~Que se puede usar o está libre | disponível
+próximo~Cercano en el tiempo | próximo
+previo~Anterior en el tiempo | prévio, anterior
+urgente~Que requiere atención inmediata | urgente
+cotidiano~De cada día, habitual | cotidiano
+imprevisto~Suceso no planeado | imprevisto
+aprovechar~Sacar beneficio de algo | aproveitar
+enfrentarse~Hacer frente a una situación | enfrentar
+opinar~Expresar una opinión | opinar
+parecer~Tener una opinión o impresión | achar, parecer
+criterio~Juicio para formarse una opinión | critério
+punto de vista~Perspectiva desde la que se analiza algo | ponto de vista
+coincidir~Estar de acuerdo | concordar
+discrepar~Tener una opinión diferente | discordar
+postura~Actitud o posición ante un tema | posição, postura
+convencer~Persuadir con razones | convencer
+rechazar~No aceptar una propuesta u opinión | rejeitar
+debatir~Discutir sobre un tema | debater
+argumento~Razón que apoya una opinión | argumento
+evidencia~Prueba que demuestra algo | evidência, prova
+réplica~Respuesta que contradice un argumento | réplica
+turno~Momento asignado para hablar | vez de falar
+intervenir~Tomar parte en una conversación | intervir
+refutar~Rebatir un argumento con razones | refutar
+conclusión~Resolución final de un razonamiento | conclusão
+objetar~Oponer una razón a lo dicho | objetar
+moderar~Dirigir un debate | moderar
+consenso~Acuerdo entre varias partes | consenso
+vocabulario~Conjunto de palabras de una lengua | vocabulário
+expresión~Forma de manifestar ideas | expressão
+fluidez~Capacidad de hablar con soltura | fluência
+comprensión~Capacidad de entender | compreensão
+comunicar~Transmitir información | comunicar
+redactar~Escribir un texto | redigir
+corregir~Señalar y enmendar errores | corrigir
+intermedio~Nivel medio de conocimiento | intermediário
+dominar~Tener un control completo de algo | dominar
+meta~Objetivo que se pretende alcanzar | meta
+¿Diga? / ¿Sí? | Alô?
+Buenos días, le llamo para... | Bom dia, estou ligando para...
+¿Está [nombre]? | O(A) [nome] está?
+Soy [nombre]. | Aqui é [nome].
+Le paso con él/ella. | Vou passar a ligação.
+No se oye bien. | Não dá para ouvir direito.
+¿Puede llamar más tarde? | Pode ligar mais tarde?
+Le devuelvo la llamada enseguida. | Já retorno a ligação.
+¿De parte de quién? | Quem gostaria?
+Un momento, ahora se pone. | Um momento, já vem atender.
+Estoy muy interesado/a en el puesto. | Tenho muito interesse na vaga.
+Tengo experiencia en [campo]. | Tenho experiência em [área].
+Trabajé en [empresa] durante [tiempo]. | Trabalhei na [empresa] durante [tempo].
+¿Cómo describiría la cultura de la empresa? | Como o senhor descreveria a cultura da empresa?
+Domino [idiomas/programas]. | Domino [idiomas/programas].
+Me gusta trabajar en equipo. | Gosto de trabalhar em equipe.
+¿Cuándo sabré algo de la selección? | Quando terei notícias sobre a seleção?
+Gracias por la oportunidad. | Obrigado pela oportunidade.
+Estoy buscando nuevos retos profesionales. | Estou em busca de novos desafios profissionais.
+¿Qué formación ofrecen? | Que treinamento vocês oferecem?
+¿Cuál sería mi día a día en este puesto? | Como seria meu dia a dia neste cargo?
+En mi opinión... | Na minha opinião...
+Yo creo que... | Eu acho que...
+A mí me parece que... | Me parece que...
+No estoy de acuerdo. | Não concordo.
+Tienes toda la razón. | Você tem toda a razão.
+Desde mi punto de vista... | Do meu ponto de vista...
+No lo había pensado así. | Eu não tinha pensado nisso.
+Entiendo lo que dices, pero... | Entendo o que você diz, mas...
+En eso coincido contigo. | Nisso concordo com você.
+A mi juicio, lo mejor sería... | A meu ver, o melhor seria...
+Creo que tienes parte de razón. | Acho que você tem certa razão.
+Personalmente, opino que... | Pessoalmente, acho que...
+Quería pedir cita con el médico. | Eu queria marcar uma consulta médica.
+Me duele [parte del cuerpo]. | Estou com dor de [parte do corpo].
+Tengo fiebre. | Estou com febre.
+No me encuentro bien. | Não estou me sentindo bem.
+¿Tiene cita? | Tem consulta marcada?
+¿Es grave? | É grave?
+Tengo que hacerme un análisis de sangre. | Preciso fazer um exame de sangue.
+¿Cada cuánto tengo que tomar la medicina? | De quanto em quanto tempo tenho que tomar o remédio?
+Soy alérgico/a a [medicamento/sustancia]. | Sou alérgico(a) a [medicamento/substância].
+¿Me puede recetar algo? | Pode me receitar alguma coisa?
+Necesito un volante para el especialista. | Preciso de um encaminhamento para o especialista.

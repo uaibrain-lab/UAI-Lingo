@@ -1,0 +1,377 @@
+A~La letra A; se llama a. | a letra “a”
+B~La letra B; se llama be. | a letra “be”
+C~La letra C; se llama ce. | a letra “ce”
+D~La letra D; se llama de. | a letra “de”
+E~La letra E; se llama e. | a letra “e”
+F~La letra F; se llama efe. | a letra “efe”
+G~La letra G; se llama ge. | a letra “ge”
+H~La letra H; se llama hache y normalmente no se pronuncia. | a letra “hache” (normalmente muda)
+I~La letra I; se llama i. | a letra “i”
+J~La letra J; se llama jota. | a letra “jota”
+K~La letra K; se llama ka. | a letra “ka”
+L~La letra L; se llama ele. | a letra “ele”
+M~La letra M; se llama eme. | a letra “eme”
+N~La letra N; se llama ene. | a letra “ene”
+Ñ~La letra Ñ; se llama eñe y es propia del alfabeto español. | a letra “eñe” (som de “nh”)
+O~La letra O; se llama o. | a letra “o”
+P~La letra P; se llama pe. | a letra “pe”
+Q~La letra Q; se llama cu. | a letra “cu”
+R~La letra R; se llama erre. | a letra “erre”
+S~La letra S; se llama ese. | a letra “ese”
+T~La letra T; se llama te. | a letra “te”
+U~La letra U; se llama u. | a letra “u”
+V~La letra V; se llama uve. | a letra “uve”
+W~La letra W; se llama uve doble. | a letra “uve doble”
+X~La letra X; se llama equis. | a letra “equis”
+Y~La letra Y; se llama ye. | a letra “ye”
+Z~La letra Z; se llama zeta. | a letra “zeta”
+cero~El número 0. | zero
+uno~El número 1. | um
+dos~El número 2. | dois
+tres~El número 3. | três
+cuatro~El número 4. | quatro
+cinco~El número 5. | cinco
+seis~El número 6. | seis
+siete~El número 7. | sete
+ocho~El número 8. | oito
+nueve~El número 9. | nove
+diez~El número 10. | dez
+once~El número 11. | onze
+doce~El número 12. | doze
+trece~El número 13. | treze
+catorce~El número 14. | catorze
+quince~El número 15. | quinze
+dieciséis~El número 16. | dezesseis
+diecisiete~El número 17. | dezessete
+dieciocho~El número 18. | dezoito
+diecinueve~El número 19. | dezenove
+veinte~El número 20. | vinte
+libro~Conjunto de páginas para leer. | livro
+cuaderno~Objeto para escribir notas. | caderno
+bolígrafo~Objeto para escribir con tinta. | caneta
+lápiz~Objeto para escribir o dibujar. | lápis
+página~Cada lado de una hoja en un libro. | página
+palabra~Unidad de lengua con significado. | palavra
+frase~Grupo de palabras con sentido. | frase
+pregunta~Algo que se pide para obtener información. | pergunta
+respuesta~Contestación a una pregunta. | resposta
+ejercicio~Tarea para practicar. | exercício
+hola~Saludo informal | olá
+adiós~Despedida | adeus, tchau
+buenos días~Saludo matutino | bom dia
+buenas tardes~Saludo vespertino | boa tarde
+buenas noches~Saludo nocturno o despedida | boa noite
+hasta luego~Despedida que implica reencuentro | até logo
+hasta mañana~Despedida para el día siguiente | até amanhã
+por favor~Expresión de cortesía para pedir algo | por favor
+gracias~Expresión de agradecimiento | obrigado
+de nada~Respuesta a un agradecimiento | de nada
+perdón~Disculpa por una falta leve | perdão, desculpa
+lo siento~Expresión de disculpa o pesar | sinto muito
+nombre~Palabra que identifica a una persona | nome
+apellido~Nombre de familia | sobrenome
+edad~Años que ha vivido una persona | idade
+nacionalidad~País de origen de una persona | nacionalidade
+llamarse~Tener un nombre determinado | chamar-se
+ser~Verbo que indica identidad o esencia | ser
+tener~Verbo de posesión o edad | ter
+vivir~Residir en un lugar | morar, viver
+presentar~Dar a conocer a una persona | apresentar (alguém)
+encantado~Fórmula de cortesía al conocer a alguien | encantado, prazer (ao conhecer alguém)
+mucho gusto~Expresión de placer al conocer a alguien | muito prazer
+¿cómo te llamas?~Pregunta para saber el nombre | como você se chama?
+español~Originario de España | espanhol
+mexicano~Originario de México | mexicano
+argentino~Originario de Argentina | argentino
+colombiano~Originario de Colombia | colombiano
+chileno~Originario de Chile | chileno
+francés~Originario de Francia | francês
+inglés~Originario de Inglaterra | inglês
+italiano~Originario de Italia | italiano
+alemán~Originario de Alemania | alemão
+japonés~Originario de Japón | japonês
+brasileño~Originario de Brasil | brasileiro
+extranjero~Persona de otro país | estrangeiro
+profesor~Persona que enseña | professor
+médico~Persona que ejerce la medicina | médico
+ingeniero~Persona que aplica la ingeniería | engenheiro
+abogado~Persona que defiende causas legales | advogado
+enfermero~Persona que cuida enfermos | enfermeiro
+cocinero~Persona que prepara alimentos | cozinheiro
+estudiante~Persona que cursa estudios | estudante
+periodista~Persona que trabaja en medios informativos | jornalista
+dependiente~Persona que atiende en una tienda | vendedor, atendente de loja
+arquitecto~Persona que diseña edificios | arquiteto
+policía~Agente del cuerpo de seguridad | policial
+trabajar~Desempeñar una ocupación | trabalhar
+madre~Mujer que ha tenido hijos | mãe
+padre~Hombre que ha tenido hijos | pai
+hermano~Persona con los mismos padres | irmão
+hermana~Persona con los mismos padres (femenino) | irmã
+hijo~Descendiente varón | filho
+hija~Descendiente mujer | filha
+abuelo~Padre de los padres | avô
+abuela~Madre de los padres | avó
+tío~Hermano de los padres | tio
+primo~Hijo del tío o tía | primo
+esposo~Hombre casado | marido, esposo
+sobrino~Hijo del hermano | sobrinho
+alto~De gran estatura | alto
+bajo~De poca estatura | baixo
+gordo~De cuerpo voluminoso | gordo
+delgado~De cuerpo fino | magro
+joven~De poca edad | jovem
+mayor~De edad avanzada | mais velho
+guapo~De aspecto agradable | bonito (pessoa)
+feo~De aspecto poco agradable | feio
+rubio~De pelo de color claro | loiro
+moreno~De pelo o piel oscura | moreno
+pelo~Conjunto de cabellos | cabelo
+ojos~Órgano de la vista | olhos
+rojo~Color como el tomate maduro. | vermelho
+azul~Color como el cielo claro. | azul
+verde~Color como la hierba. | verde
+amarillo~Color como el sol o el limón. | amarelo
+negro~Color muy oscuro. | preto
+blanco~Color como la nieve. | branco
+gris~Color entre blanco y negro. | cinza
+marrón~Color como la madera o el chocolate. | marrom
+naranja~Color como la fruta naranja. | laranja (cor)
+rosa~Color claro entre rojo y blanco. | rosa
+cabeza~Parte superior del cuerpo. | cabeça
+cara~Parte frontal de la cabeza. | rosto
+ojo~Órgano para ver. | olho
+oreja~Parte del cuerpo para oír. | orelha
+nariz~Parte de la cara para oler. | nariz
+boca~Parte de la cara para hablar y comer. | boca
+mano~Parte al final del brazo. | mão
+brazo~Parte del cuerpo desde el hombro hasta la mano. | braço
+pierna~Parte del cuerpo para caminar. | perna
+pie~Parte al final de la pierna. | pé
+camisa~Prenda para la parte superior del cuerpo. | camisa
+camiseta~Prenda informal de manga corta o larga. | camiseta
+pantalones~Prenda que cubre las piernas. | calça
+vestido~Prenda de una pieza, normalmente femenina. | vestido
+falda~Prenda que cubre desde la cintura hacia abajo. | saia
+zapatos~Prenda para los pies. | sapatos
+abrigo~Prenda de exterior para el frío. | casaco (de frio)
+chaqueta~Prenda exterior ligera. | jaqueta
+sombrero~Prenda para cubrir la cabeza. | chapéu
+calcetines~Prenda que cubre los pies dentro del zapato. | meias
+despertarse~Dejar de dormir | acordar
+levantarse~Ponerse de pie al salir de la cama | levantar-se
+ducharse~Lavarse el cuerpo con agua | tomar banho
+desayunar~Tomar la primera comida del día | tomar café da manhã
+vestirse~Ponerse la ropa | vestir-se
+trabajar~Desempeñar una labor | trabalhar
+almorzar~Tomar la comida del mediodía | almoçar
+volver~Regresar al punto de partida | voltar
+cenar~Tomar la última comida del día | jantar
+acostarse~Ir a la cama para dormir | deitar-se
+leer~Pasar la vista por un texto | ler
+descansar~Reposar para recuperar energías | descansar
+hora~Unidad de tiempo de sesenta minutos | hora
+minuto~Unidad de tiempo de sesenta segundos | minuto
+segundo~Unidad básica de tiempo | segundo
+reloj~Instrumento para medir el tiempo | relógio
+mañana~Primera parte del día | manhã
+tarde~Parte del día entre mañana y noche | tarde
+noche~Parte del día sin luz solar | noite
+mediodía~Momento central del día | meio-dia
+medianoche~Momento medio de la noche | meia-noite
+en punto~Hora exacta sin minutos | em ponto
+y media~Treinta minutos pasada la hora | e meia
+y cuarto~Quince minutos pasada la hora | e quinze
+agua~Líquido transparente e incoloro | água
+pan~Alimento hecho de harina y agua | pão
+leche~Líquido blanco producido por mamíferos | leite
+queso~Producto lácteo sólido | queijo
+carne~Tejido muscular de animales para consumo | carne
+pescado~Pez comestible | peixe (como alimento)
+fruta~Alimento dulce de árboles y plantas | fruta
+verdura~Planta comestible de huerta | verdura
+arroz~Cereal en grano muy consumido | arroz
+vino~Bebida alcohólica de uva | vinho
+cerveza~Bebida alcohólica de cebada | cerveja
+huevo~Cuerpo redondeado de aves, alimento | ovo
+cine~Lugar donde se proyectan películas | cinema
+teatro~Lugar donde se representan obras | teatro
+parque~Zona verde pública | parque
+playa~Orilla del mar | praia
+deporte~Actividad física reglamentada | esporte
+música~Arte de combinar sonidos | música
+leer~Interpretar un texto escrito | ler
+bailar~Mover el cuerpo al ritmo de la música | dançar
+correr~Desplazarse rápidamente a pie | correr
+nadar~Desplazarse en el agua | nadar
+viajar~Desplazarse a otro lugar | viajar
+descansar~Reposar para recuperar fuerzas | descansar
+supermercado~Tienda grande de alimentos | supermercado
+farmacia~Establecimiento que vende medicinas | farmácia
+hospital~Centro de atención médica | hospital
+banco~Institución financiera | banco (instituição)
+estación~Lugar de parada de transportes | estação
+aeropuerto~Instalación para vuelos | aeroporto
+museo~Edificio que exhibe obras de arte | museu
+restaurante~Local donde se sirven comidas | restaurante
+biblioteca~Lugar con libros para consulta | biblioteca
+iglesia~Templo religioso cristiano | igreja
+plaza~Espacio abierto en una ciudad | praça
+calle~Vía pública entre edificios | rua
+derecha~Lado opuesto al izquierdo | direita
+izquierda~Lado opuesto al derecho | esquerda
+recto~En línea recta, sin desviarse | reto, em frente
+cerca~A poca distancia | perto
+lejos~A gran distancia | longe
+aquí~En este lugar | aqui
+allí~En aquel lugar | ali
+cruzar~Atravesar una vía | atravessar
+doblar~Girar en una dirección | virar, dobrar
+seguir~Continuar en una dirección | seguir
+esquina~Ángulo de una calle | esquina
+semáforo~Aparato que regula el tráfico | semáforo
+casa~Lugar donde vive una persona o familia. | casa
+piso~Vivienda en un edificio. | apartamento
+habitación~Espacio dentro de una casa. | cômodo, quarto
+cocina~Lugar donde se prepara la comida. | cozinha
+baño~Habitación para lavarse. | banheiro
+salón~Habitación para descansar o recibir visitas. | sala
+dormitorio~Habitación para dormir. | quarto de dormir
+mesa~Mueble con superficie plana. | mesa
+silla~Mueble para sentarse. | cadeira
+cama~Mueble para dormir. | cama
+coche~Vehículo de motor para pocas personas | carro
+autobús~Vehículo grande de transporte público | ônibus
+tren~Medio de transporte sobre raíles | trem
+metro~Ferrocarril subterráneo urbano | metrô
+avión~Vehículo que vuela | avião
+bicicleta~Vehículo de dos ruedas a pedales | bicicleta
+taxi~Vehículo de alquiler con conductor | táxi
+barco~Embarcación para navegar | barco
+conducir~Manejar un vehículo | dirigir
+volar~Desplazarse por el aire | voar
+billete~Documento que acredita un pago de viaje | passagem, bilhete
+parada~Lugar donde se detiene el transporte | ponto, parada
+sol~Estrella que da luz y calor a la Tierra | sol
+lluvia~Agua que cae de las nubes | chuva
+nieve~Agua congelada en copos | neve
+viento~Aire en movimiento | vento
+nube~Masa de vapor en el cielo | nuvem
+calor~Temperatura elevada | calor
+frío~Temperatura baja | frio
+temperatura~Grado de calor o frío | temperatura
+primavera~Estación entre invierno y verano | primavera
+verano~Estación más calurosa | verão
+otoño~Estación entre verano e invierno | outono
+invierno~Estación más fría | inverno
+lunes~Primer día laboral de la semana. | segunda-feira
+martes~Día de la semana después del lunes. | terça-feira
+miércoles~Día de la semana entre martes y jueves. | quarta-feira
+jueves~Día de la semana después del miércoles. | quinta-feira
+viernes~Día de la semana antes del sábado. | sexta-feira
+sábado~Día del fin de semana. | sábado
+domingo~Último día de la semana. | domingo
+enero~Primer mes del año. | janeiro
+febrero~Segundo mes del año. | fevereiro
+marzo~Tercer mes del año. | março
+abril~Cuarto mes del año. | abril
+mayo~Quinto mes del año. | maio
+junio~Sexto mes del año. | junho
+julio~Séptimo mes del año. | julho
+agosto~Octavo mes del año. | agosto
+septiembre~Noveno mes del año. | setembro
+octubre~Décimo mes del año. | outubro
+noviembre~Undécimo mes del año. | novembro
+diciembre~Duodécimo mes del año. | dezembro
+hoy~El día actual. | hoje
+mañana~El día después de hoy. | amanhã
+ayer~El día antes de hoy. | ontem
+fecha~Día, mes y año de un evento. | data
+persona~Individuo de la especie humana | pessoa
+amigo~Persona con la que se tiene amistad | amigo
+casa~Edificio para habitar | casa
+escuela~Institución de enseñanza | escola
+trabajo~Ocupación laboral | trabalho
+familia~Grupo de personas emparentadas | família
+tiempo~Duración de las cosas | tempo
+dinero~Medio de pago | dinheiro
+comprar~Adquirir algo a cambio de dinero | comprar
+hablar~Expresarse con palabras | falar
+entender~Comprender algo | entender
+escribir~Representar palabras con letras | escrever
+¡Hola! | Olá!
+Buenos días. | Bom dia.
+Buenas tardes. | Boa tarde.
+Buenas noches. | Boa noite.
+¿Qué tal? | E aí, tudo bem?
+¿Cómo estás? | Como você está?
+¿Cómo está? | Como o senhor está?
+Bien, gracias. ¿Y tú? | Bem, obrigado. E você?
+Muy bien, ¿y usted? | Muito bem, e o senhor?
+Mucho gusto. | Muito prazer.
+Encantado/a. | Encantado(a).
+Me llamo [nombre]. | Meu nome é [nome].
+Soy de [país/ciudad]. | Sou de [país/cidade].
+¡Hasta luego! | Até logo!
+Adiós. | Adeus.
+¡Chao! | Tchau!
+¡Nos vemos! | Até mais!
+Cuídate. | Se cuida.
+Que tengas buen día. | Tenha um bom dia.
+¿De dónde eres? | De onde você é?
+Perdona, ¿cómo te llamas? | Desculpe, como você se chama?
+¿Me puedes ayudar, por favor? | Pode me ajudar, por favor?
+¿Puedes repetir, por favor? | Pode repetir, por favor?
+No entiendo. | Não entendo.
+¿Puedes hablar más despacio? | Pode falar mais devagar?
+¿Cómo se dice [palabra] en español? | Como se diz [palavra] em espanhol?
+¿Qué significa [palabra]? | O que significa [palavra]?
+Perdona, no lo sé. | Desculpe, não sei.
+Disculpa / Disculpe. | Com licença / Desculpe.
+Lo siento. | Sinto muito.
+No pasa nada. | Não foi nada.
+Muchas gracias. | Muito obrigado.
+De nada. | De nada.
+No hay de qué. | Não há de quê.
+Por favor. | Por favor.
+Gracias de antemano. | Obrigado desde já.
+Con permiso. | Com licença.
+¿Qué hora es? | Que horas são?
+Es la una. | É uma hora.
+Son las [hora]. | São [hora].
+Son las [hora] y media. | São [hora] e meia.
+Son las [hora] y cuarto. | São [hora] e quinze.
+Son las [hora] menos cuarto. | São quinze para as [hora].
+La reunión es a las [hora]. | A reunião é às [hora].
+¿Cuánto cuesta? | Quanto custa?
+Cuesta [cantidad] euros. | Custa [quantia] euros.
+¿Me trae la cuenta, por favor? | Pode me trazer a conta, por favor?
+Son [cantidad] euros con [céntimos]. | São [quantia] euros e [centavos].
+¿Aceptan tarjeta? | Aceitam cartão?
+Quería [producto], por favor. | Eu queria [produto], por favor.
+¿Cuánto cuesta esto? | Quanto custa isto?
+¿Tienen esto en [color/talla]? | Vocês têm isto em [cor/tamanho]?
+Me lo llevo. | Vou levar.
+Solo estoy mirando, gracias. | Só estou olhando, obrigado.
+¿Me lo puedo probar? | Posso experimentar?
+Me queda grande / pequeño. | Ficou grande / pequeno em mim.
+Es demasiado caro. | É caro demais.
+¿Puedo pagar con tarjeta? | Posso pagar com cartão?
+¿Me da una bolsa, por favor? | Pode me dar uma sacola, por favor?
+¿Me puede dar un recibo? | Pode me dar um recibo?
+¿Tienen más modelos? | Vocês têm mais modelos?
+Prefiero el azul. | Prefiro o azul.
+Disculpe, ¿dónde está [lugar]? | Com licença, onde fica [lugar]?
+¿Cómo se va a [lugar]? | Como se vai até [lugar]?
+¿Está lejos de aquí? | É longe daqui?
+Gira a la derecha. | Vire à direita.
+Gira a la izquierda. | Vire à esquerda.
+Sigue todo recto. | Siga em frente.
+Está a la derecha. | Fica à direita.
+Está a la izquierda. | Fica à esquerda.
+Está al lado de [lugar]. | Fica ao lado de [lugar].
+Está enfrente de [lugar]. | Fica em frente a [lugar].
+Está cerca de [lugar]. | Fica perto de [lugar].
+Cruza la calle. | Atravesse a rua.
+Toma la primera a la derecha. | Pegue a primeira à direita.
+Está a cinco minutos andando. | Fica a cinco minutos a pé.
