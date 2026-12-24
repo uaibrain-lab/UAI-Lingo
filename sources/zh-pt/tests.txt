@@ -1,0 +1,462 @@
+@a1-1-T
+你好！我叫王明。他叫李华，是我的朋友。我们都很好。老师，您好！认识您很高兴。我学汉语，他学英语。再见！
+? Como se chama o amigo? | Li Hua | Wang Ming | Zhang Wei | Wang Hua => 他叫李华
+? O que o narrador estuda? | Chinês | Inglês | Francês | Música => 我学汉语
+@a1-1-D
+学生: 老师，早上好！
+老师: 早上好。你叫什么名字？
+学生: 我叫玛丽。
+老师: 玛丽，请坐。
+? Que cumprimento o aluno usa? | Bom dia | Boa noite | Até logo | Obrigado => 早上好
+? O que o professor pede no fim? | Que ela se sente | Que saia | Que repita | Que escreva => 请坐
+@a1-2-T
+这是我的朋友大卫。他是美国人，今年二十五岁。他不是老师，是医生。他在上海的医院工作。他会说一点儿汉语。
+? Qual é a profissão de David? | Médico | Professor | Estudante | Cozinheiro => 是医生
+? Quantos anos ele tem? | 25 | 20 | 52 | 15 => 今年二十五岁
+@a1-2-D
+李老师: 你是哪国人？
+安东: 我是俄罗斯人。
+李老师: 你做什么工作？
+安东: 我是工程师。
+? De onde é Anton? | Da Rússia | Da França | Do Japão | Do Brasil => 我是俄罗斯人
+? Em que ele trabalha? | É engenheiro | É médico | É aluno | É vendedor => 我是工程师
+@a1-3-T
+我们学校上午八点上课，十一点半下课。星期二下午没有课。星期六和星期天我们休息。我的生日是十月三号。
+? A que horas começam as aulas? | Às oito | Às onze | Às dez | Às três => 八点上课
+? Quando é o aniversário? | 3 de outubro | 10 de março | 3 de janeiro | 13 de outubro => 我的生日是十月三号
+@a1-3-D
+小红: 现在几点了？
+小刚: 两点一刻。
+小红: 电影几点开始？
+小刚: 三点。我们还有时间。
+? Que horas são? | Duas e quinze | Duas e meia | Três | Doze e quinze => 两点一刻
+? A que horas começa o filme? | Às três | Às duas | Às quatro | Às cinco => 三点
+@a1-4-T
+我的房间里有一张桌子和两把椅子。书在桌子上，书包在椅子下面。窗户外边有一棵大树。我很喜欢这个房间。
+? Onde está o livro? | Em cima da mesa | Embaixo da cadeira | Na mochila | Na janela => 书在桌子上
+? O que há do lado de fora da janela? | Uma árvore grande | Um carro | Um rio | Uma loja => 有一棵大树
+@a1-4-D
+客人: 请问，洗手间在哪里？
+服务员: 在二楼。
+客人: 电梯在哪儿？
+服务员: 电梯在右边。
+? Onde fica o banheiro? | No segundo andar | No térreo | Do lado de fora | No porão => 在二楼
+? Onde está o elevador? | À direita | À esquerda | Atrás | Lá fora => 电梯在右边
+@a1-5-T
+我爸爸每天坐地铁上班。妈妈在家工作。晚上我们一起吃晚饭，然后看电视。周末爸爸做饭，我洗碗。
+? Como o pai vai trabalhar? | De metrô | De ônibus | A pé | De carro => 坐地铁上班
+? O que o narrador faz no fim de semana? | Lava a louça | Cozinha | Trabalha | Viaja => 我洗碗
+@a1-5-D
+小李: 你晚上做什么？
+小王: 我学习汉语。
+小李: 你几点睡觉？
+小王: 十一点左右。
+? O que Xiao Wang faz à noite? | Estuda chinês | Vê TV | Trabalha | Joga bola => 我学习汉语
+? Quando vai dormir? | Por volta das onze | Às dez | À meia-noite | Às nove => 十一点左右
+@a1-6-T
+北京的冬天很冷，但是常常有太阳。夏天很热，也下雨。我最喜欢秋天，因为天气很舒服，树叶很好看。
+? Como é o inverno de Pequim? | Frio, mas com sol frequente | Quente | Sempre chuvoso | Ameno => 冬天很冷，但是常常有太阳
+? Qual é a estação preferida? | Outono | Verão | Inverno | Primavera => 我最喜欢秋天
+@a1-6-D
+阿美: 你喜欢喝茶还是咖啡？
+大伟: 我喜欢喝茶。
+阿美: 你喜欢吃辣的吗？
+大伟: 不太喜欢。
+? O que Dawei prefere beber? | Chá | Café | Suco | Água => 我喜欢喝茶
+? Ele gosta de comida apimentada? | Não muito | Adora | Só no inverno | Não respondeu => 不太喜欢
+@a1-7-T
+我去商店买东西。我买了三本书和两支笔。一本书二十块，一支笔五块。我给了他一百块钱。他找我三十块。
+? Quantos livros comprou? | Três | Dois | Cinco | Um => 三本书
+? Quanto recebeu de troco? | 30 yuans | 20 yuans | 100 yuans | 5 yuans => 他找我三十块
+@a1-7-D
+服务员: 您要点什么？
+顾客: 请给我一碗米饭和一个菜。
+服务员: 喝什么？
+顾客: 一杯水就可以了。
+? Que comida o cliente pede? | Uma tigela de arroz e um prato | Uma sopa | Macarrão | Só frutas => 一碗米饭和一个菜
+? O que vai beber? | Um copo de água | Chá | Cerveja | Nada => 一杯水就可以了
+@a2-1-T
+去年我第一次去了成都。我看见了大熊猫，还喝了很多茶。那里的菜很辣，我吃了一次就喜欢上了。我还想再去。
+? O que a pessoa viu em Chengdu? | Pandas | O mar | Neve | A Muralha => 我看见了大熊猫
+? O que achou da comida apimentada? | Gostou logo na primeira vez | Detestou | Não provou | Passou mal => 吃了一次就喜欢上了
+@a2-1-D
+小东: 你吃过北京烤鸭吗？
+玛丽: 吃过两次。
+小东: 你学过书法吗？
+玛丽: 还没学过，很想试试。
+? Quantas vezes Mary comeu pato laqueado? | Duas | Uma | Nenhuma | Três => 吃过两次
+? E caligrafia? | Ainda não estudou, mas quer | Estudou anos | Não quer | É professora => 还没学过，很想试试
+@a2-2-T
+明年我准备去中国留学。我想住在学校的宿舍里，这样上课方便。爸爸妈妈打算暑假来看我。现在我每天练习听力。
+? O que a pessoa prepara para o ano que vem? | Estudar na China | Casar | Abrir uma loja | Voltar ao Brasil => 明年我准备去中国留学
+? Quando os pais pretendem visitar? | Nas férias de verão | No Ano Novo | No mês que vem | Nunca => 打算暑假来看我
+@a2-2-D
+老张: 晚上一起吃饭怎么样？
+小刘: 不好意思，我约了朋友。
+老张: 那明天中午呢？
+小刘: 可以，十二点在门口见。
+? Por que Xiao Liu não pode à noite? | Já combinou com um amigo | Vai trabalhar | Está doente | Não tem fome => 我约了朋友
+? Onde e quando se encontrarão? | Na porta, ao meio-dia | No restaurante, à noite | Na estação, às dez | Em casa, à uma => 十二点在门口见
+@a2-3-T
+这几天工作太多，所以我很累。虽然累，但是同事们都很热心，常常帮助我。昨天完成了任务，我高兴极了。
+? Por que está cansado? | Muito trabalho | Dormiu mal por doença | Viajou | Fez esporte => 工作太多，所以我很累
+? Como são os colegas? | Prestativos | Frios | Barulhentos | Ausentes => 同事们都很热心
+@a2-3-D
+妈妈: 你怎么不高兴？
+儿子: 因为比赛输了。
+妈妈: 输了没关系，你已经很努力了。
+儿子: 可是我还是觉得很难过。
+? Por que o filho está triste? | Perdeu a competição | Tirou nota baixa | Brigou com um amigo | Está doente => 因为比赛输了
+? O que a mãe valoriza? | O esforço dele | A vitória | O prêmio | O treinador => 你已经很努力了
+@a2-4-T
+在考场里，手机必须关机，不能和别人说话。可以喝水，但是不可以吃东西。考试结束以后才能离开教室。
+? O que é permitido na sala de prova? | Beber água | Comer | Usar o celular | Conversar => 可以喝水
+? Quando se pode sair? | Depois que a prova terminar | A qualquer hora | Após dez minutos | Quando quiser beber => 考试结束以后才能离开教室
+@a2-4-D
+病人: 医生，我可以运动吗？
+医生: 这个星期不要跑步，可以散步。
+病人: 药要吃多久？
+医生: 必须吃完五天。
+? Que atividade é liberada? | Caminhar | Correr | Nadar | Levantar peso => 可以散步
+? Por quanto tempo tomar o remédio? | Cinco dias completos | Uma semana | Só hoje | Até melhorar => 必须吃完五天
+@a2-5-T
+这两个手机，黑色的比白色的贵一点儿，可是电池更好。白色的没有黑色的那么重。我想了很久，最后买了白色的。
+? Qual celular é mais caro? | O preto | O branco | Custam igual | Nenhum => 黑色的比白色的贵一点儿
+? Qual a pessoa comprou? | O branco | O preto | Os dois | Nenhum => 最后买了白色的
+@a2-5-D
+丈夫: 坐飞机还是坐高铁？
+妻子: 高铁比飞机便宜。
+丈夫: 可是慢多了。
+妻子: 时间差不多，机场太远了。
+? Que vantagem a esposa vê no trem? | É mais barato | É bem mais rápido | É mais confortável | Sai de casa => 高铁比飞机便宜
+? Por que o tempo acaba parecido? | O aeroporto é longe | O avião atrasa sempre | O trem é lento | Há greve => 机场太远了
+@a2-6-T
+天气变暖了，公园里的花都开了。老人们在打太极拳，孩子们正在放风筝。我拍了几张照片，发给了妈妈。
+? O que as crianças estão fazendo? | Empinando pipa | Praticando tai chi | Nadando | Dormindo => 孩子们正在放风筝
+? O que a pessoa fez com as fotos? | Mandou para a mãe | Apagou | Imprimiu | Vendeu => 发给了妈妈
+@a2-6-D
+姐姐: 你看见我的眼镜了吗？
+弟弟: 没看见。你找到钱包了没有？
+姐姐: 钱包找到了，眼镜还没找到。
+弟弟: 你头上戴的是什么？
+? O que a irmã já achou? | A carteira | Os óculos | O celular | As chaves => 钱包找到了
+? Onde estão os óculos, afinal? | Na cabeça dela | Na carteira | Com o irmão | Na mesa => 你头上戴的是什么
+@a2-7-T
+图书馆在学校南边。从宿舍出发，往东走五分钟，过了桥就到了。第一次去的人可以请前台帮忙办借书卡。
+? Depois de atravessar o quê se chega? | A ponte | A praça | O portão | A rua principal => 过了桥就到了
+? Quem ajuda a fazer o cartão? | O balcão de atendimento | Um colega de quarto | O professor | Ninguém => 请前台帮忙办借书卡
+@a2-7-D
+顾客: 我可以试一下这件衣服吗？
+店员: 当然可以，试衣间在里面。
+顾客: 有点儿小，有大一号的吗？
+店员: 我帮您拿过来。
+? Qual é o problema da roupa? | Está um pouco pequena | É cara | Está grande | A cor é feia => 有点儿小
+? O que a vendedora faz? | Vai buscar um número maior | Dá desconto | Diz que acabou | Manda voltar amanhã => 我帮您拿过来
+@b1-1-T
+很多人觉得学汉字太难，我的看法不一样。汉字虽然多，但是常用的部分有规律。只要找到方法，学起来其实很有意思。
+? Qual é a posição do autor? | Aprender caracteres pode ser interessante | É impossível | Não vale a pena | Só crianças conseguem => 学起来其实很有意思
+? O que ele diz sobre os caracteres comuns? | Têm regularidades | São todos iguais | São poucos demais | Não têm lógica => 常用的部分有规律
+@b1-1-D
+甲: 你为什么不买车？
+乙: 我觉得没必要。
+甲: 有车不是更方便吗？
+乙: 对我来说停车太麻烦，地铁反而方便。
+? Qual é a opinião de B? | Não vê necessidade de carro | Quer comprar logo | Prefere moto | Não sabe => 我觉得没必要
+? Qual incômodo ele cita? | Estacionar | O preço da gasolina | Os seguros | Dirigir à noite => 停车太麻烦
+@b1-2-T
+上大学的时候，我和同学组织过一次旅行。出发那天突然下大雨，车也晚点了。我们一边等一边唱歌，现在想起来还是很开心。
+? Que imprevistos houve? | Chuva forte e atraso do ônibus | Perda das passagens | Doença de um colega | Hotel lotado => 突然下大雨，车也晚点了
+? O que fizeram esperando? | Cantaram | Voltaram para casa | Estudaram | Dormiram => 一边等一边唱歌
+@b1-2-D
+记者: 您是怎么开始做面包的？
+师傅: 一开始只是为了家里人。
+记者: 后来呢？
+师傅: 邻居尝了都说好，我就开了这家店。
+? Para quem começou a fazer pão? | Para a família | Para um hotel | Para vender | Para um concurso => 只是为了家里人
+? O que o levou a abrir a loja? | Os elogios dos vizinhos | Uma herança | O desemprego do filho | Um curso => 邻居尝了都说好
+@b1-3-T
+如果你想提高睡眠质量，我建议晚饭别吃得太饱，下午以后少喝咖啡。与其躺在床上玩手机，不如看几页书。
+? O que evitar à tarde? | Café | Água | Frutas | Leitura => 下午以后少喝咖啡
+? O que é melhor que mexer no celular na cama? | Ler algumas páginas | Ver TV | Comer | Fazer exercício pesado => 不如看几页书
+@b1-3-D
+小赵: 我不知道该选哪个工作。
+朋友: 一个钱多，一个离家近，是吧？
+小赵: 对。
+朋友: 你还是先想想自己最看重什么。
+? Quais são as opções? | Um paga mais e o outro é perto de casa | Os dois pagam igual | Um é no exterior | Um é temporário => 一个钱多，一个离家近
+? O que o amigo aconselha? | Pensar no que mais valoriza | Escolher o dinheiro | Recusar os dois | Perguntar aos pais => 先想想自己最看重什么
+@b1-4-T
+要是周末天气好，我们就去郊外露营；要是下雨，就改去博物馆。无论去哪儿，都得提前在网上预订。
+? O que farão se chover? | Ir ao museu | Acampar | Ficar em casa | Ir à praia => 要是下雨，就改去博物馆
+? O que é necessário em qualquer caso? | Reservar antes pela internet | Levar barraca | Alugar carro | Acordar tarde => 提前在网上预订
+@b1-4-D
+员工: 经理，如果客户不同意怎么办？
+经理: 只要价格合理，他们应该会接受。
+员工: 万一还是不行呢？
+经理: 那就延长保修时间。
+? De que depende a aceitação? | De o preço ser razoável | Do prazo de entrega | Do tamanho da empresa | Do contrato antigo => 只要价格合理
+? Qual é o plano B? | Estender a garantia | Baixar pela metade | Desistir | Trocar de cliente => 那就延长保修时间
+@b1-5-T
+在别人家做客时，可以说“麻烦您了”。想拒绝邀请时，很多人不直接说“不去”，而是说“我看情况吧”，听起来比较客气。
+? O que se diz ao ser visita? | Uma frase pelo incômodo causado | "Não vou" | "Vejo depois" | Nada => 麻烦您了
+? Como se recusa com delicadeza? | Dizendo que vai depender | Dizendo "não vou" | Sumindo | Aceitando e faltando => 我看情况吧
+@b1-5-D
+王阿姨: 再吃一点儿吧，别客气。
+小马: 真的吃不下了，您做得太好吃了。
+王阿姨: 那喝杯茶。
+小马: 好的，谢谢您，就一小杯。
+? Como Xiao Ma recusa mais comida? | Diz que não cabe e elogia | Diz que não gostou | Levanta e sai | Aceita calado => 真的吃不下了，您做得太好吃了
+? O que ele aceita? | Uma xicarazinha de chá | Sobremesa | Mais arroz | Vinho => 就一小杯
+@b1-6-T
+我们小区的老人每天早上在广场上锻炼，晚上跳广场舞。有些邻居觉得声音太大，社区开会以后，决定九点以前结束。
+? Qual foi a reclamação? | Barulho alto demais | Sujeira | Falta de luz | Estacionamento => 有些邻居觉得声音太大
+? O que se decidiu? | Terminar antes das nove | Proibir a dança | Mudar para outra cidade | Cobrar taxa => 决定九点以前结束
+@b1-6-D
+外国学生: 为什么送礼的时候不送钟？
+中国朋友: 因为“送钟”听起来像“送终”。
+外国学生: 原来是发音的问题。
+中国朋友: 对，不过年轻人没那么在意了。
+? Por que não se presenteia relógio? | O som lembra uma despedida de morte | É caro | É pesado | Quebra fácil => 听起来像“送终”
+? E os jovens? | Já não ligam tanto | Seguem à risca | Criaram a regra | Não dão presentes => 年轻人没那么在意了
+@b1-7-T
+先把文件保存好，再重新启动电脑。如果问题还在，就检查一下网线有没有插紧。这些都试过了还不行，请联系技术部。
+? O que fazer antes de reiniciar? | Salvar os arquivos | Tirar da tomada | Ligar para o técnico | Apagar tudo => 先把文件保存好
+? Quando chamar o suporte? | Depois que tudo isso falhar | Logo de início | Só na semana seguinte | Nunca => 这些都试过了还不行
+@b1-7-D
+房客: 厨房的水管漏水了。
+房东: 你先把总开关关上。
+房客: 关好了，地上的水怎么办？
+房东: 擦干净，我下午带人过去修。
+? Qual é o problema? | O cano da cozinha vaza | Falta luz | A porta não fecha | O gás acabou => 水管漏水了
+? Quando o senhorio vai? | À tarde | Agora mesmo | Na próxima semana | Não vai => 我下午带人过去修
+@b2-1-T
+有人主张城市中心应该禁止私家车。这样做固然能改善空气，但对行动不便的人未必公平。因此，与其一刀切，不如分时段限行。
+? Que benefício se reconhece? | Melhorar o ar | Baratear o ônibus | Criar empregos | Aumentar o comércio => 固然能改善空气
+? O que o autor propõe? | Restringir por horários | Proibir totalmente | Liberar tudo | Cobrar de todos igualmente => 不如分时段限行
+@b2-1-D
+主持人: 您反对延长营业时间吗？
+代表: 我并不反对，只是认为应该先听听员工的意见。
+主持人: 如果大部分员工同意呢？
+代表: 那就要保证加班费到位。
+? Qual é a posição inicial do representante? | Ouvir antes os funcionários | Ser totalmente contra | Aprovar sem condições | Não opinar => 应该先听听员工的意见
+? Se a maioria concordar, o que exige? | Pagamento de horas extras | Mais férias | Menos clientes | Uma nova votação => 保证加班费到位
+@b2-2-T
+尊敬的客户：您反映的问题我们已经收到。经核实，延误是由于仓库系统故障造成的。我们将在三个工作日内重新发货，并免除运费。
+? Qual foi a causa do atraso? | Falha no sistema do armazém | Endereço errado | Greve | Pagamento pendente => 仓库系统故障
+? Que compensação se oferece? | Frete grátis | Reembolso total | Um brinde | Desconto na próxima compra => 免除运费
+@b2-2-D
+同事甲: 明天的会议能不能改到下午？
+同事乙: 客户上午的飞机，下午可能赶不上。
+同事甲: 那改成视频会议呢？
+同事乙: 可以，我发邮件确认一下。
+? Por que mudar para a tarde é arriscado? | O cliente voa de manhã | A sala está ocupada | O chefe folga | Não há internet => 客户上午的飞机
+? Qual é a solução combinada? | Reunião por vídeo, confirmada por e-mail | Cancelar | Ir ao aeroporto | Adiar um mês => 改成视频会议
+@b2-3-T
+照目前的趋势，这座城市的老年人口十年后恐怕会增加一倍。当然，预测未必准确，但提前规划总比临时应付强。
+? O que provavelmente ocorrerá em dez anos? | Dobrar a população idosa | Sumir a população jovem | Cair o preço das casas | Fechar os hospitais => 老年人口十年后恐怕会增加一倍
+? Qual é a recomendação implícita? | Planejar com antecedência | Ignorar previsões | Esperar acontecer | Mudar de cidade => 提前规划总比临时应付强
+@b2-3-D
+甲: 看他的样子，考试多半没考好。
+乙: 不一定吧，他本来就不爱笑。
+甲: 可他连午饭都没吃。
+乙: 那倒是有点儿反常。
+? O que A supõe? | Que ele provavelmente foi mal | Que passou com folga | Que está apaixonado | Que viajou => 多半没考好
+? O que B acaba admitindo? | Não comer é um pouco estranho | Ele sempre pula o almoço | A prova foi adiada | Ele sorriu => 那倒是有点儿反常
+@b2-4-T
+由于连续干旱，今年粮食产量明显下降，进而带动价格上涨。政府一方面发放补贴，另一方面鼓励节水灌溉技术。
+? O que causou a queda da produção? | Seca prolongada | Enchentes | Pragas importadas | Falta de agricultores => 由于连续干旱
+? Além de subsídios, o que o governo faz? | Incentiva irrigação econômica | Proíbe exportar | Fecha mercados | Aumenta impostos => 鼓励节水灌溉技术
+@b2-4-D
+学生: 限塑令为什么效果有限？
+老师: 一是替代品成本高，二是监管难以覆盖小商贩。
+学生: 那是不是政策没有用？
+老师: 不能这么说，大型超市的用量确实降了。
+? Quais são os dois obstáculos? | Substitutos caros e fiscalização difícil | Falta de lei e de plástico | Turistas e chuva | Preço baixo e excesso de fiscais => 替代品成本高
+? A política falhou por completo? | Não; o uso caiu nos grandes supermercados | Sim | Ainda não começou | Só piorou => 大型超市的用量确实降了
+@b2-5-T
+他嘴上说不在乎，可一提起那件事，脸色就变了。我们当朋友的，与其追问到底，倒不如陪他坐一会儿。
+? O que revela o verdadeiro sentimento dele? | A mudança no rosto | Uma carta | O que ele diz | Uma ligação => 脸色就变了
+? O que o autor acha melhor? | Fazer companhia sem interrogar | Insistir nas perguntas | Afastar-se | Contar a todos => 倒不如陪他坐一会儿
+@b2-5-D
+女儿: 爸，你是不是对我选的专业有意见？
+父亲: 意见谈不上，担心倒是有一点儿。
+女儿: 担心我找不到工作？
+父亲: 主要怕你以后后悔。
+? Como o pai define o que sente? | Preocupação, não objeção | Raiva | Total aprovação | Indiferença => 意见谈不上，担心倒是有一点儿
+? Qual é o maior receio? | Que ela se arrependa | Que fique sem dinheiro | Que more longe | Que largue o curso hoje => 怕你以后后悔
+@b2-6-T
+“机会成本”指的是为了做一件事而放弃的其他最好选择。比如周末加班能多挣钱，但失去的休息时间就是它的机会成本。
+? O que é custo de oportunidade? | A melhor alternativa que se abre mão | O dinheiro gasto | Um imposto | O lucro obtido => 放弃的其他最好选择
+? No exemplo, qual é esse custo? | O descanso perdido | O salário extra | O transporte | O almoço => 失去的休息时间
+@b2-6-D
+研究生: 我的样本只有三十人，可以吗？
+导师: 做初步探索可以，但不能推广到所有人。
+研究生: 那结论应该怎么写？
+导师: 用“可能”“在本次调查中”这样的说法。
+? Para que a amostra serve? | Para uma exploração preliminar | Para generalizar a todos | Para nada | Para provar causalidade => 做初步探索可以
+? Como escrever a conclusão? | Com ressalvas, limitadas à pesquisa | Com certeza absoluta | Sem mencionar a amostra | Como lei geral => 在本次调查中
+@b2-7-T
+视频里只有冲突最激烈的十几秒，前因后果全被剪掉了。很多人看完就急着批评，后来完整版公布，大家才发现误会了当事人。
+? O que faltava no vídeo? | O antes e o depois | O som | A data | O rosto => 前因后果全被剪掉了
+? O que a versão completa mostrou? | Que houve um mal-entendido sobre os envolvidos | Que era falsa | Que a crítica era justa | Que nada aconteceu => 大家才发现误会了当事人
+@b2-7-D
+读者: 这篇评论算新闻吗？
+编辑: 不算。新闻报道事实，评论表达立场。
+读者: 可它引用了很多数据。
+编辑: 数据是为观点服务的，你得看它省略了什么。
+? Qual é a diferença segundo o editor? | Notícia relata fatos; comentário toma posição | Nenhuma | Comentário é mais curto | Notícia não usa dados => 新闻报道事实，评论表达立场
+? O que o leitor deve observar? | O que foi omitido | O tamanho da fonte | O nome do jornal apenas | O número de fotos => 看它省略了什么
+@c1-1-T
+房东说：“价钱好商量，不过最近来看房的人挺多的。”听话听音，这后半句分明是在提醒对方：再犹豫，房子就归别人了。
+? O que o proprietário diz sobre o preço? | Que é negociável | Que é fixo | Que dobrou | Que não importa => 价钱好商量
+? O que a segunda parte insinua? | Que decida logo | Que desista | Que o imóvel é ruim | Que ninguém quer => 再犹豫，房子就归别人了
+@c1-1-D
+母亲: 隔壁小孩每天六点就起来读书。
+儿子: 妈，您直说让我早起不就行了。
+母亲: 我可什么都没说。
+儿子: 您没说，可意思到了。
+? O que a mãe quer de fato? | Que o filho acorde cedo | Elogiar o vizinho apenas | Mudar de casa | Que ele leia à noite => 让我早起
+? Ela disse isso abertamente? | Não, só insinuou | Sim, várias vezes | Escreveu um bilhete | Pediu ao vizinho => 您没说，可意思到了
+@c1-2-T
+给长辈写信，开头常用“您好”“见信安”，结尾写“祝身体健康”。跟熟朋友发消息这样写，反倒显得生分，对方还以为出了什么事。
+? Como terminar uma carta a um mais velho? | Desejando saúde | Sem despedida | Com gíria | Com um emoji => 祝身体健康
+? Que efeito esse estilo teria com um amigo íntimo? | Pareceria distante | Pareceria carinhoso | Não mudaria nada | Seria engraçado => 反倒显得生分
+@c1-2-D
+客户: 你们这服务也太差了吧！
+客服: 给您添麻烦了，您的心情我非常理解。
+客户: 光理解有什么用？
+客服: 您说得对。我现在就为您办理退款。
+? O que o atendente faz primeiro? | Reconhece o sentimento do cliente | Culpa o cliente | Desliga | Nega o problema => 您的心情我非常理解
+? Que ação concreta ele oferece? | Reembolso imediato | Um cupom no mês que vem | Uma pesquisa | Falar com outro setor sem prazo => 现在就为您办理退款
+@c1-3-T
+阅读论文时，不妨先看摘要和结论，判断是否值得细读。引用他人观点必须注明出处，否则即使改了几个字，也可能构成抄袭。
+? O que ler primeiro? | Resumo e conclusão | A bibliografia | As notas | O índice => 先看摘要和结论
+? Mudar algumas palavras basta para evitar plágio? | Não, é preciso citar a fonte | Sim | Só em livros | Depende do tamanho => 即使改了几个字，也可能构成抄袭
+@c1-3-D
+导师: 你这部分只是把三篇文章排在一起。
+学生: 我把每篇的主要观点都写清楚了。
+导师: 综述要说明它们之间的关系和分歧。
+学生: 明白了，我按问题重新组织。
+? Qual é a crítica? | Só justapôs os três artigos | Não leu nada | Copiou tudo | Escreveu demais sobre um => 只是把三篇文章排在一起
+? Como o aluno vai reorganizar? | Por questões | Por data de publicação | Por autor | Por tamanho => 按问题重新组织
+@c1-4-T
+共享单车方便了短途出行，也带来了乱停乱放的问题。有的城市单靠罚款，效果不佳；划定停车区并让企业承担管理责任后，情况明显好转。
+? Que problema as bicicletas trouxeram? | Estacionamento desordenado | Poluição do ar | Falta de ônibus | Preço alto => 乱停乱放的问题
+? O que funcionou? | Áreas demarcadas e responsabilidade das empresas | Só multas | Proibir as bicicletas | Aumentar o aluguel => 划定停车区并让企业承担管理责任
+@c1-4-D
+记者: 您怎么看网络实名制？
+学者: 它能减少恶意言论，但也可能让人不敢说真话。
+记者: 那该如何取舍？
+学者: 关键在于个人信息由谁保管、怎么监督。
+? Qual risco o estudioso aponta? | As pessoas temerem dizer a verdade | A internet ficar lenta | O custo | Mais boatos => 可能让人不敢说真话
+? O que considera decisivo? | Quem guarda os dados e como se fiscaliza | O número de usuários | A idade mínima | O tipo de aparelho => 个人信息由谁保管、怎么监督
+@c1-5-T
+说明书讲究准确简洁，广告追求吸引眼球，而法律条文宁可啰嗦，也要避免歧义。文体不同，写作的首要目标也就不同。
+? O que o texto legal prefere? | Ser prolixo a ser ambíguo | Ser curto a qualquer custo | Chamar atenção | Usar humor => 宁可啰嗦，也要避免歧义
+? Qual é a ideia geral? | Cada gênero tem um objetivo principal próprio | Todos se escrevem igual | Só a propaganda importa | Manuais são inúteis => 文体不同，写作的首要目标也就不同
+@c1-5-D
+秘书: 通知我拟好了：“大家记得周五来开会哈。”
+主任: 这是正式通知，语气太随便了。
+秘书: 改成“请全体员工于周五准时参加会议”？
+主任: 好，再补上时间和地点。
+? Qual é o problema do primeiro texto? | Tom informal demais | Data errada | Longo demais | Muito rígido => 语气太随便了
+? O que falta acrescentar? | Horário e local | Assinatura do cliente | O preço | A pauta de outro setor => 再补上时间和地点
+@c1-6-T
+谈判陷入僵局时，硬碰硬往往两败俱伤。不妨先确认双方都同意的部分，再把分歧拆成几个小问题，逐个寻找交换的余地。
+? O que acontece no confronto direto? | Ambos saem perdendo | O mais forte sempre ganha | Resolve rápido | Nada => 硬碰硬往往两败俱伤
+? Qual é o primeiro passo sugerido? | Confirmar o que já é consenso | Sair da mesa | Ameaçar | Aceitar tudo => 先确认双方都同意的部分
+@c1-6-D
+甲: 加班费这一条我们没法让步。
+乙: 那调休呢？加班时间换成假期。
+甲: 如果员工可以自己选时间，可以考虑。
+乙: 只要不影响交货，我们同意。
+? Que alternativa B propõe? | Compensar horas com folga | Aumentar o salário | Demitir | Cortar as horas extras sem nada => 加班时间换成假期
+? Qual é a condição final de B? | Não afetar as entregas | Folga só em janeiro | Sem escolha do funcionário | Assinar hoje => 只要不影响交货
+@c1-7-T
+诗里写“又见炊烟”，并不单说做饭。炊烟牵出的是家、是黄昏时的呼唤。读这样的句子，要留意字面之外的东西。
+? O que a fumaça da cozinha evoca? | O lar e o chamado ao entardecer | Um incêndio | A poluição | A fome apenas => 炊烟牵出的是家
+? Que atitude de leitura se pede? | Atentar ao que está além da letra | Ler só o literal | Contar os caracteres | Ignorar imagens => 要留意字面之外的东西
+@c1-7-D
+学生: 小说结尾，他为什么只说“天凉了”？
+老师: 你想，他本来想说什么？
+学生: 大概是想挽留她。
+老师: 对，说不出口的话，常常借天气说出来。
+? O que o personagem provavelmente queria? | Pedir que ela ficasse | Reclamar do frio | Ir embora | Pedir um casaco => 大概是想挽留她
+? Segundo o professor, como se diz o indizível? | Por meio do tempo | Gritando | Por carta | Com números => 借天气说出来
+@c2-1-T
+“几乎没有”与“几乎都没有”、“他差点儿没赶上”——这类表达，一字之差或语境一变，意思就可能反转。母语者凭语感分辨，学习者则须留心上下文。
+? O que pode inverter o sentido? | Uma palavra ou o contexto | O tamanho da letra | A pontuação apenas | Nada => 一字之差或语境一变，意思就可能反转
+? O que o aprendiz precisa fazer? | Atentar ao contexto | Confiar só no dicionário | Evitar as expressões | Traduzir palavra por palavra => 须留心上下文
+@c2-1-D
+甲: 他说自己“基本完成了”。
+乙: “基本”二字留了多大余地，得问清楚。
+甲: 你是不相信他？
+乙: 不是不信，是这个词本来就可松可紧。
+? Que palavra pede esclarecimento? | "Basicamente" | "Terminei" | "Ele" | "Acredito" => “基本”二字留了多大余地
+? B desconfia da pessoa? | Não; a palavra é que é elástica | Sim | Já provou a mentira | Não conhece o homem => 这个词本来就可松可紧
+@c2-2-T
+专家向公众解释风险时，只说“概率很低”是不够的。最好给出可比较的数字，同时说明哪些还不清楚。通俗不等于含糊。
+? O que é insuficiente dizer? | Apenas que a probabilidade é baixa | O número exato | O que não se sabe | Uma comparação => 只说“概率很低”是不够的
+? Qual é a máxima final? | Simplificar não é ser vago | Público não entende números | Riscos não se explicam | Falar difícil é melhor => 通俗不等于含糊
+@c2-2-D
+律师: 这条款的意思是，逾期一天就可以解除合同。
+当事人: 那我晚一天，房子就没了？
+律师: 法律上对方有权这么做，实际上法院会看违约是否严重。
+当事人: 所以最好还是按时付款。
+? O que a cláusula permite? | Rescindir com um dia de atraso | Atrasar um mês | Reduzir o preço | Trocar de imóvel => 逾期一天就可以解除合同
+? O que o tribunal avalia na prática? | A gravidade do descumprimento | A simpatia das partes | O valor do advogado | Nada => 法院会看违约是否严重
+@c2-3-T
+反驳一个观点，先要用对方也认可的方式把它复述出来。稻草人固然好打，打倒了却什么也没证明。
+? O que fazer antes de refutar? | Reformular a ideia de modo que o outro aceite | Ridicularizar | Mudar de assunto | Citar estatística qualquer => 用对方也认可的方式把它复述出来
+? Por que o "espantalho" não serve? | Derrubá-lo não prova nada | É difícil de bater | É ilegal | Demora muito => 打倒了却什么也没证明
+@c2-3-D
+评审: 作者的结论建立在一个未经检验的前提上。
+作者: 这个前提是学界常识。
+评审: 常识也需要说明适用范围。
+作者: 好，我补充一节讨论其局限。
+? O que o avaliador contesta? | Uma premissa não verificada | A ortografia | O número de páginas | A nacionalidade do autor => 未经检验的前提
+? O que o autor acrescentará? | Uma seção sobre limitações | Uma nova capa | Mais adjetivos | Nada => 补充一节讨论其局限
+@c2-4-T
+翻译笑话最见功夫。原文靠谐音取乐，直译过去笑点全无。高明的译者宁可换一个双关，也要让读者在同一个地方笑出来。
+? Do que depende a graça do original? | De sons parecidos | De gestos | De desenhos | De nomes históricos => 原文靠谐音取乐
+? O que faz o bom tradutor? | Cria outro trocadilho para manter o riso | Traduz literalmente | Apaga a piada | Põe só uma nota => 宁可换一个双关
+@c2-4-D
+客户: 这句广告词能不能一字不改地译过去？
+译者: 能，但当地人读了会想到丧事。
+客户: 这么严重？
+译者: 颜色和数字在不同文化里，分量完全不同。
+? Qual é o risco da tradução literal? | Lembrar um funeral | Ficar longa | Custar caro | Ser ilegal => 当地人读了会想到丧事
+? Que elementos pesam de modo diferente entre culturas? | Cores e números | Fontes e margens | Verbos e artigos | Datas apenas => 颜色和数字在不同文化里
+@c2-5-T
+好的演说不靠堆砌排比。排比用得太密，听众只记住了节奏，忘了道理。该停的地方停一停，沉默有时比口号更有力。
+? O que acontece com paralelismos em excesso? | Fica o ritmo e some o argumento | A fala encurta | O público decora os dados | Nada => 听众只记住了节奏，忘了道理
+? O que pode ser mais forte que um slogan? | O silêncio | O grito | A repetição | A música => 沉默有时比口号更有力
+@c2-5-D
+撰稿人: 开头我用了三个问句。
+顾问: 听众还没进入状态，就被连问三次。
+撰稿人: 那换成一个小故事？
+顾问: 可以，但故事要指向结尾的主张。
+? Qual é o problema da abertura? | Três perguntas cedo demais | Falta de perguntas | História longa | Tom baixo => 就被连问三次
+? Que condição a história deve cumprir? | Apontar para a tese do final | Ser engraçada | Ser inventada | Durar dez minutos => 故事要指向结尾的主张
+@c2-6-T
+读古书时常遇到“走”字，那时它指跑，不是走路。用今天的意思去套古文，难免闹笑话。语义的迁移，是阅读历史文本必须跨过的一道坎。
+? O que "走" significava nos textos antigos? | Correr | Andar | Dormir | Comer => 那时它指跑
+? Qual é o obstáculo citado? | A mudança de significado das palavras | O papel velho | A falta de livros | A pronúncia estrangeira => 语义的迁移
+@c2-6-D
+孙子: 奶奶，您为什么管自行车叫“洋车”？
+奶奶: 小时候凡是外来的东西，都带个“洋”字。
+孙子: 现在没人这么说了。
+奶奶: 是啊，东西变成自己的了，那个字也就掉了。
+? O que "洋" indicava? | Que a coisa vinha de fora | Que era cara | Que era velha | Que era grande => 凡是外来的东西
+? Por que caiu em desuso? | Os objetos passaram a ser vistos como próprios | Foi proibido | Ficou difícil de escrever | As coisas sumiram => 东西变成自己的了
+@c2-7-T
+改稿不是把句子磨得越华丽越好。删去重复的论据，调整段落次序，让读者不必回头重读，这才是功夫所在。
+? O que não é o objetivo da revisão? | Tornar as frases cada vez mais ornadas | Cortar repetições | Reordenar parágrafos | Facilitar a leitura => 越华丽越好
+? Qual é o sinal de sucesso? | O leitor não precisa reler | O texto fica maior | Há mais citações | Os parágrafos são iguais => 让读者不必回头重读
+@c2-7-D
+主编: 标题很响亮，可正文没有兑现。
+记者: 要不要改正文？
+主编: 材料只够支持一半的说法，改标题吧。
+记者: 明白了，宁可平实一点。
+? Qual é o problema? | O título promete mais que o texto entrega | O texto é longo | Falta foto | O repórter atrasou => 标题很响亮，可正文没有兑现
+? Por que mudar o título e não o texto? | O material só sustenta metade da afirmação | É mais rápido | O chefe gosta de títulos curtos | O texto já saiu => 材料只够支持一半的说法

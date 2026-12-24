@@ -76,7 +76,7 @@ function addReview(units){
  const gloss=new Map(LEVELS.flatMap(l=>read(`vocab-${l}.txt`).split('\n').filter(Boolean).map(line=>line.split(' | '))));
  const objective=q=>['type','order','choice','listen','read','dialogue'].includes(q.type)&&q.answer;
  const words=new Map(LEVELS.map(l=>[l,read(`vocab-${l}.txt`).split('\n').filter(Boolean).map(x=>x.split(' | ')[0]).filter(x=>!x.includes('~'))]));
- for(const l of units.flatMap(u=>u.lessons))if(l.sourceRef?.kind==='grammar'){for(const e of l.theory?.examples||[])if(e.target)gloss.set(e.source.trim(),gloss.get(e.source.trim())||e.target);}
+ for(const l of units.flatMap(u=>u.lessons))if(l.sourceRef?.kind==='grammar'){for(const e of l.theory?.examples||[])if(e.target&&l.theory.lang==='pt')gloss.set(e.source.trim(),gloss.get(e.source.trim())||e.target);}
  for(const unit of units){
   const phrases=unit.lessons.filter(l=>l.sourceRef?.kind==='phrasebook').flatMap(l=>(l.theory?.examples||[]).map(e=>e.source.trim()));
   const level=unit.id.match(/-(?:unit|review)-([a-c][12])-/)?.[1];if(!level)continue;
@@ -84,8 +84,13 @@ function addReview(units){
   for(const lesson of unit.lessons){
    const have=lesson.exercises.filter(objective).length,kind=lesson.sourceRef?.kind;if(have>=4)continue;
    // Pares (frase no idioma, significado) da própria lição; sem eles, usa as frases da unidade.
-   let pairs=(lesson.theory?.examples||[]).map(e=>{const source=e.source.trim();return {source,meaning:kind==='vocabulary'?gloss.get(`${source}~${e.definition}`):kind==='grammar'?e.target:gloss.get(source)};}).filter(p=>p.meaning);
+   let pairs=(lesson.theory?.examples||[]).map(e=>{const source=e.source.trim();return {source,meaning:kind==='vocabulary'?gloss.get(`${source}~${e.definition}`):kind==='grammar'?(lesson.theory.lang==='pt'?e.target:null):gloss.get(source)};}).filter(p=>p.meaning);
    if(!pairs.length)pairs=phrases.map(source=>({source,meaning:gloss.get(source)})).filter(p=>p.meaning);
+   // Chinês e japonês: unidade sem frases próprias usa o vocabulário dela e, por último, as frases de revisão do nível.
+   if(!pairs.length&&(lang==='zh'||lang==='ja')){
+    const own=unit.lessons.filter(l=>l.sourceRef?.kind==='vocabulary').flatMap(l=>l.theory?.examples||[]).map(e=>({source:e.source.trim(),meaning:gloss.get(`${e.source.trim()}~${e.definition}`)}));
+    pairs=[...own,...pool.map(source=>({source,meaning:gloss.get(source)}))].filter(p=>p.meaning);
+   }
    if(!pairs.length)continue;
    const clean=t=>t.replace(/\s*\([^)]*\)/g,'').trim(),phrase=clean(pairs[0].source),meaning=pairs[0].meaning;
    const others=[...new Set([...pool,...words.get(level)||[]])].filter(x=>x!==phrase&&gloss.get(x)&&gloss.get(x)!==meaning).slice(0,3);if(others.length<3)continue;
@@ -97,11 +102,17 @@ function addReview(units){
     {type:'choice',id:id(2),prompt:`O que significa?\n${phrase}`,answer:meaning,choices:[meaning,...meanings],tip:`${phrase} = ${meaning}`},
     {type:'listen',id:id(3),prompt:'Ouça e selecione a expressão exata.',answer:phrase,speech:phrase,choices:[phrase,...others],tip:`Transcrição: ${phrase}`,exactChoice:true},
     ...(tokens.length>1?[{type:'order',id:id(4),prompt:`Organize a expressão: “${meaning}”`,answer:phrase,tokens:mixed,tip:`Modelo: ${phrase}`}]:[])];
+   // Chinês e japonês não separam palavras (não há "organize"): a quarta questão usa um segundo par.
+   if((lang==='zh'||lang==='ja')&&made.length<4){
+    const next=pairs[1]?clean(pairs[1].source):others[0],nextMeaning=pairs[1]?pairs[1].meaning:gloss.get(others[0]);
+    const rest=[...new Set([phrase,...others,...pool,...words.get(level)||[]])].filter(x=>x!==next&&gloss.get(x)&&gloss.get(x)!==nextMeaning).slice(0,3);
+    if(rest.length===3)made.push({type:'choice',id:id(4),prompt:`Como se diz em ${languageName}: “${nextMeaning}”?`,answer:next,choices:[next,...rest],tip:`${next} = ${nextMeaning}`,exactChoice:true});
+   }
    lesson.exercises.push(...(kind==='phrasebook'?made:made.slice(0,4-have)));
   }
  }
 }
 
  return {courseId,grammar,lectures,unitTests,ptPack,apply(units){addGrammar(units);addLectures(units);addTests(units);addReview(units);},
-  applyTexts(units){addLectures(units);addTests(units);}};
+  applyTexts(units){addLectures(units);addTests(units);addReview(units);}};
 }

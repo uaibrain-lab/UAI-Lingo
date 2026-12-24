@@ -1,0 +1,81 @@
+差别~两个事物之间不完全相同的地方。 | a diferença
+语气~说话或写作中体现态度和力度的方式。 | o tom
+术语~某一专业领域使用的专门词语。 | o termo técnico
+微妙~深奥玄妙，难以捉摸 | sutil
+权衡~考虑、比较、衡量 | ponderar (prós e contras)
+定量~侧重数量方面的分析 | quantitativo
+范式~某一学科内被广泛接受的理论框架 | o paradigma
+这个词在这里不只是描述事实，还带有评价意味。 | Aqui a palavra não só descreve um fato, mas também traz um juízo.
+为了避免歧义，可以把条件说得更具体。 | Para evitar ambiguidade, pode-se especificar a condição.
+这个说法语气偏强，可能需要缓和。 | Essa formulação tem tom forte e talvez precise ser atenuada.
+严格来说，需要区分两个条件。 | A rigor, é preciso distinguir duas condições.
+不能混淆相关关系和因果关系。 | Não se pode confundir correlação com causalidade.
+这个概念需要更清晰的边界。 | Esse conceito precisa de limites mais claros.
+解释~说明意义、原因或背景。 | explicar
+领域~学科、行业或活动范围。 | o campo, a área
+评价~根据标准判断价值或优缺点。 | avaliar
+假设~尚未验证但作为推理基础的判断。 | a hipótese
+证据~支持判断或结论的事实和材料。 | a evidência
+译文~翻译后的文本。 | a tradução (texto)
+客观性~按照事物本来面目去考察，不加个人偏见 | a objetividade
+权威~使人信服的力量和威望 | a autoridade
+衡量~比较，评定 | medir, pesar
+审视~仔细地看、观察或分析 | examinar criticamente
+相关性~事物之间存在关联的程度 | a pertinência
+方法论~关于认识世界、改造世界的根本方法的学说 | a metodologia
+因果关系~原因和结果之间的关系 | a relação de causa e efeito
+意图~说话人或作者想达到的目的。 | a intenção
+背景~理解事件、文本或观点所需的相关情况。 | o contexto de fundo
+比喻~用相似事物说明或表现另一事物的修辞。 | a metáfora
+诠释~说明，解释 | a interpretação
+张力~事物内部存在的相互对立又相互依存的力量 | a tensão
+直译不自然，所以采用了功能上接近的表达。 | A tradução literal soa artificial, então usei uma expressão de função equivalente.
+文体和礼貌程度也需要一起转化。 | O estilo e o grau de polidez também precisam ser transpostos.
+补充文化背景后，意思会更清楚。 | Com o contexto cultural, o sentido fica mais claro.
+原文和译文的效果并不完全相同。 | O efeito do original e o da tradução não são idênticos.
+我在不损害原文含义的范围内进行了重构。 | Reestruturei sem prejudicar o sentido original.
+我们需要同时考虑语言效果和事实准确性。 | Precisamos considerar ao mesmo tempo o efeito linguístico e a exatidão dos fatos.
+论点~论证中要证明或支持的主要观点。 | a tese, o argumento
+社论~媒体表达立场和评论的文章。 | o editorial
+演变~事物随时间逐渐变化。 | a evolução
+话语权~说话和表达观点的权利和影响力 | o poder de definir o discurso
+霸权~在国际关系上以实力操纵或控制的地位 | a hegemonia
+认同~对自我身份的认识和接纳 | a identificação
+底蕴~深层的内涵和基础 | o lastro cultural
+殖民~强国对弱国进行政治经济控制 | a colonização
+他者~被主流群体视为不同的群体 | o outro (alteridade)
+借词~从其他语言吸收来的词。 | o empréstimo linguístico
+变体~同一语言或表达的不同形式。 | a variante
+修改~对文本或方案进行调整。 | modificar
+可持续~能够长期维持而不损害后代需求 | sustentável
+生态~生物在自然界的生存状态 | a ecologia
+治理~管理和处理公共事务 | a governança
+转型~社会经济结构等发生根本性转变 | a transição
+阶层~在同一社会经济结构中处于不同地位的群体 | a camada social
+思潮~某一时期内在社会上有较大影响的思想潮流 | a corrente de pensamento
+共识~共同的认识 | o consenso
+多元~由多种要素构成的 | plural
+分化~统一的事物变成分裂的事物 | a diferenciação
+契机~事物转化的关键时机 | a ocasião propícia
+过渡~连接前后内容，使篇章更连贯。 | a passagem, transição
+润色~在不改变核心意思的基础上改善表达。 | dar acabamento ao texto
+这段话的信息顺序需要重新安排。 | A ordem das informações neste parágrafo precisa ser reorganizada.
+前后段之间缺少清楚的过渡。 | Falta uma transição clara entre os parágrafos.
+可以删去重复内容，让论证更集中。 | Pode-se cortar o repetido para concentrar a argumentação.
+重新排列论点会更有说服力。 | Reordenar os argumentos será mais convincente.
+降低表达强度会显得更平衡。 | Reduzir a intensidade soará mais equilibrado.
+我会把讨论重构得更精确。 | Vou reformular a discussão com mais precisão.
+定性~侧重性质和特点而非数量 | qualitativo
+实证~实际的证明，以事实为依据 | empírico
+整合多个立场后，可以得出不同结论。 | Integrando várias posições, chega-se a conclusões diferentes.
+这个主张的前提还没有充分验证。 | A premissa dessa tese ainda não foi suficientemente verificada.
+加入反证案例后，结论会更加有限。 | Com contraexemplos, a conclusão fica mais restrita.
+仅凭这些资料还不能断定。 | Só com esses materiais ainda não se pode afirmar.
+纳入反对意见可以增强论证。 | Incluir objeções pode fortalecer o argumento.
+这只是多种解释中的一种。 | Esta é apenas uma entre várias interpretações.
+换句话说，这个模型关注的是变化趋势。 | Em outras palavras, o modelo observa a tendência de mudança.
+如果面向非专业读者，需要先说明基本背景。 | Para leigos, é preciso explicar antes o contexto básico.
+直译能保留结构，但可能失去语用效果。 | A tradução literal mantém a estrutura, mas pode perder o efeito pragmático.
+我会避开专业术语重新解释。 | Vou explicar de novo evitando termos técnicos.
+补充背景知识后更容易理解。 | Com conhecimento de fundo, fica mais fácil entender.
+说明方式需要根据听众调整。 | A forma de explicar precisa se ajustar ao público.

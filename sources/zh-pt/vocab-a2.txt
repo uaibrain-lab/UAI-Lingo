@@ -1,0 +1,256 @@
+火车~在铁路上运行的交通工具。 | o trem
+周末~一周的休息日，通常是星期六和星期日。 | o fim de semana
+可以换一个房间吗？ | Posso trocar de quarto?
+空调不太好用。 | O ar-condicionado não está funcionando bem.
+请多给我一条毛巾。 | Mais uma toalha, por favor.
+早餐从几点开始？ | A partir de que horas é o café da manhã?
+我想知道退房时间。 | Quero saber o horário de check-out.
+打算~心里计划要做某事。 | planejar
+预约~提前约好时间或服务。 | reservar, agendar
+日历~显示日期和星期的工具。 | o calendário
+我想预约明天下午。 | Quero marcar para amanhã à tarde.
+可以改预约时间吗？ | Posso mudar o horário marcado?
+请发一条确认短信。 | Envie uma mensagem de confirmação, por favor.
+我可能会晚一点到。 | Talvez eu chegue um pouco atrasado.
+如果取消，要怎么做？ | Se eu cancelar, o que preciso fazer?
+我确认以后再告诉你。 | Depois de confirmar, eu aviso.
+因为~引出原因的连词。 | porque
+高兴~心情愉快。 | contente
+医生~给病人看病的人。 | médico
+我有点儿不舒服。 | Não estou me sentindo muito bem.
+我觉得头疼。 | Estou com dor de cabeça.
+我需要看医生。 | Preciso ver um médico.
+我有点发烧。 | Estou com um pouco de febre.
+这个药什么时候吃？ | Quando se toma este remédio?
+一天吃几次？ | Quantas vezes por dia?
+规定~必须遵守的规则。 | a regra
+图书馆~借书、看书和学习的地方。 | a biblioteca
+办公室~工作或处理事务的房间。 | o escritório
+更好~比原来或另一个选择好。 | melhor
+选择~从多个可能中挑一个。 | escolher
+味道~食物或饮料给人的口感。 | o sabor
+运动~锻炼身体的活动。 | o exercício físico
+打扫~清理房间或物品。 | limpar
+手机~可以打电话和上网的移动设备。 | o celular
+路口~几条路交会的地方。 | o cruzamento
+服务台~提供咨询或帮助的柜台。 | o balcão de atendimento
+换乘~从一种车或线路换到另一种。 | fazer baldeação
+机场~飞机起飞降落的地方。 | o aeroporto
+行李~旅行时带的包和箱子。 | a bagagem
+酒店~供旅客住宿的地方。 | o hotel
+车票~乘车的凭证。 | a passagem
+护照~出国用的身份证明。 | o passaporte
+地图~显示地理信息的图。 | o mapa
+旅客~旅行的人。 | o passageiro
+出发~从某地开始行程。 | partir
+到达~抵达目的地。 | chegar
+航班~飞机的航行班次。 | o voo
+司机~开车的人。 | o motorista
+座位~供人就坐的位置。 | o assento
+加油站~给车加油的地方。 | o posto de gasolina
+高速~高速公路。 | a alta velocidade (rodovia)
+停车场~停放车辆的地方。 | o estacionamento
+行李箱~装行李的箱子。 | a mala
+导游~带领游客的人。 | o guia turístico
+观光~游览景点。 | passear, fazer turismo
+预订~提前约好。 | a reserva
+退房~离开酒店结账。 | fazer check-out
+晚点~交通延误。 | atrasar (voo, trem)
+安全~没有危险。 | a segurança
+路上~在行程中。 | na estrada
+风景~自然或人文景观。 | a paisagem
+海边~海洋的边缘地带。 | a praia
+药~治疗疾病的物质。 | o remédio
+头疼~头部疼痛。 | a dor de cabeça
+感冒~常见呼吸道疾病。 | o resfriado
+发烧~体温升高。 | a febre
+咳嗽~喉咙不适引起的反射。 | a tosse
+累~疲劳。 | cansado
+舒服~身体或心理感觉好。 | confortável
+疼~疼痛。 | doer
+身体~人的肉体。 | o corpo
+头~人体最上部的部分。 | a cabeça
+手~上肢末端。 | a mão
+眼睛~视觉器官。 | o olho
+耳朵~听觉器官。 | a orelha
+嘴~口的统称。 | a boca
+肚子~腹部。 | a barriga
+牙~牙齿。 | o dente
+休息~暂停活动恢复体力。 | descansar
+看病~找医生诊治。 | consultar o médico
+健康~身体状态良好。 | a saúde
+锻炼~通过运动增强体质。 | fazer exercício
+生病~身体出现不适。 | adoecer
+检查~仔细查看健康状况。 | examinar
+救护车~急救用的车辆。 | a ambulância
+药房~卖药的地方。 | a farmácia
+老板~公司或店铺的负责人。 | o chefe
+同事~一起工作的人。 | o colega de trabalho
+工资~工作获得的报酬。 | o salário
+上班~去工作。 | começar o expediente
+下班~结束工作离开。 | sair do trabalho
+作业~老师布置的课后练习。 | a lição de casa
+考试~测验知识水平。 | a prova
+成绩~学习或考试的分数。 | a nota
+课本~上课用的书。 | o livro didático
+笔记~听课记录。 | as anotações
+留学~去国外学习。 | estudar no exterior
+专业~大学主修的方向。 | a especialidade (curso)
+毕业~完成学业。 | formar-se
+面试~求职或入学的面谈。 | a entrevista
+申请~提出书面请求。 | candidatar-se
+简历~个人经历简介。 | o currículo
+会议~多人讨论的集会。 | a reunião
+加班~在规定时间外工作。 | fazer hora extra
+请假~请求暂时离开工作或学习。 | pedir licença
+复印~用机器复制文件。 | copiar (xerox)
+任务~需要完成的工作。 | a tarefa
+计划~预先安排的方案。 | o plano
+努力~尽力做某事。 | esforçar-se
+讨论~交换意见。 | discutir
+培训~技能训练。 | o treinamento
+开心~心情愉快。 | feliz
+难过~心情悲伤。 | triste
+生气~愤怒。 | com raiva
+害怕~恐惧。 | com medo
+担心~不放心。 | preocupado
+紧张~精神紧绷。 | nervoso
+感动~内心受到触动。 | comovido
+满意~符合心意。 | satisfeito
+失望~期望落空。 | decepcionado
+感谢~表达谢意。 | agradecer
+信任~相信并依靠。 | confiar
+尊重~尊敬和重视。 | respeitar
+约会~预先约定的见面。 | o encontro (romântico)
+邀请~请人参加活动。 | convidar
+聚会~多人聚集的活动。 | a festa, reunião
+礼物~赠送的物品。 | o presente
+道歉~认错并表示歉意。 | pedir desculpas
+原谅~宽恕别人的过错。 | perdoar
+帮助~给别人支持。 | ajudar
+照顾~关心和照料。 | cuidar
+理解~明白别人的想法。 | compreender
+分享~与他人共同使用或享受。 | compartilhar
+支持~给予鼓励或帮助。 | apoiar
+聊天~随意交谈。 | bater papo
+关系~人与人之间的联系。 | a relação
+厨房~做饭的房间。 | a cozinha
+卧室~睡觉的房间。 | o quarto de dormir
+客厅~接待客人的房间。 | a sala de estar
+卫生间~厕所和浴室。 | o banheiro
+窗户~墙上通风透光的开口。 | a janela
+门~出入口的装置。 | a porta
+桌子~有平面的家具。 | a mesa
+椅子~坐具。 | a cadeira
+床~睡觉的家具。 | a cama
+冰箱~冷藏食物的电器。 | a geladeira
+洗衣机~洗衣服的机器。 | a máquina de lavar
+空调~调节室内温度的电器。 | o ar-condicionado
+电视~接收节目的电器。 | a televisão
+电脑~计算机。 | o computador
+做饭~烹调食物。 | cozinhar
+洗衣服~清洗衣服。 | lavar roupa
+打扫~清洁环境。 | fazer faxina
+修理~修复损坏的东西。 | consertar
+钥匙~开锁的工具。 | a chave
+垃圾~废弃物。 | o lixo
+停电~电力中断。 | a falta de luz
+搬家~迁移住所。 | mudar de casa
+房东~出租房屋的主人。 | o senhorio
+房租~租房子的费用。 | o aluguel
+超市~大型自选商店。 | o supermercado
+商场~大型购物楼。 | o shopping
+市场~买卖商品的场所。 | o mercado
+收据~购物凭证。 | o recibo
+退货~退回所购商品。 | devolver mercadoria
+打折~降低价格。 | o desconto
+现金~纸币和硬币。 | o dinheiro vivo
+信用卡~银行发放的支付卡。 | o cartão de crédito
+点菜~选择要吃的菜。 | pedir a comida
+服务员~在餐厅提供服务的人。 | o garçom
+小费~给服务人员的额外费用。 | a gorjeta
+邮局~邮寄信件包裹的地方。 | o correio
+包裹~邮寄的包件。 | a encomenda
+信封~装信纸的纸袋。 | o envelope
+表格~需要填写的格式文件。 | o formulário
+签名~亲手写的名字。 | a assinatura
+排队~按序等候。 | fazer fila
+预约~提前约定时间。 | marcar horário
+取钱~从银行提取现金。 | sacar dinheiro
+存钱~把现金存入银行。 | depositar dinheiro
+发票~正式的收据凭证。 | a nota fiscal
+会员~加入某组织的人。 | o sócio, membro
+换钱~兑换货币。 | trocar dinheiro
+汇率~两种货币的兑换比率。 | a taxa de câmbio
+音乐~有旋律的声音艺术。 | a música
+歌~带旋律的歌曲。 | a canção
+上网~连接互联网。 | acessar a internet
+拍照~用相机记录画面。 | tirar foto
+照片~拍摄的图像。 | a foto
+电影~影院放映的影片。 | o filme
+电影票~看电影的入场凭证。 | o ingresso de cinema
+跑步~快速行走的运动。 | correr
+游泳~在水中运动。 | nadar
+踢足球~用脚踢球的运动。 | jogar futebol
+健身房~锻炼身体的场所。 | a academia
+看电视~观看电视节目。 | ver televisão
+新闻~最新消息报道。 | as notícias
+节目~电视或广播的内容单元。 | o programa
+游戏~娱乐活动。 | o jogo
+假期~休息的时间段。 | as férias
+博物馆~收藏展览文物的地方。 | o museu
+电影院~放映电影的场所。 | o cinema
+门票~进入某场所的凭证。 | o ingresso
+散步~悠闲地走路。 | passear a pé
+爱好~喜欢的活动。 | o passatempo
+小说~长篇故事书。 | o romance
+杂志~定期出版的刊物。 | a revista
+广播~电台播放的节目。 | a rádio
+故事~讲述的事件。 | a história
+告诉~让人知道。 | contar, avisar
+问~提出问题。 | perguntar
+回答~回应问题。 | responder
+介绍~使双方认识或说明情况。 | apresentar
+解释~说明原因或含义。 | explicar
+同意~赞成。 | concordar
+反对~不赞成。 | opor-se
+比较~辨别事物的异同。 | comparar
+认为~表达看法。 | considerar
+觉得~感觉或认为。 | achar
+希望~期盼某事发生。 | ter esperança
+可能~表示推测。 | possível
+必须~一定要。 | precisar, ter que
+应该~表示理应如此。 | dever
+一直~持续不断。 | o tempo todo
+已经~表示动作完成。 | já
+还是~表示选择或仍然。 | ainda
+但是~表示转折。 | mas
+所以~表示因果。 | por isso
+虽然~表示让步。 | embora
+然后~表示接着发生。 | depois
+先~表示率先。 | primeiro
+一起~共同。 | junto
+马上~立刻。 | imediatamente
+差不多~几乎相同。 | mais ou menos
+我需要填这个表吗？ | Preciso preencher este formulário?
+需要身份证吗？ | Precisa de documento de identidade?
+我想改地址。 | Quero mudar o endereço.
+请问在哪里排队？ | Onde se faz a fila?
+今天能办好吗？ | Dá para resolver hoje?
+请问还需要什么材料？ | Que outros documentos são necessários?
+因为堵车，我迟到了。 | Cheguei atrasado por causa do trânsito.
+我想退货。 | Quero devolver a mercadoria.
+可以换货吗？ | Posso trocar?
+请解释一下这一部分。 | Explique esta parte, por favor.
+我理解得对吗？ | Entendi corretamente?
+我可以试穿这件衣服吗？ | Posso experimentar esta roupa?
+有别的尺码吗？ | Tem outro tamanho?
+我需要收据。 | Preciso do recibo.
+这个颜色有别的吗？ | Tem desta em outra cor?
+可以打折吗？ | Pode dar um desconto?
+请问地铁站怎么走？ | Como chego à estação de metrô?
+我想买一张去上海的票。 | Quero uma passagem para Xangai.
+我需要换乘吗？ | Preciso fazer baldeação?
+可以寄存行李吗？ | Posso deixar a bagagem guardada?
+我想买往返票。 | Quero uma passagem de ida e volta.
+下一班火车几点？ | A que horas sai o próximo trem?

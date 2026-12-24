@@ -1,0 +1,269 @@
+拼音~记录普通话发音的罗马字母系统。 | pinyin
+你好~见面时最常用的问候语。 | olá
+教室~学生上课的房间。 | a sala de aula
+请再说一遍。 | Por favor, repita.
+我有一个问题。 | Tenho uma pergunta.
+我不太明白。 | Não entendi bem.
+请说慢一点。 | Fale mais devagar, por favor.
+这个中文怎么说？ | Como se diz isto em chinês?
+我听不清楚。 | Não consigo ouvir direito.
+姓名~一个人的姓和名字。 | nome completo
+中国~中文和普通话主要使用的国家之一。 | a China
+老师~教学生的人。 | o professor
+数字~表示数量的词或符号。 | o número
+时间~表示什么时候的概念。 | o tempo (horário)
+今天~现在这一天。 | hoje
+学校~学生学习的地方。 | a escola
+房间~建筑物里面的一个空间。 | o quarto
+街道~城市里供人和车通行的路。 | a rua
+早上~一天开始后的早晨时间。 | a manhã cedo
+米饭~煮熟的米，是常见主食。 | o arroz cozido
+地铁~城市里的地下或轨道交通工具。 | o metrô
+我饿了。 | Estou com fome.
+请给我菜单。 | Traga-me o cardápio, por favor.
+这个很好吃。 | Isto está muito gostoso.
+请不要太辣。 | Não muito apimentado, por favor.
+请结账。 | A conta, por favor.
+我渴了。 | Estou com sede.
+好~表示满意、正确或状态不错。 | bom
+电影~在电影院或屏幕上看的故事影像。 | o filme
+下雨~雨从天空落下来。 | chover
+价格~买东西需要支付的钱数。 | o preço
+请~表示礼貌请求。 | por favor
+左边~面对前方时左手所在的一边。 | o lado esquerdo
+这个多少钱？ | Quanto custa isto?
+我要这个。 | Quero este.
+可以刷卡吗？ | Posso pagar com cartão?
+请给我一个袋子。 | Uma sacola, por favor.
+请给我收据。 | O recibo, por favor.
+请给我看看别的。 | Mostre-me outro, por favor.
+复习~重新学习已经学过的内容。 | revisar
+你~第二人称代词，指对方。 | eu
+我~第一人称代词，指自己。 | você
+他~第三人称代词，指男性。 | ele
+她~第三人称代词，指女性。 | ela
+谢谢~表示感谢。 | obrigado
+对不起~表示歉意。 | desculpe
+再见~告别时的常用语。 | até logo
+早上好~上午的问候语。 | bom dia (cedo)
+晚上好~晚上的问候语。 | boa noite (ao chegar)
+晚安~睡前告别语。 | boa noite (ao dormir)
+不客气~回应感谢的礼貌用语。 | de nada
+没关系~回应道歉，表示不在意。 | não tem problema
+是~表示肯定或判断。 | ser
+有~表示拥有或存在。 | ter, haver
+在~表示位置或正在进行。 | estar em
+不~表示否定。 | não
+很~表示程度高。 | muito
+吗~句末疑问助词。 | (partícula de pergunta)
+也~表示同样。 | também
+都~表示全部。 | todos
+对~表示正确。 | correto
+和~连接并列成分，表示「和、与」。 | e, com
+的~定语标记，表示所属或修饰。 | (partícula possessiva "de")
+了~表示动作完成或状态变化。 | (partícula de ação concluída)
+什么~疑问代词，询问事物。 | o que
+妈妈~母亲。 | mãe
+爸爸~父亲。 | pai
+哥哥~兄长。 | irmão mais velho
+弟弟~比自己小的男性同辈。 | irmão mais novo
+姐姐~比自己大的女性同辈。 | irmã mais velha
+妹妹~比自己小的女性同辈。 | irmã mais nova
+孩子~儿童，子女。 | criança
+儿子~自己的男性后代。 | filho
+女儿~自己的女性后代。 | filha
+先生~对男性的尊称。 | senhor
+太太~对已婚女性的称呼。 | senhora (esposa)
+爷爷~父亲的父亲。 | avô (paterno)
+奶奶~父亲的母亲。 | avó (paterna)
+家人~家庭成员。 | familiares
+男朋友~恋爱的男方。 | namorado
+女朋友~恋爱的女方。 | namorada
+同学~同校学习的人。 | colega de estudos
+邻居~住在附近的人。 | vizinho
+客人~来访的人。 | convidado
+名字~人的称呼标识。 | o nome
+年龄~岁数。 | a idade
+人~人类个体。 | pessoa
+男人~男性成年人。 | homem
+女人~女性成年人。 | mulher
+自己~自身。 | si mesmo
+一~数字1。 | um
+二~数字2。 | dois
+三~数字3。 | três
+四~数字4。 | quatro
+五~数字5。 | cinco
+十~数字10。 | dez
+百~数字100。 | cem
+现在~当前的时间点。 | agora
+中午~正午时段。 | meio-dia
+下午~午后到傍晚。 | tarde
+晚上~日落到深夜。 | noite
+星期~一周七天的时间单位。 | semana
+星期一~周一。 | segunda-feira
+星期六~周六。 | sábado
+星期天~周日。 | domingo
+月~月份。 | mês
+年~年份。 | ano
+点~钟点，时间的刻度。 | hora (ponto)
+分~分钟。 | minuto
+半~二分之一。 | meia
+早上~清晨到上午。 | de manhã cedo
+每天~天天。 | todo dia
+小时~60分钟的时间单位。 | hora (duração)
+昨天~今天的前一天。 | ontem
+明天~今天的后一天。 | amanhã
+吃~进食。 | comer
+喝~饮用液体。 | beber
+水~饮用水。 | água
+面包~烘烤的面食。 | pão
+鸡蛋~禽蛋，常作食材。 | ovo
+牛奶~牛的乳汁。 | leite
+牛肉~牛的食用肉。 | carne bovina
+鸡肉~鸡的食用肉。 | carne de frango
+鱼~水生动物，可食用。 | peixe
+蔬菜~可食用的植物。 | verduras
+水果~可生食的果实。 | frutas
+苹果~常见水果，圆形，红或绿色。 | maçã
+香蕉~黄色长形水果。 | banana
+汤~液体菜肴。 | sopa
+茶~用茶叶泡的饮料。 | chá
+咖啡~用咖啡豆做的饮料。 | café
+糖~甜味调料。 | açúcar, bala
+盐~咸味调料。 | sal
+筷子~中式餐具。 | pauzinhos
+碗~盛食物的器皿。 | tigela
+盘子~盛菜的平底器皿。 | prato
+好吃~味道好。 | gostoso
+饭馆~提供饭菜的店铺。 | restaurante
+菜单~列出菜品的单子。 | cardápio
+饿~想吃饭的感觉。 | com fome
+家~居住的地方。 | casa
+医院~看病的机构。 | hospital
+商店~卖东西的店铺。 | loja
+餐厅~吃饭的地方。 | restaurante (refeitório)
+公园~公共绿地。 | parque
+银行~存取钱的机构。 | banco
+洗手间~厕所。 | banheiro
+上面~上方位置。 | em cima
+下面~下方位置。 | embaixo
+里面~内部。 | dentro
+外面~外部。 | fora
+前面~前方。 | na frente
+后面~后方。 | atrás
+旁边~侧面邻近。 | ao lado
+车~汽车。 | carro
+公共汽车~公共交通巴士。 | ônibus
+出租车~计程车。 | táxi
+自行车~脚踏车。 | bicicleta
+飞机~飞行交通工具。 | avião
+走路~步行。 | andar a pé
+远~距离长。 | longe
+近~距离短。 | perto
+右边~右侧方向。 | o lado direito
+路~道路。 | caminho
+车站~车辆停靠点。 | ponto, estação
+天气~气象状况。 | o tempo (clima)
+热~温度高。 | quente
+冷~温度低。 | frio
+风~空气流动。 | ventar
+下雪~雪从空中降落。 | nevar
+晴天~阳光充足的天气。 | dia de sol
+多云~云层较多。 | nublado
+春天~一年第一季。 | primavera
+夏天~一年第二季，最热。 | verão
+秋天~一年第三季。 | outono
+冬天~一年第四季，最冷。 | inverno
+花~植物的花朵。 | flor
+树~木本植物。 | árvore
+山~高地地形。 | montanha
+河~自然水道。 | rio
+太阳~日。 | sol
+月亮~地球的卫星。 | lua
+星星~夜空中闪烁的天体。 | estrela
+猫~家养宠物，喵叫。 | gato
+狗~家养宠物，汪汪叫。 | cachorro
+鸟~有翅膀的动物。 | pássaro
+鱼~水生动物。 | peixe
+马~大型草食动物。 | cavalo
+动物园~饲养动物供参观的地方。 | zoológico
+空气~大气。 | ar
+买~购买。 | comprar
+卖~出售。 | vender
+钱~货币。 | dinheiro
+元~中国货币单位。 | yuan
+贵~价格高。 | caro
+便宜~价格低。 | barato
+大~尺寸大。 | grande
+小~尺寸小。 | pequeno
+多少~询问数量。 | quanto
+个~通用量词。 | (classificador geral)
+衣服~穿着的统称。 | roupa
+裤子~下身穿的衣物。 | calça
+鞋子~脚上穿的。 | sapatos
+帽子~戴在头上的。 | chapéu
+书包~装书本的包。 | mochila escolar
+红色~像血的颜色。 | vermelho
+蓝色~像天空的颜色。 | azul
+绿色~像草的颜色。 | verde
+黄色~像香蕉的颜色。 | amarelo
+白色~像雪的颜色。 | branco
+黑色~像煤的颜色。 | preto
+穿~把衣物戴在身上。 | vestir
+新~刚出现的或没用过的。 | novo
+旧~用过的，不新的。 | velho (usado)
+合适~大小或样式正好。 | adequado
+看~用眼睛注视。 | olhar, ver
+听~用耳朵接收声音。 | ouvir
+说~用语言表达。 | falar
+读~阅读文字。 | ler
+写~用笔记录文字。 | escrever
+做~从事，进行。 | fazer
+来~从别处到说话人处。 | vir
+去~从所在地到别处。 | ir
+回~返回。 | voltar
+住~居住。 | morar
+工作~从事职业劳动。 | trabalhar
+学习~获取知识。 | estudar
+喜欢~对人或事物有好感。 | gostar
+爱~深厚的感情。 | amar
+想~思索或希望。 | pensar, querer
+知道~了解，明白。 | saber
+会~掌握某种技能。 | saber (aprendido)
+能~有能力或条件。 | poder
+给~交付，赠送。 | dar
+漂亮~好看。 | bonito
+干净~没有污垢。 | limpo
+忙~事情多。 | ocupado
+快乐~感到开心。 | alegre
+容易~不困难。 | fácil
+健康~身体好。 | saudável
+你好。 | Olá.
+我叫李明。 | Eu me chamo Li Ming.
+很高兴认识你。 | Muito prazer em conhecê-lo.
+没关系。 | Não tem problema.
+对不起。 | Desculpe.
+谢谢。 | Obrigado.
+洗手间在哪里？ | Onde fica o banheiro?
+这条路对吗？ | Este é o caminho certo?
+到车站近吗？ | A estação é perto?
+请在这里等我。 | Espere por mim aqui, por favor.
+我住在附近。 | Moro aqui perto.
+可以拍照吗？ | Posso tirar foto?
+今天天气很好。 | O tempo está ótimo hoje.
+有点冷。 | Está um pouco frio.
+有点热。 | Está um pouco quente.
+可以开窗吗？ | Posso abrir a janela?
+祝你今天愉快。 | Tenha um bom dia.
+明天见。 | Até amanhã.
+公交站在哪里？ | Onde é o ponto de ônibus?
+这辆车去市中心吗？ | Este carro vai ao centro?
+请给我一张票。 | Um bilhete, por favor.
+我在这里下车吗？ | Desço aqui?
+请等一下。 | Espere um momento, por favor.
+我需要水。 | Preciso de água.
+我可以坐这里吗？ | Posso sentar aqui?
+请帮帮我。 | Ajude-me, por favor.
+我丢了包。 | Perdi minha bolsa.
+请小心。 | Cuidado, por favor.
+请告诉我电话号码。 | Diga-me o número de telefone, por favor.

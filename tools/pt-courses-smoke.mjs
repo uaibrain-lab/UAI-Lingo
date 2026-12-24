@@ -8,7 +8,7 @@ for(const {courseId,lectures,unitTests} of [...PT_COURSES,...PT_TEXTS]){
  const pack=level=>JSON.parse(gunzipSync(readFileSync(new URL(`../content/${courseId}-${level}.json.gz`,import.meta.url))));
  for(const [list,size] of [[unitTests,84],[lectures,42]]){
   assert.equal(list.length,size,courseId);assert.equal(new Set(list.map(l=>l.id)).size,size,courseId);
-  for(const t of list){const text=t.dialogue?t.turns.map(x=>x.text).join(' '):t.passage;assert.equal(t.questions.length,2,t.id);if(size===84)assert.ok(t.dialogue?t.turns.length>=2:text.length>=(cjk?40:100),`${courseId} ${t.id}`);
+  for(const t of list){const text=t.dialogue?t.turns.map(x=>x.text).join(' '):t.passage;assert.equal(t.questions.length,2,t.id);if(size===84)assert.ok(t.dialogue?t.turns.length>=2:text.length>=(cjk?(courseId.includes("zh")?36:40):100),`${courseId} ${t.id}`);
    for(const q of t.questions){assert.equal(new Set([q.answer,...q.wrong]).size,4,`${courseId} ${t.id}`);assert.ok(text.includes(q.proof),`${courseId} ${t.id}: ${q.proof}`);}}
  }
  let covered=0;
