@@ -26,7 +26,7 @@ for(const [id,levels] of Object.entries(PT_PACKS).filter(([id])=>!['es-pt-a1','i
   if(['fl-ru-ru','fl-ja-jp','fl-zh-cn'].includes(id)&&level!=='A1'&&k!=='assessment'||id==='fl-ru-ru'&&k!=='assessment'){has(l.title);if(k==='grammar')assert.equal(l.theory.lang,'pt',l.id);} // russo, japonês e chinês: títulos e gramática em português
   if(!partial&&k!=='assessment'){has(l.title);has(l.description);}
   if(!partial&&k==='grammar'){has(l.theory.rule);has(l.theory.mistake);}
-  for(const e of partial&&k!=='vocabulary'&&k!=='phrasebook'?[]:l.theory.examples){has(e.source);if(k==='vocabulary'){has(e.definition);has(partial?null:e.usage);}else has(partial?null:e.context||e.target);if(!partial&&/[ぁ-ヿ一-鿿]/.test(e.source))assert.ok(pack.r[e.source.trim()],'leitura '+e.source);}
+  for(const e of partial&&k!=='vocabulary'&&k!=='phrasebook'?[]:l.theory.examples){has(e.source);if(k==='vocabulary'){has(e.definition);has(partial&&!/^fl-(ru|ja|zh)/.test(id)?null:e.usage);}else has(partial?null:e.context||e.target);if(!partial&&/[ぁ-ヿ一-鿿]/.test(e.source))assert.ok(pack.r[e.source.trim()],'leitura '+e.source);}
   if(/^fl-(ja|zh)/.test(id)&&level!=='A1'&&k!=='assessment')for(const e of l.theory.examples)for(const x of [e.source,e.usage])if(/[ぁ-ヿ一-鿿]/.test(x||'')&&!x.includes('万葉仮名')&&!/[|\n]/.test(x))assert.ok(pack.r[x.trim()],id+' leitura '+x);
   // Todos os exercícios originais continuam lá, na mesma ordem.
   assert.deepEqual(l.exercises.filter(e=>!e.ptExtra).map(e=>e.id),original[i]);

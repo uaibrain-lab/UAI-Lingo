@@ -1,0 +1,520 @@
+昨天我看了电影。|Ontem assisti a um filme.
+我们坐火车去上海。|Vamos de trem para Xangai.
+周末你想做什么？|O que você quer fazer no fim de semana?
+我打算明天去图书馆。|Pretendo ir à biblioteca amanhã.
+我预约了下午三点看医生。|Marquei consulta médica para as três da tarde.
+日历上写着今天有会议。|No calendário está anotado que hoje há reunião.
+因为下雨，所以我坐地铁。|Como está chovendo, vou de metrô.
+见到朋友我很高兴。|Fico feliz em ver os amigos.
+医生说我要多休息。|O médico disse que preciso descansar mais.
+这里的规定是不能吸烟。|A regra aqui é não fumar.
+我周末常去图书馆。|Costumo ir à biblioteca no fim de semana.
+老师在办公室等你。|O professor está esperando você na sala dele.
+这个办法更好。|Este jeito é melhor.
+你可以选择坐地铁或者打车。|Você pode escolher ir de metrô ou de táxi.
+这家店的味道很好。|A comida desta casa é muito saborosa.
+我每周运动三次。|Faço exercício três vezes por semana.
+周末我要打扫房间。|No fim de semana vou limpar o quarto.
+我的手机没电了。|Meu celular ficou sem bateria.
+请在前面的路口右转。|Vire à direita no próximo cruzamento.
+请去服务台问一下。|Pergunte no balcão de atendimento.
+你需要在人民广场换乘。|Você precisa fazer baldeação na Praça do Povo.
+考试前我要复习生词。|Antes da prova preciso revisar as palavras novas.
+我坐出租车去机场。|Vou de táxi para o aeroporto.
+我的行李很重。|Minha bagagem está muito pesada.
+我们订了一家酒店。|Reservamos um hotel.
+请给我一张去上海的车票。|Uma passagem para Xangai, por favor.
+出国要带护照。|Para viajar ao exterior é preciso levar o passaporte.
+我看看地图怎么走。|Vou olhar no mapa como se chega.
+机场里有很多旅客。|Há muitos passageiros no aeroporto.
+我们明天早上出发。|Partimos amanhã de manhã.
+火车下午三点到达。|O trem chega às três da tarde.
+这个航班晚点了。|Este voo atrasou.
+出租车司机很友好。|O taxista é muito simpático.
+请找自己的座位。|Procure o seu assento.
+前面有一个加油站。|Há um posto de gasolina logo à frente.
+我们走高速去北京。|Vamos a Pequim pela rodovia.
+停车场在商场后面。|O estacionamento fica atrás do shopping.
+我的行李箱是黑色的。|Minha mala é preta.
+导游给我们介绍了历史。|O guia nos explicou a história.
+我们在北京观光了两天。|Passeamos dois dias por Pequim.
+我在网上预订了酒店。|Reservei o hotel pela internet.
+中午十二点前要退房。|É preciso sair do quarto antes do meio-dia.
+火车晚点了半个小时。|O trem atrasou meia hora.
+坐飞机很安全。|Viajar de avião é muito seguro.
+路上小心。|Vá com cuidado.
+这里的风景很美。|A paisagem daqui é muito bonita.
+夏天我们去海边玩。|No verão vamos brincar na praia.
+我去医院看医生。|Vou ao hospital consultar um médico.
+记得按时吃药。|Lembre-se de tomar o remédio no horário.
+我今天头疼，想休息。|Hoje estou com dor de cabeça e quero descansar.
+我感冒了，一直咳嗽。|Estou resfriado e não paro de tossir.
+孩子发烧了，快去医院。|A criança está com febre, vá logo ao hospital.
+他感冒咳嗽得很厉害。|Ele está resfriado e tossindo muito.
+我今天工作很累。|Hoje o trabalho me cansou muito.
+这张床很舒服。|Esta cama é muito confortável.
+我的牙很疼。|Estou com muita dor de dente.
+运动对身体好。|Exercício faz bem à saúde.
+我的头有点晕。|Estou um pouco tonto.
+请洗一下手。|Lave as mãos, por favor.
+你的眼睛很漂亮。|Seus olhos são muito bonitos.
+我耳朵有点不舒服。|Meu ouvido está um pouco incomodando.
+张嘴让医生看看。|Abra a boca para o médico ver.
+我肚子饿了。|Estou com fome.
+我每天刷两次牙。|Escovo os dentes duas vezes por dia.
+你看起来很累，好好休息。|Você parece cansado, descanse bem.
+我明天要去医院看病。|Amanhã preciso ir ao hospital me consultar.
+祝你身体永远健康。|Desejo que você tenha sempre saúde.
+我每天锻炼半小时。|Faço meia hora de exercício por dia.
+他生病了，不能来上课。|Ele está doente e não pode vir à aula.
+医生给我做了检查。|O médico me examinou.
+快叫救护车！|Chame uma ambulância, rápido!
+药房在医院对面。|A farmácia fica em frente ao hospital.
+我老板让我加班。|Meu chefe me pediu para fazer hora extra.
+我的同事都很友好。|Meus colegas são todos muito simpáticos.
+我的工资不高。|Meu salário não é alto.
+我每天早上八点上班。|Começo a trabalhar às oito todas as manhãs.
+我下午五点下班。|Saio do trabalho às cinco da tarde.
+今天作业很多。|Hoje há muita lição de casa.
+下星期有一次考试。|Na semana que vem há uma prova.
+他这次考试成绩很好。|Ele foi muito bem nesta prova.
+请打开课本第十页。|Abra o livro na página dez.
+上课时要记笔记。|Na aula é preciso fazer anotações.
+他明年要去中国留学。|Ano que vem ele vai estudar na China.
+我的专业是计算机。|Meu curso é Computação.
+我明年大学毕业。|Vou me formar na universidade ano que vem.
+我明天有一个工作面试。|Amanhã tenho uma entrevista de emprego.
+我申请了那所大学。|Eu me candidatei àquela universidade.
+请发一份简历给我。|Envie-me um currículo, por favor.
+下午两点有一个会议。|Há uma reunião às duas da tarde.
+我今天晚上要加班。|Hoje à noite preciso fazer hora extra.
+我感冒了，想请假一天。|Estou resfriado e quero pedir um dia de folga.
+请帮我把这份文件复印一下。|Tire uma cópia deste documento para mim, por favor.
+这周的任务很多。|Há muitas tarefas nesta semana.
+你有什么计划？|Quais são os seus planos?
+他学习很努力。|Ele estuda com muito empenho.
+我们讨论了一下这个问题。|Discutimos um pouco essa questão.
+公司提供免费培训。|A empresa oferece treinamento gratuito.
+今天我很开心。|Hoje estou muito contente.
+听到这个消息我很难过。|Fiquei muito triste com essa notícia.
+别生气，他不是故意的。|Não fique bravo, ele não fez de propósito.
+我害怕一个人走夜路。|Tenho medo de andar sozinho à noite.
+妈妈总是担心我的身体。|Mamãe vive preocupada com a minha saúde.
+考试前我很紧张。|Fico muito nervoso antes da prova.
+这部电影让我很感动。|Este filme me emocionou muito.
+我对这个结果很满意。|Estou muito satisfeito com o resultado.
+我对他的表现很失望。|Estou decepcionado com o desempenho dele.
+非常感谢你的帮助。|Muito obrigado pela sua ajuda.
+我很信任我的同事。|Confio muito no meu colega.
+我们要尊重别人的习惯。|Devemos respeitar os hábitos dos outros.
+今天晚上我有一个约会。|Hoje à noite tenho um encontro.
+我邀请你来我的生日派对。|Convido você para a minha festa de aniversário.
+周末我们有一个聚会。|No fim de semana temos uma festa.
+这是我送你的礼物。|Este é o presente que dou a você.
+我向你道歉。|Peço desculpas a você.
+请原谅我迟到了。|Desculpe o meu atraso.
+谢谢你帮助我。|Obrigado por me ajudar.
+我会照顾好自己的。|Vou me cuidar bem.
+我理解你的感受。|Entendo o que você sente.
+谢谢你跟我分享你的故事。|Obrigado por compartilhar sua história comigo.
+谢谢你的支持。|Obrigado pelo apoio.
+我们经常在网上聊天。|Conversamos pela internet com frequência.
+我们的关系很好。|Temos uma relação muito boa.
+妈妈在厨房做饭。|Mamãe está cozinhando na cozinha.
+我的卧室不大但很舒服。|Meu quarto não é grande, mas é confortável.
+我们在客厅看电视。|Vemos televisão na sala.
+卫生间在走廊尽头。|O banheiro fica no fim do corredor.
+请打开窗户透透气。|Abra a janela para arejar.
+请关上门。|Feche a porta, por favor.
+书在桌子上。|O livro está em cima da mesa.
+请坐这把椅子。|Sente-se nesta cadeira.
+我累了，想上床睡觉。|Estou cansado e quero ir para a cama.
+冰箱里有很多水果。|Há muitas frutas na geladeira.
+把衣服放进洗衣机。|Coloque as roupas na máquina de lavar.
+夏天太热，开空调吧。|O verão está quente demais, ligue o ar-condicionado.
+晚上我们看电视。|À noite vemos televisão.
+我用电脑工作。|Trabalho no computador.
+我会做饭。|Eu sei cozinhar.
+我周末洗衣服。|Lavo roupa no fim de semana.
+我每天打扫房间。|Limpo o quarto todos os dias.
+他会修理电脑。|Ele sabe consertar computador.
+我找不到钥匙了。|Não consigo achar a chave.
+请把垃圾拿到外面。|Leve o lixo para fora, por favor.
+昨晚上停电了。|Ontem à noite faltou luz.
+下个月我们要搬家。|Mês que vem vamos nos mudar.
+房东人很好。|O proprietário é muito gentil.
+这里的房租很贵。|O aluguel aqui é caro.
+我的邻居很安静。|Meu vizinho é muito silencioso.
+我去超市买菜。|Vou ao supermercado fazer compras.
+周末我们去商场逛逛。|No fim de semana vamos passear no shopping.
+早上的菜市场很热闹。|A feira de manhã é muito movimentada.
+请保留收据。|Guarde o recibo, por favor.
+这件衣服不合适，我想退货。|Esta roupa não serve, quero devolver.
+这件衣服打八折。|Esta roupa está com 20% de desconto.
+你付现金还是刷卡？|Vai pagar em dinheiro ou no cartão?
+可以用信用卡付款吗？|Posso pagar com cartão de crédito?
+请把菜单给我。|O cardápio, por favor.
+我已经点菜了。|Já fiz o pedido.
+服务员，买单。|Garçom, a conta.
+在中国一般不给小费。|Na China, em geral, não se dá gorjeta.
+我去邮局寄一封信。|Vou ao correio enviar uma carta.
+我有一个包裹到了。|Chegou um pacote para mim.
+请给我一个信封。|Um envelope, por favor.
+请填写这张表格。|Preencha este formulário, por favor.
+请在这里签名。|Assine aqui, por favor.
+请排队买票。|Entre na fila para comprar o ingresso.
+看病需要提前预约。|Para consultar um médico é preciso marcar antes.
+我去银行取钱。|Vou ao banco sacar dinheiro.
+我去银行存钱。|Vou ao banco depositar dinheiro.
+请给我开发票。|Emita a nota fiscal, por favor.
+我是这家店的会员。|Sou sócio desta loja.
+哪里可以换钱？|Onde posso trocar dinheiro?
+今天美元汇率是多少？|Qual é a cotação do dólar hoje?
+我喜欢听中国音乐。|Gosto de ouvir música chinesa.
+这首歌很好听。|Esta música é muito bonita.
+我每天都上网。|Entro na internet todos os dias.
+这里风景很好，我们拍张照吧。|A paisagem aqui é linda, vamos tirar uma foto.
+这张照片很好看。|Esta foto é muito bonita.
+我们周末去看电影吧。|Vamos ao cinema no fim de semana.
+我在网上买了电影票。|Comprei o ingresso do cinema pela internet.
+我每天早上跑步。|Corro todas as manhãs.
+夏天我喜欢游泳。|No verão gosto de nadar.
+放学后我们踢足球。|Depois da aula jogamos futebol.
+我每周去三次健身房。|Vou à academia três vezes por semana.
+晚上我喜欢看电视。|À noite gosto de ver televisão.
+我每天看新闻。|Vejo o noticiário todos os dias.
+这个节目很有意思。|Este programa é muito interessante.
+孩子们喜欢玩游戏。|As crianças gostam de jogar.
+假期你打算去哪里？|Para onde você pretende ir nas férias?
+这个博物馆免费参观。|Este museu tem entrada gratuita.
+电影院在商场五楼。|O cinema fica no quinto andar do shopping.
+门票多少钱一张？|Quanto custa um ingresso?
+晚饭后我们去散步。|Depois do jantar vamos passear.
+你的爱好是什么？|Qual é o seu passatempo?
+我喜欢看小说。|Gosto de ler romances.
+我在看一本杂志。|Estou lendo uma revista.
+我早上听广播。|De manhã ouço rádio.
+爷爷给我讲了一个故事。|O vovô me contou uma história.
+请告诉我你的名字。|Diga-me o seu nome, por favor.
+我可以问你一个问题吗？|Posso lhe fazer uma pergunta?
+请回答我的问题。|Responda à minha pergunta, por favor.
+我给你介绍一下我的朋友。|Vou apresentar meu amigo a você.
+你能解释一下这个词的意思吗？|Você pode explicar o sentido desta palavra?
+我同意你的看法。|Concordo com a sua opinião.
+他反对这个计划。|Ele é contra este plano.
+比较一下这两个手机。|Compare estes dois celulares.
+我认为这个主意不错。|Acho que é uma boa ideia.
+我希望明天不要下雨。|Espero que não chova amanhã.
+明天可能会下雨。|Talvez chova amanhã.
+你必须按时完成。|Você tem de terminar no prazo.
+你应该多休息。|Você deveria descansar mais.
+我一直在等你。|Estive esperando você o tempo todo.
+我已经吃过饭了。|Eu já comi.
+你喝茶还是咖啡？|Você toma chá ou café?
+我想去，但是没有时间。|Quero ir, mas não tenho tempo.
+下雨了，所以我们不出去了。|Choveu, por isso não vamos sair.
+虽然很远，但是我还是想去。|Embora seja longe, ainda quero ir.
+先吃饭，然后去看电影。|Primeiro comemos, depois vamos ao cinema.
+你先说。|Fale você primeiro.
+我们一起去看电影吧。|Vamos ao cinema juntos.
+我马上就来。|Já vou.
+这两个差不多一样大。|Estes dois são quase do mesmo tamanho.
+你对这个计划有什么看法？|O que você acha deste plano?
+我每天早上看新闻。|Vejo o noticiário todas as manhãs.
+网上有大量信息需要筛选。|Há muita informação na internet para filtrar.
+网络改变了人们的交流方式。|A internet mudou o modo como as pessoas se comunicam.
+这个软件很好用。|Este programa é muito bom de usar.
+实验室的设备很先进。|Os equipamentos do laboratório são avançados.
+请把软件更新到最新版本。|Atualize o programa para a versão mais recente.
+这次经历让我学到了很多。|Esta experiência me ensinou muito.
+他去年大学毕业。|Ele se formou na universidade no ano passado.
+我周末和朋友见面。|Encontro os amigos no fim de semana.
+他有丰富的教学经验。|Ele tem vasta experiência de ensino.
+这个工作需要很强的沟通能力。|Este trabalho exige grande capacidade de comunicação.
+他负责这个项目。|Ele é responsável por este projeto.
+我想申请这个职位。|Quero me candidatar a esta vaga.
+明天有一个工作面试。|Amanhã há uma entrevista de emprego.
+妈妈总是担心我的安全。|Mamãe vive preocupada com a minha segurança.
+老板对这次的结果很满意。|O chefe ficou muito satisfeito com o resultado.
+这次考试让我很失望。|Esta prova me decepcionou.
+这个故事让我非常感动。|Esta história me emocionou muito.
+面试的时候要自信一点。|Na entrevista, seja um pouco mais confiante.
+他的性格很开朗|Ele tem um temperamento muito expansivo.
+态度决定一切|A atitude decide tudo.
+周末你有什么计划|Quais são os seus planos para o fim de semana?
+我已经安排好了行程|Já organizei o roteiro.
+谢谢你的建议，我会考虑。|Obrigado pela sugestão, vou pensar.
+今天的任务比较多。|Hoje há bastante tarefa.
+考试前我有一点压力。|Antes da prova sinto um pouco de pressão.
+健康比财富更重要。|A saúde é mais importante que a riqueza.
+周末我想在家放松一下。|No fim de semana quero relaxar em casa.
+健康的饮食很重要。|Uma alimentação saudável é muito importante.
+新来的同事还在适应环境。|O novo colega ainda está se adaptando.
+要保持积极的心态|É preciso manter uma atitude positiva.
+这个方法非常有效|Este método é muito eficaz.
+准备工作做得很充分|A preparação foi muito bem feita.
+学习中遇到困难很正常。|É normal ter dificuldades no estudo.
+因为暴雨，活动取消了。|O evento foi cancelado por causa da tempestade.
+失败的真正原因是什么？|Qual é o verdadeiro motivo do fracasso?
+努力总会有好结果。|O esforço sempre traz bom resultado.
+我想改变现在的生活方式。|Quero mudar meu estilo de vida atual.
+遇到困难不要轻易放弃。|Não desista facilmente quando surgirem dificuldades.
+感谢大家的支持。|Agradecemos o apoio de todos.
+学校为学生提供了良好的环境|A escola oferece aos alunos um bom ambiente.
+我们应该减少浪费|Devemos reduzir o desperdício.
+人口还在持续增加|A população continua aumentando.
+他委婉地拒绝了邀请。|Ele recusou o convite com delicadeza.
+我联系了客服解决问题。|Entrei em contato com o atendimento para resolver o problema.
+这家店的服务很好。|O atendimento desta loja é muito bom.
+我们保证产品质量。|Garantimos a qualidade do produto.
+最近蔬菜价格涨了。|Os preços das verduras subiram recentemente.
+会员有特别优惠。|Sócios têm descontos especiais.
+如果有问题可以退换。|Se houver problema, pode devolver ou trocar.
+开车要避免疲劳驾驶|Ao dirigir, evite o cansaço ao volante.
+对不起，耽误你时间了|Desculpe por tomar o seu tempo.
+我接受你的道歉|Aceito o seu pedido de desculpas.
+他拒绝了我的邀请|Ele recusou o meu convite.
+出门在外要注意安全|Fora de casa, preste atenção à segurança.
+春节是重要的传统节日。|O Festival da Primavera é uma festa tradicional importante.
+我已经习惯早起了。|Já me acostumei a acordar cedo.
+周末我们有一个朋友聚会。|No fim de semana temos um encontro de amigos.
+我们一起庆祝新年。|Comemoramos juntos o Ano-Novo.
+这是他送给我的生日礼物。|Este é o presente de aniversário que ele me deu.
+他们邀请我参加婚礼。|Eles me convidaram para o casamento.
+周末有个同学聚会。|No fim de semana há um reencontro de colegas de turma.
+请接受我最真诚的祝福。|Aceite os meus votos mais sinceros.
+这家店的选择很丰富|Esta loja tem muita variedade.
+手机已经很普遍了|O celular já se tornou muito comum.
+这个故事流传了很久|Esta história é contada há muito tempo.
+这部作品反映了社会现实|Esta obra reflete a realidade social.
+这个价格很合理|Este preço é bem razoável.
+我们一起想办法吧。|Vamos pensar juntos numa solução.
+他在学校附近租房。|Ele aluga um imóvel perto da escola.
+电脑坏了，需要联系维修。|O computador quebrou e precisa de conserto.
+保护环境人人有责。|Proteger o meio ambiente é dever de todos.
+早上的交通很堵。|O trânsito de manhã é muito congestionado.
+太阳能是一种清洁能源。|A energia solar é uma energia limpa.
+地球的资源是有限的。|Os recursos da Terra são limitados.
+空气污染是一个全球问题。|A poluição do ar é um problema mundial.
+我们一定能解决这个问题|Com certeza conseguiremos resolver este problema.
+政府采取了一系列措施|O governo adotou uma série de medidas.
+新技术需要时间推广|Novas tecnologias precisam de tempo para se difundir.
+做好产品宣传很重要|É importante divulgar bem o produto.
+网上购物很方便|Comprar pela internet é muito prático.
+每个人都有自己的观点。|Cada pessoa tem a sua opinião.
+我们下午开会讨论这个问题。|Esta tarde faremos uma reunião para discutir a questão.
+我完全赞成你的建议。|Apoio totalmente a sua sugestão.
+有人反对这个计划。|Há quem seja contra este plano.
+在这个问题上我的立场很明确。|Nesta questão minha posição é muito clara.
+春节是中国的传统节日。|O Festival da Primavera é uma festa tradicional da China.
+现代科技改变了我们的生活。|A tecnologia moderna mudou a nossa vida.
+这个城市发展得很快。|Esta cidade se desenvolveu muito rápido.
+这是一次难得的学习机会。|Esta é uma rara oportunidade de aprendizado.
+我们应该尊重不同的文化。|Devemos respeitar as diferentes culturas.
+你有什么好的建议吗？|Você tem alguma boa sugestão?
+谢谢你的提醒。|Obrigado por me lembrar.
+你能再解释一下吗？|Pode explicar de novo?
+请确认一下你的航班信息。|Confirme as informações do seu voo.
+有效的沟通很重要。|A comunicação eficaz é muito importante.
+在这个问题上，他的立场很明确。|Nesta questão a posição dele é muito clara.
+这个结论需要更多数据支持。|Esta conclusão precisa de mais dados que a sustentem.
+社区里有很多公共服务。|No bairro há muitos serviços públicos.
+消费者越来越重视品牌|Os consumidores dão cada vez mais importância à marca.
+行业竞争越来越激烈|A concorrência no setor está cada vez mais acirrada.
+我们提出了几个可行方案|Apresentamos algumas soluções viáveis.
+我们需要调整营销策略|Precisamos ajustar a estratégia de marketing.
+新产品即将进入市场|O novo produto está para entrar no mercado.
+这是一次难得的机遇|Esta é uma oportunidade rara.
+我们面临新的挑战|Enfrentamos novos desafios.
+合理利用自然资源|Usar os recursos naturais de forma racional.
+这个市场还有很大潜力|Este mercado ainda tem grande potencial.
+下午我要向经理汇报进展。|À tarde vou relatar o andamento ao gerente.
+会议将在三点开始。|A reunião começa às três.
+请先看一下今天的议程。|Vejam primeiro a pauta de hoje.
+公司有一套完善的奖惩制度|A empresa tem um sistema completo de prêmios e punições.
+我们必须严格执行这个计划|Temos de executar este plano rigorosamente.
+我们需要优化工作流程|Precisamos otimizar o fluxo de trabalho.
+请及时反馈你的意见|Dê o seu retorno sem demora.
+资源分配要公平合理|A distribuição de recursos deve ser justa e razoável.
+行业规范需要进一步完善|As normas do setor precisam ser aperfeiçoadas.
+公司运营状况良好|A empresa está em boa situação operacional.
+政府扶持中小企业发展|O governo apoia o desenvolvimento das pequenas e médias empresas.
+整合资源提高效率|Integrar recursos para aumentar a eficiência.
+这个推断还需要证据。|Esta inferência ainda precisa de provas.
+每个公民都应该遵守法律|Todo cidadão deve cumprir a lei.
+消费者有知情权|O consumidor tem direito à informação.
+保护环境是每个人的责任|Proteger o meio ambiente é responsabilidade de cada um.
+每个人都希望得到公平对待|Todos esperam ser tratados com justiça.
+法律保障公民的基本权利|A lei garante os direitos fundamentais do cidadão.
+在投资前要对风险进行评估|Antes de investir é preciso avaliar os riscos.
+市场呈现上升趋势|O mercado mostra tendência de alta.
+物价保持稳定|Os preços permanecem estáveis.
+政府要加强市场监管|O governo precisa reforçar a fiscalização do mercado.
+维护消费者权益|Defender os direitos do consumidor.
+新法律将于明年颁布|A nova lei será promulgada no ano que vem.
+这个政策对企业产生了影响。|Esta política afetou as empresas.
+政府采取了新的环保措施。|O governo adotou novas medidas ambientais.
+空气污染会影响健康。|A poluição do ar afeta a saúde.
+人工智能技术正在快速发展|A tecnologia de inteligência artificial avança rapidamente.
+科学家正在研究这种新病毒|Os cientistas estão estudando este novo vírus.
+企业需要不断创新才能生存|As empresas precisam inovar sempre para sobreviver.
+我们还需要更多数据才能下结论|Ainda precisamos de mais dados para concluir.
+新政策的效果还需要时间检验|Os efeitos da nova política ainda precisam ser comprovados com o tempo.
+这项技术取得了重大突破|Esta tecnologia teve um avanço importante.
+实验结果支持了我们的假设|Os resultados do experimento apoiaram a nossa hipótese.
+任何投资都有风险|Todo investimento tem risco.
+根据反馈我们调整了方案|Ajustamos o plano de acordo com o retorno recebido.
+新政策缓解了交通压力|A nova política aliviou a pressão sobre o trânsito.
+国民素质不断提高|O nível de formação da população melhora continuamente.
+减少二氧化碳排放|Reduzir as emissões de dióxido de carbono.
+完善市场机制|Aperfeiçoar os mecanismos de mercado.
+双方需要通过协商解决冲突。|As duas partes precisam resolver o conflito negociando.
+我担心时间不够。|Receio que o tempo não seja suficiente.
+我们可以再协商一下。|Podemos negociar mais um pouco.
+这是一次重要的国际会议|Esta é uma importante conferência internacional.
+两国的经济合作日益密切|A cooperação econômica entre os dois países é cada vez mais estreita.
+文化交流促进了互相理解|O intercâmbio cultural promoveu a compreensão mútua.
+不同部门之间需要协调|É preciso coordenação entre os diferentes departamentos.
+今年的预算已经批下来了|O orçamento deste ano já foi aprovado.
+我们要按计划推进这个项目|Precisamos levar este projeto adiante conforme o plano.
+金融危机影响了很多国家|A crise financeira afetou muitos países.
+双方矛盾越来越深|O conflito entre as partes está cada vez mais profundo.
+双方最终达成了妥协|As partes por fim chegaram a um acordo.
+这个概念需要解释清楚。|Este conceito precisa ser bem explicado.
+这门课程很实用。|Esta disciplina é muito útil.
+我们今年的销售目标是一百万|Nossa meta de vendas deste ano é um milhão.
+重大决策需要集体讨论|Decisões importantes exigem discussão coletiva.
+要学会平衡工作和生活|É preciso aprender a equilibrar trabalho e vida.
+安全问题应优先考虑|As questões de segurança devem ter prioridade.
+我们需要认真分析这个问题|Precisamos analisar este problema a sério.
+你的结论有什么依据？|Em que se baseia a sua conclusão?
+这个季度的增长很显著|O crescimento deste trimestre foi notável.
+理论与实践要相结合|Teoria e prática devem andar juntas.
+理论需要在实践中检验|A teoria precisa ser testada na prática.
+这是一个重要的研究课题|Este é um tema de pesquisa importante.
+他为科学事业做出了重要贡献|Ele deu uma contribuição importante à ciência.
+网上的评论不一定都可靠。|Comentários na internet nem sempre são confiáveis.
+我们的优势在于技术领先|Nossa vantagem é a liderança tecnológica.
+对比去年的数据，今年增长明显|Comparando com os dados do ano passado, o crescimento deste ano é evidente.
+新技术大大提高了工作效率|A nova tecnologia aumentou muito a eficiência do trabalho.
+多年的研究终于取得了成果|Anos de pesquisa finalmente deram resultado.
+我们不断改进产品质量|Melhoramos continuamente a qualidade dos produtos.
+媒体报道了这件事|A imprensa noticiou o caso.
+信息传播的速度越来越快|A informação se espalha cada vez mais rápido.
+舆论的力量不可忽视|A força da opinião pública não pode ser ignorada.
+经济发展带来了生活水平的提高|O desenvolvimento econômico elevou o nível de vida.
+投资前要做好充分调研|Antes de investir é preciso pesquisar bem.
+他负责管理一个十人的团队|Ele é responsável por uma equipe de dez pessoas.
+这个论证还需要更多证据。|Este argumento ainda precisa de mais provas.
+在下结论之前，要先确认前提。|Antes de concluir, confirme as premissas.
+正式邮件中称呼要得体。|Em e-mails formais, a forma de tratamento deve ser adequada.
+这个论证的逻辑有漏洞|A lógica deste argumento tem falhas.
+侦探通过线索推理出凶手|O detetive deduziu o culpado a partir das pistas.
+从这些案例中可以归纳出几个共同点|Destes casos se podem extrair alguns pontos em comum.
+这是一个著名的哲学悖论|Este é um paradoxo filosófico famoso.
+他从基本原理出发演绎出一套理论|A partir de princípios básicos ele deduziu uma teoria.
+混淆变量可能影响实验结果的准确性|Variáveis de confusão podem afetar a precisão do experimento.
+我们的假设还需要实验验证|Nossa hipótese ainda precisa de verificação experimental.
+我们需要一个清晰的分析框架|Precisamos de um quadro de análise claro.
+办理签证需要准备材料。|Para tirar o visto é preciso preparar documentos.
+请先确认申请人的身份。|Confirme primeiro a identidade do requerente.
+论文开头通常有摘要。|O artigo acadêmico costuma ter um resumo no início.
+故宫是世界文化遗产|A Cidade Proibida é patrimônio cultural da humanidade.
+我们要把传统文化传承下去|Precisamos transmitir a cultura tradicional.
+要解决问题必须找到其根源|Para resolver um problema é preciso achar a sua raiz.
+汉字经历了漫长的演变过程|Os caracteres chineses passaram por uma longa evolução.
+改革开放以来中国经历了巨大变迁|Desde a reforma e abertura, a China passou por enormes mudanças.
+引用文献时要注明出处。|Ao citar referências, indique a fonte.
+这个研究方法有几个限制。|Este método de pesquisa tem algumas limitações.
+会议的核心议题是成本控制。|O tema central da reunião é o controle de custos.
+认知能力会随年龄变化|A capacidade cognitiva muda com a idade.
+这届年轻人有更强的环保倾向|Os jovens desta geração têm maior consciência ambiental.
+面对挑战要保持积极心态|Diante dos desafios, mantenha uma atitude positiva.
+公共话语对舆论有引导作用|O discurso público orienta a opinião pública.
+语言在建构社会现实中起重要作用|A linguagem tem papel importante na construção da realidade social.
+评论家对传统观念进行了深刻解构|Os críticos fizeram uma desconstrução profunda das ideias tradicionais.
+潜意识对我们的行为有很大影响|O subconsciente influencia muito o nosso comportamento.
+这项政策对企业影响很大。|Esta política afeta muito as empresas.
+样本范围有限，结论要谨慎。|A amostra é limitada, é preciso cautela nas conclusões.
+报告和评论属于不同体裁。|Reportagem e comentário são gêneros diferentes.
+鸽子是和平的象征|A pomba é símbolo da paz.
+这部小说讽刺了社会的虚伪|Este romance satiriza a hipocrisia da sociedade.
+这部电影的主题是爱与牺牲|O tema deste filme é o amor e o sacrifício.
+小说的叙事结构很独特|A estrutura narrativa do romance é muito original.
+每个人的审美标准都不太一样|Cada pessoa tem um critério estético um pouco diferente.
+作者用战争隐喻商场上的竞争|O autor usa a guerra como metáfora da concorrência nos negócios.
+这一段落缺少过渡。|Falta uma transição neste parágrafo.
+这个意象暗示人物的孤独。|Esta imagem sugere a solidão da personagem.
+文章的主题并不只是城市交通。|O tema do texto não é só o trânsito urbano.
+我们应该消除性别偏见|Devemos eliminar o preconceito de gênero.
+不同文化有不同的价值观|Culturas diferentes têm valores diferentes.
+这个实验存在伦理争议|Este experimento envolve controvérsia ética.
+科技发展不能违背道德底线|O avanço tecnológico não pode violar os limites morais.
+人们渴望社会充满正义|As pessoas anseiam por uma sociedade justa.
+自由和秩序需要平衡|Liberdade e ordem precisam de equilíbrio.
+每个社会都有其主流意识形态|Toda sociedade tem sua ideologia dominante.
+这种观点已成为学术界的主流|Essa visão já se tornou a corrente principal no meio acadêmico.
+少数群体的声音容易被边缘化|A voz das minorias é facilmente marginalizada.
+法律面前人人平等|Todos são iguais perante a lei.
+这部小说使用了大量象征。|Este romance usa muitos símbolos.
+传统和现代价值观有时会发生冲突。|Valores tradicionais e modernos às vezes entram em conflito.
+两国的外交关系持续改善|As relações diplomáticas entre os dois países continuam melhorando.
+公司的长期战略是开拓海外市场|A estratégia de longo prazo da empresa é conquistar mercados no exterior.
+每个国家都有维护领土主权的权利|Todo país tem o direito de defender sua soberania territorial.
+劳资双方正在进行谈判|Patrões e empregados estão negociando.
+经济制裁对该国产生了重大影响|As sanções econômicas tiveram grande impacto sobre o país.
+这句话的含义需要结合语境理解。|O sentido desta frase precisa ser entendido no contexto.
+试行一个月后再评估效果。|Vamos testar por um mês e depois avaliar o resultado.
+这篇文献综述涵盖了近十年的研究|Esta revisão de literatura abrange pesquisas dos últimos dez anos.
+数据表明这个趋势可能持续|Os dados indicam que esta tendência pode continuar.
+引用文献时要注明出处|Ao citar referências, indique a fonte.
+这两个词的语气有细微差别。|Estas duas palavras têm uma leve diferença de tom.
+这个说法语气偏强，需要缓和。|Esta formulação está forte demais, convém suavizar.
+面对非专业读者要解释术语。|Para um leitor não especialista é preciso explicar os termos.
+文化差异带来的微妙之处往往被忽略|As sutilezas trazidas pelas diferenças culturais costumam ser ignoradas.
+我们需要在利弊之间做出权衡|Precisamos pesar prós e contras.
+定量分析提供了客观的数据支持|A análise quantitativa oferece apoio em dados objetivos.
+这一发现改变了原有的研究范式|Esta descoberta mudou o paradigma de pesquisa anterior.
+这个概念需要重新解释。|Este conceito precisa ser reinterpretado.
+不同领域对这个词的理解不同。|Áreas diferentes entendem esta palavra de modos diferentes.
+批判评价要同时指出价值和局限。|A avaliação crítica deve apontar o valor e as limitações.
+这个观点假设资源是相同的。|Esta opinião supõe que os recursos são iguais.
+仅凭这些证据还不能断定。|Só com estas provas ainda não se pode afirmar.
+新闻的客观性是一个重要的职业道德|A objetividade jornalística é um princípio ético profissional importante.
+我们应该质疑而不是盲目服从权威|Devemos questionar em vez de obedecer cegamente à autoridade.
+用什么标准来衡量成功？|Com que critério se mede o sucesso?
+我们需要重新审视现有的政策|Precisamos reexaminar as políticas atuais.
+这两组数据的相关性很高|A correlação entre estes dois conjuntos de dados é alta.
+研究方法论的选择决定了研究的质量|A escolha da metodologia determina a qualidade da pesquisa.
+相关关系不等于因果关系|Correlação não é causalidade.
+理解意图比逐字翻译更重要。|Entender a intenção é mais importante do que traduzir palavra por palavra.
+补充背景后，读者更容易理解典故。|Com o contexto, o leitor entende melhor a alusão.
+这个比喻让抽象观点更具体。|Esta comparação torna mais concreta a ideia abstrata.
+不同学者对这个理论有不同诠释|Estudiosos diferentes interpretam esta teoria de modos diferentes.
+这个故事充满了戏剧张力|Esta história é cheia de tensão dramática.
+这篇社论的立场比较鲜明。|A posição deste editorial é bastante nítida.
+词义会随着社会变化而演变。|O sentido das palavras muda com as mudanças sociais.
+谁掌握话语权谁就能影响舆论|Quem detém o poder da palavra pode influenciar a opinião pública.
+语言霸权影响着小语种的生存|A hegemonia linguística afeta a sobrevivência das línguas menores.
+移民往往面临文化认同的问题|Imigrantes costumam enfrentar a questão da identidade cultural.
+中华文明有着深厚的文化底蕴|A civilização chinesa tem um profundo legado cultural.
+文化殖民的影响至今仍然存在|Os efeitos da colonização cultural existem até hoje.
+文学中常探讨自我与他者的关系|A literatura costuma explorar a relação entre o eu e o outro.
+意识形态影响着人们的判断|A ideologia influencia o julgamento das pessoas.
+有些借词保留了外来文化色彩。|Alguns empréstimos conservam a marca da cultura de origem.
+地区变体会影响词语选择。|As variantes regionais afetam a escolha das palavras.
+这段话需要整体修改。|Este trecho precisa ser revisto por inteiro.
+可持续发展是全球共识|O desenvolvimento sustentável é consenso mundial.
+经济发展不能以破坏生态为代价|O desenvolvimento econômico não pode custar a destruição do meio ambiente.
+全球治理需要各国共同努力|A governança global exige esforço conjunto dos países.
+气候变化是全人类面临的危机|A mudança climática é uma crise que toda a humanidade enfrenta.
+中国经济正在经历转型|A economia chinesa passa por uma transformação.
+社会阶层的流动是重要议题|A mobilidade social é um tema importante.
+后现代主义思潮影响了许多领域|O pensamento pós-moderno influenciou muitas áreas.
+建立社会共识需要充分的对话|Construir consenso social exige diálogo amplo.
+多元文化是我们社会的特点|A diversidade cultural é característica da nossa sociedade.
+贫富分化是一个全球性问题|A desigualdade entre ricos e pobres é um problema mundial.
+这次危机也可能成为改革的契机|Esta crise também pode virar uma ocasião para reformas.
+这篇摘要还需要进一步润色。|Este resumo ainda precisa ser lapidado.
+我们采用了定性和定量相结合的方法|Usamos um método que combina o qualitativo e o quantitativo.
+这个理论缺乏实证支持|Esta teoria carece de apoio empírico.

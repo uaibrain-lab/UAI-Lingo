@@ -28,6 +28,8 @@ function addGrammar(units){
 
 // Significados do vocabulário e das frases:
 // "palavra~definição | significado" ou "frase | tradução".
+// Tradução das frases de uso do vocabulário: "frase|tradução" em usage.txt.
+const usages=new Map(read('usage.txt').split('\n').filter(Boolean).map(l=>l.split('|')));
 function ptPack(level,units){
  // Um par já traduzido num nível anterior vale nos seguintes; o do próprio nível tem prioridade.
  const gloss=new Map([...LEVELS.filter(l=>l!==level.toLowerCase()),level.toLowerCase()].flatMap(l=>read(`vocab-${l}.txt`).split('\n').filter(Boolean).map(line=>line.split(' | '))));
@@ -36,7 +38,7 @@ function ptPack(level,units){
   const kind=lesson.sourceRef?.kind;
   for(const e of lesson.theory?.examples||[]){
    const source=e.source.trim();
-   if(kind==='vocabulary'){const g=gloss.get(`${source}~${e.definition}`);if(!g){missing.push(source);continue;}t[source]??=g;t[e.definition.trim()]=g;}
+   if(kind==='vocabulary'){const g=gloss.get(`${source}~${e.definition}`);if(!g){missing.push(source);continue;}t[source]??=g;t[e.definition.trim()]=g;const u=e.usage?.trim();if(usages.has(u))t[u]=usages.get(u);}
    else if(kind==='phrasebook'){const g=gloss.get(source);if(!g){missing.push(source);continue;}t[source]=g;}
    else if(kind==='grammar'&&lesson.theory.lang==='pt'&&e.target)t[source]??=e.target;
   }

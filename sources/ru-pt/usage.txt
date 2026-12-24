@@ -1,0 +1,728 @@
+Это буква А.|Esta é a letra A.
+Звук м есть в слове мама.|O som m existe na palavra «mama».
+Мама — короткое слово.|«Mama» é uma palavra curta.
+В слове мама два слога: ма-ма.|Na palavra «mama» há duas sílabas: ma-ma.
+В слове вода ударение на а.|Na palavra «vodá», o acento cai no a.
+Вот русский алфавит: а, б, в...|Este é o alfabeto russo: а, б, в...
+Как вас зовут? — Это вопрос.|«Como o senhor se chama?» Isto é uma pergunta.
+Мой ответ: да.|Minha resposta: sim.
+Сегодня первый урок.|Hoje é a primeira aula.
+Это книга.|Isto é um livro.
+Вот тетрадь и ручка.|Aqui estão o caderno e a caneta.
+Это ручка.|Isto é uma caneta.
+Вот карандаш.|Aqui está o lápis.
+Это русский словарь.|Este é um dicionário de russo.
+Вот страница.|Aqui está a página.
+Вот короткий текст о Москве.|Aqui está um texto curto sobre Moscou.
+Слушайте слово и повторяйте.|Ouça a palavra e repita.
+Читайте медленно, пожалуйста.|Leia devagar, por favor.
+Пишите своё имя здесь.|Escreva o seu nome aqui.
+Повторяйте за мной: дом, стол, школа.|Repita comigo: casa, mesa, escola.
+Я Анна.|Eu sou Anna.
+Ты Олег?|Você é Oleg?
+Вы наш учитель?|O senhor é nosso professor?
+Это Иван. Он врач.|Este é Ivan. Ele é médico.
+Это Анна. Она здесь.|Esta é Anna. Ela está aqui.
+Мы студенты.|Nós somos estudantes.
+Это Анна и Олег. Они здесь.|Estes são Anna e Oleg. Eles estão aqui.
+Моё имя — Ирина.|Meu nome é Irina.
+Моя фамилия — Петрова.|Meu sobrenome é Petrova.
+Моя страна — Бразилия.|Meu país é o Brasil.
+Мой город — Казань.|Minha cidade é Kazan.
+Это русский язык.|Esta é a língua russa.
+Я студент. А вы?|Eu sou estudante. E o senhor?
+Это наш учитель.|Este é o nosso professor.
+Моя мама — врач.|Minha mãe é médica.
+Это моя работа.|Este é o meu trabalho.
+Вот мой адрес.|Aqui está o meu endereço.
+Это мой телефон.|Este é o meu telefone.
+Здравствуйте! Меня зовут Анна.|Olá! Meu nome é Anna.
+Спасибо за помощь!|Obrigado pela ajuda!
+Это мой папа.|Este é o meu pai.
+Мой брат — студент.|Meu irmão é estudante.
+Это моя старшая сестра.|Esta é a minha irmã mais velha.
+Это Анна и её сын.|Estes são Anna e o filho dela.
+Это наша дочь Ирина.|Esta é a nossa filha Irina.
+Моя бабушка дома.|Minha avó está em casa.
+Это мой дедушка Иван.|Este é o meu avô Ivan.
+Наша семья большая.|Nossa família é grande.
+Это мои родители.|Estes são os meus pais.
+Это наш ребёнок.|Este é o nosso filho.
+Это мой муж Олег.|Este é o meu marido, Oleg.
+Это моя жена Анна.|Esta é a minha esposa, Anna.
+Иван — мой хороший друг.|Ivan é um bom amigo meu.
+Это моя подруга Маша.|Esta é a minha amiga Macha.
+Наш сосед — учитель.|Nosso vizinho é professor.
+Олег — хороший человек.|Oleg é uma boa pessoa.
+Этот мужчина — мой сосед.|Este homem é meu vizinho.
+Эта женщина — наша учительница.|Esta mulher é nossa professora.
+Это наш гость из Казани.|Este é o nosso convidado de Kazan.
+Это мой новый телефон.|Este é o meu telefone novo.
+Это старый дом.|Esta é uma casa velha.
+Наш город большой.|Nossa cidade é grande.
+Это маленькая книга.|Este é um livro pequeno.
+Это хороший словарь.|Este é um bom dicionário.
+Здесь плохой звук.|O som aqui é ruim.
+Это красивый город.|Esta é uma cidade bonita.
+Наш учитель молодой.|Nosso professor é jovem.
+Это высокий дом.|Este é um prédio alto.
+Этот стол низкий.|Esta mesa é baixa.
+Сегодня тёплый день.|Hoje o dia está morno.
+Вода холодная.|A água está fria.
+Это белая дверь.|Esta é uma porta branca.
+Мой телефон чёрный.|Meu telefone é preto.
+Вот красный карандаш.|Aqui está um lápis vermelho.
+Это синяя ручка.|Esta é uma caneta azul.
+У меня зелёная тетрадь.|Eu tenho um caderno verde.
+Это жёлтая книга.|Este é um livro amarelo.
+Это мой брат и моя сестра.|Estes são meu irmão e minha irmã.
+Это твой карандаш?|Este lápis é seu?
+Моя сестра учится.|Minha irmã estuda.
+Я понимаю этот вопрос.|Eu entendo esta pergunta.
+Я знаю это слово.|Eu conheço esta palavra.
+Мои родители живут здесь.|Meus pais moram aqui.
+Ночью ребёнок спит.|À noite a criança dorme.
+Вечером мы отдыхаем.|À noitinha nós descansamos.
+Вечером я гуляю.|À noitinha eu passeio.
+Сейчас утро. Я пью чай.|Agora é de manhã. Estou tomando chá.
+Днём я работаю, а вечером отдыхаю.|De dia trabalho e à noitinha descanso.
+Уже вечер. Мы дома.|Já é noite. Estamos em casa.
+Ночью здесь тихо.|De madrugada aqui é silencioso.
+Завтра урок в пять часов.|Amanhã a aula é às cinco horas.
+Сегодня среда, а вчера — вторник.|Hoje é quarta-feira, e ontem foi terça.
+Сейчас я читаю.|Agora estou lendo.
+Я всегда читаю вечером.|Eu sempre leio à noite.
+Иногда я работаю дома.|Às vezes trabalho em casa.
+У меня один телефон.|Eu tenho um telefone.
+Сейчас два часа.|Agora são duas horas.
+Урок в три часа.|A aula é às três horas.
+Мы работаем четыре часа.|Trabalhamos quatro horas.
+Сейчас шесть часов.|Agora são seis horas.
+Я отдыхаю в семь часов.|Descanso às sete horas.
+Я работаю восемь часов.|Trabalho oito horas.
+Урок в девять часов.|A aula é às nove horas.
+Сейчас десять часов утра.|Agora são dez horas da manhã.
+Во вторник у нас урок.|Na terça-feira temos aula.
+В среду я учусь дома.|Na quarta-feira estudo em casa.
+Сегодня четверг.|Hoje é quinta-feira.
+В пятницу мы работаем утром.|Na sexta-feira trabalhamos de manhã.
+В субботу я отдыхаю.|No sábado eu descanso.
+В воскресенье мы гуляем.|No domingo passeamos.
+Сейчас один час.|Agora é uma hora.
+До урока одна минута.|Falta um minuto para a aula.
+В выходные мы отдыхаем.|No fim de semana descansamos.
+Я покупаю воду.|Estou comprando água.
+У меня есть чай без сахара.|Tenho chá sem açúcar.
+Я пью кофе утром.|Tomo café de manhã.
+Здесь нет молока.|Aqui não há leite.
+Мы покупаем хлеб.|Nós compramos pão.
+На завтрак я ем сыр.|No café da manhã como queijo.
+Я ем яйцо и хлеб.|Como ovo e pão.
+Сегодня я покупаю рыбу.|Hoje vou comprar peixe.
+Этот суп горячий.|Esta sopa está quente.
+Я заказываю салат.|Estou pedindo uma salada.
+На ужин у нас картофель.|No jantar temos batata.
+Я ем рис и рыбу.|Como arroz e peixe.
+Это зелёное яблоко.|Esta é uma maçã verde.
+Я покупаю банан.|Estou comprando uma banana.
+Я пью чай без сахара.|Tomo chá sem açúcar.
+В супе мало соли.|A sopa tem pouco sal.
+У нас есть хлеб и сливочное масло.|Temos pão e manteiga.
+Я покупаю яблочный сок.|Estou comprando suco de maçã.
+У нас нет лимона для чая.|Não temos limão para o chá.
+Наш дом здесь.|Nossa casa é aqui.
+Мы живём в квартире. Квартира маленькая.|Moramos num apartamento. O apartamento é pequeno.
+В комнате большое окно.|No quarto há uma janela grande.
+Мама сейчас на кухне.|Mamãe está agora na cozinha.
+Дверь в комнату открыта.|A porta do quarto está aberta.
+Стол у окна.|A mesa fica junto à janela.
+Книга на столе.|O livro está em cima da mesa.
+Мой стул у стола.|Minha cadeira fica junto à mesa.
+В комнате есть кровать.|No quarto há uma cama.
+Я иду в магазин.|Estou indo à loja.
+Дочь сейчас в школе.|A filha está agora na escola.
+Мы гуляем в парке.|Estamos passeando no parque.
+На улице есть аптека.|Na rua há uma farmácia.
+Мы идём на площадь.|Estamos indo para a praça.
+Автобус уже на остановке.|O ônibus já está no ponto.
+Сейчас я в метро.|Agora estou no metrô.
+Я еду в автобусе.|Estou indo de ônibus.
+Аптека рядом.|A farmácia é aqui perto.
+Моя мама работает в больнице.|Minha mãe trabalha no hospital.
+Извините, где здесь туалет?|Com licença, onde fica o banheiro?
+Мне нравится эта музыка.|Eu gosto desta música.
+Мы слушаем новую песню.|Estamos ouvindo uma música nova.
+Мне нравятся старые фильмы.|Eu gosto de filmes antigos.
+Сегодня мы идём в кино.|Hoje vamos ao cinema.
+Я иду в театр с подругой.|Vou ao teatro com uma amiga.
+Мы с братом в музее.|Meu irmão e eu estamos no museu.
+Мне нравится спорт.|Eu gosto de esporte.
+Мой брат играет в футбол.|Meu irmão joga futebol.
+У детей новый мяч.|As crianças têm uma bola nova.
+У меня есть велосипед.|Eu tenho uma bicicleta.
+Мы играем в футбол.|Nós jogamos futebol.
+Я смотрю фильм с сестрой.|Estou vendo um filme com minha irmã.
+Она любит петь.|Ela adora cantar.
+Мне нравится танцевать.|Eu gosto de dançar.
+Я люблю плавать.|Eu adoro nadar.
+Тебе нравится этот фильм?|Você gosta deste filme?
+Я люблю читать вечером.|Adoro ler à noite.
+Наша встреча в пять часов.|Nosso encontro é às cinco horas.
+Мы вместе слушаем музыку.|Ouvimos música juntos.
+В субботу у меня свободный день.|No sábado tenho o dia livre.
+Завтра у нас поездка в Казань.|Amanhã temos uma viagem para Kazan.
+Вчера мы ехали в поезде.|Ontem viajamos de trem.
+Наш самолёт будет в Москве вечером.|Nosso avião estará em Moscou à noitinha.
+Вчера мы были на вокзале.|Ontem estivemos na estação.
+Завтра я буду в аэропорту.|Amanhã estarei no aeroporto.
+Мой паспорт в сумке.|Meu passaporte está na bolsa.
+Эта сумка моя.|Esta bolsa é minha.
+Вчера я купил новый чемодан.|Ontem comprei uma mala nova.
+Мы будем жить в гостинице.|Vamos ficar num hotel.
+Наш номер маленький, но удобный.|Nosso quarto é pequeno, mas confortável.
+У меня нет ключа от номера.|Não tenho a chave do quarto.
+Вчера я смотрел карту города.|Ontem olhei o mapa da cidade.
+Завтра будет хорошая погода.|Amanhã o tempo vai estar bom.
+Вчера весь день шёл дождь.|Ontem choveu o dia todo.
+Вчера в городе был снег.|Ontem nevou na cidade.
+Сегодня светит солнце.|Hoje faz sol.
+Завтра мы будем ехать весь день.|Amanhã vamos viajar o dia inteiro.
+Завтра я буду покупать продукты для поездки.|Amanhã vou comprar mantimentos para a viagem.
+Вчера я ждал автобус десять минут.|Ontem esperei o ônibus por dez minutos.
+Наша квартира находится в третьем подъезде.|Nosso apartamento fica na terceira entrada do prédio.
+Мы живём на пятом этаже.|Moramos no quinto andar.
+В нашем доме сегодня не работает лифт.|Hoje o elevador do nosso prédio não está funcionando.
+Между этажами широкая лестница.|Entre os andares há uma escada larga.
+На балконе стоят два стула.|Na sacada há duas cadeiras.
+Мои ботинки стоят в прихожей.|Minhas botas estão no hall de entrada.
+Книги стоят на верхней полке.|Os livros estão na prateleira de cima.
+В верхнем ящике стола лежат документы.|Os documentos estão na gaveta de cima da mesa.
+В ванной есть большое зеркало.|No banheiro há um espelho grande.
+На кровати лежит тёплое одеяло.|Em cima da cama há um cobertor quente.
+Мне нужна ещё одна подушка.|Preciso de mais um travesseiro.
+Чистое полотенце лежит в ванной.|A toalha limpa está no banheiro.
+Розетка находится рядом со столом.|A tomada fica ao lado da mesa.
+В холодильнике нет молока.|Não há leite na geladeira.
+Стиральная машина стоит на кухне.|A máquina de lavar fica na cozinha.
+Зимой в доме хорошо работает отопление.|No inverno o aquecimento da casa funciona bem.
+У нас просторная кухня.|Temos uma cozinha espaçosa.
+У моей сестры маленькая, но уютная квартира.|Minha irmã tem um apartamento pequeno, mas aconchegante.
+Мы снимаем квартиру рядом с работой.|Alugamos um apartamento perto do trabalho.
+У соседки есть запасной ключ от нашей квартиры.|A vizinha tem uma chave reserva do nosso apartamento.
+Наш сосед живёт в квартире напротив.|Nosso vizinho mora no apartamento em frente.
+Моя соседка работает в школе.|Minha vizinha trabalha numa escola.
+Мой коллега сегодня работает дома.|Meu colega hoje trabalha em casa.
+У меня есть родственники в Казани.|Tenho parentes em Kazan.
+Мой знакомый живёт в этом доме.|Um conhecido meu mora neste prédio.
+Сегодня у нас гости из другого города.|Hoje temos visitas de outra cidade.
+Хозяин квартиры живёт в другом районе.|O dono do apartamento mora em outro bairro.
+У хозяйки квартиры есть собака.|A dona do apartamento tem um cachorro.
+Мы часто общаемся по телефону.|Conversamos muito por telefone.
+По выходным мы приглашаем друзей на ужин.|Nos fins de semana convidamos amigos para jantar.
+Наша дружба началась ещё в школе.|Nossa amizade começou ainda na escola.
+Он всегда говорит о своей учительнице с уважением.|Ele sempre fala de sua professora com respeito.
+Мой племянник учится в школе.|Meu sobrinho estuda na escola.
+Это комната моей племянницы.|Este é o quarto da minha sobrinha.
+Наш новый сосед очень вежливый.|Nosso vizinho novo é muito educado.
+В нашем доме дружелюбные соседи.|No nosso prédio os vizinhos são amigáveis.
+Моя сестра общительная, у неё много друзей.|Minha irmã é sociável, tem muitos amigos.
+Мой дедушка очень спокойный человек.|Meu avô é uma pessoa muito tranquila.
+На курсах мы знакомимся с людьми из разных стран.|No curso conhecemos gente de vários países.
+Мы поддерживаем связь по телефону.|Mantemos contato por telefone.
+Я плачу за куртку на кассе.|Pago a jaqueta no caixa.
+Я храню чек от нового телефона.|Guardo o recibo do telefone novo.
+Продавец дал мне сдачу с тысячи рублей.|O vendedor me deu o troco de mil rublos.
+Сегодня на зимние куртки есть скидка.|Hoje há desconto nas jaquetas de inverno.
+У вас есть эта рубашка другого размера?|O senhor tem esta camisa em outro tamanho?
+Примерочная находится рядом с кассой.|O provador fica ao lado do caixa.
+Я примеряю синюю куртку.|Estou experimentando uma jaqueta azul.
+Эти ботинки мне подходят по размеру.|Estas botas são do meu tamanho.
+Я хочу обменять рубашку на другую.|Quero trocar a camisa por outra.
+Можно вернуть эту куртку?|Posso devolver esta jaqueta?
+Эти туфли слишком тесные.|Estes sapatos estão apertados demais.
+Для работы я выбираю свободную рубашку.|Para o trabalho escolho uma camisa folgada.
+Я покупаю полосатую футболку.|Estou comprando uma camiseta listrada.
+Мне нужна однотонная белая рубашка.|Preciso de uma camisa branca lisa.
+Зимой я ношу шерстяной свитер.|No inverno uso um suéter de lã.
+Летом удобно носить хлопковые брюки.|No verão é confortável usar calça de algodão.
+Я выбираю тёплые перчатки.|Escolho luvas quentes.
+У меня нет тёплого шарфа.|Não tenho um cachecol quente.
+Сегодня я плачу наличными.|Hoje vou pagar em dinheiro.
+Можно оплатить покупку картой?|Posso pagar a compra com cartão?
+Я покупаю две упаковки печенья.|Estou comprando dois pacotes de biscoito.
+В шкафу стоит банка мёда.|No armário há um pote de mel.
+Нам нужна пачка чая.|Precisamos de um pacote de chá.
+На тарелке лежат три ломтика сыра.|No prato há três fatias de queijo.
+Мы заказали две порции супа.|Pedimos duas porções de sopa.
+Мне нужно полкилограмма помидоров.|Preciso de meio quilo de tomate.
+Я ем суп со сметаной.|Tomo a sopa com creme azedo.
+На завтрак я ем творог с ягодами.|No café da manhã como queijo fresco com frutas vermelhas.
+На ужин у нас гречка с овощами.|No jantar temos trigo-sarraceno com legumes.
+Утром я готовлю овсянку на воде.|De manhã preparo mingau de aveia com água.
+Я покупаю капусту для салата.|Estou comprando repolho para a salada.
+Для этого супа нужна свёкла.|Para esta sopa é preciso beterraba.
+В салате много свежей зелени.|Na salada há muitas verduras frescas.
+Летом мы едим свежие ягоды.|No verão comemos frutas vermelhas frescas.
+Я выбираю спелые помидоры.|Escolho tomates maduros.
+Это яблоко очень кислое.|Esta maçã está muito azeda.
+Суп слишком солёный.|A sopa está salgada demais.
+Я не люблю острый соус.|Não gosto de molho picante.
+Я всегда проверяю срок годности молока.|Sempre confiro a validade do leite.
+Я покупаю йогурт без добавления сахара.|Compro iogurte sem açúcar adicionado.
+После отдыха у меня хорошее самочувствие.|Depois de descansar me sinto bem.
+У меня температура тридцать восемь градусов.|Estou com trinta e oito graus de febre.
+У ребёнка сильный кашель.|A criança está com uma tosse forte.
+У меня насморк, но горло не болит.|Estou com o nariz escorrendo, mas a garganta não dói.
+После работы за компьютером у меня болит спина.|Depois de trabalhar no computador, minhas costas doem.
+Мне больно сгибать левое колено.|Dói dobrar o joelho esquerdo.
+У меня сильная боль в правой руке.|Sinto uma dor forte na mão direita.
+После болезни я чувствую слабость.|Depois da doença sinto fraqueza.
+Из-за простуды я сегодня дома.|Por causa do resfriado, hoje estou em casa.
+У меня аллергия на орехи.|Tenho alergia a nozes.
+Я звоню в поликлинику утром.|Ligo para o posto de saúde de manhã.
+У меня приём у врача в десять часов.|Tenho consulta com o médico às dez horas.
+В аптеке я показываю рецепт.|Na farmácia mostro a receita.
+Врач объяснил мне, когда принимать таблетки.|O médico me explicou quando tomar os comprimidos.
+Я спрашиваю в аптеке о каплях для носа.|Na farmácia pergunto por gotas para o nariz.
+Медсестре нужен чистый бинт.|A enfermeira precisa de uma atadura limpa.
+Медсестра измеряет мне температуру.|A enfermeira mede a minha temperatura.
+Я хочу записаться к врачу на завтра.|Quero marcar uma consulta para amanhã.
+Человеку плохо, нужно вызвать помощь.|A pessoa está passando mal, é preciso chamar socorro.
+В будни я просыпаюсь в семь часов.|Nos dias úteis acordo às sete horas.
+Утром я умываюсь прохладной водой.|De manhã lavo o rosto com água fria.
+Ребёнок уже одевается сам.|A criança já se veste sozinha.
+Я собираюсь на работу двадцать минут.|Levo vinte minutos para me aprontar para o trabalho.
+По вечерам я занимаюсь русским языком.|À noite estudo russo.
+По пятницам мы встречаемся с друзьями.|Às sextas-feiras nos encontramos com os amigos.
+По субботам я убираю квартиру.|Aos sábados limpo o apartamento.
+Вчера я постирала все полотенца.|Ontem lavei todas as toalhas.
+Я приготовил ужин, можно садиться за стол.|Fiz o jantar, podemos sentar à mesa.
+Мастер починил стиральную машину.|O técnico consertou a máquina de lavar.
+Завтра я закончу этот отчёт.|Amanhã vou terminar este relatório.
+Я успел купить хлеб до закрытия магазина.|Consegui comprar pão antes de a loja fechar.
+Я забыл ключи дома.|Esqueci as chaves em casa.
+Я вспомнила имя нового коллеги.|Lembrei o nome do colega novo.
+После обеда я буду отдыхать.|Depois do almoço vou descansar.
+После часа работы у нас небольшой перерыв.|Depois de uma hora de trabalho temos um pequeno intervalo.
+В отпуске у меня другой распорядок дня.|Nas férias minha rotina é outra.
+Сначала я позавтракаю, потом буду работать.|Primeiro vou tomar café da manhã, depois vou trabalhar.
+Я наконец закончил трудное упражнение.|Finalmente terminei o exercício difícil.
+Я уже написал письмо и теперь отдыхаю.|Já escrevi a carta e agora estou descansando.
+Я выбираю маршрут без пересадок.|Escolho um trajeto sem baldeações.
+До музея нужно ехать с одной пересадкой.|Até o museu é preciso fazer uma baldeação.
+Наш поезд стоит у второй платформы.|Nosso trem está na segunda plataforma.
+Наши места в третьем вагоне.|Nossos lugares são no terceiro vagão.
+Расписание автобусов висит на остановке.|O horário dos ônibus está afixado no ponto.
+У нашего поезда задержка на двадцать минут.|Nosso trem está vinte minutos atrasado.
+Утром автобус долго стоит в пробке.|De manhã o ônibus fica muito tempo no engarrafamento.
+Мы идём к пешеходному переходу.|Vamos até a faixa de pedestres.
+На следующем перекрёстке есть светофор.|No próximo cruzamento há um semáforo.
+Мы идём по широкому тротуару.|Andamos por uma calçada larga.
+У светофора мы ждём зелёного света.|No semáforo esperamos o sinal verde.
+У нас много багажа, поэтому мы едем на такси.|Temos muita bagagem, por isso vamos de táxi.
+Я покупаю проездной на месяц.|Compro um passe mensal.
+До работы я обычно хожу пешком.|Costumo ir a pé para o trabalho.
+Сейчас мы едем к вокзалу на автобусе.|Agora estamos indo de ônibus para a estação.
+По выходным я езжу к родителям.|Nos fins de semana vou à casa dos meus pais.
+Я сейчас иду из библиотеки домой.|Agora estou voltando a pé da biblioteca para casa.
+Вчера я ходила в магазин за хлебом.|Ontem fui à loja buscar pão.
+Мне нужен билет в одну сторону.|Preciso de uma passagem só de ida.
+Я покупаю билет туда и обратно.|Estou comprando uma passagem de ida e volta.
+Напишите дату встречи в сообщении.|Escreva a data do encontro na mensagem.
+Какое сегодня число?|Que dia do mês é hoje?
+В будни библиотека открыта до восьми.|Nos dias úteis a biblioteca fica aberta até as oito.
+Мой следующий выходной — в среду.|Minha próxima folga é na quarta-feira.
+В июле у меня будет отпуск.|Em julho terei férias.
+Зимние каникулы начинаются в конце декабря.|As férias de inverno começam no fim de dezembro.
+Наша встреча состоится пятого марта.|Nosso encontro será no dia cinco de março.
+Завтра на работе будет собрание.|Amanhã haverá reunião no trabalho.
+Спасибо за приглашение на ужин.|Obrigado pelo convite para jantar.
+Мы договорились встретиться в шесть.|Combinamos de nos encontrar às seis.
+Давайте перенесём встречу с понедельника на вторник.|Vamos passar a reunião de segunda para terça.
+Организатор отменил занятие из-за болезни.|O organizador cancelou a aula por motivo de doença.
+Подтвердите, пожалуйста, время приёма.|Confirme, por favor, o horário da consulta.
+Я опаздываю на десять минут.|Estou dez minutos atrasado.
+Напомни мне о встрече вечером.|Lembre-me do encontro à noite.
+Билеты лучше покупать заранее.|É melhor comprar os ingressos com antecedência.
+Сегодня все пришли вовремя.|Hoje todos chegaram na hora.
+Я могу встретиться послезавтра.|Posso me encontrar depois de amanhã.
+Встреча в пятницу; я позвоню накануне, в четверг.|O encontro é na sexta; ligo na véspera, quinta.
+Следующее занятие будет через неделю.|A próxima aula será daqui a uma semana.
+В музее открылась выставка фотографий.|O museu abriu uma exposição de fotografias.
+Экскурсия по городу длится два часа.|O passeio guiado pela cidade dura duas horas.
+Мы купили билеты на вечерний спектакль.|Compramos ingressos para o espetáculo da noite.
+Наши места находятся близко к сцене.|Nossos lugares são perto do palco.
+После спектакля зрители долго хлопали.|Depois do espetáculo o público aplaudiu por muito tempo.
+Поездка оставила приятное впечатление.|A viagem deixou uma boa impressão.
+После обеда мы идём на прогулку.|Depois do almoço vamos dar um passeio.
+Вечером мы гуляем по набережной.|À noitinha passeamos pela orla.
+В субботу мы устроим пикник в парке.|No sábado faremos um piquenique no parque.
+У входа в парк есть прокат велосипедов.|Na entrada do parque há aluguel de bicicletas.
+Этот бассейн ближе к дому, чем другой.|Esta piscina é mais perto de casa que a outra.
+Моё главное увлечение — фотография.|Meu principal passatempo é a fotografia.
+Мой друг интересуется историей города.|Meu amigo se interessa pela história da cidade.
+Какой музей вы советуете посетить?|Que museu o senhor recomenda visitar?
+Мы выбираем между кино и прогулкой.|Estamos escolhendo entre o cinema e um passeio.
+Перед покупкой я сравниваю цены.|Antes de comprar eu comparo os preços.
+Фильм показался мне скучным.|O filme me pareceu chato.
+Для разговора это кафе слишком шумное.|Para conversar, este café é barulhento demais.
+Мы ищем гостиницу по доступной цене.|Estamos procurando um hotel a preço acessível.
+Этот спектакль стоит посмотреть.|Vale a pena ver este espetáculo.
+Спектакль произвёл на меня сильное впечатление.|O espetáculo me causou uma forte impressão.
+По дороге с нами произошёл забавный случай.|No caminho nos aconteceu um caso engraçado.
+Семейные обстоятельства изменили наши планы.|Circunstâncias familiares mudaram os nossos planos.
+Со второй попытки я решил трудную задачу.|Na segunda tentativa resolvi o problema difícil.
+Первый самостоятельный разговор стал для неё настоящим достижением.|A primeira conversa sem ajuda foi para ela uma verdadeira conquista.
+Во время прогулки неожиданно начался снег.|Durante o passeio começou a nevar de repente.
+Постепенно я привык к новому расписанию.|Aos poucos me acostumei ao novo horário.
+Мы долго искали вход и в конце концов спросили прохожего.|Procuramos a entrada por muito tempo e no fim perguntamos a alguém que passava.
+Я заметил ошибку уже после отправки письма.|Só notei o erro depois de enviar a carta.
+Когда поезд отменили, мы сначала растерялись.|Quando o trem foi cancelado, a princípio ficamos sem saber o que fazer.
+Она справилась с заданием без посторонней помощи.|Ela deu conta da tarefa sem ajuda.
+За месяц я привык к ранним подъёмам.|Em um mês me acostumei a acordar cedo.
+Мы часто вспоминаем первую совместную поездку.|Lembramos muitas vezes a primeira viagem que fizemos juntos.
+Когда нашёлся паспорт, я почувствовал облегчение.|Quando o passaporte apareceu, senti alívio.
+Отмена концерта вызвала у нас разочарование.|O cancelamento do show nos deixou decepcionados.
+До аэропорта можно доехать с одной пересадкой.|Dá para chegar ao aeroporto com uma baldeação.
+Рейс отправился с задержкой, и мы приехали ночью.|O voo saiu atrasado e chegamos de madrugada.
+Мост закрыт, и мы едем в объезд.|A ponte está fechada e estamos indo por um desvio.
+Перейдите улицу по подземному переходу.|Atravesse a rua pela passagem subterrânea.
+На развилке держитесь правой стороны.|Na bifurcação, mantenha-se à direita.
+У входа есть указатель к кассам.|Na entrada há uma placa indicando as bilheterias.
+Мой попутчик помог мне поднять чемодан.|Meu companheiro de viagem me ajudou a levantar a mala.
+Наш багаж привезут в гостиницу вечером.|Nossa bagagem será levada ao hotel à noite.
+До деревни мы добрались только к вечеру.|Só chegamos à aldeia ao anoitecer.
+Мы заблудились во дворах и позвонили хозяину квартиры.|Nós nos perdemos pelos pátios e ligamos para o dono do apartamento.
+Я засмотрелся в окно и пропустил остановку.|Fiquei distraído olhando pela janela e passei do ponto.
+По дороге домой я заеду за продуктами.|No caminho de casa vou passar para comprar mantimentos.
+Сосед предложил подвезти меня до станции.|O vizinho se ofereceu para me levar até a estação.
+В этот раз мы путешествуем налегке, только с рюкзаками.|Desta vez viajamos com pouca bagagem, só com mochilas.
+По пути на вокзал мы зашли в аптеку.|A caminho da estação passamos na farmácia.
+Мастер быстро нашёл неисправность в стиральной машине.|O técnico achou rápido o defeito da máquina de lavar.
+Из-за протечки на потолке появилось мокрое пятно.|Por causa de um vazamento apareceu uma mancha úmida no teto.
+Я оставил заявку на ремонт через сайт.|Fiz o pedido de conserto pelo site.
+В квитанции за электричество указали неверную сумму.|Na conta de luz veio um valor errado.
+На этот холодильник действует гарантия два года.|Esta geladeira tem dois anos de garantia.
+В договоре есть срок выполнения ремонта.|O contrato traz o prazo para o conserto.
+Уточните полную стоимость замены окна.|Confirme o custo total da troca da janela.
+Доставка мебели входит в стоимость заказа.|A entrega dos móveis está incluída no valor do pedido.
+По поводу отопления нужно обратиться к управляющему.|Sobre o aquecimento é preciso falar com o administrador.
+Сломанный замок заменили новым.|A fechadura quebrada foi trocada por uma nova.
+Специалист обещал устранить неисправность сегодня.|O técnico prometeu resolver o defeito hoje.
+До ремонта лифтом пользоваться нельзя.|O elevador não pode ser usado antes do conserto.
+На время ремонта нам дали исправный обогреватель.|Durante a obra nos deram um aquecedor que funciona.
+Из-за сильной протечки нужен срочный ремонт.|Por causa do forte vazamento é preciso um conserto urgente.
+За дополнительную доставку я заплатил за свой счёт.|A entrega extra eu paguei do meu bolso.
+Наша цель — подготовить выставку к концу месяца.|Nossa meta é preparar a exposição até o fim do mês.
+Вы знаете причину отмены встречи?|O senhor sabe por que a reunião foi cancelada?
+Мы не сразу поняли последствия задержки.|Não percebemos de imediato as consequências do atraso.
+Главным препятствием оказалась высокая стоимость поездки.|O principal obstáculo foi o alto custo da viagem.
+Подготовка к экзамену заняла две недели.|A preparação para a prova levou duas semanas.
+Спасибо за участие в организации праздника.|Obrigado por participar da organização da festa.
+Из-за болезни ведущего встречу перенесли на понедельник.|Como o apresentador adoeceu, o encontro passou para segunda-feira.
+Экскурсию отменили из-за сильного ветра.|O passeio foi cancelado por causa do vento forte.
+Предупредите меня, если будете задерживаться.|Avise-me se for se atrasar.
+При подготовке мы рассчитываем на помощь волонтёров.|Na preparação contamos com a ajuda de voluntários.
+Время выезда зависит от расписания автобуса.|A hora da saída depende do horário do ônibus.
+Прочитайте рассказ заранее, чтобы на занятии обсудить героев.|Leia o conto antes, para discutirmos as personagens na aula.
+Несмотря на пробки, мы приехали вовремя.|Apesar do trânsito, chegamos na hora.
+Я намеренно выбрал тихое кафе, чтобы мы могли поговорить.|Escolhi de propósito um café tranquilo, para podermos conversar.
+Несмотря на дождь, на встречу пришли все участники.|Apesar da chuva, todos os participantes vieram ao encontro.
+Мы рассмотрели три варианта поездки.|Analisamos três opções de viagem.
+Главное преимущество этой квартиры — близость к работе.|A principal vantagem deste apartamento é a proximidade do trabalho.
+У этого курса один недостаток: занятия заканчиваются слишком поздно.|Este curso tem um defeito: as aulas terminam tarde demais.
+Перед оплатой прочитайте условия возврата.|Antes de pagar, leia as condições de devolução.
+Мы нашли компромисс: поедем на два дня вместо недели.|Chegamos a um acordo: vamos por dois dias em vez de uma semana.
+При такой короткой пересадке есть риск опоздать на поезд.|Com uma conexão tão curta há o risco de perder o trem.
+Ответственность за подготовку презентации я беру на себя.|Assumo a responsabilidade pela preparação da apresentação.
+Я сомневаюсь, что мы успеем до закрытия.|Duvido que cheguemos antes de fechar.
+Для длинных поездок я предпочитаю поезд автобусу.|Para viagens longas prefiro o trem ao ônibus.
+Хозяин согласился перенести дату оплаты.|O proprietário concordou em mudar a data do pagamento.
+Из-за высокой цены мы отказались от аренды машины.|Por causa do preço alto desistimos de alugar um carro.
+В вопросе времени встречи я готов уступить.|Quanto ao horário do encontro, estou disposto a ceder.
+Давайте выберем подходящий день для всех.|Vamos escolher um dia bom para todos.
+Сначала уточнить цену — разумный шаг.|Confirmar o preço primeiro é um passo sensato.
+Имейте в виду: по воскресеньям офис закрыт.|Tenha em mente: aos domingos o escritório fica fechado.
+Из-за похожих адресов возникло недоразумение.|Endereços parecidos causaram um mal-entendido.
+Спасибо за уточнение времени встречи.|Obrigado por confirmar o horário do encontro.
+После оплаты я получил подтверждение бронирования.|Depois do pagamento recebi a confirmação da reserva.
+По нашей договорённости каждый участник клуба предлагает одну книгу.|Pelo nosso combinado, cada membro do clube sugere um livro.
+Я попросил собеседника говорить немного медленнее.|Pedi à pessoa que falasse um pouco mais devagar.
+Передайте, пожалуйста, мою просьбу администратору.|Transmita, por favor, o meu pedido ao administrador.
+Он выполнил обещание и прислал документы вечером.|Ele cumpriu a promessa e enviou os documentos à noite.
+Это только моё предположение; точную причину я не знаю.|É só uma suposição minha; não sei a causa exata.
+Я позвонил, чтобы уточнить номер кабинета.|Liguei para confirmar o número da sala.
+Связь была плохой, и мне пришлось переспросить адрес.|A ligação estava ruim e tive de perguntar o endereço de novo.
+Напомни мне, пожалуйста, вернуть тебе сборник стихов.|Lembre-me, por favor, de devolver a você o livro de poemas.
+Передайте Анне, что встреча начнётся позже.|Diga à Anna que o encontro vai começar mais tarde.
+Подтвердите, пожалуйста, что вы получили письмо.|Confirme, por favor, que recebeu a carta.
+Я перепутал даты и приехал на день раньше.|Confundi as datas e cheguei um dia antes.
+Другими словами, на встрече мы обсуждаем книгу, а не пересказываем сюжет.|Em outras palavras, no encontro discutimos o livro, não recontamos o enredo.
+На двери висит объявление о новом расписании.|Na porta há um aviso sobre o novo horário.
+Прочитав инструкцию, я включил прибор.|Depois de ler as instruções, liguei o aparelho.
+Одно из требований — показать документ с фотографией.|Uma das exigências é mostrar um documento com foto.
+Для входа в эту часть здания нужно разрешение.|Para entrar nesta parte do prédio é preciso autorização.
+На этой дороге действует ограничение скорости.|Nesta estrada há limite de velocidade.
+Получатель посылки должен показать паспорт.|Quem recebe a encomenda deve mostrar o passaporte.
+Адрес отправителя указан на обратной стороне конверта.|O endereço do remetente está no verso do envelope.
+Поставьте подпись внизу заявления.|Assine no fim do requerimento.
+Во вложении вы найдёте схему проезда.|No anexo está o mapa de como chegar.
+Для поездки нужен действительный паспорт.|Para a viagem é preciso um passaporte válido.
+Выберите доступное время записи в календаре.|Escolha no calendário um horário disponível.
+Вход со двора временно закрыт.|A entrada pelo pátio está temporariamente fechada.
+Перед отправкой обязательно проверьте номер телефона.|Antes de enviar, confira o número de telefone.
+К заявке нужно прикрепить фотографию неисправности.|É preciso anexar ao pedido uma foto do defeito.
+Перед подписанием ознакомьтесь с условиями договора.|Antes de assinar, conheça as condições do contrato.
+Кандидат подтвердил свою квалификацию примерами выполненных проектов.|O candidato comprovou sua qualificação com exemplos de projetos realizados.
+У руководителя группы нет полномочий изменять условия договора.|O líder do grupo não tem poderes para mudar as condições do contrato.
+Перед подписанием договора уточните круг обязанностей.|Antes de assinar o contrato, esclareça o conjunto de atribuições.
+Опыт переговоров — важное требование к кандидату.|Experiência em negociação é um requisito importante para o candidato.
+Нам нужен сотрудник, владеющий программой для расчёта расходов.|Precisamos de um funcionário que domine o programa de cálculo de despesas.
+Она совмещает работу в отделе продаж с обучением новых сотрудников.|Ela concilia o trabalho em vendas com o treinamento de novos funcionários.
+Руководитель распределяет задачи с учётом опыта коллег.|O gestor distribui as tarefas considerando a experiência dos colegas.
+В этой должности самостоятельность важнее многолетнего стажа.|Neste cargo, a autonomia importa mais que muitos anos de casa.
+Инициативный сотрудник предложил упростить приём заявок.|Um funcionário com iniciativa propôs simplificar o recebimento dos pedidos.
+Мы ищем надёжного партнёра для длительного сотрудничества.|Procuramos um parceiro confiável para uma cooperação duradoura.
+Я готов брать на себя ответственность за обучение команды.|Estou disposto a assumir a responsabilidade pelo treinamento da equipe.
+Перед отпуском она будет передавать дела своему заместителю.|Antes das férias ela vai passar as tarefas ao seu substituto.
+Заявка на ремонт уже принята, но мастер ещё не назначен.|O pedido de conserto já foi aceito, mas o técnico ainda não foi designado.
+После согласования бюджета можно будет заказать оборудование.|Depois de aprovado o orçamento, será possível encomendar o equipamento.
+Окончательный график утверждает руководитель отдела.|O cronograma final é aprovado pelo chefe do departamento.
+Сотрудники обрабатывают заявки в порядке поступления.|Os funcionários tratam os pedidos por ordem de chegada.
+В договоре указаны исполнитель и сроки каждого этапа.|O contrato indica o executor e os prazos de cada etapa.
+Из-за сбоя подтверждения отправлялись с задержкой.|Por causa de uma falha, as confirmações eram enviadas com atraso.
+Специалисты устраняют ошибку в системе оплаты.|Os especialistas estão corrigindo o erro no sistema de pagamento.
+Заказчик может отслеживать статус заявки в личном кабинете.|O cliente pode acompanhar o andamento do pedido na sua área pessoal.
+Нам нужен прозрачный порядок распределения заявок.|Precisamos de um procedimento transparente para distribuir os pedidos.
+Ваше обращение ещё на рассмотрении у руководителя.|A sua solicitação ainda está em análise pelo gestor.
+Новые условия вступают в силу первого декабря.|As novas condições entram em vigor em primeiro de dezembro.
+Изменения должны быть согласованы в установленном порядке.|As mudanças devem ser aprovadas pelo procedimento estabelecido.
+Принимая решение, мы учли семейные обстоятельства сотрудника.|Ao decidir, levamos em conta a situação familiar do funcionário.
+До подписания договора стоит обсудить последствия задержки оплаты.|Antes de assinar o contrato convém discutir as consequências do atraso no pagamento.
+Сначала определим приоритеты, затем распределим время.|Primeiro definimos as prioridades, depois distribuímos o tempo.
+Сопоставляя предложения, мы учитывали не только цену.|Ao comparar as propostas, não consideramos apenas o preço.
+План предусматривает дополнительный день на проверку.|O plano prevê um dia a mais para a verificação.
+Мы долго взвешивали преимущества и риски переезда.|Pesamos por muito tempo as vantagens e os riscos da mudança.
+Не получив нужных данных, мы решили пока откладывать крупные закупки.|Como não recebemos os dados necessários, decidimos adiar por ora as compras grandes.
+После проверки данных мы смогли сделать обоснованный выбор.|Depois de verificar os dados, pudemos fazer uma escolha fundamentada.
+Она последовательно объяснила, как пришла к этому решению.|Ela explicou passo a passo como chegou a essa decisão.
+Нужно принимать во внимание время на обучение команды.|É preciso levar em consideração o tempo de treinamento da equipe.
+Планируя расходы, мы исходили из текущих цен.|Ao planejar as despesas, partimos dos preços atuais.
+Проверив адрес, я на всякий случай сохранил маршрут.|Depois de conferir o endereço, salvei o trajeto por precaução.
+После ухода коллеги моя нагрузка заметно увеличилась.|Depois da saída do colega, minha carga aumentou bastante.
+Из-за ограничения бюджета мы не можем нанять ещё одного специалиста.|Por limitação de orçamento não podemos contratar mais um especialista.
+Для доступа к архиву потребуется разрешение руководителя.|Para acessar o arquivo será preciso autorização do gestor.
+Мы не можем принять обязательство, которое заведомо не выполним.|Não podemos assumir um compromisso que sabemos que não vamos cumprir.
+С нынешним объёмом заявок команда пока справляется.|Com o volume atual de pedidos, a equipe por enquanto dá conta.
+Я не успеваю проверять все документы до обеда.|Não consigo conferir todos os documentos antes do almoço.
+Пожалуйста, предупреждайте о задержке до начала встречи.|Por favor, avisem sobre atrasos antes do início da reunião.
+Уточните допустимый размер вложения.|Confirme o tamanho permitido do anexo.
+Перенос встречи был вынужденной мерой.|Remarcar a reunião foi uma medida forçada.
+Пришлите ответ сегодня, по возможности до пяти.|Mande a resposta hoje, se possível até as cinco.
+Один сотрудник не в состоянии обработать все обращения за час.|Um funcionário não tem condições de tratar todas as solicitações em uma hora.
+Работодатель готов идти навстречу сотрудникам с маленькими детьми.|O empregador está disposto a facilitar a vida de funcionários com filhos pequenos.
+Скидка стала нашей уступкой в обмен на более крупный заказ.|O desconto foi a nossa concessão em troca de um pedido maior.
+Главное возражение заказчика касается срока доставки.|A principal objeção do cliente é sobre o prazo de entrega.
+Мы нашли компромисс: цена сохранится, но объём услуг уменьшится.|Chegamos a um meio-termo: o preço se mantém, mas o volume de serviços diminui.
+При условии предоплаты поставщик готов сократить срок доставки.|Com pagamento antecipado, o fornecedor aceita encurtar o prazo de entrega.
+Долгосрочный договор может принести выгоду обеим сторонам.|Um contrato de longo prazo pode trazer vantagem para as duas partes.
+Заказчик настаивает на письменном подтверждении сроков.|O cliente insiste em uma confirmação escrita dos prazos.
+Мы ещё согласовываем порядок оплаты с партнёром.|Ainda estamos acertando com o parceiro a forma de pagamento.
+Для нас приемлемый срок — не позднее конца месяца.|Para nós, um prazo aceitável é até o fim do mês, no máximo.
+Без взаимных уступок переговоры вряд ли продвинутся.|Sem concessões mútuas, a negociação dificilmente avançará.
+Мы готовы снизить цену в обмен на увеличение объёма заказа.|Estamos dispostos a baixar o preço em troca de um pedido maior.
+При нарушении сроков заказчик оставляет за собой право отменить заказ.|Em caso de descumprimento de prazos, o cliente se reserva o direito de cancelar o pedido.
+Несмотря на разногласия, нам удалось прийти к соглашению.|Apesar das divergências, conseguimos chegar a um acordo.
+Передавая эту новость, укажите источник.|Ao repassar esta notícia, indique a fonte.
+Пока нет подтверждения, не будем объявлять новую дату.|Enquanto não houver confirmação, não vamos anunciar a nova data.
+Это лишь предположение, а не решение руководства.|É apenas uma suposição, não uma decisão da direção.
+Выяснилось, что спор начался из-за недоразумения.|Descobriu-se que a briga começou por um mal-entendido.
+Посредник предложил сначала уточнить интересы обеих сторон.|O mediador propôs primeiro esclarecer os interesses das duas partes.
+Она уточняет, кто должен отправить итоговое письмо.|Ela está confirmando quem deve enviar a carta final.
+Краткий пересказ не должен искажать позицию собеседника.|Um resumo breve não deve distorcer a posição do interlocutor.
+Что вы подразумеваете под срочной доставкой?|O que o senhor entende por entrega urgente?
+Это предварительная оценка расходов, а не окончательная смета.|É uma estimativa preliminar de custos, não o orçamento final.
+По словам менеджера, часть оборудования уже отправлена.|Segundo o gerente, parte do equipamento já foi enviada.
+Я имел в виду следующую пятницу, а не завтрашний день.|Eu quis dizer a sexta-feira que vem, não amanhã.
+Короткий звонок помог прояснить ситуацию с оплатой.|Uma ligação rápida ajudou a esclarecer a situação do pagamento.
+В ответ на ваше обращение направляем уточнённую смету.|Em resposta à sua solicitação, enviamos o orçamento revisto.
+В претензии укажите дату заказа и конкретный недостаток.|Na reclamação, informe a data do pedido e o defeito específico.
+Ваш довод о стоимости убедителен, но остаётся вопрос качества.|Seu argumento sobre o custo é convincente, mas resta a questão da qualidade.
+Просим указать основание для изменения цены.|Pedimos que informe o fundamento para a mudança de preço.
+Разногласие касается сроков, а не общей цели проекта.|A divergência é sobre os prazos, não sobre o objetivo geral do projeto.
+В письме необходимо обосновывать просьбу о переносе срока.|Na carta é preciso justificar o pedido de adiamento do prazo.
+Я не возражаю против встречи, но не могу прийти утром.|Não me oponho à reunião, mas não posso ir de manhã.
+Конструктивная критика включает предложение, что можно изменить.|A crítica construtiva inclui uma sugestão do que pode ser mudado.
+Даже при серьёзном споре важно сохранять корректный тон.|Mesmo numa discussão séria é importante manter o tom correto.
+Прошу ответить по существу: когда будет возвращена оплата?|Peço uma resposta objetiva: quando o pagamento será devolvido?
+Со своей стороны мы готовы предоставить все необходимые документы.|De nossa parte, estamos dispostos a fornecer todos os documentos necessários.
+С учётом ваших замечаний мы уточнили порядок приёма заявок.|Levando em conta suas observações, detalhamos o procedimento de recebimento de pedidos.
+В письме мы зафиксировали договорённость о сроках проверки.|Registramos na carta o acordo sobre os prazos de verificação.
+Обсуждая итоги, руководитель отметил вклад каждого участника.|Ao discutir os resultados, o gestor destacou a contribuição de cada participante.
+При повторной проверке мы обнаружили несколько недочётов в инструкции.|Numa segunda verificação encontramos algumas falhas nas instruções.
+После запуска мы собрали обратную связь от участников.|Depois do lançamento, recolhemos o retorno dos participantes.
+Мы будем дорабатывать инструкцию с учётом первых отзывов.|Vamos aprimorar as instruções com base nas primeiras opiniões.
+Секретарь фиксирует решения и ответственных за каждый этап.|O secretário registra as decisões e os responsáveis por cada etapa.
+При изменении бюджета нам придётся пересматривать план.|Se o orçamento mudar, teremos de revisar o plano.
+Команда согласовала сложную, но достижимую цель.|A equipe acertou uma meta difícil, mas alcançável.
+В конце встречи мы перечислили нерешённые вопросы.|No fim da reunião listamos as questões não resolvidas.
+Предлагаю подводить итоги каждого этапа на общей встрече.|Proponho fazer o balanço de cada etapa numa reunião geral.
+После согласования можно будет вносить изменения в график.|Depois do acordo, será possível fazer mudanças no cronograma.
+Я буду держать вас в курсе подготовки следующего этапа.|Vou manter o senhor informado sobre a preparação da próxima etapa.
+Редакция проверяет достоверность сообщения по нескольким независимым источникам.|A redação verifica a veracidade da notícia em várias fontes independentes.
+Его рассказ — важное свидетельство, но время встречи нужно уточнить по записи.|O relato dele é um testemunho importante, mas a hora do encontro precisa ser confirmada pelo registro.
+Погасший свет — лишь косвенный признак того, что в офисе никого нет.|A luz apagada é só um indício indireto de que não há ninguém no escritório.
+Моё предположение о задержке не подтвердилось: поезд пришёл вовремя.|Minha suposição de atraso não se confirmou: o trem chegou na hora.
+Обоснованный прогноз всё же может не сбыться, если условия изменятся.|Uma previsão bem fundamentada ainda pode não se cumprir se as condições mudarem.
+Сохранённая переписка помогла опровергнуть версию об устной отмене заказа.|A correspondência guardada ajudou a refutar a versão de que o pedido fora cancelado verbalmente.
+Сообщение о закрытии библиотеки пока не подтверждается.|A notícia do fechamento da biblioteca ainda não se confirmou.
+Судя по всему, они нашли другой зал: в приглашении уже новый адрес.|Ao que parece, eles acharam outra sala: no convite já há um endereço novo.
+По имеющимся сведениям, ремонт завершат в мае; точную дату ещё не объявили.|Segundo as informações disponíveis, a obra termina em maio; a data exata ainda não foi anunciada.
+Я поддерживаю вывод с оговоркой: он относится только к участникам опроса.|Apoio a conclusão com uma ressalva: ela vale só para os participantes da pesquisa.
+Разговор с братом помог мне переосмыслить нашу давнюю ссору.|A conversa com meu irmão me ajudou a repensar nossa antiga briga.
+Предвкушение поездки сменилось тревогой, когда мы потеряли билеты.|A expectativa da viagem deu lugar à aflição quando perdemos as passagens.
+После неожиданного вопроса я на секунду замолчал от растерянности.|Depois da pergunta inesperada, fiquei um segundo calado, sem saber o que dizer.
+Неловкое знакомство обернулось дружбой, которая длится уже десять лет.|Um primeiro encontro constrangedor virou uma amizade que já dura dez anos.
+Задним числом легко назвать решение ошибкой, но тогда мы знали гораздо меньше.|Depois é fácil chamar a decisão de erro, mas na época sabíamos muito menos.
+Я считаю тот отказ упущенной возможностью, хотя тогда он казался разумным.|Considero aquela recusa uma oportunidade perdida, embora na época parecesse sensata.
+Курс не оправдал ожиданий: обсуждений было мало, а я пришла именно ради них.|O curso não correspondeu às expectativas: houve poucos debates, e era por eles que eu tinha ido.
+После неприятного разговора мне понадобилось несколько минут, чтобы прийти в себя.|Depois da conversa desagradável precisei de alguns minutos para me recompor.
+Мне не давал покоя вопрос, почему она вдруг отказалась от поездки.|Não me saía da cabeça por que ela de repente desistiu da viagem.
+Переломным моментом стало её признание: мы наконец начали слушать друг друга.|O ponto de virada foi a confissão dela: finalmente começamos a ouvir um ao outro.
+В письме возникла двусмысленность: непонятно, чей ответ мы ждём.|A carta ficou ambígua: não se sabe de quem esperamos a resposta.
+Под словом «позже» я подразумевал сегодняшний вечер, а не следующую неделю.|Com «mais tarde» eu quis dizer hoje à noite, não a semana que vem.
+Его молчание истолковали как согласие, хотя он просто не расслышал вопроса.|O silêncio dele foi entendido como consentimento, mas ele só não tinha ouvido a pergunta.
+Частица «только» сместила смысловой акцент с действия на его исполнителя.|A partícula «só» deslocou a ênfase da ação para quem a fez.
+После разговора осталась недосказанность: мы так и не обсудили причину обиды.|Depois da conversa ficou algo não dito: acabamos sem discutir o motivo da mágoa.
+Я оговорился: встречаемся в четверг, а не во вторник.|Eu me enganei ao falar: nos encontramos na quinta, não na terça.
+Давайте проясним, кто именно должен подтвердить время встречи.|Vamos esclarecer quem exatamente deve confirmar o horário do encontro.
+Я принял её шутку за чистую монету и начал искать несуществующее объявление.|Levei a brincadeira dela a sério e comecei a procurar um anúncio que não existia.
+Прежде чем покупать билеты, давайте расставим точки над и: кто точно едет?|Antes de comprar as passagens, vamos pôr os pingos nos is: quem vai, afinal?
+Я сказал «смело» не в том смысле, что одобряю риск, а потому что решение неожиданное.|Eu disse «ousado» não no sentido de aprovar o risco, mas porque a decisão é inesperada.
+Перенос срока стал нашей уступкой; взамен мы попросили сократить объём работы.|Adiar o prazo foi a nossa concessão; em troca pedimos a redução do volume de trabalho.
+Мы ищем взаимоприемлемый график, а не идеальное расписание для одного человека.|Buscamos um horário aceitável para todos, não a agenda ideal para uma só pessoa.
+Я готов обсудить предложение, но пока не беру на себя обязательство участвовать.|Aceito discutir a proposta, mas por enquanto não me comprometo a participar.
+У нас есть встречное предложение: сохранить дату, но провести встречу онлайн.|Temos uma contraproposta: manter a data, mas fazer a reunião on-line.
+Хозяйка пошла нам навстречу и разрешила оставить вещи до вечера.|A dona da casa foi compreensiva e deixou as coisas ficarem até a noite.
+Пока мы не договорились о новой дате, прежняя договорённость остаётся в силе.|Enquanto não combinarmos uma nova data, o acordo anterior continua valendo.
+При прочих равных я выберу поезд без пересадки: с тяжёлым чемоданом так удобнее.|Em igualdade de condições, escolho o trem sem baldeação: com mala pesada é mais prático.
+Я не настаиваю на своём варианте, но хочу понять причины отказа.|Não insisto na minha opção, mas quero entender os motivos da recusa.
+Если зал окажется недоступен, придётся пересмотреть формат встречи.|Se a sala não estiver disponível, teremos de rever o formato do encontro.
+Первой точкой соприкосновения стало желание сохранить двор открытым для детей.|O primeiro ponto em comum foi o desejo de manter o pátio aberto às crianças.
+Довод о безопасности убедил меня сильнее, чем обещание сэкономить время.|O argumento da segurança me convenceu mais que a promessa de ganhar tempo.
+В основе расчёта лежит предпосылка, что число участников не изменится.|O cálculo se baseia na premissa de que o número de participantes não vai mudar.
+Сокращение очереди стало следствием нового расписания, а не уменьшения числа посетителей.|A fila menor foi efeito do novo horário, não da queda no número de visitantes.
+Прежде чем делать вывод, сопоставьте ответы участников из разных групп.|Antes de concluir, compare as respostas de participantes de grupos diferentes.
+Нужно увязать обещанный срок с реальной загрузкой команды.|É preciso conciliar o prazo prometido com a carga real da equipe.
+Последовательность изложения нарушена: автор без объяснения переходит от причин задержки к совершенно другой теме.|A ordem da exposição é quebrada: o autor passa sem explicar das causas do atraso a um tema totalmente diferente.
+Предложение удобно для гостей; вместе с тем оно увеличивает нагрузку на хозяев.|A proposta é cômoda para os convidados; ao mesmo tempo, aumenta o trabalho dos anfitriões.
+Мы заранее распределили роли, тем самым избежав спора перед началом встречи.|Dividimos as funções com antecedência, evitando assim uma discussão antes do encontro.
+Я уточню время у врача, а ты, в свою очередь, предупреди остальных.|Eu confirmo o horário com o médico, e você, por sua vez, avisa os outros.
+Один участник отказался, но из этого не следует, что встречу нужно отменять.|Um participante desistiu, mas disso não se segue que o encontro deva ser cancelado.
+Эта формулировка звучит как обещание, хотя мы пока обсуждаем возможность.|Esta formulação soa como promessa, embora ainda estejamos só discutindo a possibilidade.
+Лаконичный ответ может быть вежливым, если он прямо отвечает на вопрос.|Uma resposta lacônica pode ser educada se responder direto à pergunta.
+Обтекаемое обещание «разобраться в ближайшее время» не помогло спланировать работу.|A promessa vaga de «resolver em breve» não ajudou a planejar o trabalho.
+В письме соседям канцеляризм «вышеуказанное мероприятие» лучше заменить названием встречи.|Na carta aos vizinhos, é melhor trocar o burocratês «o evento supracitado» pelo nome do encontro.
+Короткое извинение помогло сгладить резкость моего предыдущего сообщения.|Um breve pedido de desculpas ajudou a suavizar a aspereza da minha mensagem anterior.
+Убрав слово «возможно», редактор невольно исказил позицию эксперта.|Ao tirar a palavra «possivelmente», o editor distorceu sem querer a posição do especialista.
+Я готов обсудить тон письма, но сначала хотел бы ответить по существу замечаний.|Estou disposto a discutir o tom da carta, mas antes gostaria de responder ao mérito das observações.
+Этот абзац можно сократить без ущерба для смысла, убрав повтор примера.|Este parágrafo pode ser encurtado sem prejuízo do sentido, tirando o exemplo repetido.
+Указание точного времени исключит двоякое толкование слова «вечером».|Informar a hora exata elimina a dupla interpretação da palavra «à noite».
+Чтобы никого не поставить в неловкое положение, расходы лучше оговорить заранее.|Para não deixar ninguém constrangido, é melhor combinar as despesas antes.
+Он с самоиронией назвал себя мастером планирования, показав перепутанные билеты.|Com autoironia, ele se chamou de mestre do planejamento, mostrando as passagens trocadas.
+В вопросе «Ты опять занят?» я услышал подтекст: ей хотелось провести вечер вместе.|Na pergunta «Você está ocupado de novo?» ouvi o subentendido: ela queria passar a noite juntos.
+Друзья поддразнивали меня из-за огромного чемодана, пока не понадобился мой зонт.|Os amigos zombavam de mim por causa da mala enorme, até precisarem do meu guarda-chuva.
+Она хотела пошутить, но замечание о возрасте прозвучало как колкость.|Ela quis brincar, mas o comentário sobre a idade soou como alfinetada.
+Он проявил тактичность: уточнил причину отказа наедине, а не перед всей группой.|Ele teve tato: perguntou o motivo da recusa a sós, não diante do grupo todo.
+Добрая шутка о собственной ошибке помогла разрядить обстановку.|Uma brincadeira leve sobre o próprio erro ajudou a descontrair o ambiente.
+Замечание о его работе задело его за живое, хотя говорящий не хотел обидеть.|O comentário sobre o trabalho dele o atingiu, embora quem falou não quisesse ofender.
+Мы вошли в её положение и перенесли встречу, чтобы она успела забрать ребёнка.|Entendemos a situação dela e mudamos o encontro para que ela pudesse buscar o filho.
+Я предложу помощь, но не буду навязывать её, если тебе удобнее справиться самому.|Vou oferecer ajuda, mas não vou impô-la se for mais cômodo para você resolver sozinho.
+Возможность исправить ответ без публичного упрёка помогла ему сохранить лицо.|A chance de corrigir a resposta sem censura pública ajudou-o a não perder a dignidade.
+Разногласие касается маршрута, а не самой идеи совместной поездки.|A divergência é sobre o trajeto, não sobre a ideia de viajar juntos.
+Чтобы не забыть детали, я записал нашу договорённость сразу после звонка.|Para não esquecer os detalhes, anotei nosso acordo logo depois da ligação.
+Недопонимание возникло из-за слова «готово»: текст был написан, но ещё не проверен.|O desencontro surgiu por causa da palavra «pronto»: o texto estava escrito, mas ainda não revisado.
+До покупки билетов нужно согласовать время возвращения со всеми участниками.|Antes de comprar as passagens é preciso combinar com todos o horário da volta.
+Позвольте подытожить: дату выбрали, бюджет ещё уточняем.|Permitam-me resumir: a data está escolhida, o orçamento ainda está sendo detalhado.
+В окончательном варианте мы учли просьбу заканчивать встречи до восьми.|Na versão final atendemos ao pedido de encerrar as reuniões antes das oito.
+Вопрос об экскурсии оставим открытым до прогноза погоды.|Deixemos em aberto a questão do passeio até sair a previsão do tempo.
+Мы по-разному смотрим на работу, но нашли общий язык благодаря ясным договорённостям.|Vemos o trabalho de modos diferentes, mas nos entendemos graças a acordos claros.
+Теперь, когда с деталями ясно, вернёмся к исходной мысли: зачем нам этот проект?|Agora que os detalhes estão claros, voltemos à ideia inicial: para que precisamos deste projeto?
+Извлечь урок из ошибки — не значит снова искать виноватого.|Tirar uma lição do erro não é voltar a procurar um culpado.
+Она поддержала идею с оговоркой: вечерние занятия должны остаться доступными.|Ela apoiou a ideia com uma ressalva: as aulas noturnas devem continuar acessíveis.
+За качество своей работы я ручаюсь, а срок доставки зависит от перевозчика.|Pela qualidade do meu trabalho eu respondo, mas o prazo de entrega depende da transportadora.
+Я готов обсудить участие, но до согласования графика не хочу связывать себя обязательством.|Aceito discutir a participação, mas antes de acertar o cronograma não quero me comprometer.
+Её предварительное согласие не даёт нам права объявлять дату выступления.|O consentimento preliminar dela não nos dá o direito de anunciar a data da apresentação.
+Письмо выражало безоговорочную поддержку цели, но не каждого способа её достижения.|A carta manifestava apoio incondicional ao objetivo, mas não a todos os meios de alcançá-lo.
+Партнёр обусловливает участие сохранением независимой проверки расходов.|O parceiro condiciona a participação à manutenção de uma auditoria independente das despesas.
+Мы оставляем за собой право изменить площадку, если зал не будет готов.|Reservamo-nos o direito de mudar o local se a sala não estiver pronta.
+Пробная встреча не предрешает дальнейшего сотрудничества.|O encontro experimental não decide de antemão a cooperação futura.
+Прежде чем переносить репетицию, нужно заручиться согласием участников.|Antes de remarcar o ensaio é preciso obter o acordo dos participantes.
+При прочих равных я выберу мастерскую рядом с домом, но качество для меня важнее расстояния.|Em igualdade de condições escolho a oficina perto de casa, mas para mim a qualidade pesa mais que a distância.
+В слове «сопровождение» подразумевались звонки, но не круглосуточное дежурство.|Na palavra «acompanhamento» estavam implícitas ligações, mas não plantão 24 horas.
+Его шутливое обещание стать нашим личным водителем не стоит принимать за чистую монету.|A promessa brincalhona dele de ser nosso motorista particular não deve ser levada a sério.
+У замечания был двоякий смысл: его можно было принять и за похвалу, и за упрёк.|O comentário tinha duplo sentido: podia ser tomado como elogio ou como censura.
+После разговора осталась недомолвка о том, кто оплатит дополнительные часы.|Depois da conversa ficou uma reticência sobre quem pagaria as horas extras.
+Я не знаю подоплёки их спора и не хочу судить по одной реплике.|Não conheço os bastidores da briga deles e não quero julgar por uma única fala.
+Чтобы избежать разночтений, мы уточнили, что срок относится к отправке, а не к получению.|Para evitar interpretações diferentes, esclarecemos que o prazo se refere ao envio, não ao recebimento.
+После долгих обиняков он всё-таки спросил, можно ли пожить у нас неделю.|Depois de muitos rodeios, ele acabou perguntando se podia ficar uma semana na nossa casa.
+Можно читать между строк недовольство, но лучше уточнить, что именно его не устроило.|Dá para ler descontentamento nas entrelinhas, mas é melhor perguntar o que exatamente não agradou.
+Давайте расставим точки над и: я помогаю с переездом в субботу, но не остаюсь на ночь.|Vamos deixar claro: eu ajudo na mudança no sábado, mas não fico para dormir.
+Не будем домысливать причину отказа: в письме она не указана.|Não vamos inventar o motivo da recusa: ele não está na carta.
+Я оговорился: речь шла о трёх рабочих днях, а не о трёх неделях.|Eu me enganei: falava de três dias úteis, não de três semanas.
+В споре он подменил вопрос о точности расчётов вопросом о личной преданности; собеседница указала на эту подмену понятий.|Na discussão, ele trocou a questão da exatidão dos cálculos pela da lealdade pessoal; a interlocutora apontou essa troca de conceitos.
+Фразу «я против» вырвали из контекста: она относилась к дате, а не к самому фестивалю.|A frase «sou contra» foi tirada de contexto: referia-se à data, não ao festival.
+Мне приписывают желание отменить встречу, хотя я предложил лишь сменить место.|Atribuem-me a vontade de cancelar o encontro, embora eu só tenha proposto mudar o local.
+Организатор отмежевался от оскорбительных комментариев, но сохранил поддержку обсуждения.|O organizador se distanciou dos comentários ofensivos, mas manteve o apoio ao debate.
+В рецензии автор полемизирует с режиссёром о финале, а не оценивает его личность.|Na resenha, o autor polemiza com o diretor sobre o final, sem julgar a pessoa dele.
+Не стоит передёргивать: я говорил о риске, а не предсказывал неизбежный провал.|Não vamos distorcer: eu falei de um risco, não previ um fracasso inevitável.
+Администратор сослался на письмо врача, но само письмо мы ещё не видели.|O administrador citou uma carta do médico, mas ainda não vimos a carta.
+Её рассказ — важное свидетельство, но время происшествия нужно уточнить по записи.|O relato dela é um testemunho importante, mas a hora do ocorrido precisa ser conferida no registro.
+Я знаю об этом с чужих слов и не могу подтвердить точную формулировку.|Sei disso por ouvir dizer e não posso confirmar as palavras exatas.
+Со слов очевидца, автобус остановился до поворота; запись может уточнить место.|Segundo uma testemunha, o ônibus parou antes da curva; a gravação pode precisar o lugar.
+Её ремарка о доступности зала изменила ход обсуждения.|A observação dela sobre o acesso à sala mudou o rumo da discussão.
+Она согласилась обсудить случай лично, но не давала согласия на его огласку.|Ela concordou em discutir o caso em particular, mas não autorizou a divulgação.
+Это убедительная интерпретация письма, но сам автор своего намерения не объяснил.|É uma interpretação convincente da carta, mas o próprio autor não explicou a intenção.
+Упоминание пустого чемодана предвосхищает отъезд героини.|A menção à mala vazia antecipa a partida da heroína.
+В ретроспективе случайная встреча кажется началом большого поворота.|Em retrospecto, o encontro casual parece o começo de uma grande virada.
+Недосказанность в финале позволяет по-разному понять, состоялось ли примирение.|O não dito no final permite entender de vários modos se houve reconciliação.
+Не раскрывай развязку сразу: сначала объясни, почему мы ждали звонка.|Não revele o desfecho logo: primeiro explique por que esperávamos a ligação.
+Он мимоходом упомянул старую фотографию, которая потом оказалась важной.|Ele mencionou de passagem uma foto antiga, que depois se mostrou importante.
+Тревога нарастает исподволь: сначала пропадает звук, потом гаснет свет.|A inquietação cresce aos poucos: primeiro some o som, depois a luz se apaga.
+Задним числом легко увидеть предупреждение в его словах; тогда я его не услышал.|Depois é fácil ver o aviso nas palavras dele; na hora eu não o ouvi.
+Меня обескуражило молчание зала: я ожидал хотя бы нескольких вопросов.|O silêncio da sala me desconcertou: eu esperava ao menos algumas perguntas.
+Услышав знакомую мелодию в пустом доме, я замер на пороге.|Ao ouvir a melodia conhecida na casa vazia, parei na soleira.
+В её рассказе был щемящий момент: отец по привычке накрыл стол на четверых.|No relato dela houve um momento de apertar o coração: o pai, por hábito, pôs a mesa para quatro.
+Вместо готовой морали он подвёл слушателей к мысли о цене поспешного решения.|Em vez de uma moral pronta, ele levou os ouvintes a pensar no preço de uma decisão apressada.
+Правдоподобие объяснения ещё не означает, что оно подтверждено документами.|A verossimilhança da explicação ainda não significa que ela esteja confirmada por documentos.
+Достоверность даты проверили по двум независимо составленным записям.|A autenticidade da data foi verificada em dois registros feitos de forma independente.
+Для сопоставимой оценки нужно учесть, сколько дней работала каждая библиотека.|Para uma avaliação comparável é preciso considerar quantos dias cada biblioteca funcionou.
+Фраза «всем стало лучше» огрубляет результат: часть участников не заметила изменений.|A frase «melhorou para todos» simplifica o resultado: parte dos participantes não notou mudanças.
+Не будем распространять вывод о двух мастерских на всех местных мастеров.|Não vamos estender a conclusão sobre duas oficinas a todos os artesãos locais.
+Объясняя результаты опроса, важно оговорить границы: отвечали только посетители будних дней.|Ao explicar os resultados da pesquisa, é importante dizer os limites: só responderam visitantes de dias úteis.
+Расхождение касается времени отправки, а не состава посылки.|A discrepância é sobre a hora do envio, não sobre o conteúdo da encomenda.
+Это полезное краткое пояснение, но не исчерпывающий перечень исключений.|É uma explicação breve e útil, mas não uma lista completa das exceções.
+Разница между показаниями остаётся в пределах погрешности прибора.|A diferença entre as leituras fica dentro da margem de erro do aparelho.
+Из снижения числа жалоб не вытекает, что все проблемы решены.|Da queda no número de reclamações não se conclui que todos os problemas estejam resolvidos.
+Сравним расходы с поправкой на то, что в прошлом году помещение пустовало два месяца.|Comparemos as despesas considerando que no ano passado o espaço ficou dois meses vazio.
+Камнем преткновения стала не цена ремонта, а работа по воскресеньям.|A pedra no caminho não foi o preço da obra, mas o trabalho aos domingos.
+Мы предложили более раннюю оплату как встречную уступку за сохранение цены.|Oferecemos pagar antes como contrapartida para manter o preço.
+Приемлемый вариант должен оставлять соседям хотя бы один тихий выходной.|Uma opção aceitável deve deixar aos vizinhos pelo menos um dia de descanso tranquilo.
+Переговоры упёрлись в вопрос о том, кто отвечает за уборку общего двора.|A negociação emperrou na questão de quem responde pela limpeza do pátio comum.
+Если доставка будет включена в цену, я готов снять возражение против этого варианта.|Se a entrega estiver incluída no preço, retiro a objeção a essa opção.
+Я могу пойти навстречу и перенести начало, но сократить проверку не получится.|Posso ceder e adiar o início, mas não dá para encurtar a verificação.
+Обвинительный тон может свести на нет усилия по примирению.|Um tom acusatório pode anular os esforços de reconciliação.
+Уточнение без поиска виноватого помогло обоим сохранить лицо и исправить ошибку.|Esclarecer sem procurar culpado ajudou os dois a preservar a dignidade e corrigir o erro.
+Предлагаю развести вопросы: сначала решим, что ремонтировать, потом — кто платит.|Proponho separar as questões: primeiro decidimos o que consertar, depois quem paga.
+Для посредничества важно, чтобы обе семьи могли исправить пересказ своих требований.|Na mediação é importante que as duas famílias possam corrigir o resumo de suas exigências.
+В вопросе «Ты всё-таки пришёл?» она услышала обидный подтекст, которого я не вкладывал.|Na pergunta «Então você veio mesmo?» ela ouviu um subentendido ofensivo que eu não pus ali.
+Ехидное «ну наконец-то» превратило благодарность за помощь в упрёк.|Um sarcástico «até que enfim» transformou o agradecimento pela ajuda em censura.
+Он ответил добродушной шуткой о собственной рассеянности.|Ele respondeu com uma brincadeira bem-humorada sobre a própria distração.
+Она признала бестактность вопроса о семейных обстоятельствах и сменила тему.|Ela reconheceu que a pergunta sobre a família foi indelicada e mudou de assunto.
+Самоирония рассказчика не отменяет серьёзности того, что он пережил.|A autoironia do narrador não tira a seriedade do que ele viveu.
+Обращение по прозвищу на первой встрече показалось ей панибратством.|Ser chamada pelo apelido no primeiro encontro lhe pareceu intimidade abusiva.
+Слова «подумаешь, устал» могут обесценивать усилия того, кто работал всю ночь.|Frases como «grande coisa, cansado» podem desmerecer o esforço de quem trabalhou a noite toda.
+Короткое признание ошибки помогло сгладить неловкость лучше, чем новая шутка.|Admitir brevemente o erro desfez o constrangimento melhor que uma nova piada.
+Не будем рубить с плеча и отменять весь вечер из-за одного спорного номера.|Não vamos agir no impulso e cancelar a noite toda por causa de um número polêmico.
+Я говорил о системе записи; не хотел, чтобы ты брал это на свой счёт.|Eu falava do sistema de inscrição; não queria que você levasse para o lado pessoal.
+Она за словом в карман не лезет, но умеет промолчать, когда шутка может ранить.|Ela tem resposta para tudo, mas sabe calar quando a brincadeira pode ferir.
