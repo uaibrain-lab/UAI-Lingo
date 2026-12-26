@@ -8,6 +8,7 @@ let chromium;
 try{({chromium}=await import('playwright'));}catch{({chromium}=await import('playwright-core'));}
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import {createRequire} from 'node:module';
 
 const BASE=(process.env.UI_REVIEW_URL||'http://127.0.0.1:8017/').replace(/\/?$/,'/');
@@ -77,14 +78,18 @@ async function answerCurrent(page){
 }
 
 async function runDevice(device){
- const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage']});
- const context=await browser.newContext({viewport:device.viewport,deviceScaleFactor:2,isMobile:true,hasTouch:true,colorScheme:device.scheme,locale:'pt-BR',reducedMotion:'no-preference'});
- const page=await context.newPage();
+ // Perfil persistente temporário: o Chrome só avalia a instalação do PWA fora do modo anônimo.
+ const profile=fs.mkdtempSync(path.join(os.tmpdir(),'uai-ui-'));
+ const context=await chromium.launchPersistentContext(profile,{headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage'],viewport:device.viewport,deviceScaleFactor:2,isMobile:true,hasTouch:true,colorScheme:device.scheme,locale:'pt-BR',reducedMotion:'no-preference'});
+ const browser=context;
+ const page=context.pages()[0]||await context.newPage();
  page.on('pageerror',e=>report.errors.push({device:device.name,kind:'pageerror',message:String(e.message).slice(0,300)}));
  page.on('console',m=>{if(m.type()==='error')report.errors.push({device:device.name,kind:'console',message:m.text().slice(0,300)});});
  try{
   await page.goto(BASE,{waitUntil:'domcontentloaded',timeout:20000});
-  await page.waitForSelector('#app :is(.layout,.welcome-learning)',{timeout:20000});
+  await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:20000});
+  await audit(page,'00-escolha-idioma',device);
+  await click(page,'[data-action="select-course"][data-id="en-pt-a1"]');
   await audit(page,'01-boas-vindas',device);
   if(device.name==='360-escuro'){
    // Diagnóstico a partir da tela de boas-vindas, numa aba nova com o mesmo perfil vazio.
@@ -92,9 +97,10 @@ async function runDevice(device){
     if(await click(page,'[data-action="placement-start"]')){await page.waitForTimeout(800);await audit(page,'03-diagnostico-questao',device);
      if(await click(page,'[data-action="exam-choice"]'))await audit(page,'03b-diagnostico-respondida',device);
      await click(page,'[data-action="cancel-exam"]');await click(page,'[data-action="accept-confirm"]');}}
-   await page.goto(BASE,{waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning)',{timeout:20000});
+   await page.goto(BASE,{waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:20000});
   }
   await click(page,'[data-action="begin-zero"]');
+  if(device.scheme==='light'){await go(page,'ajustes');await page.selectOption('#theme-input','light').catch(()=>{});await click(page,'[data-action="save-settings"]');await go(page,'inicio');}
   await audit(page,'04-inicio',device);
   await click(page,'[data-action="more-toggle"]');
   await audit(page,'05-menu-mais',device);
@@ -122,7 +128,7 @@ async function runDevice(device){
    report.pwa.serviceWorker=sw;
    if(!sw.controlled){await page.reload({waitUntil:'domcontentloaded'});await page.waitForTimeout(800);}
    await context.setOffline(true);
-   try{await page.reload({waitUntil:'domcontentloaded',timeout:15000});await page.waitForSelector('#app :is(.layout,.welcome-learning)',{timeout:15000});report.pwa.offlineReload='ok';await audit(page,'17-offline-inicio',device);
+   try{await page.reload({waitUntil:'domcontentloaded',timeout:15000});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000});report.pwa.offlineReload='ok';await audit(page,'17-offline-inicio',device);
     await go(page,'aprender');await audit(page,'18-offline-aprender',device);}
    catch(e){report.pwa.offlineReload='falhou: '+e.message.slice(0,200);await page.screenshot({path:path.join(OUT,`${device.name}--17-offline-falha.png`)}).catch(()=>{});}
    await context.setOffline(false);

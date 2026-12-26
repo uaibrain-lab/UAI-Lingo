@@ -8,14 +8,13 @@ on:
       - 'app.js'
       - 'styles.css'
       - 'index.html'
-      - 'sw.js'
       - 'manifest.webmanifest'
       - 'keyboard-navigation.js'
       - 'tools/ui-review.mjs'
       - '.github/workflows/ui-review.yml'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: ui-review-${{ github.ref }}
   cancel-in-progress: true
@@ -37,6 +36,17 @@ jobs:
           UI_REVIEW_URL=http://127.0.0.1:8017/ node tools/ui-review.mjs
       - if: always()
         run: cat ui-review/report.md >> "$GITHUB_STEP_SUMMARY" || true
+      # Fotos também num ramo à parte (sempre substituído), para revisão sem baixar artefatos.
+      - if: always() && github.ref == 'refs/heads/main'
+        run: |
+          [ -d ui-review ] || exit 0
+          cd ui-review
+          git init -q -b ui-review-fotos
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo "Fotos geradas por .github/workflows/ui-review.yml a partir de ${GITHUB_SHA}. Ramo substituído a cada execução." > README.md
+          git add -A && git commit -q -m "Fotos da revisão de UI (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" HEAD:ui-review-fotos
       - if: always()
         uses: actions/upload-artifact@v4
         with:
