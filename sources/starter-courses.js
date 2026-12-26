@@ -1,4 +1,6 @@
 import {mixTokens} from './english-refine.js';
+import {applyNatural} from './natural-speech.js';
+import {NATURAL_ES_A1} from './natural-es-a1.js';
 // Original PT-BR teaching material, not derived from the reference project's curriculum.
 // Each lesson has an authored explanation, contextual examples, a targeted contrast and a dialogue.
 const lesson=(id,title,goal,rule,mistake,practice,examples,quiz,dialogue)=>({id,title,goal,rule,mistake,practice,examples,quiz,dialogue});
@@ -242,3 +244,5 @@ export const starterCourses=[
 ];
 
 for(const c of starterCourses)mixTokens(c.units);
+// Espanhol: a seção de fala natural entra nas lições autorais sem mudar os sete exercícios de cada uma.
+applyNatural(starterCourses[0].units,Object.fromEntries(Object.entries(NATURAL_ES_A1).filter(([id])=>id.startsWith('es-'))),{exercises:false});

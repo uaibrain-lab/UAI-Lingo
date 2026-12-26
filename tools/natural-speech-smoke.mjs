@@ -6,6 +6,8 @@ import {NATURAL_EN_B1} from '../sources/natural-en-b1.js';
 import {NATURAL_FR_A1} from '../sources/natural-fr-a1.js';
 import {NATURAL_FR_A2B1} from '../sources/natural-fr-a2b1.js';
 import {REGISTERS} from '../sources/natural-speech.js';
+import {NATURAL_ES_A1} from '../sources/natural-es-a1.js';
+import {gunzipSync} from 'node:zlib';
 
 const pack=f=>JSON.parse(fs.readFileSync(new URL(`../content/${f}`,import.meta.url),'utf8'));
 const check=(file,map,expectLessons)=>{
@@ -38,6 +40,12 @@ assert.deepEqual(en[0].lessons.map(l=>l.title),['Era ou estava','Passado com -ed
 assert.equal(en[0].title,'Histórias no passado');assert.equal(en[2].title,'Escolhas e comparações');
 assert.deepEqual(fr[0].lessons.map(l=>l.title),['Bonjour !','Je m’appelle…','Les nombres']);
 assert.deepEqual(fr.map(u=>u.id),Array.from({length:15},(_,i)=>`a1-u${i+1}`));
+// Espanhol: seção nas 9 lições autorais (sem mudar os 7 exercícios) e seção + 3 exercícios nas 23 de gramática.
+{const es=JSON.parse(gunzipSync(fs.readFileSync(new URL('../content/es-pt-a1-a1.json.gz',import.meta.url)))).units.flatMap(u=>u.lessons);
+ const withNat=es.filter(l=>l.natural);assert.deepEqual(withNat.map(l=>l.id).sort(),Object.keys(NATURAL_ES_A1).sort());
+ for(const l of withNat){const nat=l.exercises.filter(e=>e.natural);
+  if(l.id.startsWith('es-')){assert.equal(nat.length,0);assert.equal(l.exercises.length,7);}
+  else{assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech,'imersão: escuta pede a frase ouvida');}}}
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(ls\)/);
-console.log('PASS: fala natural em 108 lições de inglês (A1, A2 e B1) e 111 de francês (A1, A2 e B1), com 657 exercícios novos e títulos preservados.');
+console.log('PASS: fala natural em 108 lições de inglês (A1, A2 e B1), 111 de francês (A1, A2 e B1) e 32 de espanhol (A1), com 726 exercícios novos e títulos preservados.');

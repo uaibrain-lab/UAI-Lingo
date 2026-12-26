@@ -3,7 +3,9 @@
 // exercícios novos no fim: escolha da forma natural, escuta de uma fala real e produção oral.
 // Usado só no build e nos testes Node.
 export const REGISTERS=['neutro','informal','gíria'];
-export function applyNatural(units,map,{label='Como se fala de verdade'}={}){
+// exercises:false só acrescenta a seção (trilhas cujo número de exercícios é fixo).
+// listen:'text' faz a escuta pedir a frase ouvida, como nos cursos de imersão.
+export function applyNatural(units,map,{label='Como se fala de verdade',exercises=true,listen='meaning'}={}){
  const byId=new Map(units.flatMap(u=>u.lessons.map(l=>[l.id,l])));
  let applied=0;
  for(const [id,data] of Object.entries(map)){
@@ -11,11 +13,12 @@ export function applyNatural(units,map,{label='Como se fala de verdade'}={}){
   if(!lesson)throw Error(`Fala natural: lição ${id} não existe.`);
   const lines=data.lines.map(x=>({...x}));
   lesson.natural={label,intro:data.intro,lines};
-  if(lesson.exercises.some(e=>e.id===`${id}-nat1`))continue;
+  if(!exercises||lesson.exercises.some(e=>e.id===`${id}-nat1`))continue;
   const heard=lines[1];
   lesson.exercises.push(
    {id:`${id}-nat1`,type:'choice',prompt:data.quiz.prompt,choices:[data.quiz.answer,...data.quiz.wrong],answer:data.quiz.answer,tip:data.quiz.tip,natural:true},
-   {id:`${id}-nat2`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha o que ela quer dizer.',speech:heard.source,choices:lines.map(x=>x.target),answer:heard.target,tip:heard.note,natural:true},
+   listen==='text'?{id:`${id}-nat2`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha a frase que você ouviu.',speech:heard.source,choices:lines.map(x=>x.source),answer:heard.source,tip:`${heard.target} · ${heard.note}`,natural:true}
+    :{id:`${id}-nat2`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha o que ela quer dizer.',speech:heard.source,choices:lines.map(x=>x.target),answer:heard.target,tip:heard.note,natural:true},
    {id:`${id}-nat3`,type:'speak',prompt:`Fale do jeito que um nativo diria: “${lines[0].target}”`,answer:lines[0].source,tip:lines[0].note,natural:true}
   );
   applied++;
