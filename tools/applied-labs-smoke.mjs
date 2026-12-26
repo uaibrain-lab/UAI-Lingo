@@ -10,7 +10,7 @@ const expected=['u19','u21','u23','u24','u32','u49','u35','u55','u45','u59','u39
 assert.deepEqual(appliedLabUnitIds,expected);
 assert.equal(english.units.length,87);
 assert.equal(allLessons(english).length,192);
-assert.equal(allLessons(english).reduce((sum,lesson)=>sum+lesson.exercises.length,0),1567);
+assert.equal(allLessons(english).reduce((sum,lesson)=>sum+lesson.exercises.length,0),1783);
 assert.equal(validateCourse(english),english);
 assert.equal(english.units.filter(u=>u.lessons.length>=2).length,87);
 const allIds=new Set();for(const unit of english.units)for(const lesson of unit.lessons)for(const question of lesson.exercises){
@@ -57,7 +57,7 @@ assert.deepEqual(stored.waivers[0].lessonIds,['u19-fundamentos']);
 assert.ok(completedMap([],english.id,stored.waivers).has('u19-fundamentos'));
 assert.ok(!completedMap([],english.id,stored.waivers).has('applied-u19'),'Novas lições não devem aparecer dominadas pela dispensa antiga');
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r2/);assert.match(sw,/en-pt-a1-a1\.json/);
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/Ouvir devagar/);assert.match(app,/hear-dialogue-slow/);assert.match(app,/speakConversation\(currentQ\(\)\.turns,course\(\)\.locale,\.68\)/);
 console.log(`PASS: ${expected.length} oficinas em seis níveis, ${practice} práticas, ${exams} questões inéditas, testes, PWA, escuta lenta e progresso legado.`);

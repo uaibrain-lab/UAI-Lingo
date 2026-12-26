@@ -6,7 +6,7 @@ import {english} from '../data-source.js';
 import {frenchCourse} from '../francais-a1.js';
 import {createPlacement} from '../placement.js';
 const totals={
- 'en-pt-a1':{units:87,lessons:192,exercises:1567,levels:[16,15,14,14,14,14]},
+ 'en-pt-a1':{units:87,lessons:192,exercises:1783,levels:[16,15,14,14,14,14]},
  'fr-pt-a1':{units:64,lessons:192,exercises:1863,levels:[15,12,10,9,9,9]},
 };
 const levels=['A1','A2','B1','B2','C1','C2'];

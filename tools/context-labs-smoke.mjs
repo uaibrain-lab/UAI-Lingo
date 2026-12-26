@@ -10,7 +10,7 @@ const expected=['u26','u27','u29','u31','u34','u41','u43','u44','u38','u46','u47
 assert.deepEqual(contextLabUnitIds,expected);
 assert.equal(english.units.length,87);
 assert.equal(allLessons(english).length,192);
-assert.equal(allLessons(english).reduce((a,l)=>a+l.exercises.length,0),1567);
+assert.equal(allLessons(english).reduce((a,l)=>a+l.exercises.length,0),1783);
 assert.equal(english.units.filter(u=>u.lessons.length>=2).length,87);
 assert.equal(validateCourse(english),english);
 const ids=new Set();
@@ -53,5 +53,5 @@ for(const id of expected){
 }
 assert.equal(practice,84);assert.equal(exam,48);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r2/);assert.match(sw,/en-pt-a1-a1\.json/);
 console.log(`PASS: ${expected.length} oficinas, ${practice} atividades, ${exam} questões independentes, 87/87 unidades com pelo menos duas aulas e compatibilidade do progresso.`);

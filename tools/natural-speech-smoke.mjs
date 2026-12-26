@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {NATURAL_EN_A2} from '../sources/natural-en-a2.js';
+import {NATURAL_EN_A1} from '../sources/natural-en-a1.js';
+import {NATURAL_EN_B1} from '../sources/natural-en-b1.js';
 import {NATURAL_FR_A1} from '../sources/natural-fr-a1.js';
 import {REGISTERS} from '../sources/natural-speech.js';
 
@@ -27,6 +29,7 @@ const check=(file,map,expectLessons)=>{
 };
 const en=check('en-pt-a1-a2.json',NATURAL_EN_A2,36);
 const fr=check('fr-pt-a1-a1.json',NATURAL_FR_A1,45);
+check('en-pt-a1-a1.json',NATURAL_EN_A1,44);check('en-pt-a1-b1.json',NATURAL_EN_B1,28);
 // Títulos e ordem usados pela agenda de estudos não mudam.
 assert.deepEqual(en[0].lessons.map(l=>l.title),['Era ou estava','Passado com -ed','Passado irregular']);
 assert.equal(en[0].title,'Histórias no passado');assert.equal(en[2].title,'Escolhas e comparações');
@@ -34,4 +37,4 @@ assert.deepEqual(fr[0].lessons.map(l=>l.title),['Bonjour !','Je m’appelle…',
 assert.deepEqual(fr.map(u=>u.id),Array.from({length:15},(_,i)=>`a1-u${i+1}`));
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(ls\)/);
-console.log('PASS: fala natural em 36 lições do A2 de inglês e 45 do A1 de francês, com 243 exercícios novos e títulos preservados.');
+console.log('PASS: fala natural em 108 lições de inglês (A1, A2 e B1) e 45 do A1 de francês, com 459 exercícios novos e títulos preservados.');
