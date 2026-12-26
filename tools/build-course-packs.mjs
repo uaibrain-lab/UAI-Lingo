@@ -6,6 +6,7 @@ import {starterCourses} from '../sources/starter-courses.js';
 import {PT_COURSES,PT_TEXTS} from '../sources/pt-courses.js';
 import {applyNatural} from '../sources/natural-speech.js';
 import {NATURAL_ES_A1} from '../sources/natural-es-a1.js';
+import {NATURAL_ES_A2} from '../sources/natural-es-a2.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -23,8 +24,8 @@ const merged=starterCourses.map(own=>{const base=immersion.find(c=>c.locale===ow
   description:`Primeiros passos em português e trilha do A1 ao C2 em ${own.language.toLowerCase()}.`,
   units:[...own.units.map(u=>({...u,level:u.level||'A1'})),...base.units].map((u,i)=>({...u,number:i+1}))};});
 for(const c of merged)PT_COURSES.find(p=>p.courseId===c.id)?.apply(c.units);
-// Fala natural do espanhol (Espanha): lições autorais e de gramática do A1.
-applyNatural(merged.find(c=>c.id==='es-pt-a1').units,Object.fromEntries(Object.entries(NATURAL_ES_A1).filter(([id])=>!id.startsWith('es-'))),{listen:'text'});
+// Fala natural do espanhol (Espanha): lições de gramática do A1 e do A2 (as autorais recebem a seção no source).
+applyNatural(merged.find(c=>c.id==='es-pt-a1').units,Object.fromEntries(Object.entries({...NATURAL_ES_A1,...NATURAL_ES_A2}).filter(([id])=>!id.startsWith('es-'))),{listen:'text'});
 const models=[english,frenchCourse,...merged,...immersion.filter(c=>!starterCourses.some(s=>s.locale===c.locale))];
 for(const c of models)PT_TEXTS.find(p=>p.courseId===c.id)?.applyTexts(c.units);
 const manifest={schemaVersion:1,courses:{},packs:{}};

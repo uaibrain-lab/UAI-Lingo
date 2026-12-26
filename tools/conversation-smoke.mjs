@@ -70,5 +70,5 @@ assert.equal(saved.sessions.length,0);
 assert.equal(saved.waivers.length,0);
 assert.equal(JSON.parse(saved.writing['speaking:en-pt-a1:greet-a1']).length,3);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/conversation-practice\.js/);assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r5/);
+assert.match(sw,/conversation-practice\.js/);assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r6/);
 console.log('PASS: 12 diálogos, 36 turnos, A1–C2, navegação, feedback limitado, persistência, portabilidade e cache offline.');
