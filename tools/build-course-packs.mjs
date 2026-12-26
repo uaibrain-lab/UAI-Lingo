@@ -15,6 +15,7 @@ import {NATURAL_ES_C1} from '../sources/natural-es-c1.js';
 import {NATURAL_ES_C1_VOCAB} from '../sources/natural-es-c1-vocab.js';
 import {NATURAL_ES_C2} from '../sources/natural-es-c2.js';
 import {NATURAL_ES_C2_VOCAB} from '../sources/natural-es-c2-vocab.js';
+import {NATURAL_ES_A1_VOCAB} from '../sources/natural-es-a1-vocab.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -33,7 +34,7 @@ const merged=starterCourses.map(own=>{const base=immersion.find(c=>c.locale===ow
   units:[...own.units.map(u=>({...u,level:u.level||'A1'})),...base.units].map((u,i)=>({...u,number:i+1}))};});
 for(const c of merged)PT_COURSES.find(p=>p.courseId===c.id)?.apply(c.units);
 // Fala natural do espanhol (Espanha): lições de gramática do A1 e do A2 (as autorais recebem a seção no source).
-applyNatural(merged.find(c=>c.id==='es-pt-a1').units,Object.fromEntries(Object.entries({...NATURAL_ES_A1,...NATURAL_ES_A2,...NATURAL_ES_B1,...NATURAL_ES_B1_VOCAB,...NATURAL_ES_B2,...NATURAL_ES_B2_VOCAB,...NATURAL_ES_C1,...NATURAL_ES_C1_VOCAB,...NATURAL_ES_C2,...NATURAL_ES_C2_VOCAB}).filter(([id])=>!id.startsWith('es-'))),{listen:'text'});
+applyNatural(merged.find(c=>c.id==='es-pt-a1').units,Object.fromEntries(Object.entries({...NATURAL_ES_A1,...NATURAL_ES_A2,...NATURAL_ES_B1,...NATURAL_ES_B1_VOCAB,...NATURAL_ES_B2,...NATURAL_ES_B2_VOCAB,...NATURAL_ES_C1,...NATURAL_ES_C1_VOCAB,...NATURAL_ES_C2,...NATURAL_ES_C2_VOCAB,...NATURAL_ES_A1_VOCAB}).filter(([id])=>!id.startsWith('es-'))),{listen:'text'});
 const models=[english,frenchCourse,...merged,...immersion.filter(c=>!starterCourses.some(s=>s.locale===c.locale))];
 for(const c of models)PT_TEXTS.find(p=>p.courseId===c.id)?.applyTexts(c.units);
 const manifest={schemaVersion:1,courses:{},packs:{}};

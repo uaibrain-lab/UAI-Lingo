@@ -20,6 +20,7 @@ import {NATURAL_ES_C1} from '../sources/natural-es-c1.js';
 import {NATURAL_ES_C1_VOCAB} from '../sources/natural-es-c1-vocab.js';
 import {NATURAL_ES_C2} from '../sources/natural-es-c2.js';
 import {NATURAL_ES_C2_VOCAB} from '../sources/natural-es-c2-vocab.js';
+import {NATURAL_ES_A1_VOCAB} from '../sources/natural-es-a1-vocab.js';
 import {gunzipSync} from 'node:zlib';
 
 const pack=f=>JSON.parse(fs.readFileSync(new URL(`../content/${f}`,import.meta.url),'utf8'));
@@ -59,7 +60,7 @@ assert.deepEqual(fr[0].lessons.map(l=>l.title),['Bonjour !','Je m’appelle…',
 assert.deepEqual(fr.map(u=>u.id),Array.from({length:15},(_,i)=>`a1-u${i+1}`));
 // Espanhol: seção nas 9 lições autorais (sem mudar os 7 exercícios) e seção + 3 exercícios nas 23 de gramática.
 {const es=JSON.parse(gunzipSync(fs.readFileSync(new URL('../content/es-pt-a1-a1.json.gz',import.meta.url)))).units.flatMap(u=>u.lessons);
- const withNat=es.filter(l=>l.natural);assert.deepEqual(withNat.map(l=>l.id).sort(),Object.keys(NATURAL_ES_A1).sort());
+ const withNat=es.filter(l=>l.natural);assert.deepEqual(withNat.map(l=>l.id).sort(),Object.keys({...NATURAL_ES_A1,...NATURAL_ES_A1_VOCAB}).sort());
  for(const l of withNat){const nat=l.exercises.filter(e=>e.natural);
   if(l.id.startsWith('es-')){assert.equal(nat.length,0);assert.equal(l.exercises.length,7);}
   else{assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech,'imersão: escuta pede a frase ouvida');}}
@@ -73,4 +74,4 @@ for(const [lv,map] of [['c1',{...NATURAL_ES_C1,...NATURAL_ES_C1_VOCAB}],['c2',{.
  assert.deepEqual(ls.map(l=>l.id).sort(),Object.keys(map).sort());for(const l of ls){const nat=l.exercises.filter(e=>e.natural);assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech);}}
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(ls\)/);
-console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 201 de espanhol (A1 a C2), com 1728 exercícios novos e títulos preservados.');
+console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 228 de espanhol (A1 a C2), com 1809 exercícios novos e títulos preservados.');
