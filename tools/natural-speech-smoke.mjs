@@ -4,6 +4,7 @@ import {NATURAL_EN_A2} from '../sources/natural-en-a2.js';
 import {NATURAL_EN_A1} from '../sources/natural-en-a1.js';
 import {NATURAL_EN_B1} from '../sources/natural-en-b1.js';
 import {NATURAL_EN_B2} from '../sources/natural-en-b2.js';
+import {NATURAL_EN_C1C2} from '../sources/natural-en-c1c2.js';
 import {NATURAL_FR_A1} from '../sources/natural-fr-a1.js';
 import {NATURAL_FR_A2B1} from '../sources/natural-fr-a2b1.js';
 import {NATURAL_FR_B2} from '../sources/natural-fr-b2.js';
@@ -38,6 +39,9 @@ const fr=check('fr-pt-a1-a1.json',NATURAL_FR_A1,45);
 check('en-pt-a1-a1.json',NATURAL_EN_A1,44);
 const frA2=Object.fromEntries(Object.entries(NATURAL_FR_A2B1).filter(([k])=>k.startsWith('a2-'))),frB1=Object.fromEntries(Object.entries(NATURAL_FR_A2B1).filter(([k])=>k.startsWith('b1-')));
 check('fr-pt-a1-a2.json',frA2,36);check('fr-pt-a1-b1.json',frB1,30);check('fr-pt-a1-b2.json',NATURAL_FR_B2,27);check('en-pt-a1-b1.json',NATURAL_EN_B1,28);check('en-pt-a1-b2.json',NATURAL_EN_B2,28);
+const enC=(p)=>Object.fromEntries(Object.entries(NATURAL_EN_C1C2).filter(([id])=>p.has(id)));
+{const c1=new Set(JSON.parse(fs.readFileSync(new URL('../content/en-pt-a1-c1.json',import.meta.url),'utf8')).units.flatMap(u=>u.lessons.map(l=>l.id)));check('en-pt-a1-c1.json',enC(c1),28);
+ const c2=new Set(JSON.parse(fs.readFileSync(new URL('../content/en-pt-a1-c2.json',import.meta.url),'utf8')).units.flatMap(u=>u.lessons.map(l=>l.id)));check('en-pt-a1-c2.json',enC(c2),28);}
 // Títulos e ordem usados pela agenda de estudos não mudam.
 assert.deepEqual(en[0].lessons.map(l=>l.title),['Era ou estava','Passado com -ed','Passado irregular']);
 assert.equal(en[0].title,'Histórias no passado');assert.equal(en[2].title,'Escolhas e comparações');
@@ -53,4 +57,4 @@ assert.deepEqual(fr.map(u=>u.id),Array.from({length:15},(_,i)=>`a1-u${i+1}`));
  assert.deepEqual(es2.map(l=>l.id).sort(),Object.keys(NATURAL_ES_A2).sort());for(const l of es2)assert.equal(l.exercises.filter(e=>e.natural).length,3);}
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(ls\)/);
-console.log('PASS: fala natural em 136 lições de inglês (A1 a B2), 138 de francês (A1 a B2) e 57 de espanhol (A1 e A2), com 966 exercícios novos e títulos preservados.');
+console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 138 de francês (A1 a B2) e 57 de espanhol (A1 e A2), com 1134 exercícios novos e títulos preservados.');
