@@ -27,8 +27,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 22}
-      - run: npm install --no-save --no-package-lock playwright@1.56.1 axe-core@4.10.3
-      - run: npx playwright install --with-deps chromium
+      - run: npm install --no-save --no-package-lock playwright-core@1.63.0 axe-core@4.10.3
+      # Usa o Chrome que já vem no runner (o instalador do Playwright não cobre todas as versões do Ubuntu).
+      - run: echo "CHROMIUM_PATH=$(command -v google-chrome || command -v chromium || command -v chromium-browser)" >> "$GITHUB_ENV"
       - name: Servir o app e revisar
         run: |
           python3 -m http.server 8017 --bind 127.0.0.1 >/dev/null 2>&1 &

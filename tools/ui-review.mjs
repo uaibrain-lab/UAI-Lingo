@@ -4,7 +4,8 @@
 // Gera ui-review/ com fotos de tela, report.json e report.md (acessibilidade via axe-core,
 // alvos de toque, rolagem lateral, sobreposição com a barra inferior, instalação PWA e offline).
 // Só lê o app: usa perfis temporários do navegador e nunca toca em dados reais de ninguém.
-import {chromium} from 'playwright';
+let chromium;
+try{({chromium}=await import('playwright'));}catch{({chromium}=await import('playwright-core'));}
 import fs from 'node:fs';
 import path from 'node:path';
 import {createRequire} from 'node:module';
