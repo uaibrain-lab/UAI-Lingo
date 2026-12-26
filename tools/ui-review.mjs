@@ -77,6 +77,38 @@ async function answerCurrent(page){
  return 'none';
 }
 
+
+// Percorre a lição inteira, fotografando cada tipo de questão uma vez (e o teclado aberto em questões de digitar).
+async function questionKind(page){return page.evaluate(()=>{const m=document.querySelector('.run-main');if(!m)return document.querySelector('.finish-wrap')?'finish':'none';
+ if(m.querySelector('.speak-card'))return 'fala';if(m.querySelector('.match-columns'))return 'associar';if(m.querySelector('.token-bank'))return 'ordenar';
+ if(m.querySelector('.answer-input,input[type=text]'))return m.querySelector('.audio-player')?'ouvir-digitar':'digitar';
+ if(m.querySelector('.choice-grid'))return m.querySelector('.audio-player')?'ouvir-escolher':'escolher';return 'outro';});}
+async function playLesson(page,device){
+ const seen=new Set(['escolher']);let n=0;
+ for(let step=0;step<40;step++){
+  const kind=await questionKind(page);
+  if(kind==='finish'||kind==='none')break;
+  const first=!seen.has(kind);seen.add(kind);
+  if(first)await audit(page,`10-questao-${kind}`,device);
+  if(kind==='fala'){await click(page,'[data-action="skip-speak"]');}
+  else if(kind==='associar'){for(let i=0;i<8;i++){const l=page.locator('[data-action="match-left"]:not([disabled]):not(.matched)').first();if(!await l.count())break;await l.click().catch(()=>{});await page.locator('[data-action="match-right"]:not([disabled]):not(.matched)').first().click().catch(()=>{});await page.waitForTimeout(150);}}
+  else if(kind==='ordenar'){for(let i=0;i<12;i++){if(!await click(page,'.token-bank [data-action="add-token"]:not([disabled])'))break;}}
+  else if(kind==='digitar'||kind==='ouvir-digitar'){const input=page.locator('.run-main .answer-input, .run-main input[type=text]').first();await input.click().catch(()=>{});await input.fill('test').catch(()=>{});
+   if(first){// Teclado virtual aberto: a área visível encolhe (interactive-widget=resizes-content).
+    const vp=page.viewportSize();await page.setViewportSize({width:vp.width,height:Math.round(vp.height*0.55)});await page.waitForTimeout(250);
+    const ok=await page.evaluate(()=>{const b=document.querySelector('[data-action="check-answer"]');if(!b)return null;const r=b.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight;});
+    report.keyboard=report.keyboard||[];report.keyboard.push({device:device.name,kind,checkVisible:ok});
+    await audit(page,`10b-teclado-aberto-${kind}`,device);await page.setViewportSize(vp);await page.waitForTimeout(150);}}
+  else await click(page,'.choice-grid [data-action="choose"]');
+  if(await click(page,'[data-action="check-answer"]:not([disabled])')){
+   if(first||n<2){await audit(page,`11-feedback-${kind}-${n}`,device);n++;}
+   await click(page,'[data-action="next-question"]')||await click(page,'.run-footer .btn.primary');
+  }else{await click(page,'.run-footer .btn.primary:not([disabled])');}
+ }
+ if(await questionKind(page)==='finish'){await audit(page,'12-licao-fim',device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight));await audit(page,'12b-licao-fim-rolado',device);}
+ else{await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}
+}
+
 async function runDevice(device){
  // Perfil persistente temporário: o Chrome só avalia a instalação do PWA fora do modo anônimo.
  const profile=fs.mkdtempSync(path.join(os.tmpdir(),'uai-ui-'));
@@ -112,13 +144,10 @@ async function runDevice(device){
    await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight));await audit(page,'08-licao-teoria-fim',device);
    if(await click(page,'[data-action="theory-to-practice"]')){
     await audit(page,'09-exercicio',device);
-    const kind=await answerCurrent(page);
-    await audit(page,`10-exercicio-respondido-${kind}`,device);
-    if(await click(page,'[data-action="check-answer"]:not([disabled])'))await audit(page,'11-exercicio-feedback',device);
-    await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');
+    await playLesson(page,device);
    }
   }
-  for(const [route,label] of [['praticar','12-praticar'],['progresso','13-progresso'],['ajustes','14-ajustes'],['cursos','15-idiomas'],['plano','16-plano']]){await go(page,route);await audit(page,label,device);}
+  for(const [route,label] of [['praticar','13-praticar'],['progresso','13b-progresso'],['ajustes','14-ajustes'],['cursos','15-idiomas'],['plano','16-plano']]){await go(page,route);await audit(page,label,device);}
   if(device.name==='360-escuro'){
    // PWA: manifesto, instalabilidade e recarga sem internet.
    const cdp=await context.newCDPSession(page);
@@ -153,6 +182,7 @@ for(const s of report.screens){
  if(s.small.length)lines.push(`- Alvos < ${MIN_TARGET}px (${s.small.length}): ${s.small.slice(0,8).map(x=>`${x.el} "${x.name}" ${x.w}×${x.h}`).join('; ')}`);
  for(const v of s.axe||[]){axeTotals[v.id]=(axeTotals[v.id]||0)+v.count;lines.push(`- axe ${v.impact} ${v.id} (${v.count}): ${v.help} → ${v.targets.slice(0,3).map(t=>t.target).join(' | ')}`);}
 }
+lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: botão Verificar ${k.checkVisible?'visível':'**fora da tela**'}`));
 lines.push('','## Totais axe',...Object.entries(axeTotals).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`));
 lines.push('','## Erros do navegador',...(report.errors.length?report.errors.map(e=>`- ${e.device} ${e.kind}: ${e.message}`):['- nenhum']));
 fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(report,null,1));
