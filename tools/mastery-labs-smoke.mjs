@@ -10,7 +10,7 @@ const expected=['u22','u25','u28','u33','u42','u52','u36','u54','u37','u58','u40
 assert.deepEqual(masteryLabUnitIds,expected);
 assert.equal(english.units.length,87);
 assert.equal(allLessons(english).length,192);
-assert.equal(allLessons(english).reduce((sum,l)=>sum+l.exercises.length,0),1459);
+assert.equal(allLessons(english).reduce((sum,l)=>sum+l.exercises.length,0),1567);
 assert.equal(english.units.filter(u=>u.lessons.length>=2).length,87);
 assert.equal(validateCourse(english),english);
 const allIds=new Set(),levels=new Set(),reviewed=new Set();
@@ -37,7 +37,7 @@ for(const id of expected){
  assert.equal(unit.lessons.length,2,`Não era unidade de uma aula: ${id}`);
  const lesson=unit.lessons.find(l=>l.id===`mastery-${id}`);
  assert.ok(lesson,`Oficina ausente: ${id}`);
- assert.equal(lesson.exercises.length,7);practice+=7;
+ assert.equal(lesson.exercises.filter(e=>!e.natural).length,7);practice+=7;
  assert.equal(lesson.exercises.filter(q=>q.type==='read').length,2);
  assert.equal(lesson.exercises.filter(q=>q.type==='dialogue').length,2);
  assert.ok(lesson.theory.rule.length>100);
@@ -68,7 +68,7 @@ for(const id of expected){
 }
 assert.equal(practice,84);assert.equal(examQuestions,48);assert.equal(reviewed.size,12);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v675-fala-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
 const data=fs.readFileSync(new URL('../data-source.js',import.meta.url),'utf8');
 assert.match(data,/applyMasteryLabs/);
 console.log('PASS: 12 oficinas em A1–C2, 84 práticas, 48 questões inéditas, 6 níveis, bancos completos, gabaritos, revisão, offline e progresso legado.');

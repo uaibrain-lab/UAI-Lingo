@@ -10,7 +10,7 @@ const expected=['u26','u27','u29','u31','u34','u41','u43','u44','u38','u46','u47
 assert.deepEqual(contextLabUnitIds,expected);
 assert.equal(english.units.length,87);
 assert.equal(allLessons(english).length,192);
-assert.equal(allLessons(english).reduce((a,l)=>a+l.exercises.length,0),1459);
+assert.equal(allLessons(english).reduce((a,l)=>a+l.exercises.length,0),1567);
 assert.equal(english.units.filter(u=>u.lessons.length>=2).length,87);
 assert.equal(validateCourse(english),english);
 const ids=new Set();
@@ -27,7 +27,7 @@ for(const id of expected){
  assert.ok(unit&&spec);
  assert.equal(unit.lessons.length,2);
  const newLesson=unit.lessons.find(l=>l.id===`context-${id}`);
- assert.ok(newLesson);assert.equal(newLesson.exercises.length,7);
+ assert.ok(newLesson);assert.equal(newLesson.exercises.filter(e=>!e.natural).length,7);
  assert.equal(newLesson.theory.examples.length,3);
  assert.ok(newLesson.theory.rule.length>=100);
  assert.ok(newLesson.theory.practice.length>=65);
@@ -49,9 +49,9 @@ for(const id of expected){
  const old=blank();old.waivers.push({courseId:english.id,unitId:id,lessonIds:[unit.lessons[0].id],kind:'skip',score:100,timestamp:42});
  const restored=sanitizeState(mergeProgress(blank(),old));const comp=completedMap([],english.id,restored.waivers);
  assert.ok(comp.has(unit.lessons[0].id));assert.ok(!comp.has(newLesson.id));
- practice+=newLesson.exercises.length;exam+=newQs.length;
+ practice+=newLesson.exercises.filter(e=>!e.natural).length;exam+=newQs.length;
 }
 assert.equal(practice,84);assert.equal(exam,48);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v675-fala-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
 console.log(`PASS: ${expected.length} oficinas, ${practice} atividades, ${exam} questões independentes, 87/87 unidades com pelo menos duas aulas e compatibilidade do progresso.`);

@@ -4,7 +4,9 @@ import {readFileSync} from 'node:fs';
 import {mixTokens} from './sources/english-refine.js';
 import {addLectures} from './sources/french-lectures.js';
 import {addAssessments} from './sources/french-assessments.js';
+import {applyNatural} from './sources/natural-speech.js';
+import {NATURAL_FR_A1} from './sources/natural-fr-a1.js';
 export const frenchCourse=JSON.parse(readFileSync(new URL('./sources/fr-pt-a1.json',import.meta.url),'utf8'));
-addLectures(frenchCourse.units);addAssessments(frenchCourse.units);mixTokens(frenchCourse.units); // só as poucas frases que vinham invertidas
+addLectures(frenchCourse.units);addAssessments(frenchCourse.units);mixTokens(frenchCourse.units);applyNatural(frenchCourse.units,NATURAL_FR_A1); // só as poucas frases que vinham invertidas
 // Alias mantido para compatibilidade com ferramentas existentes. Não indica limitação a A1.
 export const frenchPreview=frenchCourse;

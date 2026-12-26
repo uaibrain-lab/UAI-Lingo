@@ -1,12 +1,12 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v675-fala-20261222-r1';
+const CACHE='uaibrain-linguas-v676-natural-20261226-r1';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 // Módulo de caracteres (kana, kanji, hanzi): baixado sob demanda e mantido offline depois.
 const CHARACTER_ASSETS=/\/(?:content\/(?:(?:chars|pt|en|vocab|tcf|real|oficinas|fala)\/|outline-)[a-z0-9-]+\.json|open-media-catalog\.js|tcf\.js|escuta-real\.js|oficinas\.js|fala\.js|vendor\/hanzi-writer\.esm\.js|character-(?:lab|data|art)\.js)$/;
 const OPTIONAL_FRENCH_LEVELS=['a2','b1','b2','c1','c2'];
 const SHELL=[
  './','./index.html','./privacidade.html','./styles.css','./app.js','./data.js','./course-manifest.js',
- './keyboard-navigation.js','./learning.js','./store.js','./persistence-snapshot.js','./speech.js','./placement.js',
+ './keyboard-navigation.js','./learning.js','./store.js','./persistence-snapshot.js','./speech.js','./placement.js','./diagnostic-bank.js',
  './curriculum.js','./study-plan.js','./review-queue.js','./auto-sync.js','./tutor.js','./tutor-course.js','./tutor-assets.js','./tutor-worker.js','./francais-culture-parcours.js','./francais-lexique-culture.js','./firebase-config.js','./firebase-sync.js','./firebase-emulator-mode.js','./account-sync-model.js','./sync-v2-model.js','./sync-v2-engine.js','./open-media-catalog.js','./skills.js',
  './assessment-feedback.js','./lesson-search.js','./writing-rubrics.js','./francais-grammaire-parcours.js',
  './youtube-library.js','./music-library.js','./video-assessments.js',

@@ -10,7 +10,7 @@ const expected=['u19','u21','u23','u24','u32','u49','u35','u55','u45','u59','u39
 assert.deepEqual(appliedLabUnitIds,expected);
 assert.equal(english.units.length,87);
 assert.equal(allLessons(english).length,192);
-assert.equal(allLessons(english).reduce((sum,lesson)=>sum+lesson.exercises.length,0),1459);
+assert.equal(allLessons(english).reduce((sum,lesson)=>sum+lesson.exercises.length,0),1567);
 assert.equal(validateCourse(english),english);
 assert.equal(english.units.filter(u=>u.lessons.length>=2).length,87);
 const allIds=new Set();for(const unit of english.units)for(const lesson of unit.lessons)for(const question of lesson.exercises){
@@ -20,7 +20,7 @@ let practice=0,exams=0,reading=0,dialogs=0;
 for(const id of expected){
  const unit=english.units.find(u=>u.id===id),lesson=unit.lessons.find(l=>l.id===`applied-${id}`);
  assert.ok(unit&&lesson,id);
- assert.equal(lesson.exercises.length,7);
+ assert.equal(lesson.exercises.filter(e=>!e.natural).length,7);
  assert.equal(lesson.theory.examples.length,3);
  assert.ok(lesson.theory.rule.length>95,id);
  assert.ok(lesson.theory.practice.length>65,id);
@@ -48,7 +48,7 @@ for(const id of expected){
  assert.ok(scoreUnitTest(unit,placement.map(q=>({questionId:q.id,correct:true})),'placement').pass);
  const wrong=skip.map((q,i)=>({questionId:q.id,correct:i%4!==0}));
  assert.ok(assessmentReviewPlan(unit,skip,wrong).length>0);
- practice+=lesson.exercises.length;
+ practice+=lesson.exercises.filter(e=>!e.natural).length;
 }
 assert.equal(practice,84);assert.equal(exams,48);assert.equal(reading,24);assert.equal(dialogs,24);
 const old=blank();const u=english.units.find(x=>x.id==='u19');old.waivers.push({courseId:english.id,unitId:'u19',lessonIds:['u19-fundamentos'],kind:'skip',score:93,timestamp:42});
@@ -57,7 +57,7 @@ assert.deepEqual(stored.waivers[0].lessonIds,['u19-fundamentos']);
 assert.ok(completedMap([],english.id,stored.waivers).has('u19-fundamentos'));
 assert.ok(!completedMap([],english.id,stored.waivers).has('applied-u19'),'Novas lições não devem aparecer dominadas pela dispensa antiga');
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v675-fala-20261222-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r1/);assert.match(sw,/en-pt-a1-a1\.json/);
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/Ouvir devagar/);assert.match(app,/hear-dialogue-slow/);assert.match(app,/speakConversation\(currentQ\(\)\.turns,course\(\)\.locale,\.68\)/);
 console.log(`PASS: ${expected.length} oficinas em seis níveis, ${practice} práticas, ${exams} questões inéditas, testes, PWA, escuta lenta e progresso legado.`);

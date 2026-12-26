@@ -5,7 +5,7 @@ import {isCorrectForLocale as ok,validateCourse} from '../data.js';
 const L=english.units.flatMap(u=>u.lessons),mine=L.filter(l=>/^u\d+-fundamentos$/.test(l.id));assert.equal(REFINED.length,30);assert.equal(mine.length,30);
 for(const l of L)for(const e of l.theory?.examples||[])assert.ok(!/^(Observe o sentido|Resposta contextual)/.test(e.target),l.id);
 assert.equal(new Set(mine.map(l=>l.theory.mistake)).size,30);
-for(const l of mine){assert.equal(l.exercises.length,10);assert.ok(l.theory.examples.length>=4);assert.equal(new Set(l.theory.examples.map(e=>e.source)).size,l.theory.examples.length,l.id);
+for(const l of mine){assert.equal(l.exercises.filter(e=>!e.natural).length,10);assert.ok(l.theory.examples.length>=4);assert.equal(new Set(l.theory.examples.map(e=>e.source)).size,l.theory.examples.length,l.id);
  for(const e of l.exercises){if(e.choices){assert.ok(e.choices.includes(e.answer),e.id);assert.equal(new Set(e.choices).size,e.choices.length,e.id);}
   if(e.type==='order')assert.deepEqual([...e.tokens].sort(),e.answer.split(' ').sort(),e.id);
   if(e.type==='type')for(const c of L.flatMap(x=>x.exercises).filter(x=>x===e))assert.ok(ok(c,c.answer,'en-US'));
