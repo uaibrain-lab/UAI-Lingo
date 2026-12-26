@@ -1,5 +1,6 @@
 // Validate all 36 real packs and the same lazy browser loader, not synthetic data.
 import assert from 'node:assert/strict';
+import {diagnosticBank} from '../diagnostic-bank.js';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {gunzipSync} from 'node:zlib';
@@ -48,7 +49,7 @@ for(const c of courses){
   }
  }
  for(const rating of levels){
-  const d=createPlacement(c,rating);assert.equal(d.questions.length,9,`${c.locale} ${rating}`);assert(d.questions.every(q=>q.upstreamQuestionId));
+  const d=createPlacement(c,rating);assert.equal(d.questions.length,9,`${c.locale} ${rating}`);assert(d.questions.every(q=>diagnosticBank(c.id)?q.id.startsWith('dx-'):q.upstreamQuestionId));
   const result=gradePlacement(d,d.questions.map(q=>({questionId:q.id,correct:true})),c);assert.equal(result.correct,9);
  }
  const l=lessons[0],m=tutorMaterial(l,l.theory);assert(m.immersion);
