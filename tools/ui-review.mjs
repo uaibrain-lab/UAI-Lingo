@@ -91,7 +91,16 @@ async function playLesson(page,device){
   const first=!seen.has(kind);seen.add(kind);
   if(first)await audit(page,`10-questao-${kind}`,device);
   if(kind==='fala'){await click(page,'[data-action="skip-speak"]');}
-  else if(kind==='associar'){for(let i=0;i<8;i++){const l=page.locator('[data-action="match-left"]:not([disabled]):not(.matched)').first();if(!await l.count())break;await l.click().catch(()=>{});await page.locator('[data-action="match-right"]:not([disabled]):not(.matched)').first().click().catch(()=>{});await page.waitForTimeout(150);}}
+  else if(kind==='associar'){// Tenta cada par até a associação ficar marcada como feita.
+   for(let guard=0;guard<30;guard++){
+    const lefts=page.locator('[data-action="match-left"]:not([disabled]):not(.matched)');if(!await lefts.count())break;
+    const rights=page.locator('[data-action="match-right"]:not([disabled]):not(.matched)');const rc=await rights.count();let paired=false;
+    for(let r=0;r<rc&&!paired;r++){const before=await page.locator('.match-cell.matched').count();
+     await page.locator('[data-action="match-left"]:not([disabled]):not(.matched)').first().click().catch(()=>{});
+     await page.locator('[data-action="match-right"]:not([disabled]):not(.matched)').nth(r).click().catch(()=>{});await page.waitForTimeout(500);
+     paired=(await page.locator('.match-cell.matched').count())>before||await questionKind(page)!=='associar';}
+    if(!paired||await questionKind(page)!=='associar')break;}
+  }
   else if(kind==='ordenar'){for(let i=0;i<12;i++){if(!await click(page,'.token-bank [data-action="add-token"]:not([disabled])'))break;}}
   else if(kind==='digitar'||kind==='ouvir-digitar'){const input=page.locator('.run-main .answer-input, .run-main input[type=text]').first();await input.click().catch(()=>{});await input.fill('test').catch(()=>{});
    if(first){// Teclado virtual aberto: a área visível encolhe (interactive-widget=resizes-content).
@@ -100,10 +109,11 @@ async function playLesson(page,device){
     report.keyboard=report.keyboard||[];report.keyboard.push({device:device.name,kind,checkVisible:ok});
     await audit(page,`10b-teclado-aberto-${kind}`,device);await page.setViewportSize(vp);await page.waitForTimeout(150);}}
   else await click(page,'.choice-grid [data-action="choose"]');
-  if(await click(page,'[data-action="check-answer"]:not([disabled])')){
+  await click(page,'[data-action="check-answer"]:not([disabled])');
+  if(await page.locator('[data-action="next-question"]').filter({visible:true}).count()){
    if(first||n<2){await audit(page,`11-feedback-${kind}-${n}`,device);n++;}
-   await click(page,'[data-action="next-question"]')||await click(page,'.run-footer .btn.primary');
-  }else{await click(page,'.run-footer .btn.primary:not([disabled])');}
+   await click(page,'[data-action="next-question"]');
+  }else if(await questionKind(page)===kind&&!await click(page,'.run-footer .btn.primary:not([disabled])'))break;
  }
  if(await questionKind(page)==='finish'){await audit(page,'12-licao-fim',device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight));await audit(page,'12b-licao-fim-rolado',device);}
  else{await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}
