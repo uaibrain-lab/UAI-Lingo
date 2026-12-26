@@ -1,4 +1,4 @@
-// Banco autoral do diagnóstico de inglês (A1–C2), separado da prática e dos supertestes.
+// Bancos autorais do diagnóstico de inglês e de francês (A1–C2), separado da prática e dos supertestes.
 // Cada nível tem quatro habilidades com três variações: estrutura, uso natural, escuta e leitura.
 // Os IDs são estáveis; a variação muda a cada nova tentativa para o teste não ficar decorado.
 // O lessonId aponta para a lição que ensina o ponto, para a correção abrir a teoria certa.
@@ -147,7 +147,143 @@ const EN={
  }
 };
 
-export const DIAGNOSTIC_BANKS={'en-pt-a1':EN};
+// Banco autoral do diagnóstico de francês, no mesmo formato do inglês.
+const FR={
+ A1:{
+  estrutura:[
+   c('dx-fr-a1-est-1','a1-u2','a1-etre','Complete: « Nous ___ brésiliens. »',['sommes','êtes','sont','suis'],'Être com nous é sommes: nous sommes brésiliens.'),
+   c('dx-fr-a1-est-2','a1-u3','a1-negation','Complete: « Elle n’___ pas de voiture. »',['a','est','ai','as'],'Avoir com elle é a. Na negação, une vira de: elle n’a pas de voiture.'),
+   c('dx-fr-a1-est-3','a1-u7','a1-partitifs','Complete: « Je voudrais ___ pain, s’il vous plaît. »',['du','de la','des','le'],'Pain é masculino e não se conta: du pain. Para feminino, de la; para plural, des.')
+  ],
+  uso:[
+   c('dx-fr-a1-uso-1','a1-u1','a1-salut','Um amigo pergunta « Salut, ça va ? ». Qual resposta soa natural?',['Ça va, et toi ?','Je vais à la maison.','Oui, je suis va.','Bonjour, madame.'],'Ça va ? pede uma resposta curta: Ça va, et toi ? Bonjour, madame é para desconhecidos.'),
+   c('dx-fr-a1-uso-2','a1-u5','a1-manger','No balcão de um café, qual pedido soa natural e educado?',['Je voudrais un café, s’il vous plaît.','Donne-moi café.','Je veux que tu me donnes un café.','Un café pour moi maintenant.'],'Je voudrais…, s’il vous plaît é o pedido educado padrão. Com garçom, use vous.'),
+   c('dx-fr-a1-uso-3','a1-u13','a1-comprendre','Você não entendeu o que a pessoa disse. O que falar?',['Pardon, vous pouvez répéter ?','Répète.','Quoi tu dis ?','Je ne comprends rien pas.'],'Pardon, vous pouvez répéter ? pede repetição com educação. Je ne comprends pas, sem rien.')
+  ],
+  escuta:[
+   l('dx-fr-a1-esc-1','a1-u2','a1-avoir','J’ai vingt-trois ans et j’habite à Lyon.',['Tenho 23 anos e moro em Lyon.','Tenho 33 anos e moro em Lyon.','Tenho 23 anos e vou para Lyon.','Ela tem 23 anos e mora em Lyon.'],'Vingt-trois é 23. Em francês, idade se diz com avoir: j’ai… ans.'),
+   l('dx-fr-a1-esc-2','a1-u6','a1-directions','La pharmacie est à droite, à côté de la boulangerie.',['A farmácia fica à direita, ao lado da padaria.','A farmácia fica à esquerda, ao lado da padaria.','A farmácia fica em frente à padaria.','A padaria fica à direita da farmácia.'],'À droite é à direita (à gauche, à esquerda); à côté de é ao lado de.'),
+   l('dx-fr-a1-esc-3','a1-u4','a1-heure','Il est huit heures et demie. On est en retard !',['São oito e meia. Estamos atrasados!','São oito e quinze. Estamos atrasados!','São sete e meia. Chegamos cedo!','São oito e meia. Chegamos na hora!'],'Et demie é e meia. On est en retard = a gente está atrasado; on é o “a gente” da fala.')
+  ],
+  leitura:[
+   r('dx-fr-a1-lei-1','a1-u15','a1-gouts','Salut ! Je m’appelle Inès. J’habite à Marseille avec mon frère, Hugo. Il travaille dans une banque et moi, je suis étudiante. Le soir, on cuisine ensemble et on regarde une série. Le dimanche, on mange chez nos parents.','O que Inès e Hugo fazem à noite?',['Cozinham juntos e assistem a uma série.','Almoçam na casa dos pais.','Trabalham no banco.','Estudam juntos.'],'Le soir = à noite. Le dimanche (aos domingos) eles comem na casa dos pais.'),
+   r('dx-fr-a1-lei-2','a1-u14','a1-pharmacie','Pharmacie du Centre. Ouverte du lundi au vendredi, de 9 h à 19 h. Le samedi, de 9 h à 13 h. Fermée le dimanche. En cas d’urgence, appelez la pharmacie de garde.','Quando a farmácia fica fechada o dia todo?',['No domingo.','No sábado.','Na segunda-feira.','Na sexta-feira.'],'Fermée le dimanche = fechada no domingo. No sábado ela abre de 9 h às 13 h.'),
+   r('dx-fr-a1-lei-3','a1-u10','a1-corps','Coucou Léa ! Désolée, je ne peux pas venir à la piscine aujourd’hui. J’ai mal à la tête et j’ai de la fièvre. On peut y aller jeudi ? Bisous, Chloé','Por que Chloé não vai à piscina hoje?',['Está com dor de cabeça e febre.','Tem um compromisso na quinta.','A piscina está fechada.','Machucou o pé.'],'J’ai mal à la tête = estou com dor de cabeça; j’ai de la fièvre = estou com febre. Jeudi é o dia que ela propõe.')
+  ]
+ },
+ A2:{
+  estrutura:[
+   c('dx-fr-a2-est-1','a2-u1','a2-pc-etre','Complete: « Hier, elles ___ au cinéma. »',['sont allées','ont allé','sont allé','ont allées'],'Aller usa être no passé composé, e o particípio concorda com o sujeito: elles sont allées.'),
+   c('dx-fr-a2-est-2','a2-u3','a2-imparfait','Complete: « Quand j’étais petit, je ___ au foot tous les samedis. »',['jouais','ai joué','jouerai','joue'],'Hábito no passado (tous les samedis) pede imparfait: je jouais.'),
+   c('dx-fr-a2-est-3','a2-u4','a2-y-en','Complete: « — Tu veux du gâteau ? — Oui, j’___ veux bien. »',['en','y','le','la'],'En substitui du gâteau (de + coisa): j’en veux bien.')
+  ],
+  uso:[
+   c('dx-fr-a2-uso-1','a2-u8','a2-invitations','Um amigo pergunta « Ça te dit d’aller au ciné ce soir ? ». Como aceitar de forma natural?',['Carrément, à quelle heure ?','Oui, ça me dit le cinéma.','Je dis oui à toi.','Ça te dit, oui.'],'Ça te dit ? = está a fim? Carrément ! ou Avec plaisir ! aceitam com naturalidade.'),
+   c('dx-fr-a2-uso-2','a2-u8','a2-telephone','Ao telefone, você quer falar com Marc. O que dizer?',['Bonjour, est-ce que je pourrais parler à Marc ?','Donne-moi Marc.','Où est le Marc ?','Je veux Marc au téléphone.'],'Est-ce que je pourrais parler à… ? é o pedido educado ao telefone.'),
+   c('dx-fr-a2-uso-3','a2-u11','a2-conseils','Seu amigo está sempre cansado. Qual conselho soa natural?',['À ta place, je me coucherais plus tôt.','À ta place, je me couche plus tôt hier.','Si j’étais toi, je me couchais.','Tu dois que te coucher.'],'À ta place + condicional (je me coucherais) é o conselho clássico.')
+  ],
+  escuta:[
+   l('dx-fr-a2-esc-1','a2-u7','a2-venir-de','Je viens de rentrer, je suis complètement crevé.',['Acabei de chegar em casa, estou morto de cansaço.','Vou voltar para casa, estou cansado.','Voltei ontem, estou ótimo.','Vou sair agora, estou animado.'],'Venir de + infinitivo = acabar de. Crevé é gíria para muito cansado.'),
+   l('dx-fr-a2-esc-2','a2-u7','a2-depuis','J’habite ici depuis trois ans, mais je ne connais personne.',['Moro aqui há três anos, mas não conheço ninguém.','Morei aqui por três anos e conheci todo mundo.','Vou morar aqui por três anos.','Moro aqui há três meses e conheço pouca gente.'],'Depuis + presente = há tanto tempo (e continua). Ne… personne = ninguém.'),
+   l('dx-fr-a2-esc-3','a2-u5','a2-sante','J’ai mal à la gorge depuis hier soir, je vais appeler le médecin.',['Estou com dor de garganta desde ontem à noite, vou ligar para o médico.','Estou com dor de cabeça desde ontem, vou à farmácia.','Fui ao médico ontem à noite por causa da garganta.','Minha garganta melhorou, não vou ao médico.'],'Avoir mal à la gorge = dor de garganta. Je vais appeler = vou ligar (futur proche).')
+  ],
+  leitura:[
+   r('dx-fr-a2-lei-1','a2-u12','a2-courriel','Salut Tom ! Merci pour ton message. Ce week-end, je ne peux pas venir à ta fête, parce que mes grands-parents viennent nous voir. Mais on pourrait se voir lundi soir, si tu veux ? Il y a un nouveau resto japonais près de chez moi. Dis-moi ! Julie','Por que Julie não vai à festa?',['Os avós dela vão visitá-la.','Ela tem que trabalhar no fim de semana.','Ela não gosta de festas.','Ela vai a um restaurante japonês.'],'Parce que mes grands-parents viennent nous voir dá o motivo. O restaurante é a proposta para segunda.'),
+   r('dx-fr-a2-lei-2','a2-u6','a2-logement','À louer : studio meublé de 25 m², au troisième étage sans ascenseur, à cinq minutes du métro. Cuisine équipée, salle de bains avec douche. Loyer : 650 € par mois, charges comprises. Animaux non acceptés.','O que o anúncio diz sobre o apartamento?',['É mobiliado, mas o prédio não tem elevador.','Aceita animais e tem elevador.','Fica longe do metrô.','O aluguel não inclui as despesas.'],'Meublé = mobiliado; sans ascenseur = sem elevador; charges comprises = despesas incluídas.'),
+   r('dx-fr-a2-lei-3','a2-u10','a2-recit','Samedi dernier, je me promenais tranquillement au parc quand, soudain, un chien est arrivé en courant et a pris mon sandwich. Son propriétaire s’est excusé mille fois et, pour se faire pardonner, il m’a invité à boire un café.','O que aconteceu no parque?',['Um cachorro pegou o sanduíche do narrador.','O narrador perdeu o cachorro.','O dono do cachorro roubou o café.','O narrador caiu enquanto corria.'],'Un chien… a pris mon sandwich. O imparfait (je me promenais) monta a cena; o passé composé conta o fato.')
+  ]
+ },
+ B1:{
+  estrutura:[
+   c('dx-fr-b1-est-1','b1-u3','b1-hypothese','Complete: « Si j’___ plus de temps, j’apprendrais le piano. »',['avais','ai','aurais','aurai'],'Hipótese no presente: si + imparfait, condicional na outra parte. Nunca condicional depois de si.'),
+   c('dx-fr-b1-est-2','b1-u4','b1-subjonctif1','Complete: « Il faut que tu ___ ce dossier avant lundi. »',['finisses','finis','finiras','finirais'],'Il faut que pede subjonctif: que tu finisses.'),
+   c('dx-fr-b1-est-3','b1-u2','b1-relatifs','Complete: « C’est le film ___ je t’ai parlé. »',['dont','que','où','qui'],'Parler de quelque chose: o de pede dont. C’est le film dont je t’ai parlé.')
+  ],
+  uso:[
+   c('dx-fr-b1-uso-1','b1-u2','b1-opinion','Como discordar de um colega com educação?',['Je comprends ton point de vue, mais je ne suis pas tout à fait d’accord.','Tu as tort, point.','Ton avis ne compte pas.','Je suis pas d’accord, c’est nul ce que tu dis.'],'Reconhecer a opinião e depois matizar (pas tout à fait) é a forma natural de discordar sem atrito.'),
+   c('dx-fr-b1-uso-2','b1-u8','b1-reclamation','No hotel, o aquecimento do quarto não funciona. Como reclamar?',['Excusez-moi, il y a un problème avec ma chambre : le chauffage ne marche pas.','Votre chambre est horrible !','Le chauffage, il est cassé, réparez.','Je me plains de vous.'],'Excusez-moi + o problema concreto (le chauffage ne marche pas) resolve sem agressividade.'),
+   c('dx-fr-b1-uso-3','b1-u10','b1-malentendu','Na conversa, você percebe que o outro entendeu errado. O que dizer?',['Attends, je crois qu’il y a un malentendu.','Tu as mal entendu ma tête.','Il y a un mal entendu de toi.','Tu comprends rien du tout.'],'Un malentendu = um mal-entendido. Je crois que suaviza.')
+  ],
+  escuta:[
+   l('dx-fr-b1-esc-1','b1-u5','b1-discours-rapporte','Elle m’a dit qu’elle passerait demain, mais elle n’est jamais venue.',['Ela me disse que passaria no dia seguinte, mas nunca veio.','Ela me disse que veio ontem e foi embora cedo.','Ela vai passar amanhã sem falta.','Eu disse a ela que passaria amanhã.'],'No discurso indireto, je passerai vira qu’elle passerait. N’est jamais venue = nunca veio.'),
+   l('dx-fr-b1-esc-2','b1-u1','b1-pc-imparfait','Il pleuvait quand je suis sorti du boulot, et je n’avais pas de parapluie.',['Chovia quando saí do trabalho, e eu não tinha guarda-chuva.','Choveu depois que saí do trabalho, mas eu tinha guarda-chuva.','Vai chover quando eu sair do trabalho.','Saí do trabalho porque estava chovendo muito.'],'Imparfait (il pleuvait) para a cena; passé composé (je suis sorti) para o fato. Boulot = trabalho.'),
+   l('dx-fr-b1-esc-3','b1-u3','b1-gerondif','En arrivant à la gare, je me suis rendu compte que j’avais oublié mon billet.',['Ao chegar à estação, percebi que tinha esquecido a passagem.','Esqueci a passagem e voltei para a estação.','Cheguei à estação com a passagem na mão.','Ao sair da estação, comprei uma passagem.'],'En + gerúndio = ao fazer algo. Se rendre compte = perceber.')
+  ],
+  leitura:[
+   r('dx-fr-b1-lei-1','b1-u6','b1-entretien','Madame, Monsieur, je me permets de vous écrire au sujet du poste d’assistant commercial publié sur votre site. Titulaire d’un diplôme en gestion, j’ai travaillé deux ans dans une agence de voyages, où j’ai appris à gérer une clientèle exigeante. Je serais ravi de vous rencontrer pour en parler.','Qual é o objetivo do texto?',['Candidatar-se a uma vaga de emprego.','Reclamar de uma agência de viagens.','Pedir informações sobre um curso de gestão.','Cancelar uma entrevista marcada.'],'Au sujet du poste… e je serais ravi de vous rencontrer mostram que é uma candidatura.'),
+   r('dx-fr-b1-lei-2','b1-u10','b1-colocation','Vivre en colocation, c’est économique et on n’est jamais seul. Mais il faut des règles claires : qui fait le ménage, qui achète le papier toilette, à quelle heure on arrête la musique. Sans ça, même les meilleurs amis finissent par se disputer.','Qual é a ideia principal?',['Dividir casa funciona bem, desde que haja regras claras.','Dividir casa é sempre uma má ideia.','Os melhores amigos nunca brigam.','Morar sozinho é mais barato.'],'Mais il faut des règles claires é o ponto central; sans ça mostra o risco.'),
+   r('dx-fr-b1-lei-3','b1-u9','b1-critique','Je suis allé voir le dernier film de Sofia Lenoir hier soir. Les acteurs sont excellents et la musique est magnifique, mais l’histoire est beaucoup trop lente : au bout d’une heure, la moitié de la salle regardait son téléphone. Dommage !','Qual é a opinião do autor sobre o filme?',['Gostou dos atores e da música, mas achou a história lenta demais.','Adorou tudo no filme.','Achou os atores ruins, mas a história ótima.','Não chegou a ver o filme.'],'Mais marca a virada da opinião: bons atores e música, história lenta. Dommage ! = que pena.')
+  ]
+ },
+ B2:{
+  estrutura:[
+   c('dx-fr-b2-est-1','b2-u1','b2-concession','Complete: « Bien qu’il ___ malade, il est venu travailler. »',['soit','est','était','sera'],'Bien que pede subjonctif: bien qu’il soit malade.'),
+   c('dx-fr-b2-est-2','b2-u2','b2-conditionnel-passe','Complete: « Si tu m’avais prévenu, je ___ plus tôt. »',['serais venu','viendrais','suis venu','étais venu'],'Hipótese no passado: si + plus-que-parfait, condicional passado: je serais venu.'),
+   c('dx-fr-b2-est-3','b2-u3','b2-mise-en-relief','Complete: « C’est Paul ___ m’a aidé, pas Julie. »',['qui','que','dont','lequel'],'Paul é o sujeito de m’a aidé, então c’est… qui.')
+  ],
+  uso:[
+   c('dx-fr-b2-uso-1','b2-u4','b2-registres','Qual frase pertence ao registro formal?',['Je vous saurais gré de bien vouloir me répondre.','Tu peux me répondre vite fait ?','Réponds-moi, stp.','Faut que tu me répondes.'],'Je vous saurais gré de… é fórmula de carta formal. Vite fait e stp são informais.'),
+   c('dx-fr-b2-uso-2','b2-u4','b2-expressions','O que quer dizer « Elle a pris ses jambes à son cou » ?',['Ela saiu correndo.','Ela machucou as pernas.','Ela ficou parada de medo.','Ela se alongou antes de correr.'],'Prendre ses jambes à son cou = sair correndo, fugir.'),
+   c('dx-fr-b2-uso-3','b2-u8','b2-negociation','Numa negociação, como propor um meio-termo de forma natural?',['Et si on coupait la poire en deux ?','On coupe la poire en deux morceaux de fruit ?','Je ne propose rien du tout.','C’est mon prix, point final.'],'Couper la poire en deux = dividir a diferença, chegar a um meio-termo.')
+  ],
+  escuta:[
+   l('dx-fr-b2-esc-1','b2-u6','b2-condition','Je veux bien t’aider, à condition que tu me rendes la pareille.',['Eu topo te ajudar, desde que você faça o mesmo por mim.','Vou te ajudar, mas não quero nada em troca.','Não posso te ajudar desta vez.','Você me ajudou, então vou te devolver o dinheiro.'],'À condition que + subjonctif = desde que. Rendre la pareille = retribuir.'),
+   l('dx-fr-b2-esc-2','b2-u9','b2-numerique','On passe tellement de temps sur nos écrans qu’on en oublie de se parler.',['A gente passa tanto tempo nas telas que esquece de conversar.','A gente conversa muito pelas telas.','As telas ajudam as pessoas a conversar mais.','A gente esqueceu o celular e conversou.'],'Tellement… que = tanto… que (consequência). En oublier = chegar a esquecer.'),
+   l('dx-fr-b2-esc-3','b2-u2','b2-futur-anterieur','Dès que j’aurai fini ce rapport, je t’appelle, promis.',['Assim que eu terminar este relatório, te ligo, prometo.','Terminei o relatório e já te liguei.','Antes de terminar o relatório, vou te ligar.','Se eu não terminar o relatório, não te ligo.'],'Dès que + futur antérieur (j’aurai fini) = assim que eu tiver terminado.')
+  ],
+  leitura:[
+   r('dx-fr-b2-lei-1','b2-u1','b2-nuance','Certes, le télétravail permet d’économiser des heures de transport et offre plus de liberté. Mais il brouille aussi la frontière entre vie privée et vie professionnelle : beaucoup de salariés avouent répondre à leurs courriels tard le soir. Le vrai défi n’est donc pas de choisir pour ou contre, mais de fixer des limites.','Qual é a posição do autor?',['O trabalho remoto tem vantagens, mas exige limites claros.','O trabalho remoto deve ser proibido.','O trabalho remoto só tem vantagens.','Os funcionários preferem o escritório.'],'Certes… mais… donc: concede, contrapõe e conclui que o desafio é fixar limites.'),
+   r('dx-fr-b2-lei-2','b2-u4','b2-actualite','La mairie a annoncé hier la fermeture de la piscine municipale pour travaux pendant au moins six mois. Les associations sportives dénoncent une décision prise sans concertation et demandent une solution provisoire pour les clubs de natation.','Por que as associações estão insatisfeitas?',['A decisão foi tomada sem consultá-las.','A piscina vai ser demolida para sempre.','As obras vão durar só uma semana.','A prefeitura vai construir uma nova piscina.'],'Sans concertation = sem diálogo, sem consulta. Elas pedem uma solução provisória.'),
+   r('dx-fr-b2-lei-3','b2-u9','b2-ecologie','On nous répète que chaque geste compte : trier ses déchets, éteindre la lumière, prendre son vélo. C’est vrai. Pourtant, sans changements profonds dans l’industrie et les transports, ces efforts individuels resteront une goutte dans l’océan.','O que o autor defende?',['Os gestos individuais ajudam, mas não bastam sem mudanças estruturais.','Os gestos individuais são inúteis e devem parar.','A indústria já fez sua parte.','Andar de bicicleta resolve o problema ambiental.'],'C’est vrai. Pourtant… mostra concessão seguida da tese: sem mudanças profundas, o esforço individual é pouco.')
+  ]
+ },
+ C1:{
+  estrutura:[
+   c('dx-fr-c1-est-1','c1-u5','c1-concession-soutenue','Complete: « ___ qu’il fasse, il ne la convaincra pas. »',['Quoi','Quoique','Bien','Malgré'],'Quoi que (em duas palavras) = o que quer que: quoi qu’il fasse. Quoique (junto) = embora.'),
+   c('dx-fr-c1-est-2','c1-u6','c1-dont-ou-quoi','Complete: « Ce ___ je rêve, c’est d’un long voyage. »',['dont','que','à quoi','où'],'Rêver de: o de pede ce dont.'),
+   c('dx-fr-c1-est-3','c1-u1','c1-inversion','Complete: « À peine ___ arrivé que le téléphone a sonné. »',['était-il','il était','qu’il était','il fut pas'],'Depois de à peine no início, o registro cuidado faz inversão: à peine était-il arrivé.')
+  ],
+  uso:[
+   c('dx-fr-c1-uso-1','c1-u8','c1-diplomatie','Como recusar uma proposta de trabalho com tato?',['C’est une proposition intéressante, mais je crains de ne pas pouvoir m’y engager pour l’instant.','Non, ça ne m’intéresse pas du tout.','Laisse tomber, c’est nul.','Je refuse de façon catégorique.'],'Valorizar a proposta e usar je crains de ne pas pouvoir suaviza a recusa.'),
+   c('dx-fr-c1-uso-2','c1-u9','c1-oral-spontane','Na fala rápida, « Chais pas » é a forma reduzida de:',['Je ne sais pas.','Je ne chante pas.','Ce n’est pas.','J’ai pas.'],'Je sais pas, sem o ne, vira chais pas na fala rápida.'),
+   c('dx-fr-c1-uso-3','c1-u2','c1-faux-amis','Como dizer “estou ansioso (de empolgação) pelo show”, evitando o falso amigo?',['J’ai trop hâte d’être au concert !','Je suis anxieux pour le concert.','Je suis ansieux du concert.','J’ai l’anxiété du concert.'],'Anxieux = preocupado, aflito. Para empolgação, avoir hâte.')
+  ],
+  escuta:[
+   l('dx-fr-c1-esc-1','c1-u5','c1-conditionnel-journalistique','Selon plusieurs sources, le ministre aurait démissionné hier soir.',['Segundo várias fontes, o ministro teria pedido demissão ontem à noite (não confirmado).','O ministro confirmou que pediu demissão ontem.','O ministro vai pedir demissão amanhã.','Várias fontes negam que o ministro saiu.'],'O condicional jornalístico (aurait démissionné) indica informação não confirmada.'),
+   l('dx-fr-c1-esc-2','c1-u9','c1-idiomes','Depuis qu’il a perdu son boulot, il a un peu le cafard.',['Desde que perdeu o emprego, ele anda meio pra baixo.','Desde que perdeu o emprego, ele tem uma barata em casa.','Ele perdeu o emprego porque estava deprimido.','Ele está animado com o emprego novo.'],'Avoir le cafard = estar deprimido, tristonho. Boulot = trabalho.'),
+   l('dx-fr-c1-esc-3','c1-u7','c1-chiffres','Le chômage a reculé de deux points, une baisse inédite depuis dix ans.',['O desemprego caiu dois pontos, uma queda sem precedentes em dez anos.','O desemprego subiu dois pontos em dez anos.','O desemprego ficou estável nos últimos dez anos.','O desemprego caiu dez pontos em dois anos.'],'Reculer = recuar, cair. Inédit = sem precedentes.')
+  ],
+  leitura:[
+   r('dx-fr-c1-lei-1','c1-u7','c1-editorial','Il serait tentant de voir dans la hausse des inscriptions en bibliothèque la preuve d’un retour du goût de la lecture. Ce serait aller un peu vite : beaucoup de nouveaux inscrits viennent surtout chercher une connexion gratuite et un endroit chauffé pour travailler. Le chiffre est réjouissant ; son interprétation, beaucoup moins évidente.','O que o editorial sugere?',['O aumento de inscrições pode ter outras causas além do gosto pela leitura.','As pessoas voltaram a ler muito mais livros.','As bibliotecas devem cobrar pelo wi-fi.','O número de inscritos caiu.'],'Ce serait aller un peu vite e a última frase mostram cautela na interpretação do dado.'),
+   r('dx-fr-c1-lei-2','c1-u2','c1-humour-ironie','Formidable : le train de 8 h 12 est encore annoncé avec quarante minutes de retard. Heureusement que la compagnie nous rappelle, dans chaque gare, que « la ponctualité est notre priorité ». On se sent rassurés.','Qual é o tom do texto?',['Irônico: o autor critica os atrasos frequentes.','Elogioso: o autor admira a pontualidade da empresa.','Neutro: o autor só informa o horário.','Triste: o autor perdeu um compromisso importante.'],'Formidable e on se sent rassurés dizem o contrário do que o autor pensa: é ironia.'),
+   r('dx-fr-c1-lei-3','c1-u3','c1-analyse-texte','Dans ce court récit, la narratrice ne dit jamais qu’elle a peur. Pourtant, tout le suggère : les phrases se raccourcissent, les bruits de la maison prennent une importance démesurée, et elle vérifie trois fois que la porte est fermée.','Como o texto mostra o medo da narradora?',['Pelo estilo e pelos detalhes, sem nomear o sentimento.','Ela diz claramente que está com medo.','Pelo diálogo com outro personagem.','Pela descrição do rosto dela.'],'Ne dit jamais… pourtant, tout le suggère: o medo é sugerido pela forma e pelos gestos.')
+  ]
+ },
+ C2:{
+  estrutura:[
+   c('dx-fr-c2-est-1','c2-u6','c2-accords-pronominaux','Complete: « Elles se sont ___ les mains avant de manger. »',['lavé','lavées','laver','lavés'],'O objeto direto é les mains, que vem depois: o particípio não concorda. Elles se sont lavé les mains.'),
+   c('dx-fr-c2-est-2','c2-u6','c2-pieges-accord','Complete: « Le rendez-vous est à midi et ___. »',['demi','demie','demis','demies'],'Midi é masculino: midi et demi. Com heure (feminino), et demie.'),
+   c('dx-fr-c2-est-3','c2-u1','c2-accord-participe','Complete: « Les fleurs que j’ai ___ sont déjà fanées. »',['achetées','acheté','achetés','achetée'],'Com avoir, o particípio concorda com o objeto direto que vem antes (que = les fleurs, feminino plural).')
+  ],
+  uso:[
+   c('dx-fr-c2-uso-1','c2-u7','c2-connotation','Para alguém que gasta pouco, qual palavra é a mais negativa?',['radin','économe','prudent','raisonnable'],'Radin = pão-duro, pejorativo. Économe é neutro ou positivo.'),
+   c('dx-fr-c2-uso-2','c2-u9','c2-variation','Na Bélgica e na Suíça, como se diz 90?',['nonante','quatre-vingt-dix','neuvante','octante-dix'],'Na Bélgica e na Suíça, septante (70) e nonante (90). Na França, quatre-vingt-dix.'),
+   c('dx-fr-c2-uso-3','c2-u5','c2-figures','Dizer « Ce n’est pas mauvais » para elogiar um prato delicioso é uma:',['litote','hyperbole','chiasme','métaphore'],'A litote diz menos para sugerir mais. A hipérbole exagera.')
+  ],
+  escuta:[
+   l('dx-fr-c2-esc-1','c2-u3','c2-rhetorique','Il faut manger pour vivre, et non vivre pour manger.',['É preciso comer para viver, e não viver para comer.','É preciso viver bem para comer bem.','Comer é a coisa mais importante da vida.','Quem não come não vive.'],'Inverter os termos na segunda parte é um quiasmo, recurso clássico da retórica.'),
+   l('dx-fr-c2-esc-2','c2-u7','c2-presupposes','Alors, tu as enfin arrêté de fumer, ou pas encore ?',['E aí, você finalmente parou de fumar ou ainda não?','Você começou a fumar recentemente?','Você nunca fumou, não é?','Você quer um cigarro?'],'Enfin pressupõe que a pessoa fumava e que a parada era esperada.'),
+   l('dx-fr-c2-esc-3','c2-u2','c2-expressions-litt','Ce n’est pas demain la veille qu’il changera d’avis.',['Não é tão cedo que ele vai mudar de ideia.','Amanhã ele vai mudar de ideia.','Ontem ele mudou de ideia.','Ele muda de ideia todo dia.'],'Ce n’est pas demain la veille = isso não vai acontecer tão cedo.')
+  ],
+  leitura:[
+   r('dx-fr-c2-lei-1','c2-u7','c2-ironie-satire','Notre ville, soucieuse de l’environnement, a enfin trouvé la solution aux embouteillages : supprimer les pistes cyclables pour élargir les routes. Les cyclistes, ces privilégiés, pourront toujours prendre leur voiture comme tout le monde.','O que o texto faz?',['Satiriza uma decisão contrária ao discurso ambiental da cidade.','Elogia sinceramente a nova política de trânsito.','Defende que os ciclistas são privilegiados.','Informa de forma neutra sobre obras na cidade.'],'Soucieuse de l’environnement e ces privilégiés são irônicos: a decisão contradiz o discurso.'),
+   r('dx-fr-c2-lei-2','c2-u8','c2-juridique','Le locataire est tenu d’user paisiblement des locaux loués et de répondre des dégradations survenues pendant la durée du contrat, à moins qu’il ne prouve qu’elles ont eu lieu par cas de force majeure ou par la faute du bailleur.','Segundo o texto, quando o inquilino NÃO responde pelos danos?',['Quando prova força maior ou culpa do proprietário.','Sempre que o contrato termina.','Quando os danos são pequenos.','Quando o imóvel é antigo.'],'À moins qu’il ne prouve… introduz as exceções: força maior ou culpa do bailleur (proprietário).'),
+   r('dx-fr-c2-lei-3','c2-u8','c2-scientifique','Les résultats suggèrent une corrélation entre la durée du sommeil et la mémorisation. Toutefois, l’échantillon restreint et l’absence de groupe témoin invitent à la prudence : ces données ne permettent pas d’établir un lien de causalité.','O que os autores concluem?',['Há correlação, mas o estudo não prova causa e efeito.','Dormir mais causa melhor memória, comprovadamente.','Não há relação entre sono e memória.','O estudo foi feito com milhares de pessoas.'],'Suggèrent une corrélation… ne permettent pas d’établir un lien de causalité: correlação não é causalidade.')
+  ]
+ }
+};
+
+export const DIAGNOSTIC_BANKS={'en-pt-a1':EN,'fr-pt-a1':FR};
 
 // Ordem das habilidades: o diagnóstico rápido usa três (9 questões em três níveis);
 // o completo usa as quatro em todos os níveis do curso.
