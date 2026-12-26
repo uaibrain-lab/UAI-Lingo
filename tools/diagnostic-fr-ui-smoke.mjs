@@ -15,7 +15,7 @@ await act('select-course',{id:'fr-pt-a1'});await new Promise(r=>setTimeout(r,20)
 assert.match(main.innerHTML,/Escolher meu nível/);
 await act('begin-placement');assert.match(main.innerHTML,/24 questões do A1 ao C2/);assert.match(main.innerHTML,/data-level="C2"/);
 await act('placement-set-level',{level:'A1'});await act('placement-set-mode',{mode:'quick'});
-await act('placement-start');assert.match(main.innerHTML,/Questão <strong>1\/9<\/strong>/);assert.match(main.innerHTML,/Nous ___ brésiliens/);
+await act('placement-start');for(let i=0;i<200&&!/Questão <strong>1\/9/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,50));assert.match(main.innerHTML,/Questão <strong>1\/9<\/strong>/);assert.match(main.innerHTML,/Nous ___ brésiliens/);
 const d=createPlacement(french,'A1',{mode:'quick',attempt:0});
 // Quem está começando: acerta só a estrutura e a escuta do A1 e erra o resto.
 const right=new Set(d.questions.filter(q=>q.assessmentLevel==='A1'&&q.skill!=='leitura').map(q=>q.id));
