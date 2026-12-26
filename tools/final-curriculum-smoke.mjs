@@ -7,10 +7,10 @@ for(const u of english.units)counts[u.level]=(counts[u.level]||0)+1;
 assert.deepEqual(counts,expected);
 assert.equal(english.units.length,87);
 assert.equal(allLessons(english).length,192);
-assert.equal(allLessons(english).reduce((n,l)=>n+l.exercises.length,0),1783);
+assert.equal(allLessons(english).reduce((n,l)=>n+l.exercises.length,0),1867);
 assert.equal(finalEnglishUnits.length,23);
 assert.deepEqual(finalEnglishUnits.map(u=>u.id),Array.from({length:23},(_,i)=>`u${i+65}`));
-assert.equal(validateCourse(english),english);
+assert.equal(validateCourse(english,{maxBytes:4_000_000}),english);
 const allIds=new Set(),correctPositions=[];
 for(const u of finalEnglishUnits){
  assert.equal(u.lessons.length,1);

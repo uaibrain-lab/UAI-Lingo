@@ -8,7 +8,7 @@ import {blank,sanitizeState,completedMap} from '../store.js';
 assert.deepEqual(newLabUnitIds,['u20','u30','u66','u68','u73','u74','u78','u85']);
 assert.equal(english.units.length,87);
 assert.equal(allLessons(english).length,192);
-assert.equal(allLessons(english).reduce((total,l)=>total+l.exercises.length,0),1783);
+assert.equal(allLessons(english).reduce((total,l)=>total+l.exercises.length,0),1867);
 const allQuestionIds=new Set();let examCount=0,practCount=0;
 for(const unit of english.units){
  for(const lesson of unit.lessons){
@@ -52,5 +52,5 @@ assert.equal(wordCount('I have two ideas.'),4);
 assert.equal(wordCount('  '),0);
 const old=blank();old.waivers.push({courseId:english.id,unitId:'u20',lessonIds:['u20-trajetos'],kind:'skip',score:95,timestamp:1});
 const migrated=sanitizeState(old);assert.equal(migrated.waivers[0].lessonIds.length,1);
-const cache=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(cache,/uaibrain-linguas-v676-natural-20261226-r4/);assert.match(cache,/en-pt-a1-a1\.json/);assert.match(cache,/writing-rubrics\.js/);
+const cache=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(cache,/uaibrain-linguas-v676-natural-20261226-r5/);assert.match(cache,/en-pt-a1-a1\.json/);assert.match(cache,/writing-rubrics\.js/);
 console.log(`PASS: ${newLabUnitIds.length} oficinas, ${practCount} atividades, ${examCount} itens de prova inéditos, 6 rubricas, progresso e cache.`);

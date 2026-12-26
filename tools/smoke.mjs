@@ -17,7 +17,7 @@ const initial=blank();assert.equal(initial.sessions.length,0);
 const today={id:'x',courseId:english.id,lessonId:'hello',mode:'lesson',timestamp:Date.now(),xp:75,correct:6,total:6};
 initial.sessions.push(today);assert.equal(streak(initial.sessions),1);assert.equal(completedMap(initial.sessions,english.id).size,1);assert.equal(sessionXP(initial.sessions),75);
 const merged=mergeProgress(initial,{sessions:[today,{...today,id:'y',xp:20}],reviews:{}});assert.equal(merged.sessions.length,2);
-assert.equal(validateCourse(english).id,english.id);
+assert.equal(validateCourse(english,{maxBytes:4_000_000}).id,english.id);
 // Persistência do domínio independentemente do limite de sessões antigas.
 const masteryBackup={ [english.id]: {'hello': 12345} };
 assert.equal(completedMap([],english.id,[],masteryBackup).has('hello'),true);

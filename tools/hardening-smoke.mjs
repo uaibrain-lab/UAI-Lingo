@@ -6,7 +6,7 @@ import {cloudPayload} from '../firebase-sync.js';
 import {blank} from '../store.js';
 const french=sampleCourses[1],english=sampleCourses[0];
 assert.equal(validateCourse(french),french);
-assert.equal(validateCourse(english),english);
+assert.equal(validateCourse(english,{maxBytes:4_000_000}),english);
 assert.ok(createPlacement(french,'A1')?.questions.length,'French placement available');
 const invalid=structuredClone(french);
 delete invalid.units[0].level;

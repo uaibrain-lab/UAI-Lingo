@@ -127,9 +127,11 @@ export function nearMiss(q,input,locale='en-US'){
   const swap=x-i===2&&y-i===2&&a[i]===b[i+1]&&a[i+1]===b[i];if(x-i<=1&&y-i<=1||swap)return 'typo';}
  return null;}
 
-export function validateCourse(data){
+// O limite de 2 MB vale para cursos importados pelo estúdio. Os cursos embutidos chegam em pacotes
+// por nível (cada um bem menor) e os testes os validam inteiros com um teto próprio.
+export function validateCourse(data,{maxBytes=2_000_000}={}){
  if(!data||typeof data!=='object'||Array.isArray(data))throw Error('Arquivo inválido.');
- if(new TextEncoder().encode(JSON.stringify(data)).byteLength>2_000_000)throw Error('Curso maior que 2 MB. Divida os materiais em pacotes menores.');
+ if(new TextEncoder().encode(JSON.stringify(data)).byteLength>maxBytes)throw Error('Curso maior que 2 MB. Divida os materiais em pacotes menores.');
  if(!/^[a-z0-9-]{3,50}$/.test(data.id||''))throw Error('ID do curso inválido (3–50 letras/números/hífens).');
  for(const field of ['title','language','locale'])if(typeof data[field]!=='string'||!data[field].trim()||data[field].length>120)throw Error(`Campo ${field} inválido.`);
  if(!/^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/.test(data.locale))throw Error('Idioma de voz (locale) inválido.');

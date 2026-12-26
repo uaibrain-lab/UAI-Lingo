@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import {NATURAL_EN_A2} from '../sources/natural-en-a2.js';
 import {NATURAL_EN_A1} from '../sources/natural-en-a1.js';
 import {NATURAL_EN_B1} from '../sources/natural-en-b1.js';
+import {NATURAL_EN_B2} from '../sources/natural-en-b2.js';
 import {NATURAL_FR_A1} from '../sources/natural-fr-a1.js';
 import {NATURAL_FR_A2B1} from '../sources/natural-fr-a2b1.js';
 import {REGISTERS} from '../sources/natural-speech.js';
@@ -34,7 +35,7 @@ const en=check('en-pt-a1-a2.json',NATURAL_EN_A2,36);
 const fr=check('fr-pt-a1-a1.json',NATURAL_FR_A1,45);
 check('en-pt-a1-a1.json',NATURAL_EN_A1,44);
 const frA2=Object.fromEntries(Object.entries(NATURAL_FR_A2B1).filter(([k])=>k.startsWith('a2-'))),frB1=Object.fromEntries(Object.entries(NATURAL_FR_A2B1).filter(([k])=>k.startsWith('b1-')));
-check('fr-pt-a1-a2.json',frA2,36);check('fr-pt-a1-b1.json',frB1,30);check('en-pt-a1-b1.json',NATURAL_EN_B1,28);
+check('fr-pt-a1-a2.json',frA2,36);check('fr-pt-a1-b1.json',frB1,30);check('en-pt-a1-b1.json',NATURAL_EN_B1,28);check('en-pt-a1-b2.json',NATURAL_EN_B2,28);
 // Títulos e ordem usados pela agenda de estudos não mudam.
 assert.deepEqual(en[0].lessons.map(l=>l.title),['Era ou estava','Passado com -ed','Passado irregular']);
 assert.equal(en[0].title,'Histórias no passado');assert.equal(en[2].title,'Escolhas e comparações');
@@ -48,4 +49,4 @@ assert.deepEqual(fr.map(u=>u.id),Array.from({length:15},(_,i)=>`a1-u${i+1}`));
   else{assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech,'imersão: escuta pede a frase ouvida');}}}
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(ls\)/);
-console.log('PASS: fala natural em 108 lições de inglês (A1, A2 e B1), 111 de francês (A1, A2 e B1) e 32 de espanhol (A1), com 726 exercícios novos e títulos preservados.');
+console.log('PASS: fala natural em 136 lições de inglês (A1 a B2), 111 de francês (A1, A2 e B1) e 32 de espanhol (A1), com 810 exercícios novos e títulos preservados.');
