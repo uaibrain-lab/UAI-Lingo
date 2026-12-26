@@ -12,6 +12,7 @@ import {NATURAL_FR_C1C2} from '../sources/natural-fr-c1c2.js';
 import {REGISTERS} from '../sources/natural-speech.js';
 import {NATURAL_ES_A1} from '../sources/natural-es-a1.js';
 import {NATURAL_ES_A2} from '../sources/natural-es-a2.js';
+import {NATURAL_ES_B1} from '../sources/natural-es-b1.js';
 import {gunzipSync} from 'node:zlib';
 
 const pack=f=>JSON.parse(fs.readFileSync(new URL(`../content/${f}`,import.meta.url),'utf8'));
@@ -56,7 +57,9 @@ assert.deepEqual(fr.map(u=>u.id),Array.from({length:15},(_,i)=>`a1-u${i+1}`));
   if(l.id.startsWith('es-')){assert.equal(nat.length,0);assert.equal(l.exercises.length,7);}
   else{assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech,'imersão: escuta pede a frase ouvida');}}
  const es2=JSON.parse(gunzipSync(fs.readFileSync(new URL('../content/es-pt-a1-a2.json.gz',import.meta.url)))).units.flatMap(u=>u.lessons).filter(l=>l.natural);
- assert.deepEqual(es2.map(l=>l.id).sort(),Object.keys(NATURAL_ES_A2).sort());for(const l of es2)assert.equal(l.exercises.filter(e=>e.natural).length,3);}
+ assert.deepEqual(es2.map(l=>l.id).sort(),Object.keys(NATURAL_ES_A2).sort());for(const l of es2)assert.equal(l.exercises.filter(e=>e.natural).length,3);
+ const es3=JSON.parse(gunzipSync(fs.readFileSync(new URL('../content/es-pt-a1-b1.json.gz',import.meta.url)))).units.flatMap(u=>u.lessons).filter(l=>l.natural);
+ assert.deepEqual(es3.map(l=>l.id).sort(),Object.keys(NATURAL_ES_B1).sort());for(const l of es3){const nat=l.exercises.filter(e=>e.natural);assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech);}}
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(ls\)/);
-console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 57 de espanhol (A1 e A2), com 1296 exercícios novos e títulos preservados.');
+console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 73 de espanhol (A1 a B1), com 1344 exercícios novos e títulos preservados.');
