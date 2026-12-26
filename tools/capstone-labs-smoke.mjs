@@ -70,6 +70,6 @@ for(const id of ids){
 }
 assert.equal(practice,119);assert.equal(exam,68);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r6/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r7/);
 assert.match(sw,/en-pt-a1-a1\.json/);
 console.log(`PASS: ${ids.length} oficinas, ${practice} práticas, ${exam} itens de prova inéditos; 87/87 com ≥2 aulas, integridade e progresso legado.`);

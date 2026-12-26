@@ -33,5 +33,5 @@ const merged=mergeWriting(blank(),{[key]:{text:'Ma nouvelle rédaction.',at:12}}
 const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(app,/renderGrammar\(/);assert.match(app,/grammar-grade/);assert.match(app,/grammar-save/);assert.match(app,/grammar-export/);assert.match(app,/data-route="gramatica"/);assert.match(sw,/francais-grammaire\.js/);assert.match(sw,/francais-grammaire-avance\.js/);
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r6/);assert.match(sw,/francais-grammaire-perfectionnement\.js/);assert.match(app,/grammar-mistakes/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r7/);assert.match(sw,/francais-grammaire-perfectionnement\.js/);assert.match(app,/grammar-mistakes/);
 console.log('PASS 76 oficinas originais A1-C2, 228 questões, 76 produções, chaves legadas preservadas, 31 checklists avançados, shards e offline.');

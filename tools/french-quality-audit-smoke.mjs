@@ -62,7 +62,7 @@ function checkCourse(course){
 }
 assert.equal(frenchCourse.id,'fr-pt-a1');checkCourse(frenchCourse);
 assert.deepEqual([lessonCount,exerciseCount,choiceCount,listenCount,matchCount,orderCount,typeCount,speakCount],
- [192,2061,495,303,192,192,192,303]);
+ [192,2142,522,330,192,192,192,330]);
 assert.equal(contextCount,384);
 assert.equal(validateGrammar(),true);assert.equal(grammarModules.length,76);
 const lessonIndex=frenchCourse.units.flatMap(u=>u.lessons.map(l=>({id:l.id,level:u.level})));
