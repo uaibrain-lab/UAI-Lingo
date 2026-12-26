@@ -1,0 +1,163 @@
+@reencontro
+A: Hey, lange nicht gesehen! | Ei, quanto tempo!
+B: Stimmt! Na, wie geht's, wie steht's? | Verdade! E aí, como vão as coisas?
+A: Kann mich nicht beklagen. Und selbst? | Não posso reclamar. E você?
+B: Läuft. Bin nur voll im Stress auf der Arbeit. | Indo. Só tô super estressado no trabalho.
+A: Wir müssen mal wieder was machen. | A gente precisa fazer alguma coisa de novo.
+B: Auf jeden Fall. Ich meld mich! | Com certeza. Te dou notícia!
+* lange nicht gesehen | quanto tempo | wir haben uns lange nicht gesehen | n
+* Na? | e aí? | Wie geht es dir? | i
+* und selbst? | e você? | und wie geht es Ihnen? | i
+* läuft | tá indo | es funktioniert gut | g
+* auf jeden Fall | com certeza | selbstverständlich | n
+* ich meld mich | te dou um toque | ich werde mich bei dir melden | i
+! Na fala o -e da 1ª pessoa cai: "ich meld mich", "ich hab".
+@cafe
+A: Hallo, was darf's sein? | Oi, o que vai ser?
+B: Ich krieg einen Milchkaffee und ein Croissant, bitte. | Me vê um café com leite e um croissant, por favor.
+A: Zum Hieressen oder zum Mitnehmen? | Pra comer aqui ou levar?
+B: Zum Mitnehmen. | Pra levar.
+A: Sonst noch was? | Mais alguma coisa?
+B: Nee, das war's. | Não, é só.
+A: Macht dann vier achtzig. | Dá quatro e oitenta.
+* was darf's sein? | o que vai ser? | was möchten Sie bestellen? | n
+* ich krieg | me vê | ich hätte gern | i
+* zum Mitnehmen | pra viagem | für unterwegs | n
+* sonst noch was? | mais alguma coisa? | wünschen Sie noch etwas? | n
+* nee | não | nein | i
+* das war's | é só | das ist alles | n
+! "Ich hätte gern" é a opção mais polida; "ich krieg" é comum, porém informal.
+@planos
+A: Hast du heute Abend schon was vor? | Já tem plano pra hoje à noite?
+B: Nö, wieso? | Não, por quê?
+A: Bock auf Pizza? | A fim de pizza?
+B: Klar, immer! Wann denn? | Claro, sempre! Que horas?
+A: So gegen acht? | Lá pelas oito?
+B: Passt. Ich schreib dir, wenn ich losgehe. | Fechou. Te escrevo quando sair.
+* hast du was vor? | tem plano? | hast du etwas geplant? | n
+* nö | não | nein | i
+* Bock auf | a fim de | Lust auf | g
+* klar | claro | natürlich | i
+* so gegen acht | lá pelas oito | ungefähr um zwanzig Uhr | i
+* passt | fechou | das ist mir recht | i
+@atraso
+A: Wo steckst du denn? | Onde você tá metido?
+B: Sorry! Ich bin spät dran. | Foi mal! Tô atrasado.
+A: Kein Ding. Wie lange brauchst du noch? | Sem problema. Falta quanto?
+B: Zehn Minuten. Die Bahn hat mal wieder Verspätung. | Dez minutos. O trem atrasou de novo.
+A: Alles gut, ich halt dir 'nen Platz frei. | De boa, guardo um lugar pra você.
+B: Du bist ein Schatz. | Você é um tesouro.
+* wo steckst du? | onde você tá? | wo befindest du dich? | i
+* spät dran | atrasado | verspätet | i
+* kein Ding | sem problema | das ist kein Problem | g
+* mal wieder | de novo (pra variar) | erneut | i
+* alles gut | tudo certo | es ist alles in Ordnung | i
+* 'nen | um (einen) | einen | i
+@compras
+A: Kann ich Ihnen helfen? | Posso ajudar?
+B: Danke, ich schau nur. | Obrigado, só olhando.
+A: Melden Sie sich einfach. | É só chamar.
+B: Entschuldigung, haben Sie den auch in M? | Com licença, tem esse no M?
+A: Moment, ich guck mal... Bitte schön. | Um momento, vou ver... Aqui está.
+B: Ganz schön, aber ziemlich teuer. Ich überleg's mir. | Bonito, mas bem caro. Vou pensar.
+* ich schau nur | só olhando | ich sehe mich nur um | n
+* melden Sie sich | é só chamar | sagen Sie mir Bescheid | n
+* ich guck mal | vou ver | ich werde nachsehen | i
+* bitte schön | aqui está | hier ist der Artikel | n
+* ziemlich | bem, bastante | relativ | n
+* ich überleg's mir | vou pensar | ich werde darüber nachdenken | i
+@casa
+A: Du bist dran mit Spülen. | É sua vez de lavar a louça.
+B: Ach komm, ich hab gestern erst gespült! | Ah, vai, lavei ontem!
+A: Von wegen! Du hast eine Tasse abgespült. | Que nada! Você enxaguou uma xícara.
+B: Okay, erwischt. Mach ich gleich. | Tá, me pegou. Já faço.
+A: Und bring den Müll raus, der stinkt. | E leva o lixo, tá fedendo.
+B: Jaja, schon gut. | Tá, tá, beleza.
+* du bist dran | é sua vez | du bist an der Reihe | n
+* ach komm | ah, vai | ich bitte dich | i
+* von wegen! | que nada! | das stimmt überhaupt nicht | i
+* erwischt | me pegou | du hast recht, ich gebe es zu | i
+* mach ich gleich | já faço | ich werde es sofort erledigen | i
+* schon gut | tá bom | es ist in Ordnung | i
+! "Jaja" repetido pode soar impaciente; o tom conta muito.
+@semana
+A: Du siehst echt fertig aus. | Você tá com cara de acabado.
+B: Ich bin total platt. Hab die Nacht durchgemacht. | Tô morto. Virei a noite.
+A: Wegen der Prüfung? | Por causa da prova?
+B: Ja, und ich hab die Nase voll. | Sim, e tô de saco cheio.
+A: Ach, Mist. Halt durch! | Que droga. Aguenta firme!
+B: Hauptsache, es ist bald Wochenende. | O importante é que já vem o fim de semana.
+* echt | mesmo, de verdade | wirklich | i
+* platt | morto de cansaço | erschöpft | i
+* durchmachen | virar a noite | die ganze Nacht wach bleiben | i
+* die Nase voll haben | estar de saco cheio | genug davon haben | i
+* Mist | droga | das ist ärgerlich | i
+* halt durch | aguenta firme | gib nicht auf | n
+@serie
+A: Hast du die neue Serie gesehen, über die alle reden? | Viu a série nova que todo mundo comenta?
+B: Hab ich am Wochenende durchgesuchtet. | Devorei no fim de semana.
+A: Lohnt sich die? | Vale a pena?
+B: Voll! Anfang ist ein bisschen zäh, aber dann wird's richtig geil. | Muito! O começo é meio arrastado, depois fica muito bom.
+A: Nicht spoilern! | Sem spoiler!
+B: Versprochen. Aber das Ende... | Prometido. Mas o final...
+* durchsuchten | maratonar | alle Folgen hintereinander sehen | g
+* lohnt sich das? | vale a pena? | ist es empfehlenswert? | n
+* voll | muito, total | sehr | g
+* zäh | arrastado | langatmig | i
+* geil | massa (informal) | großartig | g
+* wird's | fica | wird es | i
+! "geil" é muito comum entre jovens, mas tem conotação sexual em outros contextos.
+@perrengue
+A: Das WLAN spinnt schon wieder. | O Wi-Fi tá doido de novo.
+B: Hast du den Router mal neu gestartet? | Já reiniciou o roteador?
+A: Hundertmal! Mir reicht's. | Cem vezes! Pra mim chega.
+B: Dann ruf doch beim Anbieter an. | Então liga pra operadora.
+A: Hab ich. Ich hing vierzig Minuten in der Warteschleife. | Liguei. Fiquei quarenta minutos na fila de espera.
+B: Das gibt's doch nicht. Ich würd echt wechseln. | Não é possível. Eu trocava mesmo.
+* spinnt | tá doido, falhando | funktioniert nicht richtig | i
+* mir reicht's | pra mim chega | ich habe genug | i
+* doch | ora, então (ênfase) | (partícula sem equivalente) | n
+* in der Warteschleife | na espera | am Telefon warten | n
+* das gibt's doch nicht | não é possível | das ist unglaublich | i
+* ich würd | eu ia | ich würde | i
+@fofoca
+A: Du glaubst es nicht. | Você não vai acreditar.
+B: Erzähl schon! | Conta logo!
+A: Lena und Tom sind zusammen. | A Lena e o Tom estão juntos.
+B: Nicht dein Ernst! Seit wann? | Tá de brincadeira! Desde quando?
+A: Seit dem Trip, anscheinend. | Desde a viagem, pelo visto.
+B: Wusste ich's doch! | Eu sabia!
+A: Aber behalt's für dich, ja? | Mas guarda pra você, tá?
+* erzähl schon! | conta logo! | berichte mir bitte | i
+* sie sind zusammen | estão juntos | sie haben eine Beziehung | n
+* nicht dein Ernst! | tá de brincadeira! | das kann nicht wahr sein | i
+* anscheinend | pelo visto | es scheint so | n
+* wusste ich's doch! | eu sabia! | das habe ich vermutet | i
+* behalt's für dich | guarda pra você | sag es niemandem | i
+@discordar
+A: Ehrlich gesagt macht Homeoffice die Leute faul. | Pra ser sincero, home office deixa o povo preguiçoso.
+B: Na ja, das würd ich so nicht sagen. | Bom, eu não diria isso.
+A: Komm, das halbe Team sitzt im Schlafanzug da! | Ah, vai, metade da equipe tá de pijama!
+B: Schon, aber darum geht's ja nicht. Die Arbeit wird gemacht. | É, mas não é essa a questão. O trabalho sai.
+A: Da hast du auch wieder recht. Trotzdem fehlt mir das Büro. | Nisso você tem razão. Mesmo assim sinto falta do escritório.
+B: Versteh ich. Vielleicht zwei Tage die Woche? | Entendo. Quem sabe dois dias por semana?
+* ehrlich gesagt | pra ser sincero | um offen zu sein | n
+* na ja | bom, sei lá | nun | i
+* darum geht's nicht | não é essa a questão | das ist nicht der Punkt | n
+* da hast du auch wieder recht | nisso você tem razão | in diesem Punkt stimme ich zu | n
+* trotzdem | mesmo assim | dennoch | n
+* versteh ich | entendo | das kann ich nachvollziehen | i
+@despedida
+A: So, ich mach mich dann mal vom Acker. | Bom, vou me mandar.
+B: Jetzt schon? Der Abend ist doch noch jung! | Já? A noite é uma criança!
+A: Ich weiß, aber ich bin hundemüde und muss früh raus. | Eu sei, mas tô morto e acordo cedo.
+B: Soll ich dir ein Taxi rufen? | Chamo um táxi?
+A: Ach was, ich lauf. Ist gleich um die Ecke. | Que nada, vou a pé. É ali na esquina.
+B: Schreib, wenn du zu Hause bist. | Escreve quando chegar.
+A: Mach ich. Tschüssi, bis dann! | Pode deixar. Tchauzinho, até!
+* sich vom Acker machen | se mandar | weggehen | g
+* der Abend ist noch jung | a noite é uma criança | es ist noch früh | n
+* hundemüde | morto de sono | sehr müde | i
+* früh raus müssen | ter que acordar cedo | früh aufstehen müssen | i
+* ach was | que nada | keineswegs | i
+* tschüssi | tchauzinho | auf Wiedersehen | i

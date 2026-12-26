@@ -1,0 +1,163 @@
+@reencontro
+A: Salut ! Ça fait un bail ! | Oi! Faz um tempão!
+B: Grave ! Tu deviens quoi ? | Demais! O que você anda fazendo?
+A: Bah, rien de spécial. Et toi, ça roule ? | Ah, nada de mais. E você, tudo certo?
+B: Ouais, ça va. J'ai pas mal de boulot en ce moment. | É, tudo bem. Ando com bastante trabalho.
+A: Faudrait qu'on se voie, un de ces quatre. | A gente tinha que se ver qualquer dia.
+B: Carrément. Je t'envoie un message. | Com certeza. Te mando mensagem.
+* ça fait un bail | faz um tempão | cela fait longtemps que nous ne nous sommes pas vus | i
+* grave | demais, total | tout à fait | g
+* tu deviens quoi ? | o que anda fazendo? | que devenez-vous ? | i
+* ça roule ? | tudo certo? | est-ce que tout va bien ? | i
+* le boulot | o trampo | le travail | i
+* un de ces quatre | um dia desses | un de ces jours | i
+! Na fala o "ne" da negação quase sempre some: "j'ai pas" em vez de "je n'ai pas".
+@cafe
+A: Bonjour, qu'est-ce que je vous sers ? | Bom dia, o que vai ser?
+B: Je vais prendre un crème et un pain au chocolat, s'il vous plaît. | Vou querer um café com leite e um pain au chocolat, por favor.
+A: Sur place ou à emporter ? | Pra comer aqui ou levar?
+B: À emporter. | Pra levar.
+A: Ce sera tout ? | Só isso?
+B: Oui, ça sera tout. Je peux payer par carte ? | Sim, só. Posso pagar no cartão?
+A: Pas de souci. | Sem problema.
+* qu'est-ce que je vous sers ? | o que vai ser? | que désirez-vous ? | n
+* je vais prendre | vou querer | je voudrais | n
+* un crème | um café com leite | un café avec de la crème ou du lait | n
+* à emporter | pra viagem | pour consommer ailleurs | n
+* ce sera tout ? | só isso? | désirez-vous autre chose ? | n
+* pas de souci | sem problema | cela ne pose aucun problème | i
+! Sempre comece com "Bonjour": pedir sem cumprimentar soa grosseiro.
+@planos
+A: T'es dispo ce soir ? | Tá livre hoje à noite?
+B: Ça dépend, t'as un truc en tête ? | Depende, pensou em algo?
+A: On se fait un resto ? | Bora num restaurante?
+B: Ça marche ! Vers quelle heure ? | Fechou! Que horas?
+A: Vers vingt heures, ça te va ? | Lá pelas oito, pode ser?
+B: Nickel. À toute ! | Perfeito. Até já!
+* t'es dispo ? | tá livre? | êtes-vous disponible ? | i
+* un truc | uma coisa, um negócio | quelque chose | i
+* on se fait un resto ? | bora comer fora? | voulez-vous dîner au restaurant ? | i
+* ça marche | fechou | c'est d'accord | i
+* nickel | perfeito | parfait | i
+* à toute ! | até daqui a pouco | à tout à l'heure | i
+@atraso
+A: T'es où, là ? | Cadê você?
+B: Désolé, je suis à la bourre ! | Desculpa, tô atrasado!
+A: T'inquiète. T'en as pour combien de temps ? | Relaxa. Vai demorar quanto?
+B: Dix minutes, max. Y a un monde fou dans le métro. | Dez minutos, no máximo. O metrô tá lotado.
+A: Ça va, je t'attends au bar. | Tudo bem, te espero no bar.
+B: T'es un amour. | Você é um amor.
+* t'es où ? | cadê você? | où êtes-vous ? | i
+* à la bourre | atrasado | en retard | i
+* t'inquiète | relaxa | ne t'inquiète pas | i
+* t'en as pour combien ? | vai levar quanto? | combien de temps vous faut-il ? | i
+* un monde fou | muita gente | énormément de personnes | i
+* y a | tem, há | il y a | i
+@compras
+A: Je peux vous aider ? | Posso ajudar?
+B: Non merci, je regarde juste. | Não, obrigado, tô só olhando.
+A: N'hésitez pas si vous avez besoin. | Se precisar, é só falar.
+B: En fait, vous l'avez en M, ce pull ? | Na verdade, tem esse suéter no M?
+A: Je vais voir... Tenez. | Vou ver... Aqui está.
+B: Il est sympa, mais un peu cher. Je vais réfléchir. | É legal, mas meio caro. Vou pensar.
+* je regarde juste | só olhando | je ne fais que regarder | n
+* n'hésitez pas | é só pedir | n'ayez pas peur de me solliciter | n
+* en fait | na verdade | en réalité | n
+* tenez | aqui está | voici l'article | n
+* sympa | legal | agréable | i
+* je vais réfléchir | vou pensar | je dois y réfléchir avant d'acheter | n
+@casa
+A: C'est ton tour de faire la vaisselle, non ? | É sua vez de lavar a louça, não?
+B: Oh non, je l'ai faite hier ! | Ah não, lavei ontem!
+A: Tu parles, t'as juste rincé une tasse. | Até parece, você só enxaguou uma xícara.
+B: Bon, OK, j'avoue. Je m'y mets dans deux secondes. | Tá, admito. Já começo.
+A: Et la poubelle, ça craint. | E o lixo, tá horrível.
+B: Ouais, je m'en occupe. | É, eu cuido disso.
+* tu parles | até parece | ce n'est pas vrai du tout | i
+* j'avoue | admito, verdade | je reconnais que tu as raison | g
+* je m'y mets | já vou começar | je vais commencer à le faire | i
+* dans deux secondes | rapidinho | très bientôt | i
+* ça craint | isso é péssimo | c'est très désagréable | g
+* je m'en occupe | deixa comigo | je vais m'en charger | n
+@semana
+A: T'as l'air crevé. | Você tá com cara de acabado.
+B: Je suis mort. J'ai fait nuit blanche. | Tô morto. Virei a noite.
+A: À cause des partiels ? | Por causa das provas?
+B: Ouais, et j'en ai marre. | É, e tô de saco cheio.
+A: La galère... Tiens bon, c'est bientôt les vacances. | Que perrengue... Aguenta, já já é férias.
+B: Vivement vendredi ! | Que chegue logo sexta!
+* crevé | acabado | très fatigué | i
+* nuit blanche | noite em claro | une nuit sans dormir | n
+* les partiels | provas do semestre | les examens du semestre | n
+* j'en ai marre | tô de saco cheio | je suis lassé de cela | i
+* la galère | que perrengue | c'est une situation pénible | i
+* vivement | que venha logo | j'attends avec impatience | n
+@serie
+A: T'as vu la nouvelle série dont tout le monde parle ? | Viu a série nova que todo mundo comenta?
+B: Je l'ai dévorée ce week-end. | Devorei no fim de semana.
+A: Ça vaut le coup ? | Vale a pena?
+B: Trop ! Le début est un peu mou, mais après c'est ouf. | Demais! O começo é meio parado, depois é insano.
+A: Me spoile pas, hein ! | Não me dá spoiler, hein!
+B: Promis. Mais la fin... | Prometo. Mas o final...
+* dévorer une série | maratonar | regarder tous les épisodes d'affilée | i
+* ça vaut le coup ? | vale a pena? | est-ce que cela en vaut la peine ? | n
+* trop ! | demais! | absolument | g
+* mou | parado, sem graça | lent et peu intéressant | i
+* ouf | insano (verlan de "fou") | incroyable | g
+* spoiler | dar spoiler | révéler l'intrigue | i
+! "ouf" é verlan: sílabas de "fou" invertidas. Muito usado por jovens.
+@perrengue
+A: La box déconne encore. | O modem tá dando pau de novo.
+B: T'as essayé de la redémarrer ? | Tentou reiniciar?
+A: Cent fois ! J'en peux plus. | Cem vezes! Não aguento mais.
+B: Appelle l'opérateur, alors. | Então liga pra operadora.
+A: C'est fait. J'ai poireauté quarante minutes. | Já liguei. Fiquei plantado quarenta minutos.
+B: Sérieux ? Moi, je changerais, franchement. | Sério? Eu trocaria, na boa.
+* déconner | dar problema | mal fonctionner | g
+* la box | modem-roteador | le boîtier internet | n
+* j'en peux plus | não aguento mais | je n'en peux plus | i
+* poireauter | ficar plantado esperando | attendre longtemps | i
+* sérieux ? | sério? | vraiment ? | i
+* franchement | na boa, sinceramente | pour être honnête | n
+! "déconner" é vulgar leve: ótimo entre amigos, evite no trabalho.
+@fofoca
+A: Tu vas pas me croire. | Você não vai acreditar em mim.
+B: Vas-y, raconte ! | Vai, conta!
+A: Léa et Hugo, ils sont ensemble. | A Léa e o Hugo estão juntos.
+B: Non, tu déconnes ? Depuis quand ? | Mentira, tá zoando? Desde quando?
+A: Depuis le voyage, apparemment. | Desde a viagem, pelo visto.
+B: J'en étais sûre ! | Eu tinha certeza!
+A: Mais t'en parles à personne, hein. | Mas não conta pra ninguém, hein.
+* vas-y, raconte | vai, conta | je vous écoute | i
+* ils sont ensemble | estão juntos | ils entretiennent une relation | n
+* tu déconnes ? | tá zoando? | plaisantes-tu ? | g
+* apparemment | pelo visto | à ce qu'il paraît | n
+* j'en étais sûr | eu tinha certeza | je m'en doutais | n
+* t'en parles à personne | não conta pra ninguém | n'en parle à personne | i
+@discordar
+A: Franchement, le télétravail, ça rend les gens flemmards. | Sinceramente, home office deixa o povo preguiçoso.
+B: Bof, je suis pas convaincu. | Sei não, não me convence.
+A: Attends, la moitié de l'équipe est en pyjama ! | Peraí, metade da equipe tá de pijama!
+B: Ouais, mais ça n'a rien à voir. Le boulot est fait. | É, mas não tem nada a ver. O trabalho sai.
+A: C'est pas faux. N'empêche, le bureau me manque. | Não deixa de ser verdade. Mesmo assim, sinto falta do escritório.
+B: Je vois ce que tu veux dire. Deux jours par semaine, alors ? | Entendo o que quer dizer. Dois dias por semana, então?
+* flemmard | preguiçoso | paresseux | i
+* bof | sei lá, mais ou menos | je ne suis pas enthousiaste | i
+* ça n'a rien à voir | não tem nada a ver | ce n'est pas lié | n
+* c'est pas faux | não deixa de ser verdade | tu as raison sur ce point | i
+* n'empêche | mesmo assim | néanmoins | i
+* je vois ce que tu veux dire | entendo seu ponto | je comprends votre position | n
+@despedida
+A: Bon, je vais y aller. | Bom, vou indo.
+B: Déjà ? La soirée commence à peine ! | Já? A noite mal começou!
+A: Je sais, mais je suis claqué et je me lève tôt. | Eu sei, mas tô exausto e acordo cedo.
+B: Je t'appelle un taxi ? | Chamo um táxi?
+A: Nan, je rentre à pied, c'est à deux pas. | Não, vou a pé, é ali do lado.
+B: Envoie un texto quand t'arrives. | Manda mensagem quando chegar.
+A: Ça roule. Bisous ! | Fechou. Beijos!
+* je vais y aller | vou indo | je vais partir | n
+* à peine | mal, quase nada | tout juste | n
+* claqué | exausto | épuisé | i
+* nan | não | non | i
+* à deux pas | ali do lado | très près d'ici | n
+* bisous | beijos (despedida) | au revoir, je vous embrasse | i

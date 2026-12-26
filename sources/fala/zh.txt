@@ -1,0 +1,162 @@
+@reencontro
+A: 哎，好久不见！ | āi, hǎojiǔ bú jiàn! | Ei, quanto tempo!
+B: 是啊！你最近咋样？ | shì a! nǐ zuìjìn zǎyàng? | Pois é! Como você anda?
+A: 还行吧，就那样。你呢？ | hái xíng ba, jiù nàyàng. nǐ ne? | Vai indo. E você?
+B: 忙死了，天天加班。 | máng sǐ le, tiāntiān jiābān. | Ocupado demais, hora extra todo dia.
+A: 改天一起吃个饭呗。 | gǎitiān yìqǐ chī ge fàn bei. | Qualquer dia a gente come junto.
+B: 行啊，回头微信聊。 | xíng a, huítóu Wēixìn liáo. | Beleza, depois a gente fala no WeChat.
+* 咋样 | zǎyàng | como vai? | 怎么样 | i
+* 还行 | hái xíng | vai indo | 还可以 | i
+* 就那样 | jiù nàyàng | o de sempre | 没有什么变化 | i
+* 忙死了 | máng sǐ le | ocupadíssimo | 非常忙 | i
+* 改天 | gǎitiān | outro dia | 以后有时间的时候 | n
+* 回头 | huítóu | depois | 以后 | i
+! "咋" (zǎ) é do norte, mas entendido em todo lugar.
+@cafe
+A: 您好，喝点儿什么？ | nín hǎo, hē diǎnr shénme? | Olá, o que vai beber?
+B: 来一杯拿铁，再来个面包。 | lái yì bēi nátiě, zài lái ge miànbāo. | Me vê um latte e um pão.
+A: 在这儿喝还是带走？ | zài zhèr hē háishi dàizǒu? | Vai tomar aqui ou levar?
+B: 打包。 | dǎbāo. | Pra viagem.
+A: 还要别的吗？ | hái yào biéde ma? | Mais alguma coisa?
+B: 不用了，就这些。扫码行吗？ | búyòng le, jiù zhèxiē. sǎomǎ xíng ma? | Não precisa, só isso. Posso pagar por QR?
+A: 行。 | xíng. | Pode.
+* 来一杯 | lái yì bēi | me vê um | 我想要一杯 | i
+* 打包 | dǎbāo | pra viagem | 带走食用 | n
+* 不用了 | búyòng le | não precisa | 不需要了，谢谢 | n
+* 就这些 | jiù zhèxiē | só isso | 只要这些 | n
+* 扫码 | sǎomǎ | pagar por QR code | 使用手机支付 | n
+* 行 | xíng | pode, ok | 可以 | i
+@planos
+A: 晚上有空没？ | wǎnshang yǒu kòng méi? | Tá livre à noite?
+B: 有啊，干嘛？ | yǒu a, gànmá? | Tô, por quê?
+A: 撸串去不去？ | lū chuàn qù bu qù? | Bora comer espetinho?
+B: 走起！几点？ | zǒuqǐ! jǐ diǎn? | Bora! Que horas?
+A: 八点左右吧。 | bā diǎn zuǒyòu ba. | Lá pelas oito.
+B: 妥了，到时候喊我。 | tuǒ le, dào shíhou hǎn wǒ. | Fechou, me chama na hora.
+* 有空没 | yǒu kòng méi | tá livre? | 你有时间吗 | i
+* 干嘛 | gànmá | por quê? o quê? | 有什么事情 | i
+* 撸串 | lū chuàn | comer espetinho | 吃烤肉串 | g
+* 走起 | zǒuqǐ | bora | 我们出发吧 | g
+* 妥了 | tuǒ le | fechado | 没有问题 | i
+* 喊我 | hǎn wǒ | me chama | 请通知我 | i
+@atraso
+A: 你到哪儿了？ | nǐ dào nǎr le? | Cadê você?
+B: 不好意思，我要迟到了！ | bù hǎoyìsi, wǒ yào chídào le! | Desculpa, vou me atrasar!
+A: 没事儿。还得多久？ | méishìr. hái děi duōjiǔ? | Tranquilo. Quanto falta?
+B: 十分钟吧，堵车堵得要命。 | shí fēnzhōng ba, dǔchē dǔ de yàomìng. | Uns dez minutos, o trânsito tá de matar.
+A: 行，我先进去占座。 | xíng, wǒ xiān jìnqù zhàn zuò. | Ok, entro antes e guardo lugar.
+B: 太够意思了！ | tài gòu yìsi le! | Você é parceiro demais!
+* 你到哪儿了 | nǐ dào nǎr le | onde você tá? | 你现在在什么地方 | n
+* 不好意思 | bù hǎoyìsi | desculpa | 非常抱歉 | n
+* 没事儿 | méishìr | tranquilo | 没有关系 | i
+* 要命 | yàomìng | de matar | 非常严重 | i
+* 占座 | zhàn zuò | guardar lugar | 预留座位 | i
+* 够意思 | gòu yìsi | parceiro, leal | 你对我很好 | g
+@compras
+A: 随便看看啊，有需要叫我。 | suíbiàn kànkan a, yǒu xūyào jiào wǒ. | Fique à vontade, se precisar me chama.
+B: 好的，我就看看。 | hǎo de, wǒ jiù kànkan. | Tá, só vou olhar.
+B: 哎，这件有没有M码？ | āi, zhè jiàn yǒu méiyǒu M mǎ? | Ei, tem esta no M?
+A: 有，给您。 | yǒu, gěi nín. | Tem, aqui.
+B: 好看是好看，就是有点儿贵。 | hǎokàn shì hǎokàn, jiùshì yǒudiǎnr guì. | Bonita é, mas é meio cara.
+A: 现在打八折呢。 | xiànzài dǎ bā zhé ne. | Tá com vinte por cento de desconto.
+B: 那我再考虑考虑。 | nà wǒ zài kǎolǜ kǎolǜ. | Então vou pensar mais.
+* 随便看看 | suíbiàn kànkan | olhar à vontade | 请自由浏览 | n
+* 有点儿 | yǒudiǎnr | meio | 稍微 | n
+* A是A，就是 | A shì A, jiùshì | A é, só que | 虽然……但是 | i
+* 打八折 | dǎ bā zhé | 20% de desconto | 优惠百分之二十 | n
+* 考虑考虑 | kǎolǜ kǎolǜ | pensar um pouco | 认真考虑一下 | n
+* 给您 | gěi nín | aqui está | 这是您要的商品 | n
+! "打八折" é pagar 80%: desconto de 20%, não de 80%.
+@casa
+A: 哎，该你洗碗了啊。 | āi, gāi nǐ xǐ wǎn le a. | Ei, é sua vez de lavar a louça.
+B: 我昨天不是洗了吗！ | wǒ zuótiān bú shì xǐ le ma! | Eu não lavei ontem?!
+A: 得了吧，你就涮了一个杯子。 | déle ba, nǐ jiù shuànle yí ge bēizi. | Ah, para, você só enxaguou um copo.
+B: 行行行，被你发现了。等会儿就洗。 | xíng xíng xíng, bèi nǐ fāxiàn le. děng huìr jiù xǐ. | Tá, tá, você me pegou. Já já lavo.
+A: 垃圾也倒一下，都臭了。 | lājī yě dào yíxià, dōu chòu le. | Joga o lixo também, já tá fedendo.
+B: 知道啦，别唠叨了。 | zhīdào la, bié láodao le. | Já sei, para de falar.
+* 该你了 | gāi nǐ le | sua vez | 轮到你了 | n
+* 得了吧 | déle ba | ah, para | 这不是真的 | i
+* 行行行 | xíng xíng xíng | tá, tá, tá | 好的，我知道了 | i
+* 等会儿 | děng huìr | já já | 稍后 | i
+* 知道啦 | zhīdào la | já sei! | 我明白了 | i
+* 唠叨 | láodao | ficar repetindo, encher | 反复提醒 | i
+@semana
+A: 你这黑眼圈也太重了吧。 | nǐ zhè hēiyǎnquān yě tài zhòng le ba. | Que olheiras são essas.
+B: 别提了，我熬了个通宵。 | bié tí le, wǒ áole ge tōngxiāo. | Nem me fale, virei a noite.
+A: 为了考试啊？ | wèile kǎoshì a? | Por causa da prova?
+B: 对啊，我真的服了。 | duì a, wǒ zhēn de fú le. | É, não aguento mais.
+A: 太惨了。撑住啊！ | tài cǎn le. chēngzhù a! | Que dureza. Aguenta!
+B: 就盼着周末呢。 | jiù pànzhe zhōumò ne. | Só esperando o fim de semana.
+* 别提了 | bié tí le | nem me fale | 不要再说这件事了 | i
+* 熬通宵 | áo tōngxiāo | virar a noite | 整夜不睡觉 | n
+* 服了 | fú le | desisto, não dá | 实在没有办法 | g
+* 太惨了 | tài cǎn le | que dureza | 真不幸 | i
+* 撑住 | chēngzhù | aguenta | 请坚持下去 | n
+* 也太……了吧 | yě tài... le ba | ...demais, hein | 非常 | i
+@serie
+A: 最近很火的那个剧你看了吗？ | zuìjìn hěn huǒ de nàge jù nǐ kànle ma? | Viu aquela série que tá bombando?
+B: 周末一口气刷完了！ | zhōumò yìkǒuqì shuā wán le! | Maratonei de uma vez no fim de semana!
+A: 好看吗？ | hǎokàn ma? | É boa?
+B: 绝了！开头有点儿慢，后面超上头。 | jué le! kāitóu yǒudiǎnr màn, hòumiàn chāo shàngtóu. | Sensacional! O começo é lento, depois vicia demais.
+A: 别剧透啊！ | bié jùtòu a! | Sem spoiler!
+B: 放心，不剧透。但是那个结局…… | fàngxīn, bú jùtòu. dànshì nàge jiéjú... | Relaxa. Mas aquele final...
+* 很火 | hěn huǒ | tá bombando | 非常受欢迎 | i
+* 刷剧 | shuā jù | maratonar série | 连续观看电视剧 | i
+* 绝了 | jué le | sensacional | 非常精彩 | g
+* 上头 | shàngtóu | vicia, sobe à cabeça | 让人着迷 | g
+* 剧透 | jùtòu | dar spoiler | 泄露剧情 | i
+* 一口气 | yìkǒuqì | de uma vez só | 连续不停地 | n
+@perrengue
+A: 网又卡了，烦死了。 | wǎng yòu kǎ le, fán sǐ le. | A internet travou de novo, que saco.
+B: 你重启路由器了吗？ | nǐ chóngqǐ lùyóuqì le ma? | Reiniciou o roteador?
+A: 重启八百遍了。 | chóngqǐ bābǎi biàn le. | Oitocentas vezes.
+B: 那打客服电话呗。 | nà dǎ kèfú diànhuà bei. | Então liga pro atendimento.
+A: 打了，让我等了四十分钟！ | dǎ le, ràng wǒ děngle sìshí fēnzhōng! | Liguei, me fizeram esperar quarenta minutos!
+B: 太离谱了。要我就换一家。 | tài lípǔ le. yào wǒ jiù huàn yì jiā. | Que absurdo. Eu trocaria de empresa.
+* 卡了 | kǎ le | travou | 网络运行缓慢 | i
+* 烦死了 | fán sǐ le | que saco | 令人非常烦恼 | i
+* 八百遍 | bābǎi biàn | mil vezes (exagero) | 很多次 | i
+* 呗 | bei | ué, então (óbvio) | 吧 | i
+* 离谱 | lípǔ | absurdo | 非常不合理 | i
+* 要我就 | yào wǒ jiù | se fosse eu | 如果是我的话 | i
+@fofoca
+A: 哎，跟你说个事儿！ | āi, gēn nǐ shuō ge shìr! | Ei, preciso te contar!
+B: 啥事儿？快说！ | shá shìr? kuài shuō! | O quê? Fala logo!
+A: 小美跟阿强在一起了。 | Xiǎoměi gēn Āqiáng zài yìqǐ le. | A Xiaomei e o Aqiang estão juntos.
+B: 真的假的？什么时候的事？ | zhēn de jiǎ de? shénme shíhou de shì? | Sério mesmo? Quando foi?
+A: 好像就那次旅游。 | hǎoxiàng jiù nà cì lǚyóu. | Parece que foi naquela viagem.
+B: 我就知道！早看出来了。 | wǒ jiù zhīdào! zǎo kàn chūlái le. | Eu sabia! Já tinha percebido.
+A: 别往外说啊。 | bié wǎng wài shuō a. | Não espalha.
+* 啥 | shá | o quê | 什么 | i
+* 在一起了 | zài yìqǐ le | tão juntos | 开始恋爱了 | n
+* 真的假的 | zhēn de jiǎ de | sério mesmo? | 这是真的吗 | i
+* 我就知道 | wǒ jiù zhīdào | eu sabia | 我早就猜到了 | n
+* 吃瓜 | chī guā | acompanhar fofoca | 旁观别人的事情 | g
+* 别往外说 | bié wǎng wài shuō | não espalha | 请保密 | n
+@discordar
+A: 说实话，在家办公人都变懒了。 | shuō shíhuà, zài jiā bàngōng rén dōu biàn lǎn le. | Falando sério, trabalhando em casa o povo fica preguiçoso.
+B: 那倒不一定吧。 | nà dào bù yídìng ba. | Não é bem assim.
+A: 你看，一半人穿着睡衣开会！ | nǐ kàn, yíbàn rén chuānzhe shuìyī kāihuì! | Olha, metade faz reunião de pijama!
+B: 这跟工作有啥关系？活儿都干完了啊。 | zhè gēn gōngzuò yǒu shá guānxi? huór dōu gàn wán le a. | O que isso tem a ver? O serviço foi feito.
+A: 也是。不过我还是想去公司。 | yě shì. búguò wǒ háishi xiǎng qù gōngsī. | Verdade. Mas ainda quero ir à empresa.
+B: 理解。要不一周去两天？ | lǐjiě. yàobù yì zhōu qù liǎng tiān? | Entendo. Que tal dois dias por semana?
+* 说实话 | shuō shíhuà | falando sério | 坦率地说 | n
+* 那倒不一定 | nà dào bù yídìng | não é bem assim | 我不完全同意 | n
+* 有啥关系 | yǒu shá guānxi | o que tem a ver? | 有什么关系 | i
+* 活儿 | huór | serviço, trampo | 工作任务 | i
+* 也是 | yě shì | é verdade | 你说得有道理 | i
+* 要不 | yàobù | que tal, ou então | 或者我们可以 | i
+@despedida
+A: 行了，我先撤了。 | xíng le, wǒ xiān chè le. | Bom, vou nessa.
+B: 这么早？才几点啊！ | zhème zǎo? cái jǐ diǎn a! | Tão cedo? Ainda é cedo!
+A: 困得不行了，明天还得早起。 | kùn de bùxíng le, míngtiān hái děi zǎoqǐ. | Morrendo de sono, e amanhã acordo cedo.
+B: 我帮你叫个车？ | wǒ bāng nǐ jiào ge chē? | Peço um carro pra você?
+A: 不用，走几步就到了。 | búyòng, zǒu jǐ bù jiù dào le. | Não precisa, é logo ali.
+B: 到家说一声。 | dào jiā shuō yì shēng. | Avisa quando chegar.
+A: 好嘞，拜拜！ | hǎo lei, bàibài! | Beleza, tchau!
+* 撤了 | chè le | vazar, ir embora | 我要离开了 | g
+* 才几点啊 | cái jǐ diǎn a | ainda é cedo | 时间还早 | i
+* 困得不行 | kùn de bùxíng | morrendo de sono | 非常困倦 | i
+* 走几步就到 | zǒu jǐ bù jiù dào | é logo ali | 距离很近 | i
+* 说一声 | shuō yì shēng | dar um toque | 请告知我 | i
+* 好嘞 | hǎo lei | beleza | 好的 | i

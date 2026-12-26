@@ -1,0 +1,162 @@
+@reencontro
+A: ¡Hombre! ¡Cuánto tiempo! | Olha só! Quanto tempo!
+B: ¡Ya ves! ¿Qué es de tu vida? | Pois é! O que você conta?
+A: Pues nada, tirando. ¿Y tú qué tal? | Ah, nada, levando. E você?
+B: Bien, liadísimo con el curro. | Bem, enrolado demais com o trampo.
+A: A ver si quedamos un día, ¿no? | Vamos marcar um dia, né?
+B: ¡Claro! Te escribo y lo vemos. | Claro! Te escrevo e a gente vê.
+* ¡cuánto tiempo! | quanto tempo! | hace mucho que no nos vemos | n
+* ¡ya ves! | pois é! | así es | i
+* ¿qué es de tu vida? | o que você conta? | ¿cómo le ha ido últimamente? | i
+* tirando | levando | más o menos bien | i
+* liado | enrolado, ocupado | muy ocupado | i
+* quedar | marcar de se ver | reunirse | n
+! "curro", "liado" e "quedar" são da Espanha. Na América Latina diz-se mais "trabajo/chamba", "ocupado" e "vernos".
+@cafe
+A: Hola, dime. | Oi, pode falar.
+B: Ponme un café con leche y una tostada, porfa. | Me vê um café com leite e uma torrada, por favor.
+A: ¿Para tomar aquí o para llevar? | Aqui ou pra levar?
+B: Para llevar. | Pra levar.
+A: ¿Algo más? | Mais alguma coisa?
+B: Nada más. ¿Qué te debo? | Só isso. Quanto deu?
+A: Son cuatro con veinte. | São quatro e vinte.
+* dime | pode falar | ¿en qué puedo ayudarle? | i
+* ponme | me vê | quisiera pedir | i
+* porfa | por favor | por favor | i
+* para llevar | pra viagem | para consumir fuera | n
+* nada más | só isso | eso es todo, gracias | n
+* ¿qué te debo? | quanto é? | ¿cuál es el importe total? | n
+! Na Espanha "ponme" no imperativo é normal e não soa mal-educado.
+@planos
+A: ¿Te apetece salir a tomar algo? | Topa sair pra tomar algo?
+B: Vale, ¿qué tienes pensado? | Beleza, o que pensou?
+A: Han abierto un bar de tapas que mola mucho. | Abriu um bar de tapas muito legal.
+B: ¡Me apunto! ¿A qué hora? | Tô dentro! Que horas?
+A: Sobre las ocho, ¿te viene bien? | Lá pelas oito, pode ser?
+B: Perfecto. Luego te doy un toque. | Perfeito. Depois te dou um toque.
+* ¿te apetece? | topa? tá a fim? | ¿le gustaría? | n
+* tomar algo | beber alguma coisa | consumir una bebida | n
+* mola | é legal | me gusta mucho | g
+* me apunto | tô dentro | quiero participar | i
+* sobre las ocho | lá pelas oito | aproximadamente a las ocho | n
+* dar un toque | dar um toque | contactar brevemente | i
+@atraso
+A: Tío, ¿dónde andas? | Cara, cadê você?
+B: ¡Perdona! Voy fatal de tiempo. | Desculpa! Tô super atrasado.
+A: No pasa nada. ¿Te queda mucho? | Tudo bem. Falta muito?
+B: Diez minutillos. Hay un atasco que flipas. | Uns dez minutinhos. Tem um engarrafamento absurdo.
+A: Tranqui, te guardo el sitio. | Relaxa, guardo seu lugar.
+B: Eres un sol. | Você é um amor.
+* tío / tía | cara, mina | amigo mío | g
+* ¿dónde andas? | cadê você? | ¿dónde se encuentra? | i
+* voy fatal de tiempo | tô atrasadíssimo | llevo mucho retraso | i
+* que flipas | absurdo, de cair o queixo | impresionante | g
+* tranqui | relaxa | tranquilo, no se preocupe | i
+* eres un sol | você é um anjo | es usted muy amable | i
+@compras
+A: ¿Te ayudo en algo? | Posso ajudar?
+B: No, gracias, solo estoy mirando. | Não, obrigado, só olhando.
+A: Vale, cualquier cosa me dices. | Beleza, qualquer coisa me fala.
+B: Oye, ¿esta la tienes en la M? | Ei, tem essa no M?
+A: Déjame ver... Sí, toma. | Deixa eu ver... Sim, toma.
+B: Está chula, pero es un pelín cara. Me lo pienso. | É bonita, mas um tiquinho cara. Vou pensar.
+* solo estoy mirando | só olhando | no necesito ayuda por ahora | n
+* cualquier cosa me dices | qualquer coisa me fala | si necesita algo, avíseme | i
+* oye | ei | disculpe | i
+* chulo | bonito, legal | bonito | i
+* un pelín | um tiquinho | un poco | i
+* me lo pienso | vou pensar | lo voy a considerar | n
+@casa
+A: Oye, te toca fregar. | Ei, é sua vez de lavar a louça.
+B: ¡Pero si fregué ayer! | Mas eu lavei ontem!
+A: ¡Qué va! Solo enjuagaste una taza. | Que nada! Você só enxaguou uma xícara.
+B: Vale, me has pillado. Ahora voy. | Tá, me pegou. Já vou.
+A: Y baja la basura, que canta. | E desce o lixo, que tá fedendo.
+B: Que sí, pesado. | Tá bom, seu chato.
+* te toca | é sua vez | es su turno | n
+* fregar | lavar a louça | lavar los platos | n
+* ¡qué va! | que nada! | no es cierto en absoluto | i
+* me has pillado | me pegou | me has descubierto | i
+* canta | tá fedendo | huele muy mal | g
+* pesado | chato, insistente | persona molesta | i
+@semana
+A: Vaya cara traes. | Que cara é essa.
+B: Estoy hecho polvo. He pasado la noche en vela. | Tô destruído. Passei a noite em claro.
+A: ¿Por los exámenes? | Por causa das provas?
+B: Sí, y estoy hasta las narices. | Sim, e tô de saco cheio.
+A: Menudo palo. Ánimo, que ya queda poco. | Que chato. Força, falta pouco.
+B: A ver si llega ya el viernes. | Tomara que chegue logo sexta.
+* vaya cara traes | que cara é essa | tiene usted mal aspecto | i
+* hecho polvo | destruído | agotado | i
+* en vela | em claro | sin dormir | n
+* hasta las narices | de saco cheio | muy harto | i
+* menudo palo | que saco | qué mala noticia | g
+* ánimo | força | no se desanime | n
+@serie
+A: ¿Has visto la serie esa de la que habla todo el mundo? | Viu aquela série que todo mundo comenta?
+B: Me la tragué entera el finde. | Engoli inteira no fim de semana.
+A: ¿Y merece la pena? | E vale a pena?
+B: ¡Buah, un montón! Empieza lenta, pero luego engancha. | Nossa, demais! Começa devagar, depois prende.
+A: No me hagas spoiler, ¿eh? | Não me dá spoiler, hein?
+B: Tranqui, ni mu. Pero el final... | Relaxa, nem um pio. Mas o final...
+* tragarse una serie | maratonar | ver todos los capítulos seguidos | i
+* el finde | o fim de semana | el fin de semana | i
+* merece la pena | vale a pena | vale la pena verla | n
+* un montón | demais, um monte | muchísimo | i
+* engancha | prende, vicia | resulta muy interesante | i
+* ni mu | nem um pio | no diré nada | i
+@perrengue
+A: Otra vez se ha caído el wifi. | O wifi caiu de novo.
+B: ¿Has probado a reiniciar el router? | Já reiniciou o roteador?
+A: Mil veces. ¡Estoy harto! | Mil vezes. Tô farto!
+B: Pues llama a la compañía. | Então liga pra operadora.
+A: Ya. Me han tenido esperando cuarenta minutos. | Já. Me deixaram esperando quarenta minutos.
+B: ¡Qué morro! Yo me cambiaba, la verdad. | Que cara de pau! Eu trocava, na real.
+* se ha caído | caiu (a conexão) | ha dejado de funcionar | n
+* mil veces | mil vezes | muchísimas veces | i
+* harto | farto | muy cansado de algo | n
+* ¡qué morro! | que cara de pau! | qué falta de respeto | g
+* me cambiaba | eu trocava | yo me cambiaría | i
+* la verdad | na real | sinceramente | n
+! Trocar o condicional pelo imperfeito ("me cambiaba") é muito comum na fala.
+@fofoca
+A: No te lo vas a creer. | Você não vai acreditar.
+B: ¡Cuenta, cuenta! | Conta, conta!
+A: Que Marta y Dani están liados. | Que a Marta e o Dani tão ficando.
+B: ¡No fastidies! ¿Desde cuándo? | Mentira! Desde quando?
+A: Desde el viaje, por lo visto. | Desde a viagem, pelo visto.
+B: ¡Lo sabía! Me olía algo. | Eu sabia! Tava desconfiando.
+A: Pero tú, ni palabra, ¿eh? | Mas você, nem uma palavra, hein?
+* ¡cuenta, cuenta! | conta, conta! | dígame, por favor | i
+* estar liados | estar ficando | tener una relación | i
+* ¡no fastidies! | mentira! | no puede ser | g
+* por lo visto | pelo visto | al parecer | n
+* me olía algo | eu desconfiava | sospechaba algo | i
+* ni palabra | nem um pio | no se lo diga a nadie | n
+@discordar
+A: La verdad, teletrabajar vuelve vaga a la gente. | Na real, home office deixa o povo preguiçoso.
+B: Hombre, tampoco es eso. | Ah, também não é assim.
+A: ¡Si medio equipo está en pijama! | Mas metade da equipe tá de pijama!
+B: Ya, pero eso no tiene nada que ver. El trabajo sale. | Tá, mas não tem nada a ver. O trabalho sai.
+A: En eso llevas razón. Aun así, echo de menos la oficina. | Nisso você tem razão. Mesmo assim, sinto falta do escritório.
+B: Te entiendo. ¿Y si vamos dos días? | Te entendo. E se a gente for dois dias?
+* vago | preguiçoso | perezoso | i
+* hombre, tampoco es eso | ah, também não é assim | no estoy del todo de acuerdo | i
+* no tiene nada que ver | não tem nada a ver | no guarda relación | n
+* llevas razón | você tem razão | estoy de acuerdo en ese punto | i
+* aun así | mesmo assim | sin embargo | n
+* echo de menos | sinto falta | extraño | n
+@despedida
+A: Bueno, yo me piro. | Bom, vou vazar.
+B: ¿Ya? ¡Si la noche es joven! | Já? A noite é uma criança!
+A: Ya, pero estoy reventado y madrugo. | Pois é, mas tô quebrado e acordo cedo.
+B: ¿Te pido un taxi? | Peço um táxi?
+A: Qué va, voy andando, está aquí al lado. | Que nada, vou andando, é aqui do lado.
+B: Avisa cuando llegues. | Avisa quando chegar.
+A: Hecho. ¡Venga, hasta luego! | Feito. Então tá, até mais!
+* me piro | vou vazar | me marcho | g
+* la noche es joven | a noite é uma criança | todavía es temprano | n
+* reventado | quebrado | extenuado | i
+* madrugo | acordo cedo | me levanto temprano | n
+* hecho | feito, combinado | de acuerdo | i
+* venga, hasta luego | então tá, até mais | adiós | i

@@ -1,0 +1,166 @@
+@reencontro
+A: あれ、久しぶり！ | あれ、ひさしぶり！ | Ué, quanto tempo!
+B: ほんと久しぶり！元気だった？ | ほんとひさしぶり！げんきだった？ | Faz tempo mesmo! Tudo bem?
+A: まあまあかな。そっちは？ | まあまあかな。そっちは？ | Mais ou menos. E você?
+B: ぼちぼち。仕事がバタバタでさ。 | ぼちぼち。しごとがバタバタでさ。 | Indo. O trabalho tá uma correria.
+A: 今度ご飯でも行こうよ。 | こんどごはんでもいこうよ。 | Vamos comer alguma coisa qualquer dia.
+B: いいね！連絡するね。 | いいね！れんらくするね。 | Boa! Te chamo.
+* まあまあ | まあまあ | mais ou menos | 特に問題はありません | i
+* そっち | そっち | você, aí do seu lado | あなた | i
+* ぼちぼち | ぼちぼち | indo devagar | 少しずつ順調です | i
+* バタバタ | バタバタ | correria | とても忙しい | i
+* ご飯でも | ごはんでも | comer algo, ou coisa assim | お食事を | n
+* いいね | いいね | boa! | よろしいですね | i
+! "ご飯でも行こう" nem sempre é convite firme: pode ser só gentileza.
+@cafe
+A: いらっしゃいませ。ご注文は？ | いらっしゃいませ。ごちゅうもんは？ | Bem-vindo. O pedido?
+B: アイスコーヒーとサンドイッチで。 | アイスコーヒーとサンドイッチで。 | Um café gelado e um sanduíche.
+A: 店内でお召し上がりですか？ | てんないでおめしあがりですか？ | Vai consumir aqui?
+B: 持ち帰りで。 | もちかえりで。 | Pra levar.
+A: 袋はご利用ですか？ | ふくろはごりようですか？ | Quer sacola?
+B: あ、大丈夫です。 | あ、だいじょうぶです。 | Ah, não precisa.
+* 〜で | で | vou de..., pode ser... | 〜をお願いいたします | n
+* 持ち帰りで | もちかえりで | pra viagem | 持って帰ります | n
+* 大丈夫です | だいじょうぶです | não precisa, obrigado | 結構でございます | n
+* ご注文は？ | ごちゅうもんは？ | o pedido? | 何を注文なさいますか | n
+* あ | あ | ah (abre a resposta) | はい | i
+* テイクアウト | テイクアウト | para viagem | お持ち帰り | n
+! "大丈夫です" aqui significa "não, obrigado". O atendente usa fala polida (敬語) e você pode responder simples.
+@planos
+A: 今晩ひま？ | こんばんひま？ | Tá livre hoje à noite?
+B: うん、特に何もないけど。 | うん、とくになにもないけど。 | Tô, nada de especial.
+A: ラーメン食べ行かない？ | ラーメンたべいかない？ | Bora comer lámen?
+B: 行く行く！何時にする？ | いくいく！なんじにする？ | Vou, vou! Que horas?
+A: 八時くらいでどう？ | はちじくらいでどう？ | Lá pelas oito, que tal?
+B: オッケー。着いたらLINEするね。 | オッケー。ついたらラインするね。 | Ok. Te mando mensagem quando chegar.
+* ひま？ | ひま？ | tá livre? | お時間はありますか | i
+* 食べ行かない？ | たべいかない？ | bora comer? | 食べに行きませんか | i
+* 行く行く | いくいく | vou sim! | ぜひ参ります | i
+* くらいでどう？ | くらいでどう？ | lá pelas..., que tal? | 頃はいかがでしょうか | n
+* オッケー | オッケー | ok | 承知しました | i
+* LINEする | ラインする | mandar mensagem | ご連絡いたします | i
+@atraso
+A: 今どこ？ | いまどこ？ | Cadê você?
+B: ごめん！ちょっと遅れそう。 | ごめん！ちょっとおくれそう。 | Foi mal! Vou atrasar um pouco.
+A: 全然いいよ。あとどれくらい？ | ぜんぜんいいよ。あとどれくらい？ | Sem problema. Falta quanto?
+B: 十分くらい。電車止まっちゃって。 | じゅっぷんくらい。でんしゃとまっちゃって。 | Uns dez minutos. O trem parou.
+A: まじか。じゃあ中で待ってるね。 | まじか。じゃあなかでまってるね。 | Sério? Então espero lá dentro.
+B: ほんと助かる！ | ほんとたすかる！ | Você me salva!
+* ごめん | ごめん | foi mal | 申し訳ありません | i
+* 全然いいよ | ぜんぜんいいよ | sem problema nenhum | まったく構いません | i
+* 止まっちゃって | とまっちゃって | parou (e que azar) | 止まってしまいまして | i
+* まじか | まじか | sério? | 本当ですか | g
+* じゃあ | じゃあ | então | それでは | i
+* 助かる | たすかる | me salva, obrigado | 感謝いたします | n
+! "〜ちゃう" é a forma falada de "〜てしまう" e expressa que algo saiu do controle.
+@compras
+A: 何かお探しですか？ | なにかおさがしですか？ | Procurando algo?
+B: あ、見てるだけです。 | あ、みてるだけです。 | Ah, só olhando.
+A: ごゆっくりどうぞ。 | ごゆっくりどうぞ。 | Fique à vontade.
+B: すみません、これMありますか？ | すみません、これエムありますか？ | Com licença, tem este no M?
+A: 確認しますね。こちらです。 | かくにんしますね。こちらです。 | Vou verificar. Aqui está.
+B: かわいいけど、ちょっと高いな。考えます。 | かわいいけど、ちょっとたかいな。かんがえます。 | Fofo, mas meio caro. Vou pensar.
+* 見てるだけ | みてるだけ | só olhando | 拝見しているだけです | n
+* ごゆっくりどうぞ | ごゆっくりどうぞ | fique à vontade | 時間をかけてご覧ください | n
+* これMありますか | これエムありますか | tem no M? | このMサイズはございますか | n
+* かわいい | かわいい | fofo, bonito | 素敵です | i
+* ちょっと | ちょっと | meio, um pouco | 少々 | n
+* 考えます | かんがえます | vou pensar (e talvez não leve) | 検討いたします | n
+! Na fala, partículas como は e を somem: "これMありますか".
+@casa
+A: ねえ、皿洗いの番だよ。 | ねえ、さらあらいのばんだよ。 | Ei, é sua vez de lavar a louça.
+B: えー、昨日やったじゃん！ | えー、きのうやったじゃん！ | Ah, eu fiz ontem!
+A: やってないって。コップ一個すすいだだけでしょ。 | やってないって。コップいっこすすいだだけでしょ。 | Fez nada. Você só enxaguou um copo.
+B: ばれた？あとでやるよ。 | ばれた？あとでやるよ。 | Fui descoberto? Faço depois.
+A: ゴミも出しといて。くさいから。 | ゴミもだしといて。くさいから。 | E já põe o lixo pra fora. Tá fedendo.
+B: はいはい、わかったってば。 | はいはい、わかったってば。 | Tá, tá, já entendi!
+* ねえ | ねえ | ei | あの、すみません | i
+* じゃん | じゃん | ué, né! | ではありませんか | g
+* ってば | ってば | já disse! (ênfase) | と言っています | i
+* ばれた？ | ばれた？ | fui pego? | 気づかれましたか | i
+* 出しといて | だしといて | já deixa lá fora | 出しておいてください | i
+* はいはい | はいはい | tá, tá (impaciente) | はい、承知しました | i
+! "はいはい" pode soar irritado; com chefe use só um "はい".
+@semana
+A: めっちゃ疲れてない？ | めっちゃつかれてない？ | Você não tá acabado?
+B: もうヘトヘト。徹夜しちゃった。 | もうヘトヘト。てつやしちゃった。 | Tô morto. Virei a noite.
+A: テストで？ | テストで？ | Por causa da prova?
+B: うん。正直しんどい。 | うん。しょうじきしんどい。 | É. Sinceramente tá puxado.
+A: それはきついね。無理しないで。 | それはきついね。むりしないで。 | Que pesado. Não se force.
+B: ありがと。早く金曜になんないかな。 | ありがと。はやくきんようになんないかな。 | Valeu. Tomara que chegue logo sexta.
+* めっちゃ | めっちゃ | muito, demais | とても | g
+* ヘトヘト | ヘトヘト | morto de cansaço | 非常に疲れている | i
+* しんどい | しんどい | puxado, sofrido | 大変つらい | i
+* きつい | きつい | pesado, difícil | 厳しい | i
+* 無理しないで | むりしないで | não se force | ご自愛ください | n
+* なんないかな | なんないかな | tomara que vire | ならないでしょうか | i
+@serie
+A: 今話題のドラマ見た？ | いまわだいのドラマみた？ | Viu a série do momento?
+B: 週末に一気見した！ | しゅうまつにいっきみした！ | Maratonei no fim de semana!
+A: どうだった？おもしろい？ | どうだった？おもしろい？ | E aí? É boa?
+B: やばいよ。最初はちょっと地味だけど、途中からはまる。 | やばいよ。さいしょはちょっとじみだけど、とちゅうからはまる。 | Sensacional. O começo é meio morno, depois vicia.
+A: ネタバレしないでよ！ | ネタバレしないでよ！ | Não me dá spoiler!
+B: しないしない。でもラストがさ… | しないしない。でもラストがさ… | Não vou. Mas o final...
+* 一気見 | いっきみ | maratona | まとめて視聴すること | i
+* やばい | やばい | incrível (ou péssimo) | 非常にすばらしい | g
+* 地味 | じみ | morno, sem brilho | あまり目立たない | n
+* はまる | はまる | viciar, se envolver | 夢中になる | i
+* ネタバレ | ネタバレ | spoiler | 内容を明かすこと | i
+* 〜がさ | がさ | mas o..., sabe | 〜なのですが | i
+! "やばい" serve para o ótimo e o péssimo; o tom decide.
+@perrengue
+A: またWi-Fiの調子悪いんだけど。 | またワイファイのちょうしわるいんだけど。 | O Wi-Fi tá ruim de novo.
+B: ルーター再起動した？ | ルーターさいきどうした？ | Reiniciou o roteador?
+A: 何回もしたって。もう無理。 | なんかいもしたって。もうむり。 | Várias vezes. Não aguento mais.
+B: じゃあ、会社に電話したら？ | じゃあ、かいしゃにでんわしたら？ | Então liga pra empresa.
+A: したよ。四十分も待たされたんだけど！ | したよ。よんじゅっぷんもまたされたんだけど！ | Liguei. Me fizeram esperar quarenta minutos!
+B: それはひどい。乗り換えたほうがいいかもね。 | それはひどい。のりかえたほうがいいかもね。 | Que absurdo. Talvez seja melhor trocar.
+* 調子悪い | ちょうしわるい | com problema | 正常に動作していない | n
+* もう無理 | もうむり | não aguento mais | もう限界です | i
+* んだけど | んだけど | (reclamação suave) | のですが | i
+* 待たされた | またされた | me fizeram esperar | お待たせいただいた | n
+* ひどい | ひどい | que absurdo | 大変遺憾です | n
+* 乗り換える | のりかえる | trocar de operadora | 契約を変更する | n
+@fofoca
+A: ねえねえ、聞いた？ | ねえねえ、きいた？ | Ei, ei, ficou sabendo?
+B: なになに？ | なになに？ | O quê, o quê?
+A: ケンとミキ、付き合ってるんだって。 | ケンとミキ、つきあってるんだって。 | Parece que o Ken e a Miki estão namorando.
+B: うそ！いつから？ | うそ！いつから？ | Mentira! Desde quando?
+A: 旅行のときかららしいよ。 | りょこうのときかららしいよ。 | Desde a viagem, parece.
+B: やっぱり！怪しいと思ってた。 | やっぱり！あやしいとおもってた。 | Sabia! Tava suspeitando.
+A: 内緒にしといてね。 | ないしょにしといてね。 | Guarda segredo, hein.
+* なになに？ | なになに？ | o quê? conta! | 何でしょうか | i
+* 付き合ってる | つきあってる | namorando | 交際している | n
+* んだって | んだって | parece que, disseram que | だそうです | i
+* うそ！ | うそ！ | mentira! | 信じられません | i
+* やっぱり | やっぱり | eu sabia | 予想どおり | n
+* 内緒 | ないしょ | segredo | 秘密 | n
+@discordar
+A: 正直、リモートだとみんな怠けるよね。 | しょうじき、リモートだとみんななまけるよね。 | Sinceramente, no remoto o povo relaxa, né.
+B: うーん、そうかなあ。 | うーん、そうかなあ。 | Hum, será?
+A: だって半分はパジャマだよ？ | だってはんぶんはパジャマだよ？ | Mas metade tá de pijama!
+B: まあね。でもそれは関係なくない？仕事は回ってるし。 | まあね。でもそれはかんけいなくない？しごとはまわってるし。 | É, mas isso não tem nada a ver, né? O trabalho anda.
+A: 確かに。それでもオフィスが恋しいんだよなあ。 | たしかに。それでもオフィスがこいしいんだよなあ。 | Verdade. Mesmo assim sinto falta do escritório.
+B: わかる。週二とかどう？ | わかる。しゅうにとかどう？ | Entendo. Que tal duas vezes por semana?
+* そうかなあ | そうかなあ | será? | そうは思いません | i
+* だって | だって | mas é que | なぜなら | i
+* まあね | まあね | é, pode ser | そうですね | i
+* 関係なくない？ | かんけいなくない？ | não tem nada a ver, né? | 関係ないのではありませんか | g
+* 確かに | たしかに | verdade | おっしゃるとおりです | n
+* わかる | わかる | te entendo | 理解できます | i
+! "そうかなあ" é o jeito suave de discordar; um "違う" direto soa duro.
+@despedida
+A: じゃ、そろそろ帰るわ。 | じゃ、そろそろかえるわ。 | Bom, já vou indo.
+B: え、もう？まだこれからじゃん！ | え、もう？まだこれからじゃん！ | Já? Tá só começando!
+A: 眠くて限界。明日早いし。 | ねむくてげんかい。あしたはやいし。 | Tô no limite de sono. E amanhã é cedo.
+B: タクシー呼ぼうか？ | タクシーよぼうか？ | Chamo um táxi?
+A: いいよ、歩く。すぐそこだから。 | いいよ、あるく。すぐそこだから。 | Não precisa, vou a pé. É logo ali.
+B: 着いたら連絡してね。 | ついたられんらくしてね。 | Avisa quando chegar.
+A: はーい。じゃあね！ | はーい。じゃあね！ | Tá. Tchau!
+* そろそろ | そろそろ | já tá na hora | まもなく | n
+* 帰るわ | かえるわ | vou embora | 失礼いたします | i
+* まだこれから | まだこれから | tá só começando | まだ早いです | i
+* 限界 | げんかい | no limite | これ以上は難しい | n
+* いいよ | いいよ | não precisa | 結構です | i
+* じゃあね | じゃあね | tchau | さようなら | i
+! "さようなら" soa como despedida longa; entre amigos diz-se "じゃあね" ou "またね".

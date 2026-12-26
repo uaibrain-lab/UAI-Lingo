@@ -1,0 +1,163 @@
+@reencontro
+A: Ueh, chi si rivede! | Olha quem apareceu!
+B: Ciao! È una vita che non ci sentiamo! | Oi! Faz um século que a gente não se fala!
+A: Eh, davvero. Come va la vita? | Pois é. Como vai a vida?
+B: Tutto a posto, dai. Un casino al lavoro, però. | Tudo certo. Mas o trabalho tá uma bagunça.
+A: Dobbiamo vederci, eh. | A gente tem que se ver.
+B: Assolutamente. Ci sentiamo! | Com certeza. A gente se fala!
+* chi si rivede! | olha quem apareceu! | che piacere rivederla | i
+* è una vita che | faz um século que | è da molto tempo che | i
+* tutto a posto | tudo certo | va tutto bene | n
+* dai | vai, né | su, in fondo | i
+* un casino | uma bagunça | una grande confusione | g
+* ci sentiamo | a gente se fala | ci contatteremo | n
+! "casino" (bagunça) é informal; "casinò", com acento, é cassino.
+@cafe
+A: Buongiorno, mi dica. | Bom dia, pode falar.
+B: Un cappuccino e un cornetto, per favore. | Um cappuccino e um croissant, por favor.
+A: Al banco o al tavolo? | No balcão ou na mesa?
+B: Al banco, grazie. | No balcão, obrigado.
+A: Altro? | Mais alguma coisa?
+B: No, basta così. Quant'è? | Não, só isso. Quanto é?
+A: Sono tre euro. | São três euros.
+* mi dica | pode falar | in che cosa posso servirla? | n
+* un cornetto | um croissant | un dolce da colazione | n
+* al banco | no balcão | consumando in piedi | n
+* altro? | mais alguma coisa? | desidera qualcos'altro? | n
+* basta così | só isso | non desidero altro | n
+* quant'è? | quanto é? | quanto costa in totale? | n
+! No balcão costuma sair mais barato que na mesa.
+@planos
+A: Che fai stasera? | O que vai fazer hoje à noite?
+B: Boh, niente di che. Perché? | Sei lá, nada de mais. Por quê?
+A: Ti va un aperitivo? | Topa um aperitivo?
+B: Volentieri! A che ora? | Com prazer! Que horas?
+A: Verso le sette? | Lá pelas sete?
+B: Ci sta. Ti scrivo quando esco. | Fechou. Te escrevo quando sair.
+* boh | sei lá | non lo so | i
+* niente di che | nada de mais | nulla di particolare | i
+* ti va? | topa? | ha voglia di? | i
+* volentieri | com prazer | con molto piacere | n
+* verso le sette | lá pelas sete | intorno alle diciannove | n
+* ci sta | fechou, boa | mi sembra una buona idea | g
+@atraso
+A: Ma dove sei finito? | Onde você se meteu?
+B: Scusami! Sono in ritardissimo. | Foi mal! Tô atrasadíssimo.
+A: Tranquillo. Quanto ci metti? | Tranquilo. Vai demorar quanto?
+B: Dieci minuti, c'è un traffico pazzesco. | Dez minutos, tá um trânsito absurdo.
+A: Va be', ti aspetto dentro. | Tá bom, te espero lá dentro.
+B: Sei un grande! | Você é demais!
+* dove sei finito? | onde se meteu? | dove si trova? | i
+* in ritardissimo | super atrasado | molto in ritardo | i
+* quanto ci metti? | vai levar quanto? | quanto tempo le occorre? | n
+* pazzesco | absurdo | incredibile | i
+* va be' | tá bom | va bene | i
+* sei un grande | você é o cara | la ringrazio, è molto gentile | i
+@compras
+A: Posso aiutarla? | Posso ajudar?
+B: No grazie, do solo un'occhiata. | Não, obrigado, só dando uma olhada.
+A: Se ha bisogno, sono qui. | Se precisar, estou aqui.
+B: Senta, ce l'ha in una M? | Olha, tem no M?
+A: Guardo subito... Eccola. | Já vejo... Aqui está.
+B: Carina, ma un po' carella. Ci penso. | Bonitinha, mas meio carinha. Vou pensar.
+* do un'occhiata | dar uma olhada | guardo soltanto | n
+* senta | olha, com licença | scusi | n
+* ce l'ha? | tem? | ne avete? | n
+* eccola | aqui está | questo è l'articolo richiesto | n
+* carella | meio carinha | piuttosto costosa | i
+* ci penso | vou pensar | ci rifletterò | n
+! "Ce l'ha" junta "ci + lo + ha": na fala o "ci" com "avere" é quase obrigatório.
+@casa
+A: Guarda che tocca a te lavare i piatti. | Ó, é sua vez de lavar a louça.
+B: Ma dai, li ho lavati ieri! | Ah, para, lavei ontem!
+A: Ma va', hai sciacquato una tazza. | Que nada, você enxaguou uma xícara.
+B: Vabbè, mi hai beccato. Arrivo. | Tá, me pegou. Já vou.
+A: E porta giù la spazzatura, che puzza. | E leva o lixo, que tá fedendo.
+B: Che palle... ci penso io. | Que saco... deixa comigo.
+* tocca a te | é sua vez | è il tuo turno | n
+* ma dai | ah, para | non è possibile | i
+* ma va' | que nada | non è affatto vero | i
+* mi hai beccato | me pegou | mi hai scoperto | g
+* che palle | que saco (vulgar) | che seccatura | g
+* ci penso io | deixa comigo | me ne occupo io | n
+! "che palle" é vulgar: só com gente próxima.
+@semana
+A: Hai una faccia! | Que cara é essa!
+B: Sono cotto. Ho fatto le ore piccole. | Tô morto. Fiquei até altas horas.
+A: Per l'esame? | Por causa da prova?
+B: Sì, non ne posso più. | Sim, não aguento mais.
+A: Che sbatti. Tieni duro! | Que saco. Aguenta firme!
+B: Non vedo l'ora che sia venerdì. | Não vejo a hora de ser sexta.
+* hai una faccia! | que cara é essa! | ha un aspetto stanco | i
+* cotto | acabado | esausto | i
+* fare le ore piccole | ficar até altas horas | andare a dormire molto tardi | n
+* non ne posso più | não aguento mais | sono al limite | n
+* che sbatti | que trabalheira, que saco | che fatica inutile | g
+* tieni duro | aguenta firme | non si arrenda | n
+@serie
+A: Hai visto la serie di cui parlano tutti? | Viu a série que todo mundo comenta?
+B: Me la sono sparata tutta nel weekend. | Matei tudo no fim de semana.
+A: Ne vale la pena? | Vale a pena?
+B: Un sacco! All'inizio è un po' lenta, poi spacca. | Demais! No começo é lenta, depois arrebenta.
+A: Niente spoiler, eh! | Sem spoiler, hein!
+B: Muto come un pesce. Però il finale... | Mudo como um peixe. Mas o final...
+* spararsi una serie | maratonar | guardare tutti gli episodi di seguito | g
+* ne vale la pena? | vale a pena? | la consiglia? | n
+* un sacco | um monte, demais | moltissimo | i
+* spacca | arrebenta, é muito bom | è eccellente | g
+* niente spoiler | sem spoiler | non rivelare la trama | i
+* muto come un pesce | boca fechada | non dirò nulla | n
+@perrengue
+A: Il wifi fa di nuovo i capricci. | O wifi tá fazendo birra de novo.
+B: Hai provato a riavviare il modem? | Já reiniciou o modem?
+A: Mille volte! Sono stufo. | Mil vezes! Tô cheio.
+B: Chiama il gestore, allora. | Então liga pra operadora.
+A: Già fatto. Mi hanno lasciato in attesa quaranta minuti. | Já liguei. Me deixaram esperando quarenta minutos.
+B: Assurdo. Io cambierei, sinceramente. | Absurdo. Eu trocaria, sinceramente.
+* fare i capricci | dar problema, fazer birra | funzionare male | i
+* mille volte | mil vezes | ripetutamente | n
+* stufo | de saco cheio | stanco di una situazione | i
+* il gestore | a operadora | la compagnia telefonica | n
+* già fatto | já fiz | l'ho già fatto | n
+* assurdo | absurdo | inaccettabile | n
+@fofoca
+A: Non sai l'ultima! | Você não sabe da última!
+B: Spara! | Manda!
+A: Giulia e Marco stanno insieme. | A Giulia e o Marco estão juntos.
+B: Non ci credo! Da quando? | Não acredito! Desde quando?
+A: Dal viaggio, a quanto pare. | Desde a viagem, pelo visto.
+B: Lo sapevo! Me lo sentivo. | Eu sabia! Eu pressentia.
+A: Però acqua in bocca, mi raccomando. | Mas bico calado, hein.
+* non sai l'ultima | não sabe da última | ho una notizia da darle | i
+* spara! | manda! conta! | dimmi pure | g
+* non ci credo | não acredito | è incredibile | n
+* a quanto pare | pelo visto | sembra che | n
+* me lo sentivo | eu pressentia | ne avevo il presentimento | n
+* acqua in bocca | bico calado | non dirlo a nessuno | i
+@discordar
+A: Secondo me lo smart working rende la gente pigra. | Acho que home office deixa o povo preguiçoso.
+B: Mah, non sono mica tanto d'accordo. | Ah, não concordo muito, não.
+A: Ma dai, metà del team è in pigiama! | Ah, vai, metade da equipe tá de pijama!
+B: Sì, ma che c'entra? Il lavoro si fa. | Tá, mas o que isso tem a ver? O trabalho sai.
+A: Non hai tutti i torti. Però l'ufficio mi manca. | Você não está de todo errado. Mas sinto falta do escritório.
+B: Ti capisco. Magari due giorni a settimana? | Te entendo. Quem sabe dois dias por semana?
+* mah | sei lá (dúvida) | ho qualche dubbio | i
+* mica | nem um pouco, não... não | affatto | i
+* che c'entra? | o que tem a ver? | che attinenza ha? | i
+* non hai tutti i torti | você não está de todo errado | in parte hai ragione | n
+* mi manca | sinto falta | ne sento la mancanza | n
+* magari | quem sabe, tomara | forse | n
+@despedida
+A: Va be', io scappo. | Bom, vou correndo.
+B: Di già? La serata è appena iniziata! | Já? A noite mal começou!
+A: Lo so, ma sono a pezzi e domani mi alzo presto. | Eu sei, mas tô em pedaços e acordo cedo.
+B: Ti chiamo un taxi? | Chamo um táxi?
+A: Ma no, vado a piedi, è qui dietro. | Não, vou a pé, é logo ali.
+B: Scrivimi quando arrivi. | Me escreve quando chegar.
+A: Certo. Dai, ciao, un bacio! | Claro. Então tchau, um beijo!
+* io scappo | vou correndo | devo andare via | i
+* di già? | já? | così presto? | n
+* a pezzi | em pedaços | stanchissimo | i
+* è qui dietro | é logo ali | è molto vicino | i
+* scrivimi | me escreve | mandami un messaggio | n
+* dai, ciao | então tchau | arrivederci | i

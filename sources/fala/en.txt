@@ -1,0 +1,164 @@
+@reencontro
+A: Hey! Long time no see! | Ei! Quanto tempo!
+B: I know, right? How've you been? | Pois é, né? Como você tá?
+A: Can't complain. You? | Não posso reclamar. E você?
+B: Same old, same old. Been super busy with work. | O de sempre. Muito corrido no trabalho.
+A: We should catch up sometime. | A gente devia pôr o papo em dia.
+B: For sure. Text me! | Com certeza. Me manda mensagem!
+* long time no see | quanto tempo | I have not seen you for a long time | n
+* How've you been? | como você tem passado? | How have you been recently? | n
+* can't complain | tô bem, na medida | I am fine, thank you | n
+* same old, same old | o de sempre | Nothing new has happened | i
+* catch up | pôr o papo em dia | exchange news | n
+* for sure | com certeza | certainly | i
+! Em "How've you been?" o "have" quase some: soa como /hauv-ya-bin/.
+@cafe
+A: Hi there, what can I get you? | Oi, o que vai ser?
+B: Can I get a medium latte and one of those muffins? | Me vê um latte médio e um muffin daqueles?
+A: For here or to go? | Pra comer aqui ou pra levar?
+B: To go, please. | Pra levar, por favor.
+A: Anything else? | Mais alguma coisa?
+B: Nope, that's it. | Não, só isso.
+A: Cool, that'll be seven fifty. | Beleza, dá sete e cinquenta.
+* What can I get you? | o que vai ser? | What would you like to order? | n
+* Can I get | me vê | I would like to have | n
+* for here or to go | comer aqui ou levar | Will you consume it here or take it away? | n
+* that's it | é só isso | That will be all, thank you | n
+* nope | não | no | i
+* that'll be | vai dar, fica | The total price is | n
+! "Can I get...?" é o jeito comum de pedir nos EUA e não soa rude.
+@planos
+A: You wanna grab a bite later? | Quer comer alguma coisa mais tarde?
+B: I'm down. What are you thinking? | Tô dentro. Pensou em quê?
+A: There's this new taco place. | Tem um lugar novo de taco.
+B: Sounds good. What time? | Fechado. Que horas?
+A: Eightish? | Umas oito?
+B: Works for me. I'll hit you up when I'm done. | Pra mim dá. Te chamo quando terminar.
+* wanna | quer | do you want to | i
+* grab a bite | comer algo rápido | have a small meal | i
+* I'm down | tô dentro | I would like to participate | g
+* eightish | umas oito | at approximately eight o'clock | i
+* works for me | pra mim dá | That time is convenient for me | n
+* hit you up | te chamar, mandar mensagem | contact you | g
+! "wanna", "gonna" e "gotta" são fala e chat; não use em texto formal.
+@atraso
+A: Dude, where are you? | Cara, cadê você?
+B: My bad! I'm running late. | Foi mal! Tô atrasado.
+A: No worries. How long? | De boa. Quanto tempo?
+B: Gimme ten. Traffic's nuts. | Me dá dez minutos. O trânsito tá insano.
+A: All good. I'll save you a seat. | Tranquilo. Guardo seu lugar.
+B: You're the best. | Você é demais.
+* my bad | foi mal | I apologize, it was my mistake | g
+* running late | atrasado | I am going to arrive later than planned | n
+* no worries | de boa | It is not a problem | i
+* gimme | me dá | give me | i
+* nuts | insano, maluco | extremely chaotic | g
+* all good | tudo certo | Everything is fine | i
+@compras
+A: Need any help finding anything? | Precisa de ajuda?
+B: I'm just looking, thanks. | Tô só olhando, obrigado.
+A: Give me a shout if you need me. | Qualquer coisa, é só chamar.
+B: Actually, do you have this in a medium? | Na verdade, tem esse no M?
+A: Let me check. Yep, here you go. | Deixa eu ver. Tem, tá aqui.
+B: Hmm, it's a bit pricey. I'll think about it. | Hum, tá meio caro. Vou pensar.
+* I'm just looking | só tô olhando | I do not require assistance at the moment | n
+* give me a shout | me chama | please call me | i
+* Actually | na verdade, pensando bem | In fact | n
+* here you go | aqui está | This is the item you asked for | n
+* a bit pricey | meio caro | rather expensive | i
+* I'll think about it | vou pensar | I need to consider the purchase | n
+@casa
+A: Hey, it's your turn to do the dishes. | Ei, é sua vez de lavar a louça.
+B: Ugh, I did them yesterday. | Aff, lavei ontem.
+A: No, you didn't. You just rinsed a mug. | Lavou nada. Você só passou água numa caneca.
+B: Fine, you got me. I'll get to it in a sec. | Tá, me pegou. Já já eu faço.
+A: And can you take out the trash? It reeks. | E pode tirar o lixo? Tá fedendo.
+B: On it. | Deixa comigo.
+* it's your turn | é sua vez | it is now your responsibility | n
+* you got me | me pegou | I admit you are right | i
+* in a sec | rapidinho | in a moment | i
+* I'll get to it | já vou fazer | I will do it soon | i
+* it reeks | tá fedendo | it has a very bad smell | i
+* on it | deixa comigo | I will take care of it immediately | i
+@semana
+A: You look wiped. | Você tá acabado.
+B: I'm totally fried. I pulled an all-nighter. | Tô frito. Virei a noite.
+A: For the report? | Por causa do relatório?
+B: Yeah, and my boss moved the deadline up. | É, e meu chefe adiantou o prazo.
+A: That sucks. Hang in there. | Que saco. Aguenta firme.
+B: Thanks. I just gotta get through Friday. | Valeu. Só preciso sobreviver até sexta.
+* wiped | acabado, exausto | very tired | i
+* fried | com a cabeça fritando | mentally exhausted | g
+* pull an all-nighter | virar a noite | stay awake all night working | i
+* that sucks | que droga | that is unfortunate | i
+* hang in there | aguenta firme | do not give up | n
+* gotta | tenho que | have got to | i
+! "sucks" é comum e informal; evite em reunião ou com quem você não conhece.
+@serie
+A: Have you seen that new show everyone's talking about? | Você viu aquela série nova que todo mundo tá falando?
+B: I binged it over the weekend. | Maratonei no fim de semana.
+A: Is it worth it? | Vale a pena?
+B: Totally. The first episode's kinda slow, but then it gets good. | Vale demais. O primeiro episódio é meio parado, mas depois fica bom.
+A: No spoilers! | Sem spoiler!
+B: My lips are sealed. But that ending... | Boca fechada. Mas aquele final...
+* binge | maratonar | watch many episodes consecutively | i
+* Is it worth it? | vale a pena? | Would you recommend watching it? | n
+* totally | com certeza, demais | absolutely | i
+* kinda | meio | somewhat | i
+* it gets good | fica bom | it becomes enjoyable | n
+* my lips are sealed | minha boca é um túmulo | I will not reveal anything | n
+@perrengue
+A: The Wi-Fi's acting up again. | O Wi-Fi tá dando problema de novo.
+B: Did you try turning it off and on? | Já tentou desligar e ligar?
+A: Like a million times. I'm fed up. | Um milhão de vezes. Já deu.
+B: Call the provider, then. | Então liga pra operadora.
+A: I did. They put me on hold for forty minutes! | Liguei. Me deixaram na espera quarenta minutos!
+B: That's ridiculous. I'd switch, honestly. | Que absurdo. Eu trocava, sinceramente.
+* acting up | dando problema | malfunctioning | i
+* like a million times | um milhão de vezes | very many times | i
+* fed up | de saco cheio | extremely annoyed | n
+* put me on hold | me deixaram esperando | made me wait on the phone | n
+* I'd switch | eu trocaria | I would change to another company | n
+* honestly | sinceramente | in my honest opinion | n
+@fofoca
+A: Okay, you will not believe this. | Você não vai acreditar.
+B: Spill! | Conta tudo!
+A: So, Jake and Mia? Totally a thing. | O Jake e a Mia? Tão juntos mesmo.
+B: Shut up! Since when? | Mentira! Desde quando?
+A: Apparently since the trip. | Pelo visto, desde a viagem.
+B: I knew it! I had a feeling. | Eu sabia! Eu desconfiava.
+A: Keep it on the down-low, though. | Mas fica na encolha, hein.
+* spill | desembucha | please tell me the news | g
+* they're a thing | estão tendo um lance | they are in a relationship | g
+* Shut up! | mentira! (surpresa) | I can hardly believe it | g
+* apparently | pelo visto | it seems that | n
+* I had a feeling | eu pressentia | I suspected it | n
+* on the down-low | na encolha | secretly | g
+! "Shut up!" com tom animado é surpresa; com tom sério é "cala a boca".
+@discordar
+A: Honestly, remote work just makes people lazy. | Sinceramente, home office só deixa o povo preguiçoso.
+B: I don't know about that. | Não sei, não.
+A: Come on, half the team's in pajamas. | Ah, vai, metade da equipe tá de pijama.
+B: Sure, but that's beside the point. The work's getting done. | Tá, mas isso não vem ao caso. O trabalho tá saindo.
+A: Fair enough. I still miss the office, though. | Justo. Mas ainda sinto falta do escritório.
+B: I hear you. Maybe a couple of days a week? | Te entendo. Talvez uns dois dias por semana?
+* I don't know about that | não sei, não | I am not sure I agree | n
+* come on | ah, vai | you must admit | i
+* that's beside the point | não vem ao caso | that is not relevant | n
+* fair enough | justo | I accept your argument | n
+* I hear you | te entendo | I understand your point of view | i
+* a couple of days | uns dois dias | approximately two days | n
+@despedida
+A: Alright, I'm gonna head out. | Bom, vou nessa.
+B: Already? The night's still young! | Já? A noite é uma criança!
+A: I know, but I'm beat and I've got an early start. | Eu sei, mas tô morto e acordo cedo.
+B: Want me to call you a cab? | Quer que eu chame um carro?
+A: Nah, I'll walk. It's not far. | Não, vou a pé. É pertinho.
+B: Text me when you get home, okay? | Avisa quando chegar, tá?
+A: Will do. Take it easy! | Pode deixar. Falou!
+* head out | ir embora | leave | i
+* the night's still young | a noite é uma criança | it is still early | n
+* I'm beat | tô morto | I am exhausted | i
+* nah | não | no, thank you | i
+* will do | pode deixar | I will do that | n
+* take it easy | falou, se cuida | goodbye, take care | i

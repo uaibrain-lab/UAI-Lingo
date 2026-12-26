@@ -1,0 +1,164 @@
+@reencontro
+A: О, привет! Сколько лет, сколько зим! | Oi! Quanto tempo!
+B: Ага, давно не виделись! Как ты? | Pois é, faz tempo! Como você tá?
+A: Да нормально. А у тебя как? | Tudo normal. E você?
+B: Потихоньку. На работе завал. | Indo devagar. O trabalho tá lotado.
+A: Надо бы как-нибудь встретиться. | A gente precisava se ver um dia.
+B: Обязательно! Напиши мне. | Com certeza! Me escreve.
+* сколько лет, сколько зим | quanto tempo | мы давно не встречались | n
+* ага | aham | да, это так | i
+* да нормально | tudo normal | всё хорошо, спасибо | i
+* потихоньку | devagar, indo | постепенно, без особых событий | i
+* завал | montanha de trabalho | очень много дел | i
+* как-нибудь | um dia desses | в какое-нибудь время | n
+! "да" no começo da frase muitas vezes não é "sim": suaviza, como o nosso "ah".
+@cafe
+A: Здравствуйте, что будете? | Olá, o que vai querer?
+B: Мне капучино и круассан, пожалуйста. | Pra mim um cappuccino e um croissant, por favor.
+A: Здесь или с собой? | Aqui ou pra levar?
+B: С собой. | Pra levar.
+A: Что-нибудь ещё? | Mais alguma coisa?
+B: Нет, это всё. Можно картой? | Não, é só. Pode ser no cartão?
+A: Да, конечно. | Sim, claro.
+* что будете? | o que vai querer? | что вы желаете заказать? | n
+* мне... | pra mim... | я хотел бы заказать | n
+* с собой | pra viagem | на вынос | n
+* что-нибудь ещё? | mais alguma coisa? | желаете что-то ещё? | n
+* это всё | é só isso | больше ничего не нужно | n
+* можно картой? | pode no cartão? | вы принимаете банковские карты? | n
+@planos
+A: Ты что вечером делаешь? | O que você vai fazer à noite?
+B: Да ничего особенного. А что? | Nada de mais. Por quê?
+A: Может, сходим куда-нибудь? | Que tal ir a algum lugar?
+B: Давай! Во сколько? | Bora! Que horas?
+A: Часиков в восемь? | Lá pelas oitinho?
+B: Договорились. Я тебе наберу. | Combinado. Te ligo.
+* ты что вечером делаешь? | o que faz à noite? | каковы твои планы на вечер? | i
+* а что? | por quê? o que tem? | почему ты спрашиваешь? | i
+* может, сходим? | que tal irmos? | не хотели бы вы пойти? | n
+* давай | bora | я согласен | i
+* часиков в восемь | lá pelas oitinho | приблизительно в восемь часов | i
+* я тебе наберу | te ligo | я тебе позвоню | i
+! "Часиков в восемь": o diminutivo e a ordem número depois dão ideia de "mais ou menos".
+@atraso
+A: Ну ты где? | E aí, cadê você?
+B: Извини! Я опаздываю. | Desculpa! Tô atrasado.
+A: Да ладно. Долго ещё? | Deixa disso. Falta muito?
+B: Минут десять. Тут такие пробки! | Uns dez minutos. Que engarrafamento!
+A: Окей, жду внутри. | Ok, espero lá dentro.
+B: Ты лучший! | Você é o melhor!
+* ну ты где? | cadê você? | где ты находишься? | i
+* да ладно | deixa disso, tudo bem | ничего страшного | i
+* долго ещё? | falta muito? | сколько времени ещё потребуется? | i
+* минут десять | uns dez minutos | приблизительно десять минут | n
+* пробки | engarrafamento | дорожные заторы | n
+* ты лучший | você é o melhor | я тебе очень благодарен | i
+! Número depois do substantivo ("минут десять") = aproximação.
+@compras
+A: Вам подсказать что-нибудь? | Quer alguma orientação?
+B: Нет, спасибо, я просто смотрю. | Não, obrigado, só olhando.
+A: Если что, обращайтесь. | Qualquer coisa, é só chamar.
+B: Извините, а есть эмка? | Com licença, tem o M?
+A: Сейчас гляну... Вот, держите. | Vou dar uma olhada... Aqui, pega.
+B: Симпатично, но дороговато. Я подумаю. | Bonito, mas carinho. Vou pensar.
+* вам подсказать? | precisa de ajuda? | могу ли я вам помочь? | n
+* если что | qualquer coisa | если возникнут вопросы | i
+* эмка | o tamanho M | размер М | i
+* гляну | vou dar uma olhada | посмотрю | i
+* держите | aqui está, pegue | вот ваш товар | n
+* дороговато | meio caro | довольно дорого | i
+@casa
+A: Слушай, твоя очередь мыть посуду. | Escuta, é sua vez de lavar a louça.
+B: Да я вчера мыл! | Mas eu lavei ontem!
+A: Ничего подобного, ты одну кружку сполоснул. | Nada disso, você enxaguou uma caneca.
+B: Ладно, поймал. Щас помою. | Tá, me pegou. Já lavo.
+A: И мусор вынеси, воняет уже. | E leva o lixo, já tá fedendo.
+B: Да понял я, понял. | Tá, entendi, entendi.
+* слушай | escuta, olha | послушай меня | i
+* ничего подобного | nada disso | это неправда | n
+* поймал | me pegou | ты прав, признаю | i
+* щас | já já (fala de "сейчас") | сейчас | i
+* воняет | tá fedendo | неприятно пахнет | i
+* да понял я | tá, já entendi | я всё понял | i
+! "щас" é como se escreve a pronúncia rápida de "сейчас" no chat.
+@semana
+A: Чё-то ты никакой. | Você tá um trapo.
+B: Я вообще без сил. Всю ночь не спал. | Tô sem força nenhuma. Não dormi a noite toda.
+A: Из-за экзамена? | Por causa da prova?
+B: Ага, меня уже всё достало. | É, já tô de saco cheio de tudo.
+A: Жесть. Держись! | Pesado. Aguenta!
+B: Скорей бы пятница. | Que chegue logo sexta.
+* чё-то | meio que, por algum motivo | что-то | g
+* ты никакой | você tá um trapo | ты выглядишь очень усталым | i
+* без сил | sem forças | очень устал | n
+* меня достало | tô de saco cheio | мне это надоело | g
+* жесть | que pesado, tenso | это ужасно | g
+* скорей бы | que venha logo | я с нетерпением жду | i
+@serie
+A: Ты смотрел тот сериал, про который все говорят? | Viu aquela série que todo mundo comenta?
+B: За выходные проглотил целиком. | Engoli inteira no fim de semana.
+A: И как, стоит? | E aí, vale?
+B: Ещё как! Начало нудное, а потом просто огонь. | E como! O começo é chato, depois é fogo.
+A: Только без спойлеров! | Só sem spoiler!
+B: Молчу как рыба. Но концовка... | Mudo como um peixe. Mas o final...
+* проглотить сериал | maratonar | посмотреть все серии подряд | i
+* и как, стоит? | e aí, vale? | его стоит смотреть? | i
+* ещё как | e como! | безусловно | i
+* нудный | chato, arrastado | скучный | i
+* огонь | muito bom, "fogo" | превосходно | g
+* молчу как рыба | boca fechada | я ничего не скажу | n
+@perrengue
+A: Опять вайфай глючит. | O Wi-Fi tá bugando de novo.
+B: А роутер перезагружал? | E o roteador, reiniciou?
+A: Сто раз! Задолбало. | Cem vezes! Que saco.
+B: Ну позвони провайдеру. | Então liga pro provedor.
+A: Звонил. Сорок минут на линии висел. | Liguei. Fiquei pendurado quarenta minutos na linha.
+B: Это вообще ни в какие ворота. Я бы поменял. | Isso já passou dos limites. Eu trocaria.
+* глючит | tá bugando | работает с ошибками | g
+* сто раз | cem vezes | много раз | i
+* задолбало | que saco (gíria) | это очень надоело | g
+* висеть на линии | ficar pendurado na linha | долго ждать по телефону | i
+* ни в какие ворота | passou dos limites | это совершенно недопустимо | i
+* я бы поменял | eu trocaria | я бы сменил оператора | n
+! "задолбало" é grosseiro leve: só entre amigos.
+@fofoca
+A: Ты не поверишь! | Você não vai acreditar!
+B: Ну, рассказывай! | Vai, conta!
+A: Аня с Димой встречаются. | A Ânia e o Dima estão namorando.
+B: Да ты что! С каких пор? | Não diga! Desde quando?
+A: С поездки, похоже. | Desde a viagem, pelo visto.
+B: Я так и знала! | Eu sabia!
+A: Только никому, ладно? | Só não conta pra ninguém, tá?
+* рассказывай | conta | расскажи, пожалуйста | i
+* встречаться | namorar | состоять в отношениях | n
+* да ты что! | não diga! | не может быть | i
+* с каких пор? | desde quando? | с какого времени? | n
+* похоже | pelo visto | по-видимому | n
+* только никому | só não conta pra ninguém | не говори об этом никому | i
+@discordar
+A: Честно говоря, от удалёнки люди только ленятся. | Sinceramente, com o remoto o povo só fica preguiçoso.
+B: Ну не скажи. | Ah, não diga isso, não é bem assim.
+A: Да полкоманды в пижамах сидит! | Mas metade da equipe tá de pijama!
+B: И что? Это тут ни при чём. Работа-то делается. | E daí? Não tem nada a ver. O trabalho sai.
+A: Тоже верно. Но по офису я всё-таки скучаю. | Também é verdade. Mas sinto falta do escritório mesmo assim.
+B: Понимаю. Может, пару дней в неделю? | Entendo. Talvez uns dois dias por semana?
+* удалёнка | trabalho remoto | удалённая работа | i
+* ну не скажи | não é bem assim | я с этим не согласен | i
+* ни при чём | não tem nada a ver | не имеет отношения | n
+* тоже верно | também é verdade | в этом вы правы | n
+* всё-таки | mesmo assim | тем не менее | n
+* пару дней | uns dois dias | примерно два дня | n
+@despedida
+A: Ладно, я погнал. | Bom, vou nessa.
+B: Уже? Ещё же детское время! | Já? Ainda é cedo demais!
+A: Да я вырубаюсь уже, и вставать рано. | Já tô apagando, e acordo cedo.
+B: Тебе такси вызвать? | Chamo um táxi?
+A: Не, пешком дойду, тут рядом. | Não, vou a pé, é pertinho.
+B: Напиши, как доберёшься. | Escreve quando chegar.
+A: Ага. Давай, пока! | Tá. Então tchau!
+* я погнал | vou nessa | я ухожу | g
+* детское время | cedo ("hora de criança") | ещё очень рано | i
+* вырубаюсь | tô apagando | засыпаю от усталости | g
+* не | não | нет | i
+* как доберёшься | quando chegar | когда ты приедешь домой | n
+* давай, пока | então tchau | до свидания | i

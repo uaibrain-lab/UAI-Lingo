@@ -1,0 +1,13 @@
+# id|nível|título|situação
+reencontro|A1|Oi, sumido!|Dois amigos se encontram por acaso
+cafe|A1|No balcão|Pedindo algo para comer e beber
+planos|A2|Bora marcar|Combinando de sair por mensagem ou telefone
+atraso|A2|Tô chegando|Alguém está atrasado
+compras|A2|Só olhando|Comprando roupa ou algo numa loja
+casa|B1|Quem lava a louça?|Convivência entre quem divide a casa
+semana|B1|Que semana!|Desabafo sobre trabalho ou faculdade
+serie|B1|Você tem que ver|Opinando sobre série, filme ou jogo
+perrengue|B2|Caiu a internet|Resolvendo um problema e reclamando
+fofoca|B2|Você não sabe da maior|Contando uma novidade
+discordar|C1|Aí você exagerou|Discordando sem brigar
+despedida|C1|Vou nessa|Encerrando a noite
