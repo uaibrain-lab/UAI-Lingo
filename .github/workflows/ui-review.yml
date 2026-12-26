@@ -1,0 +1,44 @@
+name: Revisão de UI
+# Fotos de tela em tamanhos de celular, acessibilidade (axe-core), instalação PWA e recarga offline,
+# num Chromium real. Só gera relatório e fotos; não publica nada.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'app.js'
+      - 'styles.css'
+      - 'index.html'
+      - 'sw.js'
+      - 'manifest.webmanifest'
+      - 'keyboard-navigation.js'
+      - 'tools/ui-review.mjs'
+      - '.github/workflows/ui-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ui-review-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  ui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm install --no-save --no-package-lock playwright@1.56.1 axe-core@4.10.3
+      - run: npx playwright install --with-deps chromium
+      - name: Servir o app e revisar
+        run: |
+          python3 -m http.server 8017 --bind 127.0.0.1 >/dev/null 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8017/ >/dev/null && break; sleep 1; done
+          UI_REVIEW_URL=http://127.0.0.1:8017/ node tools/ui-review.mjs
+      - if: always()
+        run: cat ui-review/report.md >> "$GITHUB_STEP_SUMMARY" || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-review
+          path: ui-review/
+          retention-days: 14

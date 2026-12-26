@@ -1,0 +1,154 @@
+// Revisão de UI/UX em navegador real (Chromium), em tamanhos de celular.
+// Uso: sirva a pasta do app (ex.: python3 -m http.server 8017) e rode
+//   UI_REVIEW_URL=http://127.0.0.1:8017/ node tools/ui-review.mjs
+// Gera ui-review/ com fotos de tela, report.json e report.md (acessibilidade via axe-core,
+// alvos de toque, rolagem lateral, sobreposição com a barra inferior, instalação PWA e offline).
+// Só lê o app: usa perfis temporários do navegador e nunca toca em dados reais de ninguém.
+import {chromium} from 'playwright';
+import fs from 'node:fs';
+import path from 'node:path';
+import {createRequire} from 'node:module';
+
+const BASE=(process.env.UI_REVIEW_URL||'http://127.0.0.1:8017/').replace(/\/?$/,'/');
+const OUT=process.env.UI_REVIEW_OUT||'ui-review';
+const MIN_TARGET=Number(process.env.UI_REVIEW_MIN_TARGET||44);
+fs.mkdirSync(OUT,{recursive:true});
+
+let axeSource='';
+try{const require=createRequire(import.meta.url);axeSource=fs.readFileSync(require.resolve('axe-core/axe.min.js'),'utf8');}
+catch{console.warn('axe-core não encontrado: a checagem de acessibilidade será pulada.');}
+
+const DEVICES=[
+ {name:'360-escuro',viewport:{width:360,height:740},scheme:'dark'},
+ {name:'360-claro',viewport:{width:360,height:740},scheme:'light'},
+ {name:'412-escuro',viewport:{width:412,height:915},scheme:'dark'},
+];
+const report={base:BASE,date:new Date().toISOString(),minTarget:MIN_TARGET,pwa:{},screens:[],errors:[]};
+
+async function audit(page,label,device){
+ await page.waitForTimeout(350);
+ const file=`${device.name}--${label}.png`;
+ await page.screenshot({path:path.join(OUT,file),fullPage:false});
+ const layout=await page.evaluate(min=>{
+  const vw=document.documentElement.clientWidth,vh=window.innerHeight;
+  const visible=el=>{const r=el.getBoundingClientRect(),s=getComputedStyle(el);return r.width>0&&r.height>0&&s.visibility!=='hidden'&&s.display!=='none'&&r.bottom>0&&r.top<vh;};
+  const name=el=>(el.getAttribute('aria-label')||el.textContent||el.getAttribute('placeholder')||el.name||el.tagName).replace(/\s+/g,' ').trim().slice(0,60);
+  const sel=el=>{const a=el.dataset?.action;return `${el.tagName.toLowerCase()}${el.id?'#'+el.id:''}${a?`[data-action="${a}"]`:''}${el.className&&typeof el.className==='string'?'.'+el.className.trim().split(/\s+/).slice(0,2).join('.'):''}`;};
+  const interactive=[...document.querySelectorAll('button,a[href],input:not([type=hidden]),select,textarea,[role=button],[tabindex]:not([tabindex="-1"])')].filter(visible);
+  const small=[];
+  for(const el of interactive){
+   if(el.closest('.sr-only')||el.classList.contains('skip-link'))continue;
+   const r=el.getBoundingClientRect();
+   // Links dentro de texto corrido são exceção aceita pela WCAG 2.5.8.
+   if(el.tagName==='A'&&getComputedStyle(el).display==='inline')continue;
+   if(r.width<min||r.height<min)small.push({el:sel(el),name:name(el),w:Math.round(r.width),h:Math.round(r.height)});
+  }
+  const overflow=[...document.querySelectorAll('body *')].filter(el=>{const r=el.getBoundingClientRect();return r.width>0&&r.right>vw+1&&getComputedStyle(el).position!=='fixed';}).slice(0,8).map(el=>({el:sel(el),right:Math.round(el.getBoundingClientRect().right)}));
+  const nav=document.querySelector('.mobile-nav');let covered=[];
+  if(nav&&visible(nav)){const nr=nav.getBoundingClientRect();
+   covered=interactive.filter(el=>!nav.contains(el)&&!el.closest('.mobile-sheet,.more-sheet,[role=dialog]')).filter(el=>{const r=el.getBoundingClientRect();return r.bottom>nr.top+2&&r.top<nr.bottom&&document.scrollingElement.scrollHeight-window.scrollY-vh<=1;}).slice(0,6).map(el=>({el:sel(el),name:name(el)}));}
+  return {scrollWidth:document.documentElement.scrollWidth,viewport:vw,overflow,small,coveredByNav:covered,title:document.title,h1:document.querySelector('h1')?.textContent?.trim()?.slice(0,80)||null,theme:document.documentElement.dataset.theme||null};
+ },MIN_TARGET);
+ let axe=null;
+ if(axeSource){
+  try{
+   await page.addScriptTag({content:axeSource});
+   axe=await page.evaluate(async()=>{const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']},resultTypes:['violations']});
+    return r.violations.map(v=>({id:v.id,impact:v.impact,help:v.help,count:v.nodes.length,targets:v.nodes.slice(0,5).map(n=>({target:n.target.join(' '),summary:(n.failureSummary||'').split('\n').slice(1,3).join(' ').slice(0,200),html:n.html.slice(0,140)}))}));});
+  }catch(e){axe=[{id:'axe-error',impact:'n/a',help:String(e.message).slice(0,200),count:0,targets:[]}];}
+ }
+ report.screens.push({device:device.name,label,file,...layout,axe});
+}
+
+async function click(page,selector){const el=page.locator(selector).filter({visible:true}).first();if(!await el.count())return false;await el.click({timeout:4000}).catch(()=>{});await page.waitForTimeout(300);return true;}
+async function go(page,route){await page.evaluate(r=>{location.hash='#/'+r;},route);await page.waitForTimeout(200);
+ // O app lê a rota no carregamento; se a troca de hash não renderizar, usa o botão de navegação.
+ if(!await click(page,`[data-action="nav"][data-route="${route}"]`)){await page.goto(BASE+'#/'+route,{waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.run-wrap)',{timeout:15000}).catch(()=>{});}
+}
+
+async function answerCurrent(page){
+ if(await click(page,'.choice-grid [data-action="choose"]'))return 'choice';
+ const input=page.locator('.run-wrap input[type=text], .run-wrap textarea').filter({visible:true}).first();
+ if(await input.count()){await input.fill('teste');return 'type';}
+ if(await click(page,'[data-action="add-token"]'))return 'order';
+ if(await click(page,'[data-action="match-left"]')){await click(page,'[data-action="match-right"]');return 'match';}
+ return 'none';
+}
+
+async function runDevice(device){
+ const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage']});
+ const context=await browser.newContext({viewport:device.viewport,deviceScaleFactor:2,isMobile:true,hasTouch:true,colorScheme:device.scheme,locale:'pt-BR',reducedMotion:'no-preference'});
+ const page=await context.newPage();
+ page.on('pageerror',e=>report.errors.push({device:device.name,kind:'pageerror',message:String(e.message).slice(0,300)}));
+ page.on('console',m=>{if(m.type()==='error')report.errors.push({device:device.name,kind:'console',message:m.text().slice(0,300)});});
+ try{
+  await page.goto(BASE,{waitUntil:'domcontentloaded',timeout:20000});
+  await page.waitForSelector('#app :is(.layout,.welcome-learning)',{timeout:20000});
+  await audit(page,'01-boas-vindas',device);
+  if(device.name==='360-escuro'){
+   // Diagnóstico a partir da tela de boas-vindas, numa aba nova com o mesmo perfil vazio.
+   if(await click(page,'[data-action="begin-placement"]')){await audit(page,'02-diagnostico-escolha',device);
+    if(await click(page,'[data-action="placement-start"]')){await page.waitForTimeout(800);await audit(page,'03-diagnostico-questao',device);
+     if(await click(page,'[data-action="exam-choice"]'))await audit(page,'03b-diagnostico-respondida',device);
+     await click(page,'[data-action="cancel-exam"]');await click(page,'[data-action="accept-confirm"]');}}
+   await page.goto(BASE,{waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning)',{timeout:20000});
+  }
+  await click(page,'[data-action="begin-zero"]');
+  await audit(page,'04-inicio',device);
+  await click(page,'[data-action="more-toggle"]');
+  await audit(page,'05-menu-mais',device);
+  await click(page,'[data-action="more-toggle"]');
+  await go(page,'aprender');await audit(page,'06-aprender',device);
+  await go(page,'inicio');
+  if(await click(page,'[data-action="start-lesson"]')){
+   await audit(page,'07-licao-teoria',device);
+   await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight));await audit(page,'08-licao-teoria-fim',device);
+   if(await click(page,'[data-action="theory-to-practice"]')){
+    await audit(page,'09-exercicio',device);
+    const kind=await answerCurrent(page);
+    await audit(page,`10-exercicio-respondido-${kind}`,device);
+    if(await click(page,'[data-action="check-answer"]:not([disabled])'))await audit(page,'11-exercicio-feedback',device);
+    await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');
+   }
+  }
+  for(const [route,label] of [['praticar','12-praticar'],['progresso','13-progresso'],['ajustes','14-ajustes'],['cursos','15-idiomas'],['plano','16-plano']]){await go(page,route);await audit(page,label,device);}
+  if(device.name==='360-escuro'){
+   // PWA: manifesto, instalabilidade e recarga sem internet.
+   const cdp=await context.newCDPSession(page);
+   try{report.pwa.installabilityErrors=(await cdp.send('Page.getInstallabilityErrors')).installabilityErrors;}catch(e){report.pwa.installabilityErrors=[{errorId:'cdp-error',message:e.message}];}
+   try{const m=await cdp.send('Page.getAppManifest');report.pwa.manifestErrors=m.errors;report.pwa.manifestUrl=m.url;}catch{}
+   const sw=await page.evaluate(async()=>{const reg=await navigator.serviceWorker?.ready;return {controlled:!!navigator.serviceWorker?.controller,scope:reg?.scope||null,active:reg?.active?.state||null,caches:await caches.keys()};}).catch(e=>({error:e.message}));
+   report.pwa.serviceWorker=sw;
+   if(!sw.controlled){await page.reload({waitUntil:'domcontentloaded'});await page.waitForTimeout(800);}
+   await context.setOffline(true);
+   try{await page.reload({waitUntil:'domcontentloaded',timeout:15000});await page.waitForSelector('#app :is(.layout,.welcome-learning)',{timeout:15000});report.pwa.offlineReload='ok';await audit(page,'17-offline-inicio',device);
+    await go(page,'aprender');await audit(page,'18-offline-aprender',device);}
+   catch(e){report.pwa.offlineReload='falhou: '+e.message.slice(0,200);await page.screenshot({path:path.join(OUT,`${device.name}--17-offline-falha.png`)}).catch(()=>{});}
+   await context.setOffline(false);
+  }
+ }catch(e){report.errors.push({device:device.name,kind:'harness',message:String(e.stack||e).slice(0,500)});await page.screenshot({path:path.join(OUT,`${device.name}--erro.png`)}).catch(()=>{});}
+ finally{await browser.close();}
+}
+
+for(const d of DEVICES)await runDevice(d);
+
+// Resumo legível.
+const lines=[`# Revisão de UI — ${report.date}`,'',`Base: ${BASE}`,'','## PWA',
+ `- Erros de instalabilidade: ${JSON.stringify(report.pwa.installabilityErrors||[])}`,
+ `- Erros do manifesto: ${JSON.stringify(report.pwa.manifestErrors||[])}`,
+ `- Service worker: ${JSON.stringify(report.pwa.serviceWorker||{})}`,
+ `- Recarga offline: ${report.pwa.offlineReload||'não testada'}`,'','## Telas'];
+const axeTotals={};
+for(const s of report.screens){
+ lines.push('',`### ${s.device} · ${s.label}`,`Foto: ${s.file} · tema ${s.theme} · h1: ${s.h1||'—'}`);
+ if(s.scrollWidth>s.viewport+1)lines.push(`- **Rolagem lateral**: ${s.scrollWidth}px em ${s.viewport}px. ${JSON.stringify(s.overflow)}`);
+ if(s.coveredByNav.length)lines.push(`- **Encoberto pela barra inferior**: ${JSON.stringify(s.coveredByNav)}`);
+ if(s.small.length)lines.push(`- Alvos < ${MIN_TARGET}px (${s.small.length}): ${s.small.slice(0,8).map(x=>`${x.el} "${x.name}" ${x.w}×${x.h}`).join('; ')}`);
+ for(const v of s.axe||[]){axeTotals[v.id]=(axeTotals[v.id]||0)+v.count;lines.push(`- axe ${v.impact} ${v.id} (${v.count}): ${v.help} → ${v.targets.slice(0,3).map(t=>t.target).join(' | ')}`);}
+}
+lines.push('','## Totais axe',...Object.entries(axeTotals).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`));
+lines.push('','## Erros do navegador',...(report.errors.length?report.errors.map(e=>`- ${e.device} ${e.kind}: ${e.message}`):['- nenhum']));
+fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(report,null,1));
+fs.writeFileSync(path.join(OUT,'report.md'),lines.join('\n')+'\n');
+console.log(lines.join('\n'));
+if(report.errors.some(e=>e.kind==='harness'))process.exitCode=1;
