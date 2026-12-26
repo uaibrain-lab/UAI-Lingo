@@ -3,7 +3,7 @@ import fs from 'node:fs';
 const levels=['a1','a2','b1','b2','c1','c2'];
 const types=new Set(['choice','type','speak','listen','order','match','read','dialogue']);
 const result={};
-for(const [course,expected] of [['en-pt-a1',{units:87,lessons:192,exercises:1783}],['fr-pt-a1',{units:64,lessons:192,exercises:1863}]]){
+for(const [course,expected] of [['en-pt-a1',{units:87,lessons:192,exercises:1783}],['fr-pt-a1',{units:64,lessons:192,exercises:2061}]]){
  const units=levels.flatMap(level=>JSON.parse(fs.readFileSync(new URL(`../content/${course}-${level}.json`,import.meta.url),'utf8')).units);
  const lessonIds=new Set(),questionIds=new Set(),typeCounts={};let lessons=0,exercises=0;
  for(const unit of units){

@@ -10,7 +10,7 @@ O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://gi
 - Pacotes gzip por nível, verificáveis por SHA-256, carregados sob demanda e reutilizáveis offline por Service Worker. Navegadores recentes com suporte a DecompressionStream; nenhuma instalação de aplicativo auxiliar ou API paga.
 - Diagnóstico com as questões originais, áudio mediante voz disponível no navegador, prática escrita, escuta, associações e progresso separado. Nem todas as unidades importadas têm questões independentes suficientes para superteste.
 - Inglês: diagnóstico com banco próprio de 72 questões (estrutura, uso natural, escuta e leitura, A1–C2), em modo rápido (9) ou completo (24); as questões mudam a cada tentativa e o resultado lista os erros com a lição de cada ponto.
-- Fala natural: as 108 lições do A1, A2 e B1 de inglês e as 45 do A1 de francês mostram como o ponto é dito no dia a dia (contrações, queda do *ne*, *on*, gírias marcadas por registro) e terminam com três exercícios dessas falas.
+- Fala natural: as 108 lições do A1, A2 e B1 de inglês e as 111 do A1, A2 e B1 de francês mostram como o ponto é dito no dia a dia (contrações, queda do *ne*, *on*, gírias marcadas por registro) e terminam com três exercícios dessas falas.
 - O protocolo de nuvem permanece o existente: sincronização automática enquanto dentro de seus limites conservadores; a expansão do teto de 500 sessões e 400 anotações é a próxima etapa de escalabilidade.
 - Código e conteúdo importado: [LICENSE](LICENSE), [NOTICE](NOTICE.md) e [especificação técnica](ROADMAP_IDIOMAS.md).
 - Rebuild: `npm run build:packs` (Node e Python 3, sem dependências pagas). Revalidação: `npm run check:packs` e `npm run test:immersion`.

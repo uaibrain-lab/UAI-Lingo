@@ -53,5 +53,5 @@ for(const id of expected){
 }
 assert.equal(practice,84);assert.equal(exam,48);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r2/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r3/);assert.match(sw,/en-pt-a1-a1\.json/);
 console.log(`PASS: ${expected.length} oficinas, ${practice} atividades, ${exam} questões independentes, 87/87 unidades com pelo menos duas aulas e compatibilidade do progresso.`);
