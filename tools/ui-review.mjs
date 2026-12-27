@@ -272,14 +272,15 @@ async function runKeyboard(){
  try{
   await page.goto(BASE,{waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:20000});
   await click(page,'[data-action="select-course"][data-id="en-pt-a1"]');await click(page,'[data-action="begin-zero"]');await go(page,'inicio');
-  await page.mouse.click(5,5);await page.evaluate(()=>{document.activeElement?.blur?.();window.scrollTo(0,0);});
-  for(let i=1;i<=14;i++){
+  // Recarrega para o Tab começar do topo da página, como na primeira visita.
+  await page.reload({waitUntil:'domcontentloaded'});await page.waitForSelector('#app .layout',{timeout:15000});
+  for(let i=1;i<=18;i++){
    await page.keyboard.press('Tab');await page.waitForTimeout(80);
    const f=await page.evaluate(()=>{const el=document.activeElement;if(!el||el===document.body)return null;const cs=getComputedStyle(el),r=el.getBoundingClientRect();
     const ring=(cs.outlineStyle!=='none'&&parseFloat(cs.outlineWidth)>0)||/rgb/.test(cs.boxShadow)&&cs.boxShadow!=='none';
     return {name:(el.getAttribute('aria-label')||el.textContent||'').replace(/\s+/g,' ').trim().slice(0,40),tag:el.tagName.toLowerCase(),ring,inView:r.top>=0&&r.bottom<=innerHeight};});
    stops.push(f);
-   if(i===1||i===4||i===10)await audit(page,`30-teclado-tab-${i}`,device);
+   if(i===1||i===2||i===17)await audit(page,`30-teclado-tab-${i}`,device);
   }
   // Exercício pelo teclado: número escolhe, Enter verifica.
   await go(page,'inicio');
