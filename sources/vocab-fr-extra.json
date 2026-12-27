@@ -5985,6 +5985,139 @@
 "Ânimo, é sexta!"
 ]
 ]
+},
+{
+"id": "x62",
+"level": "A1",
+"name": "Quando você não entende",
+"words": [
+[
+"Pardon, je n’ai pas compris.",
+"Desculpe, não entendi.",
+"",
+"Pardon, je n’ai pas compris. Vous pouvez répéter ?",
+"Desculpe, não entendi. Pode repetir?"
+],
+[
+"Ça veut dire quoi ?",
+"O que quer dizer?",
+"",
+"« Bouquin », ça veut dire quoi ?",
+"“Bouquin” quer dizer o quê?"
+],
+[
+"Comment on dit … en français ?",
+"Como se diz … em francês?",
+"",
+"Comment on dit « saudade » en français ?",
+"Como se diz “saudade” em francês?"
+],
+[
+"C’est-à-dire ?",
+"Como assim?",
+"",
+"C’est-à-dire ? Je ne comprends pas.",
+"Como assim? Não entendo."
+],
+[
+"Vous pouvez l’écrire ?",
+"Pode escrever?",
+"",
+"Pardon, vous pouvez l’écrire ?",
+"Desculpe, pode escrever?"
+],
+[
+"J’apprends le français.",
+"Estou aprendendo francês.",
+"",
+"Désolé, j’apprends encore le français.",
+"Desculpe, ainda estou aprendendo francês."
+],
+[
+"C’est correct ?",
+"Está certo?",
+"",
+"On dit « je suis allé ». C’est correct ?",
+"Diz-se “je suis allé”. Está certo?"
+],
+[
+"D’accord, j’ai compris.",
+"Certo, entendi.",
+"",
+"D’accord, j’ai compris, merci.",
+"Certo, entendi, obrigado."
+],
+[
+"Je ne suis pas sûr d’avoir compris.",
+"Não sei se entendi.",
+"",
+"Je ne suis pas sûr d’avoir bien compris.",
+"Não sei se entendi direito."
+],
+[
+"Vous avez un exemple ?",
+"Tem um exemplo?",
+"",
+"Vous avez un exemple, s’il vous plaît ?",
+"Tem um exemplo, por favor?"
+]
+]
+},
+{
+"id": "x63",
+"level": "B1",
+"name": "Muletas da fala (euh, bah, genre)",
+"words": [
+[
+"euh",
+"é… (hesitação)",
+"",
+"Euh… je ne sais pas.",
+"É… não sei."
+],
+[
+"bah",
+"ué, ah (óbvio)",
+"",
+"Bah oui, évidemment !",
+"Ué, claro, óbvio!"
+],
+[
+"ben",
+"bom, então",
+"",
+"Ben, on y va ?",
+"Bom, vamos?"
+],
+[
+"tu vois",
+"sabe",
+"",
+"C’est compliqué, tu vois ?",
+"É complicado, sabe?"
+],
+[
+"quoi",
+"sabe, né (no fim da frase)",
+"",
+"C’était nul, quoi.",
+"Foi ruim, sabe."
+],
+[
+"voilà",
+"é isso, pronto",
+"",
+"On prend le train, et voilà.",
+"A gente pega o trem, e pronto."
+],
+[
+"hein ?",
+"né? hein?",
+"",
+"Il fait froid, hein ?",
+"Está frio, né?"
+]
+]
 }
 ]
 }

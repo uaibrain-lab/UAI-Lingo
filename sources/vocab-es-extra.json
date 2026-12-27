@@ -7749,6 +7749,139 @@
 "Vai, se anima, é sexta."
 ]
 ]
+},
+{
+"id": "x84",
+"level": "A1",
+"name": "Quando você não entende",
+"words": [
+[
+"Perdona, no te he entendido.",
+"Desculpa, não te entendi.",
+"",
+"Perdona, no te he entendido. ¿Me lo repites?",
+"Desculpa, não te entendi. Pode repetir?"
+],
+[
+"¿Cómo se dice … en español?",
+"Como se diz … em espanhol?",
+"",
+"¿Cómo se dice “saudade” en español?",
+"Como se diz “saudade” em espanhol?"
+],
+[
+"¿Qué quieres decir?",
+"O que você quer dizer?",
+"",
+"¿Qué quieres decir con eso?",
+"O que você quer dizer com isso?"
+],
+[
+"¿Me lo puedes escribir?",
+"Pode escrever para mim?",
+"",
+"Perdona, ¿me lo puedes escribir?",
+"Desculpa, pode escrever para mim?"
+],
+[
+"Estoy aprendiendo español.",
+"Estou aprendendo espanhol.",
+"",
+"Perdona, todavía estoy aprendiendo español.",
+"Desculpa, ainda estou aprendendo espanhol."
+],
+[
+"¿Está bien dicho?",
+"Está certo assim?",
+"",
+"Digo “he ido”. ¿Está bien dicho?",
+"Digo “he ido”. Está certo assim?"
+],
+[
+"Vale, entendido.",
+"Beleza, entendi.",
+"",
+"Vale, entendido, gracias.",
+"Beleza, entendi, obrigado."
+],
+[
+"No lo pillo.",
+"Não saquei.",
+"",
+"Perdona, no lo pillo.",
+"Desculpa, não saquei."
+],
+[
+"¿Me pones un ejemplo?",
+"Me dá um exemplo?",
+"",
+"¿Me pones un ejemplo, por favor?",
+"Me dá um exemplo, por favor?"
+]
+]
+},
+{
+"id": "x85",
+"level": "B1",
+"name": "Muletas da fala (pues, o sea, en plan)",
+"words": [
+[
+"en plan",
+"tipo",
+"",
+"Estaba en plan muy raro.",
+"Ele estava tipo muito estranho."
+],
+[
+"es que…",
+"é que…",
+"",
+"Es que no tengo tiempo.",
+"É que não tenho tempo."
+],
+[
+"la verdad",
+"sinceramente",
+"",
+"La verdad, no me gusta.",
+"Sinceramente, não gosto."
+],
+[
+"vamos",
+"quer dizer, enfim",
+"",
+"Es caro, vamos, carísimo.",
+"É caro, quer dizer, caríssimo."
+],
+[
+"¿no?",
+"né?",
+"",
+"Hace frío, ¿no?",
+"Está frio, né?"
+],
+[
+"mira",
+"olha",
+"",
+"Mira, te lo explico.",
+"Olha, te explico."
+],
+[
+"oye",
+"ei, escuta",
+"",
+"Oye, ¿tienes un momento?",
+"Ei, você tem um minuto?"
+],
+[
+"eh…",
+"é… (hesitação)",
+"",
+"Eh… no me acuerdo.",
+"É… não lembro."
+]
+]
 }
 ]
 }

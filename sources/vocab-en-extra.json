@@ -6258,6 +6258,132 @@
 "Anima, é sexta!"
 ]
 ]
+},
+{
+"id": "x64",
+"level": "A1",
+"name": "Quando você não entende",
+"words": [
+[
+"Sorry, I didn’t catch that.",
+"Desculpa, não peguei.",
+"",
+"Sorry, I didn’t catch that. Can you repeat?",
+"Desculpa, não peguei. Pode repetir?"
+],
+[
+"How do you say … in English?",
+"Como se diz … em inglês?",
+"",
+"How do you say “saudade” in English?",
+"Como se diz “saudade” em inglês?"
+],
+[
+"How do you spell it?",
+"Como se escreve?",
+"",
+"Your name? How do you spell it?",
+"Seu nome? Como se escreve?"
+],
+[
+"What do you mean?",
+"Como assim?",
+"",
+"What do you mean, it’s closed?",
+"Como assim, está fechado?"
+],
+[
+"Can you write it down?",
+"Pode escrever?",
+"",
+"Sorry, can you write it down?",
+"Desculpa, pode anotar?"
+],
+[
+"I’m still learning English.",
+"Ainda estou aprendendo inglês.",
+"",
+"Sorry, I’m still learning English.",
+"Desculpa, ainda estou aprendendo inglês."
+],
+[
+"Is that right?",
+"Está certo?",
+"",
+"I say “I went”. Is that right?",
+"Eu digo “I went”. Está certo?"
+],
+[
+"Got it.",
+"Entendi.",
+"",
+"Okay, got it, thanks.",
+"Ok, entendi, valeu."
+],
+[
+"I don’t get it.",
+"Não entendi.",
+"",
+"Sorry, I don’t get it.",
+"Desculpa, não entendi."
+],
+[
+"Can you give me an example?",
+"Pode me dar um exemplo?",
+"",
+"Can you give me an example, please?",
+"Pode me dar um exemplo, por favor?"
+]
+]
+},
+{
+"id": "x65",
+"level": "B1",
+"name": "Muletas da fala (um, like, you know)",
+"words": [
+[
+"kind of / kinda",
+"meio que",
+"",
+"I’m kinda tired.",
+"Estou meio cansado."
+],
+[
+"well",
+"bom, bem",
+"",
+"Well, I don’t know.",
+"Bom, não sei."
+],
+[
+"so",
+"então",
+"",
+"So, what do you think?",
+"Então, o que você acha?"
+],
+[
+"or something",
+"ou algo assim",
+"",
+"Let’s get pizza or something.",
+"Vamos pedir pizza ou algo assim."
+],
+[
+"right?",
+"né?",
+"",
+"It’s cold today, right?",
+"Está frio hoje, né?"
+],
+[
+"um / uh",
+"é… (hesitação)",
+"",
+"Um, I’m not sure.",
+"É… não tenho certeza."
+]
+]
 }
 ]
 }
