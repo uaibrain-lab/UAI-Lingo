@@ -1862,6 +1862,202 @@
 "Só uma bagagem de mão é permitida."
 ]
 ]
+},
+{
+"id": "x16",
+"level": "A2",
+"name": "Telefone e compromissos",
+"words": [
+[
+"Allô ?",
+"Alô?",
+"",
+"Allô ? Oui, c’est moi.",
+"Alô? Sim, sou eu."
+],
+[
+"C’est de la part de qui ?",
+"Quem deseja falar?",
+"",
+"Ne quittez pas. C’est de la part de qui ?",
+"Aguarde. Quem deseja falar?"
+],
+[
+"Ne quittez pas.",
+"Aguarde na linha.",
+"",
+"Ne quittez pas, je vous la passe.",
+"Aguarde, vou passar para ela."
+],
+[
+"Ça coupe.",
+"A ligação está cortando.",
+"",
+"Je t’entends mal, ça coupe.",
+"Estou te ouvindo mal, está cortando."
+],
+[
+"Je te rappelle.",
+"Te ligo de volta.",
+"",
+"Je suis au volant, je te rappelle.",
+"Estou dirigindo, te ligo de volta."
+],
+[
+"laisser un message",
+"deixar recado",
+"",
+"Vous voulez laisser un message ?",
+"Quer deixar recado?"
+],
+[
+"la messagerie",
+"a caixa postal",
+"",
+"Je suis tombé sur sa messagerie.",
+"Caiu na caixa postal dele."
+],
+[
+"Tu es libre jeudi ?",
+"Você está livre na quinta?",
+"",
+"Tu es libre jeudi soir ?",
+"Você está livre quinta à noite?"
+],
+[
+"Ça te va ?",
+"Está bom para você?",
+"",
+"Dix heures, ça te va ?",
+"Dez horas, está bom para você?"
+],
+[
+"Je ne peux pas, désolé.",
+"Não posso, desculpa.",
+"",
+"Demain je ne peux pas, désolé.",
+"Amanhã não posso, desculpa."
+],
+[
+"annuler",
+"cancelar",
+"",
+"Je dois annuler mon rendez-vous.",
+"Preciso cancelar minha consulta."
+],
+[
+"confirmer",
+"confirmar",
+"",
+"J’appelle pour confirmer ma réservation.",
+"Estou ligando para confirmar minha reserva."
+],
+[
+"Envoie-moi un texto.",
+"Me manda uma mensagem.",
+"",
+"Envoie-moi un texto quand tu arrives.",
+"Me manda mensagem quando chegar."
+],
+[
+"un créneau",
+"um horário livre",
+"",
+"Vous avez un créneau mardi matin ?",
+"Tem um horário livre na terça de manhã?"
+]
+]
+},
+{
+"id": "x17",
+"level": "B1",
+"name": "Alugar e morar",
+"words": [
+[
+"le loyer",
+"o aluguel",
+"",
+"Le loyer est de 800 euros charges comprises.",
+"O aluguel é de 800 euros com despesas incluídas."
+],
+[
+"le propriétaire",
+"o proprietário",
+"",
+"J’ai appelé le propriétaire pour la fuite.",
+"Liguei para o proprietário por causa do vazamento."
+],
+[
+"le colocataire",
+"o colega de apartamento",
+"",
+"Mon colocataire fait la cuisine tous les soirs.",
+"Meu colega de apartamento cozinha toda noite."
+],
+[
+"la caution",
+"a caução",
+"",
+"Il faut payer un mois de caution.",
+"É preciso pagar um mês de caução."
+],
+[
+"le bail",
+"o contrato de aluguel",
+"",
+"J’ai signé le bail hier.",
+"Assinei o contrato de aluguel ontem."
+],
+[
+"les charges",
+"as despesas do condomínio e contas",
+"",
+"Les charges sont comprises ?",
+"As despesas estão incluídas?"
+],
+[
+"meublé",
+"mobiliado",
+"",
+"Je cherche un studio meublé.",
+"Procuro um estúdio mobiliado."
+],
+[
+"emménager",
+"se mudar (entrar)",
+"",
+"On emménage samedi.",
+"A gente se muda no sábado."
+],
+[
+"la visite",
+"a visita ao imóvel",
+"",
+"La visite est prévue à 18 heures.",
+"A visita está marcada para as 18h."
+],
+[
+"la fuite",
+"o vazamento",
+"",
+"Il y a une fuite dans la salle de bains.",
+"Tem um vazamento no banheiro."
+],
+[
+"le dossier de location",
+"a documentação para alugar",
+"",
+"Mon dossier de location est complet.",
+"Minha documentação para alugar está completa."
+],
+[
+"le garant",
+"o fiador",
+"",
+"Il me faut un garant pour louer.",
+"Preciso de um fiador para alugar."
+]
+]
 }
 ]
 }

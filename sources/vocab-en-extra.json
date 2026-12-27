@@ -2016,6 +2016,202 @@
 "Onde posso registrar bagagem extraviada?"
 ]
 ]
+},
+{
+"id": "x17",
+"level": "A2",
+"name": "Telefone e compromissos",
+"words": [
+[
+"Who’s calling?",
+"Quem fala?",
+"",
+"Hello, who’s calling, please?",
+"Alô, quem fala, por favor?"
+],
+[
+"Can I speak to…?",
+"Posso falar com…?",
+"",
+"Hi, can I speak to Dr. Silva?",
+"Oi, posso falar com o Dr. Silva?"
+],
+[
+"Hold on a second.",
+"Aguarde um segundo.",
+"",
+"Hold on a second, I’ll put you through.",
+"Aguarde um segundo, vou transferir."
+],
+[
+"You’re breaking up.",
+"A ligação está cortando.",
+"",
+"Sorry, you’re breaking up.",
+"Desculpa, a ligação está cortando."
+],
+[
+"I’ll call you back.",
+"Te ligo de volta.",
+"",
+"I’m driving, I’ll call you back.",
+"Estou dirigindo, te ligo de volta."
+],
+[
+"leave a message",
+"deixar recado",
+"",
+"Can I leave a message?",
+"Posso deixar um recado?"
+],
+[
+"make an appointment",
+"marcar uma consulta, um horário",
+"",
+"I’d like to make an appointment.",
+"Queria marcar um horário."
+],
+[
+"Are you free on…?",
+"Você está livre na…?",
+"",
+"Are you free on Thursday afternoon?",
+"Você está livre na quinta à tarde?"
+],
+[
+"Does … work for you?",
+"… está bom para você?",
+"",
+"Does ten o’clock work for you?",
+"Dez horas está bom para você?"
+],
+[
+"I’m afraid I can’t make it.",
+"Infelizmente não vou conseguir ir.",
+"",
+"I’m afraid I can’t make it tomorrow.",
+"Infelizmente não vou conseguir ir amanhã."
+],
+[
+"cancel",
+"cancelar",
+"",
+"I need to cancel my appointment.",
+"Preciso cancelar minha consulta."
+],
+[
+"text me",
+"me manda mensagem",
+"",
+"Text me when you get there.",
+"Me manda mensagem quando chegar."
+],
+[
+"voicemail",
+"caixa postal",
+"",
+"It went straight to voicemail.",
+"Caiu direto na caixa postal."
+],
+[
+"I’m calling to confirm…",
+"Estou ligando para confirmar…",
+"",
+"I’m calling to confirm my booking.",
+"Estou ligando para confirmar minha reserva."
+]
+]
+},
+{
+"id": "x18",
+"level": "B1",
+"name": "Alugar e morar",
+"words": [
+[
+"rent",
+"aluguel; alugar",
+"",
+"The rent is due on the first of the month.",
+"O aluguel vence no dia primeiro."
+],
+[
+"landlord",
+"proprietário (que aluga)",
+"",
+"I’ll call the landlord about the leak.",
+"Vou ligar para o proprietário por causa do vazamento."
+],
+[
+"flatmate / roommate",
+"colega de apartamento",
+"",
+"My roommate is never home.",
+"Meu colega de apartamento nunca está em casa."
+],
+[
+"deposit",
+"caução, depósito",
+"",
+"We paid a deposit of one month’s rent.",
+"Pagamos uma caução de um mês de aluguel."
+],
+[
+"lease",
+"contrato de aluguel",
+"",
+"The lease ends in July.",
+"O contrato de aluguel termina em julho."
+],
+[
+"bills included",
+"contas incluídas",
+"",
+"Is it bills included?",
+"As contas estão incluídas?"
+],
+[
+"furnished",
+"mobiliado",
+"",
+"It’s a furnished studio near campus.",
+"É um estúdio mobiliado perto do campus."
+],
+[
+"move in",
+"se mudar para (entrar)",
+"",
+"When can I move in?",
+"Quando posso me mudar?"
+],
+[
+"move out",
+"sair do imóvel",
+"",
+"We’re moving out next month.",
+"Vamos sair do apartamento no mês que vem."
+],
+[
+"viewing",
+"visita ao imóvel",
+"",
+"Can I book a viewing for Saturday?",
+"Posso marcar uma visita para sábado?"
+],
+[
+"leak",
+"vazamento",
+"",
+"There’s a leak under the sink.",
+"Tem um vazamento embaixo da pia."
+],
+[
+"noisy neighbours",
+"vizinhos barulhentos",
+"",
+"Our neighbours are really noisy.",
+"Nossos vizinhos são muito barulhentos."
+]
+]
 }
 ]
 }
