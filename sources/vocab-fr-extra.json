@@ -6342,6 +6342,293 @@
 "O museu fecha na terça."
 ]
 ]
+},
+{
+"id": "x67",
+"level": "C1",
+"name": "Trabalho na França: contratos e direitos",
+"words": [
+[
+"un CDI",
+"um contrato por tempo indeterminado",
+"",
+"Elle a enfin décroché un CDI.",
+"Ela finalmente conseguiu um contrato efetivo."
+],
+[
+"un CDD",
+"um contrato temporário",
+"",
+"C’est un CDD de six mois.",
+"É um contrato temporário de seis meses."
+],
+[
+"l’intérim",
+"o trabalho temporário por agência",
+"",
+"Il bosse en intérim depuis un an.",
+"Ele trabalha como temporário por agência há um ano."
+],
+[
+"les RTT",
+"as folgas compensatórias (redução de jornada)",
+"",
+"Il me reste deux jours de RTT.",
+"Ainda tenho dois dias de folga compensatória."
+],
+[
+"les tickets-restaurant",
+"o vale-refeição",
+"",
+"On a des tickets-restaurant de neuf euros.",
+"A gente tem vale-refeição de nove euros."
+],
+[
+"la fiche de paie",
+"o holerite",
+"",
+"Vérifie ta fiche de paie.",
+"Confira seu holerite."
+],
+[
+"poser sa démission",
+"entregar o pedido de demissão",
+"",
+"Elle a posé sa démission hier.",
+"Ela entregou o pedido de demissão ontem."
+],
+[
+"un licenciement",
+"uma demissão (pelo empregador)",
+"",
+"Le licenciement doit être justifié.",
+"A demissão precisa ser justificada."
+],
+[
+"le préavis",
+"o aviso prévio",
+"",
+"J’ai un mois de préavis.",
+"Tenho um mês de aviso prévio."
+],
+[
+"faire grève",
+"fazer greve",
+"",
+"Les cheminots font grève demain.",
+"Os ferroviários fazem greve amanhã."
+]
+]
+},
+{
+"id": "x68",
+"level": "C1",
+"name": "Debate público e mídia",
+"words": [
+[
+"un sondage",
+"uma pesquisa de opinião",
+"",
+"Selon un sondage récent…",
+"Segundo uma pesquisa recente…"
+],
+[
+"une manif",
+"uma manifestação (informal)",
+"",
+"Tu viens à la manif samedi ?",
+"Você vem à manifestação no sábado?"
+],
+[
+"le Premier ministre",
+"o primeiro-ministro",
+"",
+"Le Premier ministre s’exprimera ce soir.",
+"O primeiro-ministro vai falar hoje à noite."
+],
+[
+"une réforme",
+"uma reforma",
+"",
+"La réforme divise l’opinion.",
+"A reforma divide a opinião pública."
+],
+[
+"une tribune",
+"um artigo de opinião",
+"",
+"Elle a signé une tribune dans Le Monde.",
+"Ela assinou um artigo de opinião no Le Monde."
+],
+[
+"faire la une",
+"ser manchete",
+"",
+"L’affaire fait la une de tous les journaux.",
+"O caso é manchete em todos os jornais."
+],
+[
+"une polémique",
+"uma polêmica",
+"",
+"Sa déclaration a suscité une polémique.",
+"A declaração dele causou polêmica."
+],
+[
+"un porte-parole",
+"um porta-voz",
+"",
+"Le porte-parole a démenti.",
+"O porta-voz desmentiu."
+],
+[
+"dans l’opposition",
+"na oposição",
+"",
+"Le parti est désormais dans l’opposition.",
+"O partido agora está na oposição."
+]
+]
+},
+{
+"id": "x69",
+"level": "C2",
+"name": "Expressões idiomáticas com comida",
+"words": [
+[
+"raconter des salades",
+"contar lorota",
+"",
+"Arrête de me raconter des salades !",
+"Para de me contar lorota!"
+],
+[
+"avoir la frite",
+"estar a mil (cheio de energia)",
+"",
+"Aujourd’hui, j’ai la frite !",
+"Hoje estou a mil!"
+],
+[
+"les carottes sont cuites",
+"não tem mais jeito",
+"",
+"On a perdu, les carottes sont cuites.",
+"Perdemos, não tem mais jeito."
+],
+[
+"c’est du gâteau",
+"é moleza",
+"",
+"Ce test, c’est du gâteau.",
+"Essa prova é moleza."
+],
+[
+"occupe-toi de tes oignons",
+"cuida da sua vida",
+"",
+"Occupe-toi de tes oignons !",
+"Cuida da sua vida!"
+],
+[
+"en faire tout un fromage",
+"fazer tempestade em copo d’água",
+"",
+"Ce n’est rien, n’en fais pas tout un fromage.",
+"Não é nada, não faz tempestade em copo d’água."
+],
+[
+"ne pas être dans son assiette",
+"não estar muito bem",
+"",
+"Je ne suis pas dans mon assiette aujourd’hui.",
+"Hoje não estou muito bem."
+],
+[
+"avoir un cœur d’artichaut",
+"se apaixonar fácil",
+"",
+"Elle a un cœur d’artichaut.",
+"Ela se apaixona fácil."
+],
+[
+"ramener sa fraise",
+"se meter na conversa",
+"",
+"Personne ne t’a demandé de ramener ta fraise.",
+"Ninguém pediu para você se meter."
+]
+]
+},
+{
+"id": "x70",
+"level": "C2",
+"name": "Registro elevado: verbos e conectores",
+"words": [
+[
+"en l’occurrence",
+"no caso, nesse caso específico",
+"",
+"Le responsable, en l’occurrence le directeur, a refusé.",
+"O responsável, no caso o diretor, recusou."
+],
+[
+"force est de constater",
+"é forçoso reconhecer",
+"",
+"Force est de constater que rien n’a changé.",
+"É forçoso reconhecer que nada mudou."
+],
+[
+"il n’en demeure pas moins",
+"não deixa de ser verdade",
+"",
+"Il n’en demeure pas moins que le risque existe.",
+"Não deixa de ser verdade que o risco existe."
+],
+[
+"à l’aune de",
+"à luz de, pela medida de",
+"",
+"À l’aune de ces résultats, il faut revoir le plan.",
+"À luz desses resultados, é preciso rever o plano."
+],
+[
+"pallier",
+"remediar",
+"",
+"Pour pallier le manque de personnel…",
+"Para remediar a falta de pessoal…"
+],
+[
+"au demeurant",
+"aliás, de resto",
+"",
+"L’idée, au demeurant excellente, n’a pas été retenue.",
+"A ideia, aliás excelente, não foi aceita."
+],
+[
+"se targuer de",
+"gabar-se de",
+"",
+"Il se targue d’avoir tout prévu.",
+"Ele se gaba de ter previsto tudo."
+],
+[
+"nonobstant",
+"não obstante",
+"",
+"Nonobstant ces réserves, le projet avance.",
+"Não obstante essas ressalvas, o projeto avança."
+],
+[
+"a fortiori",
+"com mais razão ainda",
+"",
+"C’est difficile pour un adulte, a fortiori pour un enfant.",
+"É difícil para um adulto, com mais razão para uma criança."
+]
+]
 }
 ]
 }
