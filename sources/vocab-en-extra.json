@@ -6076,6 +6076,188 @@
 "Sou míope."
 ]
 ]
+},
+{
+"id": "x62",
+"level": "A2",
+"name": "Pedir desculpas e agradecer",
+"words": [
+[
+"Sorry I’m late.",
+"Desculpa o atraso.",
+"",
+"Sorry I’m late, the traffic was awful.",
+"Desculpa o atraso, o trânsito estava horrível."
+],
+[
+"My bad.",
+"Foi mal.",
+"",
+"Oops, my bad!",
+"Opa, foi mal!"
+],
+[
+"I didn’t mean to.",
+"Não foi por querer.",
+"",
+"Sorry, I didn’t mean to.",
+"Desculpa, não foi por querer."
+],
+[
+"No worries.",
+"Tranquilo. Sem problema.",
+"",
+"— Sorry! — No worries.",
+"— Desculpa! — Tranquilo."
+],
+[
+"Don’t worry about it.",
+"Não esquenta.",
+"",
+"Don’t worry about it, it happens.",
+"Não esquenta, acontece."
+],
+[
+"Thanks a lot.",
+"Muito obrigado.",
+"",
+"Thanks a lot for your help.",
+"Muito obrigado pela ajuda."
+],
+[
+"I really appreciate it.",
+"Agradeço de verdade.",
+"",
+"You came all this way? I really appreciate it.",
+"Você veio até aqui? Agradeço de verdade."
+],
+[
+"You’re welcome.",
+"De nada.",
+"",
+"— Thanks! — You’re welcome.",
+"— Valeu! — De nada."
+],
+[
+"Anytime.",
+"Quando precisar.",
+"",
+"— Thanks for the ride. — Anytime!",
+"— Valeu pela carona. — Quando precisar!"
+],
+[
+"I owe you one.",
+"Te devo essa.",
+"",
+"Thanks, I owe you one.",
+"Valeu, te devo essa."
+],
+[
+"Excuse me.",
+"Com licença.",
+"",
+"Excuse me, can I get past?",
+"Com licença, posso passar?"
+],
+[
+"Pardon?",
+"Como? (não ouvi)",
+"",
+"Pardon? Could you say that again?",
+"Como? Pode repetir?"
+]
+]
+},
+{
+"id": "x63",
+"level": "B1",
+"name": "Consolar e animar",
+"words": [
+[
+"I’m sorry to hear that.",
+"Sinto muito saber disso.",
+"",
+"I’m sorry to hear that, are you okay?",
+"Sinto muito saber disso, você está bem?"
+],
+[
+"That sucks.",
+"Que droga.",
+"",
+"You lost your job? That sucks.",
+"Você perdeu o emprego? Que droga."
+],
+[
+"Hang in there.",
+"Aguenta firme.",
+"",
+"Hang in there, it’ll get better.",
+"Aguenta firme, vai melhorar."
+],
+[
+"It’s not your fault.",
+"Não é culpa sua.",
+"",
+"Stop blaming yourself, it’s not your fault.",
+"Para de se culpar, não é culpa sua."
+],
+[
+"I’m here for you.",
+"Estou aqui para você.",
+"",
+"Call me anytime, I’m here for you.",
+"Me liga quando quiser, estou aqui para você."
+],
+[
+"You’ve got this!",
+"Você consegue!",
+"",
+"Big day tomorrow? You’ve got this!",
+"Dia importante amanhã? Você consegue!"
+],
+[
+"Good luck!",
+"Boa sorte!",
+"",
+"Good luck with the exam!",
+"Boa sorte na prova!"
+],
+[
+"Fingers crossed!",
+"Estou torcendo!",
+"",
+"Fingers crossed for the interview!",
+"Estou torcendo pela entrevista!"
+],
+[
+"Take care of yourself.",
+"Se cuida.",
+"",
+"Get some rest and take care of yourself.",
+"Descansa e se cuida."
+],
+[
+"My condolences.",
+"Meus pêsames.",
+"",
+"I heard about your grandfather. My condolences.",
+"Soube do seu avô. Meus pêsames."
+],
+[
+"I’m proud of you.",
+"Estou orgulhoso de você.",
+"",
+"You did it! I’m so proud of you.",
+"Você conseguiu! Estou muito orgulhoso de você."
+],
+[
+"Cheer up!",
+"Anima!",
+"",
+"Cheer up, it’s Friday!",
+"Anima, é sexta!"
+]
+]
 }
 ]
 }

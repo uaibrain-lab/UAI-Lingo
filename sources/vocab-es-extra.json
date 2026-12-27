@@ -7574,6 +7574,181 @@
 "Sou míope."
 ]
 ]
+},
+{
+"id": "x82",
+"level": "A2",
+"name": "Pedir desculpas e agradecer",
+"words": [
+[
+"Perdón por el retraso.",
+"Desculpa o atraso.",
+"",
+"Perdón por el retraso, había atasco.",
+"Desculpa o atraso, tinha trânsito."
+],
+[
+"Ay, perdona.",
+"Ai, foi mal.",
+"",
+"Ay, perdona, te he pisado.",
+"Ai, foi mal, pisei em você."
+],
+[
+"No lo he hecho a propósito.",
+"Não foi por querer.",
+"",
+"Lo siento, no lo he hecho a propósito.",
+"Desculpa, não foi por querer."
+],
+[
+"Mil gracias.",
+"Mil vezes obrigado.",
+"",
+"Mil gracias por tu ayuda.",
+"Mil vezes obrigado pela ajuda."
+],
+[
+"Qué amable.",
+"Que gentil.",
+"",
+"¿Me has guardado sitio? Qué amable.",
+"Você guardou lugar para mim? Que gentil."
+],
+[
+"De nada.",
+"De nada.",
+"",
+"— ¡Gracias! — De nada.",
+"— Obrigado! — De nada."
+],
+[
+"No hay de qué.",
+"Não há de quê.",
+"",
+"— Gracias, señora. — No hay de qué.",
+"— Obrigado, senhora. — Não há de quê."
+],
+[
+"Con mucho gusto.",
+"Com muito prazer.",
+"",
+"— ¿Me ayudas? — Con mucho gusto.",
+"— Me ajuda? — Com muito prazer."
+],
+[
+"Te debo una.",
+"Te devo essa.",
+"",
+"Gracias, te debo una.",
+"Valeu, te devo essa."
+],
+[
+"Con permiso.",
+"Com licença.",
+"",
+"Con permiso, ¿puedo pasar?",
+"Com licença, posso passar?"
+],
+[
+"¿Perdón?",
+"Como? (não ouvi)",
+"",
+"¿Perdón? ¿Me lo repites?",
+"Como? Pode repetir?"
+]
+]
+},
+{
+"id": "x83",
+"level": "B1",
+"name": "Consolar e animar",
+"words": [
+[
+"Lo siento mucho.",
+"Sinto muito.",
+"",
+"Lo siento mucho, de verdad.",
+"Sinto muito, de verdade."
+],
+[
+"¡Qué faena!",
+"Que droga!",
+"",
+"¿Te han cancelado el vuelo? ¡Qué faena!",
+"Cancelaram seu voo? Que droga!"
+],
+[
+"¡Ánimo!",
+"Força! Ânimo!",
+"",
+"¡Ánimo, que ya queda poco!",
+"Força, que falta pouco!"
+],
+[
+"No es culpa tuya.",
+"Não é culpa sua.",
+"",
+"Deja de culparte, no es culpa tuya.",
+"Para de se culpar, não é culpa sua."
+],
+[
+"Aquí estoy para lo que necesites.",
+"Estou aqui para o que precisar.",
+"",
+"Llámame, aquí estoy para lo que necesites.",
+"Me liga, estou aqui para o que precisar."
+],
+[
+"¡Tú puedes!",
+"Você consegue!",
+"",
+"¿Mañana es el examen? ¡Tú puedes!",
+"Amanhã é a prova? Você consegue!"
+],
+[
+"¡Suerte!",
+"Boa sorte!",
+"",
+"¡Mucha suerte en la entrevista!",
+"Boa sorte na entrevista!"
+],
+[
+"Crucemos los dedos.",
+"Vamos torcer.",
+"",
+"Crucemos los dedos para que salga bien.",
+"Vamos torcer para dar certo."
+],
+[
+"Cuídate.",
+"Se cuida.",
+"",
+"Descansa y cuídate mucho.",
+"Descansa e se cuida bastante."
+],
+[
+"Te acompaño en el sentimiento.",
+"Meus pêsames.",
+"",
+"Me he enterado de lo de tu abuelo. Te acompaño en el sentimiento.",
+"Soube do seu avô. Meus pêsames."
+],
+[
+"Estoy orgulloso de ti.",
+"Estou orgulhoso de você.",
+"",
+"¡Lo has conseguido! Estoy orgulloso de ti.",
+"Você conseguiu! Estou orgulhoso de você."
+],
+[
+"Venga, anímate.",
+"Vai, se anima.",
+"",
+"Venga, anímate, que es viernes.",
+"Vai, se anima, é sexta."
+]
+]
 }
 ]
 }

@@ -5803,6 +5803,188 @@
 "Sou míope."
 ]
 ]
+},
+{
+"id": "x60",
+"level": "A2",
+"name": "Pedir desculpas e agradecer",
+"words": [
+[
+"Désolé du retard.",
+"Desculpa o atraso.",
+"",
+"Désolé du retard, il y avait des bouchons.",
+"Desculpa o atraso, tinha trânsito."
+],
+[
+"Oups, pardon !",
+"Opa, foi mal!",
+"",
+"Oups, pardon, je t’ai marché sur le pied.",
+"Opa, foi mal, pisei no seu pé."
+],
+[
+"Je ne l’ai pas fait exprès.",
+"Não foi por querer.",
+"",
+"Pardon, je ne l’ai pas fait exprès.",
+"Desculpa, não foi por querer."
+],
+[
+"Ce n’est rien.",
+"Não foi nada.",
+"",
+"— Pardon ! — Ce n’est rien.",
+"— Desculpa! — Não foi nada."
+],
+[
+"Merci mille fois.",
+"Mil vezes obrigado.",
+"",
+"Merci mille fois pour ton aide.",
+"Mil vezes obrigado pela ajuda."
+],
+[
+"C’est très gentil.",
+"É muito gentil da sua parte.",
+"",
+"Tu m’as gardé une place ? C’est très gentil.",
+"Você guardou um lugar para mim? Que gentil."
+],
+[
+"Je vous en prie.",
+"De nada. (formal)",
+"",
+"— Merci, monsieur. — Je vous en prie.",
+"— Obrigado, senhor. — De nada."
+],
+[
+"De rien.",
+"De nada.",
+"",
+"— Merci ! — De rien.",
+"— Obrigado! — De nada."
+],
+[
+"Avec plaisir.",
+"Com prazer.",
+"",
+"— Tu peux m’aider ? — Avec plaisir.",
+"— Pode me ajudar? — Com prazer."
+],
+[
+"Je te revaudrai ça.",
+"Te devo essa.",
+"",
+"Merci, je te revaudrai ça.",
+"Valeu, te devo essa."
+],
+[
+"Excusez-moi.",
+"Com licença. Desculpe.",
+"",
+"Excusez-moi, je peux passer ?",
+"Com licença, posso passar?"
+],
+[
+"Pardon ?",
+"Como? (não ouvi)",
+"",
+"Pardon ? Vous pouvez répéter ?",
+"Como? Pode repetir?"
+]
+]
+},
+{
+"id": "x61",
+"level": "B1",
+"name": "Consolar e animar",
+"words": [
+[
+"Je suis désolé pour toi.",
+"Sinto muito por você.",
+"",
+"Je suis vraiment désolé pour toi.",
+"Sinto muito mesmo por você."
+],
+[
+"C’est nul.",
+"Que droga.",
+"",
+"Ton vol est annulé ? C’est nul.",
+"Seu voo foi cancelado? Que droga."
+],
+[
+"Courage !",
+"Força!",
+"",
+"Courage, ça va aller.",
+"Força, vai dar tudo certo."
+],
+[
+"Ce n’est pas ta faute.",
+"Não é culpa sua.",
+"",
+"Arrête, ce n’est pas ta faute.",
+"Para, não é culpa sua."
+],
+[
+"Je suis là si tu as besoin.",
+"Estou aqui se precisar.",
+"",
+"Appelle-moi, je suis là si tu as besoin.",
+"Me liga, estou aqui se precisar."
+],
+[
+"Tu vas y arriver !",
+"Você vai conseguir!",
+"",
+"Tu vas y arriver, j’en suis sûr.",
+"Você vai conseguir, tenho certeza."
+],
+[
+"Bonne chance !",
+"Boa sorte!",
+"",
+"Bonne chance pour l’examen !",
+"Boa sorte na prova!"
+],
+[
+"Je croise les doigts.",
+"Estou torcendo.",
+"",
+"Je croise les doigts pour toi.",
+"Estou torcendo por você."
+],
+[
+"Prends soin de toi.",
+"Se cuida.",
+"",
+"Repose-toi et prends soin de toi.",
+"Descansa e se cuida."
+],
+[
+"Toutes mes condoléances.",
+"Meus pêsames.",
+"",
+"J’ai appris pour ton grand-père. Toutes mes condoléances.",
+"Soube do seu avô. Meus pêsames."
+],
+[
+"Je suis fier de toi.",
+"Estou orgulhoso de você.",
+"",
+"Bravo, je suis fier de toi !",
+"Parabéns, estou orgulhoso de você!"
+],
+[
+"Haut les cœurs !",
+"Ânimo!",
+"",
+"Haut les cœurs, c’est vendredi !",
+"Ânimo, é sexta!"
+]
+]
 }
 ]
 }
