@@ -324,6 +324,13 @@ async function runTour(device,courseId,tag){
    const info=await page.evaluate(()=>({h1:(document.querySelector('#app h1')?.textContent||'').trim().slice(0,60),hash:location.hash,stuck:/Preparando|Carregando/.test(document.querySelector('#app')?.textContent||'')}));
    seen.push({route:r,...info});await audit(page,`60-${tag}-${r}`,device);}
   // Filtro que fica fora da tela no celular: escolher o último e conferir que ele continua à vista.
+  // Simulado do TCF no celular: abertura da parte, primeira questão escolhida e saída.
+  if(tag==='fr'||tag==='fr-claro'){await go(page,'tcf');await page.waitForTimeout(700);
+   if(await click(page,'[data-action="tcf-start"]')){await page.waitForTimeout(600);await audit(page,`62-${tag}-tcf-parte`,device);
+    if(await click(page,'[data-action="tcf-section"]')){await page.waitForTimeout(800);await audit(page,`62b-${tag}-tcf-questao`,device);
+     if(await click(page,'[data-action="tcf-pick"]')){await audit(page,`62c-${tag}-tcf-escolhida`,device);}
+     report.tcf=report.tcf||{};report.tcf[tag]=await page.evaluate(()=>({timer:/\d+:\d{2}/.test(document.querySelector('#app')?.textContent||''),next:!!document.querySelector('[data-action="tcf-next"]'),leave:!!document.querySelector('[data-action="tcf-leave"]')}));}
+    if(await click(page,'[data-action="tcf-leave"]')){await page.waitForTimeout(400);await audit(page,`62d-${tag}-tcf-sair`,device);await click(page,'[data-action="accept-confirm"]');}}}
   if(tag==='fr'){await go(page,'cultura');await page.waitForTimeout(600);const last=page.locator('[data-action="culture-kind"]').last();
    if(await last.count()){await last.click().catch(()=>{});await page.waitForTimeout(500);
     report.filterReveal=await page.evaluate(()=>{const row=document.querySelector('[aria-label="Filtrar tipo de conteúdo"]');const b=row?.querySelector('[aria-pressed="true"]');if(!row||!b)return null;const r=row.getBoundingClientRect(),q=b.getBoundingClientRect();return {scrolls:row.scrollWidth>row.clientWidth,visible:q.left>=r.left-1&&q.right<=r.right+1,label:b.textContent.trim()};});
@@ -467,6 +474,7 @@ lines.push('','## Desempenho (primeira tela)',...(report.perf||[]).map(p=>`- ${p
 lines.push('','## Revisão espaçada (+5 dias)',report.review?`- botão: ${(report.review.button||'nenhum').trim()} · primeira questão: ${report.review.kind||'-'} · concluída: ${report.review.finished?'sim':'não'}`:'- não rodou');
 lines.push('','## Outras telas',...Object.entries(report.tour||{}).flatMap(([k,v])=>v.map(x=>`- ${k} ${x.route}: ${x.hash} · ${x.h1||'(sem título)'}${x.stuck?' · AINDA CARREGANDO':''}`)));
 lines.push('','## Filtro escolhido à vista (celular)',`- ${JSON.stringify(report.filterReveal||'não rodou')}`);
+lines.push('','## Simulado TCF',`- ${JSON.stringify(report.tcf||'não rodou')}`);
 lines.push('','## Backup e restauração',`- ${JSON.stringify(report.backup||'não rodou')}`);
 lines.push('','## Plano ter, qui e sáb',`- ${JSON.stringify(report.planDays||{})} · calendário à vista: ${JSON.stringify(report.planScrolled||{})}`);
 lines.push('','## Botão Voltar do celular',...(report.back||[]).map(b=>`- ${b.label}: página ${b.current||'-'} · teoria ${b.theory?'aberta':'fechada'} · exercício ${b.run?'aberto':'fechado'} · confirmação ${b.confirm?'sim':'não'} · no app ${b.inApp?'sim':'NÃO'}`));
