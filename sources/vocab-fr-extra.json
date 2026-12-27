@@ -2933,6 +2933,167 @@
 "Estou guardando dinheiro para a viagem."
 ]
 ]
+},
+{
+"id": "x27",
+"level": "A2",
+"name": "Emergências e imprevistos",
+"words": [
+[
+"Appelez le 112 !",
+"Liguem para o 112!",
+"",
+"Appelez le 112, il ne respire plus !",
+"Liguem para o 112, ele não está respirando!"
+],
+[
+"J’ai perdu mon passeport.",
+"Perdi meu passaporte.",
+"",
+"J’ai perdu mon passeport, qu’est-ce que je fais ?",
+"Perdi meu passaporte, o que eu faço?"
+],
+[
+"On m’a volé mon portefeuille.",
+"Roubaram minha carteira.",
+"",
+"On m’a volé mon portefeuille dans le métro.",
+"Roubaram minha carteira no metrô."
+],
+[
+"le commissariat",
+"a delegacia",
+"",
+"Où est le commissariat le plus proche ?",
+"Onde fica a delegacia mais próxima?"
+],
+[
+"porter plainte",
+"prestar queixa",
+"",
+"Je voudrais porter plainte pour vol.",
+"Queria prestar queixa por roubo."
+],
+[
+"l’ambassade",
+"a embaixada",
+"",
+"Il faut contacter l’ambassade du Brésil.",
+"É preciso contatar a embaixada do Brasil."
+],
+[
+"Il y a eu un accident.",
+"Aconteceu um acidente.",
+"",
+"Il y a eu un accident sur l’autoroute.",
+"Aconteceu um acidente na autoestrada."
+],
+[
+"Il y a des blessés ?",
+"Tem feridos?",
+"",
+"Il y a des blessés ? Ça va ?",
+"Tem feridos? Vocês estão bem?"
+],
+[
+"J’ai raté mon vol.",
+"Perdi meu voo.",
+"",
+"J’ai raté mon vol, vous pouvez me trouver un autre ?",
+"Perdi meu voo, pode me arranjar outro?"
+],
+[
+"Au feu !",
+"Fogo!",
+"",
+"Au feu ! Tout le monde dehors !",
+"Fogo! Todo mundo pra fora!"
+]
+]
+},
+{
+"id": "x28",
+"level": "B1",
+"name": "Relacionamentos e encontros",
+"words": [
+[
+"draguer",
+"paquerar",
+"",
+"Il drague toutes les filles.",
+"Ele paquera todas as garotas."
+],
+[
+"sortir avec",
+"namorar, sair com",
+"",
+"Elle sort avec Lucas depuis un an.",
+"Ela namora o Lucas faz um ano."
+],
+[
+"avoir un rencard",
+"ter um encontro",
+"",
+"J’ai un rencard ce soir !",
+"Tenho um encontro hoje à noite!"
+],
+[
+"craquer pour",
+"se apaixonar por, ficar caído por",
+"",
+"J’ai complètement craqué pour lui.",
+"Fiquei totalmente caída por ele."
+],
+[
+"s’entendre bien avec",
+"se dar bem com",
+"",
+"Je m’entends bien avec ma sœur.",
+"Me dou bem com minha irmã."
+],
+[
+"se réconcilier",
+"fazer as pazes",
+"",
+"Ils se sont réconciliés.",
+"Eles fizeram as pazes."
+],
+[
+"rompre",
+"terminar (namoro)",
+"",
+"Ils ont rompu après trois ans.",
+"Terminaram depois de três anos."
+],
+[
+"se fiancer",
+"ficar noivo",
+"",
+"Mon frère vient de se fiancer !",
+"Meu irmão acabou de ficar noivo!"
+],
+[
+"s’installer ensemble",
+"ir morar junto",
+"",
+"On s’installe ensemble le mois prochain.",
+"A gente vai morar junto mês que vem."
+],
+[
+"un pote",
+"um amigo, um parça",
+"",
+"C’est un pote du lycée.",
+"É um amigo do colégio."
+],
+[
+"garder le contact",
+"manter contato",
+"",
+"On garde le contact, hein !",
+"Vamos manter contato, hein!"
+]
+]
 }
 ]
 }

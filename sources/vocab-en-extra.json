@@ -3157,6 +3157,146 @@
 "Estou juntando dinheiro para uma viagem."
 ]
 ]
+},
+{
+"id": "x28",
+"level": "A2",
+"name": "Emergências e imprevistos",
+"words": [
+[
+"Call 911.",
+"Ligue para o 911 (EUA).",
+"",
+"Call 911, he’s not breathing.",
+"Liga para o 911, ele não está respirando."
+],
+[
+"I’ve lost my passport.",
+"Perdi meu passaporte.",
+"",
+"I’ve lost my passport, what should I do?",
+"Perdi meu passaporte, o que eu faço?"
+],
+[
+"My wallet’s been stolen.",
+"Roubaram minha carteira.",
+"",
+"My wallet’s been stolen on the subway.",
+"Roubaram minha carteira no metrô."
+],
+[
+"the police station",
+"a delegacia",
+"",
+"Where’s the nearest police station?",
+"Onde fica a delegacia mais próxima?"
+],
+[
+"the embassy",
+"a embaixada",
+"",
+"Call the Brazilian embassy.",
+"Liga para a embaixada do Brasil."
+],
+[
+"There’s been an accident.",
+"Aconteceu um acidente.",
+"",
+"There’s been an accident on the highway.",
+"Aconteceu um acidente na rodovia."
+],
+[
+"Is anyone hurt?",
+"Alguém se machucou?",
+"",
+"Is anyone hurt? Are you okay?",
+"Alguém se machucou? Você está bem?"
+],
+[
+"I missed my flight.",
+"Perdi meu voo.",
+"",
+"I missed my flight, can you rebook me?",
+"Perdi meu voo, pode me remarcar?"
+],
+[
+"Fire!",
+"Fogo!",
+"",
+"Fire! Everybody out!",
+"Fogo! Todo mundo pra fora!"
+]
+]
+},
+{
+"id": "x29",
+"level": "B1",
+"name": "Relacionamentos e encontros",
+"words": [
+[
+"ask someone out",
+"chamar alguém para sair",
+"",
+"He finally asked her out.",
+"Ele finalmente chamou ela para sair."
+],
+[
+"go on a date",
+"sair num encontro",
+"",
+"We went on a date last Friday.",
+"A gente saiu na sexta passada."
+],
+[
+"have a crush on",
+"estar a fim de",
+"",
+"I think she has a crush on you.",
+"Acho que ela está a fim de você."
+],
+[
+"fall out with",
+"brigar e se afastar de",
+"",
+"He fell out with his best friend.",
+"Ele brigou com o melhor amigo."
+],
+[
+"break up",
+"terminar (namoro)",
+"",
+"They broke up after three years.",
+"Terminaram depois de três anos."
+],
+[
+"get engaged",
+"ficar noivo",
+"",
+"My brother just got engaged!",
+"Meu irmão acabou de ficar noivo!"
+],
+[
+"move in together",
+"morar junto",
+"",
+"We’re moving in together next month.",
+"A gente vai morar junto mês que vem."
+],
+[
+"ghost someone",
+"sumir sem dar satisfação",
+"",
+"He ghosted me after two dates.",
+"Ele sumiu depois de dois encontros."
+],
+[
+"a close friend",
+"um amigo próximo",
+"",
+"She’s a close friend from school.",
+"Ela é uma amiga próxima da escola."
+]
+]
 }
 ]
 }
