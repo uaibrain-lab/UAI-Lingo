@@ -18,8 +18,13 @@ assert.match(main.innerHTML,/No bar de tapas/,'conversa nova aparece na lista');
 const count=(main.innerHTML.match(/data-action="of-open"/g)||[]).length;assert.equal(count,42,`42 conversas na lista (${count})`);
 await act('of-level',{id:'C2'});assert.match(main.innerHTML,/Mediar um conflito/);assert.doesNotMatch(main.innerHTML,/No bar de tapas/);
 await act('of-open',{id:'x-bar'});assert.match(main.innerHTML,/Qué te pongo/);
+handlers.input({target:{dataset:{of:'answer'},value:'Una caña, por favor.'}});await act('of-compare');
+assert.match(main.innerHTML,/Como deseja continuar\?/);assert.match(main.innerHTML,/Sem mesa/);
+await act('of-path',{id:'alt'});await act('of-next');assert.match(main.innerHTML,/solo hay sitio en la barra/,'rumo alternativo muda a fala seguinte');
+await act('of-list');await act('of-open',{id:'x-bar'});await act('of-next');assert.match(main.innerHTML,/solo hay sitio en la barra/,'rumo salvo ao reabrir');
+{const d=JSON.parse(fs.readFileSync(new URL('content/oficinas/es.json',root),'utf8'));assert.equal(d.conversations.filter(c=>c.alt&&c.alt.turns.length===2).length,42);}
 await act('nav',{route:'escrever'});for(let i=0;i<150&&!/Um anúncio de quarto/.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(i%20===19)await act('nav',{route:'escrever'});}
 await act('of-level',{id:'todos'});
 assert.match(main.innerHTML,/Um anúncio de quarto/,'escrita nova aparece na lista');
 const wcount=(main.innerHTML.match(/data-action="of-open"/g)||[]).length;assert.equal(wcount,42,`42 propostas de escrita (${wcount})`);
-console.log('PASS: Conversar e Escrever no espanhol com 42 conversas e 42 escritas, filtro por nível e conversa nova aberta.');
+console.log('PASS: Conversar e Escrever no espanhol com 42 conversas (todas com rumo alternativo) e 42 escritas, filtro por nível e conversa nova aberta.');

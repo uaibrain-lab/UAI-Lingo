@@ -21,7 +21,7 @@ for(const lang of LANGS){
   return {...c.turns[i],line:said,...(saidReading&&{lineReading:saidReading}),answer,...(answerReading&&{answerReading}),keys:keys.split(';')};})}));
  // Conversas extras de um idioma só (sources/oficinas/<idioma>-extra.txt): @id | nível | título | situação | objetivo | parceiro | papel,
  // e três turnos: tarefa | dica | tradução da fala | tradução da resposta | fala | resposta | expressões (;).
- const extraWriting=[];
+ const extraWriting=[];const alts=new Map();
  const extraFile=new URL(`sources/oficinas/${lang}-extra.txt`,root);
  if(fs.existsSync(extraFile)){const lines=rows(fs.readFileSync(extraFile,'utf8'));
   for(let i=0;i<lines.length;i++){const l=lines[i];
@@ -29,10 +29,14 @@ for(const lang of LANGS){
    if(l[0]==='#'){const [id,level,title,genre,situation,task,plan,criteria,min,modelPt,model,keys]=fields(l.slice(1),12);
     if(extraWriting.some(w=>w.id===id)||tasks.some(t=>t.id===id))throw Error(`${lang}-extra: id repetido ${id}`);
     extraWriting.push({id,level,title,genre,situation,task,plan:plan.split(';'),criteria:criteria.split(';'),min:Number(min),modelPt,model,keys:keys.split(';')});continue;}
+   // Rumo alternativo: ~id | rótulo | descrição, e duas falas no formato dos turnos (substituem os turnos 2 e 3).
+   if(l[0]==='~'){const [id,label,description]=fields(l.slice(1),3);if(alts.has(id))throw Error(`${lang}-extra: rumo repetido ${id}`);
+    alts.set(id,{label,description,turns:lines.slice(i+1,i+3).map(x=>{const [task,tip,linePt,answerPt,line,answer,keys]=fields(x,7);return {task,tip,linePt,answerPt,line,answer,keys:keys.split(';')};})});i+=2;continue;}
    if(l[0]!=='@')throw Error(`${lang}-extra: linha inesperada: ${l.slice(0,60)}`);
    const [id,level,title,setting,objective,partner,role]=fields(l.slice(1),7);
    if(conversations.some(c=>c.id===id))throw Error(`${lang}-extra: id repetido ${id}`);
    conversations.push({id,level,title,setting,objective,partner,role,turns:lines.slice(i+1,i+4).map(x=>{const [task,tip,linePt,answerPt,line,answer,keys]=fields(x,7);return {task,tip,linePt,answerPt,line,answer,keys:keys.split(';')};})});i+=3;}
+  for(const [id,alt] of alts){const c=conversations.find(x=>x.id===id);if(!c)throw Error(`${lang}-extra: rumo sem conversa ${id}`);c.alt=alt;}
   const order=['A1','A2','B1','B2','C1','C2'];conversations.sort((a,b)=>order.indexOf(a.level)-order.indexOf(b.level));}
  const writing=tasks.map(t=>{const f=fields(get('#'+t.id,1)[0],east?3:2),[model,reading,keys]=east?f:[f[0],'',f[1]];return {...t,model,...(reading&&{modelReading:reading}),keys:keys.split(';')};});
  writing.push(...extraWriting);{const order=['A1','A2','B1','B2','C1','C2'];writing.sort((a,b)=>order.indexOf(a.level)-order.indexOf(b.level));}

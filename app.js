@@ -163,7 +163,7 @@ const falaHost={esc:v=>attributes(v),btn:(...a)=>btn(...a),render:()=>{if(page==
 let office=null;const hasOficinas=()=>['es','it','de','ru','ja','zh'].includes(realLang());
 const officeHost={esc:v=>attributes(v),btn:(...a)=>btn(...a),render:()=>{if(page==='conversar'||page==='escrever')render();},lang:()=>realLang(),writing:()=>state.writing||{},notify:(m,e)=>notify(m,e),
  speak:text=>{try{speak(text,course().locale,.88);}catch(e){notify(e.message,true);}},canDictate:()=>canRecognize(),dictate:(done,status)=>startRecognition(course().locale,alts=>done(alts[0]),status,()=>{}),
- save:(key,value)=>{state.writing={...(state.writing||{}),[key]:value};persist();}};
+ save:(key,value)=>{state.writing={...(state.writing||{}),[key]:value};persist();},confirm:(t,d,f)=>confirmBox(t,d,f)};
 document.addEventListener('input',event=>{if((page==='conversar'||page==='escrever')&&office)office.input(event.target);});
 function renderReal(){if(!hasReal())return `<section class="white-panel"><h1>Escuta real</h1><p>Este curso ainda não tem gravações.</p>${btn('nav','Ver idiomas','btn primary','data-route="cursos"')}</section>`;return real?real.render():'';}
 const charLang=()=>{const base=String(course().locale||'').toLowerCase().split(/[-_]/)[0];return base==='ja'||base==='zh'?base:null;};

@@ -16,10 +16,13 @@ const unit=lang=>lang==='ja'||lang==='zh'?'caracteres':'palavras';
 export function leave(){save(false);view={...view,id:null,step:0,shown:false};work=null;}
 export const screenId=()=>`of:${view.mode}:${view.id||'lista'}:${view.step}`;
 const pack=()=>packs.get(view.lang),list=()=>pack()?.[view.mode==='talk'?'conversations':'writing']||[],item=()=>list().find(x=>x.id===view.id);
+// Rumo alternativo (se a conversa tiver um): o interlocutor diz outra coisa nos turnos 2 e 3.
+export const turnsFor=(x,path)=>path==='alt'&&x?.alt?[x.turns[0],...x.alt.turns]:x.turns;
+const turns=x=>turnsFor(x,work?.path);
 function save(required){
  if(!work||!view.id||!host)return;
- const value=view.mode==='talk'?{v:1,a:work.answers,done:work.done}:{v:1,t:work.text,c:work.checks};
- const empty=view.mode==='talk'?!work.answers.some(Boolean):!work.text.trim()&&!work.checks.some(Boolean);
+ const value=view.mode==='talk'?{v:1,a:work.answers,done:work.done,...(work.path==='alt'?{p:'alt'}:{})}:{v:1,t:work.text,c:work.checks};
+ const empty=view.mode==='talk'?!work.answers.some(Boolean)&&work.path!=='alt':!work.text.trim()&&!work.checks.some(Boolean);
  const key=officeKey(view.lang,view.mode==='talk'?'c':'w',view.id),next=JSON.stringify(value),old=host.writing()[key];
  if((empty&&old===undefined)||old===next)return;
  if(required||!empty||old!==undefined)host.save(key,next);
@@ -27,7 +30,7 @@ function save(required){
 function open(id){
  view={...view,id,step:0,shown:false};const x=item();if(!x){view.id=null;return;}
  const saved=read(host.writing(),view.lang,view.mode==='talk'?'c':'w',id);
- work=view.mode==='talk'?{answers:x.turns.map((_,i)=>String(saved?.a?.[i]||'')),done:!!saved?.done}:{text:String(saved?.t||''),checks:x.criteria.map((_,i)=>!!saved?.c?.[i])};
+ work=view.mode==='talk'?{answers:x.turns.map((_,i)=>String(saved?.a?.[i]||'')),done:!!saved?.done,path:saved?.p==='alt'&&x.alt?'alt':'main'}:{text:String(saved?.t||''),checks:x.criteria.map((_,i)=>!!saved?.c?.[i])};
 }
 const reading=text=>text?`<small class="muted" style="display:block">${host.esc(text)}</small>`:'';
 const sample=(said,read,pt)=>`<p lang="${view.lang}">${host.esc(said)}</p>${reading(read)}<details><summary>Tradução</summary><p>${host.esc(pt)}</p></details>`;
@@ -41,15 +44,15 @@ function home(){
 function talkView(){
  const {esc,btn}=host,x=item(),lang=view.lang,back=btn('of-list','← Conversas','btn text');
  if(view.step>=x.turns.length)return `<div class="page-heading"><div>${back}<span class="eyebrow">${x.level} · CONVERSA CONCLUÍDA</span><h1>${esc(x.title)}</h1></div></div>
- ${x.turns.map((t,i)=>`<section class="white-panel"><p lang="${lang}"><strong>${esc(x.partner)}:</strong> ${esc(t.line)}</p><p lang="${lang}"><strong>Você:</strong> ${esc(work.answers[i]||'—')}</p><p class="muted">Exemplo: <span lang="${lang}">${esc(t.answer)}</span></p></section>`).join('')}
+ ${turns(x).map((t,i)=>`<section class="white-panel"><p lang="${lang}"><strong>${esc(x.partner)}:</strong> ${esc(t.line)}</p><p lang="${lang}"><strong>Você:</strong> ${esc(work.answers[i]||'—')}</p><p class="muted">Exemplo: <span lang="${lang}">${esc(t.answer)}</span></p></section>`).join('')}
  <div class="tcf-row">${btn('of-list','Escolher outra conversa','btn primary')}${btn('of-restart','Praticar de novo','btn secondary')}</div>`;
- const t=x.turns[view.step];
+ const t=turns(x)[view.step];
  return `<div class="page-heading"><div>${back}<span class="eyebrow">${x.level} · ${esc(x.setting.toUpperCase())} · FALA ${view.step+1} DE ${x.turns.length}</span><h1>${esc(x.title)}</h1><p>${esc(x.objective)} Você é: ${esc(x.role.toLowerCase())}.</p></div></div>
  <section class="white-panel"><p><strong>${esc(x.partner)}</strong></p><p lang="${lang}" style="font-size:1.25rem">${esc(t.line)}</p>${reading(t.lineReading)}<details><summary>Tradução</summary><p>${esc(t.linePt)}</p></details>${btn('of-hear','▶ Ouvir fala','btn secondary','data-id="line"')}<p class="muted small">Voz sintetizada do seu aparelho.</p></section>
  <section class="white-panel speaking-reply"><h2>Sua resposta</h2><p>${esc(t.task)}</p><details><summary>Preciso de uma dica</summary><p>${esc(t.tip)}</p></details>
  <label for="of-text" class="speaking-label">O que você diria?</label><textarea id="of-text" data-of="answer" lang="${lang}" rows="4" maxlength="600" style="width:100%">${esc(work.answers[view.step])}</textarea>
  <div class="tcf-row">${host.canDictate()?btn('of-dictate','🎙 Ditar','btn secondary'):''}${btn('of-compare','Comparar com um exemplo','btn primary')}</div><p id="of-status" class="muted small" role="status" aria-live="polite"></p></section>
- ${view.shown?`<section class="white-panel" id="of-model"><h2>Um jeito de responder</h2>${sample(t.answer,t.answerReading,t.answerPt)}${btn('of-hear','▶ Ouvir exemplo','btn secondary','data-id="answer"')}${work.answers[view.step].trim()?hints(work.answers[view.step],t.keys):'<p class="muted small">Tente escrever a sua resposta antes de copiar o exemplo.</p>'}${btn('of-next',view.step===x.turns.length-1?'Concluir conversa':'Próxima fala →','btn primary')}</section>`:''}`;}
+ ${view.shown?`<section class="white-panel" id="of-model"><h2>Um jeito de responder</h2>${sample(t.answer,t.answerReading,t.answerPt)}${btn('of-hear','▶ Ouvir exemplo','btn secondary','data-id="answer"')}${work.answers[view.step].trim()?hints(work.answers[view.step],t.keys):'<p class="muted small">Tente escrever a sua resposta antes de copiar o exemplo.</p>'}${view.step===0&&x.alt?`<div class="speaking-branch"><h3>Como deseja continuar?</h3><p>Escolha uma direção. Não há opção certa: a próxima fala será diferente.</p><div class="speaking-branch-options">${[['main','Seguir conversa original','Continue como antes.'],['alt',x.alt.label,x.alt.description]].map(([p,label,d])=>`<button type="button" data-action="of-path" data-id="${p}" aria-pressed="${work.path===p}" class="speaking-branch-option ${work.path===p?'selected':''}"><strong>${esc(label)}</strong><small>${esc(d)}</small></button>`).join('')}</div></div>`:''}${btn('of-next',view.step===x.turns.length-1?'Concluir conversa':'Próxima fala →','btn primary')}</section>`:''}`;}
 function writeView(){
  const {esc,btn}=host,x=item(),lang=view.lang,n=size(work.text,lang),min=goal(x,lang);
  return `<div class="page-heading"><div>${btn('of-list','← Propostas','btn text')}<span class="eyebrow">${x.level} · ${esc(x.genre.toUpperCase())}</span><h1>${esc(x.title)}</h1><p>${esc(x.situation)}</p></div></div>
@@ -72,10 +75,11 @@ export function action(name,el){
   case 'of-level':view.level=id;break;
   case 'of-open':open(id);break;
   case 'of-list':leave();break;
-  case 'of-hear':{const x=item();if(!x)return;const t=view.mode==='talk'?x.turns[view.step]:x;host.speak(t[id]);return;}
+  case 'of-hear':{const x=item();if(!x)return;const t=view.mode==='talk'?turns(x)[view.step]:x;host.speak(t[id]);return;}
   case 'of-dictate':{const step=view.step,current=view.id;status('Ouvindo…');host.dictate(said=>{const field=document.getElementById('of-text');if(!field||view.id!==current||view.step!==step)return;field.value=`${field.value.trim()} ${said}`.trim().slice(0,600);input(field);status('Confira o que foi transcrito. Isto não avalia a pronúncia.');},status);return;}
   case 'of-compare':view.shown=true;save(true);host.render();document.getElementById('of-model')?.scrollIntoView?.({block:'nearest'});return;
   case 'of-next':view.step++;view.shown=false;if(view.step>=item().turns.length&&work.answers.every(a=>a.trim()))work.done=true;save(true);break;
+  case 'of-path':{const x=item();if(!x?.alt||view.step!==0||!['main','alt'].includes(id)||work.path===id)return;const apply=()=>{work.path=id;work.answers=work.answers.map((a,i)=>i===0?a:'');work.done=false;save(true);host.render();host.notify('Direção alterada. Confira as próximas falas.');};if(work.answers.slice(1).some(a=>a.trim())&&host.confirm)host.confirm('Trocar o rumo desta conversa?','As respostas dos turnos seguintes serão apagadas porque o interlocutor dirá algo diferente. A primeira resposta será preservada.',apply);else apply();return;}
   case 'of-restart':view.step=0;view.shown=false;work.answers=work.answers.map(()=>'');break;
   case 'of-save':if(!work.text.trim()){host.notify('Escreva algo antes de salvar.',true);return;}view.shown=true;save(true);host.notify('Texto salvo.');host.render();document.getElementById('of-model')?.scrollIntoView?.({block:'nearest'});return;
   case 'of-check':work.checks[Number(id)]=!work.checks[Number(id)];save(true);el.classList.toggle('checked');el.setAttribute('aria-checked',String(work.checks[Number(id)]));el.firstElementChild.textContent=work.checks[Number(id)]?'☑':'□';return;
