@@ -161,12 +161,19 @@ async function runExtras(device){
   if(swFile&&fs.existsSync(swFile)){
    const original=fs.readFileSync(swFile,'utf8');
    try{
-    await go(page,'inicio');
+    // O aviso só aparece numa página já controlada pelo service worker (como no uso real).
+    await page.evaluate(()=>navigator.serviceWorker.ready).catch(()=>{});
+    await page.reload({waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000});
+    await page.waitForFunction(()=>!!navigator.serviceWorker.controller,null,{timeout:10000}).catch(()=>{});
     fs.writeFileSync(swFile,original+'\n// ui-review: versão simulada\n');
     await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg?.update();}).catch(()=>{});
     const banner=await page.waitForSelector('#update-banner',{timeout:20000}).then(()=>true).catch(()=>false);
     report.pwa.updateBanner=banner?'aparece':'não apareceu';
     await audit(page,'24-aviso-nova-versao',device);
+    if(banner){await Promise.all([page.waitForEvent('load',{timeout:15000}).catch(()=>{}),click(page,'#update-banner [data-action="pwa-update"]')]);
+     await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000}).catch(()=>{});
+     report.pwa.afterUpdate=await page.evaluate(async()=>({caches:await caches.keys(),banner:!!document.getElementById('update-banner')}));
+     await audit(page,'24b-depois-de-atualizar',device);}
    }finally{fs.writeFileSync(swFile,original);}
   }
  }catch(e){report.errors.push({device:device.name,kind:'harness',message:'extras: '+String(e.stack||e).slice(0,400)});}
@@ -248,7 +255,7 @@ const lines=[`# Revisão de UI — ${report.date}`,'',`Base: ${BASE}`,'','## PWA
  `- Erros do manifesto: ${JSON.stringify(report.pwa.manifestErrors||[])}`,
  `- Service worker: ${JSON.stringify(report.pwa.serviceWorker||{})}`,
  `- Recarga offline: ${report.pwa.offlineReload||'não testada'}`,
- `- Aviso de nova versão: ${report.pwa.updateBanner||'não testado'}`,'','## Telas'];
+ `- Aviso de nova versão: ${report.pwa.updateBanner||'não testado'}${report.pwa.afterUpdate?' · depois de atualizar: '+JSON.stringify(report.pwa.afterUpdate):''}`,'','## Telas'];
 const axeTotals={};
 for(const s of report.screens){
  lines.push('',`### ${s.device} · ${s.label}`,`Foto: ${s.file} · tema ${s.theme} · h1: ${s.h1||'—'}`);

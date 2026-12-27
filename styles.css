@@ -898,5 +898,5 @@ html:has(.run-wrap){scroll-padding-bottom:132px}
 .exam-correction span{opacity:1}
 .exam-correction>.eyebrow{display:block;margin-bottom:4px;color:var(--purple)}
 .exam-correction p>span:first-child{color:var(--muted)}
-.chr-chip{min-height:44px}
+.chr-chip{min-height:44px;min-width:44px}
 .tutor-chat:focus-visible{outline:3px solid #b4a2ff;outline-offset:2px}
