@@ -1007,4 +1007,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .speaking-filters::-webkit-scrollbar,.video-filters::-webkit-scrollbar{display:none}
 .speaking-filters>*,.video-filters>*{flex:0 0 auto}
 .speaking-filters{margin:18px 0 14px}.video-filters{margin:12px 0 14px}
+.speaking-filters .btn,.video-filters .btn{box-shadow:none}
 }
