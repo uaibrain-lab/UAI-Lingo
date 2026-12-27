@@ -960,3 +960,11 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .welcome .pill-intro{color:#fff;background:rgba(12,8,40,.32);border-color:rgba(255,255,255,.22)}
 /* Aviso passageiro (toast): fora de lições e provas, fica logo acima da barra inferior em vez de cobrir o título da página */
 @media(max-width:850px){body:has(#app .mobile-nav) #toast.toast{top:auto;bottom:calc(84px + env(safe-area-inset-bottom));box-shadow:0 8px 24px #0004}}
+/* UI/UX r19: telas baixas em pé (320×568, 360×640): objetivo, enunciado e alternativas mais compactos para as 4 caberem */
+@media(max-height:640px) and (orientation:portrait){
+ .run-main{padding-top:10px}
+ .lesson-context{padding:10px 14px;margin-bottom:12px;gap:3px}
+ .run-main h1{font-size:23px;margin:8px 0 14px;line-height:1.25}
+ .choice-grid{gap:8px}
+ .choice{min-height:50px;padding:10px 12px}
+}
