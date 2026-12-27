@@ -318,12 +318,13 @@ async function runKeyboard(){
 async function runTour(device,courseId,tag){
  const {context,page}=await freshContext(device);const seen=[];
  try{await click(page,`[data-action="select-course"][data-id="${courseId}"]`);await click(page,'[data-action="begin-zero"]');
+  if(device.scheme==='light'){await go(page,'ajustes');await page.selectOption('#theme-input','light').catch(()=>{});await click(page,'[data-action="save-settings"]');}
   for(const r of ['conversar','escrever','gramatica','cultura','videos','musicas','acervo','fontes','tcf','escuta','fala','estudio']){
    await go(page,r);await page.waitForTimeout(900);
    const info=await page.evaluate(()=>({h1:(document.querySelector('#app h1')?.textContent||'').trim().slice(0,60),hash:location.hash,stuck:/Preparando|Carregando/.test(document.querySelector('#app')?.textContent||'')}));
    seen.push({route:r,...info});await audit(page,`60-${tag}-${r}`,device);}
   // Filtro que fica fora da tela no celular: escolher o último e conferir que ele continua à vista.
-  if(courseId.startsWith('fr')){await go(page,'cultura');await page.waitForTimeout(600);const last=page.locator('[data-action="culture-kind"]').last();
+  if(tag==='fr'){await go(page,'cultura');await page.waitForTimeout(600);const last=page.locator('[data-action="culture-kind"]').last();
    if(await last.count()){await last.click().catch(()=>{});await page.waitForTimeout(500);
     report.filterReveal=await page.evaluate(()=>{const row=document.querySelector('[aria-label="Filtrar tipo de conteúdo"]');const b=row?.querySelector('[aria-pressed="true"]');if(!row||!b)return null;const r=row.getBoundingClientRect(),q=b.getBoundingClientRect();return {scrolls:row.scrollWidth>row.clientWidth,visible:q.left>=r.left-1&&q.right<=r.right+1,label:b.textContent.trim()};});
     await audit(page,`61-${tag}-filtro-escolhido`,device);}}
@@ -439,6 +440,7 @@ async function runDevice(device){
 for(const d of DEVICES)await runDevice(d);
 await runTour(DEVICES[0],'en-pt-a1','en');
 await runTour(DEVICES[0],'fr-pt-a1','fr');
+await runTour(DEVICES[1],'fr-pt-a1','fr-claro');
 await runBack(DEVICES[0]);
 await runExtras(DEVICES[0]);
 await runKeyboard();
