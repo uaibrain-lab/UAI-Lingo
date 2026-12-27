@@ -156,13 +156,19 @@ async function runExtras(device){
   await go(page,'tutor');await audit(page,'23-tutor',device);
   if(await click(page,'[data-action="tutor-guide"]'))await audit(page,'23b-tutor-resposta',device);
   // 5. Aviso de nova versão: serve um sw.js alterado e pede atualização.
-  await page.route('**/sw.js',async route=>{const r=await route.fetch();await route.fulfill({response:r,body:(await r.text())+'\n// ui-review: versão simulada\n'});});
-  await go(page,'inicio');
-  await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg?.update();}).catch(()=>{});
-  const banner=await page.waitForSelector('#update-banner',{timeout:15000}).then(()=>true).catch(()=>false);
-  report.pwa.updateBanner=banner?'aparece':'não apareceu';
-  await audit(page,'24-aviso-nova-versao',device);
-  await page.unroute('**/sw.js');
+  // A busca do sw.js pelo navegador não passa por page.route, então a cópia servida é alterada no disco e restaurada logo depois.
+  const swFile=process.env.UI_REVIEW_APP_DIR?path.join(process.env.UI_REVIEW_APP_DIR,'sw.js'):null;
+  if(swFile&&fs.existsSync(swFile)){
+   const original=fs.readFileSync(swFile,'utf8');
+   try{
+    await go(page,'inicio');
+    fs.writeFileSync(swFile,original+'\n// ui-review: versão simulada\n');
+    await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg?.update();}).catch(()=>{});
+    const banner=await page.waitForSelector('#update-banner',{timeout:20000}).then(()=>true).catch(()=>false);
+    report.pwa.updateBanner=banner?'aparece':'não apareceu';
+    await audit(page,'24-aviso-nova-versao',device);
+   }finally{fs.writeFileSync(swFile,original);}
+  }
  }catch(e){report.errors.push({device:device.name,kind:'harness',message:'extras: '+String(e.stack||e).slice(0,400)});}
  finally{await context.close();}
  // 6. Caracteres num curso com escrita própria (japonês, se houver).

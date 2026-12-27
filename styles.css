@@ -890,3 +890,13 @@ html:has(.run-wrap){scroll-padding-bottom:132px}
 @media(max-height:560px){.answer-input{min-height:84px;padding:14px 16px;font-size:17px}}
 .transcript-toggle{display:inline-flex;align-items:center;min-height:44px;margin:-12px 0 12px}
 .speak-target .btn{min-height:44px}
+/* UI/UX r3: resultado do diagnóstico no celular, correções legíveis, chips e conversa do tutor */
+.placement-results.placement-skills{grid-template-columns:repeat(auto-fit,minmax(min(100%,128px),1fr))}
+.placement-skills strong{font-size:15px;line-height:1.25;overflow-wrap:anywhere}
+.placement-results>div{min-width:0}
+/* A etiqueta "A2 · Leitura" ficava colada ao enunciado e apagada pela opacidade dos rótulos. */
+.exam-correction span{opacity:1}
+.exam-correction>.eyebrow{display:block;margin-bottom:4px;color:var(--purple)}
+.exam-correction p>span:first-child{color:var(--muted)}
+.chr-chip{min-height:44px}
+.tutor-chat:focus-visible{outline:3px solid #b4a2ff;outline-offset:2px}
