@@ -46,7 +46,7 @@ with sync_playwright() as p:
   click(page,'nav',route='acervo')
   expect(page.locator('#app')).to_contain_text('Ouça com atenção',timeout=20000)
   assert page.locator('[data-action="fr-listen-open"]').count()==24
-  assert page.locator('[data-action="fr-sound-open"]').count()==24
+  assert page.locator('[data-action="fr-sound-open"]').count()==36
   click(page,'fr-listen-open',id='tv5-angele-balance')
   expect(page.locator('#app')).to_contain_text('Imperativo e linguagem de posicionamento')
   expect(page.locator('#app')).to_contain_text('Contraste:')
@@ -133,6 +133,6 @@ with sync_playwright() as p:
   expect(page.locator('#app')).to_contain_text('Resposta correta')
   assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1')
   assert not errors,errors
-  print('PASS Chromium DOM francês 390px: acervo 24/24, filtros de tipo/nível, link seguro, salvamento, resposta, troca de idiomas, sem overflow.')
+  print('PASS Chromium DOM francês 390px: acervo 24/36, filtros de tipo/nível, link seguro, salvamento, resposta, troca de idiomas, sem overflow.')
  finally:
   browser.close()
