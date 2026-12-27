@@ -956,3 +956,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 #optional-status h1{font-size:22px;line-height:1.25;margin-bottom:8px}
 /* UI/UX r15: filtros de vídeos, músicas e Escuta real com alvo de toque de 44 px */
 .video-filters .btn{min-height:44px;min-width:44px}
+/* UI/UX r16: selo "HOJE · X DE 30 XP" legível sobre o gradiente do herói (antes cerca de 3:1) */
+.welcome .pill-intro{color:#fff;background:rgba(12,8,40,.32);border-color:rgba(255,255,255,.22)}
