@@ -1221,7 +1221,7 @@ async function performAction(action,el){
  if(action==='plan-save'){
   const current=course();
   state.settings=savePlan(current,state.settings,{version:1,startDate:isoDay(Date.now()),startUnit:current.units[recommendedIndex()]?.id,targetLevel:selectField('plan-target'),weeks:Number(selectField('plan-weeks')),days:parseInt(selectField('plan-days'),10),...(selectField('plan-days')==='3b'?{weekdays:[2,4,6]}:{}),minutes:Number(selectField('plan-minutes'))});
-  persist();await saveQueue;render();notify('Plano de estudos salvo.');return;
+  persist();await saveQueue;render();notify('Plano de estudos salvo.');document.querySelector?.('.study-plan-calendar')?.scrollIntoView?.({block:'start',behavior:globalThis.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches?'auto':'smooth'});return;
  }
 
  const id=el.dataset.id,route=el.dataset.route;
