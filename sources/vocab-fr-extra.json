@@ -3262,6 +3262,188 @@
 "É difícil fechar as contas."
 ]
 ]
+},
+{
+"id": "x31",
+"level": "B1",
+"name": "Cozinhar e receitas",
+"words": [
+[
+"émincer",
+"fatiar fininho",
+"",
+"Émincez les oignons.",
+"Fatie a cebola fininho."
+],
+[
+"éplucher",
+"descascar",
+"",
+"Épluche les pommes de terre.",
+"Descasca as batatas."
+],
+[
+"faire bouillir",
+"ferver",
+"",
+"Faites bouillir l’eau.",
+"Ferva a água."
+],
+[
+"faire revenir",
+"refogar",
+"",
+"Fais revenir l’ail dans l’huile.",
+"Refoga o alho no óleo."
+],
+[
+"faire cuire au four",
+"assar no forno",
+"",
+"Faites cuire au four vingt minutes.",
+"Asse no forno por vinte minutos."
+],
+[
+"remuer",
+"mexer",
+"",
+"Remue pour que ça n’attache pas.",
+"Mexe para não grudar."
+],
+[
+"une pincée de sel",
+"uma pitada de sal",
+"",
+"Ajoute une pincée de sel.",
+"Coloca uma pitada de sal."
+],
+[
+"préchauffer le four",
+"preaquecer o forno",
+"",
+"Préchauffez le four à 180 degrés.",
+"Preaqueça o forno a 180 graus."
+],
+[
+"les restes",
+"as sobras",
+"",
+"Ce soir, on mange les restes.",
+"Hoje à noite a gente come as sobras."
+],
+[
+"Ça a brûlé.",
+"Queimou.",
+"",
+"Oh non, le riz a brûlé !",
+"Ah não, o arroz queimou!"
+],
+[
+"assaisonner",
+"temperar",
+"",
+"Assaisonnez le poulet.",
+"Tempere o frango."
+],
+[
+"fait maison",
+"caseiro",
+"",
+"La sauce est faite maison.",
+"O molho é caseiro."
+]
+]
+},
+{
+"id": "x32",
+"level": "B1",
+"name": "Música, festas e balada",
+"words": [
+[
+"la programmation",
+"a programação",
+"",
+"La programmation du festival est géniale.",
+"A programação do festival está ótima."
+],
+[
+"un concert",
+"um show",
+"",
+"On va à un concert samedi.",
+"A gente vai a um show no sábado."
+],
+[
+"la piste de danse",
+"a pista de dança",
+"",
+"La piste était blindée.",
+"A pista estava lotada."
+],
+[
+"une boîte",
+"uma balada, uma boate",
+"",
+"On finit la soirée en boîte ?",
+"Terminamos a noite na balada?"
+],
+[
+"un son",
+"uma música, uma faixa",
+"",
+"Il est trop bien, ce son !",
+"Essa música é muito boa!"
+],
+[
+"ambiancer",
+"agitar a festa",
+"",
+"Le DJ a trop bien ambiancé.",
+"O DJ agitou demais a festa."
+],
+[
+"l’entrée",
+"a entrada (o ingresso)",
+"",
+"L’entrée est à quinze euros.",
+"A entrada é quinze euros."
+],
+[
+"être sur la liste",
+"estar na lista",
+"",
+"Tu es sur la liste ?",
+"Você está na lista?"
+],
+[
+"le videur",
+"o segurança da porta",
+"",
+"Le videur l’a recalé.",
+"O segurança barrou ele."
+],
+[
+"faire la fête jusqu’au bout de la nuit",
+"virar a noite na festa",
+"",
+"On a fait la fête jusqu’au bout de la nuit.",
+"A gente virou a noite na festa."
+],
+[
+"un after",
+"um after",
+"",
+"Il y a un after chez Léa.",
+"Tem after na casa da Léa."
+],
+[
+"avoir la gueule de bois",
+"estar de ressaca",
+"",
+"J’ai une de ces gueules de bois…",
+"Estou com uma ressaca…"
+]
+]
 }
 ]
 }

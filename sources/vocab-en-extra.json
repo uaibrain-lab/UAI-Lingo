@@ -3458,6 +3458,188 @@
 "O desemprego caiu no ano passado."
 ]
 ]
+},
+{
+"id": "x32",
+"level": "B1",
+"name": "Cozinhar e receitas",
+"words": [
+[
+"chop",
+"picar",
+"",
+"Chop the onions finely.",
+"Pica a cebola bem miudinho."
+],
+[
+"peel",
+"descascar",
+"",
+"Peel the potatoes first.",
+"Descasca as batatas primeiro."
+],
+[
+"boil",
+"ferver, cozinhar na água",
+"",
+"Boil the pasta for ten minutes.",
+"Cozinha a massa por dez minutos."
+],
+[
+"fry",
+"fritar",
+"",
+"Fry the garlic in olive oil.",
+"Frita o alho no azeite."
+],
+[
+"bake",
+"assar (no forno)",
+"",
+"I’m baking a cake for her birthday.",
+"Vou fazer um bolo para o aniversário dela."
+],
+[
+"stir",
+"mexer",
+"",
+"Keep stirring so it doesn’t stick.",
+"Fica mexendo para não grudar."
+],
+[
+"a pinch of salt",
+"uma pitada de sal",
+"",
+"Add a pinch of salt.",
+"Coloca uma pitada de sal."
+],
+[
+"preheat the oven",
+"preaquecer o forno",
+"",
+"Preheat the oven to 180 degrees.",
+"Preaquece o forno a 180 graus."
+],
+[
+"leftovers",
+"as sobras",
+"",
+"We’re having leftovers tonight.",
+"Hoje vamos comer as sobras."
+],
+[
+"It’s burnt.",
+"Queimou.",
+"",
+"Oh no, the rice is burnt!",
+"Ah não, o arroz queimou!"
+],
+[
+"season",
+"temperar",
+"",
+"Season the chicken with lemon.",
+"Tempera o frango com limão."
+],
+[
+"from scratch",
+"do zero, caseiro",
+"",
+"I made the sauce from scratch.",
+"Fiz o molho do zero."
+]
+]
+},
+{
+"id": "x33",
+"level": "B1",
+"name": "Música, festas e balada",
+"words": [
+[
+"the lineup",
+"a programação de artistas",
+"",
+"The festival lineup is amazing this year.",
+"A programação do festival está incrível este ano."
+],
+[
+"a gig",
+"um show (pequeno), uma apresentação",
+"",
+"She’s got a gig on Saturday.",
+"Ela tem um show no sábado."
+],
+[
+"the dance floor",
+"a pista",
+"",
+"The dance floor was packed.",
+"A pista estava lotada."
+],
+[
+"the DJ booth",
+"a cabine do DJ",
+"",
+"He was in the DJ booth all night.",
+"Ele ficou na cabine a noite toda."
+],
+[
+"drop the beat",
+"soltar a batida",
+"",
+"Wait for him to drop the beat!",
+"Espera ele soltar a batida!"
+],
+[
+"a banger",
+"uma música que bomba",
+"",
+"This track is an absolute banger.",
+"Essa faixa é um hit absurdo."
+],
+[
+"the cover charge",
+"a entrada (do lugar)",
+"",
+"Is there a cover charge?",
+"Tem que pagar entrada?"
+],
+[
+"the guest list",
+"a lista",
+"",
+"Are we on the guest list?",
+"A gente está na lista?"
+],
+[
+"a bouncer",
+"um segurança (da porta)",
+"",
+"The bouncer didn’t let him in.",
+"O segurança não deixou ele entrar."
+],
+[
+"party all night",
+"virar a noite na festa",
+"",
+"We partied all night.",
+"A gente virou a noite na festa."
+],
+[
+"an afterparty",
+"um after",
+"",
+"Is there an afterparty?",
+"Vai ter after?"
+],
+[
+"a hangover",
+"uma ressaca",
+"",
+"I have the worst hangover.",
+"Estou com uma ressaca horrível."
+]
+]
 }
 ]
 }

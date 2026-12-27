@@ -5201,6 +5201,188 @@
 "Pedi aumento ao chefe."
 ]
 ]
+},
+{
+"id": "x55",
+"level": "B1",
+"name": "Cozinhar e receitas",
+"words": [
+[
+"picar",
+"picar",
+"",
+"Pica la cebolla muy fina.",
+"Pica a cebola bem fininha."
+],
+[
+"pelar",
+"descascar",
+"",
+"Pela las patatas primero.",
+"Descasca as batatas primeiro."
+],
+[
+"hervir",
+"ferver",
+"",
+"Hierve la pasta diez minutos.",
+"Cozinha a massa por dez minutos."
+],
+[
+"freír",
+"fritar",
+"",
+"Fríe el ajo en aceite de oliva.",
+"Frita o alho no azeite."
+],
+[
+"al horno",
+"no forno",
+"",
+"Lo hacemos al horno.",
+"A gente faz no forno."
+],
+[
+"remover",
+"mexer",
+"",
+"Remueve para que no se pegue.",
+"Mexe para não grudar."
+],
+[
+"una pizca de sal",
+"uma pitada de sal",
+"",
+"Añade una pizca de sal.",
+"Coloca uma pitada de sal."
+],
+[
+"precalentar el horno",
+"preaquecer o forno",
+"",
+"Precalienta el horno a 180 grados.",
+"Preaquece o forno a 180 graus."
+],
+[
+"las sobras",
+"as sobras",
+"",
+"Esta noche cenamos las sobras.",
+"Hoje à noite comemos as sobras."
+],
+[
+"Se ha quemado.",
+"Queimou.",
+"",
+"¡Ay, se ha quemado el arroz!",
+"Ai, o arroz queimou!"
+],
+[
+"aliñar",
+"temperar (salada)",
+"",
+"Aliña la ensalada con aceite y vinagre.",
+"Tempera a salada com azeite e vinagre."
+],
+[
+"casero",
+"caseiro",
+"",
+"La salsa es casera.",
+"O molho é caseiro."
+]
+]
+},
+{
+"id": "x56",
+"level": "B1",
+"name": "Música, festas e balada",
+"words": [
+[
+"el cartel",
+"a programação (de um festival)",
+"",
+"El cartel del festival es brutal.",
+"A programação do festival está incrível."
+],
+[
+"el concierto",
+"o show",
+"",
+"Vamos a un concierto el sábado.",
+"Vamos a um show no sábado."
+],
+[
+"la pista",
+"a pista",
+"",
+"La pista estaba a tope.",
+"A pista estava lotada."
+],
+[
+"la discoteca",
+"a balada, a boate",
+"",
+"¿Acabamos en la discoteca?",
+"Terminamos na balada?"
+],
+[
+"un temazo",
+"uma música que bomba",
+"",
+"¡Esto es un temazo!",
+"Essa música é demais!"
+],
+[
+"pinchar (música)",
+"tocar como DJ",
+"",
+"Esta noche pincha en una sala de Madrid.",
+"Hoje à noite ele toca numa casa de Madri."
+],
+[
+"la entrada",
+"a entrada, o ingresso",
+"",
+"La entrada cuesta quince euros.",
+"A entrada custa quinze euros."
+],
+[
+"estar en lista",
+"estar na lista",
+"",
+"¿Estás en lista?",
+"Você está na lista?"
+],
+[
+"el portero",
+"o segurança da porta",
+"",
+"El portero no le dejó entrar.",
+"O segurança não deixou ele entrar."
+],
+[
+"salir de fiesta",
+"sair para a balada",
+"",
+"Salimos de fiesta hasta las seis.",
+"Ficamos na balada até as seis."
+],
+[
+"el after",
+"o after",
+"",
+"Hay after en casa de Lucía.",
+"Tem after na casa da Lúcia."
+],
+[
+"la resaca",
+"a ressaca",
+"",
+"Tengo una resaca horrible.",
+"Estou com uma ressaca horrível."
+]
+]
 }
 ]
 }
