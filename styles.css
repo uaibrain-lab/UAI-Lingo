@@ -953,3 +953,4 @@ body.is-offline .topbar{margin-top:calc(26px + env(safe-area-inset-top))}
 body.is-offline .run-wrap,body.is-offline .study-page{padding-top:calc(26px + env(safe-area-inset-top))}
 body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px + env(safe-area-inset-top))}
 .white-panel .load-error-actions{justify-content:flex-start}
+#optional-status h1{font-size:22px;line-height:1.25;margin-bottom:8px}

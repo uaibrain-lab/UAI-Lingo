@@ -198,6 +198,23 @@ async function runExtras(device){
   report.offlineLevel=await page.evaluate(()=>({toast:document.getElementById('toast')?.textContent||'',h1:document.querySelector('h1')?.textContent||''}));
  }catch(e){report.errors.push({device:device.name,kind:'harness',message:'offline-nivel: '+String(e.stack||e).slice(0,400)});}
  finally{await context.close();}}
+ // 8. Baixar o curso de francês em Ajustes e depois usar sem internet (nível B1 e Escuta real).
+ if(device.scheme==='dark'){({context,page}=await freshContext(device));
+ try{
+  await click(page,'[data-action="select-course"][data-id="fr-pt-a1"]');await click(page,'[data-action="begin-zero"]');
+  await page.evaluate(()=>navigator.serviceWorker.ready).catch(()=>{});await page.reload({waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000});
+  await go(page,'ajustes');
+  if(await click(page,'[data-action="offline-download"]')){
+   await page.waitForFunction(()=>/Pronto|Não foi possível/.test(document.getElementById('offline-status')?.textContent||''),null,{timeout:120000}).catch(()=>{});
+   report.offlineDownload=await page.evaluate(()=>document.getElementById('offline-status')?.textContent||'');
+   await audit(page,'28-curso-baixado',device);
+   await context.setOffline(true);
+   await go(page,'aprender');
+   if(await click(page,'[data-action="learn-level"][data-level="B1"]')){await page.waitForTimeout(800);await audit(page,'28b-offline-b1-baixado',device);}
+   await go(page,'escuta');await page.waitForTimeout(1500);await audit(page,'28c-offline-escuta-baixada',device);
+  }
+ }catch(e){report.errors.push({device:device.name,kind:'harness',message:'curso-baixado: '+String(e.stack||e).slice(0,400)});}
+ finally{await context.close();}}
  // 6. Caracteres num curso com escrita própria (japonês, se houver).
  ({context,page}=await freshContext(device));
  try{
@@ -286,6 +303,7 @@ for(const s of report.screens){
  if(s.small.length)lines.push(`- Alvos < ${MIN_TARGET}px (${s.small.length}): ${s.small.slice(0,8).map(x=>`${x.el} "${x.name}" ${x.w}×${x.h}`).join('; ')}`);
  for(const v of s.axe||[]){axeTotals[v.id]=(axeTotals[v.id]||0)+v.count;lines.push(`- axe ${v.impact} ${v.id} (${v.count}): ${v.help} → ${v.targets.slice(0,3).map(t=>t.target).join(' | ')}`);}
 }
+lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
 lines.push('','## Sem internet, nível não baixado',`- ${JSON.stringify(report.offlineLevel||{})}`);
 lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: campo ${k.fieldVisible?'visível':'**encoberto**'} · botão Verificar ${k.checkVisible?'visível':'abaixo (rolar)'}`));
 lines.push('','## Totais axe',...Object.entries(axeTotals).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`));
