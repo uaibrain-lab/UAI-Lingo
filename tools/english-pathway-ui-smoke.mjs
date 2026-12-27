@@ -6,7 +6,7 @@ import {ENGLISH_GRAMMAR_LINKS,ENGLISH_CULTURE_LINKS,englishGrammarStatus} from '
 import {grammarModules} from '../english-grammar.js';
 import {englishCultureModules} from '../english-culture.js';
 const ids=new Set(grammarModules.map(m=>m.id));
-assert.ok(Object.keys(ENGLISH_GRAMMAR_LINKS).length>=80);
+assert.ok(Object.keys(ENGLISH_GRAMMAR_LINKS).length>=185);assert.equal(new Set(Object.values(ENGLISH_GRAMMAR_LINKS).flat().map(m=>m.id)).size,grammarModules.length,'toda oficina ligada a uma lição');
 for(const list of Object.values(ENGLISH_GRAMMAR_LINKS))for(const m of list){assert.ok(ids.has(m.id),m.id);assert.equal(m.title,grammarModules.find(x=>x.id===m.id).title);}
 assert.equal(Object.keys(ENGLISH_CULTURE_LINKS).length,englishCultureModules.length);
 assert.equal(englishGrammarStatus('thereis',{'engrammar1:there-is:attempt':JSON.stringify({version:1,answers:[1,1,0]})})[0].status,'verificada');
