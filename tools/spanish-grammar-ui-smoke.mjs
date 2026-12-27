@@ -18,7 +18,7 @@ await act('nav',{route:'gramatica'});await until(/GRAMÁTICA DO ESPANHOL/,()=>ac
 assert.match(main.innerHTML,/GRAMÁTICA DO ESPANHOL/);assert.match(main.innerHTML,/Ser y estar: identidade e estado/);
 assert.equal((main.innerHTML.match(/data-action="grammar-open"/g)||[]).length,48);
 await act('grammar-open',{id:'muy-mucho'});assert.match(main.innerHTML,/lang="es"/);assert.match(main.innerHTML,/La comida está muy rica/);
-for(const [i,c] of [[0,1],[1,2],[2,1]])await act('grammar-choice',{index:String(i),choice:String(c)});
+for(const [i,c] of grammarModules.find(m=>m.id==='muy-mucho').questions.map((q,i)=>[i,q.answer]))await act('grammar-choice',{index:String(i),choice:String(c)});
 await act('grammar-grade');assert.match(main.innerHTML,/3 de 3 respostas corretas/);
 await act('grammar-back');
 const en=JSON.parse(storage.get('uaibrain-linguas-local'));en.settings.courseId='en-pt-a1';storage.set('uaibrain-linguas-local',JSON.stringify(en));

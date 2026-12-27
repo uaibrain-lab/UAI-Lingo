@@ -18,7 +18,7 @@ await act('nav',{route:'cultura'});await until(/INGLÊS · LÉXICO/,()=>act('nav
 assert.match(main.innerHTML,/INGLÊS · LÉXICO/);assert.match(main.innerHTML,/Gorjeta numa lanchonete americana/);
 assert.equal((main.innerHTML.match(/data-action="culture-open"/g)||[]).length,24);
 await act('culture-open',{id:'tipping-diner'});assert.match(main.innerHTML,/lang="en"/);assert.match(main.innerHTML,/Ouvir texto em inglês/);assert.match(main.innerHTML,/the tip is not included/);
-for(const [i,c] of [[0,1],[1,2],[2,1]])await act('culture-choice',{index:String(i),choice:String(c)});
+for(const [i,c] of englishCultureModules.find(m=>m.id==='tipping-diner').questions.map((q,i)=>[i,q.answer]))await act('culture-choice',{index:String(i),choice:String(c)});
 await act('culture-grade');assert.match(main.innerHTML,/3\/3 respostas corretas/);
 await act('culture-back');
 const fr=JSON.parse(storage.get('uaibrain-linguas-local'));fr.settings.courseId='fr-pt-a1';storage.set('uaibrain-linguas-local',JSON.stringify(fr));

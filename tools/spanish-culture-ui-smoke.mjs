@@ -18,7 +18,7 @@ await act('nav',{route:'cultura'});await until(/ESPANHOL · LÉXICO/,()=>act('na
 assert.match(main.innerHTML,/ESPANHOL · LÉXICO/);assert.match(main.innerHTML,/Tapas num bar de Granada/);
 assert.equal((main.innerHTML.match(/data-action="culture-open"/g)||[]).length,24);
 await act('culture-open',{id:'tapas-granada'});assert.match(main.innerHTML,/lang="es"/);assert.match(main.innerHTML,/Ouvir texto em espanhol/);assert.match(main.innerHTML,/dos tapas gratis/);
-for(const [i,c] of [[0,1],[1,1],[2,1]])await act('culture-choice',{index:String(i),choice:String(c)});
+for(const [i,c] of spanishCultureModules.find(m=>m.id==='tapas-granada').questions.map((q,i)=>[i,q.answer]))await act('culture-choice',{index:String(i),choice:String(c)});
 await act('culture-grade');assert.match(main.innerHTML,/3\/3 respostas corretas/);
 await act('culture-back');
 const fr=JSON.parse(storage.get('uaibrain-linguas-local'));fr.settings.courseId='fr-pt-a1';storage.set('uaibrain-linguas-local',JSON.stringify(fr));

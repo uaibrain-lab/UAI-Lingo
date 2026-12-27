@@ -18,7 +18,7 @@ await act('nav',{route:'gramatica'});await until(/GRAMÁTICA DO INGLÊS/,()=>act
 assert.match(main.innerHTML,/GRAMÁTICA DO INGLÊS/);assert.match(main.innerHTML,/To be: idade, estado e profissão/);
 assert.equal((main.innerHTML.match(/data-action="grammar-open"/g)||[]).length,84);
 await act('grammar-open',{id:'there-is'});assert.match(main.innerHTML,/lang="en"/);assert.match(main.innerHTML,/There’s a great café on the corner/);
-for(const [i,c] of [[0,1],[1,1],[2,0]])await act('grammar-choice',{index:String(i),choice:String(c)});
+for(const [i,c] of grammarModules.find(m=>m.id==='there-is').questions.map((q,i)=>[i,q.answer]))await act('grammar-choice',{index:String(i),choice:String(c)});
 await act('grammar-grade');assert.match(main.innerHTML,/3 de 3 respostas corretas/);
 await act('grammar-back');
 const fr=JSON.parse(storage.get('uaibrain-linguas-local'));fr.settings.courseId='fr-pt-a1';storage.set('uaibrain-linguas-local',JSON.stringify(fr));

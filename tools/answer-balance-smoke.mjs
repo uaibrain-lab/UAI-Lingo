@@ -1,0 +1,12 @@
+// A resposta certa não pode ficar quase sempre na mesma posição: o aluno perceberia o padrão
+// e acertaria sem ler. Vale para as oficinas de gramática e de cultura do inglês, do espanhol e do francês.
+import assert from 'node:assert/strict';
+const files=[['english-grammar.js','grammarModules'],['spanish-grammar.js','grammarModules'],['francais-grammaire.js','grammarModules'],['english-culture.js','englishCultureModules'],['spanish-culture.js','spanishCultureModules'],['francais-lexique-culture.js','frenchCultureModules']];
+for(const [file,name] of files){
+ const mods=(await import('../'+file))[name];const count=[0,0,0,0];let total=0;
+ for(const m of mods)for(const q of m.questions){count[q.answer]++;total++;}
+ const top=Math.max(...count)/total;
+ assert.ok(top<0.45,`${file}: ${Math.round(top*100)}% das respostas na mesma posição (${count.join('/')})`);
+ assert.ok(count.every(n=>n>0),`${file}: alguma posição nunca é a resposta (${count.join('/')})`);
+}
+console.log('PASS: respostas das oficinas distribuídas entre as quatro posições nos três idiomas.');
