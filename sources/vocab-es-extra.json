@@ -5649,6 +5649,188 @@
 "Já vou."
 ]
 ]
+},
+{
+"id": "x60",
+"level": "A2",
+"name": "Praia, trilha e natureza",
+"words": [
+[
+"hacer senderismo",
+"fazer trilha",
+"",
+"Hicimos senderismo en los Picos de Europa.",
+"Fizemos trilha nos Picos da Europa."
+],
+[
+"el sendero",
+"a trilha",
+"",
+"El sendero está cerrado.",
+"A trilha está fechada."
+],
+[
+"la crema solar",
+"o protetor solar",
+"",
+"¡Ponte crema solar!",
+"Passa protetor solar!"
+],
+[
+"quemarse",
+"se queimar (de sol)",
+"",
+"Me he quemado en la playa.",
+"Me queimei na praia."
+],
+[
+"las olas",
+"as ondas",
+"",
+"Hay olas enormes hoy.",
+"Tem ondas enormes hoje."
+],
+[
+"darse un baño",
+"dar um mergulho",
+"",
+"¿Nos damos un baño?",
+"Vamos dar um mergulho?"
+],
+[
+"las vistas",
+"a vista",
+"",
+"¡Qué vistas!",
+"Que vista!"
+],
+[
+"ir de acampada",
+"acampar",
+"",
+"Nos vamos de acampada el finde.",
+"Vamos acampar no fim de semana."
+],
+[
+"la cascada",
+"a cachoeira",
+"",
+"Hay una cascada al final del sendero.",
+"Tem uma cachoeira no fim da trilha."
+],
+[
+"el repelente",
+"o repelente",
+"",
+"Lleva repelente, hay mosquitos.",
+"Leva repelente, tem mosquito."
+],
+[
+"la puesta de sol",
+"o pôr do sol",
+"",
+"Vamos a ver la puesta de sol.",
+"Vamos ver o pôr do sol."
+],
+[
+"el socorrista",
+"o salva-vidas",
+"",
+"Nada cerca del socorrista.",
+"Nada perto do salva-vidas."
+]
+]
+},
+{
+"id": "x61",
+"level": "B1",
+"name": "Filmes, séries e livros",
+"words": [
+[
+"ver del tirón",
+"maratonar",
+"",
+"Me vi la temporada del tirón.",
+"Maratonei a temporada."
+],
+[
+"hacer spoiler",
+"dar spoiler",
+"",
+"¡No me hagas spoiler!",
+"Não me dá spoiler!"
+],
+[
+"la trama",
+"o enredo",
+"",
+"La trama es un poco liosa.",
+"O enredo é meio confuso."
+],
+[
+"el reparto",
+"o elenco",
+"",
+"El reparto es buenísimo.",
+"O elenco é ótimo."
+],
+[
+"un giro inesperado",
+"uma reviravolta",
+"",
+"¡Qué giro inesperado!",
+"Que reviravolta!"
+],
+[
+"la secuela",
+"a continuação",
+"",
+"Van a hacer una secuela.",
+"Vão fazer uma continuação."
+],
+[
+"basada en hechos reales",
+"baseada em fatos reais",
+"",
+"La peli está basada en hechos reales.",
+"O filme é baseado em fatos reais."
+],
+[
+"los subtítulos",
+"as legendas",
+"",
+"Pon los subtítulos.",
+"Põe as legendas."
+],
+[
+"en versión original",
+"no original",
+"",
+"Prefiero verla en versión original.",
+"Prefiro ver no original."
+],
+[
+"engancharse",
+"viciar (numa série)",
+"",
+"Me he enganchado a esta serie.",
+"Viciei nessa série."
+],
+[
+"sobrevalorado",
+"superestimado",
+"",
+"Sinceramente, está sobrevalorada.",
+"Sinceramente, é superestimada."
+],
+[
+"¿Qué me recomiendas?",
+"O que você me recomenda?",
+"",
+"¿Qué serie me recomiendas?",
+"Que série você me recomenda?"
+]
+]
 }
 ]
 }

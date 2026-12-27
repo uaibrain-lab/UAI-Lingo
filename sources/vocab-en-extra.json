@@ -3899,6 +3899,181 @@
 "Adoro a Nova Inglaterra no outono."
 ]
 ]
+},
+{
+"id": "x37",
+"level": "A2",
+"name": "Praia, trilha e natureza",
+"words": [
+[
+"go hiking",
+"fazer trilha",
+"",
+"We went hiking in the mountains.",
+"A gente fez trilha nas montanhas."
+],
+[
+"the trail",
+"a trilha",
+"",
+"The trail is closed after rain.",
+"A trilha fecha depois da chuva."
+],
+[
+"sunscreen",
+"protetor solar",
+"",
+"Don’t forget the sunscreen!",
+"Não esquece o protetor solar!"
+],
+[
+"get sunburnt",
+"se queimar de sol",
+"",
+"I got really sunburnt.",
+"Me queimei muito no sol."
+],
+[
+"the waves",
+"as ondas",
+"",
+"The waves are huge today.",
+"As ondas estão enormes hoje."
+],
+[
+"go for a swim",
+"dar um mergulho",
+"",
+"Let’s go for a swim.",
+"Vamos dar um mergulho."
+],
+[
+"the view",
+"a vista",
+"",
+"What a view!",
+"Que vista!"
+],
+[
+"go camping",
+"acampar",
+"",
+"We’re going camping this weekend.",
+"A gente vai acampar neste fim de semana."
+],
+[
+"a waterfall",
+"uma cachoeira",
+"",
+"There’s a waterfall at the end of the trail.",
+"Tem uma cachoeira no fim da trilha."
+],
+[
+"bug spray",
+"repelente",
+"",
+"Bring bug spray, there are mosquitoes.",
+"Leva repelente, tem mosquito."
+],
+[
+"the sunset",
+"o pôr do sol",
+"",
+"Let’s watch the sunset.",
+"Vamos ver o pôr do sol."
+],
+[
+"a lifeguard",
+"um salva-vidas",
+"",
+"Swim near the lifeguard.",
+"Nada perto do salva-vidas."
+]
+]
+},
+{
+"id": "x38",
+"level": "B1",
+"name": "Filmes, séries e livros",
+"words": [
+[
+"binge-watch",
+"maratonar",
+"",
+"We binge-watched the whole season.",
+"A gente maratonou a temporada inteira."
+],
+[
+"a spoiler",
+"um spoiler",
+"",
+"No spoilers, please!",
+"Sem spoiler, por favor!"
+],
+[
+"the plot",
+"o enredo",
+"",
+"The plot is really confusing.",
+"O enredo é bem confuso."
+],
+[
+"the cast",
+"o elenco",
+"",
+"The cast is amazing.",
+"O elenco é incrível."
+],
+[
+"a plot twist",
+"uma reviravolta",
+"",
+"I didn’t see that plot twist coming.",
+"Não esperava essa reviravolta."
+],
+[
+"a sequel",
+"uma continuação",
+"",
+"They’re making a sequel.",
+"Vão fazer uma continuação."
+],
+[
+"It’s based on a true story.",
+"É baseado em fatos reais.",
+"",
+"The film is based on a true story.",
+"O filme é baseado em fatos reais."
+],
+[
+"the subtitles",
+"as legendas",
+"",
+"Turn on the subtitles.",
+"Liga as legendas."
+],
+[
+"dubbed",
+"dublado",
+"",
+"I hate watching dubbed films.",
+"Odeio ver filme dublado."
+],
+[
+"a page-turner",
+"um livro que prende",
+"",
+"This book is a real page-turner.",
+"Esse livro prende demais."
+],
+[
+"overrated",
+"superestimado",
+"",
+"Honestly, it’s overrated.",
+"Sinceramente, é superestimado."
+]
+]
 }
 ]
 }

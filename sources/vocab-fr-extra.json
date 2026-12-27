@@ -3703,6 +3703,188 @@
 "Está chovendo, que chato."
 ]
 ]
+},
+{
+"id": "x36",
+"level": "A2",
+"name": "Praia, trilha e natureza",
+"words": [
+[
+"faire de la randonnée",
+"fazer trilha",
+"",
+"On a fait de la randonnée en montagne.",
+"Fizemos trilha na montanha."
+],
+[
+"le sentier",
+"a trilha",
+"",
+"Le sentier est fermé après la pluie.",
+"A trilha fecha depois da chuva."
+],
+[
+"la crème solaire",
+"o protetor solar",
+"",
+"N’oublie pas la crème solaire !",
+"Não esquece o protetor!"
+],
+[
+"prendre un coup de soleil",
+"se queimar de sol",
+"",
+"J’ai pris un énorme coup de soleil.",
+"Me queimei muito no sol."
+],
+[
+"les vagues",
+"as ondas",
+"",
+"Les vagues sont énormes aujourd’hui.",
+"As ondas estão enormes hoje."
+],
+[
+"se baigner",
+"entrar na água, nadar",
+"",
+"On va se baigner ?",
+"Vamos entrar na água?"
+],
+[
+"la vue",
+"a vista",
+"",
+"Quelle vue !",
+"Que vista!"
+],
+[
+"faire du camping",
+"acampar",
+"",
+"On fait du camping ce week-end.",
+"Vamos acampar neste fim de semana."
+],
+[
+"une cascade",
+"uma cachoeira",
+"",
+"Il y a une cascade au bout du sentier.",
+"Tem uma cachoeira no fim da trilha."
+],
+[
+"l’antimoustique",
+"o repelente",
+"",
+"Prends l’antimoustique !",
+"Leva o repelente!"
+],
+[
+"le coucher de soleil",
+"o pôr do sol",
+"",
+"On regarde le coucher de soleil ?",
+"Vamos ver o pôr do sol?"
+],
+[
+"le maître-nageur",
+"o salva-vidas",
+"",
+"Nage près du maître-nageur.",
+"Nada perto do salva-vidas."
+]
+]
+},
+{
+"id": "x37",
+"level": "B1",
+"name": "Filmes, séries e livros",
+"words": [
+[
+"regarder en boucle",
+"maratonar",
+"",
+"J’ai regardé toute la saison en boucle.",
+"Maratonei a temporada toda."
+],
+[
+"spoiler",
+"dar spoiler",
+"",
+"Ne me spoile pas !",
+"Não me dá spoiler!"
+],
+[
+"l’intrigue",
+"o enredo",
+"",
+"L’intrigue est un peu confuse.",
+"O enredo é meio confuso."
+],
+[
+"le casting",
+"o elenco",
+"",
+"Le casting est génial.",
+"O elenco é ótimo."
+],
+[
+"un rebondissement",
+"uma reviravolta",
+"",
+"Quel rebondissement !",
+"Que reviravolta!"
+],
+[
+"la suite",
+"a continuação",
+"",
+"Ils préparent la suite.",
+"Estão preparando a continuação."
+],
+[
+"tiré d’une histoire vraie",
+"baseado em fatos reais",
+"",
+"Le film est tiré d’une histoire vraie.",
+"O filme é baseado em fatos reais."
+],
+[
+"les sous-titres",
+"as legendas",
+"",
+"Mets les sous-titres.",
+"Põe as legendas."
+],
+[
+"en VO",
+"no original, legendado",
+"",
+"Je préfère voir les films en VO.",
+"Prefiro ver filme no original."
+],
+[
+"un bouquin",
+"um livro (informal)",
+"",
+"J’ai fini mon bouquin hier.",
+"Terminei meu livro ontem."
+],
+[
+"surcoté",
+"superestimado",
+"",
+"Franchement, c’est surcoté.",
+"Sinceramente, é superestimado."
+],
+[
+"Tu me conseilles quoi ?",
+"O que você me recomenda?",
+"",
+"Tu me conseilles quoi comme série ?",
+"Que série você me recomenda?"
+]
+]
 }
 ]
 }
