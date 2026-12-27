@@ -17,7 +17,7 @@ permissions:
   contents: write
 concurrency:
   group: ui-review-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   ui:
     runs-on: ubuntu-latest
