@@ -38,7 +38,7 @@ const check=(file,map,expectLessons)=>{
   const [choice,listen,speak]=nat;
   assert.equal(choice.type,'choice');assert.equal(new Set(choice.choices).size,4);assert.ok(choice.choices.includes(choice.answer));
   assert.equal(listen.type,'listen');assert.ok(listen.choices.includes(listen.answer));assert.equal(listen.speech,n.lines[1].source);
-  assert.equal(speak.type,'speak');assert.equal(speak.answer,n.lines[0].source);
+  assert.equal(speak.type,'speak');assert.equal(speak.answer,n.lines[0].source.split(' – ').at(-1));
   // Exercícios antigos continuam na frente e com os mesmos IDs.
   assert.equal(l.exercises.slice(-3).every(e=>e.natural),true);
   for(const e of l.exercises){assert.ok(!ids.has(e.id),e.id);ids.add(e.id);}
@@ -79,4 +79,12 @@ for(const map of [NATURAL_EN_A1,NATURAL_EN_A2,NATURAL_EN_B1,NATURAL_EN_B2,NATURA
  assert.equal(new Set([e.quiz.answer,...e.quiz.wrong]).size,4,`${id}: quiz sem repetição`);}
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(ls\)/);
+{const {speakNatural}=await import('../sources/natural-speech.js');
+ const q=speakNatural('x',{source:'What’s up? – Not much, you?',target:'E aí? – Nada de mais, e você?',note:'n'});
+ assert.equal(q.answer,'Not much, you?');assert.equal(q.speech,'What’s up?');assert.match(q.prompt,/Nada de mais, e você\?/);
+ const one=speakNatural('x',{source:'Coucou !',target:'Oi!',note:'n'});assert.equal(one.answer,'Coucou !');assert.ok(!one.speech);
+ for(const f of fs.readdirSync('content').filter(f=>/^(en|fr|es)-pt-a1-[a-c][12]\.json(\.gz)?$/.test(f))){
+  const d=JSON.parse(f.endsWith('.gz')?gunzipSync(fs.readFileSync('content/'+f)):fs.readFileSync('content/'+f,'utf8'));
+  for(const u of d.units)for(const l of u.lessons)for(const e of l.exercises)if(e.id?.endsWith('-nat3'))assert.ok(!e.answer.includes(' – '),`${e.id}: fala com duas vozes no microfone`);
+ }}
 console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 247 de espanhol (A1 a C2), com 1866 exercícios novos e títulos preservados.');

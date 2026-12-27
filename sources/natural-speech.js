@@ -5,6 +5,13 @@
 export const REGISTERS=['neutro','informal','gíria'];
 // exercises:false só acrescenta a seção (trilhas cujo número de exercícios é fixo).
 // listen:'text' faz a escuta pedir a frase ouvida, como nos cursos de imersão.
+// Uma fala com duas vozes (“pergunta – resposta”) vira uma resposta: a pessoa ouve a pergunta e
+// diz só a resposta, como faria numa conversa de verdade.
+export function speakNatural(id,line){
+ const src=line.source.split(' – '),tgt=line.target.split(' – ');
+ if(src.length===2&&tgt.length===2)return{id:`${id}-nat3`,type:'speak',prompt:`Alguém te pergunta “${src[0]}”. Responda do jeito que um nativo diria: “${tgt[1]}”`,speech:src[0],answer:src[1],tip:line.note,natural:true};
+ return{id:`${id}-nat3`,type:'speak',prompt:`Fale do jeito que um nativo diria: “${line.target}”`,answer:line.source,tip:line.note,natural:true};
+}
 export function applyNatural(units,map,{label='Como se fala de verdade',exercises=true,listen='meaning'}={}){
  const byId=new Map(units.flatMap(u=>u.lessons.map(l=>[l.id,l])));
  let applied=0;
@@ -19,7 +26,7 @@ export function applyNatural(units,map,{label='Como se fala de verdade',exercise
    {id:`${id}-nat1`,type:'choice',prompt:data.quiz.prompt,choices:[data.quiz.answer,...data.quiz.wrong],answer:data.quiz.answer,tip:data.quiz.tip,natural:true},
    listen==='text'?{id:`${id}-nat2`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha a frase que você ouviu.',speech:heard.source,choices:lines.map(x=>x.source),answer:heard.source,tip:`${heard.target} · ${heard.note}`,natural:true}
     :{id:`${id}-nat2`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha o que ela quer dizer.',speech:heard.source,choices:lines.map(x=>x.target),answer:heard.target,tip:heard.note,natural:true},
-   {id:`${id}-nat3`,type:'speak',prompt:`Fale do jeito que um nativo diria: “${lines[0].target}”`,answer:lines[0].source,tip:lines[0].note,natural:true}
+   speakNatural(id,lines[0])
   );
   applied++;
  }
