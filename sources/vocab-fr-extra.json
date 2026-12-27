@@ -4473,6 +4473,188 @@
 "Quem é a menina?"
 ]
 ]
+},
+{
+"id": "x45",
+"level": "A1",
+"name": "À, en ou au: cidades e países",
+"words": [
+[
+"à Paris",
+"em Paris (cidade: à)",
+"",
+"J’habite à Paris.",
+"Moro em Paris."
+],
+[
+"en France",
+"na França (país feminino: en)",
+"",
+"Je vis en France depuis un an.",
+"Moro na França há um ano."
+],
+[
+"au Brésil",
+"no Brasil (país masculino: au)",
+"",
+"Je suis né au Brésil.",
+"Nasci no Brasil."
+],
+[
+"aux États-Unis",
+"nos Estados Unidos (plural: aux)",
+"",
+"Elle travaille aux États-Unis.",
+"Ela trabalha nos Estados Unidos."
+],
+[
+"en Italie",
+"na Itália (começa por vogal: en)",
+"",
+"On part en Italie cet été.",
+"Vamos para a Itália neste verão."
+],
+[
+"au Canada",
+"no Canadá",
+"",
+"Mon frère habite au Canada.",
+"Meu irmão mora no Canadá."
+],
+[
+"au Portugal",
+"em Portugal",
+"",
+"On a des cousins au Portugal.",
+"Temos primos em Portugal."
+],
+[
+"de Belo Horizonte",
+"de Belo Horizonte (origem: de)",
+"",
+"Je viens de Belo Horizonte.",
+"Sou de Belo Horizonte."
+],
+[
+"du Brésil",
+"do Brasil (de + le)",
+"",
+"Il vient du Brésil.",
+"Ele vem do Brasil."
+],
+[
+"d’Espagne",
+"da Espanha (de + vogal)",
+"",
+"Elle revient d’Espagne.",
+"Ela está voltando da Espanha."
+],
+[
+"chez moi",
+"na minha casa",
+"",
+"On mange chez moi ce soir ?",
+"Vamos jantar na minha casa hoje?"
+],
+[
+"chez le médecin",
+"no médico",
+"",
+"J’ai rendez-vous chez le médecin.",
+"Tenho consulta no médico."
+]
+]
+},
+{
+"id": "x46",
+"level": "A2",
+"name": "C’est ou il est",
+"words": [
+[
+"C’est un ami.",
+"É um amigo. (c’est + artigo)",
+"",
+"Lucas ? C’est un ami de la fac.",
+"O Lucas? É um amigo da faculdade."
+],
+[
+"Il est médecin.",
+"Ele é médico. (profissão sem artigo)",
+"",
+"Mon père ? Il est médecin.",
+"Meu pai? Ele é médico."
+],
+[
+"C’est un bon médecin.",
+"É um bom médico.",
+"",
+"Va le voir, c’est un bon médecin.",
+"Vai lá, é um bom médico."
+],
+[
+"Il est brésilien.",
+"Ele é brasileiro.",
+"",
+"Il est brésilien, de Minas.",
+"Ele é brasileiro, de Minas."
+],
+[
+"C’est beau !",
+"Que lindo! (comentário geral)",
+"",
+"Regarde la mer, c’est beau !",
+"Olha o mar, que lindo!"
+],
+[
+"Elle est belle.",
+"Ela é bonita. (pessoa ou coisa)",
+"",
+"Ta veste, elle est belle !",
+"Sua jaqueta é bonita!"
+],
+[
+"C’est difficile de…",
+"É difícil… (ideia)",
+"",
+"C’est difficile de parler vite.",
+"É difícil falar rápido."
+],
+[
+"Il est tard.",
+"É tarde. (hora: il est)",
+"",
+"Il est tard, on y va ?",
+"É tarde, vamos?"
+],
+[
+"Il est trois heures.",
+"São três horas.",
+"",
+"Il est trois heures pile.",
+"São três horas em ponto."
+],
+[
+"C’est moi.",
+"Sou eu.",
+"",
+"— Qui est là ? — C’est moi !",
+"— Quem está aí? — Sou eu!"
+],
+[
+"C’est mardi.",
+"É terça.",
+"",
+"Aujourd’hui, c’est mardi.",
+"Hoje é terça."
+],
+[
+"C’est pas grave.",
+"Não tem problema.",
+"",
+"Tu as oublié ? C’est pas grave.",
+"Você esqueceu? Não tem problema."
+]
+]
 }
 ]
 }
