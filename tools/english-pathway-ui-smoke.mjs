@@ -32,4 +32,10 @@ await act('read-theory',{id:'food'});await until(/Gorjeta numa lanchonete americ
 assert.match(main.innerHTML,/Gorjeta numa lanchonete americana/);
 await act('lesson-culture-open',{id:'tipping-diner',lesson:'food'});await until(/the tip is not included/,()=>act('nav',{route:'cultura'}));
 assert.match(main.innerHTML,/Voltar à lição/);
-console.log('PASS: teoria das lições do inglês ligada a oficinas de gramática e de cultura, com ida e volta para a lição.');
+await act('read-theory',{id:'thisthat'});await until(/SONS DO INGLÊS/,()=>act('read-theory',{id:'thisthat'}));
+assert.match(main.innerHTML,/REFORÇO OPCIONAL · SONS DO INGLÊS/);assert.match(main.innerHTML,/TH sonoro: this, mother/);
+await act('lesson-sound-open',{id:'th-this',lesson:'thisthat'});await until(/OFICINA DE SONS · A1/,()=>act('nav',{route:'acervo'}));
+assert.match(main.innerHTML,/OFICINA DE SONS · A1/);assert.match(main.innerHTML,/Voltar à lição/);
+await act('sound-return-lesson');await until(/SONS DO INGLÊS/);assert.match(main.innerHTML,/REFORÇO OPCIONAL · SONS DO INGLÊS/);
+assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/english-sons-parcours\.js/);
+console.log('PASS: teoria das lições do inglês ligada a oficinas de gramática, de cultura e de sons, com ida e volta para a lição.');
