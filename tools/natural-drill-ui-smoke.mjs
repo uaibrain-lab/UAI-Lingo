@@ -20,5 +20,8 @@ await act('start-drill',{id:'nativo'});for(let i=0;i<100&&!/1\s*\/\s*6|Questão|
 const natural=['waswere','regularpast'].flatMap(id=>english.units.flatMap(u=>u.lessons).find(l=>l.id===id).exercises.filter(q=>q.natural));
 assert.equal(natural.length,6);
 const shown=natural.filter(q=>main.innerHTML.includes(q.prompt.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])))).length;
-assert.ok(shown>=1,'a primeira questão do treino é um exercício de fala natural');
-console.log('PASS: treino “Como se fala de verdade” liberado pelas lições estudadas e montado só com exercícios de fala natural.');
+assert.ok(shown>=1||/Monte a fala do jeito que um nativo diria/.test(main.innerHTML),'a primeira questão do treino é um exercício de fala natural');
+// As falas 3 e 4 da seção viram escuta e frase para montar só no treino.
+const lesson=english.units.flatMap(u=>u.lessons).find(l=>l.id==='waswere');
+if(lesson.natural?.lines?.length>=4){let seen=false;for(let k=0;k<12&&!seen;k++){await act('leave-run');await act('start-drill',{id:'nativo'});seen=/Monte a fala do jeito que um nativo diria/.test(main.innerHTML)||lesson.natural.lines.slice(2).some(x=>main.innerHTML.includes(x.source.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))));}assert.ok(seen,'as falas 3 e 4 aparecem no treino');}
+console.log('PASS: treino “Como se fala de verdade” liberado pelas lições estudadas e montado só com exercícios de fala natural, com as falas 3 e 4 em escuta e frase para montar.');
