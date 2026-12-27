@@ -1032,3 +1032,10 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .settings-body .btn+p,.settings-body .btn+.muted{margin-top:8px}
 /* r57: links "Abrir … ↗" das fontes externas com alvo de toque de 44 px. */
 .video-external a{display:inline-flex;align-items:center;min-height:44px}
+/* r58: simulado TCF com o celular deitado: o bloco "Escute" vira uma linha e sobra espaço para as alternativas. */
+@media(max-height:500px) and (orientation:landscape){
+.tcf-page .dialogue-panel{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:8px 14px;margin:6px 0 10px}
+.tcf-page .dialogue-panel>strong{margin:0}
+.tcf-page .dialogue-panel .btn{min-height:44px;padding-block:8px}
+.tcf-page .contextual-question{margin:6px 0 8px}
+}
