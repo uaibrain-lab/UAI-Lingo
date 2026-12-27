@@ -74,6 +74,8 @@ let soundReturnLessonId=null;
 let frListeningId=null,frSoundId=null,frSoundChoice=null,frMediaFilter='todos',frLibraryLevel='todos';
 let archiveKind='todos',archiveLevel='todos',archiveRegion='todos',archiveMode='todos',archiveDueOnly=false,activeArchiveId=null,archiveAnswers=[],archiveReviewIndices=null;
 const $=s=>document.querySelector(s);
+// Rolagem suave só para quem não pediu menos movimento no aparelho.
+const smooth=()=>globalThis.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches?'auto':'smooth';
 const plural=(n,one,many)=>`${n} ${Number(n)===1?one:many}`;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const attributes=x=>esc(x).replace(/`/g,'&#96;');
@@ -1707,7 +1709,7 @@ async function performAction(action,el){
  if(action==='placement-cancel'){placementPicker=false;render();return;}
  if(action==='placement-start'){await ensureAllBuiltInLevels(course().id);openExam('placement',0);return;}
  if(action==='placement-retry'){exam=null;placementPicker=true;render();return;}
- if(action==='jump-recommended'){visibleLevel=course().units[recommendedIndex()]?.level||'A1';render();requestAnimationFrame(()=>document.getElementById(`unit-${course().units[recommendedIndex()]?.id}`)?.scrollIntoView?.({behavior:'smooth',block:'start'}));return;}
+ if(action==='jump-recommended'){visibleLevel=course().units[recommendedIndex()]?.level||'A1';render();requestAnimationFrame(()=>document.getElementById(`unit-${course().units[recommendedIndex()]?.id}`)?.scrollIntoView?.({behavior:smooth(),block:'start'}));return;}
  if(action==='lesson-culture-open'&&(course().id==='fr-pt-a1'||hasEnglishExtras()||hasSpanishGrammar())){
   const lessonId=el.dataset.lesson,linked=hasEnglishExtras()?englishCultureForLesson(lessonId):hasSpanishGrammar()?spanishCultureForLesson(lessonId):cultureSummaryForLesson(lessonId);
   if(!linked||linked.id!==id||!lessons().some(l=>l.id===lessonId))return;
@@ -1744,13 +1746,13 @@ async function performAction(action,el){
  if(action==='exam-submit'){examSubmit();return;}
  if(action==='exam-previous'){examPrevious();return;}
  if(action==='exam-next-unit'){const upcoming=course().units[(exam?.unitIndex??-1)+1];if(upcoming)await ensureBuiltInLevel(course().id,upcoming.level);examNextUnit();return;}
- if(action==='finish-exam'){const placed=exam?.kind==='placement';visibleLevel=null;exam=null;go('aprender');if(placed)document.getElementById(`unit-${course().units[recommendedIndex()]?.id}`)?.scrollIntoView?.({behavior:'smooth',block:'start'});return;}
+ if(action==='finish-exam'){const placed=exam?.kind==='placement';visibleLevel=null;exam=null;go('aprender');if(placed)document.getElementById(`unit-${course().units[recommendedIndex()]?.id}`)?.scrollIntoView?.({behavior:smooth(),block:'start'});return;}
  if(action==='review-exam-theory'){const found=lessons().find(l=>l.id===id);if(found){exam=null;theoryLessonId=id;render();window.scrollTo(0,0);}return;}
  if(action==='retry-unit-test'){const idx=exam?.unitIndex??0;exam=null;openExam('skip',idx);return;}
  if(action==='clear-lesson-search'){learnQuery='';render();$('#lesson-search-input')?.focus();return;}
  if(action==='level-load-retry'){render();return;}
  if(action==='level-load-back'){visibleLevel=el.dataset.level;render();return;}
- if(action==='learn-level'){if(course().units.some(u=>u.level===el.dataset.level)){visibleLevel=el.dataset.level;render();document.querySelector('.level-selector')?.scrollIntoView?.({block:'start',behavior:'smooth'});}return;}
+ if(action==='learn-level'){if(course().units.some(u=>u.level===el.dataset.level)){visibleLevel=el.dataset.level;render();document.querySelector('.level-selector')?.scrollIntoView?.({block:'start',behavior:smooth()});}return;}
  if(action==='goto-char'){const id=el.dataset.id;theoryLessonId=null;moreOpen=false;await loadOptional('caracteres');if(charLab)await charLab.action('chr-open',{dataset:{id}},charHost);go('caracteres');return;}
  if(action==='theory-mode'){lsSet('uai-theory-mode',el.dataset.id);render();return;}
  if(action==='nudge-dismiss'){const key=el.dataset.key;lsSet(key,el.dataset.value||todayKey());render();return;}
