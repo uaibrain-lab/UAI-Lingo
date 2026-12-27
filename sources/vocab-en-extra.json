@@ -5894,6 +5894,188 @@
 "Não sinto nenhuma falta do trânsito para o trabalho."
 ]
 ]
+},
+{
+"id": "x60",
+"level": "B1",
+"name": "Futebol e torcida",
+"words": [
+[
+"Who do you support?",
+"Para que time você torce?",
+"",
+"Who do you support, Arsenal or Spurs?",
+"Você torce para o Arsenal ou o Spurs?"
+],
+[
+"score a goal",
+"fazer um gol",
+"",
+"He scored a goal in the last minute.",
+"Ele fez um gol no último minuto."
+],
+[
+"a penalty",
+"um pênalti",
+"",
+"The ref gave a penalty.",
+"O juiz deu pênalti."
+],
+[
+"the ref",
+"o juiz",
+"",
+"The ref is blind!",
+"O juiz está cego!"
+],
+[
+"a draw / They drew.",
+"um empate / Empataram.",
+"",
+"They drew one all.",
+"Empataram em um a um."
+],
+[
+"extra time",
+"a prorrogação",
+"",
+"The game went to extra time.",
+"O jogo foi para a prorrogação."
+],
+[
+"a penalty shootout",
+"a disputa de pênaltis",
+"",
+"They lost on penalties.",
+"Perderam nos pênaltis."
+],
+[
+"offside",
+"impedimento",
+"",
+"The goal was offside.",
+"O gol foi impedido."
+],
+[
+"a yellow card",
+"um cartão amarelo",
+"",
+"He got a yellow card.",
+"Ele levou cartão amarelo."
+],
+[
+"the league",
+"o campeonato",
+"",
+"They’re top of the league.",
+"Estão em primeiro no campeonato."
+],
+[
+"soccer (US) / football (UK)",
+"futebol",
+"",
+"In the US they call it soccer.",
+"Nos EUA chamam de soccer."
+],
+[
+"What a save!",
+"Que defesa!",
+"",
+"What a save by the keeper!",
+"Que defesa do goleiro!"
+]
+]
+},
+{
+"id": "x61",
+"level": "A2",
+"name": "Dentista e oftalmologista",
+"words": [
+[
+"a toothache",
+"uma dor de dente",
+"",
+"I’ve got a terrible toothache.",
+"Estou com uma dor de dente horrível."
+],
+[
+"a filling",
+"uma obturação",
+"",
+"I need a filling.",
+"Preciso fazer uma obturação."
+],
+[
+"a cleaning",
+"uma limpeza",
+"",
+"I’m due for a cleaning.",
+"Está na hora da limpeza."
+],
+[
+"floss",
+"passar fio dental",
+"",
+"Do you floss every day?",
+"Você passa fio dental todo dia?"
+],
+[
+"My gums are bleeding.",
+"Minha gengiva está sangrando.",
+"",
+"My gums are bleeding when I brush.",
+"Minha gengiva sangra quando escovo."
+],
+[
+"a root canal",
+"um tratamento de canal",
+"",
+"I had a root canal last week.",
+"Fiz um canal semana passada."
+],
+[
+"braces",
+"aparelho nos dentes",
+"",
+"She wears braces.",
+"Ela usa aparelho."
+],
+[
+"glasses",
+"óculos",
+"",
+"I need new glasses.",
+"Preciso de óculos novos."
+],
+[
+"contact lenses",
+"lentes de contato",
+"",
+"I wear contact lenses.",
+"Uso lentes de contato."
+],
+[
+"an eye test",
+"um exame de vista",
+"",
+"I have an eye test on Friday.",
+"Tenho exame de vista na sexta."
+],
+[
+"blurry",
+"embaçado",
+"",
+"Everything looks blurry.",
+"Está tudo embaçado."
+],
+[
+"nearsighted",
+"míope",
+"",
+"I’m nearsighted.",
+"Sou míope."
+]
+]
 }
 ]
 }

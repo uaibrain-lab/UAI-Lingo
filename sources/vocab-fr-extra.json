@@ -5621,6 +5621,188 @@
 "Passo duas horas por dia no transporte."
 ]
 ]
+},
+{
+"id": "x58",
+"level": "B1",
+"name": "Futebol e torcida",
+"words": [
+[
+"Tu es supporter de quelle équipe ?",
+"Para que time você torce?",
+"",
+"Tu es supporter de quelle équipe, le PSG ?",
+"Você torce para qual time, o PSG?"
+],
+[
+"marquer un but",
+"fazer um gol",
+"",
+"Il a marqué un but à la dernière minute.",
+"Ele fez um gol no último minuto."
+],
+[
+"un penalty",
+"um pênalti",
+"",
+"L’arbitre a sifflé penalty.",
+"O juiz marcou pênalti."
+],
+[
+"l’arbitre",
+"o juiz",
+"",
+"L’arbitre est aveugle !",
+"O juiz está cego!"
+],
+[
+"un match nul",
+"um empate",
+"",
+"Ils ont fait match nul.",
+"Eles empataram."
+],
+[
+"les prolongations",
+"a prorrogação",
+"",
+"Le match est allé aux prolongations.",
+"O jogo foi para a prorrogação."
+],
+[
+"les tirs au but",
+"a disputa de pênaltis",
+"",
+"Ils ont perdu aux tirs au but.",
+"Perderam nos pênaltis."
+],
+[
+"hors-jeu",
+"impedimento",
+"",
+"Le but était hors-jeu.",
+"O gol estava impedido."
+],
+[
+"un carton jaune",
+"um cartão amarelo",
+"",
+"Il a pris un carton jaune.",
+"Ele levou cartão amarelo."
+],
+[
+"le championnat",
+"o campeonato",
+"",
+"Ils sont en tête du championnat.",
+"Estão em primeiro no campeonato."
+],
+[
+"le foot",
+"o futebol (informal)",
+"",
+"On regarde le foot ce soir ?",
+"Vamos ver o futebol hoje?"
+],
+[
+"Quel arrêt !",
+"Que defesa!",
+"",
+"Quel arrêt du gardien !",
+"Que defesa do goleiro!"
+]
+]
+},
+{
+"id": "x59",
+"level": "A2",
+"name": "Dentista e oftalmologista",
+"words": [
+[
+"avoir mal aux dents",
+"estar com dor de dente",
+"",
+"J’ai super mal aux dents.",
+"Estou com muita dor de dente."
+],
+[
+"un plombage",
+"uma obturação",
+"",
+"Il me faut un plombage.",
+"Preciso de uma obturação."
+],
+[
+"un détartrage",
+"uma limpeza (tártaro)",
+"",
+"J’ai rendez-vous pour un détartrage.",
+"Tenho horário para limpeza."
+],
+[
+"le fil dentaire",
+"o fio dental",
+"",
+"Tu utilises du fil dentaire ?",
+"Você usa fio dental?"
+],
+[
+"J’ai les gencives qui saignent.",
+"Minha gengiva está sangrando.",
+"",
+"J’ai les gencives qui saignent quand je me brosse les dents.",
+"Minha gengiva sangra quando escovo os dentes."
+],
+[
+"une dévitalisation",
+"um tratamento de canal",
+"",
+"J’ai eu une dévitalisation.",
+"Fiz um canal."
+],
+[
+"un appareil dentaire",
+"um aparelho nos dentes",
+"",
+"Elle porte un appareil dentaire.",
+"Ela usa aparelho."
+],
+[
+"les lunettes",
+"os óculos",
+"",
+"J’ai besoin de nouvelles lunettes.",
+"Preciso de óculos novos."
+],
+[
+"les lentilles",
+"as lentes de contato",
+"",
+"Je porte des lentilles.",
+"Uso lentes de contato."
+],
+[
+"l’ophtalmo",
+"o oftalmologista (informal)",
+"",
+"J’ai rendez-vous chez l’ophtalmo.",
+"Tenho consulta no oftalmo."
+],
+[
+"flou",
+"embaçado",
+"",
+"Je vois tout flou.",
+"Vejo tudo embaçado."
+],
+[
+"myope",
+"míope",
+"",
+"Je suis myope.",
+"Sou míope."
+]
+]
 }
 ]
 }

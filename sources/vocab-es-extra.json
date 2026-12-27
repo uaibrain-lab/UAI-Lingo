@@ -7392,6 +7392,188 @@
 "Levo uma hora no trajeto até o trabalho."
 ]
 ]
+},
+{
+"id": "x80",
+"level": "B1",
+"name": "Futebol e torcida",
+"words": [
+[
+"¿De qué equipo eres?",
+"Para que time você torce?",
+"",
+"¿De qué equipo eres, del Madrid o del Barça?",
+"Você torce para o Madrid ou o Barça?"
+],
+[
+"marcar un gol",
+"fazer um gol",
+"",
+"Marcó un gol en el último minuto.",
+"Fez um gol no último minuto."
+],
+[
+"un penalti",
+"um pênalti",
+"",
+"El árbitro pitó penalti.",
+"O juiz marcou pênalti."
+],
+[
+"el árbitro",
+"o juiz",
+"",
+"¡El árbitro está ciego!",
+"O juiz está cego!"
+],
+[
+"empatar",
+"empatar",
+"",
+"Empataron a uno.",
+"Empataram em um a um."
+],
+[
+"la prórroga",
+"a prorrogação",
+"",
+"El partido se fue a la prórroga.",
+"O jogo foi para a prorrogação."
+],
+[
+"la tanda de penaltis",
+"a disputa de pênaltis",
+"",
+"Perdieron en la tanda de penaltis.",
+"Perderam nos pênaltis."
+],
+[
+"fuera de juego",
+"impedimento",
+"",
+"El gol fue en fuera de juego.",
+"O gol foi impedido."
+],
+[
+"una tarjeta amarilla",
+"um cartão amarelo",
+"",
+"Le sacaron tarjeta amarilla.",
+"Ele levou cartão amarelo."
+],
+[
+"la Liga",
+"o campeonato",
+"",
+"Van primeros en la Liga.",
+"Estão em primeiro no campeonato."
+],
+[
+"el fútbol",
+"o futebol",
+"",
+"¿Vemos el fútbol esta noche?",
+"Vamos ver o futebol hoje?"
+],
+[
+"¡Qué paradón!",
+"Que defesa!",
+"",
+"¡Qué paradón del portero!",
+"Que defesa do goleiro!"
+]
+]
+},
+{
+"id": "x81",
+"level": "A2",
+"name": "Dentista e oftalmologista",
+"words": [
+[
+"el dolor de muelas",
+"a dor de dente",
+"",
+"Tengo un dolor de muelas horrible.",
+"Estou com uma dor de dente horrível."
+],
+[
+"un empaste",
+"uma obturação",
+"",
+"Necesito un empaste.",
+"Preciso de uma obturação."
+],
+[
+"una limpieza",
+"uma limpeza",
+"",
+"Me toca la limpieza.",
+"Está na hora da limpeza."
+],
+[
+"el hilo dental",
+"o fio dental",
+"",
+"¿Usas hilo dental?",
+"Você usa fio dental?"
+],
+[
+"Me sangran las encías.",
+"Minha gengiva está sangrando.",
+"",
+"Me sangran las encías al cepillarme.",
+"Minha gengiva sangra quando escovo."
+],
+[
+"una endodoncia",
+"um tratamento de canal",
+"",
+"Me hicieron una endodoncia.",
+"Fiz um canal."
+],
+[
+"los brackets",
+"o aparelho nos dentes",
+"",
+"Lleva brackets.",
+"Ela usa aparelho."
+],
+[
+"las gafas",
+"os óculos",
+"",
+"Necesito gafas nuevas.",
+"Preciso de óculos novos."
+],
+[
+"las lentillas",
+"as lentes de contato",
+"",
+"Llevo lentillas.",
+"Uso lentes de contato."
+],
+[
+"el oculista",
+"o oftalmologista",
+"",
+"Tengo cita con el oculista.",
+"Tenho consulta no oftalmologista."
+],
+[
+"borroso",
+"embaçado",
+"",
+"Lo veo todo borroso.",
+"Vejo tudo embaçado."
+],
+[
+"miope",
+"míope",
+"",
+"Soy miope.",
+"Sou míope."
+]
+]
 }
 ]
 }
