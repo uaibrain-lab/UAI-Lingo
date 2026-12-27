@@ -9,7 +9,7 @@ for(const id of THEME_COURSES){const p=JSON.parse(fs.readFileSync(new URL(`conte
   assert.equal(buildDeck(w,{}).length,Math.min(8,w.length));}
  const find=s=>p.themes.flatMap(t=>t.words).find(w=>w[0]===s)[1];
  if(id==='fr-pt-a1'){assert.equal(find('le chien'),'o cachorro');assert.equal(find('poser un lapin'),'dar o bolo, não aparecer ao encontro');assert.equal(find('la natation'),'a natação');assert.equal(find('faire → j’ai fait'),'fazer');assert.ok(p.themes.some(t=>t.id==='x1'&&t.level==='A1'&&/irregulares no presente/.test(t.name)));assert.equal(find('le locuteur natif'),'o falante nativo');}
- else if(id==='es-pt-a1'){assert.equal(find('embarazada'),'grávida (não embaraçada)');assert.equal(p.themes.length,10);assert.ok(p.themes.every(t=>t.id.startsWith('x')));}
+ else if(id==='es-pt-a1'){assert.equal(find('embarazada'),'grávida (não embaraçada)');assert.ok(p.themes.length>=10);assert.ok(p.themes.every(t=>t.id.startsWith('x')));}
  else{assert.equal(find('elephant'),'elefante');assert.equal(find('go, went, gone'),'ir');assert.equal(p.themes.filter(t=>/as três formas/.test(t.name)&&t.level==='A2').length,3);assert.equal(find('call it a day'),'encerrar por hoje');assert.equal(find('loquacious'),'loquaz, falador');}}
 assert.equal(spokenForm('beau / belle'),'beau');assert.equal(spokenForm('gentil(le)'),'gentil');assert.equal(spokenForm('bien que (+ subjonctif)'),'bien que');
 assert.deepEqual(themeProgress([{key:'a'},{key:'b'}],{a:{due:5,interval:1}},10),{total:2,started:1,firm:0,due:1});

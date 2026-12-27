@@ -1113,6 +1113,727 @@
 "É um problema problemático, com o perdão da redundância."
 ]
 ]
+},
+{
+"id": "x11",
+"level": "A1",
+"name": "Números de 21 em diante",
+"words": [
+[
+"veintiuno",
+"vinte e um",
+"",
+"Tengo veintiún años.",
+"Tenho vinte e um anos."
+],
+[
+"veintidós",
+"vinte e dois",
+"",
+"Somos veintidós en clase.",
+"Somos vinte e dois na turma."
+],
+[
+"treinta y uno",
+"trinta e um (de 31 a 99, com y)",
+"",
+"Hoy es treinta y uno.",
+"Hoje é dia trinta e um."
+],
+[
+"cuarenta",
+"quarenta",
+"",
+"Son cuarenta euros.",
+"São quarenta euros."
+],
+[
+"cincuenta",
+"cinquenta",
+"",
+"Mi padre tiene cincuenta años.",
+"Meu pai tem cinquenta anos."
+],
+[
+"sesenta",
+"sessenta",
+"",
+"Una hora tiene sesenta minutos.",
+"Uma hora tem sessenta minutos."
+],
+[
+"setenta",
+"setenta",
+"",
+"Mi abuela tiene setenta y cinco años.",
+"Minha avó tem setenta e cinco anos."
+],
+[
+"ochenta",
+"oitenta",
+"",
+"El bus ochenta pasa por aquí.",
+"O ônibus oitenta passa por aqui."
+],
+[
+"noventa",
+"noventa",
+"",
+"Cuesta noventa euros.",
+"Custa noventa euros."
+],
+[
+"cien",
+"cem",
+"",
+"Hay cien personas.",
+"Tem cem pessoas."
+],
+[
+"ciento uno",
+"cento e um",
+"",
+"La habitación ciento uno, por favor.",
+"O quarto cento e um, por favor."
+],
+[
+"quinientos",
+"quinhentos",
+"",
+"Son quinientos euros al mes.",
+"São quinhentos euros por mês."
+],
+[
+"mil",
+"mil",
+"",
+"Mil gracias.",
+"Muitíssimo obrigado."
+],
+[
+"dos mil veintisiete",
+"dois mil e vinte e sete",
+"",
+"Estamos en dos mil veintisiete.",
+"Estamos em dois mil e vinte e sete."
+],
+[
+"primero, segundo, tercero",
+"primeiro, segundo, terceiro",
+"",
+"Vivo en el tercer piso.",
+"Moro no terceiro andar."
+]
+]
+},
+{
+"id": "x12",
+"level": "A1",
+"name": "No bar e no restaurante",
+"words": [
+[
+"¿Qué te pongo?",
+"O que vai querer? (garçom)",
+"",
+"Hola, ¿qué te pongo?",
+"Oi, o que vai querer?"
+],
+[
+"Para mí, …",
+"Para mim, …",
+"",
+"Para mí, una caña.",
+"Para mim, um chope."
+],
+[
+"la carta",
+"o cardápio",
+"",
+"¿Nos trae la carta?",
+"Pode trazer o cardápio?"
+],
+[
+"el menú del día",
+"o prato do dia (menu fixo)",
+"",
+"El menú del día cuesta doce euros.",
+"O menu do dia custa doze euros."
+],
+[
+"de primero, de segundo",
+"de entrada, de prato principal",
+"",
+"De primero, ensalada; de segundo, pescado.",
+"De entrada, salada; de prato principal, peixe."
+],
+[
+"una caña",
+"um chope pequeno",
+"",
+"Dos cañas, por favor.",
+"Dois chopes, por favor."
+],
+[
+"una tapa",
+"um petisco",
+"",
+"Con la bebida te ponen una tapa.",
+"Com a bebida vem um petisco."
+],
+[
+"¿Me traes la cuenta?",
+"Pode trazer a conta?",
+"",
+"Perdona, ¿me traes la cuenta?",
+"Com licença, pode trazer a conta?"
+],
+[
+"dejar propina",
+"deixar gorjeta",
+"",
+"En España dejar propina es opcional.",
+"Na Espanha, deixar gorjeta é opcional."
+],
+[
+"poco hecho, al punto, muy hecho",
+"malpassado, ao ponto, bem passado",
+"",
+"El filete, al punto, por favor.",
+"O filé ao ponto, por favor."
+],
+[
+"Soy alérgico a…",
+"Sou alérgico a…",
+"",
+"Soy alérgico a los frutos secos.",
+"Sou alérgico a castanhas."
+],
+[
+"para llevar",
+"para viagem",
+"",
+"Un café para llevar.",
+"Um café para viagem."
+],
+[
+"¡Que aproveche!",
+"Bom apetite!",
+"",
+"Aquí tienen. ¡Que aproveche!",
+"Aqui está. Bom apetite!"
+],
+[
+"Estaba buenísimo.",
+"Estava ótimo.",
+"",
+"Gracias, estaba buenísimo.",
+"Obrigado, estava ótimo."
+],
+[
+"¿Se puede pagar con tarjeta?",
+"Dá para pagar com cartão?",
+"",
+"¿Se puede pagar con tarjeta aquí?",
+"Dá para pagar com cartão aqui?"
+]
+]
+},
+{
+"id": "x13",
+"level": "A2",
+"name": "Estação, metrô e aeroporto",
+"words": [
+[
+"el andén",
+"a plataforma",
+"",
+"El tren sale del andén tres.",
+"O trem sai da plataforma três."
+],
+[
+"la ida y vuelta",
+"ida e volta",
+"",
+"Un billete de ida y vuelta a Sevilla.",
+"Uma passagem de ida e volta para Sevilha."
+],
+[
+"solo ida",
+"só ida",
+"",
+"Solo ida, por favor.",
+"Só ida, por favor."
+],
+[
+"el transbordo",
+"a baldeação",
+"",
+"Hay que hacer transbordo en Sol.",
+"Tem que fazer baldeação em Sol."
+],
+[
+"la parada",
+"o ponto (de ônibus)",
+"",
+"Me bajo en la próxima parada.",
+"Desço no próximo ponto."
+],
+[
+"el abono transporte",
+"o passe de transporte",
+"",
+"Con el abono transporte viajas ilimitado.",
+"Com o passe você viaja à vontade."
+],
+[
+"llegar con retraso",
+"chegar atrasado",
+"",
+"El tren llega con retraso.",
+"O trem chega atrasado."
+],
+[
+"cancelado",
+"cancelado",
+"",
+"Mi vuelo está cancelado.",
+"Meu voo está cancelado."
+],
+[
+"la tarjeta de embarque",
+"o cartão de embarque",
+"",
+"Tenga su tarjeta de embarque a mano.",
+"Tenha seu cartão de embarque à mão."
+],
+[
+"la puerta de embarque",
+"o portão de embarque",
+"",
+"El embarque es por la puerta B12.",
+"O embarque é pelo portão B12."
+],
+[
+"el equipaje de mano",
+"a bagagem de mão",
+"",
+"Solo llevo equipaje de mano.",
+"Só levo bagagem de mão."
+],
+[
+"facturar",
+"despachar (a mala)",
+"",
+"¿Tiene que facturar alguna maleta?",
+"Precisa despachar alguma mala?"
+],
+[
+"la escala",
+"a escala",
+"",
+"Hacemos escala en Lisboa.",
+"A gente faz escala em Lisboa."
+],
+[
+"la recogida de equipajes",
+"a esteira de bagagens",
+"",
+"Te espero en la recogida de equipajes.",
+"Te espero na esteira de bagagens."
+],
+[
+"la huelga",
+"a greve",
+"",
+"Mañana hay huelga de metro.",
+"Amanhã tem greve de metrô."
+]
+]
+},
+{
+"id": "x14",
+"level": "A2",
+"name": "Telefone e compromissos",
+"words": [
+[
+"¿Diga? / ¿Dígame?",
+"Alô? (Espanha)",
+"",
+"¿Diga? Sí, soy yo.",
+"Alô? Sim, sou eu."
+],
+[
+"¿De parte de quién?",
+"Quem deseja?",
+"",
+"Un momento. ¿De parte de quién?",
+"Um momento. Quem deseja?"
+],
+[
+"No cuelgue.",
+"Não desligue, aguarde.",
+"",
+"No cuelgue, le paso.",
+"Aguarde, vou transferir."
+],
+[
+"Se corta.",
+"A ligação está cortando.",
+"",
+"Perdona, se corta.",
+"Desculpa, está cortando."
+],
+[
+"Te llamo luego.",
+"Te ligo depois.",
+"",
+"Estoy conduciendo, te llamo luego.",
+"Estou dirigindo, te ligo depois."
+],
+[
+"dejar un mensaje",
+"deixar recado",
+"",
+"¿Quiere dejar un mensaje?",
+"Quer deixar recado?"
+],
+[
+"el buzón de voz",
+"a caixa postal",
+"",
+"Me salta el buzón de voz.",
+"Cai na caixa postal."
+],
+[
+"pedir cita",
+"marcar consulta, horário",
+"",
+"Quería pedir cita con la dentista.",
+"Queria marcar horário com a dentista."
+],
+[
+"¿Te viene bien…?",
+"… fica bom para você?",
+"",
+"¿Te viene bien el martes?",
+"Terça fica bom para você?"
+],
+[
+"No puedo, lo siento.",
+"Não posso, desculpa.",
+"",
+"Mañana no puedo, lo siento.",
+"Amanhã não posso, desculpa."
+],
+[
+"anular",
+"cancelar",
+"",
+"Tengo que anular la cita.",
+"Preciso cancelar a consulta."
+],
+[
+"confirmar",
+"confirmar",
+"",
+"Llamo para confirmar la reserva.",
+"Estou ligando para confirmar a reserva."
+],
+[
+"Mándame un wasap.",
+"Me manda um zap.",
+"",
+"Mándame un wasap cuando llegues.",
+"Me manda um zap quando chegar."
+],
+[
+"un hueco",
+"um horário livre",
+"",
+"¿Tiene algún hueco el jueves?",
+"Tem algum horário livre na quinta?"
+]
+]
+},
+{
+"id": "x15",
+"level": "B1",
+"name": "Alugar e morar",
+"words": [
+[
+"el alquiler",
+"o aluguel",
+"",
+"El alquiler sube cada año.",
+"O aluguel sobe todo ano."
+],
+[
+"el casero, la casera",
+"o proprietário, a proprietária",
+"",
+"Voy a llamar a la casera por la gotera.",
+"Vou ligar para a proprietária por causa da goteira."
+],
+[
+"compartir piso",
+"dividir apartamento",
+"",
+"Comparto piso con dos estudiantes.",
+"Divido apartamento com dois estudantes."
+],
+[
+"la fianza",
+"a caução",
+"",
+"Piden dos meses de fianza.",
+"Pedem dois meses de caução."
+],
+[
+"el contrato de alquiler",
+"o contrato de aluguel",
+"",
+"He firmado el contrato de alquiler.",
+"Assinei o contrato de aluguel."
+],
+[
+"los gastos incluidos",
+"as contas incluídas",
+"",
+"Son 600 euros con gastos incluidos.",
+"São 600 euros com contas incluídas."
+],
+[
+"amueblado",
+"mobiliado",
+"",
+"Busco un estudio amueblado.",
+"Procuro um estúdio mobiliado."
+],
+[
+"mudarse",
+"mudar-se",
+"",
+"Nos mudamos el sábado.",
+"A gente se muda no sábado."
+],
+[
+"la gotera",
+"a goteira",
+"",
+"Hay una gotera en el techo.",
+"Tem uma goteira no teto."
+],
+[
+"los vecinos",
+"os vizinhos",
+"",
+"Los vecinos hacen mucho ruido.",
+"Os vizinhos fazem muito barulho."
+],
+[
+"la comunidad",
+"o condomínio",
+"",
+"La comunidad se paga aparte.",
+"O condomínio se paga à parte."
+],
+[
+"el aval",
+"o fiador, a garantia",
+"",
+"Me piden un aval bancario.",
+"Me pedem uma garantia bancária."
+]
+]
+},
+{
+"id": "x16",
+"level": "B1",
+"name": "Expressões com hacer, tener, echar e dar",
+"words": [
+[
+"tener ganas de",
+"estar com vontade de",
+"",
+"Tengo ganas de verte.",
+"Estou com vontade de te ver."
+],
+[
+"tener razón",
+"ter razão",
+"",
+"Tienes toda la razón.",
+"Você tem toda a razão."
+],
+[
+"tener prisa",
+"estar com pressa",
+"",
+"Perdona, tengo prisa.",
+"Desculpa, estou com pressa."
+],
+[
+"tener sueño",
+"estar com sono",
+"",
+"Tengo mucho sueño.",
+"Estou com muito sono."
+],
+[
+"hacer cola",
+"fazer fila",
+"",
+"Hicimos cola una hora.",
+"A gente ficou uma hora na fila."
+],
+[
+"hacer la compra",
+"fazer compras (mercado)",
+"",
+"Hago la compra los sábados.",
+"Faço as compras de mercado aos sábados."
+],
+[
+"hacer caso",
+"dar ouvidos, obedecer",
+"",
+"Hazme caso, no vayas.",
+"Me escuta, não vai."
+],
+[
+"hacer falta",
+"ser necessário",
+"",
+"No hace falta que vengas.",
+"Não precisa você vir."
+],
+[
+"echar de menos",
+"sentir falta",
+"",
+"Echo de menos a mi familia.",
+"Sinto falta da minha família."
+],
+[
+"echar una mano",
+"dar uma mão",
+"",
+"¿Me echas una mano?",
+"Me dá uma mão?"
+],
+[
+"echar un vistazo",
+"dar uma olhada",
+"",
+"Échale un vistazo a esto.",
+"Dá uma olhada nisso."
+],
+[
+"dar igual",
+"tanto faz",
+"",
+"Me da igual el sitio.",
+"Tanto faz o lugar."
+],
+[
+"dar pena",
+"dar dó, dar pena",
+"",
+"Me da pena irme.",
+"Me dá pena ir embora."
+],
+[
+"darse cuenta",
+"perceber",
+"",
+"No me di cuenta de la hora.",
+"Não percebi a hora."
+],
+[
+"dar un paseo",
+"dar uma volta",
+"",
+"¿Damos un paseo?",
+"Vamos dar uma volta?"
+]
+]
+},
+{
+"id": "x17",
+"level": "A1",
+"name": "Pronúncia: pares difíceis para brasileiros",
+"words": [
+[
+"perro, pero",
+"cachorro, mas (rr forte x r fraco)",
+"/ˈpero/, /ˈpeɾo/",
+"Pero el perro no muerde.",
+"Mas o cachorro não morde."
+],
+[
+"caro, carro",
+"caro, carro",
+"/ˈkaɾo/, /ˈkaro/",
+"El carro es caro.",
+"O carro é caro."
+],
+[
+"casa, caza",
+"casa, caça (s x z na Espanha)",
+"/ˈkasa/, /ˈkaθa/",
+"Una casa de caza.",
+"Uma casa de caça."
+],
+[
+"llave, yo",
+"chave, eu (ll e y soam igual)",
+"/ˈʝaβe/, /ʝo/",
+"Yo tengo la llave.",
+"Eu tenho a chave."
+],
+[
+"jamón, gente",
+"presunto, gente (j e ge soam como r aspirado)",
+"/xaˈmon/, /ˈxente/",
+"La gente come jamón.",
+"As pessoas comem presunto."
+],
+[
+"vaca, baca",
+"vaca, bagageiro (b e v soam igual)",
+"/ˈbaka/",
+"La vaca y la baca suenan igual.",
+"Vaca e bagageiro soam igual."
+],
+[
+"hola",
+"oi (o h não soa)",
+"/ˈola/",
+"¡Hola, qué tal!",
+"Oi, tudo bem!"
+],
+[
+"ciudad",
+"cidade (o d final quase some)",
+"/θjuˈða/",
+"Madrid es una ciudad grande.",
+"Madri é uma cidade grande."
+],
+[
+"el niño",
+"o menino (ñ = nh)",
+"/el ˈniɲo/",
+"El niño tiene sueño.",
+"O menino está com sono."
+],
+[
+"leche, lechuga",
+"leite, alface (ch como tch)",
+"/ˈletʃe/, /leˈtʃuɣa/",
+"Leche y lechuga, por favor.",
+"Leite e alface, por favor."
+]
+]
 }
 ]
 }
