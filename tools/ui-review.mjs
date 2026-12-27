@@ -330,13 +330,13 @@ async function runTour(device,courseId,tag){
    await audit(page,`63-${tag}-${route}-oficina`,device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight*0.5));await audit(page,`63b-${tag}-${route}-oficina-meio`,device);
    if(back)await click(page,`[data-action="${back}"]`);}}
   // Por dentro de uma oficina (francês): Gramática, Cultura, Conversar e Escrever.
-  if(tag==='fr'||tag==='fr-claro'){for(const [route,open,back] of [['gramatica','grammar-open','grammar-back'],['cultura','culture-open','culture-back'],['conversar','fr-open',null],['escrever','fr-writing-open',null]]){
+  if(tag.startsWith('fr')){for(const [route,open,back] of [['gramatica','grammar-open','grammar-back'],['cultura','culture-open','culture-back'],['conversar','fr-open',null],['escrever','fr-writing-open',null]]){
    await go(page,route);await page.waitForTimeout(500);if(!await click(page,`[data-action="${open}"]`))continue;await page.waitForTimeout(600);
    await audit(page,`63-${tag}-${route}-oficina`,device);
    if(route==='conversar'){report.stickyBar=report.stickyBar||{};report.stickyBar[tag]=await page.evaluate(()=>{const b=document.querySelector('.speaking-actions'),n=document.querySelector('.mobile-nav');const r=b?.getBoundingClientRect(),q=n?.getBoundingClientRect();const cs=b&&getComputedStyle(b);return {bar:r&&[Math.round(r.top),Math.round(r.bottom)],nav:q&&[Math.round(q.top),Math.round(q.bottom)],vh:innerHeight,pos:cs?.position,bottom:cs?.bottom,overflowParents:(()=>{const out=[];let e=b?.parentElement;while(e&&e!==document.body){const o=getComputedStyle(e);if(o.overflow!=='visible'||o.overflowY!=='visible')out.push(e.className.slice(0,30)+':'+o.overflowY);e=e.parentElement;}return out;})()};});}await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight*0.5));await audit(page,`63b-${tag}-${route}-oficina-meio`,device);
    if(back)await click(page,`[data-action="${back}"]`);}}
   // Simulado do TCF no celular: abertura da parte, primeira questão escolhida e saída.
-  if(tag==='fr'||tag==='fr-claro'){await go(page,'tcf');await page.waitForTimeout(700);
+  if(tag.startsWith('fr')){await go(page,'tcf');await page.waitForTimeout(700);
    if(await click(page,'[data-action="tcf-start"]')){await page.waitForTimeout(600);await audit(page,`62-${tag}-tcf-parte`,device);
     if(await click(page,'[data-action="tcf-section"]')){await page.waitForTimeout(800);await audit(page,`62b-${tag}-tcf-questao`,device);
      if(await click(page,'[data-action="tcf-pick"]')){await audit(page,`62c-${tag}-tcf-escolhida`,device);}
@@ -464,6 +464,8 @@ for(const d of DEVICES)await runDevice(d);
 await runTour(DEVICES[0],'en-pt-a1','en');
 await runTour(DEVICES[0],'fr-pt-a1','fr');
 await runTour(DEVICES[1],'fr-pt-a1','fr-claro');
+await runTour(DEVICES.find(d=>d.name==='tablet-768'),'fr-pt-a1','fr-tablet');
+await runTour(DEVICES.find(d=>d.name==='deitado-740'),'fr-pt-a1','fr-deitado');
 await runBack(DEVICES[0]);
 await runExtras(DEVICES[0]);
 await runKeyboard();
