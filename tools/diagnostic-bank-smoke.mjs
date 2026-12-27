@@ -12,7 +12,7 @@ const ids=new Set();
 // Nada do diagnóstico pode repetir o texto da prática nem dos supertestes.
 const practice=new Set(english.units.flatMap(u=>[...u.lessons.flatMap(l=>(l.exercises||[]).map(q=>q.speech||q.passage||q.prompt)),...unitTestQuestions(u,'skip').map(q=>q.passage||q.prompt)]).filter(Boolean));
 for(const level of ['A1','A2','B1','B2','C1','C2'])for(const skill of FULL_SKILLS){
- const list=bank[level][skill];assert.equal(list.length,3,`${level} ${skill}: três variações`);
+ const list=bank[level][skill];assert.equal(list.length,5,`${level} ${skill}: cinco variações`);
  for(const q of list){
   assert.ok(!ids.has(q.id),q.id);ids.add(q.id);
   assert.ok(lessonIds.has(q.lessonId),`${q.id}: lição ${q.lessonId} existe`);
@@ -25,10 +25,10 @@ for(const level of ['A1','A2','B1','B2','C1','C2'])for(const skill of FULL_SKILL
   assert.equal(diagnosticItemById('en-pt-a1',q.id).assessmentLevel,level);
  }
 }
-assert.equal(ids.size,72);
+assert.equal(ids.size,120);
 // A resposta certa não pode ser sempre a primeira alternativa exibida.
 const firstShown=[...ids].map(id=>diagnosticItemById('en-pt-a1',id)).filter(q=>displayChoices(q)[0]===q.answer).length;
-assert.ok(firstShown<30,`resposta certa aparece primeiro em ${firstShown} de 72`);
+assert.ok(firstShown<50,`resposta certa aparece primeiro em ${firstShown} de 120`);
 
 // Rápido: 9 questões, três faixas, estrutura + escuta + leitura, e muda a cada tentativa.
 const seen=new Set();
@@ -39,6 +39,8 @@ for(const attempt of [0,1,2]){
  assert.ok(d.questions.some(q=>q.type==='listen'));
  for(const q of d.questions){assert.ok(!seen.has(q.id),'tentativas diferentes não repetem questões');seen.add(q.id);}
 }
+// Cinco diagnósticos completos seguidos não repetem nenhuma questão.
+{const used=new Set();for(const attempt of [0,1,2,3,4])for(const q of createPlacement(english,'A1',{mode:'full',attempt}).questions){assert.ok(!used.has(q.id),`${q.id} repetida na tentativa ${attempt}`);used.add(q.id);}assert.equal(used.size,120);}
 // Completo: 24 questões, quatro habilidades em todos os níveis.
 const full=createPlacement(english,'A1',{mode:'full'});
 assert.equal(full.questions.length,24);assert.deepEqual(full.levels,['A1','A2','B1','B2','C1','C2']);
@@ -53,4 +55,4 @@ assert.equal(weak.recommendedLevel,'A2');
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(app,/Questões que você errou/);assert.match(app,/placement-set-mode/);assert.match(app,/uai-diagnostic:/);
 assert.match(fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/diagnostic-bank\.js/);
-console.log('PASS: diagnóstico de inglês com 72 questões próprias, modo rápido (9) e completo (24), variação entre tentativas e correção por habilidade.');
+console.log('PASS: diagnóstico de inglês com 120 questões próprias (cinco completos sem repetir), modo rápido (9) e completo (24), variação entre tentativas e correção por habilidade.');
