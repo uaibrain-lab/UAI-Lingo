@@ -55,7 +55,7 @@ with sync_playwright() as p:
   assert page.locator('.mobile-nav [data-route="acervo"]').count()==1
   click(page,'fr-library-level',level='C2')
   assert page.locator('[data-action="fr-listen-open"]').count()==2
-  assert page.locator('[data-action="fr-sound-open"]').count()==3
+  assert page.locator('[data-action="fr-sound-open"]').count()==4
   click(page,'fr-library-level',level='C1')
   assert page.locator('[data-action="fr-listen-open"]').count()==2
   click(page,'fr-listen-open',id='tv5-rdc-perspectives')
