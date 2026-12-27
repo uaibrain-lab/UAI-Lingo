@@ -6,6 +6,7 @@ let analyzeComposition=()=>({observations:[],longSentences:[],recurring:[],signa
 import {writingRubric,readChecklist,wordCount} from './writing-rubrics.js';
 import {grammarRecommendations,grammarRecommendationStatus} from './francais-grammaire-parcours.js';
 import {cultureSummaryForLesson} from './francais-culture-parcours.js';
+import {englishGrammarForLesson,englishGrammarStatus,englishCultureForLesson} from './english-parcours.js';
 let frenchBilans=[],getFrenchBilan=()=>null,frenchBilanKey=()=>'',gradeFrenchBilan=()=>null,frenchBilanHistory=()=>[],frenchBilanProgress=()=>null,frenchBilanPortfolio=()=>'',frenchCountWords=()=>0;
 import {resolveStudyShortcut,shortcutLegend} from './keyboard-navigation.js';
 let conversations=[],conversationLevels=[],findConversation=()=>null,cleanConversation=()=>'',reflection=()=>'';
@@ -1031,8 +1032,8 @@ function renderTheory(){
  const rubric=writingRubric(writingLevel);
  const rubricChecks=readChecklist(state.writing?.[`rubric:${course().id}:${ls.id}`],writingLevel);
  const draft=state.writing?.[`${course().id}:${ls.id}`]||'';
- const linkedGrammar=course().id==='fr-pt-a1'?grammarRecommendationStatus(ls.id,state.writing):[];
- const linkedCulture=course().id==='fr-pt-a1'?cultureSummaryForLesson(ls.id):null;
+ const linkedGrammar=course().id==='fr-pt-a1'?grammarRecommendationStatus(ls.id,state.writing):hasEnglishExtras()?englishGrammarStatus(ls.id,state.writing):[];
+ const linkedCulture=course().id==='fr-pt-a1'?cultureSummaryForLesson(ls.id):hasEnglishExtras()?englishCultureForLesson(ls.id):null;
  if(theoryStepLesson!==ls.id){theoryStepLesson=ls.id;theoryStep=0;}
  const steps=[...(immersion&&!isRule?[]:['Conceito']),'Exemplos','Prática'],last=steps.length-1,step=Math.min(theoryStep,last);
  const part=(name,extra='')=>`<div class="theory-step" data-step="${steps.indexOf(name)}" ${steps.indexOf(name)===step?'':'hidden'}${extra}>`;
@@ -1045,7 +1046,7 @@ function renderTheory(){
  ${part('Prática')}
  ${immersion&&!isRule||translated&&!g.mistake?'':`<section class="theory-card theory-warning"><span class="theory-kicker">EVITE ESTE ERRO</span><h2>Fique atento(a)</h2>${immersion?`<div class="md">${ptBlock(course().id,g.mistake,mode,course().locale)}</div>`:translated?`<div class="md">${markdown(g.mistake)}</div>`:`<p>${esc(g.mistake)}</p>`}</section>`}
  <aside class="theory-card tutor-theory"><h2>Ficou com alguma dúvida?</h2><p>Converse com o tutor no seu dispositivo, usando esta lição como referência.</p>${btn('tutor-lesson','Perguntar ao tutor','btn secondary',`data-id="${attributes(ls.id)}"`)}</aside>
- ${linkedGrammar.length?`<aside class="theory-card french-lesson-grammar" aria-label="Oficinas de gramática relacionadas"><span class="theory-kicker">REFORÇO OPCIONAL · GRAMÁTICA FRANCESA</span><h2>Para aprofundar este assunto</h2><p>Oficinas autorais relacionadas a esta lição. Você pode praticá-las sem concluir a lição e sem mudar sua pontuação curricular.</p><div class="french-lesson-grammar-list">${linkedGrammar.map(m=>`<div class="french-lesson-grammar-item"><div><strong>${esc(m.title)}</strong><small>${m.status==='verificada'?'Questões já verificadas · você pode revisar':'Oficina disponível · 3 questões e produção livre'}</small></div>${btn('lesson-grammar-open','Abrir oficina →','btn secondary',`data-id="${attributes(m.id)}" data-lesson="${attributes(ls.id)}"`)}</div>`).join('')}</div><p class="muted small">A correspondência é temática; não substitui revisão de professor nem implica equivalência aos livros de referência.</p></aside>`:''}
+ ${linkedGrammar.length?`<aside class="theory-card french-lesson-grammar" aria-label="Oficinas de gramática relacionadas"><span class="theory-kicker">REFORÇO OPCIONAL · ${hasEnglishExtras()?'GRAMÁTICA DO INGLÊS':'GRAMÁTICA FRANCESA'}</span><h2>Para aprofundar este assunto</h2><p>Oficinas autorais relacionadas a esta lição. Você pode praticá-las sem concluir a lição e sem mudar sua pontuação curricular.</p><div class="french-lesson-grammar-list">${linkedGrammar.map(m=>`<div class="french-lesson-grammar-item"><div><strong>${esc(m.title)}</strong><small>${m.status==='verificada'?'Questões já verificadas · você pode revisar':'Oficina disponível · 3 questões e produção livre'}</small></div>${btn('lesson-grammar-open','Abrir oficina →','btn secondary',`data-id="${attributes(m.id)}" data-lesson="${attributes(ls.id)}"`)}</div>`).join('')}</div><p class="muted small">A correspondência é temática; não substitui revisão de professor nem implica equivalência aos livros de referência.</p></aside>`:''}
  ${linkedCulture?`<aside class="theory-card french-lesson-culture" aria-label="Oficina de léxico ou cultura relacionada"><span class="theory-kicker">REFORÇO OPCIONAL · ${esc(linkedCulture.kind.toUpperCase())}</span><h2>${esc(linkedCulture.title)}</h2><p>Uma leitura contextualizada original e uma prática adequada a esta lição. Não é oficina gramatical e não altera o domínio da lição.</p>${btn('lesson-culture-open','Ler e praticar →','btn secondary',`data-id="${attributes(linkedCulture.id)}" data-lesson="${attributes(ls.id)}"`)}</aside>`:''}
  ${immersion?'':`<section class="theory-card"><span class="theory-kicker">EXPERIMENTE</span><h2>Sua vez de aplicar</h2><p>${esc(g.practice)}</p></section>`}
  <details class="theory-card writing-workshop" ${draft?'open':''}><summary><span class="theory-kicker">OPCIONAL · PRODUÇÃO AUTORAL</span><strong>Escreva e desenvolva sua ideia</strong></summary><p>Esta atividade compõe seu portfólio local. Você pode salvar um rascunho para continuar depois. O texto não recebe nota automática e não comprova proficiência.</p><label class="form-label" for="essay-draft">Seu texto no idioma estudado</label><textarea id="essay-draft" lang="${attributes(course().locale)}" class="answer-input" rows="7" maxlength="6000" placeholder="Escreva no idioma que está estudando...">${esc(draft)}</textarea><div class="writing-meter" id="draft-word-count" aria-live="polite">${wordCount(draft)} palavras no rascunho</div><fieldset class="rubric-fieldset"><legend>Confira seu próprio texto · ${esc(writingLevel)}</legend><p>Marque cada ponto que você já revisou. Não é uma nota automática de fluência.</p>${rubric.map((criterion,i)=>`<label class="rubric-item"><input type="checkbox" class="essay-rubric" data-index="${i}" ${rubricChecks[i]?'checked':''}><span>${esc(criterion)}</span></label>`).join('')}</fieldset><div class="writing-actions">${btn('save-writing','💾 Salvar texto e revisão','btn secondary')}<span class="muted small">Salvo neste dispositivo · inclua no backup para exportar</span></div></details>
@@ -1647,15 +1648,15 @@ async function performAction(action,el){
  if(action==='placement-start'){await ensureAllBuiltInLevels(course().id);openExam('placement',0);return;}
  if(action==='placement-retry'){exam=null;placementPicker=true;render();return;}
  if(action==='jump-recommended'){visibleLevel=course().units[recommendedIndex()]?.level||'A1';render();requestAnimationFrame(()=>document.getElementById(`unit-${course().units[recommendedIndex()]?.id}`)?.scrollIntoView?.({behavior:'smooth',block:'start'}));return;}
- if(action==='lesson-culture-open'&&course().id==='fr-pt-a1'){
-  const lessonId=el.dataset.lesson,linked=cultureSummaryForLesson(lessonId);
+ if(action==='lesson-culture-open'&&(course().id==='fr-pt-a1'||hasEnglishExtras())){
+  const lessonId=el.dataset.lesson,linked=hasEnglishExtras()?englishCultureForLesson(lessonId):cultureSummaryForLesson(lessonId);
   if(!linked||linked.id!==id||!lessons().some(l=>l.id===lessonId))return;
   if(theoryLessonId===lessonId){const draft=document.getElementById('essay-draft');if(draft){state.writing||={};state.writing[`${course().id}:${lessonId}`]=draft.value.slice(0,6000);state.writing[`rubric:${course().id}:${lessonId}`]=JSON.stringify([...document.querySelectorAll('.essay-rubric')].map(x=>!!x.checked));persist();}}
   cultureReturnLessonId=lessonId;cultureId=id;cultureSelections={};theoryLessonId=null;page='cultura';window.location.hash='/cultura';render();window.scrollTo(0,0);return;
  }
- if(action==='lesson-grammar-open'&&course().id==='fr-pt-a1'){
+ if(action==='lesson-grammar-open'&&(course().id==='fr-pt-a1'||hasEnglishExtras())){
   const lessonId=el.dataset.lesson;
-  if(!lessons().some(x=>x.id===lessonId)||!grammarRecommendations(lessonId).some(m=>m.id===id))return;
+  if(!lessons().some(x=>x.id===lessonId)||!(hasEnglishExtras()?englishGrammarForLesson(lessonId):grammarRecommendations(lessonId)).some(m=>m.id===id))return;
   // Preserve an unsaved draft and checklist before temporarily leaving the lesson.
   if(theoryLessonId===lessonId){const draft=document.getElementById('essay-draft');if(draft){state.writing||={};state.writing[`${course().id}:${lessonId}`]=draft.value.slice(0,6000);state.writing[`rubric:${course().id}:${lessonId}`]=JSON.stringify([...document.querySelectorAll('.essay-rubric')].map(x=>!!x.checked));persist();}}
   grammarReturnLessonId=lessonId;grammarId=id;grammarSelections={};theoryLessonId=null;page='gramatica';window.location.hash='/gramatica';render();window.scrollTo(0,0);return;
