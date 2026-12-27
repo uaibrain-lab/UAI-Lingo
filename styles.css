@@ -928,3 +928,13 @@ html:has(.run-wrap){scroll-padding-bottom:132px}
 /* UI/UX r8: Progresso sem dados não reserva 150 px vazios; dica do rodapé não repete a da questão no celular */
 .xp-bars:not(:has(.xp-bar:not(.is-zero))){height:56px}
 @media(max-width:760px){.run-footer>span.muted{display:none}}
+/* UI/UX r9: boas-vindas no celular mostram as duas opções (do zero e diagnóstico) sem precisar rolar para descobrir a segunda */
+@media(max-width:760px){
+ .welcome-learning{padding-top:6px}
+ .onboard-symbol{width:56px;height:56px;font-size:30px;border-radius:17px;margin-bottom:10px}
+ .welcome-learning h1{font-size:26px;margin:8px auto 10px}
+ .welcome-learning>p{font-size:14px;line-height:1.5}
+ .onboard-options{margin-top:18px}
+ .onboard-option>span{font-size:26px;line-height:1}
+ .onboard-option h2{font-size:19px}
+}
