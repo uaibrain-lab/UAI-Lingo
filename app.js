@@ -106,6 +106,7 @@ async function loadOptional(pageName){
   else if(pageName==='gramatica'&&hasSpanishGrammar())job=import('./spanish-grammar.js').then(m=>{({grammarModules,GRAMMAR_LEVELS,grammarById,grammarKey,gradeGrammar}=m);grammarFor='es-pt-a1';});
   else if(pageName==='gramatica'&&hasEnglishExtras())job=import('./english-grammar.js').then(m=>{({grammarModules,GRAMMAR_LEVELS,grammarById,grammarKey,gradeGrammar}=m);grammarFor=course().id;});
   else if(pageName==='cultura'&&course().id==='fr-pt-a1')job=import('./francais-lexique-culture.js').then(m=>{({frenchCultureModules,cultureById,cultureKey,gradeCulture,cultureAttempt}=m);cultureFor='fr-pt-a1';});
+  else if(pageName==='cultura'&&hasSpanishGrammar())job=import('./spanish-culture.js').then(m=>{({frenchCultureModules,cultureById,cultureKey,gradeCulture,cultureAttempt}=m);cultureFor='es-pt-a1';});
   else if(pageName==='cultura'&&hasEnglishExtras())job=import('./english-culture.js').then(m=>{({frenchCultureModules,cultureById,cultureKey,gradeCulture,cultureAttempt}=m);cultureFor=course().id;});
   else if(pageName==='acervo'&&course().id==='fr-pt-a1')job=import('./francais-escuta.js').then(m=>{({frenchListening,frenchSounds,frenchListeningById,frenchSoundById,frenchStudyKey,frenchListeningPortfolioMarkdown}=m);});
   else if(pageName==='acervo')job=import('./public-domain-library.js').then(m=>{archiveEntries=m.openArchive;archiveById=m.archiveById;gradeArchiveQuestions=m.gradeArchiveQuestions;ARCHIVE_TYPES=m.ARCHIVE_TYPES;});
@@ -124,7 +125,7 @@ async function loadOptional(pageName){
  }
  return optionalPending.get(key);
 }
-function needsOptional(pageName){return ((pageName==='conversar'||pageName==='escrever')&&hasOficinas())||pageName==='fontes'||(pageName==='tcf'&&hasTcf())||(pageName==='escuta'&&hasReal())||(pageName==='fala'&&hasReal())||(pageName==='caracteres'&&Boolean(charLang()))||(course().id==='fr-pt-a1'&&['conversar','escrever','acervo','gramatica','praticar','cultura'].includes(pageName))||(course().id===sampleCourses[0].id&&['conversar','escrever','praticar','acervo','gramatica','cultura'].includes(pageName))||(pageName==='gramatica'&&hasSpanishGrammar());}
+function needsOptional(pageName){return ((pageName==='conversar'||pageName==='escrever')&&hasOficinas())||pageName==='fontes'||(pageName==='tcf'&&hasTcf())||(pageName==='escuta'&&hasReal())||(pageName==='fala'&&hasReal())||(pageName==='caracteres'&&Boolean(charLang()))||(course().id==='fr-pt-a1'&&['conversar','escrever','acervo','gramatica','praticar','cultura'].includes(pageName))||(course().id===sampleCourses[0].id&&['conversar','escrever','praticar','acervo','gramatica','cultura'].includes(pageName))||(['gramatica','cultura'].includes(pageName)&&hasSpanishGrammar());}
 
 let charLab=null;
 // Simulado TCF: só nos cursos de francês, carregado quando aberto.
@@ -156,6 +157,8 @@ const allCourses=()=>[...sampleCourses,...state.customCourses];
 const hasEnglishExtras=()=>course().id===sampleCourses[0].id;
 const hasFrenchAteliers=()=>course().id==='fr-pt-a1';
 const hasSpanishGrammar=()=>course().id==='es-pt-a1';
+// Cursos com a página Léxico e cultura.
+const hasCulturePage=()=>course().id==='fr-pt-a1'||hasEnglishExtras()||hasSpanishGrammar();
 const course=()=>allCourses().find(c=>c.id===state.settings.courseId)||sampleCourses[0];
 const lessons=()=>allLessons(course());
 const completed=()=>completedMap(state.sessions,course().id,state.waivers||[],state.mastery||{},course().units);
@@ -246,7 +249,7 @@ function padIcon(icon,extra=''){return `<span class="emoji ${extra}">${icon}</sp
 const btn=(action,content,cls='btn primary',extra='')=>`<button class="${cls}" data-action="${action}" ${extra}>${content}</button>`;
 function percent(done,total){return total?Math.round(done/total*100):0;}
 function freeChip(){return '<span class="free-chip"><span class="chip-dot"></span> 100% grátis</span>';}
-function sideNav(){const links=[['inicio','Início','⌂'],['aprender','Aprender','◈'],['praticar','Praticar','◎'],['palavras','Palavras','◫'],...(hasReal()?[['fala','Fala de verdade','💬'],['escuta','Escuta real','🎧']]:[]),...(hasTcf()?[['tcf','Simulado TCF','◷']]:[]),['tutor','Tutor IA','✦'],...(charLang()?[['caracteres','Caracteres','字']]:[]),...(hasEnglishExtras()?[['conversar','Conversar','🎙'],['escrever','Escrever','✎'],['gramatica','Gramática aplicada','📖'],['cultura','Léxico e cultura','◉'],['videos','Conversas reais','▶'],['musicas','Músicas','♫'],['acervo','Acervo e escuta','♧']]:hasFrenchAteliers()?[['conversar','Conversar em francês','🎙'],['escrever','Escrever em francês','✎'],['gramatica','Gramática aplicada','📖'],['cultura','Léxico e cultura','◉'],['acervo','Escuta e sons','♫']]:[...(hasOficinas()?[['conversar','Conversar','🎙'],['escrever','Escrever','✎']]:[]),...(hasSpanishGrammar()?[['gramatica','Gramática aplicada','📖']]:[]),['fontes','Fontes abertas','♧']]),['cursos','Idiomas','▦'],['progresso','Meu progresso','▤'],...(state.settings.authorMode?[['estudio','Criar conteúdo','✦']]:[])];return `<aside class="sidebar">
+function sideNav(){const links=[['inicio','Início','⌂'],['aprender','Aprender','◈'],['praticar','Praticar','◎'],['palavras','Palavras','◫'],...(hasReal()?[['fala','Fala de verdade','💬'],['escuta','Escuta real','🎧']]:[]),...(hasTcf()?[['tcf','Simulado TCF','◷']]:[]),['tutor','Tutor IA','✦'],...(charLang()?[['caracteres','Caracteres','字']]:[]),...(hasEnglishExtras()?[['conversar','Conversar','🎙'],['escrever','Escrever','✎'],['gramatica','Gramática aplicada','📖'],['cultura','Léxico e cultura','◉'],['videos','Conversas reais','▶'],['musicas','Músicas','♫'],['acervo','Acervo e escuta','♧']]:hasFrenchAteliers()?[['conversar','Conversar em francês','🎙'],['escrever','Escrever em francês','✎'],['gramatica','Gramática aplicada','📖'],['cultura','Léxico e cultura','◉'],['acervo','Escuta e sons','♫']]:[...(hasOficinas()?[['conversar','Conversar','🎙'],['escrever','Escrever','✎']]:[]),...(hasSpanishGrammar()?[['gramatica','Gramática aplicada','📖'],['cultura','Léxico e cultura','◉']]:[]),['fontes','Fontes abertas','♧']]),['cursos','Idiomas','▦'],['progresso','Meu progresso','▤'],...(state.settings.authorMode?[['estudio','Criar conteúdo','✦']]:[])];return `<aside class="sidebar">
  <button data-action="nav" data-route="inicio" class="brand" aria-label="UaiBrain Línguas - início"><span class="brand-icon"><span>U</span></span><span class="brand-copy"><strong>uai<span>brain</span></strong><small>LÍNGUAS</small></span></button>
  <div class="nav-section">EXPLORE</div><nav aria-label="Navegação principal">${links.map(([id,label,ic])=>`<button class="nav-link ${page===id?'active':''}" data-action="nav" data-route="${id}"><span class="nav-symbol">${ic}</span><span>${label}</span>${id==='praticar'&&dueCount()?' <span class="nav-count">'+dueCount()+'</span>':''}${id==='caracteres'&&chrStats()?.due?' <span class="nav-count">'+chrStats().due+'</span>':''}</button>`).join('')}</nav>
  <div class="side-bottom"><div class="side-course"><div class="tiny-flag">${esc(course().flag||'🌍')}</div><div><small>CURSO ATIVO</small><strong>${esc(course().language)}</strong></div><span class="chevron">⌄</span></div><button class="side-settings" data-action="nav" data-route="ajustes"><span>⚙</span> Configurações</button><span class="copyright">Feito para aprender. Sem cobrar. · <a href="https://github.com/uaibrain-lab/UAI-Lingo/tree/main" target="_blank" rel="noopener noreferrer">Código-fonte</a></span></div>
@@ -698,15 +701,15 @@ function renderFrenchArchive(){
 
 function cultureRecord(item){return cultureAttempt(item,state.writing);}
 function captureCultureProduction(){
- if((course().id!=='fr-pt-a1'&&!hasEnglishExtras())||!cultureId||cultureFor!==course().id)return;
+ if(!hasCulturePage()||!cultureId||cultureFor!==course().id)return;
  const field=document.getElementById('culture-production-text');if(!field)return;
  const text=String(field.value||'').slice(0,4500);
  const key=cultureKey(cultureId,'production');if((state.writing||{})[key]!==text){state.writing||={};state.writing[key]=text;persist();}
 }
 function renderCulture(){
- if(course().id!=='fr-pt-a1'&&!hasEnglishExtras())return `<section class="white-panel"><h1>Léxico e cultura</h1><p>Estas oficinas existem no inglês e no francês.</p>${btn('nav','Selecionar idioma','btn secondary','data-route="cursos"')}</section>`;
+ if(!hasCulturePage())return `<section class="white-panel"><h1>Léxico e cultura</h1><p>Estas oficinas existem no inglês, no francês e no espanhol.</p>${btn('nav','Selecionar idioma','btn secondary','data-route="cursos"')}</section>`;
  if(cultureFor!==course().id)return `<p class="muted" role="status">Carregando as oficinas…</p>`;
- const cl=hasEnglishExtras()?{eyebrow:'INGLÊS',lang:'en',name:'inglês',placeholder:'Write in English…'}:{eyebrow:'FRANCÊS',lang:'fr',name:'francês',placeholder:'Écrivez en français…'};
+ const cl=hasSpanishGrammar()?{eyebrow:'ESPANHOL',lang:'es',name:'espanhol',placeholder:'Escribe en español…'}:hasEnglishExtras()?{eyebrow:'INGLÊS',lang:'en',name:'inglês',placeholder:'Write in English…'}:{eyebrow:'FRANCÊS',lang:'fr',name:'francês',placeholder:'Écrivez en français…'};
  if(!cultureId){
   const items=frenchCultureModules.filter(m=>(cultureLevel==='todos'||cultureLevel===m.level)&&(cultureKind==='todos'||cultureKind===m.kind));
   const kinds=[['todos','Todos'],['cotidiano','Cotidiano'],['profissional','Profissional'],['lexico','Léxico'],['pragmatica','Pragmática'],['cultura','Cultura'],['literatura','Literatura']];
@@ -1255,19 +1258,19 @@ async function performAction(action,el){
   if(action==='fr-bilan-read'||action==='fr-bilan-listen'||action==='fr-bilan-listen-slow'){try{if(action==='fr-bilan-read')speak(m.passage,'fr-FR',.86);else speakConversation(m.turns,'fr-FR',action.endsWith('slow')?.7:.88);}catch(e){notify(e.message,true);}return;}
   if(action==='fr-bilan-save'){state.writing ||= {};state.writing[frenchBilanKey(m.level,'writing')]=String(document.getElementById('fr-bilan-writing')?.value||'').slice(0,5900);state.writing[frenchBilanKey(m.level,'oral')]=String(document.getElementById('fr-bilan-oral')?.value||'').slice(0,5900);state.writing[frenchBilanKey(m.level,'checks')]=JSON.stringify([...document.querySelectorAll('.fr-bilan-check-item')].map(x=>x.checked).slice(0,3));persist();render();notify('Respostas salvas no portfólio local.');return;}
  }
- if((course().id==='fr-pt-a1'||hasEnglishExtras())&&action.startsWith('culture-')){
+ if(hasCulturePage()&&action.startsWith('culture-')){
   if(action==='culture-level'){cultureLevel=['todos',...levels].includes(el.dataset.level)?el.dataset.level:'todos';render();return;}
   if(action==='culture-kind'){cultureKind=['todos','cotidiano','profissional','lexico','pragmatica','cultura','literatura'].includes(el.dataset.kind)?el.dataset.kind:'todos';render();return;}
   if(action==='culture-open'){if(!cultureById(id))return;cultureId=id;cultureSelections={};render();window.scrollTo(0,0);return;}
   if(action==='culture-back'){captureCultureProduction();cultureId=null;cultureReturnLessonId=null;cultureSelections={};render();return;}
   if(action==='culture-return-lesson'){captureCultureProduction();const lesson=cultureReturnLessonId;cultureReturnLessonId=null;cultureId=null;cultureSelections={};if(lesson&&lessons().some(l=>l.id===lesson)){page='aprender';theoryLessonId=lesson;window.location.hash='/aprender';render();window.scrollTo(0,0);}else go('aprender');return;}
   const item=cultureById(cultureId);if(!item)return;
-  if(action==='culture-hear'){try{speak(item.passage,hasEnglishExtras()?(course().locale||'en-US'):'fr-FR',0.82);}catch(e){notify(e.message||'Voz indisponível',true);}return;}
+  if(action==='culture-hear'){try{speak(item.passage,(hasEnglishExtras()||hasSpanishGrammar())?(course().locale||'en-US'):'fr-FR',0.82);}catch(e){notify(e.message||'Voz indisponível',true);}return;}
   if(action==='culture-choice'){if(cultureRecord(item))return;const i=Number(el.dataset.index),j=Number(el.dataset.choice);if(!Number.isInteger(i)||i<0||i>=3||!Number.isInteger(j)||j<0||j>3)return;captureCultureProduction();cultureSelections[i]=j;const y=window.scrollY;render();document.querySelector(`button[data-action="culture-choice"][data-index="${i}"][data-choice="${j}"]`)?.focus({preventScroll:true});window.scrollTo({top:y,behavior:'instant'});return;}
   if(action==='culture-grade'){const answers=item.questions.map((_,i)=>cultureSelections[i]);if(answers.some(a=>!Number.isInteger(a)))return;captureCultureProduction();gradeCulture(item,answers);state.writing||={};state.writing[cultureKey(item.id,'attempt')]=JSON.stringify({version:1,answers,at:Date.now()});persist();render();return;}
   if(action==='culture-retry'){captureCultureProduction();delete state.writing?.[cultureKey(item.id,'attempt')];cultureSelections={};persist();render();return;}
   if(action==='culture-save'){captureCultureProduction();const text=(state.writing?.[cultureKey(item.id,'production')]||'').trim();if(text.length<10){notify('Escreva pelo menos dez caracteres para salvar.',true);return;}notify('Produção salva localmente para revisão e backup.');return;}
-  if(action==='culture-export'){captureCultureProduction();const text=(state.writing?.[cultureKey(item.id,'production')]||'').slice(0,4500);const doc=[hasEnglishExtras()?'# Oficina de inglês: léxico e cultura':'# Oficina de francês: léxico e cultura','',`${item.level} — ${item.title}`,'','## Texto autoral',item.passage,'','## Proposta',item.production,'','## Autorrevisão',...item.reviewPoints.map(p=>'- '+p),'','## Minha resposta',text||'(ainda sem resposta)','','Conteúdo original do UaiBrain Línguas. Produção livre sem correção automática.'].join('\n');download('frances-cultura-'+item.id+'.md',doc,'text/markdown;charset=utf-8');return;}
+  if(action==='culture-export'){captureCultureProduction();const text=(state.writing?.[cultureKey(item.id,'production')]||'').slice(0,4500);const doc=[hasSpanishGrammar()?'# Oficina de espanhol: léxico e cultura':hasEnglishExtras()?'# Oficina de inglês: léxico e cultura':'# Oficina de francês: léxico e cultura','',`${item.level} — ${item.title}`,'','## Texto autoral',item.passage,'','## Proposta',item.production,'','## Autorrevisão',...item.reviewPoints.map(p=>'- '+p),'','## Minha resposta',text||'(ainda sem resposta)','','Conteúdo original do UaiBrain Línguas. Produção livre sem correção automática.'].join('\n');download('frances-cultura-'+item.id+'.md',doc,'text/markdown;charset=utf-8');return;}
  }
  if((course().id==='fr-pt-a1'||hasEnglishExtras()||hasSpanishGrammar())&&action.startsWith('grammar-')){
   if(action==='grammar-level'){grammarLevel=['todos',...GRAMMAR_LEVELS].includes(el.dataset.level)?el.dataset.level:'todos';render();return;}
@@ -1783,7 +1786,7 @@ function dispatchStudyShortcut(event){if(event.isComposing||event.keyCode===229)
   const index=group.indexOf(target);if(index>=0&&group.length>1){event.preventDefault();group[(index+(event.key==='ArrowDown'||event.key==='ArrowRight'?1:-1)+group.length)%group.length]?.focus?.({preventScroll:true});}
   return;
  }
- if(page==='cultura'&&cultureId&&(course().id==='fr-pt-a1'||hasEnglishExtras())&&!editing&&!run&&!exam&&!theoryLessonId){
+ if(page==='cultura'&&cultureId&&hasCulturePage()&&!editing&&!run&&!exam&&!theoryLessonId){
   // Seleção progressiva: dígito aplicado à primeira pergunta ainda não respondida.
   // Não sequestrar teclas de campos de edição; Tab e Enter de botão permanecem nativos.
   if(/^[1-4]$/.test(event.key)&&!actionButton&&!cultureRecord(cultureById(cultureId))){
