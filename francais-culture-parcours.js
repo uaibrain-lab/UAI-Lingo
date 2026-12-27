@@ -23,6 +23,18 @@ export const FRENCH_CULTURE_LINKS=Object.freeze({
  'b1-colocation':{id:'regles-de-coloc',title:'As regras da república',kind:'Cotidiano'},
  'b1-etudes':{id:'reviser-autrement',title:'Estudar de outro jeito',kind:'Profissional'},
  'b2-numerique':{id:'deconnexion-du-soir',title:'O direito de se desconectar',kind:'Cultura'},
- 'c2-variation':{id:'septante-et-nonante',title:'Septante, nonante e o jantar',kind:'Cultura'}
+ 'c2-variation':{id:'septante-et-nonante',title:'Septante, nonante e o jantar',kind:'Cultura'},
+ 'a1-hotel':{id:'reception-hotel',title:'Check-in num hotel em Lyon',kind:'Cotidiano'},
+ 'a1-transports':{id:'metro-parisien',title:'O metrô de Paris',kind:'Cotidiano'},
+ 'a2-telephone':{id:'allo-cabinet',title:'Ligando para marcar consulta',kind:'Pragmática'},
+ 'a2-logement':{id:'annonce-appartement',title:'Um anúncio de apartamento',kind:'Cotidiano'},
+ 'b1-reclamation':{id:'colis-perdu',title:'Uma encomenda que não chegou',kind:'Profissional'},
+ 'b1-medias':{id:'revue-de-presse',title:'A rádio da manhã',kind:'Cultura'},
+ 'b2-reunion':{id:'reunion-hybride',title:'Uma reunião híbrida que se perde',kind:'Profissional'},
+ 'b2-ecologie':{id:'zero-dechet',title:'Um mês sem lixo',kind:'Cultura'},
+ 'c1-diplomatie':{id:'refus-poli',title:'Recusar sem fechar portas',kind:'Pragmática'},
+ 'c1-idiomes':{id:'cafard-et-compagnie',title:'Expressões idiomáticas no dia a dia',kind:'Léxico'},
+ 'c2-connotation':{id:'econome-ou-radin',title:'Econômico ou pão-duro?',kind:'Léxico'},
+ 'c2-histoire-langue':{id:'du-latin-au-francais',title:'Do latim ao francês',kind:'Cultura'}
 });
 export const cultureSummaryForLesson=id=>FRENCH_CULTURE_LINKS[id]||null;
