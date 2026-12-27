@@ -194,6 +194,7 @@ async function runExtras(device){
   await go(page,'aprender');
   if(await click(page,'[data-action="learn-level"][data-level="B1"]')){await page.waitForTimeout(800);await audit(page,'26-offline-nivel-nao-baixado',device);
    if(await click(page,'#app [data-action="level-load-back"]')){await page.waitForTimeout(600);await audit(page,'26b-offline-voltou-ao-nivel-baixado',device);}}
+  await go(page,'escuta');await page.waitForTimeout(1500);await audit(page,'27-offline-atividade-nao-baixada',device);
   report.offlineLevel=await page.evaluate(()=>({toast:document.getElementById('toast')?.textContent||'',h1:document.querySelector('h1')?.textContent||''}));
  }catch(e){report.errors.push({device:device.name,kind:'harness',message:'offline-nivel: '+String(e.stack||e).slice(0,400)});}
  finally{await context.close();}}
