@@ -6,6 +6,8 @@ assert.equal(validateFrenchAteliers(),true);
 assert.deepEqual(frenchLevels,['A1','A2','B1','B2','C1','C2']);
 assert.equal(frenchDialogues.length,42);assert.equal(frenchWritings.length,42);
 assert.equal(new Set([...frenchDialogues,...frenchWritings].map(x=>x.id)).size,84);
+for(const w of frenchWritings)if(w.full)assert.ok(w.full.length>w.model.length&&w.full.split(/\s+/).length>=30,`${w.id}: texto completo curto`);
+assert.ok(frenchWritings.filter(w=>w.full).length>=12);
 assert.deepEqual(frenchChecks('[true,false,true]'),[true,false,true]);
 assert.deepEqual(frenchChecks('{broken'),[false,false,false]);
 assert.deepEqual(frenchChecks('[1,"true",null]'),[false,false,false]);
