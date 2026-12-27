@@ -309,6 +309,8 @@ function tutorContext(){
  const guide=l=>tutorMaterial(l,l?lessonGuide(l,c.id===sampleCourses[0].id):null);
  return {courseId:c.id,language:c.language,level:unit?.level||'A1',lesson:ls?.title||'',lessonId:ls?.id||'',material:guide(ls),materials:lessons().filter(l=>l.theory&&l.id!==ls?.id).map(guide)};
 }
+// No celular a resposta aparece abaixo dos botões de consulta: leva a vista até ela quando chega.
+function revealTutorReply(before){let tries=0;const tick=()=>{const msgs=document.querySelectorAll?.('.tutor-chat .tutor-message')||[];if(msgs.length>before){msgs[msgs.length-1].scrollIntoView?.({block:'center',behavior:globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return;}if(++tries<30)setTimeout(tick,50);};setTimeout(tick,30);}
 function tutorBody(v){
  const available=canUseTutor()&&!['unsupported'].includes(v.status),busy=['loading','generating','clearing'].includes(v.status),active=['ready','generating'].includes(v.status),loading=v.status==='loading',canSend=!busy&&(v.mode==='explain'||v.status==='ready');
  return `<div class="tutor-toolbar"><div class="tutor-status" role="status">${v.status==='ready'?'● IA pronta · no dispositivo':v.status==='generating'?'Respondendo no dispositivo…':loading?'Preparando IA local…':v.status==='clearing'?'Removendo arquivos…':v.status==='error'?'IA indisponível':available?'Material do curso · IA local opcional':'Material do curso · sem WebGPU'}</div>${active?btn('tutor-stop','Desativar','btn text'):''}</div>
@@ -1190,7 +1192,7 @@ async function performAction(action,el){
  if(action==='tutor-lesson'){tutorLessonId=el.dataset.id;go('tutor');return;}
  if(action.startsWith('tutor-')){
   if(action==='tutor-start')localTutor.start();
-  if(action==='tutor-guide')localTutor.guide(tutorContext(),el.dataset.guide);
+  if(action==='tutor-guide'){const before=document.querySelectorAll?.('.tutor-chat .tutor-message')?.length||0;localTutor.guide(tutorContext(),el.dataset.guide);revealTutorReply(before);}
   if(action==='tutor-mode')localTutor.mode(el.dataset.mode);
   if(action==='tutor-send')localTutor.send(tutorContext(),$('#tutor-input')?.value||'');
   if(action==='tutor-stop')localTutor.stop();
