@@ -7882,6 +7882,440 @@
 "É… não lembro."
 ]
 ]
+},
+{
+"id": "x86",
+"level": "C1",
+"name": "Verbos para relatar o que alguém disse",
+"words": [
+[
+"alegar",
+"alegar",
+"",
+"El acusado alega que no estaba allí.",
+"O acusado alega que não estava lá."
+],
+[
+"sostener",
+"sustentar, defender",
+"",
+"La autora sostiene que el modelo es injusto.",
+"A autora sustenta que o modelo é injusto."
+],
+[
+"aseverar",
+"afirmar com segurança",
+"",
+"El informe asevera que no hubo errores.",
+"O relatório afirma com segurança que não houve erros."
+],
+[
+"insinuar",
+"insinuar",
+"",
+"¿Estás insinuando que mentí?",
+"Você está insinuando que eu menti?"
+],
+[
+"reconocer",
+"admitir",
+"",
+"El ministro reconoció errores en la gestión.",
+"O ministro admitiu erros na gestão."
+],
+[
+"desmentir",
+"desmentir",
+"",
+"La empresa desmintió la noticia.",
+"A empresa desmentiu a notícia."
+],
+[
+"advertir",
+"advertir, avisar",
+"",
+"Los expertos advierten del riesgo.",
+"Os especialistas alertam para o risco."
+],
+[
+"puntualizar",
+"precisar, esclarecer",
+"",
+"Quiero puntualizar una cosa.",
+"Quero esclarecer uma coisa."
+],
+[
+"recalcar",
+"enfatizar, frisar",
+"",
+"Recalcó que la medida es temporal.",
+"Frisou que a medida é temporária."
+],
+[
+"dar a entender",
+"dar a entender",
+"",
+"Dio a entender que no se presentaría.",
+"Deu a entender que não se candidataria."
+]
+]
+},
+{
+"id": "x87",
+"level": "C1",
+"name": "Contratos, multas e reclamações",
+"words": [
+[
+"el arrendador",
+"o locador (dono do imóvel)",
+"",
+"El arrendador debe hacer las reparaciones.",
+"O locador deve fazer os consertos."
+],
+[
+"el aval bancario",
+"a garantia bancária",
+"",
+"Me piden un aval bancario de seis meses.",
+"Pedem uma garantia bancária de seis meses."
+],
+[
+"la cláusula",
+"a cláusula",
+"",
+"Esa cláusula me parece abusiva.",
+"Essa cláusula me parece abusiva."
+],
+[
+"rescindir",
+"rescindir",
+"",
+"Quiero rescindir el contrato.",
+"Quero rescindir o contrato."
+],
+[
+"el preaviso",
+"o aviso prévio",
+"",
+"Hay que dar un mes de preaviso.",
+"É preciso dar um mês de aviso prévio."
+],
+[
+"la penalización",
+"a penalidade",
+"",
+"Si cancelas antes, hay una penalización.",
+"Se cancelar antes, há uma penalidade."
+],
+[
+"recurrir una multa",
+"recorrer de uma multa",
+"",
+"Voy a recurrir la multa.",
+"Vou recorrer da multa."
+],
+[
+"el burofax",
+"a notificação formal com comprovante",
+"",
+"Le mandé un burofax para que constara.",
+"Mandei uma notificação formal para que ficasse registrado."
+],
+[
+"prorrogar",
+"prorrogar",
+"",
+"Han prorrogado el contrato un año más.",
+"Prorrogaram o contrato por mais um ano."
+],
+[
+"en vigor",
+"em vigor",
+"",
+"La ley ya está en vigor.",
+"A lei já está em vigor."
+]
+]
+},
+{
+"id": "x88",
+"level": "C1",
+"name": "Trabalho: chefes, equipes e conflitos",
+"words": [
+[
+"el jefe directo",
+"o chefe imediato",
+"",
+"Habla primero con tu jefe directo.",
+"Fale primeiro com seu chefe imediato."
+],
+[
+"delegar",
+"delegar",
+"",
+"Le cuesta mucho delegar.",
+"Ele tem muita dificuldade de delegar."
+],
+[
+"la carga de trabajo",
+"a carga de trabalho",
+"",
+"La carga de trabajo es excesiva.",
+"A carga de trabalho é excessiva."
+],
+[
+"echar una bronca",
+"dar uma bronca",
+"",
+"El jefe le echó una bronca delante de todos.",
+"O chefe deu uma bronca nele na frente de todos."
+],
+[
+"ir sobrecargado",
+"estar sobrecarregado",
+"",
+"Este mes voy muy sobrecargado.",
+"Este mês estou muito sobrecarregado."
+],
+[
+"la jornada intensiva",
+"a jornada corrida (sem pausa longa)",
+"",
+"En verano hacemos jornada intensiva.",
+"No verão fazemos jornada corrida."
+],
+[
+"pedir un aumento",
+"pedir um aumento",
+"",
+"Este año voy a pedir un aumento.",
+"Este ano vou pedir um aumento."
+],
+[
+"la baja por maternidad",
+"a licença-maternidade",
+"",
+"Está de baja por maternidad.",
+"Ela está de licença-maternidade."
+],
+[
+"el finiquito",
+"o acerto de contas (rescisão)",
+"",
+"Todavía no me han pagado el finiquito.",
+"Ainda não me pagaram a rescisão."
+],
+[
+"conciliar",
+"conciliar trabalho e vida pessoal",
+"",
+"Con este horario es imposible conciliar.",
+"Com esse horário é impossível conciliar trabalho e família."
+]
+]
+},
+{
+"id": "x89",
+"level": "C2",
+"name": "Latinismos e expressões cultas",
+"words": [
+[
+"a priori",
+"a priori",
+"",
+"A priori, la idea parece buena.",
+"A princípio, a ideia parece boa."
+],
+[
+"grosso modo",
+"grosso modo",
+"",
+"Grosso modo, son tres millones.",
+"Grosso modo, são três milhões."
+],
+[
+"sine qua non",
+"condição indispensável",
+"",
+"Es condición sine qua non.",
+"É condição sine qua non."
+],
+[
+"motu proprio",
+"por iniciativa própria",
+"",
+"Lo hizo motu proprio.",
+"Fez por iniciativa própria."
+],
+[
+"in extremis",
+"no último instante",
+"",
+"Se salvó in extremis.",
+"Salvou-se no último instante."
+],
+[
+"ipso facto",
+"imediatamente, por isso mesmo",
+"",
+"Lo despidieron ipso facto.",
+"Demitiram-no na hora."
+],
+[
+"statu quo",
+"status quo",
+"",
+"Nadie quiere alterar el statu quo.",
+"Ninguém quer alterar o status quo."
+],
+[
+"ad hoc",
+"específico, feito para o caso",
+"",
+"Crearon una comisión ad hoc.",
+"Criaram uma comissão específica."
+],
+[
+"de facto",
+"de fato",
+"",
+"Es, de facto, el líder del grupo.",
+"Ele é, de fato, o líder do grupo."
+]
+]
+},
+{
+"id": "x90",
+"level": "C2",
+"name": "Registro literário: verbos e adjetivos",
+"words": [
+[
+"vislumbrar",
+"vislumbrar",
+"",
+"A lo lejos se vislumbraba el mar.",
+"Ao longe se vislumbrava o mar."
+],
+[
+"acaecer",
+"acontecer (literário)",
+"",
+"Lo que acaeció aquella noche nadie lo supo.",
+"O que aconteceu naquela noite ninguém soube."
+],
+[
+"yacer",
+"jazer",
+"",
+"Aquí yace el poeta.",
+"Aqui jaz o poeta."
+],
+[
+"lánguido",
+"lânguido",
+"",
+"Tenía una mirada lánguida.",
+"Tinha um olhar lânguido."
+],
+[
+"taciturno",
+"taciturno",
+"",
+"Era un hombre taciturno.",
+"Era um homem taciturno."
+],
+[
+"efímero",
+"efêmero",
+"",
+"La fama es efímera.",
+"A fama é efêmera."
+],
+[
+"sosegado",
+"sossegado, calmo",
+"",
+"Llevaba una vida sosegada.",
+"Levava uma vida sossegada."
+],
+[
+"estremecerse",
+"estremecer-se",
+"",
+"Se estremeció al oír su nombre.",
+"Estremeceu ao ouvir o próprio nome."
+],
+[
+"ensimismado",
+"absorto",
+"",
+"Estaba ensimismado en sus pensamientos.",
+"Estava absorto nos próprios pensamentos."
+]
+]
+},
+{
+"id": "x91",
+"level": "C2",
+"name": "Ironia e atenuação no dia a dia",
+"words": [
+[
+"no estar muy católico",
+"não estar muito bem",
+"",
+"Hoy no estoy muy católico.",
+"Hoje não estou muito bem."
+],
+[
+"no es para tanto",
+"não é para tanto",
+"",
+"Venga, no es para tanto.",
+"Vamos, não é para tanto."
+],
+[
+"como quien no quiere la cosa",
+"como quem não quer nada",
+"",
+"Lo dijo como quien no quiere la cosa.",
+"Disse como quem não quer nada."
+],
+[
+"menudo",
+"que (irônico: menudo lío)",
+"",
+"¡Menudo lío has montado!",
+"Que confusão você armou!"
+],
+[
+"vaya tela",
+"que coisa, que situação",
+"",
+"Vaya tela con el vecino.",
+"Que situação com o vizinho."
+],
+[
+"no está mal",
+"não está nada mal (elogio contido)",
+"",
+"Para ser el primero, no está mal.",
+"Para o primeiro, não está nada mal."
+],
+[
+"ni tan mal",
+"até que não está mal",
+"",
+"—¿Qué tal el examen? —Ni tan mal.",
+"—Como foi a prova? —Até que não foi mal."
+],
+[
+"si tú lo dices",
+"se você diz… (dúvida irônica)",
+"",
+"—Es el mejor restaurante. —Si tú lo dices…",
+"—É o melhor restaurante. —Se você diz…"
+]
+]
 }
 ]
 }
