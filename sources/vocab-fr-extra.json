@@ -2058,6 +2058,111 @@
 "Preciso de um fiador para alugar."
 ]
 ]
+},
+{
+"id": "x18",
+"level": "A2",
+"name": "Gênero diferente do português",
+"words": [
+[
+"la mer (fem.)",
+"o mar (masc. em português)",
+"",
+"La mer est calme ce matin.",
+"O mar está calmo hoje de manhã."
+],
+[
+"la dent (fem.)",
+"o dente",
+"",
+"J’ai mal à une dent.",
+"Estou com dor num dente."
+],
+[
+"la peur (fem.)",
+"o medo",
+"",
+"Il a une peur bleue des chiens.",
+"Ele morre de medo de cachorro."
+],
+[
+"la fin (fem.)",
+"o fim",
+"",
+"À la fin du film, tout le monde pleurait.",
+"No fim do filme, todo mundo chorava."
+],
+[
+"la souris (fem.)",
+"o rato; o mouse",
+"",
+"Il y a une souris dans la cuisine !",
+"Tem um rato na cozinha!"
+],
+[
+"la montre (fem.)",
+"o relógio de pulso",
+"",
+"Ma montre s’est arrêtée.",
+"Meu relógio parou."
+],
+[
+"la sueur (fem.)",
+"o suor",
+"",
+"Il était couvert de sueur.",
+"Ele estava coberto de suor."
+],
+[
+"le voyage (masc.)",
+"a viagem (fem. em português)",
+"",
+"Le voyage a duré dix heures.",
+"A viagem durou dez horas."
+],
+[
+"l’arbre (masc.)",
+"a árvore",
+"",
+"Cet arbre a cent ans.",
+"Esta árvore tem cem anos."
+],
+[
+"le pont (masc.)",
+"a ponte",
+"",
+"On traverse le pont à pied.",
+"A gente atravessa a ponte a pé."
+],
+[
+"le mensonge (masc.)",
+"a mentira",
+"",
+"C’est un gros mensonge.",
+"É uma mentira enorme."
+],
+[
+"le choix (masc.)",
+"a escolha",
+"",
+"Tu as fait le bon choix.",
+"Você fez a escolha certa."
+],
+[
+"le dos (masc.)",
+"as costas",
+"",
+"J’ai mal au dos.",
+"Estou com dor nas costas."
+],
+[
+"le dentifrice (masc.)",
+"a pasta de dente",
+"",
+"Il n’y a plus de dentifrice.",
+"Acabou a pasta de dente."
+]
+]
 }
 ]
 }

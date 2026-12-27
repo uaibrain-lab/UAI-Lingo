@@ -2212,6 +2212,125 @@
 "Nossos vizinhos são muito barulhentos."
 ]
 ]
+},
+{
+"id": "x19",
+"level": "B1",
+"name": "Celular e internet no dia a dia",
+"words": [
+[
+"my phone died",
+"meu celular descarregou",
+"",
+"Sorry, my phone died last night.",
+"Desculpa, meu celular descarregou ontem à noite."
+],
+[
+"charge my phone",
+"carregar o celular",
+"",
+"Can I charge my phone here?",
+"Posso carregar meu celular aqui?"
+],
+[
+"no signal",
+"sem sinal",
+"",
+"There’s no signal in the basement.",
+"Não tem sinal no subsolo."
+],
+[
+"What’s the Wi-Fi password?",
+"Qual é a senha do Wi-Fi?",
+"",
+"Excuse me, what’s the Wi-Fi password?",
+"Com licença, qual é a senha do Wi-Fi?"
+],
+[
+"You’re on mute.",
+"Você está no mudo.",
+"",
+"You’re on mute, we can’t hear you.",
+"Você está no mudo, não estamos te ouvindo."
+],
+[
+"unmute",
+"tirar do mudo",
+"",
+"Can you unmute yourself?",
+"Pode tirar o mudo?"
+],
+[
+"share your screen",
+"compartilhar a tela",
+"",
+"Can you share your screen?",
+"Você pode compartilhar a tela?"
+],
+[
+"take a screenshot",
+"tirar print da tela",
+"",
+"Take a screenshot and send it to me.",
+"Tira um print e me manda."
+],
+[
+"log in",
+"entrar (na conta)",
+"",
+"I can’t log in to my account.",
+"Não consigo entrar na minha conta."
+],
+[
+"sign up",
+"criar conta, se inscrever",
+"",
+"It only takes a minute to sign up.",
+"Leva só um minuto para criar a conta."
+],
+[
+"reset your password",
+"redefinir a senha",
+"",
+"Click here to reset your password.",
+"Clique aqui para redefinir a senha."
+],
+[
+"it’s updating",
+"está atualizando",
+"",
+"My phone is updating, give me a minute.",
+"Meu celular está atualizando, me dá um minuto."
+],
+[
+"it froze",
+"travou",
+"",
+"The app froze again.",
+"O aplicativo travou de novo."
+],
+[
+"scroll down",
+"rolar para baixo",
+"",
+"Scroll down to the bottom of the page.",
+"Rola até o fim da página."
+],
+[
+"voice message",
+"áudio (mensagem de voz)",
+"",
+"She sent me a five-minute voice message.",
+"Ela me mandou um áudio de cinco minutos."
+],
+[
+"post",
+"postar; publicação",
+"",
+"He posted the photos last night.",
+"Ele postou as fotos ontem à noite."
+]
+]
 }
 ]
 }
