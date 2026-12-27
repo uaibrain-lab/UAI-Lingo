@@ -314,6 +314,18 @@ async function runKeyboard(){
  finally{report.tabStops=stops;await context.close();}
 }
 
+// Volta por todas as telas que o fluxo principal não abre, em inglês e francês.
+async function runTour(device,courseId,tag){
+ const {context,page}=await freshContext(device);const seen=[];
+ try{await click(page,`[data-action="select-course"][data-id="${courseId}"]`);await click(page,'[data-action="begin-zero"]');
+  for(const r of ['conversar','escrever','gramatica','cultura','videos','musicas','acervo','fontes','tcf','escuta','fala','estudio']){
+   await go(page,r);await page.waitForTimeout(900);
+   const info=await page.evaluate(()=>({h1:(document.querySelector('#app h1')?.textContent||'').trim().slice(0,60),hash:location.hash,stuck:/Preparando|Carregando/.test(document.querySelector('#app')?.textContent||'')}));
+   seen.push({route:r,...info});await audit(page,`60-${tag}-${r}`,device);}
+ }catch(e){report.errors.push({device:device.name,kind:'harness',message:'tour: '+String(e.stack||e).slice(0,400)});}
+ finally{report.tour=report.tour||{};report.tour[tag]=seen;await context.close();}
+}
+
 // Botão Voltar do celular (gesto do Android): páginas, teoria, exercício e diálogo de confirmação.
 async function runBack(device){
  const {context,page}=await freshContext(device);const steps=[];
@@ -420,6 +432,8 @@ async function runDevice(device){
 }
 
 for(const d of DEVICES)await runDevice(d);
+await runTour(DEVICES[0],'en-pt-a1','en');
+await runTour(DEVICES[0],'fr-pt-a1','fr');
 await runBack(DEVICES[0]);
 await runExtras(DEVICES[0]);
 await runKeyboard();
@@ -444,6 +458,7 @@ lines.push('','## Teclado (computador)',...(report.tabStops||[]).map((t,i)=>`- T
 lines.push('','## Segunda tentativa da lição',`- ${report.lessonPassed||'não concluída'} ${JSON.stringify(report.passDebug||{})}`);
 lines.push('','## Desempenho (primeira tela)',...(report.perf||[]).map(p=>`- ${p.device}: 1ª visita ${p.firstViewMs} ms, ${p.requests} pedidos, ${p.kb} KB · 2ª visita ${p.repeatViewMs} ms`));
 lines.push('','## Revisão espaçada (+5 dias)',report.review?`- botão: ${(report.review.button||'nenhum').trim()} · primeira questão: ${report.review.kind||'-'} · concluída: ${report.review.finished?'sim':'não'}`:'- não rodou');
+lines.push('','## Outras telas',...Object.entries(report.tour||{}).flatMap(([k,v])=>v.map(x=>`- ${k} ${x.route}: ${x.hash} · ${x.h1||'(sem título)'}${x.stuck?' · AINDA CARREGANDO':''}`)));
 lines.push('','## Backup e restauração',`- ${JSON.stringify(report.backup||'não rodou')}`);
 lines.push('','## Plano ter, qui e sáb',`- ${JSON.stringify(report.planDays||{})} · calendário à vista: ${JSON.stringify(report.planScrolled||{})}`);
 lines.push('','## Botão Voltar do celular',...(report.back||[]).map(b=>`- ${b.label}: página ${b.current||'-'} · teoria ${b.theory?'aberta':'fechada'} · exercício ${b.run?'aberto':'fechado'} · confirmação ${b.confirm?'sim':'não'} · no app ${b.inApp?'sim':'NÃO'}`));
