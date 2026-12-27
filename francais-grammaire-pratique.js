@@ -1,9 +1,9 @@
-// UaiBrain Línguas — oficinas de prática do francês falado e escrito, autorais (rodada 115).
+// UaiBrain Línguas — oficinas de prática do francês falado e escrito, autorais (rodadas 115 e 117).
 // Foco no francês como se fala hoje: on no lugar de nous, perguntas informais, queda do ne na conversa.
-const g=(id,level,title,objective,theory,contrast,pitfall,examples,questions,production)=>({
+const g=(id,level,title,objective,theory,contrast,pitfall,examples,questions,production,reviewPoints)=>({
   id,level,title,objective,theory,contrast,pitfall,
   examples:examples.map(([fr,pt])=>({fr,pt})),
-  questions:questions.map(([prompt,choices,answer,why])=>({prompt,choices,answer,why})),production
+  questions:questions.map(([prompt,choices,answer,why])=>({prompt,choices,answer,why})),production,...(reviewPoints?{reviewPoints}:{})
 });
 export const practiceGrammarModules=Object.freeze([
  g('pratique-on-nous','A1','On no lugar de nous',
@@ -125,5 +125,23 @@ export const practiceGrammarModules=Object.freeze([
  'Antes de substantivo use tant de ou tellement de: tellement de travail, não “si de travail” nem “tellement travail”.',
  [['Il y avait tellement de bruit qu’on ne s’entendait plus.','Havia tanto barulho que a gente não se ouvia mais.'],['La grève a duré trois jours, si bien que les trains ont été supprimés.','A greve durou três dias, de modo que os trens foram cancelados.']],
  [['Complete: Il faisait ___ chaud que personne ne sortait.',['tant','tellement de','tant de','si'],3,'Antes de adjetivo: si ou tellement.'],['Complete: Il y avait ___ monde qu’on a renoncé.',['si','tellement','tant de','au point de'],2,'Antes de substantivo: tant de.'],['Em qual frase de sorte que expressa finalidade?',['Il a plu, de sorte que le match a été annulé.','Parle lentement, de sorte que tout le monde comprenne.','Il était tard, de sorte qu’on est rentrés.','Elle a ri, de sorte qu’on a ri aussi.'],1,'Com subjuntivo, de sorte que indica finalidade.']],
- 'Escreva um relato de seis frases sobre um dia caótico, usando si bien que, tellement… que, tant de e au point de.')
+ 'Escreva um relato de seis frases sobre um dia caótico, usando si bien que, tellement… que, tant de e au point de.'),
+ g('pratique-oral-spontane','C1','O francês falado espontâneo: chais pas, t’as vu',
+ 'Reconhecer as reduções e marcas da fala espontânea e saber quando usá-las.',
+ 'Na fala rápida e informal, o francês reduz muito: je ne sais pas vira chais pas; tu as vu vira t’as vu; il y a vira y a; je suis vira chuis; tu es vira t’es; ce n’est pas vira c’est pas. Também são comuns o deslocamento do sujeito (Moi, je trouve que…; Il est sympa, ton frère), o ça no lugar de cela, e marcadores como bah, ben, du coup, genre e quoi no fim da frase. Reconhecer essas formas é essencial para entender séries, podcasts e conversas; usá-las depende do contexto: entre amigos soam naturais, numa entrevista de emprego soam descuidadas.',
+ 'O português do Brasil também reduz muito na fala (“tá”, “pra”, “cê”), e por isso a lógica é familiar. A diferença é que o aluno de francês costuma aprender só a forma escrita e se perde ao ouvir “chais pas” ou “y a pas d’souci”. Treine a escuta, mas escreva sempre a forma completa.',
+ 'Não escreva as reduções num texto formal: em e-mail profissional, je ne sais pas e il y a, nunca “chais pas” ou “y a”.',
+ [['Bah, chais pas, t’as qu’à lui demander, quoi.','Ah, sei lá, é só perguntar para ele.'],['Il est trop sympa, ton frère, du coup on l’a invité.','Seu irmão é muito gente boa, então a gente convidou ele.']],
+ [['Qual é a forma completa de “chuis crevé”?',['Je suis crevé.','Je sais crevé.','Je suis crever.','J’ai crevé.'],0,'Chuis é a redução oral de je suis: Je suis crevé, estou exausto.'],['Em que contexto “y a pas de souci” é adequado?',['Numa carta à prefeitura.','Numa conversa informal com colegas.','Num relatório técnico.','Numa redação do DALF.'],1,'Reduções como y a pas pertencem à fala informal.'],['Qual frase mostra o deslocamento do sujeito típico da fala?',['Mon frère est sympa.','Est-il sympa, ton frère ?','Il est sympa, mon frère.','Sympa est mon frère.'],2,'A fala costuma anunciar com pronome e retomar o sujeito no fim.']],
+ 'Transcreva em francês padrão um trecho de seis falas informais com reduções (chais pas, t’as, y a, chuis) e explique em português o que cada redução indica sobre o registro.',
+ ['Reconstituí corretamente as formas completas.','Identifiquei o registro de cada fala.','Expliquei quando a redução é adequada.']),
+ g('pratique-ne-expletif','C1','O ne expletivo: avant qu’il ne parte',
+ 'Reconhecer o ne sem valor negativo em registro cuidado.',
+ 'Em registro cuidado, aparece um ne que não nega nada, chamado ne expletivo. Ele surge depois de verbos de medo (je crains qu’il ne soit trop tard, j’ai peur qu’il ne pleuve), de avant que (avant qu’il ne parte), à moins que (à moins que vous ne refusiez), de comparações de desigualdade (c’est plus difficile que je ne pensais) e de empêcher e éviter que. A frase continua afirmativa: je crains qu’il ne vienne significa “temo que ele venha”. Para negar de fato, é preciso pas: je crains qu’il ne vienne pas (temo que ele não venha). Na fala corrente, o ne expletivo costuma desaparecer sem mudar o sentido.',
+ 'O português não tem esse ne, por isso o brasileiro tende a ler “je crains qu’il ne vienne” como negação. Pense nele como um eco de estilo: não traduza. Só pas, plus, jamais e afins negam de verdade.',
+ 'Não traduza o ne expletivo como “não”: avant qu’il ne parte é “antes que ele saia”.',
+ [['Fermez la fenêtre avant qu’il ne fasse trop froid.','Feche a janela antes que fique frio demais.'],['Le projet est plus coûteux que nous ne l’avions prévu.','O projeto é mais caro do que tínhamos previsto.']],
+ [['O que significa “J’ai peur qu’il ne se perde”?',['Tenho medo de que ele não se perca.','Ele se perdeu.','Ele não tem medo de se perder.','Tenho medo de que ele se perca.'],3,'O ne expletivo não nega: tenho medo de que ele se perca.'],['Como dizer “temo que ela não venha” em registro cuidado?',['Je crains qu’elle ne vienne.','Je crains qu’elle vienne ne.','Je crains qu’elle ne vienne pas.','Je ne crains qu’elle vienne.'],2,'Para negar de verdade, é preciso ne… pas.'],['Em qual frase aparece um ne expletivo?',['Il ne mange jamais de viande.','Je ne sais pas.','C’est plus simple que je ne le croyais.','Il n’y a personne.'],2,'Depois de comparação de desigualdade, o ne é expletivo.']],
+ 'Escreva cinco frases formais com ne expletivo (avant que, à moins que, craindre que, comparação) e, ao lado, a tradução em português sem negação.',
+ ['Usei o ne expletivo em quatro contextos diferentes.','Traduzi sem transformar em negação.','Diferenciei ne expletivo e negação real.'])
 ]);

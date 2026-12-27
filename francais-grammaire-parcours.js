@@ -33,7 +33,7 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "b1-medias": ["pontes-passif-b1"],
   "b1-avant-apres": ["plus-que-parfait", "pratique-avant-apres"],
   "b1-adverbes": ["pontes-gerondif-b1"],
-  "b2-condition": ["fondations-si-irreel", "pratique-condition"],
+  "b2-condition": ["fondations-si-irreel", "pratique-condition", "pratique-ne-expletif"],
   "b2-consequence": ["cause-consequence", "pratique-consequence"],
   "b2-temps-simultaneite": ["pontes-gerondif-b1"],
   "b2-relatifs-composes": ["perfectionnement-relatifs-composes"],
@@ -52,8 +52,8 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "c1-chiffres": ["cause-consequence"],
   "c1-certitude": ["modalisation-probabilite"],
   "c1-synthese-note": ["synthese-multisources"],
-  "c1-oral-spontane": ["negations-registres"],
-  "c1-registres-argot": ["reformulation-registres"],
+  "c1-oral-spontane": ["negations-registres", "pratique-oral-spontane"],
+  "c1-registres-argot": ["reformulation-registres", "pratique-oral-spontane"],
   "c2-cohesion": ["argumentation-cohesion"],
   "c2-concision": ["reformulation-registres", "precision-nominalisation"],
   "c2-concordance": ["perfectionnement-temps-chronologie", "indirect-tempo"],
@@ -225,10 +225,7 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "b2-debat-oral": [
     "concession-opposition"
   ],
-  "c1-subj-nuances": [
-    "subjonctif-interpreta",
-    "perfectionnement-subjonctif-temps"
-  ],
+  "c1-subj-nuances": ["subjonctif-interpreta", "perfectionnement-subjonctif-temps", "pratique-ne-expletif"],
   "c1-connecteurs-logiques": [
     "cause-consequence",
     "perfectionnement-discours-concession"
@@ -315,6 +312,8 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "b2-se-faire": ["pratique-faire-causatif"]
 });
 const MODULE_TITLES=Object.freeze({
+  "pratique-oral-spontane": "O francês falado espontâneo: chais pas, t’as vu",
+  "pratique-ne-expletif": "O ne expletivo: avant qu’il ne parte",
   "pratique-on-nous": "On no lugar de nous",
   "pratique-aller-venir-faire": "Aller, venir e faire no dia a dia",
   "pratique-elision-liaison": "Elisão e ligação: l’ami, les amis",

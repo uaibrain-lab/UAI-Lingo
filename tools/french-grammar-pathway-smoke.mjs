@@ -7,7 +7,7 @@ import {blank,sanitizeState} from '../store.js';
 const course=courseManifest.courses['fr-pt-a1'];
 const lessons=course.units.flatMap(u=>u.lessons.map(l=>({id:l.id,level:u.level,title:l.title})));
 const result=validateGrammarPathway(lessons,grammarModules);
-assert.deepEqual([result.lessons,result.linkedLessons,result.links,result.uniqueModules],[192,162,203,82]);
+assert.deepEqual([result.lessons,result.linkedLessons,result.links,result.uniqueModules],[192,162,207,84]);
 assert.equal(result.unlinkedLessons.length,30);
 assert.equal(grammarRecommendations('unknown-lesson').length,0);
 assert.equal(grammarRecommendations('a1-temps').length,0,'não recomendar regra incompatível apenas por preencher espaço');
