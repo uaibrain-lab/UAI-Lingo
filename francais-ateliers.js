@@ -127,6 +127,68 @@ frenchDialogues.push(
   ['Historienne','Comment éviter un récit officiel unique ?','Sugira princípio curatorial com critérios.','Une démarche plurielle pourrait…','Une démarche plurielle pourrait présenter des témoignages contradictoires en explicitant leurs contextes et leurs sources.']
  ],['Confrontei memórias distintas.','Evitei falsa unanimidade.','Articulei princípio e aplicação.'])
 );
+frenchDialogues.push(
+ d("marche-samedi","A1","Au marché","Numa feira de bairro","Pedir frutas, quantidades e pagar.",[
+  ["Marchand","Bonjour ! Qu’est-ce qu’il vous faut aujourd’hui ?","Peça um quilo de maçãs.","Je voudrais un kilo de…","Bonjour ! Je voudrais un kilo de pommes, s’il vous plaît."],
+  ["Marchand","Voilà. Et avec ça ?","Peça também três tomates.","Et aussi trois…","Et aussi trois tomates, s’il vous plaît."],
+  ["Marchand","Ça fait quatre euros cinquante.","Pague e agradeça.","Voilà cinq euros. Merci !","Voilà cinq euros. Merci, bonne journée !"]
+ ],["Usei je voudrais para pedir.", "Indiquei quantidades com clareza.", "Agradeci e me despedi."]),
+ d("nouveau-voisin","A1","Un nouveau voisin","No corredor do prédio","Apresentar-se a um vizinho e trocar informações simples.",[
+  ["Voisine","Bonjour ! Vous êtes le nouveau voisin du troisième ?","Confirme e diga seu nome.","Oui, je suis… Je m’appelle…","Oui, c’est moi. Je m’appelle Lucas, enchanté !"],
+  ["Voisine","Enchantée ! Vous êtes ici pour le travail ?","Diga que é estudante.","Non, je suis étudiant(e)…","Non, je suis étudiant à l’université."],
+  ["Voisine","Si vous avez besoin de quelque chose, je suis au deuxième.","Agradeça com simpatia.","C’est très gentil, merci.","C’est très gentil, merci beaucoup ! Bonne soirée."]
+ ],["Cumprimentei e me apresentei.", "Respondi com frase completa.", "Agradeci com cortesia."]),
+ d("rendez-vous-medecin","A2","Prendre rendez-vous","Ao telefone com o consultório médico","Marcar uma consulta e confirmar dia e hora.",[
+  ["Secrétaire","Cabinet du docteur Martin, bonjour.","Diga que quer marcar uma consulta.","Je voudrais prendre rendez-vous…","Bonjour, je voudrais prendre rendez-vous avec le docteur Martin, s’il vous plaît."],
+  ["Secrétaire","Jeudi à 10 h ou vendredi à 15 h, ça vous va ?","Escolha um horário e explique por quê.","Je préfère… parce que…","Je préfère vendredi à 15 h, parce que je travaille le jeudi matin."],
+  ["Secrétaire","C’est noté. Vous pouvez me donner votre nom ?","Dê seu nome e soletre o sobrenome.","Je m’appelle… ça s’écrit…","Je m’appelle Lucas Martins, ça s’écrit M-A-R-T-I-N-S."]
+ ],["Fiz o pedido com cortesia.", "Justifiquei minha escolha.", "Soletrei com clareza."]),
+ d("retour-vetement","A2","Rendre un vêtement","Numa loja de roupas","Devolver ou trocar um produto com educação.",[
+  ["Vendeur","Bonjour, je peux vous aider ?","Diga que quer devolver uma camisa.","Je voudrais rendre…","Bonjour, je voudrais rendre cette chemise. Elle est trop petite."],
+  ["Vendeur","Vous avez le ticket de caisse ?","Diga que sim e peça uma troca.","Oui, voilà. Est-ce que je peux…","Oui, le voilà. Est-ce que je peux l’échanger contre une taille plus grande ?"],
+  ["Vendeur","Désolé, nous n’avons plus cette taille.","Peça o reembolso.","Dans ce cas, je préférerais…","Dans ce cas, je préférerais être remboursé, si c’est possible."]
+ ],["Expliquei o problema.", "Pedi a troca com educação.", "Propus uma alternativa."]),
+ d("voyage-annule","B1","Un vol annulé","No balcão da companhia aérea","Reclamar, entender as opções e negociar uma solução.",[
+  ["Agent","Votre vol a été annulé à cause de la météo.","Pergunte quais são as opções.","Qu’est-ce que vous me proposez ?","C’est très embêtant. Qu’est-ce que vous me proposez comme solution ?"],
+  ["Agent","Il y a un vol demain matin à 7 h.","Explique que tem um compromisso e peça outra opção.","J’ai un rendez-vous important…","J’ai un rendez-vous important demain à midi. Il n’y a pas un vol ce soir ?"],
+  ["Agent","Non, mais on peut vous offrir l’hôtel et le dîner.","Aceite e peça confirmação por escrito.","D’accord, mais pourriez-vous…","D’accord, mais pourriez-vous me donner une confirmation écrite, s’il vous plaît ?"]
+ ],["Mantive a calma ao reclamar.", "Expliquei meu problema concreto.", "Pedi confirmação escrita."]),
+ d("club-lecture","B1","Un club de lecture","Num clube de leitura","Dar opinião sobre um livro e reagir a outra opinião.",[
+  ["Animatrice","Alors, qu’avez-vous pensé du roman ?","Dê sua opinião com um motivo.","J’ai trouvé que… parce que…","J’ai trouvé le roman passionnant, parce que les personnages sont très crédibles."],
+  ["Animatrice","Certains l’ont trouvé trop lent. Vous êtes d’accord ?","Concorde em parte e explique.","Je comprends, mais…","Je comprends, le début est un peu lent, mais la fin m’a vraiment surpris."],
+  ["Animatrice","Vous le recommanderiez à qui ?","Recomende a um tipo de leitor.","Je le conseillerais à…","Je le conseillerais à ceux qui aiment les histoires de famille."]
+ ],["Dei opinião justificada.", "Concordei em parte com nuance.", "Fiz uma recomendação clara."]),
+ d("negociation-loyer","B2","Négocier un loyer","Com a imobiliária","Negociar condições de aluguel com argumentos.",[
+  ["Agent immobilier","Le loyer est de 950 euros, charges comprises.","Argumente que o preço está acima do mercado.","D’après ce que j’ai vu…","D’après ce que j’ai vu dans le quartier, des appartements similaires coûtent moins cher."],
+  ["Agent immobilier","C’est vrai, mais celui-ci a été rénové récemment.","Reconheça e proponha um valor.","Je l’entends, toutefois…","Je l’entends, toutefois je pourrais m’engager sur trois ans pour 880 euros."],
+  ["Agent immobilier","Je dois en parler au propriétaire.","Peça uma resposta com prazo.","Pourriez-vous me tenir au courant…","Très bien. Pourriez-vous me tenir au courant d’ici vendredi ?"]
+ ],["Apoiei meu pedido em dados.", "Fiz uma concessão real.", "Defini um prazo para a resposta."]),
+ d("feedback-collegue","B2","Un retour délicat","Numa conversa com um colega","Dar um retorno crítico de forma construtiva.",[
+  ["Collègue","Tu as eu le temps de lire mon rapport ?","Elogie um ponto concreto.","Oui, j’ai apprécié…","Oui, j’ai beaucoup apprécié la clarté de ton introduction."],
+  ["Collègue","Merci ! Il y a quelque chose à améliorer ?","Aponte um problema com tato.","En revanche, il me semble que…","En revanche, il me semble que certaines données ne sont pas encore sourcées."],
+  ["Collègue","Ah, tu crois que c’est grave ?","Tranquilize e proponha ajuda.","Ce n’est pas grave, mais…","Ce n’est pas grave, mais ce serait plus solide. Je peux t’aider à vérifier si tu veux."]
+ ],["Comecei pelo positivo.", "Critiquei com precisão e tato.", "Ofereci ajuda concreta."]),
+ d("interview-radio","C1","Une interview à la radio","Num programa de rádio","Responder a perguntas difíceis com nuance e precisão.",[
+  ["Journaliste","Votre projet de jardins partagés est-il vraiment utile ?","Defenda o projeto com um argumento.","Il contribue à…","Il contribue à recréer du lien entre voisins tout en valorisant des espaces abandonnés."],
+  ["Journaliste","Certains disent qu’il profite surtout aux classes moyennes.","Reconheça o risco e responda.","C’est une critique légitime ; c’est pourquoi…","C’est une critique légitime ; c’est pourquoi nous réservons la moitié des parcelles aux familles du quartier."],
+  ["Journaliste","Comment mesurerez-vous son impact ?","Proponha indicadores.","Nous suivrons notamment…","Nous suivrons notamment la diversité des participants et la fréquentation au fil de l’année."]
+ ],["Defendi a ideia com argumento.", "Respondi à crítica sem fugir.", "Propus indicadores verificáveis."]),
+ d("conseil-classe","C1","Un conseil de classe","Numa reunião pedagógica","Defender um aluno com equilíbrio entre fatos e contexto.",[
+  ["Directrice","Les résultats de Karim ont beaucoup baissé ce trimestre.","Contextualize sem negar os fatos.","Certes, mais il faut tenir compte…","Certes, mais il faut tenir compte de la situation familiale difficile qu’il traverse."],
+  ["Directrice","Faut-il lui imposer un redoublement ?","Proponha uma alternativa.","Plutôt que…, je proposerais…","Plutôt qu’un redoublement, je proposerais un tutorat et un suivi régulier."],
+  ["Directrice","Et si cela ne suffit pas ?","Defina um critério de reavaliação.","Dans ce cas, nous pourrions…","Dans ce cas, nous pourrions refaire le point en mars, avec des objectifs précis."]
+ ],["Reconheci os fatos.", "Propus alternativa fundamentada.", "Defini critério de reavaliação."]),
+ d("debat-traduction","C2","Traduire l’intraduisible","Num debate entre tradutores","Discutir limites da tradução com argumentos sutis.",[
+  ["Traductrice","Peut-on vraiment traduire un jeu de mots ?","Tome posição com nuance.","On ne le traduit pas tant qu’on…","On ne le traduit pas tant qu’on le recrée : l’effet compte davantage que la lettre."],
+  ["Traductrice","Mais alors, le texte cible n’est-il pas infidèle ?","Discuta a noção de fidelidade.","Tout dépend de ce à quoi…","Tout dépend de ce à quoi l’on prétend être fidèle : au sens, au rythme ou à l’effet produit."],
+  ["Traductrice","Et la note du traducteur, solution ou aveu d’échec ?","Avalie com equilíbrio.","Elle peut être…, à condition que…","Elle peut être précieuse, à condition qu’elle éclaire le lecteur sans lui imposer une seule lecture."]
+ ],["Formulei posição matizada.", "Questionei o conceito de fidelidade.", "Avaliei com critérios claros."]),
+ d("ville-futur","C2","La ville de demain","Num colóquio sobre urbanismo","Avaliar uma proposta ambiciosa e seus pressupostos.",[
+  ["Urbaniste","Une ville sans voitures d’ici 2040, est-ce souhaitable ?","Distinga o desejável do possível.","Souhaitable, sans doute ; réalisable, c’est…","Souhaitable, sans doute ; réalisable, c’est une autre affaire, surtout pour les banlieues mal desservies."],
+  ["Urbaniste","Vous craignez donc une ville à deux vitesses ?","Explique o risco com precisão.","Je crains surtout que…","Je crains surtout que les plus éloignés des centres en paient le prix sans en tirer les bénéfices."],
+  ["Urbaniste","Quelle condition poseriez-vous ?","Proponha uma condição justa.","Je ne l’envisagerais qu’à condition que…","Je ne l’envisagerais qu’à condition que des transports publics fiables précèdent toute interdiction."]
+ ],["Distingui desejável e realizável.", "Identifiquei quem paga o custo.", "Formulei condição precisa."])
+);
 const w=(id,level,title,genre,situation,task,plan,criteria,model)=>({id,level,title,genre,situation,task,plan,criteria,model});
 export const frenchWritings=[
  w('message-presentation','A1','Se présenter par message','Mensagem curta','Você entrou em um grupo de estudantes francófonos.','Escreva uma mensagem dizendo nome, origem, onde mora e um interesse.',['Saudação e nome','País ou cidade','Interesse e despedida'],['Usei frases compreensíveis.','Incluí dados pedidos.','Revisei acentos e artigos.'],'Bonjour ! Je m’appelle… Je viens de… J’habite à… J’aime… À bientôt !'),
@@ -158,6 +220,20 @@ frenchWritings.push(
  w('essai-justice-climatique','C2','Responsabilités climatiques','Ensaio dialético','Em debate internacional há disputa sobre responsabilidades históricas e capacidades atuais.','Analise concepções rivais de justiça e formule posição condicionada.',['Definições e pressupostos','Comparação de princípios','Síntese com ressalvas'],['Evitei falsa dicotomia.','Considerei escalas e assimetrias.','Formulei critério sujeito a revisão.'],'Opposer responsabilités historiques et capacités présentes masque une difficulté plus profonde…'),
  w('critique-recits','C2','Ce que raconte un silence','Ensaio de crítica textual','Uma personagem narra acontecimentos mas omite as motivações de outras pessoas.','Analise duas hipóteses sobre as omissões, indique evidências necessárias e proponha leitura provisória.',['Hipóteses alternativas','Efeitos de voz e focalização','Conclusão não definitiva'],['Separei interpretação e evidência.','Considerei perspectiva narrativa.','Evitei solução dogmática.'],'Le silence du narrateur peut révéler une limite de sa perception ; toutefois, une stratégie délibérée reste envisageable…')
 );
+frenchWritings.push(
+ w("liste-courses","A1","La liste de courses","Lista e bilhete","Você vai receber amigos para jantar.","Escreva um bilhete para o colega de casa com cinco compras e quantidades.",["Saudação curta", "Cinco produtos com quantidades", "Agradecimento"],["Usei quantidades simples.", "Escrevi os artigos corretamente.", "Fui claro e breve."],"Salut Paul ! Pour ce soir, peux-tu acheter un kilo de tomates, deux baguettes, du fromage, une bouteille d’eau et des fruits ? Merci !"),
+ w("journee-type","A1","Ma journée","Texto pessoal curto","Um correspondente quer saber como é o seu dia.","Descreva sua rotina com três horários e uma atividade de que você gosta.",["Manhã", "Tarde e noite", "Gosto pessoal"],["Usei o presente corretamente.", "Indiquei horários.", "Mencionei um gosto."],"Je me lève à sept heures. Je vais à l’université à huit heures. Le soir, je dîne à vingt heures. J’aime lire avant de dormir."),
+ w("avis-restaurant","A2","Un avis en ligne","Avaliação curta","Você jantou num restaurante novo.","Escreva uma avaliação com um elogio, uma crítica e uma recomendação.",["Contexto da visita", "Ponto positivo e negativo", "Recomendação"],["Usei o passé composé.", "Equilibrei elogio e crítica.", "Recomendei de forma clara."],"Nous avons dîné ici samedi soir. Les plats étaient délicieux, mais le service était un peu lent. Je le recommande pour un repas en famille."),
+ w("souvenir-vacances","A2","Un souvenir de vacances","Relato pessoal","Uma revista estudantil pede lembranças de viagem.","Conte uma viagem marcante usando passé composé e imparfait.",["Onde e quando", "O que aconteceu", "Como você se sentiu"],["Usei passé composé e imparfait.", "Organizei a sequência.", "Expressei um sentimento."],"L’été dernier, je suis allé à la plage avec mes cousins. Il faisait très chaud. Un jour, nous avons vu des dauphins. J’étais très content."),
+ w("lettre-motivation-stage","B1","Demander un stage","Carta de candidatura","Você quer um estágio de verão numa empresa francesa.","Apresente-se, explique sua motivação e indique disponibilidade.",["Apresentação", "Motivação com exemplos", "Disponibilidade e fórmula final"],["Usei registro formal.", "Dei exemplos concretos.", "Usei fórmula de encerramento adequada."],"Madame, Monsieur, étudiant en ingénierie, je souhaite effectuer un stage dans votre entreprise… Je reste à votre disposition…"),
+ w("reclamation-colis","B1","Un colis perdu","E-mail de reclamação","Uma encomenda não chegou depois de três semanas.","Descreva o problema, cite o número do pedido e peça uma solução com prazo.",["Fatos e datas", "Consequência para você", "Pedido e prazo"],["Fui preciso nos fatos.", "Mantive tom firme e educado.", "Pedi solução concreta."],"Madame, Monsieur, j’ai commandé un article le 3 mai (commande n° …), mais je ne l’ai toujours pas reçu. Je vous prie de…"),
+ w("lettre-lecteur","B2","Courrier des lecteurs","Carta a um jornal","Um jornal publicou um artigo sobre a proibição de celulares nas escolas.","Responda com tese, um argumento, uma concessão e uma proposta.",["Referência ao artigo", "Argumento e concessão", "Proposta concreta"],["Expus tese clara.", "Fiz concessão real.", "Propus solução viável."],"Suite à votre article du 12 mars, je souhaiterais nuancer… Certes,… Néanmoins, je propose…"),
+ w("rapport-sortie","B2","Bilan d’une sortie scolaire","Relatório breve","Você organizou uma visita de turma a um museu.","Faça um balanço com objetivos, resultados, problemas e recomendações.",["Objetivos", "Resultados e problemas", "Recomendações"],["Separei fatos e avaliação.", "Mencionei problemas sem culpar.", "Recomendei melhorias."],"La sortie avait pour objectif de… Les élèves ont… Toutefois, le retard du car… Pour la prochaine fois, il conviendrait de…"),
+ w("compte-rendu-conference","C1","Compte rendu de conférence","Relato crítico","Você assistiu a uma conferência sobre sono e desempenho.","Resuma a tese, avalie as evidências e indique limites.",["Tese do palestrante", "Evidências apresentadas", "Limites e avaliação"],["Resumi sem distorcer.", "Avaliei as evidências.", "Indiquei limites com precisão."],"L’intervenante a soutenu que… Elle s’est appuyée sur… Il convient toutefois de souligner que…"),
+ w("lettre-recommandation","C1","Une lettre de recommandation","Carta formal","Uma ex-colega pede uma carta de recomendação para um mestrado.","Recomende com exemplos concretos, sem exageros, e conclua com uma avaliação clara.",["Contexto da relação", "Qualidades com exemplos", "Avaliação final"],["Dei exemplos verificáveis.", "Evitei elogios vagos.", "Mantive registro formal."],"C’est avec plaisir que je recommande Mme… que j’ai eu l’occasion d’encadrer pendant… Elle a notamment…"),
+ w("chronique-langue","C2","Une chronique sur la langue","Crônica","Um jornal pede uma crônica sobre as palavras que entram no dicionário.","Escreva uma crônica com humor sutil, exemplos e uma reflexão sobre a norma.",["Gancho e exemplos", "Reflexão sobre a norma", "Conclusão com ironia leve"],["Usei humor sem caricatura.", "Equilibrei exemplos e reflexão.", "A conclusão tem estilo."],"Chaque printemps, le dictionnaire accueille ses nouveaux pensionnaires… On s’en offusque, puis on les emploie…"),
+ w("essai-memoire-numerique","C2","La mémoire à l’ère numérique","Ensaio","Num concurso de ensaios, o tema é: temos o direito de ser esquecidos?","Analise tensões entre memória, privacidade e informação e formule uma posição matizada.",["Problematização", "Argumentos opostos", "Posição condicionada"],["Problematizei sem simplificar.", "Confrontei valores em conflito.", "Formulei posição com ressalvas."],"Si Internet n’oublie rien, faut-il pour autant tout conserver ? … Il ne s’agit pas d’effacer l’histoire, mais de…")
+);
 export const frenchLevels=['A1','A2','B1','B2','C1','C2'];
 export const frenchDialogue=id=>frenchDialogues.find(item=>item.id===id)||null;
 export const frenchWriting=id=>frenchWritings.find(item=>item.id===id)||null;
@@ -166,8 +242,8 @@ export function frenchCleanText(value,max=5000){return String(value??'').replace
 export function frenchChecks(value){try{const x=JSON.parse(value);return Array.isArray(x)&&x.length===3?x.map(v=>v===true):[false,false,false];}catch{return [false,false,false];}}
 export function validateFrenchAteliers(){
  const ids=new Set();for(const [kind,collection] of [['dialogue',frenchDialogues],['writing',frenchWritings]]){
-  if(collection.length!==24)throw Error(`${kind}: contagem incorreta`);
-  for(const level of frenchLevels)if(collection.filter(x=>x.level===level).length!==4)throw Error(`${kind}: faltam atividades ${level}`);
+  if(collection.length!==36)throw Error(`${kind}: contagem incorreta`);
+  for(const level of frenchLevels)if(collection.filter(x=>x.level===level).length!==6)throw Error(`${kind}: faltam atividades ${level}`);
   for(const item of collection){if(ids.has(item.id)||!/^[a-z0-9-]+$/.test(item.id)||!frenchLevels.includes(item.level))throw Error(`ID inválido ${item.id}`);ids.add(item.id);
    if(['title',kind==='dialogue'?'setting':'situation',kind==='dialogue'?'objective':'task'].some(k=>!item[k]?.trim()))throw Error(`Texto ausente ${item.id}`);
    if(item.criteria.length!==3||item.criteria.some(s=>s.length<12))throw Error(`Rubrica ${item.id}`);
