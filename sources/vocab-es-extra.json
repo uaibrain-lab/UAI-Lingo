@@ -5999,6 +5999,97 @@
 "Para encerrar, três dados."
 ]
 ]
+},
+{
+"id": "x64",
+"level": "A2",
+"name": "Bichos de estimação",
+"words": [
+[
+"la mascota",
+"o bicho de estimação",
+"",
+"¿Tienes mascota?",
+"Você tem bicho de estimação?"
+],
+[
+"sacar al perro",
+"levar o cachorro para passear",
+"",
+"Saco al perro por la mañana.",
+"Levo o cachorro para passear de manhã."
+],
+[
+"dar de comer al gato",
+"dar comida ao gato",
+"",
+"¿Le das de comer al gato?",
+"Você dá comida ao gato?"
+],
+[
+"el veterinario",
+"o veterinário",
+"",
+"La llevo al veterinario.",
+"Vou levar ela ao veterinário."
+],
+[
+"el cachorro",
+"o filhote (de cachorro)",
+"",
+"¡Tenemos un cachorro!",
+"A gente tem um filhote!"
+],
+[
+"el gatito",
+"o gatinho",
+"",
+"El gatito duerme todo el día.",
+"O gatinho dorme o dia todo."
+],
+[
+"adoptar",
+"adotar",
+"",
+"Lo adoptamos en una protectora.",
+"A gente adotou ele num abrigo."
+],
+[
+"la protectora",
+"o abrigo de animais",
+"",
+"La protectora busca voluntarios.",
+"O abrigo procura voluntários."
+],
+[
+"¿Muerde?",
+"Ele morde?",
+"",
+"¿Lo puedo acariciar? ¿Muerde?",
+"Posso fazer carinho? Ele morde?"
+],
+[
+"acariciar",
+"fazer carinho",
+"",
+"Puedes acariciarla, es muy buena.",
+"Pode fazer carinho, ela é mansinha."
+],
+[
+"con correa",
+"na coleira",
+"",
+"Los perros tienen que ir con correa.",
+"Cachorro tem que andar na coleira."
+],
+[
+"cuidar del perro",
+"cuidar do cachorro",
+"",
+"¿Me cuidas el perro el finde?",
+"Você cuida do meu cachorro no fim de semana?"
+]
+]
 }
 ]
 }

@@ -4032,6 +4032,181 @@
 "Para encerrar, três números."
 ]
 ]
+},
+{
+"id": "x40",
+"level": "A2",
+"name": "Bichos de estimação",
+"words": [
+[
+"un animal de compagnie",
+"um bicho de estimação",
+"",
+"Tu as un animal de compagnie ?",
+"Você tem bicho de estimação?"
+],
+[
+"promener le chien",
+"passear com o cachorro",
+"",
+"Je promène le chien tous les matins.",
+"Passeio com o cachorro toda manhã."
+],
+[
+"nourrir le chat",
+"dar comida ao gato",
+"",
+"Tu peux nourrir le chat ?",
+"Você pode dar comida ao gato?"
+],
+[
+"le véto",
+"o veterinário (informal)",
+"",
+"Je l’emmène chez le véto.",
+"Vou levar ela ao veterinário."
+],
+[
+"un chiot",
+"um filhote de cachorro",
+"",
+"On vient d’avoir un chiot !",
+"A gente acabou de pegar um filhote!"
+],
+[
+"un chaton",
+"um filhote de gato",
+"",
+"Le chaton dort toute la journée.",
+"O gatinho dorme o dia todo."
+],
+[
+"adopter",
+"adotar",
+"",
+"On l’a adopté à la SPA.",
+"A gente adotou ele no abrigo."
+],
+[
+"un refuge",
+"um abrigo de animais",
+"",
+"Le refuge cherche des bénévoles.",
+"O abrigo procura voluntários."
+],
+[
+"Il mord ?",
+"Ele morde?",
+"",
+"Je peux le caresser ? Il mord ?",
+"Posso fazer carinho? Ele morde?"
+],
+[
+"caresser",
+"fazer carinho",
+"",
+"Tu peux la caresser, elle est gentille.",
+"Pode fazer carinho, ela é mansa."
+],
+[
+"tenu en laisse",
+"na coleira",
+"",
+"Les chiens doivent être tenus en laisse.",
+"Cachorro tem que andar na coleira."
+],
+[
+"garder le chien",
+"cuidar do cachorro",
+"",
+"Tu peux garder le chien ce week-end ?",
+"Você cuida do cachorro neste fim de semana?"
+]
+]
+},
+{
+"id": "x41",
+"level": "B2",
+"name": "Política e eleições",
+"words": [
+[
+"se présenter",
+"se candidatar",
+"",
+"Elle se présente à la mairie.",
+"Ela se candidata à prefeitura."
+],
+[
+"un candidat",
+"um candidato",
+"",
+"Tu votes pour quel candidat ?",
+"Em qual candidato você vota?"
+],
+[
+"les sondages",
+"as pesquisas",
+"",
+"Il est en tête des sondages.",
+"Ele lidera as pesquisas."
+],
+[
+"le taux de participation",
+"o comparecimento",
+"",
+"Le taux de participation était faible.",
+"O comparecimento foi baixo."
+],
+[
+"le second tour",
+"o segundo turno",
+"",
+"Ils s’affrontent au second tour.",
+"Eles se enfrentam no segundo turno."
+],
+[
+"l’abstention",
+"a abstenção",
+"",
+"L’abstention a battu des records.",
+"A abstenção bateu recordes."
+],
+[
+"faire campagne",
+"fazer campanha",
+"",
+"Ils ont fait campagne partout.",
+"Fizeram campanha em todo lugar."
+],
+[
+"un projet de loi",
+"um projeto de lei",
+"",
+"Le projet de loi a été adopté.",
+"O projeto de lei foi aprovado."
+],
+[
+"l’Assemblée nationale",
+"a Assembleia Nacional (Câmara)",
+"",
+"Le texte passe à l’Assemblée nationale.",
+"O texto vai para a Assembleia Nacional."
+],
+[
+"de gauche / de droite",
+"de esquerda / de direita",
+"",
+"C’est un journal de gauche.",
+"É um jornal de esquerda."
+],
+[
+"une affaire",
+"um escândalo, um caso",
+"",
+"L’affaire lui a coûté l’élection.",
+"O escândalo custou a eleição dele."
+]
+]
 }
 ]
 }

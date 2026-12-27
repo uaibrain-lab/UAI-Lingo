@@ -4221,6 +4221,181 @@
 "Vamos encerrar, acabou o tempo."
 ]
 ]
+},
+{
+"id": "x41",
+"level": "A2",
+"name": "Bichos de estimação",
+"words": [
+[
+"a pet",
+"um bicho de estimação",
+"",
+"Do you have any pets?",
+"Você tem algum bicho de estimação?"
+],
+[
+"walk the dog",
+"passear com o cachorro",
+"",
+"I walk the dog every morning.",
+"Passeio com o cachorro toda manhã."
+],
+[
+"feed the cat",
+"dar comida para o gato",
+"",
+"Can you feed the cat while I’m away?",
+"Você dá comida para o gato enquanto eu viajo?"
+],
+[
+"the vet",
+"o veterinário",
+"",
+"I’m taking her to the vet.",
+"Vou levar ela ao veterinário."
+],
+[
+"a puppy",
+"um filhote de cachorro",
+"",
+"We just got a puppy!",
+"A gente acabou de pegar um filhote!"
+],
+[
+"a kitten",
+"um filhote de gato",
+"",
+"The kitten sleeps all day.",
+"O gatinho dorme o dia todo."
+],
+[
+"adopt",
+"adotar",
+"",
+"We adopted him from a shelter.",
+"A gente adotou ele num abrigo."
+],
+[
+"a shelter",
+"um abrigo de animais",
+"",
+"The shelter needs volunteers.",
+"O abrigo precisa de voluntários."
+],
+[
+"Does he bite?",
+"Ele morde?",
+"",
+"Can I pet him? Does he bite?",
+"Posso fazer carinho? Ele morde?"
+],
+[
+"pet",
+"fazer carinho (em animal)",
+"",
+"You can pet her, she’s friendly.",
+"Pode fazer carinho, ela é mansa."
+],
+[
+"on a leash",
+"na coleira",
+"",
+"Dogs must be on a leash.",
+"Cachorro tem que andar na coleira."
+],
+[
+"a dog sitter",
+"alguém que cuida do cachorro",
+"",
+"We need a dog sitter for the weekend.",
+"Precisamos de alguém para cuidar do cachorro no fim de semana."
+]
+]
+},
+{
+"id": "x42",
+"level": "B2",
+"name": "Política e eleições",
+"words": [
+[
+"run for office",
+"se candidatar",
+"",
+"She’s running for mayor.",
+"Ela está se candidatando a prefeita."
+],
+[
+"a candidate",
+"um candidato",
+"",
+"Which candidate are you voting for?",
+"Em qual candidato você vai votar?"
+],
+[
+"the polls",
+"as pesquisas; as urnas",
+"",
+"He’s ahead in the polls.",
+"Ele está na frente nas pesquisas."
+],
+[
+"a turnout",
+"o comparecimento",
+"",
+"Turnout was very low.",
+"O comparecimento foi muito baixo."
+],
+[
+"a landslide",
+"uma vitória esmagadora",
+"",
+"She won by a landslide.",
+"Ela ganhou de lavada."
+],
+[
+"a swing state",
+"um estado decisivo (EUA)",
+"",
+"Ohio used to be a swing state.",
+"Ohio costumava ser um estado decisivo."
+],
+[
+"a bill",
+"um projeto de lei",
+"",
+"The bill passed the Senate.",
+"O projeto passou no Senado."
+],
+[
+"veto",
+"vetar",
+"",
+"The president vetoed the bill.",
+"O presidente vetou o projeto."
+],
+[
+"left-wing / right-wing",
+"de esquerda / de direita",
+"",
+"It’s a left-wing newspaper.",
+"É um jornal de esquerda."
+],
+[
+"a scandal",
+"um escândalo",
+"",
+"The scandal cost him the election.",
+"O escândalo custou a eleição dele."
+],
+[
+"step down",
+"renunciar, deixar o cargo",
+"",
+"The minister stepped down.",
+"O ministro renunciou."
+]
+]
 }
 ]
 }
