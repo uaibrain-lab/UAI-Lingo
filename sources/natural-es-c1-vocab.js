@@ -83,9 +83,9 @@ export const NATURAL_ES_C1_VOCAB={
   L('Lo’ niño’ ‘tán en la calle.','As crianças estão na rua.','S aspirado do sul e do Caribe.')],
   quiz:Q('O que é o seseo?','Pronunciar z e c (antes de e, i) como s.',['Pronunciar s como z.','Não pronunciar o s final.','Falar vos no lugar de tú.'],'Seseo: casa e caza soam iguais, com s.')},
  [V+'dialectos-c1-a35d4e33e1e0']:{intro:'Castellano ou español? Os dois nomes valem. Cada região tem expressões: guay (Espanha), chido (México), bacán (Chile).',lines:[
-  L('¡Qué chido!','Que legal!','México.','gíria'),
-  L('¡Qué bacán!','Que legal!','Chile e Peru.','gíria'),
-  L('¡Qué guay!','Que legal!','Espanha.','gíria'),
+  L('¡Qué chido!','Que legal! (México)','México.','gíria'),
+  L('¡Qué bacán!','Que legal! (Chile e Peru)','Chile e Peru.','gíria'),
+  L('¡Qué guay!','Que legal! (Espanha)','Espanha.','gíria'),
   L('Aquí decimos castellano, no español.','Aqui a gente fala castellano, não español.','Os dois nomes são corretos.','neutro')],
   quiz:Q('“¡Qué chido!” é típico de qual país?','México',['Espanha','Argentina','Chile'],'Chido = legal, no México.')},
  [V+'an-lisis-c1-50ce7c6dcf1b']:{intro:'Analisar na fala: darle vueltas, desmenuzar, ver los pros y los contras, sopesar.',lines:[

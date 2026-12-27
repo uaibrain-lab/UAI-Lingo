@@ -95,14 +95,14 @@ export const NATURAL_ES_C1={
   L('Tengo un hambre que me comería un caballo.','Estou com uma fome de comer um boi.','Hipérbole: em espanhol, um cavalo.')],
   quiz:Q('Como dizer “estou com uma fome de leão” em espanhol?','Tengo un hambre que me comería un caballo.',['Tengo un hambre de león me comería.','Tengo hambre de comer un buey entero.','Tengo un hambre que comía una vaca.'],'Em espanhol, a hipérbole clássica é comer un caballo.')},
  [G+'espanol-latinoamerica-3d16d58f289a']:{intro:'Na América Latina: ustedes no lugar de vosotros, carro, celular, computadora. É o mesmo idioma com outras escolhas.',lines:[
-  L('¿Ustedes ya comieron?','Vocês já comeram?','Ustedes para todos; indefinido no lugar do perfecto.'),
+  L('¿Ustedes ya comieron?','Vocês já comeram? (América Latina)','Ustedes para todos; indefinido no lugar do perfecto.'),
   L('Se me quedó el celular en el carro.','Esqueci o celular no carro.','Celular e carro: América Latina.'),
-  L('¿Vosotros ya habéis comido?','Vocês já comeram?','Versão da Espanha.'),
+  L('¿Vosotros ya habéis comido?','Vocês já comeram? (Espanha)','Versão da Espanha.'),
   L('Ahorita lo hago.','Já já eu faço.','Ahorita, no México, pode ser agora ou mais tarde.','gíria')],
   quiz:Q('Na Cidade do México, “ahorita” pode querer dizer:','já já, daqui a pouco (ou bem mais tarde).',['ontem.','nunca mais.','há muito tempo.'],'Ahorita é elástico: depende do tom.')},
  [G+'diferencias-regionales-5035408a1ca6']:{intro:'Diferenças que causam confusão: coger (Espanha: pegar; em parte da América, palavrão), ordenador e computadora, zumo e jugo.',lines:[
-  L('Voy a coger el metro.','Vou pegar o metrô.','Na Espanha, coger é neutro.'),
-  L('Voy a tomar el subte.','Vou pegar o metrô.','Na Argentina: tomar e subte.'),
+  L('Voy a coger el metro.','Vou pegar o metrô. (Espanha)','Na Espanha, coger é neutro.'),
+  L('Voy a tomar el subte.','Vou pegar o metrô. (Argentina)','Na Argentina: tomar e subte.'),
   L('¿Me pones un zumo de naranja?','Me vê um suco de laranja?','Zumo na Espanha; jugo na América.'),
   L('Se me ha estropeado el ordenador.','Meu computador quebrou.','Ordenador na Espanha; computadora na América.','neutro')],
   quiz:Q('Na Argentina, como dizer “vou pegar o ônibus”, evitando “coger”?','Voy a tomar el colectivo.',['Voy a coger el colectivo.','Voy a agarrar el bus fuerte.','Voy a montar el ómnibus.'],'Na Argentina, use tomar; colectivo = ônibus.')},
