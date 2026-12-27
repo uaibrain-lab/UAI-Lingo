@@ -925,3 +925,6 @@ html:has(.run-wrap){scroll-padding-bottom:132px}
 /* UI/UX r7: legenda de Caracteres sem separar a bolinha do nome */
 .chr-key{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .chr-legend-note{flex-basis:100%}
+/* UI/UX r8: Progresso sem dados não reserva 150 px vazios; dica do rodapé não repete a da questão no celular */
+.xp-bars:not(:has(.xp-bar:not(.is-zero))){height:56px}
+@media(max-width:760px){.run-footer>span.muted{display:none}}
