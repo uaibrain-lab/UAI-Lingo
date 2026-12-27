@@ -103,7 +103,7 @@ async function passLesson(page,device){
  for(let step=0;step<40;step++){
   const kind=await questionKind(page);if(kind==='finish'||kind==='none'){dbg.end=kind;break;}
   const prompt=await page.evaluate(()=>document.querySelector('.run-main h1')?.textContent?.trim()||'');const ans=answerMemo.get(prompt);dbg.steps.push(`${kind}:${ans?'sim':'não'}`);
-  if(kind==='fala'){await click(page,'[data-action="skip-speak"]');}
+  if(kind==='fala'){await click(page,'[data-action="skip-speak"]');continue;}
   else if(kind==='associar'){for(let guard=0;guard<30;guard++){const lefts=page.locator('[data-action="match-left"]:not([disabled]):not(.matched)');if(!await lefts.count()||await questionKind(page)!=='associar')break;const rc=await page.locator('[data-action="match-right"]:not([disabled]):not(.matched)').count();let ok=false;for(let r=0;r<rc&&!ok;r++){const before=await page.locator('.match-cell.matched').count();await lefts.first().click().catch(()=>{});await page.locator('[data-action="match-right"]:not([disabled]):not(.matched)').nth(r).click().catch(()=>{});await page.waitForTimeout(300);ok=(await page.locator('.match-cell.matched').count())>before||await questionKind(page)!=='associar';}if(!ok)break;}}
   else if(kind==='ordenar'){const words=(ans||'').replace(/[.!?,]/g,' ').split(/\s+/).filter(Boolean);for(const w of words){const t=page.locator('.token-bank [data-action="add-token"]:not([disabled])').filter({hasText:new RegExp('^\\s*'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'[.!?,]?\\s*$','i')}).first();if(await t.count())await t.click().catch(()=>{});}
    for(let i=0;i<12;i++){if(!await click(page,'.token-bank [data-action="add-token"]:not([disabled])'))break;}}
