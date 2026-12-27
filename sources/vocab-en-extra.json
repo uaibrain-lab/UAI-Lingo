@@ -6384,6 +6384,447 @@
 "É… não tenho certeza."
 ]
 ]
+},
+{
+"id": "x66",
+"level": "B2",
+"name": "Medicina: anamnese (history taking)",
+"words": [
+[
+"What brings you in today?",
+"O que traz você aqui hoje?",
+"",
+"So, what brings you in today?",
+"Então, o que te traz aqui hoje?"
+],
+[
+"When did it start?",
+"Quando começou?",
+"",
+"When did the pain start?",
+"Quando a dor começou?"
+],
+[
+"onset",
+"início (de um sintoma)",
+"",
+"The onset was sudden.",
+"O início foi súbito."
+],
+[
+"to come and go",
+"ir e voltar (sintoma intermitente)",
+"",
+"Does the pain come and go?",
+"A dor vai e volta?"
+],
+[
+"to radiate",
+"irradiar",
+"",
+"Does it radiate to your arm?",
+"Ela irradia para o braço?"
+],
+[
+"on a scale of one to ten",
+"numa escala de um a dez",
+"",
+"On a scale of one to ten, how bad is it?",
+"Numa escala de um a dez, quanto dói?"
+],
+[
+"past medical history",
+"antecedentes pessoais",
+"",
+"Any relevant past medical history?",
+"Algum antecedente pessoal relevante?"
+],
+[
+"family history",
+"antecedentes familiares",
+"",
+"Is there a family history of heart disease?",
+"Há casos de doença cardíaca na família?"
+],
+[
+"Are you on any medication?",
+"Você toma algum remédio?",
+"",
+"Are you on any medication at the moment?",
+"Você toma algum remédio no momento?"
+],
+[
+"Do you have any allergies?",
+"Você tem alguma alergia?",
+"",
+"Do you have any allergies to medication?",
+"Você tem alergia a algum remédio?"
+],
+[
+"breathless on exertion",
+"com falta de ar aos esforços",
+"",
+"He gets breathless on exertion.",
+"Ele fica com falta de ar aos esforços."
+],
+[
+"to feel lightheaded",
+"sentir tontura, cabeça leve",
+"",
+"I feel lightheaded when I stand up.",
+"Sinto tontura quando levanto."
+],
+[
+"unintentional weight loss",
+"perda de peso involuntária",
+"",
+"He mentions unintentional weight loss.",
+"Ele menciona perda de peso involuntária."
+],
+[
+"Is there anything else you’re worried about?",
+"Tem mais alguma coisa que te preocupa?",
+"",
+"Before we finish, is there anything else you’re worried about?",
+"Antes de terminar, tem mais alguma coisa que te preocupa?"
+]
+]
+},
+{
+"id": "x67",
+"level": "B2",
+"name": "Medicina: exame físico",
+"words": [
+[
+"I’m just going to examine you",
+"Vou examinar você agora",
+"",
+"I’m just going to examine your tummy, is that OK?",
+"Vou examinar sua barriga agora, tudo bem?"
+],
+[
+"Take a deep breath in",
+"Respire fundo",
+"",
+"Take a deep breath in… and out.",
+"Respire fundo… e solte."
+],
+[
+"Does this hurt?",
+"Isso dói?",
+"",
+"Does this hurt when I press here?",
+"Dói quando eu aperto aqui?"
+],
+[
+"tender",
+"dolorido à palpação",
+"",
+"The abdomen is tender on the right side.",
+"O abdome está doloroso à direita."
+],
+[
+"pitting oedema",
+"edema com cacifo",
+"",
+"There’s pitting oedema in both ankles.",
+"Há edema com cacifo nos dois tornozelos."
+],
+[
+"to take your blood pressure",
+"medir sua pressão",
+"",
+"I’m going to take your blood pressure now.",
+"Vou medir sua pressão agora."
+],
+[
+"a regular pulse",
+"um pulso regular",
+"",
+"Her pulse is regular, around eighty.",
+"O pulso dela está regular, por volta de oitenta."
+],
+[
+"to listen to your chest",
+"auscultar o tórax",
+"",
+"I’ll listen to your chest now.",
+"Vou auscultar seu peito agora."
+],
+[
+"a rash",
+"uma erupção na pele",
+"",
+"When did the rash appear?",
+"Quando apareceu a erupção?"
+],
+[
+"unremarkable",
+"sem alterações",
+"",
+"The rest of the examination was unremarkable.",
+"O restante do exame não teve alterações."
+],
+[
+"You can get dressed now",
+"Pode se vestir",
+"",
+"Thanks, you can get dressed now.",
+"Obrigado, pode se vestir."
+]
+]
+},
+{
+"id": "x68",
+"level": "C1",
+"name": "Medicina: farmacologia e prescrição",
+"words": [
+[
+"to prescribe",
+"prescrever, receitar",
+"",
+"I’m going to prescribe a short course of antibiotics.",
+"Vou receitar um ciclo curto de antibióticos."
+],
+[
+"a course of",
+"um ciclo de (tratamento)",
+"",
+"Finish the whole course, even if you feel better.",
+"Termine o ciclo inteiro, mesmo que se sinta melhor."
+],
+[
+"twice a day",
+"duas vezes ao dia",
+"",
+"Take one tablet twice a day with food.",
+"Tome um comprimido duas vezes ao dia, com comida."
+],
+[
+"on an empty stomach",
+"em jejum",
+"",
+"This one works best on an empty stomach.",
+"Este funciona melhor em jejum."
+],
+[
+"side effects",
+"efeitos colaterais",
+"",
+"The most common side effects are nausea and headache.",
+"Os efeitos colaterais mais comuns são náusea e dor de cabeça."
+],
+[
+"to taper off",
+"reduzir aos poucos (a dose)",
+"",
+"We’ll taper off the steroids over two weeks.",
+"Vamos reduzir o corticoide aos poucos em duas semanas."
+],
+[
+"a drug interaction",
+"uma interação medicamentosa",
+"",
+"Check for drug interactions before you prescribe.",
+"Verifique interações medicamentosas antes de prescrever."
+],
+[
+"contraindicated",
+"contraindicado",
+"",
+"It’s contraindicated in pregnancy.",
+"É contraindicado na gravidez."
+],
+[
+"over the counter",
+"sem receita (de venda livre)",
+"",
+"You can buy it over the counter.",
+"Dá para comprar sem receita."
+],
+[
+"a repeat prescription",
+"uma receita de uso contínuo",
+"",
+"She needs a repeat prescription for her inhaler.",
+"Ela precisa renovar a receita da bombinha."
+],
+[
+"to stop taking",
+"parar de tomar",
+"",
+"Don’t stop taking it without talking to me.",
+"Não pare de tomar sem falar comigo."
+]
+]
+},
+{
+"id": "x69",
+"level": "C1",
+"name": "Medicina: comunicação delicada e consentimento",
+"words": [
+[
+"I’m afraid it’s not good news",
+"Infelizmente, não é uma boa notícia",
+"",
+"I’m afraid it’s not the news we were hoping for.",
+"Infelizmente, não é a notícia que esperávamos."
+],
+[
+"to break bad news",
+"dar uma má notícia",
+"",
+"There are protocols for breaking bad news.",
+"Existem protocolos para dar más notícias."
+],
+[
+"There’s no rush",
+"Não há pressa",
+"",
+"There’s no rush, we can talk again tomorrow.",
+"Não há pressa, podemos conversar de novo amanhã."
+],
+[
+"What do you understand so far?",
+"O que você entendeu até agora?",
+"",
+"Before we go on, what do you understand so far?",
+"Antes de seguir, o que você entendeu até agora?"
+],
+[
+"the risks and benefits",
+"os riscos e os benefícios",
+"",
+"Let’s go through the risks and benefits together.",
+"Vamos ver juntos os riscos e os benefícios."
+],
+[
+"to give consent",
+"dar consentimento",
+"",
+"You don’t have to give consent today.",
+"Você não precisa dar o consentimento hoje."
+],
+[
+"a second opinion",
+"uma segunda opinião",
+"",
+"You’re entitled to a second opinion.",
+"Você tem direito a uma segunda opinião."
+],
+[
+"to rule out",
+"descartar (uma hipótese)",
+"",
+"We need a scan to rule out a fracture.",
+"Precisamos de um exame de imagem para descartar fratura."
+],
+[
+"to keep an eye on",
+"acompanhar, ficar de olho",
+"",
+"We’ll keep an eye on it and repeat the test in a month.",
+"Vamos acompanhar e repetir o exame em um mês."
+],
+[
+"Is there anyone you’d like to call?",
+"Quer chamar alguém?",
+"",
+"Is there anyone you’d like us to call?",
+"Quer que a gente chame alguém?"
+]
+]
+},
+{
+"id": "x70",
+"level": "C1",
+"name": "Estatística em artigos médicos",
+"words": [
+[
+"a confidence interval",
+"um intervalo de confiança",
+"",
+"The 95% confidence interval was wide.",
+"O intervalo de confiança de 95% foi amplo."
+],
+[
+"odds ratio",
+"razão de chances",
+"",
+"The odds ratio was 2.1.",
+"A razão de chances foi 2,1."
+],
+[
+"relative risk",
+"risco relativo",
+"",
+"Smoking doubled the relative risk.",
+"O tabagismo dobrou o risco relativo."
+],
+[
+"number needed to treat",
+"número necessário para tratar",
+"",
+"The number needed to treat was twelve.",
+"O número necessário para tratar foi doze."
+],
+[
+"sensitivity",
+"sensibilidade",
+"",
+"The test has high sensitivity but low specificity.",
+"O exame tem alta sensibilidade, mas baixa especificidade."
+],
+[
+"specificity",
+"especificidade",
+"",
+"Higher specificity means fewer false positives.",
+"Maior especificidade significa menos falsos positivos."
+],
+[
+"a false positive",
+"um falso positivo",
+"",
+"A false positive can cause unnecessary anxiety.",
+"Um falso positivo pode causar ansiedade desnecessária."
+],
+[
+"to be underpowered",
+"ter poder estatístico insuficiente",
+"",
+"The study was underpowered to detect small effects.",
+"O estudo não tinha poder para detectar efeitos pequenos."
+],
+[
+"selection bias",
+"viés de seleção",
+"",
+"Recruiting online may introduce selection bias.",
+"Recrutar pela internet pode introduzir viés de seleção."
+],
+[
+"blinded",
+"cego (estudo)",
+"",
+"It was a double-blinded trial.",
+"Foi um ensaio duplo-cego."
+],
+[
+"the primary outcome",
+"o desfecho primário",
+"",
+"The primary outcome was mortality at one year.",
+"O desfecho primário foi a mortalidade em um ano."
+],
+[
+"to adjust for",
+"ajustar para (variáveis)",
+"",
+"The results were adjusted for age and sex.",
+"Os resultados foram ajustados por idade e sexo."
+]
+]
 }
 ]
 }
