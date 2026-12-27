@@ -1365,6 +1365,146 @@
 "Coloco minha orientadora em cópia."
 ]
 ]
+},
+{
+"id": "x12",
+"level": "A1",
+"name": "Números de 21 em diante",
+"words": [
+[
+"vingt et un",
+"vinte e um",
+"",
+"Il a vingt et un ans.",
+"Ele tem vinte e um anos."
+],
+[
+"vingt-deux",
+"vinte e dois",
+"",
+"On est vingt-deux dans la classe.",
+"Somos vinte e dois na turma."
+],
+[
+"trente",
+"trinta",
+"",
+"Ça fait trente euros.",
+"Dá trinta euros."
+],
+[
+"quarante",
+"quarenta",
+"",
+"Le train a quarante minutes de retard.",
+"O trem está quarenta minutos atrasado."
+],
+[
+"cinquante",
+"cinquenta",
+"",
+"Mon père a cinquante ans.",
+"Meu pai tem cinquenta anos."
+],
+[
+"soixante",
+"sessenta",
+"",
+"Il y a soixante places.",
+"Tem sessenta lugares."
+],
+[
+"soixante-dix",
+"setenta (60 + 10)",
+"",
+"Ma grand-mère a soixante-dix ans.",
+"Minha avó tem setenta anos."
+],
+[
+"soixante et onze",
+"setenta e um (60 + 11)",
+"",
+"C’est la page soixante et onze.",
+"É a página setenta e um."
+],
+[
+"soixante-quinze",
+"setenta e cinco (60 + 15)",
+"",
+"Le bus soixante-quinze passe ici.",
+"O ônibus setenta e cinco passa aqui."
+],
+[
+"quatre-vingts",
+"oitenta (4 × 20)",
+"",
+"Il y a quatre-vingts invités.",
+"Tem oitenta convidados."
+],
+[
+"quatre-vingt-un",
+"oitenta e um",
+"",
+"Elle habite au quatre-vingt-un.",
+"Ela mora no número oitenta e um."
+],
+[
+"quatre-vingt-dix",
+"noventa (4 × 20 + 10)",
+"",
+"Ça coûte quatre-vingt-dix euros.",
+"Custa noventa euros."
+],
+[
+"quatre-vingt-dix-neuf",
+"noventa e nove",
+"",
+"Quatre-vingt-dix-neuf centimes, c’est presque un euro.",
+"Noventa e nove centavos é quase um euro."
+],
+[
+"cent",
+"cem",
+"",
+"J’ai cent pages à lire.",
+"Tenho cem páginas para ler."
+],
+[
+"deux cents",
+"duzentos",
+"",
+"Le loyer a augmenté de deux cents euros.",
+"O aluguel subiu duzentos euros."
+],
+[
+"mille",
+"mil",
+"",
+"Mille mercis !",
+"Mil vezes obrigado!"
+],
+[
+"deux mille vingt-sept",
+"dois mil e vinte e sete",
+"",
+"On est en deux mille vingt-sept.",
+"Estamos em dois mil e vinte e sete."
+],
+[
+"le premier, la première",
+"o primeiro, a primeira",
+"",
+"C’est mon premier jour.",
+"É o meu primeiro dia."
+],
+[
+"le deuxième",
+"o segundo",
+"",
+"J’habite au deuxième étage.",
+"Moro no segundo andar."
+]
+]
 }
 ]
 }
