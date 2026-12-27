@@ -125,7 +125,37 @@ frenchDialogues.push(
   ['Historienne','Que signifie préserver la mémoire d’un lieu ?','Diferencie conservação material e múltiplas memórias.','Conserver un bâtiment ne revient pas…','Conserver un bâtiment ne revient pas nécessairement à préserver la pluralité des récits qui lui sont associés.'],
   ['Historienne','Et si les habitants n’étaient pas d’accord ?','Proponha mediação e escuta equitativa.','Il faudrait veiller à ce que…','Il faudrait veiller à ce que les différents groupes puissent documenter leurs expériences et contester les choix.'],
   ['Historienne','Comment éviter un récit officiel unique ?','Sugira princípio curatorial com critérios.','Une démarche plurielle pourrait…','Une démarche plurielle pourrait présenter des témoignages contradictoires en explicitant leurs contextes et leurs sources.']
- ],['Confrontei memórias distintas.','Evitei falsa unanimidade.','Articulei princípio e aplicação.'])
+ ],['Confrontei memórias distintas.','Evitei falsa unanimidade.','Articulei princípio e aplicação.']),
+ d("guichet-metro","A1","Au guichet du métro","Na bilheteria de uma estação de metrô em Paris","Comprar um bilhete, perguntar a linha certa e agradecer.",[
+  ["Agent","Bonjour ! Je peux vous aider ?","Diga que quer um bilhete.","Use Je voudrais un ticket, s’il vous plaît.","Bonjour ! Je voudrais un ticket, s’il vous plaît."],
+  ["Agent","Un ticket simple ou un carnet ?","Escolha e pergunte qual linha vai até o Louvre.","Use Un ticket simple. C’est quelle ligne pour… ?","Un ticket simple. C’est quelle ligne pour le Louvre ?"],
+  ["Agent","C’est la ligne 1, direction La Défense. Ça fait deux euros quinze.","Pague e agradeça.","Use Voilà e Merci, bonne journée.","Voilà. Merci beaucoup, bonne journée !"]
+ ],["Pedi o bilhete com je voudrais.", "Perguntei a linha com uma frase simples.", "Agradeci e me despedi com educação."]),
+ d("colis-poste","A2","Un colis qui n’arrive pas","No balcão de uma agência dos Correios na França","Explicar que uma encomenda não chegou, dar detalhes e entender a solução.",[
+  ["Guichetier","Bonjour, c’est pour un envoi ou un retrait ?","Explique que espera um pacote que não chegou.","Use J’attends un colis depuis…","Bonjour, c’est pour un retrait. J’attends un colis depuis une semaine."],
+  ["Guichetier","D’accord. Vous avez reçu un avis de passage ?","Diga que sim, mas que você estava em casa.","Use Oui, mais j’étais chez moi…","Oui, mais j’étais chez moi toute la journée, personne n’a sonné."],
+  ["Guichetier","Ça arrive, malheureusement. Vous avez une pièce d’identité ?","Entregue o documento e pergunte se pode retirar hoje.","Use Voilà. Je peux le récupérer aujourd’hui ?","Voilà ma carte. Je peux le récupérer aujourd’hui ?"]
+ ],["Expliquei há quanto tempo espero.", "Usei o passado para contar o que houve.", "Fiz uma pergunta clara sobre a solução."]),
+ d("garage-panne","B1","Chez le garagiste","Numa oficina mecânica numa cidade pequena","Descrever um problema no carro, entender o orçamento e negociar o prazo.",[
+  ["Garagiste","Alors, qu’est-ce qui ne va pas avec la voiture ?","Descreva o barulho e quando ele acontece.","Use Il y a un bruit bizarre quand…","Il y a un bruit bizarre quand je freine, surtout en descente."],
+  ["Garagiste","Ah, ça doit être les plaquettes. Je regarde, mais il faut compter deux cents euros.","Pergunte o que está incluído no preço.","Use Est-ce que ça comprend… ?","D’accord. Est-ce que ça comprend la main-d’œuvre ?"],
+  ["Garagiste","Oui, tout compris. Par contre, je ne pourrai pas la faire avant jeudi.","Explique que precisa do carro antes e negocie.","Use C’est un peu juste pour moi… Il n’y aurait pas moyen de… ?","C’est un peu juste pour moi, je pars mercredi. Il n’y aurait pas moyen de la faire mardi ?"]
+ ],["Descrevi o problema com detalhes concretos.", "Pedi esclarecimento sobre o preço.", "Negociei o prazo com educação."]),
+ d("fraude-banque","B2","Un prélèvement suspect","Ligação para a central da banca","Contestar uma cobrança indevida, responder às perguntas de segurança e exigir um prazo.",[
+  ["Conseillère","Service client, Laura à l’appareil. Que puis-je faire pour vous ?","Explique que viu uma cobrança que não reconhece.","Use Je viens de remarquer… que je n’ai jamais fait.","Bonjour. Je viens de remarquer sur mon compte un prélèvement de 89 euros que je n’ai jamais fait."],
+  ["Conseillère","Je vois. Vous avez toujours votre carte en votre possession ?","Responda e peça o bloqueio imediato.","Use Oui, mais je préférerais que vous… immédiatement.","Oui, je l’ai sur moi, mais je préférerais que vous la bloquiez immédiatement, par précaution."],
+  ["Conseillère","C’est fait. Pour le remboursement, il faudra remplir une contestation.","Pergunte o prazo e como acompanhar o pedido.","Use Dans quel délai… ? Et comment je peux suivre… ?","Très bien. Dans quel délai je serai remboursé, et comment je peux suivre ma demande ?"]
+ ],["Expliquei o problema sem rodeios.", "Pedi uma medida concreta com o condicional.", "Exigi prazo e acompanhamento com firmeza educada."]),
+ d("soutenance-memoire","C1","La soutenance","Defesa de um trabalho de conclusão diante da banca","Responder a uma crítica metodológica, reconhecer limites e defender a contribuição.",[
+  ["Membre du jury","Votre échantillon est assez réduit. Ne craignez-vous pas que vos conclusions soient fragiles ?","Reconheça o limite sem enfraquecer o trabalho.","Use C’est une limite que j’assume, mais…","C’est une limite que j’assume, mais l’objectif était exploratoire, pas de généraliser."],
+  ["Membre du jury","Exploratoire, soit. Mais alors, qu’est-ce que votre travail apporte de neuf ?","Defenda a contribuição de forma precisa.","Use Ce qu’il apporte, à mon sens, c’est…","Ce qu’il apporte, à mon sens, c’est une grille d’analyse qu’on pourra tester à plus grande échelle."],
+  ["Membre du jury","Et si c’était à refaire, que changeriez-vous ?","Proponha melhorias com o condicional passado.","Use Si c’était à refaire, j’aurais…","Si c’était à refaire, j’aurais diversifié les terrains et j’aurais commencé les entretiens plus tôt."]
+ ],["Reconheci a limitação sem me desculpar demais.", "Formulei a contribuição com precisão.", "Usei o condicional passado para propor melhorias."]),
+ d("diner-tendu","C2","Un dîner qui dérape","Jantar de família em que a conversa sobre política esquenta","Desarmar a tensão com humor e nuance, sem abrir mão da própria opinião.",[
+  ["Oncle","De toute façon, les jeunes ne veulent plus travailler, c’est bien connu.","Responda com humor, sem agressividade.","Use C’est bien connu… ou pas tant que ça.","C’est bien connu… ou pas tant que ça. Moi, je connais surtout des jeunes qui cumulent deux boulots."],
+  ["Oncle","Oh, tu vas pas me dire que c’était pire à mon époque !","Nuance a comparação entre gerações.","Use Je ne dirais pas pire, je dirais différent :…","Je ne dirais pas pire, je dirais différent : vous trouviez un CDI plus facilement, nous, on a des loyers deux fois plus chers."],
+  ["Tante","Bon, on ne va pas refaire le monde ce soir. Qui reprend du fromage ?","Encerre o assunto com leveza, mantendo sua posição.","Use On en reparlera… en attendant…","On en reparlera au dessert, tonton. En attendant, je veux bien du fromage !"]
+ ],["Usei humor sem desqualificar o outro.", "Matizei a comparação com um argumento concreto.", "Encerrei o assunto com leveza sem recuar na opinião."])
 );
 frenchDialogues.push(
  d("marche-samedi","A1","Au marché","Numa feira de bairro","Pedir frutas, quantidades e pagar.",[
@@ -242,8 +272,8 @@ export function frenchCleanText(value,max=5000){return String(value??'').replace
 export function frenchChecks(value){try{const x=JSON.parse(value);return Array.isArray(x)&&x.length===3?x.map(v=>v===true):[false,false,false];}catch{return [false,false,false];}}
 export function validateFrenchAteliers(){
  const ids=new Set();for(const [kind,collection] of [['dialogue',frenchDialogues],['writing',frenchWritings]]){
-  if(collection.length!==36)throw Error(`${kind}: contagem incorreta`);
-  for(const level of frenchLevels)if(collection.filter(x=>x.level===level).length!==6)throw Error(`${kind}: faltam atividades ${level}`);
+  const per=kind==='dialogue'?7:6;if(collection.length!==per*6)throw Error(`${kind}: contagem incorreta`);
+  for(const level of frenchLevels)if(collection.filter(x=>x.level===level).length!==per)throw Error(`${kind}: faltam atividades ${level}`);
   for(const item of collection){if(ids.has(item.id)||!/^[a-z0-9-]+$/.test(item.id)||!frenchLevels.includes(item.level))throw Error(`ID inválido ${item.id}`);ids.add(item.id);
    if(['title',kind==='dialogue'?'setting':'situation',kind==='dialogue'?'objective':'task'].some(k=>!item[k]?.trim()))throw Error(`Texto ausente ${item.id}`);
    if(item.criteria.length!==3||item.criteria.some(s=>s.length<12))throw Error(`Rubrica ${item.id}`);
