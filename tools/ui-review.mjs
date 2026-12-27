@@ -405,6 +405,10 @@ async function runDevice(device){
   await audit(page,'05-menu-mais',device);
   await click(page,'[data-action="more-toggle"]');
   await go(page,'aprender');await audit(page,'06-aprender',device);
+  if(device.name==='360-escuro'||device.name==='notebook-1366'){// Buscar lição: digitar e ver resultados.
+   if(await click(page,'[data-action="learn-tools"]')){const inp=page.locator('#lesson-search-input');if(await inp.count()){await inp.pressSequentially('clima',{delay:40}).catch(()=>{});await page.waitForTimeout(500);
+    report.search=report.search||{};report.search[device.name]=await page.evaluate(()=>({value:document.getElementById('lesson-search-input')?.value,focus:document.activeElement?.id,hint:(document.getElementById('lesson-search-hint')?.textContent||'').trim().slice(0,80)}));
+    await audit(page,'06b-buscar-licao',device);await click(page,'[data-action="clear-lesson-search"]');}}}
   await go(page,'inicio');
   if(await click(page,'[data-action="start-lesson"]')){
    await audit(page,'07-licao-teoria',device);
@@ -494,6 +498,7 @@ lines.push('','## Revisão espaçada (+5 dias)',report.review?`- botão: ${(repo
 lines.push('','## Outras telas',...Object.entries(report.tour||{}).flatMap(([k,v])=>v.map(x=>`- ${k} ${x.route}: ${x.hash} · ${x.h1||'(sem título)'}${x.stuck?' · AINDA CARREGANDO':''}`)));
 lines.push('','## Filtro escolhido à vista (celular)',`- ${JSON.stringify(report.filterReveal||'não rodou')}`);
 lines.push('','## Barra fixa da conversa (celular)',`- ${JSON.stringify(report.stickyBar||'não rodou')}`);
+lines.push('','## Buscar lição',`- ${JSON.stringify(report.search||'não rodou')}`);
 lines.push('','## Simulado TCF',`- ${JSON.stringify(report.tcf||'não rodou')}`);
 lines.push('','## Backup e restauração',`- ${JSON.stringify(report.backup||'não rodou')}`);
 lines.push('','## Plano ter, qui e sáb',`- ${JSON.stringify(report.planDays||{})} · calendário à vista: ${JSON.stringify(report.planScrolled||{})}`);
