@@ -372,6 +372,19 @@ async function runDevice(device){
     await go(page,'inicio');if(await click(page,'[data-action="start-lesson"]')&&await click(page,'[data-action="theory-to-practice"]')){await audit(page,'19-offline-exercicio',device);await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}}
    catch(e){report.pwa.offlineReload='falhou: '+e.message.slice(0,200);await page.screenshot({path:path.join(OUT,`${device.name}--17-offline-falha.png`)}).catch(()=>{});}
    await context.setOffline(false);
+   // Revisão espaçada: cinco dias depois, as questões da lição concluída vencem.
+   try{await page.clock.setFixedTime(new Date(Date.now()+5*864e5));await page.reload({waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000});
+    const dueBtn=page.locator('[data-action="start-review"]').filter({visible:true}).first();
+    report.review={button:await dueBtn.textContent().catch(()=>null)};await audit(page,'40-revisao-inicio',device);
+    await go(page,'praticar');await audit(page,'40b-revisao-praticar',device);await go(page,'inicio');
+    if(await click(page,'[data-action="start-review"]')){await page.waitForTimeout(400);await audit(page,'41-revisao-questao',device);
+     report.review.kind=await questionKind(page);
+     await click(page,'.choice-grid [data-action="choose"]');await click(page,'[data-action="check-answer"]:not([disabled])');await audit(page,'42-revisao-feedback',device);
+     for(let i=0;i<40&&await questionKind(page)!=='finish';i++){const k=await questionKind(page);if(k==='fala'){if(!await click(page,'[data-action="skip-speak"]'))break;continue;}
+      if(!await click(page,'.choice-grid [data-action="choose"]')){const inp=page.locator('.run-main .answer-input, .run-main input[type=text]').first();if(await inp.count())await inp.fill('test').catch(()=>{});else break;}
+      await click(page,'[data-action="check-answer"]:not([disabled])');if(!await click(page,'[data-action="next-question"]'))break;}
+     report.review.finished=await questionKind(page)==='finish';if(report.review.finished)await audit(page,'43-revisao-fim',device);}
+   }catch(e){report.errors.push({device:device.name,kind:'harness',message:'revisão: '+String(e.stack||e).slice(0,400)});}
   }
  }catch(e){report.errors.push({device:device.name,kind:'harness',message:String(e.stack||e).slice(0,500)});await page.screenshot({path:path.join(OUT,`${device.name}--erro.png`)}).catch(()=>{});}
  finally{await browser.close();}
@@ -400,6 +413,7 @@ for(const s of report.screens){
 lines.push('','## Teclado (computador)',...(report.tabStops||[]).map((t,i)=>`- Tab ${i+1}: ${t?`${t.tag} "${t.name}" ${t.ring?'com foco visível':'**sem foco visível**'}${t.inView?'':' (fora da tela)'}`:'nada'}`),`- Exercício: ${JSON.stringify(report.keyboardRun||{})}`);
 lines.push('','## Segunda tentativa da lição',`- ${report.lessonPassed||'não concluída'} ${JSON.stringify(report.passDebug||{})}`);
 lines.push('','## Desempenho (primeira tela)',...(report.perf||[]).map(p=>`- ${p.device}: 1ª visita ${p.firstViewMs} ms, ${p.requests} pedidos, ${p.kb} KB · 2ª visita ${p.repeatViewMs} ms`));
+lines.push('','## Revisão espaçada (+5 dias)',report.review?`- botão: ${(report.review.button||'nenhum').trim()} · primeira questão: ${report.review.kind||'-'} · concluída: ${report.review.finished?'sim':'não'}`:'- não rodou');
 lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
 lines.push('','## Sem internet, nível não baixado',`- ${JSON.stringify(report.offlineLevel||{})}`);
 lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: campo ${k.fieldVisible?'visível':'**encoberto**'} · botão Verificar ${k.checkVisible?'visível':'abaixo (rolar)'}`));
