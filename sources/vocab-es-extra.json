@@ -3829,6 +3829,349 @@
 "O inverno em Burgos é duro."
 ]
 ]
+},
+{
+"id": "x39",
+"level": "A2",
+"name": "Compras e lojas",
+"words": [
+[
+"¿Me pone…?",
+"Me vê…? (pedindo no balcão)",
+"",
+"¿Me pone medio kilo de tomates?",
+"Me vê meio quilo de tomate?"
+],
+[
+"Solo estoy mirando.",
+"Só estou olhando.",
+"",
+"Gracias, solo estoy mirando.",
+"Obrigado, só estou olhando."
+],
+[
+"el probador",
+"o provador",
+"",
+"¿Dónde están los probadores?",
+"Onde ficam os provadores?"
+],
+[
+"Me queda pequeño.",
+"Ficou pequeno em mim.",
+"",
+"Me queda pequeño, ¿tiene una talla más?",
+"Ficou pequeno, tem um tamanho maior?"
+],
+[
+"la caja",
+"o caixa",
+"",
+"Puede pagar en la caja del fondo.",
+"Pode pagar no caixa do fundo."
+],
+[
+"pagar con tarjeta",
+"pagar com cartão",
+"",
+"¿Puedo pagar con tarjeta?",
+"Posso pagar com cartão?"
+],
+[
+"en efectivo",
+"em dinheiro",
+"",
+"Solo aceptamos efectivo.",
+"Só aceitamos dinheiro."
+],
+[
+"¿Quiere bolsa?",
+"Quer sacola?",
+"",
+"¿Quiere bolsa? Son diez céntimos.",
+"Quer sacola? São dez centavos."
+],
+[
+"Es muy caro.",
+"É muito caro.",
+"",
+"Es muy caro, ¿no tiene algo más barato?",
+"É muito caro, não tem algo mais barato?"
+],
+[
+"la tienda",
+"a loja",
+"",
+"La tienda abre a las diez.",
+"A loja abre às dez."
+],
+[
+"el mercado",
+"o mercado (feira coberta)",
+"",
+"Compro la fruta en el mercado.",
+"Compro fruta no mercado."
+]
+]
+},
+{
+"id": "x40",
+"level": "A2",
+"name": "No médico e na farmácia",
+"words": [
+[
+"el centro de salud",
+"o posto de saúde",
+"",
+"Voy al centro de salud.",
+"Vou ao posto de saúde."
+],
+[
+"Me encuentro mal.",
+"Estou me sentindo mal.",
+"",
+"Me encuentro mal desde ayer.",
+"Estou me sentindo mal desde ontem."
+],
+[
+"Tengo fiebre.",
+"Estou com febre.",
+"",
+"Tengo fiebre y me duele todo.",
+"Estou com febre e dói tudo."
+],
+[
+"Estoy resfriado.",
+"Estou resfriado.",
+"",
+"Estoy resfriado, no voy a ir.",
+"Estou resfriado, não vou."
+],
+[
+"la tos",
+"a tosse",
+"",
+"Tengo mucha tos por la noche.",
+"Tenho muita tosse à noite."
+],
+[
+"las pastillas",
+"os comprimidos",
+"",
+"Tómese una pastilla cada ocho horas.",
+"Tome um comprimido a cada oito horas."
+],
+[
+"el jarabe",
+"o xarope",
+"",
+"Un jarabe para la tos, por favor.",
+"Um xarope para tosse, por favor."
+],
+[
+"¿Es alérgico a algo?",
+"O senhor tem alergia a algo?",
+"",
+"¿Es alérgico a algún medicamento?",
+"O senhor tem alergia a algum remédio?"
+],
+[
+"la tirita",
+"o curativo (band-aid)",
+"",
+"¿Tienes una tirita?",
+"Você tem um band-aid?"
+],
+[
+"Que te mejores.",
+"Melhoras.",
+"",
+"Descansa mucho y que te mejores.",
+"Descansa bastante e melhoras."
+]
+]
+},
+{
+"id": "x41",
+"level": "A2",
+"name": "Viagem e hotel",
+"words": [
+[
+"la reserva",
+"a reserva",
+"",
+"Tengo una reserva a nombre de Lucas.",
+"Tenho uma reserva em nome do Lucas."
+],
+[
+"una habitación doble",
+"um quarto de casal",
+"",
+"Quería una habitación doble para dos noches.",
+"Queria um quarto de casal para duas noites."
+],
+[
+"¿Está incluido el desayuno?",
+"O café da manhã está incluso?",
+"",
+"¿El desayuno está incluido en el precio?",
+"O café da manhã está incluído no preço?"
+],
+[
+"la llave",
+"a chave",
+"",
+"Aquí tiene la llave, habitación 204.",
+"Aqui está a chave, quarto 204."
+],
+[
+"¿A qué hora es la salida?",
+"Que horas é o check-out?",
+"",
+"Perdone, ¿a qué hora es la salida?",
+"Com licença, que horas é o check-out?"
+],
+[
+"la maleta",
+"a mala",
+"",
+"¿Le puedo dejar la maleta aquí?",
+"Posso deixar a mala aqui?"
+],
+[
+"el billete de ida y vuelta",
+"a passagem de ida e volta",
+"",
+"Un billete de ida y vuelta a Toledo.",
+"Uma passagem de ida e volta para Toledo."
+],
+[
+"hacer turismo",
+"passear, conhecer a cidade",
+"",
+"Mañana vamos a hacer turismo.",
+"Amanhã vamos conhecer a cidade."
+],
+[
+"la oficina de turismo",
+"o centro de informações turísticas",
+"",
+"Pregunta en la oficina de turismo.",
+"Pergunta no centro de informações turísticas."
+],
+[
+"el casco antiguo",
+"o centro histórico",
+"",
+"El casco antiguo es precioso.",
+"O centro histórico é lindo."
+],
+[
+"perderse",
+"se perder",
+"",
+"Nos perdimos en el casco antiguo.",
+"A gente se perdeu no centro histórico."
+],
+[
+"sacar fotos",
+"tirar fotos",
+"",
+"¿Nos puedes sacar una foto?",
+"Você pode tirar uma foto da gente?"
+]
+]
+},
+{
+"id": "x42",
+"level": "A2",
+"name": "Tempo livre e planos",
+"words": [
+[
+"quedar",
+"combinar de se encontrar",
+"",
+"¿Quedamos el sábado?",
+"Vamos nos ver no sábado?"
+],
+[
+"salir de copas",
+"sair para beber",
+"",
+"El viernes salimos de copas.",
+"Na sexta a gente sai para beber."
+],
+[
+"ir de tapas",
+"sair para comer tapas",
+"",
+"¿Vamos de tapas por La Latina?",
+"Vamos comer tapas na La Latina?"
+],
+[
+"ir al cine",
+"ir ao cinema",
+"",
+"Me apetece ir al cine.",
+"Estou a fim de ir ao cinema."
+],
+[
+"Me apetece.",
+"Estou a fim.",
+"",
+"¿Te apetece un café?",
+"Está a fim de um café?"
+],
+[
+"No me apetece.",
+"Não estou a fim.",
+"",
+"Hoy no me apetece salir.",
+"Hoje não estou a fim de sair."
+],
+[
+"hacer deporte",
+"fazer exercício",
+"",
+"Hago deporte tres veces por semana.",
+"Faço exercício três vezes por semana."
+],
+[
+"el gimnasio",
+"a academia",
+"",
+"Voy al gimnasio después del trabajo.",
+"Vou à academia depois do trabalho."
+],
+[
+"Me encanta.",
+"Eu adoro.",
+"",
+"Me encanta bailar salsa.",
+"Adoro dançar salsa."
+],
+[
+"Paso.",
+"Tô fora.",
+"",
+"¿Discoteca? Paso, estoy cansado.",
+"Balada? Tô fora, estou cansado."
+],
+[
+"¿Te viene bien?",
+"Fica bom para você?",
+"",
+"¿Te viene bien a las ocho?",
+"Às oito fica bom para você?"
+],
+[
+"Vale.",
+"Beleza, combinado.",
+"",
+"—¿A las ocho? —Vale.",
+"—Às oito? —Combinado."
+]
+]
 }
 ]
 }
