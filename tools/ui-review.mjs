@@ -86,6 +86,35 @@ async function questionKind(page){return page.evaluate(()=>{const m=document.que
  if(m.querySelector('.speak-card'))return 'fala';if(m.querySelector('.match-columns'))return 'associar';if(m.querySelector('.token-bank'))return 'ordenar';
  if(m.querySelector('.answer-input,input[type=text]'))return m.querySelector('.audio-player')?'ouvir-digitar':'digitar';
  if(m.querySelector('.choice-grid'))return m.querySelector('.audio-player')?'ouvir-escolher':'escolher';return 'outro';});}
+// Respostas vistas no retorno de cada questão, para a segunda tentativa concluir a lição de verdade.
+const answerMemo=new Map();
+async function rememberAnswer(page){
+ const r=await page.evaluate(()=>{const prompt=document.querySelector('.run-main h1')?.textContent?.trim()||'';
+  const right=document.querySelector('.choice.is-right > span:nth-child(2)')?.textContent?.trim();
+  const p=document.querySelector('.feedback-message p')?.textContent||'';const m=p.match(/Resposta esperada: (.+?)(?: \(|\. |\.$)/);
+  return {prompt,answer:right||(m?m[1].trim():null)};}).catch(()=>null);
+ if(r?.prompt&&r.answer&&!answerMemo.has(r.prompt))answerMemo.set(r.prompt,r.answer);
+}
+async function passLesson(page,device){
+ // Na tela final da primeira tentativa: "Tentar de novo" e responder com o que foi aprendido.
+ if(!await click(page,'[data-action="finish-again"]'))return false;
+ for(let step=0;step<40;step++){
+  const kind=await questionKind(page);if(kind==='finish'||kind==='none')break;
+  const prompt=await page.evaluate(()=>document.querySelector('.run-main h1')?.textContent?.trim()||'');const ans=answerMemo.get(prompt);
+  if(kind==='fala'){await click(page,'[data-action="skip-speak"]');}
+  else if(kind==='associar'){for(let guard=0;guard<30;guard++){const lefts=page.locator('[data-action="match-left"]:not([disabled]):not(.matched)');if(!await lefts.count()||await questionKind(page)!=='associar')break;const rc=await page.locator('[data-action="match-right"]:not([disabled]):not(.matched)').count();let ok=false;for(let r=0;r<rc&&!ok;r++){const before=await page.locator('.match-cell.matched').count();await lefts.first().click().catch(()=>{});await page.locator('[data-action="match-right"]:not([disabled]):not(.matched)').nth(r).click().catch(()=>{});await page.waitForTimeout(300);ok=(await page.locator('.match-cell.matched').count())>before||await questionKind(page)!=='associar';}if(!ok)break;}}
+  else if(kind==='ordenar'){const words=(ans||'').replace(/[.!?,]/g,' ').split(/\s+/).filter(Boolean);for(const w of words){const t=page.locator('.token-bank [data-action="add-token"]:not([disabled])').filter({hasText:new RegExp('^\\s*'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'[.!?,]?\\s*$','i')}).first();if(await t.count())await t.click().catch(()=>{});}
+   for(let i=0;i<12;i++){if(!await click(page,'.token-bank [data-action="add-token"]:not([disabled])'))break;}}
+  else if(kind==='digitar'||kind==='ouvir-digitar'){await page.locator('.run-main .answer-input, .run-main input[type=text]').first().fill(ans||'test').catch(()=>{});}
+  else{const c=ans?page.locator('.choice-grid [data-action="choose"]').filter({hasText:ans}).first():null;if(c&&await c.count())await c.click().catch(()=>{});else await click(page,'.choice-grid [data-action="choose"]');}
+  await click(page,'[data-action="check-answer"]:not([disabled])');
+  if(await page.locator('[data-action="next-question"]').filter({visible:true}).count()){await rememberAnswer(page);await click(page,'[data-action="next-question"]');}
+  else if(!await click(page,'.run-footer .btn.primary:not([disabled])'))break;
+ }
+ if(await questionKind(page)==='finish'){await audit(page,'12c-licao-concluida',device);report.lessonPassed=await page.evaluate(()=>document.querySelector('.finish-wrap h1')?.textContent||'');return true;}
+ return false;
+}
+
 async function playLesson(page,device){
  const seen=new Set(['escolher']);let n=0;
  for(let step=0;step<40;step++){
@@ -117,11 +146,13 @@ async function playLesson(page,device){
   else await click(page,'.choice-grid [data-action="choose"]');
   await click(page,'[data-action="check-answer"]:not([disabled])');
   if(await page.locator('[data-action="next-question"]').filter({visible:true}).count()){
+   await rememberAnswer(page);
    if(first||n<2){await audit(page,`11-feedback-${kind}-${n}`,device);n++;}
    await click(page,'[data-action="next-question"]');
   }else if(await questionKind(page)===kind&&!await click(page,'.run-footer .btn.primary:not([disabled])'))break;
  }
- if(await questionKind(page)==='finish'){await audit(page,'12-licao-fim',device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight));await audit(page,'12b-licao-fim-rolado',device);}
+ if(await questionKind(page)==='finish'){await audit(page,'12-licao-fim',device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight));await audit(page,'12b-licao-fim-rolado',device);
+  if(device.name==='360-escuro'&&await passLesson(page,device)){await click(page,'[data-action="finish-return"]')||await click(page,'[data-action="finish-next"]');}}
  else{await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}
 }
 
@@ -311,6 +342,7 @@ for(const s of report.screens){
  if(s.small.length)lines.push(`- Alvos < ${MIN_TARGET}px (${s.small.length}): ${s.small.slice(0,8).map(x=>`${x.el} "${x.name}" ${x.w}×${x.h}`).join('; ')}`);
  for(const v of s.axe||[]){axeTotals[v.id]=(axeTotals[v.id]||0)+v.count;lines.push(`- axe ${v.impact} ${v.id} (${v.count}): ${v.help} → ${v.targets.slice(0,3).map(t=>t.target).join(' | ')}`);}
 }
+lines.push('','## Segunda tentativa da lição',`- ${report.lessonPassed||'não concluída'}`);
 lines.push('','## Desempenho (primeira tela)',...(report.perf||[]).map(p=>`- ${p.device}: 1ª visita ${p.firstViewMs} ms, ${p.requests} pedidos, ${p.kb} KB · 2ª visita ${p.repeatViewMs} ms`));
 lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
 lines.push('','## Sem internet, nível não baixado',`- ${JSON.stringify(report.offlineLevel||{})}`);
