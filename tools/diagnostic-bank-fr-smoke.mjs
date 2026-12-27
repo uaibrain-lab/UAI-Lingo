@@ -12,7 +12,7 @@ const unitByLesson=new Map(french.units.flatMap(u=>u.lessons.map(l=>[l.id,u])));
 const ids=new Set();
 const practice=new Set(french.units.flatMap(u=>[...u.lessons.flatMap(l=>(l.exercises||[]).map(q=>q.speech||q.passage||q.prompt)),...unitTestQuestions(u,'skip').map(q=>q.passage||q.prompt)]).filter(Boolean));
 for(const level of ['A1','A2','B1','B2','C1','C2'])for(const skill of FULL_SKILLS){
- const list=bank[level][skill];assert.equal(list.length,3,`${level} ${skill}: três variações`);
+ const list=bank[level][skill];assert.equal(list.length,5,`${level} ${skill}: cinco variações`);
  for(const q of list){
   assert.ok(q.id.startsWith('dx-fr-')&&!ids.has(q.id),q.id);ids.add(q.id);
   assert.ok(lessonIds.has(q.lessonId),`${q.id}: lição ${q.lessonId} existe`);
@@ -26,9 +26,9 @@ for(const level of ['A1','A2','B1','B2','C1','C2'])for(const skill of FULL_SKILL
   assert.equal(diagnosticItemById('en-pt-a1',q.id),null,'bancos separados');
  }
 }
-assert.equal(ids.size,72);
+assert.equal(ids.size,120);
 const firstShown=[...ids].map(id=>diagnosticItemById('fr-pt-a1',id)).filter(q=>displayChoices(q)[0]===q.answer).length;
-assert.ok(firstShown<30,`resposta certa aparece primeiro em ${firstShown} de 72`);
+assert.ok(firstShown<50,`resposta certa aparece primeiro em ${firstShown} de 120`);
 // Rápido e completo, como no inglês.
 const seen=new Set();
 for(const attempt of [0,1,2]){
@@ -46,4 +46,5 @@ assert.deepEqual(french.units.slice(0,15).map(u=>u.id),Array.from({length:15},(_
 assert.deepEqual(french.units[0].lessons.map(l=>l.title),['Bonjour !','Je m’appelle…','Les nombres']);
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.doesNotMatch(app,/french\?'Testar o A1 →'/,'o francês agora tem diagnóstico do A1 ao C2');
-console.log('PASS: diagnóstico de francês com 72 questões próprias (A1 a C2), modo rápido (9) e completo (24), separado do inglês e sem mexer na trilha do A1.');
+{const used=new Set();for(const attempt of [0,1,2,3,4])for(const q of createPlacement(french,'A1',{mode:'full',attempt}).questions){assert.ok(!used.has(q.id),`${q.id} repetida`);used.add(q.id);}assert.equal(used.size,120);}
+console.log('PASS: diagnóstico de francês com 120 questões próprias (cinco completos sem repetir) (A1 a C2), modo rápido (9) e completo (24), separado do inglês e sem mexer na trilha do A1.');
