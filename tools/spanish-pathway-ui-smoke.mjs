@@ -10,7 +10,7 @@ const root=new URL('../',import.meta.url),realFetch=globalThis.fetch;
 globalThis.fetch=async(url,...rest)=>{const m=String(url).match(/content\/[A-Za-z0-9_./-]+\.json(\.gz)?$/);if(m)return new Response(fs.readFileSync(new URL(m[0],root)));return realFetch(url,...rest);};
 const SER='fl-es-es-grammar-ser-2828a47e9106';
 const ids=new Set(grammarModules.map(m=>m.id));
-assert.ok(Object.keys(SPANISH_GRAMMAR_LINKS).length>=100);
+assert.ok(Object.keys(SPANISH_GRAMMAR_LINKS).length>=310);
 for(const list of Object.values(SPANISH_GRAMMAR_LINKS))for(const m of list){assert.ok(ids.has(m.id),m.id);assert.equal(m.title,grammarModules.find(x=>x.id===m.id).title);}
 assert.equal(Object.keys(SPANISH_CULTURE_LINKS).length,spanishCultureModules.length);
 assert.equal(new Set(Object.values(SPANISH_GRAMMAR_LINKS).flat().map(m=>m.id)).size,grammarModules.length,'toda oficina ligada a uma lição');
