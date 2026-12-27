@@ -54,7 +54,8 @@ let songLevel='todos',activeSongId=null,songActivated=false,mediaResult=null;
 let writingLevel='todos',writingTaskId=null,activeReadingId=null,readingAnswers=[],contrastAnswers=[];
 let frDialogueId=null,frTurn=0,frLevel='todos',frWritingId=null,frWritingLevel='todos';
 let speakingLevel='todos',speakingId=null,speakingStep=0,speakingReveal=false,speakingNotice='',speakingRecording=false;
-let speakingChallengeId=null,speakingChallengeVariant=0;
+// challengesFor: de qual curso são os desafios abertos carregados (inglês ou francês).
+let speakingChallengeId=null,speakingChallengeVariant=0,challengesFor='';
 let activeMilestoneLevel=null,milestoneAnswers=Array(7).fill(null);
 let activeFrenchBilanLevel=null,frenchBilanAnswers=Array(7).fill(null);
 let grammarId=null,grammarLevel='todos',grammarOnlyMistakes=false,grammarSelections={},grammarReturnLessonId=null;
@@ -82,10 +83,11 @@ async function loadOptional(pageName){
  const key=optionalKey(pageName);
  if(pageName==='gramatica'&&grammarFor!==course().id)optionalLoaded.delete(key);
  if(pageName==='cultura'&&cultureFor!==course().id)optionalLoaded.delete(key);
+ if(pageName==='conversar'&&(hasFrenchAteliers()||hasEnglishExtras())&&challengesFor!==course().id)optionalLoaded.delete(key);
  if(optionalLoaded.has(key))return;
  if(!optionalPending.has(key)){
   let job;
-  if(course().id==='fr-pt-a1'&&['escrever','conversar'].includes(pageName))job=import('./francais-ateliers.js').then(m=>{({frenchDialogues,frenchWritings,frenchLevels,frenchDialogue,frenchWriting,frenchAtelierKey,frenchCleanText,frenchChecks,frenchPortfolioMarkdown}=m);});
+  if(course().id==='fr-pt-a1'&&['escrever','conversar'].includes(pageName))job=Promise.all([import('./francais-ateliers.js'),...(pageName==='conversar'?[import('./oral-rehearsal.js'),import('./francais-defis.js')]:[])]).then(([m,r,ch])=>{({frenchDialogues,frenchWritings,frenchLevels,frenchDialogue,frenchWriting,frenchAtelierKey,frenchCleanText,frenchChecks,frenchPortfolioMarkdown}=m);if(r&&ch){({oralObservations,oralComparison,oralRetryKey}=r);({openSpeakingChallenges,getOpenChallenge,openChallengeKey,cleanOpenChecks}=ch);challengesFor='fr-pt-a1';}});
   else if(pageName==='fontes')job=import('./open-media-catalog.js').then(m=>{({mediaForLang,filterMediaForLang,courseLang,mediaPlayback,MEDIA_KINDS}=m);});
   else if((pageName==='conversar'||pageName==='escrever')&&hasOficinas())job=import('./oficinas.js').then(async m=>{await m.init(officeHost);office=m;});
   else if(pageName==='escuta')job=import('./escuta-real.js').then(async m=>{await m.init(realHost);real=m;});
@@ -100,7 +102,7 @@ async function loadOptional(pageName){
    ({conversations,conversationLevels,findConversation,cleanConversation,reflection}=a);
    ({alternatePaths,RUBRICS,getConversationTurn,getSelfReview}=b);
    ({oralObservations,oralComparison,oralRetryKey}=r);
-   ({openSpeakingChallenges,getOpenChallenge,openChallengeKey,cleanOpenChecks}=ch);
+   ({openSpeakingChallenges,getOpenChallenge,openChallengeKey,cleanOpenChecks}=ch);challengesFor=course().id;
   });
   else if(pageName==='gramatica'&&course().id==='fr-pt-a1')job=import('./francais-grammaire.js').then(m=>{({grammarModules,GRAMMAR_LEVELS,grammarById,grammarKey,gradeGrammar}=m);grammarFor='fr-pt-a1';});
   else if(pageName==='gramatica'&&hasSpanishGrammar())job=import('./spanish-grammar.js').then(m=>{({grammarModules,GRAMMAR_LEVELS,grammarById,grammarKey,gradeGrammar}=m);grammarFor='es-pt-a1';});
@@ -305,7 +307,7 @@ function renderPage(){document.documentElement.lang='pt-BR';document.documentEle
  if(theoryLessonId){$('#app').innerHTML=renderTheory();bindLive();return;}
  if(run){$('#app').innerHTML=renderRun();bindLive();return;}
  if(page==='estudio'&&!state.settings.authorMode)page='inicio';
- if(needsOptional(page)&&(!optionalLoaded.has(optionalKey(page))||(page==='gramatica'&&grammarFor!==course().id)||(page==='cultura'&&cultureFor!==course().id))){
+ if(needsOptional(page)&&(!optionalLoaded.has(optionalKey(page))||(page==='gramatica'&&grammarFor!==course().id)||(page==='cultura'&&cultureFor!==course().id)||(page==='conversar'&&(hasFrenchAteliers()||hasEnglishExtras())&&challengesFor!==course().id))){
   loadOptional(page).then(()=>{if(page===document.documentElement.dataset.pendingWorkshop){delete document.documentElement.dataset.pendingWorkshop;render();}})
    .catch(e=>{console.error(e);const box=document.getElementById('optional-status'),wanted=document.documentElement.dataset.pendingWorkshop;if(box&&wanted===page){const offline=navigator.onLine===false;box.setAttribute('role','alert');box.innerHTML=`<h1>${offline?'Esta atividade ainda não está neste aparelho':'Não foi possível abrir esta atividade'}</h1><p>${offline?'Ela é baixada na primeira vez que você a abre com internet. Depois funciona sem conexão.':'Verifique a conexão e tente de novo. Seu progresso continua salvo.'}</p><div class="load-error-actions">${btn('level-load-retry','Tentar de novo','btn primary')}${btn('nav','Ir para o início','btn secondary','data-route="inicio"')}</div>`;}else notify('Não foi possível abrir esta atividade. Tente novamente.',true);});
   document.documentElement.dataset.pendingWorkshop=page;
@@ -487,25 +489,26 @@ function conversationStep(c,i){return getConversationTurn(c,i,speakingPath(c));}
 
 function openSaved(c,kind){return String(state.writing?.[openChallengeKey(course().id,c.scenarioId,speakingChallengeVariant,kind)]||'').slice(0,1000);}
 function renderOpenChallengeCatalog(){
- const selected=openSpeakingChallenges.filter(c=>speakingLevel==='todos'||c.level===speakingLevel);
- return `<details class="open-speaking-catalog"><summary><strong>Desafios abertos — 48 situações para responder sem roteiro</strong><span>Use ideias próprias; sem resposta única ou nota automática.</span></summary><div class="speaking-grid">${selected.map(c=>{const finished=c.prompts.filter((_,i)=>state.writing?.[openChallengeKey(course().id,c.scenarioId,i,'answer')]).length;
+ const lvl=hasFrenchAteliers()?frLevel:speakingLevel,selected=openSpeakingChallenges.filter(c=>lvl==='todos'||c.level===lvl);
+ return `<details class="open-speaking-catalog"><summary><strong>Desafios abertos — ${openSpeakingChallenges.length*2} situações para responder sem roteiro</strong><span>Use ideias próprias; sem resposta única ou nota automática.</span></summary><div class="speaking-grid">${selected.map(c=>{const finished=c.prompts.filter((_,i)=>state.writing?.[openChallengeKey(course().id,c.scenarioId,i,'answer')]).length;
  return `<article class="speaking-card"><div class="speaking-card-head"><span class="speaking-level">${esc(c.level)}</span><small>${finished}/2 tentativas iniciais</small></div><h2>${esc(c.title)}</h2><p>Responda a situações novas sem copiar respostas-modelo.</p>${btn('challenge-open','Praticar sem roteiro →','btn primary wide',`data-id="${attributes(c.scenarioId)}"`)}</article>`;}).join('')}</div></details>`;
 }
 function renderOpenSpeakingChallenge(){
  const c=getOpenChallenge(speakingChallengeId);if(!c){speakingChallengeId=null;return renderConversations();}
  const i=speakingChallengeVariant,prompt=c.prompts[i],base=openSaved(c,'answer'),retry=openSaved(c,'retry');
  const checks=cleanOpenChecks(state.writing?.[openChallengeKey(course().id,c.scenarioId,i,'checks')]);
- const observation=base?oralObservations(c.level,base):null,comp=retry?oralComparison(base,retry):null;
+ const ol=hasFrenchAteliers()?{lang:'fr',name:'francês'}:{lang:'en',name:'inglês'};
+ const observation=base?oralObservations(c.level,base,ol.lang):null,comp=retry?oralComparison(base,retry):null;
  return `<section class="speaking-workshop open-speaking-workshop"><div class="speaking-toolbar">${btn('challenge-back','← Conversas e desafios','btn secondary')}<span class="speaking-level">${esc(c.level)}</span></div>
  <div class="speaking-head"><small>PRÁTICA LIVRE · ${i+1} de 2</small><h1>${esc(c.title)}</h1><p>Não há resposta correta única. Leia a situação, organize suas ideias e tente falar antes de escrever.</p></div>
- <article class="speaking-partner"><div class="speaking-speaker">🎧 <span>Nova situação</span></div><blockquote lang="en">${esc(prompt.prompt)}</blockquote>${btn('challenge-hear','▶ Ouvir situação em inglês','btn secondary')}</article>
- <article class="speaking-reply"><h2>O que você diria?</h2><p>${esc(prompt.task)}</p><label for="challenge-answer" class="speaking-label">Sua primeira resposta</label><textarea id="challenge-answer" rows="5" maxlength="1000" lang="en" placeholder="Fale primeiro e registre suas próprias palavras…">${esc(base)}</textarea>
+ <article class="speaking-partner"><div class="speaking-speaker">🎧 <span>Nova situação</span></div><blockquote lang="${ol.lang}">${esc(prompt.prompt)}</blockquote>${btn('challenge-hear',`▶ Ouvir situação em ${ol.name}`,'btn secondary')}</article>
+ <article class="speaking-reply"><h2>O que você diria?</h2><p>${esc(prompt.task)}</p><label for="challenge-answer" class="speaking-label">Sua primeira resposta</label><textarea id="challenge-answer" rows="5" maxlength="1000" lang="${ol.lang}" placeholder="Fale primeiro e registre suas próprias palavras…">${esc(base)}</textarea>
  <div class="speaking-input-tools">${btn('challenge-mic','🎙 Ditar resposta','btn secondary','data-target="challenge-answer"')}${btn('challenge-record','⏺ Gravar voz','btn secondary')}${btn('speaking-record-stop','■ Encerrar gravação','btn secondary')}${btn('challenge-hear-answer','▶ Ouvir meu texto','btn secondary')}</div>
  <div id="speaking-record-area" class="speaking-record-area">${recordingUrl?`<audio controls src="${attributes(recordingUrl)}" aria-label="Ouvir sua gravação temporária"></audio>`:''}</div><p id="speaking-record-status" role="status" class="speaking-record-status">Áudio temporário neste dispositivo, sem envio ou inclusão no backup.</p><p role="status" id="challenge-notice" class="speaking-status">${esc(speakingNotice||'Você pode digitar se não houver reconhecimento de voz.')}</p>
  ${btn('challenge-save','Salvar primeira resposta','btn primary')}
  ${base?`<section class="speaking-rehearsal"><h3>Revisão e segunda tentativa</h3><p class="speaking-rehearsal-focus">${esc(observation.focus)}</p><p>${observation.words} palavras registradas. Marcadores textuais encontrados: ${esc(observation.observed.join(', ')||'nenhum dos padrões procurados')}.</p><small>${esc(observation.note)}</small>
  <div class="speaking-self-check"><h3>Confira sua resposta, sem atribuir nota</h3>${prompt.checks.map((check,j)=>`<button type="button" class="speaking-check ${checks[j]?'checked':''}" role="checkbox" aria-checked="${checks[j]}" data-action="challenge-check" data-index="${j}"><span aria-hidden="true">${checks[j]?'☑':'□'}</span>${esc(check)}</button>`).join('')}</div>
- <label for="challenge-retry">Experimente dizer de outro jeito</label><textarea id="challenge-retry" lang="en" maxlength="1000" rows="4" placeholder="Reformule sua resposta livremente…">${esc(retry)}</textarea>
+ <label for="challenge-retry">Experimente dizer de outro jeito</label><textarea id="challenge-retry" lang="${ol.lang}" maxlength="1000" rows="4" placeholder="Reformule sua resposta livremente…">${esc(retry)}</textarea>
  ${btn('challenge-mic','🎙 Ditar reformulação','btn secondary','data-target="challenge-retry"')}${btn('challenge-save-retry','Salvar reformulação','btn primary')}
  ${comp?`<div class="oral-comparison"><p><strong>Texto original:</strong> ${comp.originalWords} palavras · <strong>Reformulação:</strong> ${comp.retryWords} palavras.</p><p>Termos acrescentados: ${esc(comp.added.join(', ')||'nenhum')}.</p><p>Termos retirados: ${esc(comp.removed.join(', ')||'nenhum')}.</p><small>${esc(comp.note)}</small></div>`:''}</section>`:''}
  <div class="speaking-actions">${btn('challenge-previous','← Situação anterior','btn secondary',i===0?'disabled':'')}${btn('challenge-next',i===0?'Próxima situação →':'Rever primeira situação →','btn primary')}</div></article><p class="speaking-disclaimer">O sistema observa somente o texto registrado. Não avalia pronúncia, precisão linguística, atendimento aos critérios ou proficiência CEFR. Não gera XP.</p></section>`;
@@ -515,8 +518,9 @@ function frSaved(kind,id,index,part='answer'){return state.writing?.[frenchAteli
 function frCountDialog(c){return c.turns.filter((_,i)=>frSaved('dialogue',c.id,i)).length;}
 function frWordCount(value){return String(value||'').trim().split(/\s+/).filter(Boolean).length;}
 function renderFrenchConversations(){
+ if(speakingChallengeId)return renderOpenSpeakingChallenge();
  if(!frDialogueId){const selected=frenchDialogues.filter(x=>frLevel==='todos'||x.level===frLevel).sort((a,b)=>levels.indexOf(a.level)-levels.indexOf(b.level));
-  return `<div class="page-heading"><div><span class="eyebrow">🎙 ATELIERS DE FRANÇAIS</span><h1>Converse em francês.</h1><p>Do cumprimento cotidiano à mediação de conflitos, do A1 ao C2. Ouça uma voz sintetizada, responda e compare possibilidades.</p></div>${freeChip()}</div><div class="speaking-banner"><strong>Pratique uma conversa de cada vez.</strong><p>Ouça, responda e compare suas ideias com um exemplo. Três turnos curtos por oficina.</p><details class="practice-details"><summary>Como funciona a avaliação?</summary><p>As listas são para autorrevisão, sem nota de pronúncia ou certificação CEFR. A voz é sintetizada pelo navegador, não uma gravação humana.</p></details></div><div class="speaking-filters" role="group" aria-label="Filtrar conversas de francês por nível">${['todos',...frenchLevels].map(l=>btn('fr-level',l==='todos'?'Todos':l,`btn ${frLevel===l?'primary':'secondary'}`,`data-level="${l}" aria-pressed="${frLevel===l}"`)).join('')}</div><div class="fr-export-bar">${btn('fr-export','↓ Exportar meu portfólio de francês (.md)','btn secondary')}</div><div class="speaking-grid">${selected.map(c=>`<article class="speaking-card"><div class="speaking-card-head"><span class="speaking-level">${esc(c.level)}</span><small>${frCountDialog(c)}/3 turnos salvos</small></div><h2 lang="fr">${esc(c.title)}</h2><p>${esc(c.setting)}</p><div class="speaking-objective">${esc(c.objective)}</div>${btn('fr-open',frCountDialog(c)?'Continuar conversa →':'Iniciar conversa →','btn primary wide',`data-id="${attributes(c.id)}"`)}</article>`).join('')}</div>`;
+  return `<div class="page-heading"><div><span class="eyebrow">🎙 ATELIERS DE FRANÇAIS</span><h1>Converse em francês.</h1><p>Do cumprimento cotidiano à mediação de conflitos, do A1 ao C2. Ouça uma voz sintetizada, responda e compare possibilidades.</p></div>${freeChip()}</div><div class="speaking-banner"><strong>Pratique uma conversa de cada vez.</strong><p>Ouça, responda e compare suas ideias com um exemplo. Três turnos curtos por oficina.</p><details class="practice-details"><summary>Como funciona a avaliação?</summary><p>As listas são para autorrevisão, sem nota de pronúncia ou certificação CEFR. A voz é sintetizada pelo navegador, não uma gravação humana.</p></details></div><div class="speaking-filters" role="group" aria-label="Filtrar conversas de francês por nível">${['todos',...frenchLevels].map(l=>btn('fr-level',l==='todos'?'Todos':l,`btn ${frLevel===l?'primary':'secondary'}`,`data-level="${l}" aria-pressed="${frLevel===l}"`)).join('')}</div><div class="fr-export-bar">${btn('fr-export','↓ Exportar meu portfólio de francês (.md)','btn secondary')}</div><div class="speaking-grid">${selected.map(c=>`<article class="speaking-card"><div class="speaking-card-head"><span class="speaking-level">${esc(c.level)}</span><small>${frCountDialog(c)}/3 turnos salvos</small></div><h2 lang="fr">${esc(c.title)}</h2><p>${esc(c.setting)}</p><div class="speaking-objective">${esc(c.objective)}</div>${btn('fr-open',frCountDialog(c)?'Continuar conversa →':'Iniciar conversa →','btn primary wide',`data-id="${attributes(c.id)}"`)}</article>`).join('')}</div>${renderOpenChallengeCatalog()}`;
  }
  const c=frenchDialogue(frDialogueId);if(!c){frDialogueId=null;return renderFrenchConversations();}
  const turn=c.turns[frTurn],value=frSaved('dialogue',c.id,frTurn),checks=frenchChecks(frSaved('dialogue',c.id,frTurn,'checks'));

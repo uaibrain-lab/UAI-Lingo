@@ -8,7 +8,7 @@ for(const filename of ['writing-lab.js','advanced-readings.js','conversation-pra
 }
 assert.match(code,/optionalPending=new Map/);
 assert.match(code,/optionalLoaded=new Set/);
-assert.match(code,/if\(needsOptional\(page\)&&\(!optionalLoaded\.has\(optionalKey\(page\)\)\|\|\(page==='gramatica'&&grammarFor!==course\(\)\.id\)\|\|\(page==='cultura'&&cultureFor!==course\(\)\.id\)\)\)/);
+assert.match(code,/if\(needsOptional\(page\)&&\(!optionalLoaded\.has\(optionalKey\(page\)\)\|\|\(page==='gramatica'&&grammarFor!==course\(\)\.id\)\|\|\(page==='cultura'&&cultureFor!==course\(\)\.id\)\|\|\(page==='conversar'&&\(hasFrenchAteliers\(\)\|\|hasEnglishExtras\(\)\)&&challengesFor!==course\(\)\.id\)\)\)/);
 const cache=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 for(const f of ['writing-lab.js','advanced-readings.js','conversation-practice.js','conversation-branches.js','persistence-snapshot.js'])assert.ok(cache.includes(`'./${f}'`),'Modules still precached for offline use');
 const example=JSON.parse(fs.readFileSync(new URL('../exemplos/espanhol-minicurso.json',import.meta.url),'utf8'));

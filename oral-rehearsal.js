@@ -10,9 +10,18 @@ export const oralFocus=Object.freeze({
  C1:'Experimente qualificar sua posição, reformular uma ideia ou propor um compromisso.',
  C2:'Experimente reconhecer pressupostos, ponderar consequências e limitar generalizações.'
 });
-const STOP=new Set('a an and are as at be but by do for from had has have he her his i if in is it its me my of on or our she so that the their them there they this to was we were what when where which who will with would you your'.split(' '));
+const STOP_EN=new Set('a an and are as at be but by do for from had has have he her his i if in is it its me my of on or our she so that the their them there they this to was we were what when where which who will with would you your'.split(' '));
+const STOP_FR=new Set('alors avec avoir cette comme dans elle elles être fait leur mais nous pour quand sans sont tous vous votre très aussi bien'.split(' '));
 const tidy=v=>String(v??'').trim().slice(0,1000);
 const tokens=v=>tidy(v).toLocaleLowerCase('en').match(/[\p{L}]+(?:[’'-][\p{L}]+)*/gu)||[];
+// Marcadores do francês, para os desafios abertos do curso de francês.
+const sequencesFr={
+ reason:/(?:parce qu|\bcar\b|\bdonc\b|\bc’est pourquoi\b|\bc'est pourquoi\b|\bpar conséquent\b|\bpuisqu)/i,
+ contrast:/(?:\bmais\b|\bcependant\b|\bpourtant\b|\bbien qu|\bpar contre\b|\ben revanche\b|\btoutefois\b)/i,
+ example:/(?:\bpar exemple\b|\bcomme\b|\bnotamment\b)/i,
+ caution:/(?:\bpeut-être\b|\bil semble\b|\bil se peut\b|\bpourrait\b|\bpourraient\b|\bsans doute\b|\bdans une certaine mesure\b)/i,
+ question:/\?/,
+};
 const sequences={
  reason:/\b(?:because|since|as a result|therefore|consequently)\b/i,
  contrast:/\b(?:but|however|although|whereas|nevertheless|on the other hand)\b/i,
@@ -24,10 +33,10 @@ export function oralRetryKey(courseId,scenarioId,turn){
  if(![courseId,scenarioId].every(v=>typeof v==='string'&&/^[a-z0-9-]{1,75}$/i.test(v))||!Number.isInteger(turn)||turn<0||turn>9)throw Error('Identificador inválido para a segunda tentativa');
  return `speaking:retry:${courseId}:${scenarioId}:${turn}`;
 }
-export function oralObservations(level,text){
+export function oralObservations(level,text,lang='en'){
  if(!LEVELS.includes(level))throw Error('Nível oral inválido');
- const draft=tidy(text),items=tokens(draft);
- const signals=Object.fromEntries(Object.entries(sequences).map(([k,pattern])=>[k,pattern.test(draft)]));
+ const draft=tidy(text),items=tokens(draft),fr=lang==='fr',patterns=fr?sequencesFr:sequences,STOP=fr?STOP_FR:STOP_EN;
+ const signals=Object.fromEntries(Object.entries(patterns).map(([k,pattern])=>[k,pattern.test(draft)]));
  const counts=new Map();for(const item of items){if(item.length>=4&&!STOP.has(item))counts.set(item,(counts.get(item)||0)+1);}
  const recurring=[...counts.entries()].filter(([_,count])=>count>=3).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([word,count])=>({word,count}));
  const observed=Object.entries(signals).filter(([,v])=>v).map(([key])=>({reason:'motivo ou consequência',contrast:'contraste',example:'exemplificação',caution:'cautela ou possibilidade',question:'pergunta'}[key]));
