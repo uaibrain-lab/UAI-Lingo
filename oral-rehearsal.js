@@ -22,6 +22,15 @@ const sequencesFr={
  caution:/(?:\bpeut-être\b|\bil semble\b|\bil se peut\b|\bpourrait\b|\bpourraient\b|\bsans doute\b|\bdans une certaine mesure\b)/i,
  question:/\?/,
 };
+// Marcadores do espanhol, para os desafios abertos do curso de espanhol.
+const sequencesEs={
+ reason:/(?:\bporque\b|\bya que\b|\bpor eso\b|\basí que\b|\bpor lo tanto\b|\bpuesto que\b)/i,
+ contrast:/(?:\bpero\b|\bsin embargo\b|\baunque\b|\ben cambio\b|\bno obstante\b)/i,
+ example:/(?:\bpor ejemplo\b|\bcomo\b|\bsobre todo\b)/i,
+ caution:/(?:\bquizás?(?![a-záéíóúñ])|\btal vez\b|\bpuede que\b|\bparece que\b|\bpodría\b|\ba lo mejor\b)/i,
+ question:/\?/,
+};
+const STOP_ES=new Set('para pero como este esta esto porque cuando donde sobre todo todos también muy bien hasta desde entre'.split(' '));
 const sequences={
  reason:/\b(?:because|since|as a result|therefore|consequently)\b/i,
  contrast:/\b(?:but|however|although|whereas|nevertheless|on the other hand)\b/i,
@@ -35,7 +44,7 @@ export function oralRetryKey(courseId,scenarioId,turn){
 }
 export function oralObservations(level,text,lang='en'){
  if(!LEVELS.includes(level))throw Error('Nível oral inválido');
- const draft=tidy(text),items=tokens(draft),fr=lang==='fr',patterns=fr?sequencesFr:sequences,STOP=fr?STOP_FR:STOP_EN;
+ const draft=tidy(text),items=tokens(draft),fr=lang==='fr',es=lang==='es',patterns=fr?sequencesFr:es?sequencesEs:sequences,STOP=fr?STOP_FR:es?STOP_ES:STOP_EN;
  const signals=Object.fromEntries(Object.entries(patterns).map(([k,pattern])=>[k,pattern.test(draft)]));
  const counts=new Map();for(const item of items){if(item.length>=4&&!STOP.has(item))counts.set(item,(counts.get(item)||0)+1);}
  const recurring=[...counts.entries()].filter(([_,count])=>count>=3).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([word,count])=>({word,count}));
