@@ -404,6 +404,16 @@ async function runDevice(device){
     if(await click(page,'[data-action="start-review"]')){await page.waitForTimeout(400);report.review.kind=await questionKind(page);await audit(page,'41-revisao-questao',device);
      report.review.finished=await playLesson(page,device,'42-revisao-');}
    }catch(e){report.errors.push({device:device.name,kind:'harness',message:'revisão: '+String(e.stack||e).slice(0,400)});}
+   // Backup: baixar os dados, restaurar o mesmo arquivo e conferir que nada se perdeu.
+   try{const exportOnce=async()=>{await go(page,'ajustes');await page.evaluate(()=>{const b=document.querySelector('[data-action="export-backup"]');const d=b?.closest('details');if(d)d.open=true;b?.scrollIntoView({block:'center'});});
+     const [dl]=await Promise.all([page.waitForEvent('download',{timeout:8000}),page.locator('[data-action="export-backup"]').filter({visible:true}).first().click()]);
+     const file=path.join(os.tmpdir(),'uai-backup-'+Date.now()+'.json');await dl.saveAs(file);const d=JSON.parse(fs.readFileSync(file,'utf8'));
+     return {file,name:dl.suggestedFilename(),sessions:d.sessions?.length||0,reviews:Object.keys(d.reviews||{}).length,mastery:Object.keys(d.mastery||{}).length};};
+    const before=await exportOnce();await audit(page,'44-ajustes-backup',device);
+    await page.setInputFiles('#backup-file',before.file);await page.waitForTimeout(500);await audit(page,'45-restaurar-confirmar',device);
+    await click(page,'[data-action="accept-confirm"]');await page.waitForTimeout(800);await audit(page,'46-restaurado',device);
+    const after=await exportOnce();delete before.file;delete after.file;report.backup={before,after,same:before.sessions===after.sessions&&before.reviews===after.reviews&&before.mastery===after.mastery};
+   }catch(e){report.errors.push({device:device.name,kind:'harness',message:'backup: '+String(e.stack||e).slice(0,400)});}
   }
  }catch(e){report.errors.push({device:device.name,kind:'harness',message:String(e.stack||e).slice(0,500)});await page.screenshot({path:path.join(OUT,`${device.name}--erro.png`)}).catch(()=>{});}
  finally{await browser.close();}
@@ -434,6 +444,7 @@ lines.push('','## Teclado (computador)',...(report.tabStops||[]).map((t,i)=>`- T
 lines.push('','## Segunda tentativa da lição',`- ${report.lessonPassed||'não concluída'} ${JSON.stringify(report.passDebug||{})}`);
 lines.push('','## Desempenho (primeira tela)',...(report.perf||[]).map(p=>`- ${p.device}: 1ª visita ${p.firstViewMs} ms, ${p.requests} pedidos, ${p.kb} KB · 2ª visita ${p.repeatViewMs} ms`));
 lines.push('','## Revisão espaçada (+5 dias)',report.review?`- botão: ${(report.review.button||'nenhum').trim()} · primeira questão: ${report.review.kind||'-'} · concluída: ${report.review.finished?'sim':'não'}`:'- não rodou');
+lines.push('','## Backup e restauração',`- ${JSON.stringify(report.backup||'não rodou')}`);
 lines.push('','## Plano ter, qui e sáb',`- ${JSON.stringify(report.planDays||{})} · calendário à vista: ${JSON.stringify(report.planScrolled||{})}`);
 lines.push('','## Botão Voltar do celular',...(report.back||[]).map(b=>`- ${b.label}: página ${b.current||'-'} · teoria ${b.theory?'aberta':'fechada'} · exercício ${b.run?'aberto':'fechado'} · confirmação ${b.confirm?'sim':'não'} · no app ${b.inApp?'sim':'NÃO'}`));
 lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
