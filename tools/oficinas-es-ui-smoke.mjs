@@ -1,4 +1,4 @@
-// Interface (DOM simulado): Conversar no espanhol lista as 24 conversas, filtra por nível e abre uma das novas.
+// Interface (DOM simulado): Conversar no espanhol lista as 36 conversas, filtra por nível e abre uma das novas.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 const root=new URL('../',import.meta.url);
@@ -15,11 +15,11 @@ async function act(action,dataset={}){const el={dataset:{action,...dataset},disa
 await import('../app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'conversar'});for(let i=0;i<150&&!/No bar de tapas/.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(i%20===19)await act('nav',{route:'conversar'});}
 assert.match(main.innerHTML,/No bar de tapas/,'conversa nova aparece na lista');assert.match(main.innerHTML,/Primeiro encontro/);
-const count=(main.innerHTML.match(/data-action="of-open"/g)||[]).length;assert.equal(count,24,`24 conversas na lista (${count})`);
+const count=(main.innerHTML.match(/data-action="of-open"/g)||[]).length;assert.equal(count,36,`36 conversas na lista (${count})`);
 await act('of-level',{id:'C2'});assert.match(main.innerHTML,/Mediar um conflito/);assert.doesNotMatch(main.innerHTML,/No bar de tapas/);
 await act('of-open',{id:'x-bar'});assert.match(main.innerHTML,/Qué te pongo/);
 await act('nav',{route:'escrever'});for(let i=0;i<150&&!/Um anúncio de quarto/.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(i%20===19)await act('nav',{route:'escrever'});}
 await act('of-level',{id:'todos'});
 assert.match(main.innerHTML,/Um anúncio de quarto/,'escrita nova aparece na lista');
-const wcount=(main.innerHTML.match(/data-action="of-open"/g)||[]).length;assert.equal(wcount,24,`24 propostas de escrita (${wcount})`);
-console.log('PASS: Conversar e Escrever no espanhol com 24 conversas e 24 escritas, filtro por nível e conversa nova aberta.');
+const wcount=(main.innerHTML.match(/data-action="of-open"/g)||[]).length;assert.equal(wcount,36,`36 propostas de escrita (${wcount})`);
+console.log('PASS: Conversar e Escrever no espanhol com 36 conversas e 36 escritas, filtro por nível e conversa nova aberta.');
