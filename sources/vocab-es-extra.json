@@ -6811,6 +6811,97 @@
 "Meu celular caiu na água."
 ]
 ]
+},
+{
+"id": "x73",
+"level": "B1",
+"name": "Indefinido ou imperfecto",
+"words": [
+[
+"Llovía.",
+"Estava chovendo. (cenário: imperfecto)",
+"",
+"Llovía cuando salí.",
+"Estava chovendo quando eu saí."
+],
+[
+"Salí a las ocho.",
+"Saí às oito. (ação pontual: indefinido)",
+"",
+"Ayer salí a las ocho.",
+"Ontem saí às oito."
+],
+[
+"Cuando era pequeño…",
+"Quando eu era criança…",
+"",
+"Cuando era pequeño, vivía en el campo.",
+"Quando era criança, morava no campo."
+],
+[
+"Estaba durmiendo cuando…",
+"Estava dormindo quando…",
+"",
+"Estaba durmiendo cuando me llamaste.",
+"Estava dormindo quando você me ligou."
+],
+[
+"De repente…",
+"De repente…",
+"",
+"De repente, se fue la luz.",
+"De repente, a luz acabou."
+],
+[
+"Siempre íbamos…",
+"A gente sempre ia…",
+"",
+"Siempre íbamos a la playa en agosto.",
+"A gente sempre ia à praia em agosto."
+],
+[
+"Aquel día fuimos…",
+"Naquele dia a gente foi…",
+"",
+"Aquel día fuimos al museo.",
+"Naquele dia fomos ao museu."
+],
+[
+"Hacía buen tiempo.",
+"Fazia tempo bom.",
+"",
+"Hacía buen tiempo, así que comimos fuera.",
+"O tempo estava bom, então comemos fora."
+],
+[
+"Tenía hambre.",
+"Eu estava com fome.",
+"",
+"Tenía hambre y me comí un bocadillo.",
+"Estava com fome e comi um sanduíche."
+],
+[
+"Érase una vez…",
+"Era uma vez…",
+"",
+"Érase una vez una niña…",
+"Era uma vez uma menina…"
+],
+[
+"Viví tres años en Lima.",
+"Morei três anos em Lima. (período fechado)",
+"",
+"Viví tres años en Lima por trabajo.",
+"Morei três anos em Lima a trabalho."
+],
+[
+"Quería decirte…",
+"Eu queria te dizer…",
+"",
+"Quería decirte gracias.",
+"Eu queria te agradecer."
+]
+]
 }
 ]
 }
