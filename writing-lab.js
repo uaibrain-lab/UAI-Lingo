@@ -55,14 +55,14 @@ export const writingTasks=[
   task:'Explique por que não poderá ir, proponha outro dia e descreva o que vocês podem fazer juntos.',
   plan:['Saudação e referência ao combinado.','Explique a mudança usando tempo passado ou futuro.','Proponha uma alternativa com horário.','Peça confirmação.'],
   criteria:['Expliquei claramente a mudança de planos.','Propus outro dia e horário.','Usei expressões de tempo compreensíveis.','Pedi confirmação de modo cordial.'],
-  model:'Hi Sam, I am sorry, but I cannot meet you on Saturday because I have to visit my grandparents. Could we meet on Sunday at three? We could visit the new café together. Let me know if that works for you. See you soon!'
+  model:'Hi Sam,\n\nI’m really sorry, but I can’t meet you on Saturday after all. My grandparents called yesterday, and they want me to help them move some furniture that afternoon. I didn’t know about it when we made our plans.\n\nCould we meet on Sunday instead, at around three? We could try the new café on Main Street. My sister went last week and said the cakes are great. After that, we could walk to the park if the weather is nice.\n\nLet me know if Sunday works for you. See you soon!\nLucas'
  },
  {id:'a2-trip',level:'A2',title:'Conte uma viagem que deu errado',genre:'Relato pessoal',min:80,max:140,
   situation:'Em um fórum de viagens, pessoas compartilham pequenos imprevistos.',
   task:'Narre uma viagem curta: o plano inicial, o problema inesperado, como resolveu e como se sentiu depois.',
   plan:['Apresente lugar e momento.','Conte os fatos em ordem.','Explique a solução.','Diga como a experiência terminou.'],
   criteria:['Usei marcadores como first, then e finally quando apropriado.','Mantive o relato em sequência temporal.','Apresentei problema e solução.','Incluí uma reação pessoal.'],
-  model:'Last month I went to a small town by bus. First, I missed my stop. Then I asked a driver for help. He showed me the right street, and I walked to the hotel. I arrived late, but I was happy to find it.'
+  model:'Last month I went to a small town by the sea to visit a friend. The plan was simple: take the bus at nine, get off at the main square and walk to the hotel.\n\nUnfortunately, I fell asleep on the bus and missed my stop. When I woke up, I was in a different village, and my phone battery was almost dead. I felt a bit scared. I asked the driver for help, and he was really kind. He told me which bus to take back and wrote the name of the stop on a piece of paper.\n\nI arrived at the hotel two hours late, but my friend was waiting with a cold drink. In the end, we laughed a lot about it, and I learned to set an alarm on long trips.'
  },
  {id:'a2-weekend',level:'A2',title:'Conte seu fim de semana',genre:'Mensagem para uma amiga',min:60,max:110,
   situation:'Uma amiga perguntou como foi o seu fim de semana.',
@@ -76,7 +76,7 @@ export const writingTasks=[
   task:'Descreva o quarto e o apartamento, diga o preço, o que está incluído e como entrar em contato.',
   plan:['Título curto.','Descreva o quarto.','Descreva o apartamento e o bairro.','Preço, o que inclui e contato.'],
   criteria:['Descrevi o quarto com adjetivos.','Informei o preço e o que está incluído.','Mencionei o bairro ou o transporte.','Deixei uma forma de contato.'],
-  model:'Room for rent near downtown! Bright, spacious room in a two-bedroom apartment, five minutes from the subway. The kitchen is fully equipped and there’s a small balcony. Rent is $700 a month, utilities and Wi-Fi included. No smoking, please. Interested? Send me a message!'
+  model:'Room for rent near downtown!\n\nBright and spacious room in a quiet two-bedroom apartment, five minutes from the subway. The room has a big window, a double bed, a desk and a closet.\n\nThe kitchen is fully equipped and there’s a small balcony with plants. The neighborhood is safe and friendly, with a supermarket and a gym around the corner.\n\nRent is $700 a month, utilities and Wi-Fi included. No smoking, please. Ideal for a student or a young professional. Interested? Send me a message and we can set up a visit!'
  },
  {id:'a2-restaurant',level:'A2',title:'Avaliação de um restaurante',genre:'Avaliação online',min:60,max:110,
   situation:'Você jantou num restaurante novo no seu bairro.',
@@ -104,42 +104,42 @@ export const writingTasks=[
   task:'Escolha uma melhoria realista, explique dois benefícios, reconheça uma dificuldade e proponha um primeiro passo.',
   plan:['Apresente sua proposta e o motivo.','Desenvolva dois benefícios com exemplos.','Considere uma dificuldade possível.','Conclua com um pedido concreto.'],
   criteria:['Minha opinião principal aparece no início.','Defendi dois argumentos relevantes.','Reconheci uma objeção sem perder o foco.','Terminei propondo uma ação viável.'],
-  model:'I think our neighbourhood needs a safer crossing near the school. Many children walk there every morning, and cars often drive too fast. A marked crossing could protect families and encourage more people to walk. Installing it might be expensive, but the council could start with better signs and a temporary speed limit. I hope you will consider this proposal.'
+  model:'I think our neighbourhood needs a safer crossing near the primary school on Elm Street. Every morning, dozens of children walk to school along that road, and many cars drive far too fast, especially when parents are in a hurry.\n\nA marked crossing would have two clear benefits. First, it would protect families: last month a boy on a bike was nearly hit, and several parents now drive their children just a few hundred metres because they feel unsafe. Second, it would encourage more people to walk, which means less traffic and less pollution outside the school gates at peak times.\n\nOf course, installing a proper crossing with lights might be expensive, and it could take months to approve. However, the council could start with something simpler, such as better signs, a painted crossing and a temporary speed limit during school hours.\n\nI would be grateful if you could put this proposal on the agenda of the next residents’ meeting.'
  },
  {id:'b1-story',level:'B1',title:'Narre uma decisão inesperada',genre:'História curta',min:135,max:220,
   situation:'Uma revista estudantil pediu histórias sobre decisões que mudaram um dia comum.',
   task:'Conte uma situação com contexto, decisão, consequência e reflexão final. Use pelo menos uma fala relatada com suas próprias palavras.',
   plan:['Estabeleça o cenário e os personagens.','Descreva a decisão central.','Mostre a consequência com detalhes.','Feche com o que aprendeu.'],
   criteria:['Criei uma sequência clara de acontecimentos.','Usei tempos verbais para distinguir contexto e ação.','Relatei o que alguém disse.','Minha conclusão se relaciona à decisão.'],
-  model:'I was waiting for the bus when I noticed an older man looking confused. I almost walked away, but I decided to ask if he needed help. He told me that he had lost the address of his appointment. We called the clinic together and found the right building. I missed my bus, but I learned that a small decision can change someone else’s day.'
+  model:'It was a cold Tuesday morning, and I was waiting for the bus outside the hospital where I work. Next to me, an older man in a grey coat kept looking at a crumpled piece of paper and then at the street, clearly confused.\n\nMy bus was coming, and I almost walked away. But something made me stop, so I asked him if he needed help. He told me, a little embarrassed, that he had lost the address of his medical appointment and only remembered the name of the doctor.\n\nWe sat down on a bench and called the clinic together. It turned out the building was just two streets away, so I walked there with him. On the way, he told me he had moved to the city only a month before and did not know anyone yet.\n\nI missed my bus and arrived twenty minutes late for work. My manager was not delighted, but I did not regret it. That morning I learned that a small decision, made in a few seconds, can change someone else’s day.'
  },
  {id:'b1-neighbors',level:'B1',title:'Aviso para os vizinhos',genre:'Bilhete no elevador',min:80,max:140,
   situation:'O lixo está ficando no corredor do prédio.',
   task:'Explique o problema com educação, diga por que incomoda e proponha uma solução.',
   plan:['Saudação cordial.','Descreva o problema.','Explique por que incomoda.','Proponha uma solução e agradeça.'],
   criteria:['Fui educado e não acusei ninguém.','Expliquei o problema com um exemplo concreto.','Propus uma solução prática.','Terminei com um agradecimento.'],
-  model:'Dear neighbors, over the past few weeks, some trash bags have been left in the third-floor hallway. Besides the smell, it attracts bugs and makes the hallway hard to walk through. Could everyone please take their trash straight to the bins outside? If anyone needs help carrying heavy bags, feel free to knock on 3B. Thanks so much!'
+  model:'Dear neighbors,\n\nOver the past few weeks, some trash bags have been left in the third-floor hallway, sometimes for two or three days. I’m sure no one is doing it on purpose, but it’s becoming a real problem.\n\nBesides the smell, the bags attract bugs, and last week one of them broke and leaked onto the floor. It also makes the hallway hard to walk through, especially for people with strollers or shopping bags.\n\nCould everyone please take their trash straight to the bins outside? Collection is on Monday and Thursday mornings. If anyone needs help carrying heavy bags, feel free to knock on 3B.\n\nThanks so much for your understanding!\nLucas (3B)'
  },
  {id:'b1-advice',level:'B1',title:'Conselhos de viagem num fórum',genre:'Resposta num fórum',min:80,max:140,
   situation:'Alguém pergunta o que fazer em três dias na sua cidade.',
   task:'Recomende lugares e comida, inclua um cuidado e explique suas sugestões.',
   plan:['Cumprimente quem perguntou.','Recomende dois lugares.','Indique uma comida.','Dê um cuidado e se despeça.'],
   criteria:['Fiz recomendações claras.','Expliquei o porquê de cada uma.','Incluí um conselho de segurança.','Usei should ou I’d recommend.'],
-  model:'Hi! If you have three days, I’d recommend starting with the historic downtown, which is beautiful on foot. On day two, go to the central market and try the cheese bread, it’s amazing. You should also see the lake at sunset. Just keep an eye on your phone on crowded buses. Have a great trip!'
+  model:'Hi! Great question, and you’re going to love it here.\n\nIf you have three days, I’d recommend starting with the historic downtown, which is beautiful on foot. Get there early in the morning, before it gets too hot and crowded. On day two, go to the central market. It’s noisy and colourful, and you should definitely try the cheese bread, which is amazing when it’s still warm.\n\nOn your last day, take a bus to the lake and stay for the sunset. It’s the best free view in the city, and there are small bars nearby where you can have dinner.\n\nJust keep an eye on your phone on crowded buses, because pickpockets are common at rush hour. Have a great trip!'
  },
  {id:'b1-volunteer',level:'B1',title:'Candidatura para voluntariado',genre:'E-mail de candidatura',min:90,max:150,
   situation:'Uma ONG de proteção animal procura voluntários aos sábados.',
   task:'Apresente-se, explique por que quer participar, conte uma experiência e diga sua disponibilidade.',
   plan:['Diga por que está escrevendo.','Explique sua motivação.','Conte uma experiência relevante.','Diga sua disponibilidade e despeça-se.'],
   criteria:['Usei um registro educado e semiformal.','Dei um exemplo concreto da minha experiência.','Expliquei minha motivação com because ou since.','Terminei com uma fórmula adequada.'],
-  model:'Dear Ms. Carter, I’m writing to apply for the volunteer position at Happy Paws. I’ve always loved animals, and I’d like to help in a more practical way. Last year, I fostered two kittens for a month, so I know how much care they need. I’m available every Saturday morning. I look forward to hearing from you. Best regards, Lucas Martins'
+  model:'Dear Ms. Carter,\n\nI’m writing to apply for the volunteer position at Happy Paws that I saw on your website last week.\n\nI’ve always loved animals, and I’d like to help in a more practical way. Many animals at shelters spend months waiting for a home, and I believe a few hours of attention every week can make a real difference to them.\n\nLast year, I fostered two kittens for a month while they were too young to be adopted. I fed them every few hours, took them to the vet and learned a lot about how much care they need. It was hard work, but seeing them go to a loving family was worth it.\n\nI’m available every Saturday morning and occasionally on weekday evenings. I look forward to hearing from you.\n\nBest regards,\nLucas Martins'
  },
  {id:'b1-mishap',level:'B1',title:'Um dia que deu errado',genre:'Relato para um blog',min:100,max:160,
   situation:'Um blog de viagens pede histórias de imprevistos engraçados.',
   task:'Conte um dia de viagem em que tudo deu errado e como você resolveu.',
   plan:['Situe a história.','Conte o primeiro problema.','Conte como a situação piorou.','Diga como terminou e o que aprendeu.'],
   criteria:['Usei passado simples e contínuo.','Organizei a sequência com conectores.','Incluí um detalhe engraçado.','Terminei com uma reflexão.'],
-  model:'Last summer, I was traveling to Lisbon when everything went wrong. First, my flight was delayed for five hours. While I was waiting, I spilled coffee all over my only clean shirt. Then, when I finally arrived, my hotel had no record of my booking. In the end, a kind receptionist found me a room in her cousin’s guesthouse. I learned to always print my reservations.'
+  model:'Last summer, I was traveling to Lisbon for a friend’s wedding, and from the very beginning, everything seemed to go wrong.\n\nFirst, my flight was delayed for five hours because of a storm. While I was waiting at the gate, a child ran into me and I spilled coffee all over my only clean shirt. I had to buy a very expensive T-shirt at the airport with a giant picture of a dolphin on it.\n\nThings got even worse when I finally arrived. It was almost midnight, and the hotel had no record of my booking. The receptionist checked three times, but the hotel was full.\n\nIn the end, she was incredibly kind. She called her cousin, who ran a small guesthouse nearby, and found me a room for the night. The next day, I arrived at the wedding tired, but on time. Since then, I always print my reservations and pack a spare shirt.'
  },
  {id:'b1-reference',level:'B1',title:'Pedido de carta de recomendação',genre:'E-mail formal',min:90,max:150,
   situation:'Você vai se candidatar a um intercâmbio e precisa de uma carta de recomendação de uma ex-professora.',
