@@ -5558,6 +5558,97 @@
 "Tenho que renovar o passaporte."
 ]
 ]
+},
+{
+"id": "x59",
+"level": "B1",
+"name": "Espanhol da América Latina",
+"words": [
+[
+"el carro (AL) / el coche (ES)",
+"o carro",
+"",
+"Dejé el carro en el estacionamiento.",
+"Deixei o carro no estacionamento."
+],
+[
+"el celular (AL) / el móvil (ES)",
+"o celular",
+"",
+"Se me murió el celular.",
+"Meu celular descarregou."
+],
+[
+"la computadora (AL) / el ordenador (ES)",
+"o computador",
+"",
+"Uso la computadora para trabajar.",
+"Uso o computador para trabalhar."
+],
+[
+"manejar (AL) / conducir (ES)",
+"dirigir",
+"",
+"¿Sabes manejar?",
+"Você sabe dirigir?"
+],
+[
+"el jugo (AL) / el zumo (ES)",
+"o suco",
+"",
+"Un jugo de mango, por favor.",
+"Um suco de manga, por favor."
+],
+[
+"ustedes (para todos)",
+"vocês (a América Latina não usa vosotros)",
+"",
+"¿Ustedes quieren algo?",
+"Vocês querem alguma coisa?"
+],
+[
+"¿Qué onda? (MX)",
+"E aí? (México)",
+"",
+"¿Qué onda, güey?",
+"E aí, mano?"
+],
+[
+"¡Qué padre! (MX)",
+"Que legal! (México)",
+"",
+"¡Qué padre tu casa!",
+"Que legal sua casa!"
+],
+[
+"vos (AR)",
+"você (Argentina)",
+"",
+"¿Vos sabés dónde queda?",
+"Você sabe onde fica?"
+],
+[
+"che (AR)",
+"ô, cara (Argentina)",
+"",
+"Che, ¿venís mañana?",
+"Ô, você vem amanhã?"
+],
+[
+"¡Bacán! (CL, PE)",
+"Massa! (Chile, Peru)",
+"",
+"¡Qué bacán el concierto!",
+"Que massa o show!"
+],
+[
+"ahorita (MX)",
+"já, daqui a pouco (México)",
+"",
+"Ahorita voy.",
+"Já vou."
+]
+]
 }
 ]
 }

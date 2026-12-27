@@ -3808,6 +3808,97 @@
 "Tenho que renovar meu passaporte."
 ]
 ]
+},
+{
+"id": "x36",
+"level": "B1",
+"name": "Inglês britânico x americano",
+"words": [
+[
+"flat (UK) / apartment (US)",
+"apartamento",
+"",
+"We rented a flat in London.",
+"A gente alugou um apartamento em Londres."
+],
+[
+"lift (UK) / elevator (US)",
+"elevador",
+"",
+"The lift is out of order.",
+"O elevador está quebrado."
+],
+[
+"queue (UK) / line (US)",
+"fila",
+"",
+"There’s a massive queue outside.",
+"Tem uma fila enorme lá fora."
+],
+[
+"the underground / the tube (UK) / subway (US)",
+"o metrô",
+"",
+"Let’s take the tube.",
+"Vamos de metrô."
+],
+[
+"chips (UK) / fries (US)",
+"batata frita",
+"",
+"Fish and chips, please.",
+"Peixe com batata frita, por favor."
+],
+[
+"crisps (UK) / chips (US)",
+"batatinha de pacote",
+"",
+"A packet of crisps, please.",
+"Um pacote de batatinha, por favor."
+],
+[
+"mobile (UK) / cell phone (US)",
+"celular",
+"",
+"My mobile’s dead.",
+"Meu celular descarregou."
+],
+[
+"holiday (UK) / vacation (US)",
+"férias",
+"",
+"We’re going on holiday in August.",
+"Vamos sair de férias em agosto."
+],
+[
+"the bill (UK) / the check (US)",
+"a conta (no restaurante)",
+"",
+"Could we have the bill, please?",
+"Pode trazer a conta, por favor?"
+],
+[
+"trousers (UK) / pants (US)",
+"calça",
+"",
+"I like your trousers.",
+"Gostei da sua calça."
+],
+[
+"cheers (UK)",
+"valeu, obrigado (Reino Unido)",
+"",
+"Cheers, mate!",
+"Valeu, cara!"
+],
+[
+"autumn (UK) / fall (US)",
+"outono",
+"",
+"I love New England in the fall.",
+"Adoro a Nova Inglaterra no outono."
+]
+]
 }
 ]
 }

@@ -3612,6 +3612,97 @@
 "Preciso renovar meu passaporte."
 ]
 ]
+},
+{
+"id": "x35",
+"level": "A2",
+"name": "Francês da Bélgica, da Suíça e do Quebec",
+"words": [
+[
+"septante",
+"setenta (Bélgica e Suíça)",
+"",
+"Il a septante ans.",
+"Ele tem setenta anos."
+],
+[
+"nonante",
+"noventa (Bélgica e Suíça)",
+"",
+"Ça fait nonante euros.",
+"Dá noventa euros."
+],
+[
+"huitante",
+"oitenta (parte da Suíça)",
+"",
+"Mon grand-père a huitante ans.",
+"Meu avô tem oitenta anos."
+],
+[
+"le déjeuner (BE, CH, QC)",
+"o café da manhã (Bélgica, Suíça, Quebec)",
+"",
+"On prend le déjeuner à sept heures.",
+"A gente toma café da manhã às sete."
+],
+[
+"le dîner (BE, CH, QC)",
+"o almoço (Bélgica, Suíça, Quebec)",
+"",
+"À Montréal, on dîne à midi.",
+"Em Montreal, se almoça ao meio-dia."
+],
+[
+"le souper",
+"o jantar (Bélgica, Suíça, Quebec)",
+"",
+"On soupe vers dix-huit heures.",
+"A gente janta por volta das seis."
+],
+[
+"une fois (BE)",
+"hein, aí (muleta belga)",
+"",
+"Viens ici une fois !",
+"Vem cá, vai!"
+],
+[
+"le char (QC)",
+"o carro (Quebec)",
+"",
+"Mon char est stationné en avant.",
+"Meu carro está estacionado na frente."
+],
+[
+"magasiner (QC)",
+"fazer compras (Quebec)",
+"",
+"On va magasiner samedi.",
+"A gente vai fazer compras no sábado."
+],
+[
+"la fin de semaine (QC)",
+"o fim de semana (Quebec)",
+"",
+"Bonne fin de semaine !",
+"Bom fim de semana!"
+],
+[
+"Bienvenue ! (QC)",
+"De nada! (Quebec)",
+"",
+"— Merci ! — Bienvenue !",
+"— Obrigado! — De nada!"
+],
+[
+"C’est plate. (QC)",
+"Que chato. (Quebec)",
+"",
+"Il pleut, c’est plate.",
+"Está chovendo, que chato."
+]
+]
 }
 ]
 }
