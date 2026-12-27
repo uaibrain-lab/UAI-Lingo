@@ -1,4 +1,4 @@
-// Interface (DOM simulado): Conversar do francês mostra 48 desafios abertos (36 cenários), abre um em francês,
+// Interface (DOM simulado): Conversar do espanhol mostra 72 desafios abertos (36 cenários), abre um em espanhol,
 // salva uma resposta e, ao trocar para o inglês e voltar, cada curso mostra só os seus desafios.
 import assert from 'node:assert/strict';
 import {openSpeakingChallenges,validateOpenChallenges} from '../spanish-defis.js';
