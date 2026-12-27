@@ -1666,6 +1666,230 @@
 "Fica no quarto andar."
 ]
 ]
+},
+{
+"id": "x14",
+"level": "A1",
+"name": "Frases de sobrevivência",
+"words": [
+[
+"Excuse me…",
+"Com licença… / Desculpe…",
+"",
+"Excuse me, where’s the bathroom?",
+"Com licença, onde fica o banheiro?"
+],
+[
+"Sorry, I don’t understand.",
+"Desculpe, não entendi.",
+"",
+"Sorry, I don’t understand the question.",
+"Desculpe, não entendi a pergunta."
+],
+[
+"Could you speak more slowly?",
+"Você pode falar mais devagar?",
+"",
+"Could you speak more slowly, please?",
+"Você pode falar mais devagar, por favor?"
+],
+[
+"How do you say… in English?",
+"Como se diz… em inglês?",
+"",
+"How do you say “saudade” in English?",
+"Como se diz “saudade” em inglês?"
+],
+[
+"What does … mean?",
+"O que significa…?",
+"",
+"What does “awkward” mean?",
+"O que significa “awkward”?"
+],
+[
+"How do you spell that?",
+"Como se escreve isso?",
+"",
+"How do you spell your last name?",
+"Como se escreve o seu sobrenome?"
+],
+[
+"Where’s the…?",
+"Onde fica o/a…?",
+"",
+"Where’s the nearest pharmacy?",
+"Onde fica a farmácia mais próxima?"
+],
+[
+"How much is it?",
+"Quanto custa?",
+"",
+"How much is this jacket?",
+"Quanto custa esta jaqueta?"
+],
+[
+"Can I have…?",
+"Pode me ver…? / Posso pegar…?",
+"",
+"Can I have the bill, please?",
+"Pode me trazer a conta, por favor?"
+],
+[
+"I’m from Brazil.",
+"Sou do Brasil.",
+"",
+"I’m from Brazil, from Belo Horizonte.",
+"Sou do Brasil, de Belo Horizonte."
+],
+[
+"I speak a little English.",
+"Falo um pouco de inglês.",
+"",
+"I speak a little English, but I’m learning.",
+"Falo um pouco de inglês, mas estou aprendendo."
+],
+[
+"I’m lost.",
+"Estou perdido.",
+"",
+"Sorry, I think I’m lost.",
+"Desculpe, acho que estou perdido."
+],
+[
+"Help!",
+"Socorro!",
+"",
+"Help! Call an ambulance!",
+"Socorro! Chamem uma ambulância!"
+],
+[
+"No problem.",
+"Sem problema.",
+"",
+"No problem, it happens.",
+"Sem problema, acontece."
+],
+[
+"Can you help me?",
+"Você pode me ajudar?",
+"",
+"Can you help me with my bag?",
+"Você pode me ajudar com a minha mala?"
+]
+]
+},
+{
+"id": "x15",
+"level": "A2",
+"name": "No restaurante",
+"words": [
+[
+"A table for two, please.",
+"Uma mesa para dois, por favor.",
+"",
+"Hi, a table for two, please.",
+"Oi, uma mesa para dois, por favor."
+],
+[
+"Can I see the menu?",
+"Posso ver o cardápio?",
+"",
+"Can I see the menu, please?",
+"Posso ver o cardápio, por favor?"
+],
+[
+"What do you recommend?",
+"O que você recomenda?",
+"",
+"It’s my first time here. What do you recommend?",
+"É minha primeira vez aqui. O que você recomenda?"
+],
+[
+"I’ll have…",
+"Vou querer…",
+"",
+"I’ll have the chicken, please.",
+"Vou querer o frango, por favor."
+],
+[
+"starter, main, dessert",
+"entrada, prato principal, sobremesa",
+"",
+"Just a main for me, thanks.",
+"Só um prato principal para mim, obrigado."
+],
+[
+"tap water",
+"água da torneira (grátis)",
+"",
+"Can we get some tap water?",
+"Pode trazer água da torneira?"
+],
+[
+"still or sparkling?",
+"sem gás ou com gás?",
+"",
+"Still or sparkling water?",
+"Água sem gás ou com gás?"
+],
+[
+"rare, medium, well done",
+"malpassado, ao ponto, bem passado",
+"",
+"How would you like your steak? Medium, please.",
+"Como quer o bife? Ao ponto, por favor."
+],
+[
+"Is service included?",
+"O serviço está incluído?",
+"",
+"Is service included in the bill?",
+"O serviço está incluído na conta?"
+],
+[
+"the tip",
+"a gorjeta",
+"",
+"In the US, the tip is usually 15 to 20 percent.",
+"Nos EUA, a gorjeta costuma ser de 15 a 20 por cento."
+],
+[
+"Can we get the check?",
+"A conta, por favor (EUA)",
+"",
+"Can we get the check, please?",
+"Pode trazer a conta, por favor?"
+],
+[
+"for here or to go?",
+"para comer aqui ou para levar? (EUA)",
+"",
+"Is that for here or to go?",
+"É para comer aqui ou para levar?"
+],
+[
+"I’m allergic to…",
+"Sou alérgico a…",
+"",
+"I’m allergic to peanuts.",
+"Sou alérgico a amendoim."
+],
+[
+"It was delicious.",
+"Estava delicioso.",
+"",
+"Thanks, it was delicious!",
+"Obrigado, estava delicioso!"
+],
+[
+"Can I pay by card?",
+"Posso pagar com cartão?",
+"",
+"Can I pay by card here?",
+"Posso pagar com cartão aqui?"
+]
+]
 }
 ]
 }

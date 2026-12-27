@@ -1505,6 +1505,230 @@
 "Moro no segundo andar."
 ]
 ]
+},
+{
+"id": "x13",
+"level": "A1",
+"name": "Frases de sobrevivência",
+"words": [
+[
+"Excusez-moi…",
+"Com licença… / Desculpe…",
+"",
+"Excusez-moi, où sont les toilettes ?",
+"Com licença, onde fica o banheiro?"
+],
+[
+"Je ne comprends pas.",
+"Não entendo.",
+"",
+"Pardon, je ne comprends pas.",
+"Desculpe, não entendo."
+],
+[
+"Vous pouvez parler plus lentement ?",
+"Pode falar mais devagar?",
+"",
+"Vous pouvez parler plus lentement, s’il vous plaît ?",
+"Pode falar mais devagar, por favor?"
+],
+[
+"Comment on dit… en français ?",
+"Como se diz… em francês?",
+"",
+"Comment on dit « saudade » en français ?",
+"Como se diz “saudade” em francês?"
+],
+[
+"Qu’est-ce que ça veut dire ?",
+"O que isso quer dizer?",
+"",
+"« Crevé », qu’est-ce que ça veut dire ?",
+"“Crevé”, o que isso quer dizer?"
+],
+[
+"Ça s’écrit comment ?",
+"Como se escreve?",
+"",
+"Votre nom, ça s’écrit comment ?",
+"Seu nome, como se escreve?"
+],
+[
+"Où est… ?",
+"Onde fica…?",
+"",
+"Où est la gare, s’il vous plaît ?",
+"Onde fica a estação, por favor?"
+],
+[
+"C’est combien ?",
+"Quanto custa?",
+"",
+"Ce pull, c’est combien ?",
+"Esse suéter, quanto custa?"
+],
+[
+"Je voudrais…",
+"Eu queria…",
+"",
+"Je voudrais un billet pour Lyon.",
+"Eu queria uma passagem para Lyon."
+],
+[
+"Je suis brésilien / brésilienne.",
+"Sou brasileiro / brasileira.",
+"",
+"Je suis brésilien, je viens de Belo Horizonte.",
+"Sou brasileiro, de Belo Horizonte."
+],
+[
+"Je parle un peu français.",
+"Falo um pouco de francês.",
+"",
+"Je parle un peu français, mais pas très bien.",
+"Falo um pouco de francês, mas não muito bem."
+],
+[
+"Vous parlez anglais ?",
+"O senhor fala inglês?",
+"",
+"Pardon, vous parlez anglais ?",
+"Desculpe, o senhor fala inglês?"
+],
+[
+"Je suis perdu.",
+"Estou perdido.",
+"",
+"Excusez-moi, je suis perdu.",
+"Com licença, estou perdido."
+],
+[
+"Au secours !",
+"Socorro!",
+"",
+"Au secours ! Appelez une ambulance !",
+"Socorro! Chamem uma ambulância!"
+],
+[
+"Ce n’est pas grave.",
+"Não tem problema.",
+"",
+"Ce n’est pas grave, ça arrive.",
+"Não tem problema, acontece."
+]
+]
+},
+{
+"id": "x14",
+"level": "A1",
+"name": "No café e no restaurante",
+"words": [
+[
+"Une table pour deux, s’il vous plaît.",
+"Uma mesa para dois, por favor.",
+"",
+"Bonsoir, une table pour deux, s’il vous plaît.",
+"Boa noite, uma mesa para dois, por favor."
+],
+[
+"La carte, s’il vous plaît.",
+"O cardápio, por favor.",
+"",
+"Excusez-moi, la carte, s’il vous plaît.",
+"Com licença, o cardápio, por favor."
+],
+[
+"le menu du jour",
+"o prato do dia (menu fixo)",
+"",
+"Je vais prendre le menu du jour.",
+"Vou querer o menu do dia."
+],
+[
+"l’entrée, le plat, le dessert",
+"a entrada, o prato principal, a sobremesa",
+"",
+"On prend juste un plat et un dessert.",
+"A gente vai pegar só um prato e uma sobremesa."
+],
+[
+"Je vais prendre…",
+"Vou querer…",
+"",
+"Je vais prendre le poulet.",
+"Vou querer o frango."
+],
+[
+"Une carafe d’eau, s’il vous plaît.",
+"Uma jarra de água (da torneira), por favor.",
+"",
+"Une carafe d’eau pour la table, s’il vous plaît.",
+"Uma jarra de água para a mesa, por favor."
+],
+[
+"un café",
+"um café (expresso)",
+"",
+"Un café et un croissant, s’il vous plaît.",
+"Um café e um croissant, por favor."
+],
+[
+"un café crème",
+"um café com leite",
+"",
+"Pour moi, un café crème.",
+"Para mim, um café com leite."
+],
+[
+"saignant, à point, bien cuit",
+"malpassado, ao ponto, bem passado",
+"",
+"Votre steak, à point ?",
+"Seu bife, ao ponto?"
+],
+[
+"C’était délicieux.",
+"Estava delicioso.",
+"",
+"Merci, c’était délicieux !",
+"Obrigado, estava delicioso!"
+],
+[
+"L’addition, s’il vous plaît.",
+"A conta, por favor.",
+"",
+"Excusez-moi, l’addition, s’il vous plaît.",
+"Com licença, a conta, por favor."
+],
+[
+"Je peux payer par carte ?",
+"Posso pagar com cartão?",
+"",
+"Je peux payer par carte ou seulement en espèces ?",
+"Posso pagar com cartão ou só em dinheiro?"
+],
+[
+"le pourboire",
+"a gorjeta",
+"",
+"Le service est compris, le pourboire est libre.",
+"O serviço está incluído; a gorjeta é opcional."
+],
+[
+"sur place ou à emporter ?",
+"para comer aqui ou para levar?",
+"",
+"C’est sur place ou à emporter ?",
+"É para comer aqui ou para levar?"
+],
+[
+"Je suis végétarien.",
+"Sou vegetariano.",
+"",
+"Je suis végétarien, qu’est-ce que vous me conseillez ?",
+"Sou vegetariano, o que o senhor me recomenda?"
+]
+]
 }
 ]
 }
