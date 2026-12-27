@@ -938,3 +938,5 @@ html:has(.run-wrap){scroll-padding-bottom:132px}
  .onboard-option>span{font-size:26px;line-height:1}
  .onboard-option h2{font-size:19px}
 }
+/* UI/UX r10: Palavras com respiro entre a explicação e os níveis */
+.vocab-themes>p.muted{margin-bottom:12px}

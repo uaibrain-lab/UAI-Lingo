@@ -20,6 +20,12 @@
     {"src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
     {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
   ],
+  "screenshots": [
+    {"src": "./screenshots/escolha-idioma.webp", "sizes": "720x1480", "type": "image/webp", "form_factor": "narrow", "label": "Escolha entre inglês, francês, espanhol e outros idiomas, de graça e sem conta"},
+    {"src": "./screenshots/licao-teoria.webp", "sizes": "720x1480", "type": "image/webp", "form_factor": "narrow", "label": "Cada lição começa pela explicação em português"},
+    {"src": "./screenshots/exercicio-acerto.webp", "sizes": "720x1480", "type": "image/webp", "form_factor": "narrow", "label": "Exercícios com retorno na hora"},
+    {"src": "./screenshots/exercicio-deitado.webp", "sizes": "1480x720", "type": "image/webp", "form_factor": "wide", "label": "Também funciona com a tela deitada e em tablets"}
+  ],
   "shortcuts": [
     {"name": "Praticar e revisar", "short_name": "Praticar", "url": "./?r=praticar", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]},
     {"name": "Caracteres (kana, kanji, hanzi)", "short_name": "Caracteres", "url": "./?r=caracteres", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]},
