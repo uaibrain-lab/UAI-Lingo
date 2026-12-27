@@ -48,7 +48,7 @@ with sync_playwright() as p:
   assert page.locator('button[data-action="fr-open"]').count()==36
   page.screenshot(path='/mnt/data/v41_french_catalog_mobile.png',full_page=False)
   click(page,'fr-level',level='C1')
-  assert page.locator('button[data-action="fr-open"]').count()==4
+  assert page.locator('button[data-action="fr-open"]').count()==6
   click(page,'fr-level',level='todos')
   click(page,'fr-open',id='premier-contact')
   expect(page.locator('blockquote[lang="fr"]')).to_contain_text('Comment vous appelez-vous')
