@@ -1834,6 +1834,328 @@
 "Leite e alface, por favor."
 ]
 ]
+},
+{
+"id": "x18",
+"level": "B1",
+"name": "Celular e internet no dia a dia",
+"words": [
+[
+"me he quedado sin batería",
+"fiquei sem bateria",
+"",
+"Perdona, me he quedado sin batería.",
+"Desculpa, fiquei sem bateria."
+],
+[
+"cargar el móvil",
+"carregar o celular",
+"",
+"¿Puedo cargar el móvil aquí?",
+"Posso carregar o celular aqui?"
+],
+[
+"no hay cobertura",
+"não tem sinal",
+"",
+"En el sótano no hay cobertura.",
+"No porão não tem sinal."
+],
+[
+"la contraseña del wifi",
+"a senha do Wi-Fi",
+"",
+"¿Me dices la contraseña del wifi?",
+"Me fala a senha do Wi-Fi?"
+],
+[
+"tienes el micro apagado",
+"você está no mudo",
+"",
+"Tienes el micro apagado, no te oímos.",
+"Você está no mudo, não estamos te ouvindo."
+],
+[
+"compartir pantalla",
+"compartilhar a tela",
+"",
+"¿Puedes compartir pantalla?",
+"Pode compartilhar a tela?"
+],
+[
+"hacer una captura",
+"tirar print",
+"",
+"Hazle una captura y mándamela.",
+"Tira um print e me manda."
+],
+[
+"iniciar sesión",
+"entrar na conta",
+"",
+"No puedo iniciar sesión.",
+"Não consigo entrar na conta."
+],
+[
+"registrarse",
+"se cadastrar",
+"",
+"Para comprar hay que registrarse.",
+"Para comprar tem que se cadastrar."
+],
+[
+"se ha colgado",
+"travou",
+"",
+"Se me ha colgado el portátil.",
+"Meu notebook travou."
+],
+[
+"un audio",
+"um áudio (mensagem de voz)",
+"",
+"Me mandó un audio de diez minutos.",
+"Ele me mandou um áudio de dez minutos."
+],
+[
+"subir una foto",
+"postar uma foto",
+"",
+"Subí las fotos de la boda.",
+"Postei as fotos do casamento."
+],
+[
+"el enlace",
+"o link",
+"",
+"Te paso el enlace.",
+"Te passo o link."
+],
+[
+"descargar",
+"baixar",
+"",
+"Descárgate la app del metro.",
+"Baixa o aplicativo do metrô."
+]
+]
+},
+{
+"id": "x19",
+"level": "B2",
+"name": "Opinar e debater",
+"words": [
+[
+"a mi modo de ver",
+"a meu ver",
+"",
+"A mi modo de ver, es un error.",
+"A meu ver, é um erro."
+],
+[
+"estoy de acuerdo en que",
+"concordo que",
+"",
+"Estoy de acuerdo en que hay que cambiar.",
+"Concordo que é preciso mudar."
+],
+[
+"no estoy del todo de acuerdo",
+"não concordo totalmente",
+"",
+"No estoy del todo de acuerdo contigo.",
+"Não concordo totalmente com você."
+],
+[
+"en eso tienes razón",
+"nisso você tem razão",
+"",
+"En eso tienes razón, pero…",
+"Nisso você tem razão, mas…"
+],
+[
+"por un lado… por otro",
+"por um lado… por outro",
+"",
+"Por un lado es barato; por otro, está lejos.",
+"Por um lado é barato; por outro, é longe."
+],
+[
+"sin embargo",
+"no entanto",
+"",
+"Es útil; sin embargo, es caro.",
+"É útil; no entanto, é caro."
+],
+[
+"eso no tiene nada que ver",
+"isso não tem nada a ver",
+"",
+"Eso no tiene nada que ver con el tema.",
+"Isso não tem nada a ver com o assunto."
+],
+[
+"depende de cómo lo mires",
+"depende do ponto de vista",
+"",
+"Es bueno o malo, depende de cómo lo mires.",
+"É bom ou ruim, depende do ponto de vista."
+],
+[
+"vamos al grano",
+"vamos direto ao ponto",
+"",
+"Bueno, vamos al grano.",
+"Bom, vamos direto ao ponto."
+],
+[
+"déjame terminar",
+"me deixa terminar",
+"",
+"Déjame terminar, por favor.",
+"Me deixa terminar, por favor."
+],
+[
+"en resumidas cuentas",
+"resumindo",
+"",
+"En resumidas cuentas, no compensa.",
+"Resumindo, não compensa."
+],
+[
+"el argumento de peso",
+"o argumento forte",
+"",
+"No tiene ningún argumento de peso.",
+"Ele não tem nenhum argumento forte."
+],
+[
+"matizar",
+"matizar, relativizar",
+"",
+"Me gustaría matizar lo que he dicho.",
+"Queria matizar o que eu disse."
+],
+[
+"llegar a un acuerdo",
+"chegar a um acordo",
+"",
+"Al final llegamos a un acuerdo.",
+"No fim, chegamos a um acordo."
+]
+]
+},
+{
+"id": "x20",
+"level": "C1",
+"name": "Expressões idiomáticas",
+"words": [
+[
+"estar en las nubes",
+"estar no mundo da lua",
+"",
+"Perdona, estaba en las nubes.",
+"Desculpa, eu estava no mundo da lua."
+],
+[
+"meter la pata",
+"dar um fora",
+"",
+"Metí la pata con su jefe.",
+"Dei um fora com o chefe dele."
+],
+[
+"costar un ojo de la cara",
+"custar os olhos da cara",
+"",
+"El piso cuesta un ojo de la cara.",
+"O apartamento custa os olhos da cara."
+],
+[
+"no tener pelos en la lengua",
+"não ter papas na língua",
+"",
+"Mi abuela no tiene pelos en la lengua.",
+"Minha avó não tem papas na língua."
+],
+[
+"ponerse las pilas",
+"se ligar, tomar jeito",
+"",
+"Tienes que ponerte las pilas.",
+"Você precisa se ligar."
+],
+[
+"tomar el pelo",
+"tirar sarro",
+"",
+"¿Me estás tomando el pelo?",
+"Você está tirando sarro de mim?"
+],
+[
+"dar en el clavo",
+"acertar em cheio",
+"",
+"Has dado en el clavo.",
+"Você acertou em cheio."
+],
+[
+"ser pan comido",
+"ser moleza",
+"",
+"El examen fue pan comido.",
+"A prova foi moleza."
+],
+[
+"estar hasta las narices",
+"estar de saco cheio",
+"",
+"Estoy hasta las narices del ruido.",
+"Estou de saco cheio do barulho."
+],
+[
+"ir al grano",
+"ir direto ao ponto",
+"",
+"Ve al grano, que no tengo tiempo.",
+"Vai direto ao ponto, que estou sem tempo."
+],
+[
+"echar leña al fuego",
+"pôr lenha na fogueira",
+"",
+"No eches leña al fuego.",
+"Não põe lenha na fogueira."
+],
+[
+"a buenas horas, mangas verdes",
+"agora é tarde",
+"",
+"¿Ahora me lo dices? A buenas horas, mangas verdes.",
+"Agora você me fala? Agora é tarde."
+],
+[
+"no dar pie con bola",
+"não acertar uma",
+"",
+"Hoy no doy pie con bola.",
+"Hoje não acerto uma."
+],
+[
+"quedarse de piedra",
+"ficar de queixo caído",
+"",
+"Me quedé de piedra con la noticia.",
+"Fiquei de queixo caído com a notícia."
+],
+[
+"tirar la toalla",
+"jogar a toalha, desistir",
+"",
+"No tires la toalla ahora.",
+"Não desiste agora."
+]
+]
 }
 ]
 }
