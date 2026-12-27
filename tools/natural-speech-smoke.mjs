@@ -22,6 +22,8 @@ import {NATURAL_ES_C2} from '../sources/natural-es-c2.js';
 import {NATURAL_ES_C2_VOCAB} from '../sources/natural-es-c2-vocab.js';
 import {NATURAL_ES_A1_VOCAB} from '../sources/natural-es-a1-vocab.js';
 import {NATURAL_ES_A2_VOCAB} from '../sources/natural-es-a2-vocab.js';
+import {NATURAL_ES_PHRASEBOOK} from '../sources/natural-es-phrasebook.js';
+const PB=lv=>Object.fromEntries(Object.entries(NATURAL_ES_PHRASEBOOK).filter(([id])=>JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.some(u=>u.lessons.some(l=>l.id===id))));
 import {gunzipSync} from 'node:zlib';
 
 const pack=f=>JSON.parse(fs.readFileSync(new URL(`../content/${f}`,import.meta.url),'utf8'));
@@ -61,20 +63,20 @@ assert.deepEqual(fr[0].lessons.map(l=>l.title),['Bonjour !','Je m’appelle…',
 assert.deepEqual(fr.map(u=>u.id),Array.from({length:15},(_,i)=>`a1-u${i+1}`));
 // Espanhol: seção nas 9 lições autorais (sem mudar os 7 exercícios) e seção + 3 exercícios nas 23 de gramática.
 {const es=JSON.parse(gunzipSync(fs.readFileSync(new URL('../content/es-pt-a1-a1.json.gz',import.meta.url)))).units.flatMap(u=>u.lessons);
- const withNat=es.filter(l=>l.natural);assert.deepEqual(withNat.map(l=>l.id).sort(),Object.keys({...NATURAL_ES_A1,...NATURAL_ES_A1_VOCAB}).sort());
+ const withNat=es.filter(l=>l.natural);assert.deepEqual(withNat.map(l=>l.id).sort(),Object.keys({...NATURAL_ES_A1,...NATURAL_ES_A1_VOCAB,...PB('a1')}).sort());
  for(const l of withNat){const nat=l.exercises.filter(e=>e.natural);
   if(l.id.startsWith('es-')){assert.equal(nat.length,0);assert.equal(l.exercises.length,7);}
   else{assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech,'imersão: escuta pede a frase ouvida');}}
  const es2=JSON.parse(gunzipSync(fs.readFileSync(new URL('../content/es-pt-a1-a2.json.gz',import.meta.url)))).units.flatMap(u=>u.lessons).filter(l=>l.natural);
- assert.deepEqual(es2.map(l=>l.id).sort(),Object.keys({...NATURAL_ES_A2,...NATURAL_ES_A2_VOCAB}).sort());for(const l of es2)assert.equal(l.exercises.filter(e=>e.natural).length,3);
+ assert.deepEqual(es2.map(l=>l.id).sort(),Object.keys({...NATURAL_ES_A2,...NATURAL_ES_A2_VOCAB,...PB('a2')}).sort());for(const l of es2)assert.equal(l.exercises.filter(e=>e.natural).length,3);
  const es3=JSON.parse(gunzipSync(fs.readFileSync(new URL('../content/es-pt-a1-b1.json.gz',import.meta.url)))).units.flatMap(u=>u.lessons).filter(l=>l.natural);
- assert.deepEqual(es3.map(l=>l.id).sort(),Object.keys({...NATURAL_ES_B1,...NATURAL_ES_B1_VOCAB}).sort());for(const l of es3){const nat=l.exercises.filter(e=>e.natural);assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech);}
+ assert.deepEqual(es3.map(l=>l.id).sort(),Object.keys({...NATURAL_ES_B1,...NATURAL_ES_B1_VOCAB,...PB('b1')}).sort());for(const l of es3){const nat=l.exercises.filter(e=>e.natural);assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech);}
  const es4=JSON.parse(gunzipSync(fs.readFileSync(new URL('../content/es-pt-a1-b2.json.gz',import.meta.url)))).units.flatMap(u=>u.lessons).filter(l=>l.natural);
- assert.deepEqual(es4.map(l=>l.id).sort(),Object.keys({...NATURAL_ES_B2,...NATURAL_ES_B2_VOCAB}).sort());for(const l of es4){const nat=l.exercises.filter(e=>e.natural);assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech);}}
-for(const [lv,map] of [['c1',{...NATURAL_ES_C1,...NATURAL_ES_C1_VOCAB}],['c2',{...NATURAL_ES_C2,...NATURAL_ES_C2_VOCAB}]]){const ls=JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons).filter(l=>l.natural);
+ assert.deepEqual(es4.map(l=>l.id).sort(),Object.keys({...NATURAL_ES_B2,...NATURAL_ES_B2_VOCAB,...PB('b2')}).sort());for(const l of es4){const nat=l.exercises.filter(e=>e.natural);assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech);}}
+for(const [lv,map] of [['c1',{...NATURAL_ES_C1,...NATURAL_ES_C1_VOCAB,...PB('c1')}],['c2',{...NATURAL_ES_C2,...NATURAL_ES_C2_VOCAB,...PB('c2')}]]){const ls=JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons).filter(l=>l.natural);
  assert.deepEqual(ls.map(l=>l.id).sort(),Object.keys(map).sort());for(const l of ls){const nat=l.exercises.filter(e=>e.natural);assert.equal(nat.length,3);const ear=nat.find(e=>e.type==='listen');assert.equal(ear.answer,ear.speech);}}
 // Em todas as fontes: quatro frases com traduções distintas e alternativas do quiz sem repetição.
-for(const map of [NATURAL_EN_A1,NATURAL_EN_A2,NATURAL_EN_B1,NATURAL_EN_B2,NATURAL_EN_C1C2,NATURAL_FR_A1,NATURAL_FR_A2B1,NATURAL_FR_B2,NATURAL_FR_C1C2,NATURAL_ES_A1,NATURAL_ES_A2,NATURAL_ES_B1,NATURAL_ES_B1_VOCAB,NATURAL_ES_B2,NATURAL_ES_B2_VOCAB,NATURAL_ES_C1,NATURAL_ES_C1_VOCAB,NATURAL_ES_C2,NATURAL_ES_C2_VOCAB,NATURAL_ES_A1_VOCAB,NATURAL_ES_A2_VOCAB])for(const [id,e] of Object.entries(map)){
+for(const map of [NATURAL_ES_PHRASEBOOK,NATURAL_EN_A1,NATURAL_EN_A2,NATURAL_EN_B1,NATURAL_EN_B2,NATURAL_EN_C1C2,NATURAL_FR_A1,NATURAL_FR_A2B1,NATURAL_FR_B2,NATURAL_FR_C1C2,NATURAL_ES_A1,NATURAL_ES_A2,NATURAL_ES_B1,NATURAL_ES_B1_VOCAB,NATURAL_ES_B2,NATURAL_ES_B2_VOCAB,NATURAL_ES_C1,NATURAL_ES_C1_VOCAB,NATURAL_ES_C2,NATURAL_ES_C2_VOCAB,NATURAL_ES_A1_VOCAB,NATURAL_ES_A2_VOCAB])for(const [id,e] of Object.entries(map)){
  assert.equal(new Set(e.lines.map(l=>l.target)).size,e.lines.length,`${id}: traduções distintas`);assert.equal(new Set(e.lines.map(l=>l.source)).size,e.lines.length,`${id}: frases distintas`);
  assert.equal(new Set([e.quiz.answer,...e.quiz.wrong]).size,4,`${id}: quiz sem repetição`);}
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
@@ -87,4 +89,4 @@ assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(l
   const d=JSON.parse(f.endsWith('.gz')?gunzipSync(fs.readFileSync('content/'+f)):fs.readFileSync('content/'+f,'utf8'));
   for(const u of d.units)for(const l of u.lessons)for(const e of l.exercises)if(e.id?.endsWith('-nat3'))assert.ok(!e.answer.includes(' – '),`${e.id}: fala com duas vozes no microfone`);
  }}
-console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 247 de espanhol (A1 a C2), com 1866 exercícios novos e títulos preservados.');
+console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 270 de espanhol (A1 a C2), com 1935 exercícios novos e títulos preservados.');
