@@ -89,4 +89,4 @@ assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(l
   const d=JSON.parse(f.endsWith('.gz')?gunzipSync(fs.readFileSync('content/'+f)):fs.readFileSync('content/'+f,'utf8'));
   for(const u of d.units)for(const l of u.lessons)for(const e of l.exercises)if(e.id?.endsWith('-nat3'))assert.ok(!e.answer.includes(' – '),`${e.id}: fala com duas vozes no microfone`);
  }}
-console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 270 de espanhol (A1 a C2), com 1935 exercícios novos e títulos preservados.');
+console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 310 de espanhol (A1 a C2), com 2055 exercícios novos e títulos preservados.');
