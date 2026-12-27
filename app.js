@@ -8,6 +8,7 @@ import {grammarRecommendations,grammarRecommendationStatus} from './francais-gra
 import {cultureSummaryForLesson} from './francais-culture-parcours.js';
 import {englishGrammarForLesson,englishGrammarStatus,englishCultureForLesson} from './english-parcours.js';
 import {spanishGrammarForLesson,spanishGrammarStatus,spanishCultureForLesson} from './spanish-parcours.js';
+import {frenchSoundsForLesson} from './francais-sons-parcours.js';
 let frenchBilans=[],getFrenchBilan=()=>null,frenchBilanKey=()=>'',gradeFrenchBilan=()=>null,frenchBilanHistory=()=>[],frenchBilanProgress=()=>null,frenchBilanPortfolio=()=>'',frenchCountWords=()=>0;
 import {resolveStudyShortcut,shortcutLegend} from './keyboard-navigation.js';
 let conversations=[],conversationLevels=[],findConversation=()=>null,cleanConversation=()=>'',reflection=()=>'';
@@ -65,6 +66,7 @@ let cultureId=null,cultureLevel='todos',cultureKind='todos',cultureSelections={}
 let enSounds=[],enSoundById=()=>null,enSoundKey=()=>'',esSounds=[],esSoundById=()=>null,esSoundKey=()=>'',enSoundId=null,enSoundChoice=null;
 // Oficinas de sons do inglês e do espanhol: mesma interface, listas separadas por curso.
 const soundLab=()=>hasSpanishGrammar()?{list:esSounds,byId:esSoundById,key:esSoundKey,voice:'es-ES',lang:'es',name:'espanhol'}:{list:enSounds,byId:enSoundById,key:enSoundKey,voice:'en-US',lang:'en',name:'inglês'};
+let soundReturnLessonId=null;
 let frListeningId=null,frSoundId=null,frSoundChoice=null,frMediaFilter='todos',frLibraryLevel='todos';
 let archiveKind='todos',archiveLevel='todos',archiveRegion='todos',archiveMode='todos',archiveDueOnly=false,activeArchiveId=null,archiveAnswers=[],archiveReviewIndices=null;
 const $=s=>document.querySelector(s);
@@ -689,7 +691,7 @@ function renderFrenchArchive(){
   const stored=saved[frenchStudyKey('sound',e.id,'answer')];const answered=stored!==undefined&&Number.isInteger(Number(stored))&&Number(stored)>=0&&Number(stored)<=3;
   const chosen=answered?Number(stored):frSoundChoice;
   return `<div class="page-heading"><div><span class="eyebrow">OFICINA DE SONS · ${esc(e.level)}</span><h1>${esc(e.topic)}</h1></div></div>
-  <section class="white-panel archive-detail">${btn('fr-sound-back','← Voltar ao acervo','btn secondary')}
+  <section class="white-panel archive-detail">${soundReturnLessonId?btn('sound-return-lesson','← Voltar à lição','btn secondary'):''}${btn('fr-sound-back','← Voltar ao acervo','btn secondary')}
   <h2>1. Observe e escute</h2><p>${esc(e.content)}</p>
   <div class="archive-actions">${btn('fr-sound-hear','♫ Ouvir exemplo A','btn secondary','data-which="a"')}${btn('fr-sound-hear','♫ Ouvir exemplo B','btn secondary','data-which="b"')}</div>
   <p class="muted small" lang="fr">A: ${esc(e.exampleA)} · B: ${esc(e.exampleB)}</p>
@@ -1081,6 +1083,7 @@ function renderTheory(){
  ${immersion&&!isRule||translated&&!g.mistake?'':`<section class="theory-card theory-warning"><span class="theory-kicker">EVITE ESTE ERRO</span><h2>Fique atento(a)</h2>${immersion?`<div class="md">${ptBlock(course().id,g.mistake,mode,course().locale)}</div>`:translated?`<div class="md">${markdown(g.mistake)}</div>`:`<p>${esc(g.mistake)}</p>`}</section>`}
  <aside class="theory-card tutor-theory"><h2>Ficou com alguma dúvida?</h2><p>Converse com o tutor no seu dispositivo, usando esta lição como referência.</p>${btn('tutor-lesson','Perguntar ao tutor','btn secondary',`data-id="${attributes(ls.id)}"`)}</aside>
  ${linkedGrammar.length?`<aside class="theory-card french-lesson-grammar" aria-label="Oficinas de gramática relacionadas"><span class="theory-kicker">REFORÇO OPCIONAL · ${hasEnglishExtras()?'GRAMÁTICA DO INGLÊS':hasSpanishGrammar()?'GRAMÁTICA DO ESPANHOL':'GRAMÁTICA FRANCESA'}</span><h2>Para aprofundar este assunto</h2><p>Oficinas autorais relacionadas a esta lição. Você pode praticá-las sem concluir a lição e sem mudar sua pontuação curricular.</p><div class="french-lesson-grammar-list">${linkedGrammar.map(m=>`<div class="french-lesson-grammar-item"><div><strong>${esc(m.title)}</strong><small>${m.status==='verificada'?'Questões já verificadas · você pode revisar':'Oficina disponível · 3 questões e produção livre'}</small></div>${btn('lesson-grammar-open','Abrir oficina →','btn secondary',`data-id="${attributes(m.id)}" data-lesson="${attributes(ls.id)}"`)}</div>`).join('')}</div><p class="muted small">A correspondência é temática; não substitui revisão de professor nem implica equivalência aos livros de referência.</p></aside>`:''}
+ ${course().id==='fr-pt-a1'&&frenchSoundsForLesson(ls.id).length?`<aside class="theory-card french-lesson-grammar" aria-label="Oficinas de sons relacionadas"><span class="theory-kicker">REFORÇO OPCIONAL · SONS DO FRANCÊS</span><h2>Ouça e pronuncie</h2><p>Oficinas curtas de pronúncia ligadas a esta lição, com explicação antes da pergunta.</p><div class="french-lesson-grammar-list">${frenchSoundsForLesson(ls.id).map(m=>`<div class="french-lesson-grammar-item"><div><strong>${esc(m.title)}</strong><small>${state.writing?.[`francais38:fr-pt-a1:sound:${m.id}:answer`]!==undefined?'Já respondida · você pode revisar':'Oficina de sons · 1 questão'}</small></div>${btn('lesson-sound-open','Abrir oficina →','btn secondary',`data-id="${attributes(m.id)}" data-lesson="${attributes(ls.id)}"`)}</div>`).join('')}</div></aside>`:''}
  ${linkedCulture?`<aside class="theory-card french-lesson-culture" aria-label="Oficina de léxico ou cultura relacionada"><span class="theory-kicker">REFORÇO OPCIONAL · ${esc(linkedCulture.kind.toUpperCase())}</span><h2>${esc(linkedCulture.title)}</h2><p>Uma leitura contextualizada original e uma prática adequada a esta lição. Não é oficina gramatical e não altera o domínio da lição.</p>${btn('lesson-culture-open','Ler e praticar →','btn secondary',`data-id="${attributes(linkedCulture.id)}" data-lesson="${attributes(ls.id)}"`)}</aside>`:''}
  ${immersion?'':`<section class="theory-card"><span class="theory-kicker">EXPERIMENTE</span><h2>Sua vez de aplicar</h2><p>${esc(g.practice)}</p></section>`}
  <details class="theory-card writing-workshop" ${draft?'open':''}><summary><span class="theory-kicker">OPCIONAL · PRODUÇÃO AUTORAL</span><strong>Escreva e desenvolva sua ideia</strong></summary><p>Esta atividade compõe seu portfólio local. Você pode salvar um rascunho para continuar depois. O texto não recebe nota automática e não comprova proficiência.</p><label class="form-label" for="essay-draft">Seu texto no idioma estudado</label><textarea id="essay-draft" lang="${attributes(course().locale)}" class="answer-input" rows="7" maxlength="6000" placeholder="Escreva no idioma que está estudando...">${esc(draft)}</textarea><div class="writing-meter" id="draft-word-count" aria-live="polite">${wordCount(draft)} palavras no rascunho</div><fieldset class="rubric-fieldset"><legend>Confira seu próprio texto · ${esc(writingLevel)}</legend><p>Marque cada ponto que você já revisou. Não é uma nota automática de fluência.</p>${rubric.map((criterion,i)=>`<label class="rubric-item"><input type="checkbox" class="essay-rubric" data-index="${i}" ${rubricChecks[i]?'checked':''}><span>${esc(criterion)}</span></label>`).join('')}</fieldset><div class="writing-actions">${btn('save-writing','💾 Salvar texto e revisão','btn secondary')}<span class="muted small">Salvo neste dispositivo · inclua no backup para exportar</span></div></details>
@@ -1340,7 +1343,7 @@ async function performAction(action,el){
   if(action==='fr-listen-open'){if(!frenchListeningById(id))return;frListeningId=id;render();window.scrollTo(0,0);return;}
   if(action==='fr-listen-back'){frListeningId=null;render();return;}
   if(action==='fr-sound-open'){if(!frenchSoundById(id))return;frSoundId=id;frSoundChoice=null;render();window.scrollTo(0,0);return;}
-  if(action==='fr-sound-back'){frSoundId=null;frSoundChoice=null;render();return;}
+  if(action==='fr-sound-back'){frSoundId=null;frSoundChoice=null;soundReturnLessonId=null;render();return;}
   if(action==='fr-listen-save'||action==='fr-listen-done'||action==='fr-listen-export'){
    const item=frenchListeningById(frListeningId);if(!item)return;
    const notes=String(document.getElementById('fr-listening-notes')?.value||'').trim().slice(0,3500);
@@ -1697,6 +1700,13 @@ async function performAction(action,el){
   if(theoryLessonId===lessonId){const draft=document.getElementById('essay-draft');if(draft){state.writing||={};state.writing[`${course().id}:${lessonId}`]=draft.value.slice(0,6000);state.writing[`rubric:${course().id}:${lessonId}`]=JSON.stringify([...document.querySelectorAll('.essay-rubric')].map(x=>!!x.checked));persist();}}
   cultureReturnLessonId=lessonId;cultureId=id;cultureSelections={};theoryLessonId=null;page='cultura';window.location.hash='/cultura';render();window.scrollTo(0,0);return;
  }
+ if(action==='lesson-sound-open'&&course().id==='fr-pt-a1'){
+  const lessonId=el.dataset.lesson;
+  if(!lessons().some(x=>x.id===lessonId)||!frenchSoundsForLesson(lessonId).some(m=>m.id===id))return;
+  if(theoryLessonId===lessonId){const draft=document.getElementById('essay-draft');if(draft){state.writing||={};state.writing[`${course().id}:${lessonId}`]=draft.value.slice(0,6000);state.writing[`rubric:${course().id}:${lessonId}`]=JSON.stringify([...document.querySelectorAll('.essay-rubric')].map(x=>!!x.checked));persist();}}
+  soundReturnLessonId=lessonId;frSoundId=id;frSoundChoice=null;theoryLessonId=null;page='acervo';window.location.hash='/acervo';render();window.scrollTo(0,0);return;
+ }
+ if(action==='sound-return-lesson'){const lessonId=soundReturnLessonId;soundReturnLessonId=null;frSoundId=null;frSoundChoice=null;if(lessonId&&lessons().some(x=>x.id===lessonId)){theoryLessonId=lessonId;page='aprender';window.location.hash='/aprender';}render();window.scrollTo(0,0);return;}
  if(action==='lesson-grammar-open'&&(course().id==='fr-pt-a1'||hasEnglishExtras()||hasSpanishGrammar())){
   const lessonId=el.dataset.lesson;
   if(!lessons().some(x=>x.id===lessonId)||!(hasEnglishExtras()?englishGrammarForLesson(lessonId):hasSpanishGrammar()?spanishGrammarForLesson(lessonId):grammarRecommendations(lessonId)).some(m=>m.id===id))return;
