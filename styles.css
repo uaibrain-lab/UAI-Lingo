@@ -1012,3 +1012,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* r40: cabeçalho da teoria numa linha no celular ("← Voltar" e o guia sem quebrar). */
 @media(max-width:480px){.hide-narrow{display:none}.study-top [data-action="close-theory"]{white-space:nowrap;padding-inline:14px}.study-top>span{white-space:nowrap}}
+/* r41: etapas da teoria sem quebrar "2. Exemplos" em celulares estreitos. */
+@media(max-width:380px){.theory-steps .theory-tab{white-space:nowrap;font-size:13px;padding-inline:4px;min-width:0;flex:1 1 0}}
