@@ -118,13 +118,13 @@ async function passLesson(page,device){
  return false;
 }
 
-async function playLesson(page,device){
+async function playLesson(page,device,tag=''){
  const seen=new Set(['escolher']);let n=0;
  for(let step=0;step<40;step++){
   const kind=await questionKind(page);
   if(kind==='finish'||kind==='none')break;
   const first=!seen.has(kind);seen.add(kind);
-  if(first)await audit(page,`10-questao-${kind}`,device);
+  if(first)await audit(page,`${tag}10-questao-${kind}`,device);
   if(kind==='fala'){await click(page,'[data-action="skip-speak"]');}
   else if(kind==='associar'){// Tenta cada par até a associação ficar marcada como feita.
    for(let guard=0;guard<30;guard++){
@@ -145,15 +145,16 @@ async function playLesson(page,device){
     // O campo em foco precisa ficar visível acima do rodapé (fixo ou não).
     const fieldOk=await page.evaluate(()=>{const f=document.querySelector('.run-main .answer-input, .run-main input[type=text]');if(!f)return null;const r=f.getBoundingClientRect(),foot=document.querySelector('.run-footer');const ft=foot&&getComputedStyle(foot).position==='fixed'?foot.getBoundingClientRect().top:innerHeight;return r.top>=0&&r.top+Math.min(r.height,48)<=ft;});
     report.keyboard=report.keyboard||[];report.keyboard.push({device:device.name,kind,checkVisible:ok,fieldVisible:fieldOk});
-    await audit(page,`10b-teclado-aberto-${kind}`,device);await page.setViewportSize(vp);await page.waitForTimeout(150);}}
+    await audit(page,`${tag}10b-teclado-aberto-${kind}`,device);await page.setViewportSize(vp);await page.waitForTimeout(150);}}
   else await click(page,'.choice-grid [data-action="choose"]');
   await click(page,'[data-action="check-answer"]:not([disabled])');
   if(await page.locator('[data-action="next-question"]').filter({visible:true}).count()){
    await rememberAnswer(page);
-   if(first||n<2){await audit(page,`11-feedback-${kind}-${n}`,device);n++;}
+   if(first||n<2){await audit(page,`${tag}11-feedback-${kind}-${n}`,device);n++;}
    await click(page,'[data-action="next-question"]');
   }else if(await questionKind(page)===kind&&!await click(page,'.run-footer .btn.primary:not([disabled])'))break;
  }
+ if(tag){if(await questionKind(page)==='finish')await audit(page,`${tag}12-fim`,device);return await questionKind(page)==='finish';}
  if(await questionKind(page)==='finish'){await audit(page,'12-licao-fim',device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight));await audit(page,'12b-licao-fim-rolado',device);
   if(device.name==='360-escuro'&&await passLesson(page,device)){await click(page,'[data-action="finish-return"]')||await click(page,'[data-action="finish-next"]');
    // Com uma lição concluída: Palavras com cartões e treino de erros em Praticar.
@@ -394,16 +395,11 @@ async function runDevice(device){
    await context.setOffline(false);
    // Revisão espaçada: cinco dias depois, as questões da lição concluída vencem.
    try{await page.clock.setFixedTime(new Date(Date.now()+5*864e5));await page.reload({waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000});
-    const dueBtn=page.locator('[data-action="start-review"]').filter({visible:true}).first();
-    report.review={button:await dueBtn.textContent().catch(()=>null)};await audit(page,'40-revisao-inicio',device);
+    await go(page,'inicio');const dueBtn=page.locator('[data-action="start-review"]').filter({visible:true}).first();
+    report.review={button:await dueBtn.textContent({timeout:2000}).catch(()=>null)};await audit(page,'40-revisao-inicio',device);
     await go(page,'praticar');await audit(page,'40b-revisao-praticar',device);await go(page,'inicio');
-    if(await click(page,'[data-action="start-review"]')){await page.waitForTimeout(400);await audit(page,'41-revisao-questao',device);
-     report.review.kind=await questionKind(page);
-     await click(page,'.choice-grid [data-action="choose"]');await click(page,'[data-action="check-answer"]:not([disabled])');await audit(page,'42-revisao-feedback',device);
-     for(let i=0;i<40&&await questionKind(page)!=='finish';i++){const k=await questionKind(page);if(k==='fala'){if(!await click(page,'[data-action="skip-speak"]'))break;continue;}
-      if(!await click(page,'.choice-grid [data-action="choose"]')){const inp=page.locator('.run-main .answer-input, .run-main input[type=text]').first();if(await inp.count())await inp.fill('test').catch(()=>{});else break;}
-      await click(page,'[data-action="check-answer"]:not([disabled])');if(!await click(page,'[data-action="next-question"]'))break;}
-     report.review.finished=await questionKind(page)==='finish';if(report.review.finished)await audit(page,'43-revisao-fim',device);}
+    if(await click(page,'[data-action="start-review"]')){await page.waitForTimeout(400);report.review.kind=await questionKind(page);await audit(page,'41-revisao-questao',device);
+     report.review.finished=await playLesson(page,device,'42-revisao-');}
    }catch(e){report.errors.push({device:device.name,kind:'harness',message:'revisão: '+String(e.stack||e).slice(0,400)});}
   }
  }catch(e){report.errors.push({device:device.name,kind:'harness',message:String(e.stack||e).slice(0,500)});await page.screenshot({path:path.join(OUT,`${device.name}--erro.png`)}).catch(()=>{});}
