@@ -313,6 +313,26 @@ async function runKeyboard(){
  finally{report.tabStops=stops;await context.close();}
 }
 
+// Botão Voltar do celular (gesto do Android): páginas, teoria, exercício e diálogo de confirmação.
+async function runBack(device){
+ const {context,page}=await freshContext(device);const steps=[];
+ const where=()=>page.evaluate(()=>({hash:location.hash,current:document.querySelector('[data-action="nav"][aria-current="page"]')?.dataset.route||null,theory:!!document.querySelector('.theory-dock, .theory-actions'),run:!!document.querySelector('.run-wrap'),confirm:!!document.getElementById('confirm-dialog'),inApp:location.origin===origin}));
+ const back=async label=>{await page.goBack({timeout:3000}).catch(()=>{});await page.waitForTimeout(500);const w=await where();steps.push({label,...w});await audit(page,'50-voltar-'+label,device);return w;};
+ try{
+  await click(page,'[data-action="select-course"][data-id="en-pt-a1"]');await click(page,'[data-action="begin-zero"]');
+  await click(page,'[data-action="nav"][data-route="aprender"]');await click(page,'[data-action="nav"][data-route="praticar"]');
+  await back('pagina');
+  await click(page,'[data-action="nav"][data-route="inicio"]');
+  if(await click(page,'[data-action="start-lesson"]')){await back('teoria');
+   if(await click(page,'[data-action="start-lesson"]')&&await click(page,'[data-action="theory-to-practice"]')){
+    await click(page,'.choice-grid [data-action="choose"]');await click(page,'[data-action="check-answer"]:not([disabled])');
+    const w=await back('exercicio');
+    if(w.confirm)await back('confirmacao');
+   }}
+ }catch(e){report.errors.push({device:device.name,kind:'harness',message:'voltar: '+String(e.stack||e).slice(0,400)});}
+ finally{report.back=steps;await context.close();}
+}
+
 async function runDevice(device){
  // Perfil persistente temporário: o Chrome só avalia a instalação do PWA fora do modo anônimo.
  const profile=fs.mkdtempSync(path.join(os.tmpdir(),'uai-ui-'));
@@ -391,6 +411,7 @@ async function runDevice(device){
 }
 
 for(const d of DEVICES)await runDevice(d);
+await runBack(DEVICES[0]);
 await runExtras(DEVICES[0]);
 await runKeyboard();
 await runExtras(DEVICES[1]);
@@ -414,6 +435,7 @@ lines.push('','## Teclado (computador)',...(report.tabStops||[]).map((t,i)=>`- T
 lines.push('','## Segunda tentativa da lição',`- ${report.lessonPassed||'não concluída'} ${JSON.stringify(report.passDebug||{})}`);
 lines.push('','## Desempenho (primeira tela)',...(report.perf||[]).map(p=>`- ${p.device}: 1ª visita ${p.firstViewMs} ms, ${p.requests} pedidos, ${p.kb} KB · 2ª visita ${p.repeatViewMs} ms`));
 lines.push('','## Revisão espaçada (+5 dias)',report.review?`- botão: ${(report.review.button||'nenhum').trim()} · primeira questão: ${report.review.kind||'-'} · concluída: ${report.review.finished?'sim':'não'}`:'- não rodou');
+lines.push('','## Botão Voltar do celular',...(report.back||[]).map(b=>`- ${b.label}: página ${b.current||'-'} · teoria ${b.theory?'aberta':'fechada'} · exercício ${b.run?'aberto':'fechado'} · confirmação ${b.confirm?'sim':'não'} · no app ${b.inApp?'sim':'NÃO'}`));
 lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
 lines.push('','## Sem internet, nível não baixado',`- ${JSON.stringify(report.offlineLevel||{})}`);
 lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: campo ${k.fieldVisible?'visível':'**encoberto**'} · botão Verificar ${k.checkVisible?'visível':'abaixo (rolar)'}`));
