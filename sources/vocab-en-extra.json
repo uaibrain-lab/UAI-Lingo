@@ -2674,6 +2674,111 @@
 "Meu orientador pode me dar uma referência."
 ]
 ]
+},
+{
+"id": "x23",
+"level": "B1",
+"name": "Vida universitária",
+"words": [
+[
+"semester",
+"semestre",
+"",
+"The semester starts in March.",
+"O semestre começa em março."
+],
+[
+"lecture hall",
+"anfiteatro, sala de aula grande",
+"",
+"The lecture hall was packed.",
+"O anfiteatro estava lotado."
+],
+[
+"office hours",
+"horário de atendimento do professor",
+"",
+"Go to the professor’s office hours.",
+"Vá ao horário de atendimento do professor."
+],
+[
+"syllabus",
+"programa da disciplina",
+"",
+"It’s all in the syllabus.",
+"Está tudo no programa da disciplina."
+],
+[
+"assignment",
+"trabalho, tarefa",
+"",
+"The assignment is due on Friday.",
+"O trabalho é para sexta."
+],
+[
+"pass, fail",
+"passar, reprovar",
+"",
+"I passed anatomy but failed biochemistry.",
+"Passei em anatomia, mas reprovei em bioquímica."
+],
+[
+"retake",
+"refazer (prova ou disciplina)",
+"",
+"I have to retake the exam.",
+"Tenho que refazer a prova."
+],
+[
+"cram",
+"estudar tudo de última hora",
+"",
+"We crammed all night before the exam.",
+"A gente virou a noite estudando antes da prova."
+],
+[
+"study group",
+"grupo de estudos",
+"",
+"We meet as a study group on Tuesdays.",
+"Nosso grupo de estudos se reúne às terças."
+],
+[
+"supervisor",
+"orientador",
+"",
+"My supervisor reviewed my draft.",
+"Meu orientador revisou meu rascunho."
+],
+[
+"undergraduate",
+"aluno de graduação",
+"",
+"She’s an undergraduate in medicine.",
+"Ela é aluna de graduação em medicina."
+],
+[
+"scholarship",
+"bolsa de estudos",
+"",
+"He got a scholarship for the exchange.",
+"Ele conseguiu uma bolsa para o intercâmbio."
+],
+[
+"exchange program",
+"programa de intercâmbio",
+"",
+"I want to do an exchange program in Canada.",
+"Quero fazer intercâmbio no Canadá."
+],
+[
+"campus",
+"campus",
+"",
+"The library is on the other side of campus.",
+"A biblioteca fica do outro lado do campus."
+]
+]
 }
 ]
 }

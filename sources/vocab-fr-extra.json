@@ -2499,6 +2499,90 @@
 "O período de experiência dura três meses."
 ]
 ]
+},
+{
+"id": "x22",
+"level": "B1",
+"name": "Vida universitária",
+"words": [
+[
+"la fac",
+"a faculdade (coloquial)",
+"",
+"Je vais à la fac à vélo.",
+"Vou para a faculdade de bicicleta."
+],
+[
+"l’amphi",
+"o anfiteatro",
+"",
+"Le cours a lieu dans le grand amphi.",
+"A aula é no anfiteatro grande."
+],
+[
+"le partiel",
+"a prova do semestre",
+"",
+"J’ai trois partiels la semaine prochaine.",
+"Tenho três provas na semana que vem."
+],
+[
+"valider un semestre",
+"passar no semestre",
+"",
+"J’ai validé mon semestre !",
+"Passei no semestre!"
+],
+[
+"le rattrapage",
+"a recuperação",
+"",
+"Il doit passer le rattrapage en juin.",
+"Ele vai fazer a recuperação em junho."
+],
+[
+"le directeur de thèse",
+"o orientador de tese",
+"",
+"Mon directeur de thèse est exigeant.",
+"Meu orientador é exigente."
+],
+[
+"l’échange Erasmus",
+"o intercâmbio Erasmus",
+"",
+"Je pars en échange Erasmus à Madrid.",
+"Vou fazer intercâmbio Erasmus em Madri."
+],
+[
+"la licence, le master",
+"a graduação (3 anos), o mestrado",
+"",
+"Après la licence, je ferai un master.",
+"Depois da graduação, vou fazer mestrado."
+],
+[
+"le TD",
+"a aula prática (trabalho dirigido)",
+"",
+"Le TD de physiologie est obligatoire.",
+"A aula prática de fisiologia é obrigatória."
+],
+[
+"sécher un cours",
+"matar aula",
+"",
+"Il a séché le cours de huit heures.",
+"Ele matou a aula das oito."
+],
+[
+"le resto U",
+"o restaurante universitário (o bandejão)",
+"",
+"On mange au resto U ?",
+"Vamos comer no bandejão?"
+]
+]
 }
 ]
 }
