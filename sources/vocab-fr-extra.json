@@ -2583,6 +2583,181 @@
 "Vamos comer no bandejão?"
 ]
 ]
+},
+{
+"id": "x23",
+"level": "B1",
+"name": "Trocas, devoluções e reclamações",
+"words": [
+[
+"Je voudrais rendre cet article.",
+"Queria devolver este produto.",
+"",
+"Je voudrais rendre cet article, il ne me va pas.",
+"Queria devolver este produto, não serviu."
+],
+[
+"le remboursement",
+"o reembolso",
+"",
+"Je peux être remboursé ?",
+"Posso ser reembolsado?"
+],
+[
+"échanger contre",
+"trocar por",
+"",
+"Je peux l’échanger contre une autre taille ?",
+"Posso trocar por outro tamanho?"
+],
+[
+"le ticket de caisse",
+"o cupom fiscal, a nota",
+"",
+"Vous avez le ticket de caisse ?",
+"O senhor tem a nota?"
+],
+[
+"l’avoir",
+"o crédito na loja",
+"",
+"On peut vous faire un avoir.",
+"Podemos fazer um crédito na loja."
+],
+[
+"défectueux",
+"com defeito",
+"",
+"Le chargeur est défectueux.",
+"O carregador está com defeito."
+],
+[
+"Ça ne marche pas.",
+"Não funciona.",
+"",
+"Je l’ai acheté hier et ça ne marche pas.",
+"Comprei ontem e não funciona."
+],
+[
+"Il y a une erreur sur la facture.",
+"Tem um erro na conta.",
+"",
+"Excusez-moi, il y a une erreur sur la facture.",
+"Com licença, tem um erro na conta."
+],
+[
+"porter réclamation",
+"fazer reclamação",
+"",
+"Je souhaite porter réclamation.",
+"Gostaria de fazer uma reclamação."
+],
+[
+"parler au responsable",
+"falar com o responsável",
+"",
+"Je peux parler au responsable ?",
+"Posso falar com o responsável?"
+],
+[
+"la garantie",
+"a garantia",
+"",
+"C’est encore sous garantie.",
+"Ainda está na garantia."
+],
+[
+"en rupture de stock",
+"em falta",
+"",
+"Ce modèle est en rupture de stock.",
+"Esse modelo está em falta."
+],
+[
+"les soldes",
+"a liquidação",
+"",
+"Les soldes commencent en janvier.",
+"A liquidação começa em janeiro."
+]
+]
+},
+{
+"id": "x24",
+"level": "A2",
+"name": "Conversa fiada",
+"words": [
+[
+"Il fait beau, hein ?",
+"Que tempo bom, né?",
+"",
+"Il fait beau aujourd’hui, hein ?",
+"Que tempo bom hoje, né?"
+],
+[
+"Tu as passé un bon week-end ?",
+"Teve um bom fim de semana?",
+"",
+"Salut ! Tu as passé un bon week-end ?",
+"Oi! Teve um bom fim de semana?"
+],
+[
+"Pas mal, et toi ?",
+"Nada mal, e você?",
+"",
+"Pas mal, et toi ? Quoi de neuf ?",
+"Nada mal, e você? Novidades?"
+],
+[
+"Quoi de neuf ?",
+"Quais as novidades?",
+"",
+"Alors, quoi de neuf ?",
+"E aí, quais as novidades?"
+],
+[
+"Tu fais quoi dans la vie ?",
+"O que você faz da vida?",
+"",
+"Et toi, tu fais quoi dans la vie ?",
+"E você, o que faz da vida?"
+],
+[
+"Tu viens d’où ?",
+"De onde você é?",
+"",
+"Tu viens d’où, à la base ?",
+"De onde você é, originalmente?"
+],
+[
+"Ça fait longtemps !",
+"Quanto tempo!",
+"",
+"Ça fait longtemps ! Tu vas bien ?",
+"Quanto tempo! Você está bem?"
+],
+[
+"Tu as des projets pour le week-end ?",
+"Tem planos para o fim de semana?",
+"",
+"Tu as des projets pour le week-end ?",
+"Tem algum plano para o fim de semana?"
+],
+[
+"Ravi de te rencontrer.",
+"Prazer em te conhecer.",
+"",
+"Ravi de te rencontrer, moi c’est Lucas.",
+"Prazer, eu sou o Lucas."
+],
+[
+"Allez, à la prochaine !",
+"Bom, até a próxima!",
+"",
+"Je dois y aller, allez, à la prochaine !",
+"Tenho que ir, bom, até a próxima!"
+]
+]
 }
 ]
 }

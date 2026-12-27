@@ -2478,6 +2478,181 @@
 "Estudo na biblioteca até tarde."
 ]
 ]
+},
+{
+"id": "x24",
+"level": "B1",
+"name": "Trocas, devoluções e reclamações",
+"words": [
+[
+"Quería devolver esto.",
+"Queria devolver isto.",
+"",
+"Quería devolver esta chaqueta, no me queda bien.",
+"Queria devolver esta jaqueta, não serviu."
+],
+[
+"el reembolso",
+"o reembolso",
+"",
+"¿Me pueden hacer el reembolso?",
+"Podem me reembolsar?"
+],
+[
+"cambiar por",
+"trocar por",
+"",
+"¿Lo puedo cambiar por otra talla?",
+"Posso trocar por outro tamanho?"
+],
+[
+"el tique",
+"a nota, o cupom",
+"",
+"¿Tiene el tique de compra?",
+"O senhor tem a nota?"
+],
+[
+"el vale",
+"o vale-compra",
+"",
+"Solo le podemos dar un vale.",
+"Só podemos te dar um vale."
+],
+[
+"estar defectuoso",
+"estar com defeito",
+"",
+"El cargador está defectuoso.",
+"O carregador está com defeito."
+],
+[
+"No funciona.",
+"Não funciona.",
+"",
+"Lo compré ayer y no funciona.",
+"Comprei ontem e não funciona."
+],
+[
+"Me han cobrado de más.",
+"Me cobraram a mais.",
+"",
+"Creo que me han cobrado de más.",
+"Acho que me cobraram a mais."
+],
+[
+"la hoja de reclamaciones",
+"o livro de reclamações",
+"",
+"¿Me da la hoja de reclamaciones?",
+"Pode me dar o livro de reclamações?"
+],
+[
+"hablar con el encargado",
+"falar com o gerente",
+"",
+"¿Puedo hablar con el encargado?",
+"Posso falar com o gerente?"
+],
+[
+"la garantía",
+"a garantia",
+"",
+"Todavía está en garantía.",
+"Ainda está na garantia."
+],
+[
+"estar agotado",
+"estar esgotado",
+"",
+"Ese modelo está agotado.",
+"Esse modelo está esgotado."
+],
+[
+"las rebajas",
+"a liquidação",
+"",
+"Las rebajas empiezan en enero.",
+"A liquidação começa em janeiro."
+]
+]
+},
+{
+"id": "x25",
+"level": "A2",
+"name": "Conversa fiada",
+"words": [
+[
+"¡Qué buen día hace!",
+"Que dia bonito!",
+"",
+"¡Qué buen día hace hoy!",
+"Que dia bonito hoje!"
+],
+[
+"¿Qué tal el finde?",
+"Como foi o fim de semana?",
+"",
+"¡Hola! ¿Qué tal el finde?",
+"Oi! Como foi o fim de semana?"
+],
+[
+"Bien, ¿y el tuyo?",
+"Bem, e o seu?",
+"",
+"Bien, tranquilo. ¿Y el tuyo?",
+"Bem, tranquilo. E o seu?"
+],
+[
+"¿Qué hay de nuevo?",
+"Quais as novidades?",
+"",
+"Bueno, ¿qué hay de nuevo?",
+"Bom, quais as novidades?"
+],
+[
+"¿A qué te dedicas?",
+"O que você faz da vida?",
+"",
+"Oye, ¿y tú a qué te dedicas?",
+"E você, o que faz da vida?"
+],
+[
+"¿De dónde eres?",
+"De onde você é?",
+"",
+"¿Y de dónde eres?",
+"E de onde você é?"
+],
+[
+"¡Cuánto tiempo!",
+"Quanto tempo!",
+"",
+"¡Cuánto tiempo sin verte!",
+"Quanto tempo sem te ver!"
+],
+[
+"¿Tienes planes para el finde?",
+"Tem planos para o fim de semana?",
+"",
+"¿Tienes planes para el finde?",
+"Tem algum plano para o fim de semana?"
+],
+[
+"Encantado de conocerte.",
+"Prazer em te conhecer.",
+"",
+"Encantado de conocerte, soy Lucas.",
+"Prazer em te conhecer, sou o Lucas."
+],
+[
+"¡Hasta la próxima!",
+"Até a próxima!",
+"",
+"Me tengo que ir, ¡hasta la próxima!",
+"Tenho que ir, até a próxima!"
+]
+]
 }
 ]
 }

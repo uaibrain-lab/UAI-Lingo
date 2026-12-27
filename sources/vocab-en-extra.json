@@ -2779,6 +2779,202 @@
 "A biblioteca fica do outro lado do campus."
 ]
 ]
+},
+{
+"id": "x24",
+"level": "B1",
+"name": "Trocas, devoluções e reclamações",
+"words": [
+[
+"I’d like to return this.",
+"Queria devolver isto.",
+"",
+"I’d like to return this jacket, it doesn’t fit.",
+"Queria devolver esta jaqueta, não serviu."
+],
+[
+"refund",
+"reembolso",
+"",
+"Can I get a refund?",
+"Posso ter o reembolso?"
+],
+[
+"exchange it for",
+"trocar por",
+"",
+"Can I exchange it for a bigger size?",
+"Posso trocar por um tamanho maior?"
+],
+[
+"the receipt",
+"o recibo, a nota",
+"",
+"Do you have the receipt?",
+"Você tem o recibo?"
+],
+[
+"store credit",
+"crédito na loja",
+"",
+"We can only offer store credit.",
+"Só podemos oferecer crédito na loja."
+],
+[
+"faulty",
+"com defeito",
+"",
+"The charger is faulty.",
+"O carregador está com defeito."
+],
+[
+"It doesn’t work.",
+"Não funciona.",
+"",
+"I bought it yesterday and it doesn’t work.",
+"Comprei ontem e não funciona."
+],
+[
+"I was overcharged.",
+"Me cobraram a mais.",
+"",
+"I think I was overcharged.",
+"Acho que me cobraram a mais."
+],
+[
+"make a complaint",
+"fazer uma reclamação",
+"",
+"I’d like to make a complaint.",
+"Queria fazer uma reclamação."
+],
+[
+"speak to the manager",
+"falar com o gerente",
+"",
+"Could I speak to the manager, please?",
+"Posso falar com o gerente, por favor?"
+],
+[
+"warranty",
+"garantia",
+"",
+"It’s still under warranty.",
+"Ainda está na garantia."
+],
+[
+"return policy",
+"política de devolução",
+"",
+"What’s your return policy?",
+"Qual é a política de devolução de vocês?"
+],
+[
+"out of stock",
+"em falta, esgotado",
+"",
+"That model is out of stock.",
+"Esse modelo está em falta."
+],
+[
+"on sale",
+"em promoção",
+"",
+"These shoes are on sale.",
+"Esses sapatos estão em promoção."
+]
+]
+},
+{
+"id": "x25",
+"level": "A2",
+"name": "Conversa fiada (small talk)",
+"words": [
+[
+"Lovely weather, isn’t it?",
+"Que tempo bom, né?",
+"",
+"Lovely weather today, isn’t it?",
+"Que tempo bom hoje, né?"
+],
+[
+"How was your weekend?",
+"Como foi seu fim de semana?",
+"",
+"Hey! How was your weekend?",
+"Oi! Como foi seu fim de semana?"
+],
+[
+"Not bad, thanks.",
+"Nada mal, obrigado.",
+"",
+"Not bad, thanks. And yours?",
+"Nada mal, obrigado. E o seu?"
+],
+[
+"Busy week?",
+"Semana corrida?",
+"",
+"Busy week so far?",
+"Semana corrida até agora?"
+],
+[
+"What do you do?",
+"O que você faz da vida?",
+"",
+"So, what do you do?",
+"E aí, o que você faz da vida?"
+],
+[
+"Where are you from originally?",
+"De onde você é?",
+"",
+"Where are you from originally?",
+"De onde você é, originalmente?"
+],
+[
+"Have you been here before?",
+"Você já veio aqui antes?",
+"",
+"Have you been to this café before?",
+"Você já veio a este café antes?"
+],
+[
+"It’s been ages!",
+"Quanto tempo!",
+"",
+"Wow, it’s been ages!",
+"Nossa, quanto tempo!"
+],
+[
+"Long time no see!",
+"Há quanto tempo!",
+"",
+"Long time no see! How are you?",
+"Quanto tempo! Como você está?"
+],
+[
+"Any plans for the weekend?",
+"Planos para o fim de semana?",
+"",
+"Any plans for the weekend?",
+"Algum plano para o fim de semana?"
+],
+[
+"Nice to meet you.",
+"Prazer em te conhecer.",
+"",
+"Nice to meet you, I’m Lucas.",
+"Prazer, sou o Lucas."
+],
+[
+"Catch you later!",
+"Até mais!",
+"",
+"Gotta go, catch you later!",
+"Tenho que ir, até mais!"
+]
+]
 }
 ]
 }
