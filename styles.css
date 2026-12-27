@@ -947,3 +947,8 @@ html:has(.run-wrap){scroll-padding-bottom:132px}
 .load-error-card h1{font-size:22px;line-height:1.25}
 .load-error-card p{color:var(--muted);font-size:14px;line-height:1.55}
 .load-error-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:6px}
+/* UI/UX r12: faixa "sem conexão" em uma linha no celular, sem cobrir o topo do app */
+body.is-offline .topbar{margin-top:calc(26px + env(safe-area-inset-top))}
+@media(max-width:600px){body.is-offline::before{content:'Sem internet · seu progresso fica salvo aqui';white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+body.is-offline .run-wrap,body.is-offline .study-page{padding-top:calc(26px + env(safe-area-inset-top))}
+body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px + env(safe-area-inset-top))}

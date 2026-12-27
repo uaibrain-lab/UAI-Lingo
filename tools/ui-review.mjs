@@ -257,7 +257,8 @@ async function runDevice(device){
    if(!sw.controlled){await page.reload({waitUntil:'domcontentloaded'});await page.waitForTimeout(800);}
    await context.setOffline(true);
    try{await page.reload({waitUntil:'domcontentloaded',timeout:15000});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000});report.pwa.offlineReload='ok';await audit(page,'17-offline-inicio',device);
-    await go(page,'aprender');await audit(page,'18-offline-aprender',device);}
+    await go(page,'aprender');await audit(page,'18-offline-aprender',device);
+    await go(page,'inicio');if(await click(page,'[data-action="start-lesson"]')&&await click(page,'[data-action="theory-to-practice"]')){await audit(page,'19-offline-exercicio',device);await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}}
    catch(e){report.pwa.offlineReload='falhou: '+e.message.slice(0,200);await page.screenshot({path:path.join(OUT,`${device.name}--17-offline-falha.png`)}).catch(()=>{});}
    await context.setOffline(false);
   }

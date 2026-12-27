@@ -1802,7 +1802,7 @@ document.addEventListener('toggle',event=>{const id=event.target?.dataset?.setti
 window.addEventListener('beforeunload',()=>{cleanupSpeech();localTutor.close();});
 document.body?.classList?.toggle('is-offline',navigator.onLine===false);
 window.addEventListener('online',()=>{document.body?.classList?.remove('is-offline');void resumeAccountSession();autoSync.schedule('resume');refreshCloudStatus();notify('Conexão restabelecida.');});
-window.addEventListener('offline',()=>{document.body?.classList?.add('is-offline');autoSync.pause();refreshCloudStatus();notify('Você está offline. O que já foi baixado continua funcionando e o progresso fica salvo neste aparelho.');});
+window.addEventListener('offline',()=>{document.body?.classList?.add('is-offline');autoSync.pause();refreshCloudStatus();notify('Sem internet. O que já foi baixado continua funcionando.');});
 window.addEventListener('focus',()=>{void resumeAccountSession();autoSync.schedule('resume');refreshCloudStatus();});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')autoSync.pause();else{void resumeAccountSession();autoSync.schedule('resume');refreshCloudStatus();}});
 
