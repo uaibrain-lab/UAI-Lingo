@@ -379,6 +379,9 @@ async function runDevice(device){
    }
   }
   for(const [route,label] of [['praticar','13-praticar'],['progresso','13b-progresso'],['ajustes','14-ajustes'],['cursos','15-idiomas'],['plano','16-plano']]){await go(page,route);await audit(page,label,device);}
+  if(device.name==='360-escuro'||device.name==='notebook-1366'){// Plano salvo em ter, qui e sáb: o calendário mostra só esses dias.
+   await page.selectOption('#plan-days','3b').catch(()=>{});if(await click(page,'[data-action="plan-save"]')){await page.waitForTimeout(400);await audit(page,'16b-plano-calendario',device);
+    report.planDays=report.planDays||{};report.planDays[device.name]=await page.evaluate(()=>[...document.querySelectorAll('.study-plan-day > div > strong')].slice(0,6).map(t=>t.textContent.trim()));}}
   if(device.name==='360-escuro'){
    // PWA: manifesto, instalabilidade e recarga sem internet.
    const cdp=await context.newCDPSession(page);
@@ -431,6 +434,7 @@ lines.push('','## Teclado (computador)',...(report.tabStops||[]).map((t,i)=>`- T
 lines.push('','## Segunda tentativa da lição',`- ${report.lessonPassed||'não concluída'} ${JSON.stringify(report.passDebug||{})}`);
 lines.push('','## Desempenho (primeira tela)',...(report.perf||[]).map(p=>`- ${p.device}: 1ª visita ${p.firstViewMs} ms, ${p.requests} pedidos, ${p.kb} KB · 2ª visita ${p.repeatViewMs} ms`));
 lines.push('','## Revisão espaçada (+5 dias)',report.review?`- botão: ${(report.review.button||'nenhum').trim()} · primeira questão: ${report.review.kind||'-'} · concluída: ${report.review.finished?'sim':'não'}`:'- não rodou');
+lines.push('','## Plano ter, qui e sáb',`- ${JSON.stringify(report.planDays||{})}`);
 lines.push('','## Botão Voltar do celular',...(report.back||[]).map(b=>`- ${b.label}: página ${b.current||'-'} · teoria ${b.theory?'aberta':'fechada'} · exercício ${b.run?'aberto':'fechado'} · confirmação ${b.confirm?'sim':'não'} · no app ${b.inApp?'sim':'NÃO'}`));
 lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
 lines.push('','## Sem internet, nível não baixado',`- ${JSON.stringify(report.offlineLevel||{})}`);
