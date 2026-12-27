@@ -1026,3 +1026,7 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 @media(max-width:640px){.speaking-actions{position:static;background:none;padding:12px 0 0}}
 /* r49: botão de confirmar ação destrutiva com contraste AA (branco sobre #c94b67 ficava no limite). */
 .btn.danger{background:#b8405c;border-color:#b8405c}
+/* r53: grupos de Ajustes fechados sem espaço vazio embaixo do título. */
+.settings-group:not([open]){gap:0}
+.settings-group:not([open])::details-content{display:none}
+.settings-body .btn+p,.settings-body .btn+.muted{margin-top:8px}
