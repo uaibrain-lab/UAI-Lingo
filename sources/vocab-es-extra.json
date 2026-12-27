@@ -6720,6 +6720,97 @@
 "Esta casa está vazia."
 ]
 ]
+},
+{
+"id": "x72",
+"level": "B1",
+"name": "Me lo, te lo, se lo",
+"words": [
+[
+"Me lo das.",
+"Você me dá isso.",
+"",
+"¿Me lo das, por favor?",
+"Me dá isso, por favor?"
+],
+[
+"Te lo digo.",
+"Te digo (isso).",
+"",
+"Te lo digo en serio.",
+"Estou te falando sério."
+],
+[
+"Se lo dije.",
+"Eu disse a ele/ela. (le + lo = se lo)",
+"",
+"Ya se lo dije a Marta.",
+"Já disse isso para a Marta."
+],
+[
+"Se la mandé.",
+"Mandei para ele/ela (a carta).",
+"",
+"¿La foto? Se la mandé ayer.",
+"A foto? Mandei para ela ontem."
+],
+[
+"Dámelo.",
+"Me dá.",
+"",
+"Dámelo, que yo lo llevo.",
+"Me dá, que eu levo."
+],
+[
+"Díselo.",
+"Diz para ele/ela.",
+"",
+"Díselo tú, yo no me atrevo.",
+"Fala você para ele, eu não tenho coragem."
+],
+[
+"No se lo digas.",
+"Não conta para ele/ela.",
+"",
+"No se lo digas a nadie.",
+"Não conta para ninguém."
+],
+[
+"Te lo prometo.",
+"Te prometo.",
+"",
+"Llego a tiempo, te lo prometo.",
+"Chego na hora, te prometo."
+],
+[
+"Me lo creo.",
+"Acredito.",
+"",
+"¿Que ha aprobado? No me lo creo.",
+"Ele passou? Não acredito."
+],
+[
+"Ya me lo imaginaba.",
+"Eu já imaginava.",
+"",
+"¿Cancelado? Ya me lo imaginaba.",
+"Cancelado? Eu já imaginava."
+],
+[
+"Se me olvidó.",
+"Esqueci.",
+"",
+"Perdona, se me olvidó llamarte.",
+"Desculpa, esqueci de te ligar."
+],
+[
+"Se me cayó.",
+"Caiu (da minha mão).",
+"",
+"Se me cayó el móvil al agua.",
+"Meu celular caiu na água."
+]
+]
 }
 ]
 }
