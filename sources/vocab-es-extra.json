@@ -6090,6 +6090,188 @@
 "Você cuida do meu cachorro no fim de semana?"
 ]
 ]
+},
+{
+"id": "x65",
+"level": "A2",
+"name": "Aniversários e datas comemorativas",
+"words": [
+[
+"¡Feliz cumpleaños!",
+"Feliz aniversário!",
+"",
+"¡Feliz cumpleaños! ¿Cuántos cumples?",
+"Feliz aniversário! Quantos anos você faz?"
+],
+[
+"¡Feliz Navidad!",
+"Feliz Natal!",
+"",
+"¡Feliz Navidad y próspero año nuevo!",
+"Feliz Natal e próspero ano-novo!"
+],
+[
+"¡Enhorabuena!",
+"Parabéns! (por uma conquista)",
+"",
+"¡Enhorabuena por el trabajo nuevo!",
+"Parabéns pelo emprego novo!"
+],
+[
+"¡Felicidades!",
+"Felicidades! Parabéns!",
+"",
+"¡Felicidades, guapa!",
+"Parabéns, querida!"
+],
+[
+"el cumple",
+"o aniversário (informal)",
+"",
+"El sábado es mi cumple.",
+"Sábado é meu aniversário."
+],
+[
+"soplar las velas",
+"assoprar as velas",
+"",
+"¡Pide un deseo y sopla las velas!",
+"Faz um pedido e assopra as velas!"
+],
+[
+"envolver un regalo",
+"embrulhar um presente",
+"",
+"¿Me lo puede envolver para regalo?",
+"Pode embrulhar para presente?"
+],
+[
+"Nochevieja",
+"a véspera de Ano-Novo",
+"",
+"En Nochevieja se toman doce uvas.",
+"No réveillon se comem doze uvas."
+],
+[
+"los Reyes Magos",
+"os Reis Magos (6 de janeiro)",
+"",
+"Los niños esperan a los Reyes Magos.",
+"As crianças esperam os Reis Magos."
+],
+[
+"la boda",
+"o casamento",
+"",
+"Vamos a una boda en junio.",
+"Vamos a um casamento em junho."
+],
+[
+"el aniversario",
+"o aniversário de casamento ou namoro",
+"",
+"Hoy es nuestro aniversario.",
+"Hoje é nosso aniversário de casamento."
+],
+[
+"¡Salud!",
+"Saúde! (no brinde)",
+"",
+"¡Salud, por los novios!",
+"Saúde, aos noivos!"
+]
+]
+},
+{
+"id": "x66",
+"level": "B1",
+"name": "Arte e museus",
+"words": [
+[
+"la exposición",
+"a exposição",
+"",
+"Hay una exposición nueva en el Prado.",
+"Tem uma exposição nova no Prado."
+],
+[
+"el cuadro",
+"o quadro",
+"",
+"Este cuadro es de Velázquez.",
+"Este quadro é do Velázquez."
+],
+[
+"la escultura",
+"a escultura",
+"",
+"La escultura es de bronce.",
+"A escultura é de bronze."
+],
+[
+"la galería",
+"a galeria",
+"",
+"Hay una galería en esta calle.",
+"Tem uma galeria nesta rua."
+],
+[
+"la audioguía",
+"o audioguia",
+"",
+"¿Quiere audioguía?",
+"Quer audioguia?"
+],
+[
+"la entrada es gratuita",
+"a entrada é gratuita",
+"",
+"La entrada es gratuita los domingos por la tarde.",
+"A entrada é gratuita aos domingos à tarde."
+],
+[
+"prohibido usar flash",
+"proibido usar flash",
+"",
+"Fotos sí, pero prohibido usar flash.",
+"Foto pode, mas é proibido usar flash."
+],
+[
+"la obra maestra",
+"a obra-prima",
+"",
+"Las Meninas es su obra maestra.",
+"As Meninas é a obra-prima dele."
+],
+[
+"abstracto",
+"abstrato",
+"",
+"No entiendo el arte abstracto.",
+"Não entendo arte abstrata."
+],
+[
+"el arte urbano",
+"a arte de rua",
+"",
+"El arte urbano de Lavapiés es increíble.",
+"A arte de rua de Lavapiés é incrível."
+],
+[
+"No es lo mío.",
+"Não é a minha praia.",
+"",
+"¿La ópera? No es lo mío.",
+"Ópera? Não é a minha praia."
+],
+[
+"emocionante",
+"comovente, emocionante",
+"",
+"El final fue muy emocionante.",
+"O final foi muito emocionante."
+]
+]
 }
 ]
 }

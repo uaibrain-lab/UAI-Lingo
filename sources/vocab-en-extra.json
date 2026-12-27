@@ -4396,6 +4396,188 @@
 "O ministro renunciou."
 ]
 ]
+},
+{
+"id": "x43",
+"level": "A2",
+"name": "Aniversários e datas comemorativas",
+"words": [
+[
+"Happy birthday!",
+"Feliz aniversário!",
+"",
+"Happy birthday! How old are you now?",
+"Feliz aniversário! Quantos anos você faz?"
+],
+[
+"Merry Christmas!",
+"Feliz Natal!",
+"",
+"Merry Christmas and a happy New Year!",
+"Feliz Natal e um feliz Ano-Novo!"
+],
+[
+"Congratulations!",
+"Parabéns! (por uma conquista)",
+"",
+"Congratulations on your new job!",
+"Parabéns pelo emprego novo!"
+],
+[
+"throw a party",
+"dar uma festa",
+"",
+"We’re throwing a party for her.",
+"A gente vai dar uma festa para ela."
+],
+[
+"a surprise party",
+"uma festa surpresa",
+"",
+"Don’t tell him, it’s a surprise party.",
+"Não conta para ele, é festa surpresa."
+],
+[
+"blow out the candles",
+"assoprar as velas",
+"",
+"Make a wish and blow out the candles!",
+"Faz um pedido e assopra as velas!"
+],
+[
+"wrap a present",
+"embrulhar um presente",
+"",
+"I still need to wrap the present.",
+"Ainda preciso embrulhar o presente."
+],
+[
+"Thanksgiving",
+"Dia de Ação de Graças (EUA)",
+"",
+"We have turkey on Thanksgiving.",
+"A gente come peru no Dia de Ação de Graças."
+],
+[
+"New Year’s Eve",
+"véspera de Ano-Novo",
+"",
+"What are you doing on New Year’s Eve?",
+"O que você vai fazer no réveillon?"
+],
+[
+"a wedding",
+"um casamento",
+"",
+"We’re going to a wedding in June.",
+"Vamos a um casamento em junho."
+],
+[
+"an anniversary",
+"um aniversário de casamento ou de namoro",
+"",
+"It’s our tenth anniversary.",
+"É nosso aniversário de dez anos juntos."
+],
+[
+"Cheers!",
+"Saúde! (no brinde)",
+"",
+"Cheers, to the happy couple!",
+"Saúde, aos noivos!"
+]
+]
+},
+{
+"id": "x44",
+"level": "B1",
+"name": "Arte e museus",
+"words": [
+[
+"an exhibition",
+"uma exposição",
+"",
+"There’s a new exhibition at the museum.",
+"Tem uma exposição nova no museu."
+],
+[
+"a painting",
+"uma pintura, um quadro",
+"",
+"This painting is by Monet.",
+"Este quadro é do Monet."
+],
+[
+"a sculpture",
+"uma escultura",
+"",
+"The sculpture is made of bronze.",
+"A escultura é de bronze."
+],
+[
+"the gallery",
+"a galeria",
+"",
+"Let’s check out the gallery downtown.",
+"Vamos ver a galeria no centro."
+],
+[
+"an audio guide",
+"um audioguia",
+"",
+"Do you want an audio guide?",
+"Quer um audioguia?"
+],
+[
+"admission is free",
+"a entrada é gratuita",
+"",
+"Admission is free on Sundays.",
+"A entrada é gratuita aos domingos."
+],
+[
+"No flash photography.",
+"Proibido foto com flash.",
+"",
+"Sorry, no flash photography.",
+"Desculpe, não pode foto com flash."
+],
+[
+"a masterpiece",
+"uma obra-prima",
+"",
+"It’s considered his masterpiece.",
+"É considerada a obra-prima dele."
+],
+[
+"abstract",
+"abstrato",
+"",
+"I don’t really get abstract art.",
+"Não entendo muito arte abstrata."
+],
+[
+"street art",
+"arte de rua",
+"",
+"The street art here is amazing.",
+"A arte de rua aqui é incrível."
+],
+[
+"It’s not my thing.",
+"Não é a minha praia.",
+"",
+"Opera? Honestly, it’s not my thing.",
+"Ópera? Sinceramente, não é a minha praia."
+],
+[
+"moving",
+"comovente",
+"",
+"The ending was really moving.",
+"O final foi bem comovente."
+]
+]
 }
 ]
 }
