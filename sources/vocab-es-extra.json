@@ -5019,6 +5019,188 @@
 "Vamos manter contato!"
 ]
 ]
+},
+{
+"id": "x53",
+"level": "B1",
+"name": "Carro e trânsito",
+"words": [
+[
+"alquilar un coche",
+"alugar um carro",
+"",
+"Alquilamos un coche en el aeropuerto.",
+"Alugamos um carro no aeroporto."
+],
+[
+"el carné de conducir",
+"a carteira de motorista",
+"",
+"Me saqué el carné el año pasado.",
+"Tirei a carteira no ano passado."
+],
+[
+"el atasco",
+"o engarrafamento",
+"",
+"Hay un atasco tremendo en la M-30.",
+"Tem um engarrafamento enorme na M-30."
+],
+[
+"la hora punta",
+"o horário de pico",
+"",
+"Evita el metro en hora punta.",
+"Evita o metrô no horário de pico."
+],
+[
+"la gasolinera",
+"o posto de gasolina",
+"",
+"Paramos en la próxima gasolinera.",
+"Paramos no próximo posto."
+],
+[
+"llenar el depósito",
+"encher o tanque",
+"",
+"Tengo que llenar el depósito.",
+"Preciso encher o tanque."
+],
+[
+"pinchar",
+"furar o pneu",
+"",
+"Pinchamos en la autopista.",
+"Furou o pneu na autoestrada."
+],
+[
+"la multa",
+"a multa",
+"",
+"Me pusieron una multa por exceso de velocidad.",
+"Me deram uma multa por excesso de velocidade."
+],
+[
+"aparcar",
+"estacionar",
+"",
+"Es imposible aparcar en el centro.",
+"É impossível estacionar no centro."
+],
+[
+"el peaje",
+"o pedágio",
+"",
+"La autopista tiene peaje.",
+"A autoestrada tem pedágio."
+],
+[
+"coger la salida",
+"pegar a saída",
+"",
+"Coge la próxima salida.",
+"Pega a próxima saída."
+],
+[
+"acercar a alguien",
+"dar uma carona a alguém",
+"",
+"¿Me acercas a la estación?",
+"Você me dá uma carona até a estação?"
+]
+]
+},
+{
+"id": "x54",
+"level": "B2",
+"name": "Economia e finanças",
+"words": [
+[
+"la inflación",
+"a inflação",
+"",
+"La inflación se come los sueldos.",
+"A inflação come os salários."
+],
+[
+"los tipos de interés",
+"as taxas de juros",
+"",
+"El BCE ha subido los tipos de interés.",
+"O BCE subiu os juros."
+],
+[
+"la recesión",
+"a recessão",
+"",
+"Se teme una recesión.",
+"Teme-se uma recessão."
+],
+[
+"el coste de la vida",
+"o custo de vida",
+"",
+"El coste de la vida no para de subir.",
+"O custo de vida não para de subir."
+],
+[
+"la hipoteca",
+"o financiamento imobiliário",
+"",
+"Pagan una hipoteca a treinta años.",
+"Pagam um financiamento de trinta anos."
+],
+[
+"la declaración de la renta",
+"a declaração do imposto de renda",
+"",
+"Ya he hecho la declaración de la renta.",
+"Já fiz a declaração do imposto de renda."
+],
+[
+"el presupuesto",
+"o orçamento",
+"",
+"Vamos justos de presupuesto.",
+"Estamos com orçamento apertado."
+],
+[
+"invertir en",
+"investir em",
+"",
+"Invierte en fondos indexados.",
+"Ela investe em fundos de índice."
+],
+[
+"la Bolsa",
+"a bolsa de valores",
+"",
+"La Bolsa se ha desplomado.",
+"A bolsa despencou."
+],
+[
+"llegar a fin de mes",
+"chegar ao fim do mês (com dinheiro)",
+"",
+"Con este sueldo no llego a fin de mes.",
+"Com este salário não chego ao fim do mês."
+],
+[
+"el mileurista",
+"quem ganha uns mil euros",
+"",
+"Es la generación de los mileuristas.",
+"É a geração que ganha mil euros."
+],
+[
+"la subida de sueldo",
+"o aumento de salário",
+"",
+"Le he pedido una subida de sueldo.",
+"Pedi aumento ao chefe."
+]
+]
 }
 ]
 }

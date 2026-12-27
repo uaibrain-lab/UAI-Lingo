@@ -3297,6 +3297,167 @@
 "Ela é uma amiga próxima da escola."
 ]
 ]
+},
+{
+"id": "x30",
+"level": "B1",
+"name": "Carro e trânsito",
+"words": [
+[
+"rent a car",
+"alugar um carro",
+"",
+"We rented a car at the airport.",
+"A gente alugou um carro no aeroporto."
+],
+[
+"driver’s license",
+"carteira de motorista",
+"",
+"Can I drive with a Brazilian driver’s license?",
+"Posso dirigir com carteira de motorista brasileira?"
+],
+[
+"traffic jam",
+"engarrafamento",
+"",
+"We got stuck in a traffic jam.",
+"A gente ficou preso no engarrafamento."
+],
+[
+"fill up",
+"encher o tanque",
+"",
+"I need to fill up before the trip.",
+"Preciso encher o tanque antes da viagem."
+],
+[
+"a flat tire",
+"um pneu furado",
+"",
+"We got a flat tire on the way.",
+"Furou um pneu no caminho."
+],
+[
+"speeding ticket",
+"multa por excesso de velocidade",
+"",
+"I got a speeding ticket.",
+"Levei uma multa por excesso de velocidade."
+],
+[
+"parking lot",
+"estacionamento",
+"",
+"The parking lot is full.",
+"O estacionamento está lotado."
+],
+[
+"pull over",
+"encostar o carro",
+"",
+"The cop told me to pull over.",
+"O policial mandou eu encostar."
+],
+[
+"take the exit",
+"pegar a saída",
+"",
+"Take the next exit.",
+"Pega a próxima saída."
+],
+[
+"give someone a ride",
+"dar carona a alguém",
+"",
+"Can you give me a ride home?",
+"Você me dá carona até em casa?"
+]
+]
+},
+{
+"id": "x31",
+"level": "B2",
+"name": "Economia e finanças",
+"words": [
+[
+"inflation",
+"inflação",
+"",
+"Inflation is eating into our savings.",
+"A inflação está comendo nossas economias."
+],
+[
+"interest rates",
+"taxas de juros",
+"",
+"The central bank raised interest rates.",
+"O banco central subiu os juros."
+],
+[
+"a recession",
+"uma recessão",
+"",
+"Economists fear a recession.",
+"Os economistas temem uma recessão."
+],
+[
+"the cost of living",
+"o custo de vida",
+"",
+"The cost of living has gone up.",
+"O custo de vida subiu."
+],
+[
+"a mortgage",
+"um financiamento imobiliário",
+"",
+"They took out a mortgage.",
+"Eles fizeram um financiamento."
+],
+[
+"taxes",
+"impostos",
+"",
+"I still have to file my taxes.",
+"Ainda tenho que declarar o imposto."
+],
+[
+"invest in",
+"investir em",
+"",
+"She invests in index funds.",
+"Ela investe em fundos de índice."
+],
+[
+"the stock market",
+"a bolsa de valores",
+"",
+"The stock market crashed.",
+"A bolsa despencou."
+],
+[
+"make ends meet",
+"fechar as contas no fim do mês",
+"",
+"It’s hard to make ends meet.",
+"É difícil fechar as contas."
+],
+[
+"a raise",
+"um aumento (de salário)",
+"",
+"I asked my boss for a raise.",
+"Pedi aumento ao meu chefe."
+],
+[
+"unemployment",
+"desemprego",
+"",
+"Unemployment fell last year.",
+"O desemprego caiu no ano passado."
+]
+]
 }
 ]
 }
