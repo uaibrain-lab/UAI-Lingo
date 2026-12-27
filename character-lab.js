@@ -100,7 +100,7 @@ function gridHTML(host,lang){
  return `<div class="page-heading"><div><span class="eyebrow">${lang==='ja'?'文字':'汉字'} CARACTERES</span><h1>${lang==='ja'?'Kana e kanji: aprenda desenhando':'Hanzi: aprenda desenhando'}</h1><p>${intro}</p></div><div class="heading-count"><strong>${st.learned}/${st.total}</strong><span>já vistos</span></div></div>
  <div class="chr-toolbar"><div class="chr-tabs" role="tablist" aria-label="Conjunto de caracteres">${tabsFor(lang).map(t=>`<button role="tab" aria-selected="${t.id===tab.id}" class="chr-tab ${t.id===tab.id?'active':''}" data-action="chr-tab" data-id="${t.id}">${esc(t.label)}</button>`).join('')}</div>
  <button class="btn primary" data-action="chr-train">✍ Treinar${st.due?` (${st.due} para revisar)`:''}</button>${totalDue?`<button class="btn secondary" data-action="chr-review">⏱ Revisar vencidos (${totalDue})</button>`:''}</div>
- <p class="chr-legend muted small">${[['bn','novo'],['b0','começando'],['b3','firmando'],['b5','dominado']].map(([c,l])=>`<span class="chr-key"><span class="chr-dot chr-${c}" aria-hidden="true"></span>${l}</span>`).join('')}<span class="chr-legend-note">Borda destacada = hora de revisar · ${st.mastered} dominado(s)</span></p>
+ <p class="chr-legend muted small">${[['bn','novo'],['b0','começando'],['b3','firmando'],['b5','dominado']].map(([c,l])=>`<span class="chr-key"><span class="chr-dot chr-${c}" aria-hidden="true"></span>${l}</span>`).join('')}<span class="chr-legend-note">Borda destacada = hora de revisar · ${st.mastered} ${st.mastered===1?'dominado':'dominados'}</span></p>
 <label class="chr-search"><span class="sr-only">Buscar caractere</span><input id="chr-search" type="search" inputmode="search" autocomplete="off" placeholder="Caractere, leitura ou significado" value="${esc(ui.q||'')}"></label>
  ${tab.kana?'':`<div class="chr-kinds" role="group" aria-label="Filtrar por tipo de origem">${['',...Object.keys(KIND_LABELS).filter(k=>tab.list.some(i=>i.k===k))].map(k=>`<button class="chr-chip ${ui.kind===k?'active':''}" aria-pressed="${ui.kind===k}" data-action="chr-kind" data-id="${k}">${k?esc(KIND_LABELS[k]):'Todos'}</button>`).join('')}</div>`}
  <div class="chr-grid ${tab.kana?'chr-kana':''}">${body}</div>`;
@@ -116,7 +116,7 @@ function detailHTML(host,lang,item){
   if(ui.mode==='view')return;
   const ok=mistakes<=3;grade(host,lang,item.c,ok,mistakes);
   const out=document.getElementById('chr-result');
-  if(out){out.hidden=false;out.textContent=mistakes===0?'✓ Perfeito! Sem nenhum erro.':ok?`✓ Bom! ${mistakes} erro(s). Repita para fixar.`:`Foram ${mistakes} erros. Veja os traços de novo e tente mais uma vez.`;}
+  if(out){out.hidden=false;out.textContent=mistakes===0?'✓ Perfeito! Sem nenhum erro.':ok?`✓ Bom! ${mistakes} ${mistakes===1?'erro':'erros'}. Repita para fixar.`:`Foram ${mistakes} erros. Veja os traços de novo e tente mais uma vez.`;}
  }};
  let origin;
  if(isKana(item)){
@@ -140,7 +140,7 @@ function detailHTML(host,lang,item){
   <div class="chr-writer-col"><div id="chr-writer" data-char="${esc(item.c)}" class="chr-writer" role="img" aria-label="Quadro para ${ui.mode==='view'?'ver':'desenhar'} o caractere ${esc(item.c)}"></div>
    <p class="chr-count muted small" id="chr-count" aria-live="polite"></p><p class="chr-result" id="chr-result" role="status" hidden></p>
    <div class="chr-modes" role="group" aria-label="Modo">${modes.map(([id,l])=>`<button class="btn ${ui.mode===id?'primary':'secondary'}" data-action="chr-mode" data-id="${id}">${l}</button>`).join('')}</div></div>
-  <div class="chr-info"><div class="chr-head"><span class="chr-big" lang="${LOCALE[lang]}">${esc(item.c)}</span><div><strong class="chr-reading">${esc(reading(item))}</strong>${item.m?`<div>${esc(item.m)}</div>`:''}<small class="muted">${r?`Caixa ${r.b} de 5 · ${r.n} tentativa(s)`:'Ainda não praticado'}</small></div></div>
+  <div class="chr-info"><div class="chr-head"><span class="chr-big" lang="${LOCALE[lang]}">${esc(item.c)}</span><div><strong class="chr-reading">${esc(reading(item))}</strong>${item.m?`<div>${esc(item.m)}</div>`:''}<small class="muted">${r?`Caixa ${r.b} de 5 · ${r.n} ${r.n===1?'tentativa':'tentativas'}`:'Ainda não praticado'}</small></div></div>
    <button class="btn secondary" data-action="chr-audio" data-id="${esc(item.c)}">♫ Ouvir</button>
    <h2 class="chr-h2">Origem do desenho</h2>${origin}</div>
  </div></div>`;
@@ -187,13 +187,13 @@ function startTrain(host,lang,review){
 }
 function trainHTML(host,lang){
  const t=ui.train,tab=tabOf(lang,t.tab);
- if(t.done)return `<div class="chr-train"><div class="chr-summary"><div class="finish-medal" aria-hidden="true">${t.bad===0?'🏅':'✍️'}</div><h1>Sessão concluída</h1><p>${t.ok} certo(s) · ${t.bad} para rever. Os caracteres errados voltam já na próxima sessão.</p><div class="chr-modes"><button class="btn primary" data-action="chr-train">Treinar mais</button><button class="btn secondary" data-action="chr-train-exit">Voltar aos caracteres</button></div></div></div>`;
+ if(t.done)return `<div class="chr-train"><div class="chr-summary"><div class="finish-medal" aria-hidden="true">${t.bad===0?'🏅':'✍️'}</div><h1>Sessão concluída</h1><p>${t.ok} ${t.ok===1?'certo':'certos'} · ${t.bad} para rever. Os caracteres errados voltam já na próxima sessão.</p><div class="chr-modes"><button class="btn primary" data-action="chr-train">Treinar mais</button><button class="btn secondary" data-action="chr-train-exit">Voltar aos caracteres</button></div></div></div>`;
  const ex=t.ex,item=ex.item,pct=Math.round(t.i/t.queue.length*100);
  const head=`<div class="chr-train-head"><button class="btn secondary" data-action="chr-train-exit" aria-label="Sair do treino">×</button><div class="run-meter" aria-hidden="true"><span style="width:${pct}%"></span></div><small>${t.i+1} de ${t.queue.length}</small></div>`;
  let body='';
  if(ex.type==='learn'||ex.type==='draw'){
   const learn=ex.type==='learn';
-  ui.want={c:item.c,mode:learn?'trace':'memory',onDone:mistakes=>{const ok=mistakes<=3;grade(host,lang,item.c,ok,mistakes);ok?t.ok++:t.bad++;t.answered={ok,mistakes};const out=document.getElementById('chr-train-next');if(out)out.hidden=false;const msg=document.getElementById('chr-result');if(msg){msg.hidden=false;msg.textContent=mistakes===0?'✓ Perfeito!':ok?`✓ Bom! ${mistakes} erro(s).`:`${mistakes} erros: vai voltar na próxima sessão.`;}}};
+  ui.want={c:item.c,mode:learn?'trace':'memory',onDone:mistakes=>{const ok=mistakes<=3;grade(host,lang,item.c,ok,mistakes);ok?t.ok++:t.bad++;t.answered={ok,mistakes};const out=document.getElementById('chr-train-next');if(out)out.hidden=false;const msg=document.getElementById('chr-result');if(msg){msg.hidden=false;msg.textContent=mistakes===0?'✓ Perfeito!':ok?`✓ Bom! ${mistakes} ${mistakes===1?'erro':'erros'}.`:`${mistakes} erros: vai voltar na próxima sessão.`;}}};
   const prompt=learn?`Novo: <strong lang="${LOCALE[lang]}">${esc(item.c)}</strong> · ${esc(reading(item))}${item.m?' · '+esc(item.m):''}`:`Desenhe de memória: <strong>${esc(reading(item))}</strong>${item.m?' · '+esc(item.m):''}`;
   const origin=learn?(isKana(item)?`<p class="muted small">Origem: veio do kanji <span lang="ja">${esc(item.from)}</span>.</p>`:`<p class="chr-story">${esc(item.s)}</p>`):'';
   body=`<h1 class="chr-train-title">${prompt}</h1>${origin}<div class="chr-writer-col"><div id="chr-writer" data-char="${esc(item.c)}" class="chr-writer" role="img" aria-label="Quadro de desenho"></div><p class="chr-count muted small" id="chr-count" aria-live="polite"></p><p class="chr-result" id="chr-result" role="status" hidden></p></div>
