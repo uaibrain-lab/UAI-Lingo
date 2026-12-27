@@ -62,6 +62,7 @@ let activeMilestoneLevel=null,milestoneAnswers=Array(7).fill(null);
 let activeFrenchBilanLevel=null,frenchBilanAnswers=Array(7).fill(null);
 let grammarId=null,grammarLevel='todos',grammarOnlyMistakes=false,grammarSelections={},grammarReturnLessonId=null;
 let cultureId=null,cultureLevel='todos',cultureKind='todos',cultureSelections={},cultureReturnLessonId=null;
+let enSounds=[],enSoundById=()=>null,enSoundKey=()=>'',enSoundId=null,enSoundChoice=null;
 let frListeningId=null,frSoundId=null,frSoundChoice=null,frMediaFilter='todos',frLibraryLevel='todos';
 let archiveKind='todos',archiveLevel='todos',archiveRegion='todos',archiveMode='todos',archiveDueOnly=false,activeArchiveId=null,archiveAnswers=[],archiveReviewIndices=null;
 const $=s=>document.querySelector(s);
@@ -113,7 +114,7 @@ async function loadOptional(pageName){
   else if(pageName==='cultura'&&hasSpanishGrammar())job=import('./spanish-culture.js').then(m=>{({frenchCultureModules,cultureById,cultureKey,gradeCulture,cultureAttempt}=m);cultureFor='es-pt-a1';});
   else if(pageName==='cultura'&&hasEnglishExtras())job=import('./english-culture.js').then(m=>{({frenchCultureModules,cultureById,cultureKey,gradeCulture,cultureAttempt}=m);cultureFor=course().id;});
   else if(pageName==='acervo'&&course().id==='fr-pt-a1')job=import('./francais-escuta.js').then(m=>{({frenchListening,frenchSounds,frenchListeningById,frenchSoundById,frenchStudyKey,frenchListeningPortfolioMarkdown}=m);});
-  else if(pageName==='acervo')job=import('./public-domain-library.js').then(m=>{archiveEntries=m.openArchive;archiveById=m.archiveById;gradeArchiveQuestions=m.gradeArchiveQuestions;ARCHIVE_TYPES=m.ARCHIVE_TYPES;});
+  else if(pageName==='acervo')job=Promise.all([import('./public-domain-library.js'),import('./english-sons.js')]).then(([m,sn])=>{archiveEntries=m.openArchive;archiveById=m.archiveById;gradeArchiveQuestions=m.gradeArchiveQuestions;ARCHIVE_TYPES=m.ARCHIVE_TYPES;enSounds=sn.englishSounds;enSoundById=sn.englishSoundById;enSoundKey=sn.englishSoundKey;});
   else if(pageName==='praticar'&&course().id==='fr-pt-a1')job=import('./francais-bilans.js').then(async m=>{
    ({getFrenchBilan,frenchBilanKey,gradeFrenchBilan,frenchBilanHistory,frenchBilanProgress,frenchBilanPortfolio,frenchCountWords}=m);
    frenchBilans=await m.loadFrenchBilans();
@@ -761,6 +762,20 @@ function renderArchive(){
  if(hasFrenchAteliers())return renderFrenchArchive();
  if(!hasEnglishExtras())return `<section class="white-panel"><h1>Acervo complementar de inglês</h1><p>Os materiais deste acervo são específicos de inglês. Escolha o curso de inglês para acessá-los.</p>${btn('nav','Ver idiomas','btn primary','data-route="cursos"')}</section>`;
  const saved=state.writing||{};
+ if(enSoundId){const e=enSoundById(enSoundId);if(!e){enSoundId=null;return renderArchive();}
+  const stored=saved[enSoundKey(e.id,'answer')];const answered=stored!==undefined&&Number.isInteger(Number(stored))&&Number(stored)>=0&&Number(stored)<=3;
+  const chosen=answered?Number(stored):enSoundChoice;
+  return `<div class="page-heading"><div><span class="eyebrow">OFICINA DE SONS · ${esc(e.level)}</span><h1>${esc(e.topic)}</h1></div></div>
+  <section class="white-panel archive-detail">${btn('en-sound-back','← Voltar ao acervo','btn secondary')}
+  <h2>1. Observe e escute</h2><p>${esc(e.content)}</p>
+  <div class="archive-actions">${btn('en-sound-hear','♫ Ouvir exemplo A','btn secondary','data-which="a"')}${btn('en-sound-hear','♫ Ouvir exemplo B','btn secondary','data-which="b"')}</div>
+  <p class="muted small" lang="en">A: ${esc(e.exampleA)} · B: ${esc(e.exampleB)}</p>
+  <p class="muted small">Voz sintetizada en-US, se o navegador oferecer; a síntese não serve para medir sua pronúncia. A atividade avalia o conceito, não sua produção oral.</p>
+  <fieldset class="reading-question"><legend>2. ${esc(e.question)}</legend>
+  ${e.choices.map((v,i)=>`<button data-action="en-sound-choice" data-choice="${i}" class="reading-option ${chosen===i?'selected':''} ${answered&&e.answer===i?'expected':''}" aria-pressed="${chosen===i}" ${answered?'disabled':''}>${esc(v)}</button>`).join('')}</fieldset>
+  ${answered?`<p class="reading-feedback" role="status"><strong>${Number(stored)===e.answer?'✓ Resposta correta':'↻ Reforce este ponto'}</strong> · ${esc(e.explanation)}</p>${btn('en-sound-retry','Refazer esta questão','btn secondary')}`:btn('en-sound-grade','Verificar resposta','btn primary',Number.isInteger(chosen)?'':'disabled')}
+  </section>`;
+ }
  if(activeArchiveId){const e=activeArchive();if(!e){activeArchiveId=null;return renderArchive();}
  const graded=archiveQuizResult(e),record=archiveQuizRecord(e),attempts=archiveSavedAttempts(e),notes=saved[archiveStorageKey(e,'notes')]||'',rubric=readArchiveRubric(saved[archiveStorageKey(e,'rubric')]);
  if(graded&&archiveAnswers.length!==e.questions?.length)archiveAnswers=graded.feedback.map(x=>x.received);
@@ -804,6 +819,7 @@ function renderArchive(){
  <div class="video-filters" role="group" aria-label="Filtrar formato de fala">${Object.entries(archiveModeLabels).map(([mode,label])=>btn('archive-mode',esc(label),archiveMode===mode?'btn primary':'btn secondary',`data-mode="${mode}" aria-pressed="${archiveMode===mode}"`)).join('')}</div>
  <div class="video-filters" role="group" aria-label="Mostrar revisões de escuta pendentes">${btn('archive-due-only',`Só reescutas pendentes (${dueCount})`,archiveDueOnly?'btn primary':'btn secondary',`aria-pressed="${archiveDueOnly}"`)}</div>
  <div class="videos-grid">${list.map(e=>`<article class="video-card"><div class="video-top"><span class="video-level">${esc(e.level)}</span><span>${consulted(e)?'✓ Consultado':esc(ARCHIVE_TYPES[e.type])}</span></div><h2>${esc(e.title)}</h2><p class="video-channel">${esc(e.creator)} · ${esc(e.year)}</p>${isArchiveReListenDue(saved[archiveStorageKey(e,'relisten')])?'<p class="archive-card-meta"><strong>↻ Reescuta pendente</strong></p>':''}${e.speechMode?`<p class="archive-card-meta">${esc(archiveModeLabels[e.speechMode])} · ${esc(e.duration)} · ${esc(e.origin)}</p>`:''}<p>${esc(e.objective)}</p><div class="video-card-footer">${btn('archive-open','Estudar material →','btn primary',`data-id="${attributes(e.id)}"`)}</div></article>`).join('')||'<p>Nenhuma obra nesse filtro.</p>'}</div>
+ ${enSounds.length?`<section class="simple-section"><h2>Oficinas de sons do inglês (${enSounds.filter(e=>archiveLevel==='todos'||e.level===archiveLevel).length})</h2><p class="muted small">Os sons que mais confundem quem fala português: th, i curto e longo, -ed, schwa, ligação entre palavras e entonação.</p><div class="videos-grid">${enSounds.filter(e=>archiveLevel==='todos'||e.level===archiveLevel).map(e=>`<article class="video-card"><span class="video-level">${esc(e.level)}</span><h3>${esc(e.topic)}</h3><p>${esc(e.content)}</p>${saved[enSoundKey(e.id,'answer')]!==undefined?'<p>✓ Respondida</p>':''}${btn('en-sound-open','Praticar conceito →','btn secondary',`data-id="${attributes(e.id)}"`)}</article>`).join('')}</div></section>`:''}
  <p class="muted small">Sugestões de nível e atividades são editoriais. Nem a licença, nem a avaliação do aluno, nem a disponibilidade de serviços externos são garantidas por este catálogo.</p>`;
 }
 function renderVideos(){if(course().id!==sampleCourses[0].id)return `<div class="page-heading"><div><span class="eyebrow">RECURSO DO CURSO DE INGLÊS</span><h1>Atividades complementares de inglês</h1><p>Esta biblioteca foi elaborada para o inglês. Use a aba Aprender para teoria, exercícios com áudio e escrita no idioma selecionado.</p></div></div>${btn('nav','Ver idiomas →','btn primary','data-route="cursos"')}`;
@@ -1291,6 +1307,14 @@ async function performAction(action,el){
   if(action==='grammar-retry'){delete state.writing?.[grammarKey(item.id,'attempt')];grammarSelections={};persist();render();return;}
   if(action==='grammar-save'){const text=String(document.getElementById('grammar-production-text')?.value||'').trim().slice(0,4500);if(text.length<10){notify('Escreva pelo menos dez caracteres para salvar.',true);return;}state.writing ||= {};state.writing[grammarKey(item.id,'production')]=text;persist();render();notify('Produção salva no seu portfólio local.');return;}
   if(action==='grammar-export'){const field=document.getElementById('grammar-production-text');const answer=String(field?.value||state.writing?.[grammarKey(item.id,'production')]||'').slice(0,4500);const content=[hasSpanishGrammar()?'# Oficina de gramática do espanhol':hasEnglishExtras()?'# Oficina de gramática do inglês':'# Oficina de gramática francesa', '',`${item.level} — ${item.title}`,'','## Objetivo',item.objective,'','## Proposta',item.production,'',...(item.reviewPoints?.length?['## Critérios de autorrevisão',...item.reviewPoints.map(p=>'- '+p),'']:[]),'## Minha produção',answer||'(ainda sem resposta)','','## Nota','Atividade original UaiBrain Línguas; sem nota automática de produção livre.'].join('\n');download('gramatica-'+item.id+'.md',content,'text/markdown;charset=utf-8');return;}
+ }
+ if(action.startsWith('en-sound-')&&hasEnglishExtras()){
+  if(action==='en-sound-open'){if(!enSoundById(id))return;enSoundId=id;enSoundChoice=null;render();window.scrollTo(0,0);return;}
+  if(action==='en-sound-back'){enSoundId=null;enSoundChoice=null;render();return;}
+  if(action==='en-sound-hear'){const item=enSoundById(enSoundId);if(!item)return;try{speak(el.dataset.which==='b'?item.exampleB:item.exampleA,'en-US',.9);}catch(e){notify(e.message,true);}return;}
+  if(action==='en-sound-choice'){const item=enSoundById(enSoundId),choice=Number(el.dataset.choice);if(!item||!Number.isInteger(choice)||choice<0||choice>3||state.writing?.[enSoundKey(item.id,'answer')]!==undefined)return;enSoundChoice=choice;render();return;}
+  if(action==='en-sound-grade'){const item=enSoundById(enSoundId);if(!item||!Number.isInteger(enSoundChoice)||enSoundChoice<0||enSoundChoice>3)return;state.writing=state.writing||{};state.writing[enSoundKey(item.id,'answer')]=String(enSoundChoice);persist();render();return;}
+  if(action==='en-sound-retry'){const item=enSoundById(enSoundId);if(!item)return;delete state.writing[enSoundKey(item.id,'answer')];enSoundChoice=null;persist();render();return;}
  }
  if(course().id==='fr-pt-a1'&&(action.startsWith('fr-listen-')||action.startsWith('fr-sound-')||action==='fr-library-level'||action==='fr-library-media')){
   if(action==='fr-library-level'){frLibraryLevel=['todos',...levels].includes(el.dataset.level)?el.dataset.level:'todos';render();return;}
