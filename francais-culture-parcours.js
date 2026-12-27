@@ -35,6 +35,12 @@ export const FRENCH_CULTURE_LINKS=Object.freeze({
  'c1-diplomatie':{id:'refus-poli',title:'Recusar sem fechar portas',kind:'Pragmática'},
  'c1-idiomes':{id:'cafard-et-compagnie',title:'Expressões idiomáticas no dia a dia',kind:'Léxico'},
  'c2-connotation':{id:'econome-ou-radin',title:'Econômico ou pão-duro?',kind:'Léxico'},
- 'c2-histoire-langue':{id:'du-latin-au-francais',title:'Do latim ao francês',kind:'Cultura'}
+ 'c2-histoire-langue':{id:'du-latin-au-francais',title:'Do latim ao francês',kind:'Cultura'},
+ 'a2-depuis':{id:'depuis-quand',title:'Há quanto tempo?',kind:'Cotidiano'},
+ 'a2-savoir-connaitre':{id:'savoir-ou-connaitre',title:'Um novo colega de trabalho',kind:'Léxico'},
+ 'b1-indefinis':{id:'chacun-son-tour',title:'A divisão das tarefas na república',kind:'Pragmática'},
+ 'b2-se-faire':{id:'se-faire-avoir',title:'Enganado na oficina mecânica',kind:'Cotidiano'},
+ 'c1-entretien-avance':{id:'defendre-son-parcours',title:'Defender uma trajetória não linear',kind:'Profissional'},
+ 'c2-figures':{id:'litote-et-hyperbole',title:'Litote, hipérbole e quiasmo no cotidiano',kind:'Literatura'}
 });
 export const cultureSummaryForLesson=id=>FRENCH_CULTURE_LINKS[id]||null;
