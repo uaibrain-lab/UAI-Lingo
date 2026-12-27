@@ -394,7 +394,7 @@ function renderStudyPlan(){
  <div class="study-plan-fields">
  <label class="form-label" for="plan-target">Estudar até<select id="plan-target">${planOptions(targets,selected,v=>course().coverage==='starter'?v+' inicial (conteúdo disponível)':v)}</select></label>
  <label class="form-label" for="plan-weeks">Prazo a partir de hoje<select id="plan-weeks">${planOptions(PLAN_WEEKS,old?.weeks||8,n=>n+' semanas')}</select></label>
- <label class="form-label" for="plan-days">Frequência<select id="plan-days">${planOptions(PLAN_DAYS,old?.days||5,n=>({3:'Seg, qua e sex',5:'Segunda a sexta',7:'Todos os dias'})[n])}</select></label>
+ <label class="form-label" for="plan-days">Frequência<select id="plan-days">${planOptions(['3','3b','5','7'],old?.weekdays?'3b':String(old?.days||5),n=>({3:'Seg, qua e sex','3b':'Ter, qui e sáb',5:'Segunda a sexta',7:'Todos os dias'})[n])}</select></label>
  <label class="form-label" for="plan-minutes">Tempo de estudo por dia<select id="plan-minutes">${planOptions(PLAN_MINUTES,old?.minutes||25,n=>n+' minutos')}</select></label>
  </div>${btn('plan-save',old?'Salvar e reiniciar prazo':'Criar meu plano','btn primary')}<p class="muted small">Estimativa: 8 min por lição e 5 min para revisão; não é uma previsão de proficiência. As preferências do plano ficam neste dispositivo e no backup JSON.</p></section>
  ${p?`<section class="white-panel study-plan-calendar"><h2>Seu calendário · até ${esc(planDate(p.deadline))}</h2><p>${p.done} de ${p.total} lições concluídas na meta · ${p.pending} pendentes</p><div class="progress-line"><span style="width:${percent(p.done,p.total)}%"></span></div>
@@ -1220,7 +1220,7 @@ async function performAction(action,el){
 
  if(action==='plan-save'){
   const current=course();
-  state.settings=savePlan(current,state.settings,{version:1,startDate:isoDay(Date.now()),startUnit:current.units[recommendedIndex()]?.id,targetLevel:selectField('plan-target'),weeks:Number(selectField('plan-weeks')),days:Number(selectField('plan-days')),minutes:Number(selectField('plan-minutes'))});
+  state.settings=savePlan(current,state.settings,{version:1,startDate:isoDay(Date.now()),startUnit:current.units[recommendedIndex()]?.id,targetLevel:selectField('plan-target'),weeks:Number(selectField('plan-weeks')),days:parseInt(selectField('plan-days'),10),...(selectField('plan-days')==='3b'?{weekdays:[2,4,6]}:{}),minutes:Number(selectField('plan-minutes'))});
   persist();await saveQueue;render();notify('Plano de estudos salvo.');return;
  }
 

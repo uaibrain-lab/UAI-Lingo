@@ -4,6 +4,9 @@ export const PLAN_WEEKS=[4,8,12,16];
 export const PLAN_MINUTES=[15,25,35,45,60];
 export const PLAN_DAYS=[3,5,7];
 const WEEKDAYS={3:[1,3,5],5:[1,2,3,4,5],7:[0,1,2,3,4,5,6]};
+// Alternativa opcional de três dias (ter, qui e sáb). Planos antigos, sem o campo, seguem seg, qua e sex.
+export const ALT_WEEKDAYS=[2,4,6];
+const altDays=plan=>plan.days===3&&Array.isArray(plan.weekdays)&&plan.weekdays.join()===ALT_WEEKDAYS.join();
 const DAY=86400000;
 function dateNumber(day){
  if(typeof day!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(day))return NaN;
@@ -21,7 +24,7 @@ export function validatePlan(course,plan){
  if(!plan||plan.version!==1||!Number.isFinite(dateNumber(plan.startDate))||
   !PLAN_WEEKS.includes(plan.weeks)||!PLAN_MINUTES.includes(plan.minutes)||!PLAN_DAYS.includes(plan.days)||
   !planLevels(course,plan.startUnit).includes(plan.targetLevel))return null;
- return {version:1,startDate:plan.startDate,startUnit:plan.startUnit,targetLevel:plan.targetLevel,weeks:plan.weeks,minutes:plan.minutes,days:plan.days};
+ return {version:1,startDate:plan.startDate,startUnit:plan.startUnit,targetLevel:plan.targetLevel,weeks:plan.weeks,minutes:plan.minutes,days:plan.days,...(altDays(plan)?{weekdays:[...ALT_WEEKDAYS]}:{})};
 }
 export function readPlan(course,settings){
  const plans=settings?.studyPlans;
@@ -49,7 +52,7 @@ export function buildStudyPlan(course,plan,{today,completed=new Set(),completedT
  const capacity=Math.floor((plan.minutes-reviewMinutes)/minutesPerLesson);
  const days=[];
  for(let t=Math.max(start,now);t<=end;t+=DAY){
-  if(!WEEKDAYS[plan.days].includes(new Date(t).getUTCDay()))continue;
+  if(!(plan.weekdays||WEEKDAYS[plan.days]).includes(new Date(t).getUTCDay()))continue;
   const cap=Math.max(0,capacity-(t===now?doneToday:0));
   days.push({date:dayString(t),capacity:cap,lessons:[]});
  }

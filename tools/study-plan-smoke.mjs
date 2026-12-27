@@ -45,4 +45,10 @@ assert.equal(reviewIsDue(reviews[en.id+':q'],t+600000+86400000),true);
 const lessons=[{id:'l1',title:'One',exercises:[{id:'q'},{id:'q2'},{id:'q3'}]},{id:'l2',title:'Two',exercises:[{id:'q4'}]}];
 reviews[en.id+':q2']={due:t-2,lapses:0};reviews[en.id+':q3']={due:t-3,lapses:0};reviews[en.id+':q4']={due:t-4};reviews[fr.id+':q']={due:t-20};
 assert.deepEqual(dueReviewItems(lessons,new Set(['l1']),reviews,en.id,t+600001).map(q=>q.id),['q3','q2']);
+// Ter, qui e sáb: campo opcional; inválido some e o plano volta para seg, qua e sex.
+{const alt=validatePlan(fr,mk(fr,{days:3,weekdays:[2,4,6]}));assert.deepEqual(alt.weekdays,[2,4,6]);
+ assert.ok(buildStudyPlan(fr,alt,{today}).days.every(d=>[2,4,6].includes(new Date(d.date+'T00:00:00Z').getUTCDay())));
+ assert.equal(validatePlan(fr,mk(fr,{days:3,weekdays:[0,1,2]})).weekdays,undefined);
+ assert.equal(validatePlan(fr,mk(fr,{days:5,weekdays:[2,4,6]})).weekdays,undefined);
+ assert.equal(validatePlan(fr,mk(fr,{days:3})).weekdays,undefined);}
 console.log('PASS: planos EN/FR, calendário, capacidade, atraso, conclusão, isolamento, backup e fila de revisões.');
