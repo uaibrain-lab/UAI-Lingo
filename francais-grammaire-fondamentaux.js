@@ -43,7 +43,7 @@ export const foundationalGrammarModules=Object.freeze([
         "why": "Livres está no plural e a posse é de tu; por isso usamos tes."
       },
       {
-        "prompt": "Qual frase está correta?",
+        "prompt": "Qual frase está correta (Possessivos no diálogo)?",
         "choices": [
           "Marie aime son frère.",
           "Marie aime sa frère.",
