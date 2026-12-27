@@ -29,7 +29,7 @@ jobs:
       - run: npm install --no-save --no-package-lock playwright-core@1.63.0 axe-core@4.10.3
       # Usa o Chrome que já vem no runner (o instalador do Playwright não cobre todas as versões do Ubuntu).
       # Fontes para japonês, chinês e coreano: sem elas os caracteres viram quadrados nas fotos.
-      - run: (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk) >/dev/null 2>&1 || true
+      - run: timeout 150 sh -c "sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk" >/dev/null 2>&1 || true
       - run: echo "CHROMIUM_PATH=$(command -v google-chrome || command -v chromium || command -v chromium-browser)" >> "$GITHUB_ENV"
       - name: Servir o app e revisar
         run: |
