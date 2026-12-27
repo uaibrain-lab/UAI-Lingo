@@ -6118,6 +6118,230 @@
 "Está frio, né?"
 ]
 ]
+},
+{
+"id": "x64",
+"level": "A1",
+"name": "Na padaria e na feira",
+"words": [
+[
+"une baguette",
+"uma baguete",
+"",
+"Une baguette, s’il vous plaît.",
+"Uma baguete, por favor."
+],
+[
+"bien cuite",
+"bem assada",
+"",
+"Une baguette bien cuite, merci.",
+"Uma baguete bem assada, obrigado."
+],
+[
+"un pain au chocolat",
+"um pão de chocolate (folhado)",
+"",
+"Je voudrais deux pains au chocolat.",
+"Eu queria dois pães de chocolate."
+],
+[
+"un croissant",
+"um croissant",
+"",
+"Un croissant et un café, s’il vous plaît.",
+"Um croissant e um café, por favor."
+],
+[
+"le primeur",
+"a quitanda, o hortifrúti",
+"",
+"J’achète mes légumes chez le primeur.",
+"Compro meus legumes no hortifrúti."
+],
+[
+"un kilo de",
+"um quilo de",
+"",
+"Un kilo de tomates, s’il vous plaît.",
+"Um quilo de tomates, por favor."
+],
+[
+"Ça fait combien ?",
+"Quanto deu?",
+"",
+"Ça fait combien en tout ?",
+"Quanto deu no total?"
+],
+[
+"Et avec ça ?",
+"E mais alguma coisa?",
+"",
+"Et avec ça, madame ?",
+"E mais alguma coisa, senhora?"
+],
+[
+"Ce sera tout",
+"Só isso",
+"",
+"Ce sera tout, merci.",
+"Só isso, obrigado."
+],
+[
+"Gardez la monnaie",
+"Fique com o troco",
+"",
+"Merci, gardez la monnaie.",
+"Obrigado, fique com o troco."
+]
+]
+},
+{
+"id": "x65",
+"level": "A2",
+"name": "Mensagens de texto e abreviações",
+"words": [
+[
+"slt",
+"oi (salut)",
+"",
+"slt, tu fais quoi ce soir ?",
+"oi, o que você vai fazer hoje à noite?"
+],
+[
+"stp",
+"por favor (s’il te plaît)",
+"",
+"Appelle-moi stp.",
+"Me liga, por favor."
+],
+[
+"mdr",
+"kkkk (mort de rire)",
+"",
+"Mdr, trop drôle !",
+"Kkkk, muito engraçado!"
+],
+[
+"jsp",
+"não sei (je sais pas)",
+"",
+"Jsp à quelle heure on part.",
+"Não sei a que horas a gente sai."
+],
+[
+"bjr",
+"bom dia (bonjour)",
+"",
+"Bjr, vous êtes ouvert aujourd’hui ?",
+"Bom dia, vocês abrem hoje?"
+],
+[
+"dsl",
+"desculpa (désolé)",
+"",
+"Dsl, je suis en retard.",
+"Desculpa, estou atrasado."
+],
+[
+"tkt",
+"relaxa (t’inquiète)",
+"",
+"Tkt, je m’en occupe.",
+"Relaxa, eu cuido disso."
+],
+[
+"bcp",
+"muito (beaucoup)",
+"",
+"Merci bcp pour hier !",
+"Muito obrigado por ontem!"
+],
+[
+"à toute",
+"até daqui a pouco (à tout à l’heure)",
+"",
+"Ok, à toute !",
+"Beleza, até daqui a pouco!"
+]
+]
+},
+{
+"id": "x66",
+"level": "A1",
+"name": "Primeiro dia numa cidade francesa",
+"words": [
+[
+"Où est la gare ?",
+"Onde fica a estação?",
+"",
+"Pardon, où est la gare ?",
+"Com licença, onde fica a estação?"
+],
+[
+"C’est loin ?",
+"É longe?",
+"",
+"Le musée, c’est loin d’ici ?",
+"O museu é longe daqui?"
+],
+[
+"On y va comment ?",
+"Como a gente vai?",
+"",
+"Pour le centre, on y va comment ?",
+"Para o centro, como a gente vai?"
+],
+[
+"un plan de la ville",
+"um mapa da cidade",
+"",
+"Vous avez un plan de la ville ?",
+"Vocês têm um mapa da cidade?"
+],
+[
+"l’office de tourisme",
+"o centro de informações turísticas",
+"",
+"Demandez à l’office de tourisme.",
+"Pergunte no centro de informações turísticas."
+],
+[
+"un ticket de métro",
+"um bilhete de metrô",
+"",
+"Un ticket de métro, s’il vous plaît.",
+"Um bilhete de metrô, por favor."
+],
+[
+"Il y a des toilettes ?",
+"Tem banheiro?",
+"",
+"Excusez-moi, il y a des toilettes ici ?",
+"Com licença, tem banheiro aqui?"
+],
+[
+"le code wifi",
+"a senha do wi-fi",
+"",
+"Quel est le code wifi ?",
+"Qual é a senha do wi-fi?"
+],
+[
+"ouvert",
+"aberto",
+"",
+"La pharmacie est ouverte le dimanche ?",
+"A farmácia abre no domingo?"
+],
+[
+"fermé",
+"fechado",
+"",
+"Le musée est fermé le mardi.",
+"O museu fecha na terça."
+]
+]
 }
 ]
 }
