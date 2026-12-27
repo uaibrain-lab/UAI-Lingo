@@ -107,8 +107,11 @@ async function playLesson(page,device){
   else if(kind==='digitar'||kind==='ouvir-digitar'){const input=page.locator('.run-main .answer-input, .run-main input[type=text]').first();await input.click().catch(()=>{});await input.fill('test').catch(()=>{});
    if(first){// Teclado virtual aberto: a área visível encolhe (interactive-widget=resizes-content).
     const vp=page.viewportSize();await page.setViewportSize({width:vp.width,height:Math.round(vp.height*0.55)});await page.waitForTimeout(250);
+    await page.locator('.run-main .answer-input, .run-main input[type=text]').first().focus().catch(()=>{});await page.waitForTimeout(200);
     const ok=await page.evaluate(()=>{const b=document.querySelector('[data-action="check-answer"]');if(!b)return null;const r=b.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight;});
-    report.keyboard=report.keyboard||[];report.keyboard.push({device:device.name,kind,checkVisible:ok});
+    // O campo em foco precisa ficar visível acima do rodapé (fixo ou não).
+    const fieldOk=await page.evaluate(()=>{const f=document.querySelector('.run-main .answer-input, .run-main input[type=text]');if(!f)return null;const r=f.getBoundingClientRect(),foot=document.querySelector('.run-footer');const ft=foot&&getComputedStyle(foot).position==='fixed'?foot.getBoundingClientRect().top:innerHeight;return r.top>=0&&r.top+Math.min(r.height,48)<=ft;});
+    report.keyboard=report.keyboard||[];report.keyboard.push({device:device.name,kind,checkVisible:ok,fieldVisible:fieldOk});
     await audit(page,`10b-teclado-aberto-${kind}`,device);await page.setViewportSize(vp);await page.waitForTimeout(150);}}
   else await click(page,'.choice-grid [data-action="choose"]');
   await click(page,'[data-action="check-answer"]:not([disabled])');
@@ -268,7 +271,7 @@ for(const s of report.screens){
  if(s.small.length)lines.push(`- Alvos < ${MIN_TARGET}px (${s.small.length}): ${s.small.slice(0,8).map(x=>`${x.el} "${x.name}" ${x.w}×${x.h}`).join('; ')}`);
  for(const v of s.axe||[]){axeTotals[v.id]=(axeTotals[v.id]||0)+v.count;lines.push(`- axe ${v.impact} ${v.id} (${v.count}): ${v.help} → ${v.targets.slice(0,3).map(t=>t.target).join(' | ')}`);}
 }
-lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: botão Verificar ${k.checkVisible?'visível':'**fora da tela**'}`));
+lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: campo ${k.fieldVisible?'visível':'**encoberto**'} · botão Verificar ${k.checkVisible?'visível':'abaixo (rolar)'}`));
 lines.push('','## Totais axe',...Object.entries(axeTotals).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`));
 lines.push('','## Erros do navegador',...(report.errors.length?report.errors.map(e=>`- ${e.device} ${e.kind}: ${e.message}`):['- nenhum']));
 fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(report,null,1));
