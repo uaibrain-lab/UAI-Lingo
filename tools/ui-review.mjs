@@ -155,7 +155,11 @@ async function playLesson(page,device){
   }else if(await questionKind(page)===kind&&!await click(page,'.run-footer .btn.primary:not([disabled])'))break;
  }
  if(await questionKind(page)==='finish'){await audit(page,'12-licao-fim',device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight));await audit(page,'12b-licao-fim-rolado',device);
-  if(device.name==='360-escuro'&&await passLesson(page,device)){await click(page,'[data-action="finish-return"]')||await click(page,'[data-action="finish-next"]');}}
+  if(device.name==='360-escuro'&&await passLesson(page,device)){await click(page,'[data-action="finish-return"]')||await click(page,'[data-action="finish-next"]');
+   // Com uma lição concluída: Palavras com cartões e treino de erros em Praticar.
+   await go(page,'palavras');await audit(page,'14p-palavras-com-licao',device);
+   if(await click(page,'[data-action="cards-start"]')){await audit(page,'14q-cartao',device);if(await click(page,'[data-action="card-show"]'))await audit(page,'14r-cartao-verso',device);await click(page,'[data-action="card-yes"]');await audit(page,'14s-cartao-seguinte',device);await click(page,'[data-action="cards-close"]');}
+   await go(page,'praticar');if(await click(page,'[data-action="start-drill"]')){await page.waitForTimeout(500);await audit(page,'14t-treino-erros',device);await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}}}
  else{await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}
 }
 
