@@ -21,6 +21,12 @@ for(const [course,file] of [['fr-pt-a1','vocab-fr'],['en-pt-a1','vocab-en']]){
   if(pt.length!==part.length||new Set(part.map(w=>w.level+w.title)).size!==1)throw Error(`Tema desalinhado: ${file} ${name}`);
   const tr=phrases.get(`t${i+1}`);if(tr&&tr.length!==part.length)throw Error(`Frases desalinhadas: ${file} t${i+1}`);
   themes.push({id:`t${i+1}`,level:part[0].level,name,words:part.map((w,k)=>[WORD[w.e.source]||w.e.source,pt[k].trim(),w.e.ipa||'',FIX[w.e.usage]||w.e.usage||'',...(tr?[tr[k].trim()]:[])])});});
+ // Temas autorais extras (sources/<arquivo>-extra.json), cada um logo depois do último tema do mesmo nível.
+ const extraFile=new URL(`sources/${file}-extra.json`,root);
+ if(fs.existsSync(extraFile))for(const t of JSON.parse(fs.readFileSync(extraFile,'utf8')).themes){
+  if(themes.some(x=>x.id===t.id))throw Error(`Tema extra repetido: ${file} ${t.id}`);
+  for(const w of t.words)if(w.length!==5||!w[0]||!w[1]||!w[3]||!w[4])throw Error(`Palavra extra incompleta: ${file} ${w[0]}`);
+  const at=themes.map(x=>x.level).lastIndexOf(t.level);themes.splice(at+1,0,{id:t.id,level:t.level,name:t.name,words:t.words});}
  const text=JSON.stringify({schemaVersion:1,courseId:course,themes})+'\n',out=new URL(`content/vocab/${course}.json`,root);
  if(process.argv.includes('--check')){if(!fs.existsSync(out)||fs.readFileSync(out,'utf8')!==text){console.error('OUT OF DATE',course);bad=1;}}else{fs.mkdirSync(new URL('content/vocab/',root),{recursive:true});fs.writeFileSync(out,text);}
  console.log(course,themes.length,'temas',words.length,'palavras',Math.round(text.length/1024)+' KB');}
