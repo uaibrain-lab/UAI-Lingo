@@ -24,6 +24,8 @@ const DEVICES=[
  {name:'360-escuro',viewport:{width:360,height:740},scheme:'dark'},
  {name:'360-claro',viewport:{width:360,height:740},scheme:'light'},
  {name:'412-escuro',viewport:{width:412,height:915},scheme:'dark'},
+ {name:'deitado-740',viewport:{width:740,height:360},scheme:'dark'},
+ {name:'tablet-768',viewport:{width:768,height:1024},scheme:'dark'},
 ];
 const report={base:BASE,date:new Date().toISOString(),minTarget:MIN_TARGET,pwa:{},screens:[],errors:[]};
 
