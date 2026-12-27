@@ -2835,6 +2835,552 @@
 "Estou juntando dinheiro para a viagem."
 ]
 ]
+},
+{
+"id": "x28",
+"level": "A1",
+"name": "Cumprimentos e despedidas",
+"words": [
+[
+"¡Hola!",
+"Oi!",
+"",
+"¡Hola! ¿Qué tal?",
+"Oi! Tudo bem?"
+],
+[
+"Buenos días.",
+"Bom dia.",
+"",
+"Buenos días, ¿un café, por favor?",
+"Bom dia, um café, por favor?"
+],
+[
+"Buenas tardes.",
+"Boa tarde.",
+"",
+"Buenas tardes, ¿tienen mesa?",
+"Boa tarde, vocês têm mesa?"
+],
+[
+"Buenas noches.",
+"Boa noite.",
+"",
+"Buenas noches, hasta mañana.",
+"Boa noite, até amanhã."
+],
+[
+"¿Cómo estás?",
+"Como você está?",
+"",
+"Hola, Marta, ¿cómo estás?",
+"Oi, Marta, como você está?"
+],
+[
+"Muy bien, gracias.",
+"Muito bem, obrigado.",
+"",
+"Muy bien, gracias, ¿y tú?",
+"Muito bem, obrigado, e você?"
+],
+[
+"Adiós.",
+"Tchau.",
+"",
+"Adiós, ¡que te vaya bien!",
+"Tchau, boa sorte!"
+],
+[
+"Hasta luego.",
+"Até logo.",
+"",
+"Me voy, ¡hasta luego!",
+"Vou indo, até logo!"
+],
+[
+"Hasta mañana.",
+"Até amanhã.",
+"",
+"Nos vemos en clase, hasta mañana.",
+"A gente se vê na aula, até amanhã."
+],
+[
+"Mucho gusto.",
+"Muito prazer.",
+"",
+"Soy Ana, mucho gusto.",
+"Sou a Ana, muito prazer."
+],
+[
+"¿Cómo te llamas?",
+"Como você se chama?",
+"",
+"Perdona, ¿cómo te llamas?",
+"Desculpa, como você se chama?"
+],
+[
+"Me llamo…",
+"Eu me chamo…",
+"",
+"Me llamo Lucas, ¿y tú?",
+"Eu me chamo Lucas, e você?"
+]
+]
+},
+{
+"id": "x29",
+"level": "A1",
+"name": "Família",
+"words": [
+[
+"la madre",
+"a mãe",
+"",
+"Mi madre es profesora.",
+"Minha mãe é professora."
+],
+[
+"el padre",
+"o pai",
+"",
+"Mi padre vive en Sevilla.",
+"Meu pai mora em Sevilha."
+],
+[
+"los padres",
+"os pais",
+"",
+"Vivo con mis padres.",
+"Moro com meus pais."
+],
+[
+"el hermano",
+"o irmão",
+"",
+"Tengo un hermano mayor.",
+"Tenho um irmão mais velho."
+],
+[
+"la hermana",
+"a irmã",
+"",
+"Mi hermana pequeña tiene diez años.",
+"Minha irmã mais nova tem dez anos."
+],
+[
+"el hijo",
+"o filho",
+"",
+"Tienen un hijo y una hija.",
+"Eles têm um filho e uma filha."
+],
+[
+"los abuelos",
+"os avós",
+"",
+"Los domingos comemos con los abuelos.",
+"Aos domingos almoçamos com os avós."
+],
+[
+"el tío",
+"o tio",
+"",
+"Mi tío es muy gracioso.",
+"Meu tio é muito engraçado."
+],
+[
+"el primo",
+"o primo",
+"",
+"Mi primo estudia Medicina.",
+"Meu primo estuda Medicina."
+],
+[
+"el marido",
+"o marido",
+"",
+"Su marido es de Valencia.",
+"O marido dela é de Valência."
+],
+[
+"la mujer",
+"a mulher, a esposa",
+"",
+"Te presento a mi mujer.",
+"Te apresento minha esposa."
+],
+[
+"el novio",
+"o namorado",
+"",
+"Mi novio no habla portugués.",
+"Meu namorado não fala português."
+]
+]
+},
+{
+"id": "x30",
+"level": "A1",
+"name": "Cores",
+"words": [
+[
+"rojo",
+"vermelho",
+"",
+"Quiero el coche rojo.",
+"Quero o carro vermelho."
+],
+[
+"azul",
+"azul",
+"",
+"El cielo está muy azul hoy.",
+"O céu está muito azul hoje."
+],
+[
+"verde",
+"verde",
+"",
+"Las manzanas verdes son ácidas.",
+"As maçãs verdes são azedas."
+],
+[
+"amarillo",
+"amarelo",
+"",
+"Lleva un vestido amarillo.",
+"Ela está com um vestido amarelo."
+],
+[
+"negro",
+"preto",
+"",
+"Me gusta el café negro… digo, solo.",
+"Gosto de café preto… quer dizer, puro."
+],
+[
+"blanco",
+"branco",
+"",
+"Una camisa blanca, por favor.",
+"Uma camisa branca, por favor."
+],
+[
+"gris",
+"cinza",
+"",
+"Hace un día gris.",
+"Está um dia cinzento."
+],
+[
+"marrón",
+"marrom",
+"",
+"Tengo los ojos marrones.",
+"Tenho os olhos castanhos."
+],
+[
+"rosa",
+"rosa",
+"",
+"Las flores rosas son para ti.",
+"As flores cor-de-rosa são para você."
+],
+[
+"naranja",
+"laranja",
+"",
+"El autobús naranja va al centro.",
+"O ônibus laranja vai para o centro."
+],
+[
+"morado",
+"roxo",
+"",
+"Pinté la pared de morado.",
+"Pintei a parede de roxo."
+],
+[
+"oscuro / claro",
+"escuro / claro",
+"",
+"Prefiero el azul oscuro.",
+"Prefiro o azul-escuro."
+]
+]
+},
+{
+"id": "x31",
+"level": "A1",
+"name": "Dias, meses e datas",
+"words": [
+[
+"el lunes",
+"segunda-feira",
+"",
+"El lunes empiezo el curso.",
+"Na segunda começo o curso."
+],
+[
+"el martes",
+"terça-feira",
+"",
+"Los martes tengo inglés.",
+"Às terças tenho inglês."
+],
+[
+"el miércoles",
+"quarta-feira",
+"",
+"Nos vemos el miércoles.",
+"A gente se vê na quarta."
+],
+[
+"el jueves",
+"quinta-feira",
+"",
+"El jueves hay partido.",
+"Na quinta tem jogo."
+],
+[
+"el viernes",
+"sexta-feira",
+"",
+"¡Por fin es viernes!",
+"Finalmente é sexta!"
+],
+[
+"el fin de semana",
+"o fim de semana",
+"",
+"¿Qué haces el fin de semana?",
+"O que você vai fazer no fim de semana?"
+],
+[
+"enero",
+"janeiro",
+"",
+"En enero hace frío en Madrid.",
+"Em janeiro faz frio em Madri."
+],
+[
+"agosto",
+"agosto",
+"",
+"En agosto media España está de vacaciones.",
+"Em agosto meia Espanha está de férias."
+],
+[
+"¿Qué día es hoy?",
+"Que dia é hoje?",
+"",
+"Oye, ¿qué día es hoy?",
+"Ei, que dia é hoje?"
+],
+[
+"Hoy es 3 de mayo.",
+"Hoje é 3 de maio.",
+"",
+"Hoy es 3 de mayo, el cumple de Ana.",
+"Hoje é 3 de maio, aniversário da Ana."
+],
+[
+"mañana",
+"amanhã",
+"",
+"Mañana no trabajo.",
+"Amanhã não trabalho."
+],
+[
+"ayer",
+"ontem",
+"",
+"Ayer fui al cine.",
+"Ontem fui ao cinema."
+]
+]
+},
+{
+"id": "x32",
+"level": "A1",
+"name": "Comida e bebida",
+"words": [
+[
+"el pan",
+"o pão",
+"",
+"¿Me pones una barra de pan?",
+"Me vê uma baguete?"
+],
+[
+"el agua",
+"a água",
+"",
+"Un agua sin gas, por favor.",
+"Uma água sem gás, por favor."
+],
+[
+"la leche",
+"o leite",
+"",
+"Café con leche, por favor.",
+"Café com leite, por favor."
+],
+[
+"el pollo",
+"o frango",
+"",
+"Hoy hay pollo asado.",
+"Hoje tem frango assado."
+],
+[
+"el pescado",
+"o peixe (para comer)",
+"",
+"El pescado está muy fresco.",
+"O peixe está bem fresco."
+],
+[
+"la carne",
+"a carne",
+"",
+"No como carne roja.",
+"Não como carne vermelha."
+],
+[
+"las verduras",
+"as verduras, os legumes",
+"",
+"Hay que comer más verduras.",
+"Tem que comer mais verdura."
+],
+[
+"la fruta",
+"a fruta",
+"",
+"De postre, fruta.",
+"De sobremesa, fruta."
+],
+[
+"el queso",
+"o queijo",
+"",
+"Un bocadillo de queso.",
+"Um sanduíche de queijo."
+],
+[
+"el huevo",
+"o ovo",
+"",
+"Tortilla de patatas con huevo y cebolla.",
+"Tortilha de batata com ovo e cebola."
+],
+[
+"el zumo",
+"o suco",
+"",
+"Un zumo de naranja natural.",
+"Um suco de laranja natural."
+],
+[
+"Tengo hambre.",
+"Estou com fome.",
+"",
+"Tengo hambre, ¿comemos ya?",
+"Estou com fome, vamos comer?"
+]
+]
+},
+{
+"id": "x33",
+"level": "A1",
+"name": "Roupas",
+"words": [
+[
+"la camiseta",
+"a camiseta",
+"",
+"Me compré una camiseta nueva.",
+"Comprei uma camiseta nova."
+],
+[
+"los pantalones",
+"a calça",
+"",
+"Estos pantalones me quedan grandes.",
+"Esta calça ficou grande em mim."
+],
+[
+"los vaqueros",
+"a calça jeans",
+"",
+"Siempre voy en vaqueros.",
+"Sempre ando de jeans."
+],
+[
+"la falda",
+"a saia",
+"",
+"Una falda larga y negra.",
+"Uma saia longa e preta."
+],
+[
+"el vestido",
+"o vestido",
+"",
+"¡Qué vestido tan bonito!",
+"Que vestido bonito!"
+],
+[
+"los zapatos",
+"os sapatos",
+"",
+"Necesito zapatos para la boda.",
+"Preciso de sapatos para o casamento."
+],
+[
+"las zapatillas",
+"o tênis",
+"",
+"Llevo zapatillas para andar.",
+"Uso tênis para caminhar."
+],
+[
+"el abrigo",
+"o casaco",
+"",
+"Coge el abrigo, hace frío.",
+"Pega o casaco, está frio."
+],
+[
+"la chaqueta",
+"a jaqueta",
+"",
+"Esta chaqueta es de cuero.",
+"Esta jaqueta é de couro."
+],
+[
+"los calcetines",
+"as meias",
+"",
+"No encuentro mis calcetines.",
+"Não acho minhas meias."
+],
+[
+"¿Me lo puedo probar?",
+"Posso experimentar?",
+"",
+"Perdona, ¿me lo puedo probar?",
+"Com licença, posso experimentar?"
+],
+[
+"¿Qué talla usas?",
+"Que tamanho você usa?",
+"",
+"¿Qué talla usas, la M?",
+"Que tamanho você usa, o M?"
+]
+]
 }
 ]
 }
