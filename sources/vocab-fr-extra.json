@@ -4721,8 +4721,8 @@
 "je suis né(e)",
 "eu nasci",
 "",
-"Je suis né en 2001.",
-"Nasci em 2001."
+"Je suis né en 1995.",
+"Nasci em 1995."
 ],
 [
 "je suis monté(e)",
@@ -4744,6 +4744,97 @@
 "",
 "Je me suis levé à sept heures.",
 "Me levantei às sete."
+]
+]
+},
+{
+"id": "x48",
+"level": "B1",
+"name": "Subjonctif do dia a dia",
+"words": [
+[
+"il faut que tu viennes",
+"é preciso que você venha",
+"",
+"Il faut que tu viennes ce soir.",
+"Você tem que vir hoje à noite."
+],
+[
+"je veux que tu saches",
+"quero que você saiba",
+"",
+"Je veux que tu saches la vérité.",
+"Quero que você saiba a verdade."
+],
+[
+"avant que tu partes",
+"antes que você vá embora",
+"",
+"Appelle-moi avant que tu partes.",
+"Me liga antes de ir embora."
+],
+[
+"pour que tu comprennes",
+"para que você entenda",
+"",
+"Je répète pour que tu comprennes.",
+"Repito para você entender."
+],
+[
+"bien qu’il soit tard",
+"embora seja tarde",
+"",
+"Bien qu’il soit tard, je continue.",
+"Embora seja tarde, continuo."
+],
+[
+"je suis content que tu sois là",
+"fico feliz que você esteja aqui",
+"",
+"Je suis content que tu sois là.",
+"Fico feliz que você esteja aqui."
+],
+[
+"j’ai peur qu’il pleuve",
+"tenho medo de que chova",
+"",
+"J’ai peur qu’il pleuve demain.",
+"Tenho medo de que chova amanhã."
+],
+[
+"je ne pense pas que ce soit vrai",
+"não acho que seja verdade",
+"",
+"Je ne pense pas que ce soit vrai.",
+"Não acho que isso seja verdade."
+],
+[
+"que tu fasses",
+"que você faça",
+"",
+"Il faut que tu fasses tes devoirs.",
+"Você precisa fazer a lição."
+],
+[
+"que j’aille",
+"que eu vá",
+"",
+"Tu veux que j’aille avec toi ?",
+"Quer que eu vá com você?"
+],
+[
+"qu’il ait",
+"que ele tenha",
+"",
+"Je doute qu’il ait le temps.",
+"Duvido que ele tenha tempo."
+],
+[
+"à moins que",
+"a não ser que",
+"",
+"On sort, à moins qu’il pleuve.",
+"A gente sai, a não ser que chova."
 ]
 ]
 }
