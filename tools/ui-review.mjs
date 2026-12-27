@@ -27,6 +27,7 @@ const DEVICES=[
  {name:'pequeno-320',viewport:{width:320,height:568},scheme:'dark'},
  {name:'deitado-740',viewport:{width:740,height:360},scheme:'dark'},
  {name:'tablet-768',viewport:{width:768,height:1024},scheme:'dark'},
+ {name:'notebook-1366',viewport:{width:1366,height:768},scheme:'dark',desktop:true},
 ];
 const report={base:BASE,date:new Date().toISOString(),minTarget:MIN_TARGET,pwa:{},screens:[],errors:[]};
 
@@ -296,7 +297,7 @@ async function runKeyboard(){
 async function runDevice(device){
  // Perfil persistente temporário: o Chrome só avalia a instalação do PWA fora do modo anônimo.
  const profile=fs.mkdtempSync(path.join(os.tmpdir(),'uai-ui-'));
- const context=await chromium.launchPersistentContext(profile,{headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage'],viewport:device.viewport,deviceScaleFactor:2,isMobile:true,hasTouch:true,colorScheme:device.scheme,locale:'pt-BR',reducedMotion:'no-preference'});
+ const context=await chromium.launchPersistentContext(profile,{headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage'],viewport:device.viewport,deviceScaleFactor:device.desktop?1:2,isMobile:!device.desktop,hasTouch:!device.desktop,colorScheme:device.scheme,locale:'pt-BR',reducedMotion:'no-preference'});
  const browser=context;
  const page=context.pages()[0]||await context.newPage();
  page.on('pageerror',e=>report.errors.push({device:device.name,kind:'pageerror',message:String(e.message).slice(0,300)}));
