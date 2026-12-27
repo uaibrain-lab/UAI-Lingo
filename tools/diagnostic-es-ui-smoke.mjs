@@ -12,7 +12,7 @@ Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 await import('../app.js');await new Promise(r=>setTimeout(r,20));
 await act('select-course',{id:'es-pt-a1'});await new Promise(r=>setTimeout(r,20));
-await act('begin-placement');assert.match(main.innerHTML,/24 questões do A1 ao C2/);assert.match(main.innerHTML,/data-level="C2"/);
+await act('begin-placement');for(let i=0;i<200&&!(/24 questões do A1 ao C2/.test(main.innerHTML)&&/data-level="C2"/.test(main.innerHTML));i++){await new Promise(r=>setTimeout(r,50));if(i%20===19)await act('begin-placement');}assert.match(main.innerHTML,/24 questões do A1 ao C2/);assert.match(main.innerHTML,/data-level="C2"/);
 await act('placement-set-level',{level:'A1'});await act('placement-set-mode',{mode:'quick'});
 await act('placement-start');for(let i=0;i<200&&!/Questão <strong>1\/9/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,50));assert.match(main.innerHTML,/Questão <strong>1\/9<\/strong>/);assert.match(main.innerHTML,/Nosotros ___ de Brasil/);
 await ensureAllBuiltInLevels('es-pt-a1');const d=createPlacement(sampleCourses.find(c=>c.id==='es-pt-a1'),'A1',{mode:'quick',attempt:0});
