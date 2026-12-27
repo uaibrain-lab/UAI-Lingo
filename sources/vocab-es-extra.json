@@ -3381,6 +3381,454 @@
 "Que tamanho você usa, o M?"
 ]
 ]
+},
+{
+"id": "x34",
+"level": "A1",
+"name": "Partes do corpo",
+"words": [
+[
+"la cabeza",
+"a cabeça",
+"",
+"Me duele la cabeza.",
+"Estou com dor de cabeça."
+],
+[
+"la cara",
+"o rosto",
+"",
+"Lávate la cara.",
+"Lava o rosto."
+],
+[
+"los ojos",
+"os olhos",
+"",
+"Tiene los ojos verdes.",
+"Ela tem olhos verdes."
+],
+[
+"la boca",
+"a boca",
+"",
+"Abre la boca, por favor.",
+"Abre a boca, por favor."
+],
+[
+"los dientes",
+"os dentes",
+"",
+"Me lavo los dientes después de comer.",
+"Escovo os dentes depois de comer."
+],
+[
+"el cuello",
+"o pescoço",
+"",
+"Tengo el cuello rígido.",
+"Estou com o pescoço travado."
+],
+[
+"la espalda",
+"as costas",
+"",
+"Me duele la espalda de estar sentado.",
+"Minhas costas doem de ficar sentado."
+],
+[
+"el brazo",
+"o braço",
+"",
+"Se rompió el brazo esquiando.",
+"Ele quebrou o braço esquiando."
+],
+[
+"la mano",
+"a mão",
+"",
+"Dame la mano para cruzar.",
+"Me dá a mão para atravessar."
+],
+[
+"la pierna",
+"a perna",
+"",
+"Tengo las piernas cansadas.",
+"Estou com as pernas cansadas."
+],
+[
+"el pie",
+"o pé",
+"",
+"Vamos a pie, está cerca.",
+"Vamos a pé, é perto."
+],
+[
+"el estómago",
+"o estômago",
+"",
+"Me duele el estómago.",
+"Estou com dor de estômago."
+]
+]
+},
+{
+"id": "x35",
+"level": "A1",
+"name": "Casa e cômodos",
+"words": [
+[
+"el piso",
+"o apartamento",
+"",
+"Vivo en un piso pequeño en el centro.",
+"Moro num apartamento pequeno no centro."
+],
+[
+"la cocina",
+"a cozinha",
+"",
+"La cocina es muy luminosa.",
+"A cozinha é bem clara."
+],
+[
+"el salón",
+"a sala",
+"",
+"Vemos la tele en el salón.",
+"A gente vê TV na sala."
+],
+[
+"el dormitorio",
+"o quarto",
+"",
+"El piso tiene dos dormitorios.",
+"O apartamento tem dois quartos."
+],
+[
+"el cuarto de baño",
+"o banheiro",
+"",
+"El cuarto de baño está al fondo.",
+"O banheiro fica no fundo."
+],
+[
+"la ventana",
+"a janela",
+"",
+"Abre la ventana, hace calor.",
+"Abre a janela, está calor."
+],
+[
+"la puerta",
+"a porta",
+"",
+"Cierra la puerta, por favor.",
+"Fecha a porta, por favor."
+],
+[
+"la cama",
+"a cama",
+"",
+"La cama es muy cómoda.",
+"A cama é muito confortável."
+],
+[
+"la mesa",
+"a mesa",
+"",
+"Pon la mesa, que vamos a comer.",
+"Põe a mesa, que vamos comer."
+],
+[
+"la silla",
+"a cadeira",
+"",
+"Coge una silla y siéntate.",
+"Pega uma cadeira e senta."
+],
+[
+"la nevera",
+"a geladeira",
+"",
+"La leche está en la nevera.",
+"O leite está na geladeira."
+],
+[
+"el ascensor",
+"o elevador",
+"",
+"El ascensor no funciona.",
+"O elevador não está funcionando."
+]
+]
+},
+{
+"id": "x36",
+"level": "A1",
+"name": "Lugares da cidade",
+"words": [
+[
+"la calle",
+"a rua",
+"",
+"Vivo en esta calle.",
+"Moro nesta rua."
+],
+[
+"la plaza",
+"a praça",
+"",
+"Quedamos en la plaza Mayor.",
+"A gente se encontra na Plaza Mayor."
+],
+[
+"el supermercado",
+"o supermercado",
+"",
+"Voy al súper un momento.",
+"Vou ao mercado rapidinho."
+],
+[
+"la farmacia",
+"a farmácia",
+"",
+"¿Hay una farmacia de guardia?",
+"Tem farmácia de plantão?"
+],
+[
+"el banco",
+"o banco",
+"",
+"El banco cierra a las dos.",
+"O banco fecha às duas."
+],
+[
+"el hospital",
+"o hospital",
+"",
+"El hospital está lejos de aquí.",
+"O hospital fica longe daqui."
+],
+[
+"la parada de autobús",
+"o ponto de ônibus",
+"",
+"La parada está en la esquina.",
+"O ponto fica na esquina."
+],
+[
+"la estación de metro",
+"a estação de metrô",
+"",
+"¿Dónde está la estación de metro?",
+"Onde fica a estação de metrô?"
+],
+[
+"el ayuntamiento",
+"a prefeitura",
+"",
+"El ayuntamiento está en la plaza.",
+"A prefeitura fica na praça."
+],
+[
+"el parque",
+"o parque",
+"",
+"Corro en el parque del Retiro.",
+"Corro no parque do Retiro."
+],
+[
+"¿Está lejos?",
+"É longe?",
+"",
+"¿El museo está lejos?",
+"O museu é longe?"
+]
+]
+},
+{
+"id": "x37",
+"level": "A1",
+"name": "Rotina diária",
+"words": [
+[
+"despertarse",
+"acordar",
+"",
+"Me despierto a las siete.",
+"Acordo às sete."
+],
+[
+"levantarse",
+"levantar(-se)",
+"",
+"Me levanto enseguida.",
+"Levanto logo."
+],
+[
+"ducharse",
+"tomar banho",
+"",
+"Me ducho por la mañana.",
+"Tomo banho de manhã."
+],
+[
+"desayunar",
+"tomar café da manhã",
+"",
+"Desayuno tostada con tomate.",
+"Tomo café com torrada e tomate."
+],
+[
+"ir a trabajar",
+"ir trabalhar",
+"",
+"Voy a trabajar en metro.",
+"Vou trabalhar de metrô."
+],
+[
+"comer",
+"almoçar (na Espanha)",
+"",
+"Comemos a las dos.",
+"A gente almoça às duas."
+],
+[
+"merendar",
+"fazer o lanche da tarde",
+"",
+"Los niños meriendan a las seis.",
+"As crianças lancham às seis."
+],
+[
+"cenar",
+"jantar",
+"",
+"En España se cena tarde.",
+"Na Espanha se janta tarde."
+],
+[
+"echarse la siesta",
+"tirar um cochilo",
+"",
+"Los domingos me echo la siesta.",
+"Aos domingos tiro um cochilo."
+],
+[
+"acostarse",
+"ir deitar",
+"",
+"Me acuesto a las once.",
+"Vou deitar às onze."
+],
+[
+"todos los días",
+"todo dia",
+"",
+"Todos los días cojo el metro.",
+"Todo dia pego o metrô."
+],
+[
+"normalmente",
+"normalmente, geralmente",
+"",
+"Normalmente salgo a las seis.",
+"Geralmente saio às seis."
+]
+]
+},
+{
+"id": "x38",
+"level": "A1",
+"name": "Tempo e clima",
+"words": [
+[
+"Hace calor.",
+"Está calor.",
+"",
+"En julio hace mucho calor.",
+"Em julho faz muito calor."
+],
+[
+"Hace frío.",
+"Está frio.",
+"",
+"Hoy hace un frío que pela.",
+"Hoje está um frio de rachar."
+],
+[
+"Hace sol.",
+"Está sol.",
+"",
+"Hace sol, vamos a la playa.",
+"Está sol, vamos à praia."
+],
+[
+"Llueve.",
+"Está chovendo.",
+"",
+"Llueve mucho en Galicia.",
+"Chove muito na Galícia."
+],
+[
+"Nieva.",
+"Está nevando.",
+"",
+"Mira, ¡nieva!",
+"Olha, está nevando!"
+],
+[
+"Hace viento.",
+"Está ventando.",
+"",
+"Hace mucho viento en la costa.",
+"Venta muito no litoral."
+],
+[
+"Está nublado.",
+"Está nublado.",
+"",
+"Está nublado, pero no llueve.",
+"Está nublado, mas não chove."
+],
+[
+"el paraguas",
+"o guarda-chuva",
+"",
+"Coge el paraguas por si acaso.",
+"Leva o guarda-chuva, por via das dúvidas."
+],
+[
+"¿Qué tiempo hace?",
+"Como está o tempo?",
+"",
+"¿Qué tiempo hace en Madrid?",
+"Como está o tempo em Madri?"
+],
+[
+"la primavera",
+"a primavera",
+"",
+"En primavera todo está verde.",
+"Na primavera tudo fica verde."
+],
+[
+"el verano",
+"o verão",
+"",
+"Este verano vamos a Mallorca.",
+"Neste verão vamos a Maiorca."
+],
+[
+"el invierno",
+"o inverno",
+"",
+"El invierno en Burgos es duro.",
+"O inverno em Burgos é duro."
+]
+]
 }
 ]
 }
