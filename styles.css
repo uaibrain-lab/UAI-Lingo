@@ -998,3 +998,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .archive-about>summary .small{grid-column:1}
 .archive-about[open]>summary{margin-bottom:12px}
 @media(prefers-reduced-motion:reduce){.archive-about>summary::after{transition:none}}
+/* r37: explicação do filtro de erros da Gramática no tamanho de texto de apoio. */
+.grammar-revision-filter .small{font-size:.875rem;line-height:1.5}
