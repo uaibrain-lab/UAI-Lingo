@@ -4172,6 +4172,356 @@
 "—Às oito? —Combinado."
 ]
 ]
+},
+{
+"id": "x43",
+"level": "B1",
+"name": "Sentimentos e emoções",
+"words": [
+[
+"estar harto",
+"estar de saco cheio",
+"",
+"Estoy harto de este tráfico.",
+"Estou de saco cheio deste trânsito."
+],
+[
+"estar agobiado",
+"estar sobrecarregado, sufocado",
+"",
+"Estoy agobiado con tantos exámenes.",
+"Estou sufocado com tanta prova."
+],
+[
+"Me da pena.",
+"Me dá dó.",
+"",
+"Me da pena verlo así.",
+"Me dá dó ver ele assim."
+],
+[
+"Me da vergüenza.",
+"Tenho vergonha.",
+"",
+"Me da vergüenza hablar en público.",
+"Tenho vergonha de falar em público."
+],
+[
+"estar ilusionado",
+"estar animado, empolgado",
+"",
+"Estoy muy ilusionado con el viaje.",
+"Estou muito empolgado com a viagem."
+],
+[
+"Me hace ilusión.",
+"Fico feliz com isso, adoraria.",
+"",
+"Me hace mucha ilusión que vengas.",
+"Fico muito feliz que você venha."
+],
+[
+"estar de mal humor",
+"estar de mau humor",
+"",
+"Hoy está de mal humor, déjalo.",
+"Hoje ele está de mau humor, deixa quieto."
+],
+[
+"Me pone nervioso.",
+"Me deixa nervoso.",
+"",
+"Me pone nervioso esperar.",
+"Esperar me deixa nervoso."
+],
+[
+"estar orgulloso de",
+"estar orgulhoso de",
+"",
+"Estoy orgulloso de ti.",
+"Estou orgulhoso de você."
+],
+[
+"Qué rabia.",
+"Que raiva.",
+"",
+"¡Qué rabia, he perdido el tren!",
+"Que raiva, perdi o trem!"
+],
+[
+"estar de buen rollo",
+"estar de boa, em clima bom",
+"",
+"El equipo está de buen rollo.",
+"O time está num clima bom."
+]
+]
+},
+{
+"id": "x44",
+"level": "B1",
+"name": "Trabalho e escritório",
+"words": [
+[
+"el jefe",
+"o chefe",
+"",
+"Mi jefe es muy exigente.",
+"Meu chefe é muito exigente."
+],
+[
+"el compañero de trabajo",
+"o colega de trabalho",
+"",
+"Como con mis compañeros de trabajo.",
+"Almoço com meus colegas de trabalho."
+],
+[
+"la reunión",
+"a reunião",
+"",
+"Tengo una reunión a las diez.",
+"Tenho uma reunião às dez."
+],
+[
+"el sueldo",
+"o salário",
+"",
+"Me han subido el sueldo.",
+"Me deram aumento."
+],
+[
+"estar en paro",
+"estar desempregado",
+"",
+"Mi hermano está en paro.",
+"Meu irmão está desempregado."
+],
+[
+"teletrabajar",
+"trabalhar de casa",
+"",
+"Los viernes teletrabajo.",
+"Às sextas trabalho de casa."
+],
+[
+"la jornada completa",
+"o período integral",
+"",
+"Trabajo a jornada completa.",
+"Trabalho em período integral."
+],
+[
+"hacer horas extra",
+"fazer hora extra",
+"",
+"Esta semana he hecho horas extra.",
+"Esta semana fiz hora extra."
+],
+[
+"pedir un día libre",
+"pedir um dia de folga",
+"",
+"Voy a pedir el viernes libre.",
+"Vou pedir folga na sexta."
+],
+[
+"el contrato indefinido",
+"o contrato fixo (efetivo)",
+"",
+"Por fin tengo un contrato indefinido.",
+"Finalmente tenho contrato efetivo."
+],
+[
+"dimitir",
+"pedir demissão",
+"",
+"Ha dimitido después de diez años.",
+"Ele pediu demissão depois de dez anos."
+],
+[
+"despedir",
+"demitir",
+"",
+"Han despedido a veinte personas.",
+"Demitiram vinte pessoas."
+]
+]
+},
+{
+"id": "x45",
+"level": "B1",
+"name": "Notícias e sociedade",
+"words": [
+[
+"las noticias",
+"o noticiário, as notícias",
+"",
+"¿Has visto las noticias?",
+"Você viu o noticiário?"
+],
+[
+"el periódico",
+"o jornal",
+"",
+"Leo el periódico en el móvil.",
+"Leio o jornal no celular."
+],
+[
+"el Gobierno",
+"o governo",
+"",
+"El Gobierno ha aprobado la ley.",
+"O governo aprovou a lei."
+],
+[
+"las elecciones",
+"as eleições",
+"",
+"Las elecciones son en mayo.",
+"As eleições são em maio."
+],
+[
+"la manifestación",
+"a manifestação",
+"",
+"Hubo una manifestación en el centro.",
+"Teve uma manifestação no centro."
+],
+[
+"subir los precios",
+"aumentar os preços",
+"",
+"Han subido los precios del alquiler.",
+"Os aluguéis subiram."
+],
+[
+"la vivienda",
+"a moradia",
+"",
+"La vivienda es el gran problema.",
+"A moradia é o grande problema."
+],
+[
+"el medio ambiente",
+"o meio ambiente",
+"",
+"Hay que cuidar el medio ambiente.",
+"É preciso cuidar do meio ambiente."
+],
+[
+"la contaminación",
+"a poluição",
+"",
+"La contaminación en Madrid es alta.",
+"A poluição em Madri é alta."
+],
+[
+"según",
+"segundo, de acordo com",
+"",
+"Según la prensa, va a llover.",
+"Segundo a imprensa, vai chover."
+],
+[
+"Al parecer…",
+"Pelo jeito…, aparentemente…",
+"",
+"Al parecer, han cerrado la tienda.",
+"Pelo jeito, fecharam a loja."
+]
+]
+},
+{
+"id": "x46",
+"level": "B1",
+"name": "Conselhos e opiniões",
+"words": [
+[
+"Te aconsejo que…",
+"Te aconselho a…",
+"",
+"Te aconsejo que descanses.",
+"Te aconselho a descansar."
+],
+[
+"Yo que tú…",
+"Se eu fosse você…",
+"",
+"Yo que tú, no lo compraría.",
+"Se eu fosse você, não compraria."
+],
+[
+"Deberías…",
+"Você deveria…",
+"",
+"Deberías ir al médico.",
+"Você deveria ir ao médico."
+],
+[
+"¿Por qué no…?",
+"Por que você não…?",
+"",
+"¿Por qué no lo llamas?",
+"Por que você não liga para ele?"
+],
+[
+"Creo que…",
+"Acho que…",
+"",
+"Creo que tienes razón.",
+"Acho que você tem razão."
+],
+[
+"No creo que…",
+"Não acho que…",
+"",
+"No creo que llegue a tiempo.",
+"Não acho que ele chegue a tempo."
+],
+[
+"En mi opinión…",
+"Na minha opinião…",
+"",
+"En mi opinión, es demasiado caro.",
+"Na minha opinião, é caro demais."
+],
+[
+"Estoy de acuerdo.",
+"Concordo.",
+"",
+"Estoy de acuerdo contigo.",
+"Concordo com você."
+],
+[
+"No estoy de acuerdo.",
+"Não concordo.",
+"",
+"No estoy de acuerdo para nada.",
+"Não concordo de jeito nenhum."
+],
+[
+"Depende.",
+"Depende.",
+"",
+"Depende de cuánto cueste.",
+"Depende de quanto custe."
+],
+[
+"Tienes razón.",
+"Você tem razão.",
+"",
+"Vale, tienes razón, perdona.",
+"Tá, você tem razão, desculpa."
+],
+[
+"Me parece bien.",
+"Acho bom, por mim tudo bem.",
+"",
+"¿Cenamos fuera? Me parece bien.",
+"Vamos jantar fora? Por mim tudo bem."
+]
+]
 }
 ]
 }
