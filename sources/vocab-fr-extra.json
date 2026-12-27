@@ -3885,6 +3885,153 @@
 "Que série você me recomenda?"
 ]
 ]
+},
+{
+"id": "x38",
+"level": "C1",
+"name": "Medicina: plantão e passagem de caso",
+"words": [
+[
+"la garde de nuit",
+"o plantão noturno",
+"",
+"Elle fait une garde de nuit.",
+"Ela está num plantão noturno."
+],
+[
+"les transmissions",
+"a passagem de plantão",
+"",
+"Les transmissions sont à sept heures.",
+"A passagem de plantão é às sete."
+],
+[
+"présenter un patient",
+"apresentar um caso",
+"",
+"Tu peux présenter le patient ?",
+"Pode apresentar o paciente?"
+],
+[
+"le motif de consultation",
+"a queixa principal",
+"",
+"Le motif de consultation est une douleur thoracique.",
+"A queixa principal é dor torácica."
+],
+[
+"le diagnostic différentiel",
+"o diagnóstico diferencial",
+"",
+"Quel est ton diagnostic différentiel ?",
+"Qual é o seu diferencial?"
+],
+[
+"prescrire un bilan",
+"pedir exames",
+"",
+"On prescrit un bilan sanguin et un ECG.",
+"Pedimos exames de sangue e um ECG."
+],
+[
+"hospitaliser",
+"internar",
+"",
+"On va l’hospitaliser cette nuit.",
+"Vamos internar ele esta noite."
+],
+[
+"adresser à",
+"encaminhar para",
+"",
+"Je l’adresse au cardiologue.",
+"Encaminho ela para o cardiologista."
+]
+]
+},
+{
+"id": "x39",
+"level": "B2",
+"name": "Reuniões e apresentações",
+"words": [
+[
+"On commence ?",
+"Vamos começar?",
+"",
+"Tout le monde est là, on commence ?",
+"Todo mundo chegou, vamos começar?"
+],
+[
+"l’ordre du jour",
+"a pauta",
+"",
+"Il y a trois points à l’ordre du jour.",
+"Tem três pontos na pauta."
+],
+[
+"Je peux me permettre ?",
+"Posso interromper?",
+"",
+"Pardon, je peux me permettre ?",
+"Desculpa, posso entrar aqui?"
+],
+[
+"pour être honnête",
+"para ser sincero",
+"",
+"Pour être honnête, je ne suis pas convaincu.",
+"Para ser sincero, não estou convencido."
+],
+[
+"faire un point",
+"fazer um balanço rápido",
+"",
+"On fait un point vendredi ?",
+"Fazemos um balanço na sexta?"
+],
+[
+"Tu es en sourdine.",
+"Você está no mudo.",
+"",
+"Pardon, tu es en sourdine.",
+"Desculpa, você está no mudo."
+],
+[
+"partager mon écran",
+"compartilhar a tela",
+"",
+"Je partage mon écran.",
+"Vou compartilhar a tela."
+],
+[
+"Comme vous pouvez le voir…",
+"Como vocês podem ver…",
+"",
+"Comme vous pouvez le voir, les ventes ont augmenté.",
+"Como vocês podem ver, as vendas subiram."
+],
+[
+"Passons à…",
+"Vamos passar a…",
+"",
+"Passons à la diapo suivante.",
+"Vamos passar ao próximo slide."
+],
+[
+"Vous avez des questions ?",
+"Vocês têm perguntas?",
+"",
+"C’est tout pour moi. Vous avez des questions ?",
+"É isso da minha parte. Perguntas?"
+],
+[
+"conclure",
+"encerrar",
+"",
+"Pour conclure, trois chiffres.",
+"Para encerrar, três números."
+]
+]
 }
 ]
 }

@@ -5831,6 +5831,174 @@
 "Que série você me recomenda?"
 ]
 ]
+},
+{
+"id": "x62",
+"level": "C1",
+"name": "Medicina: plantão e passagem de caso",
+"words": [
+[
+"la guardia de noche",
+"o plantão noturno",
+"",
+"Ella tiene guardia de noche.",
+"Ela está no plantão noturno."
+],
+[
+"el pase de guardia",
+"a passagem de plantão",
+"",
+"El pase de guardia es a las ocho.",
+"A passagem de plantão é às oito."
+],
+[
+"el pase de planta",
+"a visita (à enfermaria)",
+"",
+"El adjunto hace el pase de planta.",
+"O assistente faz a visita."
+],
+[
+"presentar un caso",
+"apresentar um caso",
+"",
+"¿Puedes presentar el caso?",
+"Pode apresentar o caso?"
+],
+[
+"el motivo de consulta",
+"a queixa principal",
+"",
+"El motivo de consulta es dolor torácico.",
+"A queixa principal é dor torácica."
+],
+[
+"el diagnóstico diferencial",
+"o diagnóstico diferencial",
+"",
+"¿Cuál es tu diagnóstico diferencial?",
+"Qual é o seu diferencial?"
+],
+[
+"pedir una analítica",
+"pedir exames de sangue",
+"",
+"Pide una analítica y un electro.",
+"Pede exames de sangue e um eletro."
+],
+[
+"ingresar",
+"internar",
+"",
+"Vamos a ingresarlo esta noche.",
+"Vamos internar ele esta noite."
+],
+[
+"dar el alta",
+"dar alta",
+"",
+"Mañana le dan el alta.",
+"Amanhã ela recebe alta."
+],
+[
+"derivar a",
+"encaminhar para",
+"",
+"La derivo a cardiología.",
+"Encaminho ela para a cardiologia."
+],
+[
+"el residente (MIR)",
+"o residente (Espanha)",
+"",
+"Pregunta al residente de guardia.",
+"Pergunta ao residente de plantão."
+]
+]
+},
+{
+"id": "x63",
+"level": "B2",
+"name": "Reuniões e apresentações",
+"words": [
+[
+"¿Empezamos?",
+"Vamos começar?",
+"",
+"Ya estamos todos, ¿empezamos?",
+"Já estamos todos, vamos começar?"
+],
+[
+"el orden del día",
+"a pauta",
+"",
+"Hay tres puntos en el orden del día.",
+"Tem três pontos na pauta."
+],
+[
+"Si me permites…",
+"Se me permite…",
+"",
+"Si me permites, quería añadir algo.",
+"Se me permite, queria acrescentar algo."
+],
+[
+"para serte sincero",
+"para ser sincero",
+"",
+"Para serte sincero, no lo veo claro.",
+"Para ser sincero, não estou convencido."
+],
+[
+"hacer seguimiento",
+"acompanhar, dar retorno",
+"",
+"Hago seguimiento por correo.",
+"Dou retorno por e-mail."
+],
+[
+"el acta",
+"a ata",
+"",
+"Te paso el acta.",
+"Te passo a ata."
+],
+[
+"Tienes el micro silenciado.",
+"Seu microfone está no mudo.",
+"",
+"Perdona, tienes el micro silenciado.",
+"Desculpa, seu microfone está no mudo."
+],
+[
+"Como podéis ver…",
+"Como vocês podem ver…",
+"",
+"Como podéis ver, las ventas han subido.",
+"Como vocês podem ver, as vendas subiram."
+],
+[
+"Pasamos a…",
+"Vamos passar a…",
+"",
+"Pasamos a la siguiente diapositiva.",
+"Vamos para o próximo slide."
+],
+[
+"¿Alguna pregunta?",
+"Alguma pergunta?",
+"",
+"Eso es todo. ¿Alguna pregunta?",
+"É isso. Alguma pergunta?"
+],
+[
+"para terminar",
+"para encerrar",
+"",
+"Para terminar, tres datos.",
+"Para encerrar, três dados."
+]
+]
 }
 ]
 }
