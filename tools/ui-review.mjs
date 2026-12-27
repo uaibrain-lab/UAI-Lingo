@@ -324,6 +324,11 @@ async function runTour(device,courseId,tag){
    const info=await page.evaluate(()=>({h1:(document.querySelector('#app h1')?.textContent||'').trim().slice(0,60),hash:location.hash,stuck:/Preparando|Carregando/.test(document.querySelector('#app')?.textContent||'')}));
    seen.push({route:r,...info});await audit(page,`60-${tag}-${r}`,device);}
   // Filtro que fica fora da tela no celular: escolher o último e conferir que ele continua à vista.
+  // Por dentro (inglês): Conversar, Escrever e um item da Escuta real.
+  if(tag==='en'){for(const [route,open,back] of [['conversar','speaking-open','speaking-back'],['escrever','writing-open','writing-back'],['escuta','real-open','real-list']]){
+   await go(page,route);await page.waitForTimeout(500);if(!await click(page,`[data-action="${open}"]`))continue;await page.waitForTimeout(700);
+   await audit(page,`63-${tag}-${route}-oficina`,device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight*0.5));await audit(page,`63b-${tag}-${route}-oficina-meio`,device);
+   if(back)await click(page,`[data-action="${back}"]`);}}
   // Por dentro de uma oficina (francês): Gramática, Cultura, Conversar e Escrever.
   if(tag==='fr'||tag==='fr-claro'){for(const [route,open,back] of [['gramatica','grammar-open','grammar-back'],['cultura','culture-open','culture-back'],['conversar','fr-open',null],['escrever','fr-writing-open',null]]){
    await go(page,route);await page.waitForTimeout(500);if(!await click(page,`[data-action="${open}"]`))continue;await page.waitForTimeout(600);
