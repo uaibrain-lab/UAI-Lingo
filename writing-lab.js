@@ -43,6 +43,13 @@ export const writingTasks=[
   criteria:['Disse aonde vou.','Indiquei um horário.','Pedi algo com Can you… please?','Usei frases curtas e claras.'],
   model:'Hi Sam! I’m at the gym and then at work. I’ll be back at seven. Can you please buy some milk and bread? Thanks a lot! Lucas'
  },
+ {id:'a1-postcard',level:'A1',title:'Um cartão-postal de viagem',genre:'Cartão-postal',min:30,max:70,
+  situation:'Você está viajando e quer mandar notícias para uma amiga.',
+  task:'Escreva um cartão-postal dizendo onde você está, como é o lugar, o que você fez hoje e quando volta.',
+  plan:['Cumprimente a amiga.','Diga onde você está e como é o lugar.','Conte uma coisa que você fez hoje.','Diga quando volta e despeça-se.'],
+  criteria:['Minha amiga sabe onde estou.','Usei adjetivos simples para descrever o lugar.','Contei uma atividade do dia.','Terminei com uma despedida amigável.'],
+  model:'Hi Julia! I’m in Lisbon with my brother. The city is beautiful and very sunny. Today we ate fish by the river and took an old yellow tram. The people are really nice. I’m back on Sunday. See you soon! Love, Lucas'
+ },
  {id:'a2-change',level:'A2',title:'Mude um compromisso',genre:'E-mail informal',min:70,max:125,
   situation:'Você combinou encontrar um amigo no sábado, mas surgiu um compromisso.',
   task:'Explique por que não poderá ir, proponha outro dia e descreva o que vocês podem fazer juntos.',
@@ -84,6 +91,13 @@ export const writingTasks=[
   plan:['Peça desculpas.','Explique o que aconteceu.','Deseje parabéns.','Proponha um encontro.'],
   criteria:['Pedi desculpas com sinceridade.','Expliquei o motivo no passado.','Incluí uma proposta concreta.','Mantive um tom carinhoso.'],
   model:'Hey Dan, I’m so sorry I missed your party last night. I had a terrible headache and went to bed early. Happy birthday again! Can I take you out for lunch this weekend? My treat. Hope you had a great time!'
+ },
+ {id:'a2-review',level:'A2',title:'Avaliação de um café',genre:'Avaliação on-line',min:60,max:110,
+  situation:'Você foi a um café novo no seu bairro e quer deixar uma avaliação num aplicativo.',
+  task:'Escreva uma avaliação dizendo quando foi, o que pediu, do que gostou, do que não gostou e se recomenda.',
+  plan:['Diga quando foi e com quem.','Conte o que pediu.','Dê um ponto positivo e um negativo.','Diga se recomenda e para quem.'],
+  criteria:['Usei o passado para contar a visita.','Dei pelo menos um ponto positivo e um negativo.','Expliquei minha opinião com because ou but.','Fiz uma recomendação clara.'],
+  model:'I went to Bean There last Saturday with two friends. I ordered a flat white and a slice of carrot cake, and my friends had iced tea. The cake was amazing, honestly the best I’ve had in ages, and the staff were really friendly. The only problem was the music, because it was too loud to talk. It’s also a bit expensive. Still, I’d recommend it for a quick coffee on a quiet afternoon.'
  },
  {id:'b1-community',level:'B1',title:'Defenda uma melhoria para o bairro',genre:'Carta de opinião',min:130,max:210,
   situation:'O conselho local está reunindo sugestões para melhorar o bairro.',
@@ -127,6 +141,13 @@ export const writingTasks=[
   criteria:['Usei passado simples e contínuo.','Organizei a sequência com conectores.','Incluí um detalhe engraçado.','Terminei com uma reflexão.'],
   model:'Last summer, I was traveling to Lisbon when everything went wrong. First, my flight was delayed for five hours. While I was waiting, I spilled coffee all over my only clean shirt. Then, when I finally arrived, my hotel had no record of my booking. In the end, a kind receptionist found me a room in her cousin’s guesthouse. I learned to always print my reservations.'
  },
+ {id:'b1-reference',level:'B1',title:'Pedido de carta de recomendação',genre:'E-mail formal',min:90,max:150,
+  situation:'Você vai se candidatar a um intercâmbio e precisa de uma carta de recomendação de uma ex-professora.',
+  task:'Escreva um e-mail lembrando quem você é, explicando o programa, pedindo a carta com educação e informando o prazo.',
+  plan:['Cumprimente e lembre quem você é.','Explique o programa e por que se candidata.','Faça o pedido com educação.','Dê o prazo e agradeça.'],
+  criteria:['A professora consegue lembrar quem sou.','Expliquei o programa com clareza.','Fiz o pedido de forma educada, sem pressionar.','Informei o prazo e agradeci.'],
+  model:'Dear Professor Clarke,\n\nI hope you are well. My name is Lucas Silva, and I was in your Academic Writing class last year. You may remember my project on public transport in Belo Horizonte.\n\nI am applying for a one-semester exchange programme at the University of Leeds, and I would be very grateful if you could write a short reference letter for me. I think your class helped me a lot, especially with research skills, and the programme focuses on exactly that.\n\nThe deadline is 15 March. If it helps, I can send you my CV and the programme description. Thank you very much for considering it.\n\nBest regards,\nLucas Silva'
+ },
  {id:'b2-remote',level:'B2',title:'Trabalho remoto: uma posição equilibrada',genre:'Artigo argumentativo',min:200,max:330,
   situation:'Um jornal universitário quer publicar diferentes pontos de vista sobre trabalho remoto.',
   task:'Discuta vantagens e riscos do trabalho remoto, analise um contra-argumento e recomende uma política equilibrada.',
@@ -168,6 +189,13 @@ export const writingTasks=[
   plan:['Apresente a série sem spoilers.','Avalie roteiro e atuações.','Aponte um ponto fraco.','Recomende para um público.'],
   criteria:['Evitei spoilers importantes.','Usei vocabulário de avaliação.','Equilibrei elogio e crítica.','Indiquei para quem a série é.'],
   model:'The Long Road follows a retired teacher who decides to walk across Spain after losing her husband. The script is quiet but powerful, and the lead actress gives a remarkably honest performance. The middle episodes drag a little, though, and some side characters feel underdeveloped. Even so, it’s a moving series about grief and starting over. I’d recommend it to anyone who enjoys slow, character-driven stories rather than plot twists.'
+ },
+ {id:'b2-incident',level:'B2',title:'Relatório de um incidente no trabalho',genre:'Relatório interno',min:130,max:200,
+  situation:'Um pedido importante foi entregue errado a um cliente, e sua gerente pediu um relatório.',
+  task:'Escreva um relatório descrevendo o que aconteceu, a causa provável, o que já foi feito e o que você propõe para evitar que se repita.',
+  plan:['Resumo do incidente.','Sequência dos fatos e causa provável.','Medidas já tomadas.','Recomendações.'],
+  criteria:['Separei fatos de hipóteses.','Usei a voz passiva quando o agente não importava.','Descrevi medidas concretas.','Fiz recomendações viáveis.'],
+  model:'Summary\nOn Tuesday 4 June, an order of 200 printed brochures was delivered to the wrong client.\n\nWhat happened\nThe order was prepared correctly, but two labels were swapped at the packing stage. The mistake was noticed only when the client called to say that the brochures belonged to another company. It seems likely that the error occurred because both orders were packed at the same time on the same table.\n\nAction taken\nThe correct brochures were sent by courier the same afternoon, and the client was offered a ten per cent discount. The wrong package was collected the next morning.\n\nRecommendations\nI recommend that orders are packed one at a time and that labels are checked by a second person before dispatch. A simple checklist could be added to the packing area at almost no cost.'
  },
  {id:'c1-ethics',level:'C1',title:'Tecnologia e consentimento informado',genre:'Memorando de recomendação',min:240,max:400,
   situation:'Uma organização quer adotar um sistema que analisa hábitos de usuários, mas ainda não definiu como explicar a coleta de dados.',
@@ -211,6 +239,13 @@ export const writingTasks=[
   criteria:['Fiz referência precisa ao texto original.','Fiz uma concessão real.','Usei argumentos verificáveis.','Concluí com uma proposta.'],
   model:'Dear Editor, your editorial of 3 March argued that public libraries have become obsolete in the digital age. I would like to offer a different view. Admittedly, fewer people borrow printed books than a decade ago. Yet libraries today offer far more than books: free internet access, job-search support and quiet study spaces for those who lack them at home. Closing them would hit hardest the very people with the fewest alternatives. Rather than shutting libraries down, the council should invest in adapting them to how residents actually use them. Yours faithfully, Lucas Martins'
  },
+ {id:'c1-abstract',level:'C1',title:'Resumo para um congresso',genre:'Resumo acadêmico',min:140,max:230,
+  situation:'Você vai apresentar um estudo num congresso internacional e precisa enviar o resumo em inglês.',
+  task:'Escreva um resumo com contexto, objetivo, método, principais resultados e conclusão, num registro acadêmico conciso.',
+  plan:['Contexto e lacuna.','Objetivo e método.','Principais resultados.','Conclusão e implicação.'],
+  criteria:['Situei o problema e a lacuna em poucas frases.','Descrevi o método com precisão.','Apresentei resultados sem exagerar.','A conclusão indica limites e implicações.'],
+  model:'Background: Medical students frequently report sleep deprivation during clinical rotations, yet few studies have examined how it relates to self-reported learning in low- and middle-income countries.\n\nObjective: This study aimed to describe sleep patterns among fifth-year medical students at a Brazilian public university and to explore their association with perceived learning during rotations.\n\nMethods: We conducted a cross-sectional online survey with 214 students, using a validated sleep quality index and a short questionnaire on perceived learning. Associations were analysed with multivariable regression, adjusting for age, sex and rotation type.\n\nResults: Over half of the respondents slept fewer than six hours on weekdays. Poor sleep quality was associated with lower perceived learning, particularly during surgical rotations, although the effect size was modest.\n\nConclusion: Although causal inferences cannot be drawn from a cross-sectional design, the findings suggest that scheduling policies may affect not only well-being but also learning. Longitudinal studies are needed to confirm this relationship.'
+ },
  {id:'c2-rhetoric',level:'C2',title:'Analise uma mensagem persuasiva',genre:'Análise retórica',min:280,max:450,
   situation:'Uma campanha hipotética afirma: “Só quem realmente se importa aceita esta mudança imediatamente”.',
   task:'Analise pressupostos, implicações e estratégias retóricas da frase; apresente uma reformulação mais responsável sem perder a força comunicativa.',
@@ -252,6 +287,13 @@ export const writingTasks=[
   plan:['Problematize a pergunta.','Apresente o argumento dominante.','Pondere evidências contrárias.','Posição final com ressalvas.'],
   criteria:['Questionei a premissa da pergunta.','Distingui correlação e causa.','Considerei vozes divergentes.','Cheguei a uma conclusão sem simplificar.'],
   model:'It has become almost a ritual to lament that smartphones have shattered our attention. The claim is intuitive, and partly true: few of us read a long article without checking a notification. Yet the question itself may be framed too narrowly. Attention has never been a fixed quantity we either keep or lose; it is shaped by what our environment rewards. Studies linking screen time to distraction are often correlational, and people who are already restless may simply reach for their phones more. That said, design choices that exploit our impulses are not neutral, and dismissing concerns as moral panic would be equally careless. The more useful question, perhaps, is not whether technology destroys attention, but which uses of it we choose to protect from interruption.'
+ },
+ {id:'c2-book-review',level:'C2',title:'Resenha crítica de um livro',genre:'Resenha',min:200,max:300,
+  situation:'Uma revista cultural pediu uma resenha de um livro de não ficção muito comentado.',
+  task:'Escreva uma resenha que apresente a tese do livro, reconheça seus méritos, aponte uma fragilidade central e avalie para quem ele vale a leitura.',
+  plan:['Apresentação do livro e da tese.','Méritos, com exemplos.','Fragilidade central.','Avaliação final para o leitor.'],
+  criteria:['Resumi a tese sem reduzi-la a um slogan.','Equilibrei elogio e crítica com exemplos.','A crítica atinge o argumento, não o autor.','A avaliação final é matizada e útil ao leitor.'],
+  model:'Few recent books have travelled as fast as The Quiet Commute, a study of how people use the time they spend getting to work. Its thesis is deceptively simple: the commute is not dead time, but a transition we need, and remote work has quietly taken it away.\n\nThe book is at its best when it listens. The chapters built on interviews with bus drivers, cyclists and nurses on night shifts are vivid without being sentimental, and the author has a rare gift for letting an ordinary detail carry an argument. The passage on a nurse who listens to the same album every morning to stop thinking about the ward is worth the price of the book on its own.\n\nThe trouble begins when anecdote is asked to do the work of evidence. Having shown that some people value their commute, the author slides, almost without noticing, into claiming that most of us need one. The few studies cited are small, and the counterexamples, such as parents who gain an hour with their children, are mentioned only to be set aside.\n\nNone of this makes the book dishonest; it makes it a persuasive essay dressed as a study. Read it for its observations, not its conclusions, and it will change the way you look at your morning bus.'
  }
 ];
 export function getWritingTask(id){return writingTasks.find(t=>t.id===id)||null;}
