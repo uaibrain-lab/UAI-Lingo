@@ -261,6 +261,37 @@ async function runExtras(device){
  finally{await context.close();}
 }
 
+// Teclado no computador: Tab percorre a página com foco visível e "Pular para conteúdo" aparece primeiro.
+async function runKeyboard(){
+ const device={name:'computador-1280',viewport:{width:1280,height:800},scheme:'dark'};
+ const profile=fs.mkdtempSync(path.join(os.tmpdir(),'uai-ui-'));
+ const context=await chromium.launchPersistentContext(profile,{headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage'],viewport:device.viewport,deviceScaleFactor:1,locale:'pt-BR',colorScheme:'dark'});
+ const page=context.pages()[0]||await context.newPage();
+ page.on('pageerror',e=>report.errors.push({device:device.name,kind:'pageerror',message:String(e.message).slice(0,300)}));
+ const stops=[];
+ try{
+  await page.goto(BASE,{waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:20000});
+  await click(page,'[data-action="select-course"][data-id="en-pt-a1"]');await click(page,'[data-action="begin-zero"]');await go(page,'inicio');
+  await page.mouse.click(5,5);await page.evaluate(()=>{document.activeElement?.blur?.();window.scrollTo(0,0);});
+  for(let i=1;i<=14;i++){
+   await page.keyboard.press('Tab');await page.waitForTimeout(80);
+   const f=await page.evaluate(()=>{const el=document.activeElement;if(!el||el===document.body)return null;const cs=getComputedStyle(el),r=el.getBoundingClientRect();
+    const ring=(cs.outlineStyle!=='none'&&parseFloat(cs.outlineWidth)>0)||/rgb/.test(cs.boxShadow)&&cs.boxShadow!=='none';
+    return {name:(el.getAttribute('aria-label')||el.textContent||'').replace(/\s+/g,' ').trim().slice(0,40),tag:el.tagName.toLowerCase(),ring,inView:r.top>=0&&r.bottom<=innerHeight};});
+   stops.push(f);
+   if(i===1||i===4||i===10)await audit(page,`30-teclado-tab-${i}`,device);
+  }
+  // Exercício pelo teclado: número escolhe, Enter verifica.
+  await go(page,'inicio');
+  if(await click(page,'[data-action="start-lesson"]')&&await click(page,'[data-action="theory-to-practice"]')){
+   await page.keyboard.press('1');await page.waitForTimeout(150);await page.keyboard.press('Enter');await page.waitForTimeout(300);
+   report.keyboardRun=await page.evaluate(()=>({feedback:!!document.querySelector('[data-action="next-question"]'),focus:document.activeElement?.dataset?.action||document.activeElement?.tagName}));
+   await audit(page,'31-teclado-exercicio',device);
+  }
+ }catch(e){report.errors.push({device:device.name,kind:'harness',message:'teclado: '+String(e.stack||e).slice(0,400)});}
+ finally{report.tabStops=stops;await context.close();}
+}
+
 async function runDevice(device){
  // Perfil persistente temporário: o Chrome só avalia a instalação do PWA fora do modo anônimo.
  const profile=fs.mkdtempSync(path.join(os.tmpdir(),'uai-ui-'));
@@ -327,6 +358,7 @@ async function runDevice(device){
 
 for(const d of DEVICES)await runDevice(d);
 await runExtras(DEVICES[0]);
+await runKeyboard();
 await runExtras(DEVICES[1]);
 
 // Resumo legível.
@@ -344,6 +376,7 @@ for(const s of report.screens){
  if(s.small.length)lines.push(`- Alvos < ${MIN_TARGET}px (${s.small.length}): ${s.small.slice(0,8).map(x=>`${x.el} "${x.name}" ${x.w}×${x.h}`).join('; ')}`);
  for(const v of s.axe||[]){axeTotals[v.id]=(axeTotals[v.id]||0)+v.count;lines.push(`- axe ${v.impact} ${v.id} (${v.count}): ${v.help} → ${v.targets.slice(0,3).map(t=>t.target).join(' | ')}`);}
 }
+lines.push('','## Teclado (computador)',...(report.tabStops||[]).map((t,i)=>`- Tab ${i+1}: ${t?`${t.tag} "${t.name}" ${t.ring?'com foco visível':'**sem foco visível**'}${t.inView?'':' (fora da tela)'}`:'nada'}`),`- Exercício: ${JSON.stringify(report.keyboardRun||{})}`);
 lines.push('','## Segunda tentativa da lição',`- ${report.lessonPassed||'não concluída'} ${JSON.stringify(report.passDebug||{})}`);
 lines.push('','## Desempenho (primeira tela)',...(report.perf||[]).map(p=>`- ${p.device}: 1ª visita ${p.firstViewMs} ms, ${p.requests} pedidos, ${p.kb} KB · 2ª visita ${p.repeatViewMs} ms`));
 lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
