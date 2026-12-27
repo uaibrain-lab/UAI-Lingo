@@ -147,6 +147,30 @@ export const alternatePaths={
  'crisis-c2':v('Pergunta armadilha','O jornalista pede uma garantia impossível.',[
   f('Can you guarantee this will never happen again?','Recuse a promessa impossível com honestidade.','Use No one can honestly guarantee… What I can say is…','No one can honestly guarantee that. What I can say is that we’ll be far harder to breach.',['no one can honestly','what i can say']),
   f('That sounds like a dodge.','Mantenha a calma e dê um compromisso concreto.','Use I understand why it sounds that way. Concretely,…','I understand why it sounds that way. Concretely, we’ll report our security results every quarter.',['i understand why','concretely'])
+ ]),
+ 'supermarket-a1':v('Item em falta','O produto que você procura acabou.',[
+  f('Sorry, we’re out of milk today. We’ll get more tomorrow morning.','Pergunte se há outra opção.','Use Do you have…? ou Is there…?','Oh, okay. Do you have any oat milk instead?',['do you have','instead']),
+  f('Yes, it’s on the top shelf. That’s twelve fifty, then.','Pague e agradeça.','Use Here you go e Thanks.','Here you go. Thanks for your help!',['here you go','thanks'])
+ ]),
+ 'gym-a2':v('Horário que não serve','A aula de iniciantes é num horário ruim para você.',[
+  f('Great! The beginner class is on Tuesdays at seven in the morning.','Diga que o horário é ruim e pergunte outra opção.','Use That’s a bit early for me. Is there…?','That’s a bit early for me. Is there an evening class?',['a bit early','evening']),
+  f('There’s one on Thursdays at six p.m., but it’s usually full.','Peça para entrar na lista de espera.','Use Could you put me on…?','Could you put me on the waiting list, please?',['could you','waiting list'])
+ ]),
+ 'refund-b1':v('Gerente envolvida','O atendente chama a gerente para decidir.',[
+  f('Let me get my manager. She’s the one who decides on refunds.','Agradeça e espere com educação.','Use Sure, no problem ou Thanks, I’ll wait.','Sure, thanks. I’ll wait here.',['thanks','wait']),
+  f('Hi, I’m the manager. I can offer a replacement today or a refund in five days.','Escolha uma opção e justifique.','Use I’ll take… because…','I’ll take the refund, because I don’t want the same model again.',['i’ll take','because'])
+ ]),
+ 'team-meeting-b2':v('Recursos escassos','Não há ninguém disponível para ajudar.',[
+  f('Unfortunately, everyone is fully booked this week.','Proponha reduzir o escopo.','Use In that case, could we…?','In that case, could we test with five users instead of ten?',['in that case','instead']),
+  f('Five users… would that still give us useful results?','Defenda a proposta com um argumento.','Use It should, since… ou In my experience…','It should, since most major problems show up in the first few tests.',['it should','since'])
+ ]),
+ 'conference-call-c1':v('Cliente irritado','O cliente acha que os termos mudaram depois da assinatura.',[
+  f('Frankly, this feels like you changed the terms after we signed.','Acalme a situação sem admitir algo falso.','Use I understand your frustration, but…','I understand your frustration, but the terms haven’t changed; the wording just wasn’t clear enough.',['understand','wording']),
+  f('So what are you going to do about it?','Proponha um próximo passo concreto.','Use What I’d suggest is… ou By the end of…','What I’d suggest is a short call with our legal team by the end of the week.',['i’d suggest','by the end'])
+ ]),
+ 'radio-debate-c2':v('Pergunta de ouvinte','Uma ouvinte liga com uma objeção pessoal.',[
+  f('We have a caller, Maria, who runs a bakery. She says she simply can’t afford this.','Responda à ouvinte com empatia e precisão.','Use I hear you, Maria… would…','I hear you, Maria. That’s exactly why the first two years would include support for small shops.',['i hear you','support']),
+  f('She’s asking how she can trust that this support will actually arrive.','Reconheça a desconfiança e dê uma garantia verificável.','Use That’s a reasonable doubt… will be published…','That’s a reasonable doubt. The funding will be published every quarter so anyone can check it.',['reasonable','published'])
  ])
 };
 export const RUBRICS={
