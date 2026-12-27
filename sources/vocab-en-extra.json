@@ -987,6 +987,272 @@
 "Uma piada ajuda a quebrar o gelo."
 ]
 ]
+},
+{
+"id": "x9",
+"level": "B2",
+"name": "Inglês da saúde: queixas e exame",
+"words": [
+[
+"chest pain",
+"dor no peito",
+"",
+"He came in with chest pain.",
+"Ele chegou com dor no peito."
+],
+[
+"shortness of breath",
+"falta de ar",
+"",
+"Any shortness of breath when you climb stairs?",
+"Sente falta de ar ao subir escadas?"
+],
+[
+"dizziness",
+"tontura",
+"",
+"The dizziness gets worse when I stand up.",
+"A tontura piora quando eu levanto."
+],
+[
+"rash",
+"erupção na pele, alergia na pele",
+"",
+"When did the rash start?",
+"Quando começou essa mancha na pele?"
+],
+[
+"swelling",
+"inchaço",
+"",
+"There’s some swelling around the ankle.",
+"Tem um pouco de inchaço em volta do tornozelo."
+],
+[
+"sore throat",
+"dor de garganta",
+"",
+"I’ve had a sore throat for three days.",
+"Estou com dor de garganta há três dias."
+],
+[
+"blood pressure",
+"pressão arterial",
+"",
+"Your blood pressure is a bit high.",
+"Sua pressão está um pouco alta."
+],
+[
+"heart rate",
+"frequência cardíaca",
+"",
+"Her heart rate was 110.",
+"A frequência cardíaca dela estava em 110."
+],
+[
+"take a history",
+"fazer a anamnese",
+"",
+"First, take a full history.",
+"Primeiro, faça uma anamnese completa."
+],
+[
+"medical history",
+"histórico médico, antecedentes",
+"",
+"Any relevant medical history?",
+"Algum antecedente relevante?"
+],
+[
+"physical exam",
+"exame físico",
+"",
+"The physical exam was unremarkable.",
+"O exame físico não mostrou alterações."
+],
+[
+"blood test",
+"exame de sangue",
+"",
+"We’ll order some blood tests.",
+"Vamos pedir alguns exames de sangue."
+],
+[
+"x-ray",
+"raio X",
+"",
+"The x-ray shows a small fracture.",
+"O raio X mostra uma fratura pequena."
+],
+[
+"side effect",
+"efeito colateral",
+"",
+"Drowsiness is a common side effect.",
+"Sonolência é um efeito colateral comum."
+],
+[
+"painkiller",
+"analgésico",
+"",
+"Take a painkiller if it hurts.",
+"Toma um analgésico se doer."
+],
+[
+"sprain",
+"entorse",
+"",
+"It’s just a sprain, not a fracture.",
+"É só uma entorse, não uma fratura."
+],
+[
+"stitches",
+"pontos (sutura)",
+"",
+"She needed six stitches.",
+"Ela precisou de seis pontos."
+],
+[
+"faint",
+"desmaiar",
+"",
+"I felt like I was going to faint.",
+"Senti que ia desmaiar."
+]
+]
+},
+{
+"id": "x10",
+"level": "B2",
+"name": "Inglês da saúde: hospital e rotina clínica",
+"words": [
+[
+"ward",
+"enfermaria",
+"",
+"She’s on the cardiology ward.",
+"Ela está na enfermaria de cardiologia."
+],
+[
+"ward round",
+"visita (ronda) aos leitos",
+"",
+"Ward round starts at eight.",
+"A visita aos leitos começa às oito."
+],
+[
+"on call",
+"de plantão",
+"",
+"I’m on call this weekend.",
+"Estou de plantão neste fim de semana."
+],
+[
+"shift",
+"turno, plantão",
+"",
+"I’ve just finished a twelve-hour shift.",
+"Acabei de sair de um plantão de doze horas."
+],
+[
+"ER / A&E",
+"pronto-socorro (EUA / Reino Unido)",
+"",
+"They took him straight to the ER.",
+"Levaram ele direto para o pronto-socorro."
+],
+[
+"GP",
+"clínico geral, médico de família",
+"",
+"You should see your GP first.",
+"Você deveria passar primeiro no clínico geral."
+],
+[
+"referral",
+"encaminhamento",
+"",
+"I’ll write you a referral to a cardiologist.",
+"Vou te fazer um encaminhamento para um cardiologista."
+],
+[
+"follow-up",
+"retorno, acompanhamento",
+"",
+"Book a follow-up in two weeks.",
+"Marque um retorno em duas semanas."
+],
+[
+"discharge",
+"alta (hospitalar)",
+"",
+"He was discharged this morning.",
+"Ele recebeu alta hoje de manhã."
+],
+[
+"outpatient",
+"ambulatório, paciente ambulatorial",
+"",
+"It’s an outpatient procedure.",
+"É um procedimento ambulatorial."
+],
+[
+"inpatient",
+"paciente internado",
+"",
+"She was admitted as an inpatient.",
+"Ela foi internada."
+],
+[
+"resident",
+"médico residente",
+"",
+"The resident presented the case.",
+"O residente apresentou o caso."
+],
+[
+"consultant",
+"médico especialista sênior (Reino Unido)",
+"",
+"The consultant will see you later.",
+"O especialista vai te ver mais tarde."
+],
+[
+"diagnosis",
+"diagnóstico",
+"",
+"We still don’t have a diagnosis.",
+"Ainda não temos um diagnóstico."
+],
+[
+"treatment",
+"tratamento",
+"",
+"The treatment lasts six weeks.",
+"O tratamento dura seis semanas."
+],
+[
+"prognosis",
+"prognóstico",
+"",
+"The prognosis is good.",
+"O prognóstico é bom."
+],
+[
+"surgery",
+"cirurgia; consultório (Reino Unido)",
+"",
+"He’s recovering from surgery.",
+"Ele está se recuperando de uma cirurgia."
+],
+[
+"check-up",
+"check-up, consulta de rotina",
+"",
+"It’s just a routine check-up.",
+"É só uma consulta de rotina."
+]
+]
 }
 ]
 }

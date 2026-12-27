@@ -861,6 +861,258 @@
 "Vou sair para tomar um ar."
 ]
 ]
+},
+{
+"id": "x8",
+"level": "B2",
+"name": "Francês da saúde: queixas e exame",
+"words": [
+[
+"la douleur thoracique",
+"a dor torácica",
+"",
+"Il consulte pour une douleur thoracique.",
+"Ele veio por causa de uma dor torácica."
+],
+[
+"l’essoufflement",
+"a falta de ar",
+"",
+"L’essoufflement apparaît à l’effort.",
+"A falta de ar aparece no esforço."
+],
+[
+"le vertige",
+"a tontura, a vertigem",
+"",
+"J’ai des vertiges quand je me lève.",
+"Fico tonto quando levanto."
+],
+[
+"les nausées",
+"as náuseas, o enjoo",
+"",
+"Vous avez des nausées ?",
+"O senhor tem enjoo?"
+],
+[
+"la toux",
+"a tosse",
+"",
+"La toux dure depuis une semaine.",
+"A tosse já dura uma semana."
+],
+[
+"le mal de gorge",
+"a dor de garganta",
+"",
+"J’ai un mal de gorge terrible.",
+"Estou com uma dor de garganta horrível."
+],
+[
+"la tension artérielle",
+"a pressão arterial",
+"",
+"Votre tension est un peu élevée.",
+"Sua pressão está um pouco alta."
+],
+[
+"le rythme cardiaque",
+"a frequência cardíaca",
+"",
+"Son rythme cardiaque est normal.",
+"A frequência cardíaca dele está normal."
+],
+[
+"les antécédents",
+"os antecedentes",
+"",
+"Vous avez des antécédents familiaux ?",
+"Tem antecedentes na família?"
+],
+[
+"la prise de sang",
+"a coleta de sangue",
+"",
+"La prise de sang se fait à jeun.",
+"A coleta de sangue é feita em jejum."
+],
+[
+"le bilan sanguin",
+"os exames de sangue",
+"",
+"Le bilan sanguin est normal.",
+"Os exames de sangue estão normais."
+],
+[
+"la radio",
+"o raio X",
+"",
+"On va faire une radio du genou.",
+"Vamos fazer um raio X do joelho."
+],
+[
+"l’ordonnance",
+"a receita médica",
+"",
+"Le médecin m’a fait une ordonnance.",
+"O médico me passou uma receita."
+],
+[
+"l’effet secondaire",
+"o efeito colateral",
+"",
+"Les effets secondaires sont rares.",
+"Os efeitos colaterais são raros."
+],
+[
+"le comprimé",
+"o comprimido",
+"",
+"Prenez un comprimé matin et soir.",
+"Tome um comprimido de manhã e à noite."
+],
+[
+"l’entorse",
+"a entorse",
+"",
+"C’est une entorse de la cheville.",
+"É uma entorse no tornozelo."
+],
+[
+"les points de suture",
+"os pontos (sutura)",
+"",
+"Il a eu trois points de suture.",
+"Ele levou três pontos."
+],
+[
+"le pansement",
+"o curativo",
+"",
+"Il faut changer le pansement tous les jours.",
+"Tem que trocar o curativo todo dia."
+]
+]
+},
+{
+"id": "x9",
+"level": "B2",
+"name": "Francês da saúde: hospital e sistema",
+"words": [
+[
+"les urgences",
+"o pronto-socorro",
+"",
+"On l’a emmené aux urgences.",
+"Levaram ele para o pronto-socorro."
+],
+[
+"le médecin généraliste",
+"o clínico geral, médico de família",
+"",
+"Allez d’abord voir votre généraliste.",
+"Primeiro vá ao seu clínico geral."
+],
+[
+"l’interne",
+"o médico residente (interno)",
+"",
+"L’interne de garde est passé.",
+"O residente de plantão passou aqui."
+],
+[
+"être de garde",
+"estar de plantão",
+"",
+"Je suis de garde ce week-end.",
+"Estou de plantão neste fim de semana."
+],
+[
+"la consultation",
+"a consulta",
+"",
+"La consultation dure vingt minutes.",
+"A consulta dura vinte minutos."
+],
+[
+"le diagnostic",
+"o diagnóstico",
+"",
+"Le diagnostic n’est pas encore confirmé.",
+"O diagnóstico ainda não foi confirmado."
+],
+[
+"le traitement",
+"o tratamento",
+"",
+"Le traitement a bien marché.",
+"O tratamento funcionou bem."
+],
+[
+"l’hospitalisation",
+"a internação",
+"",
+"L’hospitalisation a duré cinq jours.",
+"A internação durou cinco dias."
+],
+[
+"la sortie",
+"a alta (hospitalar)",
+"",
+"Sa sortie est prévue demain.",
+"A alta dela está prevista para amanhã."
+],
+[
+"l’opération",
+"a cirurgia",
+"",
+"L’opération s’est bien passée.",
+"A cirurgia correu bem."
+],
+[
+"la piqûre",
+"a injeção",
+"",
+"L’infirmière va vous faire une piqûre.",
+"A enfermeira vai te dar uma injeção."
+],
+[
+"le dossier médical",
+"o prontuário",
+"",
+"Tout est noté dans le dossier médical.",
+"Está tudo anotado no prontuário."
+],
+[
+"la pharmacie de garde",
+"a farmácia de plantão",
+"",
+"Le dimanche, cherchez la pharmacie de garde.",
+"No domingo, procure a farmácia de plantão."
+],
+[
+"la carte Vitale",
+"o cartão do seguro-saúde francês",
+"",
+"N’oubliez pas votre carte Vitale.",
+"Não esqueça seu cartão Vitale."
+],
+[
+"la mutuelle",
+"o plano de saúde complementar",
+"",
+"Ma mutuelle rembourse les lunettes.",
+"Meu plano complementar reembolsa os óculos."
+],
+[
+"le kiné",
+"o fisioterapeuta",
+"",
+"J’ai rendez-vous chez le kiné jeudi.",
+"Tenho fisioterapia na quinta."
+]
+]
 }
 ]
 }
