@@ -4830,6 +4830,97 @@
 "Leio no ônibus, mas não no carro."
 ]
 ]
+},
+{
+"id": "x48",
+"level": "A2",
+"name": "For, since ou ago",
+"words": [
+[
+"for two years",
+"há dois anos (duração: for)",
+"",
+"I’ve lived here for two years.",
+"Moro aqui há dois anos."
+],
+[
+"since 2019",
+"desde 2019 (ponto de partida: since)",
+"",
+"She’s worked there since 2019.",
+"Ela trabalha lá desde 2019."
+],
+[
+"two years ago",
+"dois anos atrás (passado: ago)",
+"",
+"I moved here two years ago.",
+"Me mudei para cá dois anos atrás."
+],
+[
+"for ages",
+"há séculos",
+"",
+"I haven’t seen him for ages.",
+"Não vejo ele há séculos."
+],
+[
+"since Monday",
+"desde segunda",
+"",
+"It’s been raining since Monday.",
+"Está chovendo desde segunda."
+],
+[
+"a week ago",
+"uma semana atrás",
+"",
+"I sent it a week ago.",
+"Mandei uma semana atrás."
+],
+[
+"How long have you…?",
+"Há quanto tempo você…?",
+"",
+"How long have you been studying English?",
+"Há quanto tempo você estuda inglês?"
+],
+[
+"since I was a kid",
+"desde criança",
+"",
+"I’ve played guitar since I was a kid.",
+"Toco violão desde criança."
+],
+[
+"ages ago",
+"faz muito tempo",
+"",
+"That was ages ago!",
+"Isso foi há muito tempo!"
+],
+[
+"for a while",
+"por um tempo",
+"",
+"I lived in Canada for a while.",
+"Morei no Canadá por um tempo."
+],
+[
+"It’s been a while.",
+"Faz tempo.",
+"",
+"Hey! It’s been a while!",
+"Ei! Faz tempo!"
+],
+[
+"just now",
+"agora há pouco",
+"",
+"He called just now.",
+"Ele ligou agora há pouco."
+]
+]
 }
 ]
 }

@@ -6447,6 +6447,97 @@
 "Estou de pé o dia todo."
 ]
 ]
+},
+{
+"id": "x69",
+"level": "B1",
+"name": "Por ou para",
+"words": [
+[
+"para ti",
+"para você (destinatário: para)",
+"",
+"Este regalo es para ti.",
+"Este presente é para você."
+],
+[
+"por ti",
+"por você (causa, em seu lugar: por)",
+"",
+"Lo hice por ti.",
+"Fiz isso por você."
+],
+[
+"para mañana",
+"para amanhã (prazo: para)",
+"",
+"Lo necesito para mañana.",
+"Preciso disso para amanhã."
+],
+[
+"por la mañana",
+"de manhã (período: por)",
+"",
+"Trabajo por la mañana.",
+"Trabalho de manhã."
+],
+[
+"para ser médico",
+"para ser médico (finalidade: para)",
+"",
+"Estudia mucho para ser médico.",
+"Estuda muito para ser médico."
+],
+[
+"por el parque",
+"pelo parque (passando por: por)",
+"",
+"Paseamos por el parque.",
+"Passeamos pelo parque."
+],
+[
+"Salgo para Madrid.",
+"Saio rumo a Madri. (destino: para)",
+"",
+"Mañana salgo para Madrid.",
+"Amanhã saio para Madri."
+],
+[
+"gracias por",
+"obrigado por",
+"",
+"Gracias por venir.",
+"Obrigado por vir."
+],
+[
+"por teléfono",
+"por telefone (meio: por)",
+"",
+"Te lo explico por teléfono.",
+"Te explico por telefone."
+],
+[
+"por diez euros",
+"por dez euros (troca: por)",
+"",
+"Lo compré por diez euros.",
+"Comprei por dez euros."
+],
+[
+"Para mí…",
+"Para mim… (opinião)",
+"",
+"Para mí, es la mejor peli del año.",
+"Para mim, é o melhor filme do ano."
+],
+[
+"por eso",
+"por isso",
+"",
+"Llovía, por eso no fuimos.",
+"Chovia, por isso não fomos."
+]
+]
 }
 ]
 }
