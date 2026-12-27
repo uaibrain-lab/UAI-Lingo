@@ -119,6 +119,63 @@ async function playLesson(page,device){
  else{await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}
 }
 
+// Fluxos extras (só em uma tela, para o CI continuar rápido).
+async function freshContext(device){
+ const profile=fs.mkdtempSync(path.join(os.tmpdir(),'uai-ui-'));
+ const context=await chromium.launchPersistentContext(profile,{headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage'],viewport:device.viewport,deviceScaleFactor:2,isMobile:true,hasTouch:true,colorScheme:device.scheme,locale:'pt-BR'});
+ const page=context.pages()[0]||await context.newPage();
+ page.on('pageerror',e=>report.errors.push({device:device.name,kind:'pageerror',message:String(e.message).slice(0,300)}));
+ await page.goto(BASE,{waitUntil:'domcontentloaded',timeout:20000});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:20000});
+ return {context,page};
+}
+async function runExtras(device){
+ // 1. Diagnóstico completo até o resultado.
+ let {context,page}=await freshContext(device);
+ try{
+  await click(page,'[data-action="select-course"][data-id="en-pt-a1"]');
+  if(await click(page,'[data-action="begin-placement"]')&&await click(page,'[data-action="placement-start"]')){
+   await page.waitForTimeout(800);
+   for(let i=0;i<40;i++){
+    if(!await page.locator('.exam-page [data-action="exam-submit"]').count())break;
+    if(!await click(page,'[data-action="exam-choice"]')){const inp=page.locator('.exam-main input[type=text], .exam-main textarea').first();if(await inp.count())await inp.fill('test').catch(()=>{});else await click(page,'[data-action="exam-add-token"]');}
+    if(!await click(page,'[data-action="exam-submit"]:not([disabled])'))break;
+    await page.waitForTimeout(250);
+   }
+   await audit(page,'20-diagnostico-resultado',device);
+   await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight/2));await audit(page,'20b-diagnostico-resultado-meio',device);
+   await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight));await audit(page,'20c-diagnostico-resultado-fim',device);
+   await click(page,'[data-action="finish-exam"]');
+  }
+  // 2. Praticar e revisão.
+  await go(page,'praticar');await audit(page,'21-praticar-depois-do-teste',device);
+  if(await click(page,'.practice-main [data-action="start-review"]')){await page.waitForTimeout(500);await audit(page,'21b-revisao',device);await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}
+  // 3. Palavras e cartões.
+  await go(page,'palavras');await audit(page,'22-palavras',device);
+  if(await click(page,'[data-action="cards-start"]')){await audit(page,'22b-cartao',device);if(await click(page,'[data-action="card-show"]'))await audit(page,'22c-cartao-verso',device);await click(page,'[data-action="cards-close"]');}
+  // 4. Tutor (sem ativar a IA, que baixaria o modelo).
+  await go(page,'tutor');await audit(page,'23-tutor',device);
+  if(await click(page,'[data-action="tutor-guide"]'))await audit(page,'23b-tutor-resposta',device);
+  // 5. Aviso de nova versão: serve um sw.js alterado e pede atualização.
+  await page.route('**/sw.js',async route=>{const r=await route.fetch();await route.fulfill({response:r,body:(await r.text())+'\n// ui-review: versão simulada\n'});});
+  await go(page,'inicio');
+  await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg?.update();}).catch(()=>{});
+  const banner=await page.waitForSelector('#update-banner',{timeout:15000}).then(()=>true).catch(()=>false);
+  report.pwa.updateBanner=banner?'aparece':'não apareceu';
+  await audit(page,'24-aviso-nova-versao',device);
+  await page.unroute('**/sw.js');
+ }catch(e){report.errors.push({device:device.name,kind:'harness',message:'extras: '+String(e.stack||e).slice(0,400)});}
+ finally{await context.close();}
+ // 6. Caracteres num curso com escrita própria (japonês, se houver).
+ ({context,page}=await freshContext(device));
+ try{
+  const ja=page.locator('[data-action="select-course"]').filter({hasText:/Japon/i}).first();
+  if(await ja.count()){await ja.click();await page.waitForTimeout(400);await click(page,'[data-action="begin-zero"]');
+   await go(page,'caracteres');await page.waitForTimeout(1200);await audit(page,'25-caracteres',device);
+   if(await click(page,'#app [data-action^="chr-"]')){await page.waitForTimeout(600);await audit(page,'25b-caracteres-pratica',device);}}
+ }catch(e){report.errors.push({device:device.name,kind:'harness',message:'caracteres: '+String(e.stack||e).slice(0,400)});}
+ finally{await context.close();}
+}
+
 async function runDevice(device){
  // Perfil persistente temporário: o Chrome só avalia a instalação do PWA fora do modo anônimo.
  const profile=fs.mkdtempSync(path.join(os.tmpdir(),'uai-ui-'));
@@ -177,13 +234,15 @@ async function runDevice(device){
 }
 
 for(const d of DEVICES)await runDevice(d);
+await runExtras(DEVICES[0]);
 
 // Resumo legível.
 const lines=[`# Revisão de UI — ${report.date}`,'',`Base: ${BASE}`,'','## PWA',
  `- Erros de instalabilidade: ${JSON.stringify(report.pwa.installabilityErrors||[])}`,
  `- Erros do manifesto: ${JSON.stringify(report.pwa.manifestErrors||[])}`,
  `- Service worker: ${JSON.stringify(report.pwa.serviceWorker||{})}`,
- `- Recarga offline: ${report.pwa.offlineReload||'não testada'}`,'','## Telas'];
+ `- Recarga offline: ${report.pwa.offlineReload||'não testada'}`,
+ `- Aviso de nova versão: ${report.pwa.updateBanner||'não testado'}`,'','## Telas'];
 const axeTotals={};
 for(const s of report.screens){
  lines.push('',`### ${s.device} · ${s.label}`,`Foto: ${s.file} · tema ${s.theme} · h1: ${s.h1||'—'}`);
