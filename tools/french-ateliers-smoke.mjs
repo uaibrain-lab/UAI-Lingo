@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {frenchDialogues,frenchWritings,frenchLevels,frenchDialogue,frenchWriting,frenchAtelierKey,frenchCleanText,frenchChecks,frenchPortfolioMarkdown,validateFrenchAteliers} from '../francais-ateliers.js';
+import {frenchDialogues,frenchWritings,frenchLevels,frenchDialogue,frenchWriting,frenchAtelierKey,frenchCleanText,frenchChecks,frenchPortfolioMarkdown,validateFrenchAteliers,frenchTurn,frenchPathOf} from '../francais-ateliers.js';
 import {blank,sanitizeState} from '../store.js';
 assert.equal(validateFrenchAteliers(),true);
 assert.deepEqual(frenchLevels,['A1','A2','B1','B2','C1','C2']);
@@ -21,7 +21,9 @@ state.writing['speaking:en-pt-a1:coffee-a1']='["English answer"]';
 state=sanitizeState(JSON.parse(JSON.stringify(state)));
 assert.equal(state.writing[frenchAtelierKey('dialogue','premier-contact',0)],'Bonjour, je m’appelle Anna.');
 assert.equal(state.writing['speaking:en-pt-a1:coffee-a1'],'["English answer"]');
-const portfolio=frenchPortfolioMarkdown(state.writing);assert.match(portfolio,/Bonjour, je m’appelle Anna/);assert.doesNotMatch(portfolio,/English answer/);
+const portfolio=frenchPortfolioMarkdown(state.writing);assert.match(portfolio,/Bonjour, je m’appelle Anna/);
+for(const d of frenchDialogues){const t=frenchTurn(d,1,'alternate');assert.ok(t&&t.line!==d.turns[1].line,d.id);assert.equal(frenchTurn(d,0,'alternate'),d.turns[0]);}
+assert.equal(frenchPathOf({},'premier-contact'),'classic');assert.equal(frenchPathOf({'speaking:branch:fr-pt-a1:premier-contact':'alternate'},'premier-contact'),'alternate');assert.doesNotMatch(portfolio,/English answer/);
 const memory=new Map(),handlers={},nodes=new Map(),app={innerHTML:''};let currentHash='';
 const toast={textContent:'',className:'',classList:{remove(){}}};
 globalThis.window={location:{get hash(){return currentHash;},set hash(v){currentHash=v;}},addEventListener(){},scrollTo(){}};
@@ -43,7 +45,10 @@ await click('fr-check',{index:'0'});
 let saved=JSON.parse(memory.get('uaibrain-linguas-local'));
 assert.equal(saved.writing[frenchAtelierKey('dialogue','premier-contact',0)],'Bonjour, je m’appelle Luís.');
 assert.deepEqual(JSON.parse(saved.writing[frenchAtelierKey('dialogue','premier-contact',0,'checks')]),[true,false,false]);
-await click('fr-next');assert.match(app.innerHTML,/Turno 2 de 3/);
+assert.match(app.innerHTML,/Como deseja continuar\?/);assert.match(app.innerHTML,/Erro no cadastro/);
+await click('fr-path',{path:'alternate'});
+saved=JSON.parse(memory.get('uaibrain-linguas-local'));assert.equal(saved.writing['speaking:branch:fr-pt-a1:premier-contact'],'alternate');
+await click('fr-next');assert.match(app.innerHTML,/Turno 2 de 3/);assert.match(app.innerHTML,/Je ne trouve pas votre nom/);assert.match(app.innerHTML,/Rumo da conversa: <strong>Erro no cadastro/);
 nodes.get('fr-answer').value='Je viens du Brésil.';await click('fr-save');
 await click('fr-back');await click('nav',{route:'escrever'});
 assert.match(app.innerHTML,/Escreva, revise, reescreva/);
@@ -66,4 +71,4 @@ await click('nav',{route:'escrever'});assert.match(app.innerHTML,/Escreva\. Rele
 await click('nav',{route:'cursos'});await click('select-course',{id:'fr-pt-a1'});await click('nav',{route:'conversar'});
 assert.match(app.innerHTML,/1 de 3 respostas|1\/3 turnos salvos|2\/3 turnos salvos/);
 await click('fr-open',{id:'premier-contact'});assert.match(app.innerHTML,/Bonjour, je m’appelle Luís/);
-console.log('PASS: 42 diálogos e 42 escritas A1–C2, renderização, backup, autorrevisão, reescrita e isolamento inglês/francês.');
+console.log('PASS: 42 diálogos com rumo alternativo e 42 escritas A1–C2, renderização, backup, autorrevisão, reescrita e isolamento inglês/francês.');
