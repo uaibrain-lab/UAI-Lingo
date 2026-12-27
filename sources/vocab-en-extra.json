@@ -1890,6 +1890,132 @@
 "Posso pagar com cartão aqui?"
 ]
 ]
+},
+{
+"id": "x16",
+"level": "A2",
+"name": "No aeroporto",
+"words": [
+[
+"boarding pass",
+"cartão de embarque",
+"",
+"Can I see your boarding pass?",
+"Posso ver seu cartão de embarque?"
+],
+[
+"gate",
+"portão de embarque",
+"",
+"Our flight leaves from gate 12.",
+"Nosso voo sai do portão 12."
+],
+[
+"carry-on",
+"bagagem de mão",
+"",
+"Is this bag OK as a carry-on?",
+"Essa mala serve como bagagem de mão?"
+],
+[
+"check a bag",
+"despachar uma mala",
+"",
+"Do you need to check a bag?",
+"Você precisa despachar alguma mala?"
+],
+[
+"security check",
+"raio X de segurança, inspeção",
+"",
+"The line at the security check was huge.",
+"A fila do raio X estava enorme."
+],
+[
+"delayed",
+"atrasado",
+"",
+"Our flight is delayed by an hour.",
+"Nosso voo está uma hora atrasado."
+],
+[
+"cancelled",
+"cancelado",
+"",
+"The flight was cancelled because of the storm.",
+"O voo foi cancelado por causa da tempestade."
+],
+[
+"layover",
+"escala (conexão)",
+"",
+"We have a three-hour layover in Miami.",
+"Temos uma escala de três horas em Miami."
+],
+[
+"connecting flight",
+"voo de conexão",
+"",
+"I missed my connecting flight.",
+"Perdi meu voo de conexão."
+],
+[
+"boarding",
+"embarque",
+"",
+"Boarding starts in ten minutes.",
+"O embarque começa em dez minutos."
+],
+[
+"window seat, aisle seat",
+"assento na janela, assento no corredor",
+"",
+"Could I have an aisle seat?",
+"Pode ser um assento no corredor?"
+],
+[
+"baggage claim",
+"esteira de bagagens",
+"",
+"Let’s meet at baggage claim.",
+"A gente se encontra na esteira de bagagens."
+],
+[
+"immigration",
+"imigração",
+"",
+"The officer at immigration asked how long I’d stay.",
+"O agente da imigração perguntou quanto tempo eu ia ficar."
+],
+[
+"What’s the purpose of your visit?",
+"Qual o motivo da sua viagem?",
+"",
+"What’s the purpose of your visit? Tourism.",
+"Qual o motivo da sua visita? Turismo."
+],
+[
+"arrivals, departures",
+"desembarque, embarque",
+"",
+"I’ll pick you up at arrivals.",
+"Te busco no desembarque."
+],
+[
+"jet lag",
+"cansaço do fuso horário",
+"",
+"I’ve still got jet lag.",
+"Ainda estou sofrendo com o fuso."
+],
+[
+"lost luggage",
+"bagagem extraviada",
+"",
+"Where can I report lost luggage?",
+"Onde posso registrar bagagem extraviada?"
+]
+]
 }
 ]
 }

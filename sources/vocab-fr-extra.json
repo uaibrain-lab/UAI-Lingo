@@ -1729,6 +1729,139 @@
 "Sou vegetariano, o que o senhor me recomenda?"
 ]
 ]
+},
+{
+"id": "x15",
+"level": "A2",
+"name": "Estação, metrô e aeroporto",
+"words": [
+[
+"le quai",
+"a plataforma",
+"",
+"Le train part du quai numéro trois.",
+"O trem sai da plataforma três."
+],
+[
+"la voie",
+"a linha, a via (na estação)",
+"",
+"Le TGV arrive voie B.",
+"O TGV chega na via B."
+],
+[
+"l’aller simple",
+"a passagem só de ida",
+"",
+"Un aller simple pour Bordeaux, s’il vous plaît.",
+"Uma passagem só de ida para Bordeaux, por favor."
+],
+[
+"l’aller-retour",
+"a passagem de ida e volta",
+"",
+"Un aller-retour coûte moins cher en ligne.",
+"Ida e volta sai mais barato pela internet."
+],
+[
+"la correspondance",
+"a baldeação, a conexão",
+"",
+"Vous avez une correspondance à Lyon.",
+"O senhor tem uma conexão em Lyon."
+],
+[
+"être en retard",
+"estar atrasado",
+"",
+"Le train est en retard de vingt minutes.",
+"O trem está vinte minutos atrasado."
+],
+[
+"être annulé",
+"estar cancelado",
+"",
+"Mon vol a été annulé.",
+"Meu voo foi cancelado."
+],
+[
+"le contrôleur",
+"o fiscal (de passagens)",
+"",
+"Le contrôleur vérifie les billets.",
+"O fiscal confere as passagens."
+],
+[
+"composter",
+"validar o bilhete",
+"",
+"N’oubliez pas de composter votre billet.",
+"Não esqueça de validar seu bilhete."
+],
+[
+"le ticket de métro",
+"o bilhete de metrô",
+"",
+"Un carnet de tickets de métro, s’il vous plaît.",
+"Um bloco de bilhetes de metrô, por favor."
+],
+[
+"la ligne",
+"a linha (de metrô, ônibus)",
+"",
+"Prenez la ligne quatre jusqu’à Châtelet.",
+"Pegue a linha quatro até Châtelet."
+],
+[
+"descendre à",
+"descer em",
+"",
+"Je descends au prochain arrêt.",
+"Vou descer no próximo ponto."
+],
+[
+"l’arrêt de bus",
+"o ponto de ônibus",
+"",
+"L’arrêt de bus est juste en face.",
+"O ponto de ônibus fica bem em frente."
+],
+[
+"la grève",
+"a greve",
+"",
+"Il y a une grève des transports demain.",
+"Tem greve dos transportes amanhã."
+],
+[
+"le vol",
+"o voo",
+"",
+"Mon vol part à six heures du matin.",
+"Meu voo sai às seis da manhã."
+],
+[
+"la carte d’embarquement",
+"o cartão de embarque",
+"",
+"Votre carte d’embarquement, s’il vous plaît.",
+"Seu cartão de embarque, por favor."
+],
+[
+"la porte d’embarquement",
+"o portão de embarque",
+"",
+"L’embarquement se fait porte 22.",
+"O embarque é no portão 22."
+],
+[
+"le bagage à main",
+"a bagagem de mão",
+"",
+"Un seul bagage à main est autorisé.",
+"Só uma bagagem de mão é permitida."
+]
+]
 }
 ]
 }
