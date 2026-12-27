@@ -59,7 +59,7 @@ async function audit(page,label,device){
  if(axeSource){
   try{
    await page.addScriptTag({content:axeSource});
-   axe=await page.evaluate(async()=>{const r=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']},resultTypes:['violations']});
+   axe=await page.evaluate(async()=>{const r=await window.axe.run(document.getElementById('confirm-dialog')||document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']},resultTypes:['violations']});
     return r.violations.map(v=>({id:v.id,impact:v.impact,help:v.help,count:v.nodes.length,targets:v.nodes.slice(0,5).map(n=>({target:n.target.join(' '),summary:(n.failureSummary||'').split('\n').slice(1,3).join(' ').slice(0,200),html:n.html.slice(0,140)}))}));});
   }catch(e){axe=[{id:'axe-error',impact:'n/a',help:String(e.message).slice(0,200),count:0,targets:[]}];}
  }

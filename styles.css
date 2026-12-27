@@ -1019,3 +1019,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .writing-meter{opacity:1}
 /* r47: textos de apoio das oficinas de conversa no tamanho de apoio (o .small global herda o tamanho do bloco). */
 .speaking-workshop .muted.small,.fr-ateliers .muted.small{font-size:13px;line-height:1.45}
+/* r48: links do rodapé de Ajustes com alvo de toque de 44 px. */
+.settings-foot a{min-height:44px;display:inline-flex;align-items:center}
