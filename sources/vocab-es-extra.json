@@ -8316,6 +8316,286 @@
 "—É o melhor restaurante. —Se você diz…"
 ]
 ]
+},
+{
+"id": "x92",
+"level": "B2",
+"name": "Buscar casa e dividir apartamento",
+"words": [
+[
+"el compañero de piso",
+"o colega de apartamento",
+"",
+"Mi compañero de piso cocina fatal.",
+"Meu colega de apartamento cozinha muito mal."
+],
+[
+"el casero",
+"o senhorio",
+"",
+"El casero no contesta los mensajes.",
+"O senhorio não responde às mensagens."
+],
+[
+"el contrato de un año",
+"o contrato de um ano",
+"",
+"Nos piden un contrato de un año como mínimo.",
+"Pedem um contrato de um ano, no mínimo."
+],
+[
+"el piso exterior",
+"o apartamento de frente (com janelas para a rua)",
+"",
+"Prefiero un piso exterior, con más luz.",
+"Prefiro um apartamento de frente, com mais luz."
+],
+[
+"el portal",
+"a entrada do prédio",
+"",
+"Te espero en el portal.",
+"Te espero na entrada do prédio."
+],
+[
+"el trastero",
+"o depósito (do prédio)",
+"",
+"Guardamos las bicis en el trastero.",
+"Guardamos as bicicletas no depósito."
+],
+[
+"la derrama",
+"a taxa extra do condomínio",
+"",
+"Este año hay derrama por el ascensor.",
+"Este ano tem taxa extra por causa do elevador."
+],
+[
+"estar empadronado",
+"ter residência registrada",
+"",
+"Para el médico tienes que estar empadronado.",
+"Para o médico você precisa ter residência registrada."
+],
+[
+"dar de alta la luz",
+"ligar a luz (contratar o serviço)",
+"",
+"Todavía no hemos dado de alta la luz.",
+"Ainda não ligamos a luz."
+]
+]
+},
+{
+"id": "x93",
+"level": "B2",
+"name": "Relações pessoais",
+"words": [
+[
+"congeniar",
+"combinar, ter afinidade",
+"",
+"Congeniamos desde el primer día.",
+"Tivemos afinidade desde o primeiro dia."
+],
+[
+"caer bien",
+"ir com a cara de alguém",
+"",
+"Tu amigo me cae genial.",
+"Fui muito com a cara do seu amigo."
+],
+[
+"estar de morros",
+"estar de cara feia, emburrado",
+"",
+"Está de morros conmigo desde ayer.",
+"Ele está emburrado comigo desde ontem."
+],
+[
+"pedir perdón",
+"pedir desculpas",
+"",
+"Le pedí perdón y lo entendió.",
+"Pedi desculpas e ele entendeu."
+],
+[
+"romper el hielo",
+"quebrar o gelo",
+"",
+"Contó un chiste para romper el hielo.",
+"Contou uma piada para quebrar o gelo."
+],
+[
+"dar plantón",
+"dar bolo",
+"",
+"Me dio plantón otra vez.",
+"Ele me deu bolo de novo."
+],
+[
+"ponerse celoso",
+"ficar com ciúme",
+"",
+"Se pone celoso por cualquier cosa.",
+"Ele fica com ciúme por qualquer coisa."
+],
+[
+"tener confianza con",
+"ter intimidade com",
+"",
+"Tengo mucha confianza con mi prima.",
+"Tenho muita intimidade com minha prima."
+],
+[
+"cortar con alguien",
+"terminar com alguém",
+"",
+"Cortó con su novio hace un mes.",
+"Ela terminou com o namorado há um mês."
+]
+]
+},
+{
+"id": "x94",
+"level": "B2",
+"name": "Viagens: imprevistos e reclamações",
+"words": [
+[
+"el retraso",
+"o atraso",
+"",
+"El vuelo lleva dos horas de retraso.",
+"O voo está com duas horas de atraso."
+],
+[
+"perder la conexión",
+"perder a conexão",
+"",
+"Por el retraso perdí la conexión.",
+"Por causa do atraso perdi a conexão."
+],
+[
+"la maleta extraviada",
+"a mala extraviada",
+"",
+"Tengo que denunciar una maleta extraviada.",
+"Preciso registrar uma mala extraviada."
+],
+[
+"el overbooking",
+"o overbooking",
+"",
+"No me dejaron embarcar por overbooking.",
+"Não me deixaram embarcar por overbooking."
+],
+[
+"la indemnización",
+"a indenização",
+"",
+"Tengo derecho a una indemnización.",
+"Tenho direito a uma indenização."
+],
+[
+"el bono",
+"o voucher",
+"",
+"Me ofrecieron un bono para la cena.",
+"Me ofereceram um voucher para o jantar."
+],
+[
+"cambiar el billete",
+"remarcar a passagem",
+"",
+"¿Puedo cambiar el billete sin coste?",
+"Posso remarcar a passagem sem custo?"
+],
+[
+"el control de seguridad",
+"a inspeção de segurança",
+"",
+"Había mucha cola en el control de seguridad.",
+"Tinha muita fila na inspeção de segurança."
+],
+[
+"la reclamación a la aerolínea",
+"a reclamação para a companhia aérea",
+"",
+"Hice la reclamación a la aerolínea por internet.",
+"Fiz a reclamação para a companhia aérea pela internet."
+]
+]
+},
+{
+"id": "x95",
+"level": "B2",
+"name": "Compras on-line e devoluções",
+"words": [
+[
+"el pedido",
+"o pedido",
+"",
+"Mi pedido todavía no ha llegado.",
+"Meu pedido ainda não chegou."
+],
+[
+"el seguimiento del envío",
+"o rastreio da entrega",
+"",
+"Mira el seguimiento del envío.",
+"Olha o rastreio da entrega."
+],
+[
+"los gastos de envío",
+"o frete",
+"",
+"Los gastos de envío son gratis.",
+"O frete é grátis."
+],
+[
+"devolver un producto",
+"devolver um produto",
+"",
+"Quiero devolver un producto defectuoso.",
+"Quero devolver um produto com defeito."
+],
+[
+"el plazo de devolución",
+"o prazo de devolução",
+"",
+"El plazo de devolución es de treinta días.",
+"O prazo de devolução é de trinta dias."
+],
+[
+"venir roto",
+"chegar quebrado",
+"",
+"El jarrón vino roto.",
+"O vaso chegou quebrado."
+],
+[
+"la talla equivocada",
+"o tamanho errado",
+"",
+"Me mandaron la talla equivocada.",
+"Me mandaram o tamanho errado."
+],
+[
+"el servicio de atención al cliente",
+"o atendimento ao cliente",
+"",
+"Llamé al servicio de atención al cliente.",
+"Liguei para o atendimento ao cliente."
+],
+[
+"la reseña",
+"a avaliação (do produto)",
+"",
+"Dejé una reseña de dos estrellas.",
+"Deixei uma avaliação de duas estrelas."
+]
+]
 }
 ]
 }
