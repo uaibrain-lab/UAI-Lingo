@@ -2569,6 +2569,111 @@
 "O esgotamento é comum entre residentes."
 ]
 ]
+},
+{
+"id": "x22",
+"level": "B2",
+"name": "Entrevista de emprego",
+"words": [
+[
+"Tell me about yourself.",
+"Fale um pouco sobre você.",
+"",
+"So, tell me about yourself.",
+"Então, fale um pouco sobre você."
+],
+[
+"What are your strengths?",
+"Quais são seus pontos fortes?",
+"",
+"What would you say are your main strengths?",
+"Quais você diria que são seus principais pontos fortes?"
+],
+[
+"I’m a fast learner.",
+"Aprendo rápido.",
+"",
+"I’m a fast learner and I work well under pressure.",
+"Aprendo rápido e trabalho bem sob pressão."
+],
+[
+"work under pressure",
+"trabalhar sob pressão",
+"",
+"I’m used to working under pressure.",
+"Estou acostumado a trabalhar sob pressão."
+],
+[
+"team player",
+"pessoa que trabalha bem em equipe",
+"",
+"I’d describe myself as a team player.",
+"Eu me descreveria como alguém que trabalha bem em equipe."
+],
+[
+"Why do you want this job?",
+"Por que você quer esta vaga?",
+"",
+"Why do you want this position?",
+"Por que você quer esta vaga?"
+],
+[
+"previous experience",
+"experiência anterior",
+"",
+"My previous experience was in research.",
+"Minha experiência anterior foi em pesquisa."
+],
+[
+"internship",
+"estágio",
+"",
+"I did an internship at a hospital.",
+"Fiz estágio num hospital."
+],
+[
+"salary expectations",
+"pretensão salarial",
+"",
+"What are your salary expectations?",
+"Qual é a sua pretensão salarial?"
+],
+[
+"Do you have any questions for us?",
+"Você tem alguma pergunta para nós?",
+"",
+"Before we finish, do you have any questions for us?",
+"Antes de terminar, você tem alguma pergunta para nós?"
+],
+[
+"get back to you",
+"dar um retorno",
+"",
+"We’ll get back to you next week.",
+"Daremos um retorno na semana que vem."
+],
+[
+"shortlisted",
+"pré-selecionado",
+"",
+"You’ve been shortlisted for the interview.",
+"Você foi pré-selecionado para a entrevista."
+],
+[
+"cover letter",
+"carta de apresentação",
+"",
+"Please send a CV and a cover letter.",
+"Envie currículo e carta de apresentação."
+],
+[
+"reference",
+"referência (carta ou contato)",
+"",
+"My supervisor can give me a reference.",
+"Meu orientador pode me dar uma referência."
+]
+]
 }
 ]
 }

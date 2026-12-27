@@ -2401,6 +2401,104 @@
 "O esgotamento atinge muitos residentes."
 ]
 ]
+},
+{
+"id": "x21",
+"level": "B2",
+"name": "Entrevista de emprego",
+"words": [
+[
+"Parlez-moi de vous.",
+"Fale um pouco sobre você.",
+"",
+"Pour commencer, parlez-moi de vous.",
+"Para começar, fale um pouco sobre você."
+],
+[
+"vos points forts",
+"seus pontos fortes",
+"",
+"Quels sont vos points forts ?",
+"Quais são seus pontos fortes?"
+],
+[
+"vos points faibles",
+"seus pontos fracos",
+"",
+"Et vos points faibles ?",
+"E seus pontos fracos?"
+],
+[
+"j’apprends vite",
+"aprendo rápido",
+"",
+"J’apprends vite et je suis rigoureux.",
+"Aprendo rápido e sou rigoroso."
+],
+[
+"travailler en équipe",
+"trabalhar em equipe",
+"",
+"J’aime travailler en équipe.",
+"Gosto de trabalhar em equipe."
+],
+[
+"les prétentions salariales",
+"a pretensão salarial",
+"",
+"Quelles sont vos prétentions salariales ?",
+"Qual é a sua pretensão salarial?"
+],
+[
+"Pourquoi ce poste ?",
+"Por que esta vaga?",
+"",
+"Pourquoi ce poste vous intéresse-t-il ?",
+"Por que esta vaga lhe interessa?"
+],
+[
+"l’expérience professionnelle",
+"a experiência profissional",
+"",
+"Mon expérience professionnelle est surtout en recherche.",
+"Minha experiência profissional é sobretudo em pesquisa."
+],
+[
+"Avez-vous des questions ?",
+"Tem alguma pergunta?",
+"",
+"Avant de terminer, avez-vous des questions ?",
+"Antes de terminar, tem alguma pergunta?"
+],
+[
+"On vous recontactera.",
+"Entraremos em contato.",
+"",
+"On vous recontactera la semaine prochaine.",
+"Entraremos em contato na semana que vem."
+],
+[
+"l’entretien d’embauche",
+"a entrevista de emprego",
+"",
+"J’ai un entretien d’embauche demain.",
+"Tenho uma entrevista de emprego amanhã."
+],
+[
+"être motivé par",
+"ter interesse em, ser movido por",
+"",
+"Je suis très motivé par ce projet.",
+"Estou muito interessado neste projeto."
+],
+[
+"la période d’essai",
+"o período de experiência",
+"",
+"La période d’essai dure trois mois.",
+"O período de experiência dura três meses."
+]
+]
 }
 ]
 }
