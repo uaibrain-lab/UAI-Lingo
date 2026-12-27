@@ -283,7 +283,14 @@ async function runKeyboard(){
  page.on('pageerror',e=>report.errors.push({device:device.name,kind:'pageerror',message:String(e.message).slice(0,300)}));
  const stops=[];
  try{
-  await page.goto(BASE,{waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:20000});
+  // Primeira abertura numa rede lenta: foto da tela de carregamento.
+  const cdp=await context.newCDPSession(page);await cdp.send('Network.enable');
+  await cdp.send('Network.emulateNetworkConditions',{offline:false,latency:400,downloadThroughput:50*1024,uploadThroughput:20*1024});
+  await page.goto(BASE,{waitUntil:'commit'});await page.waitForTimeout(1500);
+  await page.screenshot({path:path.join(OUT,`${device.name}--29-carregando-rede-lenta.png`)}).catch(()=>{});
+  report.slowBoot=await page.evaluate(()=>document.querySelector('#app')?.textContent?.trim()?.slice(0,80)||'').catch(()=>'');
+  await cdp.send('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});
+  await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:60000});
   await click(page,'[data-action="select-course"][data-id="en-pt-a1"]');await click(page,'[data-action="begin-zero"]');await go(page,'inicio');
   // Recarrega para o Tab começar do topo da página, como na primeira visita.
   await page.reload({waitUntil:'domcontentloaded'});await page.waitForSelector('#app .layout',{timeout:15000});
