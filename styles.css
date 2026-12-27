@@ -988,3 +988,13 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .boot:not(.load-error)::before{content:"";width:34px;height:34px;border-radius:50%;border:3px solid color-mix(in srgb,var(--purple) 25%,transparent);border-top-color:var(--purple);animation:boot-spin .9s linear infinite}
 @keyframes boot-spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.boot:not(.load-error)::before{animation:none;border-top-color:color-mix(in srgb,var(--purple) 25%,transparent);background:var(--purple);opacity:.6}}
+
+/* r36: "Como funciona a seleção" do Acervo recolhido, para os materiais aparecerem logo no celular. */
+.archive-about>summary{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 12px;min-height:44px;cursor:pointer;list-style:none}
+.archive-about>summary::-webkit-details-marker{display:none}
+.archive-about>summary::after{content:"⌄";grid-column:2;grid-row:1/span 2;font-size:22px;line-height:1;color:var(--muted);transition:transform .2s}
+.archive-about[open]>summary::after{transform:rotate(180deg)}
+.archive-about>summary h2{margin:0}
+.archive-about>summary .small{grid-column:1}
+.archive-about[open]>summary{margin-bottom:12px}
+@media(prefers-reduced-motion:reduce){.archive-about>summary::after{transition:none}}
