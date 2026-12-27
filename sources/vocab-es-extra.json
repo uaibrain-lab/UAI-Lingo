@@ -7210,6 +7210,188 @@
 "Meu sobrinho está na aborrescência."
 ]
 ]
+},
+{
+"id": "x78",
+"level": "A2",
+"name": "Táxi e carro de aplicativo",
+"words": [
+[
+"pedir un Cabify",
+"pedir um carro de aplicativo",
+"",
+"Pedimos un Cabify, ¿vale?",
+"Vamos pedir um carro de aplicativo, beleza?"
+],
+[
+"Ya ha llegado el coche.",
+"O carro já chegou.",
+"",
+"Me voy, ya ha llegado el coche.",
+"Vou indo, o carro já chegou."
+],
+[
+"¿Me deja aquí?",
+"Pode me deixar aqui?",
+"",
+"¿Me deja en la esquina, por favor?",
+"Pode me deixar na esquina, por favor?"
+],
+[
+"recoger a alguien",
+"buscar alguém",
+"",
+"¿Me recoges en la estación?",
+"Você me busca na estação?"
+],
+[
+"Quédese con el cambio.",
+"Fica com o troco.",
+"",
+"Gracias, quédese con el cambio.",
+"Obrigado, fica com o troco."
+],
+[
+"la carrera",
+"a corrida",
+"",
+"La carrera me costó veinte euros.",
+"A corrida me custou vinte euros."
+],
+[
+"¿Vamos bien por aquí?",
+"É por aqui mesmo?",
+"",
+"Perdone, ¿vamos bien por aquí al aeropuerto?",
+"Desculpe, é por aqui para o aeroporto?"
+],
+[
+"¿Puede poner el aire?",
+"Pode ligar o ar?",
+"",
+"Hace calor, ¿puede poner el aire?",
+"Está calor, pode ligar o ar?"
+],
+[
+"el maletero",
+"o porta-malas",
+"",
+"¿Meto la maleta en el maletero?",
+"Ponho a mala no porta-malas?"
+],
+[
+"la tarifa dinámica",
+"o preço dinâmico",
+"",
+"Con la tarifa dinámica sale carísimo.",
+"Com o preço dinâmico fica caríssimo."
+],
+[
+"valorar al conductor",
+"avaliar o motorista",
+"",
+"No te olvides de valorar al conductor.",
+"Não esquece de avaliar o motorista."
+],
+[
+"Aquí mismo está bien.",
+"Aqui mesmo está ótimo.",
+"",
+"Aquí mismo está bien, gracias.",
+"Aqui mesmo está ótimo, obrigado."
+]
+]
+},
+{
+"id": "x79",
+"level": "B1",
+"name": "Home office e trabalho remoto",
+"words": [
+[
+"el teletrabajo",
+"o home office",
+"",
+"Los viernes hago teletrabajo.",
+"Às sextas faço home office."
+],
+[
+"híbrido",
+"híbrido",
+"",
+"Ahora el equipo es híbrido.",
+"Agora o time é híbrido."
+],
+[
+"la videollamada",
+"a videochamada",
+"",
+"¿Hacemos una videollamada a las cuatro?",
+"Fazemos uma videochamada às quatro?"
+],
+[
+"Se me ha congelado la pantalla.",
+"Minha tela travou.",
+"",
+"Perdona, se me ha congelado la pantalla.",
+"Desculpa, minha tela travou."
+],
+[
+"Te has quedado pillado.",
+"Você travou.",
+"",
+"Te has quedado pillado un segundo.",
+"Você travou um segundo."
+],
+[
+"¿Me oyes?",
+"Está me ouvindo?",
+"",
+"¿Hola? ¿Me oyes bien?",
+"Alô? Está me ouvindo bem?"
+],
+[
+"la diferencia horaria",
+"a diferença de fuso",
+"",
+"Con la diferencia horaria es difícil quedar.",
+"Com a diferença de fuso é difícil marcar."
+],
+[
+"escríbeme por el chat",
+"me escreve no chat",
+"",
+"Si necesitas algo, escríbeme por el chat.",
+"Se precisar, me escreve no chat."
+],
+[
+"desconectar",
+"desconectar",
+"",
+"Los findes intento desconectar.",
+"Nos fins de semana tento desconectar."
+],
+[
+"estar quemado",
+"estar esgotado (burnout)",
+"",
+"Estoy quemado del trabajo.",
+"Estou esgotado do trabalho."
+],
+[
+"poner límites",
+"impor limites",
+"",
+"Tienes que poner límites.",
+"Você tem que impor limites."
+],
+[
+"el trayecto al trabajo",
+"o trajeto até o trabalho",
+"",
+"Tardo una hora en el trayecto al trabajo.",
+"Levo uma hora no trajeto até o trabalho."
+]
+]
 }
 ]
 }

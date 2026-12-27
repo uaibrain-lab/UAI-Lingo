@@ -5719,6 +5719,181 @@
 "Leva guarda-chuva, está chovendo canivete."
 ]
 ]
+},
+{
+"id": "x58",
+"level": "A2",
+"name": "Táxi e carro de aplicativo",
+"words": [
+[
+"call an Uber",
+"chamar um Uber",
+"",
+"Let’s just call an Uber.",
+"Vamos chamar um Uber."
+],
+[
+"My ride is here.",
+"Meu carro chegou.",
+"",
+"Gotta go, my ride is here.",
+"Tenho que ir, meu carro chegou."
+],
+[
+"Can you drop me off here?",
+"Pode me deixar aqui?",
+"",
+"Can you drop me off at the corner?",
+"Pode me deixar na esquina?"
+],
+[
+"pick me up",
+"me buscar",
+"",
+"Can you pick me up at the station?",
+"Pode me buscar na estação?"
+],
+[
+"Keep the change.",
+"Fica com o troco.",
+"",
+"Thanks, keep the change.",
+"Obrigado, fica com o troco."
+],
+[
+"the fare",
+"o valor da corrida",
+"",
+"The fare was twenty dollars.",
+"A corrida deu vinte dólares."
+],
+[
+"Is this the right way?",
+"É esse o caminho?",
+"",
+"Sorry, is this the right way to the airport?",
+"Desculpa, é esse o caminho para o aeroporto?"
+],
+[
+"Could you turn up the AC?",
+"Pode aumentar o ar?",
+"",
+"It’s hot, could you turn up the AC?",
+"Está calor, pode aumentar o ar?"
+],
+[
+"the trunk",
+"o porta-malas",
+"",
+"Can I put my bag in the trunk?",
+"Posso pôr a mala no porta-malas?"
+],
+[
+"surge pricing",
+"preço dinâmico",
+"",
+"Surge pricing makes it so expensive.",
+"O preço dinâmico deixa caríssimo."
+],
+[
+"rate the driver",
+"avaliar o motorista",
+"",
+"Don’t forget to rate the driver.",
+"Não esquece de avaliar o motorista."
+],
+[
+"Right here is fine.",
+"Aqui está ótimo.",
+"",
+"Right here is fine, thanks.",
+"Aqui está ótimo, obrigado."
+]
+]
+},
+{
+"id": "x59",
+"level": "B1",
+"name": "Home office e trabalho remoto",
+"words": [
+[
+"work from home",
+"trabalhar de casa",
+"",
+"I work from home on Fridays.",
+"Trabalho de casa às sextas."
+],
+[
+"hybrid",
+"híbrido",
+"",
+"Our team is hybrid now.",
+"Nosso time agora é híbrido."
+],
+[
+"a video call",
+"uma videochamada",
+"",
+"Let’s jump on a video call.",
+"Vamos fazer uma videochamada rápida."
+],
+[
+"My connection is bad.",
+"Minha conexão está ruim.",
+"",
+"Sorry, my connection is bad, can you repeat?",
+"Desculpa, minha conexão está ruim, pode repetir?"
+],
+[
+"You froze.",
+"Você travou.",
+"",
+"You froze for a second.",
+"Você travou um segundo."
+],
+[
+"Can you hear me?",
+"Está me ouvindo?",
+"",
+"Hello? Can you hear me?",
+"Alô? Está me ouvindo?"
+],
+[
+"a time zone",
+"um fuso horário",
+"",
+"We’re in different time zones.",
+"Estamos em fusos diferentes."
+],
+[
+"ping me",
+"me chama (no chat)",
+"",
+"Ping me if you need anything.",
+"Me chama se precisar de algo."
+],
+[
+"log off",
+"sair, encerrar o expediente",
+"",
+"I’m logging off for the day.",
+"Estou encerrando por hoje."
+],
+[
+"set boundaries",
+"impor limites",
+"",
+"You need to set boundaries with work.",
+"Você precisa impor limites ao trabalho."
+],
+[
+"the commute",
+"o deslocamento até o trabalho",
+"",
+"I don’t miss the commute at all.",
+"Não sinto nenhuma falta do trânsito para o trabalho."
+]
+]
 }
 ]
 }

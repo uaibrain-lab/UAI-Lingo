@@ -5446,6 +5446,181 @@
 "Bom, voltando ao assunto."
 ]
 ]
+},
+{
+"id": "x56",
+"level": "A2",
+"name": "Táxi e carro de aplicativo",
+"words": [
+[
+"commander un VTC",
+"pedir um carro de aplicativo",
+"",
+"On commande un VTC ?",
+"Vamos pedir um carro de aplicativo?"
+],
+[
+"Mon chauffeur est là.",
+"Meu motorista chegou.",
+"",
+"Je dois y aller, mon chauffeur est là.",
+"Tenho que ir, meu motorista chegou."
+],
+[
+"Vous pouvez me déposer ici ?",
+"Pode me deixar aqui?",
+"",
+"Vous pouvez me déposer au coin ?",
+"Pode me deixar na esquina?"
+],
+[
+"venir me chercher",
+"vir me buscar",
+"",
+"Tu peux venir me chercher à la gare ?",
+"Você pode vir me buscar na estação?"
+],
+[
+"Gardez la monnaie.",
+"Fica com o troco.",
+"",
+"Merci, gardez la monnaie.",
+"Obrigado, fica com o troco."
+],
+[
+"la course",
+"a corrida",
+"",
+"La course m’a coûté vingt euros.",
+"A corrida me custou vinte euros."
+],
+[
+"C’est bien par là ?",
+"É por aqui mesmo?",
+"",
+"Pardon, c’est bien par là pour l’aéroport ?",
+"Desculpe, é por aqui para o aeroporto?"
+],
+[
+"Vous pouvez mettre la clim ?",
+"Pode ligar o ar?",
+"",
+"Il fait chaud, vous pouvez mettre la clim ?",
+"Está calor, pode ligar o ar?"
+],
+[
+"le coffre",
+"o porta-malas",
+"",
+"Je peux mettre ma valise dans le coffre ?",
+"Posso pôr a mala no porta-malas?"
+],
+[
+"la majoration",
+"o preço dinâmico, a taxa extra",
+"",
+"Il y a une majoration ce soir.",
+"Hoje tem preço dinâmico."
+],
+[
+"noter le chauffeur",
+"avaliar o motorista",
+"",
+"N’oublie pas de noter le chauffeur.",
+"Não esquece de avaliar o motorista."
+],
+[
+"Ici, c’est parfait.",
+"Aqui está ótimo.",
+"",
+"Ici, c’est parfait, merci.",
+"Aqui está ótimo, obrigado."
+]
+]
+},
+{
+"id": "x57",
+"level": "B1",
+"name": "Home office e trabalho remoto",
+"words": [
+[
+"le télétravail",
+"o home office",
+"",
+"Je suis en télétravail le vendredi.",
+"Às sextas faço home office."
+],
+[
+"hybride",
+"híbrido",
+"",
+"Notre équipe est hybride.",
+"Nosso time é híbrido."
+],
+[
+"la visio",
+"a videochamada",
+"",
+"On fait une visio à quatorze heures ?",
+"Fazemos uma videochamada às duas?"
+],
+[
+"Ma connexion est mauvaise.",
+"Minha conexão está ruim.",
+"",
+"Désolé, ma connexion est mauvaise.",
+"Desculpe, minha conexão está ruim."
+],
+[
+"Tu as freezé.",
+"Você travou.",
+"",
+"Tu as freezé une seconde.",
+"Você travou um segundo."
+],
+[
+"Tu m’entends ?",
+"Está me ouvindo?",
+"",
+"Allô ? Tu m’entends ?",
+"Alô? Está me ouvindo?"
+],
+[
+"Écris-moi sur Teams.",
+"Me escreve no Teams.",
+"",
+"Si besoin, écris-moi sur Teams.",
+"Se precisar, me escreve no Teams."
+],
+[
+"se déconnecter",
+"se desconectar",
+"",
+"Il faut savoir se déconnecter.",
+"É preciso saber se desconectar."
+],
+[
+"le burn-out",
+"o esgotamento",
+"",
+"Elle a fait un burn-out.",
+"Ela teve um esgotamento."
+],
+[
+"le droit à la déconnexion",
+"o direito de se desconectar",
+"",
+"En France, il y a un droit à la déconnexion.",
+"Na França existe o direito de se desconectar."
+],
+[
+"les transports",
+"o deslocamento (até o trabalho)",
+"",
+"Je passe deux heures par jour dans les transports.",
+"Passo duas horas por dia no transporte."
+]
+]
 }
 ]
 }
