@@ -266,7 +266,9 @@ function settleFocus(token){
  if(!token||document.activeElement&&document.activeElement!==document.body)return;
  const again=token.heading?heading:token.id?document.getElementById(token.id):[...document.querySelectorAll(`#app [data-action="${token.action}"]`)].find(b=>JSON.stringify(b.dataset)===token.data)||document.querySelector(`#app [data-action="${token.action}"]`);
  if(token.heading)heading.setAttribute('tabindex','-1');again?.focus?.({preventScroll:true});}
-function render(){const token=focusToken();renderPage();syncLayer();settleFocus(token);}
+function render(){const token=focusToken();renderPage();syncLayer();settleFocus(token);revealPressedFilters();}
+// No celular os filtros rolam de lado: depois de redesenhar, deixa o filtro escolhido à vista.
+function revealPressedFilters(){try{document.querySelectorAll?.('.speaking-filters,.video-filters')?.forEach(row=>{if(row.scrollWidth<=row.clientWidth)return;const b=row.querySelector('[aria-pressed="true"]');if(b&&b.offsetLeft+b.offsetWidth>row.clientWidth)row.scrollLeft=b.offsetLeft-row.offsetLeft-16;});}catch{}}
 const prefersLight=globalThis.matchMedia?.('(prefers-color-scheme: light)');
 function applyTheme(){const t=state.settings.theme,light=t==='light'||t==='auto'&&Boolean(prefersLight?.matches);document.documentElement.dataset.theme=light?'light':'dark';document.querySelector?.('meta[name="theme-color"]')?.setAttribute?.('content',light?'#ffffff':'#0c1124');}
 prefersLight?.addEventListener?.('change',()=>{if(state?.settings?.theme==='auto')applyTheme();});
