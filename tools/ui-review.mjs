@@ -327,7 +327,8 @@ async function runTour(device,courseId,tag){
   // Por dentro de uma oficina (francês): Gramática, Cultura, Conversar e Escrever.
   if(tag==='fr'||tag==='fr-claro'){for(const [route,open,back] of [['gramatica','grammar-open','grammar-back'],['cultura','culture-open','culture-back'],['conversar','fr-open',null],['escrever','fr-writing-open',null]]){
    await go(page,route);await page.waitForTimeout(500);if(!await click(page,`[data-action="${open}"]`))continue;await page.waitForTimeout(600);
-   await audit(page,`63-${tag}-${route}-oficina`,device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight*0.5));await audit(page,`63b-${tag}-${route}-oficina-meio`,device);
+   await audit(page,`63-${tag}-${route}-oficina`,device);
+   if(route==='conversar'){report.stickyBar=report.stickyBar||{};report.stickyBar[tag]=await page.evaluate(()=>{const b=document.querySelector('.speaking-actions'),n=document.querySelector('.mobile-nav');const r=b?.getBoundingClientRect(),q=n?.getBoundingClientRect();const cs=b&&getComputedStyle(b);return {bar:r&&[Math.round(r.top),Math.round(r.bottom)],nav:q&&[Math.round(q.top),Math.round(q.bottom)],vh:innerHeight,pos:cs?.position,bottom:cs?.bottom,overflowParents:(()=>{const out=[];let e=b?.parentElement;while(e&&e!==document.body){const o=getComputedStyle(e);if(o.overflow!=='visible'||o.overflowY!=='visible')out.push(e.className.slice(0,30)+':'+o.overflowY);e=e.parentElement;}return out;})()};});}await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight*0.5));await audit(page,`63b-${tag}-${route}-oficina-meio`,device);
    if(back)await click(page,`[data-action="${back}"]`);}}
   // Simulado do TCF no celular: abertura da parte, primeira questão escolhida e saída.
   if(tag==='fr'||tag==='fr-claro'){await go(page,'tcf');await page.waitForTimeout(700);
@@ -479,6 +480,7 @@ lines.push('','## Desempenho (primeira tela)',...(report.perf||[]).map(p=>`- ${p
 lines.push('','## Revisão espaçada (+5 dias)',report.review?`- botão: ${(report.review.button||'nenhum').trim()} · primeira questão: ${report.review.kind||'-'} · concluída: ${report.review.finished?'sim':'não'}`:'- não rodou');
 lines.push('','## Outras telas',...Object.entries(report.tour||{}).flatMap(([k,v])=>v.map(x=>`- ${k} ${x.route}: ${x.hash} · ${x.h1||'(sem título)'}${x.stuck?' · AINDA CARREGANDO':''}`)));
 lines.push('','## Filtro escolhido à vista (celular)',`- ${JSON.stringify(report.filterReveal||'não rodou')}`);
+lines.push('','## Barra fixa da conversa (celular)',`- ${JSON.stringify(report.stickyBar||'não rodou')}`);
 lines.push('','## Simulado TCF',`- ${JSON.stringify(report.tcf||'não rodou')}`);
 lines.push('','## Backup e restauração',`- ${JSON.stringify(report.backup||'não rodou')}`);
 lines.push('','## Plano ter, qui e sáb',`- ${JSON.stringify(report.planDays||{})} · calendário à vista: ${JSON.stringify(report.planScrolled||{})}`);
