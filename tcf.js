@@ -1,7 +1,7 @@
 // Simulado no formato do TCF tout public. Questões originais do projeto; não é o exame oficial nem tem vínculo com ele.
 // Carregado só na página "tcf" dos cursos de francês. O estado em andamento fica neste aparelho; os resultados vão ao histórico.
 export const TCF_COURSES=['fr-pt-a1'];
-export const SETS=[1,2,3];
+export const SETS=[1,2,3,4];
 export const CANADA=['ca1','ca2'];
 export const SECTIONS={co:{name:'Compréhension orale',pt:'Compreensão oral',count:29,minutes:25},st:{name:'Maîtrise des structures',pt:'Estruturas da língua',count:18,minutes:15},ce:{name:'Compréhension écrite',pt:'Compreensão escrita',count:29,minutes:45}};
 const LEVELS=['A1','A2','B1','B2','C1','C2'],RUN='uai-tcf-run',CHOSEN='uai-tcf-set',packs=new Map();
@@ -27,7 +27,7 @@ const shuffled=q=>{let h=2166136261;const key=s=>{let x=h;for(const c of q.id+s)
 function store(){try{if(run&&run.stage!=='done')localStorage.setItem(RUN,JSON.stringify(run));else localStorage.removeItem(RUN);}catch{}}
 export async function init(h){host=h;if(!run){let saved=null;try{saved=JSON.parse(localStorage.getItem(RUN)||'null');}catch{}
   if(saved&&validSet(saved.set)&&Array.isArray(saved.sections)&&saved.sections.every(s=>SECTIONS[s])&&saved.answers&&typeof saved.answers==='object')run=saved;}
- const loaded=await Promise.all(SETS.map(loadSet));for(const id of CANADA)packs.set(id,canadaPack(id,loaded));if(run)startTick();}
+ const loaded=await Promise.all(SETS.map(loadSet));for(const id of CANADA)packs.set(id,canadaPack(id,loaded.slice(0,3)));if(run)startTick();}
 export const running=()=>Boolean(run&&run.stage==='run'&&view==='run')||view==='task';
 export const screenId=()=>view==='run'&&run?`tcf:${run.s}:${run.i}:${run.stage}`:`tcf:${view}:${openResult}${taskId}`;
 const pack=()=>packs.get(run?.set||chosenSet()),section=()=>run.sections[run.s],list=()=>pack()[section()],question=()=>list()[run.i];

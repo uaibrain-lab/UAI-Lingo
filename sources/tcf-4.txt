@@ -1,0 +1,303 @@
+#co
+@A1
+Homme: Bonjour, un aller simple pour Bordeaux, s’il vous plaît.
+? Que veut acheter l’homme ? | Un billet de train | Un journal | Un café | Une carte postale
+= “Un aller simple pour Bordeaux” = uma passagem só de ida.
+@A1
+Femme: On se retrouve à quelle heure demain ?
+Homme: À dix heures et demie, devant la poste.
+? À quelle heure ont-ils rendez-vous ? | 10 h 30 | 10 h 15 | 12 h 30 | 2 h 10
+= “Dix heures et demie” = 10h30.
+@A1
+Enfant: Maman, j’ai froid. Je peux mettre mon pull rouge ?
+? De quoi l’enfant a-t-il besoin ? | D’un vêtement chaud | D’un verre d’eau | D’un jouet | D’un livre
+= Ele está com frio e quer o suéter.
+@A1
+Femme: Pardon, monsieur, la pharmacie, c’est loin ?
+Homme: Non, c’est la deuxième rue à droite.
+? Où est la pharmacie ? | Dans la deuxième rue à droite | En face de la gare | À côté de l’école | Très loin d’ici
+= “La deuxième rue à droite”.
+@A2
+Annonce: Mesdames et messieurs, le magasin fermera dans quinze minutes. Merci de vous diriger vers les caisses.
+? Que doivent faire les clients ? | Aller payer bientôt | Quitter le magasin tout de suite | Revenir demain | Attendre l’ouverture
+= A loja fecha em 15 minutos; devem ir aos caixas.
+@A2
+Homme: Tu as passé de bonnes vacances ?
+Femme: Pas vraiment. Il a plu toute la semaine, on est restés à l’hôtel.
+? Pourquoi les vacances étaient-elles décevantes ? | À cause du mauvais temps | L’hôtel était sale | Elle était malade | Le voyage était trop long
+= Choveu a semana toda.
+@A2
+Répondeur: Bonjour, c’est le cabinet du docteur Petit. Votre rendez-vous de mardi est déplacé à jeudi, même heure.
+? Qu’est-ce qui change ? | Le jour du rendez-vous | L’heure du rendez-vous | Le nom du médecin | L’adresse du cabinet
+= De terça para quinta, mesmo horário.
+@A2
+Femme: Je cherche un appartement avec un balcon, près du métro, pas trop cher.
+Agent: J’ai un deux-pièces à huit cents euros, mais sans balcon.
+? Qu’est-ce qui ne convient pas à la femme ? | Il n’y a pas de balcon | Il est trop loin du métro | Il est trop grand | Il est trop cher
+= Ela quer varanda e o apartamento não tem.
+@A2
+Homme: Je ne trouve plus mes clés ! Tu ne les as pas vues ?
+Femme: Si, elles sont sur la table de la cuisine, à côté du pain.
+? Où sont les clés ? | Sur la table de la cuisine | Dans la voiture | Dans la poche de l’homme | Près de la porte
+= “Sur la table de la cuisine”.
+@B1
+Collègue: Je pars plus tôt aujourd’hui, mon fils a un spectacle à l’école. Tu peux répondre au téléphone pour moi jusqu’à dix-huit heures ?
+? Que demande la collègue ? | De la remplacer pour les appels | De garder son fils | De venir au spectacle | De finir un rapport
+= Pede para atender o telefone por ela.
+@B1
+Journaliste: À partir de lundi, les bus de nuit circuleront aussi le dimanche, une demande ancienne des étudiants.
+? Quelle est la nouveauté ? | Des bus de nuit le dimanche | Des bus gratuits pour les étudiants | La fin des bus de nuit | De nouveaux horaires le lundi
+= Ônibus noturnos também aos domingos.
+@B1
+Femme: J’ai acheté cette machine il y a un mois et elle fait un bruit terrible.
+Vendeur: Vous avez gardé la facture ? Dans ce cas, on peut vous l’échanger.
+? À quelle condition peut-on échanger la machine ? | Si la cliente a la facture | Si elle paie un supplément | Si elle attend un mois | Si elle la répare d’abord
+= “Vous avez gardé la facture ? Dans ce cas…”.
+@B1
+Homme: Franchement, je regrette d’avoir déménagé à la campagne. C’est calme, mais je passe deux heures par jour dans la voiture.
+? Qu’est-ce qui dérange l’homme ? | Le temps de trajet | Le bruit | Les voisins | Le prix du loyer
+= Duas horas de carro por dia.
+@B1
+Animatrice: Pour participer au concours, envoyez une photo de votre plat préféré avant vendredi minuit. Le gagnant cuisinera avec un grand chef.
+? Que gagne le vainqueur ? | Un moment de cuisine avec un chef | Un repas au restaurant | Un livre de recettes | Un voyage
+= O vencedor cozinha com um grande chef.
+@B1
+Étudiante: J’hésite entre médecine et biologie. La médecine me plaît, mais les études sont si longues…
+? Qu’est-ce qui fait hésiter l’étudiante ? | La durée des études | Le manque de places | Le coût des études | Son manque d’intérêt
+= “Les études sont si longues”.
+@B2
+Expert: Contrairement à une idée reçue, ce ne sont pas les jeunes qui lisent le moins, mais les adultes de quarante à soixante ans, souvent faute de temps.
+? Que contredit l’expert ? | L’idée que les jeunes lisent le moins | L’idée que les adultes manquent de temps | L’importance de la lecture | Le prix des livres
+= Quem menos lê são os de 40 a 60 anos.
+@B2
+Maire: Nous n’avons pas renoncé au projet de piscine ; nous l’avons simplement reporté, le temps de trouver un financement plus solide.
+? Que dit le maire du projet ? | Il est retardé, pas abandonné | Il est définitivement annulé | Il est déjà financé | Il commence demain
+= “Reporté”, não abandonado.
+@B2
+Femme: Je veux bien t’aider à préparer la réunion, à condition que tu t’occupes toi-même de présenter les chiffres.
+? Quelle est la condition posée ? | Que l’autre présente les chiffres | Que la réunion soit annulée | Qu’elle soit payée | Qu’il prépare tout seul
+= “À condition que tu t’occupes… des chiffres”.
+@B2
+Chroniqueur: On accuse souvent les réseaux sociaux de tous les maux, mais on oublie qu’ils ont permis à des petits commerces de survivre pendant les confinements.
+? Quelle est la position du chroniqueur ? | Il nuance les critiques | Il condamne les réseaux sociaux | Il défend les grandes entreprises | Il ignore le sujet
+= Reconhece um lado positivo das redes.
+@B2
+Homme: Le devis était de trois mille euros, et la facture finale atteint quatre mille cinq cents. Personne ne m’a prévenu.
+? De quoi l’homme se plaint-il ? | D’un dépassement non annoncé | D’un retard des travaux | D’une mauvaise qualité | D’un devis trop bas
+= Conta bem acima do orçamento, sem aviso.
+@B2
+Chercheuse: Les patients qui comprennent leur traitement le suivent mieux. Le temps passé à expliquer n’est donc pas du temps perdu.
+? Que défend la chercheuse ? | L’intérêt d’expliquer le traitement | La réduction des consultations | L’arrêt de certains traitements | Le recours aux brochures
+= Explicar melhora a adesão.
+@C1
+Économiste: Taxer davantage le carburant réduirait sans doute la pollution, mais pèserait d’abord sur les ménages ruraux, qui n’ont guère d’alternative à la voiture.
+? Quelle réserve exprime l’économiste ? | La mesure serait injuste pour certains | La mesure serait inefficace | La pollution n’est pas un problème | Les ménages ruraux polluent plus
+= O peso cairia sobre quem não tem alternativa.
+@C1
+Directrice: Je ne dis pas que votre proposition est mauvaise ; je dis qu’elle arrive trop tôt, avant que nous ayons mesuré les effets de la réforme précédente.
+? Que reproche la directrice à la proposition ? | Son calendrier | Son coût | Son manque d’originalité | Son auteur
+= “Elle arrive trop tôt”.
+@C1
+Historien: Ce que l’on présente comme une tradition millénaire date en réalité du dix-neuvième siècle, ce qui n’enlève rien à son importance pour les habitants.
+? Que précise l’historien ? | La tradition est plus récente qu’on le dit | La tradition a disparu | Les habitants la rejettent | Elle date du Moyen Âge
+= Data do século XIX, mas continua importante.
+@C1
+Avocate: Mon client ne nie pas les faits ; il conteste l’interprétation qu’en donne l’accusation.
+? Sur quoi porte le désaccord ? | Le sens donné aux faits | L’existence des faits | Le choix de l’avocate | La date du procès
+= Não nega os fatos, contesta a interpretação.
+@C1
+Psychologue: L’ennui n’est pas forcément négatif chez l’enfant ; c’est parfois dans ces moments vides que naît l’imagination.
+? Que suggère la psychologue ? | L’ennui peut être utile | Il faut occuper l’enfant sans cesse | L’ennui est une maladie | L’imagination vient des écrans
+= Do tédio pode nascer a imaginação.
+@C2
+Philosophe: Prétendre que la technique est neutre, c’est oublier qu’un outil rend certains gestes faciles et d’autres presque impensables.
+? Quelle idée le philosophe conteste-t-il ? | La neutralité de la technique | L’utilité des outils | Le progrès scientifique | L’existence des gestes
+= Contesta que a técnica seja neutra.
+@C2
+Critique: Le roman a beau multiplier les rebondissements, on referme le livre sans avoir rien appris de ses personnages.
+? Que reproche le critique au roman ? | Une intrigue riche mais des personnages creux | Un rythme trop lent | Un style trop simple | Une fin prévisible
+= “A beau multiplier les rebondissements”: concessão, mas personagens vazios.
+@C2
+Sociologue: Si la solitude progresse, ce n’est pas faute de moyens de communiquer ; c’est peut-être qu’on les a confondus avec la relation elle-même.
+? Quelle explication propose la sociologue ? | On confond communication et lien | On manque d’outils de communication | Les gens préfèrent vivre seuls | La solitude diminue
+= Confundimos meios de comunicar com a própria relação.
+#st
+@A1
+? Nous ___ à Paris depuis deux ans. | habitons | habitez | habitent | habite
+= Nous → -ons.
+@A1
+? J’ai ___ sœur et deux frères. | une | un | des | la
+= Sœur é feminino: une.
+@A1
+? Tu veux ___ café ? | du | de la | des | de l’
+= Partitivo masculino: du café.
+@A2
+? Hier, nous ___ au cinéma. | sommes allés | avons allé | allons | irons
+= Aller usa être no passé composé.
+@A2
+? C’est la fille ___ j’ai rencontrée à la fête. | que | qui | dont | où
+= Objeto direto: que.
+@A2
+? Il fait plus froid ___ hier. | qu’ | que de | comme | de
+= Comparação: plus… que (qu’ diante de vogal).
+@B1
+? Je te téléphonerai dès que j’___ le résultat. | aurai | ai | avais | aurais
+= Dès que + futuro quando a ação é futura.
+@B1
+? Il faut que tu ___ avant midi. | partes | pars | partiras | partais
+= Il faut que + subjonctif.
+@B1
+? Voici le livre ___ je t’ai parlé. | dont | que | qui | lequel
+= Parler de → dont.
+@B1
+? Si j’avais le temps, je ___ plus souvent. | lirais | lirai | lis | lisais
+= Si + imparfait → conditionnel.
+@B2
+? Bien qu’il ___ malade, il est venu travailler. | soit | est | était | sera
+= Bien que + subjonctif.
+@B2
+? Les lettres que j’ai ___ sont sur la table. | écrites | écrit | écrite | écrits
+= Particípio concorda com o COD anteposto (les lettres).
+@B2
+? ___ avoir fini son repas, il est sorti. | Après | Avant | Pendant | Depuis
+= Après + infinitivo passado.
+@B2
+? Il a agi ___ on le lui avait conseillé. | comme | que | dont | quoique
+= “Comme on le lui avait conseillé” = como lhe aconselharam.
+@C1
+? Pour peu qu’il ___ beau, nous irons à la mer. | fasse | fait | fera | ferait
+= Pour peu que + subjonctif.
+@C1
+? Il s’en est fallu de peu qu’il ___ son train. | ne manque | manque pas | manquait | a manqué
+= Il s’en est fallu de peu que + subjonctif (ne expletivo opcional).
+@C2
+? Qu’il ___ raison ou non, il faudra trancher. | ait | a | aura | aurait
+= Que… ou non + subjonctif.
+@C2
+? Il parlait comme s’il ___ toujours vécu ici. | avait | ait | aurait | eût eu
+= Comme si + plus-que-parfait do indicativo.
+#ce
+@A1
+[Affiche] Piscine municipale : fermée le lundi. Ouverte du mardi au dimanche, de 9 h à 20 h.
+? Quel jour la piscine est-elle fermée ? | Le lundi | Le mardi | Le dimanche | Le samedi
+= “Fermée le lundi”.
+@A1
+[Message] Salut Paul, je suis malade, je ne viens pas à l’école aujourd’hui. Tu peux me donner les devoirs ? Léa
+? Pourquoi Léa ne va-t-elle pas à l’école ? | Elle est malade | Elle est en vacances | Elle a raté le bus | Elle a un rendez-vous
+= “Je suis malade”.
+@A1
+[Menu] Plat du jour : poulet et frites, 12 €. Dessert : tarte aux pommes, 5 €. Boisson offerte.
+? Qu’est-ce qui est gratuit ? | La boisson | Le dessert | Le plat du jour | Les frites
+= “Boisson offerte” = bebida grátis.
+@A1
+[Petite annonce] Cherche baby-sitter le mercredi après-midi pour deux enfants de 4 et 7 ans. Tél. 06 12 34 56 78.
+? Que cherche la personne ? | Quelqu’un pour garder ses enfants | Un professeur | Une maison | Un chien
+= Baby-sitter = alguém para cuidar das crianças.
+@A2
+[Courriel] Bonjour à tous, la réunion des parents d’élèves aura lieu jeudi à 18 h dans la salle 3, et non vendredi comme prévu. Merci de votre compréhension.
+? Que précise ce courriel ? | Le changement de jour de la réunion | L’annulation de la réunion | Le nom du nouveau directeur | Le prix de la cantine
+= Quinta, e não sexta.
+@A2
+[Avis] Travaux sur la ligne 4 : du 3 au 10 août, les trains sont remplacés par des bus entre les stations Gare et Musée.
+? Que se passe-t-il en août ? | Des bus remplacent les trains sur une partie de la ligne | La ligne 4 est gratuite | Les trains roulent la nuit | La gare est fermée
+= Ônibus substituem trens entre duas estações.
+@A2
+[Carte postale] Je suis à Nice avec ma cousine. Le matin, on nage ; l’après-midi, on visite la vieille ville. Il fait très chaud ! Bisous, Inès
+? Que fait Inès le matin ? | Elle nage | Elle visite la ville | Elle dort | Elle travaille
+= “Le matin, on nage”.
+@A2
+[Étiquette] À conserver au réfrigérateur après ouverture. À consommer dans les trois jours.
+? Que faut-il faire après avoir ouvert le produit ? | Le mettre au frais et le finir vite | Le congeler | Le garder au soleil | Le jeter tout de suite
+= Geladeira e consumir em três dias.
+@A2
+[Règlement] Les animaux sont acceptés dans le parc, à condition d’être tenus en laisse.
+? Les chiens peuvent-ils entrer ? | Oui, avec une laisse | Non, jamais | Oui, librement | Seulement le dimanche
+= Aceitos, desde que na coleira.
+@B1
+[Forum] J’ai essayé le covoiturage pour aller au travail. Au début, j’avais peur de tomber sur des inconnus bavards, mais finalement j’économise cent euros par mois et je me suis fait deux amis.
+? Quel bilan l’auteur fait-il ? | Positif, malgré ses craintes | Négatif, à cause du prix | Il va arrêter | Il n’a rien économisé
+= Economiza e fez amigos, apesar do medo inicial.
+@B1
+[Article] De plus en plus de restaurants proposent des « doggy bags » pour emporter les restes. L’objectif : réduire le gaspillage alimentaire, qui représente des tonnes de nourriture chaque année.
+? Quel est le but des « doggy bags » ? | Lutter contre le gaspillage | Nourrir les chiens | Augmenter les prix | Attirer les touristes
+= Reduzir o desperdício de comida.
+@B1
+[Courrier des lecteurs] Je ne comprends pas pourquoi la mairie a supprimé la bibliothèque du quartier. Pour les personnes âgées, c’était le seul endroit où rencontrer du monde.
+? Pourquoi le lecteur regrette-t-il la bibliothèque ? | C’était un lieu de rencontre | Elle avait beaucoup de livres | Elle était moderne | Elle était gratuite
+= O único lugar de encontro para os idosos.
+@B1
+[Offre d’emploi] Hôtel recherche réceptionniste. Anglais exigé, espagnol apprécié. Horaires de nuit, deux week-ends par mois.
+? Quelle langue est obligatoire ? | L’anglais | L’espagnol | L’allemand | Aucune
+= “Anglais exigé”.
+@B1
+[Blog] J’ai arrêté de prendre l’ascenseur au bureau. Six étages, quatre fois par jour : au bout d’un mois, je me sens moins essoufflé et plus réveillé l’après-midi.
+? Quel effet l’auteur constate-t-il ? | Il se sent en meilleure forme | Il a perdu du poids | Il est plus fatigué | Il arrive en retard
+= Menos ofegante e mais desperto.
+@B1
+[Notice] Avant la première utilisation, chargez la batterie pendant huit heures. Ne l’utilisez pas pendant la charge.
+? Que faut-il éviter ? | Utiliser l’appareil en charge | Charger la batterie | Lire la notice | Allumer l’appareil
+= “Ne l’utilisez pas pendant la charge”.
+@B2
+[Éditorial] Les villes qui interdisent les trottinettes en libre-service invoquent la sécurité. Mais le problème vient moins des trottinettes que de l’absence de pistes adaptées.
+? Selon l’éditorialiste, quelle est la vraie cause du problème ? | Le manque d’aménagements | Les trottinettes elles-mêmes | Les piétons | Les entreprises de location
+= “Moins des trottinettes que de l’absence de pistes”.
+@B2
+[Article] Une étude montre que les salariés qui déjeunent loin de leur bureau sont plus productifs l’après-midi. Les auteurs restent prudents : il pourrait s’agir de salariés déjà plus organisés.
+? Quelle prudence expriment les auteurs ? | Le lien n’est peut-être pas causal | L’étude est trop ancienne | Les salariés ont menti | La pause est trop longue
+= Talvez já fossem mais organizados.
+@B2
+[Tribune] Imposer le bio dans toutes les cantines est une belle idée, à condition de ne pas faire payer la différence aux familles les plus modestes.
+? Quelle est la position de l’auteur ? | Favorable sous condition | Totalement opposé | Indifférent | Favorable sans réserve
+= “À condition de…”.
+@B2
+[Lettre] Madame, malgré mes trois relances, je n’ai toujours pas reçu le remboursement promis. Sans réponse sous huit jours, je saisirai le médiateur.
+? Que menace de faire l’auteur ? | Recourir à un médiateur | Annuler son abonnement | Écrire au journal | Changer de banque
+= “Je saisirai le médiateur”.
+@B2
+[Critique] Le film est visuellement splendide, mais le scénario s’essouffle à mi-parcours et la fin semble bâclée.
+? Que pense le critique du film ? | Belle image, histoire décevante | Tout est réussi | Tout est raté | Bonne histoire, mauvaise image
+= Visual esplêndido, roteiro fraco.
+@B2
+[Rapport] Si le nombre de visiteurs a augmenté de 20 %, les recettes, elles, stagnent, car la moitié des entrées sont désormais gratuites.
+? Pourquoi les recettes n’augmentent-elles pas ? | Beaucoup d’entrées sont gratuites | Il y a moins de visiteurs | Les prix ont baissé | Le musée a fermé
+= Metade das entradas é gratuita.
+@C1
+[Essai] On présente volontiers le télétravail comme une libération. C’est oublier qu’il déplace aussi au domicile des contraintes dont le bureau protégeait : l’interruption permanente, l’absence de frontière.
+? Que souligne l’auteur ? | Un coût caché du télétravail | Ses avantages évidents | La fin du bureau | Le confort du domicile
+= Leva ao lar contrapartidas que o escritório evitava.
+@C1
+[Article scientifique] Les résultats, obtenus sur un échantillon de quarante volontaires, devront être confirmés à plus grande échelle avant toute recommandation clinique.
+? Que disent les auteurs de leurs résultats ? | Ils sont préliminaires | Ils sont définitifs | Ils sont faux | Ils sont déjà appliqués
+= Precisam ser confirmados.
+@C1
+[Chronique] La politesse n’est pas une hypocrisie, comme on le dit parfois ; c’est une manière de laisser à l’autre une place que l’on ne lui doit pas forcément.
+? Comment le chroniqueur définit-il la politesse ? | Une façon de respecter l’autre | Une forme de mensonge | Une règle inutile | Un signe de faiblesse
+= Deixar ao outro um lugar.
+@C1
+[Rapport] Loin de résoudre la pénurie de logements, la construction de résidences de luxe a contribué à faire grimper les loyers du quartier.
+? Quel effet a eu la construction ? | Elle a aggravé le problème | Elle a résolu la pénurie | Elle a fait baisser les loyers | Elle n’a eu aucun effet
+= “Loin de résoudre… a contribué à faire grimper”.
+@C1
+[Débat] Que la gratuité des transports attire de nouveaux usagers, nul ne le conteste ; reste à savoir qui en assumera le coût.
+? Quelle question reste ouverte ? | Le financement de la mesure | Son efficacité | Le nombre d’usagers | La date de mise en place
+= “Reste à savoir qui en assumera le coût”.
+@C2
+[Essai] Il y a quelque chose de paradoxal à vouloir mesurer le bonheur : à force de le quantifier, on finit par ne plus voir que ce qui se compte.
+? Quel paradoxe l’auteur relève-t-il ? | La mesure fait oublier ce qui ne se mesure pas | Le bonheur est impossible | Les chiffres sont toujours faux | Tout se mesure facilement
+= Ao quantificar, só se vê o que se conta.
+@C2
+[Critique] Sous ses dehors de comédie légère, la pièce dresse un portrait impitoyable d’une bourgeoisie incapable de se regarder en face.
+? Que révèle la pièce selon le critique ? | Une satire sévère sous une apparence légère | Une simple comédie divertissante | Un éloge de la bourgeoisie | Une tragédie classique
+= “Sous ses dehors de comédie légère… portrait impitoyable”.
+@C2
+[Tribune] On reproche aux jeunes leur prétendue indifférence politique ; peut-être faudrait-il se demander si ce ne sont pas les institutions qui se sont rendues indifférentes à eux.
+? Que suggère l’auteur ? | Inverser la responsabilité de l’indifférence | Les jeunes sont indifférents | Les institutions sont parfaites | Il faut obliger les jeunes à voter
+= Talvez as instituições é que ficaram indiferentes aos jovens.
+#ee
+Un(e) ami(e) francophone vient vous rendre visite le week-end prochain. Écrivez-lui un message pour proposer un programme et lui expliquer comment venir chez vous.|60|120
+Vous avez participé à une journée de bénévolat dans votre ville. Écrivez un article pour le site de l’association racontant la journée et donnant envie à d’autres de participer.|120|150
+« Faut-il interdire les voitures dans les centres-villes ? » Document 1 : un commerçant craint de perdre des clients. Document 2 : une mère de famille se réjouit d’un air plus pur pour ses enfants. Présentez les deux opinions avec vos propres mots, puis donnez la vôtre.|120|180
+#eo
+Entretien dirigé : présentez votre ville ou votre quartier et dites ce que vous aimez et ce que vous changeriez.|0|120
+Exercice en interaction : vous voulez louer un vélo pour une semaine. Posez des questions sur les tarifs, l’assurance, les horaires et le retour du vélo. L’examinateur joue le loueur.|120|210
+Expression d’un point de vue : « Les devoirs à la maison sont-ils utiles ? » Donnez votre opinion avec des arguments et des exemples.|0|270
