@@ -251,6 +251,14 @@ async function runExtras(device){
   }
  }catch(e){report.errors.push({device:device.name,kind:'harness',message:'curso-baixado: '+String(e.stack||e).slice(0,400)});}
  finally{await context.close();}}
+ // 9. Uma lição de francês inteira (teclado de acentos, exemplos em francês) e uma de japonês (escrita própria).
+ if(device.scheme==='dark'){for(const [id,name] of [['fr-pt-a1','360-frances'],[null,'360-japones']]){({context,page}=await freshContext(device));
+  try{const dev={...device,name};
+   if(id)await click(page,`[data-action="select-course"][data-id="${id}"]`);else{const ja=page.locator('[data-action="select-course"]').filter({hasText:/Japon/i}).first();if(!await ja.count())throw Error('sem curso de japonês');await ja.click();await page.waitForTimeout(400);}
+   await click(page,'[data-action="begin-zero"]');await go(page,'inicio');
+   if(await click(page,'[data-action="start-lesson"]')){await audit(page,'40-teoria',dev);if(await click(page,'[data-action="theory-to-practice"]')){await audit(page,'41-exercicio',dev);await playLesson(page,dev);}}
+  }catch(e){report.errors.push({device:name,kind:'harness',message:'lição: '+String(e.stack||e).slice(0,300)});}
+  finally{await context.close();}}}
  // 6. Caracteres num curso com escrita própria (japonês, se houver).
  ({context,page}=await freshContext(device));
  try{
