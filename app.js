@@ -269,12 +269,18 @@ function render(){const token=focusToken();renderPage();syncLayer();settleFocus(
 const prefersLight=globalThis.matchMedia?.('(prefers-color-scheme: light)');
 function applyTheme(){const t=state.settings.theme,light=t==='light'||t==='auto'&&Boolean(prefersLight?.matches);document.documentElement.dataset.theme=light?'light':'dark';document.querySelector?.('meta[name="theme-color"]')?.setAttribute?.('content',light?'#ffffff':'#0c1124');}
 prefersLight?.addEventListener?.('change',()=>{if(state?.settings?.theme==='auto')applyTheme();});
+// Nível que não pôde ser carregado (em geral, sem internet e ainda não baixado): explica e oferece saída, sem prender a pessoa numa tela vazia.
+function renderLevelLoadError(active,desired){
+ const fallback=['A1','A2','B1','B2','C1','C2'].find(l=>l!==desired&&active.units.some(u=>u.level===l)&&isBuiltInLevelLoaded(active.id,l));
+ const offline=globalThis.navigator?.onLine===false;
+ return `<main class="boot load-error" id="main" role="alert"><div class="load-error-card"><span class="load-error-icon" aria-hidden="true">${offline?'📡':'⚠️'}</span><h1>${offline?`O ${esc(desired)} ainda não está neste aparelho`:`Não foi possível carregar o ${esc(desired)}`}</h1><p>${offline?`Conecte-se uma vez para baixar este nível. Depois ele funciona sem internet. Em Ajustes, “Baixar este curso para uso offline” guarda todos os níveis de ${esc(active.language)} de uma vez.`:'Verifique a conexão e tente de novo. Seu progresso continua salvo neste aparelho.'}</p><div class="load-error-actions">${btn('level-load-retry','Tentar de novo','btn primary')}${fallback?btn('level-load-back',`Voltar ao ${esc(fallback)}`,'btn secondary',`data-level="${attributes(fallback)}"`):''}</div></div></main>`;
+}
 function renderPage(){document.documentElement.lang='pt-BR';document.documentElement.dataset.courseLocale=course().locale;applyTheme();
  // Keep full navigation metadata available; fetch only the active CEFR level payload.
  const active=course(),desired=visibleLevel&&active.units.some(u=>u.level===visibleLevel)?visibleLevel:(active.units[recommendedIndex()]?.level||'A1');
  if(needsOutline(active)||!['cursos','ajustes'].includes(page)&&!(firstVisit()&&page==='inicio')&&!isBuiltInLevelLoaded(active.id,desired)){
   $('#app').innerHTML=`<div class="boot" role="status">Preparando ${esc(active.language)} · ${esc(desired)}…</div>`;
-  ensureBuiltInLevel(active.id,desired).then(()=>{if(course().id===active.id)render();}).catch(e=>{console.error(e);$('#app').innerHTML=`<main class="boot" role="alert">Não foi possível carregar ${esc(desired)}. Verifique a conexão ou atualize a página para tentar novamente.</main>`;});
+  ensureBuiltInLevel(active.id,desired).then(()=>{if(course().id===active.id)render();}).catch(e=>{console.error(e);$('#app').innerHTML=renderLevelLoadError(active,desired);});
   return;
  }
 
@@ -1638,6 +1644,8 @@ async function performAction(action,el){
  if(action==='review-exam-theory'){const found=lessons().find(l=>l.id===id);if(found){exam=null;theoryLessonId=id;render();window.scrollTo(0,0);}return;}
  if(action==='retry-unit-test'){const idx=exam?.unitIndex??0;exam=null;openExam('skip',idx);return;}
  if(action==='clear-lesson-search'){learnQuery='';render();$('#lesson-search-input')?.focus();return;}
+ if(action==='level-load-retry'){render();return;}
+ if(action==='level-load-back'){visibleLevel=el.dataset.level;render();return;}
  if(action==='learn-level'){if(course().units.some(u=>u.level===el.dataset.level)){visibleLevel=el.dataset.level;render();document.querySelector('.level-selector')?.scrollIntoView?.({block:'start',behavior:'smooth'});}return;}
  if(action==='goto-char'){const id=el.dataset.id;theoryLessonId=null;moreOpen=false;await loadOptional('caracteres');if(charLab)await charLab.action('chr-open',{dataset:{id}},charHost);go('caracteres');return;}
  if(action==='theory-mode'){lsSet('uai-theory-mode',el.dataset.id);render();return;}

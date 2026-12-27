@@ -940,3 +940,10 @@ html:has(.run-wrap){scroll-padding-bottom:132px}
 }
 /* UI/UX r10: Palavras com respiro entre a explicação e os níveis */
 .vocab-themes>p.muted{margin-bottom:12px}
+/* UI/UX r11: nível que não carregou (sem internet) vira um cartão com saída, não uma linha de erro solta */
+.load-error{min-height:100dvh;display:grid;place-items:center;padding:24px 18px}
+.load-error-card{max-width:460px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px;padding:28px 22px;border-radius:20px;background:var(--surface);border:1px solid var(--border);color:var(--text)}
+.load-error-icon{font-size:38px;line-height:1}
+.load-error-card h1{font-size:22px;line-height:1.25}
+.load-error-card p{color:var(--muted);font-size:14px;line-height:1.55}
+.load-error-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:6px}
