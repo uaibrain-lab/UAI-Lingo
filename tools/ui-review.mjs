@@ -204,6 +204,7 @@ async function runExtras(device){
   await click(page,'[data-action="select-course"][data-id="fr-pt-a1"]');await click(page,'[data-action="begin-zero"]');
   await page.evaluate(()=>navigator.serviceWorker.ready).catch(()=>{});await page.reload({waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000});
   await go(page,'ajustes');
+  await click(page,'details[data-settings="offline"] > summary');
   if(await click(page,'[data-action="offline-download"]')){
    await page.waitForFunction(()=>/Pronto|Não foi possível/.test(document.getElementById('offline-status')?.textContent||''),null,{timeout:120000}).catch(()=>{});
    report.offlineDownload=await page.evaluate(()=>document.getElementById('offline-status')?.textContent||'');
