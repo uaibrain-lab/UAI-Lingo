@@ -1,0 +1,842 @@
+[
+ {
+  "level": "A1",
+  "id": "es-finish-a1",
+  "title": "Primera semana en el polideportivo",
+  "focus": "Apresentação, horários, preços e pedidos simples",
+  "grammar": [
+   "Presente de indicativo",
+   "Hay y está",
+   "Preguntas con qué, cuánto y dónde"
+  ],
+  "passage": "Lucas es brasileño y vive en Valencia desde hace diez días. Estudia español por las mañanas y por las tardes busca un lugar para hacer deporte. Un vecino, Andrés, le habla del polideportivo municipal, que está a cinco minutos de su casa, al lado del mercado.\n\nEl lunes, Lucas va al polideportivo a las siete de la tarde. En la recepción hay una chica muy simpática que se llama Nuria. Ella le explica que hay piscina, gimnasio y clases de baile. La piscina abre a las ocho de la mañana y cierra a las diez de la noche. El abono mensual cuesta veinticinco euros para los vecinos del barrio.\n\nLucas quiere nadar dos días por semana, los martes y los jueves. Nuria le pide el pasaporte y una foto. Lucas no tiene foto, pero Nuria le hace una con la cámara del ordenador. Después le da una tarjeta azul con su nombre. Lucas está muy contento, porque mañana empieza a nadar y el jueves puede ir con Andrés.",
+  "turns": [
+   {
+    "speaker": "Nuria",
+    "text": "Hola, buenas tardes. ¿En qué te puedo ayudar?"
+   },
+   {
+    "speaker": "Lucas",
+    "text": "Hola. ¿Las clases de baile son por la mañana o por la tarde?"
+   },
+   {
+    "speaker": "Nuria",
+    "text": "Son por la tarde, los miércoles a las siete y media."
+   },
+   {
+    "speaker": "Lucas",
+    "text": "¿Y cuánto cuestan las clases de baile?"
+   },
+   {
+    "speaker": "Nuria",
+    "text": "Con el abono son gratis. Solo tienes que traer ropa cómoda."
+   },
+   {
+    "speaker": "Lucas",
+    "text": "¡Genial! Entonces vengo el miércoles con mi vecino."
+   }
+  ],
+  "reading": [
+   {
+    "id": "es-finish-a1-r-1",
+    "prompt": "¿Dónde está el polideportivo?",
+    "choices": [
+     "En el centro de la ciudad",
+     "Al lado de la playa",
+     "Enfrente del colegio",
+     "Al lado del mercado"
+    ],
+    "correctIndex": 3,
+    "explanation": "O texto diz que fica ao lado do mercado, a cinco minutos da casa de Lucas."
+   },
+   {
+    "id": "es-finish-a1-r-2",
+    "prompt": "¿A qué hora cierra la piscina?",
+    "choices": [
+     "A las siete de la tarde",
+     "A las ocho de la mañana",
+     "A las diez de la noche",
+     "A las nueve de la noche"
+    ],
+    "correctIndex": 2,
+    "explanation": "A piscina abre às oito da manhã e fecha às dez da noite."
+   },
+   {
+    "id": "es-finish-a1-r-3",
+    "prompt": "¿Cuánto cuesta el abono mensual?",
+    "choices": [
+     "Treinta y cinco euros",
+     "Quince euros",
+     "Veinticinco euros",
+     "Veinte euros"
+    ],
+    "correctIndex": 2,
+    "explanation": "Para os vizinhos do bairro, a mensalidade custa vinte e cinco euros."
+   },
+   {
+    "id": "es-finish-a1-r-4",
+    "prompt": "¿Qué días quiere nadar Lucas?",
+    "choices": [
+     "Los martes y los jueves",
+     "Los lunes y los miércoles",
+     "Solo los sábados",
+     "Todos los días"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lucas quer nadar duas vezes por semana: terças e quintas."
+   }
+  ],
+  "listening": [
+   {
+    "id": "es-finish-a1-l-1",
+    "prompt": "¿Cuándo son las clases de baile?",
+    "choices": [
+     "Los sábados a mediodía",
+     "Los lunes a las siete",
+     "Los jueves por la mañana",
+     "Los miércoles a las siete y media"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nuria diz que as aulas são às quartas, às sete e meia da noite."
+   },
+   {
+    "id": "es-finish-a1-l-2",
+    "prompt": "¿Cuánto pagan las personas con abono por las clases?",
+    "choices": [
+     "Veinticinco euros más",
+     "Cinco euros por clase",
+     "Diez euros al mes",
+     "Nada, son gratis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Com a mensalidade, as aulas de dança são grátis."
+   },
+   {
+    "id": "es-finish-a1-l-3",
+    "prompt": "¿Con quién va a ir Lucas a la clase?",
+    "choices": [
+     "Con su profesora de español",
+     "Con Nuria",
+     "Con su vecino",
+     "Él solo, sin nadie"
+    ],
+    "correctIndex": 2,
+    "explanation": "No fim, Lucas diz que vai na quarta com o vizinho."
+   }
+  ],
+  "writing": {
+   "prompt": "Escribe un mensaje a un amigo: describe el polideportivo, di dónde está y propón un día para ir juntos.",
+   "target": "45–75 palabras",
+   "minWords": 45
+  },
+  "oral": {
+   "prompt": "Preséntate en una recepción, pregunta por un horario y da las gracias.",
+   "target": "30–60 segundos"
+  },
+  "checks": [
+   "Usei frases completas e vocabulário de horários e preços.",
+   "Fiz uma pergunta educada e agradeci.",
+   "Revisei artigos, hay/está e verbos no presente."
+  ]
+ },
+ {
+  "level": "A2",
+  "id": "es-finish-a2",
+  "title": "La mudanza de Valeria",
+  "focus": "Passado, descrições e planos próximos",
+  "grammar": [
+   "Pretérito indefinido",
+   "Pretérito imperfecto",
+   "Ir a + infinitivo"
+  ],
+  "passage": "El sábado pasado, Valeria se mudó a un piso nuevo en el barrio de Gràcia, en Barcelona. Antes vivía con dos compañeras en un piso muy pequeño y siempre había ruido, porque estaba encima de un bar. Ahora vive sola, en un cuarto piso con balcón, aunque el edificio no tiene ascensor.\n\nLa mudanza empezó a las nueve de la mañana. Su hermano Diego alquiló una furgoneta y dos amigos de la universidad vinieron a ayudar. Subieron las cajas por la escalera durante tres horas. A mediodía estaban agotados, así que pidieron pizzas y comieron sentados en el suelo, porque Valeria todavía no tenía sofá.\n\nPor la tarde, una vecina mayor, la señora Carmen, llamó a la puerta con un bizcocho de limón. Le explicó que los martes pasan a recoger el cartón y que el mercado del barrio es más barato que el supermercado de la esquina. Valeria le dio las gracias y le prometió que un día iba a invitarla a un café.\n\nValeria todavía tiene muchas cajas sin abrir. Este fin de semana va a pintar el salón de color verde claro y el próximo viernes va a invitar a sus amigos a cenar para darles las gracias por la ayuda.",
+  "turns": [
+   {
+    "speaker": "Diego",
+    "text": "¿Qué tal la primera noche en el piso nuevo?"
+   },
+   {
+    "speaker": "Valeria",
+    "text": "Muy bien, dormí como un tronco. No se oye nada, ¡qué diferencia!"
+   },
+   {
+    "speaker": "Diego",
+    "text": "Me alegro mucho. Oye, ¿devuelvo la furgoneta hoy o mañana?"
+   },
+   {
+    "speaker": "Valeria",
+    "text": "Hoy, por favor. Hay que entregarla antes de las ocho."
+   },
+   {
+    "speaker": "Diego",
+    "text": "Vale. ¿Y la cena con los amigos sigue en pie?"
+   },
+   {
+    "speaker": "Valeria",
+    "text": "Sí, el viernes. Tú traes el postre, ¿vale?"
+   }
+  ],
+  "reading": [
+   {
+    "id": "es-finish-a2-r-1",
+    "prompt": "¿Por qué había ruido en el piso antiguo?",
+    "choices": [
+     "Porque había muchos niños en el edificio",
+     "Porque estaba al lado de una estación",
+     "Porque estaba encima de un bar",
+     "Porque las compañeras escuchaban música"
+    ],
+    "correctIndex": 2,
+    "explanation": "O apartamento antigo ficava em cima de um bar, por isso havia barulho."
+   },
+   {
+    "id": "es-finish-a2-r-2",
+    "prompt": "¿Quién alquiló la furgoneta?",
+    "choices": [
+     "Sus antiguas compañeras",
+     "La señora Carmen",
+     "Su hermano Diego",
+     "Un amigo de la universidad"
+    ],
+    "correctIndex": 2,
+    "explanation": "Foi o irmão, Diego, quem alugou a van."
+   },
+   {
+    "id": "es-finish-a2-r-3",
+    "prompt": "¿Por qué comieron sentados en el suelo?",
+    "choices": [
+     "Porque el suelo estaba recién pintado",
+     "Porque no había mesa en el edificio",
+     "Porque querían hacer un pícnic",
+     "Porque todavía no tenía sofá"
+    ],
+    "correctIndex": 3,
+    "explanation": "Valeria ainda não tinha sofá, então comeram no chão."
+   },
+   {
+    "id": "es-finish-a2-r-4",
+    "prompt": "¿Qué va a hacer Valeria este fin de semana?",
+    "choices": [
+     "Visitar a la señora Carmen",
+     "Devolver la furgoneta",
+     "Comprar un sofá",
+     "Pintar el salón"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ela vai pintar a sala de verde-claro neste fim de semana."
+   }
+  ],
+  "listening": [
+   {
+    "id": "es-finish-a2-l-1",
+    "prompt": "¿Cómo durmió Valeria la primera noche?",
+    "choices": [
+     "Muy bien, sin ruido",
+     "Mal, por el ruido del bar",
+     "Poco, porque tenía que trabajar",
+     "En casa de su hermano"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ela diz que dormiu como uma pedra e que não se ouve nada."
+   },
+   {
+    "id": "es-finish-a2-l-2",
+    "prompt": "¿Cuándo hay que devolver la furgoneta?",
+    "choices": [
+     "El martes con el cartón",
+     "Mañana por la mañana",
+     "El viernes después de la cena",
+     "Hoy antes de las ocho"
+    ],
+    "correctIndex": 3,
+    "explanation": "A van precisa ser entregue hoje, antes das oito."
+   },
+   {
+    "id": "es-finish-a2-l-3",
+    "prompt": "¿Qué tiene que llevar Diego a la cena?",
+    "choices": [
+     "La pintura verde",
+     "Las bebidas",
+     "Unas pizzas",
+     "El postre"
+    ],
+    "correctIndex": 3,
+    "explanation": "Valeria pede que Diego leve a sobremesa."
+   }
+  ],
+  "writing": {
+   "prompt": "Cuenta un cambio importante en tu vida (una mudanza, un trabajo nuevo, un viaje): qué pasó, cómo era todo antes y qué vas a hacer ahora.",
+   "target": "70–110 palabras",
+   "minWords": 70
+  },
+  "oral": {
+   "prompt": "Llama a un amigo, cuéntale algo que hiciste el fin de semana y proponle un plan para el viernes.",
+   "target": "45–75 segundos"
+  },
+  "checks": [
+   "Diferenciei ações concluídas (indefinido) e descrições do passado (imperfecto).",
+   "Usei conectores simples para organizar a narrativa.",
+   "Verifiquei concordâncias e o uso de ir a + infinitivo."
+  ]
+ },
+ {
+  "level": "B1",
+  "id": "es-finish-b1",
+  "title": "El banco de tiempo del barrio",
+  "focus": "Opinião, vantagens e limites de um projeto comunitário",
+  "grammar": [
+   "Conectores: sin embargo, además, por eso",
+   "Pronombres relativos",
+   "No creo que + subjuntivo"
+  ],
+  "passage": "Hace dos años, un grupo de vecinos de Zaragoza creó un banco de tiempo. La idea es sencilla: cada persona ofrece algo que sabe hacer y, a cambio, recibe horas que puede usar cuando necesita ayuda. Una hora de clases de guitarra vale lo mismo que una hora de arreglar un grifo o de cuidar plantas. Nadie paga con dinero.\n\nMarisa, que está jubilada, enseña a coser los jueves por la tarde. Con las horas que ha ganado, un estudiante le ayudó a configurar el móvil nuevo y otra vecina la acompañó al médico cuando se rompió el pie. Según ella, lo mejor no son los servicios, sino las personas que ha conocido.\n\nSin embargo, no todo funciona perfectamente. Algunos miembros ofrecen muchas horas, pero casi nunca piden ayuda, porque les da vergüenza. Otros, en cambio, piden mucho y ofrecen poco. Por eso, la asociación organiza una reunión cada mes para revisar las cuentas y animar a la gente a usar sus horas.\n\nAdemás, hay actividades que no se pueden intercambiar fácilmente. Un vecino que es electricista explica que no puede hacer instalaciones grandes sin seguro, aunque sí puede revisar un enchufe o explicar cómo ahorrar en la factura de la luz. El banco de tiempo ya tiene ciento veinte socios y quiere abrir un segundo local el año que viene.",
+  "turns": [
+   {
+    "speaker": "Coordinadora",
+    "text": "Bueno, empezamos. Este mes se han intercambiado unas trescientas horas."
+   },
+   {
+    "speaker": "Vecino",
+    "text": "Está muy bien, pero yo sigo teniendo cuarenta horas sin usar."
+   },
+   {
+    "speaker": "Coordinadora",
+    "text": "Por eso queremos poner una lista de necesidades en el tablón de la entrada."
+   },
+   {
+    "speaker": "Vecino",
+    "text": "No creo que la gente la mire mucho. ¿Y si mandamos un mensaje al grupo?"
+   },
+   {
+    "speaker": "Coordinadora",
+    "text": "Buena idea. Podemos hacer las dos cosas y ver qué funciona mejor."
+   },
+   {
+    "speaker": "Vecino",
+    "text": "Vale, yo me encargo de escribir el mensaje esta semana."
+   }
+  ],
+  "reading": [
+   {
+    "id": "es-finish-b1-r-1",
+    "prompt": "¿Cómo se paga en el banco de tiempo?",
+    "choices": [
+     "Con una cuota mensual",
+     "Con horas de servicio",
+     "Con descuentos en tiendas",
+     "Con dinero en efectivo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ninguém paga com dinheiro: cada serviço gera horas para usar depois."
+   },
+   {
+    "id": "es-finish-b1-r-2",
+    "prompt": "Según Marisa, ¿qué es lo mejor del banco de tiempo?",
+    "choices": [
+     "Las clases de costura",
+     "Las personas que ha conocido",
+     "La ayuda con el móvil",
+     "No tener que ir al médico"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marisa diz que o melhor não são os serviços, e sim as pessoas que conheceu."
+   },
+   {
+    "id": "es-finish-b1-r-3",
+    "prompt": "¿Por qué algunos socios casi nunca piden ayuda?",
+    "choices": [
+     "Porque les da vergüenza",
+     "Porque no tienen horas",
+     "Porque no hay servicios útiles",
+     "Porque la asociación no lo permite"
+    ],
+    "correctIndex": 0,
+    "explanation": "O texto explica que eles sentem vergonha de pedir."
+   },
+   {
+    "id": "es-finish-b1-r-4",
+    "prompt": "¿Qué no puede hacer el electricista dentro del banco de tiempo?",
+    "choices": [
+     "Instalaciones grandes sin seguro",
+     "Revisar un enchufe",
+     "Explicar cómo ahorrar luz",
+     "Ofrecer horas a los vecinos"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sem seguro, ele não pode fazer instalações grandes, só tarefas pequenas."
+   }
+  ],
+  "listening": [
+   {
+    "id": "es-finish-b1-l-1",
+    "prompt": "¿Qué problema tiene el vecino?",
+    "choices": [
+     "No puede ir a las reuniones",
+     "Nadie le ayuda nunca",
+     "Debe cuarenta horas",
+     "Tiene muchas horas sin usar"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ele ainda tem quarenta horas que não usou."
+   },
+   {
+    "id": "es-finish-b1-l-2",
+    "prompt": "¿Qué duda tiene el vecino sobre la lista del tablón?",
+    "choices": [
+     "Que el tablón esté roto",
+     "Que sea demasiado cara",
+     "Que la gente no la mire",
+     "Que la lista sea muy larga"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ele diz “no creo que la gente la mire mucho”."
+   },
+   {
+    "id": "es-finish-b1-l-3",
+    "prompt": "¿Qué deciden al final?",
+    "choices": [
+     "Cambiar de coordinadora",
+     "Cerrar el banco de tiempo",
+     "Cobrar por las horas",
+     "Probar la lista y el mensaje"
+    ],
+    "correctIndex": 3,
+    "explanation": "A coordenadora propõe fazer as duas coisas e ver o que funciona melhor."
+   }
+  ],
+  "writing": {
+   "prompt": "Escribe una propuesta para tu barrio: ¿vale la pena crear un banco de tiempo? Presenta dos ventajas, un problema posible y una solución concreta.",
+   "target": "130–180 palabras",
+   "minWords": 130
+  },
+  "oral": {
+   "prompt": "Explica la idea del banco de tiempo a una persona escéptica y responde a una objeción sin ignorarla.",
+   "target": "90–120 segundos"
+  },
+  "checks": [
+   "Distingui fatos do texto e opiniões pessoais.",
+   "Apresentei uma objeção e uma resposta argumentada.",
+   "Usei conectores e no creo que + subjuntivo."
+  ]
+ },
+ {
+  "level": "B2",
+  "id": "es-finish-b2",
+  "title": "La semana de cuatro días",
+  "focus": "Comparar resultados, interesses e condições de implementação",
+  "grammar": [
+   "Condicional",
+   "Concesión: aunque, aun así",
+   "Finalidad y condición: para que, siempre que"
+  ],
+  "passage": "Una empresa de software de Valencia probó durante seis meses la semana laboral de cuatro días, sin reducir los salarios. La dirección quería comprobar si era posible mantener la productividad y, al mismo tiempo, reducir las bajas por estrés, que se habían duplicado en dos años.\n\nLos resultados fueron mejores de lo esperado en algunos aspectos. El número de bajas bajó un treinta por ciento y casi todos los empleados afirmaron que dormían mejor. Los proyectos se entregaron a tiempo, aunque varios jefes de equipo reconocieron que las reuniones se habían vuelto más cortas y, a veces, más tensas.\n\nNo todos los departamentos vivieron la experiencia de la misma manera. El equipo de atención al cliente, que debe responder de lunes a viernes, tuvo que organizarse por turnos para que siempre hubiera alguien disponible. Algunos trabajadores de ese equipo se quejaron de que su día libre cambiaba cada semana y de que no podían planificar su vida personal.\n\nAhora la empresa debe decidir si mantiene el modelo. Los sindicatos piden que se adopte de forma definitiva, mientras que una parte de los directivos prefiere una versión más flexible, en la que cada equipo elija su propio horario. Un consultor externo recomienda medir no solo la productividad, sino también la calidad del trabajo y la satisfacción de los clientes, porque, en su opinión, un buen resultado en seis meses no garantiza que el modelo funcione a largo plazo.",
+  "turns": [
+   {
+    "speaker": "Directora",
+    "text": "Los datos son buenos, pero me preocupa el servicio al cliente."
+   },
+   {
+    "speaker": "Representante",
+    "text": "Lo entiendo. Aun así, sería un error volver atrás ahora."
+   },
+   {
+    "speaker": "Directora",
+    "text": "No digo que volvamos atrás. Propongo que cada equipo decida su horario."
+   },
+   {
+    "speaker": "Representante",
+    "text": "Siempre que los turnos sean fijos, podría funcionar. Si cambian cada semana, no."
+   },
+   {
+    "speaker": "Directora",
+    "text": "De acuerdo. ¿Y si lo probamos tres meses más con turnos fijos?"
+   },
+   {
+    "speaker": "Representante",
+    "text": "Me parece razonable, siempre y cuando evaluemos también la carga de trabajo."
+   }
+  ],
+  "reading": [
+   {
+    "id": "es-finish-b2-r-1",
+    "prompt": "¿Qué quería comprobar la dirección?",
+    "choices": [
+     "Si era posible bajar los salarios",
+     "Si los clientes preferían otros horarios",
+     "Si se podía mantener la productividad con menos estrés",
+     "Si los empleados querían teletrabajar"
+    ],
+    "correctIndex": 2,
+    "explanation": "O objetivo era manter a produtividade e reduzir os afastamentos por estresse."
+   },
+   {
+    "id": "es-finish-b2-r-2",
+    "prompt": "¿Qué cambio negativo mencionaron algunos jefes de equipo?",
+    "choices": [
+     "Salarios más bajos",
+     "Proyectos entregados tarde",
+     "Más bajas por estrés",
+     "Reuniones más tensas"
+    ],
+    "correctIndex": 3,
+    "explanation": "Os chefes reconheceram reuniões mais curtas e, às vezes, mais tensas."
+   },
+   {
+    "id": "es-finish-b2-r-3",
+    "prompt": "¿Por qué se quejaron en atención al cliente?",
+    "choices": [
+     "Porque les bajaron el sueldo",
+     "Porque trabajaban cinco días",
+     "Porque no tenían clientes",
+     "Porque su día libre cambiaba cada semana"
+    ],
+    "correctIndex": 3,
+    "explanation": "Com turnos rotativos, a folga mudava toda semana e atrapalhava a vida pessoal."
+   },
+   {
+    "id": "es-finish-b2-r-4",
+    "prompt": "¿Qué recomienda el consultor externo?",
+    "choices": [
+     "Volver a la semana de cinco días",
+     "Medir también la calidad y la satisfacción de los clientes",
+     "Adoptar el modelo sin más evaluación",
+     "Medir solo la productividad"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ele pede indicadores além da produtividade, porque seis meses não bastam."
+   }
+  ],
+  "listening": [
+   {
+    "id": "es-finish-b2-l-1",
+    "prompt": "¿Qué propone la directora?",
+    "choices": [
+     "Volver al horario anterior",
+     "Que cada equipo decida su horario",
+     "Cerrar atención al cliente",
+     "Contratar a otro consultor"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ela diz “propongo que cada equipo decida su horario”."
+   },
+   {
+    "id": "es-finish-b2-l-2",
+    "prompt": "¿Con qué condición acepta el representante?",
+    "choices": [
+     "Que los turnos sean fijos",
+     "Que suban los salarios",
+     "Que los turnos cambien cada semana",
+     "Que no haya más evaluaciones"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ele aceita “siempre que los turnos sean fijos”."
+   },
+   {
+    "id": "es-finish-b2-l-3",
+    "prompt": "¿Qué acuerdan al final?",
+    "choices": [
+     "Terminar la prueba hoy mismo",
+     "Adoptar el modelo para siempre",
+     "Probar tres meses más con turnos fijos",
+     "Volver a la semana de cinco días"
+    ],
+    "correctIndex": 2,
+    "explanation": "Combinam mais três meses de teste, com turnos fixos e avaliação da carga de trabalho."
+   }
+  ],
+  "writing": {
+   "prompt": "Escribe un informe breve para la dirección de una empresa: propón un modelo de semana de cuatro días, identifica dos riesgos y explica cómo medirías los resultados.",
+   "target": "180–250 palabras",
+   "minWords": 180
+  },
+  "oral": {
+   "prompt": "Defiende una propuesta en una reunión reconociendo una dificultad del equipo de atención al cliente.",
+   "target": "2–3 minutos"
+  },
+  "checks": [
+   "Articulei tese, ressalvas e proposta viável.",
+   "Diferenciei possibilidade, obrigação e condição.",
+   "Usei aunque, aun así, para que e siempre que com o modo verbal certo."
+  ]
+ },
+ {
+  "level": "C1",
+  "id": "es-finish-c1",
+  "title": "La memoria de una plaza",
+  "focus": "Análise de fontes, memória pública e incerteza",
+  "grammar": [
+   "Condicional de rumor y modalización",
+   "Estilo indirecto",
+   "Conectores concesivos y contraargumentativos"
+  ],
+  "passage": "Desde hace meses, el ayuntamiento de una ciudad mediana de Castilla debate qué hacer con la antigua plaza de la Estación, que perdió su función cuando el tren dejó de pasar en los años noventa. Un estudio encargado por la concejalía de Urbanismo sostiene que la plaza podría convertirse en un parque con zona infantil; la asociación de vecinos, por su parte, exige que se conserve el antiguo edificio de la estación y se transforme en un centro cultural.\n\nEl debate se ha complicado porque las fuentes no coinciden. Según los planos del archivo municipal, el edificio actual sería una reconstrucción de 1948, lo que restaría valor histórico a la fachada. Sin embargo, varios vecinos mayores aseguran que la estructura original sobrevivió y que solo se renovó el tejado. Una arquitecta consultada por el periódico local admite que ambas versiones son verosímiles y que, mientras no se haga un estudio técnico de los materiales, cualquier conclusión sería precipitada.\n\nA esto se suma una cuestión económica. Rehabilitar el edificio costaría casi el doble que derribarlo, aunque los defensores del centro cultural alegan que podrían obtenerse fondos europeos destinados al patrimonio. El concejal de Hacienda, en cambio, advierte que esas ayudas no están garantizadas y que el ayuntamiento no debería comprometer un presupuesto que quizá nunca llegue.\n\nLo que parece claro es que la decisión no puede depender únicamente de los planos ni únicamente de los recuerdos. La propia arquitecta propone un procedimiento en tres fases: un análisis técnico independiente, una consulta pública con información verificada y, por último, una votación en el pleno en la que se expliquen con transparencia los costes de cada opción.",
+  "turns": [
+   {
+    "speaker": "Periodista",
+    "text": "¿Usted cree que el edificio es original o una reconstrucción?"
+   },
+   {
+    "speaker": "Arquitecta",
+    "text": "Sinceramente, con lo que sabemos hoy, no me atrevería a afirmar ninguna de las dos cosas."
+   },
+   {
+    "speaker": "Periodista",
+    "text": "Pero los vecinos parecen muy seguros de lo que recuerdan."
+   },
+   {
+    "speaker": "Arquitecta",
+    "text": "Los testimonios son valiosos, pero la memoria también reconstruye. Hay que contrastarla con pruebas materiales."
+   },
+   {
+    "speaker": "Periodista",
+    "text": "Hay quien dice que su análisis solo retrasaría la decisión."
+   },
+   {
+    "speaker": "Arquitecta",
+    "text": "La retrasaría unos meses, sí, pero evitaría un error irreversible. Derribar no tiene marcha atrás."
+   }
+  ],
+  "reading": [
+   {
+    "id": "es-finish-c1-r-1",
+    "prompt": "¿Qué defiende la asociación de vecinos?",
+    "choices": [
+     "Recuperar el servicio de tren",
+     "Construir un parque con zona infantil",
+     "Conservar el edificio y convertirlo en centro cultural",
+     "Vender el terreno a una empresa"
+    ],
+    "correctIndex": 2,
+    "explanation": "A associação exige conservar a antiga estação e transformá-la em centro cultural."
+   },
+   {
+    "id": "es-finish-c1-r-2",
+    "prompt": "¿Qué sugieren los planos del archivo municipal?",
+    "choices": [
+     "Que solo se renovó el tejado",
+     "Que la estructura original sobrevivió",
+     "Que el edificio sería una reconstrucción de 1948",
+     "Que nunca hubo una estación"
+    ],
+    "correctIndex": 2,
+    "explanation": "O condicional “sería” apresenta a reconstrução como hipótese da fonte, não como fato."
+   },
+   {
+    "id": "es-finish-c1-r-3",
+    "prompt": "¿Por qué se muestra prudente el concejal de Hacienda?",
+    "choices": [
+     "Porque rehabilitar es más barato",
+     "Porque los fondos europeos no están garantizados",
+     "Porque los vecinos no quieren pagar",
+     "Porque la arquitecta pide más dinero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ele adverte que as ajudas europeias podem não chegar."
+   },
+   {
+    "id": "es-finish-c1-r-4",
+    "prompt": "¿Qué propone la arquitecta?",
+    "choices": [
+     "Un análisis técnico, una consulta pública y una votación",
+     "Derribar el edificio y decidir después",
+     "Confiar solo en los recuerdos de los vecinos",
+     "Aprobar el parque sin consulta"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ela propõe três fases: análise técnica, consulta informada e votação transparente."
+   }
+  ],
+  "listening": [
+   {
+    "id": "es-finish-c1-l-1",
+    "prompt": "¿Qué actitud tiene la arquitecta sobre el origen del edificio?",
+    "choices": [
+     "Prefiere no afirmar nada todavía",
+     "Está segura de que es original",
+     "Cree que es una reconstrucción",
+     "Piensa que no tiene importancia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ela diz que não se atreveria a afirmar nenhuma das duas versões."
+   },
+   {
+    "id": "es-finish-c1-l-2",
+    "prompt": "¿Qué dice sobre los testimonios de los vecinos?",
+    "choices": [
+     "Son valiosos, pero hay que contrastarlos",
+     "No tienen ningún valor",
+     "Son la única prueba fiable",
+     "Ya fueron verificados"
+    ],
+    "correctIndex": 0,
+    "explanation": "Para ela, a memória também reconstrói e precisa ser confrontada com provas materiais."
+   },
+   {
+    "id": "es-finish-c1-l-3",
+    "prompt": "¿Qué argumento usa contra la prisa?",
+    "choices": [
+     "Los vecinos ya han votado",
+     "Los fondos llegarán seguro",
+     "La plaza ya no existe",
+     "Derribar es irreversible"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ela lembra que demolir não tem volta, por isso alguns meses a mais valem a pena."
+   }
+  ],
+  "writing": {
+   "prompt": "Redacta una nota para el pleno municipal: compara las dos propuestas, distingue entre pruebas, testimonios e incertidumbres y recomienda un procedimiento.",
+   "target": "240–320 palabras",
+   "minWords": 240
+  },
+  "oral": {
+   "prompt": "Participa en un debate radiofónico: defiende un estudio técnico previo y responde a quien lo considera una pérdida de tiempo.",
+   "target": "3–4 minutos"
+  },
+  "checks": [
+   "Marquei o grau de certeza e a origem de cada afirmação.",
+   "Confrontei interpretações sem inventar fatos.",
+   "Construí uma argumentação concessiva e coerente."
+  ]
+ },
+ {
+  "level": "C2",
+  "id": "es-finish-c2",
+  "title": "Lo que se pierde al traducir",
+  "focus": "Debate argumentativo, nuance e responsabilidade",
+  "grammar": [
+   "Matización y modalidad epistémica",
+   "Concesión y refutación",
+   "Organización del discurso argumentativo"
+  ],
+  "passage": "Cada cierto tiempo resurge la misma pregunta, formulada con más o menos dramatismo: ¿tiene sentido seguir formando traductores cuando las máquinas traducen en segundos y, en muchos casos, con una corrección aceptable? Plantearla así, sin embargo, ya presupone una respuesta, porque reduce la traducción a la producción de frases correctas, como si traducir consistiera en trasladar palabras de un idioma a otro y no en tomar decisiones.\n\nQuienes defienden la sustitución tienen argumentos que no conviene caricaturizar. Para un manual de instrucciones, un contrato estándar o un correo comercial, la herramienta automática ahorra tiempo y dinero, y un revisor humano puede corregir los errores más evidentes. Negarlo sería tan ingenuo como afirmar que la máquina ya lo hace todo. El problema surge cuando se extrapola esa eficacia a textos en los que el sentido depende del tono, de la ironía o de lo que el autor deja sin decir.\n\nPensemos en una novelista que descubre que la versión automática de uno de sus cuentos es impecable desde el punto de vista gramatical y, sin embargo, falsa: ha convertido en tierna una frase que, en el original, era cruel. Ningún error aislado explica el desvío; es la suma de pequeñas elecciones razonables lo que traiciona el texto. Un caso así no demuestra que la máquina sea inútil, pero sí sugiere que medir la calidad solo por la ausencia de errores deja fuera lo esencial.\n\nTal vez la cuestión no sea si las máquinas reemplazarán a los traductores, sino qué tipo de responsabilidad estamos dispuestos a delegar. Una traducción no es solo un producto: es también una interpretación firmada por alguien que responde de ella. Si renunciamos a esa firma por comodidad, no perderemos únicamente un oficio, sino la posibilidad de preguntar a alguien por qué eligió esa palabra y no otra. Conviene, en todo caso, reconocer que esta conclusión es provisional: depende de cómo evolucionen las herramientas y de cómo decidamos usarlas.",
+  "turns": [
+   {
+    "speaker": "Presidente",
+    "text": "Su tesis es atractiva, pero ¿no idealiza un poco el trabajo humano?"
+   },
+   {
+    "speaker": "Ponente",
+    "text": "Es posible. Los traductores humanos también se equivocan, y a veces mucho."
+   },
+   {
+    "speaker": "Presidente",
+    "text": "Entonces, ¿qué diferencia sustancial ve usted entre ambos?"
+   },
+   {
+    "speaker": "Ponente",
+    "text": "Que el error humano tiene un responsable al que se le pueden pedir cuentas, y la máquina no."
+   },
+   {
+    "speaker": "Presidente",
+    "text": "¿Y qué le recomendaría a una editorial con poco presupuesto?"
+   },
+   {
+    "speaker": "Ponente",
+    "text": "Usar la herramienta como borrador, nunca como versión final, y pagar bien la revisión literaria."
+   }
+  ],
+  "reading": [
+   {
+    "id": "es-finish-c2-r-1",
+    "prompt": "Según el autor, ¿qué problema tiene la pregunta inicial?",
+    "choices": [
+     "Es demasiado técnica para el público",
+     "Presupone que traducir es solo producir frases correctas",
+     "Exagera la calidad de los traductores",
+     "Ignora el precio de las máquinas"
+    ],
+    "correctIndex": 1,
+    "explanation": "O autor diz que a pergunta reduz a tradução a frases corretas, e não a decisões."
+   },
+   {
+    "id": "es-finish-c2-r-2",
+    "prompt": "¿Qué les reconoce el autor a quienes defienden la sustitución?",
+    "choices": [
+     "Que la literatura no necesita revisión",
+     "Que la máquina es útil para ciertos textos",
+     "Que los traductores son demasiado caros",
+     "Que la máquina entiende la ironía"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ele admite que, para manuais, contratos-padrão e e-mails, a ferramenta poupa tempo e dinheiro."
+   },
+   {
+    "id": "es-finish-c2-r-3",
+    "prompt": "¿Qué ilustra el caso de la novelista?",
+    "choices": [
+     "Que la crueldad no existe en otros idiomas",
+     "Que la máquina comete muchos errores gramaticales",
+     "Que los cuentos no se pueden traducir",
+     "Que una traducción correcta puede traicionar el sentido"
+    ],
+    "correctIndex": 3,
+    "explanation": "A versão era gramaticalmente impecável e, mesmo assim, mudava o tom do original."
+   },
+   {
+    "id": "es-finish-c2-r-4",
+    "prompt": "¿Cómo presenta el autor su conclusión?",
+    "choices": [
+     "Como provisional y dependiente del uso",
+     "Como definitiva e indiscutible",
+     "Como una predicción tecnológica",
+     "Como una crítica a la novelista"
+    ],
+    "correctIndex": 0,
+    "explanation": "No fim, ele reconhece que a conclusão é provisória e depende de como as ferramentas forem usadas."
+   }
+  ],
+  "listening": [
+   {
+    "id": "es-finish-c2-l-1",
+    "prompt": "¿Qué le concede el ponente al presidente?",
+    "choices": [
+     "Que las editoriales pagan bien",
+     "Que la máquina es superior",
+     "Que su tesis es falsa",
+     "Que los humanos también se equivocan"
+    ],
+    "correctIndex": 3,
+    "explanation": "O ponente admite que tradutores humanos também erram, às vezes muito."
+   },
+   {
+    "id": "es-finish-c2-l-2",
+    "prompt": "Para el ponente, ¿cuál es la diferencia sustancial?",
+    "choices": [
+     "La velocidad de trabajo",
+     "La responsabilidad sobre el error",
+     "El precio por palabra",
+     "La cantidad de errores"
+    ],
+    "correctIndex": 1,
+    "explanation": "Para ele, o erro humano tem um responsável a quem pedir explicações."
+   },
+   {
+    "id": "es-finish-c2-l-3",
+    "prompt": "¿Qué le recomienda a una editorial con poco presupuesto?",
+    "choices": [
+     "Publicar solo la versión automática",
+     "Prescindir de los traductores",
+     "Usar la máquina como borrador y pagar la revisión",
+     "Dejar de traducir libros"
+    ],
+    "correctIndex": 2,
+    "explanation": "A ferramenta serve de rascunho, nunca de versão final, com revisão literária bem paga."
+   }
+  ],
+  "writing": {
+   "prompt": "Escribe una columna de opinión matizada: ¿puede la traducción automática sustituir a los traductores en todos los contextos? Reformula una objeción fuerte, respóndela sin caricaturizarla y explica los límites de tu argumento.",
+   "target": "300–420 palabras",
+   "minWords": 300
+  },
+  "oral": {
+   "prompt": "Interviene ante un comité: compara dos usos de la traducción automática, refuta con lealtad una objeción y formula una recomendación provisional.",
+   "target": "4–5 minutos"
+  },
+  "checks": [
+   "Construí uma tese com ressalvas explícitas e sem falso dilema.",
+   "Distingui afirmações empíricas e juízos de valor.",
+   "Escolhi registro, progressão argumentativa e conectores apropriados."
+  ]
+ }
+]
