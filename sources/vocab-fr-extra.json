@@ -1113,6 +1113,139 @@
 "Tenho fisioterapia na quinta."
 ]
 ]
+},
+{
+"id": "x10",
+"level": "C1",
+"name": "Francês para artigos científicos",
+"words": [
+[
+"les résultats suggèrent",
+"os resultados sugerem",
+"",
+"Les résultats suggèrent un lien entre sommeil et humeur.",
+"Os resultados sugerem uma relação entre sono e humor."
+],
+[
+"à notre connaissance",
+"até onde sabemos",
+"",
+"À notre connaissance, aucune étude n’a été menée en France.",
+"Até onde sabemos, nenhum estudo foi feito na França."
+],
+[
+"la taille de l’échantillon",
+"o tamanho da amostra",
+"",
+"La taille de l’échantillon reste modeste.",
+"O tamanho da amostra continua modesto."
+],
+[
+"l’étude de cohorte",
+"o estudo de coorte",
+"",
+"Il s’agit d’une étude de cohorte rétrospective.",
+"Trata-se de um estudo de coorte retrospectivo."
+],
+[
+"l’essai randomisé",
+"o ensaio randomizado",
+"",
+"Un essai randomisé est en cours.",
+"Um ensaio randomizado está em andamento."
+],
+[
+"la revue systématique",
+"a revisão sistemática",
+"",
+"Cette revue systématique inclut quarante articles.",
+"Esta revisão sistemática inclui quarenta artigos."
+],
+[
+"statistiquement significatif",
+"estatisticamente significativo",
+"",
+"L’écart n’est pas statistiquement significatif.",
+"A diferença não é estatisticamente significativa."
+],
+[
+"la prévalence",
+"a prevalência",
+"",
+"La prévalence est plus élevée chez les femmes.",
+"A prevalência é maior entre as mulheres."
+],
+[
+"l’incidence",
+"a incidência",
+"",
+"L’incidence a doublé en dix ans.",
+"A incidência dobrou em dez anos."
+],
+[
+"les limites de l’étude",
+"as limitações do estudo",
+"",
+"Les limites de l’étude sont discutées plus bas.",
+"As limitações do estudo são discutidas adiante."
+],
+[
+"le comité de lecture",
+"a revisão por pares (comitê editorial)",
+"",
+"La revue est à comité de lecture.",
+"A revista tem revisão por pares."
+],
+[
+"le consentement éclairé",
+"o consentimento informado",
+"",
+"Le consentement éclairé a été recueilli.",
+"O consentimento informado foi obtido."
+],
+[
+"les critères d’inclusion",
+"os critérios de inclusão",
+"",
+"Les critères d’inclusion étaient stricts.",
+"Os critérios de inclusão eram rigorosos."
+],
+[
+"le recueil des données",
+"a coleta de dados",
+"",
+"Le recueil des données s’est fait par questionnaire.",
+"A coleta de dados foi feita por questionário."
+],
+[
+"l’état de l’art",
+"o estado da arte",
+"",
+"L’introduction présente l’état de l’art.",
+"A introdução apresenta o estado da arte."
+],
+[
+"en accord avec",
+"de acordo com",
+"",
+"Ces données sont en accord avec la littérature.",
+"Esses dados estão de acordo com a literatura."
+],
+[
+"mettre en lumière",
+"evidenciar, lançar luz sobre",
+"",
+"L’étude met en lumière un phénomène peu connu.",
+"O estudo evidencia um fenômeno pouco conhecido."
+],
+[
+"combler une lacune",
+"preencher uma lacuna",
+"",
+"Ce travail vise à combler une lacune.",
+"Este trabalho busca preencher uma lacuna."
+]
+]
 }
 ]
 }

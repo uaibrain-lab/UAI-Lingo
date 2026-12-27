@@ -1253,6 +1253,153 @@
 "É só uma consulta de rotina."
 ]
 ]
+},
+{
+"id": "x11",
+"level": "C1",
+"name": "Inglês para artigos científicos",
+"words": [
+[
+"the findings suggest",
+"os resultados sugerem",
+"",
+"The findings suggest a dose-dependent effect.",
+"Os resultados sugerem um efeito dependente da dose."
+],
+[
+"to our knowledge",
+"até onde sabemos",
+"",
+"To our knowledge, this is the first study of its kind.",
+"Até onde sabemos, este é o primeiro estudo do tipo."
+],
+[
+"sample size",
+"tamanho da amostra",
+"",
+"The small sample size limits our conclusions.",
+"O tamanho pequeno da amostra limita nossas conclusões."
+],
+[
+"confounding",
+"confusão (viés de confusão)",
+"",
+"We adjusted for confounding by age and sex.",
+"Ajustamos para confusão por idade e sexo."
+],
+[
+"randomized controlled trial",
+"ensaio clínico randomizado",
+"",
+"A randomized controlled trial is needed.",
+"É preciso um ensaio clínico randomizado."
+],
+[
+"cohort study",
+"estudo de coorte",
+"",
+"This was a prospective cohort study.",
+"Foi um estudo de coorte prospectivo."
+],
+[
+"cross-sectional",
+"transversal",
+"",
+"It’s a cross-sectional survey of medical students.",
+"É um levantamento transversal com estudantes de medicina."
+],
+[
+"systematic review",
+"revisão sistemática",
+"",
+"We conducted a systematic review of the literature.",
+"Fizemos uma revisão sistemática da literatura."
+],
+[
+"statistically significant",
+"estatisticamente significativo",
+"",
+"The difference was not statistically significant.",
+"A diferença não foi estatisticamente significativa."
+],
+[
+"prevalence",
+"prevalência",
+"",
+"The prevalence of depression was 18%.",
+"A prevalência de depressão foi de 18%."
+],
+[
+"incidence",
+"incidência",
+"",
+"Incidence rose over the decade.",
+"A incidência aumentou ao longo da década."
+],
+[
+"limitation",
+"limitação",
+"",
+"One limitation is the self-reported data.",
+"Uma limitação é o uso de dados autorrelatados."
+],
+[
+"further research",
+"mais pesquisas",
+"",
+"Further research is warranted.",
+"Mais pesquisas são necessárias."
+],
+[
+"peer review",
+"revisão por pares",
+"",
+"The paper is under peer review.",
+"O artigo está em revisão por pares."
+],
+[
+"informed consent",
+"consentimento informado",
+"",
+"All participants gave informed consent.",
+"Todos os participantes assinaram o consentimento informado."
+],
+[
+"inclusion criteria",
+"critérios de inclusão",
+"",
+"Patients who met the inclusion criteria were enrolled.",
+"Os pacientes que cumpriam os critérios de inclusão foram incluídos."
+],
+[
+"in line with",
+"em linha com, de acordo com",
+"",
+"These results are in line with previous studies.",
+"Esses resultados estão de acordo com estudos anteriores."
+],
+[
+"to shed light on",
+"esclarecer, lançar luz sobre",
+"",
+"This study sheds light on the mechanisms involved.",
+"Este estudo esclarece os mecanismos envolvidos."
+],
+[
+"to address a gap",
+"preencher uma lacuna",
+"",
+"Our work addresses a gap in the literature.",
+"Nosso trabalho preenche uma lacuna na literatura."
+],
+[
+"data collection",
+"coleta de dados",
+"",
+"Data collection took six months.",
+"A coleta de dados levou seis meses."
+]
+]
 }
 ]
 }
