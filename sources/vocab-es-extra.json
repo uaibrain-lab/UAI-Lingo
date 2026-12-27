@@ -6629,6 +6629,97 @@
 "Pede o que você quiser."
 ]
 ]
+},
+{
+"id": "x71",
+"level": "A2",
+"name": "Acento que muda o sentido",
+"words": [
+[
+"tú / tu",
+"você / seu",
+"",
+"Tú tienes tu móvil aquí.",
+"Você está com seu celular aqui."
+],
+[
+"él / el",
+"ele / o",
+"",
+"Él compró el pan.",
+"Ele comprou o pão."
+],
+[
+"sí / si",
+"sim / se",
+"",
+"Sí, voy si puedo.",
+"Sim, vou se puder."
+],
+[
+"mí / mi",
+"mim / meu",
+"",
+"Es para mí, es mi regalo.",
+"É para mim, é meu presente."
+],
+[
+"té / te",
+"chá / te",
+"",
+"¿Te pongo un té?",
+"Te sirvo um chá?"
+],
+[
+"más / mas",
+"mais / mas (formal)",
+"",
+"Quiero más café.",
+"Quero mais café."
+],
+[
+"sé / se",
+"sei / se",
+"",
+"No sé si se ha ido.",
+"Não sei se ele foi embora."
+],
+[
+"qué / que",
+"que (pergunta) / que",
+"",
+"¿Qué dices? Digo que sí.",
+"O que você diz? Digo que sim."
+],
+[
+"dónde / donde",
+"onde (pergunta) / onde",
+"",
+"¿Dónde vives? En la casa donde nací.",
+"Onde você mora? Na casa onde nasci."
+],
+[
+"cuándo / cuando",
+"quando (pergunta) / quando",
+"",
+"¿Cuándo vienes? Cuando pueda.",
+"Quando você vem? Quando eu puder."
+],
+[
+"papá / papa",
+"pai / batata (AL) ou papa",
+"",
+"Mi papá cocina papas.",
+"Meu pai cozinha batatas."
+],
+[
+"está / esta",
+"está / esta",
+"",
+"Esta casa está vacía.",
+"Esta casa está vazia."
+]
+]
 }
 ]
 }

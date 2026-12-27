@@ -4837,6 +4837,90 @@
 "A gente sai, a não ser que chova."
 ]
 ]
+},
+{
+"id": "x49",
+"level": "A2",
+"name": "Pronúncia: liaison",
+"words": [
+[
+"vous avez",
+"vocês têm (vuzavê)",
+"/vu.za.ve/",
+"Vous avez l’heure ?",
+"O senhor tem horas?"
+],
+[
+"un enfant",
+"uma criança (ũnãfã)",
+"/œ̃.nɑ̃.fɑ̃/",
+"C’est un enfant adorable.",
+"É uma criança adorável."
+],
+[
+"deux heures",
+"duas horas (dêzêr)",
+"/dø.zœʁ/",
+"Le film dure deux heures.",
+"O filme dura duas horas."
+],
+[
+"ils ont",
+"eles têm (ilzõ)",
+"/il.zɔ̃/",
+"Ils ont deux chats.",
+"Eles têm dois gatos."
+],
+[
+"ils sont",
+"eles são (sem liaison: ilsõ)",
+"/il.sɔ̃/",
+"Ils sont brésiliens.",
+"Eles são brasileiros."
+],
+[
+"petit ami",
+"namorado (petitami)",
+"/pə.ti.ta.mi/",
+"C’est mon petit ami.",
+"É meu namorado."
+],
+[
+"très important",
+"muito importante (trèzẽportã)",
+"/tʁɛ.zɛ̃.pɔʁ.tɑ̃/",
+"C’est très important.",
+"É muito importante."
+],
+[
+"et après",
+"e depois (nunca liga depois de et)",
+"/e.a.pʁɛ/",
+"Et après, on va où ?",
+"E depois, vamos aonde?"
+],
+[
+"les héros",
+"os heróis (h aspirado: sem liaison)",
+"/le.e.ʁo/",
+"Les héros du film sont nuls.",
+"Os heróis do filme são péssimos."
+],
+[
+"c’est un",
+"é um (sétã)",
+"/sɛ.tœ̃/",
+"C’est un bon resto.",
+"É um bom restaurante."
+],
+[
+"quand il",
+"quando ele (cãtil)",
+"/kɑ̃.til/",
+"Quand il pleut, je reste chez moi.",
+"Quando chove, fico em casa."
+]
+]
 }
 ]
 }
