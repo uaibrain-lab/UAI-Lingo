@@ -14,7 +14,7 @@ export function collectWords(lessons,completed,{guide,translate=()=>null,reading
  return [...seen.values()];
 }
 // Vocabulário por tema (inglês e francês): fica fora da trilha e usa os mesmos cartões.
-export const THEME_COURSES=['en-pt-a1','fr-pt-a1'];
+export const THEME_COURSES=['en-pt-a1','fr-pt-a1','es-pt-a1'];
 export const themeWords=(theme,courseId)=>theme.words.map(([source,meaning,ipa,usage,usageMeaning=''])=>({key:cardKey(courseId,source),source,meaning,native:true,reading:ipa,usage,usageMeaning,usageReading:'',theme:theme.id,level:theme.level,phrase:false}));
 // "gentil(le)" e "beau / belle": a voz lê só a primeira forma.
 export const spokenForm=s=>String(s).split(' / ')[0].replace(/\s*\([^)]*\)/g,'').trim()||String(s);

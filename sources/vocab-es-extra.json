@@ -1,0 +1,1118 @@
+{
+"note": "Temas autorais do espanhol (UAI-Lingo), sem base importada. Cada palavra: [forma, tradução, IPA, frase, tradução da frase].",
+"themes": [
+{
+"id": "x1",
+"level": "A1",
+"name": "Frases de sobrevivência",
+"words": [
+[
+"Perdona…",
+"Desculpa… / Com licença…",
+"",
+"Perdona, ¿dónde está el baño?",
+"Com licença, onde fica o banheiro?"
+],
+[
+"No entiendo.",
+"Não entendo.",
+"",
+"Lo siento, no entiendo.",
+"Desculpa, não entendo."
+],
+[
+"¿Puedes hablar más despacio?",
+"Pode falar mais devagar?",
+"",
+"¿Puedes hablar más despacio, por favor?",
+"Pode falar mais devagar, por favor?"
+],
+[
+"¿Cómo se dice… en español?",
+"Como se diz… em espanhol?",
+"",
+"¿Cómo se dice «saudade» en español?",
+"Como se diz “saudade” em espanhol?"
+],
+[
+"¿Qué significa…?",
+"O que significa…?",
+"",
+"¿Qué significa «currar»?",
+"O que significa “currar”?"
+],
+[
+"¿Cómo se escribe?",
+"Como se escreve?",
+"",
+"Tu apellido, ¿cómo se escribe?",
+"Seu sobrenome, como se escreve?"
+],
+[
+"¿Dónde está…?",
+"Onde fica…?",
+"",
+"¿Dónde está la estación de metro?",
+"Onde fica a estação de metrô?"
+],
+[
+"¿Cuánto cuesta?",
+"Quanto custa?",
+"",
+"¿Cuánto cuesta esta camiseta?",
+"Quanto custa esta camiseta?"
+],
+[
+"Quería…",
+"Eu queria…",
+"",
+"Quería un billete para Toledo.",
+"Eu queria uma passagem para Toledo."
+],
+[
+"Soy de Brasil.",
+"Sou do Brasil.",
+"",
+"Soy de Brasil, de Belo Horizonte.",
+"Sou do Brasil, de Belo Horizonte."
+],
+[
+"Hablo un poco de español.",
+"Falo um pouco de espanhol.",
+"",
+"Hablo un poco de español, pero estoy aprendiendo.",
+"Falo um pouco de espanhol, mas estou aprendendo."
+],
+[
+"Me he perdido.",
+"Eu me perdi.",
+"",
+"Perdona, creo que me he perdido.",
+"Desculpa, acho que me perdi."
+],
+[
+"¡Socorro!",
+"Socorro!",
+"",
+"¡Socorro! ¡Llamen a una ambulancia!",
+"Socorro! Chamem uma ambulância!"
+],
+[
+"No pasa nada.",
+"Não tem problema.",
+"",
+"No pasa nada, le pasa a cualquiera.",
+"Não tem problema, acontece com qualquer um."
+],
+[
+"¿Me puedes ayudar?",
+"Você pode me ajudar?",
+"",
+"¿Me puedes ayudar con la maleta?",
+"Você pode me ajudar com a mala?"
+]
+]
+},
+{
+"id": "x2",
+"level": "A1",
+"name": "Verbos irregulares no presente",
+"words": [
+[
+"ser: soy, eres, es, somos, sois, son",
+"ser",
+"",
+"Somos de Minas Gerais.",
+"Nós somos de Minas Gerais."
+],
+[
+"estar: estoy, estás, está, estamos, estáis, están",
+"estar",
+"",
+"¿Dónde estáis?",
+"Onde vocês estão?"
+],
+[
+"tener: tengo, tienes, tiene, tenemos, tenéis, tienen",
+"ter",
+"",
+"Tengo hambre.",
+"Estou com fome."
+],
+[
+"ir: voy, vas, va, vamos, vais, van",
+"ir",
+"",
+"¿Vamos al cine?",
+"Vamos ao cinema?"
+],
+[
+"hacer: hago, haces, hace, hacemos, hacéis, hacen",
+"fazer",
+"",
+"¿Qué haces esta noche?",
+"O que você vai fazer hoje à noite?"
+],
+[
+"poder: puedo, puedes, puede, podemos, podéis, pueden",
+"poder",
+"",
+"¿Puedo pagar con tarjeta?",
+"Posso pagar com cartão?"
+],
+[
+"querer: quiero, quieres, quiere, queremos, queréis, quieren",
+"querer",
+"",
+"¿Quieres un café?",
+"Quer um café?"
+],
+[
+"decir: digo, dices, dice, decimos, decís, dicen",
+"dizer",
+"",
+"¿Qué dice el cartel?",
+"O que diz a placa?"
+],
+[
+"venir: vengo, vienes, viene, venimos, venís, vienen",
+"vir",
+"",
+"¿Vienes con nosotros?",
+"Você vem com a gente?"
+],
+[
+"salir: salgo, sales, sale, salimos, salís, salen",
+"sair",
+"",
+"Salgo de casa a las ocho.",
+"Saio de casa às oito."
+],
+[
+"poner: pongo, pones, pone, ponemos, ponéis, ponen",
+"pôr",
+"",
+"¿Me pones un café?",
+"Me vê um café?"
+],
+[
+"saber: sé, sabes, sabe, sabemos, sabéis, saben",
+"saber",
+"",
+"No sé dónde está.",
+"Não sei onde fica."
+],
+[
+"conocer: conozco, conoces, conoce, conocemos, conocéis, conocen",
+"conhecer",
+"",
+"¿Conoces Madrid?",
+"Você conhece Madri?"
+],
+[
+"dormir: duermo, duermes, duerme, dormimos, dormís, duermen",
+"dormir",
+"",
+"Duermo muy poco.",
+"Durmo muito pouco."
+],
+[
+"jugar: juego, juegas, juega, jugamos, jugáis, juegan",
+"jogar, brincar",
+"",
+"Juego al fútbol los sábados.",
+"Jogo futebol aos sábados."
+]
+]
+},
+{
+"id": "x3",
+"level": "A2",
+"name": "Passado irregular (indefinido)",
+"words": [
+[
+"ir/ser → fui, fue, fuimos",
+"fui (ir e ser têm a mesma forma)",
+"",
+"Fuimos a la playa el domingo.",
+"Fomos à praia no domingo."
+],
+[
+"tener → tuve",
+"tive",
+"",
+"Tuve un examen ayer.",
+"Tive uma prova ontem."
+],
+[
+"hacer → hice, hizo",
+"fiz, fez",
+"",
+"¿Qué hiciste el finde?",
+"O que você fez no fim de semana?"
+],
+[
+"estar → estuve",
+"estive",
+"",
+"Estuve en Barcelona en mayo.",
+"Estive em Barcelona em maio."
+],
+[
+"decir → dije",
+"disse",
+"",
+"Te dije que llovería.",
+"Eu te disse que ia chover."
+],
+[
+"poder → pude",
+"pude, consegui",
+"",
+"No pude dormir.",
+"Não consegui dormir."
+],
+[
+"poner → puse",
+"pus",
+"",
+"¿Dónde puse las llaves?",
+"Onde eu pus as chaves?"
+],
+[
+"querer → quise",
+"quis",
+"",
+"Quise llamarte, pero no tenía batería.",
+"Quis te ligar, mas estava sem bateria."
+],
+[
+"venir → vine",
+"vim",
+"",
+"Vine en tren.",
+"Vim de trem."
+],
+[
+"saber → supe",
+"fiquei sabendo",
+"",
+"Lo supe ayer.",
+"Fiquei sabendo ontem."
+],
+[
+"dar → di",
+"dei",
+"",
+"Le di un regalo.",
+"Dei um presente para ela."
+],
+[
+"ver → vi",
+"vi",
+"",
+"Vi la peli anoche.",
+"Vi o filme ontem à noite."
+],
+[
+"traer → traje",
+"trouxe",
+"",
+"Traje vino para la cena.",
+"Trouxe vinho para o jantar."
+],
+[
+"dormir → durmió",
+"dormiu",
+"",
+"El niño durmió diez horas.",
+"O menino dormiu dez horas."
+],
+[
+"pedir → pidió",
+"pediu",
+"",
+"Pidió la cuenta.",
+"Pediu a conta."
+]
+]
+},
+{
+"id": "x4",
+"level": "A2",
+"name": "Falsos amigos do português",
+"words": [
+[
+"embarazada",
+"grávida (não embaraçada)",
+"",
+"Mi hermana está embarazada.",
+"Minha irmã está grávida."
+],
+[
+"exquisito",
+"delicioso (não esquisito)",
+"",
+"El jamón está exquisito.",
+"O presunto está delicioso."
+],
+[
+"la oficina",
+"o escritório (não oficina)",
+"",
+"Trabajo en una oficina en el centro.",
+"Trabalho num escritório no centro."
+],
+[
+"el polvo",
+"o pó (o polvo é pulpo)",
+"",
+"Hay mucho polvo en la estantería.",
+"Tem muito pó na estante."
+],
+[
+"borrar",
+"apagar (não borrar)",
+"",
+"Borra ese mensaje.",
+"Apaga essa mensagem."
+],
+[
+"el rato",
+"o momento (o rato é ratón)",
+"",
+"Espera un rato.",
+"Espera um pouquinho."
+],
+[
+"la cena",
+"o jantar (não cena)",
+"",
+"La cena es a las nueve.",
+"O jantar é às nove."
+],
+[
+"el apellido",
+"o sobrenome (não apelido)",
+"",
+"¿Cuál es tu apellido?",
+"Qual é o seu sobrenome?"
+],
+[
+"el vaso",
+"o copo (o vaso é el florero o la maceta)",
+"",
+"Un vaso de agua, por favor.",
+"Um copo de água, por favor."
+],
+[
+"largo",
+"comprido (não largo)",
+"",
+"Es un viaje muy largo.",
+"É uma viagem muito longa."
+],
+[
+"pronto",
+"logo, cedo (não pronto)",
+"",
+"Nos vemos pronto.",
+"A gente se vê logo."
+],
+[
+"el taller",
+"a oficina mecânica (não talher)",
+"",
+"El coche está en el taller.",
+"O carro está na oficina."
+],
+[
+"la propina",
+"a gorjeta (não propina)",
+"",
+"Dejamos una buena propina.",
+"A gente deixou uma boa gorjeta."
+],
+[
+"el sótano",
+"o porão",
+"",
+"Guardamos las bicis en el sótano.",
+"A gente guarda as bicicletas no porão."
+],
+[
+"acordarse",
+"lembrar-se (não acordar)",
+"",
+"No me acuerdo de su nombre.",
+"Não me lembro do nome dele."
+]
+]
+},
+{
+"id": "x5",
+"level": "A2",
+"name": "Expressões de conversa",
+"words": [
+[
+"vale",
+"tá, beleza",
+"",
+"—¿A las ocho? —Vale.",
+"—Às oito? —Beleza."
+],
+[
+"venga",
+"vamos, bora; beleza",
+"",
+"Venga, que llegamos tarde.",
+"Vamos, que a gente vai se atrasar."
+],
+[
+"o sea",
+"ou seja, quer dizer",
+"",
+"O sea, que no vienes.",
+"Ou seja, você não vem."
+],
+[
+"pues",
+"então, bom",
+"",
+"Pues no sé qué decirte.",
+"Bom, não sei o que te dizer."
+],
+[
+"¿en serio?",
+"sério?",
+"",
+"¿En serio? ¡No me lo creo!",
+"Sério? Não acredito!"
+],
+[
+"¡qué fuerte!",
+"que absurdo!",
+"",
+"¡Qué fuerte lo que me cuentas!",
+"Que absurdo isso que você está contando!"
+],
+[
+"me da igual",
+"tanto faz",
+"",
+"¿Pizza o pasta? Me da igual.",
+"Pizza ou massa? Tanto faz."
+],
+[
+"ni idea",
+"não faço ideia",
+"",
+"—¿Dónde está Ana? —Ni idea.",
+"—Onde está a Ana? —Não faço ideia."
+],
+[
+"menos mal",
+"ainda bem",
+"",
+"Menos mal que trajiste paraguas.",
+"Ainda bem que você trouxe guarda-chuva."
+],
+[
+"ya está",
+"pronto, acabou",
+"",
+"Ya está, ya lo he arreglado.",
+"Pronto, já consertei."
+],
+[
+"anda ya",
+"ah, para; não acredito",
+"",
+"Anda ya, eso es mentira.",
+"Ah, para, isso é mentira."
+],
+[
+"qué va",
+"que nada",
+"",
+"—¿Estás cansado? —Qué va.",
+"—Está cansado? —Que nada."
+],
+[
+"claro",
+"claro",
+"",
+"—¿Me ayudas? —Claro.",
+"—Me ajuda? —Claro."
+],
+[
+"bueno",
+"bom, tá bom",
+"",
+"Bueno, me voy ya.",
+"Bom, já vou."
+],
+[
+"¿sabes?",
+"sabe?",
+"",
+"Es que estoy agotado, ¿sabes?",
+"É que estou exausto, sabe?"
+]
+]
+},
+{
+"id": "x6",
+"level": "B1",
+"name": "Gírias da Espanha",
+"words": [
+[
+"el curro",
+"o trabalho",
+"",
+"Mañana tengo mucho curro.",
+"Amanhã tenho muito trabalho."
+],
+[
+"currar",
+"trabalhar, ralar",
+"",
+"Curro de lunes a sábado.",
+"Trabalho de segunda a sábado."
+],
+[
+"la pasta",
+"a grana",
+"",
+"No tengo pasta para el viaje.",
+"Não tenho grana para a viagem."
+],
+[
+"guay",
+"legal",
+"",
+"¡Qué plan más guay!",
+"Que programa legal!"
+],
+[
+"molar",
+"ser legal, curtir",
+"",
+"Me mola mucho esta canción.",
+"Curto muito essa música."
+],
+[
+"flipar",
+"ficar pasmo",
+"",
+"Flipé con el concierto.",
+"Fiquei pasmo com o show."
+],
+[
+"majo",
+"simpático, gente boa",
+"",
+"Tu primo es muy majo.",
+"Seu primo é muito gente boa."
+],
+[
+"chulo",
+"bonito, maneiro",
+"",
+"¡Qué chaqueta más chula!",
+"Que jaqueta maneira!"
+],
+[
+"cutre",
+"tosco, mal-acabado",
+"",
+"El hotel era un poco cutre.",
+"O hotel era meio tosco."
+],
+[
+"liarla",
+"fazer besteira",
+"",
+"La he liado parda.",
+"Fiz uma besteira enorme."
+],
+[
+"estar hecho polvo",
+"estar acabado",
+"",
+"Estoy hecho polvo después del viaje.",
+"Estou acabado depois da viagem."
+],
+[
+"pillar",
+"pegar; entender",
+"",
+"¿Lo pillas?",
+"Entendeu?"
+],
+[
+"el finde",
+"o fim de semana",
+"",
+"¿Qué haces este finde?",
+"O que você vai fazer neste fim de semana?"
+],
+[
+"la peli",
+"o filme",
+"",
+"¿Vemos una peli?",
+"Vamos ver um filme?"
+],
+[
+"la birra",
+"a cerveja",
+"",
+"¿Nos tomamos unas birras?",
+"Vamos tomar umas cervejas?"
+]
+]
+},
+{
+"id": "x7",
+"level": "B1",
+"name": "E-mails e mensagens de trabalho",
+"words": [
+[
+"Estimado/a…",
+"Prezado/a…",
+"",
+"Estimada señora López:",
+"Prezada senhora López,"
+],
+[
+"Me pongo en contacto con usted para…",
+"Entro em contato para…",
+"",
+"Me pongo en contacto con usted para pedir información.",
+"Entro em contato para pedir informações."
+],
+[
+"Le adjunto…",
+"Segue em anexo…",
+"",
+"Le adjunto mi currículum.",
+"Segue em anexo meu currículo."
+],
+[
+"Quedo a la espera de su respuesta.",
+"Fico no aguardo de sua resposta.",
+"",
+"Quedo a la espera de su respuesta. Un saludo.",
+"Fico no aguardo de sua resposta. Abraço."
+],
+[
+"Un saludo / Saludos",
+"Abraço / Atenciosamente",
+"",
+"Gracias de nuevo. Un saludo, Gustavo",
+"Obrigado de novo. Abraço, Gustavo"
+],
+[
+"Atentamente",
+"Atenciosamente (formal)",
+"",
+"Atentamente, el Departamento de Admisiones",
+"Atenciosamente, o Departamento de Admissões"
+],
+[
+"Disculpe la demora",
+"Desculpe a demora",
+"",
+"Disculpe la demora en responder.",
+"Desculpe a demora para responder."
+],
+[
+"Como hablamos…",
+"Conforme conversamos…",
+"",
+"Como hablamos ayer, te mando el archivo.",
+"Conforme conversamos ontem, te mando o arquivo."
+],
+[
+"Te recuerdo que…",
+"Lembro que…",
+"",
+"Te recuerdo que la reunión es a las diez.",
+"Lembro que a reunião é às dez."
+],
+[
+"el plazo",
+"o prazo",
+"",
+"El plazo termina el viernes.",
+"O prazo termina na sexta."
+],
+[
+"aplazar",
+"adiar",
+"",
+"¿Podemos aplazar la reunión?",
+"Podemos adiar a reunião?"
+],
+[
+"en copia",
+"com cópia",
+"",
+"Pongo en copia a mi tutora.",
+"Coloco minha orientadora em cópia."
+]
+]
+},
+{
+"id": "x8",
+"level": "B2",
+"name": "Espanhol da saúde",
+"words": [
+[
+"el dolor torácico",
+"a dor torácica",
+"",
+"Acude por dolor torácico.",
+"Procura atendimento por dor torácica."
+],
+[
+"la falta de aire",
+"a falta de ar",
+"",
+"¿Nota falta de aire al subir escaleras?",
+"Sente falta de ar ao subir escadas?"
+],
+[
+"el mareo",
+"a tontura",
+"",
+"Tengo mareos por la mañana.",
+"Fico tonto de manhã."
+],
+[
+"la tensión arterial",
+"a pressão arterial",
+"",
+"Tiene la tensión un poco alta.",
+"A pressão está um pouco alta."
+],
+[
+"los antecedentes",
+"os antecedentes",
+"",
+"¿Tiene antecedentes familiares?",
+"Tem antecedentes na família?"
+],
+[
+"la analítica",
+"os exames de sangue (Espanha)",
+"",
+"Le pediremos una analítica completa.",
+"Vamos pedir exames de sangue completos."
+],
+[
+"la radiografía",
+"o raio X",
+"",
+"La radiografía no muestra fractura.",
+"O raio X não mostra fratura."
+],
+[
+"la receta",
+"a receita médica",
+"",
+"Necesita receta para este medicamento.",
+"Precisa de receita para este remédio."
+],
+[
+"el efecto secundario",
+"o efeito colateral",
+"",
+"Puede dar sueño como efecto secundario.",
+"Pode dar sono como efeito colateral."
+],
+[
+"el esguince",
+"a entorse",
+"",
+"Es un esguince de tobillo.",
+"É uma entorse no tornozelo."
+],
+[
+"los puntos",
+"os pontos (sutura)",
+"",
+"Le pusieron cuatro puntos.",
+"Deram quatro pontos nele."
+],
+[
+"urgencias",
+"o pronto-socorro",
+"",
+"Lo llevaron a urgencias.",
+"Levaram ele para o pronto-socorro."
+],
+[
+"estar de guardia",
+"estar de plantão",
+"",
+"Este fin de semana estoy de guardia.",
+"Neste fim de semana estou de plantão."
+],
+[
+"el médico de cabecera",
+"o médico de família",
+"",
+"Pida cita con su médico de cabecera.",
+"Marque consulta com seu médico de família."
+],
+[
+"el alta",
+"a alta (hospitalar)",
+"",
+"Le dieron el alta ayer.",
+"Ele recebeu alta ontem."
+],
+[
+"el ingreso",
+"a internação",
+"",
+"El ingreso duró una semana.",
+"A internação durou uma semana."
+],
+[
+"el MIR",
+"a residência médica (Espanha)",
+"",
+"Está preparando el MIR.",
+"Ele está se preparando para a residência."
+]
+]
+},
+{
+"id": "x9",
+"level": "C1",
+"name": "Espanhol para artigos científicos",
+"words": [
+[
+"los resultados sugieren",
+"os resultados sugerem",
+"",
+"Los resultados sugieren una asociación débil.",
+"Os resultados sugerem uma associação fraca."
+],
+[
+"hasta donde sabemos",
+"até onde sabemos",
+"",
+"Hasta donde sabemos, es el primer estudio en Brasil.",
+"Até onde sabemos, é o primeiro estudo no Brasil."
+],
+[
+"el tamaño muestral",
+"o tamanho da amostra",
+"",
+"El tamaño muestral es reducido.",
+"O tamanho da amostra é pequeno."
+],
+[
+"el sesgo",
+"o viés",
+"",
+"Existe riesgo de sesgo de selección.",
+"Há risco de viés de seleção."
+],
+[
+"el ensayo clínico aleatorizado",
+"o ensaio clínico randomizado",
+"",
+"Se necesita un ensayo clínico aleatorizado.",
+"É preciso um ensaio clínico randomizado."
+],
+[
+"el estudio de cohortes",
+"o estudo de coorte",
+"",
+"Es un estudio de cohortes prospectivo.",
+"É um estudo de coorte prospectivo."
+],
+[
+"la revisión sistemática",
+"a revisão sistemática",
+"",
+"Realizamos una revisión sistemática.",
+"Fizemos uma revisão sistemática."
+],
+[
+"estadísticamente significativo",
+"estatisticamente significativo",
+"",
+"La diferencia no fue estadísticamente significativa.",
+"A diferença não foi estatisticamente significativa."
+],
+[
+"la prevalencia",
+"a prevalência",
+"",
+"La prevalencia fue del 12 %.",
+"A prevalência foi de 12%."
+],
+[
+"las limitaciones del estudio",
+"as limitações do estudo",
+"",
+"Entre las limitaciones del estudio está el diseño transversal.",
+"Entre as limitações do estudo está o desenho transversal."
+],
+[
+"el consentimiento informado",
+"o consentimento informado",
+"",
+"Todos firmaron el consentimiento informado.",
+"Todos assinaram o consentimento informado."
+],
+[
+"los criterios de inclusión",
+"os critérios de inclusão",
+"",
+"Se aplicaron criterios de inclusión estrictos.",
+"Foram aplicados critérios de inclusão rigorosos."
+],
+[
+"en consonancia con",
+"em consonância com",
+"",
+"Estos datos están en consonancia con la literatura.",
+"Esses dados estão em consonância com a literatura."
+],
+[
+"arrojar luz sobre",
+"lançar luz sobre",
+"",
+"El trabajo arroja luz sobre el mecanismo.",
+"O trabalho lança luz sobre o mecanismo."
+],
+[
+"la revisión por pares",
+"a revisão por pares",
+"",
+"El artículo está en revisión por pares.",
+"O artigo está em revisão por pares."
+]
+]
+},
+{
+"id": "x10",
+"level": "C2",
+"name": "Conectores do registro culto",
+"words": [
+[
+"no obstante",
+"no entanto",
+"",
+"No obstante, los datos son limitados.",
+"No entanto, os dados são limitados."
+],
+[
+"cabe señalar que",
+"vale ressaltar que",
+"",
+"Cabe señalar que la muestra es pequeña.",
+"Vale ressaltar que a amostra é pequena."
+],
+[
+"en aras de",
+"em nome de, a fim de",
+"",
+"En aras de la claridad, resumiremos.",
+"Em nome da clareza, vamos resumir."
+],
+[
+"a raíz de",
+"em decorrência de",
+"",
+"A raíz de la crisis, cerraron la fábrica.",
+"Em decorrência da crise, fecharam a fábrica."
+],
+[
+"habida cuenta de",
+"tendo em vista",
+"",
+"Habida cuenta de los riesgos, se suspendió.",
+"Tendo em vista os riscos, foi suspenso."
+],
+[
+"en lo que respecta a",
+"no que diz respeito a",
+"",
+"En lo que respecta a los costes, no hay cambios.",
+"No que diz respeito aos custos, não há mudanças."
+],
+[
+"de cara a",
+"com vistas a, para",
+"",
+"Hay que prepararse de cara al examen.",
+"É preciso se preparar para a prova."
+],
+[
+"a tenor de",
+"de acordo com",
+"",
+"A tenor de lo expuesto, se rechaza.",
+"De acordo com o exposto, rejeita-se."
+],
+[
+"por ende",
+"portanto",
+"",
+"El método falló y, por ende, se repitió.",
+"O método falhou e, portanto, foi repetido."
+],
+[
+"si bien",
+"embora",
+"",
+"Si bien es útil, resulta caro.",
+"Embora seja útil, é caro."
+],
+[
+"con todo",
+"mesmo assim",
+"",
+"Con todo, el balance es positivo.",
+"Mesmo assim, o saldo é positivo."
+],
+[
+"a fin de cuentas",
+"no fim das contas",
+"",
+"A fin de cuentas, nadie salió perdiendo.",
+"No fim das contas, ninguém saiu perdendo."
+],
+[
+"dicho sea de paso",
+"diga-se de passagem",
+"",
+"Dicho sea de paso, nadie lo avisó.",
+"Diga-se de passagem, ninguém avisou."
+],
+[
+"en definitiva",
+"em suma",
+"",
+"En definitiva, la propuesta es viable.",
+"Em suma, a proposta é viável."
+],
+[
+"valga la redundancia",
+"com o perdão da redundância",
+"",
+"Es un problema problemático, valga la redundancia.",
+"É um problema problemático, com o perdão da redundância."
+]
+]
+}
+]
+}
