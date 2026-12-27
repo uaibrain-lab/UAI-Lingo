@@ -133,6 +133,7 @@ async function runExtras(device){
  let {context,page}=await freshContext(device);
  try{
   await click(page,'[data-action="select-course"][data-id="en-pt-a1"]');
+  if(device.scheme==='light'){await go(page,'ajustes');await page.selectOption('#theme-input','light').catch(()=>{});await click(page,'[data-action="save-settings"]');await go(page,'inicio');}
   if(await click(page,'[data-action="begin-placement"]')&&await click(page,'[data-action="placement-start"]')){
    await page.waitForTimeout(800);
    for(let i=0;i<40;i++){
@@ -248,6 +249,7 @@ async function runDevice(device){
 
 for(const d of DEVICES)await runDevice(d);
 await runExtras(DEVICES[0]);
+await runExtras(DEVICES[1]);
 
 // Resumo legível.
 const lines=[`# Revisão de UI — ${report.date}`,'',`Base: ${BASE}`,'','## PWA',
