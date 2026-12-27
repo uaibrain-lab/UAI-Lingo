@@ -979,3 +979,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
  .nav-link{padding:9px 15px}
  .side-bottom{gap:10px}
 }
+/* UI/UX r22: lições bloqueadas legíveis. A opacidade derrubava o subtítulo para 4,25:1; o cadeado e o tom apagado do título já indicam o bloqueio */
+.lesson-row.locked,.lesson-row.locked:disabled{opacity:1}
+.lesson-row.locked .lesson-row-text strong{color:var(--muted)}
