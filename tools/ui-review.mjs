@@ -167,7 +167,7 @@ async function playLesson(page,device,tag=''){
 // Fluxos extras (só em uma tela, para o CI continuar rápido).
 async function freshContext(device){
  const profile=fs.mkdtempSync(path.join(os.tmpdir(),'uai-ui-'));
- const context=await chromium.launchPersistentContext(profile,{headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage'],viewport:device.viewport,deviceScaleFactor:2,isMobile:true,hasTouch:true,colorScheme:device.scheme,locale:'pt-BR'});
+ const context=await chromium.launchPersistentContext(profile,{headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage'],viewport:device.viewport,deviceScaleFactor:device.desktop?1:2,isMobile:!device.desktop,hasTouch:!device.desktop,colorScheme:device.scheme,locale:'pt-BR'});
  const page=context.pages()[0]||await context.newPage();
  page.on('pageerror',e=>report.errors.push({device:device.name,kind:'pageerror',message:String(e.message).slice(0,300)}));
  await page.goto(BASE,{waitUntil:'domcontentloaded',timeout:20000});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:20000});
@@ -466,6 +466,7 @@ await runTour(DEVICES[0],'fr-pt-a1','fr');
 await runTour(DEVICES[1],'fr-pt-a1','fr-claro');
 await runTour(DEVICES.find(d=>d.name==='tablet-768'),'fr-pt-a1','fr-tablet');
 await runTour(DEVICES.find(d=>d.name==='deitado-740'),'fr-pt-a1','fr-deitado');
+await runTour(DEVICES.find(d=>d.name==='notebook-1366'),'fr-pt-a1','fr-notebook');
 await runBack(DEVICES[0]);
 await runExtras(DEVICES[0]);
 await runKeyboard();
