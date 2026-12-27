@@ -12,6 +12,17 @@ export const FRENCH_CULTURE_LINKS=Object.freeze({
  'c1-litterature':{id:'figures-litteraires',title:'Imagens literárias e leitura interpretativa',kind:'Literatura'},
  'c2-synonymes':{id:'nuances-lexicales',title:'Sinônimos, parônimos e precisão lexical',kind:'Léxico'},
  'c2-expressions-litt':{id:'locutions-et-proverbes',title:'Locuções e provérbios: contexto e efeito',kind:'Cultura'},
- 'c2-neologismes':{id:'langue-en-mouvement',title:'Língua em movimento: neologismos e uso',kind:'Cultura'}
+ 'c2-neologismes':{id:'langue-en-mouvement',title:'Língua em movimento: neologismos e uso',kind:'Cultura'},
+ 'a1-formulaire':{id:'fiche-inscription',title:'A ficha de inscrição na academia',kind:'Cotidiano'},
+ 'a1-carte-postale':{id:'carte-de-nice',title:'Um cartão-postal de Nice',kind:'Cotidiano'},
+ 'a2-emotions':{id:'humeur-du-jour',title:'Como você está de verdade?',kind:'Pragmática'},
+ 'a2-fetes':{id:'galette-des-rois',title:'A galette des rois',kind:'Cultura'},
+ 'a2-opinion':{id:'avis-sur-un-cafe',title:'Opiniões sobre um café novo',kind:'Léxico'},
+ 'b1-critique':{id:'critique-de-film',title:'A crítica de um filme',kind:'Léxico'},
+ 'b1-malentendu':{id:'quiproquo-au-telephone',title:'Um mal-entendido marcado por telefone',kind:'Pragmática'},
+ 'b1-colocation':{id:'regles-de-coloc',title:'As regras da república',kind:'Cotidiano'},
+ 'b1-etudes':{id:'reviser-autrement',title:'Estudar de outro jeito',kind:'Profissional'},
+ 'b2-numerique':{id:'deconnexion-du-soir',title:'O direito de se desconectar',kind:'Cultura'},
+ 'c2-variation':{id:'septante-et-nonante',title:'Septante, nonante e o jantar',kind:'Cultura'}
 });
 export const cultureSummaryForLesson=id=>FRENCH_CULTURE_LINKS[id]||null;
