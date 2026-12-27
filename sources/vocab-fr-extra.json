@@ -1246,6 +1246,125 @@
 "Este trabalho busca preencher uma lacuna."
 ]
 ]
+},
+{
+"id": "x11",
+"level": "B1",
+"name": "E-mails e mensagens de trabalho",
+"words": [
+[
+"je me permets de vous écrire",
+"venho por meio deste (escrevo-lhe)",
+"",
+"Je me permets de vous écrire au sujet du stage.",
+"Escrevo-lhe a respeito do estágio."
+],
+[
+"vous trouverez ci-joint",
+"segue em anexo",
+"",
+"Vous trouverez ci-joint mon CV.",
+"Segue em anexo meu currículo."
+],
+[
+"je reviens vers vous",
+"retomo o contato, dou um retorno",
+"",
+"Je reviens vers vous concernant ma demande.",
+"Retomo o contato a respeito do meu pedido."
+],
+[
+"je reste à votre disposition",
+"fico à disposição",
+"",
+"Je reste à votre disposition pour toute question.",
+"Fico à disposição para qualquer dúvida."
+],
+[
+"dans l’attente de votre réponse",
+"no aguardo de sua resposta",
+"",
+"Dans l’attente de votre réponse, je vous souhaite une bonne journée.",
+"No aguardo de sua resposta, desejo-lhe um bom dia."
+],
+[
+"cordialement",
+"atenciosamente",
+"",
+"Cordialement, Gustavo",
+"Atenciosamente, Gustavo"
+],
+[
+"bien à vous",
+"um abraço cordial (semiformal)",
+"",
+"Merci encore, bien à vous.",
+"Obrigado mais uma vez, cordialmente."
+],
+[
+"à très vite",
+"até breve (informal)",
+"",
+"Merci pour tout, à très vite !",
+"Obrigado por tudo, até breve!"
+],
+[
+"désolé pour le retard",
+"desculpe a demora",
+"",
+"Désolé pour le retard de ma réponse.",
+"Desculpe a demora para responder."
+],
+[
+"merci pour votre retour",
+"obrigado pelo retorno",
+"",
+"Merci pour votre retour rapide.",
+"Obrigado pelo retorno rápido."
+],
+[
+"comme convenu",
+"conforme combinado",
+"",
+"Comme convenu, je vous envoie le document.",
+"Conforme combinado, envio o documento."
+],
+[
+"madame, monsieur",
+"prezados senhores (abertura formal)",
+"",
+"Madame, Monsieur, je souhaiterais obtenir des informations.",
+"Prezados, gostaria de obter informações."
+],
+[
+"je vous saurais gré de",
+"agradeceria se (muito formal)",
+"",
+"Je vous saurais gré de me répondre avant lundi.",
+"Agradeceria se me respondesse antes de segunda."
+],
+[
+"la date limite",
+"o prazo",
+"",
+"La date limite est fixée au 15 mars.",
+"O prazo é 15 de março."
+],
+[
+"reporter un rendez-vous",
+"adiar, remarcar um compromisso",
+"",
+"Est-ce qu’on peut reporter le rendez-vous ?",
+"Podemos remarcar o compromisso?"
+],
+[
+"en copie",
+"com cópia",
+"",
+"Je mets ma directrice en copie.",
+"Coloco minha orientadora em cópia."
+]
+]
 }
 ]
 }

@@ -1400,6 +1400,139 @@
 "A coleta de dados levou seis meses."
 ]
 ]
+},
+{
+"id": "x12",
+"level": "B1",
+"name": "E-mails e mensagens de trabalho",
+"words": [
+[
+"I’m writing to",
+"escrevo para",
+"",
+"I’m writing to ask about the internship.",
+"Escrevo para perguntar sobre o estágio."
+],
+[
+"please find attached",
+"segue em anexo",
+"",
+"Please find attached my CV.",
+"Segue em anexo meu currículo."
+],
+[
+"just a quick reminder",
+"só um lembrete rápido",
+"",
+"Just a quick reminder about tomorrow’s meeting.",
+"Só um lembrete rápido sobre a reunião de amanhã."
+],
+[
+"following up on",
+"dando seguimento a, retomando",
+"",
+"I’m following up on my last email.",
+"Estou retomando meu último e-mail."
+],
+[
+"could you let me know",
+"você poderia me avisar",
+"",
+"Could you let me know by Friday?",
+"Você poderia me avisar até sexta?"
+],
+[
+"at your earliest convenience",
+"assim que possível (formal)",
+"",
+"Please reply at your earliest convenience.",
+"Por favor, responda assim que possível."
+],
+[
+"sorry for the late reply",
+"desculpe a demora para responder",
+"",
+"Sorry for the late reply, it’s been a busy week.",
+"Desculpe a demora, a semana foi corrida."
+],
+[
+"thanks for getting back to me",
+"obrigado pelo retorno",
+"",
+"Thanks for getting back to me so quickly.",
+"Obrigado pelo retorno tão rápido."
+],
+[
+"I look forward to hearing from you",
+"aguardo seu retorno",
+"",
+"I look forward to hearing from you.",
+"Aguardo seu retorno."
+],
+[
+"kind regards",
+"atenciosamente",
+"",
+"Kind regards, Gustavo",
+"Atenciosamente, Gustavo"
+],
+[
+"best",
+"abraço (fecho informal)",
+"",
+"Thanks again! Best, Ana",
+"Valeu de novo! Abraço, Ana"
+],
+[
+"to whom it may concern",
+"a quem possa interessar",
+"",
+"To whom it may concern, I am writing to confirm…",
+"A quem possa interessar, venho confirmar…"
+],
+[
+"as discussed",
+"conforme conversamos",
+"",
+"As discussed, I’ve sent the file.",
+"Conforme conversamos, mandei o arquivo."
+],
+[
+"cc",
+"com cópia para",
+"",
+"I’ll cc my supervisor.",
+"Vou copiar meu orientador."
+],
+[
+"heads-up",
+"aviso prévio",
+"",
+"Just a heads-up: the meeting moved to 3 p.m.",
+"Só um aviso: a reunião passou para as 15h."
+],
+[
+"out of office",
+"fora do escritório (resposta automática)",
+"",
+"I’m out of office until Monday.",
+"Estou fora do escritório até segunda."
+],
+[
+"reschedule",
+"remarcar",
+"",
+"Can we reschedule for Thursday?",
+"Podemos remarcar para quinta?"
+],
+[
+"loop someone in",
+"incluir alguém na conversa",
+"",
+"I’ll loop in the team.",
+"Vou incluir a equipe na conversa."
+]
+]
 }
 ]
 }
