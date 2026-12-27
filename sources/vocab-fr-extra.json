@@ -2163,6 +2163,118 @@
 "Acabou a pasta de dente."
 ]
 ]
+},
+{
+"id": "x19",
+"level": "A1",
+"name": "Pronúncia: pares difíceis para brasileiros",
+"words": [
+[
+"vin, vent, vont",
+"vinho, vento, vão (três nasais)",
+"/vɛ̃/, /vɑ̃/, /vɔ̃/",
+"Le vent souffle, ils vont boire du vin.",
+"Está ventando, eles vão beber vinho."
+],
+[
+"tu, tout",
+"você, tudo (u x ou)",
+"/ty/, /tu/",
+"Tu as tout compris ?",
+"Você entendeu tudo?"
+],
+[
+"dessus, dessous",
+"em cima, embaixo",
+"/dəsy/, /dəsu/",
+"Le chat est dessous, pas dessus.",
+"O gato está embaixo, não em cima."
+],
+[
+"poisson, poison",
+"peixe, veneno (ss x s)",
+"/pwasɔ̃/, /pwazɔ̃/",
+"Ce poisson n’est pas du poison !",
+"Esse peixe não é veneno!"
+],
+[
+"cheveux, chevaux",
+"cabelos, cavalos",
+"/ʃəvø/, /ʃəvo/",
+"Les chevaux ont de beaux cheveux ?",
+"Os cavalos têm cabelos bonitos?"
+],
+[
+"deux, douze",
+"dois, doze",
+"/dø/, /duz/",
+"J’ai deux ou douze ans ?",
+"Tenho dois ou doze anos?"
+],
+[
+"le, les",
+"o, os (e mudo x é)",
+"/lə/, /le/",
+"Le livre et les livres.",
+"O livro e os livros."
+],
+[
+"dessert, désert",
+"sobremesa, deserto",
+"/desɛʁ/, /dezɛʁ/",
+"Un dessert dans le désert.",
+"Uma sobremesa no deserto."
+],
+[
+"rue, roue",
+"rua, roda",
+"/ʁy/, /ʁu/",
+"La roue est dans la rue.",
+"A roda está na rua."
+],
+[
+"bon, bonne",
+"bom, boa (nasal x oral)",
+"/bɔ̃/, /bɔn/",
+"Un bon vin, une bonne bière.",
+"Um bom vinho, uma boa cerveja."
+],
+[
+"le r francês",
+"o r da garganta",
+"/ʁ/",
+"Je rentre à Paris vendredi.",
+"Volto a Paris na sexta."
+],
+[
+"ils parlent",
+"eles falam (o -ent final é mudo)",
+"/il paʁl/",
+"Ils parlent trop vite.",
+"Eles falam rápido demais."
+],
+[
+"les amis",
+"os amigos (liaison: lez-amis)",
+"/le.za.mi/",
+"Je sors avec les amis.",
+"Vou sair com os amigos."
+],
+[
+"un, une",
+"um, uma",
+"/œ̃/, /yn/",
+"Un café et une crêpe.",
+"Um café e um crepe."
+],
+[
+"j’ai, j’aimais",
+"eu tenho, eu gostava",
+"/ʒe/, /ʒɛmɛ/",
+"J’ai un chien, j’aimais les chats.",
+"Tenho um cachorro; eu gostava de gatos."
+]
+]
 }
 ]
 }
