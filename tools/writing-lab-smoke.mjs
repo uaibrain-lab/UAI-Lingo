@@ -3,8 +3,8 @@ import {readFileSync} from 'node:fs';
 import {writingTasks,writingLevels,getWritingTask,writingKey,validateWritingTasks,sanitizeWritingText,wordTotal,writingSignals,getWritingChecks} from '../writing-lab.js';
 import {blank,sanitizeState} from '../store.js';
 assert.equal(validateWritingTasks(),true);
-assert.equal(writingTasks.length,24);
-for(const level of writingLevels){assert.equal(writingTasks.filter(x=>x.level===level).length,4);}
+assert.equal(writingTasks.length,36);
+for(const level of writingLevels){assert.equal(writingTasks.filter(x=>x.level===level).length,6);}
 for(const task of writingTasks){assert.ok(task.min>0&&task.min<task.max);assert.equal(new Set(task.criteria).size,4);assert.equal(new Set(task.plan).size,4);assert.ok(task.model.length>70);}
 assert.equal(getWritingTask('fake'),null);
 assert.throws(()=>writingKey('fake','draft'));
@@ -54,4 +54,4 @@ assert.equal(saved.writing[writingKey(task.id,'reflection')],'I need to make the
 await click('writing-back');await click('writing-open',{id:task.id});assert.match(app.innerHTML,/What hobbies do you like/);
 await click('nav',{route:'inicio'});assert.match(app.innerHTML,/HOJE · \d+ DE \d+ XP|META DE HOJE/);
 const restored=sanitizeState(saved);assert.equal(restored.writing[writingKey(task.id,'revision')],saved.writing[writingKey(task.id,'revision')]);
-console.log('PASS: 24 tarefas, 6 níveis, análise transparente, fluxo completo de escrita e revisão, backup, navegação e cache.');
+console.log('PASS: 36 tarefas, 6 níveis, análise transparente, fluxo completo de escrita e revisão, backup, navegação e cache.');

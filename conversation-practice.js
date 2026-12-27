@@ -23,6 +23,16 @@ export const conversations=[
   t('Vizinha','Nice to meet you too! I’m Karen. How do you like the building?','Diga do que você gosta.','Use I like… because…','I like it a lot. It’s quiet and close to the subway.',['i like','close to']),
   t('Vizinha','Let me know if you need anything!','Agradeça e despeça-se.','Use Thanks, that’s really nice e See you around.','Thanks, that’s really nice of you. See you around!',['thanks','see you'])
  ]),
+ s('hotel-a1','A1','Check-in no hotel','Recepção de um hotel em Nova York','Fazer o check-in, confirmar a reserva e perguntar sobre o café da manhã.','Hóspede',[
+  t('Recepcionista','Good evening! Welcome to the Hudson Hotel. Do you have a reservation?','Diga que sim e dê seu nome.','Use Yes, under the name…','Yes, I do. It’s under the name Lucas Martins.',['yes','under the name']),
+  t('Recepcionista','Perfect, I have it here. Three nights, right?','Confirme e pergunte sobre o café da manhã.','Use That’s right. Is breakfast included?','That’s right. Is breakfast included?',['that’s right','breakfast']),
+  t('Recepcionista','Yes, from seven to ten on the second floor. Here’s your key.','Agradeça e pergunte sobre o wi-fi.','Use Thanks! What’s the Wi-Fi password?','Thanks! What’s the Wi-Fi password, please?',['thanks','wi-fi'])
+ ]),
+ s('bus-a1','A1','Pegando o ônibus','Ponto de ônibus em Boston','Perguntar o ônibus certo, o preço e onde descer.','Passageiro',[
+  t('Motorista','Hi there. Where are you going?','Diga aonde você quer ir.','Use I’m going to…','Hi! I’m going to the museum.',['i’m going to','museum']),
+  t('Motorista','Okay, that’s this bus. It’s two dollars.','Pergunte se pode pagar com cartão.','Use Can I pay by card?','Great. Can I pay by card?',['can i pay','card']),
+  t('Motorista','Sure, just tap it here. I’ll tell you when to get off.','Agradeça a ajuda do motorista.','Use Thank you so much!','Thank you so much! That’s very kind.',['thank you','kind'])
+ ]),
  s('travel-a2','A2','Mudança de planos','Estação de trem','Explicar um problema e reorganizar compromissos.','Passageiro',[
   t('Funcionária','Hi there. How can I help you today?','Explique que perdeu o trem e precisa de outro horário.','Use I missed my train e Is there another…?','I missed my train. Is there another train this afternoon?',['missed','another','train']),
   t('Funcionária','The next one leaves at four. Does that work for you?','Confirme o horário e pergunte de qual plataforma ele sai.','Use That works ou What platform…?','Four o’clock works for me. What platform does it leave from?',['four','platform']),
@@ -42,6 +52,16 @@ export const conversations=[
   t('Colega','Hey, can we talk about the dishes for a sec?','Concorde em conversar e peça desculpas.','Use Sure e Sorry, I…','Sure. Sorry, I forgot to wash them last night.',['sure','sorry','forgot']),
   t('Colega','No worries. Maybe we could make a schedule?','Aceite e proponha uma divisão.','Use How about I… and you…?','Good idea. How about I do dishes on weekdays and you do weekends?',['how about','weekdays']),
   t('Colega','Deal. And what about taking out the trash?','Ofereça-se para uma tarefa.','Use I can… e every…','I can take out the trash every Tuesday and Friday.',['i can','every'])
+ ]),
+ s('haircut-a2','A2','No cabeleireiro','Barbearia do bairro','Explicar como quer o corte e responder a perguntas.','Cliente',[
+  t('Barbeiro','Hey, what are we doing today?','Diga que quer só aparar.','Use Just a trim, please.','Just a trim, please. Not too short.',['just a trim','not too short']),
+  t('Barbeiro','Got it. Shorter on the sides?','Responda e dê um detalhe.','Use Yes, a little shorter on the sides, but…','Yes, a little shorter on the sides, but keep the top longer.',['shorter on the sides','longer']),
+  t('Barbeiro','All done. What do you think?','Elogie e pergunte o preço.','Use It looks great! How much is it?','It looks great! How much is it?',['looks great','how much'])
+ ]),
+ s('lost-item-a2','A2','Achados e perdidos','Balcão de achados e perdidos de uma estação','Descrever um objeto perdido e deixar um contato.','Passageiro',[
+  t('Atendente','Hi, how can I help you?','Diga que perdeu sua mochila.','Use I lost my… on the…','Hi, I lost my backpack on the train this morning.',['lost my backpack','train']),
+  t('Atendente','Can you describe it?','Descreva cor, tamanho e o que tem dentro.','Use It’s a… with… inside.','It’s a small black backpack with a laptop inside.',['black backpack','inside']),
+  t('Atendente','Nothing like that yet. Can you leave a phone number?','Dê seu número e agradeça.','Use Sure, it’s… Thanks for your help.','Sure, it’s 555-0182. Thanks for your help.',['sure','thanks for your help'])
  ]),
  s('work-b1','B1','Resolvendo um problema','Trabalho em equipe','Descrever acontecimentos, sugerir medidas e negociar responsabilidades.','Integrante do time',[
   t('Colega','The presentation is tomorrow, but the slides are not ready. What happened?','Explique o problema e o que já foi feito.','Use past simple ou present perfect para situar os fatos.','We finished the research yesterday, but we have not checked the slides yet.',['yesterday','slides']),
@@ -63,6 +83,16 @@ export const conversations=[
   t('Recepcionista','I’m sorry about that. I can send someone up in an hour.','Explique por que uma hora é demais.','Use The thing is… e I have…','The thing is, I have an early flight and I need to sleep soon.',['the thing is','early flight']),
   t('Recepcionista','I understand. Would you like to switch rooms instead?','Aceite e peça um detalhe.','Use That would be great e Could it be…?','That would be great. Could it be a quiet one, away from the elevator?',['would be great','quiet'])
  ]),
+ s('doctor-b1','B1','Consulta médica','Consultório de clínica geral','Descrever sintomas, responder a perguntas e entender o tratamento.','Paciente',[
+  t('Médica','So, what brings you in today?','Descreva os sintomas e desde quando.','Use I’ve had… for…','I’ve had a bad cough for about a week, and I feel tired all the time.',['i’ve had','for about a week']),
+  t('Médica','Any fever? And are you taking any medication?','Responda às duas perguntas.','Use I had a fever… but… e I’m not taking…','I had a fever two days ago, but not anymore. I’m not taking anything.',['fever','not taking']),
+  t('Médica','It looks like a viral infection. Rest, drink lots of fluids and come back if it gets worse.','Confirme e pergunte sobre o trabalho.','Use So, should I… ? Can I…?','Okay, so rest and fluids. Can I go back to work tomorrow?',['rest','go back to work'])
+ ]),
+ s('car-rental-b1','B1','Alugando um carro','Balcão de locadora no aeroporto','Alugar um carro, entender o seguro e as regras.','Cliente',[
+  t('Atendente','Hi! Do you have a reservation with us?','Diga que sim e confirme o tipo de carro.','Use Yes, I booked a… for…','Yes, I booked a compact car for five days.',['booked','five days']),
+  t('Atendente','Great. Would you like to add full insurance? It’s fifteen dollars a day.','Pergunte o que o seguro cobre.','Use What exactly does it cover?','What exactly does it cover?',['what exactly','cover']),
+  t('Atendente','Scratches, accidents and theft. Without it, you’d pay the first thousand dollars.','Decida e justifique.','Use I think I’ll take it, since…','I think I’ll take it, since I don’t know the roads here.',['i’ll take it','since'])
+ ]),
  s('policy-b2','B2','Debate de trabalho','Reunião sobre trabalho remoto','Defender um ponto de vista e considerar uma objeção.','Funcionário',[
   t('Gestora','We are considering requiring everyone to return to the office. What do you think?','Apresente sua posição e uma razão verificável.','I believe… because… ou One benefit is…','I believe a hybrid policy would be more effective because it supports focused work and collaboration.',['because','hybrid']),
   t('Gestora','Some colleagues argue that remote work reduces teamwork.','Reconheça a preocupação sem abandonar sua proposta.','I understand the concern; however…','I understand the concern; however, scheduled team meetings can protect collaboration.',['however','team']),
@@ -82,6 +112,16 @@ export const conversations=[
   t('Colega','So, what did you think of my presentation?','Comece pelo positivo.','Use Overall… e I really liked…','Overall, it was solid. I really liked how you opened with a real example.',['overall','i really liked']),
   t('Colega','Thanks! Was there anything you’d change?','Faça a crítica com cuidado.','Use One thing I’d suggest is… e It might…','One thing I’d suggest is cutting a few slides. It might feel a bit long.',['i’d suggest','might']),
   t('Colega','Hmm, which ones would you cut?','Seja específico e ofereça ajuda.','Use Maybe the ones about… e I’m happy to…','Maybe the ones about the budget. I’m happy to go through them with you.',['maybe the ones','go through'])
+ ]),
+ s('interview-b2','B2','Entrevista de emprego','Entrevista por vídeo','Falar de experiências, pontos fracos e expectativas.','Candidato',[
+  t('Recrutadora','Tell me about a project you’re proud of.','Descreva um projeto e o resultado.','Use I led… which resulted in…','I led a small team that redesigned our app, which resulted in twenty percent more users.',['i led','resulted in']),
+  t('Recrutadora','What would you say is your biggest weakness?','Admita uma fraqueza e o que faz para melhorar.','Use I tend to… so I’ve started…','I tend to take on too much, so I’ve started planning my weeks more carefully.',['i tend to','i’ve started']),
+  t('Recrutadora','Do you have any questions for us?','Faça uma pergunta relevante.','Use I was wondering…','I was wondering how you measure success in this role in the first six months.',['i was wondering','success'])
+ ]),
+ s('noise-b2','B2','Barulho do vizinho','Porta do apartamento vizinho','Reclamar de barulho com firmeza e buscar um acordo.','Morador',[
+  t('Vizinho','Oh, hi. Is everything okay?','Explique o problema com calma.','Use I don’t want to be a pain, but…','I don’t want to be a pain, but the music was really loud last night until two.',['i don’t want to be a pain','until two']),
+  t('Vizinho','Oh, sorry, I didn’t realize it was that loud.','Explique o impacto.','Use The thing is, I have to… early.','The thing is, I have to get up at six for work.',['the thing is','get up at six']),
+  t('Vizinho','I get it. I’ll keep it down after ten on weeknights.','Aceite e reforce o acordo.','Use That would be great. And if…, just…','That would be great, thanks. And if you’re having a party, just give me a heads-up.',['that would be great','heads-up'])
  ]),
  s('negotiation-c1','C1','Negociação diplomática','Comitê acadêmico','Negociar concessões preservando nuances e objetivos.','Representante',[
   t('Coordenadora','We need to reduce the project budget by twenty percent. Can your team still deliver?','Reconheça a restrição e delimite condições.','We may be able to…, provided that…','We could potentially deliver the core outcomes, provided that the reporting scope is narrowed.',['provided','scope']),
@@ -103,6 +143,16 @@ export const conversations=[
   t('Paciente','Okay. What do I need to do?','Explique o tratamento com dose e duração.','Use You’ll take… twice a day for…','You’ll take an antibiotic twice a day for five days, even if you feel better sooner.',['twice a day','even if']),
   t('Paciente','And what if it doesn’t get better?','Dê sinais de alerta claros.','Use If you notice… come back…','If you notice a fever or back pain, come back right away or go to the ER.',['if you notice','right away'])
  ]),
+ s('qa-talk-c1','C1','Perguntas depois da palestra','Sessão de perguntas numa conferência','Fazer uma pergunta crítica com cortesia e reagir à resposta.','Participante',[
+  t('Palestrante','Thank you. Are there any questions?','Elogie e faça uma pergunta crítica.','Use Thanks for a fascinating talk. I was wondering whether…','Thanks for a fascinating talk. I was wondering whether your results would hold for smaller companies.',['fascinating talk','i was wondering whether']),
+  t('Palestrante','That’s a great question. Our sample was mostly large firms, so I can’t say for sure.','Peça um esclarecimento sobre os dados.','Use Would you expect… given that…?','Would you expect a different pattern, given that small firms have fewer resources?',['would you expect','given that']),
+  t('Palestrante','Possibly. It’s definitely something we’d like to look into.','Agradeça e sugira uma ideia.','Use Thanks. It might be worth…','Thanks. It might be worth partnering with a local business association for that.',['it might be worth','thanks'])
+ ]),
+ s('deadline-c1','C1','Pedindo mais prazo ao cliente','Chamada com um cliente','Pedir prorrogação, explicar o motivo e oferecer garantias.','Gerente de projeto',[
+  t('Cliente','So, are we still on track for Friday?','Antecipe o problema com transparência.','Use I wanted to flag that…','I wanted to flag that we’ve hit an issue with the payment integration.',['i wanted to flag','issue']),
+  t('Cliente','How serious is it, honestly?','Explique o impacto e peça mais prazo.','Use It’s not critical, but we’d need… to…','It’s not critical, but we’d need another week to test it properly.',['not critical','another week']),
+  t('Cliente','A week is a lot. What can you guarantee?','Ofereça algo concreto.','Use What I can commit to is…','What I can commit to is a working demo by Friday and daily updates until launch.',['what i can commit to','daily updates'])
+ ]),
  s('ethics-c2','C2','Uma escolha ética difícil','Debate público','Analisar pressupostos, consequências e tensões entre valores.','Debatedor',[
   t('Moderadora','Some say individual freedom should always outweigh collective safety. Is that a defensible absolute?','Questione o absoluto sem negar o valor da liberdade.','Distinguish a principle from an unlimited rule.','Freedom is a fundamental consideration, but treating it as absolute obscures cases in which choices impose serious risks on others.',['freedom','but']),
   t('Moderadora','Would that not let authorities justify almost any restriction?','Reconheça o risco e proponha limites verificáveis.','Use proportionality, oversight, evidence or duration.','That risk is real, which is why restrictions should be proportionate, evidence-based and subject to independent oversight.',['risk','oversight']),
@@ -122,6 +172,16 @@ export const conversations=[
   t('Colega','This isn’t going to work. He always misses deadlines!','Resuma as duas posições com neutralidade.','Use If I’m hearing this right… while…','If I’m hearing this right, deadlines are the issue for you, while for him it’s missing information.',['if i’m hearing this right','while']),
   t('Colega','He never tells anyone anything!','Troque a generalização por fatos.','Use It sounds like… over the last…','It sounds like some updates slipped through over the last couple of weeks, is that fair?',['it sounds like','is that fair']),
   t('Colega','Fine. So what do we do?','Proponha um meio-termo verificável.','Use What if we… so that…?','What if we did a quick check-in every Monday, so that deadlines and questions are on the table?',['what if we','so that'])
+ ]),
+ s('panel-c2','C2','Painel sobre cidades e calor','Painel num festival de ideias','Defender uma posição matizada e responder a um contra-argumento.','Painelista',[
+  t('Moderadora','Should cities ban cars from downtown during heat waves?','Tome posição com nuance.','Use In principle, yes, but the devil is in…','In principle, yes, but the devil is in who gets left behind when the buses can’t cope.',['in principle','left behind']),
+  t('Moderadora','Isn’t that an argument for doing nothing?','Recuse a falsa dicotomia.','Use Not at all; it’s an argument for…','Not at all; it’s an argument for sequencing: transit first, restrictions second.',['not at all','sequencing']),
+  t('Moderadora','And who should pay for that transit?','Discuta custos com precisão.','Use Arguably, those who benefit most…','Arguably, those who benefit most from cleaner air, which is to say, everyone, through progressive funding.',['arguably','progressive'])
+ ]),
+ s('crisis-c2','C2','Gerenciando uma crise pública','Entrevista coletiva de uma empresa','Admitir um erro, evitar promessas vagas e responder a perguntas duras.','Porta-voz',[
+  t('Jornalista','Your company leaked the data of two million customers. Why should anyone trust you?','Admita o erro sem rodeios.','Use We let our customers down, and…','We let our customers down, and there’s no way to soften that.',['let our customers down','no way to soften']),
+  t('Jornalista','Was this negligence?','Responda com precisão sem especular.','Use What we know so far is… What we don’t yet know is…','What we know so far is that an old server wasn’t updated. What we don’t yet know is whether that was a one-off.',['what we know so far','what we don’t yet know']),
+  t('Jornalista','What are you doing about it?','Diga ações concretas e verificáveis.','Use As of today, we have… and an independent…','As of today, we’ve notified everyone affected, and an independent audit will be published in full.',['as of today','independent audit'])
  ])
 ];
 export const conversationLevels=['A1','A2','B1','B2','C1','C2'];

@@ -99,6 +99,54 @@ export const alternatePaths={
  'mediation-c2':v('Ultimato','Um dos lados ameaça sair do projeto.',[
   f('Honestly, if nothing changes, I’m off this project.','Valide a frustração sem ceder ao ultimato.','Use I hear you, and… before we…','I hear you, and that’s a serious concern. Before we go there, can we try this for two weeks?',['i hear you','before we']),
   f('Two weeks. And then we review it.','Feche o acordo com clareza.','Use Agreed e Let’s put it in writing…','Agreed. Let’s put it in writing and review it together on the 15th.',['agreed','in writing'])
+ ]),
+ 'hotel-a1':v('Quarto não está pronto','O quarto ainda está sendo limpo.',[
+  f('I’m sorry, your room isn’t ready yet. It will be ready in about an hour.','Pergunte se pode deixar as malas.','Use Can I leave my bags here?','No problem. Can I leave my bags here?',['no problem','leave my bags']),
+  f('Of course. You can wait in the lobby or go for a walk.','Diga o que vai fazer.','Use I think I’ll…','I think I’ll go for a walk. See you later!',['i think i’ll','walk'])
+ ]),
+ 'bus-a1':v('Ônibus errado','O motorista diz que é outro ônibus.',[
+  f('Oh, sorry, this bus doesn’t go to the museum. You need the number 39.','Pergunte onde pegar o 39.','Use Where can I take…?','Oh, okay. Where can I take the 39?',['where can i','39']),
+  f('Right across the street. It comes every ten minutes.','Confirme e agradeça.','Use Across the street, got it.','Across the street, got it. Thanks!',['across the street','thanks'])
+ ]),
+ 'haircut-a2':v('Curto demais','O corte ficou mais curto do que você queria.',[
+  f('Okay, take a look. I think it came out pretty good!','Diga com educação que ficou curto.','Use It’s a bit shorter than I wanted, but…','It’s a bit shorter than I wanted, but it’s okay.',['a bit shorter','okay']),
+  f('Sorry about that! It’ll grow back fast. Ten percent off today.','Agradeça o desconto.','Use That’s nice of you, thanks.','That’s nice of you, thanks. See you next month.',['nice of you','thanks'])
+ ]),
+ 'lost-item-a2':v('Encontrado','A mochila foi encontrada.',[
+  f('Wait, someone just turned in a black backpack. Is there anything to identify it?','Diga algo que prove que é sua.','Use There’s a… with my name on it.','Yes, there’s a notebook with my name on it.',['notebook','my name']),
+  f('Here you go! Please sign here.','Agradeça com entusiasmo.','Use Thank you so much, you saved my day!','Thank you so much, you saved my day!',['thank you so much','saved my day'])
+ ]),
+ 'doctor-b1':v('Exame extra','A médica quer um exame.',[
+  f('I’d like you to get a chest X-ray, just to be sure.','Pergunte onde e quando fazer.','Use Where can I… and do I need…?','Sure. Where can I get it, and do I need an appointment?',['where can i','appointment']),
+  f('There’s a lab downstairs. No appointment needed.','Agradeça e confirme o próximo passo.','Use Great, I’ll go… and then…','Great, I’ll go now and then send you the results.',['i’ll go now','results'])
+ ]),
+ 'car-rental-b1':v('Upgrade oferecido','O atendente oferece um carro maior.',[
+  f('We’re out of compact cars, but I can give you an SUV for the same price.','Pergunte sobre o consumo de combustível.','Use Is it much more expensive to…?','Is it much more expensive to fill up?',['more expensive','fill up']),
+  f('A little, yes. But it’s more comfortable for long drives.','Aceite ou recuse com um motivo.','Use In that case, I’ll… because…','In that case, I’ll take it, because we’re driving to the mountains.',['in that case','because'])
+ ]),
+ 'interview-b2':v('Pergunta sobre salário','A recrutadora pergunta sua pretensão salarial.',[
+  f('Before we finish, what are your salary expectations?','Responda com uma faixa e um argumento.','Use Based on… I’m looking for something between…','Based on my experience and the market, I’m looking for something between seventy and eighty thousand.',['based on','between']),
+  f('That’s a bit above our range. Would you be flexible?','Mostre flexibilidade com condição.','Use I’d be open to… if…','I’d be open to discussing it if there’s room for growth and a review after six months.',['i’d be open to','review'])
+ ]),
+ 'noise-b2':v('Vizinho na defensiva','O vizinho não aceita bem a reclamação.',[
+  f('Come on, it was Saturday night. People are allowed to have fun.','Reconheça o ponto e insista com respeito.','Use I totally get that, but…','I totally get that, but it was past two, and the walls are really thin.',['i totally get that','but']),
+  f('Fine. What do you want me to do?','Proponha algo concreto.','Use How about… after midnight?','How about keeping the volume low after midnight? That seems fair to me.',['how about','fair'])
+ ]),
+ 'qa-talk-c1':v('Resposta evasiva','O palestrante foge da pergunta.',[
+  f('Well, I think the overall message still applies to everyone.','Insista com elegância.','Use With respect, I’m not sure that follows…','With respect, I’m not sure that follows from data on large firms alone.',['with respect','not sure that follows']),
+  f('Fair point. I should be more careful with that claim.','Reconheça a concessão com cortesia.','Use I appreciate that…','I appreciate that, and I’m looking forward to the follow-up study.',['i appreciate that','looking forward'])
+ ]),
+ 'deadline-c1':v('Cliente irritado','O cliente reage mal ao atraso.',[
+  f('Honestly, this is the second delay. My boss won’t be happy.','Reconheça o problema sem se justificar demais.','Use You’re right, and I take responsibility…','You’re right, and I take responsibility for not raising it sooner.',['you’re right','take responsibility']),
+  f('So what will be different this time?','Proponha uma mudança de processo.','Use Going forward, we’ll… so that…','Going forward, we’ll share risks every Monday, so that nothing catches you by surprise.',['going forward','so that'])
+ ]),
+ 'panel-c2':v('Plateia cética','Alguém da plateia acusa o painel de elitismo.',[
+  f('This all sounds great for people who live downtown. What about the rest of us?','Reconheça a crítica e reformule.','Use That’s a fair challenge, and precisely why…','That’s a fair challenge, and precisely why any plan should be judged by the outskirts, not the center.',['fair challenge','precisely why']),
+  f('So you’d give the outskirts a veto?','Defina o critério sem exageros.','Use Not a veto, but…','Not a veto, but a measurable test: if commute times rise there, the policy gets revised.',['not a veto','measurable'])
+ ]),
+ 'crisis-c2':v('Pergunta armadilha','O jornalista pede uma garantia impossível.',[
+  f('Can you guarantee this will never happen again?','Recuse a promessa impossível com honestidade.','Use No one can honestly guarantee… What I can say is…','No one can honestly guarantee that. What I can say is that we’ll be far harder to breach.',['no one can honestly','what i can say']),
+  f('That sounds like a dodge.','Mantenha a calma e dê um compromisso concreto.','Use I understand why it sounds that way. Concretely,…','I understand why it sounds that way. Concretely, we’ll report our security results every quarter.',['i understand why','concretely'])
  ])
 };
 export const RUBRICS={

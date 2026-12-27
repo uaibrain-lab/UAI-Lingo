@@ -29,6 +29,20 @@ export const writingTasks=[
   criteria:['Disse nome e idade.','Expliquei o que faço.','Usei because para dar um motivo.','Escrevi frases curtas e completas.'],
   model:'Hi everyone! I’m Lucas. I’m twenty-eight and I’m an engineering student. I live in Brazil, in a big city. I’m learning English because I want to travel and work abroad one day.'
  },
+ {id:'a1-hotel',level:'A1',title:'Pergunte a um hotel',genre:'E-mail curto',min:30,max:70,
+  situation:'Você vai viajar e quer saber mais sobre um hotel.',
+  task:'Pergunte se há quarto livre em duas datas, o preço por noite e se o café da manhã está incluído.',
+  plan:['Cumprimente com Hello ou Dear.','Diga as datas da viagem.','Faça duas perguntas.','Agradeça e assine.'],
+  criteria:['Usei uma saudação adequada.','Escrevi as datas com clareza.','Fiz perguntas com Is there ou How much.','Terminei com Thank you e meu nome.'],
+  model:'Hello, I’d like to stay at your hotel from June 10 to June 13. Is there a double room available? How much is it per night, and is breakfast included? Thank you, Lucas Martins'
+ },
+ {id:'a1-note',level:'A1',title:'Bilhete para o colega de casa',genre:'Bilhete',min:25,max:60,
+  situation:'Você vai sair cedo e o seu colega ainda está dormindo.',
+  task:'Diga aonde você vai, quando volta e peça um pequeno favor.',
+  plan:['Cumprimente.','Diga aonde vai.','Diga quando volta.','Peça um favor e agradeça.'],
+  criteria:['Disse aonde vou.','Indiquei um horário.','Pedi algo com Can you… please?','Usei frases curtas e claras.'],
+  model:'Hi Sam! I’m at the gym and then at work. I’ll be back at seven. Can you please buy some milk and bread? Thanks a lot! Lucas'
+ },
  {id:'a2-change',level:'A2',title:'Mude um compromisso',genre:'E-mail informal',min:70,max:125,
   situation:'Você combinou encontrar um amigo no sábado, mas surgiu um compromisso.',
   task:'Explique por que não poderá ir, proponha outro dia e descreva o que vocês podem fazer juntos.',
@@ -56,6 +70,20 @@ export const writingTasks=[
   plan:['Título curto.','Descreva o quarto.','Descreva o apartamento e o bairro.','Preço, o que inclui e contato.'],
   criteria:['Descrevi o quarto com adjetivos.','Informei o preço e o que está incluído.','Mencionei o bairro ou o transporte.','Deixei uma forma de contato.'],
   model:'Room for rent near downtown! Bright, spacious room in a two-bedroom apartment, five minutes from the subway. The kitchen is fully equipped and there’s a small balcony. Rent is $700 a month, utilities and Wi-Fi included. No smoking, please. Interested? Send me a message!'
+ },
+ {id:'a2-restaurant',level:'A2',title:'Avaliação de um restaurante',genre:'Avaliação online',min:60,max:110,
+  situation:'Você jantou num restaurante novo no seu bairro.',
+  task:'Diga o que comeu, como estava a comida e o atendimento, e se recomenda o lugar.',
+  plan:['Diga quando foi e com quem.','Descreva a comida.','Comente o atendimento.','Dê sua recomendação.'],
+  criteria:['Usei o passado corretamente.','Usei adjetivos de opinião.','Equilibrei elogio e crítica.','Fiz uma recomendação clara.'],
+  model:'I went to Luna Bistro last Friday with my sister. We had the mushroom risotto and a chocolate cake, and both were delicious. The waiter was friendly, but the food took almost forty minutes. It’s a bit expensive, but I’d recommend it for a special dinner.'
+ },
+ {id:'a2-sorry',level:'A2',title:'Desculpa por faltar',genre:'Mensagem para um amigo',min:50,max:100,
+  situation:'Você não foi ao aniversário de um amigo ontem.',
+  task:'Peça desculpas, explique o motivo e proponha um encontro para compensar.',
+  plan:['Peça desculpas.','Explique o que aconteceu.','Deseje parabéns.','Proponha um encontro.'],
+  criteria:['Pedi desculpas com sinceridade.','Expliquei o motivo no passado.','Incluí uma proposta concreta.','Mantive um tom carinhoso.'],
+  model:'Hey Dan, I’m so sorry I missed your party last night. I had a terrible headache and went to bed early. Happy birthday again! Can I take you out for lunch this weekend? My treat. Hope you had a great time!'
  },
  {id:'b1-community',level:'B1',title:'Defenda uma melhoria para o bairro',genre:'Carta de opinião',min:130,max:210,
   situation:'O conselho local está reunindo sugestões para melhorar o bairro.',
@@ -85,6 +113,20 @@ export const writingTasks=[
   criteria:['Fiz recomendações claras.','Expliquei o porquê de cada uma.','Incluí um conselho de segurança.','Usei should ou I’d recommend.'],
   model:'Hi! If you have three days, I’d recommend starting with the historic downtown, which is beautiful on foot. On day two, go to the central market and try the cheese bread, it’s amazing. You should also see the lake at sunset. Just keep an eye on your phone on crowded buses. Have a great trip!'
  },
+ {id:'b1-volunteer',level:'B1',title:'Candidatura para voluntariado',genre:'E-mail de candidatura',min:90,max:150,
+  situation:'Uma ONG de proteção animal procura voluntários aos sábados.',
+  task:'Apresente-se, explique por que quer participar, conte uma experiência e diga sua disponibilidade.',
+  plan:['Diga por que está escrevendo.','Explique sua motivação.','Conte uma experiência relevante.','Diga sua disponibilidade e despeça-se.'],
+  criteria:['Usei um registro educado e semiformal.','Dei um exemplo concreto da minha experiência.','Expliquei minha motivação com because ou since.','Terminei com uma fórmula adequada.'],
+  model:'Dear Ms. Carter, I’m writing to apply for the volunteer position at Happy Paws. I’ve always loved animals, and I’d like to help in a more practical way. Last year, I fostered two kittens for a month, so I know how much care they need. I’m available every Saturday morning. I look forward to hearing from you. Best regards, Lucas Martins'
+ },
+ {id:'b1-mishap',level:'B1',title:'Um dia que deu errado',genre:'Relato para um blog',min:100,max:160,
+  situation:'Um blog de viagens pede histórias de imprevistos engraçados.',
+  task:'Conte um dia de viagem em que tudo deu errado e como você resolveu.',
+  plan:['Situe a história.','Conte o primeiro problema.','Conte como a situação piorou.','Diga como terminou e o que aprendeu.'],
+  criteria:['Usei passado simples e contínuo.','Organizei a sequência com conectores.','Incluí um detalhe engraçado.','Terminei com uma reflexão.'],
+  model:'Last summer, I was traveling to Lisbon when everything went wrong. First, my flight was delayed for five hours. While I was waiting, I spilled coffee all over my only clean shirt. Then, when I finally arrived, my hotel had no record of my booking. In the end, a kind receptionist found me a room in her cousin’s guesthouse. I learned to always print my reservations.'
+ },
  {id:'b2-remote',level:'B2',title:'Trabalho remoto: uma posição equilibrada',genre:'Artigo argumentativo',min:200,max:330,
   situation:'Um jornal universitário quer publicar diferentes pontos de vista sobre trabalho remoto.',
   task:'Discuta vantagens e riscos do trabalho remoto, analise um contra-argumento e recomende uma política equilibrada.',
@@ -112,6 +154,20 @@ export const writingTasks=[
   plan:['Sua tese.','Uma causa.','Uma consequência.','Uma proposta.'],
   criteria:['Defendi uma opinião clara.','Usei conectores de causa e consequência.','Considerei outro ponto de vista.','Terminei com uma proposta concreta.'],
   model:'In my view, rising rent has become the biggest problem in big cities. Partly, this is because many apartments are now short-term rentals for tourists. As a result, young people can’t afford to leave their parents’ homes, and many families are pushed to the suburbs. Some argue that tourism brings money to local businesses, and that is true. However, a city that its own residents cannot live in is not sustainable. For this reason, I believe local governments should cap short-term rentals and invest in public housing.'
+ },
+ {id:'b2-proposal',level:'B2',title:'Proposta de trabalho remoto',genre:'E-mail ao gestor',min:130,max:200,
+  situation:'Você quer trabalhar de casa dois dias por semana.',
+  task:'Faça a proposta, apresente benefícios, antecipe uma objeção e sugira um período de teste.',
+  plan:['Apresente a proposta.','Explique dois benefícios.','Responda a uma objeção.','Sugira um teste e como avaliar.'],
+  criteria:['Usei registro profissional.','Apoiei a proposta com argumentos.','Antecipei uma objeção com respeito.','Propus um critério de avaliação.'],
+  model:'Hi Rachel, I’d like to propose working from home on Tuesdays and Thursdays. On those days, I mostly write reports, and I’d be more focused without office interruptions. It would also save me almost three hours of commuting. I understand the concern about team communication, so I’d stay available on chat and join every meeting online. Could we try this for two months and review it based on my deadlines and the team’s feedback? Thanks for considering it. Lucas'
+ },
+ {id:'b2-series',level:'B2',title:'Resenha de uma série',genre:'Resenha',min:130,max:200,
+  situation:'Um site de cultura pede resenhas curtas de séries recentes.',
+  task:'Apresente a série, avalie roteiro e atuações, aponte um defeito e recomende para um público.',
+  plan:['Apresente a série sem spoilers.','Avalie roteiro e atuações.','Aponte um ponto fraco.','Recomende para um público.'],
+  criteria:['Evitei spoilers importantes.','Usei vocabulário de avaliação.','Equilibrei elogio e crítica.','Indiquei para quem a série é.'],
+  model:'The Long Road follows a retired teacher who decides to walk across Spain after losing her husband. The script is quiet but powerful, and the lead actress gives a remarkably honest performance. The middle episodes drag a little, though, and some side characters feel underdeveloped. Even so, it’s a moving series about grief and starting over. I’d recommend it to anyone who enjoys slow, character-driven stories rather than plot twists.'
  },
  {id:'c1-ethics',level:'C1',title:'Tecnologia e consentimento informado',genre:'Memorando de recomendação',min:240,max:400,
   situation:'Uma organização quer adotar um sistema que analisa hábitos de usuários, mas ainda não definiu como explicar a coleta de dados.',
@@ -141,6 +197,20 @@ export const writingTasks=[
   criteria:['Fui objetivo e impessoal.','Distingui propostas de decisões.','Indiquei responsáveis e prazos.','Evitei detalhes irrelevantes.'],
   model:'Meeting summary, Monday, March 10. The team reviewed the rise in customer wait times, which now exceed twenty minutes on average. Two proposals were discussed: hiring an additional staff member, or introducing an online booking system. Given the budget constraints, it was agreed to pilot the booking system for one month before considering new hires. Next steps: Marta will set up the system by March 17, and Jorge will track wait times weekly and report back at the next meeting on April 14.'
  },
+ {id:'c1-report',level:'C1',title:'Relatório com recomendações',genre:'Relatório breve',min:180,max:260,
+  situation:'Sua empresa testou uma semana de quatro dias por três meses.',
+  task:'Apresente objetivo, resultados, limitações e recomendações, em registro formal e conciso.',
+  plan:['Objetivo do teste.','Principais resultados.','Limitações dos dados.','Recomendações.'],
+  criteria:['Usei registro formal e impessoal.','Apresentei resultados sem exagerar.','Indiquei limitações com cautela.','Fiz recomendações acionáveis.'],
+  model:'This report summarizes a three-month trial of a four-day working week in the marketing department. The aim was to assess its impact on productivity and wellbeing. Overall, project deadlines were met as before, and staff reported lower stress levels in a voluntary survey. However, the sample was small and the survey relied on self-reporting, so the results should be interpreted with caution. Customer response times also increased slightly on Fridays. It is therefore recommended that the trial be extended to a second department for six months, with clearer metrics and a rota to ensure Friday coverage.'
+ },
+ {id:'c1-editor',level:'C1',title:'Carta ao editor',genre:'Carta a um jornal',min:170,max:250,
+  situation:'Um jornal publicou um editorial defendendo o fim das bibliotecas públicas.',
+  task:'Responda ao editorial com uma tese clara, uma concessão e argumentos bem fundamentados.',
+  plan:['Referência ao editorial.','Tese.','Concessão e contra-argumento.','Conclusão.'],
+  criteria:['Fiz referência precisa ao texto original.','Fiz uma concessão real.','Usei argumentos verificáveis.','Concluí com uma proposta.'],
+  model:'Dear Editor, your editorial of 3 March argued that public libraries have become obsolete in the digital age. I would like to offer a different view. Admittedly, fewer people borrow printed books than a decade ago. Yet libraries today offer far more than books: free internet access, job-search support and quiet study spaces for those who lack them at home. Closing them would hit hardest the very people with the fewest alternatives. Rather than shutting libraries down, the council should invest in adapting them to how residents actually use them. Yours faithfully, Lucas Martins'
+ },
  {id:'c2-rhetoric',level:'C2',title:'Analise uma mensagem persuasiva',genre:'Análise retórica',min:280,max:450,
   situation:'Uma campanha hipotética afirma: “Só quem realmente se importa aceita esta mudança imediatamente”.',
   task:'Analise pressupostos, implicações e estratégias retóricas da frase; apresente uma reformulação mais responsável sem perder a força comunicativa.',
@@ -168,6 +238,20 @@ export const writingTasks=[
   plan:['Uma lembrança concreta.','O que ela ensinou além da matéria.','O legado.','Agradecimento.'],
   criteria:['Abri com uma cena específica.','Evitei clichês e elogios vagos.','Mostrei o impacto com exemplos.','Encerrei com emoção contida.'],
   model:'I still remember our first class: she walked in without a textbook and asked what made us afraid of getting things wrong. For years she taught us grammar, yes, but above all she taught us to stop fearing the sound of our own voices. Many of us now work in other countries thanks to that patient insistence. Those of us lucky enough to have been her students know that no retirement can bring a class like hers to an end. Thank you, Ms. Carter.'
+ },
+ {id:'c2-speech',level:'C2',title:'Discurso de formatura',genre:'Discurso',min:220,max:320,
+  situation:'Você foi escolhido para falar na formatura da sua turma.',
+  task:'Escreva um discurso que combine humor, reflexão e um apelo final, sem clichês vazios.',
+  plan:['Abertura que prende a atenção.','Uma lembrança compartilhada.','Reflexão central.','Apelo final memorável.'],
+  criteria:['Evitei clichês sem conteúdo.','Combinei humor e seriedade.','Usei recursos retóricos com moderação.','O final é claro e memorável.'],
+  model:'Good evening, everyone. Five years ago, most of us could not find the library, let alone a seat in it during exam week. Tonight, we leave knowing a great deal, including, in some cases, the exact taste of vending-machine coffee at three in the morning. But if these years taught us anything, it is that knowledge is the easy part. The harder part is deciding what to do with it, and for whom. We will be told, often, that the world is complicated. It is. That is not a reason to stop trying to understand it; it is the reason we were trained to. So my only request is this: wherever you end up, stay curious about the people your work affects. Congratulations, and thank you.'
+ },
+ {id:'c2-attention',level:'C2',title:'Ensaio sobre atenção e tecnologia',genre:'Ensaio argumentativo',min:230,max:330,
+  situation:'Uma revista pergunta se a tecnologia está destruindo nossa capacidade de atenção.',
+  task:'Escreva um ensaio que questione a premissa, pondere evidências e chegue a uma posição matizada.',
+  plan:['Problematize a pergunta.','Apresente o argumento dominante.','Pondere evidências contrárias.','Posição final com ressalvas.'],
+  criteria:['Questionei a premissa da pergunta.','Distingui correlação e causa.','Considerei vozes divergentes.','Cheguei a uma conclusão sem simplificar.'],
+  model:'It has become almost a ritual to lament that smartphones have shattered our attention. The claim is intuitive, and partly true: few of us read a long article without checking a notification. Yet the question itself may be framed too narrowly. Attention has never been a fixed quantity we either keep or lose; it is shaped by what our environment rewards. Studies linking screen time to distraction are often correlational, and people who are already restless may simply reach for their phones more. That said, design choices that exploit our impulses are not neutral, and dismissing concerns as moral panic would be equally careless. The more useful question, perhaps, is not whether technology destroys attention, but which uses of it we choose to protect from interruption.'
  }
 ];
 export function getWritingTask(id){return writingTasks.find(t=>t.id===id)||null;}

@@ -82,7 +82,7 @@ assert.ok(!JSON.stringify(before).includes('recorded audio'));
 assert.equal(before.writing['speaking:branch:en-pt-a1:coffee-a1'],'alternate');
 await click('speaking-back'); // revoga URL ao sair.
 assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/conversation-branches\.js/);
-assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/uaibrain-linguas-v676-natural-20261226-r100/);
+assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/uaibrain-linguas-v676-natural-20261226-r101/);
 // Alterar percurso após ter respondido mais adiante requer confirmação e preserva o turno 1.
 await click('speaking-open',{id:'coffee-a1'});
 await click('speaking-prev');await click('speaking-prev');await click('speaking-prev');
@@ -98,4 +98,4 @@ await click('accept-confirm');
 const postConfirm=JSON.parse(cache.get('uaibrain-linguas-local'));
 assert.equal(postConfirm.writing['speaking:branch:en-pt-a1:coffee-a1'],'classic');
 assert.deepEqual(JSON.parse(postConfirm.writing['speaking:en-pt-a1:coffee-a1']),['Good morning! I would like tea, please.','','']);
-console.log('PASS: 24 conversas com variação real, rubricas por nível, restauro, gravação temporária e cache v20.');
+console.log('PASS: 36 conversas com variação real, rubricas por nível, restauro, gravação temporária e cache v20.');
