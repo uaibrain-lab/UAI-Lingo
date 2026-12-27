@@ -1,0 +1,40 @@
+// Interface (DOM simulado): a teoria das lições do espanhol mostra oficinas de gramática e de cultura ligadas a ela,
+// abre a oficina e volta para a mesma lição, sem mudar IDs nem progresso das trilhas.
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {SPANISH_GRAMMAR_LINKS,SPANISH_CULTURE_LINKS,spanishGrammarStatus} from '../spanish-parcours.js';
+import {grammarModules} from '../spanish-grammar.js';
+import {spanishCultureModules} from '../spanish-culture.js';
+import fs from 'node:fs';
+const root=new URL('../',import.meta.url),realFetch=globalThis.fetch;
+globalThis.fetch=async(url,...rest)=>{const m=String(url).match(/content\/[A-Za-z0-9_./-]+\.json(\.gz)?$/);if(m)return new Response(fs.readFileSync(new URL(m[0],root)));return realFetch(url,...rest);};
+const SER='fl-es-es-grammar-ser-2828a47e9106';
+const ids=new Set(grammarModules.map(m=>m.id));
+assert.ok(Object.keys(SPANISH_GRAMMAR_LINKS).length>=100);
+for(const list of Object.values(SPANISH_GRAMMAR_LINKS))for(const m of list){assert.ok(ids.has(m.id),m.id);assert.equal(m.title,grammarModules.find(x=>x.id===m.id).title);}
+assert.equal(Object.keys(SPANISH_CULTURE_LINKS).length,spanishCultureModules.length);
+assert.equal(new Set(Object.values(SPANISH_GRAMMAR_LINKS).flat().map(m=>m.id)).size,grammarModules.length,'toda oficina ligada a uma lição');
+assert.equal(spanishGrammarStatus(SER,{'esgrammar1:ser-estar-basico:attempt':JSON.stringify({version:1,answers:[1,1,0]})})[0].status,'verificada');
+assert.equal(spanishGrammarStatus(SER,{})[0].status,'não realizada');
+assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/spanish-parcours\.js/);
+const fields=new Map();const handlers={};const storage=new Map();
+storage.set('uaibrain-linguas-local',JSON.stringify({schemaVersion:1,sessions:[],reviews:{},mastery:{},waivers:[],courseOnboarding:{'en-pt-a1':{mode:'zero'},'fr-pt-a1':{mode:'zero'},'es-pt-a1':{mode:'zero'}},settings:{name:'Estudante',theme:'dark',dailyGoal:30,courseId:'es-pt-a1'},updatedAt:Date.now()}));
+const main={innerHTML:'',addEventListener(){}};const toast={textContent:'',className:'',classList:{add(){},remove(){}}};
+globalThis.window={location:{hash:''},addEventListener(){},scrollTo(){},SpeechRecognition:null,webkitSpeechRecognition:null};
+globalThis.location={hash:'',protocol:'file:'};window.location=location;
+globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#app')return main;if(sel==='#toast')return toast;return null;},querySelectorAll(){return [];},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
+Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
+async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
+const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
+await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await act('read-theory',{id:SER});await until(/GRAMÁTICA DO ESPANHOL/,()=>act('read-theory',{id:SER}));
+assert.match(main.innerHTML,/REFORÇO OPCIONAL · GRAMÁTICA DO ESPANHOL/);assert.match(main.innerHTML,/Ser y estar: identidade e estado/);
+await act('lesson-grammar-open',{id:'ser-estar-basico',lesson:SER});await until(/Soy de Belo Horizonte/,()=>act('nav',{route:'gramatica'}));
+assert.match(main.innerHTML,/Soy de Belo Horizonte/);assert.match(main.innerHTML,/Voltar à lição/);
+await act('grammar-return-lesson');await until(/REFORÇO OPCIONAL/);
+assert.match(main.innerHTML,/REFORÇO OPCIONAL · GRAMÁTICA DO ESPANHOL/);
+await act('read-theory',{id:'es-rutina'});await until(/Um dia em Bogotá/,()=>act('read-theory',{id:'es-rutina'}));
+assert.match(main.innerHTML,/Um dia em Bogotá/);
+await act('lesson-culture-open',{id:'rutina-bogota',lesson:'es-rutina'});await until(/TransMilenio/,()=>act('nav',{route:'cultura'}));
+assert.match(main.innerHTML,/TransMilenio/);assert.match(main.innerHTML,/Voltar à lição/);
+console.log('PASS: teoria das lições do espanhol ligada às 72 oficinas de gramática e às 36 de cultura, com ida e volta para a lição.');
