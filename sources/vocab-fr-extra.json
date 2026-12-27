@@ -3444,6 +3444,174 @@
 "Estou com uma ressaca…"
 ]
 ]
+},
+{
+"id": "x33",
+"level": "B1",
+"name": "Academia e treino",
+"words": [
+[
+"faire de la muscu",
+"fazer musculação",
+"",
+"Je fais de la muscu cinq fois par semaine.",
+"Faço musculação cinco vezes por semana."
+],
+[
+"une série",
+"uma série",
+"",
+"Fais trois séries de douze.",
+"Faz três séries de doze."
+],
+[
+"les répétitions",
+"as repetições",
+"",
+"Tu fais combien de répétitions ?",
+"Quantas repetições você faz?"
+],
+[
+"la salle de sport",
+"a academia",
+"",
+"Je vais à la salle après le boulot.",
+"Vou à academia depois do trabalho."
+],
+[
+"s’échauffer",
+"aquecer",
+"",
+"Échauffe-toi d’abord.",
+"Aquece primeiro."
+],
+[
+"s’étirer",
+"alongar",
+"",
+"N’oublie pas de t’étirer.",
+"Não esquece de alongar."
+],
+[
+"avoir des courbatures",
+"estar dolorido",
+"",
+"J’ai des courbatures partout.",
+"Estou dolorido no corpo todo."
+],
+[
+"un coach",
+"um personal",
+"",
+"Mon coach est exigeant.",
+"Meu personal é exigente."
+],
+[
+"prendre de la masse",
+"ganhar massa",
+"",
+"J’essaie de prendre de la masse.",
+"Estou tentando ganhar massa."
+],
+[
+"Vous l’utilisez ?",
+"O senhor está usando? (o aparelho)",
+"",
+"Pardon, vous utilisez ce banc ?",
+"Com licença, está usando este banco?"
+],
+[
+"le développé couché",
+"o supino",
+"",
+"Je bosse le développé couché.",
+"Estou treinando supino."
+],
+[
+"être en forme",
+"estar em forma",
+"",
+"Tu as l’air en forme !",
+"Você parece em forma!"
+]
+]
+},
+{
+"id": "x34",
+"level": "B2",
+"name": "Documentos e burocracia",
+"words": [
+[
+"le visa",
+"o visto",
+"",
+"J’ai besoin d’un visa étudiant.",
+"Preciso de um visto de estudante."
+],
+[
+"déposer un dossier",
+"dar entrada num processo",
+"",
+"J’ai déposé mon dossier en mars.",
+"Dei entrada no processo em março."
+],
+[
+"remplir un formulaire",
+"preencher um formulário",
+"",
+"Il faut remplir ce formulaire.",
+"Tem que preencher este formulário."
+],
+[
+"un justificatif de domicile",
+"um comprovante de residência",
+"",
+"Apportez un justificatif de domicile.",
+"Traga um comprovante de residência."
+],
+[
+"le titre de séjour",
+"a autorização de residência",
+"",
+"Mon titre de séjour expire en juin.",
+"Minha autorização de residência vence em junho."
+],
+[
+"une traduction assermentée",
+"uma tradução juramentada",
+"",
+"Ils veulent une traduction assermentée.",
+"Pedem uma tradução juramentada."
+],
+[
+"la préfecture",
+"a repartição de imigração",
+"",
+"J’ai rendez-vous à la préfecture.",
+"Tenho horário na repartição de imigração."
+],
+[
+"la paperasse",
+"a papelada",
+"",
+"Quelle paperasse !",
+"Quanta papelada!"
+],
+[
+"être accepté",
+"ser aceito",
+"",
+"Mon dossier a été accepté !",
+"Meu processo foi aceito!"
+],
+[
+"renouveler",
+"renovar",
+"",
+"Je dois renouveler mon passeport.",
+"Preciso renovar meu passaporte."
+]
+]
 }
 ]
 }

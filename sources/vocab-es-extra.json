@@ -5383,6 +5383,181 @@
 "Estou com uma ressaca horrível."
 ]
 ]
+},
+{
+"id": "x57",
+"level": "B1",
+"name": "Academia e treino",
+"words": [
+[
+"entrenar",
+"treinar",
+"",
+"Entreno cinco días a la semana.",
+"Treino cinco dias por semana."
+],
+[
+"la serie",
+"a série",
+"",
+"Haz tres series de doce.",
+"Faz três séries de doze."
+],
+[
+"las repeticiones",
+"as repetições",
+"",
+"¿Cuántas repeticiones haces?",
+"Quantas repetições você faz?"
+],
+[
+"hacer pesas",
+"fazer musculação",
+"",
+"He vuelto a hacer pesas.",
+"Voltei a fazer musculação."
+],
+[
+"calentar",
+"aquecer",
+"",
+"Calienta antes de empezar.",
+"Aquece antes de começar."
+],
+[
+"estirar",
+"alongar",
+"",
+"No te olvides de estirar.",
+"Não esquece de alongar."
+],
+[
+"tener agujetas",
+"estar dolorido (depois do treino)",
+"",
+"Tengo unas agujetas tremendas.",
+"Estou todo dolorido."
+],
+[
+"el entrenador personal",
+"o personal",
+"",
+"Mi entrenador personal es muy duro.",
+"Meu personal é muito pesado."
+],
+[
+"ganar masa muscular",
+"ganhar massa muscular",
+"",
+"Quiero ganar masa muscular.",
+"Quero ganhar massa."
+],
+[
+"¿La estás usando?",
+"Você está usando? (o aparelho)",
+"",
+"Perdona, ¿estás usando la máquina?",
+"Desculpa, está usando o aparelho?"
+],
+[
+"el press de banca",
+"o supino",
+"",
+"Hoy toca press de banca.",
+"Hoje é dia de supino."
+],
+[
+"estar en forma",
+"estar em forma",
+"",
+"¡Qué en forma estás!",
+"Como você está em forma!"
+]
+]
+},
+{
+"id": "x58",
+"level": "B2",
+"name": "Documentos e burocracia",
+"words": [
+[
+"el visado",
+"o visto",
+"",
+"Necesito un visado de estudiante.",
+"Preciso de um visto de estudante."
+],
+[
+"solicitar",
+"solicitar, dar entrada",
+"",
+"Solicité el visado en marzo.",
+"Dei entrada no visto em março."
+],
+[
+"rellenar un formulario",
+"preencher um formulário",
+"",
+"Tienes que rellenar este formulario.",
+"Você tem que preencher este formulário."
+],
+[
+"el certificado de empadronamiento",
+"o comprovante de residência (Espanha)",
+"",
+"Te piden el certificado de empadronamiento.",
+"Pedem o comprovante de residência."
+],
+[
+"el NIE",
+"o número de estrangeiro (Espanha)",
+"",
+"Sin NIE no puedes trabajar.",
+"Sem NIE você não pode trabalhar."
+],
+[
+"pedir cita previa",
+"agendar atendimento",
+"",
+"Hay que pedir cita previa por internet.",
+"Tem que agendar pela internet."
+],
+[
+"la traducción jurada",
+"a tradução juramentada",
+"",
+"Quieren una traducción jurada del título.",
+"Pedem tradução juramentada do diploma."
+],
+[
+"compulsar",
+"autenticar (cópia)",
+"",
+"Tienes que compulsar la fotocopia.",
+"Você tem que autenticar a cópia."
+],
+[
+"el papeleo",
+"a papelada",
+"",
+"¡Qué papeleo!",
+"Quanta papelada!"
+],
+[
+"concedido",
+"concedido, aprovado",
+"",
+"¡Me han concedido la beca!",
+"Me deram a bolsa!"
+],
+[
+"renovar",
+"renovar",
+"",
+"Tengo que renovar el pasaporte.",
+"Tenho que renovar o passaporte."
+]
+]
 }
 ]
 }

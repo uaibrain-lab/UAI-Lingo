@@ -3640,6 +3640,174 @@
 "Estou com uma ressaca horrível."
 ]
 ]
+},
+{
+"id": "x34",
+"level": "B1",
+"name": "Academia e treino",
+"words": [
+[
+"a set",
+"uma série",
+"",
+"Do three sets of twelve.",
+"Faz três séries de doze."
+],
+[
+"reps",
+"repetições",
+"",
+"How many reps are you doing?",
+"Quantas repetições você está fazendo?"
+],
+[
+"lift weights",
+"levantar peso, fazer musculação",
+"",
+"I started lifting weights again.",
+"Voltei a fazer musculação."
+],
+[
+"leg day",
+"dia de perna",
+"",
+"Today’s leg day, I’m dreading it.",
+"Hoje é dia de perna, estou com medo."
+],
+[
+"warm up",
+"aquecer",
+"",
+"Always warm up first.",
+"Sempre aquece antes."
+],
+[
+"stretch",
+"alongar",
+"",
+"Don’t forget to stretch after.",
+"Não esquece de alongar depois."
+],
+[
+"I’m sore.",
+"Estou dolorido.",
+"",
+"I’m so sore from yesterday.",
+"Estou todo dolorido de ontem."
+],
+[
+"a personal trainer",
+"um personal",
+"",
+"My personal trainer is tough.",
+"Meu personal é pesado."
+],
+[
+"build muscle",
+"ganhar massa muscular",
+"",
+"I’m trying to build muscle.",
+"Estou tentando ganhar massa."
+],
+[
+"Are you using this?",
+"Você está usando isso? (o aparelho)",
+"",
+"Sorry, are you using this bench?",
+"Desculpa, você está usando este banco?"
+],
+[
+"spot me",
+"me dá uma ajuda (no supino)",
+"",
+"Can you spot me on this set?",
+"Me ajuda nesta série?"
+]
+]
+},
+{
+"id": "x35",
+"level": "B2",
+"name": "Documentos e burocracia",
+"words": [
+[
+"a visa",
+"um visto",
+"",
+"I need a student visa.",
+"Preciso de um visto de estudante."
+],
+[
+"apply for",
+"solicitar, dar entrada em",
+"",
+"I applied for the visa in March.",
+"Dei entrada no visto em março."
+],
+[
+"fill in a form",
+"preencher um formulário",
+"",
+"You have to fill in this form.",
+"Você tem que preencher este formulário."
+],
+[
+"proof of address",
+"comprovante de residência",
+"",
+"Bring a proof of address.",
+"Traga um comprovante de residência."
+],
+[
+"a residence permit",
+"uma autorização de residência",
+"",
+"My residence permit expires in June.",
+"Minha autorização de residência vence em junho."
+],
+[
+"a certified translation",
+"uma tradução juramentada",
+"",
+"They want a certified translation of my diploma.",
+"Pedem tradução juramentada do meu diploma."
+],
+[
+"get it notarized",
+"reconhecer firma",
+"",
+"You need to get it notarized.",
+"Você precisa reconhecer firma."
+],
+[
+"red tape",
+"burocracia",
+"",
+"There’s so much red tape.",
+"É burocracia demais."
+],
+[
+"the deadline",
+"o prazo",
+"",
+"The deadline is next Friday.",
+"O prazo é sexta que vem."
+],
+[
+"be approved",
+"ser aprovado",
+"",
+"My application was approved!",
+"Meu pedido foi aprovado!"
+],
+[
+"renew",
+"renovar",
+"",
+"I have to renew my passport.",
+"Tenho que renovar meu passaporte."
+]
+]
 }
 ]
 }
