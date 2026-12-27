@@ -1,51 +1,565 @@
-{"note":"Temas autorais extras (UAI-Lingo). Cada palavra: [forma, tradução, IPA, frase, tradução da frase].",
-"themes":[
-{"id":"x1","level":"A2","name":"Verbos irregulares: as três formas (1)","words":[
-["be, was/were, been","ser, estar","","I’ve been here since nine.","Estou aqui desde as nove."],
-["have, had, had","ter","","We’ve had a great time.","A gente se divertiu muito."],
-["do, did, done","fazer","","Have you done your homework?","Você já fez a lição de casa?"],
-["go, went, gone","ir","","She’s gone to the shop.","Ela foi à loja (e ainda não voltou)."],
-["get, got, got","conseguir, ficar, pegar","","I’ve got a new job.","Arrumei um emprego novo."],
-["make, made, made","fazer, fabricar","","Who made this cake?","Quem fez este bolo?"],
-["say, said, said","dizer","","What did he say?","O que ele disse?"],
-["see, saw, seen","ver","","Have you seen my keys?","Você viu minhas chaves?"],
-["come, came, come","vir","","They’ve just come back.","Eles acabaram de voltar."],
-["take, took, taken","pegar, levar","","It’s taken ages.","Levou uma eternidade."],
-["know, knew, known","saber, conhecer","","I’ve known her for years.","Conheço ela há anos."],
-["think, thought, thought","pensar, achar","","I thought you were busy.","Achei que você estava ocupado."],
-["give, gave, given","dar","","She gave me a lift home.","Ela me deu uma carona até em casa."],
-["find, found, found","encontrar, achar","","I found it under the sofa.","Achei embaixo do sofá."],
-["tell, told, told","contar, dizer a alguém","","Who told you that?","Quem te contou isso?"]]},
-{"id":"x2","level":"A2","name":"Verbos irregulares: as três formas (2)","words":[
-["eat, ate, eaten","comer","","Have you eaten yet?","Você já comeu?"],
-["drink, drank, drunk","beber","","He’s drunk too much coffee.","Ele bebeu café demais."],
-["write, wrote, written","escrever","","I’ve written three emails today.","Escrevi três e-mails hoje."],
-["speak, spoke, spoken","falar","","Have you spoken to your boss?","Você falou com seu chefe?"],
-["buy, bought, bought","comprar","","I bought it online.","Comprei pela internet."],
-["bring, brought, brought","trazer","","Thanks for bringing the snacks.","Valeu por trazer os petiscos."],
-["leave, left, left","sair, deixar","","She left early.","Ela saiu cedo."],
-["feel, felt, felt","sentir","","I’ve never felt so tired.","Nunca me senti tão cansado."],
-["keep, kept, kept","manter, guardar","","He kept the receipt.","Ele guardou o recibo."],
-["sleep, slept, slept","dormir","","I slept like a log.","Dormi como uma pedra."],
-["meet, met, met","conhecer, encontrar","","We met at university.","A gente se conheceu na faculdade."],
-["pay, paid, paid","pagar","","Have you paid the bill?","Você pagou a conta?"],
-["send, sent, sent","enviar","","I sent you a message.","Te mandei uma mensagem."],
-["spend, spent, spent","gastar, passar (tempo)","","We spent the weekend at home.","Passamos o fim de semana em casa."],
-["lose, lost, lost","perder","","I’ve lost my phone again.","Perdi meu celular de novo."]]},
-{"id":"x3","level":"A2","name":"Verbos irregulares: as três formas (3)","words":[
-["begin, began, begun","começar","","The film has already begun.","O filme já começou."],
-["break, broke, broken","quebrar","","I’ve broken my glasses.","Quebrei meus óculos."],
-["choose, chose, chosen","escolher","","Have you chosen a name?","Vocês já escolheram um nome?"],
-["fall, fell, fallen","cair","","He fell off his bike.","Ele caiu da bicicleta."],
-["forget, forgot, forgotten","esquecer","","I’ve forgotten his name.","Esqueci o nome dele."],
-["fly, flew, flown","voar","","Have you ever flown business class?","Você já voou na executiva?"],
-["grow, grew, grown","crescer","","You’ve grown so much!","Você cresceu tanto!"],
-["hear, heard, heard","ouvir","","Have you heard the news?","Você ficou sabendo da notícia?"],
-["run, ran, run","correr","","I ran for the bus.","Corri para pegar o ônibus."],
-["sing, sang, sung","cantar","","She sang at the wedding.","Ela cantou no casamento."],
-["swim, swam, swum","nadar","","I’ve never swum in the sea.","Nunca nadei no mar."],
-["wear, wore, worn","vestir, usar","","I wore a suit to the interview.","Fui de terno à entrevista."],
-["win, won, won","ganhar, vencer","","We won the match!","A gente ganhou o jogo!"],
-["teach, taught, taught","ensinar","","My dad taught me to drive.","Meu pai me ensinou a dirigir."],
-["understand, understood, understood","entender","","Sorry, I haven’t understood.","Desculpa, não entendi."]]}
-]}
+{
+"note": "Temas autorais extras (UAI-Lingo). Cada palavra: [forma, tradução, IPA, frase, tradução da frase].",
+"themes": [
+{
+"id": "x1",
+"level": "A2",
+"name": "Verbos irregulares: as três formas (1)",
+"words": [
+[
+"be, was/were, been",
+"ser, estar",
+"",
+"I’ve been here since nine.",
+"Estou aqui desde as nove."
+],
+[
+"have, had, had",
+"ter",
+"",
+"We’ve had a great time.",
+"A gente se divertiu muito."
+],
+[
+"do, did, done",
+"fazer",
+"",
+"Have you done your homework?",
+"Você já fez a lição de casa?"
+],
+[
+"go, went, gone",
+"ir",
+"",
+"She’s gone to the shop.",
+"Ela foi à loja (e ainda não voltou)."
+],
+[
+"get, got, got",
+"conseguir, ficar, pegar",
+"",
+"I’ve got a new job.",
+"Arrumei um emprego novo."
+],
+[
+"make, made, made",
+"fazer, fabricar",
+"",
+"Who made this cake?",
+"Quem fez este bolo?"
+],
+[
+"say, said, said",
+"dizer",
+"",
+"What did he say?",
+"O que ele disse?"
+],
+[
+"see, saw, seen",
+"ver",
+"",
+"Have you seen my keys?",
+"Você viu minhas chaves?"
+],
+[
+"come, came, come",
+"vir",
+"",
+"They’ve just come back.",
+"Eles acabaram de voltar."
+],
+[
+"take, took, taken",
+"pegar, levar",
+"",
+"It’s taken ages.",
+"Levou uma eternidade."
+],
+[
+"know, knew, known",
+"saber, conhecer",
+"",
+"I’ve known her for years.",
+"Conheço ela há anos."
+],
+[
+"think, thought, thought",
+"pensar, achar",
+"",
+"I thought you were busy.",
+"Achei que você estava ocupado."
+],
+[
+"give, gave, given",
+"dar",
+"",
+"She gave me a lift home.",
+"Ela me deu uma carona até em casa."
+],
+[
+"find, found, found",
+"encontrar, achar",
+"",
+"I found it under the sofa.",
+"Achei embaixo do sofá."
+],
+[
+"tell, told, told",
+"contar, dizer a alguém",
+"",
+"Who told you that?",
+"Quem te contou isso?"
+]
+]
+},
+{
+"id": "x2",
+"level": "A2",
+"name": "Verbos irregulares: as três formas (2)",
+"words": [
+[
+"eat, ate, eaten",
+"comer",
+"",
+"Have you eaten yet?",
+"Você já comeu?"
+],
+[
+"drink, drank, drunk",
+"beber",
+"",
+"He’s drunk too much coffee.",
+"Ele bebeu café demais."
+],
+[
+"write, wrote, written",
+"escrever",
+"",
+"I’ve written three emails today.",
+"Escrevi três e-mails hoje."
+],
+[
+"speak, spoke, spoken",
+"falar",
+"",
+"Have you spoken to your boss?",
+"Você falou com seu chefe?"
+],
+[
+"buy, bought, bought",
+"comprar",
+"",
+"I bought it online.",
+"Comprei pela internet."
+],
+[
+"bring, brought, brought",
+"trazer",
+"",
+"Thanks for bringing the snacks.",
+"Valeu por trazer os petiscos."
+],
+[
+"leave, left, left",
+"sair, deixar",
+"",
+"She left early.",
+"Ela saiu cedo."
+],
+[
+"feel, felt, felt",
+"sentir",
+"",
+"I’ve never felt so tired.",
+"Nunca me senti tão cansado."
+],
+[
+"keep, kept, kept",
+"manter, guardar",
+"",
+"He kept the receipt.",
+"Ele guardou o recibo."
+],
+[
+"sleep, slept, slept",
+"dormir",
+"",
+"I slept like a log.",
+"Dormi como uma pedra."
+],
+[
+"meet, met, met",
+"conhecer, encontrar",
+"",
+"We met at university.",
+"A gente se conheceu na faculdade."
+],
+[
+"pay, paid, paid",
+"pagar",
+"",
+"Have you paid the bill?",
+"Você pagou a conta?"
+],
+[
+"send, sent, sent",
+"enviar",
+"",
+"I sent you a message.",
+"Te mandei uma mensagem."
+],
+[
+"spend, spent, spent",
+"gastar, passar (tempo)",
+"",
+"We spent the weekend at home.",
+"Passamos o fim de semana em casa."
+],
+[
+"lose, lost, lost",
+"perder",
+"",
+"I’ve lost my phone again.",
+"Perdi meu celular de novo."
+]
+]
+},
+{
+"id": "x3",
+"level": "A2",
+"name": "Verbos irregulares: as três formas (3)",
+"words": [
+[
+"begin, began, begun",
+"começar",
+"",
+"The film has already begun.",
+"O filme já começou."
+],
+[
+"break, broke, broken",
+"quebrar",
+"",
+"I’ve broken my glasses.",
+"Quebrei meus óculos."
+],
+[
+"choose, chose, chosen",
+"escolher",
+"",
+"Have you chosen a name?",
+"Vocês já escolheram um nome?"
+],
+[
+"fall, fell, fallen",
+"cair",
+"",
+"He fell off his bike.",
+"Ele caiu da bicicleta."
+],
+[
+"forget, forgot, forgotten",
+"esquecer",
+"",
+"I’ve forgotten his name.",
+"Esqueci o nome dele."
+],
+[
+"fly, flew, flown",
+"voar",
+"",
+"Have you ever flown business class?",
+"Você já voou na executiva?"
+],
+[
+"grow, grew, grown",
+"crescer",
+"",
+"You’ve grown so much!",
+"Você cresceu tanto!"
+],
+[
+"hear, heard, heard",
+"ouvir",
+"",
+"Have you heard the news?",
+"Você ficou sabendo da notícia?"
+],
+[
+"run, ran, run",
+"correr",
+"",
+"I ran for the bus.",
+"Corri para pegar o ônibus."
+],
+[
+"sing, sang, sung",
+"cantar",
+"",
+"She sang at the wedding.",
+"Ela cantou no casamento."
+],
+[
+"swim, swam, swum",
+"nadar",
+"",
+"I’ve never swum in the sea.",
+"Nunca nadei no mar."
+],
+[
+"wear, wore, worn",
+"vestir, usar",
+"",
+"I wore a suit to the interview.",
+"Fui de terno à entrevista."
+],
+[
+"win, won, won",
+"ganhar, vencer",
+"",
+"We won the match!",
+"A gente ganhou o jogo!"
+],
+[
+"teach, taught, taught",
+"ensinar",
+"",
+"My dad taught me to drive.",
+"Meu pai me ensinou a dirigir."
+],
+[
+"understand, understood, understood",
+"entender",
+"",
+"Sorry, I haven’t understood.",
+"Desculpa, não entendi."
+]
+]
+},
+{
+"id": "x4",
+"level": "B1",
+"name": "Phrasal verbs do dia a dia (1)",
+"words": [
+[
+"turn on",
+"ligar (aparelho, luz)",
+"",
+"Can you turn on the lights?",
+"Você pode acender as luzes?"
+],
+[
+"turn off",
+"desligar",
+"",
+"Don’t forget to turn off the oven.",
+"Não esquece de desligar o forno."
+],
+[
+"pick up",
+"buscar alguém; pegar do chão",
+"",
+"I’ll pick you up at seven.",
+"Te busco às sete."
+],
+[
+"give up",
+"desistir; largar um hábito",
+"",
+"Don’t give up now!",
+"Não desiste agora!"
+],
+[
+"look for",
+"procurar",
+"",
+"I’m looking for my glasses.",
+"Estou procurando meus óculos."
+],
+[
+"look after",
+"cuidar de",
+"",
+"Can you look after the dog this weekend?",
+"Você pode cuidar do cachorro neste fim de semana?"
+],
+[
+"find out",
+"descobrir, ficar sabendo",
+"",
+"I just found out she’s moving.",
+"Acabei de descobrir que ela vai se mudar."
+],
+[
+"figure out",
+"entender, resolver",
+"",
+"I can’t figure out this app.",
+"Não consigo entender esse aplicativo."
+],
+[
+"run out of",
+"ficar sem",
+"",
+"We’ve run out of milk.",
+"Acabou o leite."
+],
+[
+"come up with",
+"ter (uma ideia), bolar",
+"",
+"She came up with a great plan.",
+"Ela bolou um plano ótimo."
+],
+[
+"put off",
+"adiar",
+"",
+"Stop putting it off!",
+"Para de adiar isso!"
+],
+[
+"get along with",
+"se dar bem com",
+"",
+"I get along with my in-laws.",
+"Me dou bem com meus sogros."
+],
+[
+"hang out",
+"sair, passar tempo junto",
+"",
+"We used to hang out every weekend.",
+"A gente saía junto todo fim de semana."
+],
+[
+"show up",
+"aparecer, chegar",
+"",
+"He showed up an hour late.",
+"Ele apareceu uma hora atrasado."
+],
+[
+"set up",
+"montar, configurar",
+"",
+"I need to set up my new phone.",
+"Preciso configurar meu celular novo."
+]
+]
+},
+{
+"id": "x5",
+"level": "B1",
+"name": "Phrasal verbs do dia a dia (2)",
+"words": [
+[
+"work out",
+"malhar; dar certo",
+"",
+"Don’t worry, it’ll work out.",
+"Relaxa, vai dar certo."
+],
+[
+"carry on",
+"continuar",
+"",
+"Sorry, carry on.",
+"Desculpa, pode continuar."
+],
+[
+"take off",
+"decolar; tirar (roupa)",
+"",
+"The plane took off on time.",
+"O avião decolou no horário."
+],
+[
+"put on",
+"vestir, colocar (roupa)",
+"",
+"Put on a jacket, it’s cold.",
+"Põe um casaco, está frio."
+],
+[
+"call back",
+"ligar de volta",
+"",
+"Can I call you back in five minutes?",
+"Posso te ligar de volta em cinco minutos?"
+],
+[
+"break down",
+"quebrar (carro, máquina); desabar",
+"",
+"My car broke down on the motorway.",
+"Meu carro quebrou na estrada."
+],
+[
+"look forward to",
+"estar ansioso por (coisa boa)",
+"",
+"I’m really looking forward to the trip.",
+"Estou louco para a viagem chegar."
+],
+[
+"get over",
+"superar",
+"",
+"It took him months to get over it.",
+"Ele levou meses para superar."
+],
+[
+"turn down",
+"recusar; abaixar (volume)",
+"",
+"She turned down the job offer.",
+"Ela recusou a proposta de emprego."
+],
+[
+"make up",
+"inventar; fazer as pazes",
+"",
+"They had a fight, but they made up.",
+"Eles brigaram, mas fizeram as pazes."
+],
+[
+"sort out",
+"resolver, organizar",
+"",
+"I’ll sort it out tomorrow.",
+"Resolvo isso amanhã."
+],
+[
+"end up",
+"acabar (indo, fazendo)",
+"",
+"We ended up staying home.",
+"A gente acabou ficando em casa."
+],
+[
+"calm down",
+"se acalmar",
+"",
+"Calm down, it’s not a big deal.",
+"Calma, não é nada demais."
+],
+[
+"check out",
+"dar uma olhada; fazer checkout",
+"",
+"You should check out this café.",
+"Você devia conhecer esse café."
+],
+[
+"catch up",
+"colocar o papo em dia; alcançar",
+"",
+"Let’s grab a coffee and catch up.",
+"Vamos tomar um café e colocar o papo em dia."
+]
+]
+}
+]
+}
