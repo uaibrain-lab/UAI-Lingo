@@ -983,3 +983,8 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .lesson-row.locked,.lesson-row.locked:disabled{opacity:1}
 .lesson-row.locked .lesson-row-text strong{color:var(--muted)}
 .lesson-entry .lesson-row.locked,.lesson-entry .lesson-row.locked:disabled{opacity:1}
+/* UI/UX r25: tela de carregamento (abertura do app e troca de nível) centralizada, com indicador discreto, em vez de texto solto no canto */
+.boot:not(.load-error){min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center;font-weight:750;font-size:15px}
+.boot:not(.load-error)::before{content:"";width:34px;height:34px;border-radius:50%;border:3px solid color-mix(in srgb,var(--purple) 25%,transparent);border-top-color:var(--purple);animation:boot-spin .9s linear infinite}
+@keyframes boot-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.boot:not(.load-error)::before{animation:none;border-top-color:color-mix(in srgb,var(--purple) 25%,transparent);background:var(--purple);opacity:.6}}
