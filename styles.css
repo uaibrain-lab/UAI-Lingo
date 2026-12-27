@@ -922,3 +922,6 @@ html:has(.run-wrap){scroll-padding-bottom:132px}
  .run-footer,.exam-footer{position:static;max-height:none;box-shadow:none}
  .run-main{padding-bottom:16px}
 }
+/* UI/UX r7: legenda de Caracteres sem separar a bolinha do nome */
+.chr-key{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.chr-legend-note{flex-basis:100%}
