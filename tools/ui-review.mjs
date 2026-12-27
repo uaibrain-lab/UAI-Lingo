@@ -236,8 +236,14 @@ async function runDevice(device){
  page.on('pageerror',e=>report.errors.push({device:device.name,kind:'pageerror',message:String(e.message).slice(0,300)}));
  page.on('console',m=>{if(m.type()==='error')report.errors.push({device:device.name,kind:'console',message:m.text().slice(0,300)});});
  try{
+  let bytes=0,requests=0;const onResp=async r=>{requests++;try{const b=await r.body();bytes+=b.length;}catch{}};page.on('response',onResp);
+  const t0=Date.now();
   await page.goto(BASE,{waitUntil:'domcontentloaded',timeout:20000});
   await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:20000});
+  const firstView=Date.now()-t0;page.off('response',onResp);
+  report.perf=report.perf||[];report.perf.push({device:device.name,firstViewMs:firstView,requests,kb:Math.round(bytes/1024)});
+  // Segunda visita (service worker e cache já prontos).
+  const t1=Date.now();await page.reload({waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:20000});report.perf.at(-1).repeatViewMs=Date.now()-t1;
   await audit(page,'00-escolha-idioma',device);
   await click(page,'[data-action="select-course"][data-id="en-pt-a1"]');
   await audit(page,'01-boas-vindas',device);
@@ -304,6 +310,7 @@ for(const s of report.screens){
  if(s.small.length)lines.push(`- Alvos < ${MIN_TARGET}px (${s.small.length}): ${s.small.slice(0,8).map(x=>`${x.el} "${x.name}" ${x.w}×${x.h}`).join('; ')}`);
  for(const v of s.axe||[]){axeTotals[v.id]=(axeTotals[v.id]||0)+v.count;lines.push(`- axe ${v.impact} ${v.id} (${v.count}): ${v.help} → ${v.targets.slice(0,3).map(t=>t.target).join(' | ')}`);}
 }
+lines.push('','## Desempenho (primeira tela)',...(report.perf||[]).map(p=>`- ${p.device}: 1ª visita ${p.firstViewMs} ms, ${p.requests} pedidos, ${p.kb} KB · 2ª visita ${p.repeatViewMs} ms`));
 lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
 lines.push('','## Sem internet, nível não baixado',`- ${JSON.stringify(report.offlineLevel||{})}`);
 lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: campo ${k.fieldVisible?'visível':'**encoberto**'} · botão Verificar ${k.checkVisible?'visível':'abaixo (rolar)'}`));
