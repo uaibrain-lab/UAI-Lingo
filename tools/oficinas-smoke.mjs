@@ -5,8 +5,9 @@ const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const script={ru:/\p{Script=Cyrillic}/u,ja:/[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u,zh:/\p{Script=Han}/u};
 for(const lang of OFICINA_LANGS){
  const p=JSON.parse(read(`content/oficinas/${lang}.json`));
- assert.equal(p.conversations.length,12);assert.equal(p.writing.length,12);
- for(const list of [p.conversations,p.writing])for(const level of ['A1','A2','B1','B2','C1','C2'])assert.equal(list.filter(x=>x.level===level).length,2,`${lang} ${level}`);
+ assert.ok(p.conversations.length>=12);assert.equal(new Set(p.conversations.map(c=>c.id)).size,p.conversations.length);assert.equal(p.writing.length,12);
+ for(const list of [p.conversations,p.writing])for(const level of ['A1','A2','B1','B2','C1','C2'])assert.ok(list.filter(x=>x.level===level).length>=2,`${lang} ${level}`);
+ for(let i=1;i<p.conversations.length;i++)assert.ok(['A1','A2','B1','B2','C1','C2'].indexOf(p.conversations[i-1].level)<=['A1','A2','B1','B2','C1','C2'].indexOf(p.conversations[i].level),`${lang}: conversas fora da ordem de nível`);
  for(const c of p.conversations){assert.equal(c.turns.length,3);for(const t of c.turns){
   for(const k of ['task','tip','line','answer','linePt','answerPt'])assert.ok(t[k],`${lang} ${c.id} ${k}`);
   if(script[lang])assert.match(t.answer,script[lang]);
@@ -21,4 +22,5 @@ assert.equal(saved({[officeKey('es','w','meet')]:'{"v":1,"t":"x","c":[]}'},'es',
 assert.equal(saved({x:'não é json'},'es','w','meet'),null);
 assert.match(officeKey('zh','c','negotiate'),/^[a-z0-9:_-]{1,130}$/i);
 assert.match(read('sw.js'),/oficinas\\\.js/);assert.match(read('app.js'),/import\('\.\/oficinas\.js'\)/);
+{const es=JSON.parse(read('content/oficinas/es.json'));assert.ok(es.conversations.length>=24,'espanhol com conversas extras');}
 console.log('PASS oficinas');
