@@ -483,7 +483,7 @@ function conversationStep(c,i){return getConversationTurn(c,i,speakingPath(c));}
 function openSaved(c,kind){return String(state.writing?.[openChallengeKey(course().id,c.scenarioId,speakingChallengeVariant,kind)]||'').slice(0,1000);}
 function renderOpenChallengeCatalog(){
  const selected=openSpeakingChallenges.filter(c=>speakingLevel==='todos'||c.level===speakingLevel);
- return `<details class="open-speaking-catalog"><summary><strong>Desafios abertos — 24 situações para responder sem roteiro</strong><span>Use ideias próprias; sem resposta única ou nota automática.</span></summary><div class="speaking-grid">${selected.map(c=>{const finished=c.prompts.filter((_,i)=>state.writing?.[openChallengeKey(course().id,c.scenarioId,i,'answer')]).length;
+ return `<details class="open-speaking-catalog"><summary><strong>Desafios abertos — 48 situações para responder sem roteiro</strong><span>Use ideias próprias; sem resposta única ou nota automática.</span></summary><div class="speaking-grid">${selected.map(c=>{const finished=c.prompts.filter((_,i)=>state.writing?.[openChallengeKey(course().id,c.scenarioId,i,'answer')]).length;
  return `<article class="speaking-card"><div class="speaking-card-head"><span class="speaking-level">${esc(c.level)}</span><small>${finished}/2 tentativas iniciais</small></div><h2>${esc(c.title)}</h2><p>Responda a situações novas sem copiar respostas-modelo.</p>${btn('challenge-open','Praticar sem roteiro →','btn primary wide',`data-id="${attributes(c.scenarioId)}"`)}</article>`;}).join('')}</div></details>`;
 }
 function renderOpenSpeakingChallenge(){
