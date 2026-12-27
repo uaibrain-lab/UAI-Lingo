@@ -6825,6 +6825,293 @@
 "Os resultados foram ajustados por idade e sexo."
 ]
 ]
+},
+{
+"id": "x71",
+"level": "C2",
+"name": "Eufemismos e linguagem diplomática",
+"words": [
+[
+"to let someone go",
+"demitir (eufemismo)",
+"",
+"We’ve had to let three people go.",
+"Tivemos que dispensar três pessoas."
+],
+[
+"a frank exchange of views",
+"uma discussão acalorada (eufemismo)",
+"",
+"There was a frank exchange of views.",
+"Houve uma troca franca de opiniões, ou seja, uma briga."
+],
+[
+"to be economical with the truth",
+"omitir parte da verdade",
+"",
+"He was being economical with the truth.",
+"Ele estava omitindo parte da verdade."
+],
+[
+"collateral damage",
+"danos colaterais",
+"",
+"Officials called it collateral damage.",
+"As autoridades chamaram de danos colaterais."
+],
+[
+"to pass away",
+"falecer",
+"",
+"Her grandfather passed away last year.",
+"O avô dela faleceu no ano passado."
+],
+[
+"between jobs",
+"desempregado (eufemismo)",
+"",
+"I’m between jobs at the moment.",
+"No momento estou entre um emprego e outro."
+],
+[
+"with all due respect",
+"com todo o respeito (antes de discordar)",
+"",
+"With all due respect, that’s not what happened.",
+"Com todo o respeito, não foi isso que aconteceu."
+],
+[
+"to take something under advisement",
+"levar em consideração (sem prometer nada)",
+"",
+"We’ll take your proposal under advisement.",
+"Vamos levar sua proposta em consideração."
+],
+[
+"challenging",
+"difícil (eufemismo de “ruim”)",
+"",
+"It’s been a challenging quarter.",
+"Foi um trimestre desafiador."
+]
+]
+},
+{
+"id": "x72",
+"level": "C2",
+"name": "Conotação: elogio ou crítica?",
+"words": [
+[
+"thrifty",
+"econômico (positivo)",
+"",
+"My grandmother was very thrifty.",
+"Minha avó era muito econômica."
+],
+[
+"stingy",
+"pão-duro (negativo)",
+"",
+"Don’t be so stingy with the tip.",
+"Não seja tão pão-duro com a gorjeta."
+],
+[
+"assertive",
+"assertivo (positivo)",
+"",
+"She’s assertive in meetings.",
+"Ela é assertiva nas reuniões."
+],
+[
+"pushy",
+"insistente, invasivo (negativo)",
+"",
+"The salesman was really pushy.",
+"O vendedor foi muito insistente."
+],
+[
+"curious",
+"curioso (positivo)",
+"",
+"Children are naturally curious.",
+"As crianças são curiosas por natureza."
+],
+[
+"nosy",
+"enxerido",
+"",
+"My neighbours are a bit nosy.",
+"Meus vizinhos são meio enxeridos."
+],
+[
+"confident",
+"confiante",
+"",
+"He sounded confident in the interview.",
+"Ele pareceu confiante na entrevista."
+],
+[
+"arrogant",
+"arrogante",
+"",
+"He came across as arrogant.",
+"Ele passou uma imagem de arrogante."
+],
+[
+"frank",
+"franco, direto",
+"",
+"Let me be frank with you.",
+"Deixa eu ser franco com você."
+],
+[
+"blunt",
+"grosseiro de tão direto",
+"",
+"Sorry to be blunt, but it won’t work.",
+"Desculpa ser tão direto, mas não vai funcionar."
+]
+]
+},
+{
+"id": "x73",
+"level": "C2",
+"name": "Descrever dados e tendências",
+"words": [
+[
+"to plateau",
+"estabilizar, chegar a um platô",
+"",
+"Sales have plateaued since March.",
+"As vendas estabilizaram desde março."
+],
+[
+"to spike",
+"disparar de repente",
+"",
+"Cases spiked over the holidays.",
+"Os casos dispararam nas festas."
+],
+[
+"to plummet",
+"despencar",
+"",
+"Prices plummeted overnight.",
+"Os preços despencaram da noite para o dia."
+],
+[
+"a steady decline",
+"uma queda constante",
+"",
+"There’s been a steady decline in readership.",
+"Houve uma queda constante de leitores."
+],
+[
+"to bottom out",
+"chegar ao fundo do poço (e parar de cair)",
+"",
+"The market seems to have bottomed out.",
+"O mercado parece ter chegado ao fundo."
+],
+[
+"to fluctuate",
+"oscilar",
+"",
+"The figures fluctuate from month to month.",
+"Os números oscilam de mês a mês."
+],
+[
+"an outlier",
+"um ponto fora da curva",
+"",
+"That result is clearly an outlier.",
+"Esse resultado é claramente um ponto fora da curva."
+],
+[
+"year on year",
+"em relação ao ano anterior",
+"",
+"Profits are up 4% year on year.",
+"Os lucros subiram 4% em relação ao ano anterior."
+],
+[
+"to account for",
+"representar, corresponder a",
+"",
+"Exports account for half of revenue.",
+"As exportações correspondem a metade da receita."
+]
+]
+},
+{
+"id": "x74",
+"level": "C2",
+"name": "Inglês jurídico do cotidiano",
+"words": [
+[
+"the small print",
+"as letras miúdas",
+"",
+"Always read the small print.",
+"Sempre leia as letras miúdas."
+],
+[
+"to be liable for",
+"ser responsável (legalmente) por",
+"",
+"The landlord is liable for repairs.",
+"O proprietário é responsável pelos consertos."
+],
+[
+"a breach of contract",
+"uma quebra de contrato",
+"",
+"Missing the deadline is a breach of contract.",
+"Perder o prazo é quebra de contrato."
+],
+[
+"to waive",
+"abrir mão de, dispensar",
+"",
+"They agreed to waive the fee.",
+"Eles aceitaram dispensar a taxa."
+],
+[
+"null and void",
+"nulo e sem efeito",
+"",
+"The agreement is now null and void.",
+"O acordo agora é nulo e sem efeito."
+],
+[
+"without prejudice",
+"sem prejuízo (de direitos)",
+"",
+"The offer is made without prejudice.",
+"A proposta é feita sem prejuízo de direitos."
+],
+[
+"to sue",
+"processar",
+"",
+"They threatened to sue the company.",
+"Ameaçaram processar a empresa."
+],
+[
+"to settle out of court",
+"fazer um acordo extrajudicial",
+"",
+"The case was settled out of court.",
+"O caso foi resolvido com acordo extrajudicial."
+],
+[
+"terms and conditions",
+"termos e condições",
+"",
+"By signing, you accept the terms and conditions.",
+"Ao assinar, você aceita os termos e condições."
+]
+]
 }
 ]
 }
