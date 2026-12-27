@@ -21,14 +21,21 @@ for(const lang of LANGS){
   return {...c.turns[i],line:said,...(saidReading&&{lineReading:saidReading}),answer,...(answerReading&&{answerReading}),keys:keys.split(';')};})}));
  // Conversas extras de um idioma só (sources/oficinas/<idioma>-extra.txt): @id | nível | título | situação | objetivo | parceiro | papel,
  // e três turnos: tarefa | dica | tradução da fala | tradução da resposta | fala | resposta | expressões (;).
+ const extraWriting=[];
  const extraFile=new URL(`sources/oficinas/${lang}-extra.txt`,root);
  if(fs.existsSync(extraFile)){const lines=rows(fs.readFileSync(extraFile,'utf8'));
-  for(let i=0;i<lines.length;i++){const l=lines[i];if(l[0]!=='@')throw Error(`${lang}-extra: linha inesperada: ${l.slice(0,60)}`);
+  for(let i=0;i<lines.length;i++){const l=lines[i];
+   // Escrita extra numa linha: #id | nível | título | gênero | situação | tarefa | plano (;) | critérios (;) | mínimo | tradução do modelo | modelo | expressões (;)
+   if(l[0]==='#'){const [id,level,title,genre,situation,task,plan,criteria,min,modelPt,model,keys]=fields(l.slice(1),12);
+    if(extraWriting.some(w=>w.id===id)||tasks.some(t=>t.id===id))throw Error(`${lang}-extra: id repetido ${id}`);
+    extraWriting.push({id,level,title,genre,situation,task,plan:plan.split(';'),criteria:criteria.split(';'),min:Number(min),modelPt,model,keys:keys.split(';')});continue;}
+   if(l[0]!=='@')throw Error(`${lang}-extra: linha inesperada: ${l.slice(0,60)}`);
    const [id,level,title,setting,objective,partner,role]=fields(l.slice(1),7);
    if(conversations.some(c=>c.id===id))throw Error(`${lang}-extra: id repetido ${id}`);
    conversations.push({id,level,title,setting,objective,partner,role,turns:lines.slice(i+1,i+4).map(x=>{const [task,tip,linePt,answerPt,line,answer,keys]=fields(x,7);return {task,tip,linePt,answerPt,line,answer,keys:keys.split(';')};})});i+=3;}
   const order=['A1','A2','B1','B2','C1','C2'];conversations.sort((a,b)=>order.indexOf(a.level)-order.indexOf(b.level));}
  const writing=tasks.map(t=>{const f=fields(get('#'+t.id,1)[0],east?3:2),[model,reading,keys]=east?f:[f[0],'',f[1]];return {...t,model,...(reading&&{modelReading:reading}),keys:keys.split(';')};});
+ writing.push(...extraWriting);{const order=['A1','A2','B1','B2','C1','C2'];writing.sort((a,b)=>order.indexOf(a.level)-order.indexOf(b.level));}
  const file=new URL(`content/oficinas/${lang}.json`,root),out=JSON.stringify({schemaVersion:1,lang,conversations,writing})+'\n';
  if((fs.existsSync(file)?fs.readFileSync(file,'utf8'):'')!==out){changed++;if(!check){fs.mkdirSync(new URL('content/oficinas/',root),{recursive:true});fs.writeFileSync(file,out);}}
 }
