@@ -51,6 +51,54 @@ export const alternatePaths={
  'subtext-c2':v('Leitura concorrente','O grupo propõe uma interpretação oposta.',[
   f('Another reader argues that the narrator is fully sincere, despite the obvious contradictions.','Compare interpretações sem declarar certeza infundada.','Use while, nevertheless and textual evidence.','That reading is possible, although the patterned contradictions suggest that the narrator may be concealing more than they realize.',['although','contradictions']),
   f('Which passage would help us decide between the readings?','Proponha evidências textuais que possam falsificar sua hipótese.','Consider shifts in voice, perspective or chronology.','I would examine passages where other characters react to the same event and test whether those reactions undermine the narrator’s account.',['characters','narrator'])
+ ]),
+ 'diner-a1':v('O prato acabou','A cozinha não tem mais o que você pediu.',[
+  f('Oh, I’m so sorry, we’re out of burgers today. Would you like the chicken sandwich instead?','Aceite a troca ou escolha outra coisa.','Use Sure, that’s fine ou What else do you have?','Sure, the chicken sandwich is fine, thanks.',['sure','fine']),
+  f('Okay! Would you like fries or a salad with that?','Escolha o acompanhamento.','Use Fries, please ou A salad, please.','A salad, please. And could I get some water too?',['salad','water'])
+ ]),
+ 'neighbor-a1':v('Pedido de favor','A vizinha precisa de ajuda com uma caixa.',[
+  f('Actually, could you help me with this box? It’s really heavy.','Aceite ajudar a vizinha.','Use Sure, no problem.','Sure, no problem. Where do you want it?',['sure','no problem']),
+  f('Just inside the door, thanks so much!','Responda ao agradecimento.','Use You’re welcome ou Anytime.','You’re welcome! Anytime.',['welcome','anytime'])
+ ]),
+ 'pharmacy-a2':v('Precisa de médico','O farmacêutico recomenda ver um médico.',[
+  f('Honestly, if it lasts more than three days, you should see a doctor.','Pergunte onde há atendimento rápido.','Use Is there a… near here?','Okay. Is there an urgent care near here?',['urgent care','near here']),
+  f('Yes, two blocks down on Main Street. It opens at eight.','Confirme o lugar e o horário.','Use So, it’s on… and opens at…','Got it, two blocks down, and it opens at eight. Thanks!',['two blocks','eight'])
+ ]),
+ 'roommate-a2':v('Mais uma questão','O colega também quer falar sobre visitas.',[
+  f('Also, my sister is staying here this weekend. Is that okay with you?','Aceite e faça uma pergunta.','Use Sure, no problem. How long…?','Sure, no problem. How long is she staying?',['no problem','how long']),
+  f('Just two nights. She’ll sleep on the couch.','Responda com simpatia.','Use That’s fine e Let me know if…','That’s fine. Let me know if she needs anything.',['that’s fine','let me know'])
+ ]),
+ 'bank-b1':v('Compra suspeita','A compra não foi sua.',[
+  f('Actually, I also see a charge from a store in Texas. Was that you?','Diga que não foi você.','Use No, that wasn’t me e I’ve never…','No, that wasn’t me. I’ve never been to Texas.',['wasn’t me','never']),
+  f('Okay, I’ll cancel that card and send you a new one.','Pergunte o prazo e o reembolso.','Use How long will it take? e Will I get…?','How long will it take, and will I get the money back?',['how long','money back'])
+ ]),
+ 'complaint-b1':v('Hotel lotado','Não há outro quarto livre.',[
+  f('Unfortunately, we’re fully booked tonight. I can offer you a fan and a discount.','Negocie uma compensação melhor.','Use I appreciate it, but… e Would it be possible…?','I appreciate it, but would it be possible to get free breakfast too?',['appreciate','would it be possible']),
+  f('Sure, I can add breakfast for both mornings.','Aceite e agradeça.','Use That works e Thanks for…','That works. Thanks for sorting it out.',['that works','thanks for'])
+ ]),
+ 'landlord-b2':v('Proprietário inflexível','Ele não aceita negociar.',[
+  f('I’m sorry, but fifteen is the number. Take it or leave it.','Peça tempo e mostre que tem opções.','Use I’ll need some time e I’m looking at…','I’ll need some time to think. I’m also looking at other options.',['some time','other options']),
+  f('Fine, but I need an answer by Friday.','Confirme o prazo com firmeza.','Use You’ll have… by…','Understood. You’ll have my answer by Friday.',['answer','by friday'])
+ ]),
+ 'feedback-b2':v('Colega na defensiva','O colega não gosta da crítica.',[
+  f('Honestly, I think it needed all those slides.','Reconheça o ponto e mantenha a sugestão.','Use I get that, but… e from the audience’s side…','I get that, but from the audience’s side it was a lot of information.',['i get that','audience']),
+  f('Maybe. I’ll think about it.','Encerre de forma positiva.','Use Sure e Either way…','Sure. Either way, the main message came across really well.',['either way','came across'])
+ ]),
+ 'pitch-c1':v('Corte de verba','A diretora oferece metade da verba.',[
+  f('I can only approve half of what you’re asking for.','Negocie o escopo sem perder o essencial.','Use If that’s the case… we’d need to…','If that’s the case, we’d need to narrow the scope and focus on the archive first.',['if that’s the case','narrow the scope']),
+  f('That sounds reasonable. Send me a revised plan.','Comprometa-se com um prazo.','Use I’ll have it… by…','Absolutely. I’ll have a revised plan on your desk by Monday.',['revised plan','by monday'])
+ ]),
+ 'patient-c1':v('Paciente preocupado','O paciente tem medo de antibióticos.',[
+  f('I’d rather not take antibiotics. Can’t I just wait it out?','Respeite a preocupação e explique o risco.','Use I understand… but in this case…','I understand your concern, but in this case waiting could let it spread to your kidneys.',['understand your concern','in this case']),
+  f('Oh. I didn’t know that. Okay, I’ll take them.','Reforce a adesão e ofereça apoio.','Use That’s a good call e Feel free to…','That’s a good call. Feel free to call us if you have any side effects.',['good call','feel free'])
+ ]),
+ 'podcast-c2':v('Pergunta provocativa','O apresentador força uma resposta simples.',[
+  f('Come on, yes or no: will translators make teachers obsolete?','Recuse a simplificação com elegância.','Use I’m not sure that’s… e It depends on…','I’m not sure that’s a yes-or-no question. It depends on what we think teachers are for.',['not sure','it depends on']),
+  f('Fair enough. What are they for, then?','Dê sua visão com precisão.','Use If anything… e the point is…','If anything, the point is to keep people talking to each other, not to replace that.',['if anything','the point is'])
+ ]),
+ 'mediation-c2':v('Ultimato','Um dos lados ameaça sair do projeto.',[
+  f('Honestly, if nothing changes, I’m off this project.','Valide a frustração sem ceder ao ultimato.','Use I hear you, and… before we…','I hear you, and that’s a serious concern. Before we go there, can we try this for two weeks?',['i hear you','before we']),
+  f('Two weeks. And then we review it.','Feche o acordo com clareza.','Use Agreed e Let’s put it in writing…','Agreed. Let’s put it in writing and review it together on the 15th.',['agreed','in writing'])
  ])
 };
 export const RUBRICS={
