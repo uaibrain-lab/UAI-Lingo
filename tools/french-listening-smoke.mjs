@@ -4,7 +4,7 @@ import {frenchListening,frenchSounds,frenchListeningById,frenchSoundById,frenchS
 import {blank,sanitizeState} from '../store.js';
 assert.equal(validateFrenchExtension(),true);
 assert.equal(frenchListening.length,24);
-assert.equal(frenchSounds.length,24);
+assert.equal(frenchSounds.length,36);
 assert.ok(frenchListening.every(x=>x.source.startsWith('https://apprendre.tv5monde.com/fr/')));
 assert.equal(frenchListening.filter(x=>x.mediaType==='musica').length,9);
 assert.ok(frenchListening.filter(x=>x.mediaType==='musica').every(x=>x.theory?.explain.length>70&&x.theory?.practice.length>50));
@@ -53,6 +53,6 @@ assert.match(app,/fr-listen-open/);assert.match(app,/fr-library-media/);assert.m
 assert.match(app,/fr-sound-grade/);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/francais-escuta\.js/);
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r117/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r118/);
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
-console.log('PASS 24 materiais oficiais (9 musicais), 24 oficinas, fonte/tarefa explícitas, gabarito e persistência.');
+console.log('PASS 24 materiais oficiais (9 musicais), 36 oficinas de sons, fonte/tarefa explícitas, gabarito e persistência.');
