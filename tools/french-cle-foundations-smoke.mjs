@@ -7,10 +7,10 @@ import {writingShards,mergeWriting} from '../account-sync-model.js';
 
 assert.equal(validateGrammar(),true);
 assert.equal(foundationalGrammarModules.length,12);
-assert.equal(grammarModules.length,76);
-assert.equal(grammarModules.reduce((n,m)=>n+m.questions.length,0),228);
+assert.equal(grammarModules.length,91);
+assert.equal(grammarModules.reduce((n,m)=>n+m.questions.length,0),273);
 for(const level of ['A1','A2','B1'])assert.equal(foundationalGrammarModules.filter(m=>m.level===level).length,4);
-const ids=new Set(grammarModules.map(m=>m.id));assert.equal(ids.size,76);
+const ids=new Set(grammarModules.map(m=>m.id));assert.equal(ids.size,91);
 for(const m of foundationalGrammarModules){
  assert.equal(grammarById(m.id),m);
  assert.match(m.id,/^fondations-/);
@@ -32,7 +32,7 @@ assert.equal(cloud.writing[newKey],state.writing[newKey]);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
 assert.match(sw,/francais-grammaire-fondamentaux\.js/);
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r114/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r115/);
 assert.match(app,/grammarModules\.length/);
 assert.match(app,/grammar-mistakes/);
 assert.ok(app.indexOf('<h2>1. Entenda a ideia</h2>')<app.indexOf('<h2>2. Pratique o que aprendeu</h2>'));

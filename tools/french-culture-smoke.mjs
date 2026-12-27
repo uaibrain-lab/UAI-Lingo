@@ -12,10 +12,10 @@ assert.equal(validateCulture(index),true);
 assert.equal(frenchCultureModules.length,42);
 assert.equal(frenchCultureModules.reduce((n,m)=>n+m.questions.length,0),126);
 assert.deepEqual([...new Set(frenchCultureModules.map(m=>m.lessonId))].sort(),Object.keys(FRENCH_CULTURE_LINKS).sort());
-assert.equal(index.filter(l=>grammarRecommendations(l.id).length>0).length,158);
-assert.equal(index.filter(l=>grammarRecommendations(l.id).length===0 && cultureForLesson(l.id)).length,34);
+assert.equal(index.filter(l=>grammarRecommendations(l.id).length>0).length,162);
+assert.equal(index.filter(l=>grammarRecommendations(l.id).length===0 && cultureForLesson(l.id)).length,30);
 // Desde a rodada 107, algumas leituras também acompanham lições que já têm oficina de gramática (como no inglês).
-assert.equal(frenchCultureModules.filter(m=>grammarRecommendations(m.lessonId).length>0).length,8);
+assert.equal(frenchCultureModules.filter(m=>grammarRecommendations(m.lessonId).length>0).length,12);
 for(const m of frenchCultureModules){
  assert.equal(cultureById(m.id),m);
  assert.equal(cultureForLesson(m.lessonId),m);
@@ -40,4 +40,4 @@ assert.match(sw,/v676-natural/);assert.match(sw,/francais-lexique-culture\.js/);
 const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
 for(const action of ['lesson-culture-open','culture-return-lesson','culture-grade','culture-save','culture-export','captureCultureProduction'])assert.ok(app.includes(action),action);
 assert.ok(app.indexOf('1. Leia antes de responder')<app.indexOf('2. Agora responda'));
-console.log('PASS 42 módulos originais, 126 questões, todas as 34 lições sem gramática cobertas, chaves de escrita/sync, validação e cache offline.');
+console.log('PASS 42 módulos originais, 126 questões, todas as 30 lições sem gramática cobertas, chaves de escrita/sync, validação e cache offline.');

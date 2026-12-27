@@ -6,7 +6,7 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "b2-negation-complexe": ["negation-articles"],
   "a1-boire-prendre": ["fondations-partitifs-quantite"],
   "a1-vetements": ["adjectif-accord", "fondations-demonstratifs"],
-  "a1-loisirs": ["fondations-present-er"],
+  "a1-loisirs": ["fondations-present-er", "pratique-on-nous", "pratique-aller-venir-faire"],
   "a1-portrait": ["adjectif-accord"],
   "a1-metiers": ["etre-identite"],
   "a1-classe": ["fondations-questions"],
@@ -16,25 +16,25 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a1-poste-banque": ["pontes-nombres-achats"],
   "a1-hotel": ["pontes-nombres-achats", "pontes-heure-frequence"],
   "a1-gouts": ["fondations-present-er", "negation-articles"],
-  "a2-en-train": ["fondations-pronominaux-routine"],
-  "a2-venir-de": ["passe-compose-etre"],
+  "a2-en-train": ["fondations-pronominaux-routine", "pratique-en-train-venir-de"],
+  "a2-venir-de": ["passe-compose-etre", "pratique-en-train-venir-de"],
   "a2-telephone": ["conditionnel-politesse"],
   "a2-invitations": ["pontes-modaux-infinitif"],
   "a2-deja": ["passe-compose-avoir"],
-  "a2-pc-questions": ["passe-compose-avoir", "passe-compose-etre"],
+  "a2-pc-questions": ["passe-compose-avoir", "passe-compose-etre", "pratique-questions-orales"],
   "a2-recit": ["imparfait-passe"],
   "a2-il-faut": ["pontes-modaux-infinitif"],
   "a2-conseils": ["pontes-imperatif", "conditionnel-politesse"],
   "a2-courriel": ["conditionnel-politesse"],
   "b1-futur-si": ["si-hypothese"],
   "b1-reclamation": ["conditionnel-politesse"],
-  "b1-pronoms-possessifs": ["fondations-possessifs"],
-  "b1-souhaits": ["conditionnel-politesse", "fondations-si-irreel"],
+  "b1-pronoms-possessifs": ["fondations-possessifs", "pratique-pronoms-possessifs"],
+  "b1-souhaits": ["conditionnel-politesse", "fondations-si-irreel", "pratique-souhaits-subjonctif"],
   "b1-medias": ["pontes-passif-b1"],
-  "b1-avant-apres": ["plus-que-parfait"],
+  "b1-avant-apres": ["plus-que-parfait", "pratique-avant-apres"],
   "b1-adverbes": ["pontes-gerondif-b1"],
-  "b2-condition": ["fondations-si-irreel"],
-  "b2-consequence": ["cause-consequence"],
+  "b2-condition": ["fondations-si-irreel", "pratique-condition"],
+  "b2-consequence": ["cause-consequence", "pratique-consequence"],
   "b2-temps-simultaneite": ["pontes-gerondif-b1"],
   "b2-relatifs-composes": ["perfectionnement-relatifs-composes"],
   "b2-lettre-formelle": ["precision-registres"],
@@ -71,7 +71,7 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a1-prepositions": ["pontes-lieux-orientation"],
   "a1-couleurs": ["adjectif-accord"],
   "a1-possessifs": ["fondations-possessifs"],
-  "a1-futur-proche": ["futur-proche-simple"],
+  "a1-futur-proche": ["futur-proche-simple", "pratique-on-nous"],
   "a1-corps": ["pontes-avoir-expressions"],
   "a1-maison": ["articles-contexte"],
   "a1-dates": ["pontes-heure-frequence"],
@@ -80,13 +80,9 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a1-transports": ["pontes-lieux-orientation"],
   "a2-coi": ["fondations-cod-coi"],
   "a2-superlatif": ["fondations-comparatifs"],
-  "a2-negations": ["negation-articles"],
-  "a1-salut": [
-    "etre-identite"
-  ],
-  "a1-nom": [
-    "etre-identite"
-  ],
+  "a2-negations": ["negation-articles", "pratique-negations-oral"],
+  "a1-salut": ["etre-identite", "pratique-elision-liaison"],
+  "a1-nom": ["etre-identite", "pratique-elision-liaison"],
   "a1-etre": [
     "etre-identite"
   ],
@@ -106,9 +102,7 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a1-er": [
     "fondations-present-er"
   ],
-  "a1-questions": [
-    "fondations-questions"
-  ],
+  "a1-questions": ["fondations-questions", "pratique-questions-orales"],
   "a1-manger": [
     "articles-contexte"
   ],
@@ -281,9 +275,7 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a1-heure": [
     "pontes-heure-frequence"
   ],
-  "a1-aller": [
-    "pontes-lieux-orientation"
-  ],
+  "a1-aller": ["pontes-lieux-orientation", "pratique-aller-venir-faire"],
   "a1-prix": [
     "pontes-nombres-achats"
   ],
@@ -316,9 +308,28 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "c1-inversion": ["precision-inversion"],
   "c2-accord-participe": ["precision-accord-participe"],
   "c2-ponctuation-style": ["precision-ponctuation"],
-  "c2-dictee": ["precision-homophones"]
+  "c2-dictee": ["precision-homophones"],
+  "a2-depuis": ["pratique-depuis-pendant"],
+  "a2-savoir-connaitre": ["pratique-savoir-connaitre"],
+  "b1-indefinis": ["pratique-indefinis"],
+  "b2-se-faire": ["pratique-faire-causatif"]
 });
 const MODULE_TITLES=Object.freeze({
+  "pratique-on-nous": "On no lugar de nous",
+  "pratique-aller-venir-faire": "Aller, venir e faire no dia a dia",
+  "pratique-elision-liaison": "Elisão e ligação: l’ami, les amis",
+  "pratique-en-train-venir-de": "Être en train de e venir de",
+  "pratique-depuis-pendant": "Depuis, pendant, il y a e pour",
+  "pratique-negations-oral": "Ne… plus, jamais, rien e a negação na fala",
+  "pratique-savoir-connaitre": "Savoir ou connaître?",
+  "pratique-questions-orales": "Perguntas na fala: Tu viens ? Tu fais quoi ?",
+  "pratique-indefinis": "Quelqu’un, personne, chacun, aucun",
+  "pratique-avant-apres": "Avant de + infinitivo, après avoir + particípio",
+  "pratique-souhaits-subjonctif": "J’aimerais que tu viennes: desejos e vontades",
+  "pratique-pronoms-possessifs": "Le mien, la tienne: pronomes possessivos",
+  "pratique-faire-causatif": "Faire faire e se faire: a construção causativa",
+  "pratique-condition": "Pourvu que, à moins que, à condition de",
+  "pratique-consequence": "Si bien que, tellement que, au point de",
   "adjectif-accord": "Descrição e concordância",
   "argumentation-cohesion": "Coesão argumentativa e precisão da tese",
   "articles-contexte": "Artigos: apresentar e retomar",

@@ -3,6 +3,7 @@ import {perfectionnementModules} from './francais-grammaire-perfectionnement.js'
 import {foundationalGrammarModules} from './francais-grammaire-fondamentaux.js';
 import {bridgeGrammarModules} from './francais-grammaire-pontes.js';
 import {precisionGrammarModules} from './francais-grammaire-precision.js';
+import {practiceGrammarModules} from './francais-grammaire-pratique.js';
 // Conteúdo pedagógico original UaiBrain Línguas v0.42.0.
 // Fontes bibliográficas consultadas apenas como referência de progressão; nenhuma página,
 // exercício, ilustração ou texto do material CLE é redistribuído.
@@ -129,7 +130,8 @@ export const grammarModules=Object.freeze([
  ...bridgeGrammarModules,
  ...advancedGrammarModules,
  ...perfectionnementModules,
- ...precisionGrammarModules
+ ...precisionGrammarModules,
+ ...practiceGrammarModules
 ]);
 export const GRAMMAR_LEVELS=Object.freeze(['A1','A2','B1','B2','C1','C2']);
 export const grammarById=id=>grammarModules.find(x=>x.id===id)||null;

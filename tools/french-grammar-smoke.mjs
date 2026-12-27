@@ -4,13 +4,13 @@ import {grammarModules,GRAMMAR_LEVELS,grammarById,grammarKey,gradeGrammar,valida
 import {blank,sanitizeState} from '../store.js';
 import {writingShards,mergeWriting,safeWritingPayload,shardFor} from '../account-sync-model.js';
 assert.equal(validateGrammar(),true);
-assert.equal(grammarModules.length,76);
+assert.equal(grammarModules.length,91);
 assert.deepEqual(GRAMMAR_LEVELS,['A1','A2','B1','B2','C1','C2']);
-for(const level of GRAMMAR_LEVELS)assert.equal(grammarModules.filter(m=>m.level===level).length,level==='C1'?13:level==='C2'?18:level==='B2'?13:level==='A1'?12:level==='A2'?10:level==='B1'?10:8);
+for(const level of GRAMMAR_LEVELS)assert.equal(grammarModules.filter(m=>m.level===level).length,level==='C1'?13:level==='C2'?18:15);
 assert.equal(grammarModules.filter(m=>Array.isArray(m.reviewPoints)).length,35);
 const all=grammarModules.flatMap(m=>m.questions);
-assert.equal(all.length,228);
-const ids=new Set(grammarModules.map(x=>x.id));assert.equal(ids.size,76);
+assert.equal(all.length,273);
+const ids=new Set(grammarModules.map(x=>x.id));assert.equal(ids.size,91);
 const answerCounts=[0,0,0,0];
 for(const m of grammarModules){
  assert.equal(grammarById(m.id),m);
@@ -33,5 +33,5 @@ const merged=mergeWriting(blank(),{[key]:{text:'Ma nouvelle rédaction.',at:12}}
 const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(app,/renderGrammar\(/);assert.match(app,/grammar-grade/);assert.match(app,/grammar-save/);assert.match(app,/grammar-export/);assert.match(app,/data-route="gramatica"/);assert.match(sw,/francais-grammaire\.js/);assert.match(sw,/francais-grammaire-avance\.js/);
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r114/);assert.match(sw,/francais-grammaire-perfectionnement\.js/);assert.match(app,/grammar-mistakes/);
-console.log('PASS 76 oficinas originais A1-C2, 228 questões, 76 produções, chaves legadas preservadas, 31 checklists avançados, shards e offline.');
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r115/);assert.match(sw,/francais-grammaire-perfectionnement\.js/);assert.match(app,/grammar-mistakes/);
+console.log('PASS 91 oficinas originais A1-C2, 273 questões, 91 produções, chaves legadas preservadas, 31 checklists avançados, shards e offline.');

@@ -44,7 +44,7 @@ with sync_playwright() as p:
   click(page,'begin-zero')
   click(page,'nav',route='gramatica')
   expect(page.locator('#app')).to_contain_text('Entenda a regra. Use em contexto.',timeout=20000)
-  assert page.locator('button[data-action="grammar-open"]').count()==76
+  assert page.locator('button[data-action="grammar-open"]').count()==91
   click(page,'grammar-level',level='B2')
   assert page.locator('button[data-action="grammar-open"]').count()==13
   click(page,'grammar-open',id='subjonctif-necessite')
@@ -172,5 +172,5 @@ with sync_playwright() as p:
   assert 'nous soyons attentifs' in page.locator('#grammar-production-text').input_value()
   assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1')
   assert not errors,errors
-  print('PASS Chromium DOM 390px: 76 oficinas, filtro de erros e nova C2, B2, teoria antes de questão, correção, escrita/backup, export, revisão, isolamento inglês/francês e sem overflow.')
+  print('PASS Chromium DOM 390px: 91 oficinas, filtro de erros e nova C2, B2, teoria antes de questão, correção, escrita/backup, export, revisão, isolamento inglês/francês e sem overflow.')
  finally:browser.close()
