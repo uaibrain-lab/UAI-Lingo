@@ -2653,6 +2653,188 @@
 "Tenho que ir, até a próxima!"
 ]
 ]
+},
+{
+"id": "x26",
+"level": "A2",
+"name": "Tarefas de casa e consertos",
+"words": [
+[
+"hacer la limpieza",
+"fazer a faxina",
+"",
+"Hacemos la limpieza los sábados.",
+"A gente faz faxina aos sábados."
+],
+[
+"sacar la basura",
+"tirar o lixo",
+"",
+"¿Puedes sacar la basura?",
+"Você pode tirar o lixo?"
+],
+[
+"pasar la aspiradora",
+"passar aspirador",
+"",
+"Paso la aspiradora por el salón.",
+"Passo aspirador na sala."
+],
+[
+"tender la ropa",
+"estender a roupa",
+"",
+"Tiendo la ropa en el balcón.",
+"Estendo a roupa na varanda."
+],
+[
+"planchar",
+"passar roupa",
+"",
+"Odio planchar.",
+"Odeio passar roupa."
+],
+[
+"hacer la cama",
+"arrumar a cama",
+"",
+"Haz la cama antes de salir.",
+"Arruma a cama antes de sair."
+],
+[
+"El fregadero está atascado.",
+"A pia entupiu.",
+"",
+"El fregadero se ha atascado otra vez.",
+"A pia entupiu de novo."
+],
+[
+"Se ha fundido la bombilla.",
+"A lâmpada queimou.",
+"",
+"Se ha fundido la bombilla del baño.",
+"A lâmpada do banheiro queimou."
+],
+[
+"llamar al fontanero",
+"chamar o encanador",
+"",
+"Hay que llamar al fontanero.",
+"É preciso chamar o encanador."
+],
+[
+"arreglar",
+"consertar",
+"",
+"¿Puedes arreglar la ducha?",
+"Você consegue consertar o chuveiro?"
+],
+[
+"Pierde agua.",
+"Está vazando água.",
+"",
+"La lavadora pierde agua.",
+"A máquina de lavar está vazando água."
+],
+[
+"ordenar",
+"arrumar, organizar",
+"",
+"Vamos a ordenar antes de que lleguen.",
+"Vamos arrumar antes de eles chegarem."
+]
+]
+},
+{
+"id": "x27",
+"level": "B1",
+"name": "Banco e dinheiro",
+"words": [
+[
+"abrir una cuenta",
+"abrir uma conta",
+"",
+"Quería abrir una cuenta.",
+"Queria abrir uma conta."
+],
+[
+"sacar dinero",
+"sacar dinheiro",
+"",
+"Tengo que sacar dinero.",
+"Preciso sacar dinheiro."
+],
+[
+"el cajero",
+"o caixa eletrônico",
+"",
+"¿Hay un cajero por aquí?",
+"Tem um caixa eletrônico por aqui?"
+],
+[
+"la transferencia",
+"a transferência",
+"",
+"Te hago una transferencia esta noche.",
+"Te faço uma transferência hoje à noite."
+],
+[
+"Me han rechazado la tarjeta.",
+"Recusaram meu cartão.",
+"",
+"Perdona, me han rechazado la tarjeta.",
+"Desculpa, recusaram meu cartão."
+],
+[
+"Tengo la tarjeta bloqueada.",
+"Estou com o cartão bloqueado.",
+"",
+"Tengo la tarjeta bloqueada, llamo al banco.",
+"Estou com o cartão bloqueado, vou ligar para o banco."
+],
+[
+"la comisión",
+"a taxa, a tarifa",
+"",
+"¿Cobran comisión?",
+"Cobram alguma taxa?"
+],
+[
+"el saldo",
+"o saldo",
+"",
+"Voy a mirar el saldo.",
+"Vou ver o saldo."
+],
+[
+"estar en números rojos",
+"estar no vermelho",
+"",
+"Estoy en números rojos otra vez.",
+"Estou no vermelho de novo."
+],
+[
+"pagar a medias",
+"dividir a conta",
+"",
+"¿Pagamos a medias?",
+"Vamos dividir a conta?"
+],
+[
+"Estoy sin blanca.",
+"Estou sem grana.",
+"",
+"No puedo salir, estoy sin blanca.",
+"Não posso sair, estou sem grana."
+],
+[
+"ahorrar",
+"economizar, juntar dinheiro",
+"",
+"Estoy ahorrando para el viaje.",
+"Estou juntando dinheiro para a viagem."
+]
+]
 }
 ]
 }

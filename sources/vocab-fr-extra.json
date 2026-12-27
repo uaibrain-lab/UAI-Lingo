@@ -2758,6 +2758,181 @@
 "Tenho que ir, bom, até a próxima!"
 ]
 ]
+},
+{
+"id": "x25",
+"level": "A2",
+"name": "Tarefas de casa e consertos",
+"words": [
+[
+"sortir la poubelle",
+"tirar o lixo",
+"",
+"Tu peux sortir la poubelle ?",
+"Você pode tirar o lixo?"
+],
+[
+"passer l’aspirateur",
+"passar aspirador",
+"",
+"Je passe l’aspirateur dans le salon.",
+"Passo aspirador na sala."
+],
+[
+"étendre le linge",
+"estender a roupa",
+"",
+"J’étends le linge sur le balcon.",
+"Estendo a roupa na varanda."
+],
+[
+"repasser",
+"passar roupa",
+"",
+"Je déteste repasser.",
+"Odeio passar roupa."
+],
+[
+"faire son lit",
+"arrumar a cama",
+"",
+"Fais ton lit avant de partir.",
+"Arruma a cama antes de sair."
+],
+[
+"L’évier est bouché.",
+"A pia entupiu.",
+"",
+"L’évier est encore bouché.",
+"A pia entupiu de novo."
+],
+[
+"L’ampoule a grillé.",
+"A lâmpada queimou.",
+"",
+"L’ampoule de la salle de bains a grillé.",
+"A lâmpada do banheiro queimou."
+],
+[
+"appeler un plombier",
+"chamar um encanador",
+"",
+"Il faut appeler un plombier.",
+"É preciso chamar um encanador."
+],
+[
+"réparer",
+"consertar",
+"",
+"Tu peux réparer la douche ?",
+"Você consegue consertar o chuveiro?"
+],
+[
+"Ça fuit.",
+"Está vazando.",
+"",
+"La machine à laver fuit.",
+"A máquina de lavar está vazando."
+],
+[
+"ranger",
+"arrumar, guardar",
+"",
+"On range avant qu’ils arrivent.",
+"A gente arruma antes de eles chegarem."
+]
+]
+},
+{
+"id": "x26",
+"level": "B1",
+"name": "Banco e dinheiro",
+"words": [
+[
+"ouvrir un compte",
+"abrir uma conta",
+"",
+"Je voudrais ouvrir un compte.",
+"Queria abrir uma conta."
+],
+[
+"retirer de l’argent",
+"sacar dinheiro",
+"",
+"Je dois retirer de l’argent.",
+"Preciso sacar dinheiro."
+],
+[
+"le distributeur",
+"o caixa eletrônico",
+"",
+"Il y a un distributeur près d’ici ?",
+"Tem um caixa eletrônico aqui perto?"
+],
+[
+"le virement",
+"a transferência",
+"",
+"Je te fais un virement ce soir.",
+"Te faço uma transferência hoje à noite."
+],
+[
+"Ma carte a été refusée.",
+"Meu cartão foi recusado.",
+"",
+"Désolé, ma carte a été refusée.",
+"Desculpe, meu cartão foi recusado."
+],
+[
+"Ma carte est bloquée.",
+"Meu cartão está bloqueado.",
+"",
+"Ma carte est bloquée, je dois appeler la banque.",
+"Meu cartão está bloqueado, preciso ligar para o banco."
+],
+[
+"les frais",
+"as taxas",
+"",
+"Il y a des frais ?",
+"Tem alguma taxa?"
+],
+[
+"le solde",
+"o saldo",
+"",
+"Je vérifie mon solde.",
+"Vou conferir meu saldo."
+],
+[
+"être à découvert",
+"estar no cheque especial",
+"",
+"Je suis encore à découvert.",
+"Estou no cheque especial de novo."
+],
+[
+"partager l’addition",
+"dividir a conta",
+"",
+"On partage l’addition ?",
+"Vamos dividir a conta?"
+],
+[
+"Je suis fauché.",
+"Estou sem grana.",
+"",
+"Je ne peux pas sortir, je suis fauché.",
+"Não posso sair, estou sem grana."
+],
+[
+"mettre de l’argent de côté",
+"guardar dinheiro",
+"",
+"Je mets de l’argent de côté pour le voyage.",
+"Estou guardando dinheiro para a viagem."
+]
+]
 }
 ]
 }

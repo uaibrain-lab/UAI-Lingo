@@ -2975,6 +2975,188 @@
 "Tenho que ir, até mais!"
 ]
 ]
+},
+{
+"id": "x26",
+"level": "A2",
+"name": "Tarefas de casa e consertos",
+"words": [
+[
+"do the cleaning",
+"fazer a faxina",
+"",
+"We do the cleaning on Saturdays.",
+"A gente faz a faxina aos sábados."
+],
+[
+"take out the rubbish / trash",
+"tirar o lixo",
+"",
+"Can you take out the trash?",
+"Você pode tirar o lixo?"
+],
+[
+"hoover / vacuum",
+"passar aspirador",
+"",
+"I need to vacuum the living room.",
+"Preciso passar aspirador na sala."
+],
+[
+"hang out the washing",
+"estender a roupa",
+"",
+"I’ll hang out the washing.",
+"Vou estender a roupa."
+],
+[
+"do the ironing",
+"passar roupa",
+"",
+"I hate doing the ironing.",
+"Odeio passar roupa."
+],
+[
+"make the bed",
+"arrumar a cama",
+"",
+"Make your bed before you leave.",
+"Arruma a cama antes de sair."
+],
+[
+"The sink is blocked.",
+"A pia entupiu.",
+"",
+"The kitchen sink is blocked again.",
+"A pia da cozinha entupiu de novo."
+],
+[
+"The light bulb has gone.",
+"A lâmpada queimou.",
+"",
+"The bathroom light bulb has gone.",
+"A lâmpada do banheiro queimou."
+],
+[
+"call a plumber",
+"chamar um encanador",
+"",
+"We need to call a plumber.",
+"Precisamos chamar um encanador."
+],
+[
+"fix",
+"consertar",
+"",
+"Can you fix the shower?",
+"Você consegue consertar o chuveiro?"
+],
+[
+"It’s leaking.",
+"Está vazando.",
+"",
+"The washing machine is leaking.",
+"A máquina de lavar está vazando."
+],
+[
+"tidy up",
+"arrumar, organizar",
+"",
+"Let’s tidy up before they arrive.",
+"Vamos arrumar antes de eles chegarem."
+]
+]
+},
+{
+"id": "x27",
+"level": "B1",
+"name": "Banco e dinheiro",
+"words": [
+[
+"open an account",
+"abrir uma conta",
+"",
+"I’d like to open a bank account.",
+"Queria abrir uma conta no banco."
+],
+[
+"withdraw money",
+"sacar dinheiro",
+"",
+"I need to withdraw some cash.",
+"Preciso sacar um dinheiro."
+],
+[
+"cash machine / ATM",
+"caixa eletrônico",
+"",
+"Is there an ATM near here?",
+"Tem um caixa eletrônico aqui perto?"
+],
+[
+"transfer",
+"transferência; transferir",
+"",
+"I’ll transfer the money tonight.",
+"Vou transferir o dinheiro hoje à noite."
+],
+[
+"My card was declined.",
+"Meu cartão foi recusado.",
+"",
+"Sorry, my card was declined.",
+"Desculpa, meu cartão foi recusado."
+],
+[
+"My card has been blocked.",
+"Meu cartão foi bloqueado.",
+"",
+"My card has been blocked, I need to call the bank.",
+"Meu cartão foi bloqueado, preciso ligar para o banco."
+],
+[
+"fee",
+"taxa, tarifa",
+"",
+"Is there a fee for this?",
+"Tem alguma taxa para isso?"
+],
+[
+"balance",
+"saldo",
+"",
+"Let me check my balance.",
+"Deixa eu ver meu saldo."
+],
+[
+"overdraft",
+"cheque especial",
+"",
+"I’m in my overdraft again.",
+"Estou no cheque especial de novo."
+],
+[
+"split the bill",
+"dividir a conta",
+"",
+"Shall we split the bill?",
+"Vamos dividir a conta?"
+],
+[
+"I’m broke.",
+"Estou sem grana.",
+"",
+"I can’t go out, I’m broke.",
+"Não posso sair, estou sem grana."
+],
+[
+"save up",
+"juntar dinheiro",
+"",
+"I’m saving up for a trip.",
+"Estou juntando dinheiro para uma viagem."
+]
+]
 }
 ]
 }
