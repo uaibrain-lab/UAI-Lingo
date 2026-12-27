@@ -37,4 +37,10 @@ await act('read-theory',{id:'es-rutina'});await until(/Um dia em Bogotá/,()=>ac
 assert.match(main.innerHTML,/Um dia em Bogotá/);
 await act('lesson-culture-open',{id:'rutina-bogota',lesson:'es-rutina'});await until(/TransMilenio/,()=>act('nav',{route:'cultura'}));
 assert.match(main.innerHTML,/TransMilenio/);assert.match(main.innerHTML,/Voltar à lição/);
-console.log('PASS: teoria das lições do espanhol ligada às 72 oficinas de gramática e às 36 de cultura, com ida e volta para a lição.');
+await act('read-theory',{id:'es-saludos'});await until(/SONS DO ESPANHOL/,()=>act('read-theory',{id:'es-saludos'}));
+assert.match(main.innerHTML,/REFORÇO OPCIONAL · SONS DO ESPANHOL/);assert.match(main.innerHTML,/O h sempre mudo/);
+await act('lesson-sound-open',{id:'h-muda',lesson:'es-saludos'});await until(/OFICINA DE SONS · A2/,()=>act('nav',{route:'acervo'}));
+assert.match(main.innerHTML,/OFICINA DE SONS · A2/);assert.match(main.innerHTML,/Voltar à lição/);
+await act('sound-return-lesson');await until(/SONS DO ESPANHOL/);assert.match(main.innerHTML,/REFORÇO OPCIONAL · SONS DO ESPANHOL/);
+assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/spanish-sons-parcours\.js/);
+console.log('PASS: teoria das lições do espanhol ligada às oficinas de gramática, de cultura e de sons, com ida e volta para a lição.');
