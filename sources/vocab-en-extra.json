@@ -5537,6 +5537,188 @@
 "O nome dele está na ponta da língua."
 ]
 ]
+},
+{
+"id": "x56",
+"level": "A2",
+"name": "Medidas americanas",
+"words": [
+[
+"a mile",
+"uma milha (1,6 km)",
+"",
+"The hotel is two miles from here.",
+"O hotel fica a uns 3 km daqui."
+],
+[
+"a foot / feet",
+"um pé (30 cm)",
+"",
+"He’s six feet tall.",
+"Ele tem 1,83 m."
+],
+[
+"an inch",
+"uma polegada (2,5 cm)",
+"",
+"The screen is 13 inches.",
+"A tela tem 13 polegadas."
+],
+[
+"a pound",
+"uma libra (450 g)",
+"",
+"I lost ten pounds.",
+"Perdi uns 4,5 kg."
+],
+[
+"an ounce",
+"uma onça (28 g)",
+"",
+"Add two ounces of butter.",
+"Coloca uns 56 g de manteiga."
+],
+[
+"a gallon",
+"um galão (3,8 L)",
+"",
+"Gas is four dollars a gallon.",
+"A gasolina está quatro dólares o galão."
+],
+[
+"Fahrenheit",
+"Fahrenheit (32 °F = 0 °C)",
+"",
+"It’s 90 degrees Fahrenheit today.",
+"Hoje está uns 32 graus."
+],
+[
+"miles per hour",
+"milhas por hora",
+"",
+"The speed limit is 65 miles per hour.",
+"O limite é uns 105 km/h."
+],
+[
+"a block",
+"um quarteirão",
+"",
+"It’s three blocks down.",
+"Fica três quarteirões para baixo."
+],
+[
+"a cup (receita)",
+"uma xícara (240 ml)",
+"",
+"Add a cup of flour.",
+"Coloca uma xícara de farinha."
+],
+[
+"a quarter",
+"25 centavos; um quarto",
+"",
+"Do you have a quarter for the meter?",
+"Você tem 25 centavos para o parquímetro?"
+],
+[
+"a buck",
+"um dólar (informal)",
+"",
+"It’s just five bucks.",
+"É só cinco dólares."
+]
+]
+},
+{
+"id": "x57",
+"level": "B2",
+"name": "Expressões com animais",
+"words": [
+[
+"kill two birds with one stone",
+"matar dois coelhos com uma cajadada",
+"",
+"Let’s kill two birds with one stone.",
+"Vamos matar dois coelhos com uma cajadada."
+],
+[
+"let the cat out of the bag",
+"dar com a língua nos dentes",
+"",
+"Who let the cat out of the bag?",
+"Quem deu com a língua nos dentes?"
+],
+[
+"the elephant in the room",
+"o assunto que todo mundo evita",
+"",
+"Let’s talk about the elephant in the room.",
+"Vamos falar do assunto que todo mundo evita."
+],
+[
+"when pigs fly",
+"quando as galinhas criarem dentes",
+"",
+"He’ll pay you back when pigs fly.",
+"Ele te paga quando as galinhas criarem dentes."
+],
+[
+"have butterflies in my stomach",
+"estar com frio na barriga",
+"",
+"I have butterflies in my stomach.",
+"Estou com frio na barriga."
+],
+[
+"a night owl",
+"uma pessoa noturna",
+"",
+"I’m a total night owl.",
+"Sou totalmente noturno."
+],
+[
+"an early bird",
+"quem acorda cedo",
+"",
+"She’s an early bird.",
+"Ela acorda cedo."
+],
+[
+"hold your horses",
+"calma lá",
+"",
+"Hold your horses, I’m not ready!",
+"Calma lá, não estou pronto!"
+],
+[
+"smell a rat",
+"sentir cheiro de armação",
+"",
+"I smell a rat here.",
+"Estou sentindo cheiro de armação."
+],
+[
+"a cash cow",
+"uma mina de ouro",
+"",
+"That app is a cash cow.",
+"Esse app é uma mina de ouro."
+],
+[
+"the black sheep",
+"a ovelha negra",
+"",
+"He’s the black sheep of the family.",
+"Ele é a ovelha negra da família."
+],
+[
+"It’s raining cats and dogs.",
+"Está chovendo canivete.",
+"",
+"Take an umbrella, it’s raining cats and dogs.",
+"Leva guarda-chuva, está chovendo canivete."
+]
+]
 }
 ]
 }
