@@ -1009,3 +1009,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .speaking-filters{margin:18px 0 14px}.video-filters{margin:12px 0 14px}
 .speaking-filters .btn,.video-filters .btn{box-shadow:none}
 }
+
+/* r40: cabeçalho da teoria numa linha no celular ("← Voltar" e o guia sem quebrar). */
+@media(max-width:480px){.hide-narrow{display:none}.study-top [data-action="close-theory"]{white-space:nowrap;padding-inline:14px}.study-top>span{white-space:nowrap}}
