@@ -595,6 +595,272 @@
 "Sua camiseta está suja."
 ]
 ]
+},
+{
+"id": "x6",
+"level": "A2",
+"name": "Expressões de conversa",
+"words": [
+[
+"du coup",
+"então, por isso",
+"",
+"Il pleuvait, du coup on est restés à la maison.",
+"Estava chovendo, então ficamos em casa."
+],
+[
+"en fait",
+"na verdade",
+"",
+"En fait, je ne suis pas d’accord.",
+"Na verdade, não concordo."
+],
+[
+"bref",
+"enfim, resumindo",
+"",
+"Bref, c’était une longue journée.",
+"Enfim, foi um dia longo."
+],
+[
+"genre",
+"tipo",
+"",
+"Il était genre super énervé.",
+"Ele estava tipo muito irritado."
+],
+[
+"c’est pas grave",
+"não tem problema",
+"",
+"Tu as oublié ? C’est pas grave.",
+"Você esqueceu? Não tem problema."
+],
+[
+"n’importe quoi",
+"qualquer coisa; que absurdo",
+"",
+"Tu dis n’importe quoi !",
+"Você está falando besteira!"
+],
+[
+"tant pis",
+"paciência, azar",
+"",
+"Il n’y a plus de place ? Tant pis.",
+"Não tem mais lugar? Paciência."
+],
+[
+"ça dépend",
+"depende",
+"",
+"Tu viens ? Ça dépend de l’heure.",
+"Você vem? Depende do horário."
+],
+[
+"j’avoue",
+"verdade, tenho que admitir",
+"",
+"C’est pas mal, j’avoue.",
+"Não é ruim, tenho que admitir."
+],
+[
+"carrément",
+"com certeza, total",
+"",
+"Tu viens ce soir ? Carrément !",
+"Você vem hoje à noite? Com certeza!"
+],
+[
+"bon courage",
+"boa sorte, força",
+"",
+"Tu as un examen demain ? Bon courage !",
+"Você tem prova amanhã? Boa sorte!"
+],
+[
+"à tout à l’heure",
+"até daqui a pouco",
+"",
+"Je descends, à tout à l’heure !",
+"Estou descendo, até daqui a pouco!"
+],
+[
+"à plus",
+"até mais",
+"",
+"Allez, à plus !",
+"Bom, até mais!"
+],
+[
+"ça roule",
+"beleza, tudo certo",
+"",
+"Ça roule pour toi ?",
+"Tudo certo com você?"
+],
+[
+"pas de souci",
+"sem problemas",
+"",
+"Tu peux m’aider ? Pas de souci.",
+"Pode me ajudar? Sem problemas."
+],
+[
+"franchement",
+"sinceramente",
+"",
+"Franchement, c’était nul.",
+"Sinceramente, foi péssimo."
+],
+[
+"tu m’étonnes",
+"nem me fale, imagina",
+"",
+"Il est fatigué ? Tu m’étonnes, il a bossé toute la nuit.",
+"Ele está cansado? Nem me fale, trabalhou a noite toda."
+],
+[
+"ça me saoule",
+"isso me irrita, me cansa",
+"",
+"Ces bouchons, ça me saoule.",
+"Esse trânsito me irrita."
+]
+]
+},
+{
+"id": "x7",
+"level": "B1",
+"name": "Expressões com avoir, faire e prendre",
+"words": [
+[
+"avoir besoin de",
+"precisar de",
+"",
+"J’ai besoin de vacances.",
+"Estou precisando de férias."
+],
+[
+"avoir peur de",
+"ter medo de",
+"",
+"Elle a peur des araignées.",
+"Ela tem medo de aranha."
+],
+[
+"avoir l’air",
+"parecer",
+"",
+"Tu as l’air fatigué.",
+"Você parece cansado."
+],
+[
+"avoir hâte de",
+"não ver a hora de",
+"",
+"J’ai hâte de te voir.",
+"Não vejo a hora de te ver."
+],
+[
+"avoir de la chance",
+"ter sorte",
+"",
+"Tu as de la chance !",
+"Você tem sorte!"
+],
+[
+"avoir sommeil",
+"estar com sono",
+"",
+"J’ai sommeil, je vais me coucher.",
+"Estou com sono, vou deitar."
+],
+[
+"faire la queue",
+"fazer fila",
+"",
+"On a fait la queue pendant une heure.",
+"A gente ficou uma hora na fila."
+],
+[
+"faire les courses",
+"fazer compras (mercado)",
+"",
+"Je fais les courses le samedi.",
+"Faço as compras de mercado no sábado."
+],
+[
+"faire la grasse matinée",
+"dormir até tarde",
+"",
+"Dimanche, je fais la grasse matinée.",
+"Domingo eu durmo até tarde."
+],
+[
+"faire la bise",
+"cumprimentar com beijinhos",
+"",
+"En France, on fait la bise entre amis.",
+"Na França, os amigos se cumprimentam com beijinhos."
+],
+[
+"faire semblant",
+"fingir",
+"",
+"Il fait semblant de dormir.",
+"Ele finge que está dormindo."
+],
+[
+"faire la fête",
+"festejar, fazer festa",
+"",
+"On a fait la fête jusqu’à trois heures.",
+"A gente festejou até as três."
+],
+[
+"faire le ménage",
+"fazer a faxina",
+"",
+"Je déteste faire le ménage.",
+"Odeio fazer faxina."
+],
+[
+"faire du shopping",
+"fazer compras (lojas)",
+"",
+"On fait du shopping cet après-midi ?",
+"Vamos fazer compras hoje à tarde?"
+],
+[
+"prendre rendez-vous",
+"marcar hora",
+"",
+"Je dois prendre rendez-vous chez le dentiste.",
+"Preciso marcar hora no dentista."
+],
+[
+"prendre son temps",
+"ir com calma",
+"",
+"Prends ton temps, on n’est pas pressés.",
+"Vai com calma, a gente não está com pressa."
+],
+[
+"prendre une décision",
+"tomar uma decisão",
+"",
+"Il faut prendre une décision vite.",
+"É preciso tomar uma decisão rápido."
+],
+[
+"prendre l’air",
+"tomar um ar",
+"",
+"Je sors prendre l’air.",
+"Vou sair para tomar um ar."
+]
+]
 }
 ]
 }
