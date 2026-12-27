@@ -2436,6 +2436,139 @@
 "Preciso de roupas novas."
 ]
 ]
+},
+{
+"id": "x21",
+"level": "C1",
+"name": "Saúde mental e psiquiatria",
+"words": [
+[
+"mental health",
+"saúde mental",
+"",
+"Mental health services are overstretched.",
+"Os serviços de saúde mental estão sobrecarregados."
+],
+[
+"mood",
+"humor",
+"",
+"How has your mood been lately?",
+"Como tem estado o seu humor ultimamente?"
+],
+[
+"anxiety disorder",
+"transtorno de ansiedade",
+"",
+"She was diagnosed with an anxiety disorder.",
+"Ela recebeu diagnóstico de transtorno de ansiedade."
+],
+[
+"depressive episode",
+"episódio depressivo",
+"",
+"It was his second depressive episode.",
+"Foi o segundo episódio depressivo dele."
+],
+[
+"psychotic symptoms",
+"sintomas psicóticos",
+"",
+"He presented with psychotic symptoms.",
+"Ele chegou com sintomas psicóticos."
+],
+[
+"hallucination",
+"alucinação",
+"",
+"Any auditory hallucinations?",
+"Alguma alucinação auditiva?"
+],
+[
+"delusion",
+"delírio",
+"",
+"He holds a persecutory delusion.",
+"Ele tem um delírio persecutório."
+],
+[
+"insight",
+"crítica (consciência da doença)",
+"",
+"Insight was partial.",
+"A crítica estava parcial."
+],
+[
+"flat affect",
+"afeto embotado",
+"",
+"Her affect was flat and restricted.",
+"O afeto dela estava embotado e restrito."
+],
+[
+"mental status examination",
+"exame do estado mental",
+"",
+"Start with a full mental status examination.",
+"Comece com um exame do estado mental completo."
+],
+[
+"risk assessment",
+"avaliação de risco",
+"",
+"A risk assessment was carried out.",
+"Foi feita uma avaliação de risco."
+],
+[
+"psychotherapy",
+"psicoterapia",
+"",
+"She’s been in psychotherapy for a year.",
+"Ela faz psicoterapia há um ano."
+],
+[
+"medication adherence",
+"adesão ao tratamento medicamentoso",
+"",
+"Poor medication adherence led to relapse.",
+"A baixa adesão aos remédios levou à recaída."
+],
+[
+"relapse",
+"recaída",
+"",
+"The risk of relapse is highest in the first year.",
+"O risco de recaída é maior no primeiro ano."
+],
+[
+"remission",
+"remissão",
+"",
+"He has been in remission for six months.",
+"Ele está em remissão há seis meses."
+],
+[
+"diagnostic criteria",
+"critérios diagnósticos",
+"",
+"Does she meet the diagnostic criteria?",
+"Ela preenche os critérios diagnósticos?"
+],
+[
+"stigma",
+"estigma",
+"",
+"Stigma stops many people from seeking help.",
+"O estigma impede muita gente de procurar ajuda."
+],
+[
+"burnout",
+"esgotamento profissional",
+"",
+"Burnout is common among residents.",
+"O esgotamento é comum entre residentes."
+]
+]
 }
 ]
 }

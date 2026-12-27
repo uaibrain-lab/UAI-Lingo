@@ -2275,6 +2275,132 @@
 "Tenho um cachorro; eu gostava de gatos."
 ]
 ]
+},
+{
+"id": "x20",
+"level": "C1",
+"name": "Saúde mental e psiquiatria",
+"words": [
+[
+"la santé mentale",
+"a saúde mental",
+"",
+"La santé mentale est une priorité.",
+"A saúde mental é uma prioridade."
+],
+[
+"l’humeur",
+"o humor",
+"",
+"Comment va votre humeur ces temps-ci ?",
+"Como está o seu humor ultimamente?"
+],
+[
+"le trouble anxieux",
+"o transtorno de ansiedade",
+"",
+"Elle souffre d’un trouble anxieux.",
+"Ela tem um transtorno de ansiedade."
+],
+[
+"l’épisode dépressif",
+"o episódio depressivo",
+"",
+"C’est son premier épisode dépressif.",
+"É o primeiro episódio depressivo dele."
+],
+[
+"les symptômes psychotiques",
+"os sintomas psicóticos",
+"",
+"Il présente des symptômes psychotiques.",
+"Ele apresenta sintomas psicóticos."
+],
+[
+"l’hallucination",
+"a alucinação",
+"",
+"Avez-vous des hallucinations auditives ?",
+"O senhor tem alucinações auditivas?"
+],
+[
+"le délire",
+"o delírio",
+"",
+"Il décrit un délire de persécution.",
+"Ele descreve um delírio persecutório."
+],
+[
+"la conscience des troubles",
+"a crítica (consciência da doença)",
+"",
+"La conscience des troubles est partielle.",
+"A crítica é parcial."
+],
+[
+"l’entretien psychiatrique",
+"a entrevista psiquiátrica",
+"",
+"L’entretien psychiatrique a duré une heure.",
+"A entrevista psiquiátrica durou uma hora."
+],
+[
+"l’évaluation du risque",
+"a avaliação de risco",
+"",
+"L’évaluation du risque est indispensable.",
+"A avaliação de risco é indispensável."
+],
+[
+"la psychothérapie",
+"a psicoterapia",
+"",
+"Il suit une psychothérapie depuis un an.",
+"Ele faz psicoterapia há um ano."
+],
+[
+"l’observance",
+"a adesão ao tratamento",
+"",
+"La mauvaise observance explique la rechute.",
+"A baixa adesão explica a recaída."
+],
+[
+"la rechute",
+"a recaída",
+"",
+"Le risque de rechute est élevé.",
+"O risco de recaída é alto."
+],
+[
+"la rémission",
+"a remissão",
+"",
+"La patiente est en rémission.",
+"A paciente está em remissão."
+],
+[
+"les critères diagnostiques",
+"os critérios diagnósticos",
+"",
+"Il remplit les critères diagnostiques.",
+"Ele preenche os critérios diagnósticos."
+],
+[
+"la stigmatisation",
+"a estigmatização",
+"",
+"La stigmatisation freine l’accès aux soins.",
+"A estigmatização dificulta o acesso ao cuidado."
+],
+[
+"l’épuisement professionnel",
+"o esgotamento profissional",
+"",
+"L’épuisement professionnel touche beaucoup d’internes.",
+"O esgotamento atinge muitos residentes."
+]
+]
 }
 ]
 }

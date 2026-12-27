@@ -2156,6 +2156,125 @@
 "Não desiste agora."
 ]
 ]
+},
+{
+"id": "x21",
+"level": "C1",
+"name": "Saúde mental e psiquiatria",
+"words": [
+[
+"la salud mental",
+"a saúde mental",
+"",
+"La salud mental necesita más recursos.",
+"A saúde mental precisa de mais recursos."
+],
+[
+"el estado de ánimo",
+"o humor",
+"",
+"¿Cómo ha estado su estado de ánimo?",
+"Como tem estado o seu humor?"
+],
+[
+"el trastorno de ansiedad",
+"o transtorno de ansiedade",
+"",
+"Tiene un trastorno de ansiedad generalizada.",
+"Tem um transtorno de ansiedade generalizada."
+],
+[
+"el episodio depresivo",
+"o episódio depressivo",
+"",
+"Es su segundo episodio depresivo.",
+"É o segundo episódio depressivo dele."
+],
+[
+"los síntomas psicóticos",
+"os sintomas psicóticos",
+"",
+"Ingresó con síntomas psicóticos.",
+"Foi internado com sintomas psicóticos."
+],
+[
+"la alucinación",
+"a alucinação",
+"",
+"¿Tiene alucinaciones auditivas?",
+"Tem alucinações auditivas?"
+],
+[
+"el delirio",
+"o delírio",
+"",
+"Presenta un delirio de persecución.",
+"Apresenta um delírio persecutório."
+],
+[
+"la conciencia de enfermedad",
+"a crítica (consciência da doença)",
+"",
+"La conciencia de enfermedad es escasa.",
+"A crítica é escassa."
+],
+[
+"la exploración psicopatológica",
+"o exame psíquico",
+"",
+"La exploración psicopatológica fue normal.",
+"O exame psíquico foi normal."
+],
+[
+"la psicoterapia",
+"a psicoterapia",
+"",
+"Lleva un año en psicoterapia.",
+"Faz psicoterapia há um ano."
+],
+[
+"la adherencia al tratamiento",
+"a adesão ao tratamento",
+"",
+"La adherencia al tratamiento es baja.",
+"A adesão ao tratamento é baixa."
+],
+[
+"la recaída",
+"a recaída",
+"",
+"Hay que prevenir la recaída.",
+"É preciso prevenir a recaída."
+],
+[
+"la remisión",
+"a remissão",
+"",
+"Está en remisión desde marzo.",
+"Está em remissão desde março."
+],
+[
+"los criterios diagnósticos",
+"os critérios diagnósticos",
+"",
+"Cumple los criterios diagnósticos.",
+"Preenche os critérios diagnósticos."
+],
+[
+"el estigma",
+"o estigma",
+"",
+"El estigma frena la búsqueda de ayuda.",
+"O estigma freia a busca por ajuda."
+],
+[
+"el desgaste profesional",
+"o esgotamento profissional",
+"",
+"El desgaste profesional es frecuente en urgencias.",
+"O esgotamento é frequente no pronto-socorro."
+]
+]
 }
 ]
 }
