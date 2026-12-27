@@ -415,6 +415,11 @@ async function runDevice(device){
    }
   }
   for(const [route,label] of [['praticar','13-praticar'],['progresso','13b-progresso'],['ajustes','14-ajustes'],['cursos','15-idiomas'],['plano','16-plano']]){await go(page,route);await audit(page,label,device);}
+  if(device.name==='360-escuro'||device.name==='360-claro'){// Cada grupo de Ajustes aberto.
+   await go(page,'ajustes');for(const id of ['perfil','som','conta','offline','dados']){const sum=page.locator(`details[data-settings="${id}"] > summary`).first();if(!await sum.count())continue;
+    await page.evaluate(i=>{document.querySelectorAll('details[data-settings]').forEach(d=>{if(d.dataset.settings!==i&&d.open)d.open=false;});},id);
+    if(!await page.locator(`details[data-settings="${id}"][open]`).count())await sum.click().catch(()=>{});await page.waitForTimeout(300);await sum.scrollIntoViewIfNeeded().catch(()=>{});
+    await page.evaluate(()=>window.scrollBy(0,-80));await audit(page,`14c-ajustes-${id}`,device);}}
   if(device.name==='360-escuro'||device.name==='notebook-1366'){// Plano salvo em ter, qui e sáb: o calendário mostra só esses dias.
    await page.selectOption('#plan-days','3b').catch(()=>{});if(await click(page,'[data-action="plan-save"]')){await page.waitForTimeout(900);report.planScrolled=report.planScrolled||{};report.planScrolled[device.name]=await page.evaluate(()=>{const c=document.querySelector('.study-plan-calendar');if(!c)return null;const r=c.getBoundingClientRect();return r.top>=0&&r.top<innerHeight*.5;});await audit(page,'16b-plano-calendario',device);
     report.planDays=report.planDays||{};report.planDays[device.name]=await page.evaluate(()=>[...document.querySelectorAll('.study-plan-day > div > strong')].slice(0,6).map(t=>t.textContent.trim()));}}
