@@ -24,6 +24,8 @@ export function orderNatural(id,line){
 // Ditado com a quarta fala: ouvir e escrever. A correção ignora acentos e pontuação (fora o francês).
 export function dictationNatural(id,line){
  if(!line?.source||line.source.includes(' – '))return null;const words=line.source.split(/\s+/).filter(Boolean);if(words.length<2||words.length>12)return null;
+ // Números, siglas e abreviações de mensagem (btw, omw) têm mais de uma escrita certa: ficam fora do ditado.
+ if(/\d|\b[A-Z]{2,}\b/.test(line.source)||/^[a-z]/.test(line.source))return null;
  return{id:`${id}-nat5`,type:'type',prompt:'Ouça a fala do dia a dia e escreva o que você ouviu.',speech:line.source,answer:line.source,tip:`${line.target} · ${line.note}`,natural:true};
 }
 // dictation:true acrescenta esse ditado nas lições que ainda não têm exercício de escrever; 'all' em todas
@@ -47,7 +49,7 @@ export function applyNatural(units,map,{label='Como se fala de verdade',exercise
    speakNatural(id,lines[0])
   );
   if(order&&!lesson.exercises.some(e=>e.type==='order')){const o=orderNatural(id,lines[2]);if(o)lesson.exercises.push(o);}
-  if(dictation==='all'||(dictation&&!lesson.exercises.some(e=>e.type==='type'))){const pick=[lines[3],...(data.more||[])].find(x=>x&&!avoid(x.source));const d=pick&&dictationNatural(id,pick);if(d)lesson.exercises.push(d);}
+  if(dictation==='all'||(dictation&&!lesson.exercises.some(e=>e.type==='type'))){const d=[lines[3],...(data.more||[])].filter(x=>x&&!avoid(x.source)).map(x=>dictationNatural(id,x)).find(Boolean);if(d)lesson.exercises.push(d);}
   applied++;
  }
  return applied;

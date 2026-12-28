@@ -18,7 +18,7 @@ assert.match(main.innerHTML,/data-action="start-drill" data-id="nativo" >/,'o tr
 assert.match(main.innerHTML,/Como se fala de verdade/);
 await act('start-drill',{id:'nativo'});for(let i=0;i<100&&!/1\s*\/\s*6|Questão|question/i.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
 const natural=['waswere','regularpast'].flatMap(id=>english.units.flatMap(u=>u.lessons).find(l=>l.id===id).exercises.filter(q=>q.natural));
-assert.equal(natural.length,7);
+assert.equal(natural.length,8);
 const shown=natural.filter(q=>main.innerHTML.includes(q.prompt.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])))).length;
 assert.ok(shown>=1||/Monte a fala do jeito que um nativo diria/.test(main.innerHTML),'a primeira questão do treino é um exercício de fala natural');
 // As falas 3 e 4 da seção viram escuta e frase para montar só no treino.
