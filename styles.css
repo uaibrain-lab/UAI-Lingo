@@ -1094,3 +1094,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 @media(min-width:481px){.grammar-detail>.btn{justify-self:start}}
 /* UI/UX r94: o botão de ouvir de cada expressão fica dentro de um <dd> (lista de definições válida) */
 .fala-words dd.fala-say-cell{grid-column:2;grid-row:1/span 3;align-self:center}
+/* UI/UX r94: na cena da Fala de verdade, a frase no idioma estudado fica na cor do texto principal; a tradução segue apagada */
+.fala-line p[lang]{color:var(--text)}
