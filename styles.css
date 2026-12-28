@@ -1119,3 +1119,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r115: no fim da lição os botões vêm antes da lista "Para rever" */
 .finish-actions+.finish-missed{margin-top:28px}
+
+/* UI/UX r118: selo de nível nos cartões (projetos finais, leituras) do tamanho do texto, não uma faixa */
+.reading-card>.speaking-level{align-self:flex-start;min-width:44px}
