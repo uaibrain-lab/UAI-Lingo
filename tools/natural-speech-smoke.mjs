@@ -107,12 +107,12 @@ for(const lang of ['en','fr']){const seen=new Map();for(const lv of ['a1','a2','
  assert.equal(o.length,1);assert.equal(q.type,'order');assert.ok([l.natural.lines[2],l.natural.lines[3],...(l.natural.more||[])].some(x=>x.source===q.answer));assert.deepEqual([...q.tokens].sort(),q.answer.split(/\s+/).sort());assert.notEqual(q.tokens.join(' '),q.answer);
  assert.equal(l.exercises.filter(e=>e.type==='order').length,1,`${l.id}: só uma frase para montar`);}
  assert.equal(n,290);}
-// Espanhol: ditado com a 4ª fala nas lições que não tinham exercício de escrever.
+// Espanhol: ditado com a 4ª fala (ou uma extra) em quase toda lição com fala natural (b e v, h, ll e y soam iguais).
 {let n=0;for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const l of JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons)){
  const d=l.exercises.filter(e=>e.id.endsWith('-nat5'));if(!d.length)continue;n++;const q=d[0];
  assert.equal(d.length,1);assert.equal(q.type,'type');assert.ok([l.natural.lines[3],...(l.natural.more||[])].some(x=>x.source===q.speech));assert.doesNotMatch(q.answer,/\d|\b[A-Z]{2,}\b|^[a-z]/);assert.equal(q.answer,q.speech);
- assert.equal(l.exercises.filter(e=>e.type==='type').length,1,`${l.id}: só um exercício de escrever`);}
- assert.equal(n,110);}
+}
+ assert.equal(n,299);}
 // Francês e inglês: ditado em toda lição (a 4ª fala, ou uma fala extra quando a 4ª é resposta da prova).
 for(const [lang,expect] of [['fr',192],['en',191]]){const fr=['a1','a2','b1','b2','c1','c2'].flatMap(lv=>pack(`${lang}-pt-a1-${lv}.json`).units.flatMap(u=>u.lessons));let n=0;
  for(const l of fr){const d=l.exercises.filter(e=>e.id.endsWith('-nat5'));if(!d.length)continue;n++;assert.equal(d.length,1);const q=d[0];assert.equal(q.type,'type');assert.equal(q.answer,q.speech);
