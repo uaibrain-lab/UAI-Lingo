@@ -3,14 +3,14 @@ import assert from 'node:assert/strict';
 import {DETECTIVE,LEVELS,detectiveQuestions} from '../error-detective.js';
 import {english} from '../data.js';
 for(const [course,items] of Object.entries(DETECTIVE)){
- assert.equal(items.length,72,course);assert.equal(new Set(items.map(x=>x.id)).size,72);
- for(const lv of LEVELS)assert.equal(items.filter(x=>x.level===lv).length,12,`${course} ${lv}`);
+ assert.equal(items.length,90,course);assert.equal(new Set(items.map(x=>x.id)).size,90);
+ for(const lv of LEVELS)assert.equal(items.filter(x=>x.level===lv).length,15,`${course} ${lv}`);
  for(const x of items){const all=[x.right,x.wrong,...x.others];assert.ok(LEVELS.includes(x.level));
   assert.equal(new Set(all.map(s=>s.toLowerCase())).size,4,`${x.id}: quatro frases diferentes`);
   assert.ok(x.tip.length>=25&&/[.!?]$/.test(x.tip),`${x.id}: explicação`);assert.ok(!/'/.test(all.join('')),`${x.id}: apóstrofo tipográfico`);}
- assert.equal(new Set(items.map(x=>x.wrong)).size,72,`${course}: frases erradas únicas`);
- assert.equal(detectiveQuestions(course,new Set()).length,0);assert.equal(detectiveQuestions(course,new Set(['A1'])).length,12);assert.equal(detectiveQuestions(course,new Set(['A2','A1'])).length,24);
- assert.equal(detectiveQuestions(course,new Set(['C2'])).length,72);const q=detectiveQuestions(course,new Set(['B2']))[0];assert.equal(q.type,'choice');assert.ok(q.choices.includes(q.answer)&&q.choices.length===4);}
+ assert.equal(new Set(items.map(x=>x.wrong)).size,90,`${course}: frases erradas únicas`);
+ assert.equal(detectiveQuestions(course,new Set()).length,0);assert.equal(detectiveQuestions(course,new Set(["A1"])).length,15);assert.equal(detectiveQuestions(course,new Set(["A2","A1"])).length,30);
+ assert.equal(detectiveQuestions(course,new Set(["C2"])).length,90);const q=detectiveQuestions(course,new Set(['B2']))[0];assert.equal(q.type,'choice');assert.ok(q.choices.includes(q.answer)&&q.choices.length===4);}
 // Interface: depois de uma lição A1 de inglês, o treino aparece com 8 questões e abre a primeira.
 const fields=new Map(),handlers={},storage=new Map(),now=Date.now();
 const first=english.units[0].lessons[0];
@@ -23,13 +23,13 @@ globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.
 await import('../app.js');await new Promise(r=>setTimeout(r,30));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,10));};
 await act('nav',{route:'praticar'});for(let i=0;i<100&&!/data-id="detetive"/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
-assert.match(main.innerHTML,/Detetive de erros<\/strong><small>12 questões/,'o treino mostra as 12 questões do A1');
+assert.match(main.innerHTML,/Detetive de erros<\/strong><small>15 questões/,'o treino mostra as 15 questões do A1');
 await act('start-drill',{id:'detetive'});for(let i=0;i<100&&!/Ache o erro/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
 assert.match(main.innerHTML,/🔎 Ache o erro\. Alguém escreveu/);
 const item=DETECTIVE['en-pt-a1'].find(x=>x.level==='A1'&&main.innerHTML.includes(x.wrong));assert.ok(item,'a questão mostrada vem do banco A1');const q={answer:item.right};
 const wrongChoice=item.wrong;await act('choose',{value:wrongChoice});await act('check-answer');assert.doesNotMatch(main.innerHTML,/Boa! Você acertou/);assert.ok(main.innerHTML.includes(item.tip.replace(/’/g,'’').slice(0,20)),'mostra por que está errado');
 // Termina o treino: a frase errada volta em Meus erros.
-for(let k=0;k<12&&!/finish-wrap/.test(main.innerHTML);k++){await act('next-question');if(/finish-wrap/.test(main.innerHTML))break;const cur=DETECTIVE['en-pt-a1'].find(x=>main.innerHTML.includes(x.wrong));if(cur){await act('choose',{value:cur.right});await act('check-answer');}}
+for(let k=0;k<15&&!/finish-wrap/.test(main.innerHTML);k++){await act('next-question');if(/finish-wrap/.test(main.innerHTML))break;const cur=DETECTIVE['en-pt-a1'].find(x=>main.innerHTML.includes(x.wrong));if(cur){await act('choose',{value:cur.right});await act('check-answer');}}
 await act('finish-return');await act('nav',{route:'praticar'});for(let i=0;i<50&&!/data-id="erros"/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
 assert.match(main.innerHTML,/Meus erros<\/strong><small>1 questão/,'a frase errada do detetive entra em Meus erros');
-console.log('PASS: Detetive de erros com 72 frases por idioma (en, fr, es, A1 a C2), liberado pelo nível estudado, jogável no Praticar, e o que se erra volta em Meus erros.');
+console.log('PASS: Detetive de erros com 90 frases por idioma (en, fr, es, A1 a C2), liberado pelo nível estudado, jogável no Praticar, e o que se erra volta em Meus erros.');
