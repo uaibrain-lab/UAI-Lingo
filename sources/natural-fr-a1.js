@@ -1,6 +1,7 @@
 // Francês A1: como o ponto de cada lição aparece na fala real da França (queda do ne, on no lugar de nous,
 // t’es, y a, ouais, ça marche…), com o registro marcado em cada linha. Só o build e os testes Node usam
 // este módulo. Cada lição ganha "Como se fala de verdade" e três exercícios novos (-nat1..3) no fim.
+import {NATURAL_FR_A1_MORE} from './natural-fr-a1-more.js';
 const L=(fr,pt,note,reg='informal')=>({source:fr,target:pt,note,register:reg});
 const Q=(prompt,answer,wrong,tip)=>({prompt,answer,wrong,tip});
 export const NATURAL_FR_A1={
@@ -275,3 +276,5 @@ export const NATURAL_FR_A1={
   L('Gros bisous, à bientôt !','Beijos, até logo!','Fecho carinhoso entre amigos e família.')],
   quiz:Q('Como escrever “sinto sua falta” para um amigo?','Tu me manques beaucoup.',['Je te manque beaucoup.','Je manque toi beaucoup.','Tu manques à moi beaucoup.'],'Em francês, quem faz falta é o sujeito: tu me manques = sinto sua falta.')}
 };
+// Mais duas falas por lição, só para ler e ouvir (natural-fr-a1-more.js).
+for(const [id,more] of Object.entries(NATURAL_FR_A1_MORE))if(NATURAL_FR_A1[id])NATURAL_FR_A1[id].more=more;

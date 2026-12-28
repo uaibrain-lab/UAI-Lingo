@@ -19,7 +19,7 @@ export function applyNatural(units,map,{label='Como se fala de verdade',exercise
   const lesson=byId.get(id);
   if(!lesson)throw Error(`Fala natural: lição ${id} não existe.`);
   const lines=data.lines.map(x=>({...x}));
-  lesson.natural={label,intro:data.intro,lines};
+  lesson.natural={label,intro:data.intro,lines,...(Array.isArray(data.more)&&data.more.length?{more:data.more.map(x=>({...x}))}:{})};
   if(!exercises||lesson.exercises.some(e=>e.id===`${id}-nat1`))continue;
   const heard=lines[1];
   lesson.exercises.push(
