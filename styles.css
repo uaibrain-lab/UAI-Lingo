@@ -1122,3 +1122,10 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r118: selo de nível nos cartões (projetos finais, leituras) do tamanho do texto, não uma faixa */
 .reading-card>.speaking-level{align-self:flex-start;min-width:44px}
+
+/* UI/UX r122: teclado aberto no celular (tela baixa): campo mais baixo e título menor, para as teclas de letras (japonês, acentos) ficarem acima da barra */
+@media(max-height:520px) and (orientation:portrait){
+ .type-wrap .answer-input{min-height:52px;height:58px;padding:10px 14px}
+ .run-main .run-prompt{font-size:22px;line-height:1.25}
+ .type-wrap{gap:8px}
+}
