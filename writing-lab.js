@@ -50,6 +50,27 @@ export const writingTasks=[
   criteria:['Minha amiga sabe onde estou.','Usei adjetivos simples para descrever o lugar.','Contei uma atividade do dia.','Terminei com uma despedida amigável.'],
   model:'Hi Julia! I’m in Lisbon with my brother. The city is beautiful and very sunny. Today we ate fish by the river and took an old yellow tram. The people are really nice. I’m back on Sunday. See you soon! Love, Lucas'
  },
+ {id:'a1-family',level:'A1',title:'Fale da sua família',genre:'Texto curto',min:30,max:70,
+  situation:'Um professor pediu um texto curto sobre a sua família para a primeira aula.',
+  task:'Escreva quem são as pessoas da sua família, a idade ou o trabalho de duas delas e uma coisa que vocês fazem juntos.',
+  plan:['Diga quantas pessoas há na família.','Apresente duas pessoas com idade ou trabalho.','Conte uma coisa que fazem juntos.','Termine com uma frase sobre como você se sente.'],
+  criteria:['Usei has e have corretamente.','Dei idade com is… years old.','Usei my, his e her.','Terminei com uma frase pessoal.'],
+  model:'There are four people in my family. My mother is a teacher, and my father works in a bank. My sister is fifteen years old. On Sundays, we have lunch together at my grandma’s house. I love my family.'
+ },
+ {id:'a1-food',level:'A1',title:'Do que você gosta de comer',genre:'Post num fórum',min:30,max:70,
+  situation:'Num fórum de estudantes, alguém perguntou o que as pessoas comem no dia a dia.',
+  task:'Escreva o que você come no café da manhã e no almoço, sua comida favorita e uma coisa de que não gosta.',
+  plan:['Conte o café da manhã.','Conte o almoço.','Diga sua comida favorita.','Diga uma coisa de que não gosta.'],
+  criteria:['Usei o presente simples para a rotina.','Usei like, love e don’t like.','Usei for breakfast e for lunch.','Escrevi frases completas.'],
+  model:'For breakfast, I usually have coffee with milk and bread with cheese. For lunch, I eat rice, beans and chicken. My favourite food is pizza, and I love chocolate ice cream. I don’t like fish.'
+ },
+ {id:'a1-weekend-plan',level:'A1',title:'Combine o fim de semana',genre:'Mensagem de celular',min:25,max:60,
+  situation:'Um amigo quer sair com você no fim de semana.',
+  task:'Responda dizendo que dia você pode, o que quer fazer e a que horas.',
+  plan:['Responda ao amigo.','Diga o dia em que pode.','Sugira uma atividade.','Diga o horário e se despeça.'],
+  criteria:['Usei can ou can’t.','Indiquei o dia e a hora.','Sugeri uma atividade com Let’s.','Terminei com uma despedida.'],
+  model:'Hi! I can’t go on Saturday, but I’m free on Sunday. Let’s go to the park and have a picnic. Is two o’clock okay? See you!'
+ },
  {id:'a2-change',level:'A2',title:'Mude um compromisso',genre:'E-mail informal',min:70,max:125,
   situation:'Você combinou encontrar um amigo no sábado, mas surgiu um compromisso.',
   task:'Explique por que não poderá ir, proponha outro dia e descreva o que vocês podem fazer juntos.',
