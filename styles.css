@@ -1044,3 +1044,12 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 #lesson-search-input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
 /* UI/UX r75: na questão de fala, "Pular esta fala" fica à direita do Voltar, como o Verificar nas outras */
 .run-footer [data-action="skip-speak"]{order:2;min-height:48px}
+/* UI/UX r78: celular deitado. Os botões da teoria ficam numa linha só (antes ocupavam um terço da tela
+   e escondiam o texto), e a medalha do fim da lição encolhe para o resultado aparecer. */
+@media(max-height:500px) and (orientation:landscape){
+ .theory-dock{flex-wrap:nowrap;padding-top:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+ .theory-dock>.btn,.theory-actions.theory-dock>.btn{flex:1 1 0;min-height:44px;padding-block:8px}
+ .theory-actions.theory-dock>.btn.primary,.theory-dock .btn.primary{flex-basis:0;order:1}
+ .finish-wrap{min-height:0;padding-top:16px}
+ .finish-medal{font-size:56px}.finish-medal span{font-size:28px;right:-18px}
+}
