@@ -1070,3 +1070,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
    e "Toque nos pares" (a dica já está embaixo das cartas) */
 @media(max-width:1024px){.run-footer .footer-count,.run-footer>span.muted{display:none}}
 @media(max-height:500px) and (orientation:landscape){.theory-steps{margin:8px 0}}
+/* UI/UX r84: a linha de níveis em Aprender rola de lado; a borda direita esmaece para mostrar que há mais */
+@media(max-width:850px){.level-tabs{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);padding-right:24px}}
