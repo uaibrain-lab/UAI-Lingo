@@ -1,6 +1,7 @@
 // Espanhol A1 (variante da Espanha, a mesma do curso): como o ponto de cada lição aparece na fala real,
 // com o registro marcado. Cobre as 9 lições autorais iniciais e as 23 lições de gramática do A1.
 // As lições de vocabulário e de expressões já são listas de uso e ficam como estão.
+import {NATURAL_ES_A1_MORE} from './natural-es-a1-more.js';
 const L=(es,pt,note,reg='informal')=>({source:es,target:pt,note,register:reg});
 const Q=(prompt,answer,wrong,tip)=>({prompt,answer,wrong,tip});
 const G='fl-es-es-grammar-';
@@ -198,3 +199,5 @@ export const NATURAL_ES_A1={
   L('¿Qué haces el finde?','O que você vai fazer no fim de semana?','Finde = fin de semana.','gíria')],
   quiz:Q('Como dizer “depois de amanhã”?','pasado mañana',['después mañana','mañana después','mañana pasada'],'Pasado mañana = depois de amanhã.')}
 };
+// As lições autorais do início recebem aqui as duas falas extras, como no pacote do curso.
+for(const id of Object.keys(NATURAL_ES_A1))if(id.startsWith('es-')&&NATURAL_ES_A1_MORE[id])NATURAL_ES_A1[id].more=NATURAL_ES_A1_MORE[id];
