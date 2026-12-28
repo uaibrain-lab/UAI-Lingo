@@ -1085,6 +1085,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 [data-theme=light] .run-wrap:has(.run-footer.incorrect) .answer-input{border-color:#e08a96}
 [data-theme=light] .run-wrap:has(.run-footer.correct) .answer-input{border-color:#5fbf95}
 /* UI/UX r88: a licença de cada fonte fica recolhida em "Licença e origem", com o mesmo jeito de "Tarefas sugeridas" */
-.video-license summary{cursor:pointer;color:var(--muted);font-size:13px;min-height:44px;display:flex;align-items:center}
+.video-license summary{cursor:pointer;color:var(--muted);font-size:13px;line-height:18px;padding:13px 0;display:list-item}
 .video-license p{margin:0 0 8px}
 @media(min-width:761px){.run-footer.correct,.run-footer.incorrect{flex-wrap:nowrap}.run-footer.correct .feedback-message,.run-footer.incorrect .feedback-message{flex:1 1 0;min-width:0}.run-footer.correct .footer-button,.run-footer.incorrect .footer-button{flex:0 0 auto}}
