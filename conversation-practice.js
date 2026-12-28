@@ -188,6 +188,21 @@ export const conversations=[
   t('Gerente','That might be tricky. The client is expecting the report on Friday.','Proponha uma alternativa concreta.','Use What if…? ou How about…?','What if I send a short summary on Friday and the full report on Tuesday?',['what if','summary']),
   t('Gerente','That could work. Who would you need help from?','Peça apoio de forma específica.','Use I’d need… to help with…','I’d need Sam to help with recruiting participants, just for two days.',['i’d need','help with'])
  ]),
+ s('salary-b2','B2','Negociando o salário','Ligação com a recrutadora depois da oferta','Agradecer a oferta, contrapropor com argumentos e negociar outros benefícios.','Candidato',[
+  t('Recrutadora','Hi! I’m calling to let you know we’d like to offer you the position.','Agradeça e mostre interesse antes de negociar.','Use That’s great news… I’m really excited about…','That’s great news, thank you! I’m really excited about joining the team.',['great news','excited']),
+  t('Recrutadora','The starting salary would be forty-five thousand a year. How does that sound?','Contraproponha com um argumento concreto.','Use I was hoping for… given my…','I was hoping for something closer to fifty, given my experience with data analysis.',['hoping for','given']),
+  t('Recrutadora','I’m afraid that’s above our budget for this role.','Proponha outra forma de chegar a um acordo.','Use Would you be open to…?','I understand. Would you be open to an extra week of holiday or a review after six months?',['would you be open','review'])
+ ]),
+ s('mechanic-b2','B2','Um orçamento alto demais','Oficina mecânica','Questionar um orçamento, pedir explicações e negociar o que é urgente.','Cliente',[
+  t('Mecânico','So, we’ve had a look at your car. The repair will come to about eight hundred pounds.','Mostre surpresa e peça que expliquem o valor.','Use That’s a lot more than… Could you break it down?','That’s a lot more than I expected. Could you break it down for me?',['more than','break it down']),
+  t('Mecânico','Sure. The brakes need replacing, and the air conditioning isn’t working properly either.','Pergunte o que é urgente e o que pode esperar.','Use Which of these is urgent…?','Which of these is urgent? The air conditioning can probably wait until summer.',['urgent','wait']),
+  t('Mecânico','The brakes are a safety issue, so I wouldn’t put those off.','Concorde e peça confirmação por escrito.','Use Fair enough… Could you send me…?','Fair enough, let’s do the brakes now. Could you send me the quote in writing?',['fair enough','in writing'])
+ ]),
+ s('group-project-b2','B2','Conflito no trabalho em grupo','Chamada de vídeo com colegas de faculdade','Apontar um problema sem acusar, ouvir o outro lado e redistribuir tarefas.','Estudante',[
+  t('Colega','So, where are we with the presentation? The deadline’s on Monday.','Aponte com tato que uma parte ainda não foi feita.','Use I’ve noticed that… hasn’t been…','I’ve noticed that the research section hasn’t been started yet, and I’m a bit worried.',['noticed','worried']),
+  t('Colega','Yeah, that’s my part. Sorry, I’ve had a really rough week.','Mostre empatia e proponha ajuda concreta.','Use I totally get it. Why don’t we…?','I totally get it. Why don’t we split your section so it’s less work for you?',['get it','split']),
+  t('Colega','That would really help. How do you want to divide it?','Proponha uma divisão clara com prazos.','Use How about if I… and you… by…?','How about if I find the sources and you write the summary by Saturday night?',['how about','by saturday'])
+ ]),
  s('negotiation-c1','C1','Negociação diplomática','Comitê acadêmico','Negociar concessões preservando nuances e objetivos.','Representante',[
   t('Coordenadora','We need to reduce the project budget by twenty percent. Can your team still deliver?','Reconheça a restrição e delimite condições.','We may be able to…, provided that…','We could potentially deliver the core outcomes, provided that the reporting scope is narrowed.',['provided','scope']),
   t('Coordenadora','That sounds like you want to drop the evaluation stage.','Corrija a interpretação sem confrontar a pessoa.','To clarify…, I was not suggesting…','To clarify, I was not suggesting we abandon evaluation, only that we prioritize its most informative measures.',['clarify','evaluation']),

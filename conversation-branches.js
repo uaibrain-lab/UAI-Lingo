@@ -200,6 +200,18 @@ export const alternatePaths={
   f('Unfortunately, everyone is fully booked this week.','Proponha reduzir o escopo.','Use In that case, could we…?','In that case, could we test with five users instead of ten?',['in that case','instead']),
   f('Five users… would that still give us useful results?','Defenda a proposta com um argumento.','Use It should, since… ou In my experience…','It should, since most major problems show up in the first few tests.',['it should','since'])
  ]),
+ 'salary-b2':v('Oferta final','A recrutadora diz que não pode subir nada.',[
+  f('This is really our final offer, but the role does come with a hybrid schedule.','Peça um tempo para pensar e pergunte detalhes do trabalho híbrido.','Use Could I have a day to think…? How many days…?','Could I have a day to think it over? And how many days a week would be remote?',['think it over','remote']),
+  f('Of course. It’s two days from home, and we’re flexible about which ones.','Agradeça e diga quando vai responder.','Use Thanks… I’ll get back to you by…','Thanks, that’s helpful. I’ll get back to you by tomorrow afternoon.',['get back to you','tomorrow'])
+ ]),
+ 'mechanic-b2':v('Mecânico insistente','O mecânico diz que tudo precisa ser feito hoje.',[
+  f('Honestly, I’d do everything today. If you wait, it could end up costing more.','Peça uma segunda opinião de forma educada.','Use I appreciate that, but I’d like to…','I appreciate that, but I’d like to get a second opinion before deciding.',['appreciate','second opinion']),
+  f('That’s up to you. Just don’t drive too far with those brakes.','Mostre que entendeu o risco e combine o conserto dos freios.','Use Point taken. Can you at least…?','Point taken. Can you at least fix the brakes today, and I’ll think about the rest?',['point taken','at least'])
+ ]),
+ 'group-project-b2':v('Colega que some','O colega diz que talvez não consiga entregar nada.',[
+  f('To be honest, I’m not sure I can do anything this weekend.','Seja firme, mas compreensivo, e proponha um mínimo.','Use I understand, but we need… Could you at least…?','I understand, but we need everyone’s input. Could you at least do the final slide?',['understand','at least']),
+  f('Okay, I can manage the final slide by Sunday.','Agradeça e confirme quem avisa o professor, se preciso.','Use Thanks… If anything changes, let me know…','Thanks, that helps. If anything changes, let me know so I can tell the professor.',['thanks','let me know'])
+ ]),
  'conference-call-c1':v('Cliente irritado','O cliente acha que os termos mudaram depois da assinatura.',[
   f('Frankly, this feels like you changed the terms after we signed.','Acalme a situação sem admitir algo falso.','Use I understand your frustration, but…','I understand your frustration, but the terms haven’t changed; the wording just wasn’t clear enough.',['understand','wording']),
   f('So what are you going to do about it?','Proponha um próximo passo concreto.','Use What I’d suggest is… ou By the end of…','What I’d suggest is a short call with our legal team by the end of the week.',['i’d suggest','by the end'])
