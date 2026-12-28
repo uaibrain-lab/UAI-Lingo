@@ -1042,3 +1042,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .writing-model{white-space:pre-line}
 /* r62: busca de lição com um só jeito de limpar (o botão Limpar), sem o "×" do navegador ao lado. */
 #lesson-search-input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+/* UI/UX r75: na questão de fala, "Pular esta fala" fica à direita do Voltar, como o Verificar nas outras */
+.run-footer [data-action="skip-speak"]{order:2;min-height:48px}
