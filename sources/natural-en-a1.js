@@ -1,5 +1,6 @@
 // Inglês A1: como o ponto de cada lição aparece na fala real (inglês americano), com registro marcado.
 // Mesmo formato de natural-en-a2.js; aplicado por natural-speech.js no build.
+import {NATURAL_EN_A1_MORE} from './natural-en-a1-more.js';
 const L=(en,pt,note,reg='informal')=>({source:en,target:pt,note,register:reg});
 const Q=(prompt,answer,wrong,tip)=>({prompt,answer,wrong,tip});
 export const NATURAL_EN_A1={
@@ -268,3 +269,5 @@ export const NATURAL_EN_A1={
   L('Have a good one!','Tenha um bom dia!','Despedida comum nos EUA.')],
   quiz:Q('O atendente explicou o caminho e você entendeu. O que diz?','Got it, thanks so much!',['I got, thanks so much!','Understood it, thanks very!','I have it, thanks much!'],'Got it = entendi. Muito usado na fala.')}
 };
+// Mais duas falas por lição, só para ler e ouvir (natural-en-a1-more.js).
+for(const [id,more] of Object.entries(NATURAL_EN_A1_MORE))if(NATURAL_EN_A1[id])NATURAL_EN_A1[id].more=more;
