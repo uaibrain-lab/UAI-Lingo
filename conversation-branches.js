@@ -156,6 +156,18 @@ export const alternatePaths={
   f('Great! The beginner class is on Tuesdays at seven in the morning.','Diga que o horário é ruim e pergunte outra opção.','Use That’s a bit early for me. Is there…?','That’s a bit early for me. Is there an evening class?',['a bit early','evening']),
   f('There’s one on Thursdays at six p.m., but it’s usually full.','Peça para entrar na lista de espera.','Use Could you put me on…?','Could you put me on the waiting list, please?',['could you','waiting list'])
  ]),
+ 'return-a2':v('Sem o tamanho certo','A loja não tem o tamanho que você queria.',[
+  f('Sorry, we are out of medium. Would you like a refund instead?','Pergunte por outra cor ou aceite o reembolso.','Use Do you have it in…? e A refund is fine.','Do you have it in another color? If not, a refund is fine.',['color','refund']),
+  f('We have it in blue. Would you like to try it on?','Aceite e pergunte onde fica o provador.','Use Yes, please e Where is…?','Yes, please. Where is the fitting room?',['yes','fitting room'])
+ ]),
+ 'neighbor-a2':v('Vizinho na defensiva','O vizinho acha que não fez nada de errado.',[
+  f('Really? I do not think it was that loud.','Explique o horário e proponha um acordo.','Use It was after… e Can we agree on…?','It was after midnight. Can we agree on no music after eleven?',['midnight','agree','eleven']),
+  f('Okay, that sounds fair. Eleven it is.','Agradeça e encerre de forma simpática.','Use Thanks for understanding.','Thanks for understanding. Have a nice evening!',['thanks','understanding'])
+ ]),
+ 'delivery-a2':v('Reembolso em vez de reenvio','Você prefere o dinheiro de volta.',[
+  f('We can send it again, or we can give you a refund. Which do you prefer?','Escolha o reembolso e pergunte quanto tempo demora.','Use I would prefer… e How long does it take?','I would prefer a refund. How long does it take?',['prefer','refund','how long']),
+  f('It usually takes three to five days.','Agradeça e peça uma confirmação por e-mail.','Use Could you send me… by email?','Thank you. Could you send me a confirmation by email?',['confirmation','email'])
+ ]),
  'refund-b1':v('Gerente envolvida','O atendente chama a gerente para decidir.',[
   f('Let me get my manager. She’s the one who decides on refunds.','Agradeça e espere com educação.','Use Sure, no problem ou Thanks, I’ll wait.','Sure, thanks. I’ll wait here.',['thanks','wait']),
   f('Hi, I’m the manager. I can offer a replacement today or a refund in five days.','Escolha uma opção e justifique.','Use I’ll take… because…','I’ll take the refund, because I don’t want the same model again.',['i’ll take','because'])

@@ -73,6 +73,21 @@ export const conversations=[
   t('Recepcionista','It’s thirty-five dollars a month, and the first week is free. Have you ever done any classes?','Conte sua experiência com exercícios.','Use I’ve never… ou I used to…','I used to go running, but I’ve never done a class.',['used to','never']),
   t('Recepcionista','No worries, the beginner class is on Tuesdays at seven. Would you like to try it?','Aceite e confirme o dia.','Use Sure, that sounds good ou I’ll come on…','Sure, that sounds good. I’ll come next Tuesday.',['sounds good','tuesday'])
  ]),
+ s('return-a2','A2','Trocar uma compra','Balcão de trocas de uma loja de roupas','Explicar um problema com um produto e pedir troca.','Cliente',[
+  t('Atendente','Hi! What can I do for you?','Diga que quer devolver uma camiseta e explique o motivo.','Use I would like to return… e It is too…','I would like to return this T-shirt. It is too small.',['return','small']),
+  t('Atendente','Do you have the receipt?','Diga que tem o recibo e pergunte se pode trocar por outro tamanho.','Use Yes, here it is e Can I exchange…?','Yes, here it is. Can I exchange it for a medium?',['receipt','exchange','medium']),
+  t('Atendente','Sure, let me check. Yes, we have it in medium.','Agradeça e confirme a troca.','Use Great, thanks e I will take…','Great, thanks! I will take the medium, then.',['thanks','medium'])
+ ]),
+ s('neighbor-a2','A2','Uma conversa com o vizinho','Corredor do prédio','Reclamar de um barulho com educação e combinar algo.','Morador',[
+  t('Vizinho','Oh, hi. Is everything okay?','Explique com educação que a música estava alta ontem à noite.','Use I am sorry to bother you, but…','I am sorry to bother you, but the music was very loud last night.',['sorry','music','loud']),
+  t('Vizinho','Oh no, I did not know. It was my birthday party.','Seja gentil e peça que ele avise da próxima vez.','Use No problem e Could you tell me next time?','No problem, happy birthday! Could you tell me next time?',['problem','next time']),
+  t('Vizinho','Of course. Sorry again!','Encerre a conversa de forma simpática.','Use Do not worry e Have a good day.','Do not worry about it. Have a good day!',['worry','good day'])
+ ]),
+ s('delivery-a2','A2','A encomenda não chegou','Ligação para o atendimento de uma loja on-line','Explicar que um pedido não chegou e resolver o problema.','Cliente',[
+  t('Atendente','Thanks for calling. How can I help?','Diga que sua encomenda não chegou e dê o número do pedido.','Use My order has not arrived e The order number is…','My order has not arrived yet. The order number is four five two one.',['order','arrived','number']),
+  t('Atendente','I see. It says it was delivered yesterday at noon.','Diga que não recebeu e pergunte o que você pode fazer.','Use I did not get it e What can I do?','I did not get it. What can I do about it?',['did not','what can']),
+  t('Atendente','I can send a new one tomorrow. Is that okay?','Aceite e confirme o endereço de entrega.','Use That is fine e My address is…','That is fine. My address is twelve Oak Street, apartment three.',['fine','address'])
+ ]),
  s('work-b1','B1','Resolvendo um problema','Trabalho em equipe','Descrever acontecimentos, sugerir medidas e negociar responsabilidades.','Integrante do time',[
   t('Colega','The presentation is tomorrow, but the slides are not ready. What happened?','Explique o problema e o que já foi feito.','Use past simple ou present perfect para situar os fatos.','We finished the research yesterday, but we have not checked the slides yet.',['yesterday','slides']),
   t('Colega','What should we do first?','Proponha duas etapas e uma prioridade.','First… Then… ou We should…','First, we should review the data. Then we can shorten the introduction.',['first','then','should']),
