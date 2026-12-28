@@ -36,7 +36,7 @@ const check=(file,map,expectLessons)=>{
   const n=l.natural;assert.ok(n&&n.intro.length>40&&n.lines.length===4,`${l.id}: nota e quatro falas`);
   for(const x of n.lines){assert.ok(x.source&&x.target&&x.note,`${l.id}: fala completa`);assert.ok(REGISTERS.includes(x.register),`${l.id}: registro válido`);}
   assert.ok(new Set(n.lines.map(x=>x.target)).size===4,`${l.id}: traduções distintas para a escuta`);
-  const nat=l.exercises.filter(e=>e.natural);assert.deepEqual(nat.map(e=>e.id),[1,2,3,...(nat.length===4?[4]:[])].map(i=>`${l.id}-nat${i}`));
+  const nat=l.exercises.filter(e=>e.natural);assert.deepEqual(nat.map(e=>e.id),[1,2,3,4,5].filter(i=>i<4||nat.some(e=>e.id===`${l.id}-nat${i}`)).map(i=>`${l.id}-nat${i}`));
   const [choice,listen,speak]=nat;
   assert.equal(choice.type,'choice');assert.equal(new Set(choice.choices).size,4);assert.ok(choice.choices.includes(choice.answer));
   assert.equal(listen.type,'listen');assert.ok(listen.choices.includes(listen.answer));assert.equal(listen.speech,n.lines[1].source);
@@ -113,4 +113,9 @@ for(const lang of ['en','fr']){const seen=new Map();for(const lv of ['a1','a2','
  assert.equal(d.length,1);assert.equal(q.type,'type');assert.equal(q.speech,l.natural.lines[3].source);assert.equal(q.answer,q.speech);
  assert.equal(l.exercises.filter(e=>e.type==='type').length,1,`${l.id}: só um exercício de escrever`);}
  assert.equal(n,112);}
+// Francês: ditado em toda lição (a 4ª fala, ou uma fala extra quando a 4ª é resposta da prova).
+{const fr=['a1','a2','b1','b2','c1','c2'].flatMap(lv=>pack(`fr-pt-a1-${lv}.json`).units.flatMap(u=>u.lessons));let n=0;
+ for(const l of fr){const d=l.exercises.filter(e=>e.id.endsWith('-nat5'));if(!d.length)continue;n++;assert.equal(d.length,1);const q=d[0];assert.equal(q.type,'type');assert.equal(q.answer,q.speech);
+  assert.ok([l.natural.lines[3],...(l.natural.more||[])].some(x=>x.source===q.speech),`${l.id}: ditado vem das falas`);}
+ assert.equal(n,190);}
 console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 310 de espanhol (A1 a C2), com 2055 exercícios novos e títulos preservados.');

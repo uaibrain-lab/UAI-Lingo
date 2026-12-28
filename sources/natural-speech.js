@@ -26,9 +26,11 @@ export function dictationNatural(id,line){
  if(!line?.source||line.source.includes(' – '))return null;const words=line.source.split(/\s+/).filter(Boolean);if(words.length<2||words.length>12)return null;
  return{id:`${id}-nat5`,type:'type',prompt:'Ouça a fala do dia a dia e escreva o que você ouviu.',speech:line.source,answer:line.source,tip:`${line.target} · ${line.note}`,natural:true};
 }
-// dictation:true acrescenta esse ditado nas lições que ainda não têm exercício de escrever.
+// dictation:true acrescenta esse ditado nas lições que ainda não têm exercício de escrever; 'all' em todas
+// (no francês, onde o som e a escrita se separam muito, o ditado vale em toda lição). avoid(frase) pula uma fala
+// que já é resposta da prova da lição: o ditado usa então uma das falas extras.
 // order:true acrescenta essa frase para montar nas lições que ainda não têm exercício de montar frase.
-export function applyNatural(units,map,{label='Como se fala de verdade',exercises=true,listen='meaning',order=false,dictation=false}={}){
+export function applyNatural(units,map,{label='Como se fala de verdade',exercises=true,listen='meaning',order=false,dictation=false,avoid=()=>false}={}){
  const byId=new Map(units.flatMap(u=>u.lessons.map(l=>[l.id,l])));
  let applied=0;
  for(const [id,data] of Object.entries(map)){
@@ -45,7 +47,7 @@ export function applyNatural(units,map,{label='Como se fala de verdade',exercise
    speakNatural(id,lines[0])
   );
   if(order&&!lesson.exercises.some(e=>e.type==='order')){const o=orderNatural(id,lines[2]);if(o)lesson.exercises.push(o);}
-  if(dictation&&!lesson.exercises.some(e=>e.type==='type')){const d=dictationNatural(id,lines[3]);if(d)lesson.exercises.push(d);}
+  if(dictation==='all'||(dictation&&!lesson.exercises.some(e=>e.type==='type'))){const pick=[lines[3],...(data.more||[])].find(x=>x&&!avoid(x.source));const d=pick&&dictationNatural(id,pick);if(d)lesson.exercises.push(d);}
   applied++;
  }
  return applied;
