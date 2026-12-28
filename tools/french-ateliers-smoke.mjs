@@ -4,8 +4,8 @@ import {frenchDialogues,frenchWritings,frenchLevels,frenchDialogue,frenchWriting
 import {blank,sanitizeState} from '../store.js';
 assert.equal(validateFrenchAteliers(),true);
 assert.deepEqual(frenchLevels,['A1','A2','B1','B2','C1','C2']);
-assert.equal(frenchDialogues.length,48);assert.equal(frenchWritings.length,45);
-assert.equal(new Set([...frenchDialogues,...frenchWritings].map(x=>x.id)).size,93);
+assert.equal(frenchDialogues.length,48);assert.equal(frenchWritings.length,48);
+assert.equal(new Set([...frenchDialogues,...frenchWritings].map(x=>x.id)).size,96);
 for(const w of frenchWritings)if(w.full)assert.ok(w.full.length>w.model.length&&w.full.split(/\s+/).length>=30,`${w.id}: texto completo curto`);
 assert.ok(frenchWritings.filter(w=>w.full).length>=36);
 assert.deepEqual(frenchChecks('[true,false,true]'),[true,false,true]);
@@ -71,4 +71,4 @@ await click('nav',{route:'escrever'});assert.match(app.innerHTML,/Escreva\. Rele
 await click('nav',{route:'cursos'});await click('select-course',{id:'fr-pt-a1'});await click('nav',{route:'conversar'});
 assert.match(app.innerHTML,/1 de 3 respostas|1\/3 turnos salvos|2\/3 turnos salvos/);
 await click('fr-open',{id:'premier-contact'});assert.match(app.innerHTML,/Bonjour, je m’appelle Luís/);
-console.log('PASS: 48 diálogos com rumo alternativo e 45 escritas A1–C2, renderização, backup, autorrevisão, reescrita e isolamento inglês/francês.');
+console.log('PASS: 48 diálogos com rumo alternativo e 48 escritas A1–C2, renderização, backup, autorrevisão, reescrita e isolamento inglês/francês.');
