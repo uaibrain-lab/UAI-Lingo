@@ -1021,7 +1021,8 @@ function naturalExtras(l){const lines=l.natural?.lines||[];if(lines.length<4)ret
   if(!x.source.includes(' – ')&&words.length>=3&&words.length<=10){const tokens=[...words].sort((a,b)=>a.localeCompare(b));if(tokens.join(' ')===words.join(' '))tokens.reverse();out.push({id:`${l.id}-natmo${j}`,type:'order',prompt:`Monte a fala do jeito que um nativo diria: “${x.target}”`,tokens,answer:x.source,tip:x.note,natural:true});}});
  return out;}
 function drillPool(id){const prefix=`${course().id}:`,all=lessons().filter(l=>completed().has(l.id)).flatMap(l=>l.exercises||[]),wrong=q=>state.reviews?.[prefix+q.id]?.lastCorrect===false;
- if(id==='erros')return lessons().flatMap(l=>l.exercises||[]).filter(wrong);
+ // Meus erros inclui as frases do Detetive de erros que a pessoa errou.
+ if(id==='erros')return [...lessons().flatMap(l=>l.exercises||[]),...detectiveQuestions(course().id,new Set(['C2']))].filter(wrong);
  // Fala natural: os três exercícios de cada lição já estudada que mostram como os nativos falam.
  // Detetive de erros: erros comuns de quem fala português, até o nível das lições já estudadas.
  if(id==='detetive')return detectiveQuestions(course().id,new Set(course().units.filter(u=>u.lessons.some(l=>completed().has(l.id))).map(u=>u.level||'A1')));

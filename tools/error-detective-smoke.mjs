@@ -27,5 +27,9 @@ assert.match(main.innerHTML,/Detetive de erros<\/strong><small>8 questões/,'o t
 await act('start-drill',{id:'detetive'});for(let i=0;i<100&&!/Ache o erro/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
 assert.match(main.innerHTML,/🔎 Ache o erro\. Alguém escreveu/);
 const item=DETECTIVE['en-pt-a1'].find(x=>x.level==='A1'&&main.innerHTML.includes(x.wrong));assert.ok(item,'a questão mostrada vem do banco A1');const q={answer:item.right};
-await act('choose',{value:q.answer});await act('check-answer');assert.match(main.innerHTML,/Boa! Você acertou/);
-console.log('PASS: Detetive de erros com 48 frases por idioma (en, fr, es, A1 a C2), liberado pelo nível estudado e jogável no Praticar.');
+const wrongChoice=item.wrong;await act('choose',{value:wrongChoice});await act('check-answer');assert.doesNotMatch(main.innerHTML,/Boa! Você acertou/);assert.ok(main.innerHTML.includes(item.tip.replace(/’/g,'’').slice(0,20)),'mostra por que está errado');
+// Termina o treino: a frase errada volta em Meus erros.
+for(let k=0;k<12&&!/finish-wrap/.test(main.innerHTML);k++){await act('next-question');if(/finish-wrap/.test(main.innerHTML))break;const cur=DETECTIVE['en-pt-a1'].find(x=>main.innerHTML.includes(x.wrong));if(cur){await act('choose',{value:cur.right});await act('check-answer');}}
+await act('finish-return');await act('nav',{route:'praticar'});for(let i=0;i<50&&!/data-id="erros"/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
+assert.match(main.innerHTML,/Meus erros<\/strong><small>1 questão/,'a frase errada do detetive entra em Meus erros');
+console.log('PASS: Detetive de erros com 48 frases por idioma (en, fr, es, A1 a C2), liberado pelo nível estudado, jogável no Praticar, e o que se erra volta em Meus erros.');
