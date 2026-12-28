@@ -332,6 +332,13 @@ async function runTour(device,courseId,tag){
    await go(page,route);await page.waitForTimeout(500);if(!await click(page,`[data-action="${open}"]`))continue;await page.waitForTimeout(700);
    await audit(page,`63-${tag}-${route}-oficina`,device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight*0.5));await audit(page,`63b-${tag}-${route}-oficina-meio`,device);
    if(back)await click(page,`[data-action="${back}"]`);}}
+  // Por dentro de uma cena da Fala de verdade e de um tema de vocabulário (inglês e francês, celular e tablet).
+  if(tag==='en'||tag==='fr'||tag==='fr-tablet'){
+   await go(page,'fala');await page.waitForTimeout(500);
+   if(await click(page,'[data-action="fala-open"]')){await page.waitForTimeout(700);await audit(page,`64-${tag}-fala-cena`,device);
+    await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight*0.5));await audit(page,`64b-${tag}-fala-cena-meio`,device);await click(page,'[data-action="fala-list"]');}
+   await go(page,'palavras');await page.waitForTimeout(900);
+   if(await click(page,'[data-action="vocab-open"]')){await page.waitForTimeout(700);await audit(page,`65-${tag}-vocab-tema`,device);}}
   // Por dentro de uma oficina (francês): Gramática, Cultura, Conversar e Escrever.
   if(tag.startsWith('fr')){for(const [route,open,back] of [['gramatica','grammar-open','grammar-back'],['cultura','culture-open','culture-back'],['conversar','fr-open',null],['escrever','fr-writing-open',null]]){
    await go(page,route);await page.waitForTimeout(500);if(!await click(page,`[data-action="${open}"]`))continue;await page.waitForTimeout(600);
