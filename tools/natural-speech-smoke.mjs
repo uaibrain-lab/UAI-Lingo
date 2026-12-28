@@ -104,9 +104,9 @@ for(const lang of ['en','fr']){const seen=new Map();for(const lv of ['a1','a2','
 // Espanhol: frase para montar com a 3ª fala nas lições que não tinham exercício de montar frase.
 {let n=0;for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const l of JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons)){
  const o=l.exercises.filter(e=>e.id.endsWith('-nat4'));if(!o.length)continue;n++;const q=o[0];
- assert.equal(o.length,1);assert.equal(q.type,'order');assert.equal(q.answer,l.natural.lines[2].source);assert.deepEqual([...q.tokens].sort(),q.answer.split(/\s+/).sort());assert.notEqual(q.tokens.join(' '),q.answer);
+ assert.equal(o.length,1);assert.equal(q.type,'order');assert.ok([l.natural.lines[2],l.natural.lines[3],...(l.natural.more||[])].some(x=>x.source===q.answer));assert.deepEqual([...q.tokens].sort(),q.answer.split(/\s+/).sort());assert.notEqual(q.tokens.join(' '),q.answer);
  assert.equal(l.exercises.filter(e=>e.type==='order').length,1,`${l.id}: só uma frase para montar`);}
- assert.equal(n,276);}
+ assert.equal(n,290);}
 // Espanhol: ditado com a 4ª fala nas lições que não tinham exercício de escrever.
 {let n=0;for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const l of JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons)){
  const d=l.exercises.filter(e=>e.id.endsWith('-nat5'));if(!d.length)continue;n++;const q=d[0];

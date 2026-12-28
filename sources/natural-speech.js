@@ -12,7 +12,8 @@ export function speakNatural(id,line){
  if(src.length===2&&tgt.length===2)return{id:`${id}-nat3`,type:'speak',prompt:`Alguém te pergunta “${src[0]}”. Responda do jeito que um nativo diria: “${tgt[1]}”`,speech:src[0],answer:src[1],tip:line.note,natural:true};
  return{id:`${id}-nat3`,type:'speak',prompt:`Fale do jeito que um nativo diria: “${line.target}”`,answer:line.source,tip:line.note,natural:true};
 }
-// Frase para montar com a terceira fala (3 a 10 palavras, sem duas vozes); null se não couber.
+// Frase para montar com a terceira fala (3 a 10 palavras, sem duas vozes); null se não couber, e aí
+// applyNatural tenta a quarta fala e as falas extras.
 export function orderNatural(id,line){
  if(!line?.source||line.source.includes(' – '))return null;
  const words=line.source.split(/\s+/).filter(Boolean);if(words.length<3||words.length>10)return null;
@@ -48,7 +49,7 @@ export function applyNatural(units,map,{label='Como se fala de verdade',exercise
     :{id:`${id}-nat2`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha o que ela quer dizer.',speech:heard.source,choices:lines.map(x=>x.target),answer:heard.target,tip:heard.note,natural:true},
    speakNatural(id,lines[0])
   );
-  if(order&&!lesson.exercises.some(e=>e.type==='order')){const o=orderNatural(id,lines[2]);if(o)lesson.exercises.push(o);}
+  if(order&&!lesson.exercises.some(e=>e.type==='order')){const o=[lines[2],lines[3],...(data.more||[])].map(x=>orderNatural(id,x)).find(Boolean);if(o)lesson.exercises.push(o);}
   if(dictation==='all'||(dictation&&!lesson.exercises.some(e=>e.type==='type'))){const d=[lines[3],...(data.more||[])].filter(x=>x&&!avoid(x.source)).map(x=>dictationNatural(id,x)).find(Boolean);if(d)lesson.exercises.push(d);}
   applied++;
  }
