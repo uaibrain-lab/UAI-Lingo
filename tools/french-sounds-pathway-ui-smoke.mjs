@@ -8,7 +8,7 @@ import fs from 'node:fs';
 const root=new URL('../',import.meta.url),realFetch=globalThis.fetch;
 globalThis.fetch=async(url,...rest)=>{const m=String(url).match(/content\/[A-Za-z0-9_./-]+\.json(\.gz)?$/);if(m)return new Response(fs.readFileSync(new URL(m[0],root)));return realFetch(url,...rest);};
 
-const ids=new Set(frenchSounds.map(x=>x.id));assert.ok(Object.keys(FRENCH_SOUND_LINKS).length>=84);for(const lv of ['a1','a2']){const d=JSON.parse(readFileSync(new URL(`../content/fr-pt-a1-${lv}.json`,import.meta.url),'utf8'));for(const u of d.units)for(const l of u.lessons){assert.ok(FRENCH_SOUND_LINKS[l.id],`lição ${lv} sem oficina de sons: `+l.id);for(const x of FRENCH_SOUND_LINKS[l.id])assert.ok(ids.has(x.id),x.id);}}
+const ids=new Set(frenchSounds.map(x=>x.id));assert.ok(Object.keys(FRENCH_SOUND_LINKS).length>=113);for(const lv of ['a1','a2','b1']){const d=JSON.parse(readFileSync(new URL(`../content/fr-pt-a1-${lv}.json`,import.meta.url),'utf8'));for(const u of d.units)for(const l of u.lessons){assert.ok(FRENCH_SOUND_LINKS[l.id],`lição ${lv} sem oficina de sons: `+l.id);for(const x of FRENCH_SOUND_LINKS[l.id])assert.ok(ids.has(x.id),x.id);}}
 for(const list of Object.values(FRENCH_SOUND_LINKS))for(const m of list){assert.ok(ids.has(m.id),m.id);assert.equal(m.title,frenchSounds.find(x=>x.id===m.id).topic);}
 assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/francais-sons-parcours\.js/);
 const fields=new Map();const handlers={};const storage=new Map();
@@ -28,4 +28,4 @@ await act('lesson-sound-open',{id:'oi-wa',lesson:'a1-salut'});await until(/OFICI
 assert.match(main.innerHTML,/OFICINA DE SONS · A1/);assert.match(main.innerHTML,/Voltar à lição/);
 await act('sound-return-lesson');await until(/REFORÇO OPCIONAL · SONS DO FRANCÊS/);
 assert.match(main.innerHTML,/REFORÇO OPCIONAL · SONS DO FRANCÊS/);
-console.log('PASS: lições do francês (todas as do A1 e do A2) ligadas a conjuntos de oficinas de sons, com ida e volta para a lição.');
+console.log('PASS: lições do francês (todas as do A1 ao B1) ligadas a conjuntos de oficinas de sons, com ida e volta para a lição.');
