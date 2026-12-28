@@ -1,6 +1,7 @@
 // Francês C1 e C2: como o ponto de cada lição aparece na fala e na escrita reais, com o registro marcado.
 // Mesmo formato de natural-fr-a1.js. Em lições de escrita (pontuação, acordos, ditado), as falas mostram
 // onde o ponto aparece no uso, por exemplo na fala que soa igual e se escreve diferente.
+import {NATURAL_FR_C1C2_MORE} from './natural-fr-c1c2-more.js';
 const L=(fr,pt,note,reg='informal')=>({source:fr,target:pt,note,register:reg});
 const Q=(prompt,answer,wrong,tip)=>({prompt,answer,wrong,tip});
 export const NATURAL_FR_C1C2={
@@ -331,3 +332,5 @@ export const NATURAL_FR_C1C2={
   L('Corrigez-moi si je me trompe.','Me corrija se eu estiver errado.','Abre espaço para correção.','neutro')],
   quiz:Q('Como pedir “me corrija se eu estiver errado”?','Corrigez-moi si je me trompe.',['Corrigez-moi si je me trompais.','Corrige-moi si je trompe.','Corrigez-me si je me trompe.'],'Se tromper = enganar-se. Imperativo: corrigez-moi.')}
 };
+// Mais duas falas por lição, só para ler e ouvir (natural-fr-c1c2-more.js).
+for(const [id,more] of Object.entries(NATURAL_FR_C1C2_MORE))if(NATURAL_FR_C1C2[id])NATURAL_FR_C1C2[id].more=more;
