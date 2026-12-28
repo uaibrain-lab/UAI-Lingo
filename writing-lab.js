@@ -190,6 +190,27 @@ export const writingTasks=[
   criteria:['A professora consegue lembrar quem sou.','Expliquei o programa com clareza.','Fiz o pedido de forma educada, sem pressionar.','Informei o prazo e agradeci.'],
   model:'Dear Professor Clarke,\n\nI hope you are well. My name is Lucas Silva, and I was in your Academic Writing class last year. You may remember my project on public transport in Recife.\n\nI am applying for a one-semester exchange programme at the University of Leeds, and I would be very grateful if you could write a short reference letter for me. I think your class helped me a lot, especially with research skills, and the programme focuses on exactly that.\n\nThe deadline is 15 March. If it helps, I can send you my CV and the programme description. Thank you very much for considering it.\n\nBest regards,\nLucas Silva'
  },
+ {id:'b1-complaint',level:'B1',title:'Reclamação de uma compra on-line',genre:'E-mail formal',min:90,max:150,
+  situation:'Você comprou um fone de ouvido pela internet, ele chegou com defeito e a loja não responde no chat.',
+  task:'Escreva um e-mail à loja explicando o problema, o que já tentou e o que você quer que façam, com um prazo.',
+  plan:['Identifique o pedido logo no começo.','Explique o defeito e o que já tentou.','Diga com clareza o que quer (troca ou reembolso).','Dê um prazo e termine com educação.'],
+  criteria:['Identifiquei o pedido com data e número.','Descrevi o problema com fatos, sem exagero.','Fiz um pedido claro e realista.','Mantive um tom firme, mas educado.'],
+  model:'Dear Customer Service,\n\nI am writing about my order number 48213, which I received on 3 March. The wireless headphones I bought do not charge: the light does not come on, even after I tried two different cables and a new adapter.\n\nI contacted you through the online chat twice last week, but I have not received an answer yet.\n\nI would like a full refund, or a replacement if you can send it within seven days. I have attached a photo of the product and my receipt.\n\nI look forward to hearing from you.\n\nYours faithfully,\nLucas Martins'
+ },
+ {id:'b1-review',level:'B1',title:'Resenha de uma série',genre:'Resenha num site',min:100,max:170,
+  situation:'Um site de estudantes pede resenhas curtas de séries para recomendar aos leitores.',
+  task:'Escreva uma resenha dizendo do que trata a série, o que funciona, o que não funciona e para quem você recomenda, sem contar o final.',
+  plan:['Apresente a série sem spoiler.','Dê dois pontos positivos.','Dê um ponto negativo.','Faça uma recomendação para um tipo de público.'],
+  criteria:['Resumi a história sem contar o final.','Justifiquei minha opinião com exemplos.','Usei ligações como however e although.','Recomendei para um público específico.'],
+  model:'If you like slow, clever mysteries, you should watch The Quiet Harbour. It follows a young detective who goes back to her home town to investigate the disappearance of a fisherman.\n\nThe best thing about the series is the atmosphere: the grey sea, the small streets and the long silences make you feel part of the town. The acting is also excellent, especially the main character, who is tough but very human.\n\nHowever, the first two episodes are quite slow, and some viewers might give up too early. Although the story becomes really exciting later, it takes time to get there.\n\nI would recommend it to people who enjoy crime stories with depth, not just action.'
+ },
+ {id:'b1-pros-cons',level:'B1',title:'Morar sozinho ou dividir apartamento?',genre:'Texto de opinião',min:110,max:180,
+  situation:'Uma revista universitária quer textos sobre as vantagens e desvantagens de morar sozinho ou dividir apartamento.',
+  task:'Escreva um texto com pelo menos duas vantagens e duas desvantagens de cada opção e termine com a sua opinião.',
+  plan:['Apresente o tema numa frase.','Fale das vantagens e desvantagens de morar sozinho.','Fale das vantagens e desvantagens de dividir.','Dê sua opinião e justifique.'],
+  criteria:['Organizei o texto em parágrafos claros.','Usei on the one hand e on the other hand.','Dei exemplos concretos.','Terminei com uma opinião justificada.'],
+  model:'Many students have to decide whether to live alone or share a flat, and both options have advantages and disadvantages.\n\nOn the one hand, living alone gives you freedom and quiet. You can study whenever you want, and nobody leaves dirty dishes in the sink. On the other hand, it is expensive, and some people feel lonely, especially in a new city.\n\nSharing a flat is much cheaper, because you split the rent and the bills. It is also a good way to make friends. However, you have to accept other people’s habits, and it can be hard to concentrate when your flatmates have guests.\n\nIn my opinion, sharing is the better choice for students, as long as you agree on some basic rules from the start.'
+ },
  {id:'b2-remote',level:'B2',title:'Trabalho remoto: uma posição equilibrada',genre:'Artigo argumentativo',min:200,max:330,
   situation:'Um jornal universitário quer publicar diferentes pontos de vista sobre trabalho remoto.',
   task:'Discuta vantagens e riscos do trabalho remoto, analise um contra-argumento e recomende uma política equilibrada.',
