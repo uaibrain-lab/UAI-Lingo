@@ -1112,7 +1112,7 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .detective-ask{margin-top:4px;font-weight:600}
 
 /* UI/UX r112: botões da Fala com rótulo curto e estado ligado visível */
-.fala-tools .btn[aria-pressed="true"]{border-color:var(--purple);box-shadow:inset 0 0 0 1px var(--purple);background:var(--purple-faint)}
+.fala-tools [data-action="fala-role"][aria-pressed="true"]{border-color:var(--purple);box-shadow:inset 0 0 0 1px var(--purple);background:var(--purple-faint)}
 
 /* UI/UX r113: cartões de Estatísticas mais baixos em celulares estreitos */
 @media(max-width:360px){.stat-block{padding:12px 14px}.stat-block>strong{margin:6px 0}.stat-block>span{line-height:16px}}
