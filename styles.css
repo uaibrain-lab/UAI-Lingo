@@ -1116,3 +1116,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r113: cartões de Estatísticas mais baixos em celulares estreitos */
 @media(max-width:360px){.stat-block{padding:12px 14px}.stat-block>strong{margin:6px 0}.stat-block>span{line-height:16px}}
+
+/* UI/UX r115: no fim da lição os botões vêm antes da lista "Para rever" */
+.finish-actions+.finish-missed{margin-top:28px}
