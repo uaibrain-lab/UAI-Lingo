@@ -16,7 +16,9 @@ export function speakNatural(id,line){
 export function orderNatural(id,line){
  if(!line?.source||line.source.includes(' – '))return null;
  const words=line.source.split(/\s+/).filter(Boolean);if(words.length<3||words.length>10)return null;
- const tokens=[...words].sort((a,b)=>a.localeCompare(b));if(tokens.join(' ')===words.join(' '))tokens.reverse();
+ let tokens=[...words].sort((a,b)=>a.localeCompare(b));const ans=words.join(' ');
+ // Nem na ordem certa nem invertida: as duas entregariam a resposta.
+ if(tokens.join(' ')===ans||[...tokens].reverse().join(' ')===ans)tokens=[...tokens.slice(1),tokens[0]];
  return{id:`${id}-nat4`,type:'order',prompt:`Monte a fala do jeito que um nativo diria: “${line.target}”`,tokens,answer:line.source,tip:line.note,natural:true};
 }
 // order:true acrescenta essa frase para montar nas lições que ainda não têm exercício de montar frase.

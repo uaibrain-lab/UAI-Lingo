@@ -36,7 +36,7 @@ const check=(file,map,expectLessons)=>{
   const n=l.natural;assert.ok(n&&n.intro.length>40&&n.lines.length===4,`${l.id}: nota e quatro falas`);
   for(const x of n.lines){assert.ok(x.source&&x.target&&x.note,`${l.id}: fala completa`);assert.ok(REGISTERS.includes(x.register),`${l.id}: registro válido`);}
   assert.ok(new Set(n.lines.map(x=>x.target)).size===4,`${l.id}: traduções distintas para a escuta`);
-  const nat=l.exercises.filter(e=>e.natural);assert.deepEqual(nat.map(e=>e.id),[1,2,3].map(i=>`${l.id}-nat${i}`));
+  const nat=l.exercises.filter(e=>e.natural);assert.deepEqual(nat.map(e=>e.id),[1,2,3,...(nat.length===4?[4]:[])].map(i=>`${l.id}-nat${i}`));
   const [choice,listen,speak]=nat;
   assert.equal(choice.type,'choice');assert.equal(new Set(choice.choices).size,4);assert.ok(choice.choices.includes(choice.answer));
   assert.equal(listen.type,'listen');assert.ok(listen.choices.includes(listen.answer));assert.equal(listen.speech,n.lines[1].source);
