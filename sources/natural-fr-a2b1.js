@@ -1,6 +1,7 @@
 // Francês A2 e B1: como o ponto de cada lição aparece na fala real da França, com o registro marcado.
 // Mesmo formato de natural-fr-a1.js; aplicado por natural-speech.js no build.
 import {NATURAL_FR_A2_MORE} from './natural-fr-a2-more.js';
+import {NATURAL_FR_B1_MORE} from './natural-fr-b1-more.js';
 const L=(fr,pt,note,reg='informal')=>({source:fr,target:pt,note,register:reg});
 const Q=(prompt,answer,wrong,tip)=>({prompt,answer,wrong,tip});
 export const NATURAL_FR_A2B1={
@@ -405,3 +406,4 @@ export const NATURAL_FR_A2B1={
 };
 // Mais duas falas por lição do A2, só para ler e ouvir (natural-fr-a2-more.js).
 for(const [id,more] of Object.entries(NATURAL_FR_A2_MORE))if(NATURAL_FR_A2B1[id])NATURAL_FR_A2B1[id].more=more;
+for(const [id,more] of Object.entries(NATURAL_FR_B1_MORE))if(NATURAL_FR_A2B1[id])NATURAL_FR_A2B1[id].more=more;
