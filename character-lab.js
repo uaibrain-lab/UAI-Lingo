@@ -225,7 +225,7 @@ function mount(host){
  });
  const count=document.getElementById('chr-count');
  const total=data.s.length,say=text=>{if(count)count.textContent=text;};
- if(want.mode==='view'){say(`${total} traço(s)`);setTimeout(()=>writer?.animateCharacter?.(),250);return;}
+ if(want.mode==='view'){say(`${total} ${total===1?'traço':'traços'}`);setTimeout(()=>writer?.animateCharacter?.(),250);return;}
  let mistakes=0;
  say(`Desenhe o traço 1 de ${total}`);
  writer.quiz({leniency:1.15,highlightOnComplete:true,
