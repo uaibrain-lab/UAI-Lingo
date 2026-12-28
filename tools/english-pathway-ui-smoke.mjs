@@ -5,8 +5,8 @@ import {readFileSync} from 'node:fs';
 import {ENGLISH_GRAMMAR_LINKS,ENGLISH_CULTURE_LINKS,englishGrammarStatus} from '../english-parcours.js';
 import {ENGLISH_SOUND_LINKS} from '../english-sons-parcours.js';
 import {englishSounds} from '../english-sons.js';
-// Oficinas de sons: todas as lições do A2 e do B1 têm pelo menos uma, e só com oficinas que existem.
-{const ids=new Set(englishSounds.map(x=>x.id));for(const lv of ['a2','b1'])for(const u of JSON.parse(readFileSync(new URL(`../content/en-pt-a1-${lv}.json`,import.meta.url),'utf8')).units)for(const l of u.lessons){assert.ok(ENGLISH_SOUND_LINKS[l.id]?.length,`lição ${lv} sem oficina de sons: ${l.id}`);for(const x of ENGLISH_SOUND_LINKS[l.id])assert.ok(ids.has(x.id),x.id);}}
+// Oficinas de sons: todas as lições do A2 ao B2 têm pelo menos uma, e só com oficinas que existem.
+{const ids=new Set(englishSounds.map(x=>x.id));for(const lv of ['a2','b1','b2'])for(const u of JSON.parse(readFileSync(new URL(`../content/en-pt-a1-${lv}.json`,import.meta.url),'utf8')).units)for(const l of u.lessons){assert.ok(ENGLISH_SOUND_LINKS[l.id]?.length,`lição ${lv} sem oficina de sons: ${l.id}`);for(const x of ENGLISH_SOUND_LINKS[l.id])assert.ok(ids.has(x.id),x.id);}}
 import {grammarModules} from '../english-grammar.js';
 import {englishCultureModules} from '../english-culture.js';
 const ids=new Set(grammarModules.map(m=>m.id));
@@ -42,4 +42,4 @@ await act('lesson-sound-open',{id:'th-this',lesson:'thisthat'});await until(/OFI
 assert.match(main.innerHTML,/OFICINA DE SONS · A1/);assert.match(main.innerHTML,/Voltar à lição/);
 await act('sound-return-lesson');await until(/SONS DO INGLÊS/);assert.match(main.innerHTML,/REFORÇO OPCIONAL · SONS DO INGLÊS/);
 assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/english-sons-parcours\.js/);
-console.log('PASS: teoria das lições do inglês ligada a oficinas de gramática, de cultura e de sons (todas as lições do A2 e do B1), com ida e volta para a lição.');
+console.log('PASS: teoria das lições do inglês ligada a oficinas de gramática, de cultura e de sons (todas as lições do A2 ao B2), com ida e volta para a lição.');
