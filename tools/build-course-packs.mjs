@@ -10,6 +10,7 @@ import {NATURAL_ES_A1_MORE} from '../sources/natural-es-a1-more.js';
 import {NATURAL_ES_A2_MORE} from '../sources/natural-es-a2-more.js';
 import {NATURAL_ES_B1_MORE} from '../sources/natural-es-b1-more.js';
 import {NATURAL_ES_B2_MORE} from '../sources/natural-es-b2-more.js';
+import {NATURAL_ES_C1_MORE} from '../sources/natural-es-c1-more.js';
 import {NATURAL_ES_A2} from '../sources/natural-es-a2.js';
 import {NATURAL_ES_B1} from '../sources/natural-es-b1.js';
 import {NATURAL_ES_B1_VOCAB} from '../sources/natural-es-b1-vocab.js';
@@ -42,7 +43,7 @@ for(const c of merged)PT_COURSES.find(p=>p.courseId===c.id)?.apply(c.units);
 // Fala natural do espanhol (Espanha): lições de gramática do A1 e do A2 (as autorais recebem a seção no source).
 applyNatural(merged.find(c=>c.id==='es-pt-a1').units,Object.fromEntries(Object.entries({...NATURAL_ES_A1,...NATURAL_ES_A2,...NATURAL_ES_B1,...NATURAL_ES_B1_VOCAB,...NATURAL_ES_B2,...NATURAL_ES_B2_VOCAB,...NATURAL_ES_C1,...NATURAL_ES_C1_VOCAB,...NATURAL_ES_C2,...NATURAL_ES_C2_VOCAB,...NATURAL_ES_A1_VOCAB,...NATURAL_ES_A2_VOCAB,...NATURAL_ES_PHRASEBOOK}).filter(([id])=>!id.startsWith('es-'))),{listen:'text'});
 // Mais duas falas por lição do espanhol (só ler e ouvir), também nas lições autorais do início.
-{const es=merged.find(c=>c.id==='es-pt-a1');for(const l of es.units.flatMap(u=>u.lessons)){const more={...NATURAL_ES_A1_MORE,...NATURAL_ES_A2_MORE,...NATURAL_ES_B1_MORE,...NATURAL_ES_B2_MORE}[l.id];if(more&&l.natural)l.natural={...l.natural,more:more.map(x=>({...x}))};}}
+{const es=merged.find(c=>c.id==='es-pt-a1');for(const l of es.units.flatMap(u=>u.lessons)){const more={...NATURAL_ES_A1_MORE,...NATURAL_ES_A2_MORE,...NATURAL_ES_B1_MORE,...NATURAL_ES_B2_MORE,...NATURAL_ES_C1_MORE}[l.id];if(more&&l.natural)l.natural={...l.natural,more:more.map(x=>({...x}))};}}
 const models=[english,frenchCourse,...merged,...immersion.filter(c=>!starterCourses.some(s=>s.locale===c.locale))];
 for(const c of models)PT_TEXTS.find(p=>p.courseId===c.id)?.applyTexts(c.units);
 const manifest={schemaVersion:1,courses:{},packs:{}};
