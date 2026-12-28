@@ -1,5 +1,6 @@
 // Inglês C1 e C2: fala natural em nível avançado (ênfase, ironia, diplomacia, variação, retórica),
 // com registro marcado. Mesmo formato de natural-en-a2.js; aplicado por natural-speech.js no build.
+import {NATURAL_EN_C1C2_MORE} from './natural-en-c1c2-more.js';
 const L=(en,pt,note,reg='informal')=>({source:en,target:pt,note,register:reg});
 const Q=(prompt,answer,wrong,tip)=>({prompt,answer,wrong,tip});
 export const NATURAL_EN_C1C2={
@@ -342,3 +343,5 @@ export const NATURAL_EN_C1C2={
   L('Kill your darlings.','Corte o que você ama, se não serve ao texto.','Conselho clássico de escrita.')],
   quiz:Q('O que significa “Cut to the chase”?','Vá direto ao ponto.',['Corra atrás de alguém.','Corte a cena de perseguição.','Pare de correr.'],'Cut to the chase = pular os rodeios.')}
 };
+// Mais duas falas por lição, só para ler e ouvir (natural-en-c1c2-more.js).
+for(const [id,more] of Object.entries(NATURAL_EN_C1C2_MORE))if(NATURAL_EN_C1C2[id])NATURAL_EN_C1C2[id].more=more;
