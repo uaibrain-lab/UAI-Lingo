@@ -1103,3 +1103,10 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .reading-question>legend+*{clear:both}
 /* UI/UX r96: no tablet e no computador, a lista de palavras usa duas colunas (antes era uma coluna larga com muito espaço vazio) */
 @media(min-width:700px){.word-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.word-list>li{margin:0}.word-list>li.muted{grid-column:1/-1}}
+
+/* UI/UX r111: Detetive de erros com a frase errada num cartão, título curto */
+.detective-wrong{margin:4px 0 6px;padding:12px 16px;border:1px solid var(--line,#2a3150);border-left:4px solid var(--danger,#ef5b6b);border-radius:14px;background:var(--surface,#121933)}
+.detective-wrong figcaption{font-size:13px;line-height:18px;color:var(--muted)}
+.detective-wrong p[lang]{margin:4px 0 0;font-size:20px;line-height:28px;font-weight:700;color:var(--text);text-decoration:underline wavy var(--danger,#ef5b6b) 1px;text-underline-offset:5px}
+.detective-wrong .detective-meaning{margin:6px 0 0;font-size:14px;line-height:20px;color:var(--muted)}
+.detective-ask{margin-top:4px;font-weight:600}

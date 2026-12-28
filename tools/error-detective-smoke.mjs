@@ -25,7 +25,7 @@ const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({datas
 await act('nav',{route:'praticar'});for(let i=0;i<100&&!/data-id="detetive"/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
 assert.match(main.innerHTML,/Detetive de erros<\/strong><small>15 questões/,'o treino mostra as 15 questões do A1');
 await act('start-drill',{id:'detetive'});for(let i=0;i<100&&!/Ache o erro/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
-assert.match(main.innerHTML,/🔎 Ache o erro\. Alguém escreveu/);
+assert.match(main.innerHTML,/🔎 Ache o erro<\/h1><figure class="detective-wrong"><figcaption>Alguém escreveu:<\/figcaption><p lang="[^"]+">[^<]+<\/p>/);
 const item=DETECTIVE['en-pt-a1'].find(x=>x.level==='A1'&&main.innerHTML.includes(x.wrong));assert.ok(item,'a questão mostrada vem do banco A1');const q={answer:item.right};
 const wrongChoice=item.wrong;await act('choose',{value:wrongChoice});await act('check-answer');assert.doesNotMatch(main.innerHTML,/Boa! Você acertou/);assert.ok(main.innerHTML.includes(item.tip.replace(/’/g,'’').slice(0,20)),'mostra por que está errado');
 // Termina o treino: a frase errada volta em Meus erros.
