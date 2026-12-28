@@ -38,6 +38,21 @@ export const conversations=[
   t('Caixa','Oh, it’s in aisle four, next to the eggs. Do you want me to wait?','Agradeça e diga que vai buscar rapidinho.','Use Thanks, I’ll be quick.','Thanks! I’ll be really quick.',['thanks','quick']),
   t('Caixa','No problem. That’s twelve fifty. Do you need a bag?','Responda sobre a sacola e pague.','Use No, thanks, I have one ou Yes, please.','No, thanks, I have one. Can I pay by card?',['have one','card'])
  ]),
+ s('clothes-a1','A1','Comprando uma camiseta','Loja de roupas','Pedir um tamanho, uma cor e perguntar o preço.','Cliente',[
+  t('Vendedora','Hi there! Can I help you?','Diga que está procurando uma camiseta.','Use I’m looking for…','Yes, please. I’m looking for a T-shirt.',['looking for','t-shirt']),
+  t('Vendedora','Sure! What size are you?','Diga seu tamanho e a cor que prefere.','Use I’m a medium e Do you have it in…?','I’m a medium. Do you have it in black?',['medium','black']),
+  t('Vendedora','Yes, here you go. The fitting room is over there.','Agradeça e pergunte o preço.','Use Thanks! How much is it?','Thanks! How much is it?',['thanks','how much'])
+ ]),
+ s('classmate-a1','A1','Um colega novo','Intervalo de um curso de inglês','Trocar contato, dizer o que faz e combinar de estudar juntos.','Estudante',[
+  t('Colega','Hi, I’m Sam. Are you new in this class?','Diga seu nome e que é novo na turma.','Use Yes, I’m… It’s my first day.','Yes, I’m Lucas. It’s my first day here.',['i’m','first day']),
+  t('Colega','Cool! What do you do?','Diga o que você faz.','Use I’m a student ou I work in…','I’m a student. I study in the morning and work in the afternoon.',['student','morning']),
+  t('Colega','Nice. Do you want to study together on Friday?','Aceite e peça o número do colega.','Use Sure! What’s your number?','Sure! What’s your phone number?',['sure','number'])
+ ]),
+ s('restroom-a1','A1','Onde fica o banheiro?','Um shopping center','Pedir uma informação simples e entender a resposta.','Visitante',[
+  t('Segurança','Hello. Are you okay?','Pergunte onde fica o banheiro.','Use Excuse me, where is…?','Excuse me, where is the restroom, please?',['excuse me','where']),
+  t('Segurança','It’s on the second floor, next to the food court.','Repita a informação para confirmar.','Use The second floor, next to…?','The second floor, next to the food court?',['second floor','next to']),
+  t('Segurança','That’s right. The elevator is on your left.','Agradeça e diga que vai até lá.','Use Thank you so much! I’ll go now.','Great, thank you so much! I’ll go there now.',['thank you','go'])
+ ]),
  s('travel-a2','A2','Mudança de planos','Estação de trem','Explicar um problema e reorganizar compromissos.','Passageiro',[
   t('Funcionária','Hi there. How can I help you today?','Explique que perdeu o trem e precisa de outro horário.','Use I missed my train e Is there another…?','I missed my train. Is there another train this afternoon?',['missed','another','train']),
   t('Funcionária','The next one leaves at four. Does that work for you?','Confirme o horário e pergunte de qual plataforma ele sai.','Use That works ou What platform…?','Four o’clock works for me. What platform does it leave from?',['four','platform']),

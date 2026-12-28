@@ -152,6 +152,18 @@ export const alternatePaths={
   f('Sorry, we’re out of milk today. We’ll get more tomorrow morning.','Pergunte se há outra opção.','Use Do you have…? ou Is there…?','Oh, okay. Do you have any oat milk instead?',['do you have','instead']),
   f('Yes, it’s on the top shelf. That’s twelve fifty, then.','Pague e agradeça.','Use Here you go e Thanks.','Here you go. Thanks for your help!',['here you go','thanks'])
  ]),
+ 'clothes-a1':v('Sem a cor certa','A loja não tem a camiseta preta no seu tamanho.',[
+  f('Sorry, we don’t have it in black. We have it in white or blue.','Escolha outra cor.','Use I’ll take the… one.','Okay, I’ll take the blue one, please.',['blue','please']),
+  f('Good choice! Do you want to try it on?','Responda e pergunte onde é o provador.','Use Yes, where is…?','Yes, please. Where is the fitting room?',['yes','fitting room'])
+ ]),
+ 'classmate-a1':v('Sexta não dá','O colega não pode estudar na sexta.',[
+  f('Oh, sorry, I can’t on Friday. I work late. What about Saturday?','Aceite outro dia e diga um horário.','Use Saturday is fine. At…?','Saturday is fine. At ten in the morning?',['saturday','ten']),
+  f('Perfect. We can meet at the library.','Concorde e se despeça.','Use Great, see you…','Great, see you on Saturday!',['great','see you'])
+ ]),
+ 'restroom-a1':v('Banheiro em manutenção','O banheiro mais perto está fechado.',[
+  f('Oh, that one is closed today. There is another one on the first floor.','Pergunte como chegar ao outro.','Use How do I get there?','Okay. How do I get there?',['how','get there']),
+  f('Take the stairs down. It’s next to the bank.','Repita e agradeça.','Use Down the stairs, next to… Thanks!','Down the stairs, next to the bank. Thanks!',['stairs','bank','thanks'])
+ ]),
  'gym-a2':v('Horário que não serve','A aula de iniciantes é num horário ruim para você.',[
   f('Great! The beginner class is on Tuesdays at seven in the morning.','Diga que o horário é ruim e pergunte outra opção.','Use That’s a bit early for me. Is there…?','That’s a bit early for me. Is there an evening class?',['a bit early','evening']),
   f('There’s one on Thursdays at six p.m., but it’s usually full.','Peça para entrar na lista de espera.','Use Could you put me on…?','Could you put me on the waiting list, please?',['could you','waiting list'])
