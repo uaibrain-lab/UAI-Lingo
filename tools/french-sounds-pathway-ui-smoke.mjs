@@ -23,6 +23,7 @@ const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){a
 await import('../app.js');await new Promise(r=>setTimeout(r,30));
 await act('read-theory',{id:'a1-salut'});await until(/SONS DO FRANCÊS/,()=>act('read-theory',{id:'a1-salut'}));
 assert.match(main.innerHTML,/REFORÇO OPCIONAL · SONS DO FRANCÊS/);assert.match(main.innerHTML,/O som de oi/);
+assert.match(main.innerHTML,/Mais 2 falas do dia a dia/);assert.match(main.innerHTML,/Bisous, à demain !/);
 await act('lesson-sound-open',{id:'oi-wa',lesson:'a1-salut'});await until(/OFICINA DE SONS · A1/,()=>act('nav',{route:'acervo'}));
 assert.match(main.innerHTML,/OFICINA DE SONS · A1/);assert.match(main.innerHTML,/Voltar à lição/);
 await act('sound-return-lesson');await until(/REFORÇO OPCIONAL · SONS DO FRANCÊS/);

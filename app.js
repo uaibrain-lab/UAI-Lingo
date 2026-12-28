@@ -1010,6 +1010,11 @@ function naturalExtras(l){const lines=l.natural?.lines||[];if(lines.length<4)ret
   out.push({id:`${l.id}-natx${i}`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha o que ela quer dizer.',speech:x.source,choices:lines.map(y=>y.target),answer:x.target,tip:x.note,natural:true});
   const words=x.source.split(/\s+/).filter(Boolean);
   if(!x.source.includes(' – ')&&words.length>=3&&words.length<=10){const tokens=[...words].sort((a,b)=>a.localeCompare(b));if(tokens.join(' ')===words.join(' '))tokens.reverse();out.push({id:`${l.id}-nato${i}`,type:'order',prompt:`Monte a fala do jeito que um nativo diria: “${x.target}”`,tokens,answer:x.source,tip:x.note,natural:true});}}
+ // Falas extras ("Mais falas do dia a dia") entram no treino nativo: ouvir e escolher o sentido, e montar a fala.
+ (l.natural?.more||[]).forEach((x,j)=>{if(!x?.source||!x.target)return;const others=lines.map(y=>y.target).filter(t=>t&&t!==x.target).slice(0,3);if(others.length<3)return;
+  out.push({id:`${l.id}-natm${j}`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha o que ela quer dizer.',speech:x.source,choices:[x.target,...others],answer:x.target,tip:x.note,natural:true});
+  const words=x.source.split(/\s+/).filter(Boolean);
+  if(!x.source.includes(' – ')&&words.length>=3&&words.length<=10){const tokens=[...words].sort((a,b)=>a.localeCompare(b));if(tokens.join(' ')===words.join(' '))tokens.reverse();out.push({id:`${l.id}-natmo${j}`,type:'order',prompt:`Monte a fala do jeito que um nativo diria: “${x.target}”`,tokens,answer:x.source,tip:x.note,natural:true});}});
  return out;}
 function drillPool(id){const prefix=`${course().id}:`,all=lessons().filter(l=>completed().has(l.id)).flatMap(l=>l.exercises||[]),wrong=q=>state.reviews?.[prefix+q.id]?.lastCorrect===false;
  if(id==='erros')return lessons().flatMap(l=>l.exercises||[]).filter(wrong);
