@@ -1005,11 +1005,12 @@ function renderDeck(){const lang=attributes(course().locale),c=deck.cards[deck.i
 const DRILLS=[{id:'erros',icon:'↻',name:'Meus erros',empty:'Nenhum erro pendente'},{id:'escuta',icon:'🎧',name:'Escuta',empty:'Ainda não liberado'},{id:'vocab',icon:'◈',name:'Significado',empty:'Ainda não liberado'},{id:'escrita',icon:'✎',name:'Escrita',empty:'Ainda não liberado'},{id:'fala',icon:'🎙',name:'Fala',empty:'Ainda não liberado'},{id:'nativo',icon:'💬',name:'Como se fala de verdade',empty:'Ainda não liberado'}];
 // As falas 3 e 4 de cada seção "Como se fala de verdade" só aparecem na leitura da lição. No treino
 // nativo elas viram uma escuta (o que a fala quer dizer) e uma frase para montar, sem alongar a lição.
+// No espanhol a fala 3 já é frase para montar na própria lição; o treino não a repete.
 function naturalExtras(l){const lines=l.natural?.lines||[];if(lines.length<4)return [];const out=[];
  for(const i of [2,3]){const x=lines[i];if(!x?.source||!x.target)continue;
   out.push({id:`${l.id}-natx${i}`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha o que ela quer dizer.',speech:x.source,choices:lines.map(y=>y.target),answer:x.target,tip:x.note,natural:true});
   const words=x.source.split(/\s+/).filter(Boolean);
-  if(!x.source.includes(' – ')&&words.length>=3&&words.length<=10){const tokens=[...words].sort((a,b)=>a.localeCompare(b));if(tokens.join(' ')===words.join(' '))tokens.reverse();out.push({id:`${l.id}-nato${i}`,type:'order',prompt:`Monte a fala do jeito que um nativo diria: “${x.target}”`,tokens,answer:x.source,tip:x.note,natural:true});}}
+  if(!x.source.includes(' – ')&&words.length>=3&&words.length<=10&&!l.exercises?.some(e=>e.type==='order'&&e.answer===x.source)){const tokens=[...words].sort((a,b)=>a.localeCompare(b));if(tokens.join(' ')===words.join(' '))tokens.reverse();out.push({id:`${l.id}-nato${i}`,type:'order',prompt:`Monte a fala do jeito que um nativo diria: “${x.target}”`,tokens,answer:x.source,tip:x.note,natural:true});}}
  // Falas extras ("Mais falas do dia a dia") entram no treino nativo: ouvir e escolher o sentido, e montar a fala.
  (l.natural?.more||[]).forEach((x,j)=>{if(!x?.source||!x.target)return;const others=lines.map(y=>y.target).filter(t=>t&&t!==x.target).slice(0,3);if(others.length<3)return;
   out.push({id:`${l.id}-natm${j}`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha o que ela quer dizer.',speech:x.source,choices:[x.target,...others],answer:x.target,tip:x.note,natural:true});

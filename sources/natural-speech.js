@@ -12,7 +12,15 @@ export function speakNatural(id,line){
  if(src.length===2&&tgt.length===2)return{id:`${id}-nat3`,type:'speak',prompt:`Alguém te pergunta “${src[0]}”. Responda do jeito que um nativo diria: “${tgt[1]}”`,speech:src[0],answer:src[1],tip:line.note,natural:true};
  return{id:`${id}-nat3`,type:'speak',prompt:`Fale do jeito que um nativo diria: “${line.target}”`,answer:line.source,tip:line.note,natural:true};
 }
-export function applyNatural(units,map,{label='Como se fala de verdade',exercises=true,listen='meaning'}={}){
+// Frase para montar com a terceira fala (3 a 10 palavras, sem duas vozes); null se não couber.
+export function orderNatural(id,line){
+ if(!line?.source||line.source.includes(' – '))return null;
+ const words=line.source.split(/\s+/).filter(Boolean);if(words.length<3||words.length>10)return null;
+ const tokens=[...words].sort((a,b)=>a.localeCompare(b));if(tokens.join(' ')===words.join(' '))tokens.reverse();
+ return{id:`${id}-nat4`,type:'order',prompt:`Monte a fala do jeito que um nativo diria: “${line.target}”`,tokens,answer:line.source,tip:line.note,natural:true};
+}
+// order:true acrescenta essa frase para montar nas lições que ainda não têm exercício de montar frase.
+export function applyNatural(units,map,{label='Como se fala de verdade',exercises=true,listen='meaning',order=false}={}){
  const byId=new Map(units.flatMap(u=>u.lessons.map(l=>[l.id,l])));
  let applied=0;
  for(const [id,data] of Object.entries(map)){
@@ -28,6 +36,7 @@ export function applyNatural(units,map,{label='Como se fala de verdade',exercise
     :{id:`${id}-nat2`,type:'listen',prompt:'Ouça a fala do dia a dia e escolha o que ela quer dizer.',speech:heard.source,choices:lines.map(x=>x.target),answer:heard.target,tip:heard.note,natural:true},
    speakNatural(id,lines[0])
   );
+  if(order&&!lesson.exercises.some(e=>e.type==='order')){const o=orderNatural(id,lines[2]);if(o)lesson.exercises.push(o);}
   applied++;
  }
  return applied;
