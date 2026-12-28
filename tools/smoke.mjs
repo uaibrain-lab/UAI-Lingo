@@ -6,7 +6,7 @@ assert.equal(english.units.length,87);
 assert.equal(all.length,192);
 assert.ok(all.reduce((n,l)=>n+l.exercises.length,0)>=850);
 for(const lesson of all){
- {const core=lesson.exercises.filter(e=>!e.natural),extra=lesson.exercises.length-core.length;assert.ok(core.length>=6&&core.length<=10);assert.ok(extra===0||extra===3||(extra===4&&lesson.exercises.some(e=>e.id.endsWith('-nat4'))),'fala natural: três exercícios extras, ou quatro com a frase para montar');}
+ {const core=lesson.exercises.filter(e=>!e.natural),extra=lesson.exercises.length-core.length;assert.ok(core.length>=6&&core.length<=10);{const opt=lesson.exercises.filter(e=>/-nat[45]$/.test(e.id)).length;assert.ok(extra===0||extra===3+opt,'fala natural: três exercícios extras, mais a frase para montar e o ditado quando houver');}}
  const seen=new Set();for(const q of lesson.exercises){assert.ok(!seen.has(q.id));seen.add(q.id);assert.ok(['choice','order','type','listen','speak','match','read','dialogue'].includes(q.type));if(['choice','read','dialogue'].includes(q.type))assert.ok(q.choices.includes(q.answer));if(q.type==='read')assert.ok(q.passage.length>100);if(q.type==='dialogue')assert.ok(q.turns.length>=2);if(q.type==='order')assert.equal(q.tokens.slice().sort().join('|'),q.answer.split(' ').sort().join('|'));assert.ok(isCorrect(q,q.answer));}
 }
 assert.equal(isCorrect({answer:'Good morning'},'good morning!'),true);
