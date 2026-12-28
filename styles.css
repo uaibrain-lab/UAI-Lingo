@@ -1066,3 +1066,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
  .theory-wrap>h1{font-size:26px;margin:4px 0 2px}
  .theory-wrap>.theory-summary{font-size:15px;margin-bottom:6px}
 }
+/* UI/UX r81: no tablet o rodapé da questão repetia "Questão 2/10" (o topo já mostra "2 de 10")
+   e "Toque nos pares" (a dica já está embaixo das cartas) */
+@media(max-width:1024px){.run-footer .footer-count,.run-footer>span.muted{display:none}}
