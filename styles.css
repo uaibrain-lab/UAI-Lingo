@@ -1072,3 +1072,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 @media(max-height:500px) and (orientation:landscape){.theory-steps{margin:8px 0}}
 /* UI/UX r84: a linha de níveis em Aprender rola de lado; a borda direita esmaece para mostrar que há mais */
 @media(max-width:850px){.level-tabs{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);padding-right:24px}}
+/* UI/UX r85: no tema claro a sombra escura acima do rodapé da questão virava uma faixa cinza */
+[data-theme=light] .run-footer,[data-theme=light] .exam-footer{box-shadow:0 -6px 18px #1a1f3a14}
