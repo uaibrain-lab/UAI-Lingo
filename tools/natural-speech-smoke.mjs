@@ -90,4 +90,7 @@ assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(l
   const d=JSON.parse(f.endsWith('.gz')?gunzipSync(fs.readFileSync('content/'+f)):fs.readFileSync('content/'+f,'utf8'));
   for(const u of d.units)for(const l of u.lessons)for(const e of l.exercises)if(e.id?.endsWith('-nat3'))assert.ok(!e.answer.includes(' – '),`${e.id}: fala com duas vozes no microfone`);
  }}
+// Uma fala não se repete em outra lição do mesmo idioma (c2-pastiche retoma de propósito o Je suis crevé do A1).
+for(const lang of ['en','fr']){const seen=new Map();for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const l of pack(`${lang}-pt-a1-${lv}.json`).units.flatMap(u=>u.lessons)){const n=l.natural;if(!n)continue;
+ for(const x of [...(n.lines||[]),...(n.more||[])]){const k=x.source.trim().toLowerCase();if(seen.has(k)&&!(l.id==='c2-pastiche'&&k==='je suis crevé.'))assert.fail(`${lang}: “${x.source}” repete em ${seen.get(k)} e ${l.id}`);seen.set(k,l.id);}}}
 console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 310 de espanhol (A1 a C2), com 2055 exercícios novos e títulos preservados.');

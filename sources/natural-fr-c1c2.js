@@ -215,7 +215,7 @@ export const NATURAL_FR_C1C2={
   L('Bonne continuation !','Boa sorte daqui para frente!','Despedida sem equivalente literal.'),
   L('Je vous en prie.','De nada. / Fique à vontade.','Depende do contexto.','neutro'),
   L('Ça marche !','Combinado! / Fechado!','Não é “isso anda”.'),
-  L('Il fait un froid de canard.','Está um frio de rachar.','Tradução por equivalente, não literal.')],
+  L('Ça a été le coup de foudre.','Foi amor à primeira vista.','Tradução por equivalente, não literal.')],
   quiz:Q('Qual a melhor tradução de “Ça marche !” num combinado?','Fechado! / Combinado!',['Isso caminha!','Está andando!','Funciona a máquina!'],'Ça marche = de acordo, combinado.')},
  'c2-synthese-critique':{intro:'Síntese crítica: Si l’on en croit…, Cette thèse a le mérite de…, mais elle pèche par…',lines:[
   L('Cette thèse a le mérite de la clarté.','Essa tese tem o mérito da clareza.','Elogio antes da crítica.','neutro'),
