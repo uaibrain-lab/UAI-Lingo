@@ -6,7 +6,7 @@ export const writingTasks=[
   task:'Escreva uma mensagem com seu nome, cidade, rotina e dois interesses. Termine fazendo uma pergunta ao colega.',
   plan:['Comece com uma saudação.','Diga quem você é e de onde vem.','Descreva duas atividades da sua rotina.','Termine com uma pergunta simples.'],
   criteria:['Meu leitor sabe quem sou e de onde venho.','Usei frases simples com sujeito e verbo.','Organizei as informações em uma ordem fácil de seguir.','Terminei com uma pergunta relevante.'],
-  model:'Hi! My name is Ana, and I live in Belo Horizonte. I study in the morning and play football on weekends. I also like reading. What do you enjoy doing?'
+  model:'Hi! My name is Ana, and I live in Recife. I study in the morning and play football on weekends. I also like reading. What do you enjoy doing?'
  },
  {id:'a1-help',level:'A1',title:'Peça ajuda em uma cidade nova',genre:'Mensagem curta',min:30,max:75,
   situation:'Você está visitando uma cidade e precisa encontrar a biblioteca.',
@@ -146,7 +146,7 @@ export const writingTasks=[
   task:'Escreva um e-mail lembrando quem você é, explicando o programa, pedindo a carta com educação e informando o prazo.',
   plan:['Cumprimente e lembre quem você é.','Explique o programa e por que se candidata.','Faça o pedido com educação.','Dê o prazo e agradeça.'],
   criteria:['A professora consegue lembrar quem sou.','Expliquei o programa com clareza.','Fiz o pedido de forma educada, sem pressionar.','Informei o prazo e agradeci.'],
-  model:'Dear Professor Clarke,\n\nI hope you are well. My name is Lucas Silva, and I was in your Academic Writing class last year. You may remember my project on public transport in Belo Horizonte.\n\nI am applying for a one-semester exchange programme at the University of Leeds, and I would be very grateful if you could write a short reference letter for me. I think your class helped me a lot, especially with research skills, and the programme focuses on exactly that.\n\nThe deadline is 15 March. If it helps, I can send you my CV and the programme description. Thank you very much for considering it.\n\nBest regards,\nLucas Silva'
+  model:'Dear Professor Clarke,\n\nI hope you are well. My name is Lucas Silva, and I was in your Academic Writing class last year. You may remember my project on public transport in Recife.\n\nI am applying for a one-semester exchange programme at the University of Leeds, and I would be very grateful if you could write a short reference letter for me. I think your class helped me a lot, especially with research skills, and the programme focuses on exactly that.\n\nThe deadline is 15 March. If it helps, I can send you my CV and the programme description. Thank you very much for considering it.\n\nBest regards,\nLucas Silva'
  },
  {id:'b2-remote',level:'B2',title:'Trabalho remoto: uma posição equilibrada',genre:'Artigo argumentativo',min:200,max:330,
   situation:'Um jornal universitário quer publicar diferentes pontos de vista sobre trabalho remoto.',

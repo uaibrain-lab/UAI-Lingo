@@ -1,6 +1,6 @@
 @greet
 Hallo! Willkommen. Wie heißt du? | Hallo! Ich heiße Ana. Freut mich. | ich heiße;freut mich
-Freut mich auch! Woher kommst du? | Ich komme aus Brasilien und wohne in Belo Horizonte. | ich komme aus;wohne
+Freut mich auch! Woher kommst du? | Ich komme aus Brasilien und wohne in Recife. | ich komme aus;wohne
 Prima! Bis morgen. | Danke! Bis morgen. Tschüss! | danke;bis morgen
 @cafe
 Guten Morgen! Was möchten Sie? | Guten Morgen! Ich hätte gern einen Tee und ein Sandwich, bitte. | ich hätte gern;bitte
@@ -47,7 +47,7 @@ Entweder wir starten im März, oder ich steige aus. | Wenn ich dich richtig vers
 Warum willst du dann verschieben? | Ich könnte beim März bleiben, vorausgesetzt, wir bringen eine reduzierte Version heraus und heben den Rest für den Sommer auf. | ich könnte;vorausgesetzt
 Eine reduzierte Version könnte funktionieren. | Dann halten wir fest: Ich erstelle bis Freitag die Liste des Wesentlichen, und du prüfst in der Woche darauf das Budget. | halten wir fest;budget
 #meet
-Hallo! Ich heiße Ana und wohne in Belo Horizonte. Morgens lerne ich und abends lese ich. Ich mag Musik und Fußball. Und was magst du? | ich heiße;ich mag
+Hallo! Ich heiße Ana und wohne in Recife. Morgens lerne ich und abends lese ich. Ich mag Musik und Fußball. Und was magst du? | ich heiße;ich mag
 #note
 Hallo Lukas! Ich bin in der Bibliothek. Ich komme um neun zurück. In der Küche gibt es Suppe und Brot. Bis später! Ana | ich bin;zurück
 #change

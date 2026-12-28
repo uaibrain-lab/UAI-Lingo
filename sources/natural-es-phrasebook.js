@@ -21,7 +21,7 @@ export const NATURAL_ES_PHRASEBOOK={
   L('¿Cómo te llamas? – Lucas, ¿y tú?','Como você se chama? – Lucas, e você?','Basta o nome na resposta.'),
   L('Encantada, yo soy Marta.','Prazer, eu sou a Marta.','Encantada quando quem fala é mulher.','neutro'),
   L('Perdona, no he pillado tu nombre.','Desculpa, não peguei seu nome.','Pillar = pegar, entender (coloquial).'),
-  L('¿De dónde eres? – De Brasil, de Belo Horizonte.','De onde você é? – Do Brasil, de Belo Horizonte.','Responda com o país e a cidade, sem verbo.')],
+  L('¿De dónde eres? – De Brasil, de Recife.','De onde você é? – Do Brasil, de Recife.','Responda com o país e a cidade, sem verbo.')],
   quiz:Q('Você não entendeu o nome de alguém. O que diz?','Perdona, no he pillado tu nombre.',['Perdona, no he cogido tu cara.','Repite tu nombre ahora.','No me gusta tu nombre.'],'Pillar é muito usado na fala para “entender”.')},
  [P+'phrasebook-basic-requests-part-1-3537fd92717a']:{intro:'Para pedir que repitam, o espanhol usa muito ¿Perdona? ou ¿Cómo? com entonação de pergunta. ¿Qué? sozinho pode soar seco.',lines:[
   L('¿Perdona? No te he oído.','Oi? Não te ouvi.','¿Perdona? = “como?” educado.'),

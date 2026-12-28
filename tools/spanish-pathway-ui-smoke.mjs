@@ -37,8 +37,8 @@ const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){a
 await import('../app.js');await new Promise(r=>setTimeout(r,30));
 await act('read-theory',{id:SER});await until(/GRAMÁTICA DO ESPANHOL/,()=>act('read-theory',{id:SER}));
 assert.match(main.innerHTML,/REFORÇO OPCIONAL · GRAMÁTICA DO ESPANHOL/);assert.match(main.innerHTML,/Ser y estar: identidade e estado/);
-await act('lesson-grammar-open',{id:'ser-estar-basico',lesson:SER});await until(/Soy de Belo Horizonte/,()=>act('nav',{route:'gramatica'}));
-assert.match(main.innerHTML,/Soy de Belo Horizonte/);assert.match(main.innerHTML,/Voltar à lição/);
+await act('lesson-grammar-open',{id:'ser-estar-basico',lesson:SER});await until(/Soy de Recife/,()=>act('nav',{route:'gramatica'}));
+assert.match(main.innerHTML,/Soy de Recife/);assert.match(main.innerHTML,/Voltar à lição/);
 await act('grammar-return-lesson');await until(/REFORÇO OPCIONAL/);
 assert.match(main.innerHTML,/REFORÇO OPCIONAL · GRAMÁTICA DO ESPANHOL/);
 await act('read-theory',{id:'es-rutina'});await until(/Um dia em Bogotá/,()=>act('read-theory',{id:'es-rutina'}));

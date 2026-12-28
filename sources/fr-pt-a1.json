@@ -1139,8 +1139,8 @@
                 "target": "Falo francês."
               },
               {
-                "source": "Nous habitons à Belo Horizonte.",
-                "target": "Moramos em Belo Horizonte."
+                "source": "Nous habitons à Recife.",
+                "target": "Moramos em Recife."
               },
               {
                 "source": "Ils travaillent ici.",
@@ -1204,15 +1204,14 @@
             },
             {
               "type": "order",
-              "prompt": "Organize: “Moramos em Belo Horizonte.”",
+              "prompt": "Organize: “Moramos em Recife.”",
               "tokens": [
-                "Belo",
+                "Recife",
                 "Nous",
                 "à",
-                "Horizonte",
                 "habitons"
               ],
-              "answer": "Nous habitons à Belo Horizonte",
+              "answer": "Nous habitons à Recife",
               "tip": "Habiter = morar.",
               "id": "a1-er-q4"
             },
@@ -5457,16 +5456,15 @@
             },
             {
               "type": "order",
-              "prompt": "Organize: “Nasci em Belo Horizonte.”",
+              "prompt": "Organize: “Nasci em Recife.”",
               "tokens": [
                 "suis",
                 "à",
-                "Horizonte",
                 "Je",
                 "né",
-                "Belo"
+                "Recife"
               ],
-              "answer": "Je suis né à Belo Horizonte",
+              "answer": "Je suis né à Recife",
               "tip": "Né à + cidade.",
               "id": "a1-formulaire-q4"
             },

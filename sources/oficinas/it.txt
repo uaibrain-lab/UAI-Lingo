@@ -1,6 +1,6 @@
 @greet
 Ciao! Benvenuto. Come ti chiami? | Ciao! Mi chiamo Ana. Piacere. | mi chiamo;piacere
-Piacere! Di dove sei? | Sono del Brasile e abito a Belo Horizonte. | sono;abito
+Piacere! Di dove sei? | Sono del Brasile e abito a Recife. | sono;abito
 Benissimo! A domani. | Grazie! A domani. Arrivederci! | grazie;a domani
 @cafe
 Buongiorno! Cosa prende? | Buongiorno! Vorrei un tè e un panino, per favore. | vorrei;per favore
@@ -47,7 +47,7 @@ O lanciamo a marzo o lascio il progetto. | Se ho capito bene, ciò che ti preocc
 Allora perché vuoi rimandare? | Potrei mantenere marzo, a condizione di lanciare una versione ridotta e lasciare il resto per l'estate. | potrei;a condizione
 Una versione ridotta forse può funzionare. | Allora restiamo così: io preparo l'elenco dell'essenziale entro venerdì e tu rivedi il bilancio la settimana dopo. | restiamo così;bilancio
 #meet
-Ciao! Mi chiamo Ana e abito a Belo Horizonte. La mattina studio e la sera leggo. Mi piacciono la musica e il calcio. E a te cosa piace? | mi chiamo;mi piac
+Ciao! Mi chiamo Ana e abito a Recife. La mattina studio e la sera leggo. Mi piacciono la musica e il calcio. E a te cosa piace? | mi chiamo;mi piac
 #note
 Ciao Lucas! Sono in biblioteca. Torno alle nove. In cucina ci sono la zuppa e il pane. A dopo! Ana | sono in;torno
 #change

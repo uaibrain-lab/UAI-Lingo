@@ -5,7 +5,7 @@ const s=(id,level,title,setting,objective,role,turns)=>({id,level,title,setting,
 export const conversations=[
  s('greet-a1','A1','Primeiro encontro','Recepção de uma escola','Cumprimentar, apresentar-se e despedir-se.','Aluno',[
   t('Recepcionista','Hello! Welcome. What is your name?','Cumprimente e diga seu nome.','Comece com Hello e use My name is…','Hello! My name is Ana. Nice to meet you.',['hello','my name','nice to meet']),
-  t('Recepcionista','Nice to meet you! Where are you from?','Diga de onde você é.','Use I am from + cidade ou país.','I am from Brazil, and I live in Belo Horizonte.',['from','live']),
+  t('Recepcionista','Nice to meet you! Where are you from?','Diga de onde você é.','Use I am from + cidade ou país.','I am from Brazil, and I live in Recife.',['from','live']),
   t('Recepcionista','Great! See you tomorrow.','Despeça-se de forma educada.','You can say See you tomorrow or Goodbye.','Thank you! See you tomorrow. Goodbye!',['thank','see you','goodbye'])
  ]),
  s('coffee-a1','A1','Na cafeteria','Pedido no balcão','Fazer pedidos, perguntar preços e agradecer.','Cliente',[

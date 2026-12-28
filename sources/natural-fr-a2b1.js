@@ -59,7 +59,7 @@ export const NATURAL_FR_A2B1={
   L('C’était trop bien !','Foi bom demais!','C’était para descrever uma experiência.','gíria'),
   L('Avant, je fumais.','Antes eu fumava.','Avant + imperfeito = costumava.','neutro'),
   L('Il faisait super chaud.','Estava muito calor.','Clima no passado: imperfeito.')],
-  quiz:Q('Como contar que “antes você morava em Belo Horizonte”?','Avant, j’habitais à Belo Horizonte.',['Avant, j’ai habité à Belo Horizonte souvent.','Avant, j’habiterai à Belo Horizonte.','Avant, je suis habité à Belo Horizonte.'],'Situação habitual no passado = imperfeito: j’habitais.')},
+  quiz:Q('Como contar que “antes você morava em Recife”?','Avant, j’habitais à Recife.',['Avant, j’ai habité à Recife souvent.','Avant, j’habiterai à Recife.','Avant, je suis habité à Recife.'],'Situação habitual no passado = imperfeito: j’habitais.')},
  'a2-futur':{intro:'Na conversa, o futuro próximo (je vais partir) é muito mais comum. O futuro simples aparece em promessas e planos mais distantes: On verra, Je t’appellerai.',lines:[
   L('On verra.','Vamos ver.','Resposta vaga, muito comum.'),
   L('Je t’appellerai ce soir.','Te ligo hoje à noite.','Futuro simples como promessa.','neutro'),

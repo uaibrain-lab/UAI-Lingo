@@ -4,7 +4,7 @@
 # e a linha seguinte é a tradução do modelo.
 @greet | A1 | Primeiro encontro | Recepção de uma escola | Cumprimentar, apresentar-se e despedir-se. | Recepcionista | Aluno
 Cumprimente e diga seu nome. | Saudação + “meu nome é…”. | Olá! Bem-vindo. Como você se chama? | Olá! Meu nome é Ana. Muito prazer.
-Diga de onde você é e onde mora. | País de origem e cidade onde vive. | Muito prazer! De onde você é? | Sou do Brasil e moro em Belo Horizonte.
+Diga de onde você é e onde mora. | País de origem e cidade onde vive. | Muito prazer! De onde você é? | Sou do Brasil e moro em Recife.
 Despeça-se com educação. | Agradeça e diga “até amanhã”. | Ótimo! Até amanhã. | Obrigado! Até amanhã. Tchau!
 @cafe | A1 | Na cafeteria | Pedido no balcão | Pedir, perguntar o preço e agradecer. | Atendente | Cliente
 Peça uma bebida e algo para comer. | “Eu queria… por favor.” | Bom dia! O que vai querer? | Bom dia! Eu queria um chá e um sanduíche, por favor.
@@ -51,7 +51,7 @@ Reformule a posição dela sem confrontar. | Mostre que entendeu o interesse por
 Faça uma concessão com condição. | “Eu poderia…, desde que…”. | Então por que você quer adiar? | Eu poderia manter março, desde que lançássemos uma versão reduzida e deixássemos o restante para o verão.
 Sintetize o acordo e o próximo passo. | Quem faz o quê até quando. | Uma versão reduzida talvez funcione. | Então ficamos assim: eu preparo a lista do essencial até sexta, e você revisa o orçamento na semana seguinte.
 #meet | A1 | Apresente-se | Mensagem pessoal | Uma pessoa nova entrou na sua turma. | Escreva seu nome, cidade, rotina e dois gostos, e termine com uma pergunta. | Saudação;Quem você é;Rotina e gostos;Uma pergunta | O leitor sabe quem sou;Usei frases simples e completas;Terminei com uma pergunta | 25
-Olá! Eu me chamo Ana e moro em Belo Horizonte. De manhã eu estudo e à noite eu leio. Gosto de música e de futebol. E você, do que gosta?
+Olá! Eu me chamo Ana e moro em Recife. De manhã eu estudo e à noite eu leio. Gosto de música e de futebol. E você, do que gosta?
 #note | A1 | Um bilhete | Recado curto | Você vai chegar tarde em casa. | Avise a pessoa com quem mora: onde está, a que horas volta e o que ela pode comer. | Saudação;Onde você está;Horário;Comida;Despedida | Disse onde estou;Informei o horário;Fui claro e breve | 20
 Oi, Lucas! Estou na biblioteca. Volto às nove. Tem sopa e pão na cozinha. Até mais! Ana
 #change | A2 | Mude um compromisso | E-mail informal | Você marcou com um amigo no sábado, mas não vai poder. | Explique o motivo, proponha outro dia e uma atividade. | Saudação;Motivo;Nova data e hora;Pedido de confirmação | Expliquei o motivo;Propus dia e hora;Pedi confirmação | 35

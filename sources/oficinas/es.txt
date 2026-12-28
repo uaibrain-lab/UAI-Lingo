@@ -1,6 +1,6 @@
 @greet
 ¡Hola! Bienvenido. ¿Cómo te llamas? | ¡Hola! Me llamo Ana. Mucho gusto. | me llamo;mucho gusto
-¡Encantado! ¿De dónde eres? | Soy de Brasil y vivo en Belo Horizonte. | soy de;vivo en
+¡Encantado! ¿De dónde eres? | Soy de Brasil y vivo en Recife. | soy de;vivo en
 ¡Genial! Hasta mañana. | ¡Gracias! Hasta mañana. ¡Adiós! | gracias;hasta mañana
 @cafe
 ¡Buenos días! ¿Qué va a tomar? | ¡Buenos días! Quisiera un té y un bocadillo, por favor. | quisiera;por favor
@@ -47,7 +47,7 @@ O lanzamos en marzo o dejo el proyecto. | Si te entiendo bien, lo que más te pr
 Entonces, ¿por qué quieres aplazarlo? | Podría mantener marzo, siempre que lancemos una versión reducida y dejemos el resto para el verano. | podría;siempre que
 Una versión reducida quizá funcione. | Entonces quedamos así: yo preparo la lista de lo esencial para el viernes y tú revisas el presupuesto la semana siguiente. | quedamos así;presupuesto
 #meet
-¡Hola! Me llamo Ana y vivo en Belo Horizonte. Por la mañana estudio y por la noche leo. Me gustan la música y el fútbol. Y a ti, ¿qué te gusta? | me llamo;me gusta
+¡Hola! Me llamo Ana y vivo en Recife. Por la mañana estudio y por la noche leo. Me gustan la música y el fútbol. Y a ti, ¿qué te gusta? | me llamo;me gusta
 #note
 ¡Hola, Lucas! Estoy en la biblioteca. Vuelvo a las nueve. Hay sopa y pan en la cocina. ¡Hasta luego! Ana | estoy en;vuelvo
 #change

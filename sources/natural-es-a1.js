@@ -19,7 +19,7 @@ export const NATURAL_ES_A1={
   L('Me llaman Pepe.','Me chamam de Pepe.','Para apelidos.')],
   quiz:Q('Você conhece alguém numa festa. Como responder “Encantado” de volta, se você é mulher?','¡Encantada!',['¡Encantado de mí!','¡Encanta!','¡Gusto!'],'Encantado/encantada concorda com quem fala.')},
  'es-origen':{intro:'Na conversa: ¿De dónde eres?, Soy de Brasil, pero vivo en…, e a reação ¡Qué guay! (que legal!).',lines:[
-  L('Soy brasileño, de Belo Horizonte.','Sou brasileiro, de Belo Horizonte.','Nacionalidade + cidade.','neutro'),
+  L('Soy brasileño, de Recife.','Sou brasileiro, de Recife.','Nacionalidade + cidade.','neutro'),
   L('¡Qué guay!','Que legal!','Guay = legal, na Espanha.','gíria'),
   L('Vivo aquí desde hace un año.','Moro aqui há um ano.','Desde hace = há (tempo).','neutro'),
   L('Hablo un poco de español.','Falo um pouco de espanhol.','Un poco de = um pouco de.','neutro')],
