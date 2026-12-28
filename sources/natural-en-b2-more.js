@@ -1,0 +1,33 @@
+// Inglês B2: mais duas falas do dia a dia por lição, mostradas em "Mais falas do dia a dia". Não criam
+// exercícios. Inglês americano. Só o build e os testes Node usam este módulo.
+const L=(en,pt,note,reg='informal')=>({source:en,target:pt,note,register:reg});
+export const NATURAL_EN_B2_MORE={
+ 'u35-fundamentos':[L('You must be exhausted after that flight.','Você deve estar exausto depois desse voo.','Must para dedução no presente.'),L('She can’t be serious.','Ela não pode estar falando sério.','Can’t para dedução negativa.')],
+ 'applied-u35':[L('It’s probably just a glitch.','Deve ser só uma falha.','Glitch = pequeno defeito técnico.'),L('I’d say he’s in his thirties.','Eu diria que ele tem uns trinta e poucos.','In his thirties = entre 30 e 39.')],
+ 'u36-fundamentos':[L('Not to mention the cost.','Sem falar no custo.','Not to mention = sem contar.'),L('Besides, nobody asked for it.','Além disso, ninguém pediu isso.','Besides = além do mais.')],
+ 'mastery-u36':[L('Last but not least, the budget.','Por último, mas não menos importante, o orçamento.','Fórmula para o último ponto.','neutro'),L('To sum up, it’s a good deal.','Resumindo, é um bom negócio.','To sum up = em resumo.','neutro')],
+ 'u43-fundamentos':[L('If I hadn’t missed the bus, I’d be home by now.','Se eu não tivesse perdido o ônibus, já estaria em casa.','Condicional mista: passado → presente.'),L('Had I known, I would’ve come.','Se eu soubesse, teria vindo.','Inversão formal sem if.','neutro')],
+ 'context-u43':[L('I shouldn’t have said that.','Eu não devia ter dito aquilo.','Arrependimento com shouldn’t have.'),L('It could’ve been worse.','Podia ter sido pior.','Consolo comum.')],
+ 'u44-fundamentos':[L('She made it clear she wasn’t interested.','Ela deixou claro que não estava interessada.','Make it clear = deixar claro.'),L('He suggested we leave early.','Ele sugeriu que a gente saísse cedo.','Suggest + that + verbo base.')],
+ 'context-u44':[L('She warned me not to sign it.','Ela me avisou para não assinar.','Warn + not to.'),L('He blamed it on the weather.','Ele pôs a culpa no tempo.','Blame it on = culpar algo.')],
+ 'u53-base':[L('I need to get my phone fixed.','Preciso mandar consertar meu celular.','Get + objeto + particípio = mandar fazer.'),L('The museum is believed to date back to 1850.','Acredita-se que o museu seja de 1850.','Passiva com believe.','neutro')],
+ 'capstone-u53':[L('Mistakes were made, but they’ve been fixed.','Houve erros, mas foram corrigidos.','Passiva para não apontar culpados.','neutro'),L('The report still needs to be approved.','O relatório ainda precisa ser aprovado.','Needs to be + particípio.','neutro')],
+ 'u54-base':[L('Admittedly, I was wrong about that.','Admito que estava errado sobre isso.','Admittedly = é preciso admitir.'),L('Fair enough, but hear me out.','Justo, mas me escuta.','Hear me out = ouça até o fim.')],
+ 'mastery-u54':[L('I see it a bit differently.','Eu vejo isso de um jeito um pouco diferente.','Discordância suave.','neutro'),L('I take your point, but the numbers say otherwise.','Entendo seu ponto, mas os números dizem outra coisa.','Say otherwise = dizer o contrário.','neutro')],
+ 'u55-base':[L('That’s not what the study actually says.','Não é isso que o estudo diz de fato.','Actually = de fato.'),L('Who funded the research?','Quem financiou a pesquisa?','Pergunta essencial ao avaliar estudos.','neutro')],
+ 'applied-u55':[L('The results haven’t been replicated yet.','Os resultados ainda não foram replicados.','Replicate = repetir o estudo.','neutro'),L('It’s a small sample, so I’d be careful.','É uma amostra pequena, então eu teria cuidado.','Cautela com dados.')],
+ 'u56-base':[L('What’s your best offer?','Qual é sua melhor oferta?','Pergunta direta numa negociação.'),L('I can’t go any lower than that.','Não consigo baixar mais que isso.','Go lower = baixar o preço.')],
+ 'capstone-u56':[L('I’ll keep it short.','Vou ser breve.','Abertura de apresentação.'),L('Let’s move on to the next slide.','Vamos passar para o próximo slide.','Move on = seguir em frente.','neutro')],
+ 'u70-avancado':[L('To put it simply, it’s too expensive.','Simplificando, é caro demais.','To put it simply = em termos simples.'),L('That’s easier said than done.','Falar é fácil, fazer é que são elas.','Easier said than done = mais fácil falar do que fazer.')],
+ 'depth-u70':[L('That’s a valid concern.','É uma preocupação válida.','Reconhecer uma objeção.','neutro'),L('It cuts both ways.','Isso vale para os dois lados.','It cuts both ways = tem prós e contras para ambos.')],
+ 'u71-avancado':[L('I’m swamped this week.','Estou atolado esta semana.','Swamped = sobrecarregado.'),L('Let’s grab a bite after work.','Vamos comer alguma coisa depois do trabalho.','Grab a bite = comer algo rápido.')],
+ 'capstone-u71':[L('I’ll keep you posted.','Te mantenho informado.','Keep posted = manter atualizado.'),L('Can we take this offline?','Podemos falar disso depois, em particular?','Take it offline = discutir fora da reunião.')],
+ 'u72-avancado':[L('It’s not my cup of tea.','Não é muito a minha praia.','Not my cup of tea = não é do meu gosto.'),L('I’m on the fence about it.','Estou em cima do muro.','On the fence = indeciso.')],
+ 'capstone-u72':[L('We made a quick decision.','A gente tomou uma decisão rápida.','Make a decision, não do.','neutro'),L('She has a strong accent.','Ela tem um sotaque forte.','Strong accent = sotaque marcado.','neutro')],
+ 'u73-avancado':[L('There’s more to it than that.','Tem mais coisa nessa história.','There’s more to it = é mais complexo.'),L('The jury’s still out on that.','Isso ainda não está decidido.','The jury’s still out = ainda em aberto.')],
+ 'lab-u73':[L('There’s always a catch.','Sempre tem uma pegadinha.','Catch = condição escondida.'),L('You get what you pay for.','O barato sai caro.','Literalmente “você recebe pelo que paga”.')],
+ 'u74-avancado':[L('Bear with me, this is important.','Paciência, isso é importante.','Bear with me = tenha paciência comigo.'),L('Picture this: no cars downtown.','Imagine só: nenhum carro no centro.','Picture this = imagine.')],
+ 'lab-u74':[L('Let me rephrase that.','Deixa eu reformular.','Rephrase = dizer de outro jeito.'),L('In other words, it’s not enough.','Em outras palavras, não é suficiente.','In other words = ou seja.','neutro')],
+ 'u75-avancado':[L('Let’s find a middle ground.','Vamos achar um meio-termo.','Middle ground = meio-termo.'),L('No hard feelings, okay?','Sem ressentimentos, tá?','Para encerrar um conflito.')],
+ 'depth-u75':[L('It’s a tough call.','É uma decisão difícil.','Tough call = escolha difícil.'),L('Either way, we win something.','De qualquer jeito, a gente ganha algo.','Either way = de um jeito ou de outro.')]
+};

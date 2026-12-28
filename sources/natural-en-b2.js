@@ -1,5 +1,6 @@
 // Inglês B2: como o ponto de cada lição aparece em conversas, reuniões e podcasts, com registro marcado.
 // Mesmo formato de natural-en-a2.js; aplicado por natural-speech.js no build.
+import {NATURAL_EN_B2_MORE} from './natural-en-b2-more.js';
 const L=(en,pt,note,reg='informal')=>({source:en,target:pt,note,register:reg});
 const Q=(prompt,answer,wrong,tip)=>({prompt,answer,wrong,tip});
 export const NATURAL_EN_B2={
@@ -172,3 +173,5 @@ export const NATURAL_EN_B2={
   L('Let’s weigh the pros and cons.','Vamos pesar os prós e contras.','Weigh = pesar.','neutro')],
   quiz:Q('O que significa “It’s a no-brainer”?','É uma escolha óbvia.',['É uma ideia sem sentido.','É algo para quem não pensa.','É muito difícil.'],'No-brainer = decisão tão óbvia que não exige pensar.')}
 };
+// Mais duas falas por lição, só para ler e ouvir (natural-en-b2-more.js).
+for(const [id,more] of Object.entries(NATURAL_EN_B2_MORE))if(NATURAL_EN_B2[id])NATURAL_EN_B2[id].more=more;
