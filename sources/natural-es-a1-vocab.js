@@ -23,7 +23,7 @@ export const NATURAL_ES_A1_VOCAB={
   L('Zapatos, con zeta.','Zapatos, com z.','Na Espanha, z soa como th em inglês.')],
   quiz:Q('Como se chama a letra y em espanhol?','i griega (ou ye)',['ípsilon','ye griega solo','i latina'],'A RAE recomenda ye, mas i griega é muito usada.')},
  [V+'numeros-a1-part-1-462ec75bf31b']:{intro:'Números no dia a dia: ¿Cuánto es?, son tres euros, tengo dos hermanos.',lines:[
-  L('¿Cuánto es?','Quanto é?','Para pagar.'),
+  L('¿Cuántos sois?','Quantos vocês são?','Vosotros: pergunta comum do garçom.'),
   L('Son tres euros.','São três euros.','Preço.','neutro'),
   L('Somos cuatro.','Somos quatro.','No restaurante.'),
   L('Uno, dos y… ¡ya!','Um, dois e… já!','Para começar algo.')],
@@ -41,9 +41,9 @@ export const NATURAL_ES_A1_VOCAB={
   L('Se me ha olvidado el cuaderno.','Esqueci o caderno.','Esquecer sem querer.')],
   quiz:Q('Como pedir uma caneta emprestada a um colega?','¿Me dejas un boli?',['¿Me prestas un bolo?','¿Me das un lápiz siempre?','¿Me dejas el bolígrafo tuyo de ti?'],'Dejar = emprestar; boli = caneta.')},
  [V+'saludos-a1-ed2cbe8b265c']:{intro:'Cumprimentos de verdade: ¿Qué tal?, ¡Buenas!, ¡Hasta luego! (mesmo que não vá ver a pessoa).',lines:[
-  L('¡Buenas!','Oi!','Buenas serve de dia ou de noite.'),
+  L('¡Buenas tardes a todos!','Boa tarde a todos!','Buenas tardes vale da hora do almoço até escurecer.'),
   L('¿Qué tal?','Tudo bem?','O cumprimento mais comum.'),
-  L('¡Hasta luego!','Até mais!','Usa-se mesmo sem previsão de reencontro.'),
+  L('¡Adiós, buen finde!','Tchau, bom fim de semana!','Finde = fin de semana.'),
   L('Muy bien, ¿y tú?','Muito bem, e você?','Resposta padrão.')],
   quiz:Q('Qual cumprimento espanhol serve a qualquer hora do dia?','¡Buenas!',['¡Buenos días!','¡Buenas noches!','¡Buen tarde!'],'¡Buenas! é curto e funciona sempre.')},
  [V+'presentaciones-a1-4b41a559975c']:{intro:'Para se apresentar: me llamo, soy, encantado o encantada, ¿y tú?',lines:[
@@ -53,8 +53,8 @@ export const NATURAL_ES_A1_VOCAB={
   L('¿Cómo te llamas?','Como você se chama?','Pergunta básica.','neutro')],
   quiz:Q('Uma mulher, ao ser apresentada, diz:','Encantada.',['Encantado.','Encantadas.','Encanta.'],'Encantada concorda com quem fala.')},
  [V+'nacionalidades-a1-0133a396b429']:{intro:'Nacionalidade na conversa: ¿De dónde eres?, soy brasileño, soy de São Paulo.',lines:[
-  L('¿De dónde eres?','De onde você é?','Pergunta clássica.'),
-  L('Soy brasileño, de Belo Horizonte.','Sou brasileiro, de Belo Horizonte.','Nacionalidade + cidade.'),
+  L('¿Eres de por aquí?','Você é daqui?','De por aquí = desta região.'),
+  L('Soy portugués, de Oporto.','Sou português, do Porto.','Nacionalidade + cidade.'),
   L('Mi novia es argentina.','Minha namorada é argentina.','Feminino em -a.','neutro'),
   L('¡Ah, de Brasil! ¡Qué guay!','Ah, do Brasil! Que legal!','Reação comum.','gíria')],
   quiz:Q('Como uma brasileira diz sua nacionalidade?','Soy brasileña.',['Soy brasileira.','Soy brasileño.','Estoy brasileña.'],'Feminino: brasileña. Nacionalidade com ser.')},
@@ -97,12 +97,12 @@ export const NATURAL_ES_A1_VOCAB={
  [V+'rutina-a1-bf23b4a008dc']:{intro:'Rotina contada de verdade: me levanto a las siete, desayuno algo rápido, me ducho por la noche.',lines:[
   L('Me levanto a las siete.','Eu me levanto às sete.','Levantarse.'),
   L('Desayuno algo rápido.','Tomo um café da manhã rápido.','Desayunar = tomar café da manhã.'),
-  L('Me ducho por la noche.','Tomo banho à noite.','Ducharse = tomar banho.'),
+  L('Salgo de casa a las ocho.','Saio de casa às oito.','Salir de casa = sair de casa.'),
   L('Los domingos no madrugo.','Aos domingos não acordo cedo.','Madrugar = acordar cedo.')],
   quiz:Q('Como dizer “tomo banho de manhã”?','Me ducho por la mañana.',['Tomo baño por la mañana yo.','Me duchas por la mañana.','Ducho por la mañana.'],'Ducharse é pronominal: me ducho.')},
  [V+'horas-a1-054b54bed46a']:{intro:'Horas na conversa: ¿Qué hora es?, son las tres y media, a eso de las ocho.',lines:[
   L('¿Qué hora es?','Que horas são?','Pergunta básica.'),
-  L('Son las tres y media.','São três e meia.','Y media.'),
+  L('Son casi las cinco.','São quase cinco.','Casi = quase.'),
   L('Quedamos a eso de las ocho.','A gente se encontra lá pelas oito.','A eso de = por volta de.'),
   L('Es la una y cuarto.','É uma e quinze.','La una, no singular.','neutro')],
   quiz:Q('Como dizer “é uma e meia”?','Es la una y media.',['Son la una y media.','Es una y media hora.','Son las una y media.'],'Com uma hora, singular: es la una.')},
@@ -125,10 +125,10 @@ export const NATURAL_ES_A1_VOCAB={
   L('Voy al banco un momento.','Vou rapidinho ao banco.','Un momento = rapidinho.')],
   quiz:Q('Como perguntar se há um caixa eletrônico por perto?','¿Hay un cajero por aquí?',['¿Está un cajero por aquí?','¿Hay el cajero aquí cerca de?','¿Es un cajero por aquí?'],'Hay + un/una para perguntar se existe.')},
  [V+'direcciones-a1-314675a13a37']:{intro:'Direções na rua: todo recto, la primera a la derecha, está a cinco minutos.',lines:[
-  L('Sigue todo recto.','Segue reto.','Todo recto = sempre em frente.'),
+  L('Tira por esa calle.','Vai por aquela rua.','Tirar por = seguir por, na fala.'),
   L('La primera a la derecha.','A primeira à direita.','Ordinal + derecha.'),
-  L('Está a cinco minutos andando.','Fica a cinco minutos a pé.','Andando = a pé.'),
-  L('Está aquí al lado.','Fica aqui do lado.','Al lado = perto.')],
+  L('Está a un paso.','Fica pertinho.','A un paso = muito perto.'),
+  L('Al final de la calle, a la izquierda.','No fim da rua, à esquerda.','Al final de = no fim de.')],
   quiz:Q('Como dizer “segue reto”?','Sigue todo recto.',['Sigue todo directo derecho.','Sigue recto todo derecha.','Sigue a la recta.'],'Todo recto = em frente.')},
  [V+'casa-a1-a7a630161a74']:{intro:'Casa na Espanha: piso (apartamento), compartir piso, el baño, la habitación.',lines:[
   L('Comparto piso con dos amigos.','Divido apartamento com dois amigos.','Piso = apartamento.'),
@@ -162,7 +162,7 @@ export const NATURAL_ES_A1_VOCAB={
   quiz:Q('Como dizer “meu aniversário é dia 2 de maio”?','Mi cumple es el dos de mayo.',['Mi cumple es en dos de mayo.','Mi cumple es día dos mayo.','Mi cumple está el dos de mayo.'],'Data: el + número + de + mês.')},
  [V+'repaso-a1-ca2c79b69220']:{intro:'Frases de sobrevivência para o A1: no entiendo, ¿puedes repetir?, ¿cómo se dice…?',lines:[
   L('Perdona, no entiendo.','Desculpa, não entendi.','Perdona = desculpa.'),
-  L('¿Puedes hablar más despacio?','Você pode falar mais devagar?','Despacio = devagar.'),
+  L('¿Cómo se escribe eso?','Como se escreve isso?','Pergunta útil para anotar.'),
   L('¿Cómo se dice “saudade” en español?','Como se diz “saudade” em espanhol?','Pergunta útil.','neutro'),
   L('Estoy aprendiendo español.','Estou aprendendo espanhol.','Para pedir paciência.')],
   quiz:Q('Como pedir para alguém falar mais devagar?','¿Puedes hablar más despacio?',['¿Puedes hablar más lento de voz?','¿Puedes hablar menos rápido mucho?','¿Hablas despacito más?'],'Despacio = devagar.')},

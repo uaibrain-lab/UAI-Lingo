@@ -42,7 +42,7 @@ export const NATURAL_ES_A2_VOCAB={
  [V+'dinero-precios-a2-aeba2fd94640']:{intro:'Dinheiro: está carísimo, está tirado (baratíssimo), ¿me cobras?, invito yo.',lines:[
   L('Está carísimo.','Está caríssimo.','Superlativo.'),
   L('Está tirado de precio.','Está baratíssimo.','Tirado = muito barato.','gíria'),
-  L('¿Me cobras, por favor?','Você me cobra, por favor?','Pedir para pagar.'),
+  L('¿Cuánto te debo?','Quanto te devo?','Para pagar num lugar de confiança.'),
   L('Invito yo.','Eu pago.','Invitar = pagar a conta para alguém.')],
   quiz:Q('Na Espanha, “invito yo” quer dizer:','Eu pago.',['Eu convido você para casa.','Eu escolho o lugar.','Eu vou embora.'],'Invitar, no bar, é pagar para alguém.')},
  [V+'ciudades-a2-1a7bf9002aa0']:{intro:'Falar da cidade: mi barrio es muy tranquilo, vivo en un pueblo, hay mucho ambiente.',lines:[
@@ -83,7 +83,7 @@ export const NATURAL_ES_A2_VOCAB={
   quiz:Q('Como dizer “me dou bem com meu chefe”?','Me llevo bien con mi jefe.',['Me doy bien con mi jefe.','Llevo bien con mi jefe.','Me llevo bueno con mi jefe.'],'Llevarse bien con = se dar bem com.')},
  [V+'planes-a2-1221a4b08ffa']:{intro:'Marcar planos: ¿Quedamos?, ¿a qué hora quedamos?, ¿te viene bien?, ¿hacemos algo?',lines:[
   L('¿Quedamos mañana?','Vamos nos ver amanhã?','Quedar = marcar.'),
-  L('¿A qué hora quedamos?','Que horas a gente se encontra?','Combinar horário.'),
+  L('¿Dónde quedamos?','Onde a gente se encontra?','Quedar = combinar um encontro.'),
   L('¿Hacemos algo este finde?','Vamos fazer algo neste fim de semana?','Finde = fim de semana.','gíria'),
   L('Vale, te llamo y lo organizamos.','Beleza, te ligo e a gente organiza.','Vale = ok.')],
   quiz:Q('Como perguntar “onde a gente se encontra?”','¿Dónde quedamos?',['¿Dónde nos quedamos encontrar?','¿Dónde encontramos quedar?','¿Adónde quedamos a?'],'Quedar = combinar de se encontrar.')},
@@ -106,8 +106,8 @@ export const NATURAL_ES_A2_VOCAB={
   L('¿Y qué pasó al final?','E o que aconteceu no fim?','Pergunta de quem ouve.')],
   quiz:Q('Como começar uma história com “acontece que…”?','Resulta que…',['Pasa que es…','Sucede que de…','Ocurre a que…'],'Resulta que… é a abertura clássica.')},
  [V+'an-cdotas-a2-743face18356']:{intro:'Reagir a anedotas: ¡qué gracia!, ¡no me digas!, ¡qué fuerte!, me partí de risa.',lines:[
-  L('¡No me digas!','Não acredito!','Surpresa.'),
-  L('¡Qué fuerte!','Que absurdo!','Qué fuerte = que forte, que absurdo.','gíria'),
+  L('¡Anda ya!','Ah, para com isso!','Anda ya = não acredito.'),
+  L('¡Qué pasada de historia!','Que história incrível!','Qué pasada = que incrível.','gíria'),
   L('Me partí de risa.','Morri de rir.','Partirse de risa.','gíria'),
   L('¡Qué gracioso!','Que engraçado!','Gracioso = engraçado.')],
   quiz:Q('Como dizer “morri de rir”?','Me partí de risa.',['Me morí de reír.','Me rompí la risa.','Me partí riendo de risa.'],'Partirse de risa = rir muito.')},

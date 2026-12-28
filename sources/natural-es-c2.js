@@ -41,8 +41,8 @@ export const NATURAL_ES_C2={
   L('Dicho y hecho.','Dito e feito.','Concisão.','neutro')],
   quiz:Q('Qual expressão equivale a “muito barulho por nada”?','Mucho ruido y pocas nueces.',['Mucho grito y pocas palabras.','Mucho ruido para nada hecho.','Poco ruido y muchas nueces.'],'Mucho ruido y pocas nueces.')},
  [G+'equivalencia-385e3ca1ec2a']:{intro:'Traduzir é trocar a estrutura: tengo sueño (estou com sono), me da igual (tanto faz), echar de menos (sentir falta).',lines:[
-  L('Te echo de menos.','Estou com saudade de você.','Echar de menos = sentir falta.'),
-  L('Me da igual.','Tanto faz.','Dar igual.'),
+  L('Me pongo nervioso.','Fico nervoso.','Ponerse = ficar, para emoção passageira.'),
+  L('Me da lo mismo.','Tanto faz.','Variante de me da igual.'),
   L('Tengo prisa.','Estou com pressa.','Tener prisa.'),
   L('Me hace falta un descanso.','Estou precisando de um descanso.','Hacer falta = precisar.')],
   quiz:Q('Como dizer “estou com saudade da minha família”?','Echo de menos a mi familia.',['Tengo saudade de mi familia.','Extraño de menos a mi familia.','Echo menos a mi familia de.'],'Na Espanha, echar de menos; na América, extrañar.')},
@@ -56,7 +56,7 @@ export const NATURAL_ES_C2={
   L('Está embarazada de tres meses.','Ela está grávida de três meses.','Embarazada = grávida, não embaraçada.'),
   L('La paella está exquisita.','A paella está deliciosa.','Exquisito = delicioso.'),
   L('Voy a la oficina.','Vou para o escritório.','Oficina = escritório.'),
-  L('Estoy hecho polvo.','Estou acabado.','Polvo = pó; o molusco é pulpo.','gíria')],
+  L('Estoy constipado.','Estou resfriado.','Constipado = resfriado, não com prisão de ventre.')],
   quiz:Q('Se um espanhol diz “la comida está exquisita”, ele quer dizer que:','A comida está deliciosa.',['A comida está esquisita.','A comida está estragada.','A comida está fria.'],'Exquisito = delicioso. Esquisito em espanhol é raro.')},
  [G+'lexicon-historico-455c52c1d23b']:{intro:'O espanhol guarda pares de palavras da mesma origem latina: lleno e pleno, llamar e clamar. Uma é popular, a outra culta.',lines:[
   L('El bar estaba lleno.','O bar estava cheio.','Lleno: forma popular.'),

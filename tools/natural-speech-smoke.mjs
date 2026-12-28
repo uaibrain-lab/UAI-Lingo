@@ -53,7 +53,9 @@ for(const f of ['content/fr-pt-a1-a1.json','content/fr-pt-a1-a2.json','content/f
 check('en-pt-a1-a1.json',NATURAL_EN_A1,44);
 // Espanhol A1 ao C2: toda lição com fala natural tem duas falas extras, sem repetir nenhuma fala do espanhol.
 {const all=['a1','a2','b1','b2','c1','c2'].flatMap(lv=>JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons));
- const main=new Set(all.flatMap(l=>l.natural?.lines||[]).map(x=>x.source.toLowerCase()));const extra=new Set();
+ const mainList=all.flatMap(l=>l.natural?.lines||[]).map(x=>x.source.toLowerCase()),main=new Set(mainList);
+ // As falas principais também não se repetem entre lições .
+ {const seen=new Set();for(const k of mainList){assert.ok(!seen.has(k),`espanhol: “${k}” repete em duas lições`);seen.add(k);}}const extra=new Set();
  const a1=['a1','a2','b1','b2','c1','c2'].flatMap(lv=>JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons)).filter(l=>l.natural?.lines);
  assert.equal(a1.length,312);for(const l of a1){const m=l.natural.more;assert.ok(m?.length===2,`${l.id}: duas falas extras`);
   for(const x of m){assert.ok(x.source&&x.target&&x.note&&REGISTERS.includes(x.register),`${l.id}: fala extra completa`);const k=x.source.toLowerCase();assert.ok(!main.has(k)&&!extra.has(k),`${l.id}: “${x.source}” já aparece no espanhol`);extra.add(k);}}}

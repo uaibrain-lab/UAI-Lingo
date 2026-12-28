@@ -44,7 +44,7 @@ export const NATURAL_ES_B2={
   L('Total, que al final no fuimos.','Resumindo, no fim a gente não foi.','Total que = resumindo.'),
   L('Encima de llegar tarde, se queja.','Além de chegar atrasado, ainda reclama.','Encima = ainda por cima.'),
   L('Llovía, pero aun así salimos.','Chovia, mas mesmo assim saímos.','Aun así = mesmo assim.','neutro'),
-  L('O sea, que no vienes.','Ou seja, você não vem.','O sea = quer dizer.')],
+  L('Es decir, que lo dejamos para mañana.','Ou seja, a gente deixa para amanhã.','Es decir = ou seja.')],
   quiz:Q('Qual conector coloquial equivale a “ainda por cima”?','encima',['sin embargo','no obstante','por consiguiente'],'Encima é o jeito falado de somar uma queixa.')},
  [G+'cohesion-textual-4ae5ed048b7f']:{intro:'Na conversa, a coesão vem de retomar com pronomes e com eso, lo de, el tema.',lines:[
   L('Lo de ayer fue muy raro.','Aquilo de ontem foi muito estranho.','Lo de = aquele assunto.'),
@@ -53,7 +53,7 @@ export const NATURAL_ES_B2={
   L('Compré las entradas y se las di a Marta.','Comprei os ingressos e dei para a Marta.','Se las = a ela, os ingressos.','neutro')],
   quiz:Q('Como dizer “a questão é que não tenho tempo” na fala da Espanha?','El tema es que no tengo tiempo.',['El tópico es que no tengo tiempo.','La cuestión es de que no tengo tiempo.','El tema está en no tengo tiempo.'],'El tema es que… é muito usado na fala espanhola.')},
  [G+'registro-formal-974809b0ab22']:{intro:'Mesmo pedido em dois registros: ¿Me pasas la sal? com amigos; ¿Sería tan amable de…? com desconhecidos ou chefes.',lines:[
-  L('¿Me echas una mano?','Você me dá uma ajuda?','Echar una mano = ajudar.'),
+  L('¿Me ayudas un momento?','Me ajuda um momento?','Coloquial, com tú.'),
   L('¿Podría ayudarme, por favor?','O senhor poderia me ajudar, por favor?','Usted + condicional.','neutro'),
   L('Oye, ¿tienes un segundo?','Ei, você tem um segundinho?','Oye = ei.'),
   L('Disculpe, ¿sería tan amable de repetirlo?','Desculpe, o senhor poderia repetir?','Muito formal.','neutro')],
@@ -83,7 +83,7 @@ export const NATURAL_ES_B2={
   L('En resumen, no compensa.','Resumindo, não compensa.','Compensar = valer a pena.','neutro')],
   quiz:Q('Como dizer “não compensa” sobre um plano?','No compensa.',['No recompensa.','No es compensado.','No vale la compensa.'],'Compensar = valer a pena.')},
  [G+'contraargumentacion-f02091c7e830']:{intro:'Para discordar com jeito: ya, pero…, vale, aunque…, sí, pero no.',lines:[
-  L('Ya, pero no es tan fácil.','Tá, mas não é tão simples.','Ya, pero = concordo em parte, mas.'),
+  L('Ya, pero hay un problema.','Tá, mas tem um problema.','Ya, pero = concordo em parte, mas.'),
   L('Vale, aunque también tiene sus pegas.','Ok, mas também tem seus problemas.','Pegas = defeitos.','gíria'),
   L('Sí, pero no.','Sim e não.','Resposta muito espanhola.'),
   L('Puede ser, pero yo no lo veo claro.','Pode ser, mas não estou convencido.','No verlo claro = ter dúvidas.')],
@@ -98,7 +98,7 @@ export const NATURAL_ES_B2={
   L('Estábamos tan tranquilos y, de repente, se fue la luz.','A gente estava sossegado e, de repente, a luz acabou.','Cena + evento.'),
   L('Y va y aparece su ex.','E aí aparece o ex dele.','Y va y + presente: dá ritmo à história.','gíria'),
   L('Resulta que no tenía las llaves.','Acontece que ele não tinha as chaves.','Resulta que = acontece que.'),
-  L('Al final todo salió bien.','No fim, deu tudo certo.','Al final = no fim.','neutro')],
+  L('Al final, como siempre, llegamos tarde.','No fim, como sempre, chegamos atrasados.','Al final = no fim.','neutro')],
   quiz:Q('Como começar uma história com “acontece que…”?','Resulta que…',['Pasa a que…','Sucede de que…','Ocurre en que…'],'Resulta que é o começo clássico.')},
  [G+'descripcion-literaria-7a685d9e24f1']:{intro:'A descrição literária usa gerúndio e imagens; na fala, a gente descreve com comparações: era como…, tenía una luz…',lines:[
   L('El pueblo era precioso, como de postal.','A cidadezinha era linda, parecia cartão-postal.','De postal = de cartão-postal.'),

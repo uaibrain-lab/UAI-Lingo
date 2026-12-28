@@ -130,7 +130,7 @@ export const NATURAL_ES_A1={
   L('Luego hablamos.','Depois a gente conversa.','Presente com sentido de futuro.'),
   L('Mañana te llamo.','Amanhã te ligo.','Presente para planos próximos.'),
   L('¿Cenamos juntos?','Vamos jantar juntos?','Presente para propor.'),
-  L('Trabajo en un hospital.','Trabalho num hospital.','Presente para rotina.','neutro')],
+  L('Estudio por las tardes.','Estudo à tarde.','Presente para rotina.','neutro')],
   quiz:Q('Como dizer “depois a gente conversa” na fala?','Luego hablamos.',['Luego hablaremos nosotros después.','Después habla.','Luego vamos a hablamos.'],'Luego hablamos = depois a gente fala. Presente com valor de futuro.')},
  [G+'verbos-reflexivos-5e2fcf5290ae']:{intro:'Reflexivos na fala: me ducho, me voy (vou embora), me acuerdo (lembro), ¡no te preocupes!',lines:[
   L('Bueno, me voy.','Bom, vou nessa.','Irse = ir embora.'),

@@ -41,7 +41,7 @@ export const NATURAL_ES_C1={
   L('Cabe señalar que no hay datos.','Vale ressaltar que não há dados.','Cabe señalar = vale ressaltar.','neutro')],
   quiz:Q('Na fala, como dizer “a gente nunca sabe”?','Uno nunca sabe.',['Se nunca sabe uno.','Nosotros nunca se sabe.','Cabe nunca saber.'],'Uno = sujeito genérico, “a gente”.')},
  [G+'campos-semanticos-d247f8b79058']:{intro:'Na fala, a precisão vem de intensificar: hace un frío que pela, está helado, estoy muerto de sueño.',lines:[
-  L('Hace un frío que pela.','Está um frio de rachar.','Que pela = intensíssimo.','gíria'),
+  L('Hace un frío glacial.','Está um frio glacial.','Glacial = muito intenso, registro neutro.','neutro'),
   L('El agua está helada.','A água está gelada.','Helado = muito frio.','neutro'),
   L('Estoy muerto de sueño.','Estou morrendo de sono.','Muerto de = intensifica.'),
   L('Hace un calor que te mueres.','Está um calor de matar.','Que te mueres = intensíssimo.')],

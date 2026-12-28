@@ -29,7 +29,7 @@ export const NATURAL_ES_C1_VOCAB={
   L('Lo he contrastado con otras fuentes.','Conferi com outras fontes.','Contrastar = confrontar.','neutro')],
   quiz:Q('Como dizer “os números não batem”?','Las cifras no cuadran.',['Las cifras no cuadrán.','Las cifras no baten.','Las cifras no encajan los números.'],'Cuadrar = bater, ser coerente.')},
  [V+'registro-ling-stico-c1-part-4537b2f58b97']:{intro:'O mesmo conteúdo em registros diferentes: estoy cansado / estoy hecho polvo / me encuentro fatigado.',lines:[
-  L('Estoy hecho polvo.','Estou acabado.','Coloquial.','gíria'),
+  L('Estoy reventado.','Estou acabado.','Reventado = exausto, coloquial.','gíria'),
   L('Me encuentro algo fatigado.','Encontro-me um tanto fatigado.','Formal, quase literário.','neutro'),
   L('Esto es una chapuza.','Isso é um trabalho porco.','Chapuza = serviço malfeito.','gíria'),
   L('El trabajo presenta deficiencias.','O trabalho apresenta deficiências.','Versão formal.','neutro')],
@@ -42,7 +42,7 @@ export const NATURAL_ES_C1_VOCAB={
   quiz:Q('O que quer dizer “se enrolla como una persiana”?','Fala demais, não para de falar.',['Enrola as cortinas.','Fica tímido.','Some sem avisar.'],'Enrollarse = alongar-se na conversa.')},
  [V+'profesional-c1-a05d181065ee']:{intro:'No escritório espanhol: con la mayor diligencia, quedo a la espera, un saludo. E entre colegas: te paso el marrón.',lines:[
   L('Quedo a la espera de su respuesta.','Fico no aguardo de sua resposta.','Fecho de e-mail formal.','neutro'),
-  L('Un saludo.','Abraço.','Despedida padrão de e-mail.','neutro'),
+  L('Saludos cordiales.','Cordiais saudações.','Despedida padrão de e-mail.','neutro'),
   L('Me han pasado el marrón.','Me passaram a bomba.','Marrón = problema chato.','gíria'),
   L('Lo gestionaremos con la mayor diligencia.','Vamos tratar disso com toda a diligência.','Diligencia = cuidado e rapidez.','neutro')],
   quiz:Q('No trabalho, o que é “un marrón”?','Um problema chato que ninguém quer.',['Um café com leite.','Um aumento de salário.','Uma reunião rápida.'],'Comerse el marrón = ficar com o problema.')},
@@ -85,7 +85,7 @@ export const NATURAL_ES_C1_VOCAB={
  [V+'dialectos-c1-a35d4e33e1e0']:{intro:'Castellano ou español? Os dois nomes valem. Cada região tem expressões: guay (Espanha), chido (México), bacán (Chile).',lines:[
   L('¡Qué chido!','Que legal! (México)','México.','gíria'),
   L('¡Qué bacán!','Que legal! (Chile e Peru)','Chile e Peru.','gíria'),
-  L('¡Qué guay!','Que legal! (Espanha)','Espanha.','gíria'),
+  L('¡Qué chulo!','Que legal!','Chulo = legal, na Espanha.','gíria'),
   L('Aquí decimos castellano, no español.','Aqui a gente fala castellano, não español.','Os dois nomes são corretos.','neutro')],
   quiz:Q('“¡Qué chido!” é típico de qual país?','México',['Espanha','Argentina','Chile'],'Chido = legal, no México.')},
  [V+'an-lisis-c1-50ce7c6dcf1b']:{intro:'Analisar na fala: darle vueltas, desmenuzar, ver los pros y los contras, sopesar.',lines:[

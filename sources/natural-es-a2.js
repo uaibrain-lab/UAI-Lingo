@@ -71,7 +71,7 @@ export const NATURAL_ES_A2={
   L('Es igual de caro que el otro.','É tão caro quanto o outro.','Igual de + adjetivo + que.')],
   quiz:Q('Como dizer “é bem mais rápido”?','Es mucho más rápido.',['Es muy más rápido.','Es más mucho rápido.','Es mucho rapidísimo más.'],'Com comparativos, reforce com mucho, não muy.')},
  [G+'superlativos-b5f61fe6de2c']:{intro:'Superlativos na fala usam -ísimo e exageros: carísimo, buenísimo, lo mejor del mundo.',lines:[
-  L('¡Está buenísimo!','Está uma delícia!','-ísimo intensifica.'),
+  L('¡Está riquísimo!','Está uma delícia!','Rico = gostoso, para comida.'),
   L('Es carísimo.','É caríssimo.','Cuidado com a ortografia: carísimo.'),
   L('Es lo mejor que me ha pasado.','É a melhor coisa que me aconteceu.','Lo mejor = a melhor coisa.'),
   L('Es el más majo del grupo.','É o mais gente boa do grupo.','Majo = simpático.','gíria')],

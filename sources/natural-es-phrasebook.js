@@ -6,8 +6,8 @@ const P='fl-es-es-';
 export const NATURAL_ES_PHRASEBOOK={
  // A1
  [P+'phrasebook-greetings-part-1-14985ece4c62']:{intro:'Entre amigos, ninguém diz “¿Cómo está usted?”. Na Espanha, o cumprimento rápido é ¿Qué tal?, ¿Qué pasa? ou só ¡Buenas!',lines:[
-  L('¿Qué tal? – Bien, ¿y tú?','Tudo bem? – Tudo, e você?','A resposta é curta; ninguém conta a vida.'),
-  L('¡Buenas!','Opa! / Oi!','Serve para qualquer hora do dia, ao entrar numa loja ou num bar.','neutro'),
+  L('¿Qué tal te va? – Pues aquí, liado.','Como vai? – Aqui, enrolado.','A resposta é curta; ninguém conta a vida.'),
+  L('¡Hombre, cuánto bueno por aquí!','Olha só quem apareceu!','Ao reencontrar alguém por acaso.'),
   L('¿Qué pasa, tío?','E aí, cara?','Muito comum entre jovens na Espanha.','gíria'),
   L('Tirando.','Vou levando.','Resposta para quando não está ótimo nem péssimo.')],
   quiz:Q('Você entra num bar à tarde. Qual cumprimento soa natural e serve para qualquer hora?','¡Buenas!',['¡Buenas noches, señor!','¡Hola, cómo está usted hoy!','¡Muy buenos días tenga!'],'¡Buenas! é o cumprimento curto mais usado na Espanha.')},
@@ -27,7 +27,7 @@ export const NATURAL_ES_PHRASEBOOK={
   L('¿Perdona? No te he oído.','Oi? Não te ouvi.','¿Perdona? = “como?” educado.'),
   L('¿Cómo dices?','Como é que é?','Pedido de repetição comum.'),
   L('Más despacito, porfa.','Mais devagar, por favor.','Porfa = por favor, bem informal.'),
-  L('¿Me echas una mano?','Você me dá uma mão?','Echar una mano = ajudar.')],
+  L('¿Me ayudas con esto?','Me ajuda com isto?','Pedido simples de ajuda.')],
   quiz:Q('Como pedir ajuda de modo informal e natural?','¿Me echas una mano?',['¿Me tiras una mano?','¿Me das la mano?','¿Me pones una mano?'],'Echar una mano = dar uma mão, ajudar.')},
  [P+'phrasebook-basic-requests-part-2-51cd5041e718']:{intro:'No dia a dia, “gracias” vem muitas vezes reforçado: mil gracias, gracias, majo. E para responder, além de de nada, ouve-se nada, hombre.',lines:[
   L('Mil gracias, de verdad.','Muito obrigado, de verdade.','Mil gracias reforça o agradecimento.'),
@@ -42,7 +42,7 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Me ha costado diez pavos.','Me custou dez paus.','Pavos = euros, gíria.','gíria')],
   quiz:Q('Como dizer “são sete e pouco”?','Son las siete y pico.',['Son las siete y poco.','Son las siete y algo poco.','Son siete horas y pico.'],'Y pico indica alguns minutos depois da hora.')},
  [P+'phrasebook-numbers-time-a1-part-2-1b31b62b612f']:{intro:'Ao pagar, o diálogo é curto: ¿Con tarjeta?, ¿Me cobras?, Quédate con el cambio. Na Espanha, o garçom espera que você peça a conta.',lines:[
-  L('¿Me cobras, por favor?','Pode me cobrar, por favor?','Forma comum de pedir para pagar.'),
+  L('¿Me cobras dos cafés?','Pode cobrar dois cafés?','Forma comum de pedir para pagar.'),
   L('¿Efectivo o tarjeta?','Dinheiro ou cartão?','Pergunta do caixa.','neutro'),
   L('Quédate con el cambio.','Fica com o troco.','Gorjeta pequena e informal.'),
   L('¿Se puede pagar con el móvil?','Dá para pagar com o celular?','Móvil = celular.','neutro')],
@@ -79,9 +79,9 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Sí, sí, ya lo sé.','Sim, sim, eu já sei.','Sí com acento é afirmação; si sem acento é condição.')],
   quiz:Q('Em qual frase o acento muda o sentido para passado?','Ayer habló con su jefe.',['Ayer hablo con su jefe.','Ayer hablá con su jefe.','Ayer háblo con su jefe.'],'Habló (3ª pessoa do passado) é aguda e leva acento.')},
  [P+'grammar-b-v-basico-c9f2b5dd4e96']:{intro:'Na fala, b e v soam igual, por isso os espanhóis perguntam ¿con be o con uve? ao soletrar. Na escrita, a diferença conta.',lines:[
-  L('¿Vienes o no?','Você vem ou não?','Venir com v.'),
-  L('Iba a llamarte, pero se me olvidó.','Eu ia te ligar, mas esqueci.','Iba (de ir) com b.'),
-  L('¿Con be o con uve?','Com b ou com v?','Pergunta típica ao soletrar.'),
+  L('¿Vas a venir mañana?','Você vai vir amanhã?','Venir com v.'),
+  L('Había mucha gente en la boda.','Havia muita gente no casamento.','Había (de haber) com h e b.'),
+  L('Se escribe con be, de burro.','Se escreve com b, de burro.','Na Espanha se diz be de burro e uve de vaca.'),
   L('Te lo escribo luego.','Te escrevo depois.','Escribir com b.')],
   quiz:Q('Como os espanhóis perguntam se uma palavra tem b ou v?','¿Con be o con uve?',['¿Con be o con ve?','¿Con be alta o baja?','¿Con b o con v corta?'],'Na Espanha, v se chama uve.')},
  [P+'phrasebook-restaurant-a2-part-1-79c0477e9a87']:{intro:'No bar, o pedido é direto e não soa rude: ¿Me pones una caña?, ponme un café. O garçom pergunta ¿Qué os pongo?',lines:[
@@ -133,8 +133,8 @@ export const NATURAL_ES_PHRASEBOOK={
   L('¡Avísame cuando estés!','Me avisa quando chegar!','Cuando + subjuntivo.')],
   quiz:Q('Como avisar que surgiu um imprevisto?','Me ha surgido algo.',['Me ha salido una cosa nueva de mí.','Tengo un surgimiento.','Me ha pasado algo cosa.'],'Surgir algo = aparecer um compromisso.')},
  [P+'phrasebook-feelings-a2-part-1-c92c0b211980']:{intro:'Para falar de como se sente, o espanhol da Espanha usa muito estar hecho polvo, estar de bajón e ¡Qué guay!',lines:[
-  L('Estoy hecho polvo.','Estou morto de cansaço.','Hecho polvo = exausto.'),
-  L('¡Qué guay!','Que legal!','Guay = legal, na Espanha.','gíria'),
+  L('Estoy agotado.','Estou esgotado.','Agotado = esgotado.'),
+  L('¡Qué emoción!','Que emoção!','Para alegria ou ansiedade boa.','gíria'),
   L('Estoy de bajón.','Estou meio pra baixo.','De bajón = desanimado.'),
   L('Me da igual, elige tú.','Tanto faz, você escolhe.','Me da igual = tanto faz.')],
   quiz:Q('Como dizer “estou morto de cansaço” na Espanha?','Estoy hecho polvo.',['Estoy muerto de polvo.','Estoy hecho cansado.','Soy polvo cansado.'],'Hecho polvo é a expressão para exausto.')},
@@ -203,7 +203,7 @@ export const NATURAL_ES_PHRASEBOOK={
  // B2
  [P+'grammar-puntuacion-avanzada-fe8adce5aca4']:{intro:'Na fala, a pontuação vira pausa e entonação. Ler em voz alta com as pausas certas ajuda a sentir onde vão vírgulas, ponto e vírgula e dois-pontos.',lines:[
   L('Bueno, a ver, te explico.','Bom, olha, vou te explicar.','Na escrita, cada marcador ganha vírgula.'),
-  L('Lo que pasa es que no tengo tiempo.','O problema é que não tenho tempo.','Lo que pasa es que introduz a explicação.'),
+  L('Mira, la verdad, no me apetece.','Olha, sinceramente, não estou a fim.','Vírgulas isolam mira e la verdad.'),
   L('Una cosa: mañana no vengo.','Uma coisa: amanhã não venho.','Dois-pontos antes do anúncio.'),
   L('Es buena idea; ahora bien, cuesta dinero.','É uma boa ideia; agora, custa dinheiro.','Ahora bien = no entanto.','neutro')],
   quiz:Q('Qual expressão oral introduz uma explicação?','Lo que pasa es que…',['Lo que pasa es de que…','Lo que pasó por que…','Lo pasa que…'],'Sem “de”: lo que pasa es que.')},
@@ -331,9 +331,9 @@ export const NATURAL_ES_PHRASEBOOK={
   quiz:Q('Na visão pan-hispânica, uma forma usada no México e não na Espanha é:','Uma variante válida.',['Um erro a corrigir sempre.','Um arcaísmo proibido.','Uma gíria sem valor.'],'A norma pan-hispânica reconhece a diversidade.')},
  [P+'phrasebook-hispanidad-contemporanea-es-cca57ee40b46']:{intro:'Na conversa cotidiana, os grandes temas da língua aparecem de forma simples: ¿cómo lo decís allí?, eso es muy de aquí, cada país tiene lo suyo.',lines:[
   L('¿Y vosotros cómo lo decís?','E vocês, como dizem?','Curiosidade entre variantes.'),
-  L('Eso es muy de aquí.','Isso é bem daqui.','Marca regional.'),
+  L('Eso solo se dice aquí.','Isso só se diz aqui.','Marca regional.'),
   L('Cada país tiene lo suyo.','Cada país tem as suas coisas.','Valoriza a diversidade.','neutro'),
-  L('Allí lo llaman de otra manera.','Lá chamam de outro jeito.','Variação lexical.','neutro')],
+  L('Allí le dan otro nombre.','Lá dão outro nome.','Variação lexical.','neutro')],
   quiz:Q('Como perguntar a amigos de outro país como eles dizem algo?','¿Vosotros cómo lo decís?',['¿Vosotros cómo lo dicéis?','¿Ustedes cómo lo dicís?','¿Cómo decís lo vosotros?'],'Decir com vosotros: decís.')},
  [P+'phrasebook-hispanidad-contemporanea-es-438e30bfd024']:{intro:'Quando o assunto é mudança na língua, a fala oscila entre queixa e humor: ya no se habla como antes, hablan con muchos anglicismos, la lengua está viva.',lines:[
   L('La lengua está viva, cambia.','A língua está viva, ela muda.','Visão descritiva.','neutro'),
@@ -343,7 +343,7 @@ export const NATURAL_ES_PHRASEBOOK={
   quiz:Q('O que significa “chavales” na Espanha?','Jovens, garotada.',['Velhos, idosos.','Professores.','Turistas estrangeiros.'],'Chaval/chavala = jovem, garoto.')},
  [P+'phrasebook-rhetoric-c2-part-1-45a6b29a23e2']:{intro:'A retórica também vive na fala: perguntas retóricas, ironia e repetição aparecem em discussões de bar tanto quanto em discursos.',lines:[
   L('¿Y qué quieres que te diga?','E o que você quer que eu diga?','Pergunta retórica de resignação.'),
-  L('Sí, claro, y yo soy el Papa.','Sei, e eu sou o Papa.','Ironia para negar.','gíria'),
+  L('Sí, sí, y los cerdos vuelan.','Claro, e porco voa.','Ironia para dizer que não acredita.','gíria'),
   L('Una y otra vez, siempre lo mismo.','De novo e de novo, sempre a mesma coisa.','Repetição enfática.'),
   L('No es por nada, pero te lo dije.','Não é por nada, mas eu te avisei.','Fórmula irônica.')],
   quiz:Q('Qual frase expressa ironia para negar algo?','Sí, claro, y yo soy el Papa.',['Sí, claro, el Papa lo dice.','Sí, el Papa soy claro.','Claro que sí, yo Papa.'],'Fórmula irônica muito comum.')},

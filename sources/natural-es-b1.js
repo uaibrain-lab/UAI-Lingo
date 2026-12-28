@@ -8,7 +8,7 @@ export const NATURAL_ES_B1={
   L('Cuando llegues, avísame.','Quando você chegar, me avisa.','Cuando + futuro pede subjuntivo.'),
   L('Te lo digo para que lo sepas.','Estou te contando para você saber.','Para que + subjuntivo.'),
   L('No quiero que te enfades.','Não quero que você fique bravo.','Enfadarse = ficar bravo, na Espanha.'),
-  L('Haz lo que quieras.','Faz o que você quiser.','Lo que quieras = o que quiser.','neutro')],
+  L('Cuando puedas, me llamas.','Quando puder, me liga.','Cuando + subjuntivo no futuro.','neutro')],
   quiz:Q('Como dizer “me liga quando você sair do trabalho”?','Llámame cuando salgas del curro.',['Llámame cuando sales del curro.','Llámame cuando saldrás del curro.','Llámame cuando salir del curro.'],'Cuando + ação futura: subjuntivo (salgas). Curro = trabalho, gíria espanhola.')},
  [G+'expresiones-deseo-68712187bf0a']:{intro:'Os votos do dia a dia usam subjuntivo sem verbo principal: Que te mejores, Que aproveche, Que lo pases bien.',lines:[
   L('¡Que te mejores!','Melhoras!','Para quem está doente.'),
