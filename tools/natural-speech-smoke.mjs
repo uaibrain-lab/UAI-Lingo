@@ -51,11 +51,11 @@ const en=check('en-pt-a1-a2.json',NATURAL_EN_A2,36);
 const fr=check('fr-pt-a1-a1.json',NATURAL_FR_A1,45);
 for(const f of ['content/fr-pt-a1-a1.json','content/fr-pt-a1-a2.json','content/fr-pt-a1-b1.json','content/fr-pt-a1-b2.json','content/fr-pt-a1-c1.json','content/fr-pt-a1-c2.json','content/en-pt-a1-a1.json','content/en-pt-a1-a2.json','content/en-pt-a1-b1.json','content/en-pt-a1-b2.json','content/en-pt-a1-c1.json','content/en-pt-a1-c2.json']){const d=JSON.parse(fs.readFileSync(f,'utf8'));for(const u of d.units)for(const l of u.lessons){const m=l.natural?.more;assert.ok(m?.length===2,`${l.id}: duas falas extras`);for(const x of m){assert.ok(x.source&&x.target&&x.note&&REGISTERS.includes(x.register),`${l.id}: fala extra completa`);assert.ok(!l.natural.lines.some(y=>y.source===x.source),`${l.id}: fala extra repetida`);}}}
 check('en-pt-a1-a1.json',NATURAL_EN_A1,44);
-// Espanhol A1 e A2: toda lição com fala natural tem duas falas extras, sem repetir nenhuma fala do espanhol.
+// Espanhol A1 ao B1: toda lição com fala natural tem duas falas extras, sem repetir nenhuma fala do espanhol.
 {const all=['a1','a2','b1','b2','c1','c2'].flatMap(lv=>JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons));
  const main=new Set(all.flatMap(l=>l.natural?.lines||[]).map(x=>x.source.toLowerCase()));const extra=new Set();
- const a1=['a1','a2'].flatMap(lv=>JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons)).filter(l=>l.natural?.lines);
- assert.equal(a1.length,126);for(const l of a1){const m=l.natural.more;assert.ok(m?.length===2,`${l.id}: duas falas extras`);
+ const a1=['a1','a2','b1'].flatMap(lv=>JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons)).filter(l=>l.natural?.lines);
+ assert.equal(a1.length,168);for(const l of a1){const m=l.natural.more;assert.ok(m?.length===2,`${l.id}: duas falas extras`);
   for(const x of m){assert.ok(x.source&&x.target&&x.note&&REGISTERS.includes(x.register),`${l.id}: fala extra completa`);const k=x.source.toLowerCase();assert.ok(!main.has(k)&&!extra.has(k),`${l.id}: “${x.source}” já aparece no espanhol`);extra.add(k);}}}
 const frA2=Object.fromEntries(Object.entries(NATURAL_FR_A2B1).filter(([k])=>k.startsWith('a2-'))),frB1=Object.fromEntries(Object.entries(NATURAL_FR_A2B1).filter(([k])=>k.startsWith('b1-')));
 check('fr-pt-a1-a2.json',frA2,36);check('fr-pt-a1-b1.json',frB1,30);check('fr-pt-a1-b2.json',NATURAL_FR_B2,27);
