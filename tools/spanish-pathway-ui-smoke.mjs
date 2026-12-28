@@ -5,6 +5,14 @@ import {readFileSync} from 'node:fs';
 import {SPANISH_GRAMMAR_LINKS,SPANISH_CULTURE_LINKS,spanishGrammarStatus} from '../spanish-parcours.js';
 import {grammarModules} from '../spanish-grammar.js';
 import {spanishCultureModules} from '../spanish-culture.js';
+import {SPANISH_SOUND_LINKS} from '../spanish-sons-parcours.js';
+import * as SONS from '../spanish-sons.js';
+import {gunzipSync} from 'node:zlib';
+// Oficinas de sons: toda lição do espanhol com fala natural (312) tem uma, e só com oficinas que existem.
+{const sids=new Set(Object.values(SONS).find(Array.isArray).map(x=>x.id));let n=0;
+ for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const u of JSON.parse(gunzipSync(readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units)for(const l of u.lessons){if(!l.natural?.lines)continue;n++;
+  assert.ok(SPANISH_SOUND_LINKS[l.id]?.length,`lição sem oficina de sons: ${l.id}`);for(const x of SPANISH_SOUND_LINKS[l.id])assert.ok(sids.has(x.id),x.id);}
+ assert.equal(n,312);}
 import fs from 'node:fs';
 const root=new URL('../',import.meta.url),realFetch=globalThis.fetch;
 globalThis.fetch=async(url,...rest)=>{const m=String(url).match(/content\/[A-Za-z0-9_./-]+\.json(\.gz)?$/);if(m)return new Response(fs.readFileSync(new URL(m[0],root)));return realFetch(url,...rest);};
