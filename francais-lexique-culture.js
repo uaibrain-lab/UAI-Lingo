@@ -1,5 +1,5 @@
 // UaiBrain Línguas v0.51.0 — leituras e práticas autorais, independentes de gramática.
-// Os 45 textos abaixo são originais e ficcionais (salvo conceitos linguísticos gerais).
+// Os 48 textos abaixo são originais e ficcionais (salvo conceitos linguísticos gerais).
 // Conteúdo cultural evita representar toda a francofonia como um bloco homogêneo.
 const entry=(id,lessonId,level,kind,title,goal,guide,passage,glossary,questions,production,reviewPoints)=>({
  id,lessonId,level,kind,title,goal,guide,passage,
@@ -367,7 +367,31 @@ export const frenchCultureModules=Object.freeze([
  [['c’est combien ?','quanto é?'],['le kilo','o quilo'],['rendre la monnaie','dar o troco']],
  [['Quanto custa o quilo de tomates?',['Un euro cinquante.','Trois euros.','Six euros vingt.','Dix euros.'],1,'O feirante responde “Trois euros le kilo”: três euros por quilo de tomates.'],['Quanto Inès paga no total?',['Six euros vingt.','Trois euros quatre-vingts.','Dix euros.','Quatre euros cinquante.'],0,'O texto diz “Au total, ça fait six euros vingt”, ou seja, seis euros e vinte centavos.'],['Quanto ela recebe de troco?',['Six euros vingt.','Un euro cinquante.','Trois euros quatre-vingts.','Quatre euros vingt.'],2,'Ela paga com uma nota de dez euros; dez menos seis e vinte dá trois euros quatre-vingts de troco.']],
  'Escreva um pequeno diálogo em francês com quatro falas: você pergunta o preço de uma fruta, pede uma quantidade e paga.',
- ['Perguntei o preço com c’est combien e entendi a resposta.','Pedi uma quantidade com un kilo de ou com la pièce.','Li os preços em euros e centimes do jeito francês.'])
+ ['Perguntei o preço com c’est combien e entendi a resposta.','Pedi uma quantidade com un kilo de ou com la pièce.','Li os preços em euros e centimes do jeito francês.']),
+ entry('etages-appartement','a1-maison','A1','cotidiano','Térreo, primeiro andar e o “rez-de-chaussée”',
+ 'Entender como os andares são contados na França e descrever onde fica um apartamento.',
+ 'Na França, o andar no nível da rua se chama rez-de-chaussée (o térreo), e o premier étage é o andar de cima, como no Brasil. Os anúncios usam abreviações como RDC e 2e étage, e falam de pièces: um deux-pièces tem sala e um quarto.',
+ 'Inès cherche un appartement à Lille. Elle lit une annonce : « Deux-pièces au troisième étage, avec ascenseur, près de la gare. Cuisine équipée, salle de bains avec douche. » Elle visite l’appartement avec l’agent immobilier. Au rez-de-chaussée, il y a une boulangerie. L’appartement est petit, mais il y a beaucoup de lumière. Inès adore le balcon. Elle dit : « Je le prends ! ».',
+ [['le rez-de-chaussée','o térreo'],['un deux-pièces','apartamento de sala e um quarto'],['l’ascenseur','o elevador']],
+ [['Em que andar fica o apartamento?',['Au rez-de-chaussée.','Au premier étage.','Au troisième étage.','Au dernier étage.'],2,'O anúncio diz “deux-pièces au troisième étage”, ou seja, no terceiro andar acima do térreo.'],['O que há no térreo do prédio?',['Une boulangerie.','Une pharmacie.','Un garage.','Un café.'],0,'O texto diz que “au rez-de-chaussée, il y a une boulangerie”, uma padaria no térreo.'],['O que é um deux-pièces?',['Um apartamento de dois andares.','Um apartamento com sala e um quarto.','Dois apartamentos juntos.','Um apartamento com dois banheiros.'],1,'Na França, pièces conta os cômodos principais: um deux-pièces tem a sala e um quarto, sem contar cozinha e banheiro.']],
+ 'Escreva quatro frases em francês sobre onde você mora: o andar, quantos cômodos tem e o que há perto do prédio.',
+ ['Usei rez-de-chaussée ou étage para dizer o andar.','Descrevi os cômodos da casa com il y a.','Disse o que fica perto com près de ou à côté de.']),
+ entry('pharmacie-croix-verte','a1-pharmacie','A1','cotidiano','A farmácia da cruz verde',
+ 'Reconhecer uma farmácia francesa e entender um pedido simples ao farmacêutico.',
+ 'Na França, as farmácias têm uma cruz verde luminosa na fachada, e muitos remédios simples ficam atrás do balcão: é preciso pedir ao farmacêutico, que também dá conselhos. À noite e no domingo, há sempre uma pharmacie de garde aberta no bairro.',
+ 'Dimanche soir, Paul a mal à la tête. Il cherche une pharmacie, mais elles sont fermées. Sur la porte, il y a une affiche : « Pharmacie de garde : 12, rue Victor-Hugo. » Paul y va. La pharmacienne lui demande : « Qu’est-ce qui ne va pas ? » Paul répond : « J’ai mal à la tête depuis ce matin. » Elle lui donne du paracétamol et lui dit : « Buvez de l’eau et reposez-vous. »',
+ [['la pharmacie de garde','a farmácia de plantão'],['avoir mal à la tête','estar com dor de cabeça'],['reposez-vous','descanse']],
+ [['Por que Paul procura uma pharmacie de garde?',['Elle est moins chère.','Les autres pharmacies sont fermées le dimanche soir.','Il connaît la pharmacienne.','Elle est à côté de chez lui.'],1,'É domingo à noite e as farmácias estão fechadas; a de plantão é a que fica aberta.'],['O que Paul sente?',['Il a mal au ventre.','Il a de la fièvre.','Il a mal à la tête.','Il a mal au dos.'],2,'Ele diz “J’ai mal à la tête depuis ce matin”: está com dor de cabeça desde a manhã.'],['O que a farmacêutica aconselha?',['Aller à l’hôpital.','Boire de l’eau et se reposer.','Prendre un café.','Faire du sport.'],1,'Ela diz “Buvez de l’eau et reposez-vous”: beber água e descansar.']],
+ 'Escreva um pequeno diálogo em francês, com quatro falas, numa farmácia: você diz o que sente, desde quando, e agradece o conselho.',
+ ['Disse o que estou sentindo com avoir mal à.','Indiquei desde quando sinto isso com depuis.','Agradeci com uma fórmula educada no final.']),
+ entry('famille-dimanche','a1-famille','A1','cultura','O almoço de domingo em família',
+ 'Entender a apresentação de uma família e um costume de domingo na França.',
+ 'Em muitas famílias francesas, o almoço de domingo é longo e reúne avós, tios e primos. Repare nos possessivos mon, ma e mes, que concordam com a palavra seguinte, e em palavras como beau-père (padrasto ou sogro), comuns em famílias recompostas.',
+ 'Je m’appelle Hugo. Le dimanche, toute ma famille déjeune chez ma grand-mère, à la campagne. Il y a mes parents, ma sœur Léa, mon oncle Marc et mes deux cousins. Mon beau-père, Karim, prépare toujours le dessert : une tarte aux pommes. Le repas commence à midi et finit vers quatre heures ! Après, on fait une promenade dans le village.',
+ [['la grand-mère','a avó'],['le beau-père','o padrasto (ou o sogro)'],['une promenade','um passeio a pé']],
+ [['Onde a família almoça no domingo?',['Au restaurant.','Chez la grand-mère, à la campagne.','Chez Hugo, en ville.','Chez l’oncle Marc.'],1,'Hugo diz que toda a família almoça “chez ma grand-mère, à la campagne”, na casa da avó.'],['Quem prepara a sobremesa?',['La grand-mère.','Léa.','Le beau-père, Karim.','Les cousins.'],2,'O texto diz que o padrasto de Hugo, Karim, sempre prepara a torta de maçã.'],['Quanto tempo dura o almoço?',['Une heure.','De midi à quatre heures environ.','Toute la soirée.','Dix minutes.'],1,'O almoço começa ao meio-dia e termina por volta das quatro: cerca de quatro horas à mesa.']],
+ 'Escreva quatro frases em francês apresentando sua família (pessoas fictícias, se preferir) e um costume que vocês têm.',
+ ['Usei mon, ma e mes de acordo com a palavra seguinte.','Apresentei pelo menos três pessoas da família.','Descrevi um costume com le dimanche ou souvent.'])
 ]);
 export const cultureKey=(id,part)=>`frculture51:${id}:${part}`;
 export const cultureById=id=>frenchCultureModules.find(m=>m.id===id)||null;
