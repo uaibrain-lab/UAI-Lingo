@@ -3,6 +3,7 @@
 // importam este módulo; no navegador o conteúdo chega pronto nos pacotes content/*.json.
 // Cada lição ganha uma seção "Como se fala de verdade" e três exercícios novos com IDs próprios (-nat1..3),
 // sem mudar título, ordem ou exercícios antigos.
+import {NATURAL_EN_A2_MORE} from './natural-en-a2-more.js';
 const L=(en,pt,note,reg='informal')=>({source:en,target:pt,note,register:reg});
 const Q=(prompt,answer,wrong,tip)=>({prompt,answer,wrong,tip});
 export const NATURAL_EN_A2={
@@ -223,3 +224,5 @@ export const NATURAL_EN_A2={
   L('Let’s just play it by ear.','Vamos decidindo na hora.','Play it by ear = improvisar conforme a situação.','gíria')],
   quiz:Q('O que significa “Let’s play it by ear”?','Vamos decidindo conforme as coisas acontecerem.',['Vamos tocar de ouvido uma música.','Vamos ouvir com atenção.','Vamos ligar depois.'],'Play it by ear = não planejar tudo e decidir na hora.')}
 };
+// Mais duas falas por lição, só para ler e ouvir (natural-en-a2-more.js).
+for(const [id,more] of Object.entries(NATURAL_EN_A2_MORE))if(NATURAL_EN_A2[id])NATURAL_EN_A2[id].more=more;
