@@ -10,6 +10,7 @@ on:
       - 'index.html'
       - 'manifest.webmanifest'
       - 'keyboard-navigation.js'
+      - 'sw.js'
       - 'tools/ui-review.mjs'
       - '.github/workflows/ui-review.yml'
   workflow_dispatch:
