@@ -1,4 +1,4 @@
-// Léxico, comunicação e cultura do inglês: 45 leituras autorais e ficcionais, sete por nível (dez no A2), no mesmo
+// Léxico, comunicação e cultura do inglês: 48 leituras autorais e ficcionais, sete por nível (dez no A1 e no A2), no mesmo
 // formato das oficinas de francês (o campo do glossário se chama fr por herança e guarda o inglês).
 // Um caso narrado não descreve uma população inteira.
 const entry=(id,lessonId,level,kind,title,goal,guide,passage,glossary,questions,production,reviewPoints)=>({
@@ -367,7 +367,31 @@ export const englishCultureModules=Object.freeze([
  [['a return','uma passagem de ida e volta'],['off-peak','fora do horário de pico'],['the timetable','o quadro de horários']],
  [['Para onde Leo vai no sábado?',['To Oxford.','To Cambridge.','To London.','To his office.'],0,'Leo está em Londres e vai visitar o primo em Oxford no sábado.'],['Por que Leo escolhe a passagem off-peak?',['It is faster.','It is cheaper.','It is the only one.','His cousin bought it.'],1,'O atendente explica que a off-peak custa trinta libras e a de pico é bem mais cara.'],['A que horas o trem chega a Oxford?',['At ten past ten.','At half past eleven.','At eleven.','At ten.'],2,'O quadro mostra que o trem sai às dez e dez e chega às onze; o encontro é às onze e meia.']],
  'Escreva quatro frases em inglês sobre uma viagem que você vai fazer: para onde vai, o horário do transporte (presente simples) e o que já combinou (present continuous).',
- ['Usei o presente simples para horários fixos.','Usei o present continuous para algo já combinado.','Dei horários claros com past e to.'])
+ ['Usei o presente simples para horários fixos.','Usei o present continuous para algo já combinado.','Dei horários claros com past e to.']),
+ entry('how-are-you','hello','A1','pragmatica','“How are you?” não é uma pergunta de verdade',
+ 'Entender que “How are you?” costuma ser só um cumprimento e responder do jeito esperado.',
+ 'Em inglês, “How are you?” ou “How’s it going?” muitas vezes funciona como um “oi”. A resposta esperada é curta e positiva, como “Good, thanks. You?”, mesmo num dia ruim. Contar problemas fica para quem você conhece bem e quando a pessoa realmente quer saber.',
+ 'Every morning, Ana buys coffee at a small café near her office in Toronto. The barista smiles and says, “Hi! How are you today?” Ana answers, “Good, thanks! How about you?” “Pretty good,” he says, and he makes her coffee. On her first day, Ana told him about her bad night and her headache. He looked surprised! Now she knows: it’s just a friendly way to say hello.',
+ [['How’s it going?','E aí, tudo bem?'],['pretty good','bem, tudo certo'],['How about you?','E você?']],
+ [['Como Ana responde agora ao barista?',['She tells him about her day.','Good, thanks! How about you?','She doesn’t answer.','I’m tired.'],1,'Ana aprendeu a dar a resposta curta esperada: “Good, thanks! How about you?”.'],['Por que o barista ficou surpreso no primeiro dia?',['Ana ordered tea.','Ana spoke Portuguese.','Ana told him about her problems.','Ana didn’t pay.'],2,'Ana contou da noite ruim e da dor de cabeça; ele esperava só um cumprimento curto.'],['O que “How are you today?” significa aqui?',['A medical question.','A friendly way to say hello.','A question about the weather.','A complaint.'],1,'O texto conclui que é só uma forma simpática de dizer oi, não um pedido de detalhes.']],
+ 'Escreva três pequenos diálogos em inglês: um cumprimento com um atendente, um com um colega de trabalho e um com um amigo próximo que pergunta de verdade como você está.',
+ ['Dei uma resposta curta a um cumprimento formal.','Devolvi a pergunta com How about you? ou You?','Diferenciei um cumprimento de uma pergunta sincera.']),
+ entry('phone-numbers','numbers','A1','cotidiano','Como se diz um número de telefone',
+ 'Entender e dizer números de telefone em inglês, dígito por dígito.',
+ 'Em inglês, o número de telefone é dito dígito por dígito. O zero costuma virar “oh”, e dois números iguais seguidos viram “double”, como em “double five” no inglês britânico. Os americanos agrupam os números de três em três e depois de quatro.',
+ 'Mia calls a pizza place in London. The man asks, “Can I have your phone number, please?” Mia says, “Sure. It’s oh-seven-nine-double-five, three-two-oh, six-one-eight.” The man repeats it slowly to check. Later, Mia calls a hotel in New York. The receptionist gives her a number: “two-one-two, five-five-five, oh-one-four-seven.” Mia writes it down and reads it back.',
+ [['double five','cinco, cinco'],['oh','zero (falado)'],['to read it back','repetir para conferir']],
+ [['Como Mia diz o zero?',['Zero.','Nothing.','Oh.','Null.'],2,'No número, Mia diz “oh-seven-nine…”: o zero é falado como “oh”.'],['O que significa “double five”?',['Fifty-five.','Five and five, two fives in a row.','Ten.','Five hundred.'],1,'“Double five” quer dizer dois cincos seguidos: 5, 5.'],['O que Mia faz depois de anotar o número do hotel?',['She calls her friend.','She reads it back.','She forgets it.','She sends a message.'],1,'O texto diz que Mia “writes it down and reads it back”: anota e repete para conferir.']],
+ 'Escreva em palavras, em inglês, como você diria três números de telefone fictícios, usando oh e double pelo menos uma vez.',
+ ['Escrevi os números dígito por dígito.','Usei oh para o zero.','Usei double para números repetidos.']),
+ entry('sorry-and-queues','polite','A1','cultura','Sorry, please e a fila',
+ 'Perceber o peso de please, thank you e sorry no inglês britânico, inclusive na fila.',
+ 'No Reino Unido, please, thank you e sorry aparecem o tempo todo, até em situações pequenas, como esbarrar em alguém ou pedir passagem. Furar fila é visto como muito falta de educação. Sorry também serve para pedir licença ou para pedir que a pessoa repita algo.',
+ 'Tom is waiting for the bus in Manchester. There is a long queue. A woman arrives and stands at the front. Nobody says anything, but everyone looks at her. Finally, an old man says, “Sorry, the queue starts back there.” She says, “Oh, sorry! I didn’t see it,” and goes to the end. On the bus, Tom steps on someone’s foot. He says, “Sorry!” and the other person says, “Sorry!” too.',
+ [['the queue','a fila'],['to step on someone’s foot','pisar no pé de alguém'],['Sorry?','Como? (para pedir que repitam)']],
+ [['O que a mulher faz de errado?',['She talks loudly.','She stands at the front of the queue.','She forgets her ticket.','She sits on the floor.'],1,'Ela chega e para na frente da fila, o que é visto como furar fila.'],['Como o senhor reage?',['He shouts at her.','He says, “Sorry, the queue starts back there.”','He calls the police.','He leaves the queue.'],1,'Ele usa sorry de forma educada para dizer onde a fila começa.'],['Por que as duas pessoas dizem sorry no ônibus?',['They are angry.','It’s a polite habit, even for small accidents.','They know each other.','The driver asked them to.'],1,'No inglês britânico, pedir desculpa é um hábito de cortesia, mesmo quando a culpa é pequena ou de outra pessoa.']],
+ 'Escreva quatro frases em inglês usando please, thank you e sorry em situações do dia a dia, como numa fila, numa loja e no ônibus.',
+ ['Usei sorry para pedir licença ou desculpa.','Usei please num pedido.','Usei thank you de forma natural.'])
 ]);
 // Mesmo nome que o app usa para as oficinas do francês.
 export const frenchCultureModules=englishCultureModules;
