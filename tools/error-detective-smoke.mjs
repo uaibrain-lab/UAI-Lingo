@@ -3,14 +3,14 @@ import assert from 'node:assert/strict';
 import {DETECTIVE,LEVELS,detectiveQuestions} from '../error-detective.js';
 import {english} from '../data.js';
 for(const [course,items] of Object.entries(DETECTIVE)){
- assert.equal(items.length,32,course);assert.equal(new Set(items.map(x=>x.id)).size,32);
- for(const lv of ['A1','A2','B1','B2'])assert.equal(items.filter(x=>x.level===lv).length,8,`${course} ${lv}`);
+ assert.equal(items.length,48,course);assert.equal(new Set(items.map(x=>x.id)).size,48);
+ for(const lv of LEVELS)assert.equal(items.filter(x=>x.level===lv).length,8,`${course} ${lv}`);
  for(const x of items){const all=[x.right,x.wrong,...x.others];assert.ok(LEVELS.includes(x.level));
   assert.equal(new Set(all.map(s=>s.toLowerCase())).size,4,`${x.id}: quatro frases diferentes`);
   assert.ok(x.tip.length>=25&&/[.!?]$/.test(x.tip),`${x.id}: explicação`);assert.ok(!/'/.test(all.join('')),`${x.id}: apóstrofo tipográfico`);}
- assert.equal(new Set(items.map(x=>x.wrong)).size,32,`${course}: frases erradas únicas`);
+ assert.equal(new Set(items.map(x=>x.wrong)).size,48,`${course}: frases erradas únicas`);
  assert.equal(detectiveQuestions(course,new Set()).length,0);assert.equal(detectiveQuestions(course,new Set(['A1'])).length,8);assert.equal(detectiveQuestions(course,new Set(['A2','A1'])).length,16);
- const q=detectiveQuestions(course,new Set(['B2']))[0];assert.equal(q.type,'choice');assert.ok(q.choices.includes(q.answer)&&q.choices.length===4);}
+ assert.equal(detectiveQuestions(course,new Set(['C2'])).length,48);const q=detectiveQuestions(course,new Set(['B2']))[0];assert.equal(q.type,'choice');assert.ok(q.choices.includes(q.answer)&&q.choices.length===4);}
 // Interface: depois de uma lição A1 de inglês, o treino aparece com 8 questões e abre a primeira.
 const fields=new Map(),handlers={},storage=new Map(),now=Date.now();
 const first=english.units[0].lessons[0];
@@ -28,4 +28,4 @@ await act('start-drill',{id:'detetive'});for(let i=0;i<100&&!/Ache o erro/.test(
 assert.match(main.innerHTML,/🔎 Ache o erro\. Alguém escreveu/);
 const item=DETECTIVE['en-pt-a1'].find(x=>x.level==='A1'&&main.innerHTML.includes(x.wrong));assert.ok(item,'a questão mostrada vem do banco A1');const q={answer:item.right};
 await act('choose',{value:q.answer});await act('check-answer');assert.match(main.innerHTML,/Boa! Você acertou/);
-console.log('PASS: Detetive de erros com 32 frases por idioma (en, fr, es, A1 a B2), liberado pelo nível estudado e jogável no Praticar.');
+console.log('PASS: Detetive de erros com 48 frases por idioma (en, fr, es, A1 a C2), liberado pelo nível estudado e jogável no Praticar.');
