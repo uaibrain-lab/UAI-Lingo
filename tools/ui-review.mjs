@@ -388,6 +388,8 @@ async function runDevice(device){
  const page=context.pages()[0]||await context.newPage();
  page.on('pageerror',e=>report.errors.push({device:device.name,kind:'pageerror',message:String(e.message).slice(0,300)}));
  page.on('console',m=>{if(m.type()==='error')report.errors.push({device:device.name,kind:'console',message:m.text().slice(0,300)});});
+ // Endereço de cada resposta com erro, para saber o que falhou (o console só diz o código).
+ page.on('response',r=>{if(r.status()>=400)report.errors.push({device:device.name,kind:'http',message:`${r.status()} ${r.url().replace(BASE,'').slice(0,200)}`});});
  try{
   let bytes=0,requests=0;const onResp=async r=>{requests++;try{const b=await r.body();bytes+=b.length;}catch{}};page.on('response',onResp);
   const t0=Date.now();
