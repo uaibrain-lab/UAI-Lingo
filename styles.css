@@ -1092,3 +1092,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 @media(max-width:650px){.tutor-course-tools,.tutor-modes{display:grid;grid-template-columns:1fr 1fr;gap:8px}.tutor-course-tools .btn,.tutor-modes .btn{width:100%;margin:0;min-height:48px}}
 /* UI/UX r92: "← Voltar aos assuntos" do tamanho do texto, não da largura toda (ficava uma faixa enorme no tablet e deitado) */
 @media(min-width:481px){.grammar-detail>.btn{justify-self:start}}
+/* UI/UX r94: o botão de ouvir de cada expressão fica dentro de um <dd> (lista de definições válida) */
+.fala-words dd.fala-say-cell{grid-column:2;grid-row:1/span 3;align-self:center}
