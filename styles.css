@@ -1101,3 +1101,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 /* UI/UX r95: a pergunta fica dentro do cartão, em vez de cortar a borda de cima quando ocupa duas linhas */
 .reading-question>legend{float:left;width:100%;padding:0;margin:0 0 4px}
 .reading-question>legend+*{clear:both}
+/* UI/UX r96: no tablet e no computador, a lista de palavras usa duas colunas (antes era uma coluna larga com muito espaço vazio) */
+@media(min-width:700px){.word-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.word-list>li{margin:0}.word-list>li.muted{grid-column:1/-1}}
