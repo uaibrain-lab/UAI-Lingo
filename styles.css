@@ -1090,3 +1090,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 @media(min-width:761px){.run-footer.correct,.run-footer.incorrect{flex-wrap:nowrap}.run-footer.correct .feedback-message,.run-footer.incorrect .feedback-message{flex:1 1 0;min-width:0}.run-footer.correct .footer-button,.run-footer.incorrect .footer-button{flex:0 0 auto}}
 /* UI/UX r91: no celular os atalhos do Tutor ficam numa grade de duas colunas iguais, em vez de larguras soltas */
 @media(max-width:650px){.tutor-course-tools,.tutor-modes{display:grid;grid-template-columns:1fr 1fr;gap:8px}.tutor-course-tools .btn,.tutor-modes .btn{width:100%;margin:0;min-height:48px}}
+/* UI/UX r92: "← Voltar aos assuntos" do tamanho do texto, não da largura toda (ficava uma faixa enorme no tablet e deitado) */
+@media(min-width:481px){.grammar-detail>.btn{justify-self:start}}
