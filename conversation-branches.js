@@ -172,6 +172,18 @@ export const alternatePaths={
   f('Let me get my manager. She’s the one who decides on refunds.','Agradeça e espere com educação.','Use Sure, no problem ou Thanks, I’ll wait.','Sure, thanks. I’ll wait here.',['thanks','wait']),
   f('Hi, I’m the manager. I can offer a replacement today or a refund in five days.','Escolha uma opção e justifique.','Use I’ll take… because…','I’ll take the refund, because I don’t want the same model again.',['i’ll take','because'])
  ]),
+ 'trip-plan-b1':v('Orçamento apertado','A amiga lembra que o dinheiro está curto.',[
+  f('The mountains sound nice, but the cabins are really expensive this time of year.','Proponha uma alternativa mais barata.','Use What if we… instead?','What if we stay in a hostel instead? It’s much cheaper.',['what if','instead','cheaper']),
+  f('A hostel? I’m not sure I want to share a room with strangers.','Responda à objeção e chegue a um acordo.','Try We could book… so that…','We could book a private room so that we have some privacy.',['private room','so that'])
+ ]),
+ 'lost-luggage-b1':v('Mala sem previsão','A empresa ainda não sabe onde está a mala.',[
+  f('I’m afraid we can’t find it in the system yet. It might take a few days.','Peça um número de protocolo e pergunte como acompanhar.','Use Could I have a reference number?','Could I have a reference number so I can follow it online?',['reference number','follow']),
+  f('Of course. Here it is. You can also call this number.','Pergunte sobre um reembolso de itens básicos.','Use Am I allowed to… and claim…?','Am I allowed to buy some basics and claim the money back later?',['allowed','claim'])
+ ]),
+ 'flatmate-b1':v('Colega na defensiva','O colega acha que não é o único que faz bagunça.',[
+  f('To be honest, I’m not the only one who leaves dishes in the sink.','Admita sua parte e mantenha a conversa calma.','Use You’re right, I’m guilty of that too.','You’re right, I’m guilty of that too. Let’s both make an effort.',['right','too','effort']),
+  f('Okay, but how do we make sure it actually happens?','Proponha uma forma de lembrar as tarefas.','Use We could set… ou put… on the fridge.','We could put the rota on the fridge and set reminders on our phones.',['fridge','reminders'])
+ ]),
  'team-meeting-b2':v('Recursos escassos','Não há ninguém disponível para ajudar.',[
   f('Unfortunately, everyone is fully booked this week.','Proponha reduzir o escopo.','Use In that case, could we…?','In that case, could we test with five users instead of ten?',['in that case','instead']),
   f('Five users… would that still give us useful results?','Defenda a proposta com um argumento.','Use It should, since… ou In my experience…','It should, since most major problems show up in the first few tests.',['it should','since'])

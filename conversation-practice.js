@@ -123,6 +123,21 @@ export const conversations=[
   t('Atendente','I’m sorry about that. Do you have the receipt with you?','Responda e diga o que prefere: troca ou reembolso.','Use I’d rather… ou I’d prefer…','Yes, here it is. I’d rather get a refund than a replacement.',['receipt','refund']),
   t('Atendente','Normally we only offer store credit after seven days.','Insista educadamente lembrando o defeito.','Use I understand, but… ou It was faulty from the start.','I understand, but they were faulty from the start, so I’d really appreciate a refund.',['understand','faulty'])
  ]),
+ s('trip-plan-b1','B1','Planejando uma viagem','Conversa com uma amiga','Dar opinião, comparar opções e chegar a um acordo.','Amigo',[
+  t('Amiga','So, where should we go for the long weekend? The beach or the mountains?','Dê sua preferência e explique por quê.','Use I’d rather… because…','I’d rather go to the mountains, because the beach will be really crowded.',['rather','because']),
+  t('Amiga','Fair enough, but it’s going to be cold up there, isn’t it?','Concorde em parte e sugira uma solução.','Use That’s true, but we could…','That’s true, but we could book a place with a fireplace and bring warm clothes.',['true','could']),
+  t('Amiga','Okay, you’ve convinced me. Who’s going to book it?','Ofereça-se para reservar e diga quando.','Use I’ll… tonight ou I can take care of it.','I’ll book it tonight and send you the link so you can check it.',['book','tonight'])
+ ]),
+ s('lost-luggage-b1','B1','Mala extraviada','Balcão de bagagem do aeroporto','Explicar que a mala não chegou, descrevê-la e combinar a entrega.','Passageiro',[
+  t('Atendente','Good afternoon. How can I help you?','Explique que sua mala não apareceu na esteira.','Use My suitcase didn’t come out…','Hi, my suitcase didn’t come out on the belt. I was on the flight from Lisbon.',['suitcase','flight']),
+  t('Atendente','I’m sorry to hear that. Could you describe it for me?','Descreva a mala com pelo menos dois detalhes.','Use It’s a… with… on it.','It’s a medium-sized blue suitcase with a yellow ribbon on the handle.',['blue','ribbon','handle']),
+  t('Atendente','Thank you. It’s probably still in Lisbon. We can deliver it to your hotel tomorrow.','Aceite e pergunte o que fazer se precisar de coisas hoje.','Use That would be great. What if I need…?','That would be great. What if I need to buy some clothes tonight? Will you cover it?',['great','what if','cover'])
+ ]),
+ s('flatmate-b1','B1','Dividindo as tarefas','Cozinha de um apartamento compartilhado','Reclamar de um problema da casa e propor uma divisão justa.','Morador',[
+  t('Colega de casa','Hey, you wanted to talk about something?','Diga com calma que a cozinha anda sempre suja.','Use I’ve noticed that… lately.','Yeah, I’ve noticed that the kitchen has been quite messy lately.',['noticed','lately']),
+  t('Colega de casa','Oh, sorry. I’ve been really busy with work this month.','Mostre que entende e proponha uma escala de tarefas.','Use I get it, but maybe we could…','I get it, but maybe we could make a cleaning rota so it’s fair for everyone.',['get it','could','rota']),
+  t('Colega de casa','That sounds fair. How would we split it?','Proponha uma divisão concreta.','Use How about if I… and you…?','How about if I do the kitchen on Mondays and you do it on Thursdays?',['how about','mondays'])
+ ]),
  s('policy-b2','B2','Debate de trabalho','Reunião sobre trabalho remoto','Defender um ponto de vista e considerar uma objeção.','Funcionário',[
   t('Gestora','We are considering requiring everyone to return to the office. What do you think?','Apresente sua posição e uma razão verificável.','I believe… because… ou One benefit is…','I believe a hybrid policy would be more effective because it supports focused work and collaboration.',['because','hybrid']),
   t('Gestora','Some colleagues argue that remote work reduces teamwork.','Reconheça a preocupação sem abandonar sua proposta.','I understand the concern; however…','I understand the concern; however, scheduled team meetings can protect collaboration.',['however','team']),
