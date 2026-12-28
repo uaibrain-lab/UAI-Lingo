@@ -44,7 +44,7 @@
 /* Visão do currículo CEFR: informa disponibilidade real, sem prometer certificação. */
 .cefr-section{margin:20px 0 30px}.cefr-section>p{color:var(--muted,#a8afbf);line-height:1.65;margin:0 0 16px;max-width:820px}
 .cefr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.cefr-card{border:1px solid var(--border,rgba(145,151,190,.2));background:var(--panel,#151a2c);border-radius:16px;padding:17px;min-width:0}
+.cefr-card{border:1px solid var(--border,rgba(145,151,190,.2));background:var(--surface);border-radius:16px;padding:17px;min-width:0}
 .cefr-card-top{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap;margin-bottom:12px}
 .cefr-level{display:inline-flex;border-radius:10px;padding:6px 10px;background:rgba(129,101,234,.16);color:var(--text,#ede8ff);font-weight:800}
 .cefr-status{font-size:11px;font-weight:700;border-radius:10px;padding:6px 9px;color:var(--muted,#a8afbf);background:rgba(143,147,171,.13)}
@@ -55,7 +55,7 @@
 @media (max-width:1050px){.cefr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.cefr-grid{grid-template-columns:minmax(0,1fr)}.cefr-card>p{min-height:0}}
 
-.reading-passage{border:1px solid rgba(140,150,180,.25);border-radius:16px;padding:20px;margin:18px 0 24px;background:var(--panel,#151b2d)}.reading-passage-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px;flex-wrap:wrap}.reading-passage p{line-height:1.9;font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;max-width:76ch}
+.reading-passage{border:1px solid rgba(140,150,180,.25);border-radius:16px;padding:20px;margin:18px 0 24px;background:var(--surface)}.reading-passage-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px;flex-wrap:wrap}.reading-passage p{line-height:1.9;font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;max-width:76ch}
 @media(max-width:600px){.reading-passage{padding:14px}.reading-passage p{font-size:15px}}
 
 .dialogue-panel{margin-bottom:20px}.dialogue-lines{display:grid;gap:8px;margin-top:12px;border-top:1px solid rgba(145,158,192,.2);padding-top:12px}.dialogue-lines p{font-size:15px!important;line-height:1.6!important;margin:0!important}.writing-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:12px}.writing-workshop textarea{width:100%;min-height:160px;resize:vertical;box-sizing:border-box}.dialogue-panel .btn{white-space:normal}@media(max-width:540px){.reading-passage-head .btn{min-height:44px}.writing-workshop textarea{font-size:16px}}
@@ -696,9 +696,9 @@ html[data-course-locale^="ja"] :lang(ja),html[data-course-locale^="zh"] :lang(zh
 
 @media(max-width:530px){.mobile-nav-item{overflow:hidden}.mobile-nav-item small{font-size:10px;letter-spacing:-.03em;max-width:100%;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}}
 
-.chr-home{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0;padding:18px 20px;border:1px solid var(--line,#27304a);border-radius:18px;background:linear-gradient(135deg,rgba(124,92,255,.16),rgba(124,92,255,.04))}.chr-home h2{margin:2px 0 4px;font-size:18px}.chr-home p{margin:0;opacity:.85}
+.chr-home{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0;padding:18px 20px;border:1px solid var(--border);border-radius:18px;background:linear-gradient(135deg,rgba(124,92,255,.16),rgba(124,92,255,.04))}.chr-home h2{margin:2px 0 4px;font-size:18px}.chr-home p{margin:0;opacity:.85}
 
-.chr-kinds{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.chr-chip{border:1px solid var(--line,#27304a);background:transparent;color:inherit;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;min-height:36px}.chr-chip.active{background:rgba(124,92,255,.25);border-color:#7c5cff}
+.chr-kinds{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.chr-chip{border:1px solid var(--border);background:transparent;color:inherit;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;min-height:36px}.chr-chip.active{background:rgba(124,92,255,.25);border-color:#7c5cff}
 
 /* ---- UX PWA: menu "Mais", avisos, offline, alvos de toque ---- */
 .more-backdrop{position:fixed;inset:0;z-index:60;background:rgba(5,8,20,.55)}
