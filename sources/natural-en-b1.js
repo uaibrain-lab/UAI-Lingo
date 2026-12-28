@@ -1,5 +1,6 @@
 // Inglês B1: como o ponto de cada lição aparece em conversas reais, com registro marcado.
 // Mesmo formato de natural-en-a2.js; aplicado por natural-speech.js no build.
+import {NATURAL_EN_B1_MORE} from './natural-en-b1-more.js';
 const L=(en,pt,note,reg='informal')=>({source:en,target:pt,note,register:reg});
 const Q=(prompt,answer,wrong,tip)=>({prompt,answer,wrong,tip});
 export const NATURAL_EN_B1={
@@ -172,3 +173,5 @@ export const NATURAL_EN_B1={
   L('What’s the worst that could happen?','O que de pior pode acontecer?','Argumento para tentar algo.')],
   quiz:Q('Como dizer “a desvantagem é o preço”?','The downside is the price.',['The down part is the price.','The disadvantage of is the price.','The underside is the price.'],'Downside = desvantagem. Upside = vantagem.')}
 };
+// Mais duas falas por lição, só para ler e ouvir (natural-en-b1-more.js).
+for(const [id,more] of Object.entries(NATURAL_EN_B1_MORE))if(NATURAL_EN_B1[id])NATURAL_EN_B1[id].more=more;
