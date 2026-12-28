@@ -35,6 +35,9 @@ async function audit(page,label,device){
  await page.waitForTimeout(350);
  const file=`${device.name}--${label}.png`;
  await page.screenshot({path:path.join(OUT,file),fullPage:false});
+ // Texto quebrado na tela: valor de programa vazando para o usuário.
+ const broken=await page.evaluate(()=>{const t=document.body.innerText||'';return [...new Set(t.match(/\[object \w+\]|\bundefined\b|\bNaN\b|\$\{[^}]*\}/g)||[])];}).catch(()=>[]);
+ if(broken.length)report.errors.push({device:device.name,kind:'texto-quebrado',message:`${label}: ${broken.join(', ')}`});
  const layout=await page.evaluate(min=>{
   const vw=document.documentElement.clientWidth,vh=window.innerHeight;
   const visible=el=>{const r=el.getBoundingClientRect(),s=getComputedStyle(el);return r.width>0&&r.height>0&&s.visibility!=='hidden'&&s.display!=='none'&&r.bottom>0&&r.top<vh;};
