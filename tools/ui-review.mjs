@@ -433,6 +433,9 @@ async function runDevice(device){
    }
   }
   for(const [route,label] of [['praticar','13-praticar'],['progresso','13b-progresso'],['ajustes','14-ajustes'],['cursos','15-idiomas'],['plano','16-plano']]){await go(page,route);await audit(page,label,device);}
+  if(device.name==='360-claro'||device.name==='360-escuro'){// Projeto final A1: texto de leitura nos dois temas.
+   await go(page,'praticar');if(await click(page,'[data-action="milestone-open"]')){await page.waitForTimeout(400);await audit(page,'13c-projeto-final',device);
+    if(await page.locator('.reading-passage').count()){await page.locator('.reading-passage').first().scrollIntoViewIfNeeded().catch(()=>{});await page.evaluate(()=>window.scrollBy(0,-60));await audit(page,'13d-projeto-final-texto',device);}}}
   if(device.name==='360-escuro'||device.name==='360-claro'){// Cada grupo de Ajustes aberto.
    await go(page,'ajustes');for(const id of ['perfil','som','conta','offline','dados']){const sum=page.locator(`details[data-settings="${id}"] > summary`).first();if(!await sum.count())continue;
     await page.evaluate(i=>{document.querySelectorAll('details[data-settings]').forEach(d=>{if(d.dataset.settings!==i&&d.open)d.open=false;});},id);
