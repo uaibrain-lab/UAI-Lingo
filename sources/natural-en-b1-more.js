@@ -29,5 +29,5 @@ export const NATURAL_EN_B1_MORE={
  'u68-avancado':[L('Word is they’re hiring again.','Dizem que estão contratando de novo.','Word is = dizem por aí.'),L('That’s just a rumor, as far as I know.','Até onde sei, é só boato.','As far as I know = até onde sei.')],
  'lab-u68':[L('Who wrote this, anyway?','Quem escreveu isso, afinal?','Anyway no fim = afinal.'),L('Let’s check another source first.','Vamos ver outra fonte primeiro.','Atitude de verificação.','neutro')],
  'u69-avancado':[L('The bottom line is we need more time.','O resumo é que precisamos de mais tempo.','The bottom line = o essencial.'),L('Let’s not overthink it.','Não vamos complicar demais.','Overthink = pensar demais.')],
- 'depth-u69':[L('Let’s weigh the pros and cons.','Vamos pesar os prós e contras.','Pros and cons = prós e contras.','neutro'),L('If it doesn’t work, we can always go back.','Se não der certo, a gente sempre pode voltar atrás.','Can always = sempre dá para.')]
+ 'depth-u69':[L('Let’s look at both sides first.','Vamos olhar os dois lados primeiro.','Both sides = os dois lados.','neutro'),L('If it doesn’t work, we can always go back.','Se não der certo, a gente sempre pode voltar atrás.','Can always = sempre dá para.')]
 };
