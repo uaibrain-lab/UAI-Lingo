@@ -15,7 +15,7 @@ export const NATURAL_FR_A2B1={
  'a2-pc-etre':{intro:'Com être no passé composé, a fala também encurta: J’suis allé, T’es parti quand ?, On est rentrés tard.',lines:[
   L('On est rentrés super tard.','A gente voltou super tarde.','Rentrer = voltar para casa.'),
   L('T’es parti à quelle heure ?','Você saiu que horas?','T’es = tu es.','gíria'),
-  L('Elle est née en 2001.','Ela nasceu em 2001.','Naître usa être.','neutro'),
+  L('Elle est née en 1998.','Ela nasceu em 1998.','Naître usa être.','neutro'),
   L('Je suis tombé dans l’escalier.','Caí na escada.','Tomber usa être.','neutro')],
   quiz:Q('Como dizer “a gente voltou tarde” na fala?','On est rentrés tard.',['On a rentré tard.','Nous sommes rentrer tard.','On est rentrer tard.'],'Rentrer usa être. Com on = nós, o particípio costuma concordar no plural.')},
  'a2-pc-details':{intro:'Marcadores de tempo na fala: tout à l’heure, la semaine dernière, il y a deux jours, ça fait longtemps.',lines:[

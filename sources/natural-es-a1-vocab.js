@@ -154,9 +154,9 @@ export const NATURAL_ES_A1_VOCAB={
   L('¿Qué día es hoy?','Que dia é hoje?','Pergunta básica.','neutro'),
   L('Hoy es miércoles.','Hoje é quarta.','Sem artigo depois de es.')],
   quiz:Q('Como dizer “às sextas eu jogo bola”?','Los viernes juego al fútbol.',['En viernes juego al fútbol.','A los viernes juego al fútbol.','Viernes juego fútbol los.'],'Hábito: los + dia da semana.')},
- [V+'fechas-a1-part-2-5ec0e028e2c3']:{intro:'Datas: ¿Cuándo es tu cumple?, el 13 de abril, en agosto.',lines:[
+ [V+'fechas-a1-part-2-5ec0e028e2c3']:{intro:'Datas: ¿Cuándo es tu cumple?, el 22 de junio, en agosto.',lines:[
   L('¿Cuándo es tu cumple?','Quando é o seu aniversário?','Cumple = cumpleaños.','gíria'),
-  L('Es el trece de abril.','É dia treze de abril.','El + número + de + mês.'),
+  L('Es el veintidós de junio.','É dia vinte e dois de junho.','El + número + de + mês.'),
   L('En agosto me voy de vacaciones.','Em agosto saio de férias.','En + mês.'),
   L('¡Feliz cumple!','Feliz aniversário!','Versão curta.','gíria')],
   quiz:Q('Como dizer “meu aniversário é dia 2 de maio”?','Mi cumple es el dos de mayo.',['Mi cumple es en dos de mayo.','Mi cumple es día dos mayo.','Mi cumple está el dos de mayo.'],'Data: el + número + de + mês.')},
