@@ -15,7 +15,7 @@ const example=JSON.parse(fs.readFileSync(new URL('../exemplos/espanhol-minicurso
 assert.equal(validateCourse(example),example);
 const broken=structuredClone(example);delete broken.units[0].level;
 assert.throws(()=>validateCourse(broken),/level entre A1 e C2/);
-assert.match(code,/Leia o texto em \$\{esc\(course\(\)\.language\)\}/);
+assert.match(code,/Leia o texto em \$\{esc\((course\(\)\.language|langWord\(\))\)\}/);
 assert.match(code,/class="dialogue-lines" lang="\$\{attributes\(course\(\)\.locale\)\}"/);
 assert.equal((code.match(/id="essay-draft"/g)||[]).length,1);
 console.log('PASS lazy workshops, offline cache, imported third-language fixture, native accessibility tags and validator rejection.');
