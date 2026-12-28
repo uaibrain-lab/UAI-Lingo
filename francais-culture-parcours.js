@@ -1,6 +1,9 @@
 // Catálogo compacto. Carregar os textos completos somente ao abrir a oficina.
 export const FRENCH_CULTURE_LINKS=Object.freeze({
  'a1-temps':{id:'meteo-quotidienne',title:'A previsão e o que vestir',kind:'Cotidiano'},
+ 'a1-salut':{id:'bise-ou-poignee',title:'Bise, aperto de mão ou só bonjour?',kind:'Cultura'},
+ 'a1-manger':{id:'repas-a-la-francaise',title:'Os horários das refeições na França',kind:'Cotidiano'},
+ 'a1-prix':{id:'au-marche-euros',title:'Preços e troco na feira',kind:'Cotidiano'},
  'a2-sante':{id:'soins-et-rendezvous',title:'Na consulta: sintomas e atendimento',kind:'Cotidiano'},
  'a2-travail':{id:'premier-emploi',title:'Primeiro dia no trabalho',kind:'Profissional'},
  'b2-expressions':{id:'images-et-sens',title:'Expressões figuradas sem tradução literal',kind:'Léxico'},

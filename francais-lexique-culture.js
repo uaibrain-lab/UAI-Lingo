@@ -1,5 +1,5 @@
 // UaiBrain Línguas v0.51.0 — leituras e práticas autorais, independentes de gramática.
-// Os 42 textos abaixo são originais e ficcionais (salvo conceitos linguísticos gerais).
+// Os 45 textos abaixo são originais e ficcionais (salvo conceitos linguísticos gerais).
 // Conteúdo cultural evita representar toda a francofonia como um bloco homogêneo.
 const entry=(id,lessonId,level,kind,title,goal,guide,passage,glossary,questions,production,reviewPoints)=>({
  id,lessonId,level,kind,title,goal,guide,passage,
@@ -343,7 +343,31 @@ export const frenchCultureModules=Object.freeze([
  [['la litote','a litote, dizer menos para sugerir mais'],['l’hyperbole','a hipérbole, o exagero'],['le chiasme','o quiasmo, inversão em espelho']],
  [['O que significa “ce n’est pas mauvais” na boca da avó?',['Le plat est mauvais.','Elle n’aime pas cuisiner.','Elle n’a pas faim.','Le plat est très bon.'],3,'É uma litote: ela diz pouco para sugerir muito, e todos entendem que o prato está ótimo.'],['Que figura o pai usa com frequência?',['La litote.','Le chiasme.','L’hyperbole.','La métaphore filée.'],2,'Engarrafamentos que duram séculos e contas que arruínam são exageros, ou seja, hipérboles.'],['Qual é o quiasmo do texto?',['Ce n’est pas mauvais.','Manger pour vivre et non vivre pour manger.','Chaque embouteillage durait des siècles.','La langue ne mesure pas.'],1,'A frase inverte a estrutura em espelho: manger / vivre, vivre / manger.']],
  'Escreva em francês um parágrafo sobre alguém que você conhece e o jeito como fala, com pelo menos uma litote, uma hipérbole e um quiasmo, e explique o efeito de cada um.',
- ['Usei as três figuras de forma reconhecível.','Expliquei o efeito que cada figura produz.','O retrato da pessoa é vivo e coerente.'])
+ ['Usei as três figuras de forma reconhecível.','Expliquei o efeito que cada figura produz.','O retrato da pessoa é vivo e coerente.']),
+ entry('bise-ou-poignee','a1-salut','A1','cultura','Bise, aperto de mão ou só bonjour?',
+ 'Entender como as pessoas se cumprimentam na França e escolher entre tu e vous.',
+ 'Na França, “bonjour” é quase obrigatório ao entrar numa loja ou falar com alguém. A bise (beijinho no rosto) é comum entre amigos e família, mas o número de beijos muda de região para região. Com desconhecidos e no trabalho, o aperto de mão e o vous são mais seguros.',
+ 'Lucas arrive à Lyon pour ses études. Le premier jour, il entre dans une boulangerie et dit : « Bonjour madame ! ». La boulangère sourit. À l’université, il rencontre Chloé, une étudiante de sa classe. Elle lui fait la bise : deux bises, une sur chaque joue. Le professeur, lui, serre la main de Lucas et dit : « Bonjour, vous êtes nouveau ? ». Le soir, Chloé écrit à Lucas : « Salut ! Tu viens au café demain ? ».',
+ [['faire la bise','dar beijinho no rosto'],['serrer la main','apertar a mão'],['salut','oi ou tchau (informal)']],
+ [['O que Lucas diz ao entrar na padaria?',['Salut !','Bonjour madame !','Bonne nuit !','Au revoir !'],1,'Ao entrar numa loja, o normal é cumprimentar com “Bonjour madame” ou “Bonjour monsieur”, e Lucas faz exatamente isso.'],['Como o professor cumprimenta Lucas?',['Il lui fait deux bises.','Il dit salut.','Il serre la main de Lucas.','Il ne dit rien.'],2,'O texto diz que o professor “serre la main de Lucas”: um aperto de mão, mais formal que a bise.'],['Por que Chloé usa “tu” na mensagem?',['Parce qu’elle est professeure.','Parce que c’est une amie de classe, dans un contexte informel.','Parce qu’elle ne connaît pas Lucas.','Parce que c’est un message officiel.'],1,'Entre estudantes da mesma idade, o tu é natural; o professor usou vous, que é mais formal.']],
+ 'Escreva quatro frases em francês: como você cumprimentaria uma vendedora, um professor novo e um colega de turma, usando tu ou vous corretamente.',
+ ['Usei bonjour com madame ou monsieur numa situação formal.','Escolhi vous para o professor e tu para o colega de turma.','Diferenciei bonjour, salut e as despedidas conforme a situação.']),
+ entry('repas-a-la-francaise','a1-manger','A1','cotidiano','Os horários das refeições na França',
+ 'Entender os nomes e os horários das refeições francesas e falar da sua rotina.',
+ 'Os franceses costumam almoçar entre meio-dia e duas horas, e o jantar começa por volta das oito. O petit-déjeuner é leve, muitas vezes só café e pão. Repare em le petit-déjeuner, le déjeuner e le dîner, que não correspondem palavra por palavra ao português.',
+ 'Chez la famille Moreau, le petit-déjeuner est simple : un café, du pain avec du beurre et de la confiture. Les enfants boivent un chocolat chaud. À midi, Monsieur Moreau mange à la cantine de son entreprise, et Madame Moreau déjeune avec ses collègues. À seize heures, les enfants prennent le goûter : un fruit ou un biscuit. Le soir, toute la famille dîne ensemble vers vingt heures.',
+ [['le déjeuner','o almoço'],['le dîner','o jantar'],['le goûter','o lanche da tarde']],
+ [['O que a família come no café da manhã?',['Du riz et des haricots.','Un café, du pain, du beurre et de la confiture.','Un grand repas chaud.','Rien du tout.'],1,'O texto descreve um petit-déjeuner simples: café, pão com manteiga e geleia.'],['O que é le goûter?',['Le repas du soir.','Le petit-déjeuner des enfants.','Un petit repas vers seize heures.','Un repas au restaurant.'],2,'Le goûter é o lanche da tarde, por volta das quatro horas, muito comum entre as crianças.'],['A que horas a família janta?',['Vers dix-huit heures.','À midi.','Vers vingt heures.','À seize heures.'],2,'A última frase diz que a família “dîne ensemble vers vingt heures”, por volta das oito da noite.']],
+ 'Escreva quatro frases em francês sobre os seus horários de refeição: o que você come no petit-déjeuner, onde almoça e a que horas janta.',
+ ['Usei petit-déjeuner, déjeuner e dîner no sentido francês.','Indiquei horários com à ou vers e o número por extenso.','Usei artigos partitivos, como du pain e de la confiture.']),
+ entry('au-marche-euros','a1-prix','A1','cotidiano','Preços e troco na feira',
+ 'Perguntar e entender preços em euros, pedir quantidades e conferir o troco.',
+ 'Na França, os preços são em euros e centimes, e a vírgula separa os dois: 2,50 € se lê “deux euros cinquante”. Na feira, é comum pedir por peso (un kilo, cinq cents grammes) ou por unidade (la pièce). A pergunta mais útil é “C’est combien ?”.',
+ 'Le samedi matin, Inès va au marché. Elle demande au marchand : « Les tomates, c’est combien ? ». Il répond : « Trois euros le kilo. ». Inès prend un kilo de tomates et une salade à un euro cinquante. Elle achète aussi six œufs. Au total, ça fait six euros vingt. Inès donne un billet de dix euros, et le marchand lui rend trois euros quatre-vingts. Elle dit : « Merci, bonne journée ! ».',
+ [['c’est combien ?','quanto é?'],['le kilo','o quilo'],['rendre la monnaie','dar o troco']],
+ [['Quanto custa o quilo de tomates?',['Un euro cinquante.','Trois euros.','Six euros vingt.','Dix euros.'],1,'O feirante responde “Trois euros le kilo”: três euros por quilo de tomates.'],['Quanto Inès paga no total?',['Six euros vingt.','Trois euros quatre-vingts.','Dix euros.','Quatre euros cinquante.'],0,'O texto diz “Au total, ça fait six euros vingt”, ou seja, seis euros e vinte centavos.'],['Quanto ela recebe de troco?',['Six euros vingt.','Un euro cinquante.','Trois euros quatre-vingts.','Quatre euros vingt.'],2,'Ela paga com uma nota de dez euros; dez menos seis e vinte dá trois euros quatre-vingts de troco.']],
+ 'Escreva um pequeno diálogo em francês com quatro falas: você pergunta o preço de uma fruta, pede uma quantidade e paga.',
+ ['Perguntei o preço com c’est combien e entendi a resposta.','Pedi uma quantidade com un kilo de ou com la pièce.','Li os preços em euros e centimes do jeito francês.'])
 ]);
 export const cultureKey=(id,part)=>`frculture51:${id}:${part}`;
 export const cultureById=id=>frenchCultureModules.find(m=>m.id===id)||null;

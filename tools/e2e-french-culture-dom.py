@@ -67,10 +67,10 @@ with sync_playwright() as p:
   assert page.locator('#essay-draft').input_value()==essay
   assert page.locator('.essay-rubric').first.is_checked()
   click(page,'close-theory')
-  # All 42 cards (including higher levels) and persistence after navigation.
+  # All 45 cards (including higher levels) and persistence after navigation.
   click(page,'nav',route='cultura')
   expect(page.locator('#app')).to_contain_text('Palavras em contexto. Sentido de verdade.',timeout=17000)
-  assert page.locator('button[data-action="culture-open"]').count()==42
+  assert page.locator('button[data-action="culture-open"]').count()==45
   click(page,'culture-level',level='C2')
   assert page.locator('button[data-action="culture-open"]').count()==3
   click(page,'culture-open',id='nuances-lexicales')
@@ -91,5 +91,5 @@ with sync_playwright() as p:
   page.locator('#unit-u2 summary').click();click(page,'read-theory',id='tobe')
   assert page.locator('aside[aria-label="Oficina de léxico ou cultura relacionada"]').count()==0
   assert not errors, errors
-  print('PASS Chromium 390px: 42 módulos, leitura antes da pergunta, correção, rascunho, exportação, retorno à lição, persistência A1/C2, inglês isolado, sem overflow.')
+  print('PASS Chromium 390px: 45 módulos, leitura antes da pergunta, correção, rascunho, exportação, retorno à lição, persistência A1/C2, inglês isolado, sem overflow.')
  finally: browser.close()
