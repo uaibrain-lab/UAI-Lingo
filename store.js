@@ -121,7 +121,7 @@ export async function save(input){
  try{await applyPatch(patch);}catch(error){
   needFull=true; // o lote se perdeu: a próxima gravação reescreve tudo a partir do estado atual
   // Não descartar silenciosamente um curso grande se o armazenamento alternativo estiver cheio.
-  try{const content=JSON.stringify(patch.live());if(new TextEncoder().encode(content).byteLength>2_500_000)throw Error('IndexedDB indisponível; dados grandes não cabem com segurança no armazenamento alternativo. Exporte um backup.');localStorage.setItem('uaibrain-linguas-local',content);}catch{throw Error('Falha ao salvar o progresso: verifique o armazenamento do navegador e exporte um backup.');}
+  try{const content=JSON.stringify(patch.live());if(new TextEncoder().encode(content).byteLength>2_500_000)throw Error('IndexedDB indisponível; dados grandes não cabem com segurança no armazenamento alternativo. Exporte um backup.');localStorage.setItem('uaibrain-linguas-local',content);}catch{throw Error('Não deu para salvar seu progresso neste aparelho. Baixe um backup em Ajustes, em Seus dados e backup, para não perder nada.');}
  }}
 // Os cursos importados de espanhol, italiano e alemão foram unidos aos originais: o progresso acompanha.
 const MERGED_COURSES={'fl-es-es':'es-pt-a1','fl-it-it':'it-pt-a1','fl-de-de':'de-pt-a1'};
