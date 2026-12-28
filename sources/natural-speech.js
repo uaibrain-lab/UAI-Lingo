@@ -22,7 +22,8 @@ export function orderNatural(id,line){
  if(tokens.join(' ')===ans||[...tokens].reverse().join(' ')===ans)tokens=[...tokens.slice(1),tokens[0]];
  return{id:`${id}-nat4`,type:'order',prompt:`Monte a fala do jeito que um nativo diria: “${line.target}”`,tokens,answer:line.source,tip:line.note,natural:true};
 }
-// Ditado com a quarta fala: ouvir e escrever. A correção ignora acentos e pontuação (fora o francês).
+// Ditado com a quarta fala: ouvir e escrever. A correção ignora maiúsculas e pontuação; no francês e no espanhol
+// os acentos contam (o app avisa “quase” antes), e no inglês as contrações valem como a forma completa.
 export function dictationNatural(id,line){
  if(!line?.source||line.source.includes(' – '))return null;const words=line.source.split(/\s+/).filter(Boolean);if(words.length<2||words.length>12)return null;
  // Números, siglas e abreviações de mensagem (btw, omw) têm mais de uma escrita certa: ficam fora do ditado.
