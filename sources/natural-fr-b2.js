@@ -1,5 +1,6 @@
 // Francês B2: como o ponto de cada lição aparece em conversas, reuniões, rádio e debates na França,
 // com o registro marcado. Mesmo formato de natural-fr-a1.js.
+import {NATURAL_FR_B2_MORE} from './natural-fr-b2-more.js';
 const L=(fr,pt,note,reg='informal')=>({source:fr,target:pt,note,register:reg});
 const Q=(prompt,answer,wrong,tip)=>({prompt,answer,wrong,tip});
 export const NATURAL_FR_B2={
@@ -166,3 +167,5 @@ export const NATURAL_FR_B2={
   L('Les profs sont débordés.','Os professores estão sobrecarregados.','Profs = professeurs.')],
   quiz:Q('O que significa “redoubler” na escola francesa?','Repetir de ano.',['Dobrar a matéria.','Ter aulas em dobro.','Fazer recuperação.'],'Redoubler = repetir o ano letivo.')}
 };
+// Mais duas falas por lição, só para ler e ouvir (natural-fr-b2-more.js).
+for(const [id,more] of Object.entries(NATURAL_FR_B2_MORE))if(NATURAL_FR_B2[id])NATURAL_FR_B2[id].more=more;
