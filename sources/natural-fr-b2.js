@@ -116,7 +116,7 @@ export const NATURAL_FR_B2={
   L('C’est la raison pour laquelle je suis parti.','É o motivo pelo qual eu saí.','Pour laquelle após preposição.','neutro'),
   L('Le projet auquel je pense est risqué.','O projeto em que estou pensando é arriscado.','Penser à → auquel.','neutro'),
   L('Lequel tu préfères ?','Qual você prefere?','Lequel como pergunta, bem falado.'),
-  L('C’est le truc dont je t’ai parlé.','É a coisa de que te falei.','Na fala, dont é mais comum que duquel.')],
+  L('C’est le film dont tout le monde parle.','É o filme de que todo mundo fala.','Na fala, dont é mais comum que duquel.')],
   quiz:Q('Na loja, duas camisas. Como perguntar “qual você prefere?”','Laquelle tu préfères ?',['Lequel chemise tu préfères ?','Quelle tu préfères laquelle ?','Laquelle que tu préfères ?'],'Chemise é feminino: laquelle.')},
  'b2-negation-complexe':{intro:'Negações complexas na fala: ni l’un ni l’autre, pas du tout, sans que, plus jamais.',lines:[
   L('Ni l’un ni l’autre.','Nem um nem outro.','Resposta curta.'),
