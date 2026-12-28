@@ -163,7 +163,9 @@ async function playLesson(page,device,tag=''){
    // Com uma lição concluída: Palavras com cartões e treino de erros em Praticar.
    await go(page,'palavras');await audit(page,'14p-palavras-com-licao',device);
    if(await click(page,'[data-action="cards-start"]')){await audit(page,'14q-cartao',device);if(await click(page,'[data-action="card-show"]'))await audit(page,'14r-cartao-verso',device);await click(page,'[data-action="card-yes"]');await audit(page,'14s-cartao-seguinte',device);await click(page,'[data-action="cards-close"]');}
-   await go(page,'praticar');if(await click(page,'[data-action="start-drill"]')){await page.waitForTimeout(500);await audit(page,'14t-treino-erros',device);await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}}}
+   await go(page,'praticar');if(await click(page,'[data-action="start-drill"]')){await page.waitForTimeout(500);await audit(page,'14t-treino-erros',device);await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}
+   // Detetive de erros: frases com um erro para achar.
+   await go(page,'praticar');if(await click(page,'[data-action="start-drill"][data-id="detetive"]')){await page.waitForTimeout(500);await audit(page,'14u-detetive',device);await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}}}
  else{await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}
 }
 
