@@ -1129,3 +1129,7 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
  .run-main .run-prompt{font-size:22px;line-height:1.25}
  .type-wrap{gap:8px}
 }
+
+/* UI/UX r125: explicação da Gramática aplicada com texto de leitura (não cinza) e linhas menos espaçadas no celular */
+.grammar-theory>p{color:var(--text)}
+@media(max-width:650px){.grammar-theory>p{line-height:1.65}}
