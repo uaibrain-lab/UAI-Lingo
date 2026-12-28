@@ -78,7 +78,7 @@ export const NATURAL_FR_A2B1={
   L('Si ça te dit, viens dîner.','Se você topar, vem jantar.','Ça te dit = te interessa.'),
   L('S’il pleut, on reste à la maison.','Se chover, a gente fica em casa.','Si + presente, presente/futuro.','neutro')],
   quiz:Q('O que significa “Si jamais tu passes à Lyon, dis-moi”?','Se por acaso você passar por Lyon, me avisa.',['Se você nunca passar por Lyon, me avisa.','Se você sempre passar por Lyon, me fala.','Nunca passe por Lyon.'],'Si jamais = se por acaso. Não é “nunca”.')},
- 'a2-voyage':{intro:'Em viagem: le vol est retardé, j’ai raté le train, c’est où l’embarquement ?, e o famoso composter le billet.',lines:[
+ 'a2-voyage':{intro:'Em viagem: le vol est retardé, j’ai raté le train e c’est où l’embarquement ?',lines:[
   L('J’ai raté mon train !','Perdi meu trem!','Rater = perder (transporte).'),
   L('Notre vol a une heure de retard.','Nosso voo está uma hora atrasado.','Avoir du retard = atrasar.','neutro'),
   L('C’est un aller-retour ?','É ida e volta?','Aller-retour = ida e volta; aller simple = só ida.','neutro'),
