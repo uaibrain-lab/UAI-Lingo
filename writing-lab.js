@@ -99,6 +99,27 @@ export const writingTasks=[
   criteria:['Usei o passado para contar a visita.','Dei pelo menos um ponto positivo e um negativo.','Expliquei minha opinião com because ou but.','Fiz uma recomendação clara.'],
   model:'I went to Bean There last Saturday with two friends. I ordered a flat white and a slice of carrot cake, and my friends had iced tea. The cake was amazing, honestly the best I’ve had in ages, and the staff were really friendly. The only problem was the music, because it was too loud to talk. It’s also a bit expensive. Still, I’d recommend it for a quick coffee on a quiet afternoon.'
  },
+ {id:'a2-thanks',level:'A2',title:'Agradeça a hospedagem',genre:'Mensagem de agradecimento',min:60,max:110,
+  situation:'Você passou um fim de semana na casa de uma família amiga e quer agradecer.',
+  task:'Escreva uma mensagem agradecendo, contando duas coisas de que gostou e convidando a família para visitar você.',
+  plan:['Agradeça logo no começo.','Conte duas coisas de que você gostou.','Diga como se sentiu.','Faça um convite e se despeça.'],
+  criteria:['Agradeci de forma clara e calorosa.','Contei pelo menos duas coisas com o passado.','Usei palavras para ligar as ideias (and, also, because).','Terminei com um convite.'],
+  model:'Hi Sarah and Tom,\n\nThank you so much for having me last weekend! I really enjoyed the walk by the lake on Saturday, and the dinner was delicious. I loved your lasagne, so please send me the recipe! I also had a great time playing cards with the kids. I felt really at home with you.\n\nNext time, you have to come and visit me. I’ll show you around the city.\n\nLots of love,\nLucas'
+ },
+ {id:'a2-recipe',level:'A2',title:'Ensine uma receita simples',genre:'Instruções',min:60,max:110,
+  situation:'Um amigo estrangeiro quer fazer um prato brasileiro fácil e pediu a receita.',
+  task:'Escreva os ingredientes e os passos em ordem, com uma dica no final.',
+  plan:['Diga o nome do prato e para quantas pessoas.','Liste os ingredientes.','Explique os passos com first, then, after that.','Dê uma dica final.'],
+  criteria:['Listei os ingredientes com quantidades.','Usei o imperativo nos passos (mix, add, bake).','Usei palavras de sequência.','Dei uma dica útil.'],
+  model:'Pão de queijo (for about twenty pieces)\n\nYou need: two cups of tapioca flour, one cup of milk, half a cup of oil, two eggs, one cup of grated cheese and a little salt.\n\nFirst, heat the milk, the oil and the salt. Then pour it over the flour and mix well. After that, add the eggs and the cheese. Make small balls with your hands and put them on a tray. Finally, bake them for about twenty-five minutes.\n\nTip: eat them warm, they are much better!'
+ },
+ {id:'a2-trip-invite',level:'A2',title:'Convide para uma viagem',genre:'E-mail informal',min:70,max:125,
+  situation:'Você quer viajar no feriado e está convidando um amigo para ir junto.',
+  task:'Escreva um e-mail dizendo para onde quer ir, quando, como vão viajar, o que podem fazer e quanto deve custar.',
+  plan:['Faça o convite.','Diga o lugar, a data e o transporte.','Sugira duas atividades.','Fale do custo e peça uma resposta.'],
+  criteria:['Usei going to ou will para falar de planos.','Dei data, lugar e transporte.','Sugeri pelo menos duas atividades.','Pedi uma resposta até uma data.'],
+  model:'Hi Mark,\n\nAre you free for the long weekend in November? I’m thinking of going to the coast, and I’d love you to come with me!\n\nWe can take the bus on Friday morning and come back on Sunday night. It takes about four hours. There’s a nice hostel near the beach, and we can rent bikes and visit the old lighthouse. In the evening, there are lots of small restaurants with fresh fish.\n\nI think it will cost about two hundred dollars each, with the bus and the hostel. Let me know by Friday so I can book the tickets.\n\nCheers,\nLucas'
+ },
  {id:'b1-community',level:'B1',title:'Defenda uma melhoria para o bairro',genre:'Carta de opinião',min:130,max:210,
   situation:'O conselho local está reunindo sugestões para melhorar o bairro.',
   task:'Escolha uma melhoria realista, explique dois benefícios, reconheça uma dificuldade e proponha um primeiro passo.',
