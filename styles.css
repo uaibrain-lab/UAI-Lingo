@@ -1140,3 +1140,10 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 /* UI/UX r132: projeto final no celular: aviso separado do foco e texto de leitura com mais largura */
 .reading-top>p+p.muted{margin-top:8px}
 @media(max-width:650px){.reading-workshop .reading-passage{padding:14px 16px}}
+
+/* UI/UX r135: celular baixo em pé (ex.: 320×568): botões da teoria numa linha só, sobra mais tela para a explicação */
+@media(max-height:640px) and (orientation:portrait){
+ .theory-dock,.theory-actions.theory-dock{flex-wrap:nowrap;padding-top:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+ .theory-dock>.btn,.theory-actions.theory-dock>.btn{flex:1 1 0;min-height:48px;padding:6px 10px;font-size:14px;line-height:1.2}
+ .theory-actions.theory-dock>.btn.primary,.theory-dock .btn.primary{flex-basis:0;order:1}
+}
