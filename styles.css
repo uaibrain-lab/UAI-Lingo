@@ -1053,3 +1053,9 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
  .finish-wrap{min-height:0;padding-top:16px}
  .finish-medal{font-size:56px}.finish-medal span{font-size:28px;right:-18px}
 }
+/* UI/UX r79: depois de verificar, a frase montada fica legível e a moldura mostra se acertou */
+.answer-line .token.chosen:disabled{opacity:1;cursor:default}
+.run-wrap:has(.run-footer.incorrect) .answer-line{border-style:solid;border-color:#865460}
+.run-wrap:has(.run-footer.correct) .answer-line{border-style:solid;border-color:#2a7962}
+[data-theme=light] .run-wrap:has(.run-footer.incorrect) .answer-line{border-color:#e08a96}
+[data-theme=light] .run-wrap:has(.run-footer.correct) .answer-line{border-color:#5fbf95}
