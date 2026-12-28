@@ -185,6 +185,8 @@ const completed=()=>completedMap(state.sessions,course().id,state.waivers||[],st
 const totalCourses=()=>allCourses().length;
 const totalXP=()=>sessionXP(state.sessions);
 const goal=()=>Number(state.settings.dailyGoal)||30;
+// Um aviso da questão anterior (como "Tente outro par") não deve aparecer na seguinte.
+function dismissToast(){const t=$('#toast');if(!t||String(t.className||'').includes('error'))return;clearTimeout(toastTimeout);t.className=String(t.className||'').replace(/\bvisible\b/,'').trim();}
 function notify(message,isError=false){const toast=$('#toast');toast.textContent=message;toast.className='toast visible '+(isError?'error':'');clearTimeout(toastTimeout);toastTimeout=setTimeout(()=>toast.classList.remove('visible'),isError?5200:2600);}
 // cloudEpoch conta alterações locais de progresso (sem serializar o histórico): detecta edições durante uma sincronização.
 let writingMirror={},cloudEpoch=0,syncGeneration=0;
@@ -1795,7 +1797,7 @@ async function performAction(action,el){
  if(action==='match-left'){if(run&&!run.feedback){run.matchLeft=Number(el.dataset.index);render();}return;}
  if(action==='match-right'){if(run&&!run.feedback&&run.matchLeft!==null){const i=Number(el.dataset.index);if(i===run.matchLeft){run.matched.push(i);run.matchLeft=null;if(run.matched.length===currentQ().pairs.length){markResult(!run.hadMatchError);return;}}else{run.hadMatchError=true;run.matchLeft=null;notify('Tente outro par.');}render();}return;}
  if(action==='check-answer'){checkAnswer();return;}
- if(action==='next-question'){moveNext();return;}
+ if(action==='next-question'){dismissToast();moveNext();return;}
  if(action==='run-prev'){if(run&&run.index>0){run.reviewIndex=run.index-1;render();}return;}
  if(action==='run-review-close'){if(run){run.reviewIndex=null;render();}return;}
  if(action==='run-review-prev'){if(run?.reviewIndex>0){run.reviewIndex--;render();}return;}
