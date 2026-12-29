@@ -16,6 +16,8 @@ export const FRENCH_CULTURE_LINKS=Object.freeze({
  'b2-passe-simple':{id:'passe-simple-conte',title:'O passé simple nos contos e romances',kind:'Literatura'},
  'b2-registres':{id:'registres-langue',title:'Do verlan à língua formal',kind:'Léxico'},
  'b2-education':{id:'bac-et-grandes-ecoles',title:'O bac, as classes prépas e as grandes écoles',kind:'Cultura'},
+ 'b2-actualite':{id:'kiosque-et-la-une',title:'A banca de jornal e a “une”',kind:'Cultura'},
+ 'b2-lettre-formelle':{id:'veuillez-agreer',title:'As fórmulas da carta formal',kind:'Profissional'},
  'a2-sante':{id:'soins-et-rendezvous',title:'Na consulta: sintomas e atendimento',kind:'Cotidiano'},
  'a2-travail':{id:'premier-emploi',title:'Primeiro dia no trabalho',kind:'Profissional'},
  'b2-expressions':{id:'images-et-sens',title:'Expressões figuradas sem tradução literal',kind:'Léxico'},
