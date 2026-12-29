@@ -1241,4 +1241,4 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r197: "Como estudar" em Fontes e Músicas como lista numerada */
 .video-intro .study-steps{margin:6px 0 6px;padding-left:22px;display:flex;flex-direction:column;gap:4px}
-.video-intro .study-steps li{line-height:1.5}
+.video-intro .study-steps li{line-height:1.5;color:var(--muted);font-size:14px}
