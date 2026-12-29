@@ -1185,3 +1185,12 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 /* UI/UX r155: Ajustes > offline: o aviso "Pronto" separado do aviso sobre os dados */
 #offline-status{margin-top:10px}
 #offline-status:empty{display:none}
+
+/* UI/UX r160: tela baixa (teclado aberto, celular deitado, notebook): campo de digitar mais baixo,
+   para o botão Verificar caber junto com o campo */
+@media(max-height:440px){
+ .type-wrap .answer-input{min-height:48px;height:54px;padding:10px 14px}
+ .run-main .run-prompt{font-size:20px;line-height:1.25}
+ .type-wrap{gap:6px}
+ .type-wrap+.muted,.type-wrap .muted.small{margin-top:4px}
+}
