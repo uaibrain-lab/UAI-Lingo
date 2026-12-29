@@ -1221,3 +1221,4 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 @media(max-width:380px){
  .learn-tools .btn{padding:10px 8px;gap:6px;font-size:13px;white-space:nowrap}
 }
+@media(max-width:380px){.learn-tools .btn[data-action="placement-last"]{white-space:normal;flex-basis:100%}}
