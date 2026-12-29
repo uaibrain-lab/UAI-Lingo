@@ -24,6 +24,6 @@ self.addEventListener('message',async ({data})=>{
    }
    send(id,'done');
   }
- }catch(error){send(id,'error',{message:error?.name==='QuotaExceededError'?'Sem espaço disponível no navegador. Libere espaço e tente novamente.':'Não foi possível preparar ou executar a IA local. Verifique a conexão, WebGPU e a memória disponível.'});}
+ }catch(error){send(id,'error',{message:error?.name==='QuotaExceededError'?'Falta espaço no aparelho para a IA. Libere espaço e tente de novo.':'Não foi possível preparar ou executar a IA local. Verifique a conexão, WebGPU e a memória disponível.'});}
  finally{busy=false;}
 });

@@ -20,7 +20,7 @@ export async function verifiedAsset({url,sha256,bytes,cache},env=globalThis){
  const read=async r=>{if(!r?.ok)return null;const b=await r.arrayBuffer();return b.byteLength===bytes&&await digest(b,env.crypto)===sha256?b:null;};
  if(response){const data=await read(response);if(data)return data;await bucket.delete(url);}
  response=await env.fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store'});
- const data=await read(response);if(!data)throw Error('Falha na integridade dos arquivos da IA. Tente novamente mais tarde.');
+ const data=await read(response);if(!data)throw Error('Os arquivos da IA vieram com defeito. Tente de novo mais tarde.');
  await bucket.put(url,new Response(data,{headers:{'Content-Type':url.endsWith('.wasm')?'application/wasm':'text/javascript'}}));return data;
 }
 // Remove only this model's entries, including interrupted downloads. Does not fetch any file.

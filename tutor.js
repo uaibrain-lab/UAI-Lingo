@@ -31,7 +31,7 @@ export function createTutor({makeWorker=()=>new Worker(new URL('./tutor-worker.j
   if(m.type==='token'&&view.status==='generating'&&typeof m.text==='string')update({partial:limited(view.partial+m.text,2400)});
   if(m.type==='done'&&view.status==='generating'){
    clearTimeout(timer);
-   if(!view.partial.trim()){fail('O modelo não produziu uma resposta. Reformule a pergunta e tente novamente.');return;}
+   if(!view.partial.trim()){fail('A IA não respondeu. Escreva a pergunta de outro jeito e tente de novo.');return;}
    update({history:[...view.history,{role:'assistant',content:view.partial.trim()}].slice(-20),partial:'',status:'ready'});
   }
   if(m.type==='error')fail(typeof m.message==='string'?m.message.slice(0,240):'Erro na IA local.');
@@ -49,7 +49,7 @@ export function createTutor({makeWorker=()=>new Worker(new URL('./tutor-worker.j
    try{
     const w=makeWorker();worker=w;w.onmessage=e=>onMessage(e,w);w.onerror=()=>{if(worker===w)fail('A IA local não pôde iniciar. Verifique o suporte do navegador.');};
     w.onmessageerror=()=>{if(worker===w)fail('Falha de comunicação com a IA local.');};
-    timeout(10*60_000,'O carregamento demorou demais. Tente novamente em uma conexão estável.');
+    timeout(10*60_000,'A IA demorou demais para abrir. Tente de novo com uma internet mais estável.');
     w.postMessage({id:sequence,type:'init'});
    }catch{fail('Não deu para abrir a IA neste aparelho.');}
   },

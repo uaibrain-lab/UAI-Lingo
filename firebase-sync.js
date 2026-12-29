@@ -117,7 +117,7 @@ function firestoreBackend(api,uid){
 }
 async function run(local,meta,write,device=null){
  const uid=currentUser()?.uid;if(!uid)throw Error('Entre em sua conta para sincronizar.');
- if(working)throw Error('Uma sincronização já está em andamento. Tente novamente.');
+ if(working)throw Error('O progresso já está sendo salvo na conta. Tente de novo daqui a pouco.');
  accountGuard(local,uid);cloudPayload(local);working=true;
  try{const api=await init();assertIdentity(api,uid);return await syncV2({local,meta,backend:firestoreBackend(api,uid),write,device});}
  finally{working=false;}
