@@ -516,3 +516,15 @@ export function addListenContrast(units) {
   }
   return units;
 }
+// Escutas de "frase exata" que repetiam a dica de outra questão da mesma lição: a dica passa a apontar as palavras que mudam nas versões erradas.
+export function addListenTwins(units) {
+  const norm = s => String(s || '').replace(/[.?!]$/, '').trim();
+  for (const unit of units) for (const lesson of unit.lessons || []) for (const q of lesson.exercises || []) {
+    if (q.type !== 'listen' || !Array.isArray(q.choices) || !q.speech || norm(q.speech) !== norm(q.answer)) continue;
+    if (!(lesson.exercises || []).some(x => x !== q && x.tip === q.tip)) continue;
+    const key = contrastWords(q.answer, q.choices);
+    if (!key.length) continue;
+    q.tip = `Repare em ${joinPt(key.map(w => `“${w}”`))}: cada versão errada troca uma dessas palavras.`;
+  }
+  return units;
+}
