@@ -7084,6 +7084,97 @@
 "Desculpe, estou com pressa, a gente se fala à noite."
 ]
 ]
+},
+{
+"id": "x76",
+"level": "A2",
+"name": "Roupas e provador",
+"words": [
+[
+"Je peux l’essayer ?",
+"Posso experimentar?",
+"",
+"Elle est jolie, cette robe. Je peux l’essayer ?",
+"Que vestido bonito. Posso experimentar?"
+],
+[
+"la cabine d’essayage",
+"o provador",
+"",
+"Les cabines d’essayage sont au fond, à droite.",
+"Os provadores ficam no fundo, à direita."
+],
+[
+"Vous faites quelle taille ?",
+"Qual é o seu tamanho? (roupa)",
+"",
+"Vous faites quelle taille ? Du M ?",
+"Qual é o seu tamanho? M?"
+],
+[
+"Vous chaussez du combien ?",
+"Qual é o seu número? (sapato)",
+"",
+"Vous chaussez du combien ? — Du quarante-deux.",
+"Qual é o seu número? — Quarenta e dois."
+],
+[
+"Ça me va.",
+"Serviu. / Ficou bem em mim.",
+"",
+"La veste me va bien, je la prends.",
+"A jaqueta ficou bem em mim, vou levar."
+],
+[
+"trop serré / trop large",
+"apertado demais / largo demais",
+"",
+"Cette chemise est trop serrée aux épaules.",
+"Esta camisa está apertada demais nos ombros."
+],
+[
+"la taille au-dessus / en dessous",
+"o tamanho acima / abaixo",
+"",
+"Vous l’avez dans la taille au-dessus ?",
+"Tem no tamanho acima?"
+],
+[
+"aller avec",
+"combinar com",
+"",
+"Cette ceinture va bien avec tes chaussures.",
+"Este cinto combina bem com os seus sapatos."
+],
+[
+"les manches",
+"as mangas",
+"",
+"Les manches sont un peu trop longues.",
+"As mangas estão um pouco compridas demais."
+],
+[
+"échanger / rembourser",
+"trocar / devolver o dinheiro",
+"",
+"Je voudrais échanger ce pull contre une autre couleur.",
+"Queria trocar este suéter por outra cor."
+],
+[
+"un avoir",
+"um vale-troca, crédito na loja",
+"",
+"On ne rembourse pas, mais on peut vous faire un avoir.",
+"Não devolvemos o dinheiro, mas podemos dar um vale."
+],
+[
+"Je regarde seulement, merci.",
+"Só estou olhando, obrigado.",
+"",
+"— Je peux vous aider ? — Non merci, je regarde seulement.",
+"— Posso ajudar? — Não, obrigado, só estou olhando."
+]
+]
 }
 ]
 }
