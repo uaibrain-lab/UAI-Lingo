@@ -15214,6 +15214,14 @@
               {
                 "source": "Même s’il pleut, nous irons.",
                 "target": "Mesmo que chova, iremos."
+              },
+              {
+                "source": "Quoi que tu décides, je te soutiendrai.",
+                "target": "O que quer que você decida, vou te apoiar."
+              },
+              {
+                "source": "Il a beau insister, je ne changerai pas d’avis.",
+                "target": "Por mais que ele insista, não vou mudar de ideia."
               }
             ],
             "mistake": "Même si exige indicativo: Même s’il pleut, e não Même s’il pleuve nem Même s’il pleuvrait.",
@@ -15336,6 +15344,14 @@
               {
                 "source": "Il était si fatigué qu’il s’est endormi.",
                 "target": "Ele estava tão cansado que adormeceu."
+              },
+              {
+                "source": "Je parle lentement pour que tu me suives.",
+                "target": "Falo devagar para que você me acompanhe."
+              },
+              {
+                "source": "Faute de temps, on a annulé la réunion.",
+                "target": "Por falta de tempo, a gente cancelou a reunião."
               }
             ],
             "mistake": "Com o mesmo sujeito, use infinitivo: Je travaille pour réussir, e não pour que je réussisse.",
@@ -15465,6 +15481,14 @@
               {
                 "source": "Dans une certaine mesure, tu as raison.",
                 "target": "Até certo ponto, você tem razão."
+              },
+              {
+                "source": "Ce n’est pas faux, mais c’est un peu exagéré.",
+                "target": "Não está errado, mas é um pouco exagerado."
+              },
+              {
+                "source": "En quelque sorte, c’était inévitable.",
+                "target": "De certa forma, era inevitável."
               }
             ],
             "mistake": "Sans doute significa provavelmente, e não “sem dúvida”. Para certeza, diga sans aucun doute.",
@@ -15603,6 +15627,14 @@
               {
                 "source": "Ils partirent à l’aube.",
                 "target": "Eles partiram ao amanhecer."
+              },
+              {
+                "source": "Le roi mourut sans héritier.",
+                "target": "O rei morreu sem herdeiro."
+              },
+              {
+                "source": "Ils se regardèrent en silence.",
+                "target": "Eles se olharam em silêncio."
               }
             ],
             "mistake": "O passé simple é para ler e escrever narrativas; na fala cotidiana, use o passé composé.",
@@ -15723,6 +15755,14 @@
               {
                 "source": "Selon la presse, le ministre aurait démissionné.",
                 "target": "Segundo a imprensa, o ministro teria renunciado."
+              },
+              {
+                "source": "J’aurais aimé te voir plus souvent.",
+                "target": "Eu teria gostado de te ver mais vezes."
+              },
+              {
+                "source": "À ta place, je n’aurais rien dit.",
+                "target": "No seu lugar, eu não teria dito nada."
               }
             ],
             "mistake": "Depois de si, nunca use o condicional: Si j’avais su, e não Si j’aurais su.",
@@ -15851,6 +15891,14 @@
               {
                 "source": "Il n’a pas répondu : il aura oublié.",
                 "target": "Ele não respondeu: deve ter esquecido."
+              },
+              {
+                "source": "D’ici lundi, j’aurai terminé le rapport.",
+                "target": "Até segunda, terei terminado o relatório."
+              },
+              {
+                "source": "Une fois que tu auras lu le contrat, signe-le.",
+                "target": "Depois que você tiver lido o contrato, assine."
               }
             ],
             "mistake": "Depois de quand e dès que, use futuro: Quand j’aurai fini, e não Quand j’aie fini.",
@@ -15987,6 +16035,14 @@
               {
                 "source": "Ce dont j’ai besoin, c’est de repos.",
                 "target": "Do que preciso é de descanso."
+              },
+              {
+                "source": "C’est en lisant qu’on apprend le plus.",
+                "target": "É lendo que se aprende mais."
+              },
+              {
+                "source": "Ce qui m’inquiète, c’est le délai.",
+                "target": "O que me preocupa é o prazo."
               }
             ],
             "mistake": "A função decide o pronome: sujeito → ce qui; objeto direto → ce que; complemento com de → ce dont.",
@@ -16109,6 +16165,14 @@
               {
                 "source": "La décision a été prise hier.",
                 "target": "A decisão foi tomada ontem."
+              },
+              {
+                "source": "La fermeture de l’usine a surpris tout le monde.",
+                "target": "O fechamento da fábrica surpreendeu todo mundo."
+              },
+              {
+                "source": "Après la signature du contrat, les travaux commenceront.",
+                "target": "Depois da assinatura do contrato, as obras vão começar."
               }
             ],
             "mistake": "Aprenda o gênero com o substantivo: la décision, l’arrivée (feminino), le départ (masculino).",
@@ -16231,6 +16295,14 @@
               {
                 "source": "Une histoire passionnante.",
                 "target": "Uma história apaixonante."
+              },
+              {
+                "source": "N’ayant pas reçu de réponse, je vous écris à nouveau.",
+                "target": "Como não recebi resposta, escrevo de novo."
+              },
+              {
+                "source": "Une fois la décision prise, il faut s’y tenir.",
+                "target": "Uma vez tomada a decisão, é preciso mantê-la."
               }
             ],
             "mistake": "O particípio presente verbal é invariável (des élèves travaillant); o adjetivo verbal concorda (des histoires passionnantes).",
@@ -16367,6 +16439,14 @@
               {
                 "source": "Une enquête est en cours.",
                 "target": "Uma investigação está em andamento."
+              },
+              {
+                "source": "Le gouvernement a reculé face aux manifestations.",
+                "target": "O governo recuou diante das manifestações."
+              },
+              {
+                "source": "Les négociations reprendront la semaine prochaine.",
+                "target": "As negociações serão retomadas na semana que vem."
               }
             ],
             "mistake": "Actuellement significa atualmente, e não “na verdade” (para isso: en réalité, en fait).",
@@ -16496,6 +16576,14 @@
               {
                 "source": "Pourriez-vous me renseigner ? (formal)",
                 "target": "O senhor poderia me informar?"
+              },
+              {
+                "source": "J’ai la flemme de sortir ce soir. (familiar)",
+                "target": "Estou com preguiça de sair hoje à noite. (familiar)"
+              },
+              {
+                "source": "Je vous saurais gré de me répondre rapidement. (formal)",
+                "target": "Ficaria grato se o senhor me respondesse rapidamente. (formal)"
               }
             ],
             "mistake": "Bouffer, bagnole e boulot são familiares; evite-os em e-mails formais e entrevistas.",
@@ -16615,6 +16703,14 @@
               {
                 "source": "L’examen, c’est du gâteau !",
                 "target": "A prova é moleza!"
+              },
+              {
+                "source": "Ce n’est pas la mer à boire.",
+                "target": "Não é nenhum bicho de sete cabeças."
+              },
+              {
+                "source": "Il pleut des cordes depuis ce matin.",
+                "target": "Está chovendo canivetes desde hoje de manhã."
               }
             ],
             "mistake": "Não traduza literalmente: poser un lapin não tem relação com coelhos de verdade.",
@@ -16746,6 +16842,14 @@
               {
                 "source": "En conclusion, la question reste ouverte.",
                 "target": "Em conclusão, a questão permanece aberta."
+              },
+              {
+                "source": "Il convient tout d’abord de définir les termes du sujet.",
+                "target": "Convém, antes de tudo, definir os termos do tema."
+              },
+              {
+                "source": "Cependant, cet argument a ses limites.",
+                "target": "No entanto, esse argumento tem seus limites."
               }
             ],
             "mistake": "Evite a oralidade e o excesso de primeira pessoa: prefira on ou nous e conectores como en outre e par conséquent.",
@@ -16871,6 +16975,14 @@
               {
                 "source": "En résumé, trois idées s’opposent.",
                 "target": "Em resumo, três ideias se opõem."
+              },
+              {
+                "source": "Les deux textes s’accordent sur un point essentiel.",
+                "target": "Os dois textos concordam num ponto essencial."
+              },
+              {
+                "source": "Contrairement au premier document, le second insiste sur les coûts.",
+                "target": "Ao contrário do primeiro documento, o segundo insiste nos custos."
               }
             ],
             "mistake": "Resumir não é copiar frases nem acrescentar opinião: reformule e mantenha a posição do autor.",
@@ -16993,6 +17105,14 @@
               {
                 "source": "Je comprends votre point de vue ; cependant, les chiffres montrent le contraire.",
                 "target": "Entendo seu ponto de vista; no entanto, os números mostram o contrário."
+              },
+              {
+                "source": "Je ne partage pas tout à fait votre avis.",
+                "target": "Não compartilho totalmente da sua opinião."
+              },
+              {
+                "source": "Vous avez raison sur ce point, mais pas sur le reste.",
+                "target": "O senhor tem razão nesse ponto, mas não no resto."
               }
             ],
             "mistake": "Evite interromper bruscamente: use Permettez-moi… em vez de Non, mais attends !",
@@ -17126,6 +17246,14 @@
               {
                 "source": "Lui travaille tandis que son frère se repose.",
                 "target": "Ele trabalha enquanto o irmão descansa."
+              },
+              {
+                "source": "Pendant que tu cuisines, je mets la table.",
+                "target": "Enquanto você cozinha, eu ponho a mesa."
+              },
+              {
+                "source": "Avant qu’il ne parte, demande-lui les clés.",
+                "target": "Antes que ele saia, peça as chaves para ele."
               }
             ],
             "mistake": "Avant que pede subjonctif; après que, indicativo.",
@@ -17255,6 +17383,14 @@
               {
                 "source": "À moins qu’il ne pleuve, nous irons à pied.",
                 "target": "A menos que chova, iremos a pé."
+              },
+              {
+                "source": "Pourvu que le train soit à l’heure !",
+                "target": "Tomara que o trem chegue na hora!"
+              },
+              {
+                "source": "En cas de problème, appelez ce numéro.",
+                "target": "Em caso de problema, ligue para este número."
               }
             ],
             "mistake": "O ne depois de à moins que não nega: é expletivo.",
@@ -17382,6 +17518,14 @@
               {
                 "source": "C’est trop cher pour que j’achète.",
                 "target": "É caro demais para eu comprar."
+              },
+              {
+                "source": "Il a beaucoup plu, si bien que la rivière a débordé.",
+                "target": "Choveu muito, de modo que o rio transbordou."
+              },
+              {
+                "source": "Le film était tellement long que je me suis endormi.",
+                "target": "O filme era tão longo que eu dormi."
               }
             ],
             "mistake": "Tant modifica verbo ou nome; si modifica adjetivo ou advérbio.",
@@ -17524,6 +17668,14 @@
               {
                 "source": "Le parc au milieu duquel se trouve un lac.",
                 "target": "O parque no meio do qual há um lago."
+              },
+              {
+                "source": "C’est l’entreprise pour laquelle je travaille.",
+                "target": "É a empresa para a qual eu trabalho."
+              },
+              {
+                "source": "Voici les amis avec qui je pars en vacances.",
+                "target": "Estes são os amigos com quem vou viajar de férias."
               }
             ],
             "mistake": "Com de simples, prefira dont; duquel aparece após locução prepositiva.",
@@ -17647,6 +17799,14 @@
               {
                 "source": "Je crains qu’il ne soit trop tard.",
                 "target": "Receio que seja tarde demais."
+              },
+              {
+                "source": "Il n’a jamais rien dit à personne.",
+                "target": "Ele nunca disse nada a ninguém."
+              },
+              {
+                "source": "Je n’ai guère le temps en ce moment.",
+                "target": "Quase não tenho tempo no momento."
               }
             ],
             "mistake": "Ne expletivo não se traduz: “je crains qu’il ne vienne” é temer que ele venha.",
@@ -17773,6 +17933,14 @@
               {
                 "source": "Ce plat se mange chaud.",
                 "target": "Este prato se come quente."
+              },
+              {
+                "source": "Il s’est fait renvoyer de son travail.",
+                "target": "Ele foi demitido do trabalho."
+              },
+              {
+                "source": "Je vais faire réparer ma voiture.",
+                "target": "Vou mandar consertar meu carro."
               }
             ],
             "mistake": "Em se faire + infinitivo, o particípio fait não varia.",
@@ -17906,6 +18074,14 @@
               {
                 "source": "Qui se charge du compte rendu ?",
                 "target": "Quem fica responsável pela ata?"
+              },
+              {
+                "source": "Je propose qu’on vote à main levée.",
+                "target": "Proponho que a gente vote levantando a mão."
+              },
+              {
+                "source": "Il nous reste dix minutes, soyons brefs.",
+                "target": "Temos dez minutos, sejamos breves."
               }
             ],
             "mistake": "Compte rendu é a ata ou relatório, não uma prestação de contas financeira.",
@@ -18029,6 +18205,14 @@
               {
                 "source": "Veuillez trouver ci-joint mon curriculum vitae.",
                 "target": "Segue anexo meu currículo."
+              },
+              {
+                "source": "Je vous saurais gré de bien vouloir me rappeler.",
+                "target": "Ficaria grato se o senhor pudesse me ligar de volta."
+              },
+              {
+                "source": "Dans l’attente de votre réponse, je vous prie d’agréer mes salutations distinguées.",
+                "target": "No aguardo da sua resposta, atenciosamente."
               }
             ],
             "mistake": "Retome na fórmula final o mesmo tratamento da abertura.",
@@ -18155,6 +18339,14 @@
               {
                 "source": "Coupons la poire en deux.",
                 "target": "Vamos meio a meio."
+              },
+              {
+                "source": "C’est notre dernière offre.",
+                "target": "É a nossa última oferta."
+              },
+              {
+                "source": "Pourriez-vous faire un geste sur le prix ?",
+                "target": "Poderiam fazer um desconto no preço?"
               }
             ],
             "mistake": "Couper la poire en deux é ceder dos dois lados.",
@@ -18290,6 +18482,14 @@
               {
                 "source": "Encore faut-il que les moyens suivent.",
                 "target": "Resta que haja recursos."
+              },
+              {
+                "source": "Il vaudrait mieux privilégier les transports en commun.",
+                "target": "Seria melhor dar prioridade ao transporte público."
+              },
+              {
+                "source": "Chaque geste compte, même le plus petit.",
+                "target": "Cada gesto conta, mesmo o menor."
               }
             ],
             "mistake": "Encore faut-il que pede subjonctif e inversão.",
@@ -18414,6 +18614,14 @@
               {
                 "source": "N’oubliez pas la mise à jour.",
                 "target": "Não esqueça a atualização."
+              },
+              {
+                "source": "Méfiez-vous des liens envoyés par des inconnus.",
+                "target": "Desconfie de links enviados por desconhecidos."
+              },
+              {
+                "source": "Je passe trop de temps sur les réseaux sociaux.",
+                "target": "Passo tempo demais nas redes sociais."
               }
             ],
             "mistake": "Logiciel é software; ordinateur é computador.",
@@ -18540,6 +18748,14 @@
               {
                 "source": "Les inégalités se creusent.",
                 "target": "As desigualdades aumentam."
+              },
+              {
+                "source": "L’école devrait apprendre à penser, pas seulement à mémoriser.",
+                "target": "A escola deveria ensinar a pensar, não só a decorar."
+              },
+              {
+                "source": "Le décrochage scolaire touche surtout les quartiers pauvres.",
+                "target": "A evasão escolar atinge sobretudo os bairros pobres."
               }
             ],
             "mistake": "La plupart des + plural pede verbo no plural.",
