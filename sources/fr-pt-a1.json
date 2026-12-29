@@ -5964,7 +5964,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada infinitivo ao particípio passado.",
               "pairs": [
                 [
                   "aller",
@@ -10981,7 +10981,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada pronome relativo à sua função.",
               "pairs": [
                 [
                   "qui",
@@ -12131,7 +12131,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada marcador do discurso direto ao do discurso indireto.",
               "pairs": [
                 [
                   "demain",
@@ -15255,7 +15255,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada verbo ao substantivo correspondente.",
               "pairs": [
                 [
                   "arriver",
@@ -18456,7 +18456,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada figura à sua definição.",
               "pairs": [
                 [
                   "ironie",
@@ -20922,7 +20922,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada forma falada à forma escrita.",
               "pairs": [
                 [
                   "chais pas",
@@ -21435,7 +21435,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada frase à regra de concordância.",
               "pairs": [
                 [
                   "j’ai écrit une lettre",
@@ -22458,7 +22458,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada expressão ao seu registro.",
               "pairs": [
                 [
                   "raté son exam",
@@ -22582,7 +22582,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada palavra à sua função.",
               "pairs": [
                 [
                   "a",
@@ -23084,7 +23084,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada expressão longa à forma concisa.",
               "pairs": [
                 [
                   "qui ne se voit pas",
@@ -23219,7 +23219,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada marcador do discurso direto ao do discurso indireto.",
               "pairs": [
                 [
                   "demain",
@@ -23342,7 +23342,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe cada termo em francês ao significado.",
+              "prompt": "Associe cada forma à regra de concordância.",
               "pairs": [
                 [
                   "se sont vus",
