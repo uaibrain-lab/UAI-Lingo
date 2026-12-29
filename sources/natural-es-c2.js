@@ -27,7 +27,7 @@ export const NATURAL_ES_C2={
   L('En un lugar de la Mancha…','Num lugar da Mancha…','Abertura do Quixote, citada em conversa.','neutro'),
   L('Y colorín colorado, este cuento se ha acabado.','E entrou por uma porta, saiu pela outra.','Colorín colorado é o fecho tradicional dos contos infantis.'),
   L('Hablas como un libro abierto.','Você fala como um livro.','Hablar como un libro é falar de modo culto, como um livro; abierto reforça.')],
-  quiz:Q('Como os contos infantis espanhóis terminam?','Y colorín colorado, este cuento se ha acabado.',['Y fueron felices para siempre jamás amén.','Y se acabó lo que se daba en el cuento.','Fin del cuento colorado.'],'Colorín colorado é o fecho clássico.')},
+  quiz:Q('Como os contos infantis espanhóis terminam?','Y colorín colorado, este cuento se ha acabado.',['Y fueron felices para siempre jamás amén.','Y se acabó lo que se daba en el cuento.','Fin del cuento colorado.'],'Y colorín colorado, este cuento se ha acabado é o fecho clássico dos contos.')},
  [G+'voz-narrativa-7d30c7e4ba1b']:{intro:'Na fala, a segunda pessoa genérica narra experiências: llegas, te sientas y nadie te atiende.',lines:[
   L('Llegas, te sientas y nadie te atiende.','Você chega, senta e ninguém te atende.','O tú genérico fala de qualquer pessoa, como o “você” do português.'),
   L('Te pasas el día trabajando y para qué.','A gente passa o dia trabalhando e para quê.','Tú genérico num desabafo: a gente passa o dia trabalhando.'),
@@ -39,7 +39,7 @@ export const NATURAL_ES_C2={
   L('Ni come ni deja comer.','Nem come nem deixa comer.','Ni… ni… cria um paralelismo de ditado: nem come nem deixa comer.'),
   L('Mucho ruido y pocas nueces.','Muito barulho por nada.','Mucho ruido y pocas nueces é uma antítese fixa: muito barulho por nada.'),
   L('Dicho y hecho.','Dito e feito.','Dicho y hecho é “dito e feito”: a ação veio logo depois da fala.','neutro')],
-  quiz:Q('Qual expressão equivale a “muito barulho por nada”?','Mucho ruido y pocas nueces.',['Mucho grito y pocas palabras.','Mucho ruido para nada hecho.','Poco ruido y muchas nueces.'],'Mucho ruido y pocas nueces.')},
+  quiz:Q('Qual expressão equivale a “muito barulho por nada”?','Mucho ruido y pocas nueces.',['Mucho grito y pocas palabras.','Mucho ruido para nada hecho.','Poco ruido y muchas nueces.'],'Mucho ruido y pocas nueces equivale a “muito barulho por nada”.')},
  [G+'equivalencia-385e3ca1ec2a']:{intro:'Traduzir é trocar a estrutura: tengo sueño (estou com sono), me da igual (tanto faz), echar de menos (sentir falta).',lines:[
   L('Me pongo nervioso.','Fico nervoso.','Ponerse = ficar, para emoção passageira.'),
   L('Me da lo mismo.','Tanto faz.','Me da lo mismo é variante de me da igual: tanto faz.'),
@@ -51,7 +51,7 @@ export const NATURAL_ES_C2={
   L('Odio madrugar.','Odeio acordar cedo.','Madrugar é acordar cedo; a madrugada é la madrugada.'),
   L('¿Qué haces este finde?','O que você vai fazer neste fim de semana?','O presente pergunta planos; finde é fin de semana.','gíria'),
   L('Me da mucha pereza salir.','Estou com muita preguiça de sair.','Dar pereza é dar preguiça e funciona como gustar.')],
-  quiz:Q('O que quer dizer “estrenar un coche”?','Usar um carro novo pela primeira vez.',['Estrear um carro num filme.','Bater o carro.','Vender um carro.'],'Estrenar = usar algo pela primeira vez.')},
+  quiz:Q('O que quer dizer “estrenar un coche”?','Usar um carro novo pela primeira vez.',['Estrear um carro num filme.','Bater o carro.','Vender um carro.'],'Estrenar é usar algo pela primeira vez: estrenar un coche.')},
  [G+'falsos-amigos-b68bf3db0580']:{intro:'Falsos amigos que pegam brasileiros: embarazada (grávida), exquisito (delicioso), polvo (pó), oficina (escritório).',lines:[
   L('Está embarazada de tres meses.','Ela está grávida de três meses.','Embarazada é grávida, falso amigo clássico de “embaraçada”.'),
   L('La paella está exquisita.','A paella está deliciosa.','Exquisito é delicioso, falso amigo de “esquisito”.'),
@@ -63,7 +63,7 @@ export const NATURAL_ES_C2={
   L('Estoy en plena forma.','Estou em plena forma.','Pleno é a forma culta, que veio direto do latim plenus.','neutro'),
   L('Te llamo luego.','Te ligo depois.','Llamar é a forma popular, que evoluiu do latim clamare.'),
   L('El pueblo clama justicia.','O povo clama por justiça.','Clamar é a forma culta de clamare, ao lado da popular llamar.','neutro')],
-  quiz:Q('Qual palavra é a forma popular (e mais usada na fala) do latim plenus?','lleno',['pleno','plenario','plenitud'],'Lleno é popular; pleno é culto.')},
+  quiz:Q('Qual palavra é a forma popular (e mais usada na fala) do latim plenus?','lleno',['pleno','plenario','plenitud'],'Lleno é a forma popular de plenus; pleno é a forma culta.')},
  [G+'arabismos-eef3184be17c']:{intro:'Mais de quatro mil palavras do espanhol vêm do árabe, muitas também do português: aceite, almohada, ojalá, azúcar.',lines:[
   L('¿Me pasas el aceite?','Você me passa o azeite?','Aceite é azeite, do árabe az-zait; aceituna é a azeitona.'),
   L('Esta almohada es durísima.','Esse travesseiro é duríssimo.','Almohada, do árabe, é o travesseiro, não a almofada.'),
@@ -81,13 +81,13 @@ export const NATURAL_ES_C2={
   L('Tío, ¿has visto cómo ha subido todo?','Cara, você viu como subiu tudo?','Tío e has visto dão o tom de mensagem entre amigos.','gíria'),
   L('Estimado señor García:','Prezado senhor García:','Em carta formal, a saudação termina com dois-pontos, não vírgula.','neutro'),
   L('¡Hola, Pablo! ¿Qué tal todo?','Oi, Pablo! Tudo certo?','Em e-mail informal, ¡Hola, Pablo! leva vírgula antes do nome.')],
-  quiz:Q('Como começar uma carta formal em espanhol?','Estimado señor García:',['Querido señor García,','Hola señor García,','Muy señor García mío,'],'Estimado + nome e dois-pontos.')},
+  quiz:Q('Como começar uma carta formal em espanhol?','Estimado señor García:',['Querido señor García,','Hola señor García,','Muy señor García mío,'],'A carta formal abre com Estimado + nome e termina com dois-pontos.')},
  [G+'creatividad-linguistica-a14d87f2387b']:{intro:'O espanhol cria verbos novos o tempo todo: wasapear, googlear, hacer un selfi, stalkear.',lines:[
   L('Te wasapeo cuando llegue.','Te mando mensagem quando chegar.','Wasapear é mandar mensagem pelo WhatsApp; cuando llegue = quando eu chegar.','gíria'),
   L('Lo he googleado y no sale nada.','Pesquisei no Google e não aparece nada.','Googlear é pesquisar no Google; no sale nada = não aparece nada.','gíria'),
   L('Deja de stalkearle.','Para de stalkear ele.','Stalkear é espionar alguém nas redes; dejar de = parar de.','gíria'),
   L('Nos hicimos un selfi.','A gente tirou uma selfie.','Selfi, com i, é a forma que a RAE recomenda.')],
-  quiz:Q('Como dizer “te mando um zap mais tarde”?','Te wasapeo luego.',['Te zapeo luego.','Te mando un wasapear luego.','Te whatsappé luego.'],'Wasapear é o verbo usado na Espanha.')},
+  quiz:Q('Como dizer “te mando um zap mais tarde”?','Te wasapeo luego.',['Te zapeo luego.','Te mando un wasapear luego.','Te whatsappé luego.'],'Wasapear é mandar mensagem pelo WhatsApp, verbo usado na Espanha.')},
  [G+'expresion-matizada-36687c58eec1']:{intro:'Nuance na fala: igual sí, igual no; no es que no quiera, es que…; no digo que no.',lines:[
   L('No es que no quiera, es que no puedo.','Não é que eu não queira, é que não posso.','No es que + subjuntivo nega a razão suposta; es que + indicativo dá a real.'),
   L('No digo que no, pero…','Não estou dizendo que não, mas…','No digo que no, pero… concede em parte antes de objetar.'),
@@ -105,7 +105,7 @@ export const NATURAL_ES_C2={
   L('Ya ves, cosas que pasan.','Pois é, acontece.','Ya ves é “pois é”; cosas que pasan = acontece.'),
   L('En fin, ¿qué le vamos a hacer?','Enfim, fazer o quê?','¿Qué le vamos a hacer? expressa resignação: fazer o quê?'),
   L('Es que no sé, ¿sabes?','É que eu não sei, sabe?','¿Sabes? no fim é uma muleta da fala: sabe?')],
-  quiz:Q('Qual expressão encerra um assunto com resignação (“bom, deixa pra lá”)?','Pues nada.',['Pues todo.','Pues ya nada no.','Nada pues sí.'],'Pues nada = bom, deixa pra lá.')},
+  quiz:Q('Qual expressão encerra um assunto com resignação (“bom, deixa pra lá”)?','Pues nada.',['Pues todo.','Pues ya nada no.','Nada pues sí.'],'Pues nada encerra com resignação: bom, deixa pra lá.')},
  [G+'hispanidad-contemporanea-ebb808d09feb']:{intro:'O espanhol tem mais de 500 milhões de falantes nativos e muitos centros: Madri, Cidade do México, Buenos Aires, Bogotá.',lines:[
   L('En México se dice así.','No México se fala assim.','Cada país tem suas formas, e todas são aceitas no espanhol.','neutro'),
   L('Las dos formas son correctas.','As duas formas estão corretas.','A visão pan-hispânica aceita variantes de vários países.','neutro'),
@@ -117,7 +117,7 @@ export const NATURAL_ES_C2={
   L('En Paraguay casi todo el mundo habla guaraní.','No Paraguai quase todo mundo fala guarani.','No Paraguai, o guarani é cooficial e muito falado.','neutro'),
   L('Mi abuela solo hablaba gallego.','Minha avó só falava galego.','O galego, da Galícia, é muito próximo do português.'),
   L('Agur, ¡hasta luego!','Tchau, até logo!','Agur = tchau em basco, ouvido no País Basco.')],
-  quiz:Q('Qual língua da Espanha é mais próxima do português?','galego',['basco','catalão','aranês'],'Galego e português têm a mesma origem.')},
+  quiz:Q('Qual língua da Espanha é mais próxima do português?','galego',['basco','catalão','aranês'],'O galego e o português nasceram da mesma língua medieval.')},
  [G+'evolucion-digital-es-f23604547738']:{intro:'Na internet, o espanhol abrevia: q (que), xq (porque), tb (también), jajaja. E absorve anglicismos: hacer match, el link.',lines:[
   L('xq no me contestas?','pq você não me responde?','Xq é a abreviação de por qué ou porque em mensagens.','gíria'),
   L('Jajaja, qué bueno.','Kkkk, muito bom.','Jajaja é a risada escrita em espanhol: o j soa como o r forte.','gíria'),

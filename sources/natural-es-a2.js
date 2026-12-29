@@ -15,7 +15,7 @@ export const NATURAL_ES_A2={
   L('Anteayer fuimos al cine.','Anteontem fomos ao cinema.','Anteayer é anteontem; fuimos é o passado de ir (igual ao de ser).','neutro'),
   L('El otro día me encontré a Pablo.','Outro dia encontrei o Pablo.','El otro día é “um dia desses”; encontrarse a alguien = topar com alguém.'),
   L('Hace siglos que no te veo.','Faz séculos que não te vejo.','Hace siglos que no… exagera: faz séculos que não te vejo.')],
-  quiz:Q('Como dizer “te mandei mensagem agora há pouco”?','Te escribí hace un rato.',['Te escribí en un rato.','Te escribí hace poco rato antes.','Te escribí un rato hace.'],'Hace un rato = há pouco tempo.')},
+  quiz:Q('Como dizer “te mandei mensagem agora há pouco”?','Te escribí hace un rato.',['Te escribí en un rato.','Te escribí hace poco rato antes.','Te escribí un rato hace.'],'Hace un rato é há pouco tempo: te escribí hace un rato.')},
  [G+'preterito-irregular-bee862ee9fc4']:{intro:'Os irregulares mais usados na fala: fui, hice, tuve, estuve, dije, pude. Fui serve para ir e ser.',lines:[
   L('¿Qué hiciste el finde?','O que você fez no fim de semana?','Hiciste é o indefinido irregular de hacer: hice, hiciste, hizo.'),
   L('Estuve en casa de mis padres.','Estive na casa dos meus pais.','Estuve é o indefinido irregular de estar: estuve, estuviste, estuvo.'),
@@ -63,7 +63,7 @@ export const NATURAL_ES_A2={
   L('Te lo dejo, no te preocupes.','Te empresto, não se preocupe.','Dejar é emprestar: te lo dejo. Te vem antes de lo.'),
   L('Me lo pensaré.','Vou pensar.','Resposta vaga, às vezes um “não” educado.'),
   L('¿Me lo pasas?','Me passa isso?','¿Me lo pasas? pede algo rápido: me passa isso? Me vem antes de lo.')],
-  quiz:Q('Seu amigo quer saber se você contou a novidade para a Laura. O que ele pergunta?','¿Se lo has dicho a Laura?',['¿Le lo has dicho a Laura?','¿Lo le has dicho a Laura?','¿Se la has dicho lo?'],'Le + lo vira se lo.')},
+  quiz:Q('Seu amigo quer saber se você contou a novidade para a Laura. O que ele pergunta?','¿Se lo has dicho a Laura?',['¿Le lo has dicho a Laura?','¿Lo le has dicho a Laura?','¿Se la has dicho lo?'],'Quando le e lo se juntam, le vira se: se lo has dicho.')},
  [G+'comparativos-b9b94b6a20e0']:{intro:'Comparar na fala: mucho más barato, mejor que nada, peor imposible, igual de…',lines:[
   L('Es mucho más barato.','É muito mais barato.','Mucho antes de más reforça o comparativo: mucho más barato.'),
   L('Mejor que nada.','Melhor que nada.','Mejor que nada é “melhor que nada”: aceita algo que não é ideal.'),
@@ -81,7 +81,7 @@ export const NATURAL_ES_A2={
   L('No es tan difícil como parece.','Não é tão difícil quanto parece.','Tan + adjetivo + como compara igualdade: tan difícil como.','neutro'),
   L('Tengo tanto trabajo como tú.','Tenho tanto trabalho quanto você.','Tanto + substantivo concorda: tanto trabajo, tanta gente.','neutro'),
   L('¡Te quiero tanto!','Te amo tanto!','Tanto sozinho, depois do verbo, reforça: te quiero tanto.')],
-  quiz:Q('Seu amigo exagera num problema pequeno. O que você diz?','No es para tanto.',['No es tan tanto.','No es para tan.','No es tanto como.'],'No es para tanto = não é para tanto.')},
+  quiz:Q('Seu amigo exagera num problema pequeno. O que você diz?','No es para tanto.',['No es tan tanto.','No es para tan.','No es tanto como.'],'No es para tanto acalma quem exagera: não é para tanto.')},
  [G+'imperativo-afirmativo-c7af50383f12']:{intro:'Imperativo na fala é suavizado: Oye, Mira, Venga, Dime, Pasa, pasa (entra).',lines:[
   L('Oye, ¿tienes un momento?','Ei, você tem um minuto?','Oye é “ei, escuta”, para chamar a atenção de alguém com tú.'),
   L('Mira, te lo explico.','Olha, eu te explico.','Mira abre uma explicação: olha. Te lo explico = eu te explico.'),
@@ -93,13 +93,13 @@ export const NATURAL_ES_A2={
   L('No te preocupes.','Não se preocupe.','No te preocupes, com subjuntivo, é o imperativo negativo: não se preocupe.'),
   L('No te pases.','Não exagera.','Pasarse é passar dos limites: no te pases (não exagera).','gíria'),
   L('No hagas ruido, que duerme el bebé.','Não faz barulho, que o bebê está dormindo.','No hagas é o imperativo negativo de hacer; que aqui é “porque”.')],
-  quiz:Q('Alguém conta uma notícia surpreendente. Qual reação é natural?','¡No me digas!',['¡No me dices!','¡No dime!','¡No dígame!'],'No me digas = sério? não acredito!')},
+  quiz:Q('Alguém conta uma notícia surpreendente. Qual reação é natural?','¡No me digas!',['¡No me dices!','¡No dime!','¡No dígame!'],'¡No me digas! reage a uma surpresa: sério? não acredito!')},
  [G+'imperativo-irregular-b6ddbbf006b7']:{intro:'Imperativos irregulares curtos são muito usados: Ven, Ten, Pon, Sal, Haz, Di, Ve.',lines:[
   L('¡Ven aquí!','Vem aqui!','Ven é o imperativo irregular de venir com tú: ¡ven aquí!'),
   L('Ten cuidado.','Toma cuidado.','Ten é o imperativo irregular de tener: ten cuidado (toma cuidado).'),
   L('Ponte cómodo.','Fica à vontade.','Ponte é o imperativo de ponerse: ponte cómodo (fica à vontade).'),
   L('Haz lo que quieras.','Faz o que você quiser.','Haz é o imperativo de hacer; lo que quieras = o que você quiser.')],
-  quiz:Q('Como dizer “fica à vontade” para uma visita?','Ponte cómodo.',['Pónete cómodo.','Pon cómodo te.','Pones cómodo.'],'Ponerse → ponte (tú).')},
+  quiz:Q('Como dizer “fica à vontade” para uma visita?','Ponte cómodo.',['Pónete cómodo.','Pon cómodo te.','Pones cómodo.'],'Ponte é o imperativo de ponerse com tú: ponte cómodo.')},
  [G+'futuro-simple-8b9c7c70ae68']:{intro:'O futuro simples também expressa suposição: Serán las diez (devem ser umas dez), Estará en casa.',lines:[
   L('¿Qué hora es? – Serán las diez.','Que horas são? – Devem ser umas dez.','O futuro pode indicar suposição: serán las diez (devem ser dez).'),
   L('Estará en el trabajo.','Ele deve estar no trabalho.','Estará é suposição sobre o presente: ele deve estar no trabalho.'),
@@ -117,7 +117,7 @@ export const NATURAL_ES_A2={
   L('Si llueve, nos quedamos en casa.','Se chover, a gente fica em casa.','Depois de si, nunca use futuro: si llueve (se chover).'),
   L('Si te portas bien, te invito.','Se você se comportar, eu pago.','Invitar aqui é pagar a conta para alguém: te invito.'),
   L('Si no te das prisa, perderás el tren.','Se não se apressar, vai perder o trem.','Darse prisa é apressar-se; si + presente, futuro no resultado.','neutro')],
-  quiz:Q('Na Espanha, “Te invito a un café” quer dizer:','Eu pago um café para você.',['Te convido para tomar café na sua casa.','Você paga meu café.','Vamos dividir o café.'],'Invitar = pagar para alguém.')},
+  quiz:Q('Na Espanha, “Te invito a un café” quer dizer:','Eu pago um café para você.',['Te convido para tomar café na sua casa.','Você paga meu café.','Vamos dividir o café.'],'Invitar a alguien a algo é pagar para a pessoa: te invito a un café.')},
  [G+'por-para-9a9a6a919de4']:{intro:'Por e para em fórmulas comuns: por fin, por cierto (aliás), para nada (de jeito nenhum), por si acaso.',lines:[
   L('¡Por fin!','Finalmente!','¡Por fin! expressa alívio depois de uma espera: finalmente!'),
   L('Por cierto, ¿vienes mañana?','Aliás, você vem amanhã?','Por cierto é “aliás”, para puxar outro assunto.'),
@@ -135,7 +135,7 @@ export const NATURAL_ES_A2={
   L('Al rato llegó Pedro.','Pouco depois chegou o Pedro.','Al rato é “pouco depois”, para avançar a história.'),
   L('Después de comer, echamos la siesta.','Depois de almoçar, tiramos uma soneca.','Después de + infinitivo é “depois de”: después de comer.','neutro'),
   L('Al final todo salió bien.','No fim deu tudo certo.','Salir bien é dar certo; al final = no fim.')],
-  quiz:Q('Como dizer “no fim deu tudo certo”?','Al final todo salió bien.',['Al final todo salió bueno.','En el final todo fue bien salido.','Al fin todo salía bien.'],'Salir bien = dar certo.')},
+  quiz:Q('Como dizer “no fim deu tudo certo”?','Al final todo salió bien.',['Al final todo salió bueno.','En el final todo fue bien salido.','Al fin todo salía bien.'],'Salir bien é dar certo: al final todo salió bien.')},
  [G+'estilo-indirecto-32e12b9d171f']:{intro:'Para contar o que alguém disse: Me dijo que…, Dice que…, e na fala jovem: Y va y me dice…',lines:[
   L('Dice que llega tarde.','Ele diz que vai chegar tarde.','Com o verbo de relato no presente, o tempo não muda: dice que llega.'),
   L('Me dijo que estaba cansada.','Ela me disse que estava cansada.','Com dijo, o presente vira imperfeito: estoy → estaba.','neutro'),

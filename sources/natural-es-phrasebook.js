@@ -28,7 +28,7 @@ export const NATURAL_ES_PHRASEBOOK={
   L('¿Cómo dices?','Como é que é?','¿Cómo dices? pede para repetir: como você disse?'),
   L('Más despacito, porfa.','Mais devagar, por favor.','Porfa é por favor bem informal; despacito = mais devagar.'),
   L('¿Me ayudas con esto?','Me ajuda com isto?','O presente em pergunta faz um pedido simples: me ajuda com isso?')],
-  quiz:Q('Como pedir ajuda de modo informal e natural?','¿Me echas una mano?',['¿Me tiras una mano?','¿Me das la mano?','¿Me pones una mano?'],'Echar una mano = dar uma mão, ajudar.')},
+  quiz:Q('Como pedir ajuda de modo informal e natural?','¿Me echas una mano?',['¿Me tiras una mano?','¿Me das la mano?','¿Me pones una mano?'],'Echar una mano é dar uma mão, ajudar: ¿me echas una mano?')},
  [P+'phrasebook-basic-requests-part-2-51cd5041e718']:{intro:'No dia a dia, “gracias” vem muitas vezes reforçado: mil gracias, gracias, majo. E para responder, além de de nada, ouve-se nada, hombre.',lines:[
   L('Mil gracias, de verdad.','Muito obrigado, de verdade.','Mil gracias reforça o agradecimento; de verdad soa sincero.'),
   L('Nada, hombre, no hay de qué.','Imagina, não há de quê.','Hombre aqui não é só para homens: é um reforço.'),
@@ -52,7 +52,7 @@ export const NATURAL_ES_PHRASEBOOK={
   L('¿Lo tenéis en una talla más?','Vocês têm um número maior?','Tenéis é vosotros, “vocês têm”, usado na Espanha; talla = tamanho.'),
   L('Me lo quedo.','Vou levar.','Quedarse algo é ficar com, decidir comprar: me lo quedo.'),
   L('Está de oferta, ¿no?','Está em promoção, né?','Estar de oferta é estar em promoção; ¿no? no fim pede confirmação.','neutro')],
-  quiz:Q('Você decidiu comprar uma camisa. O que diz?','Me la quedo.',['Me quedo a ella.','La quedo.','Quedo con ella.'],'Quedarse + pronome: me la quedo.')},
+  quiz:Q('Você decidiu comprar uma camisa. O que diz?','Me la quedo.',['Me quedo a ella.','La quedo.','Quedo con ella.'],'Quedarse algo é ficar com ele; la concorda com camisa: me la quedo.')},
  [P+'phrasebook-shopping-basic-a1-part-2-0689badb0d83']:{intro:'Para trocar ou devolver, as palavras são cambiar e devolver, e o comprovante é el tique ou el ticket.',lines:[
   L('¿Me das el tique, por favor?','Me dá a notinha, por favor?','El tique é o comprovante da compra; também se diz ticket.'),
   L('¿Lo puedo cambiar si no me queda bien?','Posso trocar se não ficar bom?','Quedar bien, para roupa, é servir: si no me queda bien.','neutro'),
@@ -64,13 +64,13 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Sigue recto y coge la segunda a la izquierda.','Segue reto e pega a segunda à esquerda.','Na Espanha, coger = pegar, sem duplo sentido.'),
   L('Está aquí mismo, a la vuelta de la esquina.','É aqui pertinho, virando a esquina.','A la vuelta de la esquina = virando a esquina.'),
   L('Ni idea, no soy de aquí.','Não faço ideia, não sou daqui.','Ni idea é “não faço ideia”; no soy de aquí, resposta de turista.')],
-  quiz:Q('Como dizer “pega a primeira à direita” na Espanha?','Coge la primera a la derecha.',['Agarra la primera derecha a.','Toma derecha primera la.','Cogemos la primera de derecha.'],'Coger é o verbo usual na Espanha.')},
+  quiz:Q('Como dizer “pega a primeira à direita” na Espanha?','Coge la primera a la derecha.',['Agarra la primera derecha a.','Toma derecha primera la.','Cogemos la primera de derecha.'],'Na Espanha, coger é o verbo usual para pegar uma rua ou um ônibus.')},
  [P+'phrasebook-asking-directions-a1-part-2-55b1151de6b5']:{intro:'Distâncias se dizem em minutos: está a diez minutos andando. Quem conhece o bairro também usa referências: al lado del bar, donde el semáforo.',lines:[
   L('Está a diez minutos andando.','Fica a dez minutos a pé.','Andando é a pé; estar a + distância diz quão longe fica.'),
   L('Justo donde el semáforo.','Bem ali onde fica o semáforo.','Donde + lugar, na fala, é “onde fica”: justo donde el semáforo.'),
   L('No tiene pérdida.','Não tem erro.','No tiene pérdida diz que o caminho é fácil, não tem erro.'),
   L('Mejor coge el metro, que está lejos.','Melhor pegar o metrô, que é longe.','Que aqui explica a razão, como “porque”; coger = pegar, na Espanha.')],
-  quiz:Q('Como dizer “não tem erro” ao explicar um caminho fácil?','No tiene pérdida.',['No tiene error ninguno.','No pierde nada.','Es sin perder.'],'No tiene pérdida é a expressão fixa.')},
+  quiz:Q('Como dizer “não tem erro” ao explicar um caminho fácil?','No tiene pérdida.',['No tiene error ninguno.','No pierde nada.','Es sin perder.'],'No tiene pérdida é a expressão fixa para um caminho fácil: não tem erro.')},
  // A2
  [P+'grammar-acentuacion-general-b619e3f4a112']:{intro:'No WhatsApp, muita gente esquece os acentos, mas eles mudam o sentido: hablo (falo) e habló (falou), esta (esta) e está (está).',lines:[
   L('Ya llegó, está en la puerta.','Já chegou, está na porta.','Llegó com acento é passado; está com acento é verbo.','neutro'),
@@ -83,7 +83,7 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Había mucha gente en la boda.','Havia muita gente no casamento.','Había, de haber, leva h e b; la boda é o casamento.'),
   L('Se escribe con be, de burro.','Se escreve com b, de burro.','Na Espanha se diz be de burro e uve de vaca.'),
   L('Te lo escribo luego.','Te escrevo depois.','Escribir se escreve com b; luego = depois.')],
-  quiz:Q('Como os espanhóis perguntam se uma palavra tem b ou v?','¿Con be o con uve?',['¿Con be o con ve?','¿Con be alta o baja?','¿Con b o con v corta?'],'Na Espanha, v se chama uve.')},
+  quiz:Q('Como os espanhóis perguntam se uma palavra tem b ou v?','¿Con be o con uve?',['¿Con be o con ve?','¿Con be alta o baja?','¿Con b o con v corta?'],'Na Espanha, b se chama be e v se chama uve: ¿con be o con uve?')},
  [P+'phrasebook-restaurant-a2-part-1-79c0477e9a87']:{intro:'No bar, o pedido é direto e não soa rude: ¿Me pones una caña?, ponme un café. O garçom pergunta ¿Qué os pongo?',lines:[
   L('¿Me pones una caña, por favor?','Me vê um chope, por favor?','Una caña é um chope pequeno; ¿me pones…? é o pedido no bar.'),
   L('¿Qué os pongo?','O que vai ser para vocês?','¿Qué os pongo? é a pergunta do garçom a um grupo: o que vai ser?'),
@@ -95,13 +95,13 @@ export const NATURAL_ES_PHRASEBOOK={
   L('¿Os ha gustado?','Vocês gostaram?','¿Os ha gustado? é a pergunta do garçom ao grupo: gostaram?'),
   L('¿Me pones un cortado?','Me vê um café pingado?','Un cortado é o café com um pouco de leite, como o pingado.'),
   L('Invito yo, que me toca.','Eu pago, que é minha vez.','Invitar é pagar para os outros; me toca = é a minha vez.')],
-  quiz:Q('Como dizer “eu pago” para o grupo?','Invito yo.',['Pago a vosotros.','Te pago yo a ti.','Yo convido.'],'Invitar = pagar a conta dos outros.')},
+  quiz:Q('Como dizer “eu pago” para o grupo?','Invito yo.',['Pago a vosotros.','Te pago yo a ti.','Yo convido.'],'Invitar é pagar a conta dos outros: invito yo (eu pago).')},
  [P+'phrasebook-transport-booking-a2-part-1-774d4c79ec51']:{intro:'Nas estações, ouvem-se avisos curtos e muita gente pergunta ¿Este para en…? ou ¿Me bajo aquí? Na Espanha, o ônibus é el autobús ou el bus.',lines:[
   L('¿Este autobús para en la plaza?','Este ônibus para na praça?','Parar en é parar em; autobús é o ônibus na Espanha.','neutro'),
   L('Me bajo en la próxima.','Desço na próxima.','Bajarse é descer do ônibus ou do metrô: me bajo.'),
   L('Se me ha escapado el tren.','Perdi o trem.','Escapársele algo a alguien é perder por pouco: se me ha escapado.'),
   L('¿Me dejas pasar? Me bajo aquí.','Dá licença? Vou descer aqui.','¿Me dejas pasar? pede passagem no ônibus ou metrô cheio.')],
-  quiz:Q('Como dizer “desço na próxima”?','Me bajo en la próxima.',['Bajo yo la próxima.','Me desciendo próxima.','Salgo próxima parada yo.'],'Bajarse (de) = descer do transporte.')},
+  quiz:Q('Como dizer “desço na próxima”?','Me bajo en la próxima.',['Bajo yo la próxima.','Me desciendo próxima.','Salgo próxima parada yo.'],'Bajarse de é descer do ônibus, do metrô ou do trem.')},
  [P+'phrasebook-transport-booking-a2-part-2-79437bba12b0']:{intro:'No hotel, as perguntas práticas são curtas: ¿A qué hora hay que dejar la habitación?, ¿Hay wifi?, ¿Me guardáis la maleta?',lines:[
   L('¿A qué hora hay que dejar la habitación?','A que horas tem que deixar o quarto?','Dejar la habitación é o check-out dito no dia a dia.','neutro'),
   L('¿Me guardáis la maleta hasta la tarde?','Vocês guardam minha mala até a tarde?','Guardar la maleta é deixar a mala guardada no hotel.'),
@@ -119,31 +119,31 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Estamos a treinta grados.','Está fazendo trinta graus.','Estar a + temperatura diz quanto faz: estamos a treinta grados.'),
   L('Coge un paraguas, por si acaso.','Leva um guarda-chuva, por via das dúvidas.','Por si acaso é por via das dúvidas; coger = pegar, na Espanha.'),
   L('Mañana se supone que sale el sol.','Amanhã, em tese, vai sair o sol.','Se supone que é “em teoria”, sem garantia.')],
-  quiz:Q('Como dizer “a previsão é de chuva amanhã” na fala?','Han dado lluvia para mañana.',['Han hecho lluvia mañana.','Dan agua mañana.','Va a dar llover mañana.'],'Dar lluvia = prever chuva.')},
+  quiz:Q('Como dizer “a previsão é de chuva amanhã” na fala?','Han dado lluvia para mañana.',['Han hecho lluvia mañana.','Dan agua mañana.','Va a dar llover mañana.'],'Dar lluvia, na fala, é a previsão do tempo indicar chuva.')},
  [P+'phrasebook-making-plans-a2-part-1-c53621146cc3']:{intro:'Combinar programa usa quedar: ¿Quedamos?, ¿Te apetece?, me viene fatal. Na Espanha, ¿te hace? também aparece entre jovens.',lines:[
   L('¿Te apetece tomar algo luego?','Tá a fim de tomar alguma coisa mais tarde?','Apetecer funciona como gustar: ¿te apetece? (está a fim?).'),
   L('Hoy me viene fatal, ¿mañana?','Hoje fica péssimo para mim, amanhã?','Venirle fatal a alguien é não dar de jeito nenhum.'),
   L('¿Te hace un cine el sábado?','Topa um cinema no sábado?','¿Te hace…? é “topa…?” entre jovens na Espanha.','gíria'),
   L('Vale, pues quedamos a las siete.','Beleza, então a gente se encontra às sete.','Vale é “beleza, combinado”; quedar = marcar um encontro.')],
-  quiz:Q('Como dizer “hoje não dá de jeito nenhum”?','Hoy me viene fatal.',['Hoy me viene muy mal de día.','Hoy no viene nada para mí.','Hoy voy fatal de venir.'],'Venir fatal/mal = não ser conveniente.')},
+  quiz:Q('Como dizer “hoje não dá de jeito nenhum”?','Hoy me viene fatal.',['Hoy me viene muy mal de día.','Hoy no viene nada para mí.','Hoy voy fatal de venir.'],'Venirle fatal o mal a alguien é não ser conveniente: hoy me viene fatal.')},
  [P+'phrasebook-making-plans-a2-part-2-43a6f4df5014']:{intro:'Quando um plano muda, ouvem-se frases como al final no puedo, ¿lo dejamos para otro día? e me ha surgido algo.',lines:[
   L('Al final no puedo, me ha surgido algo.','No fim, não posso, surgiu um imprevisto.','Me ha surgido algo = surgiu um imprevisto.'),
   L('¿Lo dejamos para otro día?','Deixamos para outro dia?','Dejar para otro día é adiar: deixa para outro dia?'),
   L('Llego un poco tarde, id pidiendo.','Vou chegar um pouco atrasado, vão pedindo.','Id é o imperativo de ir com vosotros: id pidiendo (vão pedindo).'),
   L('¡Avísame cuando estés!','Me avisa quando chegar!','Cuando + subjuntivo fala do futuro: cuando estés (quando você chegar).')],
-  quiz:Q('Como avisar que surgiu um imprevisto?','Me ha surgido algo.',['Me ha salido una cosa nueva de mí.','Tengo un surgimiento.','Me ha pasado algo cosa.'],'Surgir algo = aparecer um compromisso.')},
+  quiz:Q('Como avisar que surgiu um imprevisto?','Me ha surgido algo.',['Me ha salido una cosa nueva de mí.','Tengo un surgimiento.','Me ha pasado algo cosa.'],'Surgirle algo a alguien é aparecer um imprevisto: me ha surgido algo.')},
  [P+'phrasebook-feelings-a2-part-1-c92c0b211980']:{intro:'Para falar de como se sente, o espanhol da Espanha usa muito estar hecho polvo, estar de bajón e ¡Qué guay!',lines:[
   L('Estoy agotado.','Estou esgotado.','Agotado é esgotado, exausto; também é produto sem estoque.'),
   L('¡Qué emoción!','Que emoção!','¡Qué emoción! serve para alegria ou ansiedade boa.','gíria'),
   L('Estoy de bajón.','Estou meio pra baixo.','Estar de bajón é estar desanimado, para baixo.'),
   L('Me da igual, elige tú.','Tanto faz, você escolhe.','Me da igual é tanto faz; elige tú passa a escolha.')],
-  quiz:Q('Como dizer “estou morto de cansaço” na Espanha?','Estoy hecho polvo.',['Estoy muerto de polvo.','Estoy hecho cansado.','Soy polvo cansado.'],'Hecho polvo é a expressão para exausto.')},
+  quiz:Q('Como dizer “estou morto de cansaço” na Espanha?','Estoy hecho polvo.',['Estoy muerto de polvo.','Estoy hecho cansado.','Soy polvo cansado.'],'Estar hecho polvo é estar morto de cansaço, exausto.')},
  [P+'phrasebook-feelings-a2-part-2-acc1757a5bff']:{intro:'Emoções fortes também têm fórmulas: ¡Qué rabia!, me hace mucha ilusión, estoy de los nervios.',lines:[
   L('Me hace mucha ilusión.','Estou muito animado com isso.','Hacer ilusión é deixar animado, empolgado; não é ilusão.'),
   L('¡Qué rabia me da!','Que raiva isso me dá!','Rabia é raiva; ¡qué rabia me da! funciona como gustar.'),
   L('Estoy de los nervios.','Estou uma pilha de nervos.','Estar de los nervios é estar muito nervoso, à flor da pele.'),
   L('¡Qué vergüenza, tía!','Que vergonha, amiga!','Tía ou tío é amiga ou amigo, bem informal na Espanha.','gíria')],
-  quiz:Q('Como dizer “estou muito animado com a viagem”?','Me hace mucha ilusión el viaje.',['Tengo mucha ilusión de viaje hecho.','El viaje me ilusiona de mí.','Estoy ilusión con el viaje.'],'Hacer ilusión expressa entusiasmo.')},
+  quiz:Q('Como dizer “estou muito animado com a viagem”?','Me hace mucha ilusión el viaje.',['Tengo mucha ilusión de viaje hecho.','El viaje me ilusiona de mí.','Estoy ilusión con el viaje.'],'Hacerle ilusión algo a alguien é deixar empolgado: me hace mucha ilusión.')},
 
  // B1
  [P+'grammar-tildes-diacriticas-1fda04b1000e']:{intro:'O acento diacrítico separa palavras que se escrevem igual: el (o) e él (ele), mi (meu) e mí (mim), que e qué. Nas mensagens, ele evita mal-entendidos.',lines:[
@@ -157,7 +157,7 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Te echo de menos.','Sinto sua falta.','Echar de menos, sem h, é sentir saudade: te echo de menos.'),
   L('Elige tú, a mí me da igual.','Escolhe você, para mim tanto faz.','Elegir se escreve com g: elige, mas elijo com j antes de o.'),
   L('Cojo el coche y voy.','Pego o carro e vou.','Coger muda para j antes de o: cojo; na Espanha, coger = pegar.')],
-  quiz:Q('Como se escreve “sinto sua falta” em espanhol?','Te echo de menos.',['Te hecho de menos.','Te hecho a menos.','Te echo a menos.'],'Echar de menos é sem h.')},
+  quiz:Q('Como se escreve “sinto sua falta” em espanhol?','Te echo de menos.',['Te hecho de menos.','Te hecho a menos.','Te echo a menos.'],'Echar de menos, sem h, é sentir saudade: te echo de menos.')},
  [P+'phrasebook-phone-calls-b1-3cf62274dfb6']:{intro:'Ao telefone, os espanhóis atendem com ¿Sí?, ¿Diga? ou ¿Dígame?, e no WhatsApp é comum mandar áudio em vez de ligar.',lines:[
   L('¿Sí? – Hola, soy Lucas, ¿te pillo bien?','Alô? – Oi, é o Lucas, é uma boa hora?','¿Te pillo bien? = você pode falar agora?'),
   L('Te oigo fatal, se corta.','Estou te ouvindo muito mal, está cortando.','Cortarse, numa ligação, é cair ou falhar o sinal.'),
@@ -169,13 +169,13 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Creo que me ha ido bastante bien.','Acho que foi bem.','Irle bien a alguien é sair-se bem: me ha ido bien.'),
   L('A ver si me cogen.','Tomara que me contratem.','Coger, na fala da Espanha, também é contratar: a ver si me cogen.'),
   L('Me han dicho que me dirán algo esta semana.','Disseram que vão me dar retorno esta semana.','Decirle algo a alguien é dar um retorno: me dirán algo.','neutro')],
-  quiz:Q('Como dizer “tomara que me contratem” de modo coloquial?','A ver si me cogen.',['A ver si me agarran.','Ojalá me tomen el trabajo.','Que me contraten a ver.'],'A ver si + presente expressa esperança.')},
+  quiz:Q('Como dizer “tomara que me contratem” de modo coloquial?','A ver si me cogen.',['A ver si me agarran.','Ojalá me tomen el trabajo.','Que me contraten a ver.'],'A ver si + presente expressa esperança; coger, na Espanha, é contratar.')},
  [P+'phrasebook-job-interview-b1-part-2-dfd5358d174a']:{intro:'No fim da entrevista, perguntas reais e diretas causam boa impressão: horário, equipe e próximos passos.',lines:[
   L('¿Cómo es el horario, intensivo o partido?','Como é o horário, corrido ou com pausa longa?','Horario partido = com intervalo longo no almoço.','neutro'),
   L('¿Con cuánta gente trabajaría?','Com quantas pessoas eu trabalharia?','O condicional trabajaría pergunta sobre a vaga com educação.','neutro'),
   L('¿Hay posibilidad de teletrabajo?','Existe possibilidade de home office?','El teletrabajo é o home office; hay posibilidad de = dá para.','neutro'),
   L('Me encaja mucho lo que me contáis.','O que vocês contam combina muito comigo.','Encajar é combinar, encaixar: me encaja (me agrada, faz sentido).')],
-  quiz:Q('O que é “horario partido” na Espanha?','Jornada com um intervalo longo no meio.',['Jornada só de manhã.','Trabalho por turnos à noite.','Horário de meio período.'],'Partido = dividido em dois blocos.')},
+  quiz:Q('O que é “horario partido” na Espanha?','Jornada com um intervalo longo no meio.',['Jornada só de manhã.','Trabalho por turnos à noite.','Horário de meio período.'],'Horario partido é a jornada dividida em dois blocos, com pausa longa no meio.')},
  [P+'phrasebook-giving-opinions-b1-part-1-a39ff7f9fbd5']:{intro:'Numa conversa entre amigos, a opinião vem mais solta: yo qué sé, pues a mí me parece, hombre, depende.',lines:[
   L('Pues a mí me parece una tontería.','Pois para mim isso é uma bobagem.','Pues abre a opinião na fala; una tontería = uma bobagem.'),
   L('Hombre, depende de cómo lo mires.','Bom, depende de como você vê.','Hombre no começo suaviza o desacordo, mesmo falando com mulher.'),
@@ -199,26 +199,26 @@ export const NATURAL_ES_PHRASEBOOK={
   L('¿Me lo puede pasar a la receta electrónica?','Pode colocar na receita eletrônica?','Na Espanha, a farmácia lê a receita pelo cartão de saúde.','neutro'),
   L('Voy al centro de salud a las diez.','Vou ao posto de saúde às dez.','El centro de salud é o posto de saúde público na Espanha.','neutro'),
   L('Me han dado la baja tres días.','Me deram três dias de atestado.','La baja é o afastamento médico do trabalho: me han dado la baja.')],
-  quiz:Q('O que significa “me han dado la baja”?','Recebi atestado de afastamento do trabalho.',['Fui demitido do trabalho.','Recebi alta do hospital.','Baixaram meu salário.'],'Baja médica = afastamento por doença.')},
+  quiz:Q('O que significa “me han dado la baja”?','Recebi atestado de afastamento do trabalho.',['Fui demitido do trabalho.','Recebi alta do hospital.','Baixaram meu salário.'],'La baja médica é o afastamento do trabalho por doença, com atestado.')},
  // B2
  [P+'grammar-puntuacion-avanzada-fe8adce5aca4']:{intro:'Na fala, a pontuação vira pausa e entonação. Ler em voz alta com as pausas certas ajuda a sentir onde vão vírgulas, ponto e vírgula e dois-pontos.',lines:[
   L('Bueno, a ver, te explico.','Bom, olha, vou te explicar.','Na escrita, cada marcador ganha vírgula.'),
   L('Mira, la verdad, no me apetece.','Olha, sinceramente, não estou a fim.','As vírgulas isolam mira e la verdad, que suavizam a recusa.'),
   L('Una cosa: mañana no vengo.','Uma coisa: amanhã não venho.','Os dois-pontos anunciam a informação: una cosa: mañana no vengo.'),
   L('Es buena idea; ahora bien, cuesta dinero.','É uma boa ideia; agora, custa dinheiro.','Ahora bien é “no entanto”, e costuma vir depois de ponto e vírgula.','neutro')],
-  quiz:Q('Qual expressão oral introduz uma explicação?','Lo que pasa es que…',['Lo que pasa es de que…','Lo que pasó por que…','Lo pasa que…'],'Sem “de”: lo que pasa es que.')},
+  quiz:Q('Qual expressão oral introduz uma explicação?','Lo que pasa es que…',['Lo que pasa es de que…','Lo que pasó por que…','Lo pasa que…'],'Lo que pasa es que… introduz uma explicação, sem “de” antes do que.')},
  [P+'grammar-c-s-z-b733f65e9dc5']:{intro:'Na maior parte da Espanha, z e ce/ci soam como o th inglês (distinción). No sul e nas Canárias, muitos dizem tudo com s (seseo), como na América.',lines:[
   L('¿Me pasas la sal y el azúcar?','Me passa o sal e o açúcar?','Sal se escreve com s e azúcar com z, mesmo soando igual na América.','neutro'),
   L('Hazlo cuando puedas.','Faz quando puder.','Haz, imperativo de hacer, leva z: hazlo cuando puedas.'),
   L('Gracias, de corazón.','Obrigado, de coração.','Na Espanha central, c antes de i e o z soam como o th inglês: “grathias”.'),
   L('Empiezo a las nueve.','Começo às nove.','Empezar muda e para ie e leva z: empiezo a las nueve.','neutro')],
-  quiz:Q('Como se chama a pronúncia de z e c como s, comum na Andaluzia e na América?','Seseo',['Distinción','Yeísmo','Ceceo culto'],'Seseo = pronunciar z/ce/ci como s.')},
+  quiz:Q('Como se chama a pronúncia de z e c como s, comum na Andaluzia e na América?','Seseo',['Distinción','Yeísmo','Ceceo culto'],'Seseo é pronunciar z, ce e ci como s, comum na Andaluzia e na América.')},
  [P+'phrasebook-formal-emails-b2-part-1-d6ec99d05769']:{intro:'No trabalho real, os e-mails costumam ser menos solenes: Hola, Marta:, Te escribo por…, Un saludo. O Estimado fica para quem você não conhece.',lines:[
   L('Hola, Marta: te escribo por lo de la reunión.','Oi, Marta, te escrevo sobre a reunião.','Por lo de é “sobre aquele assunto”; em e-mail, a saudação leva dois-pontos.','neutro'),
   L('Te adjunto el informe.','Segue em anexo o relatório.','Adjuntar é anexar; el informe é o relatório.','neutro'),
   L('Un saludo.','Abraço.','Un saludo é a despedida padrão em e-mail de trabalho.','neutro'),
   L('Perdona el retraso en contestar.','Desculpa a demora para responder.','El retraso é a demora; é o começo comum quando se demora a responder.','neutro')],
-  quiz:Q('Qual despedida é a mais usada em e-mails de trabalho na Espanha?','Un saludo.',['Besitos.','Atentamente suyo para siempre.','Chao, cariño.'],'Un saludo / Saludos é o padrão neutro.')},
+  quiz:Q('Qual despedida é a mais usada em e-mails de trabalho na Espanha?','Un saludo.',['Besitos.','Atentamente suyo para siempre.','Chao, cariño.'],'Un saludo ou Saludos é a despedida neutra padrão em e-mail de trabalho.')},
  [P+'phrasebook-formal-emails-b2-part-2-702412242c83']:{intro:'Para cobrar uma resposta sem parecer rude, o espanhol usa fórmulas suaves: te escribo de nuevo por si se te pasó, cuando puedas me dices.',lines:[
   L('Te escribo de nuevo por si se te ha pasado.','Te escrevo de novo caso tenha passado batido.','Pasársele algo a alguien é passar batido: lembrete educado.','neutro'),
   L('Cuando puedas, me dices algo.','Quando puder, me dá um retorno.','Cuando + subjuntivo deixa sem pressa: quando puder, me fala.','neutro'),
@@ -230,43 +230,43 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Eso nos lo tendríamos que mirar.','Isso a gente teria que analisar.','Tendríamos que mirarlo é uma forma educada de não dizer sim agora.','neutro'),
   L('¿Podemos dejarlo en mil quinientos?','Podemos fechar em mil e quinhentos?','Dejarlo en + valor é fechar num preço numa negociação.'),
   L('Por nuestra parte, perfecto.','Da nossa parte, perfeito.','Por nuestra parte, perfecto aceita a proposta: da nossa parte, ok.','neutro')],
-  quiz:Q('Como propor fechar um preço em 2.000?','¿Podemos dejarlo en dos mil?',['¿Podemos poner a dos mil?','¿Lo cerramos para dos mil arriba?','¿Dos mil lo dejamos estar?'],'Dejar en + valor = fechar em.')},
+  quiz:Q('Como propor fechar um preço em 2.000?','¿Podemos dejarlo en dos mil?',['¿Podemos poner a dos mil?','¿Lo cerramos para dos mil arriba?','¿Dos mil lo dejamos estar?'],'Dejarlo en + valor é fechar o preço em um número: ¿lo dejamos en dos mil?')},
  [P+'phrasebook-academic-discussion-b2-part-e211f37e208b']:{intro:'Num seminário, os estudantes falam de modo menos formal que nos artigos: lo que dice el autor es que…, a mí no me cuadra, ¿no os parece?',lines:[
   L('Lo que viene a decir el autor es que…','O que o autor quer dizer é que…','Venir a decir = querer dizer, em resumo.','neutro'),
   L('A mí hay algo que no me cuadra.','Tem algo aqui que não fecha para mim.','No cuadrar é não fazer sentido, não bater.'),
   L('¿No os parece un poco exagerado?','Não acham um pouco exagerado?','¿No os parece…? convida o grupo ao debate com uma pergunta negativa.'),
   L('Habría que ver de dónde salen esos datos.','Seria preciso ver de onde saem esses dados.','Habría que ver questiona a fonte com cautela: precisaria ver.','neutro')],
-  quiz:Q('Como dizer “isso não fecha para mim” num debate?','No me cuadra.',['No me cuadrado.','No me cuadra de nada a mí.','No me cuadrar.'],'Cuadrar = encaixar, fazer sentido.')},
+  quiz:Q('Como dizer “isso não fecha para mim” num debate?','No me cuadra.',['No me cuadrado.','No me cuadra de nada a mí.','No me cuadrar.'],'Cuadrar é encaixar, fazer sentido: no me cuadra (não fecha).')},
  [P+'phrasebook-academic-discussion-b2-part-ea276cf80016']:{intro:'Para contestar um dado sem atacar quem fala, use perguntas: ¿en qué te basas?, ¿eso de dónde lo has sacado?',lines:[
   L('¿En qué te basas para decir eso?','Em que você se baseia para dizer isso?','Basarse en é basear-se: pede a fonte de forma direta mas educada.','neutro'),
   L('¿Eso de dónde lo has sacado?','Isso você tirou de onde?','Sacar algo de é tirar de algum lugar; soa informal e pode desafiar.'),
   L('Me suena haberlo leído, pero no estoy seguro.','Acho que já li isso, mas não tenho certeza.','Sonarle algo a alguien é parecer familiar: me suena.'),
   L('Habría que contrastarlo.','Seria preciso confirmar.','Contrastar = verificar em outras fontes.','neutro')],
-  quiz:Q('Como pedir educadamente a base de uma afirmação?','¿En qué te basas para decir eso?',['¿Por qué mientes?','¿Quién te ha dicho tontería?','¿De qué basas tú?'],'Basarse en = fundamentar-se em.')},
+  quiz:Q('Como pedir educadamente a base de uma afirmação?','¿En qué te basas para decir eso?',['¿Por qué mientes?','¿Quién te ha dicho tontería?','¿De qué basas tú?'],'Basarse en é fundamentar-se em: ¿en qué te basas?')},
  [P+'phrasebook-presentations-b2-part-1-496c627bf36a']:{intro:'Numa apresentação real, pequenas frases soltas mantêm o público: bueno, empiezo, ¿se me oye bien?, vamos al lío.',lines:[
   L('¿Se me oye bien al fondo?','Dá para me ouvir bem aí no fundo?','¿Se me oye? checa o áudio: dá para me ouvir lá no fundo?','neutro'),
   L('Bueno, pues vamos al lío.','Bom, então vamos ao que interessa.','Ir al lío é ir direto ao ponto, começar de vez.'),
   L('Esto os lo cuento en un momento.','Isso eu conto para vocês daqui a pouco.','Os lo cuento en un momento adia um ponto para depois.'),
   L('Paso a la siguiente.','Passo para o próximo slide.','La siguiente é o próximo slide (la siguiente diapositiva).','neutro')],
-  quiz:Q('Como dizer “vamos ao que interessa” de modo descontraído?','Vamos al lío.',['Vamos al problema gordo.','Vamos a la cosa.','Vamos de lío.'],'Ir al lío é muito usado na Espanha.')},
+  quiz:Q('Como dizer “vamos ao que interessa” de modo descontraído?','Vamos al lío.',['Vamos al problema gordo.','Vamos a la cosa.','Vamos de lío.'],'Ir al lío é ir ao que interessa, muito usado na Espanha.')},
  [P+'phrasebook-presentations-b2-part-2-785a5f6cea63']:{intro:'Na rodada de perguntas, quem apresenta ganha tempo com fórmulas como buena pregunta, a ver, te lo miro y te digo.',lines:[
   L('Buena pregunta, a ver…','Boa pergunta, deixa eu ver…','A ver… ganha tempo para pensar na resposta.'),
   L('Eso no lo sé ahora mismo, te lo miro y te digo.','Isso eu não sei agora, vou ver e te falo.','Te lo miro y te digo admite que não sabe e promete verificar.'),
   L('¿Alguna pregunta más?','Mais alguma pergunta?','¿Alguna pregunta más? encerra a rodada de perguntas.','neutro'),
   L('Si no hay más preguntas, lo dejamos aquí.','Se não houver mais perguntas, paramos por aqui.','Lo dejamos aquí é o fecho da apresentação: paramos por aqui.','neutro')],
-  quiz:Q('Como admitir que não sabe a resposta e prometer verificar?','Te lo miro y te digo.',['Te lo veo y digo yo.','Lo mirarás tú y me dices.','No lo sé nunca.'],'Mirar algo = verificar.')},
+  quiz:Q('Como admitir que não sabe a resposta e prometer verificar?','Te lo miro y te digo.',['Te lo veo y digo yo.','Lo mirarás tú y me dices.','No lo sé nunca.'],'Mirar algo, aqui, é verificar: te lo miro y te digo.')},
  [P+'phrasebook-job-interviews-b2-part-1-316adb261320']:{intro:'Recrutadores espanhóis perguntam sem rodeios: ¿por qué quieres cambiar?, ¿qué esperas cobrar?, cuéntame un poco de ti.',lines:[
   L('Cuéntame un poco de ti.','Me fala um pouco de você.','Cuéntame un poco de ti é a abertura comum de entrevista de emprego.','neutro'),
   L('¿Por qué te quieres cambiar de empresa?','Por que você quer mudar de empresa?','Cambiarse de empresa é mudar de emprego; pergunta direta.','neutro'),
   L('¿Qué banda salarial manejas?','Que faixa salarial você tem em mente?','La banda salarial é a faixa de salário; manejar = trabalhar com.','neutro'),
   L('Te diría que mi punto fuerte es la organización.','Eu diria que meu ponto forte é a organização.','Te diría que, no condicional, suaviza: eu diria que.','neutro')],
-  quiz:Q('O que significa “¿Qué banda salarial manejas?”','Que faixa de salário você espera?',['Em que banda você toca?','Quanto você ganhava há dez anos?','Que horário você prefere?'],'Banda salarial = faixa de remuneração.')},
+  quiz:Q('O que significa “¿Qué banda salarial manejas?”','Que faixa de salário você espera?',['Em que banda você toca?','Quanto você ganhava há dez anos?','Que horário você prefere?'],'La banda salarial é a faixa de remuneração; manejar = trabalhar com.')},
  [P+'phrasebook-job-interviews-b2-part-2-de2dd8142e80']:{intro:'Depois de uma entrevista, a conversa com amigos usa expressões como me han hecho una oferta, me lo estoy pensando, me han rechazado.',lines:[
   L('Me han hecho una oferta.','Me fizeram uma proposta.','Una oferta, aqui, é uma proposta de emprego.','neutro'),
   L('Me lo estoy pensando.','Estou pensando no assunto.','Pensárselo é considerar com calma, antes de decidir.'),
   L('Al final no me han cogido.','No fim, não me contrataram.','Coger, na Espanha, também é contratar; al final = no fim.'),
   L('Empiezo el lunes, ¡qué nervios!','Começo na segunda, que nervoso!','¡Qué nervios! é “que nervosismo!”, para algo bom e tenso.')],
-  quiz:Q('Como dizer “estou pensando no assunto” sobre uma proposta?','Me lo estoy pensando.',['Lo estoy pensando a mí.','Me pienso lo estoy.','Estoy pensándome.'],'Pensárselo, com pronome.')},
+  quiz:Q('Como dizer “estou pensando no assunto” sobre uma proposta?','Me lo estoy pensando.',['Lo estoy pensando a mí.','Me pienso lo estoy.','Estoy pensándome.'],'Pensárselo, com pronome, é pensar com calma antes de decidir.')},
  // C1
  [P+'grammar-ortotipografia-academica-1e52b0106bf7']:{intro:'Na fala de quem revisa textos, as regras viram comentários rápidos: esto va en cursiva, aquí faltan las comillas, la sigla primero se desarrolla.',lines:[
   L('Esto va en cursiva, que es extranjerismo.','Isso vai em itálico, porque é estrangeirismo.','Um estrangeirismo sem adaptação vai em itálico (en cursiva).','neutro'),
@@ -285,31 +285,31 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Os robo solo cinco minutos.','Vou tomar só cinco minutos de vocês.','Robar tiempo é tomar o tempo de alguém: os robo cinco minutos.'),
   L('Me quedo por aquí para lo que necesitéis.','Fico por aqui para o que precisarem.','Para lo que necesitéis, com subjuntivo, oferece ajuda no fecho.'),
   L('Y con esto termino.','E com isso eu termino.','Y con esto termino sinaliza o encerramento da fala.','neutro')],
-  quiz:Q('Como dizer “vou tomar só cinco minutos de vocês”?','Os robo solo cinco minutos.',['Os quito cinco minutos solo de vosotros.','Os tomo cinco minutos de tiempo vuestro.','Os pido cinco minutos prestados.'],'Robar tiempo é a expressão idiomática.')},
+  quiz:Q('Como dizer “vou tomar só cinco minutos de vocês”?','Os robo solo cinco minutos.',['Os quito cinco minutos solo de vosotros.','Os tomo cinco minutos de tiempo vuestro.','Os pido cinco minutos prestados.'],'Robarle tiempo a alguien é tomar o tempo da pessoa: os robo cinco minutos.')},
  [P+'phrasebook-complex-arguments-c1-part-1-0663d951f0d2']:{intro:'Num debate oral, as fórmulas cultas aparecem junto com marcadores da fala: vamos a ver, no es eso, lo que quiero decir es…',lines:[
   L('Vamos a ver, no es eso lo que he dicho.','Vamos lá, não foi isso que eu disse.','Vamos a ver no começo corrige uma interpretação errada.'),
   L('Lo que quiero decir es que hay matices.','O que eu quero dizer é que há nuances.','Lo que quiero decir es que… reformula a própria ideia; matices = nuances.','neutro'),
   L('Una cosa no quita la otra.','Uma coisa não exclui a outra.','Una cosa no quita la otra é expressão fixa: uma coisa não impede a outra.','neutro'),
   L('Eso es mezclar churras con merinas.','Isso é misturar alhos com bugalhos.','Churras con merinas = coisas diferentes.')],
-  quiz:Q('Como dizer “misturar alhos com bugalhos” na Espanha?','Mezclar churras con merinas.',['Mezclar ajos con bugallos.','Mezclar peras con limones.','Juntar churros con merengues.'],'Churras e merinas são raças de ovelha.')},
+  quiz:Q('Como dizer “misturar alhos com bugalhos” na Espanha?','Mezclar churras con merinas.',['Mezclar ajos con bugallos.','Mezclar peras con limones.','Juntar churros con merengues.'],'Churras e merinas são raças de ovelha: misturá-las é confundir coisas diferentes.')},
  [P+'phrasebook-complex-arguments-c1-part-2-7c895fe4e073']:{intro:'Para conceder e rebater na mesma frase, a fala usa vale, pero…, eso es verdad, aunque…, y aun así…',lines:[
   L('Vale, eso es verdad, pero no explica todo.','Tá, isso é verdade, mas não explica tudo.','Vale, eso es verdad, pero… concede antes de objetar.'),
   L('Y aun así, sigo pensando lo mismo.','E mesmo assim continuo pensando igual.','Aun así, sem acento, é “mesmo assim”; seguir + gerúndio = continuar.','neutro'),
   L('No digo que no tengas razón, digo que es más complicado.','Não digo que você não tem razão, digo que é mais complicado.','No digo que + subjuntivo nega o que o outro entendeu.','neutro'),
   L('Por ahí no paso.','Isso eu não aceito.','No pasar por algo é não aceitar: por ahí no paso (nisso eu não passo).')],
-  quiz:Q('Como dizer “isso eu não aceito” de forma idiomática?','Por ahí no paso.',['Por ahí no camino.','No paso por eso de ahí.','Ahí no paso yo de largo.'],'No pasar por algo = não aceitar.')},
+  quiz:Q('Como dizer “isso eu não aceito” de forma idiomática?','Por ahí no paso.',['Por ahí no camino.','No paso por eso de ahí.','Ahí no paso yo de largo.'],'No pasar por algo é não aceitar: por ahí no paso.')},
  [P+'phrasebook-professional-networking-c1-p-03872b7fd149']:{intro:'Num evento profissional na Espanha, o tuteo é rápido: ¿a qué te dedicas?, ¿cómo conociste esto?, te paso mi contacto.',lines:[
   L('¿Y tú a qué te dedicas?','E você, trabalha com quê?','Dedicarse a é trabalhar com: a pergunta básica de networking.','neutro'),
   L('Te paso mi contacto por LinkedIn.','Te passo meu contato pelo LinkedIn.','Pasar el contacto é passar o contato para alguém.'),
   L('Me ha encantado charlar contigo.','Adorei conversar com você.','Charlar é bater papo; me ha encantado fecha a conversa com simpatia.'),
   L('A ver si tomamos un café un día de estos.','Vamos ver se tomamos um café um dia desses.','A ver si + presente propõe algo vago e simpático: vamos ver se…')],
-  quiz:Q('Como perguntar a profissão de alguém num evento?','¿A qué te dedicas?',['¿Qué trabajo tienes de ti?','¿Dónde dedicas?','¿A qué trabajas tú?'],'Dedicarse a = trabalhar com.')},
+  quiz:Q('Como perguntar a profissão de alguém num evento?','¿A qué te dedicas?',['¿Qué trabajo tienes de ti?','¿Dónde dedicas?','¿A qué trabajas tú?'],'Dedicarse a é trabalhar com: ¿a qué te dedicas?')},
  [P+'phrasebook-professional-networking-c1-p-99c8c3cac3a9']:{intro:'No acompanhamento depois do evento, as mensagens são curtas e cordiais: como te comenté, encantado de conocerte, te dejo mi web.',lines:[
   L('Como te comenté el otro día…','Como te falei outro dia…','Como te comenté retoma uma conversa anterior.','neutro'),
   L('Encantado de conocerte en el congreso.','Foi um prazer te conhecer no congresso.','Encantado de conocerte abre a mensagem de acompanhamento após o evento.','neutro'),
   L('Te dejo por aquí el enlace.','Deixo o link aqui.','El enlace é o link; te dejo por aquí = deixo aqui para você.','neutro'),
   L('Cualquier cosa, me dices.','Qualquer coisa, me fala.','Cualquier cosa, me dices é o fecho informal: qualquer coisa, me fala.')],
-  quiz:Q('Como dizer “qualquer coisa, me fala”?','Cualquier cosa, me dices.',['Cualquier cosa me dirás tú.','Lo que sea dime algo de cosa.','Cualquier cosas, hablas.'],'Fórmula comum no fim de mensagens.')},
+  quiz:Q('Como dizer “qualquer coisa, me fala”?','Cualquier cosa, me dices.',['Cualquier cosa me dirás tú.','Lo que sea dime algo de cosa.','Cualquier cosas, hablas.'],'Cualquier cosa, me dices é a fórmula comum no fim de mensagens.')},
  [P+'phrasebook-conflict-resolution-c1-3961585f36a7']:{intro:'Para acalmar um conflito no dia a dia, o espanhol usa frases como no te lo tomes a mal, vamos a hablarlo con calma, no ha sido mi intención.',lines:[
   L('No te lo tomes a mal, pero…','Não leve a mal, mas…','No te lo tomes a mal prepara uma crítica: não leve a mal.'),
   L('Vamos a hablarlo con calma.','Vamos conversar com calma.','Hablarlo con calma desarma a discussão: vamos conversar com calma.','neutro'),
@@ -322,7 +322,7 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Aquí hay un dequeísmo: es pienso que, no pienso de que.','Aqui tem um dequeísmo: é pienso que, não pienso de que.','O dequeísmo é pôr de antes de que sem necessidade: pienso de que.','neutro'),
   L('Sobra una coma entre sujeto y verbo.','Sobra uma vírgula entre sujeito e verbo.','Sobrar é estar sobrando; a vírgula entre sujeito e verbo é erro clássico.','neutro'),
   L('Queda farragoso, reformúlalo.','Ficou pesado, reformula.','Farragoso é confuso e pesado; reformúlalo = reescreve.')],
-  quiz:Q('O que é “dequeísmo”?','Usar “de que” onde a norma pede só “que”.',['Omitir o “de” obrigatório.','Usar “que” duas vezes.','Trocar “que” por “cual”.'],'Ex.: “pienso de que” é dequeísmo.')},
+  quiz:Q('O que é “dequeísmo”?','Usar “de que” onde a norma pede só “que”.',['Omitir o “de” obrigatório.','Usar “que” duas vezes.','Trocar “que” por “cual”.'],'Dequeísmo é pôr de antes de que sem necessidade, como em pienso de que.')},
  [P+'grammar-norma-panhispanica-6d88025449ff']:{intro:'Entre falantes de vários países, a conversa sobre norma é tranquila: allí se dice así, las dos valen, depende del público.',lines:[
   L('En México se dice así, y está perfectamente bien.','No México se diz assim, e está perfeitamente certo.','Uma variante de outro país é válida, não é erro.','neutro'),
   L('Las dos formas valen.','As duas formas são válidas.','Valer, aqui, é ser aceito: las dos formas valen.','neutro'),
@@ -334,19 +334,19 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Eso solo se dice aquí.','Isso só se diz aqui.','Solo se dice aquí marca uma palavra ou expressão regional.'),
   L('Cada país tiene lo suyo.','Cada país tem as suas coisas.','Lo suyo é o que é próprio de cada um: valoriza a diversidade.','neutro'),
   L('Allí le dan otro nombre.','Lá dão outro nome.','Darle otro nombre é chamar de outro jeito: variação de vocabulário.','neutro')],
-  quiz:Q('Como perguntar a amigos de outro país como eles dizem algo?','¿Vosotros cómo lo decís?',['¿Vosotros cómo lo dicéis?','¿Ustedes cómo lo dicís?','¿Cómo decís lo vosotros?'],'Decir com vosotros: decís.')},
+  quiz:Q('Como perguntar a amigos de outro país como eles dizem algo?','¿Vosotros cómo lo decís?',['¿Vosotros cómo lo dicéis?','¿Ustedes cómo lo dicís?','¿Cómo decís lo vosotros?'],'Decir com vosotros fica decís: ¿vosotros cómo lo decís?')},
  [P+'phrasebook-hispanidad-contemporanea-es-438e30bfd024']:{intro:'Quando o assunto é mudança na língua, a fala oscila entre queixa e humor: ya no se habla como antes, hablan con muchos anglicismos, la lengua está viva.',lines:[
   L('La lengua está viva, cambia.','A língua está viva, ela muda.','A língua está viva é a visão descritiva: ela muda com o uso.','neutro'),
   L('Los chavales meten anglicismos para todo.','A molecada mete anglicismos em tudo.','Chavales são os jovens na Espanha; meter = enfiar, usar muito.','gíria'),
   L('Eso ya no lo dice nadie.','Isso ninguém mais diz.','Ya no lo dice nadie marca uma palavra fora de uso.'),
   L('No es dejadez, es otra forma de hablar.','Não é descuido, é outro jeito de falar.','La dejadez é o desleixo; aqui a frase defende a variação.','neutro')],
-  quiz:Q('O que significa “chavales” na Espanha?','Jovens, garotada.',['Velhos, idosos.','Professores.','Turistas estrangeiros.'],'Chaval/chavala = jovem, garoto.')},
+  quiz:Q('O que significa “chavales” na Espanha?','Jovens, garotada.',['Velhos, idosos.','Professores.','Turistas estrangeiros.'],'Chaval ou chavala é jovem, garoto, na Espanha; chavales é o plural.')},
  [P+'phrasebook-rhetoric-c2-part-1-45a6b29a23e2']:{intro:'A retórica também vive na fala: perguntas retóricas, ironia e repetição aparecem em discussões de bar tanto quanto em discursos.',lines:[
   L('¿Y qué quieres que te diga?','E o que você quer que eu diga?','¿Qué quieres que te diga? é pergunta retórica de resignação.'),
   L('Sí, sí, y los cerdos vuelan.','Claro, e porco voa.','Y los cerdos vuelan é ironia para dizer que não acredita.','gíria'),
   L('Una y otra vez, siempre lo mismo.','De novo e de novo, sempre a mesma coisa.','Una y otra vez é “de novo e de novo”, repetição enfática.'),
   L('No es por nada, pero te lo dije.','Não é por nada, mas eu te avisei.','No es por nada, pero… é fórmula irônica antes de uma alfinetada.')],
-  quiz:Q('Qual frase expressa ironia para negar algo?','Sí, claro, y yo soy el Papa.',['Sí, claro, el Papa lo dice.','Sí, el Papa soy claro.','Claro que sí, yo Papa.'],'Fórmula irônica muito comum.')},
+  quiz:Q('Qual frase expressa ironia para negar algo?','Sí, claro, y yo soy el Papa.',['Sí, claro, el Papa lo dice.','Sí, el Papa soy claro.','Claro que sí, yo Papa.'],'Y yo soy el Papa é fórmula irônica para dizer que não acredita.')},
  [P+'phrasebook-rhetoric-c2-part-2-c7d5b6dee0b4']:{intro:'Para alertar sobre consequências, a fala usa construções enfáticas: como sigamos así…, como no lo arreglemos…, a este paso…',lines:[
   L('Como sigamos así, no llegamos.','Se continuarmos assim, não chegamos.','Como + subjuntivo é uma ameaça condicional: se continuarmos assim…'),
   L('A este paso, acabamos en agosto.','Nesse ritmo, terminamos em agosto.','A este paso é “nesse ritmo”, para criticar a lentidão.'),
@@ -358,7 +358,7 @@ export const NATURAL_ES_PHRASEBOOK={
   L('No sé si me explico.','Não sei se me fiz entender.','No sé si me explico pede confirmação com modéstia.'),
   L('Con todo el cariño del mundo, eso no funciona.','Com todo o carinho do mundo, isso não funciona.','Con todo el cariño del mundo suaviza uma crítica direta.'),
   L('Yo lo plantearía de otra forma.','Eu colocaria de outro jeito.','Plantear, no condicional, faz uma sugestão indireta.','neutro')],
-  quiz:Q('Na Espanha, “igual” na frase “Igual me equivoco” significa:','Talvez.',['Igualmente.','Sempre.','Do mesmo jeito que você.'],'Igual = a lo mejor, talvez (coloquial).')},
+  quiz:Q('Na Espanha, “igual” na frase “Igual me equivoco” significa:','Talvez.',['Igualmente.','Sempre.','Do mesmo jeito que você.'],'Igual, na fala da Espanha, é talvez, como a lo mejor.')},
  [P+'phrasebook-nuanced-discourse-c2-part-2-15a8d7f7a57f']:{intro:'Para pedir cautela sem desqualificar ninguém, ouve-se: no nos precipitemos, vamos a esperar a ver, todavía es pronto para decir nada.',lines:[
   L('No nos precipitemos.','Não vamos nos precipitar.','Precipitarse é se apressar; no nos precipitemos é imperativo de nosotros.','neutro'),
   L('Todavía es pronto para decir nada.','Ainda é cedo para dizer qualquer coisa.','Pronto é cedo, não “pronto” do português.','neutro'),
@@ -370,7 +370,7 @@ export const NATURAL_ES_PHRASEBOOK={
   L('Si lo dejas antes, te penalizan.','Se sair antes, você paga multa.','Penalizar é multar por romper o contrato antes do prazo.'),
   L('Esto te obliga a avisar con un mes.','Isto te obriga a avisar com um mês.','Avisar con un mes é o aviso prévio dito de forma simples.','neutro'),
   L('Mejor que te lo mire un abogado.','Melhor um advogado dar uma olhada.','Mejor que + subjuntivo aconselha; mirar = revisar.')],
-  quiz:Q('Como dizer “leia as letras miúdas” do contrato?','Léete bien la letra pequeña.',['Léete la letra menuda bien.','Lee la letra chiquita de mí.','Lee las palabras pequeñas.'],'Letra pequeña é a expressão fixa.')},
+  quiz:Q('Como dizer “leia as letras miúdas” do contrato?','Léete bien la letra pequeña.',['Léete la letra menuda bien.','Lee la letra chiquita de mí.','Lee las palabras pequeñas.'],'La letra pequeña são as letras miúdas, as cláusulas detalhadas.')},
  [P+'phrasebook-legal-contractual-c2-part-2-8eb893049bc6']:{intro:'Ao negociar um aluguel ou contrato, a fala usa termos práticos: la fianza, el preaviso, la renovación, ¿esto está por escrito?',lines:[
   L('¿Cuánto es la fianza?','Quanto é o depósito de garantia?','La fianza é a caução, o depósito de garantia do aluguel.','neutro'),
   L('¿Esto está por escrito?','Isso está por escrito?','Por escrito é documentado; a pergunta pede uma garantia.','neutro'),
@@ -388,5 +388,5 @@ export const NATURAL_ES_PHRASEBOOK={
   L('No sé adónde vamos a parar.','Não sei aonde vamos parar.','No sé adónde vamos a parar é a queixa típica sobre os tempos.'),
   L('Antes era impensable.','Antes era impensável.','Impensable é impensável: contraste com o passado.','neutro'),
   L('Ni tanto ni tan calvo.','Nem tanto ao mar nem tanto à terra.','Ni tanto ni tan calvo pede equilíbrio: nem tanto ao mar nem tanto à terra.')],
-  quiz:Q('Qual expressão equivale a “nem tanto ao mar nem tanto à terra”?','Ni tanto ni tan calvo.',['Ni mar ni tierra tanto.','Ni tan alto ni tan bajo calvo.','Ni poco ni demasiado mar.'],'Ni tanto ni tan calvo pede moderação.')},
+  quiz:Q('Qual expressão equivale a “nem tanto ao mar nem tanto à terra”?','Ni tanto ni tan calvo.',['Ni mar ni tierra tanto.','Ni tan alto ni tan bajo calvo.','Ni poco ni demasiado mar.'],'Ni tanto ni tan calvo pede moderação: nem tanto ao mar nem tanto à terra.')},
 };

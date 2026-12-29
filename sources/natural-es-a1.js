@@ -41,13 +41,13 @@ export const NATURAL_ES_A1={
   L('Son las tres y media.','São três e meia.','Para horas, use son las + número; y media é “e meia”. Uma hora: es la una.','neutro'),
   L('Llego en cinco minutos.','Chego em cinco minutos.','En + tempo é “daqui a”: llego en cinco minutos (chego em cinco minutos).'),
   L('¡Llego tarde!','Tô atrasado!','Llegar tarde é chegar atrasado; o presente dá urgência: ¡llego tarde!')],
-  quiz:Q('Como propor “combinamos às sete?”','¿Quedamos a las siete?',['¿Quedamos en las siete?','¿Nos quedamos siete?','¿Combinamos de las siete?'],'Quedar a las + hora = marcar encontro.')},
+  quiz:Q('Como propor “combinamos às sete?”','¿Quedamos a las siete?',['¿Quedamos en las siete?','¿Nos quedamos siete?','¿Combinamos de las siete?'],'Quedar a las + hora é marcar um encontro: ¿quedamos a las siete?')},
  'es-direcciones':{intro:'Para pedir direção: Perdona, ¿sabes dónde está…?, Todo recto, La segunda a la derecha, Está a cinco minutos andando.',lines:[
   L('Perdona, ¿sabes dónde está el metro?','Desculpa, sabe onde fica o metrô?','Perdona aborda alguém com tú; ¿sabes dónde está…? pergunta onde fica algo.'),
   L('Sigue todo recto.','Segue reto.','Todo recto é sempre em frente; sigue é o imperativo de seguir com tú.','neutro'),
   L('Está a cinco minutos andando.','Fica a cinco minutos andando.','Estar a + distância diz onde algo fica; andando é a pé.'),
   L('Coge la segunda a la izquierda.','Pega a segunda à esquerda.','Coger é pegar na Espanha; na América Latina, evite e use tomar.')],
-  quiz:Q('O que significa “Sigue todo recto”?','Siga sempre em frente.',['Siga todo certo.','Vire à direita.','Pare aqui.'],'Todo recto = reto, em frente.')},
+  quiz:Q('O que significa “Sigue todo recto”?','Siga sempre em frente.',['Siga todo certo.','Vire à direita.','Pare aqui.'],'Todo recto é reto, sempre em frente; sigue vem de seguir.')},
  'es-rutina':{intro:'Rotina na Espanha tem horários próprios: comer às duas, cenar às nove. Na fala: Me levanto a las siete, Echo una siesta.',lines:[
   L('Normalmente como a las dos.','Normalmente almoço às duas.','Na Espanha, comer é almoçar, e o almoço costuma ser entre duas e três.'),
   L('Ceno sobre las nueve y media.','Janto lá pelas nove e meia.','Sobre las + hora é “por volta das”. Cenar = jantar, e os espanhóis jantam tarde.'),
@@ -59,7 +59,7 @@ export const NATURAL_ES_A1={
   L('Perdona, no te he entendido.','Desculpa, não te entendi.','Na Espanha, o pretérito perfecto é comum para o recente.'),
   L('¿Puedes hablar más despacio?','Pode falar mais devagar?','Despacio é devagar; ¿puedes hablar más despacio? salva qualquer conversa.','neutro'),
   L('¡Claro, sin problema!','Claro, sem problema!','¡Claro, sin problema! aceita um pedido de boa vontade: claro, sem problema.')],
-  quiz:Q('Como pedir “me dá uma mão?” do jeito espanhol?','¿Me echas una mano?',['¿Me das tu mano?','¿Me tiras una mano?','¿Me pones una mano?'],'Echar una mano = ajudar.')},
+  quiz:Q('Como pedir “me dá uma mão?” do jeito espanhol?','¿Me echas una mano?',['¿Me das tu mano?','¿Me tiras una mano?','¿Me pones una mano?'],'Echar una mano é dar uma mão, ajudar: ¿me echas una mano?')},
  [G+'ser-2828a47e9106']:{intro:'Ser aparece contraído em reações curtas: Es que…, ¡Es genial!, ¿Es tuyo?, e o famoso Es que… para se justificar.',lines:[
   L('Es que no tengo tiempo.','É que eu não tenho tempo.','Es que… introduz uma justificativa ou desculpa: é que…'),
   L('¡Es genial!','É incrível!','Genial é ótimo, incrível; ¡es genial! reage a uma boa notícia.'),
@@ -89,7 +89,7 @@ export const NATURAL_ES_A1={
   L('¡Qué fuerte!','Que absurdo! / Nossa!','¡Qué fuerte! reage a algo chocante ou absurdo: nossa, que absurdo!','gíria'),
   L('¿En serio?','Sério?','¿En serio? reage com surpresa ou dúvida: sério?'),
   L('¡Qué rollo!','Que chato!','Rollo é chatice na Espanha: ¡qué rollo! (que chato!).','gíria')],
-  quiz:Q('Um amigo conta uma fofoca chocante. Qual reação é bem espanhola?','¡Qué fuerte!',['¡Qué duro está!','¡Qué forte!','¡Muy fuerte es!'],'¡Qué fuerte! = nossa, que absurdo!')},
+  quiz:Q('Um amigo conta uma fofoca chocante. Qual reação é bem espanhola?','¡Qué fuerte!',['¡Qué duro está!','¡Qué forte!','¡Muy fuerte es!'],'¡Qué fuerte! reage a algo chocante: nossa, que absurdo!')},
  [G+'ser-nacionalidad-31870b7f6cd6']:{intro:'Origem e nacionalidade com ser: Soy brasileña, Es de Madrid. Na fala: ¿Y tú de dónde eres?',lines:[
   L('¿Y tú de dónde eres?','E você é de onde?','O pronome tú dá ênfase na pergunta: ¿y tú de dónde eres? Ser de para origem.'),
   L('Mi novia es mexicana.','Minha namorada é mexicana.','Novio e novia são namorado e namorada (e também noivo, noiva).','neutro'),
@@ -101,7 +101,7 @@ export const NATURAL_ES_A1={
   L('El viaje fue increíble.','A viagem foi incrível.','Viaje é masculino, como as palavras em -aje: el viaje, el garaje.','neutro'),
   L('Me encanta el color azul.','Adoro a cor azul.','Color é masculino em espanhol: el color azul.','neutro'),
   L('Pásame la sal, porfa.','Me passa o sal, por favor.','Sal é feminino: la sal. Porfa é por favor, bem informal.')],
-  quiz:Q('Qual frase está correta em espanhol?','La leche está fría.',['El leche está frío.','La leche está frío.','El leche está fría.'],'Leche é feminino: la leche, fría.')},
+  quiz:Q('Qual frase está correta em espanhol?','La leche está fría.',['El leche está frío.','La leche está frío.','El leche está fría.'],'Leche é feminino em espanhol: la leche, fría (o leite, frio).')},
  [G+'articulos-indefinidos-472992f4707e']:{intro:'Un, una, unos, unas na fala: unos días (uns dias), unas cañas (umas cervejas), un montón de (um monte de).',lines:[
   L('Tengo un montón de cosas que hacer.','Tenho um monte de coisa para fazer.','Un montón de é “um monte de”: un montón de cosas que hacer.'),
   L('¿Nos tomamos unas cañas?','Bora tomar umas cervejas?','Una caña é um copo de chope; unas cañas é o convite clássico para beber.','gíria'),
@@ -119,13 +119,13 @@ export const NATURAL_ES_A1={
   L('Mi jefe es muy majo.','Meu chefe é muito gente boa.','Majo é simpático, gente boa, bem típico da Espanha.','gíria'),
   L('No seas pesado.','Não seja chato.','Pesado é chato, insistente; no seas é o imperativo negativo de ser.'),
   L('Es súper simpático.','Ele é super simpático.','Súper antes do adjetivo reforça, na fala informal: súper simpático.')],
-  quiz:Q('Na Espanha, se alguém diz “No seas pesado”, o que quer dizer?','Não seja chato.',['Não seja gordo.','Não seja preguiçoso.','Não seja triste.'],'Pesado = chato, inconveniente.')},
+  quiz:Q('Na Espanha, se alguém diz “No seas pesado”, o que quer dizer?','Não seja chato.',['Não seja gordo.','Não seja preguiçoso.','Não seja triste.'],'Pesado, para pessoa, é chato, inconveniente: no seas pesado.')},
  [G+'demostrativos-43e47162329c']:{intro:'Demonstrativos na fala: este/ese para apontar e eso para ideias: Eso es, ¿Qué es eso?, Ese tío…',lines:[
   L('¡Eso es!','Isso aí!','¡Eso es! concorda com entusiasmo: isso aí, exatamente!'),
   L('¿Qué es eso?','O que é isso aí?','Eso aponta algo perto de quem ouve; esto, algo perto de quem fala.'),
   L('Este finde no salgo.','Neste fim de semana não vou sair.','Finde é forma curta de fin de semana, bem informal.','gíria'),
   L('Aquella época fue la mejor.','Aquela época foi a melhor.','Aquel, aquella aponta algo distante no espaço ou no tempo.','neutro')],
-  quiz:Q('O que significa “este finde”?','Este fim de semana.',['Este final de filme.','Este fim do mês.','Esta sexta.'],'Finde = fin de semana, bem informal.')},
+  quiz:Q('O que significa “este finde”?','Este fim de semana.',['Este final de filme.','Este fim do mês.','Esta sexta.'],'Finde é a forma curta e informal de fin de semana.')},
  [G+'presente-regular-b18a56e6a750']:{intro:'O presente na fala também serve para o futuro próximo: Mañana te llamo, Luego hablamos.',lines:[
   L('Luego hablamos.','Depois a gente conversa.','O presente pode ter valor de futuro próximo: luego hablamos.'),
   L('Mañana te llamo.','Amanhã te ligo.','Para planos próximos, o presente basta: mañana te llamo.'),
@@ -143,7 +143,7 @@ export const NATURAL_ES_A1={
   L('A eso de las cinco.','Lá pelas cinco.','A eso de + hora é “lá pelas”: a eso de las cinco.'),
   L('A las ocho en punto.','Às oito em ponto.','En punto é “em ponto”: a las ocho en punto.','neutro'),
   L('¡Es tardísimo!','Está tardíssimo!','Tardísimo é tarde + -ísimo: exagero comum quando já passou da hora.')],
-  quiz:Q('Como dizer “lá pelas seis”?','A eso de las seis.',['A eso las seis.','Por las seis de eso.','A esa de las seis.'],'A eso de las + hora = por volta de.')},
+  quiz:Q('Como dizer “lá pelas seis”?','A eso de las seis.',['A eso las seis.','Por las seis de eso.','A esa de las seis.'],'A eso de las + hora é “lá pelas”, por volta de.')},
  [G+'gustar-75bf2cc60414']:{intro:'Gustar é o verbo dos gostos, com reforços: Me encanta, Me flipa (gíria), No me gusta nada, ¿Te apetece…?',lines:[
   L('¡Me encanta!','Adoro!','Encantar funciona como gustar, mas mais forte: me encanta (adoro).'),
   L('Me flipa esta canción.','Amo demais essa música.','Flipar é adorar, gíria da Espanha; funciona como gustar: me flipa.','gíria'),
@@ -161,13 +161,13 @@ export const NATURAL_ES_A1={
   L('Está muy rico.','Está muito gostoso.','Rico, para comida, é gostoso: está muy rico.'),
   L('Me gusta un montón.','Gosto muito.','Un montón, no fim, é “muito”, bem informal: me gusta un montón.'),
   L('Hace mucho calor.','Está muito calor.','O tempo usa hacer: hace calor. Com nome, mucho: hace mucho calor.','neutro')],
-  quiz:Q('Qual frase está correta?','Hace mucho calor.',['Hace muy calor.','Está muy calor.','Hace mucha calor.'],'Calor é substantivo: mucho calor.')},
+  quiz:Q('Qual frase está correta?','Hace mucho calor.',['Hace muy calor.','Está muy calor.','Hace mucha calor.'],'Calor é substantivo, então leva mucho: hace mucho calor.')},
  [G+'estar-a3ac07c62b33']:{intro:'Estar na fala: ¿Cómo estás?, Estoy hecho polvo (tô acabado), Está buenísimo, ¿Dónde estás?',lines:[
   L('Estoy hecho polvo.','Tô acabado.','Estar hecho polvo é estar acabado, exausto; uma mulher diz hecha polvo.','gíria'),
   L('¿Dónde estás? Te estoy esperando.','Cadê você? Tô te esperando.','Estar + gerúndio é a ação em andamento: te estoy esperando.'),
   L('Estoy de vacaciones.','Estou de férias.','Estar de + nome indica uma situação temporária: estar de vacaciones.','neutro'),
   L('¡Está de muerte!','Está divino! (comida)','De muerte elogia com exagero: está de muerte (está divino).','gíria')],
-  quiz:Q('Como dizer “tô acabado, exausto” na gíria espanhola?','Estoy hecho polvo.',['Soy hecho polvo.','Estoy en polvo.','Estoy hacido polvo.'],'Estar hecho polvo = estar exausto.')},
+  quiz:Q('Como dizer “tô acabado, exausto” na gíria espanhola?','Estoy hecho polvo.',['Soy hecho polvo.','Estoy en polvo.','Estoy hacido polvo.'],'Estar hecho polvo é estar exausto, acabado, bem coloquial.')},
  [G+'hay-d70c2efaf498']:{intro:'Hay na fala: ¿Hay alguien?, No hay nadie, ¿Qué hay?, Hay que… (tem que).',lines:[
   L('¿Hay alguien en casa?','Tem alguém em casa?','Hay é “tem, existe”, invariável: ¿hay alguien en casa?'),
   L('Hay que reservar antes.','Tem que reservar antes.','Hay que + infinitivo é “é preciso”, sem sujeito: hay que reservar.'),
@@ -185,19 +185,19 @@ export const NATURAL_ES_A1={
   L('¿Vas a venir esta noche?','Você vai vir hoje à noite?','Ir a + infinitivo fala do futuro próximo: ¿vas a venir?'),
   L('Voy a pedir una pizza.','Vou pedir uma pizza.','Ir a + infinitivo anuncia um plano imediato: voy a pedir.'),
   L('No va a pasar nada.','Não vai acontecer nada.','No va a pasar nada tranquiliza: não vai acontecer nada.')],
-  quiz:Q('Como tranquilizar alguém: “não vai acontecer nada”?','No va a pasar nada.',['No va pasar nada.','No pasará a nada.','No va a pasa nada.'],'Ir a + infinitivo: va a pasar.')},
+  quiz:Q('Como tranquilizar alguém: “não vai acontecer nada”?','No va a pasar nada.',['No va pasar nada.','No pasará a nada.','No va a pasa nada.'],'Ir a + infinitivo fala do futuro próximo: no va a pasar nada.')},
  [G+'querer-poder-89e0c88280cf']:{intro:'Querer e poder na fala: ¿Quieres…? para oferecer, ¿Puedes…? para pedir, No puedo más (não aguento mais).',lines:[
   L('¿Quieres algo de beber?','Quer algo para beber?','Algo de beber é “algo para beber”: oferta comum ao receber alguém.'),
   L('¿Puedes cerrar la ventana?','Pode fechar a janela?','¿Puedes + infinitivo? faz um pedido simples: pode fechar?'),
   L('No puedo más.','Não aguento mais.','No puedo más é “não aguento mais”, de cansaço ou de comida.'),
   L('Si quieres, te acompaño.','Se quiser, te acompanho.','Si quieres, … oferece ajuda com gentileza: se quiser, te acompanho.')],
-  quiz:Q('Depois de um dia cansativo, como dizer “não aguento mais”?','No puedo más.',['No puedo más nada.','No quiero más poder.','Ya no puedo de más.'],'No puedo más = não aguento mais.')},
+  quiz:Q('Depois de um dia cansativo, como dizer “não aguento mais”?','No puedo más.',['No puedo más nada.','No quiero más poder.','Ya no puedo de más.'],'No puedo más é “não aguento mais”, sem verbo depois.')},
  [G+'dias-semana-297f912c55e3']:{intro:'Na fala: el finde, entre semana, el lunes que viene, pasado mañana (depois de amanhã).',lines:[
   L('Entre semana no salgo.','Durante a semana eu não saio.','Entre semana é durante a semana, nos dias úteis.'),
   L('El lunes que viene empiezo.','Segunda que vem eu começo.','Que viene é “que vem, próximo”: el lunes que viene.'),
   L('Pasado mañana es fiesta.','Depois de amanhã é feriado.','Pasado mañana é depois de amanhã; fiesta aqui é feriado.'),
   L('¿Qué haces el finde?','O que você vai fazer no fim de semana?','O presente pergunta planos: ¿qué haces el finde? Finde = fim de semana.','gíria')],
-  quiz:Q('Como dizer “depois de amanhã”?','pasado mañana',['después mañana','mañana después','mañana pasada'],'Pasado mañana = depois de amanhã.')}
+  quiz:Q('Como dizer “depois de amanhã”?','pasado mañana',['después mañana','mañana después','mañana pasada'],'Pasado mañana é depois de amanhã; anteayer é anteontem.')}
 };
 // As lições autorais do início recebem aqui as duas falas extras, como no pacote do curso.
 for(const id of Object.keys(NATURAL_ES_A1))if(id.startsWith('es-')&&NATURAL_ES_A1_MORE[id])NATURAL_ES_A1[id].more=NATURAL_ES_A1_MORE[id];

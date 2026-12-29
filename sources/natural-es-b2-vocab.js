@@ -8,13 +8,13 @@ export const NATURAL_ES_B2_VOCAB={
   L('Se me pone la piel de gallina.','Fico arrepiado.','Ponerse la piel de gallina é ficar arrepiado de emoção ou medo.'),
   L('Me indigna que nadie haga nada.','Me revolta que ninguém faça nada.','Indignar que pede subjuntivo: me indigna que nadie haga nada.','neutro'),
   L('Me emocioné un montón en la boda.','Me emocionei muito no casamento.','Emocionarse é se emocionar; la boda = o casamento.','gíria')],
-  quiz:Q('Como dizer “fiquei arrepiado com a música”?','Se me puso la piel de gallina con la canción.',['Me puse piel de pollo con la canción.','Me estremecí la piel con la canción.','Tuve la gallina en la piel con la canción.'],'Ponerse la piel de gallina = arrepiar.')},
+  quiz:Q('Como dizer “fiquei arrepiado com a música”?','Se me puso la piel de gallina con la canción.',['Me puse piel de pollo con la canción.','Me estremecí la piel con la canción.','Tuve la gallina en la piel con la canción.'],'Ponérsele a uno la piel de gallina é ficar arrepiado: se me puso.')},
  [V+'hip-tesis-b2-ff601e422192']:{intro:'Para supor sem certeza: me da que, me huele que, por lo visto, todo apunta a que.',lines:[
   L('Me da que no va a venir.','Tenho a impressão de que ele não vem.','Me da que… é “desconfio que, tenho a impressão”, bem coloquial.','gíria'),
   L('Me huele que hay algo raro.','Estou achando que tem algo estranho.','Oler, com me, é desconfiar: me huele que hay algo raro.'),
   L('Por lo visto, se han separado.','Pelo jeito, eles se separaram.','Por lo visto é “pelo jeito, pelo que se sabe”: não confirma.'),
   L('Todo apunta a que subirán los precios.','Tudo indica que os preços vão subir.','Todo apunta a que… é “tudo indica que”, com indicativo.','neutro')],
-  quiz:Q('O que quer dizer “me da que va a llover”?','Tenho a impressão de que vai chover.',['Me deram chuva.','Vou dar a chuva.','Choveu em mim.'],'Me da que = desconfio, acho que.')},
+  quiz:Q('O que quer dizer “me da que va a llover”?','Tenho a impressão de que vai chover.',['Me deram chuva.','Vou dar a chuva.','Choveu em mim.'],'Me da que + indicativo é “tenho a impressão de que”, bem coloquial.')},
  [V+'h-bitos-b2-4b025db97130']:{intro:'Hábitos na conversa: tengo la costumbre de, suelo, me he enganchado a, he cogido el hábito.',lines:[
   L('Suelo correr por las mañanas.','Costumo correr de manhã.','Soler + infinitivo é costumar; por las mañanas = de manhã.'),
   L('Me he enganchado a esta serie.','Viciei nessa série.','Engancharse a é viciar em algo: me he enganchado a esta serie.','gíria'),
@@ -32,7 +32,7 @@ export const NATURAL_ES_B2_VOCAB={
   L('Solo me queda la conclusión.','Só falta a conclusão.','Quedarle algo a alguien é faltar: solo me queda la conclusión.'),
   L('Primero hago un borrador.','Primeiro faço um rascunho.','Un borrador é um rascunho; también é o apagador do quadro.','neutro'),
   L('Me he enrollado demasiado en la introducción.','Me alonguei demais na introdução.','Enrollarse é se alongar demais, falando ou escrevendo.','gíria')],
-  quiz:Q('Como dizer “só falta revisar”?','Solo me queda revisarlo.',['Solo me falta de revisarlo.','Solo me resta que revisarlo.','Solo quedo revisarlo.'],'Quedar = faltar: me queda…')},
+  quiz:Q('Como dizer “só falta revisar”?','Solo me queda revisarlo.',['Solo me falta de revisarlo.','Solo me resta que revisarlo.','Solo quedo revisarlo.'],'Quedarle algo a alguien é faltar: solo me queda revisarlo.')},
  [V+'acad-mico-b2-b7e0401f36dc']:{intro:'Na universidade: el TFG (trabalho de conclusão), citar fuentes, el tutor, la bibliografía.',lines:[
   L('Estoy liado con el TFG.','Estou enrolado com o TCC.','TFG = Trabajo de Fin de Grado; liado = ocupado.','gíria'),
   L('Mi tutora me ha pedido más fuentes.','Minha orientadora pediu mais fontes.','Tutor, tutora é o orientador de um trabalho acadêmico.'),
@@ -44,13 +44,13 @@ export const NATURAL_ES_B2_VOCAB={
   L('Mi abuela no tiene pelos en la lengua.','Minha avó não tem papas na língua.','No tener pelos en la lengua é não ter papas na língua.'),
   L('Perdona, estaba en las nubes.','Desculpa, eu estava no mundo da lua.','Estar en las nubes é estar no mundo da lua, distraído.'),
   L('Las entradas cuestan un ojo de la cara.','Os ingressos custam os olhos da cara.','Costar un ojo de la cara é custar os olhos da cara.')],
-  quiz:Q('Como dizer “se liga, você precisa estudar”?','Ponte las pilas, tienes que estudiar.',['Ponte las baterías, tienes que estudiar.','Lígate, tienes que estudiar.','Pon las pilas a ti, tienes que estudiar.'],'Ponerse las pilas = tomar jeito.')},
+  quiz:Q('Como dizer “se liga, você precisa estudar”?','Ponte las pilas, tienes que estudiar.',['Ponte las baterías, tienes que estudiar.','Lígate, tienes que estudiar.','Pon las pilas a ti, tienes que estudiar.'],'Ponerse las pilas é se ligar, tomar jeito: ponte las pilas.')},
  [V+'cultura-b2-4f53ed01ab72']:{intro:'Cultura do dia a dia na Espanha: ir de tapas, las fiestas del pueblo, la sobremesa, el puente.',lines:[
   L('¿Vamos de tapas esta noche?','Vamos sair para petiscar hoje à noite?','Ir de tapas é rodar bares comendo petiscos, um costume espanhol.'),
   L('En agosto son las fiestas del pueblo.','Em agosto tem a festa da cidadezinha.','Las fiestas del pueblo são a festa anual de cada cidade, quase sempre no verão.'),
   L('Nos quedamos de sobremesa hasta las seis.','Ficamos conversando à mesa até as seis.','Sobremesa = conversa depois da refeição (não é doce!).'),
   L('Este puente me voy a la playa.','Neste feriadão vou para a praia.','Un puente é um feriado emendado com o fim de semana.')],
-  quiz:Q('Na Espanha, “la sobremesa” é:','a conversa à mesa depois da refeição.',['a sobremesa doce.','a toalha de mesa.','a mesa do restaurante.'],'Falso amigo: o doce é el postre.')},
+  quiz:Q('Na Espanha, “la sobremesa” é:','a conversa à mesa depois da refeição.',['a sobremesa doce.','a toalha de mesa.','a mesa do restaurante.'],'La sobremesa é a conversa depois da refeição; a sobremesa doce é el postre.')},
  [V+'modismos-expresiones-b2-part-fa6226891a06']:{intro:'Mais modismos: tomar el pelo, dar en el clavo, no pegar ojo, ser la leche.',lines:[
   L('¿Me estás tomando el pelo?','Você está tirando uma com a minha cara?','Tomar el pelo é tirar uma com a cara de alguém, zoar.','gíria'),
   L('Has dado en el clavo.','Você acertou em cheio.','Dar en el clavo é acertar em cheio, achar a resposta certa.'),
@@ -62,13 +62,13 @@ export const NATURAL_ES_B2_VOCAB={
   L('Lo di por sentado.','Eu dei como certo.','Dar por sentado é dar como certo, presumir sem confirmar.'),
   L('Tenlo en cuenta para la próxima.','Leva isso em conta da próxima vez.','Tener en cuenta é levar em conta; tenlo = tem isso.'),
   L('El proyecto se llevó a cabo en un año.','O projeto foi realizado em um ano.','Llevar a cabo é realizar, executar um projeto.','neutro')],
-  quiz:Q('Como dizer “não enrola, vai direto ao ponto”?','No te vayas por las ramas.',['No te enrolles por los árboles.','No vayas a las ramas.','No te pongas las ramas.'],'Irse por las ramas = fugir do assunto.')},
+  quiz:Q('Como dizer “não enrola, vai direto ao ponto”?','No te vayas por las ramas.',['No te enrolles por los árboles.','No vayas a las ramas.','No te pongas las ramas.'],'Irse por las ramas é enrolar, fugir do assunto: no te vayas por las ramas.')},
  [V+'debates-b2-603bec7dd2e0']:{intro:'Debate de verdade: eso es un argumento muy flojo, me parece sesgado, no me convence.',lines:[
   L('Ese argumento es muy flojo.','Esse argumento é muito fraco.','Flojo é fraco, sem força: un argumento flojo.'),
   L('El estudio está bastante sesgado.','O estudo é bem enviesado.','Sesgado é enviesado, com viés: un estudio sesgado.','neutro'),
   L('No me convence nada.','Não me convence nem um pouco.','Nada depois do verbo intensifica: no me convence nada.'),
   L('¿Y eso de dónde lo sacas?','E de onde você tirou isso?','Sacar algo de é tirar de algum lugar: pede a fonte com informalidade.')],
-  quiz:Q('Como dizer “esse argumento é fraco”?','Ese argumento es muy flojo.',['Ese argumento es muy débil de fuerza.','Ese argumento está muy cansado.','Ese argumento es muy suelto.'],'Flojo = fraco, sem força.')},
+  quiz:Q('Como dizer “esse argumento é fraco”?','Ese argumento es muy flojo.',['Ese argumento es muy débil de fuerza.','Ese argumento está muy cansado.','Ese argumento es muy suelto.'],'Flojo é fraco, sem força: un argumento flojo.')},
  [V+'temas-sociales-b2-c15b2cb26be1']:{intro:'Temas sociais na conversa: la brecha, llegar a fin de mes, concienciar, el alquiler por las nubes.',lines:[
   L('Mucha gente no llega a fin de mes.','Muita gente não consegue chegar ao fim do mês.','Llegar a fin de mes = o dinheiro durar até o fim do mês.'),
   L('Los alquileres están por las nubes.','Os aluguéis estão caríssimos.','Estar por las nubes é estar nas alturas, caríssimo.','gíria'),
@@ -80,13 +80,13 @@ export const NATURAL_ES_B2_VOCAB={
   L('El final me dejó loco.','O final me deixou de queixo caído.','Dejar loco a alguien é surpreender muito, deixar de queixo caído.','gíria'),
   L('No me enganchó la historia.','A história não me prendeu.','Enganchar é prender a atenção: no me enganchó.'),
   L('El protagonista me cae fatal.','Não suporto o protagonista.','Caerle fatal a alguien é ser muito antipático para a pessoa.','gíria')],
-  quiz:Q('Como dizer “li o livro de uma vez só”?','Me leí el libro de un tirón.',['Me leí el libro de un golpe solo.','Leí el libro en una vez.','Me leí el libro de una tirada sola.'],'De un tirón = de uma vez, sem parar.')},
+  quiz:Q('Como dizer “li o livro de uma vez só”?','Me leí el libro de un tirón.',['Me leí el libro de un golpe solo.','Leí el libro en una vez.','Me leí el libro de una tirada sola.'],'De un tirón é de uma vez, sem parar: me leí el libro de un tirón.')},
  [V+'lectura-b2-3661648cfd5d']:{intro:'Ler e entender: leer entre líneas, pillar la indirecta, echar un vistazo, hacer una reseña.',lines:[
   L('Hay que leer entre líneas.','Tem que ler nas entrelinhas.','Leer entre líneas é ler nas entrelinhas, igual ao português.','neutro'),
   L('¿No has pillado la indirecta?','Você não pegou a indireta?','Pillar la indirecta é pegar a indireta, entender a insinuação.','gíria'),
   L('Échale un vistazo y me dices.','Dá uma olhada e me fala.','Echar un vistazo é dar uma olhada; me dices = me fala.'),
   L('He escrito una reseña del libro.','Escrevi uma resenha do livro.','Una reseña é uma resenha, uma crítica curta de um livro.','neutro')],
-  quiz:Q('Como dizer “dá uma olhada nisso”?','Échale un vistazo a esto.',['Dale una mirada a esto tuya.','Echa un visto a esto.','Mira un vistazo de esto.'],'Echar un vistazo = dar uma olhada.')},
+  quiz:Q('Como dizer “dá uma olhada nisso”?','Échale un vistazo a esto.',['Dale una mirada a esto tuya.','Echa un visto a esto.','Mira un vistazo de esto.'],'Echar un vistazo é dar uma olhada; échale é o imperativo com le.')},
  [V+'noticias-b2-8eaa33b99dca']:{intro:'O mundo da imprensa: dar la primicia, salir en la tele, el corresponsal, contrastar la información.',lines:[
   L('Ese periódico dio la primicia.','Esse jornal deu o furo.','La primicia é o furo jornalístico, a notícia dada primeiro.','neutro'),
   L('Hay que contrastar la información.','É preciso checar a informação.','Contrastar la información é conferir em outras fontes.','neutro'),
@@ -98,11 +98,11 @@ export const NATURAL_ES_B2_VOCAB={
   L('Hay mucha polémica con eso.','Tem muita polêmica com isso.','Polémica, na Espanha, leva acento no e: polémica.'),
   L('El turismo rural está en auge.','O turismo rural está em alta.','Estar en auge é estar em alta, crescendo.','neutro'),
   L('Es trending en todas las redes.','Está bombando em todas as redes.','Trending é anglicismo comum para algo em alta nas redes.','gíria')],
-  quiz:Q('Como dizer “isso está em alta”?','Eso está en auge.',['Eso está en alto.','Eso está de alta.','Eso está en altura.'],'Estar en auge = crescer, estar em alta.')},
+  quiz:Q('Como dizer “isso está em alta”?','Eso está en auge.',['Eso está en alto.','Eso está de alta.','Eso está en altura.'],'Estar en auge é estar em alta, em pleno crescimento.')},
  [V+'repaso-b2-549f22f73d0a']:{intro:'Para falar do próprio nível: me expreso con soltura, se me escapan los matices, ya me apaño.',lines:[
   L('Ya me apaño bastante bien.','Já me viro bastante bem.','Apañarse é se virar: ya me apaño bastante bien.','gíria'),
   L('Todavía se me escapan algunos matices.','Ainda me escapam alguns detalhes.','Un matiz é uma nuance; escaparse, com se me, é escapar a alguém.'),
   L('Hablo con bastante soltura.','Falo com bastante desenvoltura.','La soltura é a desenvoltura, a facilidade para falar.','neutro'),
   L('Me falta vocabulario técnico.','Me falta vocabulário técnico.','Faltar funciona como gustar: me falta vocabulario (me falta vocabulário).','neutro')],
-  quiz:Q('Como dizer “já me viro bem em espanhol”?','Ya me apaño bien en español.',['Ya me apaño bueno en español.','Ya me viro bien en español.','Ya apaño bien al español.'],'Apañarse = se virar.')},
+  quiz:Q('Como dizer “já me viro bem em espanhol”?','Ya me apaño bien en español.',['Ya me apaño bueno en español.','Ya me viro bien en español.','Ya apaño bien al español.'],'Apañarse é se virar, dar conta: ya me apaño bien en español.')},
 };

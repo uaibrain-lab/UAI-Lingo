@@ -15,13 +15,13 @@ export const NATURAL_ES_B1={
   L('¡Que aproveche!','Bom apetite!','¡Que aproveche! se diz a quem está comendo, até a desconhecidos: bom apetite.','neutro'),
   L('¡Que lo pases genial!','Aproveita muito!','Pasarlo genial é se divertir muito; ¡que lo pases genial! deseja isso.'),
   L('¡Que tengas suerte mañana!','Boa sorte amanhã!','Que + subjuntivo expressa um desejo: que tengas suerte (boa sorte).')],
-  quiz:Q('O que se diz a um amigo que vai viajar?','¡Que tengas buen viaje!',['¡Que tienes buen viaje!','¡Tengas buen viaje!','¡Que tendrás buen viaje!'],'Votos: que + subjuntivo (tengas).')},
+  quiz:Q('O que se diz a um amigo que vai viajar?','¡Que tengas buen viaje!',['¡Que tienes buen viaje!','¡Tengas buen viaje!','¡Que tendrás buen viaje!'],'Votos usam que + subjuntivo: ¡que tengas buen viaje!')},
  [G+'ojala-6802959b0f72']:{intro:'Ojalá vem do árabe e significa “tomara”. Sozinho ou com subjuntivo, é muito usado: ¡Ojalá!, Ojalá no llueva.',lines:[
   L('Ojalá no llueva el sábado.','Tomara que não chova no sábado.','Ojalá + subjuntivo presente é “tomara que”, para algo possível.'),
   L('—¿Vienes mañana? —¡Ojalá!','—Você vem amanhã? —Tomara!','Ojalá sozinho responde com esperança: tomara!'),
   L('Ojalá me toque la lotería.','Tomara que eu ganhe na loteria.','Tocarle la lotería a alguien é ganhar na loteria: ojalá me toque.'),
   L('Ojalá estuvieras aquí.','Queria que você estivesse aqui.','Ojalá + imperfeito do subjuntivo é um desejo difícil ou impossível.','neutro')],
-  quiz:Q('Como dizer “tomara que dê certo”?','Ojalá salga bien.',['Ojalá sale bien.','Ojalá saldrá bien.','Ojalá que bien salir.'],'Ojalá pede subjuntivo: salga.')},
+  quiz:Q('Como dizer “tomara que dê certo”?','Ojalá salga bien.',['Ojalá sale bien.','Ojalá saldrá bien.','Ojalá que bien salir.'],'Ojalá pede subjuntivo: ojalá salga bien (tomara que dê certo).')},
  [G+'subjuntivo-recomendacion-0d3f7829ed5a']:{intro:'Para aconselhar sem soar mandão: Te recomiendo que…, Yo que tú…, Mejor que…',lines:[
   L('Te recomiendo que reserves antes.','Te recomendo reservar antes.','Recomendar que + subjuntivo dá um conselho: que reserves.','neutro'),
   L('Yo que tú, no se lo diría.','Se eu fosse você, não contaria para ele.','Yo que tú é “se eu fosse você”, com condicional: no se lo diría.'),
@@ -45,7 +45,7 @@ export const NATURAL_ES_B1={
   L('Nunca había visto nada igual.','Nunca tinha visto nada igual.','Nunca había visto fala da experiência até aquele momento: nunca tinha visto.'),
   L('Me había dejado las llaves en casa.','Eu tinha esquecido as chaves em casa.','Dejarse algo é esquecer algo em algum lugar: me había dejado las llaves.'),
   L('Ya te lo había dicho.','Eu já tinha te falado.','Ya + pluscuamperfecto cobra: eu já tinha te falado.','neutro')],
-  quiz:Q('Como dizer “o filme já tinha começado”?','La peli ya había empezado.',['La peli ya ha empezado antes.','La peli ya empezaba.','La peli ya había empezada.'],'Particípio não varia: había empezado.')},
+  quiz:Q('Como dizer “o filme já tinha começado”?','La peli ya había empezado.',['La peli ya ha empezado antes.','La peli ya empezaba.','La peli ya había empezada.'],'No mais-que-perfeito, o particípio não varia: había empezado.')},
  [G+'marcadores-perfecto-cbb0cc486bc5']:{intro:'Na Espanha, hoy, esta semana, este año, alguna vez e todavía no puxam o pretérito perfecto: Esta semana he currado mucho.',lines:[
   L('Esta semana he currado un montón.','Esta semana trabalhei muito.','Currar é trabalhar, gíria da Espanha; esta semana pede o perfecto.','gíria'),
   L('¿Alguna vez has comido pulpo?','Você já comeu polvo alguma vez?','Alguna vez + pretérito perfecto pergunta por experiência de vida.'),
@@ -63,7 +63,7 @@ export const NATURAL_ES_B1={
   L('¿Cómo se dice esto en español?','Como se fala isso em espanhol?','¿Cómo se dice…? usa o se impessoal: como se diz?','neutro'),
   L('Se está muy bien en la terraza.','Está muito gostoso no terraço.','Se está bien é “é agradável ficar”: se está muy bien aquí.'),
   L('No se puede aparcar aquí.','Não pode estacionar aqui.','No se puede + infinitivo proíbe de modo geral; aparcar é estacionar na Espanha.')],
-  quiz:Q('Como perguntar “como se chega ao centro?”','¿Cómo se llega al centro?',['¿Cómo se llegan al centro?','¿Cómo llega se al centro?','¿Cómo uno se llega al centro?'],'Se impessoal + verbo no singular.')},
+  quiz:Q('Como perguntar “como se chega ao centro?”','¿Cómo se llega al centro?',['¿Cómo se llegan al centro?','¿Cómo llega se al centro?','¿Cómo uno se llega al centro?'],'Se impessoal + verbo no singular: ¿cómo se llega al centro?')},
  [G+'se-pasivo-d79fe34e3e5e']:{intro:'A passiva com se é a mais usada na fala e nos cartazes: Se alquila piso, Se venden entradas.',lines:[
   L('Se alquila piso.','Aluga-se apartamento.','Se alquila é o anúncio de aluguel: aluga-se. Piso = apartamento.','neutro'),
   L('Se me ha roto el móvil.','Meu celular quebrou.','Se me + verbo mostra que algo aconteceu sem querer: se me ha roto.'),
@@ -75,19 +75,19 @@ export const NATURAL_ES_B1={
   L('El chico que conocí ayer es majísimo.','O menino que conheci ontem é super gente boa.','Que retoma pessoa ou coisa; majísimo = muito gente boa.','gíria'),
   L('Es lo que hay.','É o que tem.','Es lo que hay aceita algo com resignação: é o que tem.'),
   L('La peli que me recomendaste es buenísima.','O filme que você me recomendou é ótimo.','Que, sem preposição, retoma o objeto: la peli que me recomendaste.','neutro')],
-  quiz:Q('Como dizer “o que eu quero é descansar”?','Lo que quiero es descansar.',['El que quiero es descansar.','Que quiero es descansar.','Lo cual quiero es descansar.'],'Para “o que” use lo que.')},
+  quiz:Q('Como dizer “o que eu quero é descansar”?','Lo que quiero es descansar.',['El que quiero es descansar.','Que quiero es descansar.','Lo cual quiero es descansar.'],'Para “o que”, em espanhol, use lo que: lo que quiero es descansar.')},
  [G+'donde-cuando-relativo-8d7f2ae527a4']:{intro:'Donde para lugar, cuando para tempo: el bar donde nos conocimos, el día cuando… (mais natural: el día que).',lines:[
   L('Es el bar donde nos conocimos.','É o bar onde a gente se conheceu.','Donde retoma um lugar: el bar donde nos conocimos.'),
   L('¿Te acuerdas del día que nos perdimos?','Lembra do dia em que a gente se perdeu?','Na fala, el día que é mais comum que el día cuando.'),
   L('Vamos adonde tú quieras.','Vamos aonde você quiser.','Adonde indica movimento para um lugar; quieras é subjuntivo: aonde você quiser.','neutro'),
   L('Fue cuando vivía en Madrid.','Foi quando eu morava em Madri.','Cuando retoma um tempo; o imperfeito vivía dá o contexto.')],
-  quiz:Q('Como dizer “o restaurante onde jantamos era caro”?','El restaurante donde cenamos era caro.',['El restaurante cuando cenamos era caro.','El restaurante que cenamos en él era caro.','El restaurante cual cenamos era caro.'],'Lugar: donde.')},
+  quiz:Q('Como dizer “o restaurante onde jantamos era caro”?','El restaurante donde cenamos era caro.',['El restaurante cuando cenamos era caro.','El restaurante que cenamos en él era caro.','El restaurante cual cenamos era caro.'],'Para lugar, use donde: el restaurante donde cenamos.')},
  [G+'cuyo-25241dd2367f']:{intro:'Cuyo (“cujo”) é de texto formal. Na fala, quase todo mundo diz que + su ou reformula a frase.',lines:[
   L('Es un autor cuyas novelas me encantan.','É um autor cujos romances eu adoro.','Cuyo concorda com a coisa possuída: cuyas novelas.','neutro'),
   L('Es el autor ese que me encantan sus novelas.','É aquele autor que eu adoro os romances dele.','Na fala coloquial, muita gente evita cuyo com que + su; na escrita, prefira cuyo.'),
   L('Tengo una amiga cuyo padre es médico.','Tenho uma amiga cujo pai é médico.','Cuyo é formal e concorda com padre: cuyo padre.','neutro'),
   L('Tengo una amiga que su padre es médico.','Tenho uma amiga que o pai dela é médico.','Que + su é a versão falada de cuyo; evite na escrita formal.')],
-  quiz:Q('Na escrita formal, como dizer “a casa cujas janelas são azuis”?','La casa cuyas ventanas son azules.',['La casa cuyo ventanas son azules.','La casa que sus ventanas cuyas son azules.','La casa cuya ventanas son azules.'],'Cuyo concorda com ventanas: cuyas.')},
+  quiz:Q('Na escrita formal, como dizer “a casa cujas janelas são azuis”?','La casa cuyas ventanas son azules.',['La casa cuyo ventanas son azules.','La casa que sus ventanas cuyas son azules.','La casa cuya ventanas son azules.'],'Cuyo concorda com o que é possuído: cuyas ventanas.')},
  [G+'condicional-compuesto-0034c66d7559']:{intro:'O condicional composto lamenta ou imagina o passado: Me habría encantado ir, Yo lo habría hecho de otra forma.',lines:[
   L('Me habría encantado ir.','Eu teria adorado ir.','Habría + particípio é o condicional composto: eu teria adorado.'),
   L('Yo lo habría hecho de otra forma.','Eu teria feito de outro jeito.','Habría hecho dá uma opinião sobre o passado: eu teria feito.','neutro'),
@@ -111,5 +111,5 @@ export const NATURAL_ES_B1={
   L('Y va y me dice que no.','E aí ele vira e me diz que não.','Y va y me dice conta com emoção: e aí ele vira e me diz.','gíria'),
   L('Me preguntó si estaba bien.','Ela me perguntou se eu estava bem.','Em pergunta de sim ou não relatada, use si: me preguntó si estaba bien.'),
   L('Me pidió que le esperara.','Ele me pediu para esperar.','Pedir que no passado pede imperfeito do subjuntivo: que le esperara.')],
-  quiz:Q('Como recontar “Ana disse: estou cansada”?','Ana dijo que estaba cansada.',['Ana dijo que está cansada ayer.','Ana dijo si estaba cansada.','Ana dijo que estuviera cansada.'],'Estoy vira estaba no discurso indireto.')},
+  quiz:Q('Como recontar “Ana disse: estou cansada”?','Ana dijo que estaba cansada.',['Ana dijo que está cansada ayer.','Ana dijo si estaba cansada.','Ana dijo que estuviera cansada.'],'No discurso indireto, estoy vira estaba: Ana dijo que estaba cansada.')},
 };
