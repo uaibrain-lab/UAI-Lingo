@@ -1,6 +1,13 @@
 // Outras traduções certas para as questões de digitar do inglês (UAI-Lingo). Chave: a resposta do curso; valor: formas que também valem. Contrações e grafia britânica/americana já são aceitas pela correção.
 // A chave é a resposta do curso; vale para as questões de digitar (não para os ditados) e de falar.
 export const ENGLISH_TYPE_ALIASES={
+ "He cleaned the room.": ["He cleaned up the room."],
+ "When did he arrive?": ["When did he get here?", "What time did he arrive?"],
+ "Did you visit the museum yesterday": ["Did you go to the museum yesterday"],
+ "Did you visit the museum yesterday?": ["Did you go to the museum yesterday?"],
+ "First, we checked the map.": ["First, we looked at the map.", "First we checked the map."],
+ "You must wear a helmet.": ["You have to wear a helmet."],
+ "This is the most useful tool.": ["This tool is the most useful."],
  "Hello": ["Hi"],
  "My name is Ana": ["I am Ana", "Hi, I am Ana"],
  "Thank you": ["Thanks", "Thank you very much", "Thanks a lot"],
