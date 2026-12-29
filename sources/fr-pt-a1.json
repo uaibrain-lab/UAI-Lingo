@@ -2611,7 +2611,7 @@
                 "le"
               ],
               "answer": "Nous prenons le bus",
-              "tip": "Nous prenons.",
+              "tip": "Prendre com nous tem um n só: nous prenons. Com ils são dois: ils prennent.",
               "id": "a1-boire-prendre-q4"
             },
             {
@@ -2637,7 +2637,7 @@
                 "Bois-tu du lait",
                 "Vous buvez du lait"
               ],
-              "tip": "Tu bois.",
+              "tip": "Boire é irregular: je bois, tu bois, il boit. Bebidas levam partitivo: du lait, de l’eau.",
               "id": "a1-boire-prendre-q6"
             },
             {
@@ -2649,7 +2649,7 @@
                 "Je prends le métro à 8 h",
                 "Je prends le métro à 8h"
               ],
-              "tip": "Prendre le métro.",
+              "tip": "Prendre também serve para transporte: prendre le métro, le bus. Às oito = à huit heures.",
               "id": "a1-boire-prendre-q7"
             }
           ]
@@ -2781,7 +2781,7 @@
               "aliases": [
                 "Ma maison a un jardin"
               ],
-              "tip": "Il y a.",
+              "tip": "Para dizer que um lugar tem algo, o francês usa il y a: dans ma maison, il y a un jardin.",
               "id": "a1-maison-q6"
             },
             {
@@ -2903,7 +2903,7 @@
               "type": "speak",
               "prompt": "Diga “Os óculos estão sobre a cama.”",
               "answer": "Les lunettes sont sur le lit",
-              "tip": "Sur.",
+              "tip": "Sur = em cima de, sobre. Lunettes (óculos) é feminino plural: les lunettes sont.",
               "id": "a1-prepositions-q6"
             },
             {
@@ -2913,7 +2913,7 @@
               "aliases": [
                 "La pharmacie se trouve en face de l’école"
               ],
-              "tip": "En face de.",
+              "tip": "En face de = em frente a. De + l’ fica de l’: en face de l’école.",
               "id": "a1-prepositions-q7"
             }
           ]
@@ -3036,7 +3036,7 @@
               "aliases": [
                 "J’aime bien ce quartier"
               ],
-              "tip": "Ce.",
+              "tip": "Ce antes de substantivo masculino que começa por consoante: ce quartier. Cet antes de vogal, cette no feminino.",
               "id": "a1-demonstratifs-q7"
             }
           ]
@@ -3161,7 +3161,7 @@
               "type": "speak",
               "prompt": "Diga “O céu está cinza.”",
               "answer": "Le ciel est gris",
-              "tip": "Gris.",
+              "tip": "Gris é masculino, como le ciel; no feminino vira grise.",
               "id": "a1-couleurs-q6"
             },
             {
@@ -3209,7 +3209,7 @@
                 "mettez"
               ],
               "answer": "mets",
-              "tip": "Je mets.",
+              "tip": "Mettre no presente: je mets, tu mets, il met. Com je, termina em -s.",
               "id": "a1-vetements-q1"
             },
             {
@@ -3295,7 +3295,7 @@
               "aliases": [
                 "Je mets les chaussures"
               ],
-              "tip": "Mets mes.",
+              "tip": "Para roupa e calçado que você põe, o verbo é mettre: je mets mes chaussures.",
               "id": "a1-vetements-q7"
             }
           ]
@@ -3487,7 +3487,7 @@
                 "faites"
               ],
               "answer": "faites",
-              "tip": "Vous faites.",
+              "tip": "Faire é irregular: vous faites (nunca “vous faisez”). Faire du sport = praticar esporte.",
               "id": "a1-loisirs-q2"
             },
             {
@@ -3526,7 +3526,7 @@
                 "basket"
               ],
               "answer": "Mes amis jouent au basket",
-              "tip": "Jouer au.",
+              "tip": "Esporte usa jouer à: à + le basket = au basket. Instrumento usa jouer de.",
               "id": "a1-loisirs-q4"
             },
             {
@@ -3557,7 +3557,7 @@
               "aliases": [
                 "Elles font de la randonnée"
               ],
-              "tip": "Ils font.",
+              "tip": "Faire de + atividade: faire de la randonnée (fazer trilha, caminhada). Com ils: ils font.",
               "id": "a1-loisirs-q7"
             }
           ]
@@ -3598,7 +3598,7 @@
                 "va"
               ],
               "answer": "vont",
-              "tip": "Ils vont.",
+              "tip": "Futuro próximo: aller no presente + infinitivo. Com ils, aller vira vont: ils vont partir.",
               "id": "a1-futur-proche-q1"
             },
             {
@@ -3663,7 +3663,7 @@
                 "domingo que vem"
               ],
               "answer": "sábado que vem",
-              "tip": "Samedi prochain.",
+              "tip": "Samedi prochain = sábado que vem; samedi dernier = sábado passado.",
               "id": "a1-futur-proche-q5"
             },
             {
@@ -3685,7 +3685,7 @@
                 "Est-ce que tu vas travailler",
                 "Vas-tu travailler"
               ],
-              "tip": "Tu vas.",
+              "tip": "Tu vas + infinitivo = você vai fazer algo. Na fala, a pergunta é só a entonação: Tu vas travailler ?",
               "id": "a1-futur-proche-q7"
             }
           ]
@@ -3811,7 +3811,7 @@
                 "Est-ce que tu as mal au dos",
                 "As-tu mal au dos"
               ],
-              "tip": "Mal au dos.",
+              "tip": "Dor em parte do corpo: avoir mal à + parte. À + le dos = au dos.",
               "id": "a1-corps-q7"
             }
           ]
@@ -4518,7 +4518,7 @@
                 "à"
               ],
               "answer": "à",
-              "tip": "À pied.",
+              "tip": "Meio de transporte em que você vai montado ou a pé usa à: à pied, à vélo. Dentro de um veículo, en: en bus.",
               "id": "a1-transports-q2"
             },
             {
@@ -4591,7 +4591,7 @@
               "aliases": [
                 "Un aller-retour"
               ],
-              "tip": "Aller-retour.",
+              "tip": "Un aller-retour = ida e volta; un aller simple = só ida.",
               "id": "a1-transports-q7"
             }
           ]
@@ -4848,7 +4848,7 @@
               "aliases": [
                 "Mon nom s’écrit avec un y"
               ],
-              "tip": "Avec un y.",
+              "tip": "S’écrire avec = escrever-se com. Mon prénom s’écrit avec un y = meu nome se escreve com y.",
               "id": "a1-epeler-q6"
             },
             {
@@ -5105,7 +5105,7 @@
                 "depois do almoço apenas"
               ],
               "answer": "de manhã e à noite",
-              "tip": "Matin et soir.",
+              "tip": "Matin et soir = de manhã e à noite. Na bula, também aparece deux fois par jour.",
               "id": "a1-pharmacie-q5"
             },
             {
@@ -5126,7 +5126,7 @@
               "aliases": [
                 "Ce sirop coûte combien"
               ],
-              "tip": "Combien coûte.",
+              "tip": "Combien coûte + coisa = quanto custa. Ce sirop: ce porque sirop é masculino.",
               "id": "a1-pharmacie-q7"
             }
           ]
@@ -5252,7 +5252,7 @@
                 "Je veux ouvrir un compte",
                 "J’aimerais ouvrir un compte"
               ],
-              "tip": "Ouvrir un compte.",
+              "tip": "Je voudrais = eu queria, a forma educada de pedir. Un compte = uma conta (no banco).",
               "id": "a1-poste-banque-q7"
             }
           ]
@@ -5358,7 +5358,7 @@
                 "20"
               ],
               "answer": "25",
-              "tip": "Vingt-cinq.",
+              "tip": "Vingt-cinq = 25: vingt (20) + cinq (5), ligados por hífen.",
               "id": "a1-hotel-q5"
             },
             {
@@ -5380,7 +5380,7 @@
                 "Le petit-déjeuner est à quelle heure",
                 "À quelle heure est servi le petit-déjeuner"
               ],
-              "tip": "À quelle heure.",
+              "tip": "À quelle heure… ? = a que horas…? Petit-déjeuner = café da manhã.",
               "id": "a1-hotel-q7"
             }
           ]
@@ -5735,7 +5735,7 @@
                 "plage"
               ],
               "answer": "Nous sommes en vacances à la plage",
-              "tip": "En vacances.",
+              "tip": "Être en vacances = estar de férias. À la plage = na praia.",
               "id": "a1-carte-postale-q4"
             },
             {
