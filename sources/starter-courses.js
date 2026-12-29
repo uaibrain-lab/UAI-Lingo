@@ -228,9 +228,9 @@ function materialize(meta,rawUnits){
   return {id:l.id,title:l.title,description:l.goal,goal:l.goal,theory:{concept:l.goal,rule:l.rule,mistake:l.mistake,practice:l.practice,examples:l.examples.map(([source,target])=>({source,target}))},exercises:[
    q('q1','choice',question,correct,{choices:[correct,...wrong],tip:l.rule}),
    q('q2','match','Associe as expressões às traduções.','matched',{pairs:l.examples,tip:'Confira as expressões e traduções no guia da lição.'}),
-   q('q3','order','Organize a expressão: “'+orderPair[1]+'”',orderPair[0],{tokens:[tokens.at(-1),...tokens.slice(0,-1)],tip:'Modelo: '+orderPair[0]}),
-   q('q4','listen','Ouça e escolha a expressão exata.',c[0],{speech:c[0],choices:[a[0],b[0],c[0],d[0]],tip:'Você ouviu: '+c[0]+' — '+c[1]}),
-   q('q5','type','Digite usando o modelo da lição: “'+d[1]+'”',d[0],{tip:'Confira a ortografia: '+d[0]}),
+   q('q3','order','Organize a expressão: “'+orderPair[1]+'”',orderPair[0],{tokens:[tokens.at(-1),...tokens.slice(0,-1)],tip:'Modelo: '+orderPair[0]+' ('+orderPair[1]+'). Comece pela palavra que abre a frase e siga a ordem do modelo.'}),
+   q('q4','listen','Ouça e escolha a expressão exata.',c[0],{speech:c[0],choices:[a[0],b[0],c[0],d[0]],tip:'Você ouviu: '+c[0]+' — '+c[1]+'. Ouça de novo e repita no mesmo ritmo.'}),
+   q('q5','type','Digite usando o modelo da lição: “'+d[1]+'”',d[0],{tip:'Confira a ortografia: '+d[0]+' ('+d[1]+'). Repare em acentos, maiúsculas e pontuação.'}),
    q('q6','speak','Pratique a frase em voz alta.',a[0],{tip:a[1]+' · A transcrição não avalia a qualidade da pronúncia.'}),
    q('q7','dialogue',prompt,answer,{turns:[turn1,turn2].map(([speaker,text])=>({speaker,text})),choices:[answer,...distractors],tip:'Releia a fala relevante. Resposta: '+answer})
   ]};

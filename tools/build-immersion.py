@@ -179,7 +179,8 @@ def vocabulary_lesson(cid, uid, s, words, idx, total):
         alternatives = [x for x in allwords if x != w.word and x not in definitions[w.definition]][:3]
         if alternatives and len(definitions[w.definition]) == 1 and w.definition:
             question(ls, f"word-{i}", "choice", "Qual palavra corresponde a esta definição?\n" + w.definition,
-                     w.word, choices=[w.word, *alternatives], tip=w.example or w.definition)
+                     w.word, choices=[w.word, *alternatives],
+                     tip=("Exemplo com " + w.word + ": " + w.example) if w.example else ("A definição aponta para " + w.word + ": " + w.definition))
         else:
             question(ls, f"word-{i}", "type", "Copie a palavra: " + w.word, w.word, tip=w.definition or w.word)
     pairs = []
@@ -194,7 +195,8 @@ def vocabulary_lesson(cid, uid, s, words, idx, total):
                      + ". Comece pelas que você já conhece e resolva as outras por eliminação.")
     if words:
         listen(ls, "listen", words[0].word, allwords, meaning=words[0].definition or "")
-        question(ls, "speak", "speak", "Pratique esta palavra em voz alta.", words[0].word, tip=words[0].example)
+        question(ls, "speak", "speak", "Pratique esta palavra em voz alta.", words[0].word,
+                 tip=("Exemplo de uso: " + words[0].example + " · Diga a palavra sozinha e depois dentro da frase.") if words[0].example else ("Diga " + words[0].word + " devagar, depois no ritmo normal, e grave para comparar."))
     return ls
 
 
