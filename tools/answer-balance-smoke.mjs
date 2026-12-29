@@ -13,4 +13,7 @@ for(const [file,name] of files){
  // Numa mesma oficina, as três (ou mais) respostas não podem ficar todas na mesma posição.
  for(const m of mods){const a=m.questions.map(q=>q.answer);assert.ok(a.length<3||new Set(a).size>1,`${file}: ${m.id} com todas as respostas na posição ${a[0]}`);}
 }
-console.log('PASS: respostas das oficinas distribuídas entre as quatro posições nos três idiomas, e nenhuma oficina com todas as respostas na mesma posição.');
+// Diagnóstico: fora das questões de estrutura, a resposta certa não pode ser a opção mais longa (pista para quem chuta).
+{const {DIAGNOSTIC_BANKS}=await import('../diagnostic-bank.js');for(const [course,bank] of Object.entries(DIAGNOSTIC_BANKS)){let longest=0,total=0;for(const skills of Object.values(bank))for(const [skill,list] of Object.entries(skills))for(const q of list){if(!q.choices||skill==='estrutura')continue;total++;const L=q.choices.map(c=>c.length),max=Math.max(...L);if(q.answer.length===max&&L.filter(l=>l===max).length===1)longest++;}
+ assert.ok(longest/total<0.15,`${course}: em ${longest} de ${total} questões do diagnóstico a resposta certa é a opção mais longa`);}}
+console.log('PASS: respostas das oficinas distribuídas entre as quatro posições nos três idiomas, nenhuma oficina com todas as respostas na mesma posição e, no diagnóstico, a resposta certa não é a opção mais longa.');
