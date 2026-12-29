@@ -1867,7 +1867,11 @@
               "prompt": "Traduza: “Eu queria um chá.”",
               "answer": "Je voudrais un thé",
               "tip": "Je voudrais expressa um pedido educado; un thé é “um chá”. A combinação completa é “Je voudrais un thé”.",
-              "id": "a1-manger-q7"
+              "id": "a1-manger-q7",
+              "aliases": [
+                "J’aimerais un thé",
+                "Je voulais un thé"
+              ]
             }
           ]
         },
@@ -2271,7 +2275,11 @@
               "prompt": "Traduza: “Neva no inverno.”",
               "answer": "Il neige en hiver",
               "tip": "Neiger é usado com il impessoal: il neige. Com as estações, use en: en hiver, en été, en automne (mas au printemps).",
-              "id": "a1-temps-q7"
+              "id": "a1-temps-q7",
+              "aliases": [
+                "En hiver, il neige",
+                "En hiver il neige"
+              ]
             }
           ]
         },
@@ -4338,7 +4346,11 @@
               "prompt": "Traduza: “Que horas são?”",
               "answer": "Quelle heure est-il",
               "tip": "Heure é feminino, então quelle heure. Quelle heure est-il ? = Que horas são?",
-              "id": "a1-quel-q7"
+              "id": "a1-quel-q7",
+              "aliases": [
+                "Il est quelle heure",
+                "Quelle heure il est"
+              ]
             }
           ]
         },
@@ -4471,7 +4483,10 @@
               "prompt": "Traduza: “Ela fala alemão e italiano.”",
               "answer": "Elle parle allemand et italien",
               "tip": "Língua sem artigo depois de parler é comum.",
-              "id": "a1-pays-q7"
+              "id": "a1-pays-q7",
+              "aliases": [
+                "Elle parle l’allemand et l’italien"
+              ]
             }
           ]
         }
@@ -4611,7 +4626,10 @@
               "prompt": "Traduza: “Ela tem cabelo comprido.”",
               "answer": "Elle a les cheveux longs",
               "tip": "Avoir les cheveux + adjetivo.",
-              "id": "a1-portrait-q7"
+              "id": "a1-portrait-q7",
+              "aliases": [
+                "Elle a de longs cheveux"
+              ]
             }
           ]
         },
@@ -6940,7 +6958,10 @@
               "prompt": "Traduza: “Eles devem estudar.”",
               "answer": "Ils doivent étudier",
               "tip": "Ils doivent = eles devem.",
-              "id": "a2-modaux-q7"
+              "id": "a2-modaux-q7",
+              "aliases": [
+                "Elles doivent étudier"
+              ]
             }
           ]
         }
@@ -7082,7 +7103,10 @@
               "prompt": "Traduza: “Nós os vemos.”",
               "answer": "Nous les voyons",
               "tip": "O pronome objeto vem antes do verbo: nous les voyons. Voir com nous fica voyons.",
-              "id": "a2-cod-q7"
+              "id": "a2-cod-q7",
+              "aliases": [
+                "On les voit"
+              ]
             }
           ]
         },
@@ -7212,7 +7236,10 @@
               "prompt": "Traduza: “Ele corre mais rápido que eu.”",
               "answer": "Il court plus vite que moi",
               "tip": "Depois de que, use moi.",
-              "id": "a2-comparatif-q7"
+              "id": "a2-comparatif-q7",
+              "aliases": [
+                "Il court plus rapidement que moi"
+              ]
             }
           ]
         },
@@ -8023,7 +8050,10 @@
               "prompt": "Traduza: “Ele está com dor nos dentes.”",
               "answer": "Il a mal aux dents",
               "tip": "Avoir mal à indica onde dói. À + les = aux: mal aux dents. À + le = au: mal au ventre.",
-              "id": "a2-sante-q7"
+              "id": "a2-sante-q7",
+              "aliases": [
+                "Il a une rage de dents"
+              ]
             }
           ]
         },
@@ -8438,7 +8468,10 @@
               "prompt": "Traduza: “Ele trabalhou durante dez anos.”",
               "answer": "Il a travaillé pendant dix ans",
               "tip": "Pendant indica uma duração terminada, com o verbo no passé composé: il a travaillé pendant dix ans.",
-              "id": "a2-travail-q7"
+              "id": "a2-travail-q7",
+              "aliases": [
+                "Il a travaillé dix ans"
+              ]
             }
           ]
         },
@@ -8716,7 +8749,10 @@
               "prompt": "Traduza: “Ela está se vestindo.”",
               "answer": "Elle est en train de s’habiller",
               "tip": "Pronome se antes do infinitivo.",
-              "id": "a2-en-train-q7"
+              "id": "a2-en-train-q7",
+              "aliases": [
+                "Elle s’habille"
+              ]
             }
           ]
         },
@@ -8845,7 +8881,11 @@
               "prompt": "Traduza: “Você acabou de chegar?”",
               "answer": "Tu viens d’arriver",
               "tip": "Venir de + infinitivo = acabar de. Antes de vogal, de vira d’: tu viens d’arriver.",
-              "id": "a2-venir-de-q7"
+              "id": "a2-venir-de-q7",
+              "aliases": [
+                "Vous venez d’arriver",
+                "Tu viens d’arriver ?"
+              ]
             }
           ]
         },
@@ -8977,7 +9017,10 @@
               "prompt": "Traduza: “O trem parte daqui a cinco minutos.”",
               "answer": "Le train part dans cinq minutes",
               "tip": "Dans + tempo = daqui a: dans cinq minutes. Não confunda com il y a, que é para o passado.",
-              "id": "a2-depuis-q7"
+              "id": "a2-depuis-q7",
+              "aliases": [
+                "Le train part dans 5 minutes"
+              ]
             }
           ]
         }
@@ -10365,7 +10408,10 @@
               "prompt": "Traduza: “Você tem o direito de recusar.”",
               "answer": "Tu as le droit de refuser",
               "tip": "Avoir le droit de + infinitivo = ter o direito de: tu as le droit de refuser.",
-              "id": "a2-il-faut-q7"
+              "id": "a2-il-faut-q7",
+              "aliases": [
+                "Vous avez le droit de refuser"
+              ]
             }
           ]
         },
@@ -10778,7 +10824,11 @@
               "prompt": "Traduza: “Para mim, o trem é mais prático.”",
               "answer": "Pour moi, le train est plus pratique",
               "tip": "Pour moi = para mim, na minha opinião. Plus + adjetivo = mais: plus pratique.",
-              "id": "a2-opinion-q7"
+              "id": "a2-opinion-q7",
+              "aliases": [
+                "À mon avis, le train est plus pratique",
+                "Selon moi, le train est plus pratique"
+              ]
             }
           ]
         },
