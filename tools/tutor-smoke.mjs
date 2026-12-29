@@ -40,7 +40,7 @@ let downloads=0;
 const env={caches,crypto:webcrypto,fetch:async()=>{downloads++;return new Response(data);}};
 const asset={url:'https://example.com/test.js',cache:'test',sha256:hash,bytes:data.length};
 await verifiedAsset(asset,env);await verifiedAsset(asset,env);assert.equal(downloads,1);
-await assert.rejects(verifiedAsset({...asset,sha256:'0'.repeat(64)},env),/integridade/);
+await assert.rejects(verifiedAsset({...asset,sha256:'0'.repeat(64)},env),/defeito/);
 for(const [cache,url] of [['webllm/model',MODEL.url+'params.bin'],['webllm/model','https://example.com/other'],['webllm/config',MODEL.url+'mlc-chat-config.json'],['webllm/wasm',MODEL.lib],[RUNTIME_ASSET.cache,RUNTIME_ASSET.url]])await (await caches.open(cache)).put(url,new Response(data));
 await removeTutorCache(caches);assert.equal((await (await caches.open('webllm/model')).keys()).length,1);assert.equal((await (await caches.open('webllm/config')).keys()).length,0);
 console.log('PASS tutor lifecycle, prompt bounds, language/account isolation, streaming/cancel, no-WebGPU, digest verification, scoped cache deletion');
