@@ -66,7 +66,7 @@ assert.deepEqual([lessonCount,exerciseCount,choiceCount,listenCount,matchCount,o
 assert.equal(contextCount,384);
 assert.equal(validateGrammar(),true);assert.equal(grammarModules.length,96);
 const lessonIndex=frenchCourse.units.flatMap(u=>u.lessons.map(l=>({id:l.id,level:u.level})));
-assert.equal(validateCulture(lessonIndex),true);assert.equal(frenchCultureModules.length,64);
+assert.equal(validateCulture(lessonIndex),true);assert.equal(frenchCultureModules.length,66);
 const bilans=JSON.parse(readFileSync(new URL('../content/french-milestones.json',import.meta.url)));
 assert.equal(validateFrenchBilans(bilans),true);
 const byId=new Map(frenchCourse.units.flatMap(u=>u.lessons.flatMap(l=>l.exercises.map(q=>[q.id,q]))));
