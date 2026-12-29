@@ -1194,3 +1194,12 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
  .type-wrap{gap:6px}
  .type-wrap+.muted,.type-wrap .muted.small{margin-top:4px}
 }
+
+/* UI/UX r162: tela baixa: player de áudio mais compacto na questão de ouvir e escrever */
+@media(max-height:440px){
+ .run-main .audio-player{padding:10px 14px;margin-bottom:10px;gap:12px}
+ .run-main .audio-player .sound-circle{width:40px;height:40px;font-size:22px}
+ .run-main .audio-player .audio-bars{display:none}
+ .run-main .question-subtitle{display:none}
+ .run-main .slow-audio{min-height:44px;padding:8px 14px}
+}
