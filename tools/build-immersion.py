@@ -121,9 +121,14 @@ def listen(ls, key, text, pool, filler=()):
                  speech=text, choices=[text, *alternatives], tip="Transcrição: " + text)
 
 
-def copy_and_say(ls, text, key):
-    question(ls, key + "-copy", "type", "Copie a expressão atentando à escrita: " + text,
-             text, tip="Modelo: " + text)
+def copy_and_say(ls, text, key, meaning=""):
+    # Ditado em vez de cópia: a frase é ouvida, não lida no enunciado, e a dica traz o sentido.
+    if "[" in text:  # modelos com lacunas, como [cor/tamanho], não se ditam
+        question(ls, key + "-copy", "type", "Copie a expressão atentando à escrita: " + text,
+                 text, tip="Troque o trecho entre colchetes pelo que você precisa.")
+    else:
+        tip = ("Situação: " + meaning + ". " if meaning else "") + "Confira a grafia, os acentos e a pontuação: " + text
+        question(ls, key + "-copy", "type", "Ouça e escreva a frase.", text, speech=text, tip=tip)
     question(ls, key + "-speak", "speak", "Pratique a expressão em voz alta.", text,
              tip="Compare sua fala com o áudio-modelo.")
 
@@ -201,7 +206,7 @@ def phrase_lesson(cid, uid, cat, phrases, idx, total):
                 "Ouça as expressões e pratique a fala e a escrita.", examples)
     pool = uniq(p.text for p in phrases)
     for i, p in enumerate(phrases):
-        copy_and_say(ls, p.text, f"phrase-{i}")
+        copy_and_say(ls, p.text, f"phrase-{i}", p.context or "")
         listen(ls, f"phrase-{i}-listen", p.text, pool)
     return ls
 
