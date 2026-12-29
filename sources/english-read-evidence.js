@@ -1,4 +1,4 @@
-// Leituras do inglês A2: a dica mostra o trecho do texto que responde à pergunta,
+// Leituras do inglês A1 e A2: a dica mostra o trecho do texto que responde à pergunta,
 // como no francês, em vez de um conselho genérico ("Releia o trecho…").
 export const ENGLISH_READ_EVIDENCE = {
   "u13-reading1": "David returned home on Sunday evening",
@@ -29,7 +29,7 @@ export const ENGLISH_READ_EVIDENCE = {
   "applied-practice-u24-read-2": "they returned home before the rain started",
   "u25-new-q5": "because the road is usually busy",
   "mastery-practice-u25-read-1": "He is going to visit his grandparents on Saturday",
-  "mastery-practice-u25-read-2": "“I will take an umbrella.”",
+  "mastery-practice-u25-read-2": "decides, “I will take an umbrella.”",
   "u26-new-q5": "she has arranged the tutoring session for four",
   "context-practice-u26-read-1": "the tutor emails to confirm the library meeting",
   "context-practice-u26-read-2": "Ken suggests a café nearby if the library is crowded",
@@ -47,7 +47,32 @@ export const ENGLISH_READ_EVIDENCE = {
   "lab-practice-u30-read-2": "Please tell me which option works for you.",
   "u31-new-q5": "He decides to take the early train to save money.",
   "context-practice-u31-read-1": "They decided to wait rather than pay for a taxi.",
-  "context-practice-u31-read-2": "Next weekend they are going to check the route before leaving home."
+  "context-practice-u31-read-2": "Next weekend they are going to check the route before leaving home.",
+  "u1-context-read": "She greets her teacher with “Good morning!”",
+  "u2-context-read": "Clara is a nurse.",
+  "u3-context-read": "Every weekday, Nina wakes up at seven.",
+  "u4-context-read": "Jo checks the menu and pays with a card.",
+  "u5-context-read": "The weather forecast says it will be cold and rainy, so he plans to take a jacket and an umbrella.",
+  "u6-context-read": "Its English class begins at ten thirty",
+  "u7-context-read": "her blue notebook is on the desk",
+  "u8-context-read": "He says it does not",
+  "u9-context-read": "today he needs to finish the report",
+  "u10-context-read": "They agree to meet at the arrivals gate",
+  "u11-context-read": "she cannot drive a car yet",
+  "u12-reading1": "She is not going to work today.",
+  "u12-context-read": "Leo woke up with a sore throat and a high temperature.",
+  "u19-new-q5": "she invites three students to study together at the library",
+  "applied-practice-u19-read-1": "carrying a yellow folder",
+  "applied-practice-u19-read-2": "Then she notices Mr Green next to the library door.",
+  "u20-new-q5": "Tom takes the bus to work every morning.",
+  "lab-practice-u20-read-1": "A sign says that bus 12 stops near the museum.",
+  "lab-practice-u20-read-2": "get off after the bridge and walk for two minutes",
+  "u21-new-q5": "offers a time at eleven",
+  "applied-practice-u21-read-1": "The receptionist then offers Wednesday at four in the afternoon.",
+  "applied-practice-u21-read-2": "to make sure she understood them correctly",
+  "u22-new-q5": "because I want to travel and meet new people",
+  "mastery-practice-u22-read-1": "use the garden door next to the café",
+  "mastery-practice-u22-read-2": "Her painting class starts at two thirty"
 };
 
 export function addReadEvidence(units) {
@@ -56,7 +81,7 @@ export function addReadEvidence(units) {
     const evidence = ENGLISH_READ_EVIDENCE[q.id];
     if (q.type !== 'read' || !evidence) continue;
     if (!String(q.passage || '').includes(evidence)) throw new Error(`Trecho não encontrado no texto de ${q.id}`);
-    q.tip = `O trecho que mostra isso: « ${evidence} »`;
+    q.tip = `O trecho que mostra isso: “${evidence}”`;
     left.delete(q.id);
   }
   if (left.size) throw new Error(`Leituras sem questão: ${[...left].join(', ')}`);

@@ -28,9 +28,9 @@ for(const e of L.flatMap(l=>l.exercises).filter(e=>e.type==='order'&&e.tokens.le
  assert.ok(ok(find('The lift is on the ground floor.'),'The elevator is on the first floor.'));
  assert.ok(!ok(find('The bank is near'),'The bank is far.'));
  assert.ok(all.filter(e=>e.type==='type'&&e.aliases?.length).length>=90);}
-// Leituras do A2 mostram o trecho que responde (sources/english-read-evidence.js).
-{const reads=english.units.filter(u=>u.level==='A2').flatMap(u=>u.lessons).flatMap(l=>l.exercises).filter(e=>e.type==='read');
- assert.ok(reads.length>=47&&reads.every(e=>e.tip.startsWith('O trecho que mostra isso: «')&&e.passage.includes(e.tip.slice(28,-2))),'leituras do inglês A2 sem o trecho da resposta');}
+// Leituras do A1 e do A2 mostram o trecho que responde (sources/english-read-evidence.js).
+{const reads=english.units.filter(u=>u.level==='A1'||u.level==='A2').flatMap(u=>u.lessons).flatMap(l=>l.exercises).filter(e=>e.type==='read');
+ assert.ok(reads.length>=88&&reads.every(e=>e.tip.startsWith('O trecho que mostra isso: “')&&e.passage.includes(e.tip.slice(27,-1))),'leituras do inglês A1–A2 sem o trecho da resposta');}
 {const all=english.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises),q=id=>all.find(e=>e.id===id);
  assert.ok(ok(q('help-q5'),'Could you repeat that, please?'));assert.ok(ok(q('polite-q5'),'Thanks!'));assert.ok(ok(q('plans-q5'),'Let’s grab a coffee.'));}
 assert.ok(ok({type:'type',speech:'The train leaves at seven.',answer:'The train leaves at seven.'},'The train leaves at 7.'));assert.ok(!ok({type:'type',answer:'seven'},'7'));
