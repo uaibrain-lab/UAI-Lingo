@@ -48,5 +48,5 @@ for(const q of exam){
  if(q.type==='order'){const pool=q.tokens.map((w,i)=>({w,i}));for(const word of q.answer.split(' ')){const k=pool.findIndex(x=>x.w===word);assert.ok(k>=0);await click('exam-add-token',{index:String(pool.splice(k,1)[0].i)});}}
  await click('exam-submit');
 }
-assert.match(main.innerHTML,/CRITÉRIO DO TESTE ATINGIDO/);
+assert.match(main.innerHTML,/VOCÊ PASSOU NO TESTE/);
 console.log('PASS: portfólio local, teoria, 7 modalidades, texto, transcrição, diálogo e superteste com interpretação + áudio.');

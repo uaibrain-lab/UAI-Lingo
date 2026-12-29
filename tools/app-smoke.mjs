@@ -48,7 +48,7 @@ for(const q of examQs){
  if(q.type==='type'){typeField.value=q.answer;typeField.listeners.input?.();}
  await act('exam-submit');
 }
-assert.match(main.innerHTML,/CRITÉRIO DO TESTE ATINGIDO/);
+assert.match(main.innerHTML,/VOCÊ PASSOU NO TESTE/);
 assert.match(main.innerHTML,/12 \/ 12/);
 await act('finish-exam');assert.match(main.innerHTML,/Refazer superteste/);
 await act('begin-placement');assert.match(main.innerHTML,/Como você avalia seu Inglês/i);
