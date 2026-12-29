@@ -15359,7 +15359,7 @@
                 "Ayant"
               ],
               "answer": "Ayant",
-              "tip": "Ayant + particípio.",
+              "tip": "Particípio composto: ayant (ou étant) + particípio = tendo feito. Ayant fini son travail, il est parti.",
               "id": "b2-participes-q1"
             },
             {
@@ -16451,7 +16451,7 @@
                 "abre exceto domingo"
               ],
               "answer": "fecha em caso de greve",
-              "tip": "Sauf si.",
+              "tip": "Sauf si + indicativo = a não ser que, exceto se. Introduz a única situação em que a regra não vale.",
               "id": "b2-condition-q5"
             },
             {
@@ -16510,7 +16510,7 @@
                 "très"
               ],
               "answer": "tant",
-              "tip": "Tant com verbo.",
+              "tip": "Tant com verbo (il a tant plu que…), tant de com substantivo (tant de monde que…): tanto… que.",
               "id": "b2-consequence-q1"
             },
             {
@@ -16589,7 +16589,7 @@
               "aliases": [
                 "Il y a tellement de monde qu’on ne peut pas entrer"
               ],
-              "tip": "Tant de.",
+              "tip": "Tant de + substantivo… que = tanto… que. On ne peut pas = não dá para.",
               "id": "b2-consequence-q6"
             },
             {
@@ -16706,7 +16706,7 @@
                 "beaucoup"
               ],
               "answer": "C’est un problème auquel je pense beaucoup",
-              "tip": "Penser à.",
+              "tip": "Penser à quelque chose: o relativo leva à + lequel = auquel (masculino singular).",
               "id": "b2-relatifs-composes-q4"
             },
             {
@@ -16734,7 +16734,7 @@
               "type": "type",
               "prompt": "Traduza: “Os colegas entre os quais me sinto bem.”",
               "answer": "Les collègues parmi lesquels je me sens bien",
-              "tip": "Parmi lesquels.",
+              "tip": "Depois de preposição como parmi (entre), use lequel e suas formas: parmi lesquels.",
               "id": "b2-relatifs-composes-q7"
             }
           ]
@@ -16775,7 +16775,7 @@
                 "non plus de"
               ],
               "answer": "ni",
-              "tip": "Ni… ni.",
+              "tip": "Ne… ni… ni nega duas coisas: elle n’a ni le temps ni l’envie.",
               "id": "b2-negation-complexe-q1"
             },
             {
@@ -16828,7 +16828,7 @@
                 "ni"
               ],
               "answer": "Nous n’avons ni temps ni argent",
-              "tip": "Sem artigo.",
+              "tip": "Com ni… ni, o artigo partitivo some: nous n’avons ni temps ni argent.",
               "id": "b2-negation-complexe-q4"
             },
             {
@@ -16842,7 +16842,7 @@
                 "só o adjunto estava"
               ],
               "answer": "nenhum dos dois estava",
-              "tip": "Ni… ni.",
+              "tip": "Ni… ni… como sujeito pede ne antes do verbo: ni le directeur ni son adjoint n’étaient présents = nenhum dos dois estava.",
               "id": "b2-negation-complexe-q5"
             },
             {
@@ -16974,7 +16974,7 @@
               "type": "speak",
               "prompt": "Diga “Não se deixe enganar.”",
               "answer": "Ne te laisse pas tromper",
-              "tip": "Se laisser.",
+              "tip": "Se laisser + infinitivo = deixar-se: ne te laisse pas tromper = não se deixe enganar.",
               "id": "b2-se-faire-q6"
             },
             {
@@ -17047,7 +17047,7 @@
                 "parole"
               ],
               "answer": "parole",
-              "tip": "Donner la parole.",
+              "tip": "Donner la parole à quelqu’un = passar a palavra. Prendre la parole = tomar a palavra.",
               "id": "b2-reunion-q2"
             },
             {
@@ -17109,7 +17109,7 @@
                 "Je peux ajouter une remarque",
                 "Est-ce que je peux ajouter une remarque"
               ],
-              "tip": "Puis-je.",
+              "tip": "Puis-je… ? é a forma formal de je peux na pergunta com inversão. Ajouter une remarque = acrescentar uma observação.",
               "id": "b2-reunion-q6"
             },
             {
@@ -17211,7 +17211,7 @@
                 "entretien"
               ],
               "answer": "Je me permets de solliciter un entretien",
-              "tip": "Solliciter.",
+              "tip": "Se permettre de + infinitivo = permitir-se. Solliciter un entretien = pedir uma entrevista (formal).",
               "id": "b2-lettre-formelle-q4"
             },
             {
@@ -17242,7 +17242,7 @@
               "type": "type",
               "prompt": "Traduza: “Peço que aceite minhas desculpas.”",
               "answer": "Je vous prie d’accepter mes excuses",
-              "tip": "Prier de.",
+              "tip": "Prier quelqu’un de + infinitivo = pedir a alguém (formal): je vous prie d’accepter.",
               "id": "b2-lettre-formelle-q7"
             }
           ]
@@ -17296,7 +17296,7 @@
                 "à"
               ],
               "answer": "à",
-              "tip": "Prêt à.",
+              "tip": "Être prêt à + infinitivo = estar disposto a. Réduire ses tarifs = baixar os preços.",
               "id": "b2-negociation-q2"
             },
             {
@@ -17358,7 +17358,7 @@
               "aliases": [
                 "On est presque d’accord"
               ],
-              "tip": "Presque.",
+              "tip": "Presque = quase. Être d’accord = estar de acordo; presque vem antes de d’accord.",
               "id": "b2-negociation-q6"
             },
             {
@@ -17620,14 +17620,14 @@
                 "Les réseaux sociaux ont changé notre façon de nous informer",
                 "Les réseaux sociaux ont changé la manière de s’informer"
               ],
-              "tip": "Façon de.",
+              "tip": "La façon de + infinitivo = a forma de, o jeito de. S’informer = informar-se.",
               "id": "b2-numerique-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Quem controla essas informações?”",
               "answer": "Qui contrôle ces informations",
-              "tip": "Qui.",
+              "tip": "Qui como sujeito da pergunta não precisa de inversão: qui contrôle ces informations ?",
               "id": "b2-numerique-q7"
             }
           ]
@@ -17668,7 +17668,7 @@
                 "soit"
               ],
               "answer": "sont",
-              "tip": "Plural.",
+              "tip": "La plupart des + plural pede verbo no plural: la plupart des étudiants sont favorables.",
               "id": "b2-education-q1"
             },
             {
@@ -17745,14 +17745,14 @@
               "type": "speak",
               "prompt": "Diga “A educação deveria ser acessível a todos.”",
               "answer": "L’éducation devrait être accessible à tous",
-              "tip": "Devrait.",
+              "tip": "Devrait é o condicional de devoir: deveria. Accessible à tous = acessível a todos.",
               "id": "b2-education-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “As desigualdades começam antes da escola.”",
               "answer": "Les inégalités commencent avant l’école",
-              "tip": "Avant l’école.",
+              "tip": "Avant + substantivo = antes de: avant l’école. Com verbo, avant de: avant d’aller à l’école.",
               "id": "b2-education-q7"
             }
           ]
