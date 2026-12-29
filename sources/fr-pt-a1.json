@@ -19268,7 +19268,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Conectores avançados.",
+              "tip": "Pourvu que, à moins que e sous réserve que pedem subjonctif. Sous réserve que é típico de contratos: sob a condição de que.",
               "id": "c1-connecteurs-logiques-q3"
             },
             {
@@ -19442,7 +19442,7 @@
                 "Il faut faire une décision rapidement"
               ],
               "answer": "Il faut prendre une décision rapidement",
-              "tip": "Prendre une décision.",
+              "tip": "Em francês, prend-se une décision: prendre une décision. Faire une décision é calco do inglês e soa errado.",
               "id": "c1-collocations-q5"
             },
             {
@@ -19678,7 +19678,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Figuras de sentido.",
+              "tip": "Ironia diz o contrário do que se pensa; a litote diz menos para sugerir mais (ce n’est pas mal = é muito bom); a hipérbole exagera.",
               "id": "c1-humour-ironie-q3"
             },
             {
@@ -19712,7 +19712,7 @@
               "type": "speak",
               "prompt": "Diga “Que tempo lindo!” (com ironia).",
               "answer": "Quel beau temps",
-              "tip": "O tom faz a ironia.",
+              "tip": "Quel beau temps ! só vira ironia pelo tom e pela situação: dito sob chuva forte, quer dizer “que tempo horrível”.",
               "id": "c1-humour-ironie-q6"
             },
             {
@@ -19795,7 +19795,7 @@
                 "illustrer"
               ],
               "answer": "réfuter",
-              "tip": "Réfuter = refutar.",
+              "tip": "Réfuter é contestar uma ideia com argumentos. Para só discordar, diga contester; para concordar, adhérer à.",
               "id": "c1-analyse-texte-q2"
             },
             {
@@ -19833,7 +19833,7 @@
                 "réfute"
               ],
               "answer": "Il réfute l’argument adverse",
-              "tip": "Réfuter = refutar.",
+              "tip": "Réfuter l’argument adverse: adverse é “contrário, do outro lado”, como em la partie adverse.",
               "id": "c1-analyse-texte-q4"
             },
             {
@@ -19861,7 +19861,7 @@
               "type": "type",
               "prompt": "Traduza: “O autor denuncia uma injustiça.”",
               "answer": "L’auteur dénonce une injustice",
-              "tip": "Dénoncer = denunciar.",
+              "tip": "Dénoncer é denunciar algo publicamente, criticar: l’auteur dénonce une injustice. Outros verbos: critiquer, déplorer.",
               "id": "c1-analyse-texte-q7"
             }
           ]
@@ -19948,7 +19948,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Fórmulas acadêmicas.",
+              "tip": "Fórmulas acadêmicas: en premier lieu (ordem), comme le souligne (citação), il convient de (cautela).",
               "id": "c1-academique-q3"
             },
             {
@@ -20186,7 +20186,7 @@
                 "jantar"
               ],
               "answer": "jantar",
-              "tip": "Souper = jantar.",
+              "tip": "No Quebec, le souper é o jantar, le dîner é o almoço e le déjeuner, o café da manhã.",
               "id": "c1-francophonie-q1"
             },
             {
@@ -20224,7 +20224,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Regionalismos.",
+              "tip": "Regionalismos: char (carro, Quebec), GSM (celular, Bélgica), fin de semaine (fim de semana, Quebec, onde se evita le week-end).",
               "id": "c1-francophonie-q3"
             },
             {
@@ -20263,7 +20263,7 @@
               "type": "speak",
               "prompt": "Diga “Na Bélgica, diz-se septante”.",
               "answer": "En Belgique on dit septante",
-              "tip": "Septante = 70.",
+              "tip": "Na Bélgica e na Suíça: septante (70) e nonante (90). Na Bélgica, 80 continua quatre-vingts.",
               "id": "c1-francophonie-q6"
             },
             {
@@ -20360,7 +20360,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Figuras de linguagem.",
+              "tip": "Figuras: a metáfora identifica sem comme, a comparação usa comme ou tel, a personificação dá traço humano a uma coisa.",
               "id": "c1-litterature-q3"
             },
             {
@@ -20375,7 +20375,7 @@
                 "arbres"
               ],
               "answer": "Le vent murmure dans les arbres",
-              "tip": "Personificação.",
+              "tip": "Le vent murmure é personificação: murmurar é coisa de gente, aqui atribuída ao vento.",
               "id": "c1-litterature-q4"
             },
             {
@@ -20642,7 +20642,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Concessivas.",
+              "tip": "Quoique (junto) é “embora”; quoi que (separado) é “o que quer que”. Os dois pedem subjonctif.",
               "id": "c1-concession-soutenue-q3"
             },
             {
@@ -20777,7 +20777,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Atribuição de fontes.",
+              "tip": "Para atribuir uma informação: selon, à en croire (a se acreditar em), une rumeur, démentir (desmentir).",
               "id": "c1-conditionnel-journalistique-q3"
             },
             {
@@ -20913,7 +20913,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Refutação.",
+              "tip": "Na refutação: or (ora, acontece que) introduz o fato que derruba a ideia; revenir à é equivaler a; un raccourci é uma simplificação.",
               "id": "c1-refutation-q3"
             },
             {
@@ -21063,7 +21063,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Condensadores.",
+              "tip": "Condensadores: cela fait (feito isso), vu e étant donné (dado, invariáveis antes do nome), une fois + particípio.",
               "id": "c1-participe-absolu-q3"
             },
             {
@@ -21327,7 +21327,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Retomadas neutras.",
+              "tip": "Ce dont vai com verbos de de (parler de), ce à quoi com à (penser à), ce sur quoi com sur (compter sur).",
               "id": "c1-dont-ou-quoi-q3"
             },
             {
@@ -21434,7 +21434,7 @@
                 "récent"
               ],
               "answer": "prétendu",
-              "tip": "Prétendu = suposto.",
+              "tip": "Prétendu (suposto) mostra que o autor não acredita no que descreve: un prétendu progrès. O mesmo com soi-disant.",
               "id": "c1-editorial-q1"
             },
             {
@@ -21472,7 +21472,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Leitura crítica.",
+              "tip": "Leitura crítica: un parti pris (viés), une question rhétorique (não espera resposta), le ton (irônico, indignado, neutro).",
               "id": "c1-editorial-q3"
             },
             {
@@ -21499,7 +21499,7 @@
                 "didático"
               ],
               "answer": "irônico",
-              "tip": "Desproporção.",
+              "tip": "A desproporção cria a ironia: chamar de belle victoire três anos de obra para um banco.",
               "id": "c1-editorial-q5"
             },
             {
@@ -21565,7 +21565,7 @@
                 "deux points"
               ],
               "answer": "dix points",
-              "tip": "Diferença em pontos.",
+              "tip": "De 20 % para 30 %, a alta é de dix points (pontos percentuais), mas de 50 % em termos relativos.",
               "id": "c1-chiffres-q1"
             },
             {
@@ -21603,7 +21603,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Evolução.",
+              "tip": "Evolução: la hausse (alta), la baisse (queda), stagner (ficar parado), doubler (dobrar). Verbos: augmenter, diminuer.",
               "id": "c1-chiffres-q3"
             },
             {
@@ -21631,14 +21631,14 @@
                 "30%"
               ],
               "answer": "75%",
-              "tip": "Trois quarts.",
+              "tip": "Trois quarts é 75 %, la moitié é 50 % e un tiers, cerca de 33 %. Les sondés são os entrevistados de uma pesquisa.",
               "id": "c1-chiffres-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Esses dados não permitem concluir.”",
               "answer": "Ces données ne permettent pas de conclure",
-              "tip": "Permettre de.",
+              "tip": "Permettre de + infinitivo: ces données ne permettent pas de conclure. Na negação, o de continua.",
               "id": "c1-chiffres-q6"
             },
             {
@@ -21732,7 +21732,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Modalização.",
+              "tip": "Graus de certeza: nul doute que (certeza), sans doute (provável), il se peut que + subjonctif (possível).",
               "id": "c1-certitude-q3"
             },
             {
@@ -21876,7 +21876,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Diplomacia.",
+              "tip": "Diplomacia: émettre une réserve (fazer uma ressalva), nuancer (matizar), ménager quelqu’un (tratar com tato).",
               "id": "c1-diplomatie-q3"
             },
             {
@@ -21978,7 +21978,7 @@
                 "atribuir as ideias"
               ],
               "answer": "dar a própria opinião",
-              "tip": "Síntese é objetiva.",
+              "tip": "Na síntese, você apresenta as ideias dos documentos sem opinião própria e sem citar o “eu”.",
               "id": "c1-synthese-note-q1"
             },
             {
@@ -22016,7 +22016,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Organização.",
+              "tip": "Organização: une problématique (questão central), hiérarchiser (ordenar por importância), par ailleurs (além disso).",
               "id": "c1-synthese-note-q3"
             },
             {
@@ -22121,7 +22121,7 @@
                 "meus pontos fortes"
               ],
               "answer": "meus pontos fortes",
-              "tip": "Atout = trunfo.",
+              "tip": "Un atout é um trunfo, como no baralho: mes atouts são meus pontos fortes. O contrário: mes points faibles.",
               "id": "c1-entretien-avance-q2"
             },
             {
@@ -22146,7 +22146,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Entrevista.",
+              "tip": "Entrevista: un parcours (trajetória), un atout, une lacune (ponto a melhorar), s’investir (dedicar-se).",
               "id": "c1-entretien-avance-q3"
             },
             {
@@ -22258,7 +22258,7 @@
                 "Il n’y a pas le soin."
               ],
               "answer": "Il n’y a pas de souci.",
-              "tip": "Y a = il y a.",
+              "tip": "Na fala, o il de il y a e o ne caem: y a pas de souci. Por escrito: il n’y a pas de souci.",
               "id": "c1-oral-spontane-q1"
             },
             {
@@ -22271,7 +22271,7 @@
                 "Où es-tu ?"
               ],
               "answer": "Où es-tu ?",
-              "tip": "T’es = tu es.",
+              "tip": "T’es où ? é a fala rápida de tu es où ?, que no padrão seria où es-tu ? A pergunta fica no fim, entre amigos.",
               "id": "c1-oral-spontane-q2"
             },
             {
@@ -22296,7 +22296,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Reduções.",
+              "tip": "Reduções da fala: chais pas (je ne sais pas), chuis (je suis), y a (il y a), p’tit (petit). Não se escrevem assim em texto formal.",
               "id": "c1-oral-spontane-q3"
             },
             {
@@ -22311,7 +22311,7 @@
                 "de"
               ],
               "answer": "Il n’y a pas de problème",
-              "tip": "Forma completa.",
+              "tip": "No padrão, il y a e o ne voltam: il n’y a pas de problème. Na fala, fica y a pas de problème.",
               "id": "c1-oral-spontane-q4"
             },
             {
@@ -22325,7 +22325,7 @@
                 "sabe muito bem"
               ],
               "answer": "não sabe e vai ver",
-              "tip": "J’sais = je sais.",
+              "tip": "J’sais pas, j’verrai: o e de je cai na fala rápida. Quer dizer “não sei, vou ver”.",
               "id": "c1-oral-spontane-q5"
             },
             {
@@ -22391,7 +22391,7 @@
                 "contar uma mentira"
               ],
               "answer": "faltar a um encontro",
-              "tip": "Dar o bolo.",
+              "tip": "Poser un lapin à quelqu’un é marcar e não aparecer: dar o bolo.",
               "id": "c1-idiomes-q1"
             },
             {
@@ -22404,7 +22404,7 @@
                 "pommes"
               ],
               "answer": "pommes",
-              "tip": "Expressão fixa.",
+              "tip": "Tomber dans les pommes é desmaiar. A expressão é fixa: não se troca pommes por outra fruta.",
               "id": "c1-idiomes-q2"
             },
             {
@@ -22429,7 +22429,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Imagens do cotidiano.",
+              "tip": "Avoir la flemme é ter preguiça; avoir le trac, nervosismo antes de se apresentar; donner un coup de main, dar uma mão.",
               "id": "c1-idiomes-q3"
             },
             {
@@ -22460,7 +22460,7 @@
                 "está com pressa"
               ],
               "answer": "está um pouco para baixo",
-              "tip": "Cafard = tristeza.",
+              "tip": "Avoir le cafard é estar para baixo, triste. Un cafard também é uma barata.",
               "id": "c1-idiomes-q5"
             },
             {
@@ -22523,7 +22523,7 @@
                 "argent"
               ],
               "answer": "livre",
-              "tip": "Bouquin = livro.",
+              "tip": "Bouquin é livro no registro familiar. Les bouquinistes vendem livros usados às margens do Sena.",
               "id": "c1-registres-argot-q1"
             },
             {
@@ -22561,7 +22561,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Familiar.",
+              "tip": "Familiar e padrão: le boulot / le travail, la bagnole / la voiture, les fringues / les vêtements, bouffer / manger.",
               "id": "c1-registres-argot-q3"
             },
             {
@@ -22587,7 +22587,7 @@
                 "que vendeu o carro"
               ],
               "answer": "que comprou um carro",
-              "tip": "Bagnole = carro.",
+              "tip": "J’me suis acheté une bagnole = je me suis acheté une voiture. S’acheter é comprar para si.",
               "id": "c1-registres-argot-q5"
             },
             {
@@ -22598,7 +22598,7 @@
                 "J’aimerais parler de mon travail",
                 "Je voudrais parler de mon travail"
               ],
-              "tip": "Registro formal.",
+              "tip": "Je souhaiterais é mais formal que je voudrais: condicional de souhaiter. Travail, não boulot, no registro formal.",
               "id": "c1-registres-argot-q6"
             },
             {
@@ -22705,7 +22705,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Valores estilísticos.",
+              "tip": "Os tempos têm usos de estilo: o imparfait suaviza um pedido, o condicional dá informação não confirmada.",
               "id": "c2-subtilites-temps-q3"
             },
             {
@@ -22970,7 +22970,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Funções da pontuação.",
+              "tip": "O ponto e vírgula separa orações próximas; os travessões isolam um comentário; os dois-pontos anunciam explicação ou lista.",
               "id": "c2-ponctuation-style-q3"
             },
             {
@@ -23125,7 +23125,7 @@
                 "Un"
               ],
               "answer": "Un orage est imminent",
-              "tip": "Imminent = iminente.",
+              "tip": "Un orage é uma tempestade com trovões. Imminent é “prestes a acontecer”: un orage est imminent.",
               "id": "c2-synonymes-q4"
             },
             {
@@ -23216,7 +23216,7 @@
                 "Petit à petit, l’oiseau fait son nid."
               ],
               "answer": "Petit à petit, l’oiseau fait son nid.",
-              "tip": "Progresso gradual.",
+              "tip": "Petit à petit, l’oiseau fait son nid: pouco a pouco o pássaro faz o ninho, ou seja, devagar se vai ao longe.",
               "id": "c2-expressions-litt-q2"
             },
             {
@@ -23241,7 +23241,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Locuções fixas.",
+              "tip": "Locuções: avoir voix au chapitre (ter direito de opinar), mettre les points sur les i (deixar tudo bem claro).",
               "id": "c2-expressions-litt-q3"
             },
             {
@@ -23256,7 +23256,7 @@
                 "L’habit"
               ],
               "answer": "L’habit ne fait pas le moine",
-              "tip": "Provérbio fixo.",
+              "tip": "L’habit ne fait pas le moine: o hábito não faz o monge. A ordem é fixa e o ne fica antes de fait.",
               "id": "c2-expressions-litt-q4"
             },
             {
@@ -23270,21 +23270,21 @@
                 "Chat échaudé aime l’eau froide"
               ],
               "answer": "Chat échaudé craint l’eau froide",
-              "tip": "Gato escaldado.",
+              "tip": "Chat échaudé craint l’eau froide = gato escaldado tem medo de água fria: quem já sofreu fica desconfiado.",
               "id": "c2-expressions-litt-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Devagar se vai ao longe”.",
               "answer": "Petit à petit l’oiseau fait son nid",
-              "tip": "Provérbio fixo.",
+              "tip": "Petit à petit l’oiseau fait son nid: diga sem pausa entre petit e à, com ligação: “petitapetí”.",
               "id": "c2-expressions-litt-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “As aparências enganam.” (provérbio)",
               "answer": "L’habit ne fait pas le moine",
-              "tip": "Provérbio fixo.",
+              "tip": "Para “as aparências enganam”, o francês usa o provérbio do monge: l’habit ne fait pas le moine.",
               "id": "c2-expressions-litt-q7"
             }
           ]
@@ -23386,7 +23386,7 @@
                 "usages"
               ],
               "answer": "La langue évolue avec les usages",
-              "tip": "Évoluer = evoluir.",
+              "tip": "Évoluer é evoluir, mudar com o tempo. Les usages são os modos de falar das pessoas.",
               "id": "c2-neologismes-q4"
             },
             {
@@ -23400,14 +23400,14 @@
                 "On dit mail au Québec"
               ],
               "answer": "On dit courriel au Québec",
-              "tip": "Courriel = Quebec.",
+              "tip": "On dit… pour… compara usos: on dit courriel au Québec. Na França ouve-se mais mail.",
               "id": "c2-neologismes-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Uma ministra, uma advogada”.",
               "answer": "Une ministre une avocate",
-              "tip": "Formas femininas.",
+              "tip": "Hoje o francês usa femininos de profissões: une ministre, une avocate, une autrice. Ministre só muda o artigo.",
               "id": "c2-neologismes-q6"
             },
             {
@@ -23515,7 +23515,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Figuras de retórica.",
+              "tip": "Anáfora repete no início; quiasmo cruza em ABBA; a preterição diz que não vai falar de algo e fala.",
               "id": "c2-rhetorique-q3"
             },
             {
@@ -23781,7 +23781,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Fórmulas críticas.",
+              "tip": "Fórmulas críticas: à la lumière de (à luz de), force est de constater, il n’en demeure pas moins que (ainda assim).",
               "id": "c2-synthese-critique-q3"
             },
             {
@@ -23799,7 +23799,7 @@
                 "la"
               ],
               "answer": "À la lumière de ces éléments la conclusion s’impose",
-              "tip": "S’imposer = impor-se.",
+              "tip": "S’imposer é impor-se como evidente: à la lumière de ces éléments, la conclusion s’impose.",
               "id": "c2-synthese-critique-q4"
             },
             {
@@ -23928,7 +23928,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Registros de língua.",
+              "tip": "Mesma ideia em três registros: rater son exam (familiar), échouer à son examen (neutro), essuyer un échec cuisant (literário).",
               "id": "c2-pastiche-q3"
             },
             {
@@ -23963,14 +23963,14 @@
               "type": "speak",
               "prompt": "Diga “Ele sofreu um fracasso amargo”.",
               "answer": "Il essuya un échec cuisant",
-              "tip": "Registro literário.",
+              "tip": "O passé simple essuya e o adjetivo cuisant marcam o registro literário. Na fala: il a raté.",
               "id": "c2-pastiche-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza em registro neutro: “Ele foi mal na prova.”",
               "answer": "Il a échoué à son examen",
-              "tip": "Registro neutro.",
+              "tip": "No registro neutro: échouer à un examen. Rater son exam é familiar; essuyer un échec, literário.",
               "aliases": [
                 "Il a raté son examen"
               ],
@@ -24060,7 +24060,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Homófonos básicos.",
+              "tip": "Homófonos: a (troque por avait), à (preposição), ou (troque por ou bien), où (onde, com acento).",
               "id": "c2-dictee-q3"
             },
             {
@@ -24164,7 +24164,7 @@
                 "evitar conectores"
               ],
               "answer": "planejar e revisar concordâncias",
-              "tip": "Plano e revisão.",
+              "tip": "Na produção escrita, faça um plano antes e reserve tempo no fim para revisar acordos e acentos.",
               "id": "c2-examen-q2"
             },
             {
@@ -24203,7 +24203,7 @@
                 "l’orthographe"
               ],
               "answer": "Je relis pour corriger l’orthographe",
-              "tip": "Relire = reler.",
+              "tip": "Relire é reler; l’orthographe é feminino: corriger l’orthographe. Relis vem de relire, como lis de lire.",
               "id": "c2-examen-q4"
             },
             {
@@ -24296,7 +24296,7 @@
                 "pléonasme"
               ],
               "answer": "oxymore",
-              "tip": "Une contrários.",
+              "tip": "O oxímoro une dois termos contrários: un silence assourdissant (um silêncio ensurdecedor), une obscure clarté.",
               "id": "c2-figures-q1"
             },
             {
@@ -24334,7 +24334,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Figuras.",
+              "tip": "Litote diz menos (je ne te hais point), hipérbole exagera, anáfora repete no início da frase.",
               "id": "c2-figures-q3"
             },
             {
@@ -24347,7 +24347,7 @@
                 "hyperbole"
               ],
               "answer": "C’est une hyperbole évidente",
-              "tip": "Hyperbole é feminino.",
+              "tip": "Hyperbole é feminino em francês: une hyperbole évidente. O h é mudo, então se diz l’hyperbole.",
               "id": "c2-figures-q4"
             },
             {
@@ -24437,7 +24437,7 @@
                 "hausse"
               ],
               "answer": "hausse",
-              "tip": "Nominalização.",
+              "tip": "Retomar com um nome dá coesão: les prix ont flambé. Cette hausse inquiète. Hausse retoma flamber.",
               "id": "c2-cohesion-q2"
             },
             {
@@ -24462,7 +24462,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Retomadas.",
+              "tip": "Retomadas: ce dernier (este último), ladite (a referida, jurídico), un tel (um tal), en l’occurrence (no caso).",
               "id": "c2-cohesion-q3"
             },
             {
@@ -24493,7 +24493,7 @@
                 "a um aumento"
               ],
               "answer": "a algo que desapareceu",
-              "tip": "Disparition.",
+              "tip": "Cette disparition retoma o verbo disparaître em forma de nome: algo que desapareceu e segue sem explicação.",
               "id": "c2-cohesion-q5"
             },
             {
@@ -24569,7 +24569,7 @@
                 "vérifier"
               ],
               "answer": "vérifier",
-              "tip": "Um verbo basta.",
+              "tip": "Procéder à la vérification de é longo: basta vérifier. Corte perífrases de verbo + nome quando houver verbo simples.",
               "id": "c2-concision-q2"
             },
             {
@@ -24594,7 +24594,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Perífrase e palavra.",
+              "tip": "Um adjetivo substitui uma oração: qui ne se voit pas → invisible, qu’on ne peut lire → illisible.",
               "id": "c2-concision-q3"
             },
             {
@@ -24607,7 +24607,7 @@
                 "est"
               ],
               "answer": "Cette règle est incontestable",
-              "tip": "Um adjetivo.",
+              "tip": "Qu’on ne peut contester vira um adjetivo: incontestable. O sufixo -able indica “que pode ser”.",
               "id": "c2-concision-q4"
             },
             {
@@ -24628,7 +24628,7 @@
               "type": "speak",
               "prompt": "Diga “Ele colabora com a equipe.”",
               "answer": "Il collabore avec l’équipe",
-              "tip": "Sem ensemble.",
+              "tip": "Collaborer já tem a ideia de juntos: collaborer ensemble é pleonasmo. Diga il collabore avec l’équipe.",
               "id": "c2-concision-q6"
             },
             {
@@ -24737,7 +24737,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Deslocamento.",
+              "tip": "No discurso indireto no passado: demain → le lendemain, hier → la veille, aujourd’hui → ce jour-là.",
               "id": "c2-concordance-q3"
             },
             {
@@ -24868,7 +24868,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Casos.",
+              "tip": "Se sont vus concorda (se é objeto direto); se sont parlé não (parler à); se sont enfuis concorda com o sujeito.",
               "id": "c2-accords-pronominaux-q3"
             },
             {
@@ -24999,7 +24999,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Expressões.",
+              "tip": "Nu antes do nome não concorda e leva hífen (nu-tête); depois, concorda (pieds nus). Ci-joint no início não varia.",
               "id": "c2-pieges-accord-q3"
             },
             {
@@ -25141,7 +25141,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Análise.",
+              "tip": "Un présupposé é o que a frase dá como certo; un sous-entendu é o que ela insinua sem dizer.",
               "id": "c2-presupposes-q3"
             },
             {
@@ -25169,7 +25169,7 @@
                 "que vai se mudar"
               ],
               "answer": "que a pessoa não costuma arrumar",
-              "tip": "Surpresa irônica.",
+              "tip": "Tiens, tu ranges ta chambre, toi ? insinua, pela surpresa, que a pessoa não costuma arrumar.",
               "id": "c2-presupposes-q5"
             },
             {
@@ -25236,7 +25236,7 @@
                 "casse-cou"
               ],
               "answer": "audacieux",
-              "tip": "Audácia valorizada.",
+              "tip": "Audacieux elogia a coragem; téméraire critica o excesso. A palavra escolhida mostra o julgamento do autor.",
               "id": "c2-connotation-q1"
             },
             {
@@ -25274,7 +25274,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Pares.",
+              "tip": "Mesmo traço, conotação oposta: économe (elogio) e radin (crítica, pão-duro); ferme (elogio) e têtu (crítica).",
               "id": "c2-connotation-q3"
             },
             {
@@ -25365,7 +25365,7 @@
                 "uma definição neutra"
               ],
               "answer": "um elogio exagerado a um desastre",
-              "tip": "Desproporção.",
+              "tip": "Um elogio exagerado a algo ruim é um sinal de ironia: a desproporção mostra que o autor pensa o contrário.",
               "id": "c2-ironie-satire-q1"
             },
             {
@@ -25378,7 +25378,7 @@
                 "antiphrase"
               ],
               "answer": "antiphrase",
-              "tip": "Diz o contrário.",
+              "tip": "A antífrase diz o contrário: c’est du propre ! diante de uma bagunça quer dizer “que vergonha!”.",
               "id": "c2-ironie-satire-q2"
             },
             {
@@ -25403,7 +25403,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Ironia.",
+              "tip": "Ironia: la moquerie (zombaria), la dérision, feindre (fingir), au second degré (sem tomar ao pé da letra).",
               "id": "c2-ironie-satire-q3"
             },
             {
@@ -25545,7 +25545,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Solenidade.",
+              "tip": "Discurso solene: rendre hommage à (prestar homenagem), saluer (reconhecer em público), un élan (impulso).",
               "id": "c2-discours-officiel-q3"
             },
             {
@@ -25677,7 +25677,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Termos jurídicos.",
+              "tip": "Jurídico: à défaut de (na falta de), nonobstant (apesar de), un requérant (requerente), abroger (revogar).",
               "id": "c2-juridique-q3"
             },
             {
@@ -25708,7 +25708,7 @@
                 "assinar em oito dias"
               ],
               "answer": "comunicar mudança de endereço em oito dias",
-              "tip": "Signaler = comunicar.",
+              "tip": "Sous huit jours é “no prazo de oito dias”. Na França, huit jours quer dizer uma semana.",
               "id": "c2-juridique-q5"
             },
             {
@@ -25774,7 +25774,7 @@
                 "Personne ne peut en douter."
               ],
               "answer": "Les données semblent indiquer une tendance.",
-              "tip": "Modalização.",
+              "tip": "Na escrita científica, modalize: les données semblent indiquer. Evite prouver quando o estudo só sugere.",
               "id": "c2-scientifique-q1"
             },
             {
@@ -25812,7 +25812,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Ciência.",
+              "tip": "Ciência: un échantillon (amostra), une étude, reproduire (replicar um resultado), la portée (o alcance).",
               "id": "c2-scientifique-q3"
             },
             {
@@ -25920,7 +25920,7 @@
                 "80"
               ],
               "answer": "90",
-              "tip": "Bélgica e Suíça.",
+              "tip": "Nonante (90) e septante (70) se usam na Bélgica e na Suíça. Na França: quatre-vingt-dix e soixante-dix.",
               "id": "c2-variation-q1"
             },
             {
@@ -25958,7 +25958,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Variantes.",
+              "tip": "Variantes: septante (Bélgica e Suíça), magasiner (fazer compras, Quebec), souper (jantar), un char (carro, Quebec).",
               "id": "c2-variation-q3"
             },
             {
@@ -25986,7 +25986,7 @@
                 "vão fazer compras"
               ],
               "answer": "vão jantar na casa da tia",
-              "tip": "Souper = jantar.",
+              "tip": "No Quebec, souper é jantar: on va souper chez ma tante. Chez + pessoa é “na casa de”.",
               "id": "c2-variation-q5"
             },
             {
@@ -26049,7 +26049,7 @@
                 "um erro de impressão"
               ],
               "answer": "um s desaparecido",
-              "tip": "Cf. janela: fenestra.",
+              "tip": "O circunflexo muitas vezes marca um s que caiu: fenêtre (fenestra), forêt (floresta), hôpital (hospital).",
               "id": "c2-histoire-langue-q1"
             },
             {
@@ -26087,7 +26087,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Evolução.",
+              "tip": "Evolução da língua: un emprunt (palavra emprestada), une racine (raiz), un néologisme, désuet (antiquado).",
               "id": "c2-histoire-langue-q3"
             },
             {
@@ -26220,7 +26220,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Falsos amigos.",
+              "tip": "Falsos amigos: éventuellement é “possivelmente, se for o caso”; sensible é sensível (sensato é sensé).",
               "id": "c2-mediation-q3"
             },
             {
@@ -26250,7 +26250,7 @@
                 "repetir igual"
               ],
               "answer": "reformular em linguagem simples",
-              "tip": "Termes simples.",
+              "tip": "Pourriez-vous reformuler cela en termes simples ? pede uma explicação mais simples, com cortesia.",
               "id": "c2-mediation-q5"
             },
             {
