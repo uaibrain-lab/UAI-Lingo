@@ -6,7 +6,7 @@ for(const [file,name] of files){
  const mods=(await import('../'+file))[name];const count=[0,0,0,0];let total=0;
  for(const m of mods)for(const q of m.questions){count[q.answer]++;total++;}
  const top=Math.max(...count)/total;
- assert.ok(top<0.45,`${file}: ${Math.round(top*100)}% das respostas na mesma posição (${count.join('/')})`);
+ assert.ok(top<0.32,`${file}: ${Math.round(top*100)}% das respostas na mesma posição (${count.join('/')})`);
  assert.ok(count.every(n=>n>0),`${file}: alguma posição nunca é a resposta (${count.join('/')})`);
  // Numa mesma oficina, as três (ou mais) respostas não podem ficar todas na mesma posição.
  for(const m of mods){const a=m.questions.map(q=>q.answer);assert.ok(a.length<3||new Set(a).size>1,`${file}: ${m.id} com todas as respostas na posição ${a[0]}`);}
