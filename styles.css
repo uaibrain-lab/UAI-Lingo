@@ -1147,3 +1147,12 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
  .theory-dock>.btn,.theory-actions.theory-dock>.btn{flex:1 1 0;min-height:48px;padding:6px 10px;font-size:14px;line-height:1.2}
  .theory-actions.theory-dock>.btn.primary,.theory-dock .btn.primary{flex-basis:0;order:1}
 }
+
+/* UI/UX r136: celular baixo em pé: topo da teoria mais compacto para o texto da lição aparecer na primeira tela */
+@media(max-height:640px) and (orientation:portrait){
+ header.study-top{min-height:56px;padding-block:6px}
+ .theory-wrap{padding-top:14px}
+ .theory-wrap>h1{font-size:30px;margin:4px 0 2px}
+ .theory-wrap>.theory-summary{font-size:15px;margin-bottom:6px}
+ .theory-steps{margin:10px 0}
+}
