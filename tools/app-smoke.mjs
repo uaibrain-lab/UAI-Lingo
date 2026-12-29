@@ -31,7 +31,7 @@ for(let i=0;i<lesson.exercises.length;i++){
  await act('next-question');
 }
 assert.match(main.innerHTML,/Você chegou mais longe/);await act('finish-return');assert.match(main.innerHTML,/CONCLUÍDA/);
-await act('nav',{route:'progresso'});assert.match(main.innerHTML,/Seu desempenho por competência/);assert.match(main.innerHTML,/Compreensão escrita/);assert.match(main.innerHTML,/Reconhecimento de palavras faladas/);await act('nav',{route:'aprender'});
+await act('nav',{route:'progresso'});assert.match(main.innerHTML,/Como você vai em cada habilidade/);assert.match(main.innerHTML,/Compreensão escrita/);assert.match(main.innerHTML,/Reconhecimento de palavras faladas/);await act('nav',{route:'aprender'});
 // Superteste contém 12 itens: 4 por lição da primeira unidade.
 await act('nav',{route:'aprender'});
 assert.match(main.innerHTML,/Superteste da unidade/);
