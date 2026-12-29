@@ -6629,6 +6629,370 @@
 "É difícil para um adulto, com mais razão para uma criança."
 ]
 ]
+},
+{
+"id": "x71",
+"level": "A1",
+"name": "Na farmácia",
+"words": [
+[
+"le paracétamol",
+"o paracetamol",
+"",
+"Vous avez du paracétamol ?",
+"Vocês têm paracetamol?"
+],
+[
+"le pharmacien / la pharmacienne",
+"o farmacêutico / a farmacêutica",
+"",
+"Demandez conseil au pharmacien.",
+"Peça conselho ao farmacêutico."
+],
+[
+"un médicament",
+"um remédio",
+"",
+"Ce médicament se prend avec de l’eau.",
+"Este remédio se toma com água."
+],
+[
+"un comprimé",
+"um comprimido",
+"",
+"Prenez un comprimé le matin.",
+"Tome um comprimido de manhã."
+],
+[
+"le sirop",
+"o xarope",
+"",
+"Ce sirop est pour la toux sèche.",
+"Este xarope é para tosse seca."
+],
+[
+"une crème",
+"uma pomada, um creme",
+"",
+"Mettez la crème deux fois par jour.",
+"Passe a pomada duas vezes por dia."
+],
+[
+"un pansement",
+"um curativo, um band-aid",
+"",
+"Vous avez des pansements ?",
+"Vocês têm curativos?"
+],
+[
+"sans ordonnance",
+"sem receita",
+"",
+"Il est vendu sans ordonnance.",
+"Ele é vendido sem receita."
+],
+[
+"le rhume",
+"o resfriado",
+"",
+"J’ai un rhume, je tousse un peu.",
+"Estou resfriado, tusso um pouco."
+],
+[
+"avoir mal à la gorge",
+"estar com dor de garganta",
+"",
+"J’ai mal à la gorge, vous avez quelque chose ?",
+"Estou com dor de garganta, o senhor tem alguma coisa?"
+],
+[
+"deux fois par jour",
+"duas vezes por dia",
+"",
+"À prendre deux fois par jour, après le repas.",
+"Tomar duas vezes por dia, depois da refeição."
+],
+[
+"la notice",
+"a bula",
+"",
+"Lisez bien la notice avant de le prendre.",
+"Leia bem a bula antes de tomar."
+]
+]
+},
+{
+"id": "x72",
+"level": "A1",
+"name": "Correio e banco",
+"words": [
+[
+"un colis",
+"um pacote (encomenda)",
+"",
+"Je viens chercher un colis.",
+"Vim buscar um pacote."
+],
+[
+"une lettre",
+"uma carta",
+"",
+"J’envoie une lettre à ma grand-mère.",
+"Mando uma carta para a minha avó."
+],
+[
+"un timbre",
+"um selo",
+"",
+"Un timbre pour le Brésil, s’il vous plaît.",
+"Um selo para o Brasil, por favor."
+],
+[
+"une enveloppe",
+"um envelope",
+"",
+"Écrivez l’adresse sur l’enveloppe.",
+"Escreva o endereço no envelope."
+],
+[
+"un guichet",
+"um guichê",
+"",
+"Le guichet trois est libre.",
+"O guichê três está livre."
+],
+[
+"le facteur",
+"o carteiro",
+"",
+"Le facteur passe vers dix heures.",
+"O carteiro passa por volta das dez."
+],
+[
+"un reçu",
+"um comprovante, um recibo",
+"",
+"Vous voulez un reçu ?",
+"O senhor quer o comprovante?"
+],
+[
+"un virement",
+"uma transferência bancária",
+"",
+"Je vous fais un virement ce soir.",
+"Faço uma transferência para você hoje à noite."
+],
+[
+"la carte bancaire",
+"o cartão do banco",
+"",
+"Je paie par carte bancaire.",
+"Pago com cartão."
+],
+[
+"en espèces",
+"em dinheiro vivo",
+"",
+"Vous payez en espèces ou par carte ?",
+"O senhor paga em dinheiro ou no cartão?"
+],
+[
+"déposer de l’argent",
+"depositar dinheiro",
+"",
+"Je voudrais déposer de l’argent sur mon compte.",
+"Eu queria depositar dinheiro na minha conta."
+],
+[
+"le code",
+"a senha (do cartão)",
+"",
+"Tapez votre code, s’il vous plaît.",
+"Digite a sua senha, por favor."
+]
+]
+},
+{
+"id": "x73",
+"level": "A1",
+"name": "No hotel",
+"words": [
+[
+"un hôtel",
+"um hotel",
+"",
+"L’hôtel est à cinq minutes de la gare.",
+"O hotel fica a cinco minutos da estação."
+],
+[
+"une réservation",
+"uma reserva",
+"",
+"J’ai une réservation au nom de Lucas.",
+"Tenho uma reserva no nome de Lucas."
+],
+[
+"une chambre simple",
+"um quarto de solteiro",
+"",
+"Une chambre simple pour deux nuits.",
+"Um quarto de solteiro para duas noites."
+],
+[
+"le petit-déjeuner compris",
+"o café da manhã incluído",
+"",
+"Le prix est avec le petit-déjeuner compris ?",
+"O preço é com o café da manhã incluído?"
+],
+[
+"la réception",
+"a recepção",
+"",
+"Laissez la clé à la réception.",
+"Deixe a chave na recepção."
+],
+[
+"l’ascenseur",
+"o elevador",
+"",
+"L’ascenseur est au fond du couloir.",
+"O elevador fica no fim do corredor."
+],
+[
+"le premier étage",
+"o primeiro andar",
+"",
+"Votre chambre est au premier étage.",
+"Seu quarto fica no primeiro andar."
+],
+[
+"une serviette",
+"uma toalha",
+"",
+"Il manque une serviette dans la chambre.",
+"Está faltando uma toalha no quarto."
+],
+[
+"la climatisation",
+"o ar-condicionado",
+"",
+"La climatisation ne marche pas.",
+"O ar-condicionado não está funcionando."
+],
+[
+"libérer la chambre",
+"desocupar o quarto",
+"",
+"Il faut libérer la chambre avant midi.",
+"É preciso desocupar o quarto antes do meio-dia."
+],
+[
+"le mot de passe du wifi",
+"a senha do wi-fi",
+"",
+"Quel est le mot de passe du wifi ?",
+"Qual é a senha do wi-fi?"
+],
+[
+"complet",
+"lotado (sem vagas)",
+"",
+"Désolé, l’hôtel est complet ce soir.",
+"Desculpe, o hotel está lotado hoje à noite."
+]
+]
+},
+{
+"id": "x74",
+"level": "A1",
+"name": "Formulários e dados pessoais",
+"words": [
+[
+"le nom de famille",
+"o sobrenome",
+"",
+"Votre nom de famille, s’il vous plaît ?",
+"Seu sobrenome, por favor?"
+],
+[
+"en majuscules",
+"em letras maiúsculas",
+"",
+"Écrivez votre nom en majuscules.",
+"Escreva o seu sobrenome em letras maiúsculas."
+],
+[
+"la date de naissance",
+"a data de nascimento",
+"",
+"Indiquez votre date de naissance.",
+"Informe a sua data de nascimento."
+],
+[
+"le lieu de naissance",
+"o local de nascimento",
+"",
+"Lieu de naissance : Recife, Brésil.",
+"Local de nascimento: Recife, Brasil."
+],
+[
+"la profession",
+"a profissão",
+"",
+"Profession : étudiant.",
+"Profissão: estudante."
+],
+[
+"le code postal",
+"o CEP",
+"",
+"Le code postal est obligatoire.",
+"O CEP é obrigatório."
+],
+[
+"le numéro de téléphone",
+"o número de telefone",
+"",
+"Laissez un numéro de téléphone, s’il vous plaît.",
+"Deixe um número de telefone, por favor."
+],
+[
+"l’adresse e-mail",
+"o endereço de e-mail",
+"",
+"Votre adresse e-mail, s’il vous plaît ?",
+"Seu endereço de e-mail, por favor?"
+],
+[
+"célibataire",
+"solteiro(a)",
+"",
+"Situation de famille : célibataire.",
+"Estado civil: solteiro."
+],
+[
+"une pièce d’identité",
+"um documento de identidade",
+"",
+"Une pièce d’identité est demandée.",
+"É pedido um documento de identidade."
+],
+[
+"cocher la case",
+"marcar o quadradinho",
+"",
+"Cochez la case si vous êtes d’accord.",
+"Marque o quadradinho se estiver de acordo."
+],
+[
+"signer",
+"assinar",
+"",
+"Signez en bas de la page.",
+"Assine no pé da página."
+]
+]
 }
 ]
 }
