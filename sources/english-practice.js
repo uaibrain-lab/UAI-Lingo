@@ -422,6 +422,48 @@ export const ENGLISH_CHOICE_TIPS={
 "opinions": "I think apresenta uma opinião: acho que. Sei que seria I know, e ele acha, he thinks.",
 "messages": "Am writing about é estou escrevendo sobre. Para marcar seria to arrange, e ligando, calling."
 };
+// Dica própria da escuta (q4) das mesmas lições: a palavra que decide a tradução certa.
+export const ENGLISH_LISTEN_TIPS={
+"time": "Half past six é seis e meia: meia hora depois das seis. Seis e quinze seria a quarter past six.",
+"days": "On Friday é na sexta-feira. Quinta seria Thursday, e à noite, on Friday evening.",
+"numbers": "Second floor é o segundo andar. Sétimo seria seventh, e prédio, building.",
+"articles": "The door é a porta, uma porta específica. Uma porta seria a door, e fechada, closed.",
+"colors": "These shoes são estes sapatos, perto de quem fala. Aqueles seriam those, e meias, socks.",
+"thisthat": "These é estes, no plural, e mine é meus. Aqueles seria those, e seus, yours.",
+"rooms": "Living room é a sala de estar. Quarto seria bedroom, e cozinha, kitchen.",
+"thereis": "Is there…? pergunta se existe: há um banheiro? Onde fica seria Where is the bathroom?",
+"positions": "Between é entre, no meio de duas coisas. Ao lado seria next to, e em frente, opposite.",
+"does": "Does not drive é não dirige, no presente. Ela seria she, e não dirige mais, doesn’t drive anymore.",
+"frequency": "Sometimes é às vezes, e cook é preparar. Sempre seria always, e pedir o jantar, order dinner.",
+"workstudy": "Start é começar, e at seven, às sete. Terminar seria finish, e eles, they.",
+"ingform": "Are playing é estão brincando agora, e outside é lá fora. Estavam seria were playing.",
+"actions": "What are you doing? pergunta o que a pessoa está fazendo agora. O que você faz seria What do you do?",
+"nowhabit": "Works on Mondays é rotina: trabalha às segundas. Está trabalhando seria is working.",
+"can": "Can you help me? pede ajuda: você pode me ajudar? Posso ajudar você seria Can I help you?",
+"havehas": "Do you have…? é você tem? Precisa seria need, e lápis, pencil.",
+"possessives": "Their é deles. Dela seria her, e nossa, our. Large é grande.",
+"body": "Broke é o passado de break: quebrou. O inglês usa her arm onde o português diz “o braço”.",
+"feelings": "How do you feel? é como você se sente? Por que seria why, e onde, where.",
+"doctor": "My stomach hurts é meu estômago dói, agora. Doeu ontem seria hurt yesterday.",
+"waswere": "Were you…? é você estava…? no passado. Vai seria are you going, e eles, they.",
+"regularpast": "Studied é o passado de study: estudamos, no passado. Vamos estudar seria will study.",
+"irregularpast": "Saw é o passado de see: vimos. Ouvimos seria heard, e eles, they.",
+"did": "Did she finish…? pergunta se ela terminou. Começou seria start, e vai terminar, will finish.",
+"didnot": "Did not watch é não assistimos, no passado. Não vamos assistir seria won’t watch.",
+"paststory": "After that é depois disso, e met é o passado de meet: encontrei. Antes seria before that.",
+"comparatives": "Easier é mais fácil, comparando. O mais fácil seria the easiest, e mais difícil, harder.",
+"superlatives": "The best é o melhor, e was põe no passado: aquele foi. Pior seria the worst.",
+"countables": "Some é algum, uma quantidade indefinida. Pouco seria a little, e muito, a lot of.",
+"will": "Will you join us? é um convite: você vai se juntar a nós? Juntou seria did you join.",
+"presentfuture": "Am seeing the dentist tomorrow é um compromisso marcado para amanhã. Todo mês seria every month.",
+"mustshould": "Must not é proibição: não deve. Não precisa seria don’t have to, outra ideia.",
+"evernever": "Has seen é já viu, sem dizer quando. Viu ontem pediria saw yesterday.",
+"justalready": "Yet na pergunta é já: você já terminou? Ainda não seria haven’t finished yet.",
+"forandsince": "Have known for a long time é conhecer há muito tempo. Pouco tempo seria a short time.",
+"conditionals": "Will go if it is sunny é iremos se fizer sol. Se chover seria if it rains.",
+"opinions": "Disagree é discordar, e because dá o motivo. Concordo seria agree, e barato, cheap.",
+"messages": "Thank you for your time agradece o tempo da pessoa. Resposta seria reply."
+};
 export function addEnglishPractice(units){
  const used=new Set();
  for(const u of units)for(const l of u.lessons||[]){
@@ -429,7 +471,8 @@ export function addEnglishPractice(units){
   if(p&&l.theory&&String(l.theory.practice||'').startsWith('Produza duas frases novas')){l.theory.practice=p;used.add(l.id);if(ENGLISH_GOALS[l.id]&&String(l.goal||'').startsWith('Compreender e produzir frases sobre'))l.goal=ENGLISH_GOALS[l.id];
    const q6=(l.exercises||[]).find(q=>q.id===l.id+'-q6'),q3=(l.exercises||[]).find(q=>q.id===l.id+'-q3');if(ENGLISH_TYPE_TIPS[l.id]&&q6&&q3&&q6.tip===q3.tip)q6.tip=ENGLISH_TYPE_TIPS[l.id];
    const q1=(l.exercises||[]).find(q=>q.id===l.id+'-q1');if(ENGLISH_ORDER_TIPS[l.id]&&q1&&q3&&q1.tip===q3.tip)q3.tip=ENGLISH_ORDER_TIPS[l.id];
-   if(ENGLISH_CHOICE_TIPS[l.id]&&q1&&String(l.theory.rule||'').endsWith(String(q1.tip||'')))q1.tip=ENGLISH_CHOICE_TIPS[l.id];}
+   if(ENGLISH_CHOICE_TIPS[l.id]&&q1&&String(l.theory.rule||'').endsWith(String(q1.tip||'')))q1.tip=ENGLISH_CHOICE_TIPS[l.id];
+   const q4=(l.exercises||[]).find(q=>q.id===l.id+'-q4');if(ENGLISH_LISTEN_TIPS[l.id]&&q4&&q4.tip===l.theory.concept)q4.tip=ENGLISH_LISTEN_TIPS[l.id];}
  }
  for(const u of units)for(const l of u.lessons||[]){const b=ENGLISH_BASE_PRACTICE[l.id];if(b&&l.theory&&String(l.theory.practice||'').startsWith('Escreva um parágrafo próprio')){l.goal=b[0];l.theory.practice=b[1];used.add(l.id);}}
  for(const u of units)for(const l of u.lessons||[]){const a=ENGLISH_ADVANCED_GUIDE[l.id];if(!a||!l.theory)continue;const old=String(l.theory.practice||''),m=old.match(/^Escreva ([\d–]+) palavras em inglês/);if(!m)continue;
