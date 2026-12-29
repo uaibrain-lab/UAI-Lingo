@@ -1216,3 +1216,8 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
  .page-heading{margin-bottom:16px}
  .page-heading h1{font-size:26px;margin:4px 0 6px}
 }
+
+/* UI/UX r180: Aprender em celular pequeno: "Buscar lição" e "Diagnóstico" numa linha só, com o ícone ao lado do texto */
+@media(max-width:380px){
+ .learn-tools .btn{padding:10px 8px;gap:6px;font-size:13px;white-space:nowrap}
+}
