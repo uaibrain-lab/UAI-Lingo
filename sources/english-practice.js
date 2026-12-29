@@ -40,11 +40,52 @@ export const ENGLISH_PRACTICE={
  opinions:'Dê a sua opinião sobre estudar à noite e responda a uma opinião contrária: I think… I see your point, but…',
  messages:'Escreva uma mensagem curta para um colega pedindo para mudar o horário de uma reunião, com saudação, motivo e pedido.'
 };
+export const ENGLISH_GOALS={
+ time:'Dizer e perguntar as horas, inclusive meia hora e quinze minutos.',
+ days:'Falar de dias da semana, meses e datas com on e in.',
+ numbers:'Usar números e ordinais em endereços, preços e datas.',
+ articles:'Escolher entre a, an e the antes de um substantivo.',
+ colors:'Descrever coisas e roupas com cores e adjetivos na ordem certa.',
+ thisthat:'Apontar para coisas perto e longe com this, that, these e those.',
+ rooms:'Descrever os cômodos e os móveis de uma casa.',
+ thereis:'Dizer o que existe ou não existe num lugar com there is e there are.',
+ positions:'Dizer onde as coisas estão com in, on, under, behind e between.',
+ does:'Fazer perguntas e negativas no presente com do e does.',
+ frequency:'Contar com que frequência você faz as coisas, de always a never.',
+ workstudy:'Perguntar e responder sobre trabalho, estudo e horários.',
+ ingform:'Dizer o que você e outras pessoas estão fazendo agora.',
+ actions:'Descrever uma cena e perguntar o que alguém está fazendo.',
+ nowhabit:'Diferenciar a rotina do que está acontecendo agora.',
+ can:'Dizer o que você sabe ou consegue fazer, e pedir permissão.',
+ havehas:'Falar do que você e os outros têm com have e has.',
+ possessives:'Dizer de quem é algo com my, your, mine e yours.',
+ body:'Nomear partes do corpo e dizer onde dói.',
+ feelings:'Dizer como você se sente e perguntar como alguém está.',
+ doctor:'Pedir ajuda numa farmácia ou num consultório com frases curtas.',
+ waswere:'Dizer onde você estava e como as coisas eram com was e were.',
+ regularpast:'Contar o que você fez com verbos regulares e pronunciar o -ed.',
+ irregularpast:'Contar o que aconteceu com os verbos irregulares mais comuns.',
+ did:'Perguntar sobre o passado com did.',
+ didnot:'Dizer o que não aconteceu com didn’t.',
+ paststory:'Contar uma história curta em ordem com first, then e finally.',
+ comparatives:'Comparar duas pessoas, coisas ou lugares.',
+ superlatives:'Dizer qual é o maior, o melhor ou o mais interessante de um grupo.',
+ countables:'Perguntar quantidades com how much e how many.',
+ will:'Tomar decisões na hora e fazer previsões com will.',
+ presentfuture:'Falar de compromissos já marcados com o presente contínuo.',
+ mustshould:'Falar de regras com must e have to e dar conselhos com should.',
+ evernever:'Perguntar e contar experiências de vida com have you ever e never.',
+ justalready:'Dizer o que você acabou de fazer, já fez ou ainda não fez.',
+ forandsince:'Dizer há quanto tempo algo acontece com for e since.',
+ conditionals:'Falar de condições possíveis e consequências com if e will.',
+ opinions:'Dar opinião, concordar e discordar com educação.',
+ messages:'Escrever mensagens curtas com objetivo, contexto e pedido.'
+};
 export function addEnglishPractice(units){
  const used=new Set();
  for(const u of units)for(const l of u.lessons||[]){
   const p=ENGLISH_PRACTICE[l.id];
-  if(p&&l.theory&&String(l.theory.practice||'').startsWith('Produza duas frases novas')){l.theory.practice=p;used.add(l.id);}
+  if(p&&l.theory&&String(l.theory.practice||'').startsWith('Produza duas frases novas')){l.theory.practice=p;used.add(l.id);if(ENGLISH_GOALS[l.id]&&String(l.goal||'').startsWith('Compreender e produzir frases sobre'))l.goal=ENGLISH_GOALS[l.id];}
  }
  const missing=Object.keys(ENGLISH_PRACTICE).filter(id=>!used.has(id));
  if(missing.length)throw Error(`Práticas sem lição: ${missing.join(', ')}`);

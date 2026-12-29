@@ -43,4 +43,4 @@ for(const e of L.flatMap(l=>l.exercises).filter(e=>e.type==='order'&&e.tokens.le
  assert.ok(ok(q('help-q5'),'Could you repeat that, please?'));assert.ok(ok(q('polite-q5'),'Thanks!'));assert.ok(ok(q('plans-q5'),'Let’s grab a coffee.'));}
 assert.ok(ok({type:'type',speech:'The train leaves at seven.',answer:'The train leaves at seven.'},'The train leaves at 7.'));assert.ok(!ok({type:'type',answer:'seven'},'7'));
 {const lessons=english.units.flatMap(u=>u.lessons);assert.equal(lessons.filter(l=>String(l.theory?.practice||'').startsWith('Produza duas frases novas')).length,0,'prática genérica na teoria do inglês');
- assert.ok(lessons.find(l=>l.id==='waswere').theory.practice.includes('ontem à noite'));}
+ assert.ok(lessons.find(l=>l.id==='waswere').theory.practice.includes('ontem à noite'));assert.equal(lessons.filter(l=>String(l.goal||'').startsWith('Compreender e produzir frases sobre')).length,0,'objetivo genérico');}
