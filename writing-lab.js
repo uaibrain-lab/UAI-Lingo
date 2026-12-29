@@ -155,6 +155,20 @@ export const writingTasks=[
   criteria:['Usei o passado simples, inclusive verbos irregulares.','Descrevi pessoas e lugares com adjetivos.','Mencionei uma dificuldade e como lidei com ela.','Usei going to para o plano.'],
   model:'Hi Jess,\n\nMy first week at the course was busy but really good! On Monday we had a tour of the building, and on Wednesday I gave my first short presentation. I was very nervous, but the teacher said I did well.\n\nThe other students are friendly. I had lunch with two of them every day, and on Friday we went to a café near the station. The hardest part was the timetable, because some classes start at half past seven, so I got up really early.\n\nNext week I’m going to join the photography club. Call me on Sunday if you’re free!\n\nLove,\nLucas'
  },
+ {id:'a2-visit-tips',level:'A2',title:'Dicas para a visita de uma amiga',genre:'E-mail informal',min:70,max:125,
+  situation:'Uma amiga estrangeira vem visitar sua cidade pela primeira vez e pediu conselhos.',
+  task:'Dê dicas sobre o que levar e como se locomover, diga uma regra que ela precisa seguir e sugira dois planos, um para cada situação.',
+  plan:['Cumprimente e mostre que ficou feliz com a visita.','Dê dois conselhos com should.','Explique uma obrigação e algo que não é obrigatório.','Sugira planos com if e will.'],
+  criteria:['Usei should para dar conselhos.','Diferenciei must de don’t have to.','Usei o first conditional (if + presente, will).','Fechei o e-mail com uma despedida informal.'],
+  model:'Hi Mia,\n\nI’m so happy you’re coming to visit next month! Here are some tips for your trip.\n\nYou should bring a light jacket, because it gets cold at night. You don’t have to buy a bus ticket at the airport: you can pay with your card on the bus. You must keep your ticket until the end of the trip, though, because they sometimes check it.\n\nIf you’re hungry when you arrive, there’s a great pizza place near my flat. And if it rains, we’ll go to the science museum.\n\nSee you soon!\nLucas'
+ },
+ {id:'a2-course-info',level:'A2',title:'Peça informações sobre um curso',genre:'E-mail formal curto',min:70,max:125,
+  situation:'Você viu o anúncio de um curso de inglês à noite e quer saber mais antes de se inscrever.',
+  task:'Escreva para a escola perguntando quando o curso começa, quanto tempo dura, quanto custa e se dá para fazer um teste de nível.',
+  plan:['Abra com uma saudação formal e diga por que escreve.','Faça duas perguntas indiretas sobre datas e duração.','Explique sua preferência de horário e pergunte o preço.','Peça o teste de nível e feche com cortesia.'],
+  criteria:['Usei Dear Sir or Madam e Kind regards.','Fiz perguntas indiretas (Could you tell me when…).','Usei would prefer e I’d like to para pedir com educação.','Não usei contrações informais demais nem gírias.'],
+  model:'Dear Sir or Madam,\n\nI’m writing to ask for some information about your evening English course. I saw your advert online last week.\n\nCould you tell me when the next course starts and how long it lasts? I work during the day, so I would prefer classes after six. I’d also like to know how much it costs and if the books are included.\n\nIf possible, I would like to take a level test before I sign up. Please let me know what I need to do.\n\nThank you in advance.\n\nKind regards,\nLucas Silva'
+ },
  {id:'b1-community',level:'B1',title:'Defenda uma melhoria para o bairro',genre:'Carta de opinião',min:130,max:210,
   situation:'O conselho local está reunindo sugestões para melhorar o bairro.',
   task:'Escolha uma melhoria realista, explique dois benefícios, reconheça uma dificuldade e proponha um primeiro passo.',
