@@ -296,11 +296,54 @@ export const ENGLISH_ADVANCED_GUIDE={
 "Uma conclusão forte reconhece o que ainda é incerto. Não feche com mais certeza do que as fontes permitem."
 ]
 };
+// Dica própria da questão de digitar (q6) das mesmas lições, no lugar da regra geral repetida.
+export const ENGLISH_TYPE_TIPS={
+"time": "Para perguntar as horas, o inglês usa it como sujeito: What time is it? Não se diz “What hours are they?”.",
+"days": "Com meses, use in: in June, in April. Com dias da semana e datas, use on: on Monday, on June 5th.",
+"numbers": "Has concorda com “my phone number”, que é singular. Digit vai para o plural com eight: eight digits.",
+"articles": "Hour começa com som de vogal porque o h é mudo, então pede an: an hour. O mesmo vale para an honest man.",
+"colors": "O adjetivo vem antes do substantivo e não vai para o plural: a white shirt, white shirts. Wear é usar roupa.",
+"thisthat": "Those é o plural de that: coisas longe de quem fala. Por ser plural, o verbo é are: Those chairs are empty.",
+"rooms": "Upstairs já quer dizer “no andar de cima”, sem preposição antes: Our bathroom is upstairs, não “is in upstairs”.",
+"thereis": "There are no + plural nega a existência de vez: There are no chairs. Também vale There aren’t any chairs.",
+"positions": "Next to é “ao lado de”. Repare que o inglês não usa “of” depois de next to: next to the desk.",
+"does": "Com they, a negativa no presente usa do not (don’t) + verbo na forma básica: They don’t live here.",
+"frequency": "Com o verbo to be, o advérbio de frequência vem depois dele: He is never late. Com outros verbos, vem antes: He never arrives late.",
+"workstudy": "Ir de ônibus é take the bus, e o sujeito he pede takes, com -s: He takes the bus to work.",
+"ingform": "O presente contínuo é am, is ou are + verbo com -ing. Com we, use are: We are learning English.",
+"actions": "Na negativa do presente contínuo, o not vem depois do be: He is not (isn’t) watching television.",
+"nowhabit": "Today marca algo temporário, então use o presente contínuo: He is working today. Para rotina: He works every day.",
+"can": "Cannot se escreve junto, numa palavra só, e o verbo depois fica na forma básica: We cannot (can’t) come today.",
+"havehas": "Na negativa, has volta a ser have depois de does not: He does not (doesn’t) have a car, nunca “doesn’t has”.",
+"possessives": "Mine substitui “my jacket” e fica sozinho no fim da frase: The red jacket is mine. Não se diz “is my”.",
+"body": "Legs é plural, então o verbo é are e o possessivo é my, que não muda: My legs are tired.",
+"feelings": "Sentimentos usam to be + adjetivo: We are nervous. A little suaviza, como “um pouco” em português.",
+"doctor": "Em emergência, o imperativo é direto, sem sujeito: Please call an ambulance. Ambulance começa com vogal, por isso an.",
+"waswere": "Com she, o passado de to be é was, e a negativa é was not (wasn’t): She was not ready.",
+"regularpast": "Clean é regular: o passado é cleaned, com o -ed soando “d”, sem sílaba a mais (“cleend”).",
+"irregularpast": "Buy é irregular: o passado é bought, que rima com “thought”. New vem antes de phone: a new phone.",
+"did": "Na pergunta no passado, did leva a marca do tempo e o verbo fica na forma básica: When did he arrive?, não “arrived”.",
+"didnot": "Na negativa do passado, did not (didn’t) + forma básica: He did not buy, nunca “did not bought”.",
+"paststory": "Finally abre a última parte da história, com vírgula depois. Go é irregular: o passado é went.",
+"comparatives": "Interesting é um adjetivo longo, então o comparativo é more interesting, não “interestinger”.",
+"superlatives": "Useful é adjetivo longo: o superlativo é the most useful. O the vem sempre antes do superlativo.",
+"countables": "Milk é incontável. Na negativa, any significa “nenhum”: We do not (don’t) have any milk.",
+"will": "Na negativa de will, use will not, que na fala vira won’t: She won’t forget. O verbo fica na forma básica.",
+"presentfuture": "Para um plano já combinado, o inglês usa o presente contínuo com uma expressão de tempo: They are leaving tonight.",
+"mustshould": "Don’t have to diz que não é necessário. Mustn’t seria proibido, que é outra ideia: I don’t have to work today.",
+"evernever": "O present perfect é have + particípio: we have traveled. No inglês britânico se escreve travelled, com dois l.",
+"justalready": "Yet vai no fim das negativas e perguntas do present perfect: We have not (haven’t) started yet.",
+"forandsince": "Since marca o ponto de início (Monday), e a ação continua até agora: He has been sick since Monday, não “is sick since”.",
+"conditionals": "No primeiro condicional, o if fica no presente (If I finish) e a consequência vai com will (I will call you).",
+"opinions": "However abre a frase com vírgula depois e mostra contraste com o que veio antes: However, we can try again.",
+"messages": "I look forward to pede substantivo ou -ing depois: I look forward to your reply, ou to hearing from you."
+};
 export function addEnglishPractice(units){
  const used=new Set();
  for(const u of units)for(const l of u.lessons||[]){
   const p=ENGLISH_PRACTICE[l.id];
-  if(p&&l.theory&&String(l.theory.practice||'').startsWith('Produza duas frases novas')){l.theory.practice=p;used.add(l.id);if(ENGLISH_GOALS[l.id]&&String(l.goal||'').startsWith('Compreender e produzir frases sobre'))l.goal=ENGLISH_GOALS[l.id];}
+  if(p&&l.theory&&String(l.theory.practice||'').startsWith('Produza duas frases novas')){l.theory.practice=p;used.add(l.id);if(ENGLISH_GOALS[l.id]&&String(l.goal||'').startsWith('Compreender e produzir frases sobre'))l.goal=ENGLISH_GOALS[l.id];
+   const q6=(l.exercises||[]).find(q=>q.id===l.id+'-q6'),q3=(l.exercises||[]).find(q=>q.id===l.id+'-q3');if(ENGLISH_TYPE_TIPS[l.id]&&q6&&q3&&q6.tip===q3.tip)q6.tip=ENGLISH_TYPE_TIPS[l.id];}
  }
  for(const u of units)for(const l of u.lessons||[]){const b=ENGLISH_BASE_PRACTICE[l.id];if(b&&l.theory&&String(l.theory.practice||'').startsWith('Escreva um parágrafo próprio')){l.goal=b[0];l.theory.practice=b[1];used.add(l.id);}}
  for(const u of units)for(const l of u.lessons||[]){const a=ENGLISH_ADVANCED_GUIDE[l.id];if(!a||!l.theory)continue;const old=String(l.theory.practice||''),m=old.match(/^Escreva ([\d–]+) palavras em inglês/);if(!m)continue;
