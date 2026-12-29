@@ -7349,9 +7349,9 @@
               "prompt": "Como reservar um quarto?",
               "choices": [
                 "Je voudrais réserver une chambre.",
-                "Je voudrais acheter la gare.",
-                "Je voudrais partir une chambre.",
-                "Je voudrais manger une chambre."
+                "Je voudrais réservation une chambre.",
+                "Je voudrais réservé une chambre.",
+                "Je voudrais réserver un chambre."
               ],
               "answer": "Je voudrais réserver une chambre.",
               "tip": "Réserver = reservar.",
