@@ -6743,7 +6743,7 @@
                 "parfois"
               ],
               "answer": "parfois",
-              "tip": "Parfois = às vezes.",
+              "tip": "Parfois é “às vezes”. Da mais para a menos frequente: toujours, souvent, parfois, rarement, jamais.",
               "id": "a2-frequence-q1"
             },
             {
@@ -6756,7 +6756,7 @@
                 "uma vez por mês"
               ],
               "answer": "uma vez por semana",
-              "tip": "Une fois = uma vez.",
+              "tip": "Fois conta vezes: une fois par semaine, deux fois par jour. Não confunda com le temps (tempo) nem com l’heure (hora).",
               "id": "a2-frequence-q2"
             },
             {
@@ -7325,7 +7325,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Formas do imparfait.",
+              "tip": "O imparfait sai do radical de nous no presente + -ais, -ait, -ions: nous habitons → j’habitais. Être é a exceção: j’étais.",
               "id": "a2-imparfait-q3"
             },
             {
@@ -7467,7 +7467,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Radicais irregulares.",
+              "tip": "No futuro simples, alguns verbos mudam o radical: être → je serai, avoir → j’aurai, faire → je ferai, pouvoir → je pourrai.",
               "id": "a2-futur-q3"
             },
             {
@@ -7723,7 +7723,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Fórmulas de convite.",
+              "tip": "Para aceitar: avec plaisir, bonne idée, pourquoi pas. Para recusar com educação: désolé, je ne peux pas.",
               "id": "a2-si-q3"
             },
             {
@@ -7845,7 +7845,7 @@
                 "Je voudrais réserver un chambre."
               ],
               "answer": "Je voudrais réserver une chambre.",
-              "tip": "Réserver = reservar.",
+              "tip": "Je voudrais réserver une chambre: je voudrais (eu gostaria) é a forma educada de pedir, melhor que je veux.",
               "id": "a2-voyage-q2"
             },
             {
@@ -7899,7 +7899,7 @@
                 "le train"
               ],
               "answer": "l’avion",
-              "tip": "Avion = avião.",
+              "tip": "Prendre l’avion, prendre le train: para meios de transporte, o francês usa prendre (pegar).",
               "id": "a2-voyage-q5"
             },
             {
@@ -7909,7 +7909,7 @@
               "aliases": [
                 "Un aller pour Paris, s’il vous plaît"
               ],
-              "tip": "Billet = passagem.",
+              "tip": "Un billet é a passagem ou o ingresso. Pour Paris indica o destino, e s’il vous plaît fecha o pedido.",
               "id": "a2-voyage-q6"
             },
             {
@@ -7978,7 +7978,7 @@
                 "a cabeça"
               ],
               "answer": "a garganta",
-              "tip": "Gorge = garganta.",
+              "tip": "La gorge é a garganta: j’ai mal à la gorge (estou com dor de garganta). Avoir mal à + parte do corpo.",
               "id": "a2-sante-q2"
             },
             {
@@ -8003,7 +8003,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Partes do corpo.",
+              "tip": "Corpo: la tête, le dos (costas, singular em francês), la main, le ventre (barriga). Dor: j’ai mal au dos.",
               "id": "a2-sante-q3"
             },
             {
@@ -8031,7 +8031,7 @@
                 "au dos"
               ],
               "answer": "au ventre",
-              "tip": "Ventre = barriga.",
+              "tip": "Avoir mal à + parte do corpo: elle a mal au ventre. Au junta à + le; com feminino fica à la: mal à la tête.",
               "id": "a2-sante-q5"
             },
             {
@@ -8289,7 +8289,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário da casa.",
+              "tip": "Casa: la cuisine, le salon, la chambre, le loyer (aluguel). Le loyer é o valor que se paga; louer é alugar.",
               "id": "a2-logement-q3"
             },
             {
@@ -8317,7 +8317,7 @@
                 "la chambre"
               ],
               "answer": "le salon",
-              "tip": "Salon = sala.",
+              "tip": "Le salon é a sala de estar. Dans le salon = na sala. O canapé (sofá) costuma ficar lá.",
               "id": "a2-logement-q5"
             },
             {
@@ -8450,7 +8450,7 @@
                 "vendeur"
               ],
               "answer": "avocat",
-              "tip": "Avocat = advogado.",
+              "tip": "Avocat é advogado e também abacate: o contexto decide. Profissão vem sem artigo depois de être: il est avocat.",
               "id": "a2-travail-q5"
             },
             {
@@ -8557,7 +8557,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Ordens e instruções.",
+              "tip": "Imperativo: com tu, os verbos em -er perdem o s (écoute, mange); com vous, -ez (attendez). Negativo: ne touchez pas.",
               "id": "a2-imperatif-q3"
             },
             {
@@ -8703,7 +8703,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Ações do dia a dia.",
+              "tip": "Ações do dia: lire, ranger (arrumar), se doucher (tomar banho de chuveiro), attendre (esperar).",
               "id": "a2-en-train-q3"
             },
             {
@@ -8734,7 +8734,7 @@
                 "lavando o carro"
               ],
               "answer": "consertando a bicicleta",
-              "tip": "Réparer = consertar.",
+              "tip": "Être en train de + infinitivo é “estar fazendo”: il est en train de réparer son vélo (está consertando a bicicleta).",
               "id": "a2-en-train-q5"
             },
             {
@@ -8838,7 +8838,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Venir de conjugado.",
+              "tip": "Venir de + infinitivo é “acabar de”: je viens de, nous venons de, vous venez de, il vient de manger.",
               "id": "a2-venir-de-q3"
             },
             {
@@ -8866,7 +8866,7 @@
                 "o irmão está procurando emprego"
               ],
               "answer": "o irmão acabou de achar um emprego",
-              "tip": "Trouver = encontrar.",
+              "tip": "Mon frère vient de trouver un travail = meu irmão acabou de achar um emprego. Venir de marca o passado recente.",
               "id": "a2-venir-de-q5"
             },
             {
@@ -8971,7 +8971,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Expressões de tempo.",
+              "tip": "Depuis (há, desde) para o que continua; pendant (durante) para um período fechado; il y a (atrás); dans (daqui a).",
               "id": "a2-depuis-q3"
             },
             {
@@ -9145,7 +9145,7 @@
                 "pegou o carro deles"
               ],
               "answer": "emprestou o carro a eles",
-              "tip": "Prêter = emprestar.",
+              "tip": "Leur é “a eles” e vem antes do auxiliar: je leur ai prêté ma voiture. Prêter é emprestar.",
               "id": "a2-coi-q5"
             },
             {
@@ -9212,7 +9212,7 @@
                 "Qui est la partie ?"
               ],
               "answer": "C’est de la part de qui ?",
-              "tip": "Fórmula do telefone.",
+              "tip": "C’est de la part de qui ? pergunta quem fala ao telefone. Para pedir para esperar: ne quittez pas.",
               "id": "a2-telephone-q1"
             },
             {
@@ -9390,7 +9390,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Fórmulas de convite.",
+              "tip": "Convites: volontiers (com prazer), une autre fois (outro dia), être pris (estar ocupado), se retrouver (encontrar-se).",
               "id": "a2-invitations-q3"
             },
             {
@@ -9419,14 +9419,14 @@
                 "na casa dela"
               ],
               "answer": "na frente da estação",
-              "tip": "Devant la gare.",
+              "tip": "On se retrouve devant la gare: on é “a gente”, e se retrouver é combinar de se encontrar. La gare é a estação de trem.",
               "id": "a2-invitations-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Com prazer!”",
               "answer": "Avec plaisir",
-              "tip": "Fórmula de aceitação.",
+              "tip": "Avec plaisir aceita um convite com simpatia. Volontiers diz o mesmo, um pouco mais formal.",
               "id": "a2-invitations-q6"
             },
             {
@@ -9537,7 +9537,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Superlativos.",
+              "tip": "Superlativo: le plus cher, le moins cher. Bon tem forma própria: le meilleur (o melhor); mauvais faz le pire.",
               "id": "a2-superlatif-q3"
             },
             {
@@ -9672,7 +9672,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Formas principais.",
+              "tip": "Savoir é saber um fato ou fazer algo (je sais nager); connaître é conhecer pessoa ou lugar (je connais Lyon).",
               "id": "a2-savoir-connaitre-q3"
             },
             {
@@ -9702,7 +9702,7 @@
                 "quer conhecer a região"
               ],
               "answer": "conhece bem a região",
-              "tip": "Connaître = conhecer.",
+              "tip": "Connaître vai com lugares e pessoas: je connais bien cette région. Para um fato, seria savoir: je sais où elle est.",
               "id": "a2-savoir-connaitre-q5"
             },
             {
@@ -9806,7 +9806,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Negações.",
+              "tip": "Negações: ne… plus (não mais), ne… jamais (nunca), ne… rien (nada), ne… personne (ninguém). O ne fica antes do verbo.",
               "id": "a2-negations-q3"
             },
             {
@@ -9975,7 +9975,7 @@
                 "perderam o avião"
               ],
               "answer": "nunca andaram de avião",
-              "tip": "Jamais = nunca.",
+              "tip": "No passé composé, jamais fica entre o auxiliar e o particípio: nous n’avons jamais pris l’avion.",
               "id": "a2-deja-q5"
             },
             {
@@ -10107,7 +10107,7 @@
                 "pintar o quarto"
               ],
               "answer": "arrumar o quarto",
-              "tip": "Ranger = arrumar.",
+              "tip": "Na negação do passé composé, ne… pas envolve o auxiliar: je n’ai pas rangé ma chambre. Ranger é arrumar.",
               "id": "a2-pc-questions-q5"
             },
             {
@@ -10389,7 +10389,7 @@
                 "pode andar sem capacete"
               ],
               "answer": "o capacete é obrigatório",
-              "tip": "Casque = capacete.",
+              "tip": "Le port du casque est obligatoire: le port aqui é o uso, de porter. Le casque é o capacete.",
               "id": "a2-il-faut-q5"
             },
             {
@@ -10497,7 +10497,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Verbos de conselho.",
+              "tip": "Conselhos: se reposer (descansar), prendre l’air (tomar um ar), faire attention (tomar cuidado), économiser.",
               "id": "a2-conseils-q3"
             },
             {
@@ -10525,7 +10525,7 @@
                 "dar ajuda"
               ],
               "answer": "pedir ajuda",
-              "tip": "Demander = pedir.",
+              "tip": "Tu pourrais + infinitivo dá um conselho suave: tu pourrais demander de l’aide (você poderia pedir ajuda).",
               "id": "a2-conseils-q5"
             },
             {
@@ -10607,7 +10607,7 @@
                 "inquiet"
               ],
               "answer": "inquiet",
-              "tip": "Inquiet = preocupado.",
+              "tip": "Inquiet é “preocupado”, não “inquieto”. No feminino: inquiète. Para “agitado”, diga agité.",
               "id": "a2-emotions-q2"
             },
             {
@@ -10632,7 +10632,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Sentimentos.",
+              "tip": "Sentimentos: content, fâché (zangado), fier (orgulhoso), gêné (constrangido). No feminino: fâchée, fière, gênée.",
               "id": "a2-emotions-q3"
             },
             {
@@ -10660,7 +10660,7 @@
                 "zangada"
               ],
               "answer": "um pouco decepcionada",
-              "tip": "Déçu = decepcionado.",
+              "tip": "Déçu é “decepcionado”, não “enganado”. Uma mulher diz je suis déçue; o -e não muda o som.",
               "id": "a2-emotions-q5"
             },
             {
@@ -10777,7 +10777,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Fórmulas de opinião.",
+              "tip": "Opinião: à mon avis, tu as raison, tu as tort (está errado), ça dépend. Razão e erro vão com avoir: avoir raison, avoir tort.",
               "id": "a2-opinion-q3"
             },
             {
@@ -10806,7 +10806,7 @@
                 "que a ideia é nova"
               ],
               "answer": "que é uma má ideia",
-              "tip": "Mauvaise = má.",
+              "tip": "Je crois que + indicativo dá a opinião: je crois que c’est une mauvaise idée. Mauvaise é o feminino de mauvais.",
               "id": "a2-opinion-q5"
             },
             {
@@ -10889,7 +10889,7 @@
                 "Quais as novidades?"
               ],
               "answer": "Quais as novidades?",
-              "tip": "Fórmula informal.",
+              "tip": "Quoi de neuf ? é “quais as novidades?”, entre amigos. Neuf aqui é “novo”, não o número nove.",
               "id": "a2-courriel-q2"
             },
             {
@@ -10928,7 +10928,7 @@
                 "tardive"
               ],
               "answer": "Désolé pour ma réponse tardive",
-              "tip": "Tardive = tardia.",
+              "tip": "Désolé pour ma réponse tardive: tardive é o feminino de tardif e concorda com réponse.",
               "id": "a2-courriel-q4"
             },
             {
@@ -10942,7 +10942,7 @@
                 "um convite impresso"
               ],
               "answer": "fotos em anexo",
-              "tip": "Pièce jointe = anexo.",
+              "tip": "En pièce jointe = em anexo. Na fala também se diz je t’envoie les photos en PJ.",
               "id": "a2-courriel-q5"
             },
             {
@@ -11079,7 +11079,7 @@
                 "boa sorte"
               ],
               "answer": "boa viagem",
-              "tip": "Voyage = viagem.",
+              "tip": "Souhaiter é desejar: je te souhaite un bon voyage. Bon vem antes do nome; para festas: bonne année, bon anniversaire.",
               "id": "a2-fetes-q5"
             },
             {
@@ -11097,7 +11097,7 @@
               "type": "type",
               "prompt": "Traduza: “No Brasil, o carnaval dura vários dias.”",
               "answer": "Au Brésil, le carnaval dure plusieurs jours",
-              "tip": "Durer = durar.",
+              "tip": "Países masculinos usam au: au Brésil. Plusieurs jours é “vários dias”; plusieurs não muda no feminino.",
               "id": "a2-fetes-q7"
             }
           ]
