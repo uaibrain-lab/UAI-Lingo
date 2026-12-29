@@ -20,3 +20,11 @@ assert.ok(ok(q('I am twenty','speak'),"I'm 20",'en-US'));assert.ok(!ok(q('twenty
 assert.ok(!ok(q('I am here'),"I'm here",'fr-FR'));
 console.log('PASS revisão do inglês: 30 lições, 90 exercícios novos, contrações e grafias aceitas');
 for(const e of L.flatMap(l=>l.exercises).filter(e=>e.type==='order'&&e.tokens.length>2)){assert.notEqual([...e.tokens].reverse().join(' '),e.answer,e.id);assert.notEqual(e.tokens.join(' '),e.answer,e.id);assert.deepEqual([...e.tokens].sort(),e.answer.split(' ').sort(),e.id);}
+// Outras traduções certas nas questões de digitar (sources/english-aliases.js).
+{const all=english.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises),find=a=>all.find(e=>e.type==='type'&&e.answer===a);
+ assert.ok(ok(find('The bank is near'),'The bank is nearby.'));
+ assert.ok(ok(find('He takes the bus to work.'),'He goes to work by bus'));
+ assert.ok(ok(find('I look forward to your reply.'),"I'm looking forward to your reply."));
+ assert.ok(ok(find('The lift is on the ground floor.'),'The elevator is on the first floor.'));
+ assert.ok(!ok(find('The bank is near'),'The bank is far.'));
+ assert.ok(all.filter(e=>e.type==='type'&&e.aliases?.length).length>=90);}

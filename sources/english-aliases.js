@@ -1,0 +1,252 @@
+// Outras traduções certas para as questões de digitar do inglês (UAI-Lingo). Chave: a resposta do curso; valor: formas que também valem. Contrações e grafia britânica/americana já são aceitas pela correção.
+// A chave é a resposta do curso; vale para as questões de digitar (não para os ditados).
+export const ENGLISH_TYPE_ALIASES={
+ "Good night": [
+  "Goodnight"
+ ],
+ "My family is big": [
+  "My family is large",
+  "I have a big family"
+ ],
+ "I want two books": [
+  "I would like two books"
+ ],
+ "The bank is near": [
+  "The bank is nearby",
+  "The bank is close",
+  "The bank is close by",
+  "The bank is near here"
+ ],
+ "See you tomorrow": [
+  "Until tomorrow"
+ ],
+ "My phone number has eight digits.": [
+  "My telephone number has eight digits."
+ ],
+ "I need an hour.": [
+  "I need one hour."
+ ],
+ "She wears a white shirt.": [
+  "She is wearing a white shirt."
+ ],
+ "Our bathroom is upstairs.": [
+  "Our bathroom is on the upper floor.",
+  "Our bathroom is on the floor above."
+ ],
+ "There are no chairs.": [
+  "There are not any chairs.",
+  "There is no chair."
+ ],
+ "The chair is next to the desk.": [
+  "The chair is beside the desk.",
+  "The chair is by the desk."
+ ],
+ "He takes the bus to work.": [
+  "He goes to work by bus.",
+  "He gets the bus to work."
+ ],
+ "He is not watching television.": [
+  "He is not watching TV."
+ ],
+ "We cannot come today.": [
+  "We are not able to come today."
+ ],
+ "He does not have a car.": [
+  "He has no car.",
+  "He has not got a car."
+ ],
+ "We are a little nervous.": [
+  "We are a bit nervous."
+ ],
+ "My friend is friendly and patient": [
+  "My friend is nice and patient",
+  "My friend is kind and patient"
+ ],
+ "I go to school by bus": [
+  "I take the bus to school"
+ ],
+ "Could I book an appointment?": [
+  "Could I make an appointment?",
+  "Could I schedule an appointment?"
+ ],
+ "He bought a new phone.": [
+  "He bought a new telephone."
+ ],
+ "Finally, I went home.": [
+  "In the end, I went home.",
+  "At last, I went home.",
+  "Lastly, I went home."
+ ],
+ "We do not have any milk.": [
+  "We have no milk."
+ ],
+ "She will not forget.": [
+  "She is not going to forget."
+ ],
+ "They are leaving tonight.": [
+  "They are going to leave tonight.",
+  "They will leave tonight."
+ ],
+ "I do not have to work today.": [
+  "I do not need to work today.",
+  "I need not work today."
+ ],
+ "We have traveled together.": [
+  "We have traveled together before.",
+  "We have already traveled together."
+ ],
+ "He has been sick since Monday.": [
+  "He has been ill since Monday."
+ ],
+ "If I finish early, I will call you.": [
+  "If I finish early, I am going to call you.",
+  "If I finish early, I will give you a call."
+ ],
+ "However, we can try again.": [
+  "Nevertheless, we can try again.",
+  "But we can try again."
+ ],
+ "I look forward to your reply.": [
+  "I look forward to hearing from you.",
+  "I await your reply.",
+  "I am looking forward to your reply."
+ ],
+ "We are going to rent a small car": [
+  "We will rent a small car"
+ ],
+ "I am going to study after lunch.": [
+  "I will study after lunch."
+ ],
+ "We are meeting on Friday.": [
+  "We are going to meet on Friday.",
+  "We will meet on Friday.",
+  "Let us meet on Friday."
+ ],
+ "If it rains, we will meet indoors.": [
+  "If it rains, we will meet inside.",
+  "If it rains, we are going to meet indoors."
+ ],
+ "I prefer the bus because it is cheaper for me.": [
+  "I prefer the bus because it works out cheaper for me.",
+  "I prefer taking the bus because it is cheaper for me."
+ ],
+ "Could we move our meeting to Friday afternoon?": [
+  "Could we change our meeting to Friday afternoon?",
+  "Could we reschedule our meeting for Friday afternoon?"
+ ],
+ "I was reading when the lights went out.": [
+  "I was reading when the power went out."
+ ],
+ "I have never tried kayaking.": [
+  "I have never been kayaking."
+ ],
+ "If I had a bicycle, I would cycle to work.": [
+  "If I had a bike, I would cycle to work.",
+  "If I had a bicycle, I would ride to work.",
+  "If I had a bike, I would ride it to work."
+ ],
+ "The reporter who wrote the article lives here.": [
+  "The reporter that wrote the article lives here.",
+  "The reporter who wrote the story lives here."
+ ],
+ "The journalist said the train was delayed": [
+  "The journalist said that the train was delayed",
+  "The journalist said the train was late"
+ ],
+ "She said that the plan was temporary.": [
+  "She said the plan was temporary."
+ ],
+ "Could you send the missing information": [
+  "Could you send the information that is missing"
+ ],
+ "Could we try another approach?": [
+  "Could we try a different approach?"
+ ],
+ "Libraries provide access to knowledge for everyone": [
+  "Libraries offer access to knowledge for everyone",
+  "Libraries give everyone access to knowledge"
+ ],
+ "I support the idea because it could improve access.": [
+  "I support the idea because it could widen access.",
+  "I support the idea because it could expand access."
+ ],
+ "According to the guest, the project needs more time": [
+  "According to the interviewee, the project needs more time"
+ ],
+ "I see your point, but we need stronger evidence": [
+  "I understand your point, but we need stronger evidence"
+ ],
+ "I am writing to request a change in the schedule": [
+  "I am writing to request a change to the schedule",
+  "I am writing to ask for a change in the schedule"
+ ],
+ "I would appreciate a response by Tuesday.": [
+  "I would appreciate a reply by Tuesday."
+ ],
+ "The report says the road may reopen tomorrow": [
+  "The report says the road might reopen tomorrow",
+  "The report says the road could reopen tomorrow"
+ ],
+ "Although the plan changed, we achieved our goal": [
+  "Although the plan changed, we reached our goal"
+ ],
+ "The parcel might have arrived yesterday.": [
+  "The package might have arrived yesterday.",
+  "The parcel may have arrived yesterday."
+ ],
+ "The plan is affordable; however, it may be slow.": [
+  "The plan is affordable; however, it might be slow."
+ ],
+ "If I had saved the file, I would have it now.": [
+  "If I had saved the file, I would still have it now."
+ ],
+ "The sample was collected in April.": [
+  "The sample was taken in April."
+ ],
+ "Although the plan is expensive, it could widen access.": [
+  "Although the plan is expensive, it could expand access."
+ ],
+ "We can adjust the schedule if the team agrees.": [
+  "We can adjust the agenda if the team agrees."
+ ],
+ "We need to find out what happened.": [
+  "We need to figure out what happened."
+ ],
+ "We need to reach a conclusion.": [
+  "We need to come to a conclusion."
+ ],
+ "Would it be possible to extend the deadline?": [
+  "Could the deadline be extended?"
+ ],
+ "The lift is on the ground floor.": [
+  "The elevator is on the ground floor.",
+  "The elevator is on the first floor."
+ ],
+ "The lift is out of service.": [
+  "The elevator is out of service.",
+  "The elevator is out of order.",
+  "The lift is out of order."
+ ],
+ "I am going to call her later.": [
+  "I will call her later."
+ ],
+ "The remark was open to interpretation.": [
+  "The comment was open to interpretation.",
+  "The comment allowed different interpretations."
+ ],
+ "The groups agree on the goal, but not the method.": [
+  "The groups agree on the goal, but not on the method."
+ ],
+ "That was an interesting choice.": [
+  "That was an interesting decision."
+ ]
+};
+const key=v=>String(v).toLowerCase().replace(/[’‘]/g,"'").replace(/[^\p{L}\p{N}\s']/gu,' ').replace(/\s+/g,' ').trim();
+export function addEnglishAliases(units){
+ const table=new Map(Object.entries(ENGLISH_TYPE_ALIASES).map(([k,v])=>[key(k),v])),used=new Set();
+ for(const unit of units)for(const lesson of unit.lessons)for(const q of lesson.exercises){
+  if(q.type!=='type'||/escreva o que você ouviu/i.test(q.prompt))continue;
+  const extra=table.get(key(q.answer));if(!extra)continue;used.add(key(q.answer));
+  const have=new Set([q.answer,...(q.aliases||[])].map(key));q.aliases=[...(q.aliases||[]),...extra.filter(a=>!have.has(key(a)))];}
+ const missing=[...table.keys()].filter(k=>!used.has(k));if(missing.length)throw Error('Aliases sem questão: '+missing.join('; '));
+ return units;}
