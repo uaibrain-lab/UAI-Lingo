@@ -506,6 +506,37 @@ export const ENGLISH_UNIT_TIPS={
 "lab-u30-type": "Could we…? propõe com educação. Move é mudar de data ou lugar, e to Friday afternoon diz para quando.",
 "context-u31-type": "Missed é o passado de miss, perder (o ônibus), com o -ed soando t. Yesterday fica no fim."
 };
+// B1–C2: questões de digitar que repetiam a dica de outra questão da mesma lição.
+export const ENGLISH_ADV_TYPE_TIPS={
+"u32-new-q3": "Was reading descreve a cena em andamento; went out, no passado simples, é o que interrompe. Lights vai no plural: “as luzes”.",
+"applied-u32-type": "O português “apagaram” vira went out: go out é o phrasal verb para luz ou fogo que se apaga. Went é o passado irregular de go.",
+"u33-new-q3": "Have visited fala da experiência sem data; com in 2022, a data pede o passado simples: went. A vírgula vem antes de but.",
+"mastery-u33-type": "Never fica entre have e o particípio: I have never tried. Depois de try, a atividade vai com -ing: kayaking.",
+"u34-new-q3": "No second conditional, o if vai no passado (had) e a outra parte com would + verbo básico: I would learn.",
+"context-u34-type": "Cycle to work é ir de bicicleta para o trabalho. A bicycle leva artigo, e had fica no passado depois de if.",
+"u41-new-q3": "Who retoma a pessoa e vem logo depois dela: the journalist who interviewed her. Her é o objeto: “a entrevistou”.",
+"context-u41-type": "Who wrote the article identifica o repórter, sem vírgulas. O verbo principal é lives, com -s por causa de the reporter.",
+"u42-new-q3": "Na passiva no passado: was + particípio (repaired). After the storm fecha a frase com o momento.",
+"mastery-u42-type": "Documents é plural, então a passiva usa were: were delivered. Yesterday vai no fim.",
+"u49-q3": "No discurso indireto, said não leva pessoa depois e o verbo recua: is delayed vira was delayed. O that é opcional.",
+"applied-u49-type": "Era temporário vira was temporary: o presente (is) recua para o passado depois de said. Temporary tem a força em “TEM”.",
+"u50-q3": "Look into é investigar: o phrasal verb não se traduz palavra por palavra. Need to + verbo básico: need to look into.",
+"capstone-u50-type": "Put off é adiar. Had to é o passado de have to: tivemos de. Appointment tem pp e termina em -ment.",
+"u51-q3": "Could you…? faz o pedido educado. Missing é “que está faltando” e vem antes de information, que não vai para o plural.",
+"capstone-u51-type": "Could we…? propõe com cuidado. Another já inclui o artigo: another approach, nunca “an another”.",
+"u52-q3": "Provide access to é dar acesso a. Knowledge é incontável: sem artigo e sem plural. Libraries é o plural de library.",
+"mastery-u52-type": "Support é apoiar, e because liga o motivo. Could improve suaviza a afirmação: poderia ampliar.",
+"u65-v07-p3": "According to the guest atribui a informação a quem falou. Needs leva -s porque the project é singular.",
+"depth-u65-type": "Suggest a trend é sugerir uma tendência, mas establish its cause é estabelecer a causa. Its, sem apóstrofo, é o possessivo.",
+"u66-v07-p3": "I see your point reconhece o argumento antes do but. Stronger é o comparativo de strong: evidências mais fortes.",
+"lab-u66-type": "I would question é o jeito educado de discordar: “eu questionaria”. Assumption é a premissa, o que se supõe.",
+"u67-v07-p3": "I am writing to request abre o e-mail formal com o motivo. Schedule é o horário, a programação.",
+"capstone-u67-type": "I would appreciate faz o pedido com educação. By Tuesday é “até terça”: by marca o prazo, com o dia em maiúscula.",
+"u68-v07-p3": "May reopen deixa claro que é possibilidade, não certeza. Says leva -s porque the report é singular.",
+"lab-u68-type": "Rose é o passado irregular de rise (subir). Although liga a ressalva, e remains uncertain é “continua incerta”.",
+"u69-v07-p3": "Although abre a concessão sem but na mesma frase. Achieved our goal é atingir o objetivo.",
+"depth-u69-type": "I propose apresenta a proposta. Before we make, com o verbo no presente, mesmo falando do futuro: before we make a decision."
+};
 export function addEnglishPractice(units){
  const used=new Set();
  for(const u of units)for(const l of u.lessons||[]){
@@ -521,7 +552,8 @@ export function addEnglishPractice(units){
   l.goal=a[0];l.theory.practice=`Escreva ${m[1]} palavras em inglês: ${a[1]}.`+(/grave um resumo oral/.test(old)?' Depois grave um resumo oral de 1–3 minutos.':'');
   if(/^(Evite conclusões absolutas|Não trate inferências)/.test(l.theory.mistake||''))l.theory.mistake=a[2];used.add(l.id);}
  for(const u of units)for(const l of u.lessons||[])for(const q of l.exercises||[]){const t=ENGLISH_UNIT_TIPS[q.id];if(!t)continue;const twins=(l.exercises||[]).filter(x=>x!==q&&x.tip===q.tip);if(twins.length){q.tip=t;used.add(q.id);}}
- const missing=[...Object.keys(ENGLISH_UNIT_TIPS),...Object.keys(ENGLISH_PRACTICE),...Object.keys(ENGLISH_BASE_PRACTICE),...Object.keys(ENGLISH_ADVANCED_GUIDE)].filter(id=>!used.has(id));
+ for(const u of units)for(const l of u.lessons||[])for(const q of l.exercises||[]){const t=ENGLISH_ADV_TYPE_TIPS[q.id];if(!t)continue;if((l.exercises||[]).some(x=>x!==q&&x.tip===q.tip)){q.tip=t;used.add(q.id);}}
+ const missing=[...Object.keys(ENGLISH_ADV_TYPE_TIPS),...Object.keys(ENGLISH_UNIT_TIPS),...Object.keys(ENGLISH_PRACTICE),...Object.keys(ENGLISH_BASE_PRACTICE),...Object.keys(ENGLISH_ADVANCED_GUIDE)].filter(id=>!used.has(id));
  if(missing.length)throw Error(`Práticas sem lição: ${missing.join(', ')}`);
  return units;
 }

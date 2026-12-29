@@ -9,6 +9,7 @@ const NOT_PAST = new Set(['need', 'red', 'bed', 'used', 'tired', 'interested', '
 const STOP_FINAL = /^[a-z]*[aeiou][a-z]*[kgptdb]$/;
 // Frases em que as regras acima não acham nenhum ponto: dica escrita à mão.
 const BY_SENTENCE = {
+  'Libraries provide access to knowledge for everyone.': 'Em “knowledge”, o k é mudo e a força está na primeira sílaba (“NÓ-lidj”). Em “access”, a força também vai no começo: “ÉK-ses”.',
   'It is eight o’clock.': 'Em “o’clock”, a força cai em “clock”, e o o do começo é quase mudo (“uh-CLÓK”). Em “eight”, o som é “eit”, sem “i” no fim.',
   'Today is Monday.': 'Em “today”, a força cai no fim (“tu-DÊI”). Em “Monday”, o o soa como um “a” curto (“MÂN-dei”), não como o de “mono”.',
   'I have a bicycle.': 'Em “bicycle”, a força está na primeira sílaba (“BÁI-si-kol”), e o “a” antes dele quase some: “I have uh BÁI-si-kol”.',
@@ -60,6 +61,15 @@ export function pronunciationTip(sentence) {
 export function addPronunciationTips(units) {
   for (const unit of units) for (const lesson of unit.lessons || []) for (const q of lesson.exercises || []) {
     if (q.type === 'speak' && GENERIC.some(g => String(q.tip || '').startsWith(g))) q.tip = pronunciationTip(q.answer);
+  }
+  return units;
+}
+// Falas de frase-modelo que repetiam a dica de outra questão da mesma lição (a regra da lição): ganham a dica de pronúncia da própria frase.
+export function addSpeakTwins(units) {
+  for (const unit of units) for (const lesson of unit.lessons || []) for (const q of lesson.exercises || []) {
+    if (q.type !== 'speak' || !q.answer) continue;
+    if (!(lesson.exercises || []).some(x => x !== q && x.tip === q.tip)) continue;
+    q.tip = pronunciationTip(q.answer);
   }
   return units;
 }
