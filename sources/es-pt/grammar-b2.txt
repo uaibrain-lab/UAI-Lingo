@@ -198,6 +198,7 @@ Não se alteram as palavras da expressão, e muitas variam entre países.
 = O sea, que al final no vienes. | Ou seja, no fim você não vem.
 = ¡Qué guay! Me encanta tu casa nueva. | Que legal! Adorei sua casa nova.
 = Estaba en plan "no me hables" y yo en plan "pues vale". | Ela estava tipo "não fala comigo" e eu tipo "então tá".
+! ¡Qué guay! (num e-mail formal ao chefe) → Me parece una excelente noticia.
 @grammar-refranes
 # Provérbios.
 - *A quien madruga, Dios le ayuda*: Deus ajuda quem cedo madruga
@@ -223,6 +224,9 @@ São fórmulas fixas, de uso informal.
 4. **Conclusão**: retomar a tese sem ideias novas: *En conclusión…*
 = En mi opinión, estudiar idiomas desde pequeños es fundamental. En primer lugar, los niños tienen mayor plasticidad cerebral. Además, adquirir una segunda lengua favorece el desarrollo cognitivo. | Na minha opinião, estudar idiomas desde cedo é fundamental. Primeiro, as crianças têm mais plasticidade cerebral. Além disso, aprender uma segunda língua favorece o desenvolvimento cognitivo.
 = Hay quienes opinan que la tecnología aísla a las personas. No obstante, bien utilizada, facilita la comunicación y acerca a quienes están lejos. | Há quem ache que a tecnologia isola. No entanto, bem usada, ela facilita a comunicação e aproxima quem está longe.
+= Algunos sostienen que el teletrabajo reduce la productividad; sin embargo, varios estudios recientes apuntan en la dirección contraria. | Alguns afirmam que o home office reduz a produtividade; porém, vários estudos recentes apontam no sentido contrário.
+= En conclusión, invertir en transporte público no es un gasto, sino una apuesta por una ciudad más habitable. | Em conclusão, investir em transporte público não é um gasto, e sim uma aposta numa cidade mais habitável.
+! En conclusión, otro dato interesante es que… → En conclusión, como hemos visto, … (a conclusão retoma a tese, não traz ideia nova)
 @grammar-contraargumentacion
 # Responder a objeções.
 1. **Conceder**: *Es cierto que…, Admito que…*
@@ -232,6 +236,9 @@ São fórmulas fixas, de uso informal.
 Conectivos: *si bien, a pesar de que, aunque, con todo, aun así, pese a que, por más que, ahora bien*.
 = Aunque es cierto que las redes sociales pueden ser adictivas, su uso responsable ofrece grandes beneficios educativos y sociales. | Embora seja verdade que as redes podem viciar, o uso responsável traz grandes benefícios educativos e sociais.
 = Reconozco que la medida es costosa. Sin embargo, los beneficios a largo plazo justifican la inversión. | Reconheço que a medida é cara. Porém, os benefícios de longo prazo justificam o investimento.
+= Si bien el proyecto tiene sus riesgos, los datos indican que los beneficios son mayores. | Embora o projeto tenha seus riscos, os dados indicam que os benefícios são maiores.
+= Admito que el horario es incómodo; ahora bien, es el único en que podemos reunirnos todos. | Admito que o horário é ruim; no entanto, é o único em que todos podemos nos reunir.
+! Aunque es caro, pero merece la pena. → Aunque es caro, merece la pena. (aunque já faz a concessão; não se soma pero)
 @grammar-matizadores
 # Suavizar ou reforçar o que se diz.
 **Atenuar**: *quizás, a lo mejor, en cierto modo, hasta cierto punto, me parece que, diría que, más bien*.
@@ -243,6 +250,7 @@ Em textos acadêmicos prefira atenuar (*parece que*); só use *sin duda* com cer
 = Sin duda, este es el mejor restaurante de la ciudad. | Sem dúvida, este é o melhor restaurante da cidade.
 = Me parece que no es la mejor solución. | Acho que não é a melhor solução.
 = Está claro que tenemos que actuar ya. | Está claro que temos que agir já.
+! Sin duda, el fármaco cura la enfermedad en todos los casos. → Los datos parecen indicar que el fármaco es eficaz en la mayoría de los casos.
 @grammar-tiempos-narrativos
 # Combinar tempos numa história.
 - **Presente histórico**: dá vivacidade: *Colón llega a América en 1492.*
@@ -252,6 +260,9 @@ Em textos acadêmicos prefira atenuar (*parece que*); só use *sin duda* com cer
 - **Perfeito**: comentário de hoje: *Es la historia más aterradora que he vivido.*
 = Era una noche oscura. El viento soplaba con fuerza. De repente, escuché un ruido. Alguien había entrado en la casa. | Era uma noite escura. O vento soprava forte. De repente, ouvi um barulho. Alguém tinha entrado na casa.
 = Napoleón nace en Córcega en 1769. A los dieciséis años ingresa en la academia militar. | Napoleão nasce na Córsega em 1769. Aos dezesseis anos entra na academia militar.
+= Cuando llegué a la estación, el tren ya había salido, así que tuve que esperar dos horas. | Quando cheguei à estação, o trem já tinha saído, então tive que esperar duas horas.
+= Hacía un frío terrible y nevaba sin parar; aun así, decidimos salir a buscarlo. | Fazia um frio terrível e nevava sem parar; mesmo assim, decidimos sair para procurá-lo.
+! Era una noche oscura. De repente, se escuchaba un ruido. → Era una noche oscura. De repente, se escuchó un ruido. (o acontecimento pontual vai no indefinido)
 @grammar-descripcion-literaria
 # Descrever criando impressões.
 - **Adjetivos**: antes do substantivo, costumam ser valorativos; depois, distinguem.
@@ -262,6 +273,9 @@ Em textos acadêmicos prefira atenuar (*parece que*); só use *sin duda* com cer
 Verbos típicos no imperfeito: *era, estaba, había, parecía, se alzaba*.
 = El sol se ocultaba tras las montañas, tiñendo el cielo de tonos anaranjados y violetas. Una brisa cálida mecía las hojas de las palmeras. | O sol se escondia atrás das montanhas, tingindo o céu de laranja e violeta. Uma brisa quente balançava as folhas das palmeiras.
 = Era una mujer alta, de andar pausado y mirada serena. Su voz, grave y melodiosa, inspiraba confianza. | Era uma mulher alta, de andar calmo e olhar sereno. Sua voz, grave e melodiosa, inspirava confiança.
+= La casa, vieja y silenciosa, olía a madera húmeda y a café recién hecho. | A casa, velha e silenciosa, cheirava a madeira úmida e a café recém-passado.
+= El mar parecía un espejo inmenso bajo la luz de la luna. | O mar parecia um espelho imenso sob a luz da lua.
+! El pueblo fue pequeño y tranquilo. → El pueblo era pequeño y tranquilo. (a descrição pede imperfeito)
 @grammar-metaforas
 # Figuras de linguagem.
 - **Comparação**, com *como*: *Duerme como un lirón.* (dorme como uma pedra)
@@ -275,6 +289,7 @@ Metáforas já incorporadas: *romper el hielo, lluvia de ideas, el tiempo vuela*
 = El tiempo es oro. | Tempo é ouro.
 = Eres más lento que una tortuga. | Você é mais lento que uma tartaruga.
 = Las estrellas nos miraban desde el cielo. | As estrelas nos olhavam do céu.
+! Duerme como lirón. → Duerme como un lirón. (a comparação fixa leva o artigo)
 @grammar-lenguaje-periodistico
 # A linguagem jornalística.
 - Frases curtas, uma ideia por parágrafo.
@@ -285,6 +300,9 @@ Metáforas já incorporadas: *romper el hielo, lluvia de ideas, el tiempo vuela*
 A notícia informa; a opinião fica no editorial e na coluna.
 = Aprobada la nueva ley de educación tras un intenso debate parlamentario. | Aprovada a nova lei de educação após intenso debate parlamentar.
 = Según fuentes cercanas al gobierno, la medida se anunciará la próxima semana. | Segundo fontes próximas ao governo, a medida será anunciada na semana que vem.
+= El incendio, que se declaró a primera hora de la mañana, ha obligado a desalojar a doscientos vecinos. | O incêndio, que começou de manhã cedo, obrigou a retirar duzentos moradores.
+= Al parecer, el acusado abandonó el país dos días antes del juicio. | Ao que parece, o acusado deixou o país dois dias antes do julgamento.
+! El terrible y lamentable accidente ocurrió ayer. → El accidente ocurrió ayer. (a notícia evita adjetivos de opinião)
 @grammar-titulares
 # A gramática das manchetes.
 - Sem artigos: *Gobierno anuncia medidas.*
@@ -296,6 +314,8 @@ A notícia informa; a opinião fica no editorial e na coluna.
 = Rescatados diez inmigrantes en la costa de Almería. | Dez imigrantes resgatados na costa de Almería.
 = Sanidad: la espera media para una operación baja a 90 días. | Saúde: espera média por cirurgia cai para 90 dias.
 = Aumentar el salario mínimo un 5% el próximo año. | Salário mínimo deve subir 5% no ano que vem.
+= Detenido un hombre por robar en varias farmacias de Sevilla. | Homem é preso por roubar várias farmácias em Sevilha.
+! El Gobierno ha anunciado hoy que va a subir las pensiones. → El Gobierno anuncia una subida de las pensiones. (manchete curta, no presente)
 @grammar-discurso-reportado
 # Atribuir falas na imprensa.
 - Neutros: *decir, declarar, señalar, indicar, afirmar*
@@ -307,3 +327,5 @@ Citação direta vai entre aspas; na indireta, *afirmó que…* ou *según el pr
 = El ministro aseguró que las medidas "darán resultados en el corto plazo". | O ministro garantiu que as medidas "darão resultado no curto prazo".
 = Según testigos presenciales, el incendio comenzó sobre las tres de la madrugada. | Segundo testemunhas, o incêndio começou por volta das três da manhã.
 = "No vamos a tolerar la violencia", recalcó el alcalde. | "Não vamos tolerar a violência", frisou o prefeito.
+= La portavoz dio a entender que la decisión podría retrasarse hasta el verano. | A porta-voz deu a entender que a decisão poderia ser adiada até o verão.
+! El alcalde dijo que… El alcalde dijo que… El alcalde dijo que… → El alcalde afirmó que… Además, subrayó que… y recalcó que…
