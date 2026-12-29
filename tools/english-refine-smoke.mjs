@@ -18,6 +18,8 @@ assert.ok(!ok(q('I am a student'),'I was a student','en-US'));assert.ok(!ok(q("I
 assert.ok(!ok({type:'choice',answer:"it's",choices:["it's",'it is']},'it is','en-US'),'na escolha a diferença conta');
 assert.ok(ok(q('I am twenty','speak'),"I'm 20",'en-US'));assert.ok(!ok(q('twenty'),'20','en-US'));
 assert.ok(!ok(q('I am here'),"I'm here",'fr-FR'));
+
+{const lessons=english.units.flatMap(u=>u.lessons);for(const l of lessons){const tips=l.exercises.filter(e=>['type','order','listen','speak'].includes(e.type)&&e.tip).map(e=>e.tip);const all=l.exercises.filter(e=>e.tip).map(e=>e.tip);for(const t of tips)assert.equal(all.filter(x=>x===t).length,1,'dica repetida em '+l.id+': '+t.slice(0,40));}}
 console.log('PASS revisão do inglês: 30 lições, 90 exercícios novos, contrações e grafias aceitas');
 for(const e of L.flatMap(l=>l.exercises).filter(e=>e.type==='order'&&e.tokens.length>2)){assert.notEqual([...e.tokens].reverse().join(' '),e.answer,e.id);assert.notEqual(e.tokens.join(' '),e.answer,e.id);assert.deepEqual([...e.tokens].sort(),e.answer.split(' ').sort(),e.id);}
 // Outras traduções certas nas questões de digitar (sources/english-aliases.js).
