@@ -36,7 +36,7 @@ assert.match(main.innerHTML,/The Sound of Silence/);
 assert.doesNotMatch(main.innerHTML,/What a Wonderful World/);
 await click('song-filter',{level:'todos'});
 await click('song-open',{id:'song-a1-world'});
-assert.match(main.innerHTML,/Teste de compreensão verificado/);
+assert.match(main.innerHTML,/Teste de compreensão/);
 assert.doesNotMatch(main.innerHTML,/<iframe/);
 assert.match(main.innerHTML,/Carregar música/);
 await click('song-play');

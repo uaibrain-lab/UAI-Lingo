@@ -53,7 +53,7 @@ with sync_playwright() as p:
    click(page,'fr-bilan-back')
   click(page,'fr-bilan-open',level='C2')
   text=page.locator('main').inner_text()
-  assert text.index('1 · Leia integralmente antes de responder')<text.index('2 · Escute e interprete')<text.index('3 · Escreva')
+  assert text.index('1 · Leia tudo antes de responder')<text.index('2 · Escute e interprete')<text.index('3 · Escreva')
   page.screenshot(path='/mnt/data/v45_avaliacao_frances_c2_mobile.png',full_page=False)
   # correct key C2 for whole run
   data=json.loads(packs['content/french-milestones.json']);item=data[-1]

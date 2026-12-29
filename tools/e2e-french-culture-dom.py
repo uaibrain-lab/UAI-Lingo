@@ -48,7 +48,7 @@ with sync_playwright() as p:
   click(page,'lesson-culture-open',id='meteo-quotidienne')
   expect(page.locator('.culture-detail')).to_contain_text('A previsão e o que vestir',timeout=20000)
   first=page.locator('.culture-detail').inner_text()
-  assert first.index('1. Leia antes de responder')<first.index('2. Agora responda')<first.index('3. Produza e revise')
+  assert first.index('1. Leia antes de responder')<first.index('2. Agora responda')<first.index('3. Escreva e revise')
   assert page.locator('.culture-glossary dt').count()==3
   assert page.locator('button[data-action="culture-grade"]').is_disabled()
   # Unsaved free writing is preserved when a multiple-choice selection rerenders.

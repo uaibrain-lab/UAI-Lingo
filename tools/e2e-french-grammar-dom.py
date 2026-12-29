@@ -49,7 +49,7 @@ with sync_playwright() as p:
   assert page.locator('button[data-action="grammar-open"]').count()==13
   click(page,'grammar-open',id='subjonctif-necessite')
   text=page.locator('#app').inner_text()
-  assert text.index('1. Entenda a ideia')<text.index('2. Pratique o que aprendeu')<text.index('3. Produza por conta própria')
+  assert text.index('1. Entenda a ideia')<text.index('2. Pratique o que aprendeu')<text.index('3. Faça sozinho')
   assert page.locator('.grammar-examples [lang="fr"]').count()==2
   page.screenshot(path='/mnt/data/v42_gramatica_mobile.png',full_page=True)
   assert page.locator('button[data-action="grammar-grade"]').is_disabled()

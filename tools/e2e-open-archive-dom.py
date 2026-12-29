@@ -74,7 +74,7 @@ with sync_playwright() as p:
   click(page,'archive-kind',kind='spoken')
   assert page.locator('button[data-action="archive-open"]').count()==27
   click(page,'archive-open',id='nasa-crew-seven')
-  expect(page.locator('#app')).to_contain_text('Escuta autêntica com transcrição verificada')
+  expect(page.locator('#app')).to_contain_text('Gravação real, com transcrição conferida')
   assert page.locator('.archive-external').get_attribute('href').startswith('https://www.nasa.gov/podcasts/')
   page.locator('#archive-before').fill('I expect an international crew.')
   page.locator('#archive-evidence').fill('Four agencies are mentioned.')
