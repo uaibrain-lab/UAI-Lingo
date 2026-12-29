@@ -1206,3 +1206,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r163: Ajustes > Conta: aviso do microfone separado do aviso do backup */
 .account-mic-note{margin-top:12px!important;padding-top:12px;border-top:1px solid var(--border)}
+
+/* UI/UX r168: correção da questão: resposta esperada em destaque, dica na linha de baixo */
+.feedback-message .feedback-answer{color:var(--text);font-weight:750}

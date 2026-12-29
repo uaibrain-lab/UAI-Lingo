@@ -96,7 +96,8 @@ async function rememberAnswer(page){
  const r=await page.evaluate(()=>{const prompt=document.querySelector('.run-main h1')?.textContent?.trim()||'';
   const right=document.querySelector('.choice.is-right > span:nth-child(2)')?.textContent?.trim();
   const p=document.querySelector('.feedback-message p')?.textContent||'';const m=p.match(/Resposta esperada: (.+?)(?: \(|\. |\.$)/);
-  return {prompt,answer:right||(m?m[1].trim():null)};}).catch(()=>null);
+  const strong=document.querySelector('.feedback-message .feedback-answer')?.textContent?.trim();
+  return {prompt,answer:right||strong||(m?m[1].trim():null)};}).catch(()=>null);
  if(r?.prompt&&r.answer&&!answerMemo.has(r.prompt))answerMemo.set(r.prompt,r.answer);
 }
 async function passLesson(page,device){
