@@ -13,7 +13,7 @@ export const advancedReadings = [
         "choices": [
           "The tickets had become more expensive.",
           "Evening service became less frequent in some areas.",
-          "Buses were no longer allowed downtown.",
+          "Average journeys actually became slower in the evening.",
           "Passengers refused to use the new routes."
         ],
         "correctIndex": 1,
@@ -36,7 +36,7 @@ export const advancedReadings = [
         "prompt": "What did the community groups propose?",
         "choices": [
           "Measuring door-to-destination time across places and hours.",
-          "Replacing buses with private vehicles.",
+          "Publishing citywide average speeds for every hour of the day.",
           "Publishing only citywide average speeds.",
           "Ending evening departures on minor routes."
         ],
@@ -47,7 +47,7 @@ export const advancedReadings = [
         "id": "b2-transport-q4",
         "prompt": "What is the writer’s main conclusion?",
         "choices": [
-          "Statistics should never guide transport policy.",
+          "Faster average journeys prove that the new timetable works for everyone.",
           "Passenger complaints always reflect accurate data.",
           "Every route must have exactly the same service.",
           "Averages can hide unevenly distributed disadvantages."
@@ -70,7 +70,7 @@ export const advancedReadings = [
         "prompt": "What caused many of the delays?",
         "choices": [
           "Reduced access to computers at home.",
-          "A large increase in customer orders.",
+          "Reduced access to computers and fast internet at home.",
           "Different schedules for in-person coordination.",
           "A policy requiring daily office attendance."
         ],
@@ -82,7 +82,7 @@ export const advancedReadings = [
         "prompt": "What evidence challenged the managers’ first assumption?",
         "choices": [
           "Interview accounts describing coordination problems.",
-          "The price of new design software.",
+          "Monthly figures showing that productivity rose under the new policy.",
           "A decline in office heating costs.",
           "A survey of clients in other countries."
         ],
@@ -96,7 +96,7 @@ export const advancedReadings = [
           "It abolished remote working entirely.",
           "It required one common collaboration day per team.",
           "It ordered all workers to attend five days.",
-          "It removed every deadline from projects."
+          "It ordered all workers to attend the office five days a week."
         ],
         "correctIndex": 1,
         "explanation": "Foi introduzido um dia comum, mantendo flexibilidade nos demais."
@@ -107,7 +107,7 @@ export const advancedReadings = [
         "choices": [
           "Individual choice and coordination need not be incompatible.",
           "Remote work is always less efficient than office work.",
-          "Deadlines should be removed from creative work.",
+          "Remote work is always less efficient than working in the office together.",
           "Every employee should work on exactly the same projects."
         ],
         "correctIndex": 0,
@@ -141,7 +141,7 @@ export const advancedReadings = [
         "choices": [
           "The original data became more representative.",
           "Important qualifications were progressively omitted.",
-          "The town population doubled.",
+          "The original data became more representative of the whole town.",
           "The consultant stopped using numerical models."
         ],
         "correctIndex": 1,
@@ -153,7 +153,7 @@ export const advancedReadings = [
         "choices": [
           "To guarantee that every scenario would happen.",
           "To prevent journalists from asking questions.",
-          "To replace evidence with public voting.",
+          "To give the public one precise figure that is easy to remember.",
           "To communicate assumptions and conditional outcomes."
         ],
         "correctIndex": 3,
@@ -164,7 +164,7 @@ export const advancedReadings = [
         "prompt": "What is the text’s central distinction?",
         "choices": [
           "Numeric precision is not the same as epistemic certainty.",
-          "Estimates are always deliberate fabrications.",
+          "A model is reliable whenever its result is given with several decimals.",
           "Public trust depends only on a precise forecast.",
           "A model is reliable if the number has decimals."
         ],
@@ -245,7 +245,7 @@ export const advancedReadings = [
         "choices": [
           "The literal topic of the proposed policy.",
           "The speaker’s cautious, potentially sceptical stance.",
-          "The chair’s position on the vote.",
+          "The literal topic of the policy being discussed in the workshop.",
           "The name of the institution holding the workshop."
         ],
         "correctIndex": 1,
@@ -258,7 +258,7 @@ export const advancedReadings = [
           "The adjective never appears in dictionaries.",
           "Every interpreter must always add explanations.",
           "Pragmatic force depends on context and delivery.",
-          "Meetings should be held in a single language."
+          "The adjective has only one meaning in every dictionary of the language."
         ],
         "correctIndex": 2,
         "explanation": "Significado pragmático excede equivalência lexical."
@@ -270,7 +270,7 @@ export const advancedReadings = [
           "Turning a plausible inference into an explicit claim.",
           "Producing a more nuanced hesitation.",
           "Allowing the speaker to clarify later.",
-          "Choosing a phrase of similar ambiguity."
+          "Producing a more nuanced version of the speaker’s hesitation."
         ],
         "correctIndex": 0,
         "explanation": "A adição apresenta uma inferência como certeza."
@@ -279,7 +279,7 @@ export const advancedReadings = [
         "id": "c2-translation-q4",
         "prompt": "What practice does the text support?",
         "choices": [
-          "Eliminating ambiguity in every translation.",
+          "Eliminating ambiguity, so that every listener understands the same thing.",
           "Prioritising positive wording in official meetings.",
           "Replacing spoken interpretation with literal dictionaries.",
           "Preserving relevant uncertainty and inviting clarification."
@@ -304,7 +304,7 @@ export const advancedReadings = [
           "Members had no interest in environmental policy.",
           "The plan had already been fully implemented.",
           "Agreement ranged from firm commitment to keeping a topic open.",
-          "Every member opposed the stated targets."
+          "All members had made the same firm commitment to the targets."
         ],
         "correctIndex": 2,
         "explanation": "O termo englobava compromissos substancialmente distintos."
@@ -316,7 +316,7 @@ export const advancedReadings = [
           "It could preserve negotiations when precise wording would fail.",
           "It guaranteed public understanding of every commitment.",
           "It removed the need for subsequent policy decisions.",
-          "It converted aspirations into funded programmes."
+          "It guaranteed that the public would understand every commitment clearly."
         ],
         "correctIndex": 0,
         "explanation": "A ambiguidade teria permitido uma declaração conjunta."
@@ -325,7 +325,7 @@ export const advancedReadings = [
         "id": "c2-consensus-q3",
         "prompt": "What key difference did the verb “support” blur?",
         "choices": [
-          "A difference between rural and urban districts.",
+          "A difference between evidence and hearsay in the members’ statements.",
           "A difference between evidence and hearsay.",
           "A difference between public and private funding.",
           "A difference between action, intention and consideration."
@@ -339,7 +339,7 @@ export const advancedReadings = [
         "choices": [
           "A guarantee that all disagreements would disappear.",
           "A clearer account of firm, conditional and pending positions.",
-          "An entirely new environmental goal.",
+          "A guarantee that all disagreements between members would disappear.",
           "Proof that the first statement was legally binding."
         ],
         "correctIndex": 1,

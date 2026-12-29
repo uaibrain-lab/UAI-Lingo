@@ -20,17 +20,17 @@ export const openArchive=Object.freeze([
  'Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do.',
  'Reconhecer como o narrador introduz o tédio e prepara a curiosidade da protagonista.',[
  {prompt:'Que emoção o narrador atribui a Alice neste início?',choices:['Tédio','Medo','Orgulho','Alívio'],correctIndex:0,explanation:'“Very tired” e “nothing to do” mostram o tédio inicial.'},
- {prompt:'Qual função o trecho cumpre na narrativa?',choices:['Resolver um conflito','Preparar uma mudança na situação','Apresentar um julgamento','Descrever o final'],correctIndex:1,explanation:'A situação parada abre espaço para um acontecimento inesperado.'}]),
+ {prompt:'Qual função o trecho cumpre na narrativa?',choices:['Resolver um conflito','Preparar uma mudança na situação','Apresentar um julgamento','Resolver o conflito principal logo no início da história'],correctIndex:1,explanation:'A situação parada abre espaço para um acontecimento inesperado.'}]),
  text('dickens-marley','B1','A Christmas Carol','Charles Dickens',1843,'https://www.gutenberg.org/ebooks/46',
  'Marley was dead: to begin with. There is no doubt whatever about that.',
  'Identificar como a insistência do narrador cria expectativas em uma narrativa sobrenatural.',[
  {prompt:'O que o narrador procura estabelecer?',choices:['A riqueza de Marley','A morte de Marley','A infância de Marley','A profissão de Marley'],correctIndex:1,explanation:'Ele afirma categoricamente que Marley estava morto.'},
- {prompt:'O que o reforço “no doubt whatever” sugere?',choices:['Certeza deliberadamente enfática','Desconhecimento dos fatos','Pedido de desculpas','Indiferença do narrador'],correctIndex:0,explanation:'A certeza exageradamente enfatizada pode preparar o contraste sobrenatural.'}]),
+ {prompt:'O que o reforço “no doubt whatever” sugere?',choices:['Certeza deliberadamente enfática','Desconhecimento dos fatos','Pedido de desculpas','Indiferença do narrador diante da morte de Marley'],correctIndex:0,explanation:'A certeza exageradamente enfatizada pode preparar o contraste sobrenatural.'}]),
  text('austen-opening','B2','Pride and Prejudice','Jane Austen',1813,'https://www.gutenberg.org/ebooks/1342',
  'It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.',
  'Examinar a ironia entre uma afirmação aparentemente universal e as expectativas sociais de casamento.',[
- {prompt:'Qual convenção social aparece em primeiro plano?',choices:['Trabalho infantil','Casamento e posição econômica','Imigração','Educação pública'],correctIndex:1,explanation:'A frase relaciona riqueza masculina e expectativa de casamento.'},
- {prompt:'Por que “universally acknowledged” pode soar irônico?',choices:['Porque é uma lei natural','Porque põe em dúvida uma suposta verdade compartilhada','Porque anuncia um fato científico','Porque evita qualquer opinião'],correctIndex:1,explanation:'A formulação absoluta convida o leitor a questionar quem sustenta essa “verdade”.'}]),
+ {prompt:'Qual convenção social aparece em primeiro plano?',choices:['Trabalho infantil','Casamento e posição econômica','Trabalho e educação das moças da família','Educação pública'],correctIndex:1,explanation:'A frase relaciona riqueza masculina e expectativa de casamento.'},
+ {prompt:'Por que “universally acknowledged” pode soar irônico?',choices:['Porque é uma lei natural','Porque põe em dúvida uma suposta verdade compartilhada','Porque anuncia um fato científico','Porque apresenta uma verdade aceita por toda a sociedade, sem ironia'],correctIndex:1,explanation:'A formulação absoluta convida o leitor a questionar quem sustenta essa “verdade”.'}]),
  text('holmes-woman','C1','The Adventures of Sherlock Holmes · A Scandal in Bohemia','Arthur Conan Doyle',1892,'https://www.gutenberg.org/ebooks/1661',
  'To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name.',
  'Analisar a perspectiva do narrador e a caracterização indireta de outra personagem.',[
@@ -39,8 +39,8 @@ export const openArchive=Object.freeze([
  text('shelley-letter','C2','Frankenstein · Letter I','Mary Shelley',1818,'https://www.gutenberg.org/ebooks/84',
  'You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings.',
  'Identificar a tensão entre o otimismo do emissor e a preocupação de quem receberá a carta.',[
- {prompt:'Que contraste discursivo organiza a frase?',choices:['Êxito presumido versus presságios negativos','Amor versus riqueza','Fama versus anonimato','Campo versus cidade'],correctIndex:0,explanation:'O remetente celebra a ausência de desastre diante dos presságios do destinatário.'},
- {prompt:'Qual informação ainda não é garantida pelo trecho?',choices:['O empreendimento permanecerá seguro até o fim','A carta se dirige a outra pessoa','O destinatário expressou temores','O empreendimento já começou'],correctIndex:0,explanation:'A ausência de desastre no início não assegura o desfecho.'}]),
+ {prompt:'Que contraste discursivo organiza a frase?',choices:['Êxito presumido versus presságios negativos','Amor versus riqueza','Fama versus anonimato','Viagem por terra versus viagem por mar até o polo'],correctIndex:0,explanation:'O remetente celebra a ausência de desastre diante dos presságios do destinatário.'},
+ {prompt:'Qual informação ainda não é garantida pelo trecho?',choices:['O empreendimento permanecerá seguro até o fim','A carta foi escrita depois de o empreendimento terminar bem','O destinatário expressou temores','O empreendimento já começou'],correctIndex:0,explanation:'A ausência de desastre no início não assegura o desfecho.'}]),
  item('librivox-alice','audio','A2','Alice’s Adventures in Wonderland · Audiolivro','LibriVox Volunteers',2006,'https://librivox.org/alices-adventures-in-wonderland-by-lewis-carroll/','https://librivox.org/pages/public-domain/',
  'LibriVox declara gravações de domínio público nos EUA; direitos locais devem ser conferidos antes de copiar/redistribuir.',
  'Escutar narradores humanos e comparar ritmo e articulação com a leitura impressa.',[
