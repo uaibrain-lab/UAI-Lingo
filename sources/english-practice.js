@@ -380,13 +380,56 @@ export const ENGLISH_ORDER_TIPS={
 "opinions": "Agree é verbo em inglês e pede with antes da ideia: I agree with your idea, não “I am agree”.",
 "messages": "Could vem antes do sujeito na pergunta, e o verbo segue na forma básica: Could you send the address?"
 };
+// Dica própria da questão de tradução (q1) das mesmas lições: as palavras que separam a certa das outras opções.
+export const ENGLISH_CHOICE_TIPS={
+"time": "Eight o’clock é a hora cheia: oito horas. Meia hora seria half past eight, e dezoito horas, six p.m.",
+"days": "Today é hoje e Monday é segunda-feira. Tomorrow seria amanhã; Sunday, domingo; Friday, sexta-feira.",
+"numbers": "Twenty é vinte (twelve é doze, thirty é trinta), e a idade em inglês usa to be: I am twenty years old.",
+"articles": "A é artigo indefinido: a book é um livro. O livro seria the book, e livros no plural seria these are books.",
+"colors": "The car is blue afirma a cor do carro. “O carro azul é novo” seria the blue car is new, outra frase.",
+"thisthat": "This indica algo perto: este. Aquele seria that, e estes, these, com o verbo no plural.",
+"rooms": "Kitchen é cozinha e small é pequena. Is aqui descreve como ela é, não um estado do momento.",
+"thereis": "There is fala de uma coisa só: há uma mesa. Duas mesas seria there are two tables.",
+"positions": "On é sobre, com contato. Embaixo seria under; perto, near; e dentro da gaveta, in the drawer.",
+"does": "Do you pergunta para você, no presente. Ele seria does he, e trabalhava pediria o passado, did you.",
+"frequency": "Always é sempre. Never seria nunca, e sometimes, às vezes. Drink water é beber água, não café.",
+"workstudy": "Work at a hospital é trabalhar num hospital. Perto seria near, e ele trabalha pediria he works.",
+"ingform": "Am reading é o presente contínuo: estou lendo agora. Eu leio seria I read, e eu li, I read no passado.",
+"actions": "Is sleeping é está dormindo, agora. Dorme muito seria sleeps a lot, e estava, was sleeping.",
+"nowhabit": "Walk every morning é rotina, no presente simples: caminho toda manhã. Estou caminhando seria am walking.",
+"can": "Can swim aqui é saber nadar, uma habilidade. Querer seria want to, e não sei, can’t.",
+"havehas": "I have é eu tenho, no presente, uma bicicleta só. Tinha seria had; ela tem, she has.",
+"possessives": "My é meu, de quem fala. Seu seria your, e dela, her. Notebook é caderno, não livro.",
+"body": "My head hurts está no presente: minha cabeça dói. Doeu seria hurt no passado, e costas, back.",
+"feelings": "Feel tired today é sentir-se cansado hoje. Senti seria felt, e ela se sente, she feels.",
+"doctor": "Need a doctor é precisar de um médico. Eu sou médico seria I am a doctor, outra ideia.",
+"waswere": "Was at home yesterday é estava em casa ontem. Estou seria am, no trabalho seria at work, e ela, she was.",
+"regularpast": "Worked, com -ed, é passado: trabalhei. Todos os dias pediria work, e vou trabalhar, will work.",
+"irregularpast": "Went é o passado de go: fui. Vou seria go, e farmácia seria pharmacy.",
+"did": "Did you call me? pergunta sobre o passado: você me ligou? Vai ligar seria will you call.",
+"didnot": "Did not understand é a negativa no passado: não entendi. Não entendo seria don’t understand.",
+"paststory": "First é primeiro, early é cedo e woke é o passado de wake. Acordo, no presente, seria wake up.",
+"comparatives": "Longer compara duas ruas: mais longa. A mais longa seria the longest, e tão longa quanto, as long as.",
+"superlatives": "The tallest é o mais alto de todos. Mais alto, comparando dois, seria taller.",
+"countables": "How much vai com incontáveis, como water. Copos se contam e pediriam how many glasses.",
+"will": "Will call later é vou ligar mais tarde, uma promessa ou decisão. Liguei seria called.",
+"presentfuture": "Are meeting on Saturday é um encontro já marcado para sábado. Sábado passado seria last Saturday.",
+"mustshould": "Should é conselho: deveria. Precisa seria must ou have to, e pode, can.",
+"evernever": "Have you ever pergunta se já aconteceu alguma vez na vida. Ontem pediria did you visit.",
+"justalready": "Have just arrived é acabei de chegar. Já faz tempo seria a long time ago, e ainda não, haven’t yet.",
+"forandsince": "Have lived for two years é morar há dois anos e continuar morando. Morei pediria lived.",
+"conditionals": "If it rains, I will stay é uma condição real: se chover, ficarei. Se chovesse seria if it rained.",
+"opinions": "I think apresenta uma opinião: acho que. Sei que seria I know, e ele acha, he thinks.",
+"messages": "Am writing about é estou escrevendo sobre. Para marcar seria to arrange, e ligando, calling."
+};
 export function addEnglishPractice(units){
  const used=new Set();
  for(const u of units)for(const l of u.lessons||[]){
   const p=ENGLISH_PRACTICE[l.id];
   if(p&&l.theory&&String(l.theory.practice||'').startsWith('Produza duas frases novas')){l.theory.practice=p;used.add(l.id);if(ENGLISH_GOALS[l.id]&&String(l.goal||'').startsWith('Compreender e produzir frases sobre'))l.goal=ENGLISH_GOALS[l.id];
    const q6=(l.exercises||[]).find(q=>q.id===l.id+'-q6'),q3=(l.exercises||[]).find(q=>q.id===l.id+'-q3');if(ENGLISH_TYPE_TIPS[l.id]&&q6&&q3&&q6.tip===q3.tip)q6.tip=ENGLISH_TYPE_TIPS[l.id];
-   const q1=(l.exercises||[]).find(q=>q.id===l.id+'-q1');if(ENGLISH_ORDER_TIPS[l.id]&&q1&&q3&&q1.tip===q3.tip)q3.tip=ENGLISH_ORDER_TIPS[l.id];}
+   const q1=(l.exercises||[]).find(q=>q.id===l.id+'-q1');if(ENGLISH_ORDER_TIPS[l.id]&&q1&&q3&&q1.tip===q3.tip)q3.tip=ENGLISH_ORDER_TIPS[l.id];
+   if(ENGLISH_CHOICE_TIPS[l.id]&&q1&&String(l.theory.rule||'').endsWith(String(q1.tip||'')))q1.tip=ENGLISH_CHOICE_TIPS[l.id];}
  }
  for(const u of units)for(const l of u.lessons||[]){const b=ENGLISH_BASE_PRACTICE[l.id];if(b&&l.theory&&String(l.theory.practice||'').startsWith('Escreva um parágrafo próprio')){l.goal=b[0];l.theory.practice=b[1];used.add(l.id);}}
  for(const u of units)for(const l of u.lessons||[]){const a=ENGLISH_ADVANCED_GUIDE[l.id];if(!a||!l.theory)continue;const old=String(l.theory.practice||''),m=old.match(/^Escreva ([\d–]+) palavras em inglês/);if(!m)continue;
