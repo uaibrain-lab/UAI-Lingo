@@ -7112,6 +7112,279 @@
 "Ao assinar, você aceita os termos e condições."
 ]
 ]
+},
+{
+"id": "x75",
+"level": "A2",
+"name": "Regras e avisos",
+"words": [
+[
+"you must",
+"você tem que (regra)",
+"",
+"You must wear a seatbelt.",
+"Você tem que usar cinto de segurança."
+],
+[
+"you mustn’t",
+"você não pode (é proibido)",
+"",
+"You mustn’t smoke inside the building.",
+"Não é permitido fumar dentro do prédio."
+],
+[
+"you have to",
+"você precisa, é obrigatório",
+"",
+"You have to show your ticket at the gate.",
+"Você precisa mostrar a passagem no portão."
+],
+[
+"you don’t have to",
+"você não precisa",
+"",
+"You don’t have to book, just turn up.",
+"Você não precisa reservar, é só aparecer."
+],
+[
+"you’re allowed to",
+"você pode, é permitido",
+"",
+"You’re allowed to bring one small bag.",
+"Você pode levar uma bolsa pequena."
+],
+[
+"no parking",
+"proibido estacionar",
+"",
+"The sign says no parking after six.",
+"A placa diz proibido estacionar depois das seis."
+],
+[
+"keep off the grass",
+"não pise na grama",
+"",
+"Sorry, it says keep off the grass.",
+"Desculpe, está escrito para não pisar na grama."
+],
+[
+"out of order",
+"com defeito, quebrado",
+"",
+"The lift is out of order again.",
+"O elevador está com defeito de novo."
+],
+[
+"staff only",
+"só para funcionários",
+"",
+"That door is staff only.",
+"Aquela porta é só para funcionários."
+],
+[
+"a fine",
+"uma multa",
+"",
+"You can get a fine for that.",
+"Você pode levar uma multa por isso."
+],
+[
+"wait to be seated",
+"aguarde para ser acomodado",
+"",
+"The sign says wait to be seated.",
+"A placa diz para aguardar até ser acomodado."
+],
+[
+"mind the gap",
+"cuidado com o vão",
+"",
+"Mind the gap when you get off the train.",
+"Cuidado com o vão ao descer do trem."
+]
+]
+},
+{
+"id": "x76",
+"level": "A2",
+"name": "Dar opinião e concordar",
+"words": [
+[
+"I reckon",
+"acho, imagino (informal)",
+"",
+"I reckon it’ll rain later.",
+"Acho que vai chover mais tarde."
+],
+[
+"if you ask me",
+"se quer saber, na minha opinião",
+"",
+"If you ask me, the first hotel is better.",
+"Se quer saber, o primeiro hotel é melhor."
+],
+[
+"I agree",
+"concordo",
+"",
+"I agree, it’s way too expensive.",
+"Concordo, está caro demais."
+],
+[
+"I don’t agree",
+"não concordo",
+"",
+"Sorry, I don’t agree with that.",
+"Desculpe, não concordo com isso."
+],
+[
+"that makes sense",
+"faz sentido",
+"",
+"You’re tired? That makes sense, let’s go home.",
+"Você está cansado? Faz sentido, vamos para casa."
+],
+[
+"I’m not so sure",
+"não tenho tanta certeza",
+"",
+"I’m not so sure it’s a good idea.",
+"Não tenho tanta certeza de que é uma boa ideia."
+],
+[
+"you’re right",
+"você tem razão",
+"",
+"You’re right, I should call her.",
+"Você tem razão, eu deveria ligar para ela."
+],
+[
+"it depends",
+"depende",
+"",
+"Is it far? It depends on the traffic.",
+"É longe? Depende do trânsito."
+],
+[
+"the thing is",
+"o problema é que",
+"",
+"The thing is, I don’t have a car.",
+"O problema é que eu não tenho carro."
+],
+[
+"I see what you mean",
+"entendo o que você quer dizer",
+"",
+"I see what you mean, but it’s really far.",
+"Entendo o que você quer dizer, mas é bem longe."
+],
+[
+"I’d rather",
+"eu prefiro (fazer)",
+"",
+"I’d rather stay in tonight.",
+"Prefiro ficar em casa hoje à noite."
+],
+[
+"what do you think?",
+"o que você acha?",
+"",
+"I like the blue one. What do you think?",
+"Eu gosto do azul. O que você acha?"
+]
+]
+},
+{
+"id": "x77",
+"level": "A2",
+"name": "E-mails e mensagens curtas",
+"words": [
+[
+"just a quick note",
+"só um recado rápido",
+"",
+"Just a quick note about tomorrow.",
+"Só um recado rápido sobre amanhã."
+],
+[
+"I’m writing to ask",
+"escrevo para perguntar",
+"",
+"I’m writing to ask about the course dates.",
+"Escrevo para perguntar sobre as datas do curso."
+],
+[
+"let me know",
+"me avise",
+"",
+"Let me know by Friday, okay?",
+"Me avise até sexta, tá?"
+],
+[
+"attached",
+"em anexo",
+"",
+"The form is attached.",
+"O formulário está em anexo."
+],
+[
+"thanks in advance",
+"desde já, obrigado",
+"",
+"Thanks in advance for your help.",
+"Desde já, obrigado pela ajuda."
+],
+[
+"best wishes",
+"um abraço (despedida)",
+"",
+"Best wishes, Lucas",
+"Um abraço, Lucas"
+],
+[
+"hope you’re well",
+"espero que esteja tudo bem",
+"",
+"Hi Sam, hope you’re well.",
+"Oi, Sam, espero que esteja tudo bem."
+],
+[
+"no rush",
+"sem pressa",
+"",
+"No rush, reply when you can.",
+"Sem pressa, responda quando puder."
+],
+[
+"to confirm",
+"para confirmar",
+"",
+"Just to confirm, the meeting is at ten.",
+"Só para confirmar, a reunião é às dez."
+],
+[
+"talk soon",
+"até logo, a gente se fala",
+"",
+"Thanks again. Talk soon!",
+"Obrigado de novo. A gente se fala!"
+],
+[
+"the subject line",
+"o assunto (do e-mail)",
+"",
+"Put the date in the subject line.",
+"Coloque a data no assunto."
+],
+[
+"reply all",
+"responder a todos",
+"",
+"Please don’t reply all.",
+"Por favor, não responda a todos."
+]
+]
 }
 ]
 }
