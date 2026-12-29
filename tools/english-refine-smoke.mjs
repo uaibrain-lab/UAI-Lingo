@@ -30,3 +30,4 @@ for(const e of L.flatMap(l=>l.exercises).filter(e=>e.type==='order'&&e.tokens.le
  assert.ok(all.filter(e=>e.type==='type'&&e.aliases?.length).length>=90);}
 {const all=english.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises),q=id=>all.find(e=>e.id===id);
  assert.ok(ok(q('help-q5'),'Could you repeat that, please?'));assert.ok(ok(q('polite-q5'),'Thanks!'));assert.ok(ok(q('plans-q5'),'Let’s grab a coffee.'));}
+assert.ok(ok({type:'type',speech:'The train leaves at seven.',answer:'The train leaves at seven.'},'The train leaves at 7.'));assert.ok(!ok({type:'type',answer:'seven'},'7'));

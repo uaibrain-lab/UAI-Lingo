@@ -106,7 +106,9 @@ export function isCorrectForLocale(q,input,locale='en-US'){
  // Ditado do francês: escrever o número com algarismos (10 minutes, 8 h) também vale; o resto continua exato.
  if(/^fr(?:-|$)/i.test(locale)&&q.type==='type'&&q.speech){const f=v=>frenchForms(v,{spoken:false}),given=f(input);return [q.answer,...(q.aliases||[])].some(ans=>f(ans)===given);}
  if(!/^en(?:-|$)/i.test(locale)||!['type','speak'].includes(q.type))return false;
- const given=englishForms(input,q.type==='speak');return [q.answer,...(q.aliases||[])].some(ans=>englishForms(ans,q.type==='speak').some(f=>given.includes(f)));
+ // Na fala e no ditado, número por extenso e com algarismos valem igual.
+ const numbers=q.type==='speak'||Boolean(q.speech);
+ const given=englishForms(input,numbers);return [q.answer,...(q.aliases||[])].some(ans=>englishForms(ans,numbers).some(f=>given.includes(f)));
 }
 // Francês falado: o reconhecedor de voz escreve números com algarismos (8 h, 10 minutes) e o francês
 // falado de verdade solta o ne (je sais pas) e encurta tu (t'as). Só vale para questões de falar.
