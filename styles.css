@@ -1251,3 +1251,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r229: projeto final no celular com menos margem dupla, texto mais largo */
 @media(max-width:480px){.milestone-workshop .reading-questions,.milestone-workshop .reading-reflection{padding:14px 12px}.milestone-workshop .reading-questions .reading-passage{padding:12px 13px}}
+
+/* UI/UX r230: espaço entre o tamanho sugerido e o quadro de planejamento */
+.writing-length{margin-bottom:14px!important}
