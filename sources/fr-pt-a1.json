@@ -17998,6 +17998,9 @@
               "type": "speak",
               "prompt": "Diga “Depois que ele saiu, comemos”.",
               "answer": "Après qu’il est parti nous avons mangé",
+              "aliases": [
+                "Après qu’il est sorti, nous avons mangé"
+              ],
               "tip": "Après que + indicativo.",
               "id": "c1-subj-nuances-q6"
             },
@@ -18260,6 +18263,9 @@
               "type": "speak",
               "prompt": "Diga “Posso lhe prestar um favor?”",
               "answer": "Puis-je vous rendre service",
+              "aliases": [
+                "Je peux vous rendre service"
+              ],
               "tip": "Rendre service = prestar um favor.",
               "id": "c1-collocations-q6"
             },
@@ -18760,6 +18766,9 @@
               "type": "speak",
               "prompt": "Diga “Observa-se que”.",
               "answer": "On observe que",
+              "aliases": [
+                "On constate que"
+              ],
               "tip": "On observe que é uma construção com sujeito on usada para apresentar uma observação de modo impessoal em contexto acadêmico.",
               "id": "c1-academique-q6"
             },
@@ -19270,6 +19279,9 @@
               "type": "speak",
               "prompt": "Diga “Por um lado… por outro…”.",
               "answer": "D’une part d’autre part",
+              "aliases": [
+                "D’un côté… de l’autre"
+              ],
               "tip": "Estrutura de contraste.",
               "id": "c1-debat-idees-q6"
             },
@@ -19665,6 +19677,9 @@
               "type": "speak",
               "prompt": "Diga “É preciso reconhecer que faltam provas.”",
               "answer": "Force est de constater que les preuves manquent",
+              "aliases": [
+                "Il faut reconnaître que les preuves manquent"
+              ],
               "tip": "Force est de.",
               "id": "c1-refutation-q6"
             },
@@ -20185,6 +20200,9 @@
               "type": "speak",
               "prompt": "Diga “Ninguém é ingênuo.”",
               "answer": "Personne n’est dupe",
+              "aliases": [
+                "Personne n’est naïf"
+              ],
               "tip": "Être dupe = deixar-se enganar.",
               "id": "c1-editorial-q6"
             },
@@ -20568,6 +20586,9 @@
               "type": "speak",
               "prompt": "Diga “Eu teria algumas ressalvas.”",
               "answer": "J’aurais quelques réserves",
+              "aliases": [
+                "J’émettrais quelques réserves"
+              ],
               "tip": "Condicional.",
               "id": "c1-diplomatie-q6"
             },
@@ -20815,6 +20836,10 @@
               "type": "speak",
               "prompt": "Diga “Estou pronto para assumir mais responsabilidades.”",
               "answer": "Je suis prêt à assumer davantage de responsabilités",
+              "aliases": [
+                "Je suis prête à assumer davantage de responsabilités",
+                "Je suis prêt à assumer plus de responsabilités"
+              ],
               "tip": "Davantage de.",
               "id": "c1-entretien-avance-q6"
             },
@@ -21199,6 +21224,10 @@
               "type": "speak",
               "prompt": "Diga “Gostaria de falar do meu trabalho. (formal)”.",
               "answer": "Je souhaiterais parler de mon travail",
+              "aliases": [
+                "J’aimerais parler de mon travail",
+                "Je voudrais parler de mon travail"
+              ],
               "tip": "Registro formal.",
               "id": "c1-registres-argot-q6"
             },
@@ -21334,6 +21363,9 @@
               "type": "speak",
               "prompt": "Diga “Ele deve estar em viagem”.",
               "answer": "Il sera en voyage",
+              "aliases": [
+                "Il doit être en voyage"
+              ],
               "tip": "Futur de conjectura.",
               "id": "c2-subtilites-temps-q6"
             },
@@ -22214,6 +22246,9 @@
               "type": "speak",
               "prompt": "Diga “Ele afirma estar doente”.",
               "answer": "Il prétend être malade",
+              "aliases": [
+                "Il affirme être malade"
+              ],
               "tip": "Prétendre = alegar.",
               "id": "c2-traduction-q6"
             },
@@ -22343,6 +22378,9 @@
               "type": "speak",
               "prompt": "Diga “Esse ponto de vista é discutível”.",
               "answer": "Ce point de vue est discutable",
+              "aliases": [
+                "Ce point de vue est contestable"
+              ],
               "tip": "Discutable = discutível.",
               "id": "c2-synthese-critique-q6"
             },
@@ -22720,6 +22758,9 @@
               "type": "speak",
               "prompt": "Diga “Começo identificando a problemática”.",
               "answer": "Je commence par relever la problématique",
+              "aliases": [
+                "Je commence par identifier la problématique"
+              ],
               "tip": "Relever = identificar.",
               "id": "c2-examen-q6"
             },
@@ -23355,6 +23396,9 @@
               "type": "speak",
               "prompt": "Diga “Eles fugiram durante a noite.”",
               "answer": "Ils se sont enfuis pendant la nuit",
+              "aliases": [
+                "Ils se sont enfuis dans la nuit"
+              ],
               "tip": "Concorda.",
               "id": "c2-accords-pronominaux-q6"
             },
@@ -24243,6 +24287,9 @@
               "type": "speak",
               "prompt": "Diga “São necessárias outras pesquisas.”",
               "answer": "D’autres recherches sont nécessaires",
+              "aliases": [
+                "D’autres études sont nécessaires"
+              ],
               "tip": "D’autres.",
               "id": "c2-scientifique-q6"
             },
