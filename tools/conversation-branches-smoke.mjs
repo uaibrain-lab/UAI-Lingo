@@ -51,7 +51,7 @@ assert.match(app.innerHTML,/we do not have tea today/);
 assert.match(app.innerHTML,/Rumo da conversa/);
 textarea.value='Yes, orange juice, please. How much is it?';
 await click('speaking-save');
-assert.match(app.innerHTML,/Minha autorrevisão/);
+assert.match(app.innerHTML,/Confira sua resposta/);
 await click('speaking-check',{criterion:'1'});
 saved=JSON.parse(cache.get('uaibrain-linguas-local'));
 assert.deepEqual(JSON.parse(saved.writing['speaking:review:en-pt-a1:coffee-a1'])[1],[false,true,false]);
