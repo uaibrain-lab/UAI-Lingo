@@ -1,6 +1,17 @@
 // Outras traduções certas para as questões de digitar do inglês (UAI-Lingo). Chave: a resposta do curso; valor: formas que também valem. Contrações e grafia britânica/americana já são aceitas pela correção.
-// A chave é a resposta do curso; vale para as questões de digitar (não para os ditados).
+// A chave é a resposta do curso; vale para as questões de digitar (não para os ditados) e de falar.
 export const ENGLISH_TYPE_ALIASES={
+ "Hello": ["Hi"],
+ "My name is Ana": ["I am Ana", "Hi, I am Ana"],
+ "Thank you": ["Thanks", "Thank you very much", "Thanks a lot"],
+ "This is my mother": ["This is my mom", "This is my mum"],
+ "I study every day": ["I study daily"],
+ "How are you": ["How are you doing"],
+ "Water please": ["Some water, please", "Can I have some water, please", "Could I have some water, please"],
+ "How much is it": ["How much does it cost", "How much is this"],
+ "Where is the station": ["Where is the train station"],
+ "Let's have coffee": ["Let's have a coffee", "Let's get coffee", "Let's grab a coffee", "Let's get a coffee"],
+ "Can you repeat please": ["Could you repeat that, please", "Can you repeat that, please", "Could you repeat, please", "Can you say that again, please"],
  "Good night": [
   "Goodnight"
  ],
@@ -245,7 +256,7 @@ const key=v=>String(v).toLowerCase().replace(/[’‘]/g,"'").replace(/[^\p{L}\p
 export function addEnglishAliases(units){
  const table=new Map(Object.entries(ENGLISH_TYPE_ALIASES).map(([k,v])=>[key(k),v])),used=new Set();
  for(const unit of units)for(const lesson of unit.lessons)for(const q of lesson.exercises){
-  if(q.type!=='type'||/escreva o que você ouviu/i.test(q.prompt))continue;
+  if(!(q.type==='type'&&!/escreva o que você ouviu/i.test(q.prompt)||q.type==='speak'&&!q.natural))continue;
   const extra=table.get(key(q.answer));if(!extra)continue;used.add(key(q.answer));
   const have=new Set([q.answer,...(q.aliases||[])].map(key));q.aliases=[...(q.aliases||[]),...extra.filter(a=>!have.has(key(a)))];}
  const missing=[...table.keys()].filter(k=>!used.has(k));if(missing.length)throw Error('Aliases sem questão: '+missing.join('; '));
