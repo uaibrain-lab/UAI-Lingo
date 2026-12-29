@@ -68,7 +68,7 @@ with sync_playwright() as p:
   expect(page.locator('#app')).to_contain_text('2/3 turnos salvos')
   click(page,'nav',route='escrever')
   expect(page.locator('#app')).to_contain_text('Escreva, revise, reescreva')
-  assert page.locator('button[data-action="fr-writing-open"]').count()==54
+  assert page.locator('button[data-action="fr-writing-open"]').count()==57
   click(page,'fr-writing-open',id='message-presentation')
   page.locator('#fr-draft').fill('Bonjour, je m’appelle Élise. Je viens du Brésil.')
   click(page,'fr-writing-save',part='draft')
@@ -101,5 +101,5 @@ with sync_playwright() as p:
   assert 'je m’appelle Élise' in page.locator('#fr-answer').input_value()
   assert not errors, errors
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2'), 'Rolagem horizontal não esperada a 390 px'
-  print('PASS Chromium DOM 390px: 57 conversas, 54 escritas, rubricas, backup simulado, inglês intacto, sem overflow')
+  print('PASS Chromium DOM 390px: 57 conversas, 57 escritas, rubricas, backup simulado, inglês intacto, sem overflow')
  finally:browser.close()
