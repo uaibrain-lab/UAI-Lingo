@@ -22,7 +22,7 @@ export function speak(text,lang='en-US',rate=.88){
 // Sequência de falas com pausa natural e vozes distintas quando disponíveis.
 // Não usa IA paga nem produz arquivo MP3; a qualidade depende das vozes instaladas.
 export function speakConversation(turns,lang='en-US',rate=.86){
- if(!('speechSynthesis' in window))throw Error('Seu navegador não oferece áudio sintetizado.');
+ if(!('speechSynthesis' in window))throw Error('Seu aparelho não tem voz para ler em voz alta.');
  speechSynthesis.cancel();
  const list=speechSynthesis.getVoices(),matched=matchingVoices(list,lang);if(list.length&&!matched.length)throw Error('Nenhuma voz deste idioma está disponível no dispositivo. Use a transcrição do diálogo.');
  const installed=matched.filter(v=>v.localService===true),all=installed.length?installed:matched;

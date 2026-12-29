@@ -710,7 +710,7 @@ function renderFrenchArchive(){
   <h2>1. Observe e escute</h2><p>${esc(e.content)}</p>
   <div class="archive-actions">${btn('fr-sound-hear','♫ Ouvir exemplo A','btn secondary','data-which="a"')}${btn('fr-sound-hear','♫ Ouvir exemplo B','btn secondary','data-which="b"')}</div>
   <p class="muted small" lang="fr">A: ${esc(e.exampleA)} · B: ${esc(e.exampleB)}</p>
-  <p class="muted small">Voz sintetizada fr-FR, se o navegador oferecer; a pronúncia da síntese não serve para medir sua produção oral. A atividade objetiva avalia conceitos, não discriminação auditiva.</p>
+  <p class="muted small">Voz do aparelho em francês, se ele tiver. Ela não serve de modelo exato de pronúncia. A atividade confere se você entendeu a ideia, não se distingue os sons de ouvido.</p>
   ${shortcutLegend('sound','choice')}<fieldset class="reading-question"><legend>2. ${esc(e.question)}</legend>
   ${e.choices.map((v,i)=>`<button data-action="fr-sound-choice" data-choice="${i}" class="reading-option ${chosen===i?'selected':''} ${answered&&e.answer===i?'expected':''}" aria-pressed="${chosen===i}" ${answered?'disabled':''}>${esc(v)}</button>`).join('')}</fieldset>
   ${answered?`<p class="reading-feedback" role="status"><strong>${Number(stored)===e.answer?'✓ Resposta correta':'↻ Reforce este ponto'}</strong> · ${esc(e.explanation)}</p>${btn('fr-sound-retry','Refazer esta questão','btn secondary')}`:btn('fr-sound-grade','Verificar resposta','btn primary',Number.isInteger(chosen)?'':'disabled')}
@@ -752,7 +752,7 @@ function renderCulture(){
   <header class="grammar-title"><span class="speaking-level">${esc(m.level)} · ${esc(m.kind)}</span><h1>${esc(m.title)}</h1><p>${esc(m.goal)}</p></header>
   <article class="white-panel grammar-theory"><h2>1. Leia antes de responder</h2><p class="culture-guide">${esc(m.guide)}</p><div class="culture-passage" lang="${attributes(cl.lang)}" tabindex="0">${esc(m.passage)}</div>
   <div class="culture-glossary"><h3>Palavras úteis</h3><dl>${m.glossary.map(x=>`<div><dt lang="${attributes(cl.lang)}">${esc(x.fr)}</dt><dd>${esc(x.pt)}</dd></div>`).join('')}</dl></div>
-  ${btn('culture-hear',`♫ Ouvir texto em ${cl.name}`,'btn secondary')}<p class="muted small">A leitura por voz utiliza o sintetizador disponível no navegador, não uma gravação humana. Pode funcionar de maneira diferente offline.</p></article>
+  ${btn('culture-hear',`♫ Ouvir texto em ${cl.name}`,'btn secondary')}<p class="muted small">A leitura usa a voz do seu aparelho, não uma gravação de pessoa. Pode funcionar de maneira diferente offline.</p></article>
   <section class="white-panel grammar-practice"><h2>2. Agora responda</h2><p class="muted small">As perguntas se referem ao texto acima, não a suposições externas.</p>
   ${m.questions.map((q,i)=>`<fieldset class="reading-question"><legend>${i+1}. ${esc(q.prompt)}</legend>${q.choices.map((choice,j)=>{const selected=attempt?attempt.answers[i]===j:cultureSelections[i]===j;return `<button type="button" class="reading-option ${selected?'selected':''} ${result&&j===q.answer?'expected':''}" data-action="culture-choice" data-index="${i}" data-choice="${j}" aria-pressed="${selected}" ${result?'disabled':''}>${esc(choice)}</button>`;}).join('')}${result?`<p class="reading-feedback"><strong>${result.feedback[i].correct?'✓ Correta':'↻ Reveja este trecho'}</strong> · ${esc(q.why)}</p>`:''}</fieldset>`).join('')}
   ${result?`<p class="grammar-score" role="status">${result.correct}/${result.total} respostas corretas. Isso não vale como certificado.</p>${btn('culture-retry','Refazer questões','btn secondary')}`:btn('culture-grade','Verificar respostas','btn primary',m.questions.every((_,i)=>Number.isInteger(cultureSelections[i]))?'':'disabled')}<div class="keyboard-shortcuts"><span><kbd>1</kbd>–<kbd>4</kbd> Próxima questão</span><span><kbd>Enter</kbd> Corrigir quando completo</span><span><kbd>Tab</kbd> Navegar</span><span><kbd>Esc</kbd> Voltar</span></div></section>
@@ -787,7 +787,7 @@ function renderSoundDetail(){
   <h2>1. Observe e escute</h2><p>${esc(e.content)}</p>
   <div class="archive-actions">${btn('en-sound-hear','♫ Ouvir exemplo A','btn secondary','data-which="a"')}${btn('en-sound-hear','♫ Ouvir exemplo B','btn secondary','data-which="b"')}</div>
   <p class="muted small" lang="${S.lang}">A: ${esc(e.exampleA)} · B: ${esc(e.exampleB)}</p>
-  <p class="muted small">Voz sintetizada ${S.voice}, se o navegador oferecer; a síntese não serve para medir sua pronúncia. A atividade avalia o conceito, não sua produção oral.</p>
+  <p class="muted small">Voz do aparelho (${S.voice}), se ele tiver. Ela não mede sua pronúncia. A atividade confere se você entendeu a ideia, não como você fala.</p>
   <fieldset class="reading-question"><legend>2. ${esc(e.question)}</legend>
   ${e.choices.map((v,i)=>`<button data-action="en-sound-choice" data-choice="${i}" class="reading-option ${chosen===i?'selected':''} ${answered&&e.answer===i?'expected':''}" aria-pressed="${chosen===i}" ${answered?'disabled':''}>${esc(v)}</button>`).join('')}</fieldset>
   ${answered?`<p class="reading-feedback" role="status"><strong>${Number(stored)===e.answer?'✓ Resposta correta':'↻ Reforce este ponto'}</strong> · ${esc(e.explanation)}</p>${btn('en-sound-retry','Refazer esta questão','btn secondary')}`:btn('en-sound-grade','Verificar resposta','btn primary',Number.isInteger(chosen)?'':'disabled')}
