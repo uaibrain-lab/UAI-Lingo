@@ -57,7 +57,7 @@ export const NATURAL_EN_B1={
   L('We got stuck in traffic.','A gente ficou preso no trânsito.','Get stuck = ficar preso.'),
   L('The flight’s been cancelled.','O voo foi cancelado.','Passiva no present perfect.','neutro'),
   L('It was made in China.','Foi feito na China.','Passiva clássica.','neutro')],
-  quiz:Q('Como contar, do jeito falado, que sua bicicleta foi roubada?','My bike got stolen.',['My bike was stole.','My bike got steal.','My bike stolen got.'],'Get + particípio é a passiva da conversa: got stolen.')},
+  quiz:Q('Como contar, do jeito falado, que sua bicicleta foi roubada?','My bike got stolen.',['My bike was stole.','My bike got steal.','My bike was robbed.'],'Get + particípio é a passiva da conversa: got stolen. Rob é para a pessoa ou o lugar roubado (I was robbed); a coisa é stolen.')},
  'mastery-u42':{intro:'Quando quem fez importa, nativos dizem by; quando não, evitam com they ou a passiva: They’re fixing the road / The road’s being fixed.',lines:[
   L('They’re fixing the road outside.','Estão consertando a rua aqui fora.','They impessoal: alguém, não se sabe quem.'),
   L('The road’s being fixed.','A rua está sendo consertada.','Passiva no presente contínuo.','neutro'),
@@ -99,7 +99,7 @@ export const NATURAL_EN_B1={
   L('How about we split the work?','Que tal a gente dividir o trabalho?','How about we…? propõe solução.'),
   L('That works for me.','Por mim, tudo bem.','Aceita a proposta.','neutro'),
   L('Let’s touch base tomorrow.','Vamos nos falar amanhã.','Touch base = alinhar rapidamente.','neutro')],
-  quiz:Q('Como propor “que tal a gente dividir a conta?”','How about we split the bill?',['How about if splitting the bill?','What about we to split the bill?','How we split the bill about?'],'How about we + verbo base? propõe uma solução.')},
+  quiz:Q('Como propor “que tal a gente dividir a conta?”','How about we split the bill?',['How about if splitting the bill?','What about we to split the bill?','What do you think to split the bill?'],'How about we + verbo base? propõe uma solução.')},
  'u52-base':{intro:'Ao opinar com argumento na fala: The way I see it…, For example…, That said…',lines:[
   L('The way I see it, it’s worth the money.','Do meu ponto de vista, vale o dinheiro.','The way I see it = na minha opinião.'),
   L('Take my sister, for example.','Veja minha irmã, por exemplo.','Take X, for example = introduz exemplo.'),

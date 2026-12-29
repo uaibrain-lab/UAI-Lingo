@@ -58,7 +58,7 @@ export const NATURAL_FR_A1={
   L('C’est pas grave.','Não tem problema.','Resposta a um pedido de desculpas.'),
   L('J’ai pas le temps.','Não tenho tempo.','Ne caiu: j’ai pas.'),
   L('Je ne comprends pas.','Eu não entendo.','Com ne: forma escrita e mais cuidada.','neutro')],
-  quiz:Q('Alguém pede desculpas por esbarrar em você. O que responder de forma natural?','C’est pas grave.',['C’est grave pas.','Pas c’est grave.','C’est non grave.'],'C’est pas grave = sem problema. O ne cai na fala.')},
+  quiz:Q('Alguém pede desculpas por esbarrar em você. O que responder de forma natural?','C’est pas grave.',['C’est grave pas.','Ce n’est grave.','C’est non grave.'],'C’est pas grave = sem problema. O ne cai na fala.')},
  'a1-er':{intro:'Os verbos em -er soam iguais em je, tu, il e ils (parle, parles, parle, parlent). Na fala, on parle substitui nous parlons.',lines:[
   L('On mange où ce soir ?','Onde a gente come hoje à noite?','On mange = nous mangeons.'),
   L('Tu bosses demain ?','Você trabalha amanhã?','Bosser = trabalhar, informal.','gíria'),
@@ -178,7 +178,7 @@ export const NATURAL_FR_A1={
   L('Je vais me coucher, je suis mort.','Vou dormir, tô morto.','Se coucher = ir para a cama.'),
   L('Tu vas faire quoi ce soir ?','O que você vai fazer hoje à noite?','Aller + infinitivo + quoi no fim.'),
   L('Ça va aller.','Vai ficar tudo bem.','Frase de consolo.')],
-  quiz:Q('Um amigo está nervoso. Como dizer “vai dar tudo certo”?','Ça va aller.',['Ça va aller bien de tout.','Ça aller va.','C’est aller.'],'Ça va aller = vai ficar tudo bem. Muito usado para consolar.')},
+  quiz:Q('Um amigo está nervoso. Como dizer “vai dar tudo certo”?','Ça va aller.',['Ça va aller bien de tout.','Ça va donner tout certain.','C’est aller.'],'Ça va aller = vai ficar tudo bem. Muito usado para consolar.')},
  'a1-corps':{intro:'Na farmácia ou com amigos: J’ai mal à la tête, J’ai mal au dos, e expressões como J’ai la crève (tô gripado).',lines:[
   L('J’ai mal à la tête.','Tô com dor de cabeça.','Avoir mal à + parte do corpo.','neutro'),
   L('J’ai la crève.','Tô gripado.','La crève = gripe, resfriado forte.','gíria'),

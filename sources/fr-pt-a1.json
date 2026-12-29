@@ -1103,7 +1103,7 @@
               "type": "choice",
               "prompt": "Qual frase é negativa e correta?",
               "choices": [
-                "Je suis pas ne français",
+                "Je non suis français",
                 "Je ne pas suis français",
                 "Je suis ne pas français",
                 "Je ne suis pas français"
@@ -3847,7 +3847,7 @@
               "choices": [
                 "Je vais ne pas sortir.",
                 "Je ne sors pas vais.",
-                "Je vais sortir ne pas.",
+                "Je ne vais sortir pas.",
                 "Je ne vais pas sortir."
               ],
               "answer": "Je ne vais pas sortir.",
@@ -18972,7 +18972,7 @@
               "type": "choice",
               "prompt": "Qual frase tem inversão correta com “aussi” (= por isso)?",
               "choices": [
-                "Aussi décidé avons-nous d’attendre.",
+                "Aussi avons-nous décidés d’attendre.",
                 "Aussi avons-nous décidé d’attendre.",
                 "Aussi nous avons décidé d’attendre.",
                 "Aussi avons nous décidé d’attendre."

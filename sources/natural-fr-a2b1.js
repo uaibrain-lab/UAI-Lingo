@@ -246,7 +246,7 @@ export const NATURAL_FR_A2B1={
   L('Je suis pas tout à fait d’accord.','Não concordo totalmente.','Pas tout à fait suaviza a discordância: não concordo totalmente. Na fala, o ne cai: je suis pas d’accord.'),
   L('C’est pas faux.','Não deixa de ser verdade.','Concorda em parte.'),
   L('À mon avis, il vaut mieux attendre.','Na minha opinião, é melhor esperar.','Il vaut mieux = é melhor.','neutro')],
-  quiz:Q('Como discordar com educação: “não concordo totalmente”?','Je suis pas tout à fait d’accord.',['Je suis pas tout d’accord à fait.','Je ne suis tout pas d’accord.','Je suis à fait pas d’accord.'],'Pas tout à fait = não totalmente.')},
+  quiz:Q('Como discordar com educação: “não concordo totalmente”?','Je suis pas tout à fait d’accord.',['Je suis pas d’accord tout à fait.','Je ne suis tout pas d’accord.','Je suis à fait pas d’accord.'],'Pas tout à fait = não totalmente.')},
  'b1-relatifs':{intro:'Na fala, dont e où aparecem em expressões fixas: Le truc dont je t’ai parlé, Le jour où…',lines:[
   L('C’est le truc dont je t’ai parlé.','É a coisa de que te falei.','Dont retoma o complemento com de: parler de → le truc dont je t’ai parlé. Truc = coisa, na fala.'),
   L('Le jour où on s’est rencontrés…','O dia em que a gente se conheceu…','Où também serve para tempo: le jour où on s’est rencontrés = o dia em que a gente se conheceu.'),
@@ -258,7 +258,7 @@ export const NATURAL_FR_A2B1={
   L('Je lui en ai parlé hier.','Falei disso com ele ontem.','Lui en = com ele sobre isso: je lui en ai parlé hier. En substitui de + isso.'),
   L('Donne-le-moi !','Me dá isso!','No imperativo afirmativo, o pronome vai depois.'),
   L('Il y en a plein.','Tem um monte.','Il y en a = tem (disso).')],
-  quiz:Q('Seu amigo pede seu carregador. Como dizer “te empresto”?','Je te le prête.',['Je le te prête.','Je prête le te.','Je te prête le.'],'Ordem: me/te/nous/vous antes de le/la/les.')},
+  quiz:Q('Seu amigo pede seu carregador. Como dizer “te empresto”?','Je te le prête.',['Je le te prête.','Je te prête-le.','Je te prête le.'],'Ordem: me/te/nous/vous antes de le/la/les.')},
  'b1-conditionnel':{intro:'O condicional é o tempo da educação: Je voudrais, Tu pourrais… ?, Ça serait cool, On pourrait…',lines:[
   L('Tu pourrais me rendre un service ?','Você poderia me fazer um favor?','Rendre un service = fazer um favor.','neutro'),
   L('Ça serait cool de se voir.','Seria legal a gente se ver.','Ça serait = seria (falado).'),
@@ -288,7 +288,7 @@ export const NATURAL_FR_A2B1={
   L('Ça m’étonnerait qu’il vienne.','Duvido que ele venha.','Ça m’étonnerait que = duvido.'),
   L('J’ai peur qu’il soit trop tard.','Tenho medo de que seja tarde demais.','Peur que + subjuntivo.','neutro'),
   L('Pourvu qu’il fasse beau !','Tomara que faça sol!','Pourvu que = tomara que.')],
-  quiz:Q('Como dizer “tomara que dê certo!”?','Pourvu que ça marche !',['Pourvu que ça marchera !','J’espère que ça marche soit !','Pourvu ça marche que !'],'Pourvu que + subjuntivo = tomara que.')},
+  quiz:Q('Como dizer “tomara que dê certo!”?','Pourvu que ça marche !',['Pourvu que ça marchera !','J’espère que ça marche soit !','Pourvu que ça marcherait !'],'Pourvu que + subjuntivo = tomara que.')},
  'b1-subj-vs-ind':{intro:'Je pense que + indicativo, mas Je pense pas que + subjuntivo. Na fala, é um dos pontos mais traiçoeiros.',lines:[
   L('Je pense qu’il a raison.','Acho que ele tem razão.','Afirmativo: indicativo.','neutro'),
   L('Je pense pas qu’il ait raison.','Não acho que ele tenha razão.','Je pense que pede indicativo, mas na negação, je ne pense pas que pede subjonctif: qu’il ait raison.'),

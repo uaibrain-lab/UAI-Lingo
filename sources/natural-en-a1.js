@@ -123,7 +123,7 @@ export const NATURAL_EN_A1={
   L('It’s kind of dark in here.','Tá meio escuro aqui.','Kind of = meio.'),
   L('That’s so cute!','Que fofo!','Cute = fofo.'),
   L('The black one or the white one?','O preto ou o branco?','One evita repetir o substantivo.')],
-  quiz:Q('Numa loja, como perguntar “o vermelho ou o azul?” sem repetir o nome do produto?','The red one or the blue one?',['The red or the blue one one?','The one red or the one blue?','Red it or blue it?'],'One substitui o substantivo já mencionado: the red one.')},
+  quiz:Q('Numa loja, como perguntar “o vermelho ou o azul?” sem repetir o nome do produto?','The red one or the blue one?',['The red or the blue?','The one red or the one blue?','Red it or blue it?'],'One substitui o substantivo já mencionado: the red one.')},
  thisthat:{intro:'This e that aparecem muito para apontar e para reagir: This is great!, That’s awesome!, That’s it!',lines:[
   L('That’s awesome!','Que demais!','Reação de empolgação.'),
   L('This one, please.','Este aqui, por favor.','Apontando para algo perto.'),

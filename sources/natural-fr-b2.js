@@ -93,7 +93,7 @@ export const NATURAL_FR_B2={
   L('Laisse-moi finir !','Me deixa terminar!','Laisse-moi finir ! é o pedido para não ser interrompido. Formal: Permettez-moi de terminer.'),
   L('Je rebondis sur ce que tu viens de dire.','Aproveito o que você acabou de dizer.','Rebondir sur = retomar a ideia.','neutro'),
   L('Là, on tourne en rond.','Aí a gente está andando em círculos.','Tourner en rond = não avançar.')],
-  quiz:Q('Alguém interrompe você num debate. O que diz?','Laisse-moi finir !',['Laisse-moi terminer de finir !','Me laisse finir !','Laisse finir moi !'],'No imperativo afirmativo, o pronome vem depois: laisse-moi.')},
+  quiz:Q('Alguém interrompe você num debate. O que diz?','Laisse-moi finir !',['Laisse-moi terminer de finir !','Me laisse finir !','Laisse-me finir !'],'No imperativo afirmativo, o pronome vem depois: laisse-moi.')},
  'b2-temps-simultaneite':{intro:'Simultaneidade na fala: pendant que, au moment où, dès que, alors que (enquanto, sendo que).',lines:[
   L('Dès que j’arrive, je t’appelle.','Assim que eu chegar, te ligo.','Dès que = assim que. Na fala, com o presente: dès que j’arrive, je t’appelle.'),
   L('Pendant que tu cuisines, je mets la table.','Enquanto você cozinha, eu ponho a mesa.','Pendant que = enquanto.'),

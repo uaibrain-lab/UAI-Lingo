@@ -42,7 +42,7 @@ export const NATURAL_EN_A2={
   L('And then, out of nowhere, it started pouring.','E aí, do nada, começou a cair um temporal.','Out of nowhere = do nada. Pour = chover forte.'),
   L('Anyway, we ended up staying at a friend’s place.','Enfim, a gente acabou ficando na casa de um amigo.','Anyway retoma a história. End up + -ing = acabar fazendo.'),
   L('And guess what? The flight was cancelled anyway.','E adivinha? O voo foi cancelado de qualquer jeito.','Guess what? cria suspense antes da surpresa.')],
-  quiz:Q('Você quer resumir uma história comprida. Como começa a frase?','Long story short, …',['Story long short, …','In short of the story, …','To make a story small, …'],'Long story short é a expressão fixa para resumir.')},
+  quiz:Q('Você quer resumir uma história comprida. Como começa a frase?','Long story short, …',['Resuming, …','In short of the story, …','To make a story small, …'],'Long story short é a expressão fixa para resumir. Resuming é falso cognato: quer dizer retomar.')},
  comparatives:{intro:'Na fala, a comparação vem com reforços: way, a lot, a bit, kind of. E o than quase some: “than” soa “thn”.',lines:[
   L('This one’s way cheaper.','Esse aqui é bem mais barato.','Way + comparativo = muito mais. Bem informal e muito comum.'),
   L('It’s a bit bigger than I thought.','É um pouco maior do que eu pensei.','A bit = um pouco. Than I thought é muito usado.','neutro'),

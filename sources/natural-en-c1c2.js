@@ -58,7 +58,7 @@ export const NATURAL_EN_C1C2={
   L('The former is cheaper; the latter, faster.','O primeiro é mais barato; o segundo, mais rápido.','The former = o primeiro; the latter = o último. São formais, típicos de texto escrito.','neutro'),
   L('That’s exactly my point.','É exatamente isso que eu quero dizer.','That retoma o que o outro disse.'),
   L('As I was saying…','Como eu ia dizendo…','Retoma o fio.','neutro')],
-  quiz:Q('Como retomar o assunto depois de uma interrupção?','As I was saying…',['Like I said it…','As I said before of…','Saying as I was…'],'As I was saying = como eu ia dizendo.')},
+  quiz:Q('Como retomar o assunto depois de uma interrupção?','As I was saying…',['Like I said it…','As I said before of…','As I was telling…'],'As I was saying = como eu ia dizendo.')},
  'capstone-u57':{intro:'Em textos complexos, nativos evitam repetição com isso, tal e o mesmo: such, the same, the said (jurídico), it.',lines:[
   L('Such cases are rare.','Casos assim são raros.','Such + substantivo = tal, desse tipo: such cases are rare. No singular: such a case.','neutro'),
   L('The same goes for you.','O mesmo vale para você.','The same goes for = o mesmo vale.'),
@@ -118,7 +118,7 @@ export const NATURAL_EN_C1C2={
   L('We suggest he take a few days off.','Sugerimos que ele tire alguns dias de folga.','Depois de suggest that, o verbo fica na forma base (subjuntivo): we suggest that he take (não takes) some days off.','neutro'),
   L('Be that as it may, we need a decision.','Seja como for, precisamos de uma decisão.','Fórmula fixa.','neutro'),
   L('Come what may, we’ll be there.','Aconteça o que acontecer, estaremos lá.','Fórmula fixa.','neutro')],
-  quiz:Q('Como dizer “aconteça o que acontecer”?','Come what may.',['What may come.','May come what.','Come may what.'],'Come what may é uma fórmula fixa com subjuntivo.')},
+  quiz:Q('Como dizer “aconteça o que acontecer”?','Come what may.',['What may come.','Come what come.','Whatever it comes.'],'Come what may é uma fórmula fixa com subjuntivo.')},
  'capstone-u77':{intro:'Em propostas formais: It is recommended that…, Should you require…, Were it not for…',lines:[
   L('Should you require further information, please contact us.','Caso precise de mais informações, entre em contato.','Should no começo substitui if, em registro formal: Should you require… = Caso precise…','neutro'),
   L('Were it not for the funding, we’d have stopped.','Se não fosse o financiamento, teríamos parado.','Were it not for = se não fosse.','neutro'),

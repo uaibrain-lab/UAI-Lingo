@@ -53,7 +53,7 @@ export const NATURAL_FR_C1C2={
   L('Force est de constater que la situation n’a pas évolué.','É forçoso constatar que a situação não evoluiu.','Fórmula acadêmica.','neutro'),
   L('Dans un premier temps, nous verrons…','Num primeiro momento, veremos…','Plano anunciado.','neutro'),
   L('Bon, pour faire simple…','Bom, para simplificar…','Versão oral, de aula.')],
-  quiz:Q('Qual fórmula acadêmica significa “é forçoso constatar que”?','Force est de constater que…',['Force de constater est que…','C’est force constater que…','Il force de constater…'],'Force est de constater que… é fixa.')},
+  quiz:Q('Qual fórmula acadêmica significa “é forçoso constatar que”?','Force est de constater que…',['Il est force de constater que…','C’est force constater que…','Il force de constater…'],'Force est de constater que… é fixa.')},
  'c1-oral-formel':{intro:'Exposição oral e negociação: Permettez-moi de…, Je me permettrai d’insister, Si vous le voulez bien…',lines:[
   L('Si vous le voulez bien, passons au point suivant.','Se estiverem de acordo, vamos ao próximo ponto.','Fórmula de condução.','neutro'),
   L('Permettez-moi d’insister sur ce point.','Permitam-me insistir neste ponto.','Ênfase formal.','neutro'),
@@ -95,7 +95,7 @@ export const NATURAL_FR_C1C2={
   L('Encore faut-il le prouver.','Ainda é preciso provar.','Encore faut-il = ainda falta.','neutro'),
   L('Tu caricatures un peu, là.','Aí você está caricaturando um pouco.','Aponta o exagero.'),
   L('Admettons, mais ça change rien.','Vamos supor, mas não muda nada.','Admettons = vamos admitir.')],
-  quiz:Q('Como dizer “ainda é preciso provar isso”?','Encore faut-il le prouver.',['Encore il faut le prouver.','Encore faut le prouver il.','Toujours faut-il prouver.'],'Encore faut-il… com inversão = ainda é preciso.')},
+  quiz:Q('Como dizer “ainda é preciso provar isso”?','Encore faut-il le prouver.',['Encore il faut le prouver.','Encore faut-il de le prouver.','Toujours faut-il prouver.'],'Encore faut-il… com inversão = ainda é preciso.')},
  'c1-participe-absolu':{intro:'O particípio absoluto é escrito e elegante: La nuit tombée, ils partirent. Na fala: Une fois la nuit tombée…',lines:[
   L('Le repas terminé, on est allés se promener.','Terminada a refeição, fomos passear.','Le repas terminé = terminada a refeição. O particípio concorda com repas (masculino).','neutro'),
   L('Une fois les enfants couchés, on a soufflé.','Depois que as crianças dormiram, a gente respirou.','Na fala, o particípio absoluto vira une fois que: une fois les enfants couchés, on a…'),
