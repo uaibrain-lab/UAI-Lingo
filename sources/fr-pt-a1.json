@@ -2443,7 +2443,7 @@
             },
             {
               "type": "choice",
-              "prompt": "Como se diz “pouco de açúcar, um pouco”?",
+              "prompt": "Como se diz “um pouco de açúcar”?",
               "choices": [
                 "un peu du sucre",
                 "peu le sucre",
