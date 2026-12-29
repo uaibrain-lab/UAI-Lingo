@@ -59,7 +59,7 @@ export function createTutor({makeWorker=()=>new Worker(new URL('./tutor-worker.j
    if(view.mode==='explain'){
     const answer=answerCourseQuestion(context,question);
     if(answer)return appendCourse(question,answer);
-    if(view.status!=='ready'||!worker)return appendCourse(question,{content:'Não encontrei uma resposta exata no material disponível. Use os atalhos da lição ou ative a IA local, se seu dispositivo for compatível.',source:''});
+    if(view.status!=='ready'||!worker)return appendCourse(question,{content:'Não encontrei uma resposta exata no material disponível. Use os botões da lição ou ative o tutor de IA, se o seu aparelho permitir.',source:''});
    }
    if(view.status!=='ready'||!worker)return false;
    const history=view.history;
