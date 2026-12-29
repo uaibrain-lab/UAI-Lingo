@@ -228,6 +228,18 @@ export const alternatePaths={
   f('I read that your first start-up went bust after a year. Do you mind talking about that?','Aceite falar do assunto e mostre o que aprendeu.','Use Not at all. In hindsight…','Not at all. In hindsight, we were so focused on the product that we forgot to ask whether anyone needed it.',['not at all','in hindsight']),
   f('That’s refreshingly honest. Would you do it again?','Responda com nuance, sem um sim ou não simples.','Use Probably, but this time I’d…','Probably, but this time I’d spend far longer talking to potential users before writing a single line of code.',['probably','this time'])
  ]),
+ 'retirement-toast-c2':v('Microfone que falha','O microfone começa a chiar no meio do discurso.',[
+  f('Sorry, we can’t hear you at the back!','Transforme o problema numa piada e continue.','Use Clearly… even the microphone…','Clearly even the microphone is getting emotional. I’ll just speak up, Margaret taught me that too.',['clearly','speak up']),
+  f('Much better now! Keep going!','Retome o fio e feche com o brinde.','Use As I was saying… so, raise your glasses…','As I was saying, we’ll miss her more than we’d admit. So, raise your glasses: to Margaret.',['as i was saying','raise your glasses'])
+ ]),
+ 'editor-c2':v('Editora irredutível','A editora diz que o capítulo sai de qualquer forma.',[
+  f('I hear you, but sales are telling us shorter books do better. The chapter has to go.','Peça uma prova concreta antes de aceitar.','Use Before we decide, could we… so we’re not guessing?','Before we decide, could we test both versions with a few early readers, so we’re not guessing?',['before we decide','not guessing']),
+  f('Two weeks, then. But if they find it slow, it’s out.','Aceite as condições com elegância.','Use That seems fair. If they…, I’ll…','That seems fair. If they find it slow, I’ll cut it myself, no arguments.',['seems fair','no arguments'])
+ ]),
+ 'dinner-politics-c2':v('Tio que insiste','O tio volta ao assunto na sobremesa.',[
+  f('Look, I’m just saying, someone has to tell the truth around here.','Reconheça a intenção dele e mantenha o limite.','Use I know you mean well, but… tonight.','I know you mean well, but we agreed to give it a rest tonight.',['mean well','give it a rest']),
+  f('All right, all right. But we’re having this conversation another time.','Aceite com humor e proponha um momento melhor.','Use Deal. Next time… over a coffee…','Deal. Next time, just the two of us, over a coffee and with no one shouting.',['deal','next time'])
+ ]),
  'radio-debate-c2':v('Pergunta de ouvinte','Uma ouvinte liga com uma objeção pessoal.',[
   f('We have a caller, Maria, who runs a bakery. She says she simply can’t afford this.','Responda à ouvinte com empatia e precisão.','Use I hear you, Maria… would…','I hear you, Maria. That’s exactly why the first two years would include support for small shops.',['i hear you','support']),
   f('She’s asking how she can trust that this support will actually arrive.','Reconheça a desconfiança e dê uma garantia verificável.','Use That’s a reasonable doubt… will be published…','That’s a reasonable doubt. The funding will be published every quarter so anyone can check it.',['reasonable','published'])
