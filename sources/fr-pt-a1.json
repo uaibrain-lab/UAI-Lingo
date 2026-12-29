@@ -37,6 +37,14 @@
               {
                 "source": "Merci, au revoir !",
                 "target": "Obrigado(a), tchau!"
+              },
+              {
+                "source": "Bonsoir, monsieur, une table pour deux ?",
+                "target": "Boa noite, senhor, uma mesa para dois?"
+              },
+              {
+                "source": "Bonne nuit, à demain !",
+                "target": "Boa noite, até amanhã!"
               }
             ],
             "mistake": "Bonne nuit não serve para cumprimentar à noite. Ao chegar, diga Bonsoir.",
@@ -155,6 +163,14 @@
               {
                 "source": "Enchantée, moi, c’est Ana.",
                 "target": "Prazer, eu sou a Ana."
+              },
+              {
+                "source": "Je vous présente mon collègue, Lucas.",
+                "target": "Apresento a vocês meu colega, Lucas."
+              },
+              {
+                "source": "Vous vous appelez comment, madame ?",
+                "target": "Como a senhora se chama?"
               }
             ],
             "mistake": "Não diga Je suis appelle. A forma correta é Je m’appelle (m’ = me).",
@@ -274,6 +290,14 @@
               {
                 "source": "Nous sommes dix.",
                 "target": "Somos dez."
+              },
+              {
+                "source": "Mon numéro, c’est le zéro six, douze, trente.",
+                "target": "Meu número é zero seis, doze, trinta."
+              },
+              {
+                "source": "Il reste trois places dans le bus.",
+                "target": "Restam três lugares no ônibus."
               }
             ],
             "mistake": "Não confunda seize (16) com six (6). Em sept, o “p” é mudo.",
@@ -408,6 +432,14 @@
               {
                 "source": "Nous sommes à Paris.",
                 "target": "Estamos em Paris."
+              },
+              {
+                "source": "Tu es fatigué ce matin ?",
+                "target": "Você está cansado hoje de manhã?"
+              },
+              {
+                "source": "Vous êtes de quelle ville ?",
+                "target": "De que cidade vocês são?"
               }
             ],
             "mistake": "Não use artigo antes de profissão após être: Je suis médecin, e não Je suis un médecin.",
@@ -534,6 +566,14 @@
               {
                 "source": "Nous avons faim.",
                 "target": "Estamos com fome."
+              },
+              {
+                "source": "Elle a deux chats et un chien.",
+                "target": "Ela tem dois gatos e um cachorro."
+              },
+              {
+                "source": "J’ai froid, tu fermes la fenêtre ?",
+                "target": "Estou com frio, você fecha a janela?"
               }
             ],
             "mistake": "Idade não se diz com être: J’ai 20 ans, e não Je suis 20 ans.",
@@ -653,6 +693,14 @@
               {
                 "source": "Les enfants mangent des pommes.",
                 "target": "As crianças comem maçãs."
+              },
+              {
+                "source": "J’achète un pain et une baguette.",
+                "target": "Compro um pão e uma baguete."
+              },
+              {
+                "source": "L’école est à côté de l’église.",
+                "target": "A escola fica ao lado da igreja."
               }
             ],
             "mistake": "O gênero nem sempre coincide com o português: la dent (o dente) é feminino. Aprenda cada palavra com seu artigo.",
@@ -783,6 +831,14 @@
               {
                 "source": "Mes parents habitent à Lyon.",
                 "target": "Meus pais moram em Lyon."
+              },
+              {
+                "source": "Ma grand-mère a soixante-dix ans.",
+                "target": "Minha avó tem setenta anos."
+              },
+              {
+                "source": "Tu as des cousins en France ?",
+                "target": "Você tem primos na França?"
               }
             ],
             "mistake": "Son, sa e ses não revelam se o dono é ele ou ela: concordam com o objeto. Sa mère pode ser a mãe dele ou dela.",
@@ -902,6 +958,14 @@
               {
                 "source": "Ils sont grands.",
                 "target": "Eles são grandes."
+              },
+              {
+                "source": "C’est une question difficile.",
+                "target": "É uma pergunta difícil."
+              },
+              {
+                "source": "Mon frère est sérieux, ma sœur est drôle.",
+                "target": "Meu irmão é sério, minha irmã é engraçada."
               }
             ],
             "mistake": "Não esqueça o -e do feminino: Elle est petite, e não Elle est petit.",
@@ -1021,6 +1085,14 @@
               {
                 "source": "Nous n’avons pas de voiture.",
                 "target": "Não temos carro."
+              },
+              {
+                "source": "Je ne mange pas le soir.",
+                "target": "Não como à noite."
+              },
+              {
+                "source": "Ce n’est pas grave.",
+                "target": "Não tem problema."
               }
             ],
             "mistake": "Depois de ne… pas, não repita o artigo: Je n’ai pas de frère, e não Je n’ai pas un frère.",
@@ -1156,6 +1228,14 @@
               {
                 "source": "Ils travaillent ici.",
                 "target": "Eles trabalham aqui."
+              },
+              {
+                "source": "Tu aimes le cinéma ?",
+                "target": "Você gosta de cinema?"
+              },
+              {
+                "source": "Vous regardez la télé le soir ?",
+                "target": "Vocês veem televisão à noite?"
               }
             ],
             "mistake": "Parle, parles e parlent soam igual, mas na escrita não esqueça o -ent de ils parlent.",
@@ -1279,6 +1359,14 @@
               {
                 "source": "Je travaille du lundi au vendredi.",
                 "target": "Trabalho de segunda a sexta."
+              },
+              {
+                "source": "Il est midi et quart.",
+                "target": "É meio-dia e quinze."
+              },
+              {
+                "source": "Le magasin ferme à sept heures le samedi.",
+                "target": "A loja fecha às sete no sábado."
               }
             ],
             "mistake": "Os dias da semana não levam maiúscula em francês: lundi, mardi...",
@@ -1399,6 +1487,14 @@
               {
                 "source": "Pourquoi tu apprends le français ?",
                 "target": "Por que você aprende francês?"
+              },
+              {
+                "source": "Tu viens d’où ?",
+                "target": "De onde você vem?"
+              },
+              {
+                "source": "Qu’est-ce que tu fais le week-end ?",
+                "target": "O que você faz no fim de semana?"
               }
             ],
             "mistake": "Pourquoi (por quê, pergunta) é diferente de parce que (porque, resposta).",
@@ -1536,6 +1632,14 @@
               {
                 "source": "Elle va travailler demain.",
                 "target": "Ela vai trabalhar amanhã."
+              },
+              {
+                "source": "Tu vas où ce soir ?",
+                "target": "Aonde você vai hoje à noite?"
+              },
+              {
+                "source": "Ils vont chez leurs grands-parents.",
+                "target": "Eles vão à casa dos avós."
               }
             ],
             "mistake": "À + le vira au: Je vais au cinéma, e não à le cinéma.",
@@ -1659,6 +1763,14 @@
               {
                 "source": "L’addition, s’il vous plaît.",
                 "target": "A conta, por favor."
+              },
+              {
+                "source": "Pour moi, un croissant et un jus d’orange.",
+                "target": "Para mim, um croissant e um suco de laranja."
+              },
+              {
+                "source": "Vous avez une table en terrasse ?",
+                "target": "Vocês têm uma mesa do lado de fora?"
               }
             ],
             "mistake": "Je veux soa seco em um café. Prefira Je voudrais.",
@@ -1779,6 +1891,14 @@
               {
                 "source": "Je prends ces chaussures.",
                 "target": "Eu levo estes sapatos."
+              },
+              {
+                "source": "C’est trop cher pour moi.",
+                "target": "É caro demais para mim."
+              },
+              {
+                "source": "Je peux payer par carte ?",
+                "target": "Posso pagar com cartão?"
               }
             ],
             "mistake": "Na França, 70 é soixante-dix e 90 é quatre-vingt-dix. Septante e nonante são usados na Bélgica e na Suíça.",
@@ -1913,6 +2033,14 @@
               {
                 "source": "Allez tout droit.",
                 "target": "Siga em frente."
+              },
+              {
+                "source": "La pharmacie est au coin de la rue.",
+                "target": "A farmácia fica na esquina."
+              },
+              {
+                "source": "C’est loin d’ici ?",
+                "target": "É longe daqui?"
               }
             ],
             "mistake": "Não confunda à droite (à direita) com tout droit (em frente).",
@@ -2040,6 +2168,14 @@
               {
                 "source": "Quel temps fait-il ?",
                 "target": "Como está o tempo?"
+              },
+              {
+                "source": "Il fait froid ce matin, prends un pull.",
+                "target": "Está frio hoje de manhã, leva um suéter."
+              },
+              {
+                "source": "Demain, il va neiger à la montagne.",
+                "target": "Amanhã vai nevar na montanha."
               }
             ],
             "mistake": "Il est chaud descreveria um objeto. Para o clima, diga Il fait chaud.",
@@ -2159,6 +2295,14 @@
               {
                 "source": "Je ne comprends pas.",
                 "target": "Não entendo."
+              },
+              {
+                "source": "Vous pouvez parler plus lentement ?",
+                "target": "Pode falar mais devagar?"
+              },
+              {
+                "source": "Comment ça s’écrit ?",
+                "target": "Como se escreve?"
               }
             ],
             "mistake": "Com desconhecidos, mais velhos e em situações formais, prefira vous a tu.",
@@ -2297,6 +2441,14 @@
               {
                 "source": "Nous ne prenons pas de viande.",
                 "target": "Não comemos carne."
+              },
+              {
+                "source": "Tu veux du fromage ?",
+                "target": "Você quer queijo?"
+              },
+              {
+                "source": "Il y a des fruits dans la cuisine.",
+                "target": "Tem frutas na cozinha."
               }
             ],
             "mistake": "Não diga “je mange pain”: o francês pede o artigo. E não diga “pas du pain” na negação comum.",
@@ -2422,6 +2574,14 @@
               {
                 "source": "Combien de bouteilles ?",
                 "target": "Quantas garrafas?"
+              },
+              {
+                "source": "Je voudrais une bouteille d’eau.",
+                "target": "Eu queria uma garrafa de água."
+              },
+              {
+                "source": "Il y a trop de sucre dans ce café.",
+                "target": "Tem açúcar demais neste café."
               }
             ],
             "mistake": "Depois de beaucoup, un peu, trop e assez não vai des nem du.",
@@ -2544,6 +2704,14 @@
               {
                 "source": "Ils prennent le métro.",
                 "target": "Eles pegam o metrô."
+              },
+              {
+                "source": "Tu prends le bus ou le métro ?",
+                "target": "Você pega ônibus ou metrô?"
+              },
+              {
+                "source": "Je ne bois pas d’alcool.",
+                "target": "Não bebo álcool."
               }
             ],
             "mistake": "Ils prennent tem dois n; nous prenons tem um só.",
@@ -2686,6 +2854,14 @@
               {
                 "source": "Il n’y a pas de jardin.",
                 "target": "Não há jardim."
+              },
+              {
+                "source": "Le salon donne sur le jardin.",
+                "target": "A sala dá para o jardim."
+              },
+              {
+                "source": "La salle de bains est au fond du couloir.",
+                "target": "O banheiro fica no fim do corredor."
               }
             ],
             "mistake": "Chambre é o quarto de dormir; salle de bains é o banheiro com banho; les toilettes são o vaso.",
@@ -2813,6 +2989,14 @@
               {
                 "source": "La banque est à côté du cinéma.",
                 "target": "O banco fica ao lado do cinema."
+              },
+              {
+                "source": "Le parking est derrière le supermarché.",
+                "target": "O estacionamento fica atrás do supermercado."
+              },
+              {
+                "source": "Je t’attends devant la gare.",
+                "target": "Te espero na frente da estação."
               }
             ],
             "mistake": "Sur e sous soam diferente e significam o contrário: treine o som de u e de ou.",
@@ -2938,6 +3122,14 @@
               {
                 "source": "Ces fenêtres sont grandes.",
                 "target": "Estas janelas são grandes."
+              },
+              {
+                "source": "Cette semaine, je travaille beaucoup.",
+                "target": "Esta semana, trabalho muito."
+              },
+              {
+                "source": "Tu aimes ce restaurant ?",
+                "target": "Você gosta deste restaurante?"
               }
             ],
             "mistake": "Cet e cette soam iguais, mas cet é masculino.",
@@ -3073,6 +3265,14 @@
               {
                 "source": "De quelle couleur est ta voiture ?",
                 "target": "De que cor é o seu carro?"
+              },
+              {
+                "source": "Il porte une chemise bleue.",
+                "target": "Ele está usando uma camisa azul."
+              },
+              {
+                "source": "Les feuilles sont jaunes en automne.",
+                "target": "As folhas ficam amarelas no outono."
               }
             ],
             "mistake": "Blanc vira blanche no feminino, não “blance”.",
@@ -3193,6 +3393,14 @@
               {
                 "source": "Quelle taille faites-vous ?",
                 "target": "Que tamanho você usa?"
+              },
+              {
+                "source": "Ce pantalon est trop grand.",
+                "target": "Esta calça está grande demais."
+              },
+              {
+                "source": "Je peux essayer cette veste ?",
+                "target": "Posso experimentar esta jaqueta?"
               }
             ],
             "mistake": "Para calçado, o número é pointure; para roupa, taille.",
@@ -3320,6 +3528,14 @@
               {
                 "source": "Nos enfants vont à l’école.",
                 "target": "Nossos filhos vão à escola."
+              },
+              {
+                "source": "C’est ton téléphone ou le mien ?",
+                "target": "É o seu celular ou o meu?"
+              },
+              {
+                "source": "Leur maison est près de la mer.",
+                "target": "A casa deles fica perto do mar."
               }
             ],
             "mistake": "Não diga “ma amie”: antes de vogal é mon amie.",
@@ -3458,6 +3674,14 @@
               {
                 "source": "Nous faisons du vélo.",
                 "target": "Andamos de bicicleta."
+              },
+              {
+                "source": "Le dimanche, je fais de la natation.",
+                "target": "Aos domingos, faço natação."
+              },
+              {
+                "source": "Tu joues aux cartes avec nous ?",
+                "target": "Você joga cartas com a gente?"
               }
             ],
             "mistake": "Vous faites, nunca “vous faisez”.",
@@ -3582,6 +3806,14 @@
               {
                 "source": "Il ne va pas venir.",
                 "target": "Ele não vai vir."
+              },
+              {
+                "source": "On va manger au restaurant samedi.",
+                "target": "A gente vai comer num restaurante no sábado."
+              },
+              {
+                "source": "Tu vas appeler ta mère ?",
+                "target": "Você vai ligar para a sua mãe?"
               }
             ],
             "mistake": "Não ponha preposição entre aller e o infinitivo.",
@@ -3710,6 +3942,14 @@
               {
                 "source": "Elle a mal aux pieds.",
                 "target": "Ela está com dor nos pés."
+              },
+              {
+                "source": "J’ai mal au ventre depuis ce matin.",
+                "target": "Estou com dor de barriga desde hoje de manhã."
+              },
+              {
+                "source": "Tu as mal où ?",
+                "target": "Onde está doendo?"
               }
             ],
             "mistake": "Não diga “j’ai mal de tête” para a dor do momento: use mal à la tête.",
@@ -3849,6 +4089,14 @@
               {
                 "source": "Les cours commencent en septembre.",
                 "target": "As aulas começam em setembro."
+              },
+              {
+                "source": "Le cours commence le lundi trois mars.",
+                "target": "A aula começa na segunda, três de março."
+              },
+              {
+                "source": "On part en vacances le quinze août.",
+                "target": "A gente sai de férias no dia quinze de agosto."
               }
             ],
             "mistake": "Não há “de” entre o dia e o mês: le cinq mars.",
@@ -3978,6 +4226,14 @@
               {
                 "source": "Quand est-ce que le train arrive ?",
                 "target": "Quando o trem chega?"
+              },
+              {
+                "source": "Quel jour on est aujourd’hui ?",
+                "target": "Que dia é hoje?"
+              },
+              {
+                "source": "Quand est-ce que tu rentres ?",
+                "target": "Quando você volta?"
               }
             ],
             "mistake": "Pourquoi pergunta; parce que responde.",
@@ -4106,6 +4362,14 @@
               {
                 "source": "Nous venons des États-Unis.",
                 "target": "Viemos dos Estados Unidos."
+              },
+              {
+                "source": "Mon cousin habite au Canada.",
+                "target": "Meu primo mora no Canadá."
+              },
+              {
+                "source": "Ils partent en Italie cet été.",
+                "target": "Eles vão para a Itália neste verão."
               }
             ],
             "mistake": "Não diga “dans le Brésil” para dizer onde mora: au Brésil.",
@@ -4243,6 +4507,14 @@
               {
                 "source": "Mon oncle est grand et mince.",
                 "target": "Meu tio é alto e magro."
+              },
+              {
+                "source": "Elle a les yeux verts et les cheveux courts.",
+                "target": "Ela tem olhos verdes e cabelo curto."
+              },
+              {
+                "source": "Il est petit et un peu timide.",
+                "target": "Ele é baixo e um pouco tímido."
               }
             ],
             "mistake": "Cheveux é plural em francês: les cheveux sont courts.",
@@ -4363,6 +4635,14 @@
               {
                 "source": "Qu’est-ce que vous faites dans la vie ?",
                 "target": "O que você faz da vida?"
+              },
+              {
+                "source": "Ma sœur est infirmière à l’hôpital.",
+                "target": "Minha irmã é enfermeira no hospital."
+              },
+              {
+                "source": "C’est un bon médecin.",
+                "target": "É um bom médico."
               }
             ],
             "mistake": "Não diga “il est un professeur”: use il est professeur ou c’est un professeur.",
@@ -4489,6 +4769,14 @@
               {
                 "source": "Le train part de la gare à midi.",
                 "target": "O trem sai da estação ao meio-dia."
+              },
+              {
+                "source": "Je prends le train de huit heures.",
+                "target": "Pego o trem das oito."
+              },
+              {
+                "source": "On y va en voiture ou à pied ?",
+                "target": "A gente vai de carro ou a pé?"
               }
             ],
             "mistake": "En pied não existe: diga à pied.",
@@ -4628,6 +4916,14 @@
               {
                 "source": "J’ai un cahier et un stylo.",
                 "target": "Tenho um caderno e uma caneta."
+              },
+              {
+                "source": "Fermez vos cahiers, s’il vous plaît.",
+                "target": "Fechem os cadernos, por favor."
+              },
+              {
+                "source": "Je peux poser une question ?",
+                "target": "Posso fazer uma pergunta?"
               }
             ],
             "mistake": "O -ez final soa como é: ouvrez, écoutez.",
@@ -4757,6 +5053,14 @@
               {
                 "source": "C’est ana point silva arobase mail point fr.",
                 "target": "É ana.silva@mail.fr."
+              },
+              {
+                "source": "Lucas, ça s’écrit L-U-C-A-S.",
+                "target": "Lucas se escreve L-U-C-A-S."
+              },
+              {
+                "source": "Il y a un accent sur le e ?",
+                "target": "Tem acento no e?"
               }
             ],
             "mistake": "G e J parecem trocados para o brasileiro: G = jê, J = ji.",
@@ -4880,6 +5184,14 @@
               {
                 "source": "Moins vite, s’il vous plaît.",
                 "target": "Mais devagar, por favor."
+              },
+              {
+                "source": "Vous pouvez l’écrire, s’il vous plaît ?",
+                "target": "Pode escrever, por favor?"
+              },
+              {
+                "source": "Je ne connais pas ce mot.",
+                "target": "Não conheço essa palavra."
               }
             ],
             "mistake": "Evite “Quoi ?” sozinho: soa brusco. Use “Pardon ?”.",
@@ -5018,6 +5330,14 @@
               {
                 "source": "Il me faut des pansements.",
                 "target": "Preciso de curativos."
+              },
+              {
+                "source": "J’ai besoin de quelque chose pour la gorge.",
+                "target": "Preciso de alguma coisa para a garganta."
+              },
+              {
+                "source": "Il faut une ordonnance pour ce médicament ?",
+                "target": "Precisa de receita para este remédio?"
               }
             ],
             "mistake": "Ordonnance é a receita médica; recette é de cozinha.",
@@ -5151,6 +5471,14 @@
               {
                 "source": "Je veux retirer cinquante euros.",
                 "target": "Quero sacar cinquenta euros."
+              },
+              {
+                "source": "Combien coûte une lettre pour l’étranger ?",
+                "target": "Quanto custa uma carta para o exterior?"
+              },
+              {
+                "source": "Je voudrais ouvrir un compte.",
+                "target": "Eu queria abrir uma conta."
               }
             ],
             "mistake": "Retirer é sacar; déposer é depositar.",
@@ -5277,6 +5605,14 @@
               {
                 "source": "Votre chambre est au troisième étage.",
                 "target": "Seu quarto fica no terceiro andar."
+              },
+              {
+                "source": "Le petit-déjeuner est servi jusqu’à dix heures.",
+                "target": "O café da manhã é servido até as dez."
+              },
+              {
+                "source": "À quelle heure faut-il libérer la chambre ?",
+                "target": "A que horas é preciso deixar o quarto?"
               }
             ],
             "mistake": "Au nom de é “em nome de”.",
@@ -5417,6 +5753,14 @@
               {
                 "source": "Tu préfères lire ou sortir ?",
                 "target": "Você prefere ler ou sair?"
+              },
+              {
+                "source": "Je préfère le thé au café.",
+                "target": "Prefiro chá a café."
+              },
+              {
+                "source": "Mon père adore cuisiner le dimanche.",
+                "target": "Meu pai adora cozinhar no domingo."
               }
             ],
             "mistake": "Não troque por “de”: je n’aime pas le thé, e não “pas de thé”.",
@@ -5541,6 +5885,14 @@
               {
                 "source": "Je suis célibataire.",
                 "target": "Sou solteiro(a)."
+              },
+              {
+                "source": "Nationalité : brésilienne.",
+                "target": "Nacionalidade: brasileira."
+              },
+              {
+                "source": "Signez en bas de la page, s’il vous plaît.",
+                "target": "Assine no fim da página, por favor."
               }
             ],
             "mistake": "Nom é o sobrenome; o primeiro nome é prénom.",
@@ -5665,6 +6017,14 @@
               {
                 "source": "Grosses bises et à bientôt !",
                 "target": "Beijos e até breve!"
+              },
+              {
+                "source": "Il fait beau et la mer est chaude.",
+                "target": "Está fazendo sol e o mar está quente."
+              },
+              {
+                "source": "Je pense à toi. Gros bisous, Lucas.",
+                "target": "Penso em você. Beijos, Lucas."
               }
             ],
             "mistake": "Cher é masculino; chère, feminino.",
