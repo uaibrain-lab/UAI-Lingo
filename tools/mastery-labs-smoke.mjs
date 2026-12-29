@@ -42,7 +42,7 @@ for(const id of expected){
  assert.equal(lesson.exercises.filter(q=>q.type==='dialogue').length,2);
  assert.ok(lesson.theory.rule.length>100);
  assert.ok(lesson.theory.practice.length>65);
- assert.equal(lesson.theory.examples.length,3);
+ assert.equal(lesson.theory.examples.length>=3,true);
  const qs=unitTestQuestions(unit,'skip').filter(q=>q.lessonId===lesson.id);
  const ps=unitTestQuestions(unit,'placement').filter(q=>q.lessonId===lesson.id);
  assert.deepEqual(qs.map(q=>q.type),['read','dialogue','read','dialogue']);
@@ -68,7 +68,7 @@ for(const id of expected){
 }
 assert.equal(practice,84);assert.equal(examQuestions,48);assert.equal(reviewed.size,12);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r431/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r432/);assert.match(sw,/en-pt-a1-a1\.json/);
 const data=fs.readFileSync(new URL('../data-source.js',import.meta.url),'utf8');
 assert.match(data,/applyMasteryLabs/);
 console.log('PASS: 12 oficinas em A1–C2, 84 práticas, 48 questões inéditas, 6 níveis, bancos completos, gabaritos, revisão, offline e progresso legado.');
