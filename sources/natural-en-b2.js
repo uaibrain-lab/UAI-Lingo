@@ -35,7 +35,7 @@ export const NATURAL_EN_B2={
   L('If only I’d known.','Se eu soubesse…','If only = quem dera, lamento.')],
   quiz:Q('Como lamentar “se ao menos eu tivesse sabido”?','If only I’d known.',['If only I knew before.','If only I have known.','Only if I’d know.'],'If only + past perfect = arrependimento sobre o passado.')},
  'context-u43':{intro:'Arrependimentos e hipóteses na conversa: I should’ve…, I wish I’d…, Looking back…',lines:[
-  L('I should’ve called you.','Eu devia ter te ligado.','Should’ve = devia ter.'),
+  L('I should’ve called you.','Eu devia ter te ligado.','Should have + particípio (should’ve) expressa arrependimento: I should’ve called you = eu devia ter ligado.'),
   L('I wish I’d taken that job.','Queria ter aceitado aquele emprego.','I wish + past perfect = arrependimento.'),
   L('Looking back, it was the right call.','Olhando para trás, foi a decisão certa.','Looking back = em retrospecto.'),
   L('You could’ve told me!','Você podia ter me contado!','Could’ve = reclamação suave.')],
@@ -48,7 +48,7 @@ export const NATURAL_EN_B2={
   quiz:Q('O que significa “She kept going on about her trip”?','Ela não parava de falar da viagem.',['Ela continuou viajando.','Ela foi de novo para a viagem.','Ela desistiu da viagem.'],'Go on about = falar sem parar (às vezes chato).')},
  'context-u44':{intro:'Para relatar com fidelidade, escolha bem o verbo: suggest, admit, deny, insist, imply.',lines:[
   L('He admitted he’d messed up.','Ele admitiu que tinha feito besteira.','Mess up = errar, fazer besteira.'),
-  L('She denied having seen the email.','Ela negou ter visto o e-mail.','Deny + -ing.','neutro'),
+  L('She denied having seen the email.','Ela negou ter visto o e-mail.','Deny é seguido de verbo com -ing: she denied seeing the email (não denied to see).','neutro'),
   L('Are you implying I’m lying?','Você está insinuando que eu estou mentindo?','Imply = insinuar.','neutro'),
   L('He insisted on paying.','Ele fez questão de pagar.','Insist on + -ing = fazer questão.')],
   quiz:Q('Como dizer “ele fez questão de pagar”?','He insisted on paying.',['He insisted to pay on.','He made question of paying.','He insisted in pay.'],'Insist on + -ing = fazer questão de.')},
@@ -59,7 +59,7 @@ export const NATURAL_EN_B2={
   L('We’re having the kitchen redone.','Estamos reformando a cozinha.','Have something done = mandar fazer.')],
   quiz:Q('Você foi ao cabeleireiro. Como diz “cortei o cabelo”?','I got my hair cut.',['I cut my hair by myself at salon.','I had cut my hair to the salon.','I got cut my hair.'],'Get/have + objeto + particípio = mandar fazer.')},
  'capstone-u53':{intro:'A passiva também protege quem fala: The decision was made…, It was decided that…, Mistakes happened.',lines:[
-  L('The decision was made last week.','A decisão foi tomada semana passada.','Sem dizer quem decidiu.','neutro'),
+  L('The decision was made last week.','A decisão foi tomada semana passada.','Na voz passiva, quem fez a ação pode ficar oculto: the decision was made. Repare no que o texto deixa de dizer.','neutro'),
   L('It’s been decided that we’ll move.','Ficou decidido que vamos nos mudar.','It has been decided that…','neutro'),
   L('Who was this signed off by?','Quem aprovou isto?','Sign off = aprovar formalmente.'),
   L('Let’s not point fingers.','Não vamos ficar procurando culpados.','Point fingers = culpar.')],

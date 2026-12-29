@@ -29,14 +29,14 @@ export const NATURAL_EN_B1={
   L('How long have you been learning English?','Há quanto tempo você estuda inglês?','Present perfect continuous para duração.','neutro')],
   quiz:Q('Como perguntar há quanto tempo alguém estuda inglês?','How long have you been learning English?',['How long are you learning English?','How much time you learn English?','Since when you learn English?'],'How long have you been + -ing? pergunta a duração até agora.')},
  'u34-fundamentos':{intro:'Hipóteses na fala usam I’d, if I were you e I wish com contrações: I’d go, I wouldn’t worry.',lines:[
-  L('If I won the lottery, I’d quit my job.','Se eu ganhasse na loteria, largaria o emprego.','I’d = I would.'),
+  L('If I won the lottery, I’d quit my job.','Se eu ganhasse na loteria, largaria o emprego.','No segundo condicional, if + passado e would na outra parte: If I won the lottery, I’d quit. I’d = I would.'),
   L('If I were you, I wouldn’t worry.','Se eu fosse você, não me preocuparia.','If I were you é a forma padrão.','neutro'),
   L('I wish I had more time.','Queria ter mais tempo.','I wish + passado = desejo sobre o presente.'),
   L('What would you do?','O que você faria?','Pergunta para pedir opinião.','neutro')],
   quiz:Q('Como dar o conselho “se eu fosse você, não me preocuparia”?','If I were you, I wouldn’t worry.',['If I was you, I won’t worry.','If I am you, I wouldn’t worry.','If I were you, I don’t worry.'],'If I were you + would/wouldn’t é a estrutura do conselho.')},
  'context-u34':{intro:'Para comparar alternativas imaginárias: I’d rather…, It’d be easier if…, What if…?',lines:[
   L('I’d rather take the train, to be honest.','Pra ser sincero, eu preferiria ir de trem.','I’d rather = eu preferiria.'),
-  L('It’d be way easier if we left early.','Seria bem mais fácil se a gente saísse cedo.','It’d = it would.'),
+  L('It’d be way easier if we left early.','Seria bem mais fácil se a gente saísse cedo.','It’d = it would. Com if + passado, a hipótese é imaginária: it’d be easier if we left early.'),
   L('What if it rains?','E se chover?','What if…? levanta uma hipótese.'),
   L('I wouldn’t do that if I were you.','Eu não faria isso se fosse você.','Aviso educado.','neutro')],
   quiz:Q('Como levantar uma hipótese: “e se o voo atrasar?”','What if the flight’s delayed?',['What if the flight would delay?','And if the flight delays it?','How if the flight is delay?'],'What if + presente = e se…?')},
@@ -49,7 +49,7 @@ export const NATURAL_EN_B1={
  'context-u41':{intro:'Para dar contexto sobre alguém ou algo na conversa, nativos encaixam orações com vírgula e expressões como who, by the way.',lines:[
   L('My boss, who’s super chill, said it’s fine.','Meu chefe, que é super tranquilo, disse que tudo bem.','Oração entre vírgulas acrescenta informação.'),
   L('We stayed at an Airbnb, which was way cheaper.','Ficamos num Airbnb, o que foi bem mais barato.','Which retomando a frase inteira.'),
-  L('The woman whose car got towed was furious.','A mulher cujo carro foi guinchado ficou furiosa.','Whose = cujo.','neutro'),
+  L('The woman whose car got towed was furious.','A mulher cujo carro foi guinchado ficou furiosa.','Whose = cujo, cuja, e indica posse: the woman whose car got towed = a mulher cujo carro foi guinchado.','neutro'),
   L('That’s where I grew up.','Foi ali que eu cresci.','Where para lugares.')],
   quiz:Q('Como dizer “ficamos com meus primos, o que foi divertido”?','We stayed with my cousins, which was fun.',['We stayed with my cousins, what was fun.','We stayed with my cousins, that was fun.','We stayed with my cousins, who was fun.'],'Which, depois de vírgula, pode retomar a ideia inteira.')},
  'u42-fundamentos':{intro:'Na fala, a passiva aparece muito com get: My phone got stolen, We got stuck in traffic.',lines:[
@@ -65,8 +65,8 @@ export const NATURAL_EN_B1={
   L('Mistakes were made.','Erros foram cometidos.','Clássico para não assumir a culpa.')],
   quiz:Q('Por que alguém diria “Mistakes were made” em vez de “I made mistakes”?','Para evitar dizer quem errou.',['Para soar mais informal.','Porque é a única forma correta.','Para dizer que os erros foram pequenos.'],'A passiva sem agente esconde o responsável.')},
  'u49-base':{intro:'Ao recontar uma conversa, nativos usam said, told me e muito o like: And she was like, “No way!”',lines:[
-  L('He said he’d be here by six.','Ele disse que estaria aqui às seis.','He’d = he would.'),
-  L('She told me not to worry.','Ela me disse para não me preocupar.','Tell + pessoa + not to.'),
+  L('He said he’d be here by six.','Ele disse que estaria aqui às seis.','No discurso indireto, will vira would: « I’ll be here by six » → he said he’d be here by six.'),
+  L('She told me not to worry.','Ela me disse para não me preocupar.','Ordem no discurso indireto: tell + pessoa + (not) to + verbo. She told me not to worry.'),
   L('And she was like, “No way!”','E ela foi tipo: “Não acredito!”','Be like = dizer, reagir. Muito usado na fala jovem.','gíria'),
   L('He asked if I was okay.','Ele perguntou se eu estava bem.','Ask if = perguntar se.','neutro')],
   quiz:Q('Na fala informal, “And he was like, ‘Seriously?’” significa:','E ele disse/reagiu: “Sério?”',['E ele era parecido com “Sério?”.','E ele gostou do “Sério?”.','E ele estava sério.'],'Be like introduz uma fala ou reação na conversa informal.')},
@@ -89,7 +89,7 @@ export const NATURAL_EN_B1={
   L('I’ll get back to you by Friday.','Te dou um retorno até sexta.','Get back to = responder depois.','neutro')],
   quiz:Q('No trabalho, como prometer uma resposta até amanhã?','I’ll get back to you by tomorrow.',['I’ll come back you until tomorrow.','I’ll return you for tomorrow.','I’ll answer back you tomorrow by.'],'Get back to someone = dar retorno. By = até (prazo).')},
  'u51-base':{intro:'Ao resolver problemas, nativos suavizam: I was wondering if…, Would it be possible to…?, No worries if not.',lines:[
-  L('I was wondering if you could help me.','Eu queria saber se você poderia me ajudar.','Pedido bem educado.','neutro'),
+  L('I was wondering if you could help me.','Eu queria saber se você poderia me ajudar.','I was wondering if you could… é um dos pedidos mais educados: o passado contínuo suaviza.','neutro'),
   L('Would it be possible to change the date?','Seria possível mudar a data?','Muito usado em atendimento.','neutro'),
   L('No worries if not!','Sem problemas se não der!','Tira a pressão do pedido.'),
   L('What seems to be the problem?','Qual parece ser o problema?','Pergunta de quem atende.','neutro')],
@@ -120,8 +120,8 @@ export const NATURAL_EN_B1={
   quiz:Q('Num podcast, o convidado diz “From what I’ve seen…”. O que isso indica?','Que ele vai falar a partir da própria experiência.',['Que ele vai citar uma pesquisa científica.','Que ele vai mostrar um vídeo.','Que ele não sabe nada do assunto.'],'From what I’ve seen = pelo que eu vi. Opinião baseada em experiência.')},
  'depth-u65':{intro:'Para avaliar uma entrevista, separe certeza de suspeita: We found… x We think… x It might be…',lines:[
   L('We’re pretty sure it’s the battery.','Temos quase certeza de que é a bateria.','Pretty sure = bastante certeza.'),
-  L('It might be a coincidence.','Pode ser coincidência.','Might = possibilidade.','neutro'),
-  L('There’s no evidence for that yet.','Ainda não há evidência disso.','Evidence é incontável.','neutro'),
+  L('It might be a coincidence.','Pode ser coincidência.','Might indica uma possibilidade fraca: it might be a coincidence = pode ser coincidência.','neutro'),
+  L('There’s no evidence for that yet.','Ainda não há evidência disso.','Evidence é incontável: não tem plural nem a. Diga some evidence ou a piece of evidence.','neutro'),
   L('I wouldn’t jump to conclusions.','Eu não tiraria conclusões precipitadas.','Jump to conclusions = precipitar-se.')],
   quiz:Q('O que significa “Don’t jump to conclusions”?','Não tire conclusões precipitadas.',['Não pule as conclusões do texto.','Não chegue ao fim.','Não pule de alegria.'],'Jump to conclusions = concluir rápido demais, sem provas.')},
  'u66-avancado':{intro:'Discordar com respeito: I see where you’re coming from, but…, I’m not sure I agree, Let me play devil’s advocate.',lines:[
@@ -145,7 +145,7 @@ export const NATURAL_EN_B1={
  'capstone-u67':{intro:'Para insistir educadamente: Just following up on…, As mentioned…, I understand, however…',lines:[
   L('Just following up on my last email.','Só retomando meu último e-mail.','Follow up = dar seguimento.','neutro'),
   L('As I mentioned, the deadline is Friday.','Como mencionei, o prazo é sexta.','Retoma algo já dito.','neutro'),
-  L('I understand the delay; however, we need an answer.','Entendo o atraso; no entanto, precisamos de uma resposta.','However formal.','neutro'),
+  L('I understand the delay; however, we need an answer.','Entendo o atraso; no entanto, precisamos de uma resposta.','However é formal e vem depois de ponto e vírgula ou ponto, seguido de vírgula: …; however, we need…','neutro'),
   L('Let me know if you have any questions.','Qualquer dúvida, me avise.','Fecho padrão.','neutro')],
   quiz:Q('Como cobrar uma resposta educadamente num e-mail?','Just following up on my last email.',['Why you didn’t answer my email?','I am waiting your answer since days.','Answer my last email, please now.'],'Just following up… é a cobrança educada padrão.')},
  'u68-avancado':{intro:'Notícias usam reportedly, allegedly, sources say. Na conversa, as pessoas dizem I read that… ou Apparently…',lines:[
@@ -167,7 +167,7 @@ export const NATURAL_EN_B1={
   L('Why don’t we try it next month?','Por que não testamos no mês que vem?','Why don’t we…? propõe.')],
   quiz:Q('Como dizer “no fim, deu certo”?','In the end, it worked out.',['In the end, it worked outside.','In the final, it gave right.','At the end, it worked.'],'Work out = dar certo, resolver-se.')},
  'depth-u69':{intro:'Para defender uma proposta: One option would be…, The downside is…, I think it’s worth a shot.',lines:[
-  L('One option would be to start small.','Uma opção seria começar pequeno.','Proposta com would.','neutro'),
+  L('One option would be to start small.','Uma opção seria começar pequeno.','Would suaviza a proposta: one option would be to start small, em vez de we must start small.','neutro'),
   L('The downside is it takes longer.','A desvantagem é que demora mais.','Downside = ponto negativo.'),
   L('It’s worth a shot.','Vale a tentativa.','Worth a shot = vale tentar.'),
   L('What’s the worst that could happen?','O que de pior pode acontecer?','Argumento para tentar algo.')],

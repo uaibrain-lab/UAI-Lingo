@@ -13,8 +13,8 @@ export const NATURAL_EN_C1C2={
   quiz:Q('Alguém duvida que você estudou. Como insistir de forma natural?','I did study, honestly!',['I studied did, honestly!','I do studied, honestly!','Studied I did, honestly!'],'Did + verbo base enfatiza que aconteceu.')},
  'mastery-u37':{intro:'Inversões aparecem em discursos e textos; na conversa, só em fórmulas: Not once…, Little did I know…, Only then…',lines:[
   L('Little did I know, it was a surprise party.','Mal sabia eu que era uma festa surpresa.','Little did I know = mal sabia eu.'),
-  L('Not once did he say thank you.','Nem uma vez ele agradeceu.','Inversão enfática.','neutro'),
-  L('Only then did I realise what had happened.','Só então percebi o que tinha acontecido.','Only then + inversão.','neutro'),
+  L('Not once did he say thank you.','Nem uma vez ele agradeceu.','Depois de expressões negativas no começo, sujeito e auxiliar se invertem: Not once did he thank us.','neutro'),
+  L('Only then did I realise what had happened.','Só então percebi o que tinha acontecido.','Only then no começo da frase pede inversão: only then did I realise (did + sujeito + verbo base).','neutro'),
   L('No way am I doing that again.','De jeito nenhum vou fazer isso de novo.','Inversão coloquial com No way.')],
   quiz:Q('Como começar uma história com “mal sabia eu…”?','Little did I know…',['Little I knew did…','Few did I know…','Little knew I…'],'Little did I know é uma fórmula fixa com inversão.')},
  'u38-fundamentos':{intro:'Modalidade marca a postura de quem fala: I’d say…, It might be worth…, I’m fairly confident…, Surely…',lines:[
@@ -55,12 +55,12 @@ export const NATURAL_EN_C1C2={
   quiz:Q('Como dizer “é pedir muito” de forma natural?','That’s a big ask.',['That’s a big question.','That’s too much of asking.','That asks big.'],'A big ask = um pedido grande, difícil.')},
  'u57-base':{intro:'Referência e coesão na fala: the former/the latter (formal), this, that, the thing is, which is why.',lines:[
   L('Which is why I called you.','E é por isso que te liguei.','Which retoma a ideia anterior.'),
-  L('The former is cheaper; the latter, faster.','O primeiro é mais barato; o segundo, mais rápido.','Former/latter: formal.','neutro'),
+  L('The former is cheaper; the latter, faster.','O primeiro é mais barato; o segundo, mais rápido.','The former = o primeiro; the latter = o último. São formais, típicos de texto escrito.','neutro'),
   L('That’s exactly my point.','É exatamente isso que eu quero dizer.','That retoma o que o outro disse.'),
   L('As I was saying…','Como eu ia dizendo…','Retoma o fio.','neutro')],
   quiz:Q('Como retomar o assunto depois de uma interrupção?','As I was saying…',['Like I said it…','As I said before of…','Saying as I was…'],'As I was saying = como eu ia dizendo.')},
  'capstone-u57':{intro:'Em textos complexos, nativos evitam repetição com isso, tal e o mesmo: such, the same, the said (jurídico), it.',lines:[
-  L('Such cases are rare.','Casos assim são raros.','Such = tal, desse tipo.','neutro'),
+  L('Such cases are rare.','Casos assim são raros.','Such + substantivo = tal, desse tipo: such cases are rare. No singular: such a case.','neutro'),
   L('The same goes for you.','O mesmo vale para você.','The same goes for = o mesmo vale.'),
   L('It’s not that, it’s the way he said it.','Não é isso, é o jeito como ele disse.','Contraste de referência.'),
   L('This is where it gets tricky.','É aqui que a coisa complica.','This is where = é aqui que.')],
@@ -114,15 +114,15 @@ export const NATURAL_EN_C1C2={
   L('I just think it could be better.','Só acho que poderia ser melhor.','Just suaviza.')],
   quiz:Q('O que a frase “Even the intern understood it” pressupõe?','Que era esperado que o estagiário tivesse dificuldade.',['Que o estagiário é o chefe.','Que ninguém entendeu.','Que o estagiário explicou para todos.'],'Even pressupõe algo inesperado.')},
  'u77-avancado':{intro:'O subjuntivo aparece em linguagem institucional: It is vital that…be…, We recommend that…submit…, Be that as it may…',lines:[
-  L('It’s vital that everyone be informed.','É fundamental que todos sejam informados.','Subjuntivo: be, não is.','neutro'),
-  L('We suggest he take a few days off.','Sugerimos que ele tire alguns dias de folga.','Take, não takes.','neutro'),
+  L('It’s vital that everyone be informed.','É fundamental que todos sejam informados.','Depois de it’s vital that, usa-se o subjuntivo: that everyone be informed (não is). É formal.','neutro'),
+  L('We suggest he take a few days off.','Sugerimos que ele tire alguns dias de folga.','Depois de suggest that, o verbo fica na forma base (subjuntivo): we suggest that he take (não takes) some days off.','neutro'),
   L('Be that as it may, we need a decision.','Seja como for, precisamos de uma decisão.','Fórmula fixa.','neutro'),
   L('Come what may, we’ll be there.','Aconteça o que acontecer, estaremos lá.','Fórmula fixa.','neutro')],
   quiz:Q('Como dizer “aconteça o que acontecer”?','Come what may.',['What may come.','May come what.','Come may what.'],'Come what may é uma fórmula fixa com subjuntivo.')},
  'capstone-u77':{intro:'Em propostas formais: It is recommended that…, Should you require…, Were it not for…',lines:[
-  L('Should you require further information, please contact us.','Caso precise de mais informações, entre em contato.','Should + sujeito = caso.','neutro'),
+  L('Should you require further information, please contact us.','Caso precise de mais informações, entre em contato.','Should no começo substitui if, em registro formal: Should you require… = Caso precise…','neutro'),
   L('Were it not for the funding, we’d have stopped.','Se não fosse o financiamento, teríamos parado.','Were it not for = se não fosse.','neutro'),
-  L('It is recommended that the board approve it.','Recomenda-se que o conselho aprove.','Approve sem -s.','neutro'),
+  L('It is recommended that the board approve it.','Recomenda-se que o conselho aprove.','Depois de it is recommended that, o verbo fica na forma base: that the board approve it (sem -s).','neutro'),
   L('If need be, we can extend the deadline.','Se for preciso, podemos estender o prazo.','If need be = se necessário.','neutro')],
   quiz:Q('Num e-mail formal, como dizer “caso tenha dúvidas, fale conosco”?','Should you have any questions, please contact us.',['If you should had questions, contact us.','Should you having questions, contact.','Would you have questions, contact us.'],'Should + sujeito + verbo base = caso.')},
  'u78-avancado':{intro:'Significado social: understatement britânico, “not bad” = muito bom, “quite good” pode ser só ok.',lines:[
