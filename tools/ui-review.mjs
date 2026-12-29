@@ -417,6 +417,8 @@ async function runDevice(device){
   await click(page,'[data-action="begin-zero"]');
   if(device.scheme==='light'){await go(page,'ajustes');await page.selectOption('#theme-input','light').catch(()=>{});await click(page,'[data-action="save-settings"]');await go(page,'inicio');}
   await audit(page,'04-inicio',device);
+  // 'Começar do zero' leva a Aprender; a tela Início de verdade também entra na revisão.
+  await go(page,'inicio');await page.waitForTimeout(400);await audit(page,'04b-inicio-tela',device);await page.evaluate(()=>window.scrollTo(0,document.scrollingElement.scrollHeight*0.55));await audit(page,'04c-inicio-meio',device);await go(page,'aprender');
   await click(page,'[data-action="more-toggle"]');
   await audit(page,'05-menu-mais',device);
   await click(page,'[data-action="more-toggle"]');
