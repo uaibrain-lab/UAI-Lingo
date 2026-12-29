@@ -11082,6 +11082,14 @@
               {
                 "source": "Soudain, la porte s’est ouverte.",
                 "target": "De repente, a porta se abriu."
+              },
+              {
+                "source": "Quand je suis arrivé, tout le monde dormait.",
+                "target": "Quando eu cheguei, todo mundo estava dormindo."
+              },
+              {
+                "source": "On regardait un film quand l’électricité a coupé.",
+                "target": "A gente estava vendo um filme quando a luz acabou."
               }
             ],
             "mistake": "A ação que interrompe fica no passé composé: Soudain, il a crié, e não Soudain, il criait.",
@@ -11203,6 +11211,14 @@
               {
                 "source": "Nous étions partis avant la pluie.",
                 "target": "Tínhamos partido antes da chuva."
+              },
+              {
+                "source": "J’ai retrouvé le livre que j’avais perdu.",
+                "target": "Encontrei o livro que eu tinha perdido."
+              },
+              {
+                "source": "Il m’a dit qu’il avait déjà réservé.",
+                "target": "Ele me disse que já tinha reservado."
               }
             ],
             "mistake": "Mantenha o mesmo auxiliar do passé composé: j’étais allé, e não j’avais allé.",
@@ -11328,6 +11344,14 @@
               {
                 "source": "Il pleuvait, donc nous sommes restés.",
                 "target": "Chovia, portanto ficamos."
+              },
+              {
+                "source": "Ensuite, on est allés au parc.",
+                "target": "Depois, a gente foi ao parque."
+              },
+              {
+                "source": "Bref, c’était une super journée.",
+                "target": "Enfim, foi um dia ótimo."
               }
             ],
             "mistake": "Car não abre a frase; parce que pode abrir: Parce qu’il pleut, je reste.",
@@ -11469,6 +11493,14 @@
               {
                 "source": "Je ne suis pas d’accord avec toi.",
                 "target": "Não concordo com você."
+              },
+              {
+                "source": "J’ai l’impression que personne n’a compris.",
+                "target": "Tenho a impressão de que ninguém entendeu."
+              },
+              {
+                "source": "Pour moi, ce n’est pas le plus important.",
+                "target": "Para mim, isso não é o mais importante."
               }
             ],
             "mistake": "Não diga *j’accorde*. Use Je suis d’accord (com être) e avec antes da pessoa.",
@@ -11595,6 +11627,14 @@
               {
                 "source": "Voici le film dont je t’ai parlé.",
                 "target": "Eis o filme de que lhe falei."
+              },
+              {
+                "source": "C’est le quartier où j’ai grandi.",
+                "target": "É o bairro onde eu cresci."
+              },
+              {
+                "source": "J’ai un ami qui habite à Montréal.",
+                "target": "Tenho um amigo que mora em Montreal."
               }
             ],
             "mistake": "Que elide diante de vogal (qu’il lit); qui nunca elide (la femme qui arrive).",
@@ -11724,6 +11764,14 @@
               {
                 "source": "Il me l’a dit.",
                 "target": "Ele me disse isso."
+              },
+              {
+                "source": "Ton adresse ? Je te l’envoie ce soir.",
+                "target": "Seu endereço? Te mando hoje à noite."
+              },
+              {
+                "source": "Des photos ? Je vais vous en montrer.",
+                "target": "Fotos? Vou mostrar algumas para vocês."
               }
             ],
             "mistake": "Lui não distingue gênero: Je lui parle pode ser a um homem ou a uma mulher.",
@@ -11855,6 +11903,14 @@
               {
                 "source": "Pourriez-vous m’aider ?",
                 "target": "O senhor poderia me ajudar?"
+              },
+              {
+                "source": "On pourrait se retrouver après le travail.",
+                "target": "A gente podia se encontrar depois do trabalho."
+              },
+              {
+                "source": "Ça me ferait plaisir de te voir.",
+                "target": "Eu adoraria te ver."
               }
             ],
             "mistake": "Futuro termina em -ai/-as/-a; condicional em -ais/-ait: je parlerai (futuro) ≠ je parlerais (condicional).",
@@ -11981,6 +12037,14 @@
               {
                 "source": "Que ferais-tu si tu gagnais au loto ?",
                 "target": "O que você faria se ganhasse na loteria?"
+              },
+              {
+                "source": "Si j’étais riche, j’arrêterais de travailler.",
+                "target": "Se eu fosse rico, pararia de trabalhar."
+              },
+              {
+                "source": "Si tu veux, je t’accompagne.",
+                "target": "Se você quiser, eu vou com você."
               }
             ],
             "mistake": "Nunca coloque o condicional logo depois de si: Si j’avais le temps, e não Si j’aurais le temps.",
@@ -12108,6 +12172,14 @@
               {
                 "source": "Elle est sortie en courant.",
                 "target": "Ela saiu correndo."
+              },
+              {
+                "source": "Je me suis fait mal en tombant.",
+                "target": "Me machuquei ao cair."
+              },
+              {
+                "source": "En partant tôt, on évitera les embouteillages.",
+                "target": "Saindo cedo, a gente evita o trânsito."
               }
             ],
             "mistake": "O gérondif não varia (en parlant) e as duas ações têm o mesmo sujeito.",
@@ -12239,6 +12311,14 @@
               {
                 "source": "Il faut que nous finissions ce travail.",
                 "target": "Precisamos terminar este trabalho."
+              },
+              {
+                "source": "Il faut que tu dormes plus.",
+                "target": "Você precisa dormir mais."
+              },
+              {
+                "source": "Je préfère que vous m’appeliez demain.",
+                "target": "Prefiro que vocês me liguem amanhã."
               }
             ],
             "mistake": "Depois de il faut que, use o subjonctif: Il faut que je parte, e não Il faut que je pars.",
@@ -12363,6 +12443,14 @@
               {
                 "source": "Il est important que nous soyons à l’heure.",
                 "target": "É importante que cheguemos na hora."
+              },
+              {
+                "source": "Je suis désolé que tu sois malade.",
+                "target": "Sinto muito que você esteja doente."
+              },
+              {
+                "source": "C’est dommage qu’il ne puisse pas venir.",
+                "target": "É uma pena que ele não possa vir."
               }
             ],
             "mistake": "Com o mesmo sujeito, use infinitivo: Je veux partir, e não Je veux que je parte.",
@@ -12486,6 +12574,14 @@
               {
                 "source": "J’espère que tu viendras.",
                 "target": "Espero que você venha."
+              },
+              {
+                "source": "Je crois que c’est vrai.",
+                "target": "Acho que é verdade."
+              },
+              {
+                "source": "Je ne crois pas qu’il ait le temps.",
+                "target": "Não acho que ele tenha tempo."
               }
             ],
             "mistake": "Espérer que exige indicativo: J’espère que tu viendras, e não J’espère que tu viennes.",
@@ -12624,6 +12720,14 @@
               {
                 "source": "Les clés ont été trouvées.",
                 "target": "As chaves foram encontradas."
+              },
+              {
+                "source": "Le musée a été construit au XIXe siècle.",
+                "target": "O museu foi construído no século XIX."
+              },
+              {
+                "source": "La réunion a été annulée.",
+                "target": "A reunião foi cancelada."
               }
             ],
             "mistake": "O particípio concorda com o sujeito da passiva: Les lettres sont écrites, e não Les lettres sont écrit.",
@@ -12745,6 +12849,14 @@
               {
                 "source": "Il m’a demandé si j’avais faim.",
                 "target": "Ele me perguntou se eu estava com fome."
+              },
+              {
+                "source": "Il m’a demandé ce que je faisais ce week-end.",
+                "target": "Ele me perguntou o que eu ia fazer no fim de semana."
+              },
+              {
+                "source": "Elle m’a dit de ne pas m’inquiéter.",
+                "target": "Ela me disse para não me preocupar."
               }
             ],
             "mistake": "Ao relatar no passado, o tempo recua: Il a dit qu’il était fatigué, e não costuma ser qu’il est fatigué.",
@@ -12870,6 +12982,14 @@
               {
                 "source": "Il a manqué le train, c’est pourquoi il est en retard.",
                 "target": "Ele perdeu o trem, por isso está atrasado."
+              },
+              {
+                "source": "Comme il faisait beau, on a mangé dehors.",
+                "target": "Como estava fazendo sol, a gente comeu lá fora."
+              },
+              {
+                "source": "À cause des grèves, les trains sont en retard.",
+                "target": "Por causa das greves, os trens estão atrasados."
               }
             ],
             "mistake": "À cause de tem sentido negativo; para algo positivo, use grâce à.",
@@ -13009,6 +13129,14 @@
               {
                 "source": "Cordialement, Ana Silva.",
                 "target": "Atenciosamente, Ana Silva."
+              },
+              {
+                "source": "Je me permets de vous contacter au sujet de l’annonce.",
+                "target": "Tomo a liberdade de entrar em contato sobre o anúncio."
+              },
+              {
+                "source": "Je reste à votre disposition pour tout renseignement.",
+                "target": "Fico à disposição para qualquer informação."
               }
             ],
             "mistake": "Em e-mails formais, use vous (nunca tu) e evite gírias e abreviações de mensagem.",
@@ -13138,6 +13266,14 @@
               {
                 "source": "Mes points forts sont l’organisation et l’écoute.",
                 "target": "Meus pontos fortes são organização e escuta."
+              },
+              {
+                "source": "Pourquoi voulez-vous travailler chez nous ?",
+                "target": "Por que o senhor quer trabalhar conosco?"
+              },
+              {
+                "source": "J’aime travailler en équipe.",
+                "target": "Gosto de trabalhar em equipe."
               }
             ],
             "mistake": "Não confunda le poste (cargo) com la poste (correio). O gênero muda o sentido.",
@@ -13268,6 +13404,14 @@
               {
                 "source": "Que voulez-vous dire exactement ?",
                 "target": "O que o senhor quer dizer exatamente?"
+              },
+              {
+                "source": "Je vois ce que tu veux dire, mais je ne suis pas convaincu.",
+                "target": "Entendo o que você quer dizer, mas não estou convencido."
+              },
+              {
+                "source": "Au contraire, ça pourrait aider beaucoup de gens.",
+                "target": "Pelo contrário, isso poderia ajudar muita gente."
               }
             ],
             "mistake": "En revanche significa por outro lado; não tem o sentido esportivo de revanche.",
@@ -13412,6 +13556,14 @@
               {
                 "source": "Quand il pleuvra, l’herbe reverdira.",
                 "target": "Quando chover, a grama vai reverdecer."
+              },
+              {
+                "source": "Quand tu auras le temps, appelle-moi.",
+                "target": "Quando você tiver tempo, me liga."
+              },
+              {
+                "source": "Si le train est en retard, je prendrai un taxi.",
+                "target": "Se o trem atrasar, pego um táxi."
               }
             ],
             "mistake": "Não diga “si j’aurai”: o certo é si j’ai.",
@@ -13541,6 +13693,14 @@
               {
                 "source": "Elle parle couramment trois langues.",
                 "target": "Ela fala três línguas fluentemente."
+              },
+              {
+                "source": "Parle lentement, s’il te plaît.",
+                "target": "Fale devagar, por favor."
+              },
+              {
+                "source": "Malheureusement, c’est complet.",
+                "target": "Infelizmente, está lotado."
               }
             ],
             "mistake": "Prudemment se escreve com emm e soa como “prudamã”.",
@@ -13660,6 +13820,14 @@
               {
                 "source": "Ceux-ci sont gratuits, pas ceux-là.",
                 "target": "Estes são gratuitos, aqueles não."
+              },
+              {
+                "source": "J’ai lu l’article que tu m’as envoyé.",
+                "target": "Li o artigo que você me mandou."
+              },
+              {
+                "source": "Cette émission passe tous les dimanches.",
+                "target": "Esse programa passa todos os domingos."
               }
             ],
             "mistake": "Celui não fica sozinho: celui-ci, celui de, celui qui.",
@@ -13800,6 +13968,14 @@
               {
                 "source": "Pourriez-vous m’envoyer un autre modèle ?",
                 "target": "Poderia me enviar outro modelo?"
+              },
+              {
+                "source": "Le colis n’est jamais arrivé.",
+                "target": "O pacote nunca chegou."
+              },
+              {
+                "source": "Je voudrais parler à un responsable, s’il vous plaît.",
+                "target": "Eu queria falar com um responsável, por favor."
               }
             ],
             "mistake": "Demander um remboursement é pedir reembolso; não diga “demander pour”.",
@@ -13928,6 +14104,14 @@
               {
                 "source": "Je pense à mes parents, et toi aux tiens.",
                 "target": "Penso nos meus pais, e você nos seus."
+              },
+              {
+                "source": "Ce n’est pas mon parapluie, c’est le tien.",
+                "target": "Não é o meu guarda-chuva, é o seu."
+              },
+              {
+                "source": "Leurs enfants sont plus âgés que les nôtres.",
+                "target": "Os filhos deles são mais velhos que os nossos."
               }
             ],
             "mistake": "Nôtre e vôtre pronomes levam acento circunflexo; os adjetivos notre e votre não.",
@@ -14056,6 +14240,14 @@
               {
                 "source": "Aucun magasin n’est ouvert.",
                 "target": "Nenhuma loja está aberta."
+              },
+              {
+                "source": "Personne n’a appelé ce matin.",
+                "target": "Ninguém ligou hoje de manhã."
+              },
+              {
+                "source": "Tu veux quelque chose à boire ?",
+                "target": "Você quer alguma coisa para beber?"
               }
             ],
             "mistake": "Tout le monde pede singular: tout le monde est là.",
@@ -14189,6 +14381,14 @@
               {
                 "source": "Après être rentrée, elle a téléphoné.",
                 "target": "Depois de voltar, ela ligou."
+              },
+              {
+                "source": "Lave-toi les mains avant de manger.",
+                "target": "Lave as mãos antes de comer."
+              },
+              {
+                "source": "Après avoir fini, il est sorti.",
+                "target": "Depois de terminar, ele saiu."
               }
             ],
             "mistake": "Não diga “après manger” no registro cuidado: après avoir mangé.",
@@ -14320,6 +14520,14 @@
               {
                 "source": "J’espère que vous viendrez.",
                 "target": "Espero que vocês venham."
+              },
+              {
+                "source": "Je souhaite que tout se passe bien.",
+                "target": "Desejo que tudo corra bem."
+              },
+              {
+                "source": "Ce serait bien que tu viennes avec nous.",
+                "target": "Seria bom se você viesse com a gente."
               }
             ],
             "mistake": "Espérer não pede subjonctif na afirmativa.",
@@ -14447,6 +14655,14 @@
               {
                 "source": "Ce qui m’a touché, c’est la fin.",
                 "target": "O que me tocou foi o final."
+              },
+              {
+                "source": "Le scénario est un peu prévisible.",
+                "target": "O roteiro é um pouco previsível."
+              },
+              {
+                "source": "Je te le recommande, ça vaut le coup.",
+                "target": "Te recomendo, vale a pena."
               }
             ],
             "mistake": "Il s’agit de é impessoal: não diga “le film s’agit de”.",
@@ -14587,6 +14803,14 @@
               {
                 "source": "Il ne l’a pas fait exprès.",
                 "target": "Ele não fez de propósito."
+              },
+              {
+                "source": "Je crois qu’on s’est mal compris.",
+                "target": "Acho que a gente se entendeu mal."
+              },
+              {
+                "source": "Excuse-moi, je me suis mal exprimé.",
+                "target": "Desculpa, me expressei mal."
               }
             ],
             "mistake": "Désolé de + infinitivo passado para o que já aconteceu.",
@@ -14715,6 +14939,14 @@
               {
                 "source": "D’accord, mais chacun son tour.",
                 "target": "Certo, mas cada um na sua vez."
+              },
+              {
+                "source": "Qui a fini le lait ?",
+                "target": "Quem acabou com o leite?"
+              },
+              {
+                "source": "Tu peux baisser la musique, s’il te plaît ?",
+                "target": "Você pode abaixar a música, por favor?"
               }
             ],
             "mistake": "Et si on… pede imperfeito, não presente condicional.",
@@ -14840,6 +15072,14 @@
               {
                 "source": "Il a obtenu une bourse.",
                 "target": "Ele conseguiu uma bolsa."
+              },
+              {
+                "source": "J’ai raté le premier semestre, mais je me suis rattrapé.",
+                "target": "Fui mal no primeiro semestre, mas me recuperei."
+              },
+              {
+                "source": "Il fait un master en droit.",
+                "target": "Ele faz um mestrado em direito."
               }
             ],
             "mistake": "Passer un examen não significa ser aprovado.",
