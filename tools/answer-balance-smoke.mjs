@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 const files=[['english-grammar.js','grammarModules'],['spanish-grammar.js','grammarModules'],['francais-grammaire.js','grammarModules'],['english-culture.js','englishCultureModules'],['spanish-culture.js','spanishCultureModules'],['francais-lexique-culture.js','frenchCultureModules']];
 // Oficinas de sons: as opções aparecem na ordem do arquivo, então nenhuma posição pode dominar.
-for(const [file,name] of [['english-sons.js','englishSounds'],['spanish-sons.js','spanishSounds'],['francais-escuta.js','frenchSounds']]){const c=[0,0,0,0];const list=(await import('../'+file))[name];for(const x of list)c[x.answer]++;assert.ok(Math.max(...c)/list.length<0.32,`${file}: sons com respostas concentradas (${c.join('/')})`);}
+for(const [file,name] of [['english-sons.js','englishSounds'],['spanish-sons.js','spanishSounds'],['francais-escuta.js','frenchSounds']]){const c=[0,0,0,0];const list=(await import('../'+file))[name];let longest=0;for(const x of list){c[x.answer]++;const L=x.choices.map(t=>t.length),max=Math.max(...L);if(L[x.answer]===max&&L.filter(l=>l===max).length===1)longest++;}assert.ok(longest/list.length<0.34,`${file}: nos sons, a resposta certa é a opção mais longa em ${longest} de ${list.length}`);assert.ok(Math.max(...c)/list.length<0.32,`${file}: sons com respostas concentradas (${c.join('/')})`);}
 for(const [file,name] of files){
  const mods=(await import('../'+file))[name];const count=[0,0,0,0];let total=0;
  for(const m of mods)for(const q of m.questions){count[q.answer]++;total++;}
