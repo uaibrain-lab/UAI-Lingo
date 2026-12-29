@@ -21928,7 +21928,7 @@
                 "avocat"
               ],
               "answer": "avocate",
-              "tip": "Avocat → avocate.",
+              "tip": "A maioria das profissões faz o feminino com -e: avocat → avocate, como advogado → advogada.",
               "id": "c2-neologismes-q2"
             },
             {
@@ -22453,7 +22453,7 @@
                 "futur proche"
               ],
               "answer": "passé simple",
-              "tip": "Passé simple.",
+              "tip": "O passé simple é o tempo da narrativa literária escrita; na fala, o mesmo fato vai no passé composé.",
               "id": "c2-pastiche-q2"
             },
             {
@@ -22564,7 +22564,7 @@
                 "as"
               ],
               "answer": "a",
-              "tip": "Verbo avoir: a.",
+              "tip": "A (sem acento) é o verbo avoir: il a. À (com acento) é preposição. Teste: troque por avait; se couber, é a.",
               "id": "c2-dictee-q1"
             },
             {
@@ -22835,7 +22835,7 @@
                 "euphémisme"
               ],
               "answer": "euphémisme",
-              "tip": "Atenua.",
+              "tip": "Eufemismo atenua algo duro: il nous a quittés no lugar de il est mort.",
               "id": "c2-figures-q2"
             },
             {
@@ -22887,21 +22887,21 @@
                 "litote"
               ],
               "answer": "hipérbole",
-              "tip": "Exagero.",
+              "tip": "Hipérbole exagera de propósito: une faim à dévorer un bœuf entier = uma fome de comer um boi inteiro.",
               "id": "c2-figures-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Não é desagradável.”",
               "answer": "Ce n’est pas désagréable",
-              "tip": "Litote.",
+              "tip": "Litote diz menos para sugerir mais: ce n’est pas désagréable = é bem agradável.",
               "id": "c2-figures-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “A repetição dá força ao discurso.”",
               "answer": "La répétition donne de la force au discours",
-              "tip": "De la force.",
+              "tip": "Donner de la force à = dar força a. O partitivo de la acompanha force aqui.",
               "id": "c2-figures-q7"
             }
           ]
@@ -22997,7 +22997,7 @@
                 "monde"
               ],
               "answer": "Ce refus a laissé tout le monde perplexe",
-              "tip": "Refus.",
+              "tip": "Retomar a ideia com um substantivo (ce refus) evita repetir a frase inteira e dá coesão.",
               "id": "c2-cohesion-q4"
             },
             {
@@ -23018,14 +23018,14 @@
               "type": "speak",
               "prompt": "Diga “O animal fugiu. (retomando “o cão”)”.",
               "answer": "L’animal s’est enfui",
-              "tip": "Hiperônimo.",
+              "tip": "Hiperônimo é a palavra mais geral que retoma a específica: le chien → l’animal.",
               "id": "c2-cohesion-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “No caso, trata-se de um erro.”",
               "answer": "En l’occurrence, il s’agit d’une erreur",
-              "tip": "En l’occurrence.",
+              "tip": "En l’occurrence = no caso, neste caso específico. Il s’agit de = trata-se de.",
               "id": "c2-cohesion-q7"
             }
           ]
@@ -23131,7 +23131,7 @@
                 "adiamos a reforma"
               ],
               "answer": "consideramos uma reforma",
-              "tip": "Envisager.",
+              "tip": "Envisager une réforme diz em uma palavra o que “pensar na possibilidade de” diria em várias.",
               "id": "c2-concision-q5"
             },
             {
@@ -23148,7 +23148,7 @@
               "aliases": [
                 "Bref, le projet est viable"
               ],
-              "tip": "En somme.",
+              "tip": "En somme = em suma, para fechar um raciocínio com uma frase curta.",
               "id": "c2-concision-q7"
             }
           ]
@@ -23214,7 +23214,7 @@
                 "la veille"
               ],
               "answer": "la veille",
-              "tip": "Véspera.",
+              "tip": "No discurso indireto no passado, hier vira la veille (a véspera); demain vira le lendemain.",
               "id": "c2-concordance-q2"
             },
             {
@@ -23255,7 +23255,7 @@
                 "pas"
               ],
               "answer": "Elle a dit qu’elle ne savait pas",
-              "tip": "Imparfait.",
+              "tip": "Depois de um verbo no passado (elle a dit), o presente da fala vira imparfait: elle ne savait pas.",
               "id": "c2-concordance-q4"
             },
             {
@@ -23283,7 +23283,7 @@
               "type": "type",
               "prompt": "Traduza: “Ela pensava que era tarde demais.”",
               "answer": "Elle pensait qu’il était trop tard",
-              "tip": "Imparfait.",
+              "tip": "Pensar no passado pede imparfait na oração seguinte: elle pensait qu’il était trop tard.",
               "id": "c2-concordance-q7"
             }
           ]
@@ -23399,7 +23399,7 @@
               "aliases": [
                 "Ils se sont enfuis dans la nuit"
               ],
-              "tip": "Concorda.",
+              "tip": "S’enfuir só existe na forma pronominal: o particípio concorda com o sujeito: ils se sont enfuis.",
               "id": "c2-accords-pronominaux-q6"
             },
             {
@@ -23514,7 +23514,7 @@
                 "documentos antigos"
               ],
               "answer": "documentos anexos",
-              "tip": "Ci-joints.",
+              "tip": "Ci-joint concorda quando vem depois do nome: les documents ci-joints. Antes do nome, fica invariável: ci-joint les documents.",
               "id": "c2-pieges-accord-q5"
             },
             {
@@ -23594,7 +23594,7 @@
                 "c’était inattendu de sa part"
               ],
               "answer": "c’était inattendu de sa part",
-              "tip": "Até ele.",
+              "tip": "Même lui = até ele. A palavra même pressupõe que se esperava o contrário.",
               "id": "c2-presupposes-q2"
             },
             {
@@ -23772,21 +23772,21 @@
                 "neutro"
               ],
               "answer": "crítica à rudeza",
-              "tip": "Brutalité.",
+              "tip": "Trocar franchise (franqueza) por brutalité muda o julgamento: de qualidade para defeito.",
               "id": "c2-connotation-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Chega de papelada.”",
               "answer": "Assez de paperasse",
-              "tip": "Pejorativo.",
+              "tip": "Paperasse é pejorativo: papelada inútil. Neutro: les documents, les formalités.",
               "id": "c2-connotation-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Ela é curiosa, mas não indiscreta.”",
               "answer": "Elle est curieuse, mais pas indiscrète",
-              "tip": "Indiscrète.",
+              "tip": "Curieux é neutro ou positivo; indiscret é negativo. O mais pas marca o limite entre os dois.",
               "id": "c2-connotation-q7"
             }
           ]
@@ -23880,7 +23880,7 @@
                 "pas"
               ],
               "answer": "Il feint de ne pas comprendre",
-              "tip": "Feindre de.",
+              "tip": "Feindre de + infinitivo = fingir: il feint de ne pas comprendre (ne pas fica junto antes do infinitivo).",
               "id": "c2-ironie-satire-q4"
             },
             {
@@ -23894,7 +23894,7 @@
                 "elogio"
               ],
               "answer": "crítica irônica ao atraso",
-              "tip": "Antífrase.",
+              "tip": "Antífrase: dizer o contrário do que se pensa. Agradecer a pontualidade de quem atrasou uma hora é crítica.",
               "id": "c2-ironie-satire-q5"
             },
             {
@@ -23974,7 +23974,7 @@
                 "vœu"
               ],
               "answer": "vœu",
-              "tip": "Former le vœu.",
+              "tip": "Former le vœu que = expressar o desejo de que, fórmula de discurso oficial.",
               "id": "c2-discours-officiel-q2"
             },
             {
@@ -24030,7 +24030,7 @@
                 "agradecer a todos"
               ],
               "answer": "transformar a provação em oportunidade",
-              "tip": "Ensemble.",
+              "tip": "Ensemble, faisons… é um apelo coletivo com imperativo em nous: transformar a provação em oportunidade.",
               "id": "c2-discours-officiel-q5"
             },
             {
@@ -24044,7 +24044,7 @@
               "type": "type",
               "prompt": "Traduza: “Permitam-me saudar a sua coragem.”",
               "answer": "Permettez-moi de saluer votre courage",
-              "tip": "Saluer.",
+              "tip": "Permettez-moi de + infinitivo = permitam-me. Saluer le courage = louvar a coragem.",
               "id": "c2-discours-officiel-q7"
             }
           ]
@@ -24140,7 +24140,7 @@
                 "est"
               ],
               "answer": "À défaut de réponse, la demande est rejetée",
-              "tip": "À défaut de.",
+              "tip": "À défaut de = na falta de. Fórmula jurídica comum: à défaut de réponse, la demande est rejetée.",
               "id": "c2-juridique-q4"
             },
             {
@@ -24161,7 +24161,7 @@
               "type": "speak",
               "prompt": "Diga “Essa lei foi revogada.”",
               "answer": "Cette loi a été abrogée",
-              "tip": "Abroger.",
+              "tip": "Abroger une loi = revogar uma lei. Na voz passiva: a été abrogée (concorda com loi).",
               "id": "c2-juridique-q6"
             },
             {
@@ -24171,7 +24171,7 @@
               "aliases": [
                 "Le contrat peut être résilié à tout instant"
               ],
-              "tip": "Résilier.",
+              "tip": "Résilier un contrat = rescindir. Résiliation = rescisão.",
               "id": "c2-juridique-q7"
             }
           ]
@@ -24225,7 +24225,7 @@
                 "biais"
               ],
               "answer": "biais",
-              "tip": "Biais = viés.",
+              "tip": "Un biais = um viés. Un biais de sélection pode fausser (distorcer) os resultados.",
               "id": "c2-scientifique-q2"
             },
             {
@@ -24266,7 +24266,7 @@
                 "confirmée"
               ],
               "answer": "Cette hypothèse n’a pas encore été confirmée",
-              "tip": "Passiva.",
+              "tip": "Passiva no passé composé: n’a pas encore été confirmée (concorda com hypothèse).",
               "id": "c2-scientifique-q4"
             },
             {
@@ -24280,7 +24280,7 @@
                 "erro de cálculo"
               ],
               "answer": "amostra pequena",
-              "tip": "Ne… que.",
+              "tip": "Ne… que = só, apenas: l’étude ne portait que sur trente volontaires = a amostra era pequena.",
               "id": "c2-scientifique-q5"
             },
             {
@@ -24290,7 +24290,7 @@
               "aliases": [
                 "D’autres études sont nécessaires"
               ],
-              "tip": "D’autres.",
+              "tip": "D’autres = outras (plural de un autre). D’autres recherches sont nécessaires.",
               "id": "c2-scientifique-q6"
             },
             {
@@ -24402,7 +24402,7 @@
                 "ans"
               ],
               "answer": "Mon grand-père a septante ans",
-              "tip": "Septante.",
+              "tip": "Na Bélgica e na Suíça, 70 é septante (na França, soixante-dix).",
               "id": "c2-variation-q4"
             },
             {
@@ -24423,14 +24423,14 @@
               "type": "speak",
               "prompt": "Diga “Na Suíça também se diz nonante.”",
               "answer": "En Suisse, on dit aussi nonante",
-              "tip": "On dit.",
+              "tip": "On dit = diz-se. Na Suíça e na Bélgica, 90 é nonante.",
               "id": "c2-variation-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Cada variedade tem sua norma.”",
               "answer": "Chaque variété a sa norme",
-              "tip": "Variété.",
+              "tip": "Chaque + substantivo singular: chaque variété a sa norme.",
               "id": "c2-variation-q7"
             }
           ]
@@ -24484,7 +24484,7 @@
                 "1635"
               ],
               "answer": "1635",
-              "tip": "Richelieu.",
+              "tip": "A Académie française foi criada em 1635 pelo cardeal Richelieu.",
               "id": "c2-histoire-langue-q2"
             },
             {
@@ -24524,7 +24524,7 @@
                 "du"
               ],
               "answer": "De nombreux mots viennent du latin",
-              "tip": "De nombreux.",
+              "tip": "De nombreux + plural = muitos (registro cuidado): de nombreux mots viennent du latin.",
               "id": "c2-histoire-langue-q4"
             },
             {
@@ -24538,14 +24538,14 @@
                 "não há regras"
               ],
               "answer": "a grafia se fixou depois e guarda traços antigos",
-              "tip": "Fixée.",
+              "tip": "A ortografia foi fixada bem depois da pronúncia, por isso guarda letras que já não se pronunciam.",
               "id": "c2-histoire-langue-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Esse costume caiu em desuso.”",
               "answer": "Cet usage est tombé en désuétude",
-              "tip": "En désuétude.",
+              "tip": "Tomber en désuétude = cair em desuso. Désuétude é feminino.",
               "id": "c2-histoire-langue-q6"
             },
             {
@@ -24555,7 +24555,7 @@
               "aliases": [
                 "La langue qui ne change pas meurt"
               ],
-              "tip": "Meurt.",
+              "tip": "Mourir no presente: il meurt. Une langue qui ne change pas meurt.",
               "id": "c2-histoire-langue-q7"
             }
           ]
@@ -24609,7 +24609,7 @@
                 "expliciter"
               ],
               "answer": "expliciter",
-              "tip": "Explicitar.",
+              "tip": "Expliciter = tornar explícito, explicar o que o texto deixa subentendido.",
               "id": "c2-mediation-q2"
             },
             {
@@ -24650,7 +24650,7 @@
                 "public"
               ],
               "answer": "Il faut adapter le texte au public",
-              "tip": "Adapter à.",
+              "tip": "Adapter à + público: adapter le texte au public (à + le = au).",
               "id": "c2-mediation-q4"
             },
             {
@@ -24671,14 +24671,14 @@
               "type": "speak",
               "prompt": "Diga “O tradutor deve respeitar o tom.”",
               "answer": "Le traducteur doit respecter le ton",
-              "tip": "Ton.",
+              "tip": "Le ton = o tom (registro, atitude). Respeitar o tom é tão importante quanto o sentido.",
               "id": "c2-mediation-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Essa expressão não tem equivalente exato.”",
               "answer": "Cette expression n’a pas d’équivalent exact",
-              "tip": "Équivalent.",
+              "tip": "Na negação, un/une vira de: cette expression n’a pas d’équivalent exact.",
               "id": "c2-mediation-q7"
             }
           ]
