@@ -81,13 +81,30 @@ export const ENGLISH_GOALS={
  opinions:'Dar opinião, concordar e discordar com educação.',
  messages:'Escrever mensagens curtas com objetivo, contexto e pedido.'
 };
+// Lições "Compreender" (fundamentos) do A1–A2: prática e objetivo da própria unidade, no lugar de "Escreva um parágrafo próprio sobre…" e "Aplicar … em leitura, escuta e produção.".
+export const ENGLISH_BASE_PRACTICE={
+ 'u19-fundamentos':['Descrever a aparência e o jeito de uma pessoa com is, has e looks.','Descreva em quatro frases uma pessoa da sua família: altura, cabelo, olhos e um traço do jeito dela (She’s tall, she has curly hair, she’s very funny).'],
+ 'u20-fundamentos':['Explicar como você vai de um lugar a outro e quanto tempo leva.','Conte como você vai de casa até o trabalho ou a faculdade: o transporte, onde troca e quanto tempo leva (I take the bus, then I walk for ten minutes).'],
+ 'u21-fundamentos':['Pedir um serviço e resolver um problema simples no atendimento.','Imagine que o seu celular quebrou e escreva o que você diria na loja: o problema, o pedido e uma pergunta sobre o prazo (How long will it take?).'],
+ 'u22-fundamentos':['Juntar o A1 numa apresentação: quem você é, sua rotina e o que gosta de fazer.','Apresente-se em seis frases: nome, de onde é, o que faz, um horário da sua rotina, o que gosta de fazer e o que tem na sua casa.'],
+ 'u23-fundamentos':['Perguntar sobre o passado com did e entender as respostas.','Escreva quatro perguntas para alguém que acabou de voltar de viagem (Where did you go? How long did you stay?) e responda como se fosse essa pessoa.'],
+ 'u24-fundamentos':['Contar uma história curta em ordem, com o passado simples e marcadores de sequência.','Conte em cinco frases algo engraçado ou inesperado que aconteceu com você, usando first, then, suddenly e in the end.'],
+ 'u25-fundamentos':['Falar de planos e intenções com going to.','Escreva três coisas que você vai fazer nas próximas férias e uma que não vai, com going to (I’m going to visit my aunt. I’m not going to work).'],
+ 'u26-fundamentos':['Falar de compromissos marcados e horários fixos no futuro.','Monte a agenda de amanhã em três frases: um compromisso com o presente contínuo (I’m seeing the dentist at ten) e um horário fixo com o presente simples (The train leaves at six).'],
+ 'u27-fundamentos':['Entender e dar regras, proibições e conselhos com must, mustn’t, have to e should.','Escreva as regras da sua casa para uma visita: duas obrigações, uma proibição e um conselho (You have to take off your shoes. You should try the coffee).'],
+ 'u28-fundamentos':['Falar de condições reais e do que vai acontecer com if e will.','Complete três frases sobre o seu fim de semana com consequências reais: If it’s sunny, I’ll… If I’m tired, I’ll… If my friends call, we’ll…'],
+ 'u29-fundamentos':['Dar uma opinião com um motivo e responder à opinião de outra pessoa.','Dê a sua opinião sobre trabalhar de casa com dois motivos (because, and also) e responda a alguém que pensa o contrário (I see your point, but…).'],
+ 'u30-fundamentos':['Escrever e responder mensagens e e-mails curtos com objetivo claro.','Escreva um e-mail de quatro frases para o seu professor: diga quem é, explique que vai faltar à aula, peça o material e agradeça.'],
+ 'u31-fundamentos':['Juntar o A2 para contar o passado, os planos e as opiniões numa conversa.','Conte em seis frases o que você fez no último mês, o que vai fazer no próximo e o que acha de uma mudança na sua rotina, com o passado, going to e uma opinião.']
+};
 export function addEnglishPractice(units){
  const used=new Set();
  for(const u of units)for(const l of u.lessons||[]){
   const p=ENGLISH_PRACTICE[l.id];
   if(p&&l.theory&&String(l.theory.practice||'').startsWith('Produza duas frases novas')){l.theory.practice=p;used.add(l.id);if(ENGLISH_GOALS[l.id]&&String(l.goal||'').startsWith('Compreender e produzir frases sobre'))l.goal=ENGLISH_GOALS[l.id];}
  }
- const missing=Object.keys(ENGLISH_PRACTICE).filter(id=>!used.has(id));
+ for(const u of units)for(const l of u.lessons||[]){const b=ENGLISH_BASE_PRACTICE[l.id];if(b&&l.theory&&String(l.theory.practice||'').startsWith('Escreva um parágrafo próprio')){l.goal=b[0];l.theory.practice=b[1];used.add(l.id);}}
+ const missing=[...Object.keys(ENGLISH_PRACTICE),...Object.keys(ENGLISH_BASE_PRACTICE)].filter(id=>!used.has(id));
  if(missing.length)throw Error(`Práticas sem lição: ${missing.join(', ')}`);
  return units;
 }
