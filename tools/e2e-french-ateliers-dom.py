@@ -45,7 +45,7 @@ with sync_playwright() as p:
   click(page,'begin-zero')
   click(page,'nav',route='conversar')
   expect(page.locator('#app')).to_contain_text('Converse em francês',timeout=15000)
-  assert page.locator('button[data-action="fr-open"]').count()==57
+  assert page.locator('button[data-action="fr-open"]').count()==60
   page.screenshot(path='/mnt/data/v41_french_catalog_mobile.png',full_page=False)
   click(page,'fr-level',level='C1')
   assert page.locator('button[data-action="fr-open"]').count()==7
@@ -101,5 +101,5 @@ with sync_playwright() as p:
   assert 'je m’appelle Élise' in page.locator('#fr-answer').input_value()
   assert not errors, errors
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2'), 'Rolagem horizontal não esperada a 390 px'
-  print('PASS Chromium DOM 390px: 57 conversas, 57 escritas, rubricas, backup simulado, inglês intacto, sem overflow')
+  print('PASS Chromium DOM 390px: 60 conversas, 57 escritas, rubricas, backup simulado, inglês intacto, sem overflow')
  finally:browser.close()
