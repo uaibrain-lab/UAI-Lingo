@@ -71,7 +71,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe as expressões",
+              "prompt": "Associe cada expressão ao significado.",
               "pairs": [
                 [
                   "Bonjour",
@@ -588,7 +588,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Avoir é irregular.",
+              "tip": "Avoir é irregular: j’ai, tu as, il a, nous avons, vous avez, ils ont.",
               "id": "a1-avoir-q3"
             },
             {
@@ -1075,7 +1075,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Todas envolvem o verbo.",
+              "tip": "Ne vem antes do verbo; pas, jamais, plus ou rien vêm logo depois: je ne mange jamais.",
               "id": "a1-negation-q3"
             },
             {
