@@ -28,7 +28,7 @@ Tom: Non, j’ai chaud. Mais j’ai très faim !
 La mère: Il est midi. On mange ?
 Tom: Oui ! Et j’ai soif aussi.
 La mère: D’accord. Il y a de l’eau sur la table.
-? O que Tom sente? | Calor, fome e sede | Frio e fome | Só sede | Frio e sono => j’ai très faim
+? O que Tom responde quando a mãe pergunta se ele está com frio? | Que está com calor e com fome | Que está com frio e com fome | Que está com sono | Que não está com fome => Non, j’ai chaud. Mais j’ai très faim !
 ? O que há sobre a mesa? | Água | Café | Pão | Um casaco => Il y a de l’eau sur la table.
 @a1-articles
 Dans mon sac, il y a un livre, une bouteille d’eau et des clés. Le livre est pour le cours de français. La bouteille est vide. Les clés sont les clés de la maison.
@@ -84,7 +84,7 @@ Le serveur: Désolé, il n’y a plus de tarte. Il y a du gâteau au chocolat.
 La cliente: Alors, du gâteau, s’il vous plaît. Et de l’eau aussi.
 Le serveur: Très bien, madame.
 ? Por que a cliente muda o pedido? | A torta acabou | O chá está frio | Ela não gosta de maçã | O bolo é mais barato => il n’y a plus de tarte
-? O que ela pede no fim? | Chá, bolo de chocolate e água | Café e torta | Chá, torta de maçã e água | Chá e torta de maçã => Alors, du gâteau
+? O que ela pede no lugar da torta? | Bolo de chocolate e água | Café e torta de maçã | Torta de maçã e água | Só mais um chá => Alors, du gâteau, s’il vous plaît. Et de l’eau aussi.
 @a1-prix
 Au marché, les pommes coûtent trois euros le kilo. Ce fromage coûte douze euros : c’est cher ! Cette salade coûte un euro cinquante. Pour vingt euros, Hélène achète le fromage, deux kilos de pommes et une salade.
 ? Quanto custa o quilo de maçã? | 3 euros | 12 euros | 1,50 euro | 20 euros => trois euros le kilo

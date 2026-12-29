@@ -325,7 +325,7 @@ Je cherche mon ami Théo. Il est assez petit et il a les cheveux roux. Il porte 
 @a1-metiers
 Voici mes voisins. Paul est pompier. Sa femme, Nora, est dentiste. C’est une personne très gentille. Leur fille veut être pilote.
 ? O que Paul faz? | É bombeiro | É dentista | É piloto | É padeiro => Paul est pompier
-? O que a filha quer ser? | Pilota | Dentista | Bombeira | Professora => veut être pilote
+? O que a filha quer ser? | Piloto | Dentista | Bombeira | Professora => veut être pilote
 
 @a1-transports
 Camille habite loin du bureau. Le matin, elle prend le train puis elle marche dix minutes. Le soir, son collègue la ramène en voiture.
