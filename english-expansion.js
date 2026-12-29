@@ -95,6 +95,48 @@ const units = [
   ['messages','Mensagens claras','Mensagens curtas ficam mais úteis quando indicam objetivo, contexto e pedido.','Comece com saudação, explique o assunto com clareza e conclua educadamente. Could you...? é mais polido que uma ordem direta.','Please não substitui toda a cortesia: evite imperativos secos em situações formais.',
    [['I am writing about our meeting.','Estou escrevendo sobre nossa reunião.'],['Could you send the address?','Você poderia enviar o endereço?'],['Thank you for your time.','Obrigado pelo seu tempo.'],['I look forward to your reply.','Aguardo sua resposta.']], [['Meeting','Reunião'],['Address','Endereço'],['Reply','Resposta'],['Send','Enviar']]]]},
 ];
+// Alternativas próximas para as traduções (q1) e a escuta (q4): erram justamente no ponto gramatical da lição.
+const NEAR={
+ time:[['São oito e meia.','São sete horas.','São dezoito horas.'],['São seis e quinze.','São sete e meia.','São seis horas.']],
+ days:[['Hoje é domingo.','Amanhã é segunda-feira.','Hoje é sexta-feira.'],['A aula é na quinta-feira.','A aula é na sexta à noite.','A festa é na sexta-feira.']],
+ numbers:[['Eu tenho doze anos.','Eu tenho trinta anos.','Ela tem vinte anos.'],['Ela mora no sétimo andar.','Ela mora no segundo prédio.','Ela trabalha no segundo andar.']],
+ articles:[['Isto é o livro.','Estes são livros.','Isto é uma caneta.'],['Uma porta está aberta.','A porta está fechada.','As portas estão abertas.']],
+ colors:[['O carro é preto.','A bicicleta é azul.','O carro azul é novo.'],['Estes sapatos são marrons.','Aqueles sapatos são pretos.','Estas meias são pretas.']],
+ thisthat:[['Aquele telefone é novo.','Este telefone é velho.','Estes telefones são novos.'],['Aqueles livros são meus.','Estes livros são seus.','Este livro é meu.']],
+ rooms:[['A cozinha é grande.','O banheiro é pequeno.','A cozinha está limpa.'],['O sofá está no quarto.','A mesa está na sala de estar.','O sofá está na cozinha.']],
+ thereis:[['Há duas mesas aqui.','Não há mesa aqui.','Há uma cadeira aqui.'],['Há uma cozinha?','Onde fica o banheiro?','Há dois banheiros?']],
+ positions:[['As chaves estão embaixo da mesa.','As chaves estão perto da mesa.','As chaves estão na gaveta da mesa.'],['O banco fica ao lado de duas lojas.','O banco fica em frente às lojas.','A loja fica entre dois bancos.']],
+ does:[['Você trabalhava aqui?','Ele trabalha aqui?','Você mora aqui?'],['Ele não dirige mais.','Ela não dirige.','Ele dirige muito bem.']],
+ frequency:[['Eu nunca bebo água.','Eu às vezes bebo água.','Eu sempre bebo café.'],['Nós sempre preparamos o jantar.','Às vezes pedimos o jantar.','Raramente preparamos o almoço.']],
+ workstudy:[['Eu estudo em um hospital.','Eu trabalho perto de um hospital.','Ele trabalha em um hospital.'],['Nós terminamos às sete.','Nós começamos às onze.','Eles começam às sete.']],
+ ingform:[['Eu leio um livro.','Estou escrevendo um livro.','Eu li um livro.'],['Eles brincam lá fora.','Eles estão brincando em casa.','Eles estavam brincando lá fora.']],
+ actions:[['O bebê dorme muito.','O bebê está chorando.','O bebê estava dormindo.'],['O que você faz?','O que você está comendo?','Onde você está agora?']],
+ nowhabit:[['Eu estou caminhando agora de manhã.','Eu caminhei hoje de manhã.','Eu caminho toda noite.'],['Ele está trabalhando nesta segunda-feira.','Ele trabalhou na segunda-feira.','Ele estuda às segundas-feiras.']],
+ can:[['Eu não sei nadar.','Eu quero nadar.','Eu posso correr.'],['Você pode me ouvir?','Você vai me ajudar?','Posso ajudar você?']],
+ havehas:[['Eu tenho duas bicicletas.','Ela tem uma bicicleta.','Eu tinha uma bicicleta.'],['Você precisa de uma caneta?','Você tem um lápis?','Ele tem uma caneta?']],
+ possessives:[['Este é seu caderno.','Este é o caderno dela.','Este é meu livro.'],['A casa dela é grande.','A nossa casa é grande.','A casa deles é pequena.']],
+ body:[['Minha cabeça doeu.','Minhas costas doem.','A cabeça dele dói.'],['Ela quebrou a perna.','Ele quebrou o braço.','Ela machucou o braço.']],
+ feelings:[['Eu me sinto bem hoje.','Eu me senti cansado ontem.','Ela se sente cansada hoje.'],['Por que você se sente assim?','Onde você se sente melhor?','Como ele se sente?']],
+ doctor:[['Eu sou médico.','Eu preciso de um dentista.','Ele precisa de um médico.'],['Minha cabeça dói.','Meu estômago doeu ontem.','O estômago dela dói.']],
+ waswere:[['Eu estou em casa hoje.','Eu estava no trabalho ontem.','Ela estava em casa ontem.'],['Você vai à festa?','Eles estavam na festa?','Você gostou da festa?']],
+ regularpast:[['Eu trabalho todos os dias.','Eu vou trabalhar amanhã.','Ele trabalhou ontem.'],['Nós estudamos juntos amanhã.','Nós estávamos estudando juntos.','Eles estudaram sozinhos.']],
+ irregularpast:[['Eu vou ao mercado.','Eu fui à farmácia.','Eles foram ao mercado.'],['Nós vemos um pássaro bonito.','Nós ouvimos um pássaro bonito.','Eles viram um pássaro bonito.']],
+ did:[['Você vai me ligar?','Você me liga?','Eu te liguei?'],['Ela começou o livro?','Ela vai terminar o livro?','Ela leu o livro todo?']],
+ didnot:[['Eu entendi tudo.','Eu não entendo.','Ele não entendeu.'],['Assistimos ao filme.','Não vamos assistir ao filme.','Eles não assistiram ao filme.']],
+ paststory:[['Por fim, acordei tarde.','Primeiro, acordo cedo.','Depois, acordei cedo.'],['Antes disso, encontrei meu amigo.','Depois disso, liguei para meu amigo.','Por fim, encontrei minha irmã.']],
+ comparatives:[['Esta rua é a mais longa.','Esta rua é mais curta.','Esta rua é tão longa quanto aquela.'],['Inglês é mais difícil para mim.','Inglês é o mais fácil para mim.','Inglês é fácil para mim.']],
+ superlatives:[['Este prédio é mais alto.','Este é o prédio mais baixo.','Este é um prédio muito alto.'],['Aquele foi o pior dia.','Aquele foi um dia melhor.','Este é o melhor dia.']],
+ countables:[['Quantos copos de água você precisa?','De quanta água você precisou?','Quanta água você tem?'],['Eu tenho pouco tempo livre.','Eu não tenho tempo livre.','Eu tenho muito tempo livre.']],
+ will:[['Eu liguei para você mais cedo.','Você vai me ligar mais tarde.','Eu ligo para você agora.'],['Você se juntou a nós?','Você quer se juntar a nós?','Eles vão se juntar a nós?']],
+ presentfuture:[['Nós nos encontramos no sábado passado.','Vamos nos encontrar na sexta-feira.','Eles vão se encontrar no sábado.'],['Tive consulta com o dentista ontem.','Tenho consulta com o médico amanhã.','Vou ao dentista todo mês.']],
+ mustshould:[['Você não deveria beber água.','Você precisa beber água.','Você pode beber água.'],['Você deve fumar lá fora.','Você não precisa fumar aqui.','Aqui é proibido beber.']],
+ evernever:[['Você visitou Londres ontem?','Você nunca visitou Londres?','Você vai visitar Londres?'],['Ela nunca viu aquele filme.','Ela vai ver aquele filme.','Ela viu aquele filme ontem.']],
+ justalready:[['Já cheguei faz tempo.','Acabei de sair.','Ainda não cheguei.'],['Você terminou ontem?','Você ainda não terminou?','Você já começou?']],
+ forandsince:[['Eu morei aqui por dois anos.','Eu moro aqui desde 2022.','Eu vou morar aqui por dois anos.'],['Nós os conhecemos há pouco tempo.','Nós os conhecemos faz um ano.','Eles nos conhecem há muito tempo.']],
+ conditionals:[['Se chovesse, eu ficaria em casa.','Se chover, vou sair.','Quando chove, fico em casa.'],['Iremos se estiver chovendo.','Teríamos ido se estivesse ensolarado.','Fomos porque estava ensolarado.']],
+ opinions:[['Acho que isto é inútil.','Sei que isto é útil.','Ele acha que isto é útil.'],['Concordo porque é caro.','Discordo porque é barato.','Discordo, mas é caro.']],
+ messages:[['Estou escrevendo para marcar nossa reunião.','Escrevi sobre nossa reunião.','Estou ligando sobre nossa reunião.'],['Obrigado pela sua resposta.','Desculpe pelo meu atraso.','Obrigado pelo nosso encontro.']],
+};
 function mkLesson(spec,unitId){
  const [id,title,concept,rule,mistake,examples,words]=spec;
  const [a,b,d,e]=examples;
@@ -102,10 +144,10 @@ function mkLesson(spec,unitId){
  const options=(vals,start=0)=>[vals[start],...vals.filter((_,i)=>i!==start)];
  const grammar=`${concept} ${rule}`;
  return {id,title,description:concept,goal:`Compreender e produzir frases sobre ${title.toLowerCase()}.`,theory:{concept,rule:grammar,examples:examples.map(([source,target])=>({source,target})),mistake,practice:`Produza duas frases novas sobre ${title.toLowerCase()}, substituindo palavras dos exemplos e explique seu significado.`},exercises:[
-  make('choice',1,{prompt:`Qual é a tradução de “${a[0]}”?`,choices:options(examples.map(x=>x[1])),answer:a[1],tip:rule}),
+  make('choice',1,{prompt:`Qual é a tradução de “${a[0]}”?`,choices:NEAR[id]?[a[1],...NEAR[id][0]]:options(examples.map(x=>x[1])),answer:a[1],tip:rule}),
   make('match',2,{prompt:'Associe as palavras e os significados.',pairs:words,answer:'matched',tip:concept}),
   make('order',3,{prompt:`Organize em inglês: “${b[1]}”`,tokens:b[0].replace(/[?.!,]/g,'').split(' ').reverse(),answer:b[0].replace(/[?.!,]/g,''),tip:rule}),
-  make('listen',4,{prompt:'Ouça e escolha a tradução da frase.',speech:d[0],choices:options(examples.map(x=>x[1]),2),answer:d[1],tip:concept}),
+  make('listen',4,{prompt:'Ouça e escolha a tradução da frase.',speech:d[0],choices:NEAR[id]?[d[1],...NEAR[id][1]]:options(examples.map(x=>x[1]),2),answer:d[1],tip:concept}),
   make('speak',5,{prompt:'Leia a frase e pratique sua pronúncia.',answer:a[0],tip:'Compare sua própria gravação com a voz-modelo. O reconhecimento avalia palavras, não fonética.'}),
   make('type',6,{prompt:`Escreva em inglês: “${e[1]}”`,answer:e[0],tip:rule})
  ]};
