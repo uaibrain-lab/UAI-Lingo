@@ -3,6 +3,7 @@
 // Uma ausência de vínculo significa "sem oficina diretamente correspondente", não domínio do conteúdo.
 // Não altera a progressão, os IDs, as avaliações ou o formato do progresso salvo.
 export const LESSON_GRAMMAR_MAP=Object.freeze({
+  "a1-formulaire": ["etre-identite", "pratique-pays-villes"],
   "a1-carte-postale": ["pratique-pays-villes"],
   "a1-temps": ["pratique-il-fait"],
   "b2-negation-complexe": ["negation-articles"],
@@ -13,7 +14,7 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a1-metiers": ["etre-identite"],
   "a1-classe": ["pratique-imperatif", "fondations-questions"],
   "a1-epeler": ["fondations-questions"],
-  "a1-comprendre": ["fondations-questions"],
+  "a1-comprendre": ["negation-articles", "fondations-questions"],
   "a1-pharmacie": ["pontes-avoir-expressions"],
   "a1-poste-banque": ["pontes-nombres-achats"],
   "a1-hotel": ["pontes-nombres-achats", "pontes-heure-frequence"],
@@ -105,9 +106,7 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
     "fondations-present-er"
   ],
   "a1-questions": ["fondations-questions", "pratique-questions-orales"],
-  "a1-manger": [
-    "articles-contexte"
-  ],
+  "a1-manger": ["fondations-partitifs-quantite", "articles-contexte"],
   "a1-aide": [
     "fondations-questions"
   ],
