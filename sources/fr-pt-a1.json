@@ -6213,7 +6213,7 @@
                 "nous"
               ],
               "answer": "se",
-              "tip": "Ils se couchent.",
+              "tip": "Cada pessoa tem seu pronome: je me, tu te, il/ils se, nous nous, vous vous. Ils se couchent = eles se deitam.",
               "id": "a2-pronominaux-q2"
             },
             {
@@ -7858,7 +7858,7 @@
                 "pendant"
               ],
               "answer": "depuis",
-              "tip": "Depuis + presente.",
+              "tip": "Depuis + duração, com o verbo no presente, para algo que continua: je travaille ici depuis deux ans.",
               "id": "a2-travail-q1"
             },
             {
@@ -8196,7 +8196,7 @@
               "type": "speak",
               "prompt": "Diga “Estamos trabalhando.”.",
               "answer": "Nous sommes en train de travailler",
-              "tip": "Sommes en train de.",
+              "tip": "Être en train de + infinitivo = estar fazendo algo agora. Com nous: nous sommes en train de.",
               "id": "a2-en-train-q6"
             },
             {
@@ -8257,7 +8257,7 @@
                 "viennent"
               ],
               "answer": "viennent",
-              "tip": "Ils viennent.",
+              "tip": "Venir de + infinitivo = acabar de. Venir com ils: ils viennent (com dois n).",
               "id": "a2-venir-de-q2"
             },
             {
@@ -8638,7 +8638,7 @@
                 "message"
               ],
               "answer": "message",
-              "tip": "Laisser un message.",
+              "tip": "Laisser un message = deixar um recado. Message é masculino: un message.",
               "id": "a2-telephone-q2"
             },
             {
@@ -8679,7 +8679,7 @@
                 "Marc"
               ],
               "answer": "Est-ce que je peux parler à Marc",
-              "tip": "Parler à.",
+              "tip": "Com parler, a pessoa vem depois de à: parler à Marc. Est-ce que torna a frase uma pergunta.",
               "id": "a2-telephone-q4"
             },
             {
@@ -8703,7 +8703,7 @@
               "aliases": [
                 "Il n’est pas ici"
               ],
-              "tip": "Là.",
+              "tip": "Il n’est pas là = ele não está (aqui). Là, com acento, é lugar; la, sem acento, é artigo.",
               "id": "a2-telephone-q6"
             },
             {
@@ -8757,7 +8757,7 @@
                 "que"
               ],
               "answer": "de",
-              "tip": "Ça te dit de.",
+              "tip": "Ça te dit de + infinitivo? = você topa…? É um convite informal: Ça te dit de dîner chez moi ?",
               "id": "a2-invitations-q1"
             },
             {
@@ -9098,7 +9098,7 @@
               "type": "speak",
               "prompt": "Diga “Não sei.”.",
               "answer": "Je ne sais pas",
-              "tip": "Savoir.",
+              "tip": "Savoir é irregular: je sais. Na negação, ne e pas cercam o verbo: je ne sais pas (na fala, je sais pas).",
               "id": "a2-savoir-connaitre-q6"
             },
             {
@@ -9149,7 +9149,7 @@
                 "personne"
               ],
               "answer": "jamais",
-              "tip": "Jamais sem pas.",
+              "tip": "Ne… jamais = nunca. Jamais ocupa o lugar do pas: je n’ai jamais vu (nunca “pas jamais”).",
               "id": "a2-negations-q1"
             },
             {
@@ -9671,7 +9671,7 @@
                 "que"
               ],
               "answer": "de",
-              "tip": "Il est interdit de.",
+              "tip": "Il est interdit de + infinitivo = é proibido. Antes de vogal, de vira d’: il est interdit d’entrer.",
               "id": "a2-il-faut-q1"
             },
             {
@@ -9684,7 +9684,7 @@
                 "Não se deve entrar"
               ],
               "answer": "Não se deve entrar",
-              "tip": "Proibição.",
+              "tip": "Il ne faut pas = não se deve, é proibido. Il n’est pas nécessaire de = não é preciso.",
               "id": "a2-il-faut-q2"
             },
             {
@@ -9883,7 +9883,7 @@
               "aliases": [
                 "Essayez de faire un peu de sport"
               ],
-              "tip": "Essayer de.",
+              "tip": "Essayer de + infinitivo = tentar. No imperativo com tu: essaie (sem -s).",
               "id": "a2-conseils-q7"
             }
           ]
@@ -9924,7 +9924,7 @@
                 "fait"
               ],
               "answer": "a",
-              "tip": "Avoir peur de.",
+              "tip": "Medo se diz com avoir: avoir peur de. Elle a peur du noir = ela tem medo do escuro.",
               "id": "a2-emotions-q1"
             },
             {
@@ -9976,7 +9976,7 @@
                 "toi"
               ],
               "answer": "Je suis fier de toi",
-              "tip": "Fier de.",
+              "tip": "Être fier de quelqu’un = ter orgulho de alguém. Fier vira fière no feminino.",
               "id": "a2-emotions-q4"
             },
             {
@@ -10074,7 +10074,7 @@
                 "de"
               ],
               "answer": "de",
-              "tip": "Dépendre de.",
+              "tip": "Dépendre pede de: ça dépend de la météo. De + le vira du: ça dépend du temps.",
               "id": "a2-opinion-q2"
             },
             {
@@ -10138,14 +10138,14 @@
               "aliases": [
                 "Je ne suis pas d’accord du tout"
               ],
-              "tip": "Pas du tout.",
+              "tip": "Pas du tout = de jeito nenhum. Fica no lugar do pas: je ne suis pas du tout d’accord.",
               "id": "a2-opinion-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Para mim, o trem é mais prático.”",
               "answer": "Pour moi, le train est plus pratique",
-              "tip": "Pour moi.",
+              "tip": "Pour moi = para mim, na minha opinião. Plus + adjetivo = mais: plus pratique.",
               "id": "a2-opinion-q7"
             }
           ]
@@ -10186,7 +10186,7 @@
                 "que"
               ],
               "answer": "pour",
-              "tip": "Pour + infinitivo.",
+              "tip": "Pour + infinitivo indica finalidade: je t’écris pour te donner des nouvelles.",
               "id": "a2-courriel-q1"
             },
             {
@@ -10273,7 +10273,7 @@
               "aliases": [
                 "J’attends de vos nouvelles"
               ],
-              "tip": "De tes nouvelles.",
+              "tip": "Attendre des nouvelles de quelqu’un: j’attends de tes nouvelles (com tu) ou de vos nouvelles (com vous).",
               "id": "a2-courriel-q7"
             }
           ]
@@ -10392,7 +10392,7 @@
                 "Comment tu fêtes ton anniversaire",
                 "Comment est-ce que tu fêtes ton anniversaire"
               ],
-              "tip": "Inversão.",
+              "tip": "Na pergunta com inversão, o verbo vem antes do sujeito com hífen: fêtes-tu. Na fala: Tu fêtes ton anniversaire comment ?",
               "id": "a2-fetes-q6"
             },
             {
