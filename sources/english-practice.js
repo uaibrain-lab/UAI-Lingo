@@ -98,6 +98,204 @@ export const ENGLISH_BASE_PRACTICE={
  'u31-fundamentos':['Juntar o A2 para contar o passado, os planos e as opiniões numa conversa.','Conte em seis frases o que você fez no último mês, o que vai fazer no próximo e o que acha de uma mudança na sua rotina, com o passado, going to e uma opinião.']
 };
 Object.assign(ENGLISH_BASE_PRACTICE,{"u32-fundamentos": ["Contar uma cena do passado com o que estava acontecendo e o que interrompeu.", "Conte em quatro frases um dia em que algo te interrompeu: o que você estava fazendo (I was cooking when…) e o que aconteceu de repente."], "u33-fundamentos": ["Escolher entre present perfect e passado simples ao falar de experiências e fatos datados.", "Conte duas experiências de vida sem data (I’ve been to…) e depois dê os detalhes de uma delas com data e passado simples (I went there in 2019)."], "u34-fundamentos": ["Falar de situações imaginárias no presente com if + passado e would.", "Complete três frases sobre a sua vida hoje: If I had more time, I would… If I lived abroad, I would… If I were my boss, I would…"], "u35-fundamentos": ["Mostrar o grau de certeza com must, might e can’t, no presente e no passado.", "Seu colega não veio à reunião. Escreva três hipóteses com graus diferentes de certeza: He must be sick. He might have missed the bus. He can’t have forgotten."], "u36-fundamentos": ["Ligar argumentos com conectores de contraste, causa e adição.", "Escreva um parágrafo de quatro frases sobre trabalhar de casa, usando although numa frase e however ou nevertheless no começo de outra."], "u41-fundamentos": ["Juntar informações numa frase com who, which, that e where, como nas notícias.", "Transforme três pares de frases curtas de uma notícia em frases com who, which ou where (The mayor, who took office in May, said…)."], "u42-fundamentos": ["Relatar fatos com a voz passiva quando o autor da ação não importa.", "Reescreva três frases de um relato na voz passiva, em tempos diferentes: The road is being repaired. The bridge was built in 1950. The results will be announced tomorrow."], "u43-fundamentos": ["Ligar um passado diferente a um presente diferente com condicionais mistas.", "Escreva duas frases sobre escolhas da sua vida com condicional misto: If I had studied music, I would be… now. If I hadn’t moved, I wouldn’t know…"], "u44-fundamentos": ["Relatar o que alguém disse ou defendeu com o verbo certo (say, tell, claim, argue).", "Pense num debate que você ouviu e relate três falas com verbos diferentes: She argued that…, He admitted that…, They claimed that…"], "u37-fundamentos": ["Dar ênfase com inversão e estruturas formais.", "Reescreva três frases com ênfase formal: Never have I seen…, Not only did she…, Only after the meeting did we realise…"], "u38-fundamentos": ["Calibrar a força das afirmações com verbos e advérbios de postura.", "Pegue uma afirmação forte (This proves that coffee is healthy) e reescreva em três versões mais cautelosas, com suggest, may e appear to."], "u45-fundamentos": ["Reconhecer o enquadramento de uma notícia pela escolha de palavras.", "Escreva duas manchetes para o mesmo fato, uma favorável e uma crítica, e diga em uma frase que palavra muda o enquadramento."], "u46-fundamentos": ["Negociar com diplomacia, suavizando pedidos e recusas.", "Reescreva três frases diretas de uma negociação em tom diplomático: You must lower the price → We would appreciate it if you could review the price."], "u39-fundamentos": ["Perceber ambiguidade, ironia e o que fica subentendido.", "Escreva uma frase que possa ser lida como elogio ou como ironia e explique em duas linhas o contexto que muda o sentido."], "u40-fundamentos": ["Sintetizar perspectivas diferentes sem falsa simetria.", "Resuma duas opiniões opostas sobre um tema em quatro frases, dizendo onde concordam, onde divergem e qual evidência pesa mais."], "u47-fundamentos": ["Descrever variação dialetal e identidade sem tratar o diferente como errado.", "Escolha uma expressão de um dialeto do inglês (como ain’t ou y’all) e escreva três frases sobre onde se usa, o que sinaliza e por que não é erro."], "u48-fundamentos": ["Relatar evidências com precisão ética, sem exagerar nem esconder limites.", "Reescreva o resumo de um estudo fictício em quatro frases: o que encontrou, o tamanho da amostra, um limite e o que ainda não se pode concluir."]});
+// Lições Analisar e Compreender e usar do B1–C2: objetivo, prática e erro comum da própria lição. A prática guarda a extensão pedida pela lição.
+export const ENGLISH_ADVANCED_GUIDE={
+"u49-base": [
+"Relatar o que alguém disse numa entrevista, ajustando tempos, pronomes e marcadores de tempo.",
+"relate uma entrevista curta de um atleta ou artista, passando quatro falas para o discurso indireto (She said she had trained every day…) e terminando com o que você concluiu dela",
+"Não recue o tempo verbal quando o fato ainda vale: “He said the museum opens at nine” continua certo se ainda abre às nove."
+],
+"u50-base": [
+"Usar phrasal verbs comuns pelo sentido no contexto, e não palavra por palavra.",
+"conte um problema que você resolveu no trabalho ou em casa usando pelo menos cinco phrasal verbs (look into, figure out, put off, carry on, sort out)",
+"Não traduza a partícula sozinha: “give up” é desistir, não “dar para cima”. Com objeto pronome, ele vai no meio: “put it off”, não “put off it”."
+],
+"u51-base": [
+"Descrever um problema e pedir uma solução com cortesia, separando fato, impacto e pedido.",
+"escreva a conversa ou mensagem em que você reclama de uma entrega atrasada: o que aconteceu, que prejuízo causou e o que você pede, com could e would",
+"Não comece pela acusação (“You never deliver on time”). Fato, impacto e pedido, nessa ordem, resolvem mais rápido."
+],
+"u52-base": [
+"Escrever um parágrafo de opinião com tese, razão, exemplo e ressalva.",
+"defenda uma mudança na sua cidade (uma ciclovia, uma biblioteca aberta à noite) com uma razão, um exemplo concreto e um however para a objeção principal",
+"Opinião sem exemplo vira slogan. E however não liga duas orações com vírgula: use ponto ou ponto e vírgula antes dele."
+],
+"u65-avancado": [
+"Separar fato, opinião e fonte ao ouvir uma entrevista.",
+"ouça uma entrevista curta em inglês e resuma o que a pessoa afirmou como fato, o que deu como opinião e o que atribuiu a outros (according to…)",
+"Não transforme “In my experience…” em fato comprovado no seu resumo: atribua a opinião a quem a deu."
+],
+"u66-avancado": [
+"Discordar com respeito, reconhecendo o argumento do outro antes de responder.",
+"escreva sua parte num debate sobre semana de quatro dias: resuma a posição contrária com justiça, reconheça um ponto (I see your point) e responda com evidência",
+"Não ataque a pessoa (“You don’t understand”). Discorde da ideia e diga qual evidência faltou."
+],
+"u67-avancado": [
+"Escrever um e-mail formal curto com objetivo, justificativa e pedido realizável.",
+"escreva um e-mail ao coordenador do seu curso pedindo para mudar o horário de uma prova, com assunto, motivo, uma alternativa concreta e uma despedida formal",
+"Não esconda o pedido no fim do texto. Diga na primeira frase por que escreve (I am writing to request…)."
+],
+"u68-avancado": [
+"Ler uma notícia separando fato confirmado, citação e previsão.",
+"pegue uma notícia em inglês e reescreva-a em quatro partes: o que foi confirmado, quem disse o quê, o que é previsão e o que ainda não se sabe",
+"Reportedly e allegedly avisam que o fato não foi confirmado. Não os tire ao resumir, ou você muda o grau de certeza."
+],
+"u69-avancado": [
+"Juntar o B1 num relato com sequência, motivo, ressalva e proposta.",
+"conte um projeto que deu errado no meio do caminho: o que aconteceu, por que, o que você aprendeu e o que faria diferente, com although, because e if",
+"Não ligue só frases com and e then. Marque a ressalva (although) e a causa (because) para o leitor seguir o raciocínio."
+],
+"u53-base": [
+"Ler e usar passivas de relato (it is believed that, is expected to) com o grau de certeza certo.",
+"reescreva três manchetes como frases de reportagem com it is believed that, is said to e is expected to, e diga qual delas soa mais certa",
+"Is expected to não é o mesmo que will: a previsão pode falhar. Não troque uma pela outra ao traduzir."
+],
+"u54-base": [
+"Reconhecer o argumento contrário e responder a ele num texto.",
+"escreva sobre cobrar pelo uso de sacolas plásticas: apresente a melhor objeção com justiça (Although…), responda a ela e feche com a sua conclusão",
+"Não use although e but na mesma frase: “Although it is costly, it saves time”, sem but."
+],
+"u55-base": [
+"Comparar fontes pela amostra, pelo método e pelos interesses envolvidos.",
+"compare duas notícias sobre o mesmo estudo: o tamanho da amostra, o método, quem financiou e o que cada uma afirma a mais do que o estudo mostra",
+"Correlação não é causa: “Coffee drinkers live longer” não mostra que o café faz viver mais."
+],
+"u56-base": [
+"Negociar abrindo opções e separando interesses de posições.",
+"escreva a sua parte numa negociação de prazo com um cliente: o que você precisa, o que ele precisa e duas alternativas com Would you consider… e If we…, then…",
+"Não repita a mesma exigência mais alto. Pergunte o que está por trás da posição do outro e proponha uma troca."
+],
+"u70-avancado": [
+"Ligar ideias com coesão e manter a lógica do texto.",
+"escreva sobre aulas on-line comparando duas fontes, com pelo menos um whereas, um nevertheless e um therefore, cada um com a função certa",
+"Um conector não salva um raciocínio fraco: therefore só serve se a conclusão sai mesmo do que veio antes."
+],
+"u71-avancado": [
+"Escolher entre phrasal verb e verbo formal conforme o público.",
+"escreva a mesma notícia duas vezes, numa mensagem para amigos e num e-mail para a empresa, trocando phrasal verbs por verbos formais (put off → postpone, find out → discover)",
+"Nem todo phrasal verb tem troca exata: “come up with an idea” fica estranho como “invent an idea”. Confira o sentido."
+],
+"u72-avancado": [
+"Usar colocações e expressões idiomáticas pelo sentido no contexto.",
+"escreva sobre uma decisão difícil usando cinco colocações (reach a decision, take a risk, make progress) e uma expressão idiomática bem colocada",
+"Não traduza expressões ao pé da letra: “a long shot” é algo improvável, não “um tiro longo”. E é “make a decision”, não “do a decision”."
+],
+"u73-avancado": [
+"Escrever um ensaio com tese, evidência e limites.",
+"defenda uma tese sobre telas e sono com duas evidências, explique o que cada uma mostra e diga qual é o limite delas antes de concluir",
+"Não generalize a partir de um caso: um exemplo ilustra a tese, não a prova."
+],
+"u74-avancado": [
+"Acompanhar a tese, os exemplos e as ressalvas de uma palestra ou podcast.",
+"ouça um trecho de palestra ou podcast em inglês e anote em tópicos a tese, dois exemplos, uma ressalva e a conclusão; depois transforme as notas em texto corrido",
+"Frases de organização (on the other hand, to put this into perspective) mostram a estrutura, mas não são o argumento: anote o que vem depois delas."
+],
+"u75-avancado": [
+"Juntar o B2 numa síntese que responde a objeções e distingue consenso e dúvida.",
+"escreva uma síntese sobre trabalho híbrido: onde as fontes concordam, onde divergem, uma objeção forte e o que ainda não se sabe",
+"Não apresente a divergência como consenso nem esconda o que ainda é dúvida: diga “sources disagree on…”."
+],
+"u57-base": [
+"Usar referências como the former, the latter e this approach sem criar ambiguidade.",
+"compare duas soluções para um problema da sua área, retomando-as com the former, the latter, this approach e such a measure, sem repetir os nomes",
+"The former e the latter só funcionam com exatamente dois itens antes. Com três ou mais, repita o nome."
+],
+"u58-base": [
+"Perceber ironia e intenção implícita pelo contexto.",
+"escreva três falas que podem ser irônicas (What a perfect day for a picnic) e, para cada uma, descreva a situação que a torna irônica e a que a torna sincera",
+"Não decida que é sarcasmo só pelas palavras. Sem contexto e entonação, a leitura literal também é possível."
+],
+"u59-base": [
+"Sintetizar fontes, mostrando convergências, tensões e lacunas.",
+"sintetize três fontes sobre um tema da sua área em um parágrafo: em que concordam, em que o método difere e que pergunta nenhuma responde",
+"Não some as fontes como se valessem o mesmo: um estudo com mil pessoas não pesa igual a um relato pessoal."
+],
+"u60-base": [
+"Escrever com precisão técnica, definindo termos e marcando incerteza.",
+"explique um conceito técnico da sua área para um público leigo: defina o termo, dê um exemplo e diga o que ainda é incerto, sem simplificar demais",
+"Não apague as condições para soar simples: “preliminary” e “subject to revision” mudam o que o leitor pode concluir."
+],
+"u76-avancado": [
+"Dar ênfase com inversão e ajustar o tom argumentativo.",
+"escreva um texto formal de opinião sobre um problema público com duas inversões (Rarely have we…, Not only did…) e explique por que cada uma reforça o ponto",
+"A inversão pede auxiliar: “Never did I expect”, não “Never I expected”. E use pouco, ou o texto fica teatral."
+],
+"u77-avancado": [
+"Usar o subjuntivo formal e diferenciar recomendação, obrigação e fato.",
+"escreva a ata de uma reunião com três recomendações no subjuntivo (The committee recommends that each member be informed…) e uma decisão já tomada",
+"Depois de recommend, insist ou require that, o verbo fica na forma base: “that he be present”, não “that he is present”."
+],
+"u78-avancado": [
+"Interpretar implicaturas e ironia sem atribuir intenção sem prova.",
+"analise uma conversa curta em que alguém diz menos do que quer dizer: escreva o sentido literal, o sentido provável e o que no contexto sustenta essa leitura",
+"Não trate a sua leitura como a única: diga “this suggests” e aponte a pista do contexto."
+],
+"u79-avancado": [
+"Sintetizar várias fontes atribuindo resultados, métodos e limites.",
+"sintetize três fontes sobre o mesmo tema, atribuindo cada achado a quem o produziu (Smith found…, whereas…) e fechando com uma conclusão que respeita os limites",
+"Não crie um falso consenso. Se só uma fonte afirma algo, diga que só ela afirma."
+],
+"u80-avancado": [
+"Negociar e comunicar más notícias no trabalho com hedging e responsabilidade clara.",
+"escreva um e-mail informando a um cliente que o prazo vai atrasar: o fato, a causa, o novo prazo e o que você oferece, com might, would e perhaps sem fugir da responsabilidade",
+"Hedging suaviza o tom, não o compromisso: “We might deliver…” não serve quando você precisa prometer uma data."
+],
+"u81-avancado": [
+"Entender fala espontânea com reduções, ligações e sotaques diferentes.",
+"ouça um trecho de fala espontânea em inglês com um sotaque que não é o seu habitual e transcreva duas frases, marcando reduções (gonna, wanna, kinda) e ligações; depois resuma o conteúdo",
+"Não confunda sotaque com erro ou com falta de competência: todas as variedades do inglês são legítimas."
+],
+"u61-base": [
+"Escolher entre palavras próximas pela conotação e pelo registro.",
+"escreva sobre um erro de uma empresa usando acknowledge, admit, justify e excuse, cada um com a conotação certa, e explique a diferença entre dois deles",
+"Acknowledge não é excuse: reconhecer uma falha não é desculpá-la. Escolha a palavra pelo efeito que você quer."
+],
+"u62-base": [
+"Descrever ambiguidade e humor, mostrando as leituras possíveis.",
+"analise uma piada ou manchete com duplo sentido: as duas leituras, o que no texto permite cada uma e o efeito de mantê-las abertas",
+"Não explique a piada pela metade: mostre as duas leituras e a palavra ou estrutura que cria a ambiguidade."
+],
+"u63-base": [
+"Analisar a persuasão de um discurso: pressupostos, agência e eufemismos.",
+"analise um trecho de discurso político ou publicitário apontando um pressuposto, um eufemismo, uma frase que esconde quem agiu e o que ficou fora da comparação",
+"Não confunda persuasivo com verdadeiro: avalie a evidência separada da força da frase."
+],
+"u64-base": [
+"Ler um narrador com olhar crítico, separando relato, inferência e ironia.",
+"analise um trecho de conto em inglês: o que o narrador conta, o que deixa de fora, uma palavra que revela o ponto de vista dele e uma contradição interna",
+"Não tome o narrador como neutro: ele escolhe o que conta e como conta."
+],
+"u82-avancado": [
+"Analisar como dialetos e registros sinalizam identidade e pertencimento.",
+"analise um discurso ou entrevista em que alguém muda de registro ou dialeto conforme o público: onde muda, o que sinaliza e por que funciona ali",
+"Não ordene variedades por “correção”. A pergunta é se a escolha serve ao público e à situação."
+],
+"u83-avancado": [
+"Avaliar retórica sofisticada contra a evidência pública.",
+"analise um trecho de discurso com paralelismo e contraste: diga qual impressão ele cria, quais números o sustentam e onde a forma vai além da evidência",
+"Uma frase memorável não é um argumento. Pergunte sempre: comparado a quê, medido como?"
+],
+"u84-avancado": [
+"Identificar pressupostos e perguntas carregadas.",
+"reúna três perguntas carregadas de debates ou entrevistas (Why has the reform failed?), mostre o que cada uma já pressupõe e reescreva-as de forma neutra",
+"Responder a uma pergunta carregada é aceitar o pressuposto. Aponte-o antes de responder."
+],
+"u85-avancado": [
+"Sintetizar áreas diferentes explicitando conceitos, métodos e limites de inferência.",
+"escreva uma síntese sobre um tema visto por duas áreas (por exemplo, economia e saúde pública): como cada uma define o problema, o que mede e o que não dá para concluir juntando as duas",
+"Não junte achados como se respondessem à mesma pergunta: mesmo nome de conceito pode medir coisas diferentes."
+],
+"u86-avancado": [
+"Mediar entre falantes preservando intenção, nuance e incerteza.",
+"faça a mediação de uma reunião fictícia: reescreva para um público novo o que cada parte quis dizer, mantendo as ressalvas e sem acrescentar promessas",
+"Não simplifique a ponto de mudar o sentido: “concern” não é “rejection”, e “we will consider” não é “yes”."
+],
+"u87-avancado": [
+"Fechar o percurso com uma posição fundamentada, objeções e revisão do próprio texto.",
+"escolha um tema que você estudou no curso, defenda uma posição com duas fontes, responda à objeção mais forte e revise o texto em registro, coesão e limites",
+"Uma conclusão forte reconhece o que ainda é incerto. Não feche com mais certeza do que as fontes permitem."
+]
+};
 export function addEnglishPractice(units){
  const used=new Set();
  for(const u of units)for(const l of u.lessons||[]){
@@ -105,7 +303,10 @@ export function addEnglishPractice(units){
   if(p&&l.theory&&String(l.theory.practice||'').startsWith('Produza duas frases novas')){l.theory.practice=p;used.add(l.id);if(ENGLISH_GOALS[l.id]&&String(l.goal||'').startsWith('Compreender e produzir frases sobre'))l.goal=ENGLISH_GOALS[l.id];}
  }
  for(const u of units)for(const l of u.lessons||[]){const b=ENGLISH_BASE_PRACTICE[l.id];if(b&&l.theory&&String(l.theory.practice||'').startsWith('Escreva um parágrafo próprio')){l.goal=b[0];l.theory.practice=b[1];used.add(l.id);}}
- const missing=[...Object.keys(ENGLISH_PRACTICE),...Object.keys(ENGLISH_BASE_PRACTICE)].filter(id=>!used.has(id));
+ for(const u of units)for(const l of u.lessons||[]){const a=ENGLISH_ADVANCED_GUIDE[l.id];if(!a||!l.theory)continue;const old=String(l.theory.practice||''),m=old.match(/^Escreva ([\d–]+) palavras em inglês/);if(!m)continue;
+  l.goal=a[0];l.theory.practice=`Escreva ${m[1]} palavras em inglês: ${a[1]}.`+(/grave um resumo oral/.test(old)?' Depois grave um resumo oral de 1–3 minutos.':'');
+  if(/^(Evite conclusões absolutas|Não trate inferências)/.test(l.theory.mistake||''))l.theory.mistake=a[2];used.add(l.id);}
+ const missing=[...Object.keys(ENGLISH_PRACTICE),...Object.keys(ENGLISH_BASE_PRACTICE),...Object.keys(ENGLISH_ADVANCED_GUIDE)].filter(id=>!used.has(id));
  if(missing.length)throw Error(`Práticas sem lição: ${missing.join(', ')}`);
  return units;
 }
