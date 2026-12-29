@@ -1248,3 +1248,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r211: Estúdio sem cursos com quadro tracejado, alinhado ao restante */
 .studio-course-grid>.empty{grid-column:1/-1;padding:18px 20px;border:1px dashed var(--border);border-radius:15px}
+
+/* UI/UX r229: projeto final no celular com menos margem dupla, texto mais largo */
+@media(max-width:480px){.milestone-workshop .reading-questions,.milestone-workshop .reading-reflection{padding:14px 12px}.milestone-workshop .reading-questions .reading-passage{padding:12px 13px}}
