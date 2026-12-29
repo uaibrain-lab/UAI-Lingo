@@ -37,6 +37,8 @@ for(const e of L.flatMap(l=>l.exercises).filter(e=>e.type==='order'&&e.tokens.le
  assert.ok(dialogues.length>=237&&dialogues.every(e=>e.tip.startsWith('O trecho que mostra isso: “')),'diálogos do inglês sem a fala que responde');}
 {const exact=english.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).filter(e=>e.type==='listen'&&/^Repare em “/.test(e.tip||''));
  assert.ok(exact.length>=23&&!english.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).some(e=>(e.tip||'').startsWith('Preste atenção aos marcadores')),'escutas de versão exata sem as palavras que mudam');}
+// Nenhuma dica do inglês fica curta demais: cada uma explica a regra ou o uso com exemplo.
+{const short=english.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).filter(e=>(e.tip||'').length<40);assert.equal(short.length,0,'dicas curtas no inglês: '+short.slice(0,5).map(e=>e.id).join(', '));}
 // Falas de pronúncia: dica ligada à frase (sources/english-pronunciation-tips.js), não o aviso genérico sobre o reconhecimento.
 {const all=english.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).filter(e=>e.type==='speak');
  assert.ok(!all.some(e=>/^(Compare sua própria gravação|A transcrição automática|Reconhecimento de fala não mede|O reconhecimento automático de palavras|Reconhecimento de palavras não é avaliação|Fale a frase de uma vez só)/.test(e.tip||'')),'falas com o aviso genérico de reconhecimento');
