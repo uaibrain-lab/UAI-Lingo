@@ -42,7 +42,7 @@ with sync_playwright() as p:
   page.locator('#unit-a1-u6 summary').click()
   click(page,'read-theory',id='a1-temps')
   expect(page.locator('aside[aria-label="Oficina de léxico ou cultura relacionada"]')).to_contain_text('A previsão e o que vestir')
-  assert page.locator('aside[aria-label="Oficinas de gramática relacionadas"]').count()==0
+  expect(page.locator('aside[aria-label="Oficinas de gramática relacionadas"]')).to_contain_text('Il fait beau, il pleut')
   essay='Il fait beau aujourd’hui, mais demain il va pleuvoir. Je prends mon manteau.'
   page.locator('#essay-draft').fill(essay);page.locator('.essay-rubric').first.check()
   click(page,'lesson-culture-open',id='meteo-quotidienne')

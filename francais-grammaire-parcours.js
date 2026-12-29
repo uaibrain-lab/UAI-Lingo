@@ -3,13 +3,15 @@
 // Uma ausência de vínculo significa "sem oficina diretamente correspondente", não domínio do conteúdo.
 // Não altera a progressão, os IDs, as avaliações ou o formato do progresso salvo.
 export const LESSON_GRAMMAR_MAP=Object.freeze({
+  "a1-carte-postale": ["pratique-pays-villes"],
+  "a1-temps": ["pratique-il-fait"],
   "b2-negation-complexe": ["negation-articles"],
   "a1-boire-prendre": ["fondations-partitifs-quantite"],
   "a1-vetements": ["adjectif-accord", "fondations-demonstratifs"],
   "a1-loisirs": ["fondations-present-er", "pratique-on-nous", "pratique-aller-venir-faire"],
   "a1-portrait": ["adjectif-accord"],
   "a1-metiers": ["etre-identite"],
-  "a1-classe": ["fondations-questions"],
+  "a1-classe": ["pratique-imperatif", "fondations-questions"],
   "a1-epeler": ["fondations-questions"],
   "a1-comprendre": ["fondations-questions"],
   "a1-pharmacie": ["pontes-avoir-expressions"],
@@ -76,7 +78,7 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a1-maison": ["articles-contexte"],
   "a1-dates": ["pontes-heure-frequence"],
   "a1-quel": ["fondations-questions"],
-  "a1-pays": ["pontes-lieux-orientation"],
+  "a1-pays": ["pratique-pays-villes", "pontes-lieux-orientation"],
   "a1-transports": ["pontes-lieux-orientation"],
   "a2-coi": ["fondations-cod-coi"],
   "a2-superlatif": ["fondations-comparatifs"],
@@ -276,9 +278,7 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a1-prix": [
     "pontes-nombres-achats"
   ],
-  "a1-directions": [
-    "pontes-lieux-orientation"
-  ],
+  "a1-directions": ["pontes-lieux-orientation", "pratique-imperatif"],
   "a2-frequence": [
     "pontes-heure-frequence"
   ],
@@ -312,6 +312,9 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "b2-se-faire": ["pratique-faire-causatif"]
 });
 const MODULE_TITLES=Object.freeze({
+  "pratique-il-fait": "Il fait beau, il pleut: falar do tempo",
+  "pratique-imperatif": "O imperativo: ouvrez, écoute, allons",
+  "pratique-pays-villes": "À Paris, en France, au Brésil",
   "pratique-oral-spontane": "O francês falado espontâneo: chais pas, t’as vu",
   "pratique-ne-expletif": "O ne expletivo: avant qu’il ne parte",
   "pratique-on-nous": "On no lugar de nous",

@@ -66,7 +66,7 @@ with sync_playwright() as p:
   click(page,'close-theory')
   page.locator('#unit-a1-u6 summary').click()
   click(page,'read-theory',id='a1-temps')
-  assert page.locator('.french-lesson-grammar').count()==0
+  expect(page.locator('.french-lesson-grammar')).to_contain_text('Il fait beau, il pleut')
   click(page,'close-theory')
   click(page,'nav',route='cursos');click(page,'select-course',id='en-pt-a1')
   click(page,'nav',route='aprender')
