@@ -6165,6 +6165,14 @@
               {
                 "source": "Elle a pris le bus.",
                 "target": "Ela pegou o ônibus."
+              },
+              {
+                "source": "Tu as vu mon message ?",
+                "target": "Você viu minha mensagem?"
+              },
+              {
+                "source": "On a attendu le bus pendant vingt minutes.",
+                "target": "A gente esperou o ônibus por vinte minutos."
               }
             ],
             "mistake": "Só o auxiliar é conjugado: Hier, j’ai mangé, e não Hier, j’ai mange.",
@@ -6290,6 +6298,14 @@
               {
                 "source": "Elle est née en 1990.",
                 "target": "Ela nasceu em 1990."
+              },
+              {
+                "source": "Tu es rentré à quelle heure ?",
+                "target": "Você voltou para casa que horas?"
+              },
+              {
+                "source": "Mes amis sont restés jusqu’à minuit.",
+                "target": "Meus amigos ficaram até meia-noite."
               }
             ],
             "mistake": "Com être, o particípio concorda: Elle est partie, e não Elle est parti. Com avoir, não concorda com o sujeito.",
@@ -6413,6 +6429,14 @@
               {
                 "source": "Tu as déjà mangé ?",
                 "target": "Você já comeu?"
+              },
+              {
+                "source": "Ce matin, j’ai raté le train.",
+                "target": "Hoje de manhã, perdi o trem."
+              },
+              {
+                "source": "L’année dernière, ils ont déménagé à Nantes.",
+                "target": "No ano passado, eles se mudaram para Nantes."
               }
             ],
             "mistake": "Ne e pas cercam o auxiliar: Je n’ai pas mangé, e não Je n’ai mangé pas.",
@@ -6544,6 +6568,14 @@
               {
                 "source": "Elle s’est levée tôt.",
                 "target": "Ela se levantou cedo."
+              },
+              {
+                "source": "Tu te souviens de lui ?",
+                "target": "Você se lembra dele?"
+              },
+              {
+                "source": "On se retrouve devant le cinéma ?",
+                "target": "A gente se encontra na frente do cinema?"
               }
             ],
             "mistake": "O pronome é obrigatório: Je me lève. Je lève significaria “eu levanto algo”.",
@@ -6669,6 +6701,14 @@
               {
                 "source": "Nous nous voyons une fois par semaine.",
                 "target": "Nós nos vemos uma vez por semana."
+              },
+              {
+                "source": "Je fais du sport deux fois par semaine.",
+                "target": "Faço esporte duas vezes por semana."
+              },
+              {
+                "source": "D’habitude, je prends le métro.",
+                "target": "Normalmente, pego o metrô."
               }
             ],
             "mistake": "O advérbio costuma vir depois do verbo: Je mange souvent du pain, e não Je souvent mange du pain.",
@@ -6797,6 +6837,14 @@
               {
                 "source": "Nous devons partir.",
                 "target": "Devemos partir."
+              },
+              {
+                "source": "Je dois finir ce rapport ce soir.",
+                "target": "Preciso terminar este relatório hoje à noite."
+              },
+              {
+                "source": "Vous voulez boire quelque chose ?",
+                "target": "Vocês querem beber alguma coisa?"
               }
             ],
             "mistake": "Não use preposição entre o modal e o infinitivo: Je veux manger, e não Je veux de manger.",
@@ -6927,6 +6975,14 @@
               {
                 "source": "Il ne le voit pas.",
                 "target": "Ele não o vê."
+              },
+              {
+                "source": "Ce film, je l’ai déjà vu.",
+                "target": "Esse filme, eu já vi."
+              },
+              {
+                "source": "Tes clés ? Je les ai mises sur la table.",
+                "target": "Suas chaves? Coloquei em cima da mesa."
               }
             ],
             "mistake": "Em francês o pronome vem antes do verbo: Je le vois, e não Je vois le.",
@@ -7050,6 +7106,14 @@
               {
                 "source": "C’est le meilleur restaurant de la ville.",
                 "target": "É o melhor restaurante da cidade."
+              },
+              {
+                "source": "Le train est moins cher que l’avion.",
+                "target": "O trem é mais barato que o avião."
+              },
+              {
+                "source": "Il parle français mieux que moi.",
+                "target": "Ele fala francês melhor do que eu."
               }
             ],
             "mistake": "Não diga plus bon. O comparativo de bon é meilleur; o de bien é mieux.",
@@ -7172,6 +7236,14 @@
               {
                 "source": "Il faisait beau.",
                 "target": "Fazia tempo bom."
+              },
+              {
+                "source": "Avant, je ne buvais pas de café.",
+                "target": "Antes, eu não tomava café."
+              },
+              {
+                "source": "On jouait dans la rue tous les jours.",
+                "target": "A gente brincava na rua todos os dias."
               }
             ],
             "mistake": "Imparfait é cenário ou hábito; passé composé é fato pontual: Il pleuvait quand je suis sorti.",
@@ -7306,6 +7378,14 @@
               {
                 "source": "Il fera beau samedi.",
                 "target": "Fará tempo bom no sábado."
+              },
+              {
+                "source": "Je t’appellerai quand j’arriverai.",
+                "target": "Te ligo quando eu chegar."
+              },
+              {
+                "source": "Un jour, nous aurons une maison à la campagne.",
+                "target": "Um dia, teremos uma casa no campo."
               }
             ],
             "mistake": "Atenção aos radicais irregulares: j’irai, e não je allerai; il fera, e não il faira.",
@@ -7426,6 +7506,14 @@
               {
                 "source": "Il en mange tous les jours.",
                 "target": "Ele come (disso) todos os dias."
+              },
+              {
+                "source": "Du café ? Non merci, j’en ai déjà bu.",
+                "target": "Café? Não, obrigado, já tomei."
+              },
+              {
+                "source": "Le marché ? On y va le samedi matin.",
+                "target": "A feira? A gente vai lá no sábado de manhã."
               }
             ],
             "mistake": "Quando o substantivo some, en é obrigatório: J’en ai deux, e não J’ai deux.",
@@ -7546,6 +7634,14 @@
               {
                 "source": "S’il fait beau, nous irons à la plage.",
                 "target": "Se fizer tempo bom, iremos à praia."
+              },
+              {
+                "source": "Si tu as le temps, passe à la maison.",
+                "target": "Se você tiver tempo, passa lá em casa."
+              },
+              {
+                "source": "Si on part maintenant, on arrivera à l’heure.",
+                "target": "Se a gente sair agora, chega na hora."
               }
             ],
             "mistake": "Depois de si, não se usa futuro: Si tu viens, je serai content, e não Si tu viendras.",
@@ -7685,6 +7781,14 @@
               {
                 "source": "À quelle heure part le train ?",
                 "target": "A que horas parte o trem?"
+              },
+              {
+                "source": "Notre vol est annulé, on doit changer de billet.",
+                "target": "Nosso voo foi cancelado, temos que trocar a passagem."
+              },
+              {
+                "source": "Où est-ce que je peux récupérer mes bagages ?",
+                "target": "Onde posso pegar minha bagagem?"
               }
             ],
             "mistake": "Não confunda un aller simple (só ida) com un aller-retour (ida e volta).",
@@ -7810,6 +7914,14 @@
               {
                 "source": "Je voudrais prendre rendez-vous.",
                 "target": "Gostaria de marcar uma consulta."
+              },
+              {
+                "source": "Je tousse depuis trois jours.",
+                "target": "Estou tossindo há três dias."
+              },
+              {
+                "source": "Le médecin m’a donné des antibiotiques.",
+                "target": "O médico me deu antibióticos."
               }
             ],
             "mistake": "À + le e à + les se contraem: mal au dos, mal aux dents, e não mal à le dos.",
@@ -7935,6 +8047,14 @@
               {
                 "source": "Qu’est-ce que vous me conseillez ?",
                 "target": "O que o senhor me aconselha?"
+              },
+              {
+                "source": "Est-ce que le service est compris ?",
+                "target": "O serviço está incluído?"
+              },
+              {
+                "source": "La viande, vous la voulez comment ? À point, s’il vous plaît.",
+                "target": "A carne, como o senhor quer? Ao ponto, por favor."
               }
             ],
             "mistake": "Depois de quantidade, o partitivo vira de/d’: beaucoup de pain, une bouteille d’eau.",
@@ -8077,6 +8197,14 @@
               {
                 "source": "Le canapé est dans le salon.",
                 "target": "O sofá está na sala."
+              },
+              {
+                "source": "Le loyer comprend l’électricité ?",
+                "target": "O aluguel inclui a luz?"
+              },
+              {
+                "source": "L’appartement est lumineux mais un peu bruyant.",
+                "target": "O apartamento é claro, mas um pouco barulhento."
               }
             ],
             "mistake": "Il y a não é o verbo avoir: diga Il y a un jardin, e não Il a un jardin.",
@@ -8202,6 +8330,14 @@
               {
                 "source": "Il a travaillé pendant dix ans.",
                 "target": "Ele trabalhou durante dez anos."
+              },
+              {
+                "source": "Je suis en réunion jusqu’à onze heures.",
+                "target": "Estou em reunião até as onze."
+              },
+              {
+                "source": "Elle cherche un travail à mi-temps.",
+                "target": "Ela procura um trabalho de meio período."
               }
             ],
             "mistake": "Com depuis, o verbo fica no presente: J’habite ici depuis 2020, e não J’ai habité depuis.",
@@ -8326,6 +8462,14 @@
               {
                 "source": "Ne touchez pas !",
                 "target": "Não toquem!"
+              },
+              {
+                "source": "Attends-moi, j’arrive !",
+                "target": "Me espera, já estou chegando!"
+              },
+              {
+                "source": "Ne t’inquiète pas, tout va bien.",
+                "target": "Não se preocupe, está tudo bem."
               }
             ],
             "mistake": "Nos verbos em -er, a forma tu perde o -s: Parle !, e não Parles !",
@@ -8464,6 +8608,14 @@
               {
                 "source": "Qu’est-ce que tu es en train de faire ?",
                 "target": "O que você está fazendo?"
+              },
+              {
+                "source": "Désolé, je suis en train de conduire.",
+                "target": "Desculpe, estou dirigindo."
+              },
+              {
+                "source": "Elle était en train de lire quand tu as appelé.",
+                "target": "Ela estava lendo quando você ligou."
               }
             ],
             "mistake": "En train de não tem nada a ver com trem. E não se usa o gerúndio depois de être.",
@@ -8588,6 +8740,14 @@
               {
                 "source": "Nous venons d’arriver.",
                 "target": "Acabamos de chegar."
+              },
+              {
+                "source": "Elle vient de trouver un nouveau travail.",
+                "target": "Ela acabou de conseguir um novo emprego."
+              },
+              {
+                "source": "Je viens de recevoir ton colis.",
+                "target": "Acabei de receber o seu pacote."
               }
             ],
             "mistake": "Não traduza “acabar de” com finir de: finir de manger é terminar de comer.",
@@ -8709,6 +8869,14 @@
               {
                 "source": "Elle part pour une semaine.",
                 "target": "Ela vai viajar por uma semana."
+              },
+              {
+                "source": "Je t’attends depuis une demi-heure !",
+                "target": "Estou te esperando há meia hora!"
+              },
+              {
+                "source": "Le train part dans dix minutes.",
+                "target": "O trem sai daqui a dez minutos."
               }
             ],
             "mistake": "Com depuis, o francês usa o presente, não o passé composé, se a ação continua.",
@@ -8845,6 +9013,14 @@
               {
                 "source": "Tu peux me répondre ?",
                 "target": "Você pode me responder?"
+              },
+              {
+                "source": "Je leur ai dit de venir à huit heures.",
+                "target": "Eu disse para eles virem às oito."
+              },
+              {
+                "source": "Tu lui as répondu ?",
+                "target": "Você respondeu para ele?"
               }
             ],
             "mistake": "Leur pronome nunca leva -s: je leur parle. Só o possessivo tem leurs.",
@@ -8969,6 +9145,14 @@
               {
                 "source": "Je rappellerai plus tard.",
                 "target": "Ligo de novo mais tarde."
+              },
+              {
+                "source": "Vous pouvez lui laisser un message ?",
+                "target": "Pode deixar um recado para ela?"
+              },
+              {
+                "source": "Je vous entends mal, je vous rappelle.",
+                "target": "Estou te ouvindo mal, te ligo de volta."
               }
             ],
             "mistake": "Ne quittez pas quer dizer “não desligue”, não “não saia”.",
@@ -9101,6 +9285,14 @@
               {
                 "source": "Désolée, je suis prise samedi.",
                 "target": "Desculpe, estou ocupada no sábado."
+              },
+              {
+                "source": "On se fait un resto vendredi ?",
+                "target": "Vamos num restaurante na sexta?"
+              },
+              {
+                "source": "Merci pour l’invitation, je viendrai avec plaisir.",
+                "target": "Obrigado pelo convite, vou com prazer."
               }
             ],
             "mistake": "Uma recusa seca soa rude: acrescente désolé e um motivo.",
@@ -9240,6 +9432,14 @@
               {
                 "source": "C’est le film le moins intéressant.",
                 "target": "É o filme menos interessante."
+              },
+              {
+                "source": "C’est la pire journée de la semaine.",
+                "target": "É o pior dia da semana."
+              },
+              {
+                "source": "C’est elle qui court le plus vite.",
+                "target": "É ela que corre mais rápido."
               }
             ],
             "mistake": "Não diga “le plus bon”: é le meilleur.",
@@ -9367,6 +9567,14 @@
               {
                 "source": "Elle sait où il habite.",
                 "target": "Ela sabe onde ele mora."
+              },
+              {
+                "source": "Vous savez à quelle heure ferme la banque ?",
+                "target": "O senhor sabe a que horas o banco fecha?"
+              },
+              {
+                "source": "Je connais un bon restaurant près d’ici.",
+                "target": "Conheço um bom restaurante perto daqui."
               }
             ],
             "mistake": "Não use connaître antes de uma oração: je sais que…, nunca je connais que.",
@@ -9493,6 +9701,14 @@
               {
                 "source": "Personne ne répond.",
                 "target": "Ninguém responde."
+              },
+              {
+                "source": "Je n’ai plus faim, merci.",
+                "target": "Não estou mais com fome, obrigado."
+              },
+              {
+                "source": "Il ne dit jamais rien.",
+                "target": "Ele nunca diz nada."
               }
             ],
             "mistake": "Não junte pas com jamais, rien ou personne.",
@@ -9625,6 +9841,14 @@
               {
                 "source": "Elle n’a pas encore fini.",
                 "target": "Ela ainda não terminou."
+              },
+              {
+                "source": "Tu es déjà allé au Maroc ?",
+                "target": "Você já foi ao Marrocos?"
+              },
+              {
+                "source": "On n’a pas encore choisi la date.",
+                "target": "A gente ainda não escolheu a data."
               }
             ],
             "mistake": "Diga “j’ai déjà vu”, e não “j’ai vu déjà”.",
@@ -9750,6 +9974,14 @@
               {
                 "source": "Elle ne s’est pas réveillée.",
                 "target": "Ela não acordou."
+              },
+              {
+                "source": "Où est-ce que vous avez passé vos vacances ?",
+                "target": "Onde vocês passaram as férias?"
+              },
+              {
+                "source": "Avec qui tu es sorti hier soir ?",
+                "target": "Com quem você saiu ontem à noite?"
               }
             ],
             "mistake": "O pas vem antes do particípio: je n’ai pas compris.",
@@ -9877,6 +10109,14 @@
               {
                 "source": "Finalement, tout s’est bien terminé.",
                 "target": "No fim, tudo acabou bem."
+              },
+              {
+                "source": "Au début, je ne connaissais personne.",
+                "target": "No começo, eu não conhecia ninguém."
+              },
+              {
+                "source": "Tout à coup, la lumière s’est éteinte.",
+                "target": "De repente, a luz se apagou."
               }
             ],
             "mistake": "Soudain pede acontecimento, portanto passé composé.",
@@ -10015,6 +10255,14 @@
               {
                 "source": "On n’a pas le droit de stationner.",
                 "target": "Não se pode estacionar."
+              },
+              {
+                "source": "Il faut réserver à l’avance.",
+                "target": "É preciso reservar com antecedência."
+              },
+              {
+                "source": "Il ne faut pas oublier ton passeport.",
+                "target": "Você não pode esquecer o passaporte."
               }
             ],
             "mistake": "Il ne faut pas significa “não se deve”, não “não é preciso”. Para isso: ce n’est pas la peine.",
@@ -10141,6 +10389,14 @@
               {
                 "source": "Pourquoi tu ne prends pas un jour de repos ?",
                 "target": "Por que você não tira um dia de descanso?"
+              },
+              {
+                "source": "Tu devrais en parler à ton chef.",
+                "target": "Você deveria falar disso com o seu chefe."
+              },
+              {
+                "source": "À ta place, je ne dirais rien.",
+                "target": "No seu lugar, eu não diria nada."
               }
             ],
             "mistake": "Tu dois é ordem; tu devrais é conselho.",
@@ -10268,6 +10524,14 @@
               {
                 "source": "Nous nous sentons bien ici.",
                 "target": "Nós nos sentimos bem aqui."
+              },
+              {
+                "source": "Ça me rend triste de partir.",
+                "target": "Me deixa triste ir embora."
+              },
+              {
+                "source": "J’ai peur de rater l’examen.",
+                "target": "Tenho medo de ir mal na prova."
               }
             ],
             "mistake": "Ter medo é avoir peur, não “être peur”.",
@@ -10405,6 +10669,14 @@
               {
                 "source": "Ça dépend du prix.",
                 "target": "Depende do preço."
+              },
+              {
+                "source": "Personnellement, je préfère rester ici.",
+                "target": "Pessoalmente, prefiro ficar aqui."
+              },
+              {
+                "source": "Je ne pense pas que ce soit nécessaire.",
+                "target": "Não acho que seja necessário."
               }
             ],
             "mistake": "Concordar é être d’accord, com être: não diga “j’accorde”.",
@@ -10530,6 +10802,14 @@
               {
                 "source": "Quoi de neuf chez toi ?",
                 "target": "Quais as novidades aí?"
+              },
+              {
+                "source": "Je te réponds dès que possible.",
+                "target": "Te respondo assim que puder."
+              },
+              {
+                "source": "Bises et à bientôt !",
+                "target": "Beijos e até breve!"
               }
             ],
             "mistake": "Merci pour ou merci de; não use “merci por”.",
@@ -10658,6 +10938,14 @@
               {
                 "source": "Je vous souhaite une bonne année.",
                 "target": "Desejo a vocês um bom ano."
+              },
+              {
+                "source": "Joyeux anniversaire ! Tu as quel âge maintenant ?",
+                "target": "Feliz aniversário! Quantos anos você faz?"
+              },
+              {
+                "source": "Pour Noël, on va chez mes grands-parents.",
+                "target": "No Natal, vamos para a casa dos meus avós."
               }
             ],
             "mistake": "Joyeux anniversaire serve para aniversário de pessoa; bon anniversaire também.",
