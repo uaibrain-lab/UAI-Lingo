@@ -23,7 +23,7 @@ const labs = [
       [
         "O que deve fazer depois da ponte?",
         "Descer e caminhar por dois minutos.",
-        "Ficar no ônibus por uma hora.",
+        "Ficar no ônibus até a estação seguinte.",
         "Voltar à estação."
       ]
     ],
@@ -56,7 +56,7 @@ const labs = [
         "O que a pessoa faz para evitar um erro?",
         "Repete a instrução para confirmar.",
         "Ignora a resposta.",
-        "Compra uma passagem."
+        "Pergunta o caminho para outra pessoa."
       ]
     ],
     "examPassage": "Leo wants to go to the swimming pool. He reads a sign at the bus stop: bus 7 goes to the sports centre, but the last stop is two streets after the pool. The driver asks Leo to leave the bus at Oak Street and walk back one block. Leo checks the street name before boarding.",
@@ -126,7 +126,7 @@ const labs = [
         "O que Jordan pede?",
         "Escolher um novo horário entre alternativas.",
         "Confirmar uma reunião na terça às oito.",
-        "Comprar uma passagem para Alex."
+        "Comprar uma passagem de trem nova para Alex na quarta-feira."
       ]
     ],
     "turns": [
@@ -158,7 +158,7 @@ const labs = [
         "Como a pessoa mantém a cortesia?",
         "Aceita aguardar a confirmação.",
         "Exige uma resposta imediata.",
-        "Cancela o contato."
+        "Exige uma reunião logo depois do almoço."
       ]
     ],
     "examPassage": "Dear Ms Brown, Thank you for inviting me to your workshop. I would like to attend, but I have a medical appointment that morning. Would an afternoon session be possible? If not, could you send me the notes afterwards? I understand that the schedule may be fixed. Kind regards, Sam.",
@@ -227,7 +227,7 @@ const labs = [
       [
         "Como o grupo lida com a divergência?",
         "Decide testar uma solução com acesso adaptado.",
-        "Ignora completamente a preocupação.",
+        "Fecha a rua para carros sem pensar nos moradores idosos.",
         "Aprova a proibição permanente sem teste."
       ]
     ],
@@ -324,13 +324,13 @@ const labs = [
         "Qual dado foi relatado?",
         "Vendas de bicicletas subiram vinte por cento.",
         "Toda a população abandonou os carros.",
-        "A ciclovia teve aprovação unânime."
+        "A nova ciclovia causou o aumento das vendas na primavera."
       ],
       [
         "O que torna o título mais forte que o texto?",
         "Atribui uma causa única sem demonstrá-la.",
         "Omite qualquer data de publicação.",
-        "Confunde bicicletas com motocicletas."
+        "Compara as vendas da primavera com as do ano anterior."
       ]
     ],
     "turns": [
@@ -351,14 +351,14 @@ const labs = [
       [
         "Que evento dificulta isolar uma causa?",
         "Uma alteração simultânea no horário escolar.",
-        "Uma greve dos repórteres.",
+        "Uma comparação com os resultados de anos anteriores.",
         "A suspensão das provas."
       ],
       [
         "Qual decisão editorial é tomada?",
         "Relatar a melhora com ressalva causal.",
         "Afirmar que o aplicativo causou tudo.",
-        "Descartar todos os resultados."
+        "Dizer que o novo horário escolar explica toda a melhora."
       ]
     ],
     "examPassage": "A headline read: “New library hours make the town happier.” The report cited more visitors after evening opening hours were introduced. It also mentioned a summer festival that brought tourists to the area. No survey measured happiness. The headline therefore combined an observed attendance increase with a broader claim about wellbeing that the article could not establish.",
@@ -421,7 +421,7 @@ const labs = [
       [
         "Qual recomendação responde ao problema de acesso?",
         "Manter gravações e oferecer espaços presenciais.",
-        "Encerrar o projeto sem análise.",
+        "Substituir as gravações por aulas presenciais obrigatórias para todos.",
         "Obrigar todos a estudar apenas em casa."
       ],
       [
@@ -558,7 +558,7 @@ const labs = [
         "Que limitação é reconhecida?",
         "Um experimento não representa todas as comunidades.",
         "Todo experimento tem resultado universal.",
-        "Comparações são proibidas."
+        "O experimento foi feito com poucos voluntários e por pouco tempo."
       ]
     ],
     "examPassage": "A speaker on urban gardens outlined three points: shared spaces may improve neighbourhood contact; maintenance requires volunteers; and local regulations can limit planting. She told one successful story but cautioned that volunteers were already struggling in other districts. Her conclusion favoured supporting gardens where long-term maintenance plans existed.",
@@ -621,7 +621,7 @@ const labs = [
       [
         "Qual fator muda a interpretação da mesma expressão?",
         "O contexto do acontecimento em cada momento.",
-        "A grafia das palavras.",
+        "A posição da expressão no início ou no fim da frase.",
         "A nacionalidade dos técnicos."
       ],
       [
@@ -724,7 +724,7 @@ const labs = [
         "Qual conclusão é defensável a partir das fontes?",
         "O acesso ao apoio importa, mas o formato ideal permanece incerto.",
         "A orientação online é superior em qualquer contexto.",
-        "Entrevistas e registros de frequência são a mesma medida."
+        "O apoio presencial funciona melhor, como mostram os registros de frequência."
       ],
       [
         "Qual diferença metodológica importa?",
@@ -756,7 +756,7 @@ const labs = [
         "Qual erro o moderador evita?",
         "Tratar inscrições e confiança como aprendizagem medida.",
         "Comparar estudos com diferentes métodos.",
-        "Explicitar limitações."
+        "Comparar estudos com métodos diferentes e somar os números."
       ],
       [
         "Qual síntese é proposta?",

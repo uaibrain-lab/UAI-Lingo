@@ -278,7 +278,7 @@ export const capstoneLabContent = [
         "Que evidência acompanhou a solicitação?",
         "Uma pesquisa de demanda com metodologia.",
         "Uma lista de notas individuais.",
-        "Uma regra federal já aprovada."
+        "Uma carta assinada por professores e funcionários da biblioteca."
       ]
     ],
     "turns": [
@@ -310,7 +310,7 @@ export const capstoneLabContent = [
         "Como tratar a objeção orçamentária?",
         "Reconhecê-la e explicar o projeto-piloto.",
         "Ignorá-la completamente.",
-        "Afirmar que não existe custo."
+        "Retirar o assunto do e-mail para não parecer exigente demais."
       ]
     ],
     "checkpoint": [
@@ -393,7 +393,7 @@ export const capstoneLabContent = [
       [
         "Qual informação precisou ser explicitada na revisão?",
         "Quem autorizou a desativação dos alarmes.",
-        "A marca do papel utilizado.",
+        "O horário exato em que cada alarme voltou a funcionar.",
         "O endereço pessoal dos técnicos."
       ],
       [
@@ -553,7 +553,7 @@ export const capstoneLabContent = [
       [
         "Qual é o estado atual da proposta?",
         "Provisória, aguardando aprovações.",
-        "Definitiva e paga.",
+        "Definitiva, já aprovada pelo museu.",
         "Rejeitada sem análise."
       ]
     ],
@@ -637,13 +637,13 @@ export const capstoneLabContent = [
       [
         "Que sentido check out tem na mensagem da equipe?",
         "Investigar um sensor com falha.",
-        "Deixar um hotel.",
+        "Desligar o sensor durante a manutenção.",
         "Comprar um sensor novo."
       ],
       [
         "Por que a manutenção foi adiada?",
         "As peças de reposição ainda não haviam chegado.",
-        "O relatório proibiu qualquer reparo.",
+        "O técnico responsável estava de férias até o fim do mês.",
         "O sensor voltou a funcionar definitivamente."
       ]
     ],
@@ -757,7 +757,7 @@ export const capstoneLabContent = [
       [
         "Que erro o presidente quer evitar?",
         "Concluir precipitadamente sem examinar os dados.",
-        "Compartilhar um glossário.",
+        "Reduzir os tempos de espera sem ouvir os usuários.",
         "Reduzir tempos de espera."
       ]
     ],
@@ -779,13 +779,13 @@ export const capstoneLabContent = [
       [
         "Que sentido tem hit the nail on the head?",
         "Identificar precisamente o ponto principal.",
-        "Consertar uma cadeira.",
+        "Criticar duramente a ideia de outra pessoa.",
         "Apresentar uma ideia errada."
       ],
       [
         "Qual é o problema central identificado?",
         "A organização de horários.",
-        "O preço dos materiais.",
+        "O preço dos materiais e o número de voluntários.",
         "A falta de internet."
       ]
     ],
@@ -893,8 +893,8 @@ export const capstoneLabContent = [
       [
         "A que se refere this na frase original?",
         "Ao tamanho reduzido da amostra.",
-        "Ao nome do editor.",
-        "À data de publicação."
+        "À conclusão geral do estudo.",
+        "Ao resultado mais importante da pesquisa."
       ],
       [
         "Qual alteração o autor propõe?",
@@ -980,7 +980,7 @@ export const capstoneLabContent = [
         "Por que o estudo não demonstra causa exclusiva?",
         "Outras condições mudaram durante o período.",
         "Os lembretes nunca foram enviados.",
-        "O hospital não tinha pacientes."
+        "Os lembretes só foram enviados para metade dos pacientes do hospital."
       ],
       [
         "Que revisão o clínico sugeriu?",
@@ -1100,7 +1100,7 @@ export const capstoneLabContent = [
         "Por que o boletim estudantil foi corrigido?",
         "Tratou recomendações como regras já vigentes.",
         "O painel retirou todas as sugestões.",
-        "O conselho votou antes da reunião."
+        "O painel mudou as recomendações depois da publicação do boletim."
       ]
     ],
     "turns": [
@@ -1321,13 +1321,13 @@ export const capstoneLabContent = [
       [
         "O que ajudou o visitante a interpretar a forma reduzida?",
         "A referência posterior ao horário de fechamento.",
-        "A cor do uniforme dos funcionários.",
+        "A explicação do guia sobre a saída de emergência.",
         "Uma tradução escrita em português."
       ],
       [
         "Quando o guia passou a falar mais cuidadosamente?",
         "Ao dar instruções sobre a saída de emergência.",
-        "Quando terminou a gravação.",
+        "Quando explicou o horário de fechamento do museu aos visitantes.",
         "Ao perguntar o preço de um ingresso."
       ]
     ],
@@ -1355,7 +1355,7 @@ export const capstoneLabContent = [
       [
         "Onde começará o passeio?",
         "Perto do portão principal.",
-        "Dentro do café.",
+        "Na saída do café, perto do estacionamento.",
         "Na estação ferroviária."
       ]
     ],
@@ -1442,7 +1442,7 @@ export const capstoneLabContent = [
         "Qual problema havia no segundo resumo?",
         "Confundiu explicação com justificativa total.",
         "Omitiu que houve reunião gravada.",
-        "Disse que não ocorreu obra."
+        "Omitiu as pressões que explicavam a decisão da diretoria sobre a obra."
       ]
     ],
     "turns": [
@@ -1464,13 +1464,13 @@ export const capstoneLabContent = [
         "Qual avaliação a diretora fez do gasto?",
         "Considerou-o inaceitável apesar da explicação.",
         "Aprovou-o sem ressalvas.",
-        "Disse não conhecer o orçamento."
+        "Considerou-o justificado pelas pressões do prazo e do orçamento."
       ],
       [
         "Por que justified seria impreciso?",
         "Sugere defesa da decisão que não ocorreu.",
         "Significa sempre uma data futura.",
-        "É sinônimo de assinatura eletrônica."
+        "É informal demais para um relatório oficial da diretoria."
       ]
     ],
     "checkpoint": [
@@ -1550,13 +1550,13 @@ export const capstoneLabContent = [
         "Qual contraste pode gerar uma leitura irônica?",
         "Prometer economia de tempo ao apresentar formulário maior.",
         "Discutir transparência em reunião pública.",
-        "Consultar responsáveis pelo orçamento."
+        "Consultar os responsáveis pelo orçamento antes da reunião pública."
       ],
       [
         "Por que a intenção não pode ser afirmada com certeza?",
         "A cena permite mais de uma interpretação.",
         "Ninguém estava presente na reunião.",
-        "O formulário não foi mostrado."
+        "O apresentador declarou claramente que estava sendo irônico."
       ]
     ],
     "turns": [
@@ -1663,7 +1663,7 @@ export const capstoneLabContent = [
       [
         "Por que a equipe acrescentou um diagrama numerado?",
         "Para evitar confusão sobre a identificação dos andares.",
-        "Para eleger uma variedade como superior.",
+        "Para mostrar que a forma britânica de contar andares é a correta.",
         "Para alterar o horário de entrada."
       ],
       [
@@ -1698,7 +1698,7 @@ export const capstoneLabContent = [
         "Como o guia esclarece a dúvida?",
         "Reconhece duas formas de expressar o mesmo conceito.",
         "Afirma que a fala do visitante é inferior.",
-        "Diz que é impossível entrar."
+        "Corrige o visitante e explica qual é a forma certa de dizer."
       ]
     ],
     "checkpoint": [
@@ -1788,7 +1788,7 @@ export const capstoneLabContent = [
         "Qual conclusão ultrapassaria os dados?",
         "Todos os passageiros da cidade estão mais satisfeitos.",
         "A rota reformada recebeu boas avaliações.",
-        "O levantamento omitiu outras rotas."
+        "A rota reformada recebeu avaliações melhores do que antes da reforma."
       ]
     ],
     "turns": [
@@ -1909,7 +1909,7 @@ export const capstoneLabContent = [
       [
         "Que divergência persistia?",
         "Como implementar mudanças na rua.",
-        "Se a cidade tinha lojas.",
+        "Se a rua devia ser fechada para carros.",
         "Qual idioma usar nas reuniões."
       ]
     ],
@@ -1937,7 +1937,7 @@ export const capstoneLabContent = [
       [
         "Qual divergência permanece?",
         "O desenho da solução e o acesso para entregas.",
-        "O uso da língua inglesa.",
+        "Se a mudança na rua é necessária ou não.",
         "A existência de mercadorias nas lojas."
       ]
     ],
