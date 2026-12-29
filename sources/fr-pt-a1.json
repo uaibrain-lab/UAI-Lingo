@@ -18965,7 +18965,7 @@
                 "viendra-t-il"
               ],
               "answer": "viendra-t-il",
-              "tip": "Verbo + -t- + pronome sujeito.",
+              "tip": "Depois de peut-être no começo da frase, o registro cuidado inverte verbo e sujeito: peut-être viendra-t-il. O -t- liga duas vogais.",
               "id": "c1-inversion-q1"
             },
             {
@@ -19003,7 +19003,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Advérbios que podem provocar inversão.",
+              "tip": "Advérbios que, no início da frase, pedem inversão no registro cuidado: peut-être, sans doute, aussi (por isso), ainsi, à peine.",
               "id": "c1-inversion-q3"
             },
             {
@@ -19015,7 +19015,7 @@
                 "Peut-être"
               ],
               "answer": "Peut-être viendra-t-il demain",
-              "tip": "Inversão com -t- eufônico.",
+              "tip": "Com inversão, o -t- entra entre vogais: viendra-t-il. Na fala do dia a dia: peut-être qu’il viendra demain.",
               "id": "c1-inversion-q4"
             },
             {
@@ -19029,14 +19029,14 @@
                 "Nous avons décidé d’attendre aussi"
               ],
               "answer": "Aussi avons-nous décidé d’attendre",
-              "tip": "Aussi + inversão = por isso.",
+              "tip": "No começo da frase, aussi é “por isso” e pede inversão: aussi avons-nous décidé d’attendre. No meio, é “também”.",
               "id": "c1-inversion-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Provavelmente ela virá amanhã”.",
               "answer": "Sans doute viendra-t-elle demain",
-              "tip": "Sans doute = provavelmente.",
+              "tip": "Sans doute (provavelmente) no início pede inversão: sans doute viendra-t-elle demain. Sem inversão: sans doute qu’elle viendra.",
               "id": "c1-inversion-q6"
             },
             {
@@ -19131,7 +19131,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Modo exigido por cada conjunção.",
+              "tip": "Cada conjunção pede um modo: bien que, pour que e avant que pedem subjonctif; après que, parce que e pendant que, indicativo.",
               "id": "c1-subj-nuances-q3"
             },
             {
@@ -19147,7 +19147,7 @@
                 "cherche"
               ],
               "answer": "Je cherche un collègue qui puisse m’aider",
-              "tip": "Relativa de busca: subjonctif.",
+              "tip": "Na relativa que descreve algo procurado, ainda incerto, vai o subjonctif: un collègue qui puisse m’aider. Se ele existe: qui peut.",
               "id": "c1-subj-nuances-q4"
             },
             {
@@ -19161,7 +19161,7 @@
                 "C’est le plus beau film que je vois"
               ],
               "answer": "C’est le plus beau film que j’aie jamais vu",
-              "tip": "Aie = subjonctif passé de avoir.",
+              "tip": "Depois de superlativo, a relativa pede subjonctif: le plus beau film que j’aie jamais vu. Aie é o subjonctif de avoir.",
               "id": "c1-subj-nuances-q5"
             },
             {
@@ -19171,7 +19171,7 @@
               "aliases": [
                 "Après qu’il est sorti, nous avons mangé"
               ],
-              "tip": "Après que + indicativo.",
+              "tip": "Après que pede indicativo, porque o fato já aconteceu: après qu’il est parti. O subjonctif aqui é um erro comum, até entre nativos.",
               "id": "c1-subj-nuances-q6"
             },
             {
@@ -19230,7 +19230,7 @@
                 "invitais"
               ],
               "answer": "invites",
-              "tip": "À condition que + subjonctif.",
+              "tip": "À condition que pede subjonctif: à condition que tu m’invites. Com o mesmo sujeito: à condition de + infinitivo.",
               "id": "c1-connecteurs-logiques-q1"
             },
             {
@@ -19243,7 +19243,7 @@
                 "Quand"
               ],
               "answer": "Quand",
-              "tip": "Locução: quand bien même.",
+              "tip": "Quand bien même é “mesmo que” e pede condicional nos dois verbos: quand bien même il pleuvrait, nous partirions.",
               "id": "c1-connecteurs-logiques-q2"
             },
             {
@@ -19284,7 +19284,7 @@
                 "à"
               ],
               "answer": "Je viendrai à condition que tu m’invites",
-              "tip": "À condition que + subjonctif.",
+              "tip": "À condition que + subjonctif: je viendrai à condition que tu m’invites. Invites é igual ao presente na forma, mas é subjonctif.",
               "id": "c1-connecteurs-logiques-q4"
             },
             {
@@ -19305,14 +19305,14 @@
               "type": "speak",
               "prompt": "Diga “Mesmo que chovesse, partiríamos”.",
               "answer": "Quand bien même il pleuvrait nous partirions",
-              "tip": "Quand bien même + condicional.",
+              "tip": "Quand bien même + condicional, nunca subjonctif: quand bien même il pleuvrait. A principal também fica no condicional.",
               "id": "c1-connecteurs-logiques-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Partirei, a menos que chova.”",
               "answer": "Je partirai à moins qu’il ne pleuve",
-              "tip": "À moins que + subjonctif.",
+              "tip": "À moins que pede subjonctif e, no registro cuidado, um ne sem valor negativo: à moins qu’il ne pleuve.",
               "aliases": [
                 "Je partirai à moins qu’il pleuve"
               ],
@@ -19388,7 +19388,7 @@
                 "fait"
               ],
               "answer": "lieu",
-              "tip": "Avoir lieu = acontecer.",
+              "tip": "Avoir lieu é “acontecer”, falando de evento: le débat aura lieu demain. Não se diz “prendre lieu”.",
               "id": "c1-collocations-q2"
             },
             {
@@ -19413,7 +19413,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Colocações frequentes.",
+              "tip": "Colocações fixas: avoir lieu (acontecer), tenir compte de (levar em conta), prendre une décision, rendre service, faire attention.",
               "id": "c1-collocations-q3"
             },
             {
@@ -19428,7 +19428,7 @@
                 "tenir"
               ],
               "answer": "Nous devons tenir compte des critiques",
-              "tip": "Tenir compte de = levar em conta.",
+              "tip": "Tenir compte de é “levar em conta”, e o de se junta ao artigo: tenir compte des critiques.",
               "id": "c1-collocations-q4"
             },
             {
@@ -19452,7 +19452,7 @@
               "aliases": [
                 "Je peux vous rendre service"
               ],
-              "tip": "Rendre service = prestar um favor.",
+              "tip": "Rendre service (à quelqu’un) é “fazer um favor”. Puis-je é a forma de pergunta formal de je peux.",
               "id": "c1-collocations-q6"
             },
             {
@@ -19508,7 +19508,7 @@
                 "proteger"
               ],
               "answer": "estar presente em",
-              "tip": "Assister à = estar presente.",
+              "tip": "Assister à é “estar presente em”: assister à une réunion. Para “assistir” no sentido de ajudar, diga aider.",
               "id": "c1-faux-amis-q1"
             },
             {
@@ -19546,7 +19546,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Pares que causam confusão.",
+              "tip": "Falsos amigos: la librairie (livraria), la bibliothèque (biblioteca), assister à (presenciar), actuellement (atualmente), prétendre (afirmar).",
               "id": "c1-faux-amis-q3"
             },
             {
@@ -19574,7 +19574,7 @@
                 "La bibliothèque et la librairie sont ouvertes"
               ],
               "answer": "La bibliothèque est fermée la librairie est ouverte",
-              "tip": "Distinga biblioteca e livraria.",
+              "tip": "La bibliothèque é a biblioteca (empresta livros); la librairie é a livraria (vende livros).",
               "id": "c1-faux-amis-q5"
             },
             {
@@ -19591,7 +19591,7 @@
               "aliases": [
                 "J’espère qu’elle va gagner"
               ],
-              "tip": "Espérer que + indicativo.",
+              "tip": "Espérer que pede indicativo, não subjonctif: j’espère qu’elle gagnera. No negativo, o subjonctif aparece: je n’espère pas qu’elle gagne.",
               "id": "c1-faux-amis-q7"
             }
           ]
@@ -19653,7 +19653,7 @@
                 "pergunta"
               ],
               "answer": "ironia",
-              "tip": "Ironia: o contrário do que se pensa.",
+              "tip": "Na ironia, a frase diz o contrário do que se pensa: “Quel beau temps !” sob uma tempestade. O tom e a situação mostram a intenção.",
               "id": "c1-humour-ironie-q2"
             },
             {
@@ -19691,7 +19691,7 @@
                 "Tu"
               ],
               "answer": "Tu parles d’un cadeau",
-              "tip": "Expressão irônica fixa.",
+              "tip": "Tu parles d’un cadeau ! é irônico: “grande presente, hein!”. Tu parles ! sozinho também zomba: “até parece!”.",
               "id": "c1-humour-ironie-q4"
             },
             {
@@ -19782,7 +19782,7 @@
                 "uma citação"
               ],
               "answer": "a ideia central defendida",
-              "tip": "A tese é a posição central do autor.",
+              "tip": "La thèse é a posição central que o autor defende. Os arguments a sustentam, e os exemples a ilustram.",
               "id": "c1-analyse-texte-q1"
             },
             {
@@ -19820,7 +19820,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de análise.",
+              "tip": "Na análise: la thèse (posição do autor), l’argument, l’exemple, la problématique (pergunta central), le ton (tom).",
               "id": "c1-analyse-texte-q3"
             },
             {
@@ -19854,7 +19854,7 @@
               "type": "speak",
               "prompt": "Diga “O autor sustenta que”.",
               "answer": "L’auteur soutient que",
-              "tip": "Soutenir que = sustentar que.",
+              "tip": "Soutenir que é “sustentar que” e pede indicativo: l’auteur soutient que… Outros verbos: affirmer, défendre l’idée que.",
               "id": "c1-analyse-texte-q6"
             },
             {
@@ -19910,7 +19910,7 @@
                 "Bref, ça marche pas."
               ],
               "answer": "Il convient de nuancer ces résultats.",
-              "tip": "Impessoal e cauteloso.",
+              "tip": "O registro acadêmico prefere fórmulas impessoais e cautelosas: il convient de nuancer ces résultats (convém relativizar).",
               "id": "c1-academique-q1"
             },
             {
@@ -19923,7 +19923,7 @@
                 "semblons"
               ],
               "answer": "semblent",
-              "tip": "Concorda com données (plural).",
+              "tip": "Sembler + infinitivo atenua a afirmação: ces données semblent indiquer. Semblent concorda com données, feminino plural.",
               "id": "c1-academique-q2"
             },
             {
@@ -19963,7 +19963,7 @@
                 "de"
               ],
               "answer": "Il convient de nuancer ces résultats",
-              "tip": "Il convient de + infinitivo.",
+              "tip": "Il convient de + infinitivo é “convém”: il convient de nuancer. É impessoal, como il faut, mas mais formal.",
               "id": "c1-academique-q4"
             },
             {
@@ -19977,7 +19977,7 @@
                 "Comme le souligne Durkheim la société précède l’individu"
               ],
               "answer": "Comme le souligne Durkheim la société précède l’individu",
-              "tip": "Comme le souligne = como ressalta.",
+              "tip": "Comme le souligne + autor cita alguém com inversão: comme le souligne Durkheim (como ressalta Durkheim).",
               "id": "c1-academique-q5"
             },
             {
@@ -19994,7 +19994,7 @@
               "type": "type",
               "prompt": "Traduza: “Esses dados parecem indicar uma tendência.”",
               "answer": "Ces données semblent indiquer une tendance",
-              "tip": "Semblent concorda com données.",
+              "tip": "Ces données semblent indiquer une tendance: sembler atenua, e semblent concorda com données, plural.",
               "id": "c1-academique-q7"
             }
           ]
@@ -20043,7 +20043,7 @@
                 "Voilà, bon, euh…"
               ],
               "answer": "Mon exposé s’articule en trois parties.",
-              "tip": "Anuncie o plano com clareza.",
+              "tip": "Na abertura, anuncie o plano: mon exposé s’articule en trois parties. Depois: dans un premier temps, ensuite, enfin.",
               "id": "c1-oral-formel-q1"
             },
             {
@@ -20056,7 +20056,7 @@
                 "Jamais de la vie."
               ],
               "answer": "Pourrions-nous envisager un compromis ?",
-              "tip": "Cortesia e abertura ao acordo.",
+              "tip": "Pourrions-nous envisager un compromis ? propõe um acordo com condicional e inversão, sem impor.",
               "id": "c1-oral-formel-q2"
             },
             {
@@ -20095,7 +20095,7 @@
                 "point"
               ],
               "answer": "Passons maintenant au deuxième point",
-              "tip": "Passons = imperativo de nous.",
+              "tip": "Passons é o imperativo de nous, “passemos”: passons maintenant au deuxième point. Au = à + le.",
               "id": "c1-oral-formel-q4"
             },
             {
@@ -20109,14 +20109,14 @@
                 "Je ne respecte pas le délai"
               ],
               "answer": "Je suis prêt à faire un compromis à condition que le délai soit respecté",
-              "tip": "À condition que + subjonctif.",
+              "tip": "À condition que + subjonctif: je suis prêt à faire un compromis à condition que… O compromisso vem com uma condição.",
               "id": "c1-oral-formel-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Minha apresentação se articula em três partes”.",
               "answer": "Mon exposé s’articule en trois parties",
-              "tip": "S’articuler en = organizar-se em.",
+              "tip": "S’articuler en é “organizar-se em”: mon exposé s’articule en trois parties. Un exposé é uma apresentação oral.",
               "id": "c1-oral-formel-q6"
             },
             {
@@ -20126,7 +20126,7 @@
               "aliases": [
                 "Pourrions-nous envisager un accord"
               ],
-              "tip": "Condicional + inversão.",
+              "tip": "Pourrions-nous envisager… usa condicional e inversão para soar cortês. Envisager é “considerar”, não “enviar”.",
               "id": "c1-oral-formel-q7"
             }
           ]
@@ -20242,7 +20242,7 @@
                 "de"
               ],
               "answer": "Au Québec le dîner est le repas de midi",
-              "tip": "Repas de midi = refeição do meio-dia.",
+              "tip": "No Quebec, le déjeuner é o café da manhã, le dîner é o almoço e le souper é o jantar.",
               "id": "c1-francophonie-q4"
             },
             {
@@ -20256,7 +20256,7 @@
                 "En France on dit septante pour soixante-dix"
               ],
               "answer": "En Belgique on dit septante pour soixante-dix",
-              "tip": "Septante = 70 (Bélgica).",
+              "tip": "Na Bélgica e na Suíça, 70 é septante e 90 é nonante. Na França: soixante-dix e quatre-vingt-dix.",
               "id": "c1-francophonie-q5"
             },
             {
@@ -20270,7 +20270,7 @@
               "type": "type",
               "prompt": "Traduza: “No Quebec, diz-se char para carro.”",
               "answer": "Au Québec on dit char pour voiture",
-              "tip": "Char = carro (Quebec).",
+              "tip": "No Quebec, le char é o carro, como “auto” em Portugal. Na França seria la voiture.",
               "aliases": [
                 "Au Québec on dit un char pour une voiture"
               ],
@@ -20322,7 +20322,7 @@
                 "uma metáfora"
               ],
               "answer": "uma metáfora",
-              "tip": "Identificação sem comme.",
+              "tip": "A metáfora identifica uma coisa com outra sem comme: cet homme est un lion. Com comme, seria uma comparação.",
               "id": "c1-litterature-q1"
             },
             {
@@ -20335,7 +20335,7 @@
                 "Elle est belle."
               ],
               "answer": "Elle est belle comme le jour.",
-              "tip": "Comme introduz a comparação.",
+              "tip": "A comparação usa uma palavra que compara, como comme ou tel: elle est belle comme le jour.",
               "id": "c1-litterature-q2"
             },
             {
@@ -20452,7 +20452,7 @@
                 "Moi, je pense que tout le monde a tort."
               ],
               "answer": "Certains estiment que… tandis que d’autres…",
-              "tip": "Apresenta posições sem se comprometer.",
+              "tip": "Certains estiment que… tandis que d’autres… apresenta as duas posições sem tomar partido.",
               "id": "c1-debat-idees-q1"
             },
             {
@@ -20465,7 +20465,7 @@
                 "face"
               ],
               "answer": "part",
-              "tip": "D’une part… d’autre part…",
+              "tip": "D’une part… d’autre part… organiza dois argumentos lado a lado, como “por um lado… por outro”.",
               "id": "c1-debat-idees-q2"
             },
             {
@@ -20490,7 +20490,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de debate.",
+              "tip": "No debate: estimer que (considerar), en revanche (por outro lado), d’une part… d’autre part, la question se pose de savoir si.",
               "id": "c1-debat-idees-q3"
             },
             {
@@ -20508,7 +20508,7 @@
                 "utile"
               ],
               "answer": "La question se pose de savoir si c’est utile",
-              "tip": "Fórmula de problematização.",
+              "tip": "La question se pose de savoir si… é a fórmula clássica para problematizar: coloca-se a questão de saber se.",
               "id": "c1-debat-idees-q4"
             },
             {
@@ -20522,7 +20522,7 @@
                 "Tout le monde estime que c’est utile"
               ],
               "answer": "Certains estiment que c’est utile tandis que d’autres y voient un risque",
-              "tip": "Contraste entre posições.",
+              "tip": "Tandis que opõe duas posições na mesma frase: certains estiment que c’est utile, tandis que d’autres…",
               "id": "c1-debat-idees-q5"
             },
             {
@@ -20532,7 +20532,7 @@
               "aliases": [
                 "D’un côté… de l’autre"
               ],
-              "tip": "Estrutura de contraste.",
+              "tip": "D’une part… d’autre part… estrutura o contraste. Não confunda com d’ailleurs, que é “aliás”.",
               "id": "c1-debat-idees-q6"
             },
             {
@@ -20542,7 +20542,7 @@
               "aliases": [
                 "Certains considèrent que c’est utile"
               ],
-              "tip": "Estimer que = considerar que.",
+              "tip": "Estimer que é “considerar que” e pede indicativo: certains estiment que c’est utile.",
               "id": "c1-debat-idees-q7"
             }
           ]
@@ -20604,7 +20604,7 @@
                 "Quelque"
               ],
               "answer": "Quels",
-              "tip": "Obstacles é masculino plural.",
+              "tip": "Quel que soit concorda com o sujeito que vem depois: quels que soient les obstacles (masculino plural).",
               "id": "c1-concession-soutenue-q1"
             },
             {
@@ -20617,7 +20617,7 @@
                 "crier"
               ],
               "answer": "crier",
-              "tip": "Avoir beau + infinitivo.",
+              "tip": "Avoir beau + infinitivo é “por mais que”: il a beau crier, personne ne l’écoute.",
               "id": "c1-concession-soutenue-q2"
             },
             {
@@ -20690,7 +20690,7 @@
               "aliases": [
                 "Quelle que soit la décision, avertissez-moi"
               ],
-              "tip": "Concorda com décision.",
+              "tip": "Quelle que soit la décision: quelle concorda com décision, feminino. Escreve-se separado de que.",
               "id": "c1-concession-soutenue-q7"
             }
           ]
@@ -20752,7 +20752,7 @@
                 "serait"
               ],
               "answer": "serait",
-              "tip": "Condicional passado com être.",
+              "tip": "A imprensa usa o condicional para fato não confirmado: le feu serait parti de la cave (o fogo teria começado no porão).",
               "id": "c1-conditionnel-journalistique-q2"
             },
             {
@@ -20826,7 +20826,7 @@
               "aliases": [
                 "Personne n’aurait été blessé"
               ],
-              "tip": "Il semblerait que + subjonctif.",
+              "tip": "Il semblerait que + subjonctif traz uma informação com cautela: il semblerait que personne n’ait été blessé.",
               "id": "c1-conditionnel-journalistique-q7"
             }
           ]
@@ -21079,7 +21079,7 @@
                 "remplissent"
               ],
               "answer": "Le printemps venu, les rues se remplissent",
-              "tip": "Venu concorda com printemps.",
+              "tip": "No particípio absoluto, o particípio concorda com o próprio sujeito: le printemps venu (chegada a primavera).",
               "id": "c1-participe-absolu-q4"
             },
             {
@@ -21093,14 +21093,14 @@
                 "a greve terminou"
               ],
               "answer": "a greve contribuiu para o comércio vazio",
-              "tip": "Aidant = contribuindo.",
+              "tip": "La grève aidant, les commerces sont vides: aidant indica uma causa que contribui, como “com a ajuda da greve”.",
               "id": "c1-participe-absolu-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Encerrados os debates, passou-se à votação.”",
               "answer": "Les débats clos, on passa au vote",
-              "tip": "Clos concorda com débats.",
+              "tip": "Les débats clos, on passa au vote: clos concorda com débats, masculino plural.",
               "id": "c1-participe-absolu-q6"
             },
             {
@@ -21509,7 +21509,7 @@
               "aliases": [
                 "Personne n’est naïf"
               ],
-              "tip": "Être dupe = deixar-se enganar.",
+              "tip": "Être dupe é “deixar-se enganar”: personne n’est dupe (ninguém se deixa enganar). Personne já é negativo com ne.",
               "id": "c1-editorial-q6"
             },
             {
@@ -21763,7 +21763,7 @@
                 "intenção"
               ],
               "answer": "suposição forte sobre o passado",
-              "tip": "Devoir de probabilidade.",
+              "tip": "Devoir no passado pode marcar suposição forte: il a dû oublier (ele deve ter esquecido).",
               "id": "c1-certitude-q5"
             },
             {
@@ -21838,7 +21838,7 @@
                 "Vous n’avez rien compris."
               ],
               "answer": "Ne serait-il pas préférable de revoir ce point ?",
-              "tip": "Pergunta no condicional.",
+              "tip": "Uma pergunta negativa no condicional sugere sem impor: ne serait-il pas préférable de revoir ce point ?",
               "id": "c1-diplomatie-q1"
             },
             {
@@ -21895,7 +21895,7 @@
                 "un"
               ],
               "answer": "Si je puis me permettre, il y a un risque",
-              "tip": "Je puis = je peux formal.",
+              "tip": "Je puis é a forma formal de je peux, usada em fórmulas fixas como si je puis me permettre e em puis-je.",
               "id": "c1-diplomatie-q4"
             },
             {
@@ -22608,7 +22608,7 @@
               "aliases": [
                 "C’est relou, j’ai loupé le bus"
               ],
-              "tip": "Relou é verlan de lourd.",
+              "tip": "Relou é verlan de lourd: “chato, pesado”. No verlan, as sílabas se invertem: lourd → relou, fou → ouf.",
               "id": "c1-registres-argot-q7"
             }
           ]
@@ -22667,7 +22667,7 @@
                 "hábito"
               ],
               "answer": "polidez / atenuação",
-              "tip": "Imparfait de atenuação.",
+              "tip": "O imparfait suaviza um pedido: je voulais vous demander un service soa mais educado que je veux.",
               "id": "c2-subtilites-temps-q1"
             },
             {
@@ -22803,7 +22803,7 @@
                 "écrit"
               ],
               "answer": "écrites",
-              "tip": "COD antes do verbo: concordância.",
+              "tip": "Com avoir, o particípio concorda com o objeto direto colocado antes: les lettres que j’ai écrites.",
               "id": "c2-accord-participe-q1"
             },
             {
@@ -22841,7 +22841,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Regras de concordância.",
+              "tip": "Com être, concorda com o sujeito; com avoir, só com o objeto direto que vem antes; nos pronominais, depende do objeto.",
               "id": "c2-accord-participe-q3"
             },
             {
@@ -22855,7 +22855,7 @@
                 "s’est"
               ],
               "answer": "Elle s’est lavé les mains",
-              "tip": "COD depois: sem concordância.",
+              "tip": "Elle s’est lavé les mains: o objeto direto les mains vem depois, então lavé não concorda.",
               "id": "c2-accord-participe-q4"
             },
             {
@@ -22869,21 +22869,21 @@
                 "Les photos que j’ai prises sont belles"
               ],
               "answer": "Les photos que j’ai prises sont belles",
-              "tip": "Prises concorda com photos.",
+              "tip": "Que retoma les photos e vem antes do verbo, então prises concorda: les photos que j’ai prises.",
               "id": "c2-accord-participe-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “As cartas que escrevi”.",
               "answer": "Les lettres que j’ai écrites",
-              "tip": "Écrites concorda com lettres.",
+              "tip": "Les lettres que j’ai écrites: écrites concorda com lettres, que vem antes. Na fala, o -t final soa.",
               "id": "c2-accord-participe-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “A casa que eles compraram.”",
               "answer": "La maison qu’ils ont achetée",
-              "tip": "Achetée concorda com maison.",
+              "tip": "Que retoma la maison, objeto direto antes do verbo: la maison qu’ils ont achetée.",
               "id": "c2-accord-participe-q7"
             }
           ]
@@ -22932,7 +22932,7 @@
                 "o ponto de interrogação"
               ],
               "answer": "o ponto-e-vírgula",
-              "tip": "Liga orações relacionadas.",
+              "tip": "O ponto e vírgula liga duas orações independentes com ideias próximas. Em francês, tem espaço antes: il pleut ; je reste.",
               "id": "c2-ponctuation-style-q1"
             },
             {
@@ -22986,7 +22986,7 @@
                 "mer"
               ],
               "answer": "Il hésita regarda la mer puis partit",
-              "tip": "Enumeração de ações em passé simple.",
+              "tip": "Uma série de ações em passé simple, separadas por vírgula, dá ritmo à narração: il hésita, regarda la mer, puis partit.",
               "id": "c2-ponctuation-style-q4"
             },
             {
@@ -23000,7 +23000,7 @@
                 "Il réussit parce qu’elle échoua"
               ],
               "answer": "Il réussit tandis qu’elle échoua",
-              "tip": "Tandis que opõe duas ações.",
+              "tip": "Tandis que opõe duas ações ao mesmo tempo: il réussit tandis qu’elle échoua.",
               "id": "c2-ponctuation-style-q5"
             },
             {
@@ -23074,7 +23074,7 @@
                 "iminente"
               ],
               "answer": "iminente",
-              "tip": "Imminent = prestes a acontecer.",
+              "tip": "Imminent é “prestes a acontecer”: un départ imminent. Não confunda com éminent, que é “notável”.",
               "id": "c2-synonymes-q1"
             },
             {
@@ -23087,7 +23087,7 @@
                 "sensé"
               ],
               "answer": "censé",
-              "tip": "Censé + infinitivo = supõe-se que.",
+              "tip": "Être censé + infinitivo é “supõe-se que”: il est censé arriver à midi. Não confunda com sensé, “sensato”.",
               "id": "c2-synonymes-q2"
             },
             {
@@ -23203,7 +23203,7 @@
                 "as aparências enganam"
               ],
               "answer": "as aparências enganam",
-              "tip": "Provérbio sobre aparências.",
+              "tip": "L’habit ne fait pas le moine é “o hábito não faz o monge”: as aparências enganam.",
               "id": "c2-expressions-litt-q1"
             },
             {
@@ -23333,7 +23333,7 @@
                 "télégramme"
               ],
               "answer": "courriel",
-              "tip": "Courriel é a forma quebequense.",
+              "tip": "Courriel nasceu no Quebec para substituir e-mail. Na França, mail e e-mail são comuns na fala.",
               "id": "c2-neologismes-q1"
             },
             {
@@ -23371,7 +23371,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Conceitos de evolução da língua.",
+              "tip": "A língua muda com neologismos (palavras novas), empréstimos (mail), siglas e criações oficiais como courriel.",
               "id": "c2-neologismes-q3"
             },
             {
@@ -23417,7 +23417,7 @@
               "aliases": [
                 "Au Québec, on dit courriel"
               ],
-              "tip": "Courriel = e-mail (Quebec).",
+              "tip": "On dit courriel au Québec: on dit é “diz-se”, e au Québec leva artigo, como au Brésil.",
               "id": "c2-neologismes-q7"
             }
           ]
@@ -23477,7 +23477,7 @@
                 "uma anáfora"
               ],
               "answer": "um quiasmo",
-              "tip": "Estrutura cruzada ABBA.",
+              "tip": "O quiasmo cruza os termos em A B / B A: manger pour vivre et non vivre pour manger.",
               "id": "c2-rhetorique-q1"
             },
             {
@@ -23545,7 +23545,7 @@
                 "Nous voulons la paix et la justice et la liberté"
               ],
               "answer": "Nous voulons la paix nous voulons la justice nous voulons la liberté",
-              "tip": "Anáfora de nous voulons.",
+              "tip": "A anáfora repete as mesmas palavras no início de cada parte para insistir: nous voulons… nous voulons…",
               "id": "c2-rhetorique-q5"
             },
             {
@@ -23608,7 +23608,7 @@
                 "Je prétends à partir."
               ],
               "answer": "J’ai l’intention de partir.",
-              "tip": "Pretender = avoir l’intention de.",
+              "tip": "Pretender é avoir l’intention de: j’ai l’intention de partir. Prétendre é “afirmar”, um falso amigo.",
               "id": "c2-traduction-q1"
             },
             {
@@ -23646,7 +23646,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Armadilhas de tradução.",
+              "tip": "Armadilhas de tradução: prétendre (afirmar), sensible (sensível), attendre (esperar), entendre (ouvir), rester (ficar).",
               "id": "c2-traduction-q3"
             },
             {
@@ -23673,7 +23673,7 @@
                 "Je prétends partir"
               ],
               "answer": "J’ai l’intention de partir",
-              "tip": "Avoir l’intention de = pretender.",
+              "tip": "Avoir l’intention de + infinitivo é “pretender, ter a intenção de”: j’ai l’intention de partir.",
               "id": "c2-traduction-q5"
             },
             {
@@ -23743,7 +23743,7 @@
                 "é forçoso reconhecer que"
               ],
               "answer": "é forçoso reconhecer que",
-              "tip": "Os fatos obrigam a reconhecer.",
+              "tip": "Force est de constater que é “é forçoso reconhecer que”: os fatos obrigam a admitir algo, muitas vezes ruim.",
               "id": "c2-synthese-critique-q1"
             },
             {
@@ -23756,7 +23756,7 @@
                 "afin que"
               ],
               "answer": "dans la mesure où",
-              "tip": "Dans la mesure où = na medida em que.",
+              "tip": "Dans la mesure où (na medida em que) justifica uma avaliação e pede indicativo: dans la mesure où il ignore…",
               "id": "c2-synthese-critique-q2"
             },
             {
@@ -23813,7 +23813,7 @@
                 "On ne peut pas constater les résultats"
               ],
               "answer": "Force est de constater que les résultats sont décevants",
-              "tip": "Force est de = é forçoso.",
+              "tip": "Force est de constater que vem sem artigo, uma construção antiga e fixa. Décevant é “decepcionante”.",
               "id": "c2-synthese-critique-q5"
             },
             {
@@ -23823,14 +23823,14 @@
               "aliases": [
                 "Ce point de vue est contestable"
               ],
-              "tip": "Discutable = discutível.",
+              "tip": "Discutable é “discutível”, ou seja, questionável. Para algo indiscutível: incontestable.",
               "id": "c2-synthese-critique-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “É forçoso reconhecer que o problema persiste.”",
               "answer": "Force est de constater que le problème persiste",
-              "tip": "Persister = persistir.",
+              "tip": "Persister é “persistir”: le problème persiste. Force est de constater que abre a frase no registro formal.",
               "id": "c2-synthese-critique-q7"
             }
           ]
@@ -23890,7 +23890,7 @@
                 "Il essuya un échec cuisant lors de l’examen."
               ],
               "answer": "Il essuya un échec cuisant lors de l’examen.",
-              "tip": "Passé simple e léxico elevado.",
+              "tip": "O registro literário junta passé simple e léxico elevado: il essuya un échec cuisant (sofreu um fracasso amargo).",
               "id": "c2-pastiche-q1"
             },
             {
@@ -23942,7 +23942,7 @@
                 "cuisant"
               ],
               "answer": "Il essuya un échec cuisant",
-              "tip": "Essuyer un échec = sofrer um fracasso.",
+              "tip": "Essuyer un échec é “sofrer um fracasso”, e cuisant (que queima) o torna amargo. Essuya é o passé simple.",
               "id": "c2-pastiche-q4"
             },
             {
@@ -23956,7 +23956,7 @@
                 "Il a réussi son examen"
               ],
               "answer": "Il a échoué à son examen",
-              "tip": "Échouer à = ser reprovado em.",
+              "tip": "Échouer à é “ser reprovado em”: il a échoué à son examen. Réussir à é o contrário.",
               "id": "c2-pastiche-q5"
             },
             {
@@ -24035,7 +24035,7 @@
                 "Où"
               ],
               "answer": "Où",
-              "tip": "Pergunta de lugar: où.",
+              "tip": "Où com acento é “onde”; ou sem acento é “ou”. Para conferir, troque por ou bien: se couber, não leva acento.",
               "id": "c2-dictee-q2"
             },
             {
@@ -24074,7 +24074,7 @@
                 "est-il"
               ],
               "answer": "Où est-il ici ou là",
-              "tip": "Où = onde; ou = ou; là = lá.",
+              "tip": "Où (onde), ou (ou), là (lá) e la (artigo) soam iguais: só a grafia e o sentido os separam.",
               "id": "c2-dictee-q4"
             },
             {
@@ -24088,7 +24088,7 @@
                 "Il a un livre à écrire"
               ],
               "answer": "Il a un livre à lire",
-              "tip": "Il a + livre + à lire.",
+              "tip": "A (sem acento) é o verbo avoir; à (com acento) é a preposição: il a un livre à lire.",
               "id": "c2-dictee-q5"
             },
             {
@@ -24102,7 +24102,7 @@
               "type": "type",
               "prompt": "Escreva: “Ele tem um livro para ler.”",
               "answer": "Il a un livre à lire",
-              "tip": "A (verbo) e à (preposição).",
+              "tip": "Il a un livre à lire: troque por avait. Se couber (il avait), é o verbo a; se não, é a preposição à.",
               "id": "c2-dictee-q7"
             }
           ]
@@ -24189,7 +24189,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Competências avaliadas.",
+              "tip": "O exame avalia compreensão oral e escrita, produção oral e escrita. Cada parte tem a sua consigne (instrução).",
               "id": "c2-examen-q3"
             },
             {
@@ -24217,7 +24217,7 @@
                 "Je supprime mon exposé en trois parties"
               ],
               "answer": "J’organise mon exposé en trois parties claires",
-              "tip": "Organiser = organizar.",
+              "tip": "Organiser son exposé en trois parties é a estrutura mais esperada numa apresentação oral do DALF.",
               "id": "c2-examen-q5"
             },
             {
@@ -24227,14 +24227,14 @@
               "aliases": [
                 "Je commence par identifier la problématique"
               ],
-              "tip": "Relever = identificar.",
+              "tip": "Relever é “identificar, destacar” num texto: relever la problématique. Commencer par + infinitivo é “começar por”.",
               "id": "c2-examen-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Releio para corrigir as concordâncias.”",
               "answer": "Je relis pour corriger les accords",
-              "tip": "Les accords = as concordâncias.",
+              "tip": "Les accords são as concordâncias. Relire pour corriger é a última etapa de qualquer produção escrita.",
               "id": "c2-examen-q7"
             }
           ]
@@ -24424,7 +24424,7 @@
                 "on ne peut pas le savoir"
               ],
               "answer": "sa mère",
-              "tip": "Celle-ci = a última citada.",
+              "tip": "Celui-ci e celle-ci retomam a última pessoa citada: Julie appela sa mère ; celle-ci dormait (a mãe dormia).",
               "id": "c2-cohesion-q1"
             },
             {
@@ -24556,7 +24556,7 @@
                 "monter à pied"
               ],
               "answer": "monter en haut",
-              "tip": "Monter já é para cima.",
+              "tip": "Monter en haut é pleonasmo, porque monter já é subir. Outros: descendre en bas, sortir dehors.",
               "id": "c2-concision-q1"
             },
             {
@@ -24774,7 +24774,7 @@
               "type": "speak",
               "prompt": "Diga “Ele perguntou se eu viria no dia seguinte.”",
               "answer": "Il a demandé si je viendrais le lendemain",
-              "tip": "Si + condicional na pergunta indireta.",
+              "tip": "No discurso indireto no passado, o futuro vira condicional e demain vira le lendemain: il a demandé si je viendrais le lendemain.",
               "id": "c2-concordance-q6"
             },
             {
@@ -24843,7 +24843,7 @@
                 "lavé"
               ],
               "answer": "lavé",
-              "tip": "Objeto direto posposto.",
+              "tip": "Elle s’est lavé les cheveux: o objeto direto les cheveux vem depois, então lavé não concorda.",
               "id": "c2-accords-pronominaux-q2"
             },
             {
@@ -24895,7 +24895,7 @@
                 "sorriram uma para a outra"
               ],
               "answer": "encontraram uma à outra",
-              "tip": "Rencontrer + objeto direto.",
+              "tip": "Rencontrer tem objeto direto: elles se sont rencontrées (uma à outra), com concordância.",
               "id": "c2-accords-pronominaux-q5"
             },
             {
@@ -24912,7 +24912,7 @@
               "type": "type",
               "prompt": "Traduza: “Elas sorriram uma para a outra.”",
               "answer": "Elles se sont souri",
-              "tip": "Sourire à: invariável.",
+              "tip": "Sourire à pede objeto indireto, então souri não concorda: elles se sont souri.",
               "id": "c2-accords-pronominaux-q7"
             }
           ]
@@ -25035,7 +25035,7 @@
               "type": "speak",
               "prompt": "Diga “Ela anda descalça.”",
               "answer": "Elle marche pieds nus",
-              "tip": "Depois do nome, concorda.",
+              "tip": "Nu depois do nome concorda: pieds nus. Antes, fica invariável e com hífen: nu-pieds.",
               "id": "c2-pieges-accord-q6"
             },
             {
@@ -25155,7 +25155,7 @@
                 "retard"
               ],
               "answer": "Il est encore en retard",
-              "tip": "Encore pressupõe repetição.",
+              "tip": "Encore pressupõe que já aconteceu antes: il est encore en retard (ele se atrasou de novo).",
               "id": "c2-presupposes-q4"
             },
             {
@@ -25176,7 +25176,7 @@
               "type": "speak",
               "prompt": "Diga “Lamento ter aceitado.”",
               "answer": "Je regrette d’avoir accepté",
-              "tip": "Regretter pressupõe o fato.",
+              "tip": "Regretter de + infinitivo passado pressupõe que o fato aconteceu: je regrette d’avoir accepté.",
               "id": "c2-presupposes-q6"
             },
             {
@@ -25507,7 +25507,7 @@
                 "Precisamos de um vigia"
               ],
               "answer": "Cabe a nós zelar",
-              "tip": "Il appartient de = cabe.",
+              "tip": "Il nous appartient de + infinitivo é “cabe a nós”: il nous appartient de veiller (cabe a nós zelar).",
               "id": "c2-discours-officiel-q1"
             },
             {
@@ -25639,7 +25639,7 @@
                 "de modo algum"
               ],
               "answer": "se for o caso",
-              "tip": "Fórmula administrativa.",
+              "tip": "Le cas échéant é “se for o caso”, comum em contratos e regulamentos.",
               "id": "c2-juridique-q1"
             },
             {
@@ -25652,7 +25652,7 @@
                 "tenu"
               ],
               "answer": "tenu",
-              "tip": "Être tenu de = obrigado.",
+              "tip": "Être tenu de + infinitivo é “ser obrigado a”: le locataire est tenu d’assurer le logement.",
               "id": "c2-juridique-q2"
             },
             {
@@ -25933,7 +25933,7 @@
                 "dîner"
               ],
               "answer": "dîner",
-              "tip": "Déjeuner é o café da manhã.",
+              "tip": "No Quebec, le déjeuner é o café da manhã, le dîner é o almoço e le souper é o jantar. Na França, déjeuner é o almoço.",
               "id": "c2-variation-q2"
             },
             {
@@ -26182,7 +26182,7 @@
                 "sofri um acidente"
               ],
               "answer": "presenciei um acidente",
-              "tip": "Assister à = presenciar.",
+              "tip": "Assister à é “presenciar”: j’ai assisté à un accident. Para ver um filme na TV, diga regarder.",
               "id": "c2-mediation-q1"
             },
             {
