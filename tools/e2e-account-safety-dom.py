@@ -28,7 +28,7 @@ with sync_playwright() as p:
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.set_content(h,wait_until='domcontentloaded')
   page.evaluate(bootstrap,{'sources':sources,'packs':packs})
-  expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=15000)
+  expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=15000)
   page.locator('button[data-action="begin-zero"]').first.click()
   page.locator('button[data-action="nav"][data-route="ajustes"]:visible').first.click()
   expect(page.locator('#app')).to_contain_text('Seus dados e backup')

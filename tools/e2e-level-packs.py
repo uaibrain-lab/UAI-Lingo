@@ -21,7 +21,7 @@ try:
    page.on('pageerror',lambda e:errors.append(str(e)))
    page.on('request',lambda r:requests.append(r.url))
    page.goto('http://127.0.0.1:8047/',wait_until='domcontentloaded',timeout=12000)
-   expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=14000)
+   expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=14000)
    assert 'Inglês' in page.locator('body').inner_text()
    # English only A1 initially. Advanced JSON should load on demand.
    loaded=set(url.rsplit('/',1)[-1] for url in requests if '/content/' in url)

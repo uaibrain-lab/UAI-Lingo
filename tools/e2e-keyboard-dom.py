@@ -48,7 +48,7 @@ with sync_playwright() as p:
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.set_content(html,wait_until='domcontentloaded')
   page.evaluate(bootstrap,{'sources':sources,'packs':packs})
-  expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=15000)
+  expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=15000)
   checks=0
   for code in ('en-pt-a1','fr-pt-a1'):
    q=samples(code)['choice'];page.evaluate('([q,c])=>window.__keyboardHarness.show(q,c)',[q,code]);

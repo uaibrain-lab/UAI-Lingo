@@ -46,7 +46,7 @@ with sync_playwright() as p:
   errs=[];page.on('pageerror',lambda e:errs.append(str(e)))
   page.set_content(html,wait_until='domcontentloaded')
   page.evaluate(boot,{'sources':sources,'packs':packs})
-  expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=25000)
+  expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=25000)
   data=page.evaluate('async()=>window.__traceHarness.finish()')
   assert len(data['sessions'])==1,data
   detail=data['sessions'][0]['details']

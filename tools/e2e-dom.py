@@ -70,7 +70,7 @@ with sync_playwright() as p:
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.set_content(html,wait_until='domcontentloaded')
         page.evaluate(bootstrap,{'sources':sources,'packs':packs})
-        expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=15_000)
+        expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=15_000)
         assert 'Inglês' in page.locator('body').inner_text(), 'English should be default course'
         click_action(page,'begin-zero')
         expect(page.locator('#app')).to_contain_text('Primeiros contatos')

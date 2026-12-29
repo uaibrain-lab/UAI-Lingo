@@ -56,7 +56,7 @@ with sync_playwright() as p:
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.set_content(html,wait_until='domcontentloaded')
   page.evaluate(bootstrap,{'sources':sources,'packs':packs})
-  expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=18000)
+  expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=18000)
   checks=0
   for code in ('en-pt-a1','fr-pt-a1'):
    for typ,q in samples(code).items():

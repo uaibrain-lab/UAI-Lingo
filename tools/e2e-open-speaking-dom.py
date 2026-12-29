@@ -38,7 +38,7 @@ with sync_playwright() as p:
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.set_content(html,wait_until='domcontentloaded')
   page.evaluate(bootstrap,{'sources':sources,'packs':packs})
-  expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=15000)
+  expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=15000)
   click(page,'begin-zero');click(page,'nav',route='conversar')
   expect(page.locator('#app')).to_contain_text('Conversas para a vida real',timeout=12000)
   page.locator('.open-speaking-catalog summary').click()

@@ -44,7 +44,7 @@ with sync_playwright() as p:
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.set_content(html,wait_until='domcontentloaded')
   page.evaluate(bootstrap,{'sources':sources,'packs':packs})
-  expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=15000)
+  expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=15000)
   click(page,'begin-zero');click(page,'nav',route='praticar')
   expect(page.locator('#app')).to_contain_text('Entenda além das palavras',timeout=10000)
   click(page,'reading-open',id='b2-transport')

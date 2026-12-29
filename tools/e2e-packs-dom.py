@@ -44,7 +44,7 @@ with sync_playwright() as p:
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.set_content(html,wait_until='domcontentloaded')
   page.evaluate(bootstrap,{'sources':sources,'packs':packs})
-  expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=15000)
+  expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=15000)
   assert 'Inglês' in page.locator('body').inner_text()
   assert page.evaluate('window.__packRequests.includes("content/en-pt-a1-a1.json")')
   assert not page.evaluate('window.__packRequests.includes("content/en-pt-a1-c2.json")')

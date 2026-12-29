@@ -33,9 +33,9 @@ with sync_playwright() as p:
   page=browser.new_page(viewport={'width':390,'height':844},accept_downloads=True,reduced_motion='reduce')
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.set_content(html,wait_until='domcontentloaded');page.evaluate(bootstrap,{'sources':sources,'packs':packs})
-  expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=20000)
+  expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=20000)
   click(page,'begin-zero');click(page,'nav',route='cursos');click(page,'select-course',id='fr-pt-a1')
-  expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=15000)
+  expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=15000)
   click(page,'begin-zero')
   assert page.locator('button[data-route="cultura"]:visible').count()>=1
   # Pedagogical link for the first unlinked French lesson A1.

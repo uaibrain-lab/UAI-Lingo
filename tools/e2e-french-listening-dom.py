@@ -38,7 +38,7 @@ with sync_playwright() as p:
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.set_content(html,wait_until='domcontentloaded')
   page.evaluate(bootstrap,{'sources':sources,'packs':packs})
-  expect(page.locator('#app')).to_contain_text('BEM-VINDO',timeout=18000)
+  expect(page.locator('#app')).to_contain_text('BOAS-VINDAS',timeout=18000)
   click(page,'begin-zero')
   click(page,'nav',route='cursos')
   click(page,'select-course',id='fr-pt-a1')
