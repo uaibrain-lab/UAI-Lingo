@@ -6207,7 +6207,7 @@
                 "sommes"
               ],
               "answer": "avons",
-              "tip": "Nous avons + particípio.",
+              "tip": "No passé composé, a maioria dos verbos usa avoir conjugado + particípio: nous avons mangé (nós comemos).",
               "id": "a2-pc-avoir-q1"
             },
             {
@@ -6271,7 +6271,7 @@
                 "Elle a pris le bus"
               ],
               "answer": "Elle a pris le bus",
-              "tip": "A pris = pegou (passado).",
+              "tip": "Pris é o particípio irregular de prendre: elle a pris le bus (ela pegou o ônibus). Outros: mis (mettre), appris (apprendre).",
               "id": "a2-pc-avoir-q5"
             },
             {
@@ -6340,7 +6340,7 @@
                 "allée"
               ],
               "answer": "allée",
-              "tip": "Sujeito feminino singular: allée.",
+              "tip": "Com être, o particípio concorda com o sujeito como um adjetivo: il est allé, elle est allée, ils sont allés.",
               "id": "a2-pc-etre-q1"
             },
             {
@@ -6378,7 +6378,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Particípios de verbos com être.",
+              "tip": "Usam être os verbos de movimento e mudança: aller/allé, venir/venu, partir/parti, arriver/arrivé, naître/né, mourir/mort.",
               "id": "a2-pc-etre-q3"
             },
             {
@@ -6405,14 +6405,14 @@
                 "Nous avons parti tôt"
               ],
               "answer": "Nous sommes partis tôt",
-              "tip": "Sommes partis = partimos.",
+              "tip": "Partir usa être, e o particípio vai para o plural com nous: nous sommes partis (partimos). Se forem só mulheres: parties.",
               "id": "a2-pc-etre-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Eu fui ao cinema” (homem).",
               "answer": "Je suis allé au cinéma",
-              "tip": "Mulheres dizem Je suis allée.",
+              "tip": "Com être, o particípio concorda com quem fala: um homem diz je suis allé, uma mulher escreve je suis allée. Os dois soam igual.",
               "aliases": [
                 "Je suis allée au cinéma"
               ],
@@ -6471,7 +6471,7 @@
                 "Je n’ai pas dormi"
               ],
               "answer": "Je n’ai pas dormi",
-              "tip": "Ne + auxiliar + pas + particípio.",
+              "tip": "Na negação do passé composé, ne… pas cerca o auxiliar: je n’ai pas dormi. O particípio fica fora.",
               "id": "a2-pc-details-q1"
             },
             {
@@ -6484,7 +6484,7 @@
                 "em três dias"
               ],
               "answer": "há três dias",
-              "tip": "Il y a + tempo = há (tempo).",
+              "tip": "Il y a + tempo marca há quanto tempo algo aconteceu: il y a trois jours (há três dias). Vai com verbo no passado.",
               "id": "a2-pc-details-q2"
             },
             {
@@ -6509,7 +6509,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Marcadores do passado.",
+              "tip": "Para situar o passado: hier (ontem), avant-hier (anteontem), la semaine dernière (semana passada), il y a deux jours (há dois dias).",
               "id": "a2-pc-details-q3"
             },
             {
@@ -6522,7 +6522,7 @@
                 "mangé"
               ],
               "answer": "Tu as déjà mangé",
-              "tip": "Déjà fica entre auxiliar e particípio.",
+              "tip": "Advérbios curtos como déjà, bien e jamais ficam entre o auxiliar e o particípio: tu as déjà mangé.",
               "id": "a2-pc-details-q4"
             },
             {
@@ -6543,14 +6543,14 @@
               "type": "speak",
               "prompt": "Diga “Nunca visitei Paris”.",
               "answer": "Je n’ai jamais visité Paris",
-              "tip": "Jamais fica antes do particípio.",
+              "tip": "Ne… jamais cerca o auxiliar, como ne… pas: je n’ai jamais visité Paris. Jamais vem antes do particípio.",
               "id": "a2-pc-details-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Ela não chegou ontem.”",
               "answer": "Elle n’est pas arrivée hier",
-              "tip": "Arriver usa être e concorda.",
+              "tip": "Arriver usa être, então o particípio concorda: elle n’est pas arrivée. A negação cerca o est.",
               "id": "a2-pc-details-q7"
             }
           ]
@@ -6648,7 +6648,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Todos usam pronome reflexivo.",
+              "tip": "Verbos pronominais levam me, te, se, nous, vous: se lever, se laver, s’habiller, se coucher. Muitos são reflexivos em português também.",
               "id": "a2-pronominaux-q3"
             },
             {
@@ -6663,7 +6663,7 @@
                 "heures"
               ],
               "answer": "Je me réveille à sept heures",
-              "tip": "Je me réveille = eu acordo.",
+              "tip": "Se réveiller é acordar: je me réveille. O me vem antes do verbo, e me vira m’ antes de vogal: je m’habille.",
               "id": "a2-pronominaux-q4"
             },
             {
@@ -6677,7 +6677,7 @@
                 "Elle se couche tard"
               ],
               "answer": "Elle se couche tard",
-              "tip": "Se coucher = deitar-se.",
+              "tip": "Se coucher é ir deitar, ir dormir: elle se couche tard. Tard é tarde, e tôt é cedo.",
               "id": "a2-pronominaux-q5"
             },
             {
@@ -6781,7 +6781,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Do mais ao menos frequente.",
+              "tip": "Do mais ao menos frequente: toujours (sempre), souvent (frequentemente), parfois (às vezes), rarement (raramente), jamais (nunca).",
               "id": "a2-frequence-q3"
             },
             {
@@ -6810,7 +6810,7 @@
                 "Je travaille parfois"
               ],
               "answer": "Je travaille tous les jours",
-              "tip": "Tous les jours = todos os dias.",
+              "tip": "Tous les jours é “todos os dias”, e tous les soirs, “todas as noites”. O s de tous é mudo aqui: “tu le jur”.",
               "id": "a2-frequence-q5"
             },
             {
@@ -6917,7 +6917,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Verbos modais irregulares.",
+              "tip": "Pouvoir, vouloir e devoir são irregulares e vão seguidos de infinitivo: je peux venir, je veux partir, je dois travailler.",
               "id": "a2-modaux-q3"
             },
             {
@@ -6957,7 +6957,7 @@
               "type": "type",
               "prompt": "Traduza: “Eles devem estudar.”",
               "answer": "Ils doivent étudier",
-              "tip": "Ils doivent = eles devem.",
+              "tip": "Devoir no plural é ils doivent, e o verbo seguinte fica no infinitivo: ils doivent étudier.",
               "id": "a2-modaux-q7",
               "aliases": [
                 "Elles doivent étudier"
@@ -7020,7 +7020,7 @@
                 "Je le connais."
               ],
               "answer": "Je la connais.",
-              "tip": "Marie é feminino singular: la.",
+              "tip": "O pronome objeto direto substitui a pessoa ou coisa e vem antes do verbo: Je connais Marie → Je la connais.",
               "id": "a2-cod-q1"
             },
             {
@@ -7033,7 +7033,7 @@
                 "leur"
               ],
               "answer": "les",
-              "tip": "Films é plural masculino: les.",
+              "tip": "No plural, masculino ou feminino, o pronome é les: les films → je les aime. O s faz ligação: “le-zém”.",
               "id": "a2-cod-q2"
             },
             {
@@ -7058,7 +7058,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Pronomes objeto direto.",
+              "tip": "Pronomes objeto direto: me, te, le, la, nous, vous, les. Antes de vogal, me, te, le e la viram m’, t’, l’.",
               "id": "a2-cod-q3"
             },
             {
@@ -7071,7 +7071,7 @@
                 "l’appeler"
               ],
               "answer": "Je vais l’appeler demain",
-              "tip": "O pronome vai antes do infinitivo.",
+              "tip": "Com aller + infinitivo, o pronome vai antes do infinitivo, não do aller: je vais l’appeler.",
               "id": "a2-cod-q4"
             },
             {
@@ -7092,7 +7092,7 @@
               "type": "speak",
               "prompt": "Diga “Eu o conheço”.",
               "answer": "Je le connais",
-              "tip": "Para mulher: Je la connais.",
+              "tip": "Le é “o” (ele, como objeto) e vem antes do verbo: je le connais. Para uma mulher: je la connais.",
               "aliases": [
                 "Je la connais"
               ],
@@ -7167,7 +7167,7 @@
                 "maior que"
               ],
               "answer": "tão grande quanto",
-              "tip": "Aussi… que indica igualdade.",
+              "tip": "Aussi + adjetivo + que compara igualdade: aussi grand que (tão grande quanto). Com substantivo: autant de… que.",
               "id": "a2-comparatif-q2"
             },
             {
@@ -7192,7 +7192,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Estruturas de comparação.",
+              "tip": "Comparativos: plus… que (mais que), moins… que (menos que), aussi… que (tão quanto). Bon vira meilleur, e bien, mieux.",
               "id": "a2-comparatif-q3"
             },
             {
@@ -7207,7 +7207,7 @@
                 "que"
               ],
               "answer": "Paul est plus grand que Marc",
-              "tip": "Plus + adjetivo + que.",
+              "tip": "Plus + adjetivo + que: Paul est plus grand que Marc. O adjetivo concorda com o sujeito: Marie est plus grande.",
               "id": "a2-comparatif-q4"
             },
             {
@@ -7228,14 +7228,14 @@
               "type": "speak",
               "prompt": "Diga “É o melhor restaurante”.",
               "answer": "C’est le meilleur restaurant",
-              "tip": "Le meilleur = o melhor.",
+              "tip": "Bon tem superlativo irregular: le meilleur, la meilleure. Nunca “le plus bon”.",
               "id": "a2-comparatif-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Ele corre mais rápido que eu.”",
               "answer": "Il court plus vite que moi",
-              "tip": "Depois de que, use moi.",
+              "tip": "Depois de que, use o pronome tônico: que moi, que toi, que lui. Vite (rápido) é advérbio e não varia.",
               "id": "a2-comparatif-q7",
               "aliases": [
                 "Il court plus rapidement que moi"
@@ -7287,7 +7287,7 @@
                 "jouerai"
               ],
               "answer": "jouais",
-              "tip": "Hábito no passado: imparfait.",
+              "tip": "O imparfait descreve hábitos do passado, como o “jogava” do português: je jouais au foot.",
               "id": "a2-imparfait-q1"
             },
             {
@@ -7300,7 +7300,7 @@
                 "parlions"
               ],
               "answer": "parlions",
-              "tip": "Radical parl- + -ions.",
+              "tip": "O imparfait sai do radical de nous no presente (nous parlons → parl-) + -ais, -ais, -ait, -ions, -iez, -aient.",
               "id": "a2-imparfait-q2"
             },
             {
@@ -7351,7 +7351,7 @@
                 "Elle lira tous les soirs"
               ],
               "answer": "Elle lisait tous les soirs",
-              "tip": "Lisait = lia (hábito passado).",
+              "tip": "Lisait é o imparfait de lire (lia): elle lisait tous les soirs. Tous les soirs marca o hábito.",
               "id": "a2-imparfait-q5"
             },
             {
@@ -7442,7 +7442,7 @@
                 "je finirais"
               ],
               "answer": "je finirai",
-              "tip": "Infinitivo finir + -ai.",
+              "tip": "O futur simple usa o infinitivo inteiro + -ai, -as, -a, -ons, -ez, -ont: je finirai. Nos verbos em -re, cai o e: je prendrai.",
               "id": "a2-futur-q2"
             },
             {
@@ -7494,7 +7494,7 @@
                 "Nous voyagerons en juillet"
               ],
               "answer": "Nous voyagerons en juillet",
-              "tip": "Voyagerons = viajaremos.",
+              "tip": "Nous voyagerons é o futur simple de voyager (viajaremos). A terminação -ons soa nasal: “vuaiajrõ”.",
               "id": "a2-futur-q5"
             },
             {
@@ -7595,7 +7595,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Posição: antes do verbo.",
+              "tip": "Y retoma um lugar (j’y vais = vou lá) e en retoma uma quantidade (j’en veux = quero disso). Os dois vêm antes do verbo.",
               "id": "a2-y-en-q3"
             },
             {
@@ -7607,7 +7607,7 @@
                 "J’en"
               ],
               "answer": "J’en ai deux",
-              "tip": "En retoma o substantivo.",
+              "tip": "En retoma o substantivo contado, e o número fica no fim: J’ai deux frères → J’en ai deux.",
               "id": "a2-y-en-q4"
             },
             {
@@ -7685,7 +7685,7 @@
                 "Je ne veux pas."
               ],
               "answer": "Avec plaisir !",
-              "tip": "Avec plaisir = com prazer.",
+              "tip": "Avec plaisir ! aceita com entusiasmo. Para recusar com educação: Désolé, je ne peux pas.",
               "id": "a2-si-q1"
             },
             {
@@ -7754,7 +7754,7 @@
                 "jantar amanhã"
               ],
               "answer": "ir ao cinema à noite",
-              "tip": "Cinéma = cinema; ce soir = esta noite.",
+              "tip": "Ce soir é “esta noite”, hoje mais tarde. Si on allait au cinéma ? é um jeito comum de propor: “e se a gente fosse…?”.",
               "id": "a2-si-q5"
             },
             {
@@ -7832,7 +7832,7 @@
                 "só volta"
               ],
               "answer": "ida e volta",
-              "tip": "Aller-retour = ida e volta.",
+              "tip": "Un aller simple é só ida, e un aller-retour é ida e volta. As duas expressões são masculinas.",
               "id": "a2-voyage-q1"
             },
             {
@@ -7870,7 +7870,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de viagem.",
+              "tip": "Na estação: le billet (passagem), le quai (plataforma), la voie (linha), composter (validar), en retard (atrasado).",
               "id": "a2-voyage-q3"
             },
             {
@@ -7885,7 +7885,7 @@
                 "part"
               ],
               "answer": "À quelle heure part le train",
-              "tip": "À quelle heure = a que horas.",
+              "tip": "À quelle heure abre a pergunta, e na fala formal o verbo vem antes do sujeito: À quelle heure part le train ?",
               "id": "a2-voyage-q4"
             },
             {
@@ -7965,7 +7965,7 @@
                 "aux"
               ],
               "answer": "au",
-              "tip": "Dos é masculino: au dos.",
+              "tip": "Avoir mal à + parte do corpo: dos é masculino, então à + le = au: j’ai mal au dos.",
               "id": "a2-sante-q1"
             },
             {
@@ -8017,7 +8017,7 @@
                 "la"
               ],
               "answer": "J’ai mal à la tête",
-              "tip": "Avoir mal à = ter dor em.",
+              "tip": "Tête é feminino, então fica à la: j’ai mal à la tête. Com plural: j’ai mal aux pieds.",
               "id": "a2-sante-q4"
             },
             {
@@ -8101,7 +8101,7 @@
                 "d’"
               ],
               "answer": "d’",
-              "tip": "Depois de quantidade: de / d’.",
+              "tip": "Depois de uma quantidade, use só de, e de vira d’ antes de vogal: une bouteille d’eau.",
               "id": "a2-restaurant-q1"
             },
             {
@@ -8114,7 +8114,7 @@
                 "o prato do dia"
               ],
               "answer": "o prato do dia",
-              "tip": "Plat du jour = prato do dia.",
+              "tip": "Le plat du jour é o prato do dia. No cardápio, l’entrée é a entrada e le plat, o prato principal.",
               "id": "a2-restaurant-q2"
             },
             {
@@ -8139,7 +8139,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Partes de uma refeição.",
+              "tip": "Uma refeição francesa: l’entrée (entrada), le plat (prato principal), le fromage (queijo) e le dessert (sobremesa).",
               "id": "a2-restaurant-q3"
             },
             {
@@ -8156,7 +8156,7 @@
                 "personnes"
               ],
               "answer": "Une table pour deux personnes s’il vous plaît",
-              "tip": "Pour + número de pessoas.",
+              "tip": "Pour + número de pessoas: une table pour deux personnes. S’il vous plaît fecha o pedido com educação.",
               "id": "a2-restaurant-q4"
             },
             {
@@ -8170,7 +8170,7 @@
                 "la carte"
               ],
               "answer": "le plat du jour",
-              "tip": "Je prends = vou querer.",
+              "tip": "Je prends… é o jeito natural de pedir no restaurante: je prends le plat du jour (vou querer o prato do dia).",
               "id": "a2-restaurant-q5"
             },
             {
@@ -8181,7 +8181,7 @@
                 "Que me conseillez-vous",
                 "Qu’est-ce que vous conseillez"
               ],
-              "tip": "Conseiller = aconselhar.",
+              "tip": "Qu’est-ce que vous me conseillez ? pede uma sugestão ao garçom. Conseiller é aconselhar, e o me vem antes do verbo.",
               "id": "a2-restaurant-q6"
             },
             {
@@ -8191,7 +8191,7 @@
               "aliases": [
                 "Beaucoup de pain, s’il te plaît"
               ],
-              "tip": "Beaucoup de + substantivo.",
+              "tip": "Beaucoup de vai sem artigo: beaucoup de pain, beaucoup d’eau. Não se diz “beaucoup du pain”.",
               "id": "a2-restaurant-q7"
             }
           ]
@@ -8264,7 +8264,7 @@
                 "o quarto"
               ],
               "answer": "o banheiro",
-              "tip": "Salle de bains = banheiro.",
+              "tip": "La salle de bains é o cômodo com chuveiro ou banheira; les toilettes (ou les WC) são o vaso, às vezes num cômodo separado.",
               "id": "a2-logement-q2"
             },
             {
@@ -8397,7 +8397,7 @@
                 "J’habite ici depuis 2020."
               ],
               "answer": "J’habite ici depuis 2020.",
-              "tip": "Depuis pede o verbo no presente.",
+              "tip": "Depuis + presente fala de algo que começou e continua: j’habite ici depuis 2020 (moro aqui desde 2020).",
               "id": "a2-travail-q2"
             },
             {
@@ -8519,7 +8519,7 @@
                 "Parle !"
               ],
               "answer": "Parle !",
-              "tip": "Em -er, tu perde o -s.",
+              "tip": "No imperativo com tu, os verbos em -er perdem o -s: tu parles → Parle ! Com aller também: Va !",
               "id": "a2-imperatif-q1"
             },
             {
@@ -8569,7 +8569,7 @@
                 "touchez"
               ],
               "answer": "Ne touchez pas",
-              "tip": "Ne… pas cercam o verbo.",
+              "tip": "No imperativo negativo, ne… pas cerca o verbo: Ne touchez pas ! O sujeito não aparece.",
               "id": "a2-imperatif-q4"
             },
             {
@@ -8583,7 +8583,7 @@
                 "Prenez la deuxième rue"
               ],
               "answer": "Prenez la deuxième rue",
-              "tip": "Prenez = vocês pegam / pegue (formal).",
+              "tip": "Prenez é o imperativo de vous de prendre: Prenez la deuxième rue (pegue a segunda rua). Serve para o formal e o plural.",
               "id": "a2-imperatif-q5"
             },
             {
@@ -8678,7 +8678,7 @@
                 "d’"
               ],
               "answer": "d’",
-              "tip": "De vira d’ antes de vogal.",
+              "tip": "Être en train de + infinitivo é o “estar fazendo” do francês. De vira d’ antes de vogal: en train d’écrire.",
               "id": "a2-en-train-q2"
             },
             {
@@ -8720,7 +8720,7 @@
                 "mes"
               ],
               "answer": "Je suis en train de chercher mes clés",
-              "tip": "En train de + infinitivo.",
+              "tip": "Je suis en train de chercher = estou procurando agora. O verbo depois de de fica no infinitivo.",
               "id": "a2-en-train-q4"
             },
             {
@@ -8748,7 +8748,7 @@
               "type": "type",
               "prompt": "Traduza: “Ela está se vestindo.”",
               "answer": "Elle est en train de s’habiller",
-              "tip": "Pronome se antes do infinitivo.",
+              "tip": "Com verbo pronominal, o pronome vai antes do infinitivo e concorda com o sujeito: elle est en train de s’habiller.",
               "id": "a2-en-train-q7",
               "aliases": [
                 "Elle s’habille"
@@ -8852,7 +8852,7 @@
                 "commencer"
               ],
               "answer": "Le film vient de commencer",
-              "tip": "Vient de + infinitivo.",
+              "tip": "Venir de + infinitivo é “acabar de”: le film vient de commencer (o filme acabou de começar).",
               "id": "a2-venir-de-q4"
             },
             {
@@ -8873,7 +8873,7 @@
               "type": "speak",
               "prompt": "Diga “Acabei de acordar.”",
               "answer": "Je viens de me réveiller",
-              "tip": "Me antes do infinitivo.",
+              "tip": "Com verbo pronominal, o pronome acompanha a pessoa: je viens de me réveiller, tu viens de te réveiller.",
               "id": "a2-venir-de-q6"
             },
             {
@@ -8933,7 +8933,7 @@
                 "il y a"
               ],
               "answer": "depuis",
-              "tip": "Ação que continua: depuis.",
+              "tip": "Depuis + presente marca algo que começou e continua: j’apprends le français depuis six mois (e continuo aprendendo).",
               "id": "a2-depuis-q1"
             },
             {
@@ -8946,7 +8946,7 @@
                 "pendant"
               ],
               "answer": "pendant",
-              "tip": "Duração terminada: pendant.",
+              "tip": "Pendant marca uma duração já encerrada: j’ai dormi pendant dix heures. Depuis seria para algo que continua.",
               "id": "a2-depuis-q2"
             },
             {
@@ -9080,7 +9080,7 @@
                 "le"
               ],
               "answer": "lui",
-              "tip": "Écrire à pede indireto.",
+              "tip": "Écrire à quelqu’un pede pronome indireto: lui (para ele ou ela). Je lui écris = eu escrevo para ela.",
               "id": "a2-coi-q1"
             },
             {
@@ -9093,7 +9093,7 @@
                 "leur"
               ],
               "answer": "leur",
-              "tip": "Plural indireto: leur.",
+              "tip": "Leur é o pronome indireto plural: il parle à ses amis → il leur parle. Aqui leur nunca leva s.",
               "id": "a2-coi-q2"
             },
             {
@@ -9118,7 +9118,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Verbos com pessoa indireta.",
+              "tip": "Verbos com à + pessoa pedem pronome indireto: parler à, téléphoner à, écrire à, répondre à, donner à.",
               "id": "a2-coi-q3"
             },
             {
@@ -9131,7 +9131,7 @@
                 "lui"
               ],
               "answer": "Je vais lui téléphoner",
-              "tip": "Lui antes do infinitivo.",
+              "tip": "Com aller + infinitivo, o pronome vai antes do infinitivo: je vais lui téléphoner.",
               "id": "a2-coi-q4"
             },
             {
@@ -9152,7 +9152,7 @@
               "type": "speak",
               "prompt": "Diga “Não respondo a ele.”",
               "answer": "Je ne lui réponds pas",
-              "tip": "Ne + lui + verbo + pas.",
+              "tip": "Na negação, ne vem antes do pronome e pas depois do verbo: je ne lui réponds pas.",
               "id": "a2-coi-q6"
             },
             {
@@ -9250,7 +9250,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de ligação.",
+              "tip": "Ao telefone: appeler (ligar), rappeler (ligar de volta), raccrocher (desligar), laisser un message (deixar recado).",
               "id": "a2-telephone-q3"
             },
             {
@@ -9280,7 +9280,7 @@
                 "ligar amanhã"
               ],
               "answer": "ligar de volta em uma hora",
-              "tip": "Rappeler = ligar de novo.",
+              "tip": "Rappeler é ligar de volta: Vous pouvez rappeler dans une heure ? Dans une heure é “daqui a uma hora”.",
               "id": "a2-telephone-q5"
             },
             {
@@ -9499,7 +9499,7 @@
                 "la meilleure"
               ],
               "answer": "le meilleur",
-              "tip": "Restaurant é masculino.",
+              "tip": "O superlativo concorda com o substantivo: le meilleur restaurant, la meilleure pizza. Depois vem de: du quartier.",
               "id": "a2-superlatif-q1"
             },
             {
@@ -9554,7 +9554,7 @@
                 "la"
               ],
               "answer": "C’est la plus belle ville de la région",
-              "tip": "Belle vem antes do nome.",
+              "tip": "Belle vem antes do substantivo, e o superlativo também: la plus belle ville. O complemento vem com de: de la région.",
               "id": "a2-superlatif-q4"
             },
             {
@@ -9568,7 +9568,7 @@
                 "é o menor da rua"
               ],
               "answer": "é o mais barato da rua",
-              "tip": "Moins cher = mais barato.",
+              "tip": "Le moins cher é “o mais barato”, literalmente “o menos caro”. Le plus cher seria o mais caro.",
               "id": "a2-superlatif-q5"
             },
             {
@@ -9585,7 +9585,7 @@
               "aliases": [
                 "Elle est sa meilleure amie"
               ],
-              "tip": "Possessivo substitui o artigo.",
+              "tip": "Com possessivo, o artigo some: sa meilleure amie (a melhor amiga dele), e não “sa la meilleure”.",
               "id": "a2-superlatif-q7"
             }
           ]
@@ -9688,7 +9688,7 @@
                 "commence"
               ],
               "answer": "Tu sais à quelle heure ça commence",
-              "tip": "Savoir + pergunta indireta.",
+              "tip": "Savoir é saber uma informação e vem antes de uma pergunta indireta: tu sais à quelle heure ça commence ?",
               "id": "a2-savoir-connaitre-q4"
             },
             {
@@ -9719,7 +9719,7 @@
               "aliases": [
                 "On connaît une bonne boulangerie"
               ],
-              "tip": "Connaître + substantivo.",
+              "tip": "Connaître é conhecer pessoas e lugares: nous connaissons une bonne boulangerie. Savoir não aceita substantivo assim.",
               "id": "a2-savoir-connaitre-q7"
             }
           ]
@@ -9840,7 +9840,7 @@
               "type": "speak",
               "prompt": "Diga “Não conheço ninguém.”",
               "answer": "Je ne connais personne",
-              "tip": "Personne depois do verbo.",
+              "tip": "Ne… personne é “ninguém”: je ne connais personne. Personne vem depois do verbo, no lugar do pas.",
               "id": "a2-negations-q6"
             },
             {
@@ -9921,7 +9921,7 @@
                 "J’ai déjà essayé."
               ],
               "answer": "J’ai déjà essayé.",
-              "tip": "Déjà entre auxiliar e particípio.",
+              "tip": "Déjà vai entre o auxiliar e o particípio: j’ai déjà essayé. Na negativa vira pas encore: je n’ai pas encore essayé.",
               "id": "a2-deja-q2"
             },
             {
@@ -9946,7 +9946,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Advérbios de experiência.",
+              "tip": "Para falar de experiências: déjà (já), jamais (nunca), pas encore (ainda não), une fois (uma vez), plusieurs fois (várias vezes).",
               "id": "a2-deja-q3"
             },
             {
@@ -10041,7 +10041,7 @@
                 "pas de"
               ],
               "answer": "pas",
-              "tip": "Pas entre auxiliar e particípio.",
+              "tip": "No passé composé, pas fica entre o auxiliar e o particípio: je n’ai pas dormi.",
               "id": "a2-pc-questions-q1"
             },
             {
@@ -10054,7 +10054,7 @@
                 "s’est"
               ],
               "answer": "s’est",
-              "tip": "Pronominal com être: elle s’est.",
+              "tip": "Verbo pronominal usa être no passé composé: elle s’est levée. Na negação: elle ne s’est pas levée.",
               "id": "a2-pc-questions-q2"
             },
             {
@@ -10079,7 +10079,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Marcadores de passado.",
+              "tip": "Para contar o passado: d’abord (primeiro), ensuite (depois), puis (então), enfin (por fim), hier soir (ontem à noite).",
               "id": "a2-pc-questions-q3"
             },
             {
@@ -10114,7 +10114,7 @@
               "type": "speak",
               "prompt": "Diga “Ela não veio ontem.”",
               "answer": "Elle n’est pas venue hier",
-              "tip": "Venir usa être; venue.",
+              "tip": "Venir usa être, e o particípio venu concorda com o sujeito: elle n’est pas venue hier.",
               "id": "a2-pc-questions-q6"
             },
             {
@@ -10176,7 +10176,7 @@
                 "frappe"
               ],
               "answer": "a frappé",
-              "tip": "Acontecimento que interrompe.",
+              "tip": "O imparfait descreve a cena (je dormais) e o passé composé, o que interrompe: quelqu’un a frappé (alguém bateu).",
               "id": "a2-recit-q1"
             },
             {
@@ -10189,7 +10189,7 @@
                 "tout à coup"
               ],
               "answer": "tout à coup",
-              "tip": "Tout à coup = de repente.",
+              "tip": "Tout à coup é “de repente” e abre o acontecimento inesperado. Soudain tem o mesmo sentido.",
               "id": "a2-recit-q2"
             },
             {
@@ -10214,7 +10214,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Organizadores do relato.",
+              "tip": "Organizadores do relato: d’abord, ensuite, puis, tout à coup, finalement. Eles mostram a ordem e a surpresa.",
               "id": "a2-recit-q3"
             },
             {
@@ -10244,7 +10244,7 @@
                 "alguém saiu"
               ],
               "answer": "as luzes se apagaram",
-              "tip": "S’éteindre = apagar-se.",
+              "tip": "S’éteindre é apagar-se: les lumières se sont éteintes (as luzes se apagaram). Usa être por ser pronominal.",
               "id": "a2-recit-q5"
             },
             {
@@ -10261,7 +10261,7 @@
               "aliases": [
                 "Il pleuvait quand on est sortis"
               ],
-              "tip": "Cenário no imperfeito.",
+              "tip": "O cenário vai no imparfait (il pleuvait) e a ação pontual no passé composé (nous sommes sortis).",
               "id": "a2-recit-q7"
             }
           ]
@@ -10360,7 +10360,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de regras.",
+              "tip": "Para regras: il faut (é preciso), il est interdit de (é proibido), il est obligatoire de (é obrigatório), on peut (pode-se).",
               "id": "a2-il-faut-q3"
             },
             {
@@ -10511,7 +10511,7 @@
                 "l’avance"
               ],
               "answer": "Vous devriez réserver à l’avance",
-              "tip": "À l’avance = com antecedência.",
+              "tip": "Vous devriez é o condicional de devoir, o jeito educado de aconselhar: vous devriez réserver à l’avance.",
               "id": "a2-conseils-q4"
             },
             {
@@ -10914,7 +10914,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de mensagens.",
+              "tip": "Num e-mail: Objet (assunto), Bonjour ou Cher/Chère para abrir, Cordialement para fechar, ci-joint (em anexo).",
               "id": "a2-courriel-q3"
             },
             {
@@ -10953,7 +10953,7 @@
                 "J’espère que tu vas bien",
                 "J’espère que vous allez bien"
               ],
-              "tip": "Espérer que + indicativo.",
+              "tip": "Espérer que pede indicativo, não subjonctif: j’espère que tout va bien. É um erro comum para quem fala português.",
               "id": "a2-courriel-q6"
             },
             {
@@ -11012,7 +11012,7 @@
                 "Condoléances."
               ],
               "answer": "Félicitations !",
-              "tip": "Félicitations = parabéns.",
+              "tip": "Félicitations ! são os parabéns por uma conquista. Para aniversário, diga Joyeux anniversaire !",
               "id": "a2-fetes-q1"
             },
             {
@@ -11050,7 +11050,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de festas.",
+              "tip": "Nas festas: Joyeux Noël, Bonne année, Bon anniversaire, Félicitations e Meilleurs vœux (votos de felicidades).",
               "id": "a2-fetes-q3"
             },
             {
@@ -11065,7 +11065,7 @@
                 "en"
               ],
               "answer": "La veille, nous dînons en famille",
-              "tip": "La veille = a véspera.",
+              "tip": "La veille é a véspera: la veille de Noël. Le lendemain é o dia seguinte.",
               "id": "a2-fetes-q4"
             },
             {
