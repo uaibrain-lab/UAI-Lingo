@@ -300,7 +300,9 @@ function settleFocus(token){
  if(!token||document.activeElement&&document.activeElement!==document.body)return;
  const again=token.heading?heading:token.id?document.getElementById(token.id):[...document.querySelectorAll(`#app [data-action="${token.action}"]`)].find(b=>JSON.stringify(b.dataset)===token.data)||document.querySelector(`#app [data-action="${token.action}"]`);
  if(token.heading)heading.setAttribute('tabindex','-1');again?.focus?.({preventScroll:true});}
-function render(){const token=focusToken();renderPage();syncLayer();settleFocus(token);revealPressedFilters();}
+function screenTitle(){const c=document.querySelector?.('#app .topbar .crumb strong')?.textContent?.trim();if(c){const t=c.split(/\s+/).map(w=>['IA','TCF'].includes(w)?w:w.toLowerCase()).join(' ');return t.charAt(0).toUpperCase()+t.slice(1);}return run||exam||theoryLessonId?'Lição':'';}
+function syncTitle(){try{const t=screenTitle();document.title=(t?t+' · ':'')+'UaiBrain Línguas';}catch{}}
+function render(){const token=focusToken();renderPage();syncLayer();settleFocus(token);revealPressedFilters();syncTitle();}
 // No celular os filtros rolam de lado: depois de redesenhar, deixa o filtro escolhido à vista.
 function revealPressedFilters(){try{document.querySelectorAll?.('.speaking-filters,.video-filters')?.forEach(row=>{if(row.scrollWidth<=row.clientWidth)return;const b=row.querySelector('[aria-pressed="true"]');if(b&&b.offsetLeft+b.offsetWidth>row.clientWidth)row.scrollLeft=b.offsetLeft-row.offsetLeft-16;});}catch{}}
 const prefersLight=globalThis.matchMedia?.('(prefers-color-scheme: light)');

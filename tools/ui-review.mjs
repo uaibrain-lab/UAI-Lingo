@@ -504,7 +504,7 @@ const lines=[`# Revisão de UI — ${report.date}`,'',`Base: ${BASE}`,'','## PWA
  `- Aviso de nova versão: ${report.pwa.updateBanner||'não testado'}${report.pwa.afterUpdate?' · depois de atualizar: '+JSON.stringify(report.pwa.afterUpdate):''}`,'','## Telas'];
 const axeTotals={};
 for(const s of report.screens){
- lines.push('',`### ${s.device} · ${s.label}`,`Foto: ${s.file} · tema ${s.theme} · h1: ${s.h1||'—'}`);
+ lines.push('',`### ${s.device} · ${s.label}`,`Foto: ${s.file} · tema ${s.theme} · h1: ${s.h1||'—'} · aba: ${s.title||'—'}`);
  if(s.scrollWidth>s.viewport+1)lines.push(`- **Rolagem lateral**: ${s.scrollWidth}px em ${s.viewport}px. ${JSON.stringify(s.overflow)}`);
  if(s.coveredByNav.length)lines.push(`- **Encoberto pela barra inferior**: ${JSON.stringify(s.coveredByNav)}`);
  if(s.small.length)lines.push(`- Alvos < ${MIN_TARGET}px (${s.small.length}): ${s.small.slice(0,8).map(x=>`${x.el} "${x.name}" ${x.w}×${x.h}`).join('; ')}`);
