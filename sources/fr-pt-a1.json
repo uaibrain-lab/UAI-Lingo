@@ -1587,7 +1587,8 @@
               "tip": "Na inversão, o verbo vem antes do sujeito, ligados por hífen: Où habites-tu ? Na fala, também se diz Tu habites où ?",
               "aliases": [
                 "Où tu habites",
-                "Tu habites où"
+                "Tu habites où",
+                "Où est-ce que tu habites"
               ],
               "id": "a1-questions-q6"
             },
@@ -1729,7 +1730,10 @@
               "prompt": "Diga “Nós vamos ao cinema”.",
               "answer": "Nous allons au cinéma",
               "tip": "Aller é irregular: nous allons (nós vamos). Au cinéma porque cinéma é masculino: à + le = au.",
-              "id": "a1-aller-q6"
+              "id": "a1-aller-q6",
+              "aliases": [
+                "On va au cinéma"
+              ]
             },
             {
               "type": "type",
@@ -1860,7 +1864,11 @@
               "prompt": "Peça “Um café, por favor”.",
               "answer": "Un café s’il vous plaît",
               "tip": "S’il vous plaît é o “por favor” formal; com amigos, s’il te plaît. Na fala soa “sil vu plé”.",
-              "id": "a1-manger-q6"
+              "id": "a1-manger-q6",
+              "aliases": [
+                "Je voudrais un café, s’il vous plaît",
+                "Un café, s’il te plaît"
+              ]
             },
             {
               "type": "type",
@@ -2681,7 +2689,10 @@
               "prompt": "Diga “Há gente demais.”",
               "answer": "Il y a trop de monde",
               "tip": "Trop de quer dizer “demais”, e vem sem artigo: trop de monde. Monde, aqui, é “gente”.",
-              "id": "a1-quantites-q6"
+              "id": "a1-quantites-q6",
+              "aliases": [
+                "Il y a trop de gens"
+              ]
             },
             {
               "type": "type",
@@ -3780,7 +3791,11 @@
               "prompt": "Diga “Eu gosto de ler.”",
               "answer": "J’aime lire",
               "tip": "Depois de aimer, o verbo fica no infinitivo, sem preposição: j’aime lire, j’aime danser.",
-              "id": "a1-loisirs-q6"
+              "id": "a1-loisirs-q6",
+              "aliases": [
+                "J’aime bien lire",
+                "J’adore lire"
+              ]
             },
             {
               "type": "type",
@@ -4048,7 +4063,10 @@
               "prompt": "Diga “Preciso de um médico.”",
               "answer": "J’ai besoin d’un médecin",
               "tip": "Avoir besoin de = precisar de: j’ai besoin d’un médecin. Antes de vogal, de vira d’.",
-              "id": "a1-corps-q6"
+              "id": "a1-corps-q6",
+              "aliases": [
+                "Il me faut un médecin"
+              ]
             },
             {
               "type": "type",
@@ -4196,7 +4214,11 @@
               "prompt": "Diga “Meu aniversário é em março.”",
               "answer": "Mon anniversaire est en mars",
               "tip": "Mês vem com en: en mars. Anniversaire começa com vogal, por isso o possessivo é mon, mesmo sendo masculino: mon anniversaire.",
-              "id": "a1-dates-q6"
+              "id": "a1-dates-q6",
+              "aliases": [
+                "Mon anniversaire, c’est en mars",
+                "C’est en mars, mon anniversaire"
+              ]
             },
             {
               "type": "type",
@@ -5364,7 +5386,7 @@
           "exercises": [
             {
               "type": "choice",
-              "prompt": "Complete: “Ce médicament se prend sur ___.” (receita)",
+              "prompt": "Complete: “Ce médicament est vendu sur ___.” (só com receita)",
               "choices": [
                 "recette",
                 "ordonnance",
@@ -5588,7 +5610,10 @@
               "prompt": "Diga “Perdi meu cartão do banco.”",
               "answer": "J’ai perdu ma carte bancaire",
               "tip": "J’ai perdu = perdi, com avoir + particípio. Carte bancaire é cartão do banco; carte de crédit, cartão de crédito.",
-              "id": "a1-poste-banque-q6"
+              "id": "a1-poste-banque-q6",
+              "aliases": [
+                "J’ai perdu ma carte"
+              ]
             },
             {
               "type": "type",
@@ -5869,7 +5894,10 @@
               "prompt": "Diga “Prefiro o verão.”",
               "answer": "Je préfère l’été",
               "tip": "Préférer leva artigo definido: je préfère l’été. Antes de vogal, le vira l’.",
-              "id": "a1-gouts-q6"
+              "id": "a1-gouts-q6",
+              "aliases": [
+                "Moi, je préfère l’été"
+              ]
             },
             {
               "type": "type",
