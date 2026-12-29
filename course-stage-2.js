@@ -115,15 +115,17 @@ const cases = [
  [['Reader','She says nobody noticed, yet several people reacted.'],['Critic','That gap may reveal how she wants to tell the story.'],['Reader','But we should avoid claiming we know her motive.']],
  'Qual cautela aparece no diálogo?', 'Não transformar uma hipótese interpretativa em certeza.',['Eliminar todas as leituras possíveis.','Ignorar as contradições narrativas.','Atribuir autoria ao padeiro.']]
 ];
-const speechBank=cases.map(x=>x[5]);const translationBank=cases.map(x=>x[6]);
+// Distratores: as frases-modelo (inglês) e as traduções (português) das unidades vizinhas, nunca o texto de leitura.
+const speechBank=cases.map(x=>x[4]);const translationBank=cases.map(x=>x[5]);
+const neighbours=(bank,i)=>[1,2,3].map(k=>bank[(i+k)%bank.length]);
 export const completionUnits=cases.map((s,i)=>{
  const [id,level,title,rule,source,target,passage,readQuestion,readAnswer,readWrong,turnArray,audioQuestion,audioAnswer,audioWrong]=s;
  const phrase=source.replace(/[.!?]$/,'');const tokens=phrase.split(/\s+/);
  const qs=[
-  {type:'choice',prompt:`Qual tradução corresponde a “${source}”?`,choices:[target,...translationBank.filter(x=>x!==target).slice(0,3)],answer:target},
+  {type:'choice',prompt:`Qual tradução corresponde a “${source}”?`,choices:[target,...neighbours(translationBank,i)],answer:target},
   {type:'order',prompt:`Organize em inglês: ${target}`,tokens:tokens.slice().reverse(),answer:phrase},
   {type:'type',prompt:`Escreva em inglês: ${target}`,answer:phrase},
-  {type:'listen',prompt:'Escute e identifique a frase.',speech:source,choices:[source,...speechBank.filter(x=>x!==source).slice(0,3)],answer:source},
+  {type:'listen',prompt:'Escute e identifique a frase.',speech:source,choices:[source,...neighbours(speechBank,i)],answer:source},
   {type:'read',prompt:readQuestion,passage,choices:[readAnswer,...readWrong],answer:readAnswer},
   {type:'dialogue',prompt:audioQuestion,turns:turnArray.map(([speaker,text])=>({speaker,text})),choices:[audioAnswer,...audioWrong],answer:audioAnswer},
   {type:'speak',prompt:'Leia a frase-modelo em voz alta e compare com a pronúncia do aparelho.',answer:source}
