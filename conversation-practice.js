@@ -53,6 +53,16 @@ export const conversations=[
   t('Segurança','It’s on the second floor, next to the food court.','Repita a informação para confirmar.','Use The second floor, next to…?','The second floor, next to the food court?',['second floor','next to']),
   t('Segurança','That’s right. The elevator is on your left.','Agradeça e diga que vai até lá.','Use Thank you so much! I’ll go now.','Great, thank you so much! I’ll go there now.',['thank you','go'])
  ]),
+ s('appointment-a2','A2','Marcando uma consulta','Ligação para um consultório odontológico','Marcar um horário, combinar o dia e confirmar os detalhes.','Paciente',[
+  t('Recepcionista','Good morning, Bright Smile Dental. How can I help you?','Diga que quer marcar uma consulta.','Use I’d like to make an appointment…','Good morning! I’d like to make an appointment for a check-up.',['appointment','check-up']),
+  t('Recepcionista','Sure. We have Tuesday at ten or Thursday at four. Which is better for you?','Escolha um horário e explique por quê.','Use Thursday works better because…','Thursday at four works better, because I’m working on Tuesday morning.',['thursday','because']),
+  t('Recepcionista','Great, you’re booked for Thursday at four. Can I have your phone number?','Dê o número e confirme o horário.','Use It’s… So that’s Thursday at four, right?','It’s 555-0184. So that’s Thursday at four, right?',['thursday','right'])
+ ]),
+ s('weekend-story-a2','A2','Como foi o fim de semana?','Segunda de manhã, na copa do trabalho','Contar o que você fez no fim de semana, em ordem, e reagir ao relato do colega.','Colega',[
+  t('Colega','Hey! How was your weekend?','Diga que foi bom e conte o que fez no sábado.','Use It was great! On Saturday, I…','It was great! On Saturday, I went to the beach with some friends.',['saturday','went']),
+  t('Colega','Nice! What did you do after that?','Conte o que fez depois, usando uma palavra de sequência.','Use After that… / Then…','After that, we had dinner at a small restaurant near the beach.',['after that','had']),
+  t('Colega','Sounds fun. I just stayed home and watched movies.','Reaja e pergunte sobre um filme.','Use That sounds relaxing! Did you watch anything good?','That sounds relaxing! Did you watch anything good?',['sounds','did you'])
+ ]),
  s('travel-a2','A2','Mudança de planos','Estação de trem','Explicar um problema e reorganizar compromissos.','Passageiro',[
   t('Funcionária','Hi there. How can I help you today?','Explique que perdeu o trem e precisa de outro horário.','Use I missed my train e Is there another…?','I missed my train. Is there another train this afternoon?',['missed','another','train']),
   t('Funcionária','The next one leaves at four. Does that work for you?','Confirme o horário e pergunte de qual plataforma ele sai.','Use That works ou What platform…?','Four o’clock works for me. What platform does it leave from?',['four','platform']),

@@ -12,6 +12,14 @@ export const alternatePaths={
   f('Sorry, we do not have tea today. Would you like juice instead?','Escolha outra bebida e pergunte o preço.','Try Yes, please. How much is…?','Yes, orange juice, please. How much is it?',['juice','please','how much']),
   f('It is four dollars. Anything else?','Finalize com educação.','Use That is all e Thank you.','That is all, thank you!',['all','thank'])
  ]),
+ 'appointment-a2':v('Horário ocupado','O horário escolhido acabou de ser reservado.',[
+  f('Oh, I’m sorry, Thursday at four was just taken. Is Friday morning okay?','Pergunte por um horário específico na sexta.','Use Do you have anything at…?','No problem. Do you have anything at nine on Friday?',['friday','nine']),
+  f('Yes, Friday at nine is free. Shall I book it?','Aceite e peça uma mensagem de lembrete.','Try Yes, please. Could you send me a reminder?','Yes, please. Could you send me a reminder by text?',['yes','reminder'])
+ ]),
+ 'weekend-story-a2':v('Fim de semana em casa','Você não saiu no fim de semana.',[
+  f('Really? You didn’t go anywhere?','Diga que ficou em casa e conte o que fez.','Use No, I stayed home and…','No, I stayed home and cooked a big lunch for my family.',['stayed home','cooked']),
+  f('That sounds nice. What did you make?','Diga o que cozinhou e se ficou bom.','Try I made… It was…','I made lasagna. It was delicious, but it took hours!',['made','was'])
+ ]),
  'travel-a2':v('Atraso adicional','O transporte sofre uma nova mudança.',[
   f('Unfortunately, the four o’clock train is delayed by thirty minutes.','Confirme o atraso e peça uma alternativa.','Use Is there a bus…?','I understand. Is there a bus that leaves earlier?',['bus','earlier']),
   f('There is a bus at four fifteen, but it costs more.','Escolha um transporte e justifique.','Try I will take… because…','I will take the bus because I need to arrive before five.',['bus','because'])

@@ -4,7 +4,7 @@ import {oralFocus,oralRetryKey,oralObservations,oralComparison} from '../oral-re
 import {conversations} from '../conversation-practice.js';
 import {blank,sanitizeState} from '../store.js';
 assert.equal(Object.keys(oralFocus).length,6);
-assert.equal(conversations.length,60);
+assert.equal(conversations.length,62);
 for(const c of conversations){const result=oralObservations(c.level,c.turns[0].example);assert.ok(result.words>0);assert.ok(result.focus.length>25);assert.match(result.note,/não medem pronúncia/);}
 assert.equal(oralRetryKey('en-pt-a1','policy-b2',1),'speaking:retry:en-pt-a1:policy-b2:1');
 assert.throws(()=>oralRetryKey('a','../bad',0));
