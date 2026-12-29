@@ -4542,7 +4542,7 @@
               "choices": [
                 "des",
                 "les",
-                "ses de",
+                "ces",
                 "la"
               ],
               "answer": "les",
@@ -5641,7 +5641,7 @@
               "type": "choice",
               "prompt": "Complete: “Une chambre pour deux ___.”",
               "choices": [
-                "nuit de",
+                "nuit",
                 "nuits",
                 "nus",
                 "nids"
@@ -10035,7 +10035,7 @@
               "type": "choice",
               "prompt": "Complete: “Je n’ai ___ dormi.”",
               "choices": [
-                "rien pas",
+                "ne",
                 "pas",
                 "non",
                 "pas de"
@@ -10049,8 +10049,8 @@
               "prompt": "Complete: “Elle ne ___ pas levée tôt.”",
               "choices": [
                 "s’a",
-                "se est-elle",
-                "est se",
+                "se est",
+                "est",
                 "s’est"
               ],
               "answer": "s’est",
@@ -10590,7 +10590,7 @@
               "choices": [
                 "est",
                 "a",
-                "se sent de",
+                "sent",
                 "fait"
               ],
               "answer": "a",
@@ -11020,7 +11020,7 @@
               "prompt": "Complete: “___ Noël !”",
               "choices": [
                 "Joyeuse",
-                "Bon de",
+                "Bon",
                 "Heureuse",
                 "Joyeux"
               ],
@@ -13626,7 +13626,7 @@
               "choices": [
                 "prendrez",
                 "prenez",
-                "preniez à",
+                "preniez",
                 "prendre"
               ],
               "answer": "prenez",
@@ -13637,7 +13637,7 @@
               "type": "choice",
               "prompt": "Complete: “Si on continue ainsi, l’eau ___.”",
               "choices": [
-                "manquerait hier",
+                "manquerait",
                 "manquant",
                 "manquer",
                 "manquera"
@@ -13775,7 +13775,7 @@
               "prompt": "Complete: “Elle a ___ travaillé.”",
               "choices": [
                 "beaucoupment",
-                "très de",
+                "très",
                 "bonne",
                 "beaucoup"
               ],
@@ -13891,7 +13891,7 @@
                 "Celui",
                 "Celle",
                 "Ceux",
-                "Cela de"
+                "Cela"
               ],
               "answer": "Celle",
               "tip": "Celle substitui um substantivo feminino: l’émission → celle que tu regardes.",
@@ -14323,7 +14323,7 @@
               "choices": [
                 "à",
                 "que",
-                "très de",
+                "très",
                 "de"
               ],
               "answer": "de",
@@ -14462,7 +14462,7 @@
               "type": "choice",
               "prompt": "Complete: “Avant ___ dormir, je lis.”",
               "choices": [
-                "que de",
+                "que",
                 "à",
                 "pour",
                 "de"
@@ -15153,7 +15153,7 @@
               "type": "choice",
               "prompt": "Complete: “Elle s’est ___ à la faculté de médecine.”",
               "choices": [
-                "inscrit à elle",
+                "inscrit",
                 "inscrire",
                 "inscrivant",
                 "inscrite"
@@ -17453,7 +17453,7 @@
               "choices": [
                 "ayez",
                 "auriez",
-                "avez eu à",
+                "aurez",
                 "aurez-vous"
               ],
               "answer": "auriez",
@@ -17588,7 +17588,7 @@
               "choices": [
                 "si",
                 "tant",
-                "aussi de",
+                "trop",
                 "très"
               ],
               "answer": "tant",
@@ -17870,7 +17870,7 @@
                 "et",
                 "ni",
                 "ou pas",
-                "non plus de"
+                "non plus"
               ],
               "answer": "ni",
               "tip": "Ne… ni… ni nega duas coisas: elle n’a ni le temps ni l’envie.",
@@ -18157,7 +18157,7 @@
               "choices": [
                 "parlante",
                 "mot",
-                "voix de",
+                "voix",
                 "parole"
               ],
               "answer": "parole",
@@ -18959,7 +18959,7 @@
               "type": "choice",
               "prompt": "Complete com a inversão: “Peut-être ___ demain.”",
               "choices": [
-                "il viendra-t",
+                "viendra-il",
                 "il-viendra",
                 "viendra il",
                 "viendra-t-il"
@@ -20882,9 +20882,9 @@
               "type": "choice",
               "prompt": "Complete: “Cet argument ___ sur une hypothèse fragile.”",
               "choices": [
-                "pose à",
+                "pose",
                 "dépose",
-                "se repose de",
+                "se repose",
                 "repose"
               ],
               "answer": "repose",
@@ -21022,7 +21022,7 @@
                 "terminé",
                 "terminée",
                 "terminer",
-                "terminant à"
+                "terminant"
               ],
               "answer": "terminée",
               "tip": "No particípio absoluto, o particípio concorda com seu próprio sujeito: la réunion terminée.",
@@ -21442,7 +21442,7 @@
               "prompt": "Complete: “Les habitants protestent, et à juste ___.”",
               "choices": [
                 "terme",
-                "tort de",
+                "tort",
                 "cause",
                 "titre"
               ],
@@ -21574,7 +21574,7 @@
               "choices": [
                 "à",
                 "en",
-                "par à",
+                "par",
                 "de"
               ],
               "answer": "de",
@@ -21701,7 +21701,7 @@
               "type": "choice",
               "prompt": "Complete: “Il est probable qu’il ___.”",
               "choices": [
-                "pleuve à",
+                "pleuve",
                 "pleuvoir",
                 "plût-il",
                 "pleuvra"
@@ -21845,9 +21845,9 @@
               "type": "choice",
               "prompt": "Complete: “Sauf ___ de ma part, la date a changé.”",
               "choices": [
-                "faute à",
+                "faute",
                 "tort",
-                "faux pas de",
+                "faux pas",
                 "erreur"
               ],
               "answer": "erreur",
@@ -21985,7 +21985,7 @@
               "type": "choice",
               "prompt": "Complete: “Les auteurs s’___ sur l’urgence.”",
               "choices": [
-                "accordent de",
+                "accordant",
                 "accrochent",
                 "accommodent",
                 "accordent"
@@ -22105,7 +22105,7 @@
                 "emporté",
                 "amené",
                 "apporté",
-                "mené de"
+                "mené"
               ],
               "answer": "amené",
               "tip": "Être amené à + infinitivo = ter a ocasião, ser levado a: j’ai été amené à coordonner le projet.",
@@ -22531,7 +22531,7 @@
               "prompt": "Complete em registro familiar: “J’ai plus de ___.” (dinheiro)",
               "choices": [
                 "frac",
-                "froc à part",
+                "froc",
                 "friche",
                 "fric"
               ],
@@ -24431,7 +24431,7 @@
               "type": "choice",
               "prompt": "Complete: “Les prix ont flambé. Cette ___ inquiète.”",
               "choices": [
-                "haussement de",
+                "haussement",
                 "haut",
                 "hauteur",
                 "hausse"
@@ -25516,7 +25516,7 @@
               "choices": [
                 "veau",
                 "voix",
-                "vote de",
+                "vote",
                 "vœu"
               ],
               "answer": "vœu",
@@ -25647,7 +25647,7 @@
               "prompt": "Complete: “Le locataire est ___ d’assurer le logement.”",
               "choices": [
                 "tenant",
-                "retenu à",
+                "retenu",
                 "tenté",
                 "tenu"
               ],
@@ -25783,7 +25783,7 @@
               "choices": [
                 "biai",
                 "bain",
-                "bilan de",
+                "bilan",
                 "biais"
               ],
               "answer": "biais",
@@ -26189,8 +26189,8 @@
               "type": "choice",
               "prompt": "Complete: “Il faut ___ les références culturelles.”",
               "choices": [
-                "exploiter à",
-                "expliquer de",
+                "exploiter",
+                "expliquer",
                 "exciter",
                 "expliciter"
               ],
