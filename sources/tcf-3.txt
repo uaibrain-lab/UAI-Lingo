@@ -24,7 +24,7 @@ Annonce: Le vol pour Lyon est retardé d’une heure. L’embarquement aura lieu
 @A2
 Femme: Tu viens au marché avec moi ?
 Homme: J’aimerais bien, mais je dois finir de repeindre la cuisine avant ce soir.
-? Pourquoi l’homme refuse-t-il ? | Il a des travaux à terminer | Il n’aime pas le marché | Il doit cuisiner | Il est fatigué
+? Pourquoi l’homme refuse-t-il ? | Il a des travaux à terminer | Il n’aime pas le marché | Il doit préparer le repas pour ce soir | Il est fatigué
 = Ele precisa terminar de pintar a cozinha.
 @A2
 Répondeur: Salut, c’est Amandine. J’ai oublié mon parapluie chez toi. Tu peux l’apporter au bureau demain ?
@@ -60,12 +60,12 @@ Annonce: La collecte de vêtements aura lieu samedi devant la mairie. Merci d’
 @B1
 Femme: La formation était trop théorique, non ?
 Homme: Le matin, oui. Mais les exercices de l’après-midi, je les réutilise déjà tous les jours.
-? Quel est l’avis de l’homme ? | La formation a été utile, surtout l’après-midi | Elle n’a servi à rien | Le matin était le meilleur moment | Les exercices étaient trop difficiles
+? Quel est l’avis de l’homme ? | La formation a été utile, surtout l’après-midi | La partie du matin a été la plus utile de la journée | Le matin était le meilleur moment | Les exercices étaient trop difficiles
 = Ele já usa os exercícios da tarde todos os dias.
 @B1
 Homme: Si on prenait le train de nuit plutôt que l’avion ?
 Femme: C’est plus long… mais on dort pendant le trajet et on gagne une nuit d’hôtel. Allez, d’accord.
-? Qu’est-ce qui décide la femme ? | L’économie d’une nuit d’hôtel | La rapidité du train | La peur de l’avion | Le paysage
+? Qu’est-ce qui décide la femme ? | L’économie d’une nuit d’hôtel | La rapidité du train | La peur de l’avion | La rapidité du voyage en train
 = “On gagne une nuit d’hôtel”.
 @B2
 Journaliste: Les supermarchés suppriment les promotions sur la viande. Bonne nouvelle ?
@@ -84,12 +84,12 @@ Femme: Ce chiffre vient surtout d’une campagne publicitaire. Bouger compte, c�
 = Ela aceita o exercício, não o número redondo.
 @B2
 Chroniqueur: On dit que les séries ont tué la patience du public. Des gens regardent pourtant huit heures d’affilée une histoire où il ne se passe presque rien. Ce qu’ils ne supportent plus, c’est d’attendre la semaine suivante.
-? Qu’est-ce qui a changé, selon lui ? | Le refus d’attendre entre deux épisodes | L’incapacité à regarder longtemps | La qualité des scénarios | Le nombre de spectateurs
+? Qu’est-ce qui a changé, selon lui ? | Le refus d’attendre entre deux épisodes | L’incapacité à regarder longtemps | La qualité des scénarios | L’incapacité du public à regarder longtemps une histoire
 = Aguentam 8 horas; não aguentam esperar uma semana.
 @B2
 Femme: La mairie consulte les habitants sur le futur parc.
 Homme: Un mardi à quinze heures. Devine qui sera là.
-? Que critique l’homme ? | L’horaire exclut une partie des habitants | Le parc est inutile | La mairie ne consulte personne | La réunion durera trop longtemps
+? Que critique l’homme ? | L’horaire exclut une partie des habitants | La mairie ne consulte jamais les habitants sur leurs projets | La mairie ne consulte personne | La réunion durera trop longtemps
 = Quem trabalha não poderá ir numa terça às 15h.
 @B2
 Homme: Pourquoi refuser cette promotion ?
@@ -98,7 +98,7 @@ Femme: Parce qu’on me propose d’encadrer des gens au lieu de faire le métie
 = “Ce n’est pas la même chose en mieux, c’est autre chose”.
 @C1
 Linguiste: Chaque génération découvre avec effroi que la suivante parle mal. Si c’était vrai depuis le temps qu’on le répète, nous en serions réduits aux grognements.
-? Que montre ce raisonnement ? | La plainte sur le déclin de la langue est peu fondée | La langue s’appauvrit rapidement | Les jeunes ne parlent plus | Les anciens parlaient par grognements
+? Que montre ce raisonnement ? | La plainte sur le déclin de la langue est peu fondée | La langue s’appauvrit rapidement | La langue s’appauvrit vraiment de génération en génération | Les anciens parlaient par grognements
 = Ironia: se fosse verdade, já só grunhiríamos.
 @C1
 Femme: Le directeur a salué « la franchise » de ceux qui ont critiqué le projet.
@@ -111,23 +111,23 @@ Médecin: Prescrire un antibiotique prend deux minutes ; expliquer pourquoi on n
 = Explicar a recusa leva mais tempo.
 @C1
 Urbaniste: On a élargi l’avenue pour résorber les bouchons. Elle les a accueillis avec une générosité remarquable : il y en a désormais sur quatre voies.
-? Qu’est-ce que l’élargissement a produit ? | Davantage de circulation embouteillée | La fin des bouchons | Moins de voitures | Une avenue plus agréable
+? Qu’est-ce que l’élargissement a produit ? | Davantage de circulation embouteillée | La fin des bouchons | Une avenue plus fluide et plus agréable | Une avenue plus agréable
 = Ironia: agora há engarrafamento em quatro faixas.
 @C1
 Écrivaine: Mes proches se cherchent dans mes romans. Ceux que j’ai vraiment pris pour modèles ne se reconnaissent jamais ; les autres m’en veulent.
-? Quel paradoxe l’écrivaine décrit-elle ? | Les vrais modèles ne se reconnaissent pas | Ses proches ne lisent pas ses livres | Elle n’invente rien | Tout le monde est flatté
+? Quel paradoxe l’écrivaine décrit-elle ? | Les vrais modèles ne se reconnaissent pas | Ses proches ne lisent pas ses livres | Ses proches se reconnaissent tous et en sont flattés | Tout le monde est flatté
 = Os modelos reais não se reconhecem; os outros se ofendem.
 @C2
 Juriste: La loi interdit au riche comme au pauvre de dormir sous les ponts, et l’on voit que la mesure est équitable, puisqu’elle gêne l’un autant que l’autre qui en a besoin.
-? Quel est le procédé du juriste ? | Une ironie dénonçant une égalité de façade | Un éloge sincère de la loi | Une proposition de construire des ponts | Une défense des riches
+? Quel est le procédé du juriste ? | Une ironie dénonçant une égalité de façade | Un éloge sincère de la loi | Une proposition de construire des ponts | Un éloge sincère de l’égalité devant la loi
 = Só o pobre precisa dormir sob a ponte: a igualdade é aparente.
 @C2
 Historienne: Dire que cet homme fut « de son temps » n’excuse rien : d’autres, qui en étaient tout autant, ont su dire non.
-? Que rejette l’historienne ? | L’argument de l’époque comme excuse | L’étude du passé | Le courage des opposants | L’idée qu’il ait existé
+? Que rejette l’historienne ? | L’argument de l’époque comme excuse | L’étude du passé | Le courage des opposants | L’étude du passé à partir des valeurs d’aujourd’hui
 = Outros da mesma época recusaram.
 @C2
 Critique: On lui fait grief d’être obscur. Le reproche serait recevable si, sous l’obscurité, l’on n’eût trouvé, à force de patience, qu’une évidence ; il s’y cache au contraire une difficulté réelle.
-? Quelle position prend le critique ? | L’obscurité est justifiée par la complexité du propos | L’auteur cache le vide sous des mots compliqués | Le style est limpide | Il ne vaut pas la peine de le lire
+? Quelle position prend le critique ? | L’obscurité est justifiée par la complexité du propos | L’auteur cache le vide sous des mots compliqués | L’auteur cache le vide de sa pensée sous des phrases obscures et compliquées | Il ne vaut pas la peine de le lire
 = Sob a obscuridade há uma dificuldade real, não uma banalidade.
 #st
 @A1
@@ -195,11 +195,11 @@ Critique: On lui fait grief d’être obscur. Le reproche serait recevable si, s
 = “Je suis devant la porte”.
 @A1
 [Affiche] Cours de danse le lundi à 18 h, salle 3. Le premier cours est gratuit.
-? Que peut-on faire gratuitement ? | Essayer un premier cours | Suivre tous les cours | Louer la salle | Venir le mardi
+? Que peut-on faire gratuitement ? | Essayer un premier cours | Suivre tous les cours | Louer la salle | Suivre tous les cours du lundi
 = Só a primeira aula é grátis.
 @A1
 [Mot à un collègue] Ta clé est sur mon bureau, à côté de l’ordinateur. Bonne soirée ! Paul
-? Où est la clé ? | Près de l’ordinateur | Dans la voiture | Sur la porte | Dans un sac
+? Où est la clé ? | Près de l’ordinateur | Dans la voiture | Dans le tiroir du bureau | Dans un sac
 = “À côté de l’ordinateur”.
 @A2
 [Menu] Formule midi à 14 € : un plat et un dessert, du lundi au vendredi. Boisson non comprise.
@@ -207,11 +207,11 @@ Critique: On lui fait grief d’être obscur. Le reproche serait recevable si, s
 = “Boisson non comprise”.
 @A2
 [Avis] L’eau sera coupée jeudi de 9 h à 12 h pour des travaux. Pensez à remplir quelques bouteilles la veille.
-? Que conseille-t-on de faire mercredi ? | Mettre de l’eau de côté | Fermer les fenêtres | Appeler un plombier | Faire des travaux
+? Que conseille-t-on de faire mercredi ? | Mettre de l’eau de côté | Fermer les fenêtres | Appeler un plombier | Appeler un plombier avant jeudi
 = Encher garrafas na véspera.
 @A2
 [Courriel] Salut Théo, je déménage samedi. Tu aurais deux heures pour m’aider à porter les cartons ? Pizza offerte ! Max
-? Que demande Max ? | De l’aide pour déménager | Une recette de pizza | Des cartons vides | Une chambre pour dormir
+? Que demande Max ? | De l’aide pour déménager | Une chambre pour dormir samedi soir | Des cartons vides | Une chambre pour dormir
 = Ele pede ajuda para carregar caixas.
 @A2
 [Billet] Concert de 20 h 30. Les portes ouvrent à 19 h 45. Aucune entrée après le début du spectacle.
@@ -223,11 +223,11 @@ Critique: On lui fait grief d’être obscur. Le reproche serait recevable si, s
 = Uma colega a convidou para almoçar.
 @B1
 [Annonce] Jardin partagé cherche bénévoles. Aucune expérience nécessaire : nous vous montrerons. Il faut seulement pouvoir venir un samedi sur deux.
-? Quelle est la seule condition ? | Être disponible régulièrement | Savoir jardiner | Payer une cotisation | Posséder des outils
+? Quelle est la seule condition ? | Être disponible régulièrement | Savoir jardiner | Payer une cotisation | Avoir déjà de l’expérience en jardinage
 = “Un samedi sur deux”.
 @B1
 [Courriel] Madame, nous avons bien reçu votre réclamation. Le billet ne peut être remboursé, mais nous vous proposons un bon d’achat du même montant, valable un an.
-? Que propose l’entreprise ? | Un avoir à utiliser dans l’année | Un remboursement en argent | Un nouveau billet immédiat | Rien du tout
+? Que propose l’entreprise ? | Un avoir à utiliser dans l’année | Un remboursement en argent | Un nouveau billet immédiat | Un remboursement en argent dans l’année
 = Um vale de mesmo valor, válido por um ano.
 @B1
 [Blog] J’ai tenu un mois sans acheter de plats tout préparés. Pas par vertu : mon budget ne suivait plus. Résultat, je sais maintenant faire une soupe.
@@ -247,15 +247,15 @@ Critique: On lui fait grief d’être obscur. Le reproche serait recevable si, s
 = Bastou mostrar o peso desperdiçado.
 @B2
 [Tribune] Interdire les devoirs à la maison passerait pour égalitaire. Mais les familles aisées remplaceraient aussitôt le cahier par des cours particuliers. L’égalité se gagne à l’école, pas en retirant ce qu’elle demande.
-? Quelle est la thèse de l’auteur ? | Supprimer les devoirs ne réduirait pas les inégalités | Les devoirs doivent être interdits | Les cours particuliers sont gratuits | L’école demande trop peu
+? Quelle est la thèse de l’auteur ? | Supprimer les devoirs ne réduirait pas les inégalités | Les devoirs doivent être interdits | Les devoirs doivent être interdits pour que toutes les familles soient égales | L’école demande trop peu
 = As famílias ricas compensariam com aulas particulares.
 @B2
 [Reportage] La bibliothèque prête désormais des instruments de musique. Les ukulélés partent en une heure ; les violons, eux, reviennent souvent après trois jours.
-? Que suggère la dernière remarque ? | Le violon décourage plus vite les emprunteurs | Les violons sont abîmés | Personne n’emprunte d’ukulélé | Le prêt dure trois jours au maximum
+? Que suggère la dernière remarque ? | Le violon décourage plus vite les emprunteurs | Les violons sont abîmés | Les violons reviennent abîmés après quelques jours | Le prêt dure trois jours au maximum
 = Devolver após três dias sugere desistência.
 @B2
 [Communiqué] L’entreprise se dit « fière » d’avoir réduit ses emballages de 30 %. Elle précise, en petits caractères, que le calcul porte sur le poids, le carton ayant été remplacé par un plastique plus léger.
-? Pourquoi ce chiffre est-il trompeur ? | Le gain de poids cache un matériau peut-être pire | Aucun emballage n’a changé | Le carton est plus léger que le plastique | Le chiffre réel est de 50 %
+? Pourquoi ce chiffre est-il trompeur ? | Le gain de poids cache un matériau peut-être pire | Aucun emballage n’a changé | Le carton est plus léger que le plastique | Le carton est plus léger et plus écologique que le plastique
 = Menos peso, mas agora é plástico.
 @B2
 [Essai] Demander son chemin était une petite dette contractée envers un inconnu. Le téléphone nous en a libérés ; il nous a aussi privés d’une occasion de découvrir que les inconnus, souvent, aiment aider.
@@ -275,15 +275,15 @@ Critique: On lui fait grief d’être obscur. Le reproche serait recevable si, s
 = Os amigos aconselham que ele não seja ele mesmo.
 @C1
 [Analyse] La plateforme ne force personne à rester. Elle se borne à ne jamais proposer de fin : ni dernière page, ni générique, ni raison de poser l’appareil.
-? Quel mécanisme est décrit ? | L’absence de point d’arrêt retient l’utilisateur | Une obligation contractuelle | Une punition en cas de départ | Un paiement à la minute
+? Quel mécanisme est décrit ? | L’absence de point d’arrêt retient l’utilisateur | Une obligation contractuelle | Une punition en cas de départ | Une obligation de rester prévue dans le contrat
 = Não obriga; apenas nunca oferece um fim.
 @C1
 [Essai] On admire chez l’artisan la main sûre, oubliant les milliers de gestes manqués qui l’ont instruite. La maîtrise a ceci d’ingrat qu’elle efface ses propres preuves.
-? Que veut dire l’auteur ? | L’aisance fait oublier l’apprentissage qu’elle a coûté | Les artisans ratent souvent leurs pièces | Le talent est inné | Les preuves du travail sont conservées
+? Que veut dire l’auteur ? | L’aisance fait oublier l’apprentissage qu’elle a coûté | Les artisans ratent souvent leurs pièces | Le talent de l’artisan est inné et ne doit rien à la pratique | Les preuves du travail sont conservées
 = O domínio apaga os rastros do esforço.
 @C1
 [Rapport] La baisse des accidents coïncide avec l’installation des radars. Elle coïncide également avec une hausse marquée du prix du carburant, qu’il serait imprudent de tenir pour négligeable.
-? Quelle précaution l’auteur invite-t-il à prendre ? | Ne pas attribuer la baisse aux seuls radars | Supprimer les radars | Baisser le prix du carburant | Ignorer la coïncidence
+? Quelle précaution l’auteur invite-t-il à prendre ? | Ne pas attribuer la baisse aux seuls radars | Supprimer les radars | Baisser le prix du carburant | Supprimer les radars, car seul le carburant explique la baisse
 = Há outra causa possível.
 @C1
 [Nécrologie] Il n’aimait pas les honneurs, ce qui ne l’empêcha pas d’en accepter plusieurs, avec l’air résigné d’un homme à qui l’on impose un second dessert.
@@ -295,11 +295,11 @@ Critique: On lui fait grief d’être obscur. Le reproche serait recevable si, s
 = “Tenait la main”: a fórmula continha o gesto.
 @C2
 [Préface] Je n’ai rien corrigé aux erreurs de jeunesse que l’on va lire, non que je les approuve, mais parce qu’à les redresser on me prêterait une sagesse que je n’avais pas.
-? Pourquoi l’auteur ne corrige-t-il rien ? | Pour ne pas falsifier ce qu’il était | Parce qu’il les juge justes | Parce qu’il n’en a pas eu le temps | Parce que l’éditeur l’interdit
+? Pourquoi l’auteur ne corrige-t-il rien ? | Pour ne pas falsifier ce qu’il était | Parce qu’il les juge justes | Parce qu’il n’en a pas eu le temps | Parce qu’il juge toujours justes les idées de sa jeunesse
 = Corrigir daria ao jovem uma sabedoria que ele não tinha.
 @C2
 [Libelle] À entendre nos réformateurs, il suffirait de nommer les choses autrement pour qu’elles le fussent. Que ne rebaptisent-ils la pénurie abondance !
-? Que raille l’auteur ? | La croyance qu’un nouveau nom change la réalité | La pénurie de mots | L’abondance des réformes réussies | La précision du vocabulaire officiel
+? Que raille l’auteur ? | La croyance qu’un nouveau nom change la réalité | La précision du vocabulaire officiel employé par les réformateurs | L’abondance des réformes réussies | La précision du vocabulaire officiel
 = Ironia: então chamem a escassez de abundância.
 #ee
 Vous ne pouvez pas aller à l’anniversaire d’un(e) collègue. Écrivez-lui un message pour vous excuser, expliquer pourquoi et proposer autre chose.|60|120

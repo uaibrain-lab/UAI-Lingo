@@ -1,7 +1,7 @@
 #co
 @A1
 Homme: Bonjour, je voudrais deux croissants, s’il vous plaît.
-? Où est cet homme ? | À la boulangerie | À la poste | À la banque | À la gare
+? Où est cet homme ? | À la boulangerie | Au café du coin, avec un ami | À la banque | À la gare
 = Croissants são comprados na boulangerie.
 @A1
 Femme: Salut, Karim ! Le film commence à vingt heures. Je t’attends devant le cinéma.
@@ -32,7 +32,7 @@ Femme: Il a plu tous les jours ! Heureusement, l’hôtel avait une bibliothèqu
 = Choveu todos os dias e ela leu seis romances.
 @A2
 Annonce: Chers clients, votre supermarché fermera exceptionnellement ses portes à dix-sept heures ce soir. Nous vous retrouverons demain aux horaires habituels.
-? Que dit cette annonce ? | Le magasin ferme plus tôt aujourd’hui | Le magasin est fermé demain | Il y a des promotions | Les horaires changent définitivement
+? Que dit cette annonce ? | Le magasin ferme plus tôt aujourd’hui | Le magasin est fermé demain | Le magasin ferme à dix-sept heures tous les soirs à partir de demain | Les horaires changent définitivement
 = “Exceptionnellement… ce soir”: só hoje fecha mais cedo.
 @A2
 Femme: Tu as rendu les livres à la bibliothèque ?
@@ -42,7 +42,7 @@ Homme: Non, j’y suis allé, mais je les avais oubliés à la maison !
 @B1
 Femme: Vous cherchez toujours un appartement ?
 Homme: Oui. J’en ai visité un hier, lumineux, pas cher, bien situé… mais au sixième sans ascenseur. Avec mon genou, c’est impossible.
-? Pourquoi l’homme ne prendra-t-il pas l’appartement ? | À cause d’un problème de santé | À cause du prix | À cause du quartier | À cause du manque de lumière
+? Pourquoi l’homme ne prendra-t-il pas l’appartement ? | À cause d’un problème de santé | À cause du prix et du quartier, trop bruyant | À cause du quartier | À cause du manque de lumière
 = O joelho dele torna impossível subir seis andares sem elevador.
 @B1
 Journaliste: Vous avez quitté la banque pour devenir fromager. Vos proches ont compris ?
@@ -56,11 +56,11 @@ Femme: Oui, mais il faudra que quelqu’un aille chercher les clients à l’aé
 = Ela aceita preparar os documentos se alguém buscar os clientes no lugar dela.
 @B1
 Annonce: Ce week-end, la ville prête gratuitement des vélos à tous les habitants. Il suffit de présenter une pièce d’identité et un justificatif de domicile. Attention, le nombre de vélos est limité.
-? Que faut-il pour obtenir un vélo ? | Prouver qu’on habite la ville | Payer une petite somme | Réserver sur Internet | Avoir plus de dix-huit ans
+? Que faut-il pour obtenir un vélo ? | Prouver qu’on habite la ville | Payer une petite somme et réserver le vélo sur Internet | Réserver sur Internet | Avoir plus de dix-huit ans
 = “Justificatif de domicile” = comprovante de residência.
 @B1
 Femme: J’ai arrêté les réseaux sociaux pendant un mois. Je pensais que mes amis me manqueraient. En fait, je les ai vus plus souvent, parce qu’on s’appelait pour se donner rendez-vous.
-? Quel a été l’effet de cette expérience ? | La femme a vu davantage ses amis | La femme s’est sentie seule | La femme a perdu des amis | La femme a changé de travail
+? Quel a été l’effet de cette expérience ? | La femme a vu davantage ses amis | La femme s’est sentie seule | La femme a perdu des amis | La femme s’est sentie plus seule sans les réseaux sociaux
 = “Je les ai vus plus souvent”.
 @B1
 Homme: Franchement, le restaurant était décevant. Le service était lent et la salle bruyante.
@@ -71,7 +71,7 @@ Homme: Ça, rien à dire. J’y retournerais rien que pour le dessert.
 @B2
 Journaliste: Votre étude montre que les trottinettes ne remplacent pas la voiture.
 Chercheuse: En effet. La plupart des utilisateurs auraient marché ou pris le bus. Le gain écologique est donc bien plus faible qu’on ne l’imagine.
-? Que révèle l’étude ? | Les trottinettes remplacent surtout la marche et les bus | Les trottinettes sont dangereuses | Les automobilistes ont changé d’habitude | Les trottinettes polluent plus que les voitures
+? Que révèle l’étude ? | Les trottinettes remplacent surtout la marche et les bus | Les automobilistes ont laissé leur voiture pour prendre une trottinette | Les automobilistes ont changé d’habitude | Les trottinettes polluent plus que les voitures
 = Quem usa patinete teria andado a pé ou pegado ônibus.
 @B2
 Homme: On nous avait promis que le nouveau logiciel nous ferait gagner du temps.
@@ -82,7 +82,7 @@ Homme: Disons que, pour l’instant, on passe plus de temps à le comprendre qu�
 @B2
 Présentateur: Faut-il supprimer les notes à l’école primaire ? Pour notre invitée, le problème n’est pas la note, mais l’usage qu’on en fait.
 Invitée: Une note qui classe décourage. Une note expliquée fait progresser. Supprimer l’outil ne corrigera pas la méthode.
-? Quelle est la position de l’invitée ? | Il faut changer la façon d’utiliser les notes | Il faut supprimer les notes | Il faut noter plus sévèrement | Il faut classer les élèves
+? Quelle est la position de l’invitée ? | Il faut changer la façon d’utiliser les notes | Il faut supprimer les notes | Il faut noter plus sévèrement | Il faut supprimer les notes, qui classent les élèves dès le primaire
 = “Supprimer l’outil ne corrigera pas la méthode”: o problema é o uso.
 @B2
 Femme: Le musée a augmenté ses tarifs de trente pour cent et la fréquentation n’a pas baissé. En revanche, le public a changé : les familles du quartier ont laissé la place aux touristes.
@@ -90,11 +90,11 @@ Femme: Le musée a augmenté ses tarifs de trente pour cent et la fréquentation
 = As famílias do bairro deram lugar aos turistas.
 @B2
 Homme: Si le maire avait consulté les riverains avant de lancer les travaux, on n’en serait pas là. Maintenant, il doit négocier en position de faiblesse.
-? Que reproche l’homme au maire ? | De ne pas avoir demandé l’avis des habitants | D’avoir arrêté les travaux | De refuser de négocier | D’avoir trop dépensé
+? Que reproche l’homme au maire ? | De ne pas avoir demandé l’avis des habitants | D’avoir arrêté les travaux | De refuser de négocier | D’avoir arrêté les travaux sans négocier avec les entreprises
 = “Si le maire avait consulté…”: hipótese irreal, ou seja, ele não consultou.
 @B2
 Médecin: On me demande souvent quel est le meilleur sport. Je réponds : celui que vous ferez encore dans six mois. La régularité compte plus que l’intensité.
-? Quel conseil donne ce médecin ? | Choisir une activité que l’on gardera longtemps | Faire du sport tous les jours | Pratiquer un sport intense | Changer de sport tous les six mois
+? Quel conseil donne ce médecin ? | Choisir une activité que l’on gardera longtemps | Pratiquer un sport intense pour progresser plus vite en six mois | Pratiquer un sport intense | Changer de sport tous les six mois
 = O que conta é a regularidade.
 @C1
 Critique: On a beaucoup loué l’audace de cette mise en scène. J’avoue y avoir surtout vu une manière élégante de masquer l’absence de propos. Tout y est superbe, et rien n’y est nécessaire.
@@ -102,16 +102,16 @@ Critique: On a beaucoup loué l’audace de cette mise en scène. J’avoue y av
 = “Tout y est superbe, et rien n’y est nécessaire”.
 @C1
 Économiste: On présente l’automatisation comme une vague qui emporterait tout. L’image est trompeuse : une vague, on ne la choisit pas. Or ce sont bien des entreprises, et des gouvernements, qui décident de ce qu’ils automatisent.
-? Pourquoi l’économiste rejette-t-il l’image de la vague ? | Elle fait oublier que ce sont des choix humains | Elle exagère la vitesse du changement | Elle est trop poétique | Elle rassure à tort les salariés
+? Pourquoi l’économiste rejette-t-il l’image de la vague ? | Elle fait oublier que ce sont des choix humains | Elle exagère la vitesse du changement | Elle exagère la vitesse du changement dans les entreprises et les usines | Elle rassure à tort les salariés
 = A onda não se escolhe; a automação, sim.
 @C1
 Animatrice: Vous dites que votre livre n’est pas une autobiographie.
 Écrivain: Tout ce que j’y raconte m’est arrivé, mais rien ne s’est passé ainsi. J’ai menti sur les faits pour ne pas mentir sur le reste.
-? Comment l’écrivain justifie-t-il ses inventions ? | Elles lui permettent d’être plus vrai sur l’essentiel | Elles rendent le livre plus drôle | Elles protègent sa famille | Elles lui ont été demandées par l’éditeur
+? Comment l’écrivain justifie-t-il ses inventions ? | Elles lui permettent d’être plus vrai sur l’essentiel | Elles protègent sa famille, qui ne voulait pas apparaître dans le livre | Elles protègent sa famille | Elles lui ont été demandées par l’éditeur
 = Mentiu sobre os fatos para não mentir sobre o resto.
 @C1
 Sociologue: Ce n’est pas tant que les gens ne votent plus par désintérêt. Beaucoup suivent la politique de près. Ils s’abstiennent parce qu’ils ont le sentiment que leur voix ne pèse sur rien. Confondre les deux, c’est se tromper de remède.
-? D’après la sociologue, pourquoi beaucoup s’abstiennent-ils ? | Ils pensent que leur vote est sans effet | La politique ne les intéresse pas | Ils ne comprennent pas les programmes | Ils manquent de temps
+? D’après la sociologue, pourquoi beaucoup s’abstiennent-ils ? | Ils pensent que leur vote est sans effet | La politique ne les intéresse pas | Ils ne comprennent pas les programmes | La politique ne les intéresse plus depuis plusieurs années
 = “Leur voix ne pèse sur rien”: sentem que o voto não muda nada.
 @C1
 Femme: Votre projet est séduisant, je vous l’accorde. Mais vous conviendrez que le calendrier relève davantage du vœu que du plan.
@@ -204,7 +204,7 @@ Historien: Il est de bon ton de railler les prophètes qui se sont trompés. On 
 = “Mamie” = vovó.
 @A2
 [Petite annonce] À louer : chambre meublée chez l’habitant, quartier calme, près du tramway. Cuisine partagée. Non-fumeur. Libre au 1er octobre. 380 € par mois, charges comprises.
-? Quelle information est vraie ? | On utilise la cuisine avec d’autres personnes | La chambre est vide | On peut fumer | L’électricité est en supplément
+? Quelle information est vraie ? | On utilise la cuisine avec d’autres personnes | La chambre est vide | La chambre est vide et l’électricité est en supplément | L’électricité est en supplément
 = “Cuisine partagée” = cozinha compartilhada.
 @A2
 [Courriel] Bonjour Monsieur, votre commande est arrivée au magasin. Vous pouvez venir la chercher pendant quinze jours, avec ce message et une pièce d’identité. Après ce délai, elle sera renvoyée.
@@ -216,7 +216,7 @@ Historien: Il est de bon ton de railler les prophètes qui se sont trompés. On 
 = Só a lavagem com água morna é permitida.
 @A2
 [Message] Salut Nina, je ne pourrai pas venir samedi : mon frère se marie ! J’avais complètement oublié de te le dire. On peut se voir dimanche soir ? Je te raconterai la fête. Sami
-? Pourquoi Sami annule-t-il ? | Il a un mariage dans sa famille | Il est malade | Il travaille samedi | Il a oublié le rendez-vous
+? Pourquoi Sami annule-t-il ? | Il a un mariage dans sa famille | Il a oublié le rendez-vous de samedi avec Nina | Il travaille samedi | Il a oublié le rendez-vous
 = “Mon frère se marie”.
 @A2
 [Règlement] Les chiens sont acceptés dans le parc s’ils sont tenus en laisse. Ils sont interdits dans l’aire de jeux et près du lac. Merci de ramasser leurs déjections.
@@ -228,15 +228,15 @@ Historien: Il est de bon ton de railler les prophètes qui se sont trompés. On 
 = Antes reclamavam; agora disputam para regar.
 @B1
 [Forum] Je viens d’être embauchée, mais mon chef m’envoie des messages le soir et le week-end. Je n’ose pas lui dire que cela me gêne. J’ai peur qu’il pense que je ne suis pas motivée. Que feriez-vous à ma place ?
-? Quel est le problème de cette personne ? | Elle n’arrive pas à parler à son chef | Elle n’est pas motivée | Elle n’a pas assez de travail | Elle veut changer de métier
+? Quel est le problème de cette personne ? | Elle n’arrive pas à parler à son chef | Elle n’est pas motivée | Elle n’a pas assez de travail | Elle a trop de travail le soir et veut changer de métier
 = “Je n’ose pas lui dire”: não tem coragem.
 @B1
 [Brochure] Le pass culture jeune offre un an d’entrées illimitées dans douze musées. Il coûte 15 €, est réservé aux moins de 26 ans et n’est pas remboursable. Les expositions temporaires donnent droit à une réduction de moitié, mais ne sont pas incluses.
-? Que faut-il payer en plus du pass ? | Les expositions temporaires, à moitié prix | Toutes les entrées | Rien | Les visites du week-end
+? Que faut-il payer en plus du pass ? | Les expositions temporaires, à moitié prix | Toutes les entrées | Les entrées du week-end, à plein tarif | Les visites du week-end
 = As exposições temporárias têm 50% de desconto, mas não estão incluídas.
 @B1
 [Courrier des lecteurs] J’ai lu votre article sur les livres numériques. Vous écrivez que plus personne n’achète de livres en papier. Je tiens une librairie dans une petite ville depuis vingt ans et je n’ai jamais eu autant de jeunes clients. Venez donc nous voir !
-? Pourquoi ce lecteur écrit-il ? | Pour contredire le journal | Pour remercier le journal | Pour vendre sa librairie | Pour demander un conseil
+? Pourquoi ce lecteur écrit-il ? | Pour contredire le journal | Pour remercier le journal | Pour vendre sa librairie | Pour remercier le journal de son article sur le numérique
 = A experiência dele desmente o artigo.
 @B1
 [Témoignage] Quand je suis arrivée en Belgique, je comprenais tout en classe, mais rien au supermarché. Les gens parlaient trop vite. J’ai décidé de faire mes courses tous les jours, même pour une pomme, juste pour écouter. En trois mois, j’avais plus appris qu’en deux ans de cours.
@@ -244,11 +244,11 @@ Historien: Il est de bon ton de railler les prophètes qui se sont trompés. On 
 = “Juste pour écouter”.
 @B1
 [Article] La mairie voulait couper les platanes de la place, jugés trop vieux. Après une pétition signée par deux mille habitants, une experte a examiné les arbres : seuls trois sont malades. Ils seront remplacés à l’automne ; les autres seront simplement taillés.
-? Qu’est-ce qui a été finalement décidé ? | Couper seulement les arbres malades | Couper tous les arbres | Ne rien faire | Déplacer la place
+? Qu’est-ce qui a été finalement décidé ? | Couper seulement les arbres malades | Couper tous les arbres | Couper tous les arbres, comme prévu au départ | Déplacer la place
 = Só três estão doentes e serão substituídos.
 @B2
 [Tribune] On accuse volontiers les plateformes de vidéo de tuer le cinéma. C’est oublier que les salles vides existaient avant elles. Ce qui attire encore le public, c’est ce qu’on ne trouve pas chez soi : une rencontre, un débat, une salle qui rit ensemble. Les cinémas qui l’ont compris affichent complet.
-? Selon l’auteur, que doivent faire les cinémas ? | Offrir une expérience collective | Baisser leurs prix | Interdire les plateformes | Passer des films plus récents
+? Selon l’auteur, que doivent faire les cinémas ? | Offrir une expérience collective | Baisser leurs prix pour concurrencer les plateformes | Interdire les plateformes | Passer des films plus récents
 = O que não se encontra em casa: encontro, debate, riso junto.
 @B2
 [Article] Une équipe lyonnaise a demandé à deux cents volontaires de décrire leur journée soit en marchant, soit assis. Les premiers ont produit des récits plus longs et plus détaillés. Les auteurs restent néanmoins prudents : l’effet disparaît dès que le parcours exige de l’attention, comme en traversant une rue.
@@ -256,7 +256,7 @@ Historien: Il est de bon ton de railler les prophètes qui se sont trompés. On 
 = O efeito some quando o trajeto exige atenção.
 @B2
 [Critique] Troisième roman, et toujours cette obstination à ne rien expliquer. L’intrigue, mince, n’intéressera pas les amateurs de suspense. Les autres trouveront là une écriture d’une précision rare, qui fait d’un simple repas de famille un champ de bataille.
-? À qui ce livre est-il conseillé ? | À ceux qui aiment le style plus que l’action | Aux amateurs de suspense | Aux passionnés d’histoire militaire | Aux jeunes lecteurs
+? À qui ce livre est-il conseillé ? | À ceux qui aiment le style plus que l’action | Aux amateurs de suspense | Aux passionnés d’histoire militaire | Aux amateurs de suspense et d’intrigues bien construites
 = Trama fina, escrita de precisão rara.
 @B2
 [Note interne] Suite aux difficultés rencontrées lors du déménagement, le retour au bureau est reporté au 6 mai. D’ici là, le télétravail reste la règle, à l’exception des équipes techniques, qui seront contactées individuellement. Les demandes de matériel déjà déposées restent valables.
@@ -268,11 +268,11 @@ Historien: Il est de bon ton de railler les prophètes qui se sont trompés. On 
 = “Parce qu’ils sont meilleurs”.
 @B2
 [Article] La semaine de quatre jours fait rêver. Dans l’entreprise étudiée, la production n’a pas baissé et les arrêts maladie ont reculé. Mais les salariés décrivent des journées plus denses, où l’on ne prend plus le temps d’un café avec un collègue. Le temps gagné chez soi se paie, en somme, au bureau.
-? Quel inconvénient l’article signale-t-il ? | Moins d’échanges entre collègues | Une baisse de la production | Plus d’arrêts maladie | Des salaires réduits
+? Quel inconvénient l’article signale-t-il ? | Moins d’échanges entre collègues | Une baisse de la production | Plus d’arrêts maladie | Des salaires réduits pour les salariés concernés
 = Dias mais densos, sem tempo para um café com o colega.
 @C1
 [Essai] Nous photographions nos vacances pour être sûrs de les avoir vécues. L’appareil, qui devait prolonger le regard, en tient désormais lieu. Il ne s’agit pas de le déplorer : toute époque a eu ses manières de ne pas être là. Mais peut-être faudrait-il, de temps à autre, consentir à perdre quelque chose.
-? Quelle attitude l’auteur suggère-t-il ? | Accepter parfois de ne rien enregistrer | Cesser de voyager | Prendre de meilleures photos | Regretter le passé
+? Quelle attitude l’auteur suggère-t-il ? | Accepter parfois de ne rien enregistrer | Cesser de voyager | Prendre de meilleures photos | Prendre de meilleures photos pour mieux se souvenir
 = “Consentir à perdre quelque chose”: aceitar não registrar tudo.
 @C1
 [Article] L’expression « langue menacée » a ses mérites : elle alerte. Elle a aussi un défaut, celui de faire de la langue la victime d’une sorte de catastrophe naturelle. Or une langue ne s’éteint pas ; on cesse de la transmettre, et l’on a, pour cela, des raisons que l’on préfère souvent ne pas nommer : l’école, l’emploi, la honte.
@@ -284,7 +284,7 @@ Historien: Il est de bon ton de railler les prophètes qui se sont trompés. On 
 = “Traduisons”: o autor decifra a fórmula diplomática.
 @C1
 [Étude] Contrairement à une idée reçue, les plus ardents défenseurs de l’orthographe ne sont pas toujours ceux qui la maîtrisent le mieux. L’enquête révèle un attachement d’autant plus vif que l’apprentissage fut douloureux : on défend moins une règle que l’effort qu’elle a coûté.
-? Quelle explication l’étude propose-t-elle ? | On tient à ce qui a été difficile à acquérir | On défend ce qu’on maîtrise parfaitement | L’école enseigne mal l’orthographe | Les règles sont trop simples
+? Quelle explication l’étude propose-t-elle ? | On tient à ce qui a été difficile à acquérir | On défend ce qu’on maîtrise parfaitement | L’école enseigne mal l’orthographe | On défend surtout ce qu’on maîtrise parfaitement depuis l’enfance
 = “D’autant plus vif que l’apprentissage fut douloureux”.
 @C1
 [Préface] On cherchera en vain, dans ces pages, la moindre confidence. L’auteure, qui détestait qu’on l’interroge, y parle de botanique avec une ardeur suspecte. Libre au lecteur de croire qu’il n’est question que de fougères.
@@ -292,7 +292,7 @@ Historien: Il est de bon ton de railler les prophètes qui se sont trompés. On 
 = “Ardeur suspecte” e “libre au lecteur de croire” sugerem outro sentido.
 @C2
 [Essai] La transparence, érigée en vertu cardinale, a ceci de commode qu’elle dispense de la confiance. À qui l’on voit tout faire, point n’est besoin de faire crédit. On croit moraliser la vie publique ; peut-être n’organise-t-on que la défiance, en lui prêtant les dehors de la rigueur.
-? Quelle critique est formulée ? | Exiger la transparence entretient le manque de confiance | La vie publique manque de transparence | La confiance rend les dirigeants malhonnêtes | La rigueur est inutile en politique
+? Quelle critique est formulée ? | Exiger la transparence entretient le manque de confiance | La vie publique manque de transparence | La confiance rend les dirigeants malhonnêtes | La vie publique manque encore cruellement de transparence aujourd’hui
 = Quem vê tudo não precisa confiar: organiza-se a desconfiança.
 @C2
 [Récit] Il était de ces hommes dont on dit du bien pour n’avoir pas à en parler. Trente ans de bureau n’avaient laissé de lui qu’une chaise un peu creusée. Le jour de son départ, on loua sa discrétion ; il remercia, comprit, et n’en laissa rien paraître, ce qui acheva de donner raison aux orateurs.

@@ -1,7 +1,7 @@
 #co
 @A1
 Homme: Bonjour, un aller simple pour Bordeaux, s’il vous plaît.
-? Que veut acheter l’homme ? | Un billet de train | Un journal | Un café | Une carte postale
+? Que veut acheter l’homme ? | Un billet de train | Un journal | Un café | Une carte postale de Bordeaux
 = “Un aller simple pour Bordeaux” = uma passagem só de ida.
 @A1
 Femme: On se retrouve à quelle heure demain ?
@@ -10,7 +10,7 @@ Homme: À dix heures et demie, devant la poste.
 = “Dix heures et demie” = 10h30.
 @A1
 Enfant: Maman, j’ai froid. Je peux mettre mon pull rouge ?
-? De quoi l’enfant a-t-il besoin ? | D’un vêtement chaud | D’un verre d’eau | D’un jouet | D’un livre
+? De quoi l’enfant a-t-il besoin ? | D’un vêtement chaud | D’un verre d’eau | D’un pull pour sa sœur | D’un livre
 = Ele está com frio e quer o suéter.
 @A1
 Femme: Pardon, monsieur, la pharmacie, c’est loin ?
@@ -38,7 +38,7 @@ Agent: J’ai un deux-pièces à huit cents euros, mais sans balcon.
 @A2
 Homme: Je ne trouve plus mes clés ! Tu ne les as pas vues ?
 Femme: Si, elles sont sur la table de la cuisine, à côté du pain.
-? Où sont les clés ? | Sur la table de la cuisine | Dans la voiture | Dans la poche de l’homme | Près de la porte
+? Où sont les clés ? | Sur la table de la cuisine | Dans la voiture | Dans la poche de son manteau | Près de la porte
 = “Sur la table de la cuisine”.
 @B1
 Collègue: Je pars plus tôt aujourd’hui, mon fils a un spectacle à l’école. Tu peux répondre au téléphone pour moi jusqu’à dix-huit heures ?
@@ -55,11 +55,11 @@ Vendeur: Vous avez gardé la facture ? Dans ce cas, on peut vous l’échanger.
 = “Vous avez gardé la facture ? Dans ce cas…”.
 @B1
 Homme: Franchement, je regrette d’avoir déménagé à la campagne. C’est calme, mais je passe deux heures par jour dans la voiture.
-? Qu’est-ce qui dérange l’homme ? | Le temps de trajet | Le bruit | Les voisins | Le prix du loyer
+? Qu’est-ce qui dérange l’homme ? | Le temps de trajet | Le bruit | Le bruit des voisins | Le prix du loyer
 = Duas horas de carro por dia.
 @B1
 Animatrice: Pour participer au concours, envoyez une photo de votre plat préféré avant vendredi minuit. Le gagnant cuisinera avec un grand chef.
-? Que gagne le vainqueur ? | Un moment de cuisine avec un chef | Un repas au restaurant | Un livre de recettes | Un voyage
+? Que gagne le vainqueur ? | Un moment de cuisine avec un chef | Un repas au restaurant | Un livre de recettes | Un repas au restaurant d’un grand chef
 = O vencedor cozinha com um grande chef.
 @B1
 Étudiante: J’hésite entre médecine et biologie. La médecine me plaît, mais les études sont si longues…
@@ -71,7 +71,7 @@ Expert: Contrairement à une idée reçue, ce ne sont pas les jeunes qui lisent 
 = Quem menos lê são os de 40 a 60 anos.
 @B2
 Maire: Nous n’avons pas renoncé au projet de piscine ; nous l’avons simplement reporté, le temps de trouver un financement plus solide.
-? Que dit le maire du projet ? | Il est retardé, pas abandonné | Il est définitivement annulé | Il est déjà financé | Il commence demain
+? Que dit le maire du projet ? | Il est retardé, pas abandonné | Il est définitivement annulé | Il est déjà financé | Il est définitivement annulé, faute de financement
 = “Reporté”, não abandonado.
 @B2
 Femme: Je veux bien t’aider à préparer la réunion, à condition que tu t’occupes toi-même de présenter les chiffres.
@@ -91,7 +91,7 @@ Chercheuse: Les patients qui comprennent leur traitement le suivent mieux. Le te
 = Explicar melhora a adesão.
 @C1
 Économiste: Taxer davantage le carburant réduirait sans doute la pollution, mais pèserait d’abord sur les ménages ruraux, qui n’ont guère d’alternative à la voiture.
-? Quelle réserve exprime l’économiste ? | La mesure serait injuste pour certains | La mesure serait inefficace | La pollution n’est pas un problème | Les ménages ruraux polluent plus
+? Quelle réserve exprime l’économiste ? | La mesure serait injuste pour certains | La mesure serait inefficace | Les ménages ruraux polluent plus que les autres | Les ménages ruraux polluent plus
 = O peso cairia sobre quem não tem alternativa.
 @C1
 Directrice: Je ne dis pas que votre proposition est mauvaise ; je dis qu’elle arrive trop tôt, avant que nous ayons mesuré les effets de la réforme précédente.
@@ -103,7 +103,7 @@ Historien: Ce que l’on présente comme une tradition millénaire date en réal
 = Data do século XIX, mas continua importante.
 @C1
 Avocate: Mon client ne nie pas les faits ; il conteste l’interprétation qu’en donne l’accusation.
-? Sur quoi porte le désaccord ? | Le sens donné aux faits | L’existence des faits | Le choix de l’avocate | La date du procès
+? Sur quoi porte le désaccord ? | Le sens donné aux faits | L’existence des faits | Le choix de l’avocate | L’existence des faits reprochés
 = Não nega os fatos, contesta a interpretação.
 @C1
 Psychologue: L’ennui n’est pas forcément négatif chez l’enfant ; c’est parfois dans ces moments vides que naît l’imagination.
@@ -111,11 +111,11 @@ Psychologue: L’ennui n’est pas forcément négatif chez l’enfant ; c’est
 = Do tédio pode nascer a imaginação.
 @C2
 Philosophe: Prétendre que la technique est neutre, c’est oublier qu’un outil rend certains gestes faciles et d’autres presque impensables.
-? Quelle idée le philosophe conteste-t-il ? | La neutralité de la technique | L’utilité des outils | Le progrès scientifique | L’existence des gestes
+? Quelle idée le philosophe conteste-t-il ? | La neutralité de la technique | L’utilité des outils | Le progrès scientifique | L’utilité des outils dans la vie quotidienne
 = Contesta que a técnica seja neutra.
 @C2
 Critique: Le roman a beau multiplier les rebondissements, on referme le livre sans avoir rien appris de ses personnages.
-? Que reproche le critique au roman ? | Une intrigue riche mais des personnages creux | Un rythme trop lent | Un style trop simple | Une fin prévisible
+? Que reproche le critique au roman ? | Une intrigue riche mais des personnages creux | Un rythme trop lent | Un rythme trop lent et trop peu de rebondissements | Une fin prévisible
 = “A beau multiplier les rebondissements”: concessão, mas personagens vazios.
 @C2
 Sociologue: Si la solitude progresse, ce n’est pas faute de moyens de communiquer ; c’est peut-être qu’on les a confondus avec la relation elle-même.
@@ -191,15 +191,15 @@ Sociologue: Si la solitude progresse, ce n’est pas faute de moyens de communiq
 = “Boisson offerte” = bebida grátis.
 @A1
 [Petite annonce] Cherche baby-sitter le mercredi après-midi pour deux enfants de 4 et 7 ans. Tél. 06 12 34 56 78.
-? Que cherche la personne ? | Quelqu’un pour garder ses enfants | Un professeur | Une maison | Un chien
+? Que cherche la personne ? | Quelqu’un pour garder ses enfants | Un professeur | Une maison | Un professeur pour ses enfants
 = Baby-sitter = alguém para cuidar das crianças.
 @A2
 [Courriel] Bonjour à tous, la réunion des parents d’élèves aura lieu jeudi à 18 h dans la salle 3, et non vendredi comme prévu. Merci de votre compréhension.
-? Que précise ce courriel ? | Le changement de jour de la réunion | L’annulation de la réunion | Le nom du nouveau directeur | Le prix de la cantine
+? Que précise ce courriel ? | Le changement de jour de la réunion | L’annulation de la réunion | Le nom du nouveau directeur | L’annulation de la réunion de vendredi
 = Quinta, e não sexta.
 @A2
 [Avis] Travaux sur la ligne 4 : du 3 au 10 août, les trains sont remplacés par des bus entre les stations Gare et Musée.
-? Que se passe-t-il en août ? | Des bus remplacent les trains sur une partie de la ligne | La ligne 4 est gratuite | Les trains roulent la nuit | La gare est fermée
+? Que se passe-t-il en août ? | Des bus remplacent les trains sur une partie de la ligne | La ligne 4 est gratuite | Les trains roulent la nuit | La ligne 4 est fermée et gratuite pendant tout le mois d’août
 = Ônibus substituem trens entre duas estações.
 @A2
 [Carte postale] Je suis à Nice avec ma cousine. Le matin, on nage ; l’après-midi, on visite la vieille ville. Il fait très chaud ! Bisous, Inès
@@ -207,7 +207,7 @@ Sociologue: Si la solitude progresse, ce n’est pas faute de moyens de communiq
 = “Le matin, on nage”.
 @A2
 [Étiquette] À conserver au réfrigérateur après ouverture. À consommer dans les trois jours.
-? Que faut-il faire après avoir ouvert le produit ? | Le mettre au frais et le finir vite | Le congeler | Le garder au soleil | Le jeter tout de suite
+? Que faut-il faire après avoir ouvert le produit ? | Le mettre au frais et le finir vite | Le congeler | Le garder au soleil | Le garder au frais pendant une semaine
 = Geladeira e consumir em três dias.
 @A2
 [Règlement] Les animaux sont acceptés dans le parc, à condition d’être tenus en laisse.
@@ -215,7 +215,7 @@ Sociologue: Si la solitude progresse, ce n’est pas faute de moyens de communiq
 = Aceitos, desde que na coleira.
 @B1
 [Forum] J’ai essayé le covoiturage pour aller au travail. Au début, j’avais peur de tomber sur des inconnus bavards, mais finalement j’économise cent euros par mois et je me suis fait deux amis.
-? Quel bilan l’auteur fait-il ? | Positif, malgré ses craintes | Négatif, à cause du prix | Il va arrêter | Il n’a rien économisé
+? Quel bilan l’auteur fait-il ? | Positif, malgré ses craintes | Négatif, à cause du prix | Négatif, car les inconnus sont trop bavards | Il n’a rien économisé
 = Economiza e fez amigos, apesar do medo inicial.
 @B1
 [Article] De plus en plus de restaurants proposent des « doggy bags » pour emporter les restes. L’objectif : réduire le gaspillage alimentaire, qui représente des tonnes de nourriture chaque année.
@@ -231,11 +231,11 @@ Sociologue: Si la solitude progresse, ce n’est pas faute de moyens de communiq
 = “Anglais exigé”.
 @B1
 [Blog] J’ai arrêté de prendre l’ascenseur au bureau. Six étages, quatre fois par jour : au bout d’un mois, je me sens moins essoufflé et plus réveillé l’après-midi.
-? Quel effet l’auteur constate-t-il ? | Il se sent en meilleure forme | Il a perdu du poids | Il est plus fatigué | Il arrive en retard
+? Quel effet l’auteur constate-t-il ? | Il se sent en meilleure forme | Il a perdu du poids | Il est plus fatigué | Il a perdu du poids, mais il est plus fatigué
 = Menos ofegante e mais desperto.
 @B1
 [Notice] Avant la première utilisation, chargez la batterie pendant huit heures. Ne l’utilisez pas pendant la charge.
-? Que faut-il éviter ? | Utiliser l’appareil en charge | Charger la batterie | Lire la notice | Allumer l’appareil
+? Que faut-il éviter ? | Utiliser l’appareil en charge | Charger la batterie | Charger la batterie plus de huit heures | Allumer l’appareil
 = “Ne l’utilisez pas pendant la charge”.
 @B2
 [Éditorial] Les villes qui interdisent les trottinettes en libre-service invoquent la sécurité. Mais le problème vient moins des trottinettes que de l’absence de pistes adaptées.
@@ -243,7 +243,7 @@ Sociologue: Si la solitude progresse, ce n’est pas faute de moyens de communiq
 = “Moins des trottinettes que de l’absence de pistes”.
 @B2
 [Article] Une étude montre que les salariés qui déjeunent loin de leur bureau sont plus productifs l’après-midi. Les auteurs restent prudents : il pourrait s’agir de salariés déjà plus organisés.
-? Quelle prudence expriment les auteurs ? | Le lien n’est peut-être pas causal | L’étude est trop ancienne | Les salariés ont menti | La pause est trop longue
+? Quelle prudence expriment les auteurs ? | Le lien n’est peut-être pas causal | L’étude est trop ancienne | Le déjeuner loin du bureau rend les salariés plus productifs | La pause est trop longue
 = Talvez já fossem mais organizados.
 @B2
 [Tribune] Imposer le bio dans toutes les cantines est une belle idée, à condition de ne pas faire payer la différence aux familles les plus modestes.
@@ -251,11 +251,11 @@ Sociologue: Si la solitude progresse, ce n’est pas faute de moyens de communiq
 = “À condition de…”.
 @B2
 [Lettre] Madame, malgré mes trois relances, je n’ai toujours pas reçu le remboursement promis. Sans réponse sous huit jours, je saisirai le médiateur.
-? Que menace de faire l’auteur ? | Recourir à un médiateur | Annuler son abonnement | Écrire au journal | Changer de banque
+? Que menace de faire l’auteur ? | Recourir à un médiateur | Annuler son abonnement | Annuler son abonnement et changer de banque | Changer de banque
 = “Je saisirai le médiateur”.
 @B2
 [Critique] Le film est visuellement splendide, mais le scénario s’essouffle à mi-parcours et la fin semble bâclée.
-? Que pense le critique du film ? | Belle image, histoire décevante | Tout est réussi | Tout est raté | Bonne histoire, mauvaise image
+? Que pense le critique du film ? | Belle image, histoire décevante | Tout est réussi | Bonne histoire, mauvaise image, fin réussie | Bonne histoire, mauvaise image
 = Visual esplêndido, roteiro fraco.
 @B2
 [Rapport] Si le nombre de visiteurs a augmenté de 20 %, les recettes, elles, stagnent, car la moitié des entrées sont désormais gratuites.
@@ -271,7 +271,7 @@ Sociologue: Si la solitude progresse, ce n’est pas faute de moyens de communiq
 = Precisam ser confirmados.
 @C1
 [Chronique] La politesse n’est pas une hypocrisie, comme on le dit parfois ; c’est une manière de laisser à l’autre une place que l’on ne lui doit pas forcément.
-? Comment le chroniqueur définit-il la politesse ? | Une façon de respecter l’autre | Une forme de mensonge | Une règle inutile | Un signe de faiblesse
+? Comment le chroniqueur définit-il la politesse ? | Une façon de respecter l’autre | Une forme de mensonge | Une forme de mensonge utile en société | Un signe de faiblesse
 = Deixar ao outro um lugar.
 @C1
 [Rapport] Loin de résoudre la pénurie de logements, la construction de résidences de luxe a contribué à faire grimper les loyers du quartier.
@@ -279,19 +279,19 @@ Sociologue: Si la solitude progresse, ce n’est pas faute de moyens de communiq
 = “Loin de résoudre… a contribué à faire grimper”.
 @C1
 [Débat] Que la gratuité des transports attire de nouveaux usagers, nul ne le conteste ; reste à savoir qui en assumera le coût.
-? Quelle question reste ouverte ? | Le financement de la mesure | Son efficacité | Le nombre d’usagers | La date de mise en place
+? Quelle question reste ouverte ? | Le financement de la mesure | L’efficacité de la mesure sur la fréquentation | Le nombre d’usagers | La date de mise en place
 = “Reste à savoir qui en assumera le coût”.
 @C2
 [Essai] Il y a quelque chose de paradoxal à vouloir mesurer le bonheur : à force de le quantifier, on finit par ne plus voir que ce qui se compte.
-? Quel paradoxe l’auteur relève-t-il ? | La mesure fait oublier ce qui ne se mesure pas | Le bonheur est impossible | Les chiffres sont toujours faux | Tout se mesure facilement
+? Quel paradoxe l’auteur relève-t-il ? | La mesure fait oublier ce qui ne se mesure pas | Le bonheur est impossible | Les chiffres sont toujours faux | Les chiffres sur le bonheur sont toujours faux et inutiles
 = Ao quantificar, só se vê o que se conta.
 @C2
 [Critique] Sous ses dehors de comédie légère, la pièce dresse un portrait impitoyable d’une bourgeoisie incapable de se regarder en face.
-? Que révèle la pièce selon le critique ? | Une satire sévère sous une apparence légère | Une simple comédie divertissante | Un éloge de la bourgeoisie | Une tragédie classique
+? Que révèle la pièce selon le critique ? | Une satire sévère sous une apparence légère | Une simple comédie divertissante | Un éloge de la bourgeoisie | Une simple comédie divertissante, sans critique sociale
 = “Sous ses dehors de comédie légère… portrait impitoyable”.
 @C2
 [Tribune] On reproche aux jeunes leur prétendue indifférence politique ; peut-être faudrait-il se demander si ce ne sont pas les institutions qui se sont rendues indifférentes à eux.
-? Que suggère l’auteur ? | Inverser la responsabilité de l’indifférence | Les jeunes sont indifférents | Les institutions sont parfaites | Il faut obliger les jeunes à voter
+? Que suggère l’auteur ? | Inverser la responsabilité de l’indifférence | Les jeunes sont indifférents | Les jeunes sont indifférents et il faudrait les obliger à voter | Il faut obliger les jeunes à voter
 = Talvez as instituições é que ficaram indiferentes aos jovens.
 #ee
 Un(e) ami(e) francophone vient vous rendre visite le week-end prochain. Écrivez-lui un message pour proposer un programme et lui expliquer comment venir chez vous.|60|120
