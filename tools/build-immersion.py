@@ -108,8 +108,14 @@ def example(source, target, **extra):
     return {"source": source, "target": target or "Exemplo do material original.", **extra}
 
 
-def listen(ls, key, text, pool):
+def listen(ls, key, text, pool, filler=()):
     alternatives = [x for x in uniq(pool) if x != text][:3]
+    # Faltando alternativas da própria lição, completa com frases do nível a partir de um ponto que
+    # depende da frase, para que as lições não repitam sempre as mesmas três erradas.
+    rest = [x for x in uniq(filler) if x != text and x not in alternatives]
+    if len(alternatives) < 3 and rest:
+        start = int(hashlib.sha256(text.encode()).hexdigest(), 16) % len(rest)
+        alternatives += (rest[start:] + rest[:start])[:3 - len(alternatives)]
     if alternatives:
         question(ls, key, "listen", "Ouça e selecione a expressão exata.", text,
                  speech=text, choices=[text, *alternatives], tip="Transcrição: " + text)
@@ -139,7 +145,7 @@ def grammar_lesson(cid, uid, t, level_pool):
                      m.correct, choices=[m.correct, m.wrong], tip=m.note or "Confira a regra.")
     for i, e in enumerate(examples[:3]):
         copy_and_say(ls, e["source"], f"ex-{i}")
-        listen(ls, f"ex-{i}-listen", e["source"], [x["source"] for x in examples]+level_pool)
+        listen(ls, f"ex-{i}-listen", e["source"], [x["source"] for x in examples], level_pool)
     if not ls["exercises"]:
         raise ValueError(f"Grammar topic without practice: {cid} {t.slug}")
     return ls
