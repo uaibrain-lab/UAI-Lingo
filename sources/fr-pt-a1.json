@@ -11607,7 +11607,7 @@
                 "finisses"
               ],
               "answer": "finisses",
-              "tip": "Que tu finisses.",
+              "tip": "Il faut que pede subjonctif. Finir: que je finisse, que tu finisses, qu’il finisse.",
               "id": "b1-subjonctif1-q1"
             },
             {
@@ -13115,7 +13115,7 @@
               "type": "type",
               "prompt": "Traduza: “Não entendo o que ele diz.”",
               "answer": "Je ne comprends pas ce qu’il dit",
-              "tip": "Ce que.",
+              "tip": "Ce que = o que (objeto), dentro da frase: je ne comprends pas ce qu’il dit. Diante de vogal, que vira qu’.",
               "id": "b1-medias-q7"
             }
           ]
@@ -13181,7 +13181,7 @@
                 "garantie"
               ],
               "answer": "garantie",
-              "tip": "Sous garantie.",
+              "tip": "Être sous garantie = estar na garantia. Garantie é feminino e não leva artigo nessa expressão.",
               "id": "b1-reclamation-q2"
             },
             {
@@ -13255,7 +13255,7 @@
               "aliases": [
                 "Pouvez-vous échanger ce produit"
               ],
-              "tip": "Pourriez-vous.",
+              "tip": "Pourriez-vous + infinitivo é o pedido educado (condicional de pouvoir). Échanger = trocar.",
               "id": "b1-reclamation-q7"
             }
           ]
@@ -13383,7 +13383,7 @@
               "type": "type",
               "prompt": "Traduza: “Nossos resultados são bons; e os de vocês?”",
               "answer": "Nos résultats sont bons ; et les vôtres",
-              "tip": "Les vôtres.",
+              "tip": "Les vôtres (com acento) = os de vocês, os seus. Votre/vos (sem acento) vêm antes do nome.",
               "id": "b1-pronoms-possessifs-q7"
             }
           ]
@@ -13424,7 +13424,7 @@
                 "sommes"
               ],
               "answer": "est",
-              "tip": "Singular.",
+              "tip": "Tout le monde = todo mundo, e o verbo fica no singular: tout le monde est content.",
               "id": "b1-indefinis-q1"
             },
             {
@@ -13490,21 +13490,21 @@
                 "vários reclamaram"
               ],
               "answer": "nenhum cliente reclamou",
-              "tip": "Aucun + ne.",
+              "tip": "Aucun pede ne antes do verbo: aucun client ne s’est plaint = nenhum cliente reclamou.",
               "id": "b1-indefinis-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Preciso de alguém competente.”",
               "answer": "J’ai besoin de quelqu’un de compétent",
-              "tip": "Quelqu’un de.",
+              "tip": "Quelqu’un de + adjetivo, sem concordar: quelqu’un de compétent, quelque chose de nouveau.",
               "id": "b1-indefinis-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Cada um deve levar alguma coisa.”",
               "answer": "Chacun doit apporter quelque chose",
-              "tip": "Chacun.",
+              "tip": "Chacun = cada um, sempre com o verbo no singular. Apporter = levar, trazer (algo).",
               "id": "b1-indefinis-q7"
             }
           ]
@@ -13557,7 +13557,7 @@
                 "a"
               ],
               "answer": "avoir",
-              "tip": "Finir usa avoir.",
+              "tip": "Après + infinitivo passado: après avoir fini, après être sorti. Finir usa avoir.",
               "id": "b1-avant-apres-q1"
             },
             {
@@ -13637,7 +13637,7 @@
                 "Réfléchissez avant de répondre",
                 "Pense avant de répondre"
               ],
-              "tip": "Avant de.",
+              "tip": "Avant de + infinitivo = antes de: réfléchis avant de répondre. Réfléchis é o imperativo com tu.",
               "id": "b1-avant-apres-q6"
             },
             {
@@ -13828,7 +13828,7 @@
                 "c’est"
               ],
               "answer": "c’est",
-              "tip": "Ce qui…, c’est.",
+              "tip": "Ce qui m’a plu, c’est… = o que eu gostei foi… A estrutura destaca o assunto com c’est.",
               "id": "b1-critique-q2"
             },
             {
@@ -14096,7 +14096,7 @@
                 "à"
               ],
               "answer": "à",
-              "tip": "C’est à toi de.",
+              "tip": "C’est à toi de + infinitivo = é a sua vez de, cabe a você.",
               "id": "b1-colocation-q2"
             },
             {
@@ -14160,14 +14160,14 @@
                 "C’est à toi de cuisiner",
                 "C’est ton tour de faire la cuisine"
               ],
-              "tip": "Tour = vez.",
+              "tip": "C’est ton tour de + infinitivo = é a sua vez. Também se diz c’est à toi de cuisiner.",
               "id": "b1-colocation-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Posso convidar amigos, contanto que avise.”",
               "answer": "Je peux inviter des amis à condition de prévenir",
-              "tip": "À condition de.",
+              "tip": "À condition de + infinitivo = contanto que, desde que (mesmo sujeito). Prévenir = avisar.",
               "id": "b1-colocation-q7"
             }
           ]
@@ -14260,7 +14260,7 @@
                 "l’examen"
               ],
               "answer": "Je dois réviser avant l’examen",
-              "tip": "Réviser.",
+              "tip": "Réviser = revisar, estudar para a prova. Avant + substantivo: avant l’examen.",
               "id": "b1-etudes-q4"
             },
             {
@@ -14281,7 +14281,7 @@
               "type": "speak",
               "prompt": "Diga “Faço um estágio de seis meses.”",
               "answer": "Je fais un stage de six mois",
-              "tip": "Stage.",
+              "tip": "Un stage = um estágio. Faire un stage de six mois = fazer um estágio de seis meses.",
               "id": "b1-etudes-q6"
             },
             {
