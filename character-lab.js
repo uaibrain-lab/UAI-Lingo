@@ -95,8 +95,8 @@ function gridHTML(host,lang){
  };
  const body=tab.kana?kanaGrid(tab.list).map(row=>`<div class="chr-row">${row.map(cell).join('')}</div>`).join(''):`<div class="chr-flow">${tab.list.filter(i=>!ui.kind||i.k===ui.kind).map(cell).join('')}</div>`;
  const intro=lang==='ja'
-  ?'Aprenda kana e kanji desenhando, traço a traço, e descubra o objeto que inspirou cada desenho. Funciona offline.'
-  :'Aprenda hanzi desenhando, traço a traço, e descubra o objeto que inspirou cada desenho. Funciona offline.';
+  ?'Desenhe cada caractere traço a traço e veja o objeto que inspirou o desenho. Funciona sem internet.'
+  :'Desenhe cada hanzi traço a traço e veja o objeto que inspirou o desenho. Funciona sem internet.';
  return `<div class="page-heading"><div><span class="eyebrow">${lang==='ja'?'文字':'汉字'} CARACTERES</span><h1>${lang==='ja'?'Kana e kanji: aprenda desenhando':'Hanzi: aprenda desenhando'}</h1><p>${intro}</p></div><div class="heading-count"><strong>${st.learned}/${st.total}</strong><span>já vistos</span></div></div>
  <div class="chr-toolbar"><div class="chr-tabs" role="tablist" aria-label="Conjunto de caracteres">${tabsFor(lang).map(t=>`<button role="tab" aria-selected="${t.id===tab.id}" class="chr-tab ${t.id===tab.id?'active':''}" data-action="chr-tab" data-id="${t.id}">${esc(t.label)}</button>`).join('')}</div>
  <button class="btn primary" data-action="chr-train">✍ Treinar${st.due?` (${st.due} para revisar)`:''}</button>${totalDue?`<button class="btn secondary" data-action="chr-review">⏱ Revisar vencidos (${totalDue})</button>`:''}</div>
