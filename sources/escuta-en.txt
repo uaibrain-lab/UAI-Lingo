@@ -44,11 +44,11 @@ text:
 @ grapes | A2 | historia | The Fox and the Grapes | G:19616-01 | https://www.gutenberg.org/ebooks/19616
 credit: Aesop, voluntários do LibriVox · domínio público
 intro: Menos de um minuto. A raposa quer as uvas; veja o que ela diz no final.
-? Where are the grapes? | High on a vine | On the ground | In a basket | On a table
+? Where are the grapes? | High on a vine | On the ground | In a basket on the ground | On a table
 = “Hanging from a vine that was trained along a high trellis.”
 ? How does the fox try to get them? | He jumps | He climbs a tree | He asks a friend | He throws a stone
 = “By jumping as high as he could.”
-? Why does he stop? | They are out of reach | They are not ripe | He is not hungry | Somebody comes
+? Why does he stop? | They are out of reach | They are not ripe | He is not hungry | He is not hungry any more
 = “They were just out of reach: so he gave up trying.”
 ? What does he say about the grapes? | They are sour | They are sweet | They are too small | They are expensive
 = Ele não alcançou, então diz: “I see now they are quite sour.”
@@ -66,11 +66,11 @@ credit: Aesop, voluntários do LibriVox · domínio público
 intro: Um casal, uma gansa e muita pressa.
 ? How often does the goose lay a golden egg? | Every day | Every week | Every month | Once a year
 = “Which laid a Golden Egg every day.”
-? What do the man and his wife think? | They are not getting rich fast enough | They have too many eggs | The goose is ill | The eggs are not real
+? What do the man and his wife think? | They are not getting rich fast enough | They have too many eggs | The goose lays too many eggs for them | The eggs are not real
 = “They were not getting rich fast enough.”
-? What do they find inside the goose? | Nothing special | A lot of gold | One last egg | A letter
+? What do they find inside the goose? | Nothing special | A lot of gold | One last egg | A lot of gold and eggs
 = “It was just like any other goose.”
-? What is the lesson? | Greedy people can lose everything | Geese are clever | Gold is dangerous | Work is boring
+? What is the lesson? | Greedy people can lose everything | Geese are clever | Gold is dangerous | Gold is dangerous for poor people
 = “Much wants more and loses all.”
 _ they decided to [kill] it
 _ it was just [like] any other goose
@@ -87,9 +87,9 @@ credit: Aesop, voluntários do LibriVox · domínio público
 intro: A raposa elogia o corvo por um motivo bem concreto.
 ? What does the crow have in her beak? | A piece of cheese | A piece of bread | A small fish | A ring
 = “With a piece of cheese in her beak.”
-? What does the fox say about the crow? | She is beautiful | She is stupid | She is too thin | She is noisy
+? What does the fox say about the crow? | She is beautiful | She is stupid | She is too thin | She is stupid and noisy
 = “Her beauty is without equal.”
-? Why does the crow sing? | To show the fox she can | To call her family | To wake the fox | To scare the fox
+? Why does the crow sing? | To show the fox she can | To call her family | To wake the fox | To call her family to the tree
 = “Just to show the Fox that she could sing.”
 ? What does the crow need, according to the fox? | Wits | A better voice | More food | New feathers
 = “What you want is wits.” Aqui want significa “faltar”.
@@ -128,11 +128,11 @@ credit: Aesop, voluntários do LibriVox · domínio público
 intro: O pequeno promete ajudar o grande. Siga a ordem dos fatos.
 ? What wakes the lion? | A mouse running over his face | A hunter’s gun | The rain | Another lion
 = “Waked up by a Mouse running over his face.”
-? Why does the lion laugh? | He thinks a mouse cannot help him | The mouse tells a joke | The mouse dances | He is happy to eat
+? Why does the lion laugh? | He thinks a mouse cannot help him | The mouse tells a joke | He is happy to eat the little mouse | He is happy to eat
 = A ideia de um bicho tão pequeno ajudá-lo “amused the Lion”.
 ? How is the lion caught? | In a net | In a cage | In a river | In a hole
 = “The Lion got entangled in a net.”
-? How does the mouse free him? | It bites through the ropes | It calls the hunters | It opens a door | It finds a knife
+? How does the mouse free him? | It bites through the ropes | It calls the hunters | It calls the hunters to help him | It finds a knife
 = “It set to work to gnaw the ropes with its teeth.”
 _ one day I will [repay] you
 _ he laughed [aloud]
@@ -150,7 +150,7 @@ intro: Uma aposta entre o vento e o sol.
 = “Each claiming that he was stronger than the other.”
 ? What must they make the traveller do? | Take off his cloak | Stop walking | Go home | Close his eyes
 = “Which could soonest strip him of his cloak.”
-? What does the man do when the wind blows? | He holds his cloak tighter | He runs away | He drops his cloak | He falls down
+? What does the man do when the wind blows? | He holds his cloak tighter | He runs away | He drops his cloak | He drops his cloak on the road
 = “The more closely the man wrapped it round himself.”
 ? Who wins? | The Sun | The North Wind | The traveller | Nobody
 = O sol aquece e o homem tira a capa.
@@ -169,11 +169,11 @@ credit: Aesop, voluntários do LibriVox · domínio público
 intro: Uma reunião, uma ideia ótima e uma pergunta incômoda.
 ? Why do the mice meet? | To protect themselves from the cat | To share food | To choose a king | To find a new house
 = “Securing themselves against the attacks of the cat.”
-? What is the plan? | To put a bell on the cat | To move away | To fight the cat | To feed the cat
+? What is the plan? | To put a bell on the cat | To move away | To fight the cat | To move away from the house
 = “Fasten a bell round the neck of our enemy the cat.”
-? How would the plan help? | They would hear the cat coming | The cat would run away | The cat would be happy | The cat would sleep
+? How would the plan help? | They would hear the cat coming | The cat would run away | The cat would be happy | The cat would run away from the house
 = “Its tinkling warn us of her approach.”
-? What does the old mouse point out? | Nobody has said who will do it | The plan is too expensive | The bell is too small | The cat is already dead
+? What does the old mouse point out? | Nobody has said who will do it | The plan is too expensive | The bell is too small for such a big cat | The cat is already dead
 = “May I ask who is going to bell the cat?”
 _ I have hit [upon] a plan
 _ warn us of her [approach]
@@ -187,13 +187,13 @@ Once upon a time all the Mice met together in Council, and discussed the best me
 @ dog-bell | B1 | historia | The Mischievous Dog | G:19616-04 | https://www.gutenberg.org/ebooks/19616
 credit: Aesop, voluntários do LibriVox · domínio público
 intro: O cachorro acha que ganhou um prêmio.
-? What was wrong with the dog? | He bit people for no reason | He slept all day | He ran away | He barked at night
+? What was wrong with the dog? | He bit people for no reason | He barked at people all night | He ran away | He barked at night
 = “Snap at people and bite them without any provocation.”
 ? Why did his master give him a bell? | To warn people | To reward him | To find him at night | To call the other dogs
 = “To warn people of his presence.”
 ? How did the dog feel about it? | Proud | Ashamed | Afraid | Angry
 = “The Dog was very proud of the bell.”
-? What does the old dog explain? | The bell is a sign of shame | The bell is made of gold | The bell is too loud | Every dog has a bell
+? What does the old dog explain? | The bell is a sign of shame | The bell is made of gold | The bell is too loud | The bell is a gift for good dogs
 = “It is a badge of disgrace.”
 _ who was a great [nuisance]
 _ The Dog was very [proud] of the bell
@@ -208,13 +208,13 @@ Notoriety is often mistaken for fame.
 @ bat | B1 | historia | The Bat and the Weasels | G:19616-07 | https://www.gutenberg.org/ebooks/19616
 credit: Aesop, voluntários do LibriVox · domínio público
 intro: O morcego é pássaro ou rato? Depende de quem pergunta.
-? Who does the first weasel hate? | Birds | Mice | Bats | Dogs
+? Who does the first weasel hate? | Birds | Mice | Bats | Mice and birds
 = “He was an enemy of all birds on principle.”
 ? What does the bat say to the first weasel? | “I’m a mouse” | “I’m a bird” | “I’m a weasel” | “I’m ill”
 = “I’m not a bird at all: I’m a mouse.”
 ? What does it say to the second one? | “I’m a bird” | “I’m a mouse” | “I’m a bat” | “I’m sorry”
 = “But I’m not a mouse, I’m a bird.”
-? What does the story advise? | Understand the situation before you speak | Always tell the truth | Never trust birds | Fly only at night
+? What does the story advise? | Understand the situation before you speak | Always tell the truth | Never trust birds | Always tell the truth, even to your enemies
 = “Look and see which way the wind blows before you commit yourself.”
 _ I'm not a [bird] at all
 _ before you [commit] yourself
@@ -230,11 +230,11 @@ credit: Aesop, voluntários do LibriVox · domínio público
 intro: Um homem tira uma conclusão cedo demais.
 ? What does the man still own at the start? | Only his clothes | A small house | A horse | Some gold
 = “Nothing left but the clothes in which he stood.”
-? Why does he sell his coat? | He thinks summer has come | He is hungry | The coat is old | A friend asks for it
+? Why does he sell his coat? | He thinks summer has come | A friend asks him for it | The coat is old | A friend asks for it
 = “Thinking that summer had come.”
 ? What happens next? | The weather turns very cold | It rains for days | Somebody steals his money | The swallow sings
 = “There came a sharp frost.”
-? What does “One swallow does not make summer” mean? | One sign is not enough proof | Birds love the sun | Summer is short | It is good to travel
+? What does “One swallow does not make summer” mean? | One sign is not enough proof | Birds love the sun | Birds bring the summer with them | It is good to travel
 = Um único sinal não basta para concluir.
 _ who had [wasted] his fortune
 _ there came a sharp [frost]
@@ -251,11 +251,11 @@ credit: Aesop, voluntários do LibriVox · domínio público
 intro: Compare com a versão francesa de La Fontaine, se você também estuda francês.
 ? What is the wolf looking for? | An excuse | A friend | Some water | His family
 = “Without some plausible excuse; so he cast about for a grievance.”
-? Why is the first accusation impossible? | The lamb was not born then | The lamb was far away | The lamb cannot speak | The lamb was asleep
+? Why is the first accusation impossible? | The lamb was not born then | The lamb was far away | The lamb cannot speak | The lamb was far away with the flock
 = “I wasn’t born then.”
 ? What has the lamb never tasted? | Grass | Milk | Bread | Snow
 = “I have never yet tasted grass.” Só bebeu leite da mãe.
-? What does the end show? | The wolf never cared about the truth | The lamb was guilty | The wolf was sorry | The lamb escaped
+? What does the end show? | The wolf never cared about the truth | The lamb was guilty | The lamb was guilty of the first accusation | The lamb escaped
 = “I’m not going without my dinner.”
 _ for I wasn't [born] then
 _ I have never yet [tasted] grass
@@ -275,7 +275,7 @@ intro: Dois lenhadores, a mesma situação, respostas diferentes.
 = “The Woodman replied that it was not.”
 ? Why does Mercury give him all three axes? | Because he is honest | Because he is poor | Because he is strong | Because he pays
 = “So pleased with his honesty.”
-? What does the second man do? | He lies about the golden axe | He dives into the river | He thanks Mercury | He goes home at once
+? What does the second man do? | He lies about the golden axe | He dives into the river | He dives into the river to find his own axe | He goes home at once
 = “That’s mine, that’s mine.”
 ? What does the second man get? | Nothing | A silver axe | His own axe | Two axes
 = Mercúrio não devolve nem o machado dele.
@@ -292,13 +292,13 @@ Honesty is the best policy.
 @ servants | B2 | historia | The Mistress and Her Servants | G:19616-23 | https://www.gutenberg.org/ebooks/19616
 credit: Aesop, voluntários do LibriVox · domínio público
 intro: Uma solução que piora o problema.
-? When do the servants have to get up? | When the cock crows | At midnight | After breakfast | When they like
+? When do the servants have to get up? | When the cock crows | At midnight | After breakfast | After breakfast, when the mistress wakes up
 = “As soon as the cock crew.”
-? What do they believe? | Without the cock they could sleep longer | The cock is ill | The mistress is asleep | Winter is over
+? What do they believe? | Without the cock they could sleep longer | The cock is ill | The mistress is asleep | The mistress would let them sleep longer
 = “If it were not for the cock… they could sleep longer.”
-? What is the result of their action? | They have to get up even earlier | They lose their job | They sleep all morning | They buy another cock
+? What is the result of their action? | They have to get up even earlier | They lose their job | They sleep all morning | They sleep all morning and lose their job
 = “Waked them up earlier than ever.”
-? What did they fail to do? | Think about the consequences | Ask for money | Clean the house | Lock the door
+? What did they fail to do? | Think about the consequences | Ask for money | Clean the house | Ask the mistress for more money and rest
 = “They weren’t prepared for the consequences.”
 _ They [disliked] intensely having to get up
 _ They weren't prepared for the [consequences]
@@ -312,13 +312,13 @@ A Widow, thrifty and industrious, had two servants, whom she kept pretty hard at
 @ doctor | B2 | historia | The Old Woman and the Doctor | G:19616-15 | https://www.gutenberg.org/ebooks/19616
 credit: Aesop, voluntários do LibriVox · domínio público
 intro: Um processo no tribunal com um argumento esperto.
-? What was the agreement? | She pays only if he cures her | She pays before each visit | He works for free | She gives him her house
+? What was the agreement? | She pays only if he cures her | She pays before each visit | She pays before each visit, even if she is not cured | She gives him her house
 = “A high fee if he cured her, while if he failed he was to receive nothing.”
 ? What did the doctor do at every visit? | He stole something | He brought food | He asked for money | He changed the treatment
 = “He took away with him some article out of the house.”
 ? Why does he go to court? | She refuses to pay | She is still blind | She sold her furniture | She insulted him
 = “She refused to pay him his fee… he sued her.”
-? What is her argument? | She cannot see any of her things now | She never agreed to pay | He is not a real doctor | She has no money
+? What is her argument? | She cannot see any of her things now | She never agreed to pay | He is not a real doctor | She never agreed to pay the doctor anything
 = Ela diz que está “blinder than ever”, porque já não vê nada na casa.
 ? What is she really saying? | The doctor robbed her | The cure was painful | The judge is wrong | The house was always empty
 = É ironia: a casa está vazia porque ele levou tudo.
@@ -334,15 +334,15 @@ An Old Woman became almost totally blind from a disease of the eyes, and, after 
 @ bert-danger | B1 | filme | Ready for danger, 1951 | V:d/d0/Duck_And_Cover_%281951%29_Bert_The_Turtle.webm#62,128 | https://commons.wikimedia.org/wiki/File:Duck_And_Cover_(1951)_Bert_The_Turtle.webm
 credit: Archer Productions, 1951 · domínio público (EUA)
 intro: Trecho de um filme escolar americano da Guerra Fria. O tema é o medo da bomba atômica, e o conselho é da época, não orientação atual.
-? What kind of person is Bert? | Very careful | Very lazy | Very funny | Very angry
+? What kind of person is Bert? | Very careful | Very lazy | Very funny | Very angry with everyone
 = “Bert is a very, very careful fellow.”
 ? What are the children practising? | How to protect themselves | A song | A dance | A game with a ball
 = “These children are practicing to duck and cover.”
-? How are people ready for fires? | They have alarms and a fire department | They live near rivers | They do not use fire | They build with stone
+? How are people ready for fires? | They have alarms and a fire department | They live near rivers | They live near rivers and lakes with lots of water | They build with stone
 = “We have alarm boxes… and a fine fire department.”
 ? What other danger is mentioned? | Cars | Dogs | Storms | Rivers
 = “Automobiles can be dangerous, too.”
-? Who must obey safety rules on the road? | Drivers and people walking | Only drivers | Only children | Only the police
+? Who must obey safety rules on the road? | Drivers and people walking | Only drivers | Only drivers and the police | Only the police
 = “Car drivers and people who are walking must obey.”
 _ It can [burn] whole buildings
 _ if someone is [careless]
@@ -363,9 +363,9 @@ intro: Outro trecho do mesmo filme. Atenção às condições com if e when. O c
 = “How can we tell when the atom bomb is going to explode?”
 ? How many kinds of attack are there? | Two | One | Three | Four
 = “Two kinds of attack: with warning, and without any warning.”
-? What does the signal mean? | Stop and go to a safe place | Start playing | Call the police | Open the windows
+? What does the signal mean? | Stop and go to a safe place | Start playing | Call the police | Start playing outside
 = “Stop whatever you are doing and get to the nearest safe place fast.”
-? What if you are far from home? | Go to a friend’s or neighbor’s house | Run home | Wait in the street | Go back to school
+? What if you are far from home? | Go to a friend’s or neighbor’s house | Run home | Run home as fast as you can | Go back to school
 = “Go to the closest friend’s or neighbor’s house.”
 ? What if you don’t know where to go? | Ask an adult | Follow the cars | Look for a map | Stay where you are
 = “Ask a grown-up to help you.”
@@ -385,7 +385,7 @@ credit: Matt Cutts, TED2011 · player e transcrição oficiais do TED
 intro: Palestra de três minutos, com humor. A transcrição fica no site do TED.
 ? Why did the speaker start his challenges? | He felt stuck | He lost his job | A doctor told him to | He wanted to be famous
 = Ele conta que se sentia preso na rotina (stuck in a rut).
-? What changed about his sense of time? | The months became more memorable | The days felt longer and boring | He forgot more | He was always late
+? What changed about his sense of time? | The months became more memorable | The days felt longer and boring | The days felt longer and very boring | He was always late
 = Os meses deixaram de passar voando e ficaram na memória.
 ? What happened to his self-confidence? | It grew | It fell | It stayed the same | It disappeared
 = Com desafios maiores, a confiança cresceu.
@@ -400,15 +400,15 @@ intro: Palestra de três minutos, com humor. A transcrição fica no site do TED
 @ ted-goals | B2 | palestra | Keep your goals to yourself | T:derek_sivers_keep_your_goals_to_yourself | https://www.ted.com/talks/derek_sivers_keep_your_goals_to_yourself/transcript
 credit: Derek Sivers, TEDGlobal 2010 · player e transcrição oficiais do TED
 intro: Três minutos sobre metas, com uma tese que contraria o senso comum. A transcrição fica no site do TED.
-? What does he ask the audience to imagine? | Telling someone their goal | Failing an exam | Meeting a psychologist | Starting a company
+? What does he ask the audience to imagine? | Telling someone their goal | Meeting a psychologist to talk about goals | Meeting a psychologist | Starting a company
 = Ele pede que imaginem contar a meta a alguém e receber os parabéns.
-? What is his main claim? | Telling people your goal makes it less likely | Goals are useless | You need many goals | You should write your goals every day
+? What is his main claim? | Telling people your goal makes it less likely | You should write your goals every day and share them | You need many goals | You should write your goals every day
 = Segundo os estudos que ele cita, anunciar a meta reduz a chance de cumpri-la.
-? Why does this happen, according to him? | The mind feels the goal is already done | Friends give bad advice | People become afraid | There is no time left
+? Why does this happen, according to him? | The mind feels the goal is already done | Friends give bad advice | People become afraid | Friends give bad advice about the goal
 = O reconhecimento dos outros dá uma satisfação antecipada.
-? In the 2009 tests, how long did the silent group work? | The whole 45 minutes | 33 minutes | 30 minutes | Over an hour
+? In the 2009 tests, how long did the silent group work? | The whole 45 minutes | 33 minutes | 33 minutes, like the others | Over an hour
 = Quem ficou calado trabalhou, em média, os 45 minutos.
-? How did the other group feel when they stopped? | Closer to their goal | Very tired | Far from their goal | Angry
+? How did the other group feel when they stopped? | Closer to their goal | Very tired | Far from their goal | Very far from their goal
 = Pararam aos 33 minutos em média e se sentiam mais perto da meta.
 * keep something to yourself = guardar para si
 * likely = provável
@@ -417,15 +417,15 @@ intro: Três minutos sobre metas, com uma tese que contraria o senso comum. A tr
 @ moon | C1 | discurso | We choose to go to the Moon | W:5/50/Jfk_rice_university_we_choose_to_go_to_the_moon.ogg | https://en.wikisource.org/wiki/We_choose_to_go_to_the_moon
 credit: John F. Kennedy, 12 de setembro de 1962 · domínio público
 intro: Discurso real de 17 minutos, com sotaque de Boston, público e eco. Ouça por partes; as perguntas seguem a ordem da fala.
-? What image does he use to explain human progress? | Fifty years that stand for all of history | A long road across Texas | A tree with many branches | A ship leaving port
+? What image does he use to explain human progress? | Fifty years that stand for all of history | A long road across Texas | A tree with many branches | A long road across Texas to the Moon
 = Ele condensa a história humana em meio século: “condense, if you will…”.
-? In that image, what happened “last month”? | Electric lights and telephones arrived | People learned to write | The printing press came | The steam engine appeared
+? In that image, what happened “last month”? | Electric lights and telephones arrived | The printing press and the steam engine came | The printing press came | The steam engine appeared
 = “Last month electric lights and telephones and automobiles and airplanes became available.”
 ? What does he say about space science? | It has no conscience of its own | It is always good | It belongs to one nation | It should wait
 = “Space science… has no conscience of its own”: depende do uso que se faz.
 ? Why go to the Moon and “do the other things”? | Because they are hard | Because they are easy | Because they are cheap | Because they are secret
 = “Not because they are easy, but because they are hard.”
-? How does he compare the space budget? | It is less than Americans spend on cigarettes and cigars | It is more than the army’s | It is the same as in 1961 | It is smaller than Rice University’s
+? How does he compare the space budget? | It is less than Americans spend on cigarettes and cigars | It is more than the army’s | It is more than the army’s budget for the whole year | It is smaller than Rice University’s
 = “Somewhat less than we pay for cigarettes and cigars every year.”
 ? Which reason did George Mallory give for climbing Everest? | “Because it is there” | “Because it is hard” | “Because I was asked” | “Because nobody else can”
 = Kennedy cita Mallory e conclui: “space is there, and we’re going to climb it”.
@@ -446,15 +446,15 @@ credit: John F. Kennedy, 20 de janeiro de 1961 · domínio público
 intro: Discurso de posse, 14 minutos. Frases longas, inversões e antíteses; o texto é a versão oficial e a fala pode variar em uma ou outra palavra.
 ? What kind of event does Kennedy say this is? | A celebration of freedom, not a victory of party | A victory of his party | A declaration of war | A farewell ceremony
 = “Not a victory of party, but a celebration of freedom”.
-? According to him, what does man now hold in his mortal hands? | The power to abolish both poverty and all human life | The secrets of the stars | The end of every disease | Control over the seas
+? According to him, what does man now hold in his mortal hands? | The power to abolish both poverty and all human life | The secrets of the stars | The end of every disease | The secrets of the stars and the end of every disease
 = A frase junta a esperança e a ameaça.
 ? What happened to those who rode the back of the tiger? | They ended up inside it | They became free | They conquered new lands | They escaped unharmed
 = Imagem para quem busca poder apoiando-se numa força que não controla.
-? What does he say about negotiation? | Never negotiate out of fear, but never fear to negotiate | Negotiate only when weak | Refuse every negotiation | Negotiate only in secret
+? What does he say about negotiation? | Never negotiate out of fear, but never fear to negotiate | Negotiate only when weak | Refuse every negotiation | Refuse every negotiation until the other side is weaker
 = Antítese em quiasmo, marca do discurso.
 ? How long does he say the work may take? | Perhaps even more than a lifetime | Exactly 100 days | Four years | Exactly 1,000 days
 = “Nor even perhaps in our lifetime on this planet”.
-? What does he ask Americans to ask? | What they can do for their country | What the country can do for them | What other nations will give | When the struggle will end
+? What does he ask Americans to ask? | What they can do for their country | What the country can do for them | What other nations will give | What the country can do for them and their families
 = O trecho mais citado.
 _ the torch has been [passed] to a new generation of Americans
 _ we shall pay any price, bear any [burden]
@@ -522,11 +522,11 @@ Finally, whether you are citizens of America or citizens of the world, ask of us
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
-? What is “universally acknowledged”? | A rich single man must want a wife | Rich men never marry | Every family needs a fortune | Neighbours should not gossip
+? What is “universally acknowledged”? | A rich single man must want a wife | Every family with daughters needs a fortune | Every family needs a fortune | Neighbours should not gossip
 = “must be in want of a wife”.
 ? How well do the neighbours know such a man at first? | Hardly at all | Very well | Since childhood | Through his letters
 = “However little known the feelings or views”.
-? How do the families see him? | As the rightful property of one of their daughters | As a dangerous stranger | As a poor relation | As their new landlord
+? How do the families see him? | As the rightful property of one of their daughters | As a dangerous stranger | As a dangerous stranger who should leave the neighbourhood | As their new landlord
 = “the rightful property of some one or other of their daughters”.
 ? What is the narrator’s tone? | Ironic | Tragic | Angry | Purely informative
 = A frase diz o contrário do que acontece: são as famílias que querem o marido.
@@ -542,11 +542,11 @@ It is a truth universally acknowledged, that a single man in possession of a goo
 @ gettysburg | C2 | discurso | The Gettysburg Address | A:gettysburg_johng_librivox/gettysburg_address_64kb.mp3 | https://archive.org/details/gettysburg_johng_librivox
 credit: Abraham Lincoln (texto), leitura gravada, voluntários do LibriVox · domínio público
 intro: O começo do discurso de 1863. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
-? How long ago was the nation founded, in the speaker’s count? | Four score and seven years | Forty-seven years | Seven years | Four hundred years
+? How long ago was the nation founded, in the speaker’s count? | Four score and seven years | Forty-seven years | Forty-seven years, since the last war | Four hundred years
 = “Four score and seven years ago”: 4 × 20 + 7 = 87.
 ? In what was the nation conceived? | Liberty | War | Trade | Monarchy
 = “conceived in Liberty”.
-? To what proposition was it dedicated? | That all men are created equal | That the union is profitable | That the war was over | That laws never change
+? To what proposition was it dedicated? | That all men are created equal | That the union is profitable | That the war was over | That the union is profitable for every state in it
 = “all men are created equal”.
 ? What is being tested by the civil war? | Whether such a nation can long endure | Whether the army is large enough | Whether the president will be re-elected | Whether the borders are correct
 = “can long endure”.
@@ -562,13 +562,13 @@ Four score and seven years ago our fathers brought forth on this continent, a ne
 @ two-cities | C2 | historia | A Tale of Two Cities: the opening | A:tale_two_cities_librivox/tale_of_two_cities_01_dickens_64kb.mp3 | https://archive.org/details/tale_two_cities_librivox
 credit: Charles Dickens, voluntários do LibriVox · domínio público
 intro: A abertura, construída só com contrastes. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
-? How is the period described? | With pairs of opposites | As simply peaceful | Only as terrible | With exact dates
+? How is the period described? | With pairs of opposites | As simply peaceful | Only as terrible | As simply peaceful and calm
 = “best of times … worst of times”.
-? Besides wisdom, what was it the age of? | Foolishness | Science | Silence | Commerce
+? Besides wisdom, what was it the age of? | Foolishness | Science | Science and commerce | Commerce
 = “it was the age of foolishness”.
 ? Which season stands against hope? | Winter | Autumn | Summer | Spring
 = “the spring of hope … the winter of despair”.
-? What did “we” have before us? | Both everything and nothing | A clear plan | Only good things | A long war
+? What did “we” have before us? | Both everything and nothing | A clear plan | Only good things | A clear plan for the future
 = “we had everything before us, we had nothing before us”.
 _ it was the age of [wisdom]
 _ it was the season of [Darkness]
