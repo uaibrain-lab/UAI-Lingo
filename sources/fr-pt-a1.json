@@ -5892,6 +5892,9 @@
               "type": "speak",
               "prompt": "Diga “Nós terminamos o livro”.",
               "answer": "Nous avons fini le livre",
+              "aliases": [
+                "On a fini le livre"
+              ],
               "tip": "Finir → fini.",
               "id": "a2-pc-avoir-q6"
             },
@@ -6396,6 +6399,9 @@
               "type": "speak",
               "prompt": "Diga “Eu vou ao mercado todos os dias”.",
               "answer": "Je vais au marché tous les jours",
+              "aliases": [
+                "Je vais au marché chaque jour"
+              ],
               "tip": "Tous les jours = todos os dias.",
               "id": "a2-frequence-q6"
             },
@@ -6893,6 +6899,10 @@
               "type": "speak",
               "prompt": "Diga “Eu morava em Lyon”.",
               "answer": "J’habitais à Lyon",
+              "aliases": [
+                "Je vivais à Lyon",
+                "J’habitais Lyon"
+              ],
               "tip": "Habitais = morava.",
               "id": "a2-imparfait-q6"
             },
@@ -7405,6 +7415,9 @@
               "type": "speak",
               "prompt": "Diga “Uma passagem para Paris, por favor”.",
               "answer": "Un billet pour Paris s’il vous plaît",
+              "aliases": [
+                "Un aller pour Paris, s’il vous plaît"
+              ],
               "tip": "Billet = passagem.",
               "id": "a2-voyage-q6"
             },
@@ -7526,6 +7539,10 @@
               "type": "speak",
               "prompt": "Diga “Gostaria de marcar uma consulta”.",
               "answer": "Je voudrais prendre rendez-vous",
+              "aliases": [
+                "J’aimerais prendre rendez-vous",
+                "Je voudrais prendre un rendez-vous"
+              ],
               "tip": "Rendez-vous = consulta / encontro marcado.",
               "id": "a2-sante-q6"
             },
@@ -7650,6 +7667,10 @@
               "type": "speak",
               "prompt": "Diga “O que o senhor aconselha?”",
               "answer": "Qu’est-ce que vous me conseillez",
+              "aliases": [
+                "Que me conseillez-vous",
+                "Qu’est-ce que vous conseillez"
+              ],
               "tip": "Conseiller = aconselhar.",
               "id": "a2-restaurant-q6"
             },
@@ -7785,6 +7806,10 @@
               "type": "speak",
               "prompt": "Diga “Eu moro em um apartamento”.",
               "answer": "J’habite dans un appartement",
+              "aliases": [
+                "J’habite un appartement",
+                "Je vis dans un appartement"
+              ],
               "tip": "Dans une habitação indica estar dentro desse espaço: “J’habite dans un appartement”. Mantenha o artigo un com appartement.",
               "id": "a2-logement-q6"
             },
@@ -7906,6 +7931,9 @@
               "type": "speak",
               "prompt": "Diga “Eu trabalho aqui há dois anos”.",
               "answer": "Je travaille ici depuis deux ans",
+              "aliases": [
+                "Ça fait deux ans que je travaille ici"
+              ],
               "tip": "Depuis + presente.",
               "id": "a2-travail-q6"
             },
@@ -8025,6 +8053,9 @@
               "type": "speak",
               "prompt": "Diga “Escute bem!”.",
               "answer": "Écoute bien",
+              "aliases": [
+                "Écoutez bien"
+              ],
               "tip": "Forma tu, sem -s.",
               "id": "a2-imperatif-q6"
             },
@@ -8407,6 +8438,9 @@
               "type": "speak",
               "prompt": "Diga “Cheguei há dois dias.”.",
               "answer": "Je suis arrivé il y a deux jours",
+              "aliases": [
+                "Je suis arrivée il y a deux jours"
+              ],
               "tip": "Il y a = atrás.",
               "id": "a2-depuis-q6"
             },
@@ -8666,6 +8700,9 @@
               "type": "speak",
               "prompt": "Diga “Ele não está.”.",
               "answer": "Il n’est pas là",
+              "aliases": [
+                "Il n’est pas ici"
+              ],
               "tip": "Là.",
               "id": "a2-telephone-q6"
             },
@@ -9708,6 +9745,10 @@
               "type": "speak",
               "prompt": "Diga “Não se pode tirar fotos.”",
               "answer": "On ne peut pas prendre de photos",
+              "aliases": [
+                "On n’a pas le droit de prendre de photos",
+                "Il est interdit de prendre des photos"
+              ],
               "tip": "De depois da negação.",
               "id": "a2-il-faut-q6"
             },
@@ -9829,6 +9870,9 @@
               "type": "speak",
               "prompt": "Diga “No seu lugar, eu esperaria.”",
               "answer": "À ta place, j’attendrais",
+              "aliases": [
+                "À votre place, j’attendrais"
+              ],
               "tip": "Condicional.",
               "id": "a2-conseils-q6"
             },
@@ -10091,6 +10135,9 @@
               "type": "speak",
               "prompt": "Diga “Não concordo de jeito nenhum.”",
               "answer": "Je ne suis pas du tout d’accord",
+              "aliases": [
+                "Je ne suis pas d’accord du tout"
+              ],
               "tip": "Pas du tout.",
               "id": "a2-opinion-q6"
             },
@@ -10212,6 +10259,10 @@
               "type": "speak",
               "prompt": "Diga “Espero que você esteja bem.”",
               "answer": "J’espère que tout va bien pour toi",
+              "aliases": [
+                "J’espère que tu vas bien",
+                "J’espère que vous allez bien"
+              ],
               "tip": "Espérer que + indicativo.",
               "id": "a2-courriel-q6"
             },
@@ -10337,6 +10388,10 @@
               "type": "speak",
               "prompt": "Diga “Como você festeja o seu aniversário?”",
               "answer": "Comment fêtes-tu ton anniversaire",
+              "aliases": [
+                "Comment tu fêtes ton anniversaire",
+                "Comment est-ce que tu fêtes ton anniversaire"
+              ],
               "tip": "Inversão.",
               "id": "a2-fetes-q6"
             },
