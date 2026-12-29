@@ -108,7 +108,7 @@ def example(source, target, **extra):
     return {"source": source, "target": target or "Exemplo do material original.", **extra}
 
 
-def listen(ls, key, text, pool, filler=()):
+def listen(ls, key, text, pool, filler=(), meaning=""):
     alternatives = [x for x in uniq(pool) if x != text][:3]
     # Faltando alternativas da própria lição, completa com frases do nível a partir de um ponto que
     # depende da frase, para que as lições não repitam sempre as mesmas três erradas.
@@ -118,19 +118,22 @@ def listen(ls, key, text, pool, filler=()):
         alternatives += (rest[start:] + rest[:start])[:3 - len(alternatives)]
     if alternatives:
         question(ls, key, "listen", "Ouça e selecione a expressão exata.", text,
-                 speech=text, choices=[text, *alternatives], tip="Transcrição: " + text)
+                 speech=text, choices=[text, *alternatives],
+                 tip="Transcrição: " + text + (" (" + meaning + ")" if meaning else "")
+                 + " · Ouça de novo acompanhando o texto e compare com as outras opções.")
 
 
-def copy_and_say(ls, text, key, meaning=""):
+def copy_and_say(ls, text, key, meaning="", label="Situação"):
     # Ditado em vez de cópia: a frase é ouvida, não lida no enunciado, e a dica traz o sentido.
     if "[" in text:  # modelos com lacunas, como [cor/tamanho], não se ditam
         question(ls, key + "-copy", "type", "Copie a expressão atentando à escrita: " + text,
                  text, tip="Troque o trecho entre colchetes pelo que você precisa.")
     else:
-        tip = ("Situação: " + meaning + ". " if meaning else "") + "Confira a grafia, os acentos e a pontuação: " + text
+        tip = (label + ": " + meaning + ". " if meaning else "") + "Confira a grafia, os acentos e a pontuação: " + text
         question(ls, key + "-copy", "type", "Ouça e escreva a frase.", text, speech=text, tip=tip)
     question(ls, key + "-speak", "speak", "Pratique a expressão em voz alta.", text,
-             tip="Compare sua fala com o áudio-modelo.")
+             tip="Ouça o áudio-modelo, repita no mesmo ritmo e grave: " + text
+             + (" (" + meaning + ")" if meaning else ""))
 
 
 def grammar_lesson(cid, uid, t, level_pool):
@@ -149,8 +152,9 @@ def grammar_lesson(cid, uid, t, level_pool):
             question(ls, f"mistake-{i}", "choice", "Selecione a forma correta segundo a regra estudada.",
                      m.correct, choices=[m.correct, m.wrong], tip=m.note or "Confira a regra.")
     for i, e in enumerate(examples[:3]):
-        copy_and_say(ls, e["source"], f"ex-{i}")
-        listen(ls, f"ex-{i}-listen", e["source"], [x["source"] for x in examples], level_pool)
+        meaning = e.get("providedTranslation") or ""
+        copy_and_say(ls, e["source"], f"ex-{i}", meaning, "Sentido")
+        listen(ls, f"ex-{i}-listen", e["source"], [x["source"] for x in examples], level_pool, meaning)
     if not ls["exercises"]:
         raise ValueError(f"Grammar topic without practice: {cid} {t.slug}")
     return ls
@@ -186,9 +190,10 @@ def vocabulary_lesson(cid, uid, s, words, idx, total):
     for i, batch in enumerate(chunks(pairs, 6)):
         if len(batch) > 1:
             question(ls, f"match-{i}", "match", "Associe as palavras às definições no idioma-alvo.", "matched",
-                     pairs=batch, tip="Consulte os significados nos exemplos.")
+                     pairs=batch, tip="Nesta rodada: " + ", ".join(p[0] for p in batch)
+                     + ". Comece pelas que você já conhece e resolva as outras por eliminação.")
     if words:
-        listen(ls, "listen", words[0].word, allwords)
+        listen(ls, "listen", words[0].word, allwords, meaning=words[0].definition or "")
         question(ls, "speak", "speak", "Pratique esta palavra em voz alta.", words[0].word, tip=words[0].example)
     return ls
 
@@ -207,7 +212,7 @@ def phrase_lesson(cid, uid, cat, phrases, idx, total):
     pool = uniq(p.text for p in phrases)
     for i, p in enumerate(phrases):
         copy_and_say(ls, p.text, f"phrase-{i}", p.context or "")
-        listen(ls, f"phrase-{i}-listen", p.text, pool)
+        listen(ls, f"phrase-{i}-listen", p.text, pool, meaning=p.context or "")
     return ls
 
 
