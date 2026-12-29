@@ -262,7 +262,7 @@ async function resumeAccountSession(){
   if(state.ownerUid&&state.ownerUid!==u.uid){await logout();render();notify('Conta diferente desconectada para proteger seus dados locais.',true);return;}
   if(state.ownerUid===u.uid){setSyncMetadata(state,syncMetadata(state));persist({fromCloud:true});autoSync.schedule('resume');if(page==='ajustes')render();else refreshCloudStatus();}
   else if(!hasLocalProgress(state)){await synchronizeAccount({link:true});}
-  else{render();notify('Conta conectada. Vincule os dados locais para ativar a sincronização automática.');}
+  else{render();notify('Conta conectada. Toque em “Vincular dados locais a esta conta” para guardar seu progresso nela.');}
  }catch(e){accountSyncError=e.message||'Não foi possível retomar a conta.';refreshCloudStatus();}
  finally{resumingAccount=false;}
 }
@@ -1132,7 +1132,7 @@ function grantUnit(unit,kind,score){
  state.waivers.push({courseId:key,unitId:unit.id,lessonIds:unit.lessons.map(l=>l.id),kind,score:score.percent,timestamp:Date.now()});persist();
 }
 function openExam(kind,unitIndex=0){
- if(kind==='placement'){const diagnostic=createPlacement(course(),placementSelf,{mode:placementMode,attempt:Number(state.courseOnboarding?.[course().id]?.diagnosticAttempts)||0});if(!diagnostic?.questions.length){notify('Diagnóstico indisponível: conteúdo insuficiente.',true);return;}placementPicker=false;cleanup();theoryLessonId=null;exam={kind,courseId:course().id,unitIndex:diagnostic.startIndex,questions:diagnostic.questions,index:0,answers:[],responses:Array(diagnostic.questions.length).fill(null),answer:null,order:[],stage:'question',results:[],diagnostic,rating:placementSelf};render();window.scrollTo(0,0);return;}
+ if(kind==='placement'){const diagnostic=createPlacement(course(),placementSelf,{mode:placementMode,attempt:Number(state.courseOnboarding?.[course().id]?.diagnosticAttempts)||0});if(!diagnostic?.questions.length){notify('Ainda não há questões suficientes para o diagnóstico deste curso.',true);return;}placementPicker=false;cleanup();theoryLessonId=null;exam={kind,courseId:course().id,unitIndex:diagnostic.startIndex,questions:diagnostic.questions,index:0,answers:[],responses:Array(diagnostic.questions.length).fill(null),answer:null,order:[],stage:'question',results:[],diagnostic,rating:placementSelf};render();window.scrollTo(0,0);return;}
  cleanup();theoryLessonId=null;const c=course(),unit=c.units[unitIndex];if(!unit){notify('Unidade não encontrada.',true);return;}
  const questions=unitTestQuestions(unit,kind);
  if(!questions.length){notify(`Não há questões objetivas suficientes para o ${kind==='placement'?'nivelamento':'superteste'} desta unidade.`,true);return;}
@@ -1343,7 +1343,7 @@ async function performAction(action,el){
   if(action==='culture-choice'){if(cultureRecord(item))return;const i=Number(el.dataset.index),j=Number(el.dataset.choice);if(!Number.isInteger(i)||i<0||i>=3||!Number.isInteger(j)||j<0||j>3)return;captureCultureProduction();cultureSelections[i]=j;const y=window.scrollY;render();document.querySelector(`button[data-action="culture-choice"][data-index="${i}"][data-choice="${j}"]`)?.focus({preventScroll:true});window.scrollTo({top:y,behavior:'instant'});return;}
   if(action==='culture-grade'){const answers=item.questions.map((_,i)=>cultureSelections[i]);if(answers.some(a=>!Number.isInteger(a)))return;captureCultureProduction();gradeCulture(item,answers);state.writing||={};state.writing[cultureKey(item.id,'attempt')]=JSON.stringify({version:1,answers,at:Date.now()});persist();render();return;}
   if(action==='culture-retry'){captureCultureProduction();delete state.writing?.[cultureKey(item.id,'attempt')];cultureSelections={};persist();render();return;}
-  if(action==='culture-save'){captureCultureProduction();const text=(state.writing?.[cultureKey(item.id,'production')]||'').trim();if(text.length<10){notify('Escreva pelo menos dez caracteres para salvar.',true);return;}notify('Produção salva localmente para revisão e backup.');return;}
+  if(action==='culture-save'){captureCultureProduction();const text=(state.writing?.[cultureKey(item.id,'production')]||'').trim();if(text.length<10){notify('Escreva pelo menos dez caracteres para salvar.',true);return;}notify('Texto salvo neste aparelho.');return;}
   if(action==='culture-export'){captureCultureProduction();const text=(state.writing?.[cultureKey(item.id,'production')]||'').slice(0,4500);const doc=[hasSpanishGrammar()?'# Oficina de espanhol: léxico e cultura':hasEnglishExtras()?'# Oficina de inglês: léxico e cultura':'# Oficina de francês: léxico e cultura','',`${item.level} — ${item.title}`,'','## Texto autoral',item.passage,'','## Proposta',item.production,'','## Autorrevisão',...item.reviewPoints.map(p=>'- '+p),'','## Minha resposta',text||'(ainda sem resposta)','','Conteúdo original do UaiBrain Línguas. Produção livre sem correção automática.'].join('\n');download('frances-cultura-'+item.id+'.md',doc,'text/markdown;charset=utf-8');return;}
  }
  if((course().id==='fr-pt-a1'||hasEnglishExtras()||hasSpanishGrammar())&&action.startsWith('grammar-')){
@@ -1391,7 +1391,7 @@ async function performAction(action,el){
    persist();
    if(action==='fr-listen-export'){
     download('diario-escuta-frances-uaibrain.md',frenchListeningPortfolioMarkdown(state.writing),'text/markdown;charset=utf-8');
-    render();notify('Diário de escuta exportado sem mídia de terceiros ou pontuação.');return;
+    render();notify('Diário de escuta baixado.');return;
    }
    render();notify(action==='fr-listen-done'?'Escuta revisada e registrada.':'Observações salvas localmente.');return;
   }
@@ -1402,7 +1402,7 @@ async function performAction(action,el){
  }
 
  if(course().id==='fr-pt-a1'&&action.startsWith('fr-')){
-  if(action==='fr-export'){download('portfolio-frances-uaibrain.md',frenchPortfolioMarkdown(state.writing),'text/markdown;charset=utf-8');notify('Portfólio exportado. As respostas não receberam nota automática.');return;}
+  if(action==='fr-export'){download('portfolio-frances-uaibrain.md',frenchPortfolioMarkdown(state.writing),'text/markdown;charset=utf-8');notify('Seus textos foram baixados.');return;}
   if(action==='fr-level'){frLevel=['todos',...frenchLevels].includes(el.dataset.level)?el.dataset.level:'todos';render();return;}
   if(action==='fr-writing-level'){frWritingLevel=['todos',...frenchLevels].includes(el.dataset.level)?el.dataset.level:'todos';render();return;}
   if(action==='fr-open'){if(!frenchDialogue(id))return;frDialogueId=id;frTurn=0;render();window.scrollTo(0,0);return;}
@@ -1426,7 +1426,7 @@ async function performAction(action,el){
    const key=frenchAtelierKey('dialogue',c.id,frTurn),old=frSaved('dialogue',c.id,frTurn);
    state.writing=state.writing||{};state.writing[key]=input;
    if(old!==input)delete state.writing[frenchAtelierKey('dialogue',c.id,frTurn,'checks')];
-   persist();render();notify('Resposta registrada localmente. Compare com o exemplo.');return;
+   persist();render();notify('Resposta salva. Compare com o exemplo.');return;
   }
   if(action==='fr-check'){
    const c=frenchDialogue(frDialogueId),i=Number(el.dataset.index);if(!c||!frSaved('dialogue',c.id,frTurn)||![0,1,2].includes(i))return;
@@ -1496,7 +1496,7 @@ async function performAction(action,el){
  if(action==='archive-retry'){const e=activeArchive();if(!e)return;captureArchiveNotes(e);
   const last=archiveQuizRecord(e);if(last&&!readArchiveAttempts(state.writing[archiveStorageKey(e,'attempts')]).length)state.writing[archiveStorageKey(e,'attempts')]=appendArchiveAttempt('',archiveAttempt(e,last.answers,Array.isArray(last.indices)?last.indices:null,last.at));
   delete state.writing[archiveStorageKey(e,'quiz')];archiveAnswers=[];archiveReviewIndices=null;persist();render();return;}
- if(action==='archive-export'){const e=activeArchive();if(!e||e.type!=='spoken')return;captureArchiveNotes(e);persist();download(`uaibrain-escuta-${e.id}.md`,archiveReflectionMarkdown(e,state.writing),'text/markdown;charset=utf-8');notify('Portfólio de escuta exportado para revisão.');return;}
+ if(action==='archive-export'){const e=activeArchive();if(!e||e.type!=='spoken')return;captureArchiveNotes(e);persist();download(`uaibrain-escuta-${e.id}.md`,archiveReflectionMarkdown(e,state.writing),'text/markdown;charset=utf-8');notify('Atividades de escuta baixadas.');return;}
  if(action==='archive-save'||action==='archive-mark'){const e=activeArchive();if(!e)return;state.writing=state.writing||{};captureArchiveNotes(e);if(action==='archive-mark')state.writing[archiveStorageKey(e,'seen')]=String(Date.now());persist();render();notify(action==='archive-mark'?'Material marcado como consultado.':'Anotações preservadas neste aparelho.');return;}
  if(action==='milestone-export'){download('uaibrain-portfolio-ingles.md',milestonePortfolioMarkdown(levelMilestones,state.writing),'text/markdown;charset=utf-8');return;}
  if(action==='milestone-open'){
@@ -1540,7 +1540,7 @@ async function performAction(action,el){
  if(action==='contrast-answer'){const c=getContrast(activeReadingId);if(!c||readingStored(c.id,'contrast'))return;const i=Number(el.dataset.index),v=Number(el.dataset.choice);if(!Number.isInteger(i)||i<0||i>=c.questions.length||!Number.isInteger(v)||v<0||v>=4)return;contrastAnswers[i]=v;render();return;}
  if(action==='contrast-grade'){const c=getContrast(activeReadingId);if(!c||!gradeContrast(c.id,contrastAnswers))return;state.writing=state.writing||{};state.writing[`advanced-reading:${c.id}:contrast`]=JSON.stringify({graded:true,answers:contrastAnswers,at:Date.now()});persist();render();return;}
  if(action==='contrast-retry'){const c=getContrast(activeReadingId);if(!c)return;delete state.writing[`advanced-reading:${c.id}:contrast`];contrastAnswers=Array(c.questions.length).fill(null);persist();render();return;}
- if(action==='contrast-save-notes'){const c=getContrast(activeReadingId);if(!c)return;state.writing=state.writing||{};for(const [part,elid,max] of [['evidence-a','contrast-evidence-a',320],['evidence-b','contrast-evidence-b',320],['synthesis','contrast-synthesis',5000]])state.writing[`advanced-reading:${c.id}:${part}`]=String(document.getElementById(elid)?.value||'').slice(0,max);persist();render();notify('Evidências e síntese salvas no aparelho.');return;}
+ if(action==='contrast-save-notes'){const c=getContrast(activeReadingId);if(!c)return;state.writing=state.writing||{};for(const [part,elid,max] of [['evidence-a','contrast-evidence-a',320],['evidence-b','contrast-evidence-b',320],['synthesis','contrast-synthesis',5000]])state.writing[`advanced-reading:${c.id}:${part}`]=String(document.getElementById(elid)?.value||'').slice(0,max);persist();render();notify('Anotações salvas neste aparelho.');return;}
  if(action==='reading-hear-contrast'||action==='reading-hear-contrast-slow'){const c=getContrast(activeReadingId);if(!c)return;try{speak(c.passage.replaceAll('\n\n',' '),course().locale,action.endsWith('slow')?.72:.9);}catch(e){notify(e.message,true);}return;}
  if(action==='reading-hear'||action==='reading-hear-slow'){const r=getAdvancedReading(activeReadingId);if(!r)return;try{speak(r.passage.replaceAll('\n\n',' '),course().locale,action==='reading-hear-slow'?.72:.9);}catch(e){notify(e.message,true);}return;}
 
@@ -1715,12 +1715,12 @@ async function performAction(action,el){
  if(action==='video-back'){mediaResult=null;activeVideoId=null;videoActivated=false;render();window.scrollTo(0,0);return;}
  if(action==='video-play'){videoActivated=true;render();return;}
  if(action==='video-save-notes'){const v=selectedVideo();if(!v)return;const notes=document.getElementById('video-notes')?.value||'';state.writing=state.writing||{};state.writing[`youtube:${v.videoId}`]=notes.slice(0,6000);saveListeningNotes(v);persist();notify('Roteiro e anotações salvos neste aparelho.');return;}
- if(action==='video-mark-watched'){const v=selectedVideo();if(!v)return;const notes=document.getElementById('video-notes')?.value;if(typeof notes==='string'){state.writing=state.writing||{};state.writing[`youtube:${v.videoId}`]=notes.slice(0,6000);}saveListeningNotes(v);state.videoWatched=state.videoWatched||{};state.videoWatched[v.id]=Date.now();persist();notify('Marcado como assistido. Isso não substitui uma avaliação de compreensão.');render();return;}
+ if(action==='video-mark-watched'){const v=selectedVideo();if(!v)return;const notes=document.getElementById('video-notes')?.value;if(typeof notes==='string'){state.writing=state.writing||{};state.writing[`youtube:${v.videoId}`]=notes.slice(0,6000);}saveListeningNotes(v);state.videoWatched=state.videoWatched||{};state.videoWatched[v.id]=Date.now();persist();notify('Marcado como assistido.');render();return;}
  if(action==='video-add'){
   try{const record=normalizeVideo({url:selectField('video-url'),title:selectField('video-title'),channel:selectField('video-channel'),level:selectField('video-level')||'A1',objective:selectField('video-objective')});
    if(videosCatalog().some(v=>v.videoId===record.videoId))throw Error('Este vídeo já está no catálogo.');
    if((state.customVideos||[]).length>=100)throw Error('Limite de 100 vídeos pessoais por aparelho.');
-   state.customVideos=state.customVideos||[];state.customVideos.push(record);persist();videoLevel=record.level;render();notify('Vídeo incluído no catálogo local.');
+   state.customVideos=state.customVideos||[];state.customVideos.push(record);persist();videoLevel=record.level;render();notify('Vídeo adicionado à sua lista.');
   }catch(e){notify(e.message,true);}return;
  }
  if(action==='video-remove'){const v=(state.customVideos||[]).find(v=>v.id===id);if(v)confirmBox('Remover vídeo do catálogo?',`“${v.title}” será removido do catálogo deste aparelho.`,()=>{state.customVideos=state.customVideos.filter(x=>x.id!==id);persist();render();});return;}
@@ -1756,7 +1756,7 @@ async function performAction(action,el){
  if(action==='read-theory'){const u=course().units.find(u=>u.lessons.some(l=>l.id===id));if(u)await ensureBuiltInLevel(course().id,u.level);const ls=lessons().find(l=>l.id===id);if(ls){theoryLessonId=id;render();window.scrollTo(0,0);}return;}
  if(action==='theory-step'){showTheoryStep(el.dataset.id);return;}
  if(action==='close-theory'){theoryLessonId=null;theoryStepLesson=null;go('aprender');return;}
- if(action==='save-writing'){const text=document.getElementById('essay-draft')?.value.trim()||'';if(text.length>6000){notify('Texto muito longo.',true);return;}state.writing=state.writing||{};state.writing[`${course().id}:${theoryLessonId}`]=text;state.writing[`rubric:${course().id}:${theoryLessonId}`]=JSON.stringify([...(document.querySelectorAll?.('.essay-rubric')||[])].map(x=>!!x.checked));persist();notify('Texto e autorrevisão salvos localmente. Sem nota automática.');return;}
+ if(action==='save-writing'){const text=document.getElementById('essay-draft')?.value.trim()||'';if(text.length>6000){notify('Texto muito longo.',true);return;}state.writing=state.writing||{};state.writing[`${course().id}:${theoryLessonId}`]=text;state.writing[`rubric:${course().id}:${theoryLessonId}`]=JSON.stringify([...(document.querySelectorAll?.('.essay-rubric')||[])].map(x=>!!x.checked));persist();notify('Texto e autorrevisão salvos neste aparelho.');return;}
  if(action==='theory-to-practice'){const ls=lessons().find(l=>l.id===theoryLessonId);if(!ls||!lessonIsUnlocked(ls.id))return;theoryLessonId=null;makeRun(ls.exercises,'lesson',ls.id);return;}
  if(action==='theory-audio'){try{speak(el.dataset.text,course().locale,.82);}catch(e){notify(e.message,true);}return;}
  if(action==='start-unit-test'){const idx=course().units.findIndex(u=>u.id===id);if(idx<0)return;await ensureBuiltInLevel(course().id,course().units[idx].level);const first=lessons().findIndex(l=>l.unitId===id);if(first!==0&&!completed().has(lessons()[first-1]?.id)&&idx!==recommendedIndex()){notify('Conclua primeiro a unidade anterior ou faça o nivelamento.',true);return;}openExam('skip',idx);return;}
@@ -1831,7 +1831,7 @@ async function performAction(action,el){
  if(action==='finish-return'){run=null;go('aprender');return;}
  if(action==='finish-review'){run=null;go('praticar');return;}
  if(action==='save-settings'){state.settings.name=selectField('name-input')||'Estudante';state.settings.dailyGoal=Number(selectField('goal-input'));state.settings.theme=selectField('theme-input');state.settings.authorMode=selectField('author-mode-input')==='on';if(!state.settings.authorMode&&page==='estudio')page='inicio';persist();render();notify('Preferências salvas.');return;}
- if(action==='test-voice'){try{speak(course().voiceSample||(course().locale.startsWith('fr')?'Bonjour ! Bienvenue dans votre cours.':course().locale.startsWith('en')?'Hello! Welcome to your language journey.':lessons()[0]?.theory?.examples?.[0]?.source||course().language),course().locale);notify('Reprodução iniciada.');}catch(e){notify(e.message,true);}return;}
+ if(action==='test-voice'){try{speak(course().voiceSample||(course().locale.startsWith('fr')?'Bonjour ! Bienvenue dans votre cours.':course().locale.startsWith('en')?'Hello! Welcome to your language journey.':lessons()[0]?.theory?.examples?.[0]?.source||course().language),course().locale);notify('Tocando.');}catch(e){notify(e.message,true);}return;}
  if(action==='test-mic'){const m=$('#mic-test');if(m)m.textContent='Ouvindo...';startRecognition(course().locale,alts=>{if(m)m.textContent='Reconhecido: '+alts[0];},err=>{if(m)m.textContent=err;},()=>{});return;}
  if(action==='export-backup'){download(`uaibrain-linguas-backup-${isoDay(Date.now())}.json`,JSON.stringify(state,null,2));lsSet('uai-last-backup',String(Date.now()));notify('Backup baixado.');if(page==='inicio')render();return;}
  if(action==='reset'){confirmBox('Apagar seus dados locais?','Todas as sessões, cursos criados e preferências neste aparelho serão excluídos. Exporte um backup antes se quiser preservá-los.',()=>{syncGeneration++;autoSync.stop();localTutor.close();tutorLessonId=null;accountSyncError='';state=blank();refreshWritingMirror();markCoursesDirty();studioStep='home';run=null;persist({fromCloud:true});go('inicio');notify('Dados locais redefinidos.');});return;}
@@ -1840,7 +1840,7 @@ async function performAction(action,el){
  const user=action==='login'?await login():action==='register-email'?await registerEmail(email,password):await loginEmail(email,password);
  if(!user){notify('Você será redirecionado ao login do Google.');return;}
  if(state.ownerUid&&state.ownerUid!==user.uid){await logout();render();notify('Dados locais pertencem a outra conta. A sessão diferente foi desconectada para evitar mistura. Exporte o backup e redefina os dados locais antes de trocar de perfil.',true);return;}
- if(!state.ownerUid&&hasLocalProgress(state)){render();notify('Login concluído. Confirme “Vincular dados locais” para enviar seu progresso.',true);return;}
+ if(!state.ownerUid&&hasLocalProgress(state)){render();notify('Você entrou. Toque em “Vincular dados locais a esta conta” para guardar seu progresso nela.',true);return;}
  await synchronizeAccount({link:true});notify('Conta conectada e sincronizada.');
  }catch(e){notify(e.message||'Falha ao entrar.',true);}return;}
  if(action==='link-local-account'){const user=currentUser();if(!user)return;try{accountGuard(state,user.uid);}catch(e){notify(e.message,true);return;}confirmBox('Associar estudos a esta conta?','As sessões, respostas e anotações deste aparelho serão vinculadas a esta conta. Revise o backup antes. A ação não apaga dados remotos.',async()=>{try{await synchronizeAccount({link:true});notify('Dados associados e sincronizados.');}catch(e){notify(e.message,true);}});return;}
