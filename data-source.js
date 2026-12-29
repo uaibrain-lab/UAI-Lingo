@@ -47,7 +47,7 @@ export const english={
     ]),
     lesson('name','Qual é seu nome?','Apresentações pessoais','Perguntar e responder o nome',[
       c('O que significa “My name is Ana”?',['Meu nome é Ana','Sou amiga da Ana','Minha casa é da Ana','Onde está Ana?'],'Meu nome é Ana','My name is... é uma forma de se apresentar.'),
-      m('Associe as expressões',[['My','Meu/minha'],['Name','Nome'],['What','O que / qual'],['Your','Seu/sua']],'Your refere-se à pessoa com quem você está falando.'),
+      m('Associe cada palavra ao significado.',[['My','Meu/minha'],['Name','Nome'],['What','O que / qual'],['Your','Seu/sua']],'Your refere-se à pessoa com quem você está falando.'),
       o('Monte “Meu nome é Leo.”',['Leo','is','My','name'],'My name is Leo','Em inglês, dizemos My name is + nome.'),
       l('Qual pergunta você ouviu?','What is your name?',['How are you?','What is your name?','Where are you?','Are you ready?'],'What is your name?','What is your name? pergunta o nome de alguém.'),
       s('Apresente-se como Ana.','My name is Ana','Fale com calma: My name is Ana.'),
@@ -55,7 +55,7 @@ export const english={
     ]),
     lesson('polite','Palavras mágicas','Gentileza no dia a dia','Agradecer e pedir algo educadamente',[
       c('Como dizer “por favor”?',['Sorry','Please','Thanks','Welcome'],'Please','Please torna pedidos mais educados.'),
-      m('Associe cada expressão',[['Thank you','Obrigado(a)'],['Please','Por favor'],['Sorry','Desculpe'],["You're welcome",'De nada']],'You’re welcome é uma resposta frequente a Thank you.'),
+      m('Associe cada expressão ao significado.',[['Thank you','Obrigado(a)'],['Please','Por favor'],['Sorry','Desculpe'],["You're welcome",'De nada']],'You’re welcome é uma resposta frequente a Thank you.'),
       o('Monte “Muito obrigado!”',['much','Thank','you','very'],'Thank you very much','Thank you very much é uma forma enfática de agradecer.'),
       l('O que a pessoa disse?','Excuse me',['Excuse me','Thank you','Good morning','See you'],'Excuse me','Excuse me é usado para pedir licença ou chamar atenção.'),
       s('Agradeça em inglês.','Thank you','O som de TH exige colocar levemente a língua entre os dentes.'),
@@ -151,7 +151,7 @@ export const english={
     ]),
     lesson('plans','Vamos sair?','Convites e planos','Convidar alguém e responder',[
       c('O que significa “Let’s go”?',['Vamos embora','Eu fico','Espere aqui','Você chegou'],'Vamos embora','Let’s significa vamos + verbo.'),
-      m('Associe expressões',[['Today','Hoje'],['Tomorrow','Amanhã'],['Later','Mais tarde'],['Now','Agora']],'Tomorrow significa amanhã.'),
+      m('Associe cada expressão de tempo ao significado.',[['Today','Hoje'],['Tomorrow','Amanhã'],['Later','Mais tarde'],['Now','Agora']],'Tomorrow significa amanhã.'),
       o('Monte “Vamos estudar juntos.”',['together','study',"Let's"],"Let's study together",'Together significa juntos.'),
       l('Qual é o plano?','We can meet tomorrow',['Meet tomorrow','Meet today','Study now','Work later'],'Meet tomorrow','Meet significa encontrar-se.'),
       s('Convide: “Vamos tomar café.”',"Let's have coffee",'Have coffee é uma forma natural de convidar.'),
