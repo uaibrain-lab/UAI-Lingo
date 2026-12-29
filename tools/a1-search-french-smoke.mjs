@@ -40,6 +40,21 @@ assert.equal(isCorrectForLocale({answer:'où'},'ou','fr-FR'),false);
 assert.equal(isCorrectForLocale({answer:'à'},'a','fr-FR'),false);
 assert.equal(isCorrectForLocale({answer:'École'},'école!','fr-FR'),true);
 assert.equal(isCorrectForLocale({answer:'Good morning'},'good morning!','en-US'),true);
+// Francês falado: algarismos do reconhecedor, ne solto e t'as valem só em questões de falar.
+const say=(answer,input)=>isCorrectForLocale({type:'speak',answer},input,'fr-FR');
+assert.ok(say('Je prends le métro à huit heures.','je prends le métro à 8h'));
+assert.ok(say('Le prochain bus passe dans dix minutes.','le prochain bus passe dans 10 minutes'));
+assert.ok(say('Il a soixante-douze ans','il a 72 ans'));
+assert.ok(say('Je ne comprends pas.','je comprends pas'));
+assert.ok(say('T’as besoin d’aide ?','tu as besoin d’aide'));
+assert.equal(say('Il a vingt ans','il a 22 ans'),false);
+assert.equal(say('Où est la gare ?','ou est la gare'),false);
+assert.equal(isCorrectForLocale({type:'type',answer:'Je ne comprends pas'},'je comprends pas','fr-FR'),false);
+// Traduções digitadas aceitam as outras formas certas.
+const fr=JSON.parse(fs.readFileSync(new URL('../content/fr-pt-a1-a1.json',import.meta.url),'utf8')),frq=id=>fr.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).find(e=>e.id===id);
+assert.ok(isCorrectForLocale(frq('a1-aide-q7'),'Comment dit-on merci en français ?','fr-FR'));
+assert.ok(isCorrectForLocale(frq('a1-dates-q7'),'On est quel jour aujourd’hui ?','fr-FR'));
+assert.ok(isCorrectForLocale(frq('a1-poste-banque-q7'),'Je veux ouvrir un compte.','fr-FR'));
 const shell=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(shell,/en-pt-a1-a1\.json/);assert.match(shell,/lesson-search\.js/);
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');

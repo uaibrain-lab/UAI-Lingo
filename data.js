@@ -102,9 +102,25 @@ export function isCorrectForLocale(q,input,locale='en-US'){
  const same=(a,b)=>{const fmt=v=>{let text=String(v??'').normalize('NFC').toLocaleLowerCase(locale).replace(/[’‘]/g,"'");if(/^en(?:-|$)/i.test(locale))text=text.normalize('NFD').replace(/[\u0300-\u036f]/g,'');return text.replace(/[^\p{L}\p{N}\p{M}\s]/gu,' ').replace(/\s+/g,/^(?:ja|zh)(?:-|$)/i.test(locale)?'':' ').trim();};return fmt(a)===fmt(b);};
  if([q.answer,...(q.aliases||[])].some(ans=>same(ans,input)))return true;
  // Inglês digitado ou falado: I'm = I am, colour = color. Em questões de escolha a diferença pode ser o assunto, então não vale.
+ if(/^fr(?:-|$)/i.test(locale)&&q.type==='speak'){const given=frenchForms(input);return [q.answer,...(q.aliases||[])].some(ans=>frenchForms(ans)===given);}
  if(!/^en(?:-|$)/i.test(locale)||!['type','speak'].includes(q.type))return false;
  const given=englishForms(input,q.type==='speak');return [q.answer,...(q.aliases||[])].some(ans=>englishForms(ans,q.type==='speak').some(f=>given.includes(f)));
 }
+// Francês falado: o reconhecedor de voz escreve números com algarismos (8 h, 10 minutes) e o francês
+// falado de verdade solta o ne (je sais pas) e encurta tu (t'as). Só vale para questões de falar.
+export function frenchForms(value){
+ let t=' '+String(value??'').normalize('NFC').toLocaleLowerCase('fr-FR').replace(/[’‘`´]/g,"'").replace(/[-‑]/g,' ').replace(/\s+/g,' ')+' ';
+ t=t.replace(/(?<![\p{L}'])t'(as|es|étais|avais)(?!\p{L})/gu,'tu $1').replace(/(?<![\p{L}'])n'(?=\p{L})/gu,'').replace(/(?<![\p{L}'])ne(?![\p{L}'])/gu,' ');
+ for(const [word,n] of FR_NUMBER_WORDS)t=t.replace(new RegExp(`(?<![\\p{L}'])${word}(?![\\p{L}])`,'gu'),String(n));
+ return t.replace(/(\d+) ?h(?:eures?)?(?![\p{L}])/gu,'$1 heures').replace(/[^\p{L}\p{N}\p{M}\s]/gu,' ').replace(/\s+/g,' ').trim();
+}
+const FR_NUMBER_WORDS=(()=>{const u='deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize'.split(' '),out=[];
+ u.forEach((w,i)=>out.push([w,i+2]));['dix sept','dix huit','dix neuf'].forEach((w,i)=>out.push([w,17+i]));
+ ['vingt','trente','quarante','cinquante','soixante'].forEach((w,i)=>{const n=20+10*i;out.push([w,n],[`${w} et un`,n+1]);u.slice(0,8).forEach((x,k)=>out.push([`${w} ${x}`,n+2+k]));});
+ ['dix','onze','douze','treize','quatorze','quinze','seize','dix sept','dix huit','dix neuf'].forEach((w,k)=>{out.push([`soixante ${w}`,70+k],[`quatre vingt ${w}`,90+k]);});
+ out.push(['soixante et onze',71],['quatre vingts',80],['quatre vingt',80],['quatre vingt un',81]);u.slice(0,8).forEach((x,k)=>out.push([`quatre vingt ${x}`,82+k]));
+ return out.sort((a,b)=>b[0].length-a[0].length);})();
+
 const NUMBERS='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ');
 export function englishForms(value,spoken=false){
  let t=String(value??'').toLowerCase().replace(/[’‘`´]/g,"'").replace(/\bcan ?not\b|\bcan't\b/g,'can not').replace(/\bwon't\b/g,'will not').replace(/\bshan't\b/g,'shall not').replace(/n't\b/g,' not').replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will').replace(/\blet's\b/g,'let us')

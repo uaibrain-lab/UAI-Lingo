@@ -501,6 +501,10 @@
               "type": "type",
               "prompt": "Traduza: “Vocês são amigos.”",
               "answer": "Vous êtes amis",
+              "aliases": [
+                "Vous êtes des amis",
+                "Vous êtes amies"
+              ],
               "tip": "Vous êtes = vocês são / o senhor é.",
               "id": "a1-etre-q7"
             }
@@ -1109,6 +1113,9 @@
               "type": "type",
               "prompt": "Traduza: “Nós não temos carro.”",
               "answer": "Nous n’avons pas de voiture",
+              "aliases": [
+                "On n’a pas de voiture"
+              ],
               "tip": "Depois de pas, usa-se de.",
               "id": "a1-negation-q7"
             }
@@ -1240,6 +1247,9 @@
               "type": "type",
               "prompt": "Traduza: “Ela mora aqui.”",
               "answer": "Elle habite ici",
+              "aliases": [
+                "Elle vit ici"
+              ],
               "tip": "Elle habite = ela mora.",
               "id": "a1-er-q7"
             }
@@ -2233,6 +2243,11 @@
               "type": "type",
               "prompt": "Traduza: “Como se diz ‘obrigado’ em francês?”",
               "answer": "Comment dit-on merci",
+              "aliases": [
+                "Comment dit-on merci en français",
+                "Comment on dit merci en français",
+                "On dit comment merci en français"
+              ],
               "tip": "Comment dit-on… ? pergunta como se diz algo.",
               "id": "a1-aide-q7"
             }
@@ -2607,6 +2622,11 @@
               "type": "type",
               "prompt": "Traduza: “Eu pego o metrô às oito.”",
               "answer": "Je prends le métro à huit heures",
+              "aliases": [
+                "Je prends le métro à 8 heures",
+                "Je prends le métro à 8 h",
+                "Je prends le métro à 8h"
+              ],
               "tip": "Prendre le métro.",
               "id": "a1-boire-prendre-q7"
             }
@@ -2865,6 +2885,9 @@
               "type": "type",
               "prompt": "Traduza: “A farmácia fica em frente à escola.”",
               "answer": "La pharmacie est en face de l’école",
+              "aliases": [
+                "La pharmacie se trouve en face de l’école"
+              ],
               "tip": "En face de.",
               "id": "a1-prepositions-q7"
             }
@@ -2985,6 +3008,9 @@
               "type": "type",
               "prompt": "Traduza: “Gosto deste bairro.”",
               "answer": "J’aime ce quartier",
+              "aliases": [
+                "J’aime bien ce quartier"
+              ],
               "tip": "Ce.",
               "id": "a1-demonstratifs-q7"
             }
@@ -3238,6 +3264,9 @@
               "type": "type",
               "prompt": "Traduza: “Calço os sapatos.”",
               "answer": "Je mets mes chaussures",
+              "aliases": [
+                "Je mets les chaussures"
+              ],
               "tip": "Mets mes.",
               "id": "a1-vetements-q7"
             }
@@ -3358,6 +3387,9 @@
               "type": "type",
               "prompt": "Traduza: “Meus pais moram aqui.”",
               "answer": "Mes parents habitent ici",
+              "aliases": [
+                "Mes parents vivent ici"
+              ],
               "tip": "Mes no plural.",
               "id": "a1-possessifs-q7"
             }
@@ -3491,6 +3523,9 @@
               "type": "type",
               "prompt": "Traduza: “Eles fazem caminhada.”",
               "answer": "Ils font de la randonnée",
+              "aliases": [
+                "Elles font de la randonnée"
+              ],
               "tip": "Ils font.",
               "id": "a1-loisirs-q7"
             }
@@ -3611,6 +3646,11 @@
               "type": "type",
               "prompt": "Traduza: “Você vai trabalhar?”",
               "answer": "Tu vas travailler",
+              "aliases": [
+                "Vous allez travailler",
+                "Est-ce que tu vas travailler",
+                "Vas-tu travailler"
+              ],
               "tip": "Tu vas.",
               "id": "a1-futur-proche-q7"
             }
@@ -3732,6 +3772,11 @@
               "type": "type",
               "prompt": "Traduza: “Você está com dor nas costas?”",
               "answer": "Tu as mal au dos",
+              "aliases": [
+                "Vous avez mal au dos",
+                "Est-ce que tu as mal au dos",
+                "As-tu mal au dos"
+              ],
               "tip": "Mal au dos.",
               "id": "a1-corps-q7"
             }
@@ -3867,6 +3912,13 @@
               "type": "type",
               "prompt": "Traduza: “Que dia é hoje?”",
               "answer": "Quelle est la date aujourd’hui",
+              "aliases": [
+                "On est quel jour aujourd’hui",
+                "Quel jour sommes-nous",
+                "Quel jour sommes-nous aujourd’hui",
+                "Quel jour on est aujourd’hui",
+                "On est le combien aujourd’hui"
+              ],
               "tip": "Quelle concorda com date.",
               "id": "a1-dates-q7"
             }
@@ -4363,6 +4415,9 @@
               "type": "type",
               "prompt": "Traduza: “É um ator famoso.”",
               "answer": "C’est un acteur célèbre",
+              "aliases": [
+                "C’est un acteur connu"
+              ],
               "tip": "C’est + artigo.",
               "id": "a1-metiers-q7"
             }
@@ -4483,6 +4538,9 @@
               "type": "type",
               "prompt": "Traduza: “Uma passagem de ida e volta.”",
               "answer": "Un billet aller-retour",
+              "aliases": [
+                "Un aller-retour"
+              ],
               "tip": "Aller-retour.",
               "id": "a1-transports-q7"
             }
@@ -4617,6 +4675,9 @@
               "type": "type",
               "prompt": "Traduza: “Repita a frase, por favor.”",
               "answer": "Répétez la phrase, s’il vous plaît",
+              "aliases": [
+                "Répète la phrase, s’il te plaît"
+              ],
               "tip": "Imperativo em -ez.",
               "id": "a1-classe-q7"
             }
@@ -4997,6 +5058,9 @@
               "type": "type",
               "prompt": "Traduza: “Quanto custa este xarope?”",
               "answer": "Combien coûte ce sirop",
+              "aliases": [
+                "Ce sirop coûte combien"
+              ],
               "tip": "Combien coûte.",
               "id": "a1-pharmacie-q7"
             }
@@ -5119,6 +5183,10 @@
               "type": "type",
               "prompt": "Traduza: “Quero abrir uma conta.”",
               "answer": "Je voudrais ouvrir un compte",
+              "aliases": [
+                "Je veux ouvrir un compte",
+                "J’aimerais ouvrir un compte"
+              ],
               "tip": "Ouvrir un compte.",
               "id": "a1-poste-banque-q7"
             }
@@ -5239,6 +5307,10 @@
               "type": "type",
               "prompt": "Traduza: “A que horas é o café da manhã?”",
               "answer": "À quelle heure est le petit-déjeuner",
+              "aliases": [
+                "Le petit-déjeuner est à quelle heure",
+                "À quelle heure est servi le petit-déjeuner"
+              ],
               "tip": "À quelle heure.",
               "id": "a1-hotel-q7"
             }
@@ -5372,6 +5444,9 @@
               "type": "type",
               "prompt": "Traduza: “Gostamos de viajar.”",
               "answer": "Nous aimons voyager",
+              "aliases": [
+                "On aime voyager"
+              ],
               "tip": "Aimer + infinitivo.",
               "id": "a1-gouts-q7"
             }
@@ -5493,6 +5568,9 @@
               "type": "type",
               "prompt": "Traduza: “Qual é o seu estado civil?”",
               "answer": "Quelle est votre situation de famille",
+              "aliases": [
+                "Quelle est votre situation familiale"
+              ],
               "tip": "Situation de famille.",
               "id": "a1-formulaire-q7"
             }
@@ -5616,6 +5694,10 @@
               "type": "type",
               "prompt": "Traduza: “Um grande abraço para todos.”",
               "answer": "Je vous embrasse tous",
+              "aliases": [
+                "Grosses bises à tous",
+                "Bises à tous"
+              ],
               "tip": "Embrasser = abraçar e beijar.",
               "id": "a1-carte-postale-q7"
             }
@@ -6124,6 +6206,9 @@
               "type": "type",
               "prompt": "Traduza: “Nós nos deitamos tarde.”",
               "answer": "Nous nous couchons tard",
+              "aliases": [
+                "On se couche tard"
+              ],
               "tip": "Nous nous = nós nos.",
               "id": "a2-pronominaux-q7"
             }
@@ -6246,6 +6331,9 @@
               "type": "type",
               "prompt": "Traduza: “Nós nos vemos uma vez por semana.”",
               "answer": "Nous nous voyons une fois par semaine",
+              "aliases": [
+                "On se voit une fois par semaine"
+              ],
               "tip": "Se voir é pronominal.",
               "id": "a2-frequence-q7"
             }
@@ -7115,10 +7203,11 @@
               "type": "type",
               "prompt": "Traduza: “Desculpe, eu não posso.”",
               "answer": "Désolé je ne peux pas",
-              "tip": "Pouvoir → je peux.",
               "aliases": [
-                "Je suis désolé je ne peux pas"
+                "Je suis désolé je ne peux pas",
+                "Désolée je ne peux pas"
               ],
+              "tip": "Pouvoir → je peux.",
               "id": "a2-si-q7"
             }
           ]
@@ -7496,6 +7585,9 @@
               "type": "type",
               "prompt": "Traduza: “Muito pão, por favor.”",
               "answer": "Beaucoup de pain s’il vous plaît",
+              "aliases": [
+                "Beaucoup de pain, s’il te plaît"
+              ],
               "tip": "Beaucoup de + substantivo.",
               "id": "a2-restaurant-q7"
             }
@@ -8382,6 +8474,10 @@
               "type": "type",
               "prompt": "Traduza: “Ela me deu um presente.”",
               "answer": "Elle m’a offert un cadeau",
+              "aliases": [
+                "Elle m’a donné un cadeau",
+                "Elle m’a fait un cadeau"
+              ],
               "tip": "M’ antes de vogal.",
               "id": "a2-coi-q7"
             }
@@ -8505,6 +8601,12 @@
               "type": "type",
               "prompt": "Traduza: “A ligação está ruim, eu o ouço mal.”",
               "answer": "Je vous entends mal",
+              "aliases": [
+                "La ligne est mauvaise, je vous entends mal",
+                "Ça coupe, je vous entends mal",
+                "Je l’entends mal",
+                "Je t’entends mal"
+              ],
               "tip": "Entendre = ouvir.",
               "id": "a2-telephone-q7"
             }
@@ -8627,6 +8729,11 @@
               "type": "type",
               "prompt": "Traduza: “Desculpe, tenho que trabalhar.”",
               "answer": "Désolé, je dois travailler",
+              "aliases": [
+                "Désolée, je dois travailler",
+                "Désolé, il faut que je travaille",
+                "Désolée, il faut que je travaille"
+              ],
               "tip": "Devoir + infinitivo.",
               "id": "a2-invitations-q7"
             }
@@ -8763,6 +8870,9 @@
               "type": "type",
               "prompt": "Traduza: “Ela é a melhor amiga dele.”",
               "answer": "C’est sa meilleure amie",
+              "aliases": [
+                "Elle est sa meilleure amie"
+              ],
               "tip": "Possessivo substitui o artigo.",
               "id": "a2-superlatif-q7"
             }
@@ -8886,6 +8996,9 @@
               "type": "type",
               "prompt": "Traduza: “Conhecemos uma boa padaria.”",
               "answer": "Nous connaissons une bonne boulangerie",
+              "aliases": [
+                "On connaît une bonne boulangerie"
+              ],
               "tip": "Connaître + substantivo.",
               "id": "a2-savoir-connaitre-q7"
             }
@@ -9140,6 +9253,9 @@
               "type": "type",
               "prompt": "Traduza: “Ela nunca esqueceu aquele dia.”",
               "answer": "Elle n’a jamais oublié ce jour",
+              "aliases": [
+                "Elle n’a jamais oublié ce jour-là"
+              ],
               "tip": "Oublier = esquecer.",
               "id": "a2-deja-q7"
             }
@@ -9261,6 +9377,12 @@
               "type": "type",
               "prompt": "Traduza: “Com quem você falou?”",
               "answer": "Avec qui as-tu parlé",
+              "aliases": [
+                "Avec qui tu as parlé",
+                "Tu as parlé avec qui",
+                "Avec qui est-ce que tu as parlé",
+                "Avec qui avez-vous parlé"
+              ],
               "tip": "Avec qui + inversão.",
               "id": "a2-pc-questions-q7"
             }
@@ -9384,6 +9506,9 @@
               "type": "type",
               "prompt": "Traduza: “Estava chovendo quando saímos.”",
               "answer": "Il pleuvait quand nous sommes sortis",
+              "aliases": [
+                "Il pleuvait quand on est sortis"
+              ],
               "tip": "Cenário no imperfeito.",
               "id": "a2-recit-q7"
             }
@@ -9639,6 +9764,9 @@
               "type": "type",
               "prompt": "Traduza: “Tente fazer um pouco de esporte.”",
               "answer": "Essaie de faire un peu de sport",
+              "aliases": [
+                "Essayez de faire un peu de sport"
+              ],
               "tip": "Essayer de.",
               "id": "a2-conseils-q7"
             }
@@ -9760,6 +9888,10 @@
               "type": "type",
               "prompt": "Traduza: “Não se preocupe.”",
               "answer": "Ne t’inquiète pas",
+              "aliases": [
+                "Ne vous inquiétez pas",
+                "Ne t’en fais pas"
+              ],
               "tip": "S’inquiéter.",
               "id": "a2-emotions-q7"
             }
@@ -10015,6 +10147,9 @@
               "type": "type",
               "prompt": "Traduza: “Aguardo notícias suas.”",
               "answer": "J’attends de tes nouvelles",
+              "aliases": [
+                "J’attends de vos nouvelles"
+              ],
               "tip": "De tes nouvelles.",
               "id": "a2-courriel-q7"
             }
@@ -10510,6 +10645,10 @@
               "type": "type",
               "prompt": "Traduza: “Estou cansado, portanto vou dormir.”",
               "answer": "Je suis fatigué donc je vais dormir",
+              "aliases": [
+                "Je suis fatiguée donc je vais dormir",
+                "Je suis fatigué alors je vais dormir"
+              ],
               "tip": "Donc = portanto.",
               "id": "b1-connecteurs-q7"
             }
@@ -10770,6 +10909,9 @@
               "type": "type",
               "prompt": "Traduza: “A casa onde moro.”",
               "answer": "La maison où j’habite",
+              "aliases": [
+                "La maison où je vis"
+              ],
               "tip": "O relativo où retoma um lugar: “La maison où j’habite”. Já ou, sem acento, é uma conjunção que significa “ou”.",
               "id": "b1-relatifs-q7"
             }
@@ -11021,6 +11163,9 @@
               "type": "type",
               "prompt": "Traduza: “Nós gostaríamos de uma mesa.”",
               "answer": "Nous aimerions une table",
+              "aliases": [
+                "Nous voudrions une table"
+              ],
               "tip": "Aimerions = gostaríamos.",
               "id": "b1-conditionnel-q7"
             }
@@ -11899,6 +12044,9 @@
               "type": "type",
               "prompt": "Traduza: “Ela me perguntou onde eu morava.”",
               "answer": "Elle m’a demandé où j’habitais",
+              "aliases": [
+                "Elle m’a demandé où je vivais"
+              ],
               "tip": "Habitais = imparfait.",
               "id": "b1-discours-rapporte-q7"
             }
@@ -12287,6 +12435,9 @@
               "type": "type",
               "prompt": "Traduza: “Sou formado em direito.” (homem)",
               "answer": "Je suis diplômé en droit",
+              "aliases": [
+                "J’ai un diplôme de droit"
+              ],
               "tip": "Droit = direito (curso).",
               "id": "b1-entretien-q7"
             }
@@ -12551,6 +12702,9 @@
               "type": "type",
               "prompt": "Traduza: “Desligue a luz quando sair.”",
               "answer": "Éteins la lumière quand tu sortiras",
+              "aliases": [
+                "Éteignez la lumière quand vous sortirez"
+              ],
               "tip": "Quand + futuro.",
               "id": "b1-futur-si-q7"
             }
@@ -12928,6 +13082,9 @@
               "type": "type",
               "prompt": "Traduza: “Vocês podem trocar este produto?”",
               "answer": "Pourriez-vous échanger ce produit",
+              "aliases": [
+                "Pouvez-vous échanger ce produit"
+              ],
               "tip": "Pourriez-vous.",
               "id": "b1-reclamation-q7"
             }
@@ -13310,6 +13467,9 @@
               "type": "type",
               "prompt": "Traduza: “Depois de ter estudado, dormimos.”",
               "answer": "Après avoir étudié, nous avons dormi",
+              "aliases": [
+                "Après avoir étudié, on a dormi"
+              ],
               "tip": "Infinitivo passado.",
               "id": "b1-avant-apres-q7"
             }
@@ -13554,6 +13714,9 @@
               "type": "type",
               "prompt": "Traduza: “O final me surpreendeu.”",
               "answer": "La fin m’a surpris",
+              "aliases": [
+                "La fin m’a surprise"
+              ],
               "tip": "Surprendre → surpris.",
               "id": "b1-critique-q7"
             }
@@ -13687,6 +13850,9 @@
               "type": "type",
               "prompt": "Traduza: “Não fique com raiva de mim.”",
               "answer": "Ne m’en veux pas",
+              "aliases": [
+                "Ne sois pas fâché contre moi"
+              ],
               "tip": "En vouloir à = guardar rancor.",
               "id": "b1-malentendu-q7"
             }
@@ -13929,6 +14095,9 @@
               "type": "type",
               "prompt": "Traduza: “Se você revisar um pouco todo dia, vai passar.”",
               "answer": "Si tu révises un peu chaque jour, tu réussiras",
+              "aliases": [
+                "Si tu révises un peu chaque jour, tu vas réussir"
+              ],
               "tip": "Si + presente, futuro.",
               "id": "b1-etudes-q7"
             }
@@ -14567,6 +14736,9 @@
               "type": "type",
               "prompt": "Traduza: “Segundo a imprensa, ele teria renunciado.”",
               "answer": "Selon la presse il aurait démissionné",
+              "aliases": [
+                "D’après la presse il aurait démissionné"
+              ],
               "tip": "Condicional de rumor.",
               "id": "b2-conditionnel-passe-q7"
             }
@@ -15577,6 +15749,9 @@
               "type": "type",
               "prompt": "Traduza: “Por conseguinte, a questão é complexa.”",
               "answer": "Par conséquent la question est complexe",
+              "aliases": [
+                "En conséquence la question est complexe"
+              ],
               "tip": "Par conséquent = por conseguinte.",
               "id": "b2-essai-q7"
             }
@@ -15954,6 +16129,10 @@
               "type": "type",
               "prompt": "Traduza: “Assim que chegarmos, comeremos.”",
               "answer": "Dès que nous serons arrivés, nous mangerons",
+              "aliases": [
+                "Dès que nous arriverons, nous mangerons",
+                "Aussitôt que nous serons arrivés, nous mangerons"
+              ],
               "tip": "Futuro anterior.",
               "id": "b2-temps-simultaneite-q7"
             }
@@ -16201,6 +16380,9 @@
               "type": "type",
               "prompt": "Traduza: “Ele perdeu o trem, de modo que chegou atrasado.”",
               "answer": "Il a raté le train, si bien qu’il est arrivé en retard",
+              "aliases": [
+                "Il a manqué le train, si bien qu’il est arrivé en retard"
+              ],
               "tip": "Si bien que.",
               "id": "b2-consequence-q7"
             }
@@ -16458,6 +16640,10 @@
               "type": "type",
               "prompt": "Traduza: “Ele não é de modo algum responsável.”",
               "answer": "Il n’est nullement responsable",
+              "aliases": [
+                "Il n’est aucunement responsable",
+                "Il n’est pas du tout responsable"
+              ],
               "tip": "Ne… nullement.",
               "id": "b2-negation-complexe-q7"
             }
@@ -17086,6 +17272,9 @@
               "type": "type",
               "prompt": "Traduza: “Quanto mais esperarmos, mais caro será.”",
               "answer": "Plus nous attendrons, plus ce sera cher",
+              "aliases": [
+                "Plus on attendra, plus ce sera cher"
+              ],
               "tip": "Plus…, plus….",
               "id": "b2-ecologie-q7"
             }
@@ -17586,8 +17775,10 @@
               "type": "type",
               "prompt": "Traduza: “Procuro alguém que saiba francês.”",
               "answer": "Je cherche quelqu’un qui sache parler français",
+              "aliases": [
+                "Je cherche quelqu’un qui sache le français"
+              ],
               "tip": "Com antecedente indefinido e pessoa ainda procurada, o subjuntivo sache expressa característica desejada: qui sache parler français. A forma “qui sache français” não é a construção padrão.",
-              "aliases": [],
               "id": "c1-subj-nuances-q7"
             }
           ]
@@ -17967,6 +18158,9 @@
               "type": "type",
               "prompt": "Traduza: “Tenho esperança de que ela ganhe.”",
               "answer": "J’espère qu’elle gagnera",
+              "aliases": [
+                "J’espère qu’elle va gagner"
+              ],
               "tip": "Espérer que + indicativo.",
               "id": "c1-faux-amis-q7"
             }
@@ -18464,6 +18658,9 @@
               "type": "type",
               "prompt": "Traduza: “Poderíamos considerar um acordo?”",
               "answer": "Pourrions-nous envisager un compromis",
+              "aliases": [
+                "Pourrions-nous envisager un accord"
+              ],
               "tip": "Condicional + inversão.",
               "id": "c1-oral-formel-q7"
             }
@@ -18850,6 +19047,9 @@
               "type": "type",
               "prompt": "Traduza: “Alguns consideram que é útil.”",
               "answer": "Certains estiment que c’est utile",
+              "aliases": [
+                "Certains considèrent que c’est utile"
+              ],
               "tip": "Estimer que = considerar que.",
               "id": "c1-debat-idees-q7"
             }
@@ -18987,6 +19187,9 @@
               "type": "type",
               "prompt": "Traduza: “Seja qual for a decisão, avisem-me.”",
               "answer": "Quelle que soit la décision, prévenez-moi",
+              "aliases": [
+                "Quelle que soit la décision, avertissez-moi"
+              ],
               "tip": "Concorda com décision.",
               "id": "c1-concession-soutenue-q7"
             }
@@ -19112,6 +19315,9 @@
               "type": "type",
               "prompt": "Traduza: “Ao que parece, ninguém teria sido ferido.”",
               "answer": "Il semblerait que personne n’ait été blessé",
+              "aliases": [
+                "Personne n’aurait été blessé"
+              ],
               "tip": "Il semblerait que + subjonctif.",
               "id": "c1-conditionnel-journalistique-q7"
             }
@@ -19236,6 +19442,9 @@
               "type": "type",
               "prompt": "Traduza: “Essa objeção não resiste a um exame.”",
               "answer": "Cette objection ne résiste pas à l’examen",
+              "aliases": [
+                "Cette objection ne résiste pas à un examen"
+              ],
               "tip": "Résister à.",
               "id": "c1-refutation-q7"
             }
@@ -19493,6 +19702,9 @@
               "type": "type",
               "prompt": "Traduza: “Parecia um quadro.”",
               "answer": "On eût dit un tableau",
+              "aliases": [
+                "On aurait dit un tableau"
+              ],
               "tip": "On eût dit = dir-se-ia.",
               "id": "c1-subj-imparfait-lecture-q7"
             }
@@ -19614,8 +19826,11 @@
             {
               "type": "type",
               "prompt": "Traduza: “Não há nada com que se preocupar.”",
-              "answer": "Il n’y a rien de quoi s’inquiéter",
-              "tip": "De quoi.",
+              "answer": "Il n’y a pas de quoi s’inquiéter",
+              "aliases": [
+                "Il n’y a rien dont il faille s’inquiéter"
+              ],
+              "tip": "Il n’y a pas de quoi + infinitivo: não há motivo para. Pas de quoi s’inquiéter, pas de quoi rire.",
               "id": "c1-dont-ou-quoi-q7"
             }
           ]
@@ -20130,6 +20345,9 @@
               "type": "type",
               "prompt": "Traduza: “Talvez fosse bom ouvir a equipe.”",
               "answer": "Il serait peut-être bon de consulter l’équipe",
+              "aliases": [
+                "Il serait peut-être bon d’écouter l’équipe"
+              ],
               "tip": "Il serait bon de.",
               "id": "c1-diplomatie-q7"
             }
@@ -20374,6 +20592,10 @@
               "type": "type",
               "prompt": "Traduza: “Foi o que me levou a me candidatar.”",
               "answer": "C’est ce qui m’a poussé à postuler",
+              "aliases": [
+                "C’est ce qui m’a poussée à postuler",
+                "C’est ce qui m’a amené à postuler"
+              ],
               "tip": "Pousser à.",
               "id": "c1-entretien-avance-q7"
             }
@@ -20508,6 +20730,9 @@
               "type": "type",
               "prompt": "Traduza: “Não se preocupe. (registro padrão)”",
               "answer": "Ne t’en fais pas",
+              "aliases": [
+                "Ne t’inquiète pas"
+              ],
               "tip": "S’en faire.",
               "id": "c1-oral-spontane-q7"
             }
@@ -20751,6 +20976,9 @@
               "type": "type",
               "prompt": "Traduza: “Que saco, perdi o ônibus. (familiar)”",
               "answer": "C’est relou, j’ai raté le bus",
+              "aliases": [
+                "C’est relou, j’ai loupé le bus"
+              ],
               "tip": "Relou é verlan de lourd.",
               "id": "c1-registres-argot-q7"
             }
@@ -20883,6 +21111,9 @@
               "type": "type",
               "prompt": "Traduza (atenuação): “Eu queria uma informação.”",
               "answer": "Je voulais un renseignement",
+              "aliases": [
+                "Je voulais une information"
+              ],
               "tip": "Imparfait de polidez.",
               "id": "c2-subtilites-temps-q7"
             }
@@ -21503,6 +21734,9 @@
               "type": "type",
               "prompt": "Traduza: “Diz-se courriel no Quebec.”",
               "answer": "On dit courriel au Québec",
+              "aliases": [
+                "Au Québec, on dit courriel"
+              ],
               "tip": "Courriel = e-mail (Quebec).",
               "id": "c2-neologismes-q7"
             }
@@ -22640,6 +22874,9 @@
               "type": "type",
               "prompt": "Traduza: “Em suma, o projeto é viável.”",
               "answer": "En somme, le projet est viable",
+              "aliases": [
+                "Bref, le projet est viable"
+              ],
               "tip": "En somme.",
               "id": "c2-concision-q7"
             }
@@ -23150,6 +23387,10 @@
               "type": "type",
               "prompt": "Traduza: “O que você quer dizer com isso?”",
               "answer": "Qu’est-ce que vous entendez par là",
+              "aliases": [
+                "Qu’entendez-vous par là",
+                "Que voulez-vous dire par là"
+              ],
               "tip": "Entendre par là.",
               "id": "c2-presupposes-q7"
             }
@@ -23653,6 +23894,9 @@
               "type": "type",
               "prompt": "Traduza: “O contrato pode ser rescindido a qualquer momento.”",
               "answer": "Le contrat peut être résilié à tout moment",
+              "aliases": [
+                "Le contrat peut être résilié à tout instant"
+              ],
               "tip": "Résilier.",
               "id": "c2-juridique-q7"
             }
@@ -24031,6 +24275,9 @@
               "type": "type",
               "prompt": "Traduza: “A língua que não muda morre.”",
               "answer": "Une langue qui ne change pas meurt",
+              "aliases": [
+                "La langue qui ne change pas meurt"
+              ],
               "tip": "Meurt.",
               "id": "c2-histoire-langue-q7"
             }
