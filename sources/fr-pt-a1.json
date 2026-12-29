@@ -10530,7 +10530,7 @@
               "type": "type",
               "prompt": "Traduza: “Era noite e chovia.”",
               "answer": "Il faisait nuit et il pleuvait",
-              "tip": "Cenário: imparfait.",
+              "tip": "O cenário de uma história vai no imparfait: il faisait nuit, il pleuvait. O que acontece de repente vai no passé composé.",
               "id": "b1-pc-imparfait-q7"
             }
           ]
@@ -10648,14 +10648,14 @@
                 "Nous étions déjà sorties",
                 "On était déjà sortis"
               ],
-              "tip": "Sortir usa être.",
+              "tip": "O plus-que-parfait é o auxiliar no imparfait + particípio. Sortir usa être, e o particípio concorda: nous étions sortis.",
               "id": "b1-plus-que-parfait-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Eu já tinha comido.”",
               "answer": "J’avais déjà mangé",
-              "tip": "Avais + mangé.",
+              "tip": "Plus-que-parfait = avoir ou être no imparfait + particípio: j’avais mangé. Déjà fica entre os dois.",
               "id": "b1-plus-que-parfait-q7"
             }
           ]
@@ -10785,7 +10785,7 @@
                 "Je suis fatiguée donc je vais dormir",
                 "Je suis fatigué alors je vais dormir"
               ],
-              "tip": "Donc = portanto.",
+              "tip": "Donc introduz a consequência (portanto): je suis fatigué donc je vais dormir. Alors também serve, mais coloquial.",
               "id": "b1-connecteurs-q7"
             }
           ]
@@ -10912,7 +10912,7 @@
               "type": "speak",
               "prompt": "Diga “Não concordo com você”.",
               "answer": "Je ne suis pas d’accord avec toi",
-              "tip": "Avec + pessoa.",
+              "tip": "Estar de acordo usa être: je ne suis pas d’accord avec toi. Com quem, use avec.",
               "aliases": [
                 "Je ne suis pas d’accord avec vous"
               ],
@@ -11017,7 +11017,7 @@
                 "la"
               ],
               "answer": "C’est la ville où je suis né",
-              "tip": "Où retoma um lugar.",
+              "tip": "Où retoma um lugar: la ville où je suis né. Em português, “onde” ou “em que”.",
               "id": "b1-relatifs-q4"
             },
             {
@@ -11031,7 +11031,7 @@
                 "Voici le film qui je t’ai parlé"
               ],
               "answer": "Voici le film dont je t’ai parlé",
-              "tip": "Parler de → dont.",
+              "tip": "Dont substitui de + algo: parler de quelque chose → le film dont je t’ai parlé.",
               "id": "b1-relatifs-q5"
             },
             {
@@ -11041,7 +11041,7 @@
               "aliases": [
                 "Le livre que je suis en train de lire"
               ],
-              "tip": "Que = objeto direto.",
+              "tip": "Que retoma o objeto direto do verbo: le livre que je lis. Qui retomaria o sujeito: le livre qui est sur la table.",
               "id": "b1-relatifs-q6"
             },
             {
@@ -11092,7 +11092,7 @@
                 "Je y parle."
               ],
               "answer": "Je lui parle.",
-              "tip": "Parler à → lui.",
+              "tip": "Parler à quelqu’un pede pronome indireto: à Marie → lui. Je lui parle.",
               "id": "b1-pronoms-doubles-q1"
             },
             {
@@ -11143,7 +11143,7 @@
                 "Je"
               ],
               "answer": "Je te le donne",
-              "tip": "Te antes de le.",
+              "tip": "Com dois pronomes, me, te, nous e vous vêm antes de le, la, les: je te le donne.",
               "id": "b1-pronoms-doubles-q4"
             },
             {
@@ -11164,14 +11164,14 @@
               "type": "speak",
               "prompt": "Diga “Eu lhe falo todos os dias”.",
               "answer": "Je lui parle tous les jours",
-              "tip": "Lui = a ele / a ela.",
+              "tip": "Lui = a ele ou a ela, e vem antes do verbo: je lui parle tous les jours.",
               "id": "b1-pronoms-doubles-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Eu o dou a ele.” (o livro)",
               "answer": "Je le lui donne",
-              "tip": "Le antes de lui.",
+              "tip": "Com lui ou leur, a ordem é le, la, les antes: je le lui donne.",
               "id": "b1-pronoms-doubles-q7"
             }
           ]
@@ -11288,7 +11288,7 @@
                 "Tu devais te reposer"
               ],
               "answer": "Tu devrais te reposer",
-              "tip": "Devrais = deveria.",
+              "tip": "Tu devrais é o condicional de devoir: você deveria. Serve para conselho suave.",
               "id": "b1-conditionnel-q5"
             },
             {
@@ -11428,7 +11428,7 @@
                 "S’il fait soleil, nous irons à la plage",
                 "S’il fait beau, on ira à la plage"
               ],
-              "tip": "Si + il → s’il.",
+              "tip": "Si + presente, futuro na outra parte: s’il fait beau, nous irons à la plage. Si + il vira s’il.",
               "id": "b1-hypothese-q6"
             },
             {
@@ -11548,14 +11548,14 @@
               "type": "speak",
               "prompt": "Diga “Eu aprendo lendo”.",
               "answer": "J’apprends en lisant",
-              "tip": "Modo: en lisant.",
+              "tip": "O gerúndio en + -ant mostra o modo de fazer algo: j’apprends en lisant (aprendo lendo).",
               "id": "b1-gerondif-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Ele saiu correndo.”",
               "answer": "Il est sorti en courant",
-              "tip": "Sortir usa être.",
+              "tip": "En courant indica o modo: saiu correndo. Sortir usa être no passé composé: il est sorti.",
               "id": "b1-gerondif-q7"
             }
           ]
@@ -11687,7 +11687,7 @@
               "type": "type",
               "prompt": "Traduza: “É preciso que ele faça isso.”",
               "answer": "Il faut qu’il fasse ça",
-              "tip": "Faire → fasse.",
+              "tip": "Il faut que pede subjonctif. Faire tem subjonctif irregular: que je fasse, qu’il fasse.",
               "aliases": [
                 "Il faut qu’il fasse cela"
               ],
@@ -11782,7 +11782,7 @@
                 "qu’il"
               ],
               "answer": "Je doute qu’il vienne",
-              "tip": "Que + il → qu’il.",
+              "tip": "Douter que pede subjonctif (venir → qu’il vienne). Que + il vira qu’il.",
               "id": "b1-subjonctif2-q4"
             },
             {
@@ -12187,7 +12187,7 @@
               "type": "speak",
               "prompt": "Diga “Ele disse que estava cansado”.",
               "answer": "Il a dit qu’il était fatigué",
-              "tip": "Était = imparfait.",
+              "tip": "No discurso indireto no passado, o presente vira imparfait: « Je suis fatigué » → il a dit qu’il était fatigué.",
               "id": "b1-discours-rapporte-q6"
             },
             {
@@ -12197,7 +12197,7 @@
               "aliases": [
                 "Elle m’a demandé où je vivais"
               ],
-              "tip": "Habitais = imparfait.",
+              "tip": "Na pergunta indireta no passado, o presente vira imparfait: « Où tu habites ? » → elle m’a demandé où j’habitais.",
               "id": "b1-discours-rapporte-q7"
             }
           ]
@@ -12238,7 +12238,7 @@
                 "grâce à"
               ],
               "answer": "grâce à",
-              "tip": "Grâce à = graças a.",
+              "tip": "Grâce à indica uma causa positiva (graças a). Para causa negativa, use à cause de.",
               "id": "b1-cause-consequence-q1"
             },
             {
@@ -12307,7 +12307,7 @@
                 "Grâce à toi j’ai réussi"
               ],
               "answer": "Grâce à toi j’ai réussi",
-              "tip": "Grâce à = graças a.",
+              "tip": "Grâce à + pessoa ou coisa: grâce à toi. À cause de seria para algo ruim.",
               "id": "b1-cause-consequence-q5"
             },
             {
@@ -12462,7 +12462,7 @@
               "type": "type",
               "prompt": "Traduza: “Segue em anexo meu currículo.”",
               "answer": "Veuillez trouver ci-joint mon CV",
-              "tip": "Ci-joint = em anexo.",
+              "tip": "Veuillez trouver ci-joint… = segue em anexo. Ci-joint não varia quando vem antes do substantivo.",
               "aliases": [
                 "Vous trouverez ci-joint mon CV"
               ],
@@ -12780,7 +12780,7 @@
                 "prendre"
               ],
               "answer": "prenez",
-              "tip": "Si + presente.",
+              "tip": "Na condição com si sobre o futuro, o verbo fica no presente: si vous prenez le métro, vous arriverez.",
               "id": "b1-futur-si-q1"
             },
             {
@@ -12834,7 +12834,7 @@
                 "maison"
               ],
               "answer": "S’il pleut nous resterons à la maison",
-              "tip": "S’il = si + il.",
+              "tip": "Si + presente, depois futuro: s’il pleut, nous resterons. Si + il vira s’il.",
               "id": "b1-futur-si-q4"
             },
             {
@@ -12858,7 +12858,7 @@
               "aliases": [
                 "Si je peux, je vous aiderai"
               ],
-              "tip": "Aiderai é futuro.",
+              "tip": "Si + presente, futuro na outra parte: si je peux, je t’aiderai.",
               "id": "b1-futur-si-q6"
             },
             {
@@ -12868,7 +12868,7 @@
               "aliases": [
                 "Éteignez la lumière quand vous sortirez"
               ],
-              "tip": "Quand + futuro.",
+              "tip": "Diferente do português, depois de quand o francês usa futuro: quand tu sortiras. O imperativo fica no começo: éteins.",
               "id": "b1-futur-si-q7"
             }
           ]
@@ -12959,7 +12959,7 @@
                 "poliment"
               ],
               "answer": "Il répond poliment",
-              "tip": "Poli → poliment.",
+              "tip": "Advérbio em -ment se forma do feminino do adjetivo; com -i, direto do masculino: poli → poliment.",
               "id": "b1-adverbes-q4"
             },
             {
@@ -13028,7 +13028,7 @@
                 "Cela de"
               ],
               "answer": "Celle",
-              "tip": "Émission é feminino.",
+              "tip": "Celle substitui um substantivo feminino: l’émission → celle que tu regardes.",
               "id": "b1-medias-q1"
             },
             {
@@ -13084,7 +13084,7 @@
                 "montré"
               ],
               "answer": "Mon site préféré est celui que tu m’as montré",
-              "tip": "Site é masculino.",
+              "tip": "Celui substitui um substantivo masculino: le site → celui que tu m’as montré.",
               "id": "b1-medias-q4"
             },
             {
@@ -13108,7 +13108,7 @@
               "aliases": [
                 "Ces photos sont celles du reporter"
               ],
-              "tip": "Photo é feminino.",
+              "tip": "Celles substitui um feminino plural: les photos → celles du journaliste.",
               "id": "b1-medias-q6"
             },
             {
@@ -13220,7 +13220,7 @@
                 "abîmé"
               ],
               "answer": "Le colis est arrivé abîmé",
-              "tip": "Abîmé = danificado.",
+              "tip": "Com être, o particípio concorda com o sujeito: le colis est arrivé abîmé. Abîmé = danificado.",
               "id": "b1-reclamation-q4"
             },
             {
@@ -13245,7 +13245,7 @@
                 "Je voudrais parler au responsable",
                 "J’aimerais parler au responsable"
               ],
-              "tip": "Condicional.",
+              "tip": "O condicional deixa o pedido mais educado: je souhaiterais, je voudrais. Parler à + le = au responsable.",
               "id": "b1-reclamation-q6"
             },
             {
@@ -13309,7 +13309,7 @@
                 "du mien"
               ],
               "answer": "du mien",
-              "tip": "De + le = du.",
+              "tip": "Différent de pede de; de + le mien vira du mien: différent du mien.",
               "id": "b1-pronoms-possessifs-q2"
             },
             {
@@ -13366,7 +13366,7 @@
                 "sua"
               ],
               "answer": "deles",
-              "tip": "La leur = a deles.",
+              "tip": "La leur = a deles, a delas. Concorda com a coisa: la voiture → la leur.",
               "id": "b1-pronoms-possessifs-q5"
             },
             {
@@ -13376,7 +13376,7 @@
               "aliases": [
                 "Votre idée est meilleure que la mienne"
               ],
-              "tip": "Idée é feminino.",
+              "tip": "Idée é feminino, por isso la mienne. Meilleure também concorda no feminino.",
               "id": "b1-pronoms-possessifs-q6"
             },
             {
@@ -13476,7 +13476,7 @@
                 "solutions"
               ],
               "answer": "Il y a plusieurs solutions",
-              "tip": "Plusieurs não muda.",
+              "tip": "Plusieurs = vários e não muda no feminino: plusieurs solutions, plusieurs livres.",
               "id": "b1-indefinis-q4"
             },
             {
@@ -13626,7 +13626,7 @@
                 "voltou"
               ],
               "answer": "pagou",
-              "tip": "Après avoir payé.",
+              "tip": "Après avoir + particípio = depois de ter feito: après avoir payé, il est parti.",
               "id": "b1-avant-apres-q5"
             },
             {
@@ -13647,7 +13647,7 @@
               "aliases": [
                 "Après avoir étudié, on a dormi"
               ],
-              "tip": "Infinitivo passado.",
+              "tip": "Depois de après, use o infinitivo passado: après avoir étudié. Com verbos de être: après être arrivé.",
               "id": "b1-avant-apres-q7"
             }
           ]
@@ -13688,7 +13688,7 @@
                 "venir"
               ],
               "answer": "viennes",
-              "tip": "Subjonctif de venir.",
+              "tip": "Vouloir que pede subjonctif: je voudrais que tu viennes. Venir → que tu viennes.",
               "id": "b1-souhaits-q1"
             },
             {
@@ -13701,7 +13701,7 @@
                 "fera"
               ],
               "answer": "fera",
-              "tip": "Espérer + futuro.",
+              "tip": "Espérer que pede indicativo, não subjonctif: j’espère qu’il fera beau.",
               "id": "b1-souhaits-q2"
             },
             {
@@ -13742,7 +13742,7 @@
                 "vérité"
               ],
               "answer": "Je veux que tu saches la vérité",
-              "tip": "Saches é subjonctif.",
+              "tip": "Vouloir que pede subjonctif, e savoir é irregular: que tu saches.",
               "id": "b1-souhaits-q4"
             },
             {
@@ -13774,7 +13774,7 @@
               "type": "type",
               "prompt": "Traduza: “Prefiro que você não fume aqui.”",
               "answer": "Je préfère que tu ne fumes pas ici",
-              "tip": "Que + subjonctif.",
+              "tip": "Préférer que pede subjonctif: je préfère que tu ne fumes pas. Nos verbos em -er, soa igual ao presente.",
               "id": "b1-souhaits-q7"
             }
           ]
@@ -13902,7 +13902,7 @@
               "aliases": [
                 "La fin m’a surprise"
               ],
-              "tip": "Surprendre → surpris.",
+              "tip": "Surprendre faz o particípio surpris. O pronome m’ vem antes de avoir: la fin m’a surpris.",
               "id": "b1-critique-q7"
             }
           ]
@@ -14007,7 +14007,7 @@
                 "exprimé"
               ],
               "answer": "Je me suis mal exprimé",
-              "tip": "Pronominal com être.",
+              "tip": "Verbos pronominais usam être no passé composé: je me suis mal exprimé.",
               "id": "b1-malentendu-q4"
             },
             {
@@ -14083,7 +14083,7 @@
                 "fasse"
               ],
               "answer": "faisait",
-              "tip": "Et si + imparfait.",
+              "tip": "Et si + imparfait faz uma sugestão: et si on faisait les courses ensemble ? = e se a gente fizesse?",
               "id": "b1-colocation-q1"
             },
             {
@@ -14135,7 +14135,7 @@
                 "charges"
               ],
               "answer": "On pourrait partager les charges",
-              "tip": "Partager = dividir.",
+              "tip": "On pourrait + infinitivo = a gente poderia: o condicional deixa a sugestão gentil.",
               "id": "b1-colocation-q4"
             },
             {
@@ -14208,7 +14208,7 @@
                 "Faltei à prova"
               ],
               "answer": "Fiz a prova",
-              "tip": "Passer = prestar.",
+              "tip": "Falso amigo: passer un examen é fazer a prova, não passar. Passar na prova é réussir un examen.",
               "id": "b1-etudes-q1"
             },
             {
@@ -14221,7 +14221,7 @@
                 "inscrite"
               ],
               "answer": "inscrite",
-              "tip": "Particípio concorda.",
+              "tip": "Com être, o particípio concorda com o sujeito: elle s’est inscrite (feminino).",
               "id": "b1-etudes-q2"
             },
             {
@@ -14274,7 +14274,7 @@
                 "desistiu"
               ],
               "answer": "não passou na habilitação",
-              "tip": "Rater = falhar.",
+              "tip": "Rater = não passar, ir mal: j’ai raté mon permis. O contrário é réussir.",
               "id": "b1-etudes-q5"
             },
             {
