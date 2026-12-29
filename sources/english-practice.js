@@ -338,12 +338,55 @@ export const ENGLISH_TYPE_TIPS={
 "opinions": "However abre a frase com vírgula depois e mostra contraste com o que veio antes: However, we can try again.",
 "messages": "I look forward to pede substantivo ou -ing depois: I look forward to your reply, ou to hearing from you."
 };
+// Dica própria da questão de ordenar (q3) das mesmas lições: a ordem das palavras da frase, comparada com o português.
+export const ENGLISH_ORDER_TIPS={
+"time": "Horário com at: The meeting is at nine. O sujeito (the meeting) vem antes do verbo, como em português.",
+"days": "In vem antes do mês, e o possessivo my vem antes de birthday: My birthday is in April.",
+"numbers": "There are abre a frase e o número vem antes do substantivo: There are thirty students.",
+"articles": "Umbrella começa com som de vogal, então o artigo é an, logo antes dele: She has an umbrella.",
+"colors": "A cor vem antes da coisa, ao contrário do português: a green bag, “uma bolsa verde”.",
+"thisthat": "That vem antes do substantivo e o adjetivo fica depois do verbo: That building is tall.",
+"rooms": "Em inglês, o possessivo aparece mesmo onde o português o dispensa: in my bedroom.",
+"thereis": "There are + número + substantivo no plural. Não comece com “Have two windows”: o inglês usa there.",
+"positions": "Sujeito, verbo e só então o lugar: The cat is under the bed. Under vem logo antes de the bed.",
+"does": "Na pergunta, does vem antes do sujeito, e o verbo fica sem -s: Does she speak English?",
+"frequency": "O advérbio de frequência fica entre o sujeito e o verbo: She usually walks to school.",
+"workstudy": "Sujeito, verbo com -s (she studies) e o objeto no fim, sem artigo antes de biology.",
+"ingform": "Is vem antes do verbo com -ing, e o objeto fecha a frase: She is cooking dinner.",
+"actions": "My friends é plural, então o verbo é are, antes do -ing: My friends are dancing.",
+"nowhabit": "Right now costuma ir para o fim da frase, depois da ação: I am walking right now.",
+"can": "Can vem logo depois do sujeito e o verbo segue na forma básica, sem to: She can play the piano.",
+"havehas": "O número vem antes do substantivo, e has concorda com she: She has two brothers.",
+"possessives": "Yours fecha a frase, no lugar de “your backpack”: That backpack is yours.",
+"body": "No imperativo, a frase começa pelo verbo, sem sujeito. Right vem antes de hand: your right hand.",
+"feelings": "Em inglês se “está” com fome: to be + adjetivo, com very antes de hungry: She is very hungry.",
+"doctor": "Ter febre é have a fever, com o artigo a antes de fever: I have a fever.",
+"waswere": "They pede were, e very vem antes de happy: They were very happy.",
+"regularpast": "O verbo no passado vem logo depois do sujeito, e her aparece antes de grandparents: She visited her grandparents.",
+"irregularpast": "Tomar café da manhã é eat breakfast, sem artigo, e early fica no fim: She ate breakfast early.",
+"did": "Pergunta no passado: palavra interrogativa, did, sujeito e verbo na forma básica: Where did they go?",
+"didnot": "Did not vem antes do verbo na forma básica, e to work fecha a frase: She did not go to work.",
+"paststory": "Then abre a frase para marcar a sequência, e o sujeito vem logo depois: Then I took the bus.",
+"comparatives": "O comparativo vem antes de than, e yours fecha a frase no lugar de “your bike”.",
+"superlatives": "The vem antes do superlativo, e o superlativo vem antes do substantivo: the youngest sister.",
+"countables": "How many + plural, e depois are there, com o verbo antes de there: How many books are there?",
+"will": "Para falar do tempo, o inglês usa it como sujeito: It will rain tomorrow. Tomorrow fica no fim.",
+"presentfuture": "O plano combinado vai no presente contínuo e next week fecha a frase: She is flying next week.",
+"mustshould": "Must vem logo depois do sujeito e antes do verbo na forma básica: We must wear a seat belt.",
+"evernever": "Never fica entre have e o particípio: I have never tried sushi.",
+"justalready": "Already fica entre has e o particípio: She has already eaten.",
+"forandsince": "Has worked vem antes de here, e since May fecha a frase com o ponto de início.",
+"conditionals": "A parte com if pode vir primeiro, com o verbo no presente; depois vem a consequência com will.",
+"opinions": "Agree é verbo em inglês e pede with antes da ideia: I agree with your idea, não “I am agree”.",
+"messages": "Could vem antes do sujeito na pergunta, e o verbo segue na forma básica: Could you send the address?"
+};
 export function addEnglishPractice(units){
  const used=new Set();
  for(const u of units)for(const l of u.lessons||[]){
   const p=ENGLISH_PRACTICE[l.id];
   if(p&&l.theory&&String(l.theory.practice||'').startsWith('Produza duas frases novas')){l.theory.practice=p;used.add(l.id);if(ENGLISH_GOALS[l.id]&&String(l.goal||'').startsWith('Compreender e produzir frases sobre'))l.goal=ENGLISH_GOALS[l.id];
-   const q6=(l.exercises||[]).find(q=>q.id===l.id+'-q6'),q3=(l.exercises||[]).find(q=>q.id===l.id+'-q3');if(ENGLISH_TYPE_TIPS[l.id]&&q6&&q3&&q6.tip===q3.tip)q6.tip=ENGLISH_TYPE_TIPS[l.id];}
+   const q6=(l.exercises||[]).find(q=>q.id===l.id+'-q6'),q3=(l.exercises||[]).find(q=>q.id===l.id+'-q3');if(ENGLISH_TYPE_TIPS[l.id]&&q6&&q3&&q6.tip===q3.tip)q6.tip=ENGLISH_TYPE_TIPS[l.id];
+   const q1=(l.exercises||[]).find(q=>q.id===l.id+'-q1');if(ENGLISH_ORDER_TIPS[l.id]&&q1&&q3&&q1.tip===q3.tip)q3.tip=ENGLISH_ORDER_TIPS[l.id];}
  }
  for(const u of units)for(const l of u.lessons||[]){const b=ENGLISH_BASE_PRACTICE[l.id];if(b&&l.theory&&String(l.theory.practice||'').startsWith('Escreva um parágrafo próprio')){l.goal=b[0];l.theory.practice=b[1];used.add(l.id);}}
  for(const u of units)for(const l of u.lessons||[]){const a=ENGLISH_ADVANCED_GUIDE[l.id];if(!a||!l.theory)continue;const old=String(l.theory.practice||''),m=old.match(/^Escreva ([\d–]+) palavras em inglês/);if(!m)continue;
