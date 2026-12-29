@@ -15288,7 +15288,7 @@
                 "était"
               ],
               "answer": "soit",
-              "tip": "Bien que + subjonctif.",
+              "tip": "Bien que (embora) pede sempre subjonctif: bien qu’il soit fatigué. O que vira qu’ antes de vogal.",
               "id": "b2-concession-q1"
             },
             {
@@ -15355,7 +15355,7 @@
                 "Bien qu’il est fatigué il continue"
               ],
               "answer": "Bien qu’il soit fatigué il continue",
-              "tip": "Bien que pede subjonctif: soit.",
+              "tip": "Soit é o subjonctif de être depois de bien que. Na fala, bien qu’il soit soa “bian kil sua”.",
               "id": "b2-concession-q5"
             },
             {
@@ -15369,7 +15369,7 @@
               "type": "type",
               "prompt": "Traduza: “Embora ela esteja doente, ela trabalha.”",
               "answer": "Bien qu’elle soit malade elle travaille",
-              "tip": "Bien que + subjonctif.",
+              "tip": "Bien que + subjonctif na concessão: bien qu’elle soit malade. A oração principal fica no indicativo: elle travaille.",
               "id": "b2-concession-q7"
             }
           ]
@@ -15418,7 +15418,7 @@
                 "comprenions"
               ],
               "answer": "comprenions",
-              "tip": "Afin que + subjonctif.",
+              "tip": "Afin que (para que) pede subjonctif: afin que nous comprenions. Comprendre → que nous comprenions.",
               "id": "b2-but-cause-q1"
             },
             {
@@ -15431,7 +15431,7 @@
                 "pour que"
               ],
               "answer": "pour",
-              "tip": "Mesmo sujeito: pour + infinitivo.",
+              "tip": "Com o mesmo sujeito, a finalidade vai com pour + infinitivo: je travaille pour réussir. Pour que só com sujeitos diferentes.",
               "id": "b2-but-cause-q2"
             },
             {
@@ -15486,7 +15486,7 @@
                 "Si le prix augmente nous attendons"
               ],
               "answer": "Étant donné que le prix a augmenté nous attendons",
-              "tip": "Étant donné que = dado que.",
+              "tip": "Étant donné que (dado que) apresenta uma causa conhecida e pede indicativo: étant donné que le prix a augmenté.",
               "id": "b2-but-cause-q5"
             },
             {
@@ -15496,14 +15496,14 @@
               "aliases": [
                 "J’écris pour que tu comprennes"
               ],
-              "tip": "Afin que + subjonctif.",
+              "tip": "Afin que + subjonctif: afin que tu comprennes. Comprennes tem nn, como no presente de ils comprennent.",
               "id": "b2-but-cause-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Dado que está chovendo, ficamos em casa.”",
               "answer": "Étant donné qu’il pleut nous restons à la maison",
-              "tip": "Étant donné que + indicativo.",
+              "tip": "Étant donné que + indicativo, porque a causa é um fato: étant donné qu’il pleut, nous restons.",
               "aliases": [
                 "Puisqu’il pleut nous restons à la maison"
               ],
@@ -15555,7 +15555,7 @@
                 "jamais"
               ],
               "answer": "provavelmente",
-              "tip": "Sans doute = provavelmente.",
+              "tip": "Sans doute é “provavelmente”, não “sem dúvida”. Para certeza total, diga sans aucun doute.",
               "id": "b2-nuance-q1"
             },
             {
@@ -15630,14 +15630,14 @@
               "type": "speak",
               "prompt": "Diga “Certamente é caro, mas a qualidade é excelente”.",
               "answer": "Certes c’est cher mais la qualité est excellente",
-              "tip": "Certes… mais… concede e contrasta.",
+              "tip": "Certes… mais… concede um ponto e depois contrasta: certes c’est cher, mais la qualité est excellente.",
               "id": "b2-nuance-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Provavelmente ele virá.”",
               "answer": "Sans doute viendra-t-il",
-              "tip": "Sans doute = provavelmente.",
+              "tip": "Sans doute no começo da frase pede inversão no registro cuidado: sans doute viendra-t-il.",
               "aliases": [
                 "Il viendra sans doute",
                 "Sans doute qu’il viendra"
@@ -15714,7 +15714,7 @@
                 "conversas informais"
               ],
               "answer": "narrativas escritas e literárias",
-              "tip": "É um tempo de escrita narrativa.",
+              "tip": "O passé simple aparece em romances, contos e textos históricos. Na fala, quem faz esse papel é o passé composé.",
               "id": "b2-passe-simple-q2"
             },
             {
@@ -15739,7 +15739,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Passé simple de verbos irregulares.",
+              "tip": "Passé simple irregular: être → il fut, avoir → il eut, faire → il fit, venir → il vint, voir → il vit.",
               "id": "b2-passe-simple-q3"
             },
             {
@@ -15766,14 +15766,14 @@
                 "Elle est surprise de le voir"
               ],
               "answer": "Elle fut surprise de le voir",
-              "tip": "Fut = passé simple de être.",
+              "tip": "Fut é o passé simple de être: elle fut surprise (ela ficou surpresa). Na fala seria elle a été surprise.",
               "id": "b2-passe-simple-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Ele abriu a porta e entrou”.",
               "answer": "Il ouvrit la porte et entra",
-              "tip": "Ouvrit e entra: passé simple.",
+              "tip": "Ouvrit e entra são passé simple de ouvrir e entrer. Nos verbos em -er, a terceira pessoa termina em -a.",
               "id": "b2-passe-simple-q6"
             },
             {
@@ -15829,7 +15829,7 @@
                 "suis"
               ],
               "answer": "serais",
-              "tip": "Condicional passado: je serais venu.",
+              "tip": "O condicional passado é être ou avoir no condicional + particípio: je serais venu. Venir usa être.",
               "id": "b2-conditionnel-passe-q1"
             },
             {
@@ -15842,7 +15842,7 @@
                 "as dû"
               ],
               "answer": "aurais dû",
-              "tip": "Reprovação sobre o passado.",
+              "tip": "Tu aurais dû + infinitivo é “você deveria ter”: uma reprovação sobre o passado.",
               "id": "b2-conditionnel-passe-q2"
             },
             {
@@ -15867,7 +15867,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Usos do condicional passado.",
+              "tip": "O condicional passado serve para hipótese irreal no passado (j’aurais aimé), reprovação (tu aurais dû) e notícia não confirmada.",
               "id": "b2-conditionnel-passe-q3"
             },
             {
@@ -15896,7 +15896,7 @@
                 "Tu as dû me prévenir"
               ],
               "answer": "Tu aurais dû me prévenir",
-              "tip": "Aurais dû = deveria ter.",
+              "tip": "Aurais dû = deveria ter. O dû leva acento circunflexo para não se confundir com du.",
               "id": "b2-conditionnel-passe-q5"
             },
             {
@@ -15906,7 +15906,7 @@
               "aliases": [
                 "Vous auriez dû me prévenir"
               ],
-              "tip": "Aurais dû = deveria ter.",
+              "tip": "Tu aurais dû me prévenir: o pronome me vai antes do infinitivo prévenir (avisar).",
               "id": "b2-conditionnel-passe-q6"
             },
             {
@@ -15965,7 +15965,7 @@
                 "avais"
               ],
               "answer": "aurai",
-              "tip": "Futur antérieur: aurai + particípio.",
+              "tip": "O futur antérieur é auxiliar no futuro + particípio: j’aurai fini. Marca o que estará feito antes de outra ação futura.",
               "id": "b2-futur-anterieur-q1"
             },
             {
@@ -16003,7 +16003,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Futur antérieur e conjectura.",
+              "tip": "O futur antérieur serve para uma ação anterior a outra no futuro (quand j’aurai fini) e para suposição (il aura oublié).",
               "id": "b2-futur-anterieur-q3"
             },
             {
@@ -16017,7 +16017,7 @@
                 "fini"
               ],
               "answer": "Quand j’aurai fini je t’appellerai",
-              "tip": "Quand + futur antérieur.",
+              "tip": "Depois de quand, falando do futuro, o francês usa o futuro, não o presente: quand j’aurai fini, je t’appellerai.",
               "id": "b2-futur-anterieur-q4"
             },
             {
@@ -16031,7 +16031,7 @@
                 "Dès qu’elle arrive nous mangeons"
               ],
               "answer": "Dès qu’elle sera arrivée nous mangerons",
-              "tip": "Dès que + futur antérieur.",
+              "tip": "Dès que (assim que) + futur antérieur: dès qu’elle sera arrivée. Arriver usa être e concorda: arrivée.",
               "id": "b2-futur-anterieur-q5"
             },
             {
@@ -16042,14 +16042,14 @@
                 "Dès qu’il arrivera, nous mangerons",
                 "Aussitôt qu’il sera arrivé, nous mangerons"
               ],
-              "tip": "Sera arrivé = futur antérieur.",
+              "tip": "Sera arrivé é o futur antérieur de arriver. Dès qu’il sera arrivé, nous mangerons = assim que ele chegar.",
               "id": "b2-futur-anterieur-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Ele não respondeu: deve ter esquecido.”",
               "answer": "Il n’a pas répondu il aura oublié",
-              "tip": "Futur antérieur de conjectura.",
+              "tip": "O futur antérieur também faz suposição sobre o passado: il aura oublié (ele deve ter esquecido).",
               "id": "b2-futur-anterieur-q7"
             }
           ]
@@ -16109,7 +16109,7 @@
                 "Ce où"
               ],
               "answer": "Ce qui",
-              "tip": "O que é sujeito de intéresse: ce qui.",
+              "tip": "Ce qui realça o sujeito do verbo seguinte: ce qui m’intéresse, c’est l’histoire.",
               "id": "b2-mise-en-relief-q1"
             },
             {
@@ -16122,7 +16122,7 @@
                 "que"
               ],
               "answer": "qui",
-              "tip": "Realce do sujeito: c’est… qui.",
+              "tip": "C’est… qui realça o sujeito: c’est Marie qui a gagné (foi a Marie que ganhou).",
               "id": "b2-mise-en-relief-q2"
             },
             {
@@ -16147,7 +16147,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Funções dos pronomes de realce.",
+              "tip": "Ce qui realça o sujeito, ce que realça o objeto e ce dont substitui de + algo: ce dont j’ai besoin.",
               "id": "b2-mise-en-relief-q3"
             },
             {
@@ -16162,7 +16162,7 @@
                 "musique"
               ],
               "answer": "Ce que j’aime c’est la musique",
-              "tip": "Ce que + sujeito + verbo.",
+              "tip": "Ce que realça o objeto: ce que j’aime, c’est la musique. Depois vem a vírgula e c’est.",
               "id": "b2-mise-en-relief-q4"
             },
             {
@@ -16176,14 +16176,14 @@
                 "Ce dont j’ai besoin c’est de repos"
               ],
               "answer": "Ce dont j’ai besoin c’est de repos",
-              "tip": "Avoir besoin de → ce dont.",
+              "tip": "Avoir besoin de pede ce dont: ce dont j’ai besoin, c’est de repos. O de volta depois de c’est.",
               "id": "b2-mise-en-relief-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Foi a Marie quem ganhou”.",
               "answer": "C’est Marie qui a gagné",
-              "tip": "C’est… qui realça o sujeito.",
+              "tip": "C’est + pessoa + qui + verbo realça quem fez: c’est Marie qui a gagné.",
               "id": "b2-mise-en-relief-q6"
             },
             {
@@ -16239,7 +16239,7 @@
                 "le décideur"
               ],
               "answer": "la décision",
-              "tip": "Décider → la décision.",
+              "tip": "Muitos verbos em -er viram substantivo em -sion ou -tion, femininos: décider → la décision.",
               "id": "b2-nominalisation-q1"
             },
             {
@@ -16252,7 +16252,7 @@
                 "L’augmenter"
               ],
               "answer": "L’augmentation",
-              "tip": "Substantivo feminino: l’augmentation.",
+              "tip": "Augmenter → l’augmentation, feminino. O substantivo vira sujeito da frase: l’augmentation des prix inquiète.",
               "id": "b2-nominalisation-q2"
             },
             {
@@ -16277,7 +16277,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Verbos e seus substantivos.",
+              "tip": "Verbo e substantivo: augmenter/l’augmentation, arriver/l’arrivée, décider/la décision, choisir/le choix.",
               "id": "b2-nominalisation-q3"
             },
             {
@@ -16292,7 +16292,7 @@
                 "les"
               ],
               "answer": "L’augmentation des prix inquiète les familles",
-              "tip": "Substantivo como sujeito.",
+              "tip": "A nominalização deixa a frase mais compacta, como na imprensa: l’augmentation des prix inquiète les familles.",
               "id": "b2-nominalisation-q4"
             },
             {
@@ -16306,21 +16306,21 @@
                 "Dès son départ la situation a changé"
               ],
               "answer": "Dès son arrivée la situation a changé",
-              "tip": "Son arrivée = a chegada dele.",
+              "tip": "Dès son arrivée é “assim que ele chegou”: o substantivo arrivée substitui a oração inteira.",
               "id": "b2-nominalisation-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “A decisão foi tomada”.",
               "answer": "La décision a été prise",
-              "tip": "Prise concorda com décision.",
+              "tip": "Na passiva, prise concorda com la décision. Prendre une décision é tomar uma decisão.",
               "id": "b2-nominalisation-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “A chegada dele mudou tudo.”",
               "answer": "Son arrivée a tout changé",
-              "tip": "Arrivée é substantivo feminino.",
+              "tip": "Arrivée é feminino, mas antes de vogal o possessivo fica son: son arrivée. Tout vem antes do particípio: a tout changé.",
               "id": "b2-nominalisation-q7"
             }
           ]
@@ -16382,7 +16382,7 @@
                 "passionnante"
               ],
               "answer": "passionnantes",
-              "tip": "Adjetivo verbal concorda.",
+              "tip": "O adjetivo verbal em -ant concorda como adjetivo: des histoires passionnantes. O particípio presente não varia.",
               "id": "b2-participes-q2"
             },
             {
@@ -16422,7 +16422,7 @@
                 "rentrés"
               ],
               "answer": "Le travail terminé nous sommes rentrés",
-              "tip": "Proposição participial.",
+              "tip": "A oração participial resume o que já acabou: le travail terminé, nous sommes rentrés. Terminé concorda com travail.",
               "id": "b2-participes-q4"
             },
             {
@@ -16436,14 +16436,14 @@
                 "Ayant fini son travail il part"
               ],
               "answer": "Ayant fini son travail il est parti",
-              "tip": "Ayant fini = tendo terminado.",
+              "tip": "Ayant + particípio marca uma ação anterior: ayant fini son travail, il est parti (tendo terminado).",
               "id": "b2-participes-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Tendo terminado, ela saiu”.",
               "answer": "Ayant fini elle est partie",
-              "tip": "Ayant fini = tendo terminado.",
+              "tip": "Ayant fini = tendo terminado. Com verbos de être seria étant: étant partie.",
               "id": "b2-participes-q6"
             },
             {
@@ -16513,7 +16513,7 @@
                 "realmente"
               ],
               "answer": "atualmente",
-              "tip": "Actuellement = atualmente.",
+              "tip": "Actuellement é “atualmente”, não “na verdade”. Para “na verdade”, diga en fait.",
               "id": "b2-actualite-q1"
             },
             {
@@ -16526,7 +16526,7 @@
                 "Bien que"
               ],
               "answer": "Selon",
-              "tip": "Selon introduz uma fonte.",
+              "tip": "Selon introduz a fonte da informação: selon le journal (segundo o jornal). Também se diz d’après.",
               "id": "b2-actualite-q2"
             },
             {
@@ -16551,7 +16551,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de imprensa.",
+              "tip": "Na imprensa: le journal, l’article, l’enquête (investigação), la une (capa), le gros titre (manchete).",
               "id": "b2-actualite-q3"
             },
             {
@@ -16581,7 +16581,7 @@
                 "Une crise est terminée"
               ],
               "answer": "Une enquête est en cours",
-              "tip": "En cours = em andamento.",
+              "tip": "En cours é “em andamento”. Une enquête aqui é uma investigação, não uma pesquisa de opinião.",
               "id": "b2-actualite-q5"
             },
             {
@@ -16591,14 +16591,14 @@
               "aliases": [
                 "D’après le journal, la crise s’aggrave"
               ],
-              "tip": "S’aggraver = agravar-se.",
+              "tip": "S’aggraver é agravar-se, piorar: la crise s’aggrave. Selon le journal atribui a informação.",
               "id": "b2-actualite-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Atualmente, a economia melhora.”",
               "answer": "Actuellement l’économie s’améliore",
-              "tip": "Actuellement = atualmente.",
+              "tip": "S’améliorer é melhorar (por si só): l’économie s’améliore. Actuellement fecha com vírgula no começo.",
               "aliases": [
                 "Actuellement l’économie va mieux"
               ],
@@ -16650,7 +16650,7 @@
                 "véhicule"
               ],
               "answer": "bagnole",
-              "tip": "Bagnole é gíria para carro.",
+              "tip": "Bagnole é gíria para carro, como “possante”. O neutro é la voiture, e o formal, le véhicule.",
               "id": "b2-registres-q1"
             },
             {
@@ -16688,7 +16688,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Mesma ideia, registros diferentes.",
+              "tip": "A mesma ideia em três registros: bagnole, voiture, véhicule; boulot, travail, emploi; bouffer, manger, se nourrir.",
               "id": "b2-registres-q3"
             },
             {
@@ -16714,14 +16714,14 @@
                 "Dis-moi vite !"
               ],
               "answer": "Pourriez-vous me renseigner ?",
-              "tip": "Pourriez-vous… é formal.",
+              "tip": "Pourriez-vous me renseigner ? é o pedido formal de informação, com condicional e inversão.",
               "id": "b2-registres-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Preciso ir ao trabalho” (neutro).",
               "answer": "Je dois aller au travail",
-              "tip": "Travail = registro neutro.",
+              "tip": "Travail é o registro neutro; boulot é familiar. Je dois aller au travail serve em qualquer situação.",
               "id": "b2-registres-q6"
             },
             {
@@ -16790,7 +16790,7 @@
                 "é doce"
               ],
               "answer": "é moleza",
-              "tip": "Expressão informal para algo fácil.",
+              "tip": "C’est du gâteau é “moleza”, algo muito fácil. O contrário: c’est la galère (é um sufoco).",
               "id": "b2-expressions-q2"
             },
             {
@@ -16828,7 +16828,7 @@
                 "L’examen"
               ],
               "answer": "L’examen c’est du gâteau",
-              "tip": "C’est du gâteau = é fácil.",
+              "tip": "Na fala, o sujeito é retomado: L’examen, c’est du gâteau. A vírgula separa o tema do comentário.",
               "id": "b2-expressions-q4"
             },
             {
@@ -16842,7 +16842,7 @@
                 "Il a pris un lapin"
               ],
               "answer": "Il m’a posé un lapin",
-              "tip": "Poser un lapin = dar o bolo.",
+              "tip": "Poser un lapin à quelqu’un é dar o bolo: il m’a posé un lapin (ele me deu o bolo).",
               "id": "b2-expressions-q5"
             },
             {
@@ -16916,7 +16916,7 @@
                 "J’adore Internet."
               ],
               "answer": "Dans quelle mesure Internet change-t-il nos habitudes ?",
-              "tip": "A problemática é uma pergunta central.",
+              "tip": "A problemática é a pergunta que o texto vai responder, muitas vezes com dans quelle mesure (em que medida).",
               "id": "b2-essai-q1"
             },
             {
@@ -16929,7 +16929,7 @@
                 "Par exemple"
               ],
               "answer": "En conclusion",
-              "tip": "En conclusion fecha o texto.",
+              "tip": "En conclusion abre o último parágrafo. Também servem pour conclure e en définitive.",
               "id": "b2-essai-q2"
             },
             {
@@ -16954,7 +16954,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Conectores do texto argumentativo.",
+              "tip": "No texto argumentativo: d’abord, ensuite, enfin para a ordem; en revanche para o contraste; par conséquent para a consequência.",
               "id": "b2-essai-q3"
             },
             {
@@ -16969,7 +16969,7 @@
                 "conclusion"
               ],
               "answer": "En conclusion la question reste ouverte",
-              "tip": "En conclusion abre o fecho.",
+              "tip": "En conclusion abre a frase final. Rester ouverte é “permanecer em aberto”, e ouverte concorda com question.",
               "id": "b2-essai-q4"
             },
             {
@@ -16990,7 +16990,7 @@
               "type": "speak",
               "prompt": "Diga “Em um primeiro momento”.",
               "answer": "Dans un premier temps",
-              "tip": "Abre a primeira parte.",
+              "tip": "Dans un premier temps abre a primeira parte; dans un second temps, a segunda.",
               "id": "b2-essai-q6"
             },
             {
@@ -17000,7 +17000,7 @@
               "aliases": [
                 "En conséquence la question est complexe"
               ],
-              "tip": "Par conséquent = por conseguinte.",
+              "tip": "Par conséquent introduz a consequência, num registro formal. Équivale a donc.",
               "id": "b2-essai-q7"
             }
           ]
@@ -17049,7 +17049,7 @@
                 "Autrement dit"
               ],
               "answer": "Autrement dit",
-              "tip": "Autrement dit = em outras palavras.",
+              "tip": "Autrement dit reformula uma ideia com outras palavras. Também se usa c’est-à-dire.",
               "id": "b2-synthese-q1"
             },
             {
@@ -17062,7 +17062,7 @@
                 "copiar frases e dar opinião pessoal"
               ],
               "answer": "copiar frases e dar opinião pessoal",
-              "tip": "Um resumo reformula e não opina.",
+              "tip": "Num resumo, você reformula as ideias do autor com suas palavras, sem copiar frases e sem dar opinião.",
               "id": "b2-synthese-q2"
             },
             {
@@ -17102,7 +17102,7 @@
                 "Autrement"
               ],
               "answer": "Autrement dit le projet est abandonné",
-              "tip": "Autrement dit reformula.",
+              "tip": "Autrement dit abre a frase e reformula o que veio antes: autrement dit, le projet est abandonné.",
               "id": "b2-synthese-q4"
             },
             {
@@ -17116,7 +17116,7 @@
                 "L’auteur affirme que le travail évolue"
               ],
               "answer": "L’auteur affirme que le travail évolue",
-              "tip": "Affirmer que = afirmar que.",
+              "tip": "Affirmer que apresenta a tese do autor: l’auteur affirme que… Outros verbos: souligner, estimer, rappeler.",
               "id": "b2-synthese-q5"
             },
             {
@@ -17130,7 +17130,7 @@
               "type": "type",
               "prompt": "Traduza: “O autor afirma que a situação melhora.”",
               "answer": "L’auteur affirme que la situation s’améliore",
-              "tip": "S’améliorer = melhorar.",
+              "tip": "Affirmer que + indicativo: l’auteur affirme que la situation s’améliore.",
               "id": "b2-synthese-q7"
             }
           ]
@@ -17179,7 +17179,7 @@
                 "Non, tais-toi."
               ],
               "answer": "Permettez-moi d’ajouter un point.",
-              "tip": "Permettez-moi é cortês.",
+              "tip": "Permettez-moi d’ajouter un point pede a palavra com educação. Com tu: permets-moi.",
               "id": "b2-debat-oral-q1"
             },
             {
@@ -17192,7 +17192,7 @@
                 "Je ne sais pas."
               ],
               "answer": "Si je comprends bien, vous êtes contre.",
-              "tip": "Si je comprends bien… reformula.",
+              "tip": "Si je comprends bien… reformula a posição do outro para conferir antes de responder.",
               "id": "b2-debat-oral-q2"
             },
             {
@@ -17230,7 +17230,7 @@
                 "Permettez-moi"
               ],
               "answer": "Permettez-moi d’ajouter un point",
-              "tip": "Permettez-moi de + infinitivo.",
+              "tip": "Permettez-moi de + infinitivo: permettez-moi d’ajouter. O de vira d’ antes de vogal.",
               "id": "b2-debat-oral-q4"
             },
             {
@@ -17244,21 +17244,21 @@
                 "Je ne comprends pas votre point de vue"
               ],
               "answer": "Je comprends votre point de vue cependant les chiffres montrent le contraire",
-              "tip": "Concessão seguida de contra-argumento.",
+              "tip": "Je comprends votre point de vue concede, e cependant traz o contra-argumento.",
               "id": "b2-debat-oral-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Para concluir”.",
               "answer": "Pour conclure",
-              "tip": "Fórmula de fechamento.",
+              "tip": "Pour conclure fecha a intervenção. Também valem en conclusion e pour finir.",
               "id": "b2-debat-oral-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Se entendo bem, o senhor é contra.”",
               "answer": "Si je comprends bien vous êtes contre",
-              "tip": "Si je comprends bien = se entendo bem.",
+              "tip": "Si je comprends bien, vous êtes contre: o si + presente reformula sem acusar.",
               "id": "b2-debat-oral-q7"
             }
           ]
@@ -17320,7 +17320,7 @@
                 "revenir"
               ],
               "answer": "revienne",
-              "tip": "Jusqu’à ce que + subjonctif.",
+              "tip": "Jusqu’à ce que (até que) pede subjonctif: jusqu’à ce que je revienne.",
               "id": "b2-temps-simultaneite-q1"
             },
             {
@@ -17373,7 +17373,7 @@
                 "fasse"
               ],
               "answer": "Je pars avant qu’il fasse nuit",
-              "tip": "Avant que + subjonctif.",
+              "tip": "Avant que pede subjonctif: avant qu’il fasse nuit. Fasse é o subjonctif de faire.",
               "id": "b2-temps-simultaneite-q4"
             },
             {
@@ -17397,7 +17397,7 @@
               "aliases": [
                 "Pendant que tu lis, je fais le dîner"
               ],
-              "tip": "Pendant que + indicativo.",
+              "tip": "Pendant que (enquanto) pede indicativo, porque a ação é real: pendant que tu lis.",
               "id": "b2-temps-simultaneite-q6"
             },
             {
@@ -17457,7 +17457,7 @@
                 "aurez-vous"
               ],
               "answer": "auriez",
-              "tip": "Au cas où + condicional.",
+              "tip": "Au cas où (caso) pede condicional, não subjonctif: au cas où vous auriez un problème.",
               "id": "b2-condition-q1"
             },
             {
@@ -17470,7 +17470,7 @@
                 "ait"
               ],
               "answer": "ait",
-              "tip": "À moins que + subjonctif.",
+              "tip": "À moins que (a menos que) pede subjonctif e, no registro cuidado, um ne sem valor negativo: à moins qu’il n’y ait.",
               "id": "b2-condition-q2"
             },
             {
@@ -17511,7 +17511,7 @@
                 "respecté"
               ],
               "answer": "J’accepte pourvu que le délai soit respecté",
-              "tip": "Pourvu que + subjonctif.",
+              "tip": "Pourvu que (contanto que) pede subjonctif: pourvu que le délai soit respecté.",
               "id": "b2-condition-q4"
             },
             {
@@ -17536,7 +17536,7 @@
                 "Tu peux sortir à condition que tu rentres tôt",
                 "Tu peux sortir pourvu que tu rentres tôt"
               ],
-              "tip": "Mesmo sujeito: à condition de.",
+              "tip": "Com o mesmo sujeito, à condition de + infinitivo: tu peux sortir à condition de rentrer tôt.",
               "id": "b2-condition-q6"
             },
             {
@@ -17605,7 +17605,7 @@
                 "suivent jusqu’au bout"
               ],
               "answer": "suivent jusqu’au bout",
-              "tip": "Pour que + subjonctif.",
+              "tip": "Trop… pour que + subjonctif: trop long pour que les enfants le suivent jusqu’au bout.",
               "id": "b2-consequence-q2"
             },
             {
@@ -17810,7 +17810,7 @@
                 "à casa dele"
               ],
               "answer": "à empresa em que ele trabalha",
-              "tip": "Pour laquelle = para a qual.",
+              "tip": "Pour laquelle concorda com l’entreprise, feminino: l’entreprise pour laquelle il travaille.",
               "id": "b2-relatifs-composes-q5"
             },
             {
@@ -17947,7 +17947,7 @@
               "type": "speak",
               "prompt": "Diga “Ela fez tudo sem que eu pedisse.”",
               "answer": "Elle a tout fait sans que je le demande",
-              "tip": "Sans que + subjonctif.",
+              "tip": "Sans que (sem que) pede subjonctif: sans que je le demande.",
               "id": "b2-negation-complexe-q6"
             },
             {
@@ -18020,7 +18020,7 @@
                 "fait"
               ],
               "answer": "fait",
-              "tip": "Fait invariável antes de infinitivo.",
+              "tip": "Antes de infinitivo, fait não concorda: elle s’est fait inviter (ela conseguiu ser convidada).",
               "id": "b2-se-faire-q2"
             },
             {
@@ -18073,7 +18073,7 @@
                 "consertou o carro"
               ],
               "answer": "foi atropelado",
-              "tip": "Renverser = atropelar.",
+              "tip": "Se faire renverser é ser atropelado: il s’est fait renverser. Se faire + infinitivo marca o que acontece com o sujeito.",
               "id": "b2-se-faire-q5"
             },
             {
@@ -18148,7 +18148,7 @@
                 "a ata"
               ],
               "answer": "a pauta",
-              "tip": "Ordre du jour = pauta.",
+              "tip": "L’ordre du jour é a pauta da reunião. Le compte rendu é a ata.",
               "id": "b2-reunion-q1"
             },
             {
@@ -18186,7 +18186,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de reunião.",
+              "tip": "Numa reunião: l’ordre du jour (pauta), le compte rendu (ata), prendre la parole (falar), le point suivant (próximo item).",
               "id": "b2-reunion-q3"
             },
             {
@@ -18347,7 +18347,7 @@
                 "uma desculpa"
               ],
               "answer": "um atestado ou declaração",
-              "tip": "Attestation = declaração.",
+              "tip": "Une attestation é uma declaração ou atestado oficial: une attestation de travail.",
               "id": "b2-lettre-formelle-q5"
             },
             {
@@ -18464,7 +18464,7 @@
                 "serait"
               ],
               "answer": "Quelle remise serait envisageable",
-              "tip": "Envisageable = viável.",
+              "tip": "Envisageable é viável, possível de considerar. Remise é o desconto.",
               "id": "b2-negociation-q4"
             },
             {
@@ -18594,7 +18594,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário ambiental.",
+              "tip": "Meio ambiente: le réchauffement climatique, les énergies renouvelables, le tri (separação do lixo), la sobriété.",
               "id": "b2-ecologie-q3"
             },
             {
@@ -18688,7 +18688,7 @@
                 "uma senha"
               ],
               "answer": "uma atualização",
-              "tip": "Mise à jour = atualização.",
+              "tip": "Une mise à jour é uma atualização de programa. Mettre à jour é o verbo: atualizar.",
               "id": "b2-numerique-q1"
             },
             {
@@ -18701,7 +18701,7 @@
                 "autre"
               ],
               "answer": "autre",
-              "tip": "D’un côté… de l’autre.",
+              "tip": "D’un côté… de l’autre… organiza os dois lados: de l’autre, c’est risqué.",
               "id": "b2-numerique-q2"
             },
             {
@@ -18741,7 +18741,7 @@
                 "données"
               ],
               "answer": "Il faut protéger les données personnelles",
-              "tip": "Données é feminino plural.",
+              "tip": "Données (dados) é feminino plural, por isso personnelles: les données personnelles.",
               "id": "b2-numerique-q4"
             },
             {
@@ -18835,7 +18835,7 @@
                 "as diferenças aumentam"
               ],
               "answer": "as diferenças aumentam",
-              "tip": "Se creuser = acentuar-se.",
+              "tip": "Les écarts se creusent é “as diferenças aumentam”, literalmente “os abismos se aprofundam”.",
               "id": "b2-education-q2"
             },
             {
