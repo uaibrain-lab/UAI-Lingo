@@ -10644,6 +10644,10 @@
               "type": "speak",
               "prompt": "Diga “Nós já tínhamos saído”.",
               "answer": "Nous étions déjà sortis",
+              "aliases": [
+                "Nous étions déjà sorties",
+                "On était déjà sortis"
+              ],
               "tip": "Sortir usa être.",
               "id": "b1-plus-que-parfait-q6"
             },
@@ -10765,6 +10769,11 @@
               "type": "speak",
               "prompt": "Diga “Primeiro, depois, finalmente”.",
               "answer": "D’abord puis enfin",
+              "aliases": [
+                "D’abord, ensuite, enfin",
+                "D’abord, puis, finalement",
+                "D’abord, ensuite, finalement"
+              ],
               "tip": "Sequência: d’abord, puis, enfin.",
               "id": "b1-connecteurs-q6"
             },
@@ -11029,6 +11038,9 @@
               "type": "speak",
               "prompt": "Diga “O livro que eu leio”.",
               "answer": "Le livre que je lis",
+              "aliases": [
+                "Le livre que je suis en train de lire"
+              ],
               "tip": "Que = objeto direto.",
               "id": "b1-relatifs-q6"
             },
@@ -11283,6 +11295,9 @@
               "type": "speak",
               "prompt": "Diga “O senhor poderia me ajudar?”",
               "answer": "Pourriez-vous m’aider",
+              "aliases": [
+                "Vous pourriez m’aider"
+              ],
               "tip": "Pourriez-vous = o senhor poderia.",
               "id": "b1-conditionnel-q6"
             },
@@ -11409,6 +11424,10 @@
               "type": "speak",
               "prompt": "Diga “Se fizer sol, iremos à praia”.",
               "answer": "S’il fait beau nous irons à la plage",
+              "aliases": [
+                "S’il fait soleil, nous irons à la plage",
+                "S’il fait beau, on ira à la plage"
+              ],
               "tip": "Si + il → s’il.",
               "id": "b1-hypothese-q6"
             },
@@ -11907,6 +11926,10 @@
               "type": "speak",
               "prompt": "Diga “Acho que ele virá”.",
               "answer": "Je pense qu’il viendra",
+              "aliases": [
+                "Je crois qu’il viendra",
+                "Je pense qu’il va venir"
+              ],
               "tip": "Afirmativo → indicativo.",
               "id": "b1-subj-vs-ind-q6"
             },
@@ -12429,6 +12452,9 @@
               "type": "speak",
               "prompt": "Diga “Atenciosamente”.",
               "answer": "Cordialement",
+              "aliases": [
+                "Bien cordialement"
+              ],
               "tip": "Fecho padrão.",
               "id": "b1-lettre-q6"
             },
@@ -12555,6 +12581,10 @@
               "type": "speak",
               "prompt": "Diga “Tenho experiência em vendas”.",
               "answer": "J’ai de l’expérience dans la vente",
+              "aliases": [
+                "J’ai de l’expérience en vente",
+                "J’ai une expérience dans la vente"
+              ],
               "tip": "Dans la vente = em vendas.",
               "id": "b1-entretien-q6"
             },
@@ -12682,6 +12712,9 @@
               "type": "speak",
               "prompt": "Diga “Por um lado é prático, por outro é caro”.",
               "answer": "D’un côté c’est pratique de l’autre c’est cher",
+              "aliases": [
+                "D’une part c’est pratique, d’autre part c’est cher"
+              ],
               "tip": "D’un côté… de l’autre…",
               "id": "b1-debat-q6"
             },
@@ -12822,6 +12855,9 @@
               "type": "speak",
               "prompt": "Diga “Se eu puder, ajudarei você.”",
               "answer": "Si je peux, je t’aiderai",
+              "aliases": [
+                "Si je peux, je vous aiderai"
+              ],
               "tip": "Aiderai é futuro.",
               "id": "b1-futur-si-q6"
             },
@@ -13069,6 +13105,9 @@
               "type": "speak",
               "prompt": "Diga “Estas fotos são as do repórter.”",
               "answer": "Ces photos sont celles du journaliste",
+              "aliases": [
+                "Ces photos sont celles du reporter"
+              ],
               "tip": "Photo é feminino.",
               "id": "b1-medias-q6"
             },
@@ -13202,6 +13241,10 @@
               "type": "speak",
               "prompt": "Diga “Eu gostaria de falar com o responsável.”",
               "answer": "Je souhaiterais parler au responsable",
+              "aliases": [
+                "Je voudrais parler au responsable",
+                "J’aimerais parler au responsable"
+              ],
               "tip": "Condicional.",
               "id": "b1-reclamation-q6"
             },
@@ -13330,6 +13373,9 @@
               "type": "speak",
               "prompt": "Diga “A sua ideia é melhor que a minha.”",
               "answer": "Ton idée est meilleure que la mienne",
+              "aliases": [
+                "Votre idée est meilleure que la mienne"
+              ],
               "tip": "Idée é feminino.",
               "id": "b1-pronoms-possessifs-q6"
             },
@@ -13587,6 +13633,10 @@
               "type": "speak",
               "prompt": "Diga “Pense antes de responder.”",
               "answer": "Réfléchis avant de répondre",
+              "aliases": [
+                "Réfléchissez avant de répondre",
+                "Pense avant de répondre"
+              ],
               "tip": "Avant de.",
               "id": "b1-avant-apres-q6"
             },
@@ -13713,6 +13763,10 @@
               "type": "speak",
               "prompt": "Diga “Gostaríamos de visitar a Bélgica.”",
               "answer": "Nous aimerions visiter la Belgique",
+              "aliases": [
+                "Nous voudrions visiter la Belgique",
+                "On aimerait visiter la Belgique"
+              ],
               "tip": "Mesmo sujeito: infinitivo.",
               "id": "b1-souhaits-q6"
             },
@@ -13834,6 +13888,10 @@
               "type": "speak",
               "prompt": "Diga “Eu recomendo muito este documentário.”",
               "answer": "Je vous recommande vivement ce documentaire",
+              "aliases": [
+                "Je recommande vivement ce documentaire",
+                "Je te recommande vivement ce documentaire"
+              ],
               "tip": "Vivement = muito.",
               "id": "b1-critique-q6"
             },
@@ -13970,6 +14028,10 @@
               "type": "speak",
               "prompt": "Diga “Se entendi bem, você está chateado.”",
               "answer": "Si j’ai bien compris, tu es fâché",
+              "aliases": [
+                "Si j’ai bien compris, vous êtes fâché",
+                "Si j’ai bien compris, tu es vexé"
+              ],
               "tip": "Si j’ai bien compris.",
               "id": "b1-malentendu-q6"
             },
@@ -14094,6 +14156,10 @@
               "type": "speak",
               "prompt": "Diga “É a sua vez de cozinhar.”",
               "answer": "C’est ton tour de cuisiner",
+              "aliases": [
+                "C’est à toi de cuisiner",
+                "C’est ton tour de faire la cuisine"
+              ],
               "tip": "Tour = vez.",
               "id": "b1-colocation-q6"
             },
@@ -14473,6 +14539,9 @@
               "type": "speak",
               "prompt": "Diga “Escrevo para que você compreenda”.",
               "answer": "J’écris afin que tu comprennes",
+              "aliases": [
+                "J’écris pour que tu comprennes"
+              ],
               "tip": "Afin que + subjonctif.",
               "id": "b2-but-cause-q6"
             },
@@ -14856,6 +14925,9 @@
               "type": "speak",
               "prompt": "Diga “Você deveria ter me avisado”.",
               "answer": "Tu aurais dû me prévenir",
+              "aliases": [
+                "Vous auriez dû me prévenir"
+              ],
               "tip": "Aurais dû = deveria ter.",
               "id": "b2-conditionnel-passe-q6"
             },
@@ -14980,6 +15052,10 @@
               "type": "speak",
               "prompt": "Diga “Assim que ele chegar, comeremos”.",
               "answer": "Dès qu’il sera arrivé nous mangerons",
+              "aliases": [
+                "Dès qu’il arrivera, nous mangerons",
+                "Aussitôt qu’il sera arrivé, nous mangerons"
+              ],
               "tip": "Sera arrivé = futur antérieur.",
               "id": "b2-futur-anterieur-q6"
             },
@@ -15494,6 +15570,9 @@
               "type": "speak",
               "prompt": "Diga “Segundo o jornal, a crise se agrava”.",
               "answer": "Selon le journal la crise s’aggrave",
+              "aliases": [
+                "D’après le journal, la crise s’aggrave"
+              ],
               "tip": "S’aggraver = agravar-se.",
               "id": "b2-actualite-q6"
             },
@@ -16249,6 +16328,9 @@
               "type": "speak",
               "prompt": "Diga “Enquanto você lê, eu preparo o jantar.”",
               "answer": "Pendant que tu lis, je prépare le dîner",
+              "aliases": [
+                "Pendant que tu lis, je fais le dîner"
+              ],
               "tip": "Pendant que + indicativo.",
               "id": "b2-temps-simultaneite-q6"
             },
@@ -16376,6 +16458,10 @@
               "type": "speak",
               "prompt": "Diga “Você pode sair, desde que volte cedo.”",
               "answer": "Tu peux sortir à condition de rentrer tôt",
+              "aliases": [
+                "Tu peux sortir à condition que tu rentres tôt",
+                "Tu peux sortir pourvu que tu rentres tôt"
+              ],
               "tip": "Mesmo sujeito: à condition de.",
               "id": "b2-condition-q6"
             },
@@ -16500,6 +16586,9 @@
               "type": "speak",
               "prompt": "Diga “Há tanta gente que não dá para entrar.”",
               "answer": "Il y a tant de monde qu’on ne peut pas entrer",
+              "aliases": [
+                "Il y a tellement de monde qu’on ne peut pas entrer"
+              ],
               "tip": "Tant de.",
               "id": "b2-consequence-q6"
             },
@@ -17016,6 +17105,10 @@
               "type": "speak",
               "prompt": "Diga “Posso acrescentar uma observação?”",
               "answer": "Puis-je ajouter une remarque",
+              "aliases": [
+                "Je peux ajouter une remarque",
+                "Est-ce que je peux ajouter une remarque"
+              ],
               "tip": "Puis-je.",
               "id": "b2-reunion-q6"
             },
@@ -17139,6 +17232,9 @@
               "type": "speak",
               "prompt": "Diga “Fico no aguardo de notícias suas.”",
               "answer": "Dans l’attente de vous lire",
+              "aliases": [
+                "Dans l’attente de votre réponse"
+              ],
               "tip": "Fórmula sem verbo.",
               "id": "b2-lettre-formelle-q6"
             },
@@ -17259,6 +17355,9 @@
               "type": "speak",
               "prompt": "Diga “Estamos quase de acordo.”",
               "answer": "Nous sommes presque d’accord",
+              "aliases": [
+                "On est presque d’accord"
+              ],
               "tip": "Presque.",
               "id": "b2-negociation-q6"
             },
@@ -17517,6 +17616,10 @@
               "type": "speak",
               "prompt": "Diga “As redes sociais mudaram a forma de se informar.”",
               "answer": "Les réseaux sociaux ont changé la façon de s’informer",
+              "aliases": [
+                "Les réseaux sociaux ont changé notre façon de nous informer",
+                "Les réseaux sociaux ont changé la manière de s’informer"
+              ],
               "tip": "Façon de.",
               "id": "b2-numerique-q6"
             },
