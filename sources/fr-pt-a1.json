@@ -14355,7 +14355,7 @@
                 "Même si"
               ],
               "answer": "Malgré",
-              "tip": "Malgré + substantivo.",
+              "tip": "Malgré vem seguido de substantivo, sem que: malgré la pluie. Com verbo, use bien que + subjonctif.",
               "id": "b2-concession-q2"
             },
             {
@@ -14395,7 +14395,7 @@
                 "sommes"
               ],
               "answer": "Malgré la pluie nous sommes sortis",
-              "tip": "Malgré + la pluie.",
+              "tip": "Malgré + substantivo = apesar de: malgré la pluie, nous sommes sortis.",
               "id": "b2-concession-q4"
             },
             {
@@ -14416,7 +14416,7 @@
               "type": "speak",
               "prompt": "Diga “Mesmo que chova, iremos”.",
               "answer": "Même s’il pleut nous irons",
-              "tip": "Même si + presente.",
+              "tip": "Même si = mesmo que, e pede indicativo, não subjonctif: même s’il pleut, nous irons.",
               "id": "b2-concession-q6"
             },
             {
@@ -14518,7 +14518,7 @@
                 "si"
               ],
               "answer": "Il était si fatigué qu’il s’est endormi",
-              "tip": "Si… que = tão… que.",
+              "tip": "Si + adjetivo + que expressa consequência: il était si fatigué qu’il s’est endormi (tão… que).",
               "id": "b2-but-cause-q4"
             },
             {
@@ -14731,7 +14731,7 @@
                 "il ouvra"
               ],
               "answer": "il ouvrit",
-              "tip": "Ouvrir → il ouvrit.",
+              "tip": "Ouvrir faz o passé simple como os verbos em -ir: il ouvrit. Esse tempo aparece em livros e contos, não na fala.",
               "id": "b2-passe-simple-q1"
             },
             {
@@ -14810,7 +14810,7 @@
               "type": "type",
               "prompt": "Traduza (passé simple): “Ela fez um bolo.”",
               "answer": "Elle fit un gâteau",
-              "tip": "Faire → il/elle fit.",
+              "tip": "Faire tem passé simple irregular: il fit, ils firent. Na fala, diz-se elle a fait.",
               "id": "b2-passe-simple-q7"
             }
           ]
@@ -14938,7 +14938,7 @@
               "aliases": [
                 "D’après la presse il aurait démissionné"
               ],
-              "tip": "Condicional de rumor.",
+              "tip": "O condicional passado (aurait + particípio) apresenta uma informação não confirmada: il aurait démissionné = ele teria renunciado.",
               "id": "b2-conditionnel-passe-q7"
             }
           ]
@@ -15196,7 +15196,7 @@
               "type": "type",
               "prompt": "Traduza: “O que me interessa é a história.”",
               "answer": "Ce qui m’intéresse c’est l’histoire",
-              "tip": "Ce qui = sujeito.",
+              "tip": "Ce qui destaca o sujeito: ce qui m’intéresse, c’est l’histoire. Para objeto, use ce que.",
               "id": "b2-mise-en-relief-q7"
             }
           ]
@@ -15440,7 +15440,7 @@
               "type": "type",
               "prompt": "Traduza: “Tendo comido, eles saíram.”",
               "answer": "Ayant mangé ils sont partis",
-              "tip": "Ayant + mangé.",
+              "tip": "Ayant + particípio indica uma ação concluída antes da outra: ayant mangé, ils sont partis.",
               "aliases": [
                 "Ayant mangé ils sont sortis"
               ],
@@ -15702,7 +15702,7 @@
               "type": "type",
               "prompt": "Traduza de forma neutra: “Ele tem um carro.”",
               "answer": "Il a une voiture",
-              "tip": "Voiture é neutro.",
+              "tip": "Voiture é a palavra neutra; bagnole é gíria e véhicule é formal.",
               "id": "b2-registres-q7"
             }
           ]
@@ -15822,7 +15822,7 @@
               "type": "type",
               "prompt": "Traduza: “Ele me deu um bolo.”",
               "answer": "Il m’a posé un lapin",
-              "tip": "Poser un lapin.",
+              "tip": "Poser un lapin à quelqu’un = dar um bolo, não aparecer no encontro: il m’a posé un lapin.",
               "id": "b2-expressions-q7"
             }
           ]
@@ -15941,7 +15941,7 @@
                 "Dans un premier temps nous verrons les risques"
               ],
               "answer": "Dans un premier temps nous verrons les avantages",
-              "tip": "Annonce du plan.",
+              "tip": "Dans un premier temps… dans un second temps anuncia o plano de um texto argumentativo.",
               "id": "b2-essai-q5"
             },
             {
@@ -16267,7 +16267,7 @@
                 "auras"
               ],
               "answer": "auras",
-              "tip": "Futuro anterior.",
+              "tip": "Une fois que + futuro anterior (auras terminé) indica algo concluído antes de outra ação futura.",
               "id": "b2-temps-simultaneite-q2"
             },
             {
@@ -16321,7 +16321,7 @@
                 "depois de um mês"
               ],
               "answer": "assim que tiver os resultados",
-              "tip": "Aussitôt que.",
+              "tip": "Aussitôt que e dès que = assim que, e pedem futuro quando falam do futuro.",
               "id": "b2-temps-simultaneite-q5"
             },
             {
@@ -16342,7 +16342,7 @@
                 "Dès que nous arriverons, nous mangerons",
                 "Aussitôt que nous serons arrivés, nous mangerons"
               ],
-              "tip": "Futuro anterior.",
+              "tip": "Dès que + futuro anterior (nous serons arrivés) marca o que estará concluído antes: depois, nous mangerons.",
               "id": "b2-temps-simultaneite-q7"
             }
           ]
@@ -16469,7 +16469,7 @@
               "type": "type",
               "prompt": "Traduza: “Caso haja atraso, avisaremos.”",
               "answer": "Au cas où il y aurait un retard, nous préviendrons",
-              "tip": "Condicional.",
+              "tip": "Au cas où = caso, e pede o condicional: au cas où il y aurait un retard.",
               "id": "b2-condition-q7"
             }
           ]
@@ -16565,7 +16565,7 @@
                 "ne"
               ],
               "answer": "Elle parle si vite que personne ne comprend",
-              "tip": "Si + advérbio.",
+              "tip": "Si + advérbio + que indica consequência: elle parle si vite que personne ne comprend.",
               "id": "b2-consequence-q4"
             },
             {
@@ -16599,7 +16599,7 @@
               "aliases": [
                 "Il a manqué le train, si bien qu’il est arrivé en retard"
               ],
-              "tip": "Si bien que.",
+              "tip": "Si bien que = de modo que, e introduz uma consequência real, com indicativo: si bien qu’il est arrivé en retard.",
               "id": "b2-consequence-q7"
             }
           ]
@@ -16652,7 +16652,7 @@
                 "dont"
               ],
               "answer": "laquelle",
-              "tip": "Table é feminino.",
+              "tip": "Depois de preposição, use lequel e suas formas. Table é feminino: sur laquelle.",
               "id": "b2-relatifs-composes-q1"
             },
             {
@@ -16665,7 +16665,7 @@
                 "auxquels"
               ],
               "answer": "auxquels",
-              "tip": "Assister à + plural.",
+              "tip": "Assister à + lesquels se junta em auxquels: les débats auxquels j’ai assisté.",
               "id": "b2-relatifs-composes-q2"
             },
             {
@@ -16727,7 +16727,7 @@
               "type": "speak",
               "prompt": "Diga “A ferramenta com a qual trabalhamos é nova.”",
               "answer": "L’outil avec lequel nous travaillons est neuf",
-              "tip": "Outil é masculino.",
+              "tip": "Outil é masculino, então avec lequel: l’outil avec lequel nous travaillons.",
               "id": "b2-relatifs-composes-q6"
             },
             {
@@ -16788,7 +16788,7 @@
                 "Receio que chova"
               ],
               "answer": "Receio que chova",
-              "tip": "Ne expletivo.",
+              "tip": "Depois de craindre que, aparece um ne que não nega nada (ne expletivo): je crains qu’il ne pleuve = receio que chova.",
               "id": "b2-negation-complexe-q2"
             },
             {
@@ -16860,7 +16860,7 @@
                 "Il n’est aucunement responsable",
                 "Il n’est pas du tout responsable"
               ],
-              "tip": "Ne… nullement.",
+              "tip": "Ne… nullement = de modo algum, mais forte que ne… pas: il n’est nullement responsable.",
               "id": "b2-negation-complexe-q7"
             }
           ]
@@ -16901,7 +16901,7 @@
                 "réparant"
               ],
               "answer": "réparer",
-              "tip": "Faire + infinitivo.",
+              "tip": "Faire + infinitivo = mandar fazer, pedir que alguém faça: nous avons fait réparer la chaudière.",
               "id": "b2-se-faire-q1"
             },
             {
@@ -16953,7 +16953,7 @@
                 "cuisine"
               ],
               "answer": "J’ai fait peindre la cuisine",
-              "tip": "Faire + infinitivo.",
+              "tip": "Faire + infinitivo indica que outra pessoa fez o trabalho: j’ai fait peindre la cuisine.",
               "id": "b2-se-faire-q4"
             },
             {
@@ -16981,7 +16981,7 @@
               "type": "type",
               "prompt": "Traduza: “Esses livros se vendem muito bem.”",
               "answer": "Ces livres se vendent très bien",
-              "tip": "Pronominal passivo.",
+              "tip": "O pronominal pode ter valor passivo: ces livres se vendent bien = esses livros vendem bem.",
               "id": "b2-se-faire-q7"
             }
           ]
@@ -17084,7 +17084,7 @@
                 "décisions"
               ],
               "answer": "Récapitulons les décisions",
-              "tip": "Récapituler.",
+              "tip": "Récapitulons é o imperativo com nous de récapituler: vamos resumir.",
               "id": "b2-reunion-q4"
             },
             {
@@ -17116,7 +17116,7 @@
               "type": "type",
               "prompt": "Traduza: “Cada um enviará suas propostas até sexta.”",
               "answer": "Chacun enverra ses propositions d’ici vendredi",
-              "tip": "D’ici = até.",
+              "tip": "D’ici vendredi = até sexta (prazo). Chacun pede verbo no singular: chacun enverra.",
               "id": "b2-reunion-q7"
             }
           ]
@@ -17235,7 +17235,7 @@
               "aliases": [
                 "Dans l’attente de votre réponse"
               ],
-              "tip": "Fórmula sem verbo.",
+              "tip": "Dans l’attente de vous lire é uma fórmula de fim de carta sem verbo principal: fico no aguardo.",
               "id": "b2-lettre-formelle-q6"
             },
             {
@@ -17283,7 +17283,7 @@
                 "Vous plaisantez, non ?"
               ],
               "answer": "Cela me semble difficile, mais voyons autre chose.",
-              "tip": "Recusa com abertura.",
+              "tip": "Para recusar sem fechar a porta, suavize e proponha outra saída: cela me semble difficile, mais voyons…",
               "id": "b2-negociation-q1"
             },
             {
@@ -17365,7 +17365,7 @@
               "type": "type",
               "prompt": "Traduza: “Se vocês pagarem à vista, faremos um desconto.”",
               "answer": "Si vous payez comptant, nous ferons une remise",
-              "tip": "Comptant = à vista.",
+              "tip": "Si + presente, futuro: si vous payez comptant, nous ferons une remise. Comptant = à vista.",
               "id": "b2-negociation-q7"
             }
           ]
@@ -17418,7 +17418,7 @@
                 "faire"
               ],
               "answer": "fasse",
-              "tip": "Que + subjonctif.",
+              "tip": "Encore faut-il que + subjonctif = ainda é preciso que: que chacun fasse sa part.",
               "id": "b2-ecologie-q1"
             },
             {
@@ -17470,7 +17470,7 @@
                 "émissions"
               ],
               "answer": "Cette mesure réduirait les émissions",
-              "tip": "Condicional.",
+              "tip": "O condicional apresenta o efeito possível de uma medida: cette mesure réduirait les émissions.",
               "id": "b2-ecologie-q4"
             },
             {
@@ -17491,7 +17491,7 @@
               "type": "speak",
               "prompt": "Diga “É urgente agir.”",
               "answer": "Il est urgent d’agir",
-              "tip": "Il est urgent de.",
+              "tip": "Il est urgent de + infinitivo = é urgente: il est urgent d’agir.",
               "id": "b2-ecologie-q6"
             },
             {
@@ -17501,7 +17501,7 @@
               "aliases": [
                 "Plus on attendra, plus ce sera cher"
               ],
-              "tip": "Plus…, plus….",
+              "tip": "Plus…, plus… = quanto mais…, mais…, sem artigo: plus nous attendrons, plus ce sera cher.",
               "id": "b2-ecologie-q7"
             }
           ]
@@ -17609,7 +17609,7 @@
                 "apagar os programas"
               ],
               "answer": "desconfiar de pedidos de senha",
-              "tip": "Se méfier de.",
+              "tip": "Se méfier de = desconfiar de: méfiez-vous des demandes de mot de passe.",
               "id": "b2-numerique-q5"
             },
             {
@@ -17724,7 +17724,7 @@
                 "journal"
               ],
               "answer": "De moins en moins de jeunes lisent le journal",
-              "tip": "De moins en moins de.",
+              "tip": "De moins en moins de + substantivo = cada vez menos: de moins en moins de jeunes.",
               "id": "b2-education-q4"
             },
             {

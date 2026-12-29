@@ -30,7 +30,7 @@ export const NATURAL_FR_B2={
   quiz:Q('Na conversa, como contar “ele chegou e sentou”?','Il est arrivé et il s’est assis.',['Il arriva et il s’assit.','Il arrivait et il s’asseyait.','Il est arriva et s’assit.'],'O passé simple é literário. Na fala, use o passé composé.')},
  'b2-conditionnel-passe':{intro:'Arrependimentos na fala: J’aurais dû…, T’aurais pu me le dire !, J’aurais bien aimé…',lines:[
   L('J’aurais dû t’écouter.','Eu devia ter te ouvido.','J’aurais dû = eu deveria ter.'),
-  L('T’aurais pu me prévenir !','Você podia ter me avisado!','Reclamação comum.'),
+  L('T’aurais pu me prévenir !','Você podia ter me avisado!','T’aurais pu = tu aurais pu, dito rápido. O condicional passado de pouvoir expressa crítica: você podia ter me avisado.'),
   L('J’aurais bien aimé venir.','Eu teria gostado muito de ir.','Lamento educado.','neutro'),
   L('À ta place, j’aurais refusé.','No seu lugar, eu teria recusado.','Conselho sobre o passado.')],
   quiz:Q('Como reclamar: “você podia ter me avisado!”?','T’aurais pu me prévenir !',['Tu pourrais m’avoir prévenu hier !','T’as pu me prévenir !','Tu aurais pouvoir me prévenir !'],'Conditionnel passé: aurais + pu.')},
@@ -42,12 +42,12 @@ export const NATURAL_FR_B2={
   quiz:Q('Um amigo não apareceu. Como supor “ele deve ter esquecido”?','Il aura oublié.',['Il oubliera.','Il aurait oublier.','Il a été oublié.'],'O futuro anterior também expressa suposição sobre o passado.')},
  'b2-mise-en-relief':{intro:'A ênfase é muito francesa: C’est moi qui…, Ce qui m’énerve, c’est…, Moi, je…',lines:[
   L('Ce qui m’énerve, c’est qu’il ment.','O que me irrita é que ele mente.','Ce qui…, c’est… = ênfase.'),
-  L('C’est toi qui l’as dit !','Foi você que disse!','C’est… qui.'),
+  L('C’est toi qui l’as dit !','Foi você que disse!','C’est toi qui l’as dit ! C’est… qui destaca quem fez a ação, e o verbo concorda com toi.'),
   L('Moi, je trouve ça génial.','Eu, pessoalmente, acho isso genial.','Pronome tônico no início.'),
   L('Ce que je veux, c’est dormir.','O que eu quero é dormir.','Ce que…, c’est…')],
   quiz:Q('Como enfatizar: “o que eu quero é viajar”?','Ce que je veux, c’est voyager.',['Ce qui je veux, c’est voyager.','Ce que je veux, il est voyager.','Que je veux, c’est voyager.'],'Ce que (objeto)…, c’est… é a estrutura de ênfase.')},
  'b2-nominalisation':{intro:'A nominalização é típica de manchetes e reuniões: la mise en place, la prise de décision, la hausse des prix.',lines:[
-  L('Hausse des prix : les Français inquiets.','Alta dos preços: os franceses preocupados.','Estilo de manchete.','neutro'),
+  L('Hausse des prix : les Français inquiets.','Alta dos preços: os franceses preocupados.','Manchetes usam substantivos em vez de verbos e cortam o verbo être: Hausse des prix.','neutro'),
   L('La mise en place prendra du temps.','A implantação vai levar tempo.','Mise en place = implementação.','neutro'),
   L('Après discussion, on a décidé d’attendre.','Depois de conversar, decidimos esperar.','Après + substantivo.'),
   L('La prise de décision est trop lente.','A tomada de decisão é lenta demais.','Prise de décision.','neutro')],
@@ -60,7 +60,7 @@ export const NATURAL_FR_B2={
   quiz:Q('Como dizer “quando chegar, me liga” usando une fois?','Une fois arrivé, appelle-moi.',['Une fois arrivant, appelle-moi.','Une fois que arrivé, appelle-moi.','Un fois arrivé, appelle-moi.'],'Une fois + particípio passado = depois de/quando.')},
  'b2-actualite':{intro:'Falar de atualidades: T’as vu ce qui se passe ?, Ça fait polémique, D’après les médias…',lines:[
   L('T’as vu ce qui se passe en ce moment ?','Você viu o que está acontecendo agora?','Abre conversa sobre notícia.'),
-  L('Ça fait polémique.','Isso está gerando polêmica.','Faire polémique.'),
+  L('Ça fait polémique.','Isso está gerando polêmica.','Faire polémique = gerar polêmica, causar controvérsia: ça fait polémique.'),
   L('D’après les médias, rien n’est confirmé.','Segundo a mídia, nada está confirmado.','D’après = segundo.','neutro'),
   L('J’ai entendu ça à la radio ce matin.','Ouvi isso no rádio hoje de manhã.','À la radio.')],
   quiz:Q('Como dizer “isso está gerando polêmica”?','Ça fait polémique.',['Ça fait une polémie.','Ça crée polémiquement.','C’est polémiqué.'],'Faire polémique = gerar polêmica.')},
@@ -84,18 +84,18 @@ export const NATURAL_FR_B2={
   quiz:Q('Como dizer “em suma, as vantagens prevalecem”?','En somme, les avantages l’emportent.',['En somme, les avantages emportent.','En sommet, les avantages gagnent.','Au total, les avantages l’emportent de.'],'L’emporter = vencer, prevalecer.')},
  'b2-synthese':{intro:'Reformular na fala: Autrement dit…, En gros…, Si je résume…, Ce que tu veux dire, c’est que…',lines:[
   L('Autrement dit, on recommence tout.','Em outras palavras, começamos tudo de novo.','Autrement dit = ou seja.','neutro'),
-  L('En gros, c’est trop cher.','Basicamente, é caro demais.','En gros = resumindo.'),
+  L('En gros, c’est trop cher.','Basicamente, é caro demais.','En gros = basicamente, resumindo, na fala: en gros, c’est trop cher.'),
   L('Si je résume, on part lundi.','Resumindo, a gente sai na segunda.','Si je résume = resumindo.'),
   L('Ce que tu veux dire, c’est que t’es pas d’accord ?','O que você quer dizer é que não concorda?','Reformula para confirmar.')],
   quiz:Q('Como reformular: “em outras palavras, não temos dinheiro”?','Autrement dit, on n’a pas d’argent.',['Autrement dire, on n’a pas d’argent.','Dit autrement que, on a pas argent.','Autre mot, on n’a pas d’argent.'],'Autrement dit = em outras palavras.')},
  'b2-debat-oral':{intro:'Tomar a palavra: Je peux me permettre ?, Si je peux me permettre…, Laisse-moi finir !, Je rebondis sur ce que tu dis.',lines:[
-  L('Si je peux me permettre…','Se me permite…','Entrada educada.','neutro'),
-  L('Laisse-moi finir !','Me deixa terminar!','Quando interrompem.'),
+  L('Si je peux me permettre…','Se me permite…','Si je peux me permettre… é uma entrada educada antes de discordar ou corrigir alguém.','neutro'),
+  L('Laisse-moi finir !','Me deixa terminar!','Laisse-moi finir ! é o pedido para não ser interrompido. Formal: Permettez-moi de terminer.'),
   L('Je rebondis sur ce que tu viens de dire.','Aproveito o que você acabou de dizer.','Rebondir sur = retomar a ideia.','neutro'),
   L('Là, on tourne en rond.','Aí a gente está andando em círculos.','Tourner en rond = não avançar.')],
   quiz:Q('Alguém interrompe você num debate. O que diz?','Laisse-moi finir !',['Laisse-moi terminer de finir !','Me laisse finir !','Laisse finir moi !'],'No imperativo afirmativo, o pronome vem depois: laisse-moi.')},
  'b2-temps-simultaneite':{intro:'Simultaneidade na fala: pendant que, au moment où, dès que, alors que (enquanto, sendo que).',lines:[
-  L('Dès que j’arrive, je t’appelle.','Assim que eu chegar, te ligo.','Dès que = assim que.'),
+  L('Dès que j’arrive, je t’appelle.','Assim que eu chegar, te ligo.','Dès que = assim que. Na fala, com o presente: dès que j’arrive, je t’appelle.'),
   L('Pendant que tu cuisines, je mets la table.','Enquanto você cozinha, eu ponho a mesa.','Pendant que = enquanto.'),
   L('Il est parti au moment où je suis arrivé.','Ele saiu no momento em que eu cheguei.','Au moment où.','neutro'),
   L('Il se plaint alors qu’il a tout.','Ele reclama sendo que tem tudo.','Alors que = sendo que (contraste).')],
@@ -114,13 +114,13 @@ export const NATURAL_FR_B2={
   quiz:Q('Como dizer “eu estava tão cansado que dormi no sofá”?','J’étais tellement fatigué que j’ai dormi sur le canapé.',['J’étais si fatigué de que j’ai dormi sur le canapé.','J’étais tant fatigué que dormi sur le canapé.','J’étais tellement de fatigué qu’ai dormi.'],'Tellement + adjetivo + que = tão… que.')},
  'b2-relatifs-composes':{intro:'Lequel, auquel, duquel soam formais; na fala aparecem em frases fixas: C’est pour ça que…, La raison pour laquelle…',lines:[
   L('C’est la raison pour laquelle je suis parti.','É o motivo pelo qual eu saí.','Pour laquelle após preposição.','neutro'),
-  L('Le projet auquel je pense est risqué.','O projeto em que estou pensando é arriscado.','Penser à → auquel.','neutro'),
+  L('Le projet auquel je pense est risqué.','O projeto em que estou pensando é arriscado.','Penser à + lequel vira auquel: le projet auquel je pense = o projeto em que estou pensando.','neutro'),
   L('Lequel tu préfères ?','Qual você prefere?','Lequel como pergunta, bem falado.'),
   L('C’est le film dont tout le monde parle.','É o filme de que todo mundo fala.','Na fala, dont é mais comum que duquel.')],
   quiz:Q('Na loja, duas camisas. Como perguntar “qual você prefere?”','Laquelle tu préfères ?',['Lequel chemise tu préfères ?','Quelle tu préfères laquelle ?','Laquelle que tu préfères ?'],'Chemise é feminino: laquelle.')},
  'b2-negation-complexe':{intro:'Negações complexas na fala: ni l’un ni l’autre, pas du tout, sans que, plus jamais.',lines:[
-  L('Ni l’un ni l’autre.','Nem um nem outro.','Resposta curta.'),
-  L('Pas du tout !','De jeito nenhum!','Negação enfática.'),
+  L('Ni l’un ni l’autre.','Nem um nem outro.','Ni l’un ni l’autre = nem um nem outro. Com verbo, o ne volta: je n’aime ni l’un ni l’autre.'),
+  L('Pas du tout !','De jeito nenhum!','Pas du tout ! ou Absolument pas ! = de jeito nenhum.'),
   L('Il est parti sans que je le voie.','Ele saiu sem que eu visse.','Sans que + subjuntivo.','neutro'),
   L('Plus jamais ça !','Nunca mais!','Expressão de quem não repete algo ruim.')],
   quiz:Q('Perguntam se você prefere chá ou café, e você não quer nenhum. O que diz?','Ni l’un ni l’autre.',['Ni un ni deux.','Pas l’un pas l’autre.','Ni le un ni le autre.'],'Ni l’un ni l’autre = nem um nem outro.')},
