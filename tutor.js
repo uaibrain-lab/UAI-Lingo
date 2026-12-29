@@ -51,7 +51,7 @@ export function createTutor({makeWorker=()=>new Worker(new URL('./tutor-worker.j
     w.onmessageerror=()=>{if(worker===w)fail('Falha de comunicação com a IA local.');};
     timeout(10*60_000,'O carregamento demorou demais. Tente novamente em uma conexão estável.');
     w.postMessage({id:sequence,type:'init'});
-   }catch{fail('Não foi possível abrir o motor de IA local.');}
+   }catch{fail('Não deu para abrir a IA neste aparelho.');}
   },
   send(context,value){
    const question=tutorInput(value);
@@ -79,7 +79,7 @@ export function createTutor({makeWorker=()=>new Worker(new URL('./tutor-worker.j
   async deleteModel(){
    terminate();const ticket=sequence;update({status:'clearing',progress:0,partial:'',history:[],draft:'',error:''});
    try{await clearCache();if(ticket===sequence)update({status:'idle'});}
-   catch{if(ticket===sequence)update({status:'error',error:'Não foi possível limpar o cache. Use os ajustes de armazenamento do navegador.'});}
+   catch{if(ticket===sequence)update({status:'error',error:'Não deu para apagar os arquivos da IA. Apague pelos ajustes do navegador.'});}
   }
  };
 }

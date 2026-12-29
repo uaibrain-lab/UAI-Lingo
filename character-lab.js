@@ -249,7 +249,7 @@ export async function action(name,el,host){
   case 'chr-back':ui.sel=null;break;
   case 'chr-mode':ui.mode=id;break;
   case 'chr-prev':case 'chr-next':{const list=tabOf(lang,ui.tab).list,i=list.findIndex(x=>x.c===ui.sel),j=i+(name==='chr-next'?1:-1);if(list[j]){ui.sel=list[j].c;ui.mode='view';}break;}
-  case 'chr-audio':{try{host.speak(id,LOCALE[lang]);}catch(e){host.notify(e.message||'Áudio indisponível neste aparelho.',true);}return true;}
+  case 'chr-audio':{try{host.speak(id,LOCALE[lang]);}catch(e){host.notify(e.message||'Este aparelho não toca o áudio.',true);}return true;}
   case 'chr-train':startTrain(host,lang);break;
   case 'chr-review':startTrain(host,lang,true);break;
   case 'chr-train-exit':ui.train=null;break;

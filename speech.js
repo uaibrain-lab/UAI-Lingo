@@ -38,16 +38,16 @@ export function speakConversation(turns,lang='en-US',rate=.86){
 export function canRecognize(){return Boolean(window.SpeechRecognition||window.webkitSpeechRecognition);}
 export function startRecognition(lang,onResult,onError,onEnd){
  stopRecognition();const Cls=window.SpeechRecognition||window.webkitSpeechRecognition;
- if(!Cls){onError('Reconhecimento automático indisponível. Use gravação ou texto.');return false;}
+ if(!Cls){onError('O ditado não funciona aqui. Grave a sua voz ou digite.');return false;}
  const r=new Cls();activeRecognition=r;r.lang=lang;r.continuous=false;r.interimResults=false;r.maxAlternatives=3;
  r.onresult=e=>{const alternatives=Array.from(e.results[0]).map(x=>x.transcript);onResult(alternatives);};
- r.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed')onError('Microfone negado. Verifique a permissão do site.');else if(e.error==='no-speech')onError('Não detectei voz. Tente em local silencioso.');else if(e.error==='network')onError('Reconhecimento depende da rede neste navegador. Você pode digitar ou gravar.');else onError('Não foi possível reconhecer a fala: '+e.error);};
+ r.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed')onError('Microfone negado. Verifique a permissão do site.');else if(e.error==='no-speech')onError('Não detectei voz. Tente em local silencioso.');else if(e.error==='network')onError('Reconhecimento depende da rede neste navegador. Você pode digitar ou gravar.');else onError('Não deu para entender a fala: '+e.error);};
  r.onend=()=>{if(activeRecognition===r)activeRecognition=null;onEnd();};
  try{r.start();return true;}catch(e){onError(e.message||'Falha ao iniciar');return false;}
 }
 export function stopRecognition(){if(activeRecognition){try{activeRecognition.abort();}catch{}activeRecognition=null;}}
 export async function startRecording(onStop){
- if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)throw Error('Gravação indisponível neste navegador.');
+ if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)throw Error('Este navegador não grava áudio.');
  stopRecording();const stream=await navigator.mediaDevices.getUserMedia({audio:true});activeStream=stream;
  let mime=['audio/webm;codecs=opus','audio/mp4','audio/webm'].find(m=>MediaRecorder.isTypeSupported?.(m));
  const rec=new MediaRecorder(stream,mime?{mimeType:mime}:undefined);activeRecorder=rec;const chunks=[];
