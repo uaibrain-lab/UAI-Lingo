@@ -2074,7 +2074,7 @@
                 "ao lado do correio"
               ],
               "answer": "em frente ao correio",
-              "tip": "En face de = em frente de.",
+              "tip": "En face de é “em frente a”, do outro lado da rua. Com le, de vira du: en face du cinéma.",
               "id": "a1-directions-q2"
             },
             {
@@ -2099,7 +2099,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Palavras-chave de orientação.",
+              "tip": "Para pedir caminho, guarde à droite (à direita), à gauche (à esquerda), tout droit (em frente) e à côté de (ao lado de).",
               "id": "a1-directions-q3"
             },
             {
@@ -2111,7 +2111,7 @@
                 "Allez"
               ],
               "answer": "Allez tout droit",
-              "tip": "Tout droit = em frente.",
+              "tip": "Tout droit é “sempre em frente”. Allez é o imperativo formal de aller; com tu, diga va tout droit.",
               "id": "a1-directions-q4"
             },
             {
@@ -2209,7 +2209,7 @@
                 "no inverno"
               ],
               "answer": "na primavera",
-              "tip": "Printemps = primavera.",
+              "tip": "Printemps é a única estação com au: au printemps. As outras vão com en: en été, en automne, en hiver.",
               "id": "a1-temps-q2"
             },
             {
@@ -2267,7 +2267,7 @@
               "type": "speak",
               "prompt": "Diga “Está fazendo tempo bom”.",
               "answer": "Il fait beau",
-              "tip": "Beau = bonito/bom (tempo).",
+              "tip": "O tempo se descreve com il fait: il fait beau (tempo bom), il fait froid (frio), il fait chaud (calor).",
               "id": "a1-temps-q6"
             },
             {
@@ -2327,7 +2327,7 @@
                 "Tu m’aides ?"
               ],
               "answer": "Pouvez-vous m’aider ?",
-              "tip": "Vous marca formalidade.",
+              "tip": "Com um desconhecido, use vous: Pouvez-vous m’aider ? Com amigos, tu: Tu peux m’aider ?",
               "id": "a1-aide-q1"
             },
             {
@@ -2365,7 +2365,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Verbos úteis em qualquer conversa.",
+              "tip": "Pouvoir (poder), comprendre (entender), répéter (repetir) e parler (falar) servem para pedir ajuda em qualquer situação.",
               "id": "a1-aide-q3"
             },
             {
@@ -2400,7 +2400,7 @@
               "type": "speak",
               "prompt": "Diga “Eu não entendo”.",
               "answer": "Je ne comprends pas",
-              "tip": "Comprendre = entender.",
+              "tip": "Je ne comprends pas: ne antes do verbo, pas depois. O d de comprends é mudo: “compran”.",
               "id": "a1-aide-q6"
             },
             {
@@ -2486,7 +2486,7 @@
                 "de"
               ],
               "answer": "de",
-              "tip": "Depois da negação, o partitivo vira de.",
+              "tip": "Na negativa, du, de la e des viram de: il y a du lait → il n’y a pas de lait.",
               "id": "a1-partitifs-q2"
             },
             {
@@ -2511,7 +2511,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Alimentos básicos com o artigo.",
+              "tip": "Comida em quantidade indefinida leva partitivo: du pain, de la viande, de l’eau, des légumes.",
               "id": "a1-partitifs-q3"
             },
             {
@@ -2538,7 +2538,7 @@
                 "chá"
               ],
               "answer": "suco de laranja",
-              "tip": "Jus d’orange é suco de laranja.",
+              "tip": "Jus d’orange: o de vira d’ antes de vogal, e a fruta vem depois, sem artigo.",
               "id": "a1-partitifs-q5"
             },
             {
@@ -2606,7 +2606,7 @@
                 "des"
               ],
               "answer": "de",
-              "tip": "Depois de uma medida, só de.",
+              "tip": "Depois de uma medida, só de, sem artigo: un litre de lait, un kilo de pommes, une tasse de café.",
               "id": "a1-quantites-q1"
             },
             {
@@ -2619,7 +2619,7 @@
                 "un peu de sucre"
               ],
               "answer": "un peu de sucre",
-              "tip": "Un peu de + substantivo.",
+              "tip": "Un peu de é “um pouco de” e vai sem artigo: un peu de sucre, un peu d’eau.",
               "id": "a1-quantites-q2"
             },
             {
@@ -2687,7 +2687,7 @@
               "type": "type",
               "prompt": "Traduza: “Uma garrafa de suco.”",
               "answer": "Une bouteille de jus",
-              "tip": "Bouteille de + substantivo.",
+              "tip": "Recipiente + de + conteúdo, sem artigo: une bouteille de jus, une boîte de thon.",
               "id": "a1-quantites-q7"
             }
           ]
@@ -2736,7 +2736,7 @@
                 "prenons"
               ],
               "answer": "prenez",
-              "tip": "Vous prenez, com um n só.",
+              "tip": "Prendre é irregular: vous prenez, com um n só. Já ils prennent tem dois.",
               "id": "a1-boire-prendre-q1"
             },
             {
@@ -2749,7 +2749,7 @@
                 "boivent"
               ],
               "answer": "boivent",
-              "tip": "No plural ils/elles: boivent.",
+              "tip": "Boire muda de radical: je bois, nous buvons, ils boivent. O -ent final é mudo, mas o v soa.",
               "id": "a1-boire-prendre-q2"
             },
             {
@@ -2801,7 +2801,7 @@
                 "vous prenez"
               ],
               "answer": "ils prennent",
-              "tip": "No plural ouve-se o n final.",
+              "tip": "Il prend e ils prennent se distinguem pelo som: em prennent o n soa (“prén”), em prend o final é nasal (“prã”).",
               "id": "a1-boire-prendre-q5"
             },
             {
@@ -2972,7 +2972,7 @@
               "type": "type",
               "prompt": "Traduza: “Não há elevador.”",
               "answer": "Il n’y a pas d’ascenseur",
-              "tip": "Pas d’ antes de vogal.",
+              "tip": "Il n’y a pas de vira pas d’ antes de vogal: il n’y a pas d’ascenseur (não há elevador).",
               "id": "a1-maison-q7"
             }
           ]
@@ -3192,7 +3192,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Demonstrativo com o nome.",
+              "tip": "O demonstrativo concorda com o substantivo: ce livre, cette table, cet hôtel (antes de vogal), ces livres.",
               "id": "a1-demonstratifs-q3"
             },
             {
@@ -3219,7 +3219,7 @@
                 "cet"
               ],
               "answer": "ces",
-              "tip": "Meubles está no plural.",
+              "tip": "Ces é o plural de ce, cette e cet, para masculino e feminino: ces meubles, ces chaises.",
               "id": "a1-demonstratifs-q5"
             },
             {
@@ -3297,7 +3297,7 @@
                 "blanches"
               ],
               "answer": "blanche",
-              "tip": "Chemise é feminino singular.",
+              "tip": "Blanc tem feminino irregular: blanche. A cor vem depois do substantivo: une chemise blanche.",
               "id": "a1-couleurs-q1"
             },
             {
@@ -3438,7 +3438,7 @@
                 "Quelle est votre pointure ?"
               ],
               "answer": "Quelle est votre pointure ?",
-              "tip": "Pointure = número do calçado.",
+              "tip": "Pointure é o número do calçado; para roupa, a palavra é taille: Quelle est votre taille ?",
               "id": "a1-vetements-q2"
             },
             {
@@ -3477,7 +3477,7 @@
                 "verte"
               ],
               "answer": "Elle porte une robe verte",
-              "tip": "Porter = estar usando.",
+              "tip": "Porter é usar uma roupa: elle porte une robe verte. Vert vira verte no feminino, e a cor vem depois.",
               "id": "a1-vetements-q4"
             },
             {
@@ -3560,7 +3560,7 @@
                 "moi"
               ],
               "answer": "mon",
-              "tip": "Adresse é feminino com vogal: mon.",
+              "tip": "Antes de palavra feminina que começa com vogal, ma vira mon, para soar melhor: mon adresse, mon amie.",
               "id": "a1-possessifs-q1"
             },
             {
@@ -3573,7 +3573,7 @@
                 "leur"
               ],
               "answer": "leur",
-              "tip": "Um professor para todos: leur.",
+              "tip": "Leur é “deles, delas” quando a coisa é uma só: leur professeur. Se forem vários: leurs professeurs.",
               "id": "a1-possessifs-q2"
             },
             {
@@ -3851,7 +3851,7 @@
                 "Je ne vais pas sortir."
               ],
               "answer": "Je ne vais pas sortir.",
-              "tip": "Ne… pas cerca o verbo aller.",
+              "tip": "No futuro próximo, a negação cerca o aller conjugado, e o infinitivo fica depois: je ne vais pas sortir.",
               "id": "a1-futur-proche-q2"
             },
             {
@@ -3974,7 +3974,7 @@
                 "à le"
               ],
               "answer": "au",
-              "tip": "Ventre é masculino: au.",
+              "tip": "Avoir mal à + parte do corpo: à + le vira au (au ventre), à + les vira aux (aux dents), à la fica igual (à la tête).",
               "id": "a1-corps-q1"
             },
             {
@@ -4209,7 +4209,7 @@
                 "Quel jour on est aujourd’hui",
                 "On est le combien aujourd’hui"
               ],
-              "tip": "Quelle concorda com date.",
+              "tip": "Date é feminino, por isso quelle: Quelle est la date aujourd’hui ? Na fala, também se diz On est le combien ?",
               "id": "a1-dates-q7"
             }
           ]
@@ -4311,7 +4311,7 @@
                 "ce"
               ],
               "answer": "Qu’est-ce que tu fais ce soir",
-              "tip": "Qu’est-ce que + sujeito + verbo.",
+              "tip": "Qu’est-ce que é “o que” no começo da pergunta, seguido de sujeito e verbo: Qu’est-ce que tu fais ?",
               "id": "a1-quel-q4"
             },
             {
@@ -4338,7 +4338,7 @@
                 "Pourquoi tu apprends le français",
                 "Pourquoi vous étudiez le français"
               ],
-              "tip": "Pourquoi + sujeito + verbo.",
+              "tip": "Pourquoi (por que) aceita a ordem normal na fala: Pourquoi tu étudies le français ? A resposta começa com parce que.",
               "id": "a1-quel-q6"
             },
             {
@@ -4436,7 +4436,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Países com seus artigos.",
+              "tip": "Países também têm gênero: la France, le Brésil, le Canada, les États-Unis. É o gênero que decide entre en, au e aux.",
               "id": "a1-pays-q3"
             },
             {
@@ -4451,7 +4451,7 @@
                 "en"
               ],
               "answer": "Nous habitons à Paris en France",
-              "tip": "À + cidade, en + país feminino.",
+              "tip": "À vai com cidade (à Paris) e en com país feminino (en France). País masculino pede au: au Brésil.",
               "id": "a1-pays-q4"
             },
             {
@@ -4546,7 +4546,7 @@
                 "la"
               ],
               "answer": "les",
-              "tip": "Artigo definido com partes do corpo.",
+              "tip": "Com partes do corpo, o francês usa o artigo definido: elle a les yeux marron. Marron não varia.",
               "id": "a1-portrait-q1"
             },
             {
@@ -4559,7 +4559,7 @@
                 "courts"
               ],
               "answer": "courts",
-              "tip": "Cheveux é masculino plural.",
+              "tip": "Cheveux é masculino plural, então o adjetivo também: courts (curtos), longs (compridos).",
               "id": "a1-portrait-q2"
             },
             {
@@ -4625,7 +4625,7 @@
               "type": "type",
               "prompt": "Traduza: “Ela tem cabelo comprido.”",
               "answer": "Elle a les cheveux longs",
-              "tip": "Avoir les cheveux + adjetivo.",
+              "tip": "Para descrever o cabelo: avoir les cheveux + adjetivo, com o adjetivo depois: les cheveux longs.",
               "id": "a1-portrait-q7",
               "aliases": [
                 "Elle a de longs cheveux"
@@ -4811,7 +4811,7 @@
                 "sur"
               ],
               "answer": "en",
-              "tip": "Entra-se no avião: en.",
+              "tip": "Com veículo em que se entra, use en: en avion, en voiture, en train. Em cima, use à: à vélo, à pied.",
               "id": "a1-transports-q1"
             },
             {
@@ -4849,7 +4849,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de transporte.",
+              "tip": "Em francês se diz prendre le bus, le train, le métro: “pegar” o transporte é prendre.",
               "id": "a1-transports-q3"
             },
             {
@@ -5011,7 +5011,7 @@
                 "voix"
               ],
               "answer": "Lisez le texte à voix haute",
-              "tip": "À voix haute = em voz alta.",
+              "tip": "À voix haute é “em voz alta”. Lisez é o imperativo de vous do verbo lire (ler).",
               "id": "a1-classe-q4"
             },
             {
@@ -5146,7 +5146,7 @@
                 "votre"
               ],
               "answer": "Comment s’écrit votre nom",
-              "tip": "S’écrire = escrever-se.",
+              "tip": "S’écrire é “escrever-se”: Comment s’écrit votre nom ? Para soletrar, a resposta vai letra por letra.",
               "id": "a1-epeler-q4"
             },
             {
@@ -5177,7 +5177,7 @@
               "type": "type",
               "prompt": "Traduza: “É tudo em minúsculas.”",
               "answer": "C’est tout en minuscules",
-              "tip": "Minuscules = minúsculas.",
+              "tip": "Minuscules são minúsculas e majuscules, maiúsculas. Tout en minuscules = tudo em minúsculas.",
               "id": "a1-epeler-q7"
             }
           ]
@@ -5226,7 +5226,7 @@
                 "Tais-toi."
               ],
               "answer": "Pardon ?",
-              "tip": "Pardon é neutro e educado.",
+              "tip": "Pardon ? com entonação de pergunta pede para repetir com educação. Quoi ? é informal e pode soar rude.",
               "id": "a1-comprendre-q1"
             },
             {
@@ -5239,7 +5239,7 @@
                 "dire"
               ],
               "answer": "dire",
-              "tip": "Vouloir dire = significar.",
+              "tip": "Vouloir dire é “querer dizer, significar”: Que veut dire ce mot ? O dire fica no infinitivo.",
               "id": "a1-comprendre-q2"
             },
             {
@@ -5279,7 +5279,7 @@
                 "la"
               ],
               "answer": "Je n’ai pas compris la question",
-              "tip": "Compris é o particípio de comprendre.",
+              "tip": "No passé composé, ne… pas cerca o auxiliar: je n’ai pas compris. Compris é o particípio de comprendre.",
               "id": "a1-comprendre-q4"
             },
             {
@@ -5293,7 +5293,7 @@
                 "escrever a frase"
               ],
               "answer": "falar mais devagar",
-              "tip": "Moins vite = mais devagar.",
+              "tip": "Moins vite é “mais devagar”, literalmente “menos rápido”. Para pedir: Vous pouvez parler moins vite ?",
               "id": "a1-comprendre-q5"
             },
             {
@@ -5372,7 +5372,7 @@
                 "commande"
               ],
               "answer": "ordonnance",
-              "tip": "Ordonnance = receita médica.",
+              "tip": "Ordonnance é a receita médica. Recette é receita de cozinha, um falso amigo.",
               "id": "a1-pharmacie-q1"
             },
             {
@@ -5454,7 +5454,7 @@
                 "Vous avez une ordonnance",
                 "Est-ce que vous avez une ordonnance"
               ],
-              "tip": "Pergunta com inversão.",
+              "tip": "Na inversão, o verbo vem antes do sujeito com hífen: Avez-vous une ordonnance ? É o jeito formal de perguntar.",
               "id": "a1-pharmacie-q6"
             },
             {
@@ -5647,7 +5647,7 @@
                 "nids"
               ],
               "answer": "nuits",
-              "tip": "Nuit = noite (diária).",
+              "tip": "Nuit é a noite, e no hotel conta como diária: une chambre pour deux nuits. O s do plural é mudo.",
               "id": "a1-hotel-q1"
             },
             {
@@ -5660,7 +5660,7 @@
                 "incluído"
               ],
               "answer": "incluído",
-              "tip": "Aqui compris = incluído.",
+              "tip": "Compris tem dois sentidos: “entendido” e, em preços, “incluído”: le petit-déjeuner est compris.",
               "id": "a1-hotel-q2"
             },
             {
@@ -5927,7 +5927,7 @@
                 "a profissão"
               ],
               "answer": "o primeiro nome",
-              "tip": "Prénom = nome de batismo.",
+              "tip": "Prénom é o primeiro nome, e nom, o sobrenome. Nos formulários, nom vem antes de prénom.",
               "id": "a1-formulaire-q1"
             },
             {
@@ -5940,7 +5940,7 @@
                 "naissance"
               ],
               "answer": "naissance",
-              "tip": "Naissance = nascimento.",
+              "tip": "Date de naissance é a data de nascimento. Lieu de naissance é o local de nascimento.",
               "id": "a1-formulaire-q2"
             },
             {
@@ -6059,7 +6059,7 @@
                 "Chères"
               ],
               "answer": "Cher",
-              "tip": "Paul é masculino singular.",
+              "tip": "Cher concorda com quem recebe: Cher Paul, Chère Marie, Chers amis. Depois vem vírgula.",
               "id": "a1-carte-postale-q1"
             },
             {
@@ -6097,7 +6097,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Palavras de cartão-postal.",
+              "tip": "No cartão-postal: Cher/Chère para abrir, Il fait beau para o tempo, Bises ou Je t’embrasse para fechar.",
               "id": "a1-carte-postale-q3"
             },
             {
@@ -6137,7 +6137,7 @@
               "aliases": [
                 "La cuisine est délicieuse"
               ],
-              "tip": "Nourriture é feminino.",
+              "tip": "Nourriture é feminino, então o adjetivo também: délicieuse. No masculino seria délicieux.",
               "id": "a1-carte-postale-q6"
             },
             {
@@ -6148,7 +6148,7 @@
                 "Grosses bises à tous",
                 "Bises à tous"
               ],
-              "tip": "Embrasser = abraçar e beijar.",
+              "tip": "Embrasser é abraçar e beijar ao mesmo tempo: Je vous embrasse tous é a despedida carinhosa para várias pessoas.",
               "id": "a1-carte-postale-q7"
             }
           ]
