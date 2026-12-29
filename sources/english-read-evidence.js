@@ -490,3 +490,29 @@ export function addReadEvidence(units) {
   if (left.size) throw new Error(`Trechos sem questão: ${[...left].join(', ')}`);
   return units;
 }
+
+// Escutas "identifique a versão exata" do B1–C2: a dica aponta as palavras que mudam
+// nas versões erradas, em vez de um conselho genérico.
+const words = text => String(text).toLowerCase().match(/[a-z’']+/g) || [];
+export function contrastWords(answer, choices) {
+  const base = words(answer), found = [];
+  for (const choice of choices) {
+    if (choice === answer) continue;
+    const other = words(choice);
+    const diff = other.length === base.length
+      ? base.filter((w, i) => w !== other[i])
+      : base.filter(w => !other.includes(w));
+    for (const w of diff) if (!found.includes(w)) found.push(w);
+  }
+  return base.filter(w => found.includes(w)).filter((w, i, all) => all.indexOf(w) === i);
+}
+const joinPt = list => list.length < 2 ? list.join('') : `${list.slice(0, -1).join(', ')} e ${list.at(-1)}`;
+export function addListenContrast(units) {
+  for (const unit of units) for (const lesson of unit.lessons || []) for (const q of lesson.exercises || []) {
+    if (q.type !== 'listen' || !String(q.tip || '').startsWith('Preste atenção aos marcadores') || !Array.isArray(q.choices)) continue;
+    const key = contrastWords(q.answer, q.choices);
+    if (!key.length) throw new Error(`Sem contraste em ${q.id}`);
+    q.tip = `Repare em ${joinPt(key.map(w => `“${w}”`))}: cada versão errada troca uma dessas palavras.`;
+  }
+  return units;
+}
