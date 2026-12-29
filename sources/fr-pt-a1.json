@@ -19543,14 +19543,14 @@
                 "hipótese sobre o passado"
               ],
               "answer": "informação atribuída e não confirmada",
-              "tip": "Fermerait.",
+              "tip": "O condicional jornalístico (fermerait) atribui a informação a uma fonte, sem confirmá-la: “segundo…, fecharia”.",
               "id": "c1-conditionnel-journalistique-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “A empresa desmentiu a informação.”",
               "answer": "L’entreprise a démenti l’information",
-              "tip": "Démentir.",
+              "tip": "Démentir = desmentir, negar oficialmente. No passé composé: a démenti (particípio irregular).",
               "id": "c1-conditionnel-journalistique-q6"
             },
             {
@@ -19614,7 +19614,7 @@
                 "repose"
               ],
               "answer": "repose",
-              "tip": "Reposer sur.",
+              "tip": "Reposer sur = apoiar-se em, basear-se em: cet argument repose sur une hypothèse fragile.",
               "id": "c1-refutation-q2"
             },
             {
@@ -19670,7 +19670,7 @@
                 "repete a tese"
               ],
               "answer": "confunde causa e efeito",
-              "tip": "Confondre.",
+              "tip": "Confondre la cause et l’effet = confundir causa e efeito, a crítica clássica a um argumento.",
               "id": "c1-refutation-q5"
             },
             {
@@ -19680,7 +19680,7 @@
               "aliases": [
                 "Il faut reconnaître que les preuves manquent"
               ],
-              "tip": "Force est de.",
+              "tip": "Force est de constater que… = é forçoso reconhecer que…, fórmula formal para admitir um fato.",
               "id": "c1-refutation-q6"
             },
             {
@@ -19690,7 +19690,7 @@
               "aliases": [
                 "Cette objection ne résiste pas à un examen"
               ],
-              "tip": "Résister à.",
+              "tip": "Résister à + substantivo: cette objection ne résiste pas à l’examen = não se sustenta quando examinada.",
               "id": "c1-refutation-q7"
             }
           ]
@@ -19940,7 +19940,7 @@
               "type": "speak",
               "prompt": "Diga “Embora tivesse tudo, queixava-se.”",
               "answer": "Bien qu’il eût tout, il se plaignait",
-              "tip": "Eût.",
+              "tip": "Eût é o imparfait du subjonctif de avoir, usado na língua literária; na fala atual, bien qu’il ait tout.",
               "id": "c1-subj-imparfait-lecture-q6"
             },
             {
@@ -20065,7 +20065,7 @@
               "type": "speak",
               "prompt": "Diga “É exatamente disso que se trata.”",
               "answer": "C’est précisément ce dont il s’agit",
-              "tip": "S’agir de.",
+              "tip": "S’agir de pede de, por isso o relativo é dont: c’est ce dont il s’agit = é disso que se trata.",
               "id": "c1-dont-ou-quoi-q6"
             },
             {
@@ -20141,7 +20141,7 @@
                 "titre"
               ],
               "answer": "titre",
-              "tip": "À juste titre.",
+              "tip": "À juste titre = com razão. Fórmula fixa, sem artigo.",
               "id": "c1-editorial-q2"
             },
             {
@@ -20179,7 +20179,7 @@
                 "une"
               ],
               "answer": "L’auteur dénonce une hypocrisie",
-              "tip": "Dénoncer.",
+              "tip": "Dénoncer = denunciar, criticar publicamente. L’auteur dénonce une hypocrisie.",
               "id": "c1-editorial-q4"
             },
             {
@@ -20210,7 +20210,7 @@
               "type": "type",
               "prompt": "Traduza: “Essa decisão levanta mais perguntas do que respostas.”",
               "answer": "Cette décision soulève plus de questions que de réponses",
-              "tip": "Soulever.",
+              "tip": "Soulever une question = levantar uma questão. Plus de… que de… = mais… do que….",
               "id": "c1-editorial-q7"
             }
           ]
@@ -20264,7 +20264,7 @@
                 "de"
               ],
               "answer": "de",
-              "tip": "Chuter de.",
+              "tip": "Chuter de + porcentagem = cair tanto: les ventes ont chuté de 15 %. Sem o de, a frase fica incompleta.",
               "id": "c1-chiffres-q2"
             },
             {
@@ -20303,7 +20303,7 @@
                 "triplé"
               ],
               "answer": "Le nombre d’inscrits a triplé",
-              "tip": "Tripler.",
+              "tip": "Tripler = triplicar; doubler = dobrar. No passé composé com avoir: a triplé.",
               "id": "c1-chiffres-q4"
             },
             {
@@ -20331,7 +20331,7 @@
               "type": "type",
               "prompt": "Traduza: “O desemprego recuou um ponto.”",
               "answer": "Le chômage a reculé d’un point",
-              "tip": "Reculer de.",
+              "tip": "Reculer de + quantidade = recuar, diminuir em: le chômage a reculé d’un point.",
               "id": "c1-chiffres-q7"
             }
           ]
@@ -20385,7 +20385,7 @@
                 "pleuvra"
               ],
               "answer": "pleuvra",
-              "tip": "Indicativo.",
+              "tip": "Il est probable que pede indicativo (é provável, alta certeza); il est peu probable que pede subjonctif.",
               "id": "c1-certitude-q2"
             },
             {
@@ -20448,7 +20448,7 @@
               "type": "speak",
               "prompt": "Diga “É pouco provável que o projeto avance.”",
               "answer": "Il est peu probable que le projet avance",
-              "tip": "Subjuntivo.",
+              "tip": "Il est peu probable que + subjonctif: que le projet avance. A dúvida pede subjonctif.",
               "id": "c1-certitude-q6"
             },
             {
@@ -20521,7 +20521,7 @@
                 "erreur"
               ],
               "answer": "erreur",
-              "tip": "Sauf erreur.",
+              "tip": "Sauf erreur de ma part = salvo engano meu. Suaviza uma correção.",
               "id": "c1-diplomatie-q2"
             },
             {
@@ -20579,7 +20579,7 @@
                 "pede aplicação imediata"
               ],
               "answer": "acha que não é o momento",
-              "tip": "Prématurée.",
+              "tip": "Prématuré = prematuro. Dizer que a ideia é prématurée é recusar com tato: ainda não é o momento.",
               "id": "c1-diplomatie-q5"
             },
             {
@@ -20693,7 +20693,7 @@
                 "au"
               ],
               "answer": "Les avis divergent quant au financement",
-              "tip": "Quant à.",
+              "tip": "Quant à + substantivo = quanto a: les avis divergent quant au financement (à + le = au).",
               "id": "c1-synthese-note-q4"
             },
             {
@@ -20707,21 +20707,21 @@
                 "traduzir o texto"
               ],
               "answer": "extrair ideias sem copiar",
-              "tip": "Dégager.",
+              "tip": "Dégager les idées = extrair as ideias principais, com as suas palavras, sem copiar o texto.",
               "id": "c1-synthese-note-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “O primeiro texto trata das causas.”",
               "answer": "Le premier texte traite des causes",
-              "tip": "Traiter de.",
+              "tip": "Traiter de + assunto = tratar de: le premier texte traite des causes (de + les = des).",
               "id": "c1-synthese-note-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Em resumo, nenhuma solução se impõe.”",
               "answer": "En somme, aucune solution ne s’impose",
-              "tip": "S’imposer.",
+              "tip": "S’imposer = impor-se, parecer evidente. Aucune solution ne s’impose = nenhuma solução se destaca.",
               "id": "c1-synthese-note-q7"
             }
           ]
@@ -20762,7 +20762,7 @@
                 "mené de"
               ],
               "answer": "amené",
-              "tip": "Être amené à.",
+              "tip": "Être amené à + infinitivo = ter a ocasião, ser levado a: j’ai été amené à coordonner le projet.",
               "id": "c1-entretien-avance-q1"
             },
             {
@@ -20829,7 +20829,7 @@
                 "quando pode começar"
               ],
               "answer": "como lida com desacordos",
-              "tip": "Désaccord.",
+              "tip": "Gérer un désaccord = lidar com uma discordância. Pergunta clássica de entrevista.",
               "id": "c1-entretien-avance-q5"
             },
             {
@@ -20840,7 +20840,7 @@
                 "Je suis prête à assumer davantage de responsabilités",
                 "Je suis prêt à assumer plus de responsabilités"
               ],
-              "tip": "Davantage de.",
+              "tip": "Davantage de = mais (registro cuidado): assumer davantage de responsabilités.",
               "id": "c1-entretien-avance-q6"
             },
             {
@@ -20851,7 +20851,7 @@
                 "C’est ce qui m’a poussée à postuler",
                 "C’est ce qui m’a amené à postuler"
               ],
-              "tip": "Pousser à.",
+              "tip": "Pousser quelqu’un à + infinitivo = levar alguém a: c’est ce qui m’a poussé à postuler.",
               "id": "c1-entretien-avance-q7"
             }
           ]
@@ -20978,7 +20978,7 @@
               "type": "speak",
               "prompt": "Diga “Você não entendeu nada. (registro padrão)”.",
               "answer": "Tu n’as rien compris",
-              "tip": "Com ne.",
+              "tip": "No registro padrão, a negação mantém o ne: tu n’as rien compris. Na fala, t’as rien compris.",
               "id": "c1-oral-spontane-q6"
             },
             {
@@ -20988,7 +20988,7 @@
               "aliases": [
                 "Ne t’inquiète pas"
               ],
-              "tip": "S’en faire.",
+              "tip": "S’en faire = preocupar-se. Ne t’en fais pas = não se preocupe (na fala, t’en fais pas).",
               "id": "c1-oral-spontane-q7"
             }
           ]
@@ -21084,7 +21084,7 @@
                 "de"
               ],
               "answer": "Tu peux me donner un coup de main",
-              "tip": "Coup de main.",
+              "tip": "Donner un coup de main = dar uma mãozinha, ajudar.",
               "id": "c1-idiomes-q4"
             },
             {
@@ -21105,14 +21105,14 @@
               "type": "speak",
               "prompt": "Diga “Isso custou os olhos da cara.”",
               "answer": "Ça a coûté les yeux de la tête",
-              "tip": "Yeux de la tête.",
+              "tip": "Coûter les yeux de la tête = custar os olhos da cara.",
               "id": "c1-idiomes-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Ele está sempre no mundo da lua.”",
               "answer": "Il est toujours dans la lune",
-              "tip": "Dans la lune.",
+              "tip": "Être dans la lune = estar no mundo da lua, distraído.",
               "id": "c1-idiomes-q7"
             }
           ]
@@ -21166,7 +21166,7 @@
                 "fric"
               ],
               "answer": "fric",
-              "tip": "Fric.",
+              "tip": "Le fric = o dinheiro, em registro familiar. Neutro: l’argent.",
               "id": "c1-registres-argot-q2"
             },
             {
@@ -21203,7 +21203,7 @@
                 "crevé"
               ],
               "answer": "Il est crevé",
-              "tip": "Crevé.",
+              "tip": "Crevé = exausto, em registro familiar. Neutro: très fatigué.",
               "id": "c1-registres-argot-q4"
             },
             {
