@@ -894,6 +894,17 @@ const extraExamples={
 };
 const q=(unit,lessonId,type,stem,answers,stimulus,prefix,i)=>({id:`${prefix}-${unit}-${type}-${i+1}`,lessonId,type,prompt:stem,choices:answers,answer:answers[0],tip:type==='read'?'Localize no texto o que é afirmado, não apenas sugerido.':'Ouça novamente e diferencie o fato, a hipótese e a intenção.',...(type==='read'?{passage:stimulus}:{turns:stimulus.map(([speaker,text])=>({speaker,text}))})});
 export const newLabUnitIds=labs.map(b=>b.id);
+// Estratégias erradas, mas plausíveis, sobre o mesmo tema de cada oficina.
+const STRATEGY_WRONG={
+ u20:['Decore o mapa inteiro da cidade antes de pedir qualquer informação a alguém na rua.','Peça o caminho só com o nome do lugar, sem confirmar o destino.'],
+ u30:['Um e-mail útil é longo e explica cada detalhe antes de fazer o pedido.','Um e-mail útil vai direto ao pedido, sem motivo nem cumprimento.'],
+ u66:['Uma discussão produtiva repete a própria tese, sem ouvir a outra pessoa, até que ela aceite o seu ponto.','Uma discussão produtiva evita justificar a tese para não alongar a conversa.'],
+ u68:['Uma notícia sempre comprova a explicação que menciona.','Se a notícia cita um especialista, a explicação já foi testada.'],
+ u73:['Um argumento equilibrado evita contra-argumentos para não enfraquecer a tese.','Um argumento equilibrado reúne o máximo de exemplos, mesmo pouco relevantes.'],
+ u74:['Para compreender uma apresentação longa, anote cada palavra que o palestrante diz.','Para compreender uma apresentação longa, ignore a estrutura da fala e anote só os números e as datas.'],
+ u78:['A ironia se entende só pelas palavras, sem depender do contexto.','Todo elogio dito em tom neutro é ironia.'],
+ u85:['Síntese avançada escolhe só a fonte mais recente e descarta as que discordam dela, para evitar confusão.','Síntese avançada junta as definições numa só e apaga os conflitos entre elas.']
+};
 export function applySkillLabs(units){
  const byId=new Map(labs.map(x=>[x.id,x]));
  return units.map(unit=>{
@@ -904,7 +915,7 @@ export function applySkillLabs(units){
   const practice=[...make('read',b.read,b.passage,'lab-practice'),...make('dialogue',b.dialogue,b.turns,'lab-practice')];
   const lesson={id:lessonId,title:b.title,description:'Oficina com texto, diálogo e produção autoral',goal:b.concept,theory:{concept:b.concept,rule:b.rule,examples:[{source:b.example[0],target:b.example[1]},...(extraExamples[b.id]||[])],mistake:b.mistake,practice:b.task},exercises:[
    practice[0],practice[2],practice[1],practice[3],
-   {id:`${lessonId}-choice`,type:'choice',prompt:'Qual estratégia ajuda a trabalhar o tema desta oficina?',choices:[b.concept,'Uma frase longa sempre contém mais evidências.','Todo exemplo individual comprova uma regra geral.'],answer:b.concept,tip:b.rule},
+   {id:`${lessonId}-choice`,type:'choice',prompt:'Qual estratégia ajuda a trabalhar o tema desta oficina?',choices:[b.concept,...(STRATEGY_WRONG[b.id]||['Uma frase longa sempre contém mais evidências.','Todo exemplo individual comprova uma regra geral.'])],answer:b.concept,tip:b.rule},
    {id:`${lessonId}-type`,type:'type',prompt:`Digite a frase em inglês: “${b.example[1]}”`,answer:b.example[0],tip:b.rule},
    {id:`${lessonId}-speak`,type:'speak',prompt:'Leia o exemplo em voz alta e compare com o áudio.',answer:b.example[0],tip:'Reconhecer palavras não é avaliar pronúncia ou fluência.'}
   ]};
