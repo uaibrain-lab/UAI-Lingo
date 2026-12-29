@@ -1393,7 +1393,7 @@ async function performAction(action,el){
     download('diario-escuta-frances-uaibrain.md',frenchListeningPortfolioMarkdown(state.writing),'text/markdown;charset=utf-8');
     render();notify('Diário de escuta baixado.');return;
    }
-   render();notify(action==='fr-listen-done'?'Escuta revisada e registrada.':'Observações salvas localmente.');return;
+   render();notify(action==='fr-listen-done'?'Escuta revisada e registrada.':'Anotações salvas neste aparelho.');return;
   }
   if(action==='fr-sound-hear'){const item=frenchSoundById(frSoundId);if(!item)return;try{speak(el.dataset.which==='b'?item.exampleB:item.exampleA,'fr-FR',.83);}catch(e){notify(e.message,true);}return;}
   if(action==='fr-sound-choice'){const item=frenchSoundById(frSoundId),choice=Number(el.dataset.choice);if(!item||!Number.isInteger(choice)||choice<0||choice>3||state.writing?.[frenchStudyKey('sound',item.id,'answer')]!==undefined)return;frSoundChoice=choice;render();restoreChoiceFocus('fr-sound-choice',String(choice),'choice');return;}
