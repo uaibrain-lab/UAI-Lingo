@@ -550,7 +550,7 @@
                 "Je suis dix-huit ans"
               ],
               "answer": "J’ai dix-huit ans",
-              "tip": "Idade usa avoir.",
+              "tip": "Para idade, o francês usa avoir (ter), como o português: j’ai dix-huit ans. Não se diz je suis dix-huit ans.",
               "id": "a1-avoir-q1"
             },
             {
@@ -931,7 +931,7 @@
                 "heureuxe"
               ],
               "answer": "heureuse",
-              "tip": "-eux muda para -euse.",
+              "tip": "Adjetivos em -eux fazem o feminino em -euse: heureux → heureuse, sérieux → sérieuse.",
               "id": "a1-adjectifs-q2"
             },
             {
@@ -1172,7 +1172,7 @@
                 "parlent"
               ],
               "answer": "parlons",
-              "tip": "Nous leva -ons.",
+              "tip": "Nos verbos em -er, nous sempre termina em -ons: nous parlons, nous habitons.",
               "id": "a1-er-q1"
             },
             {
@@ -1185,7 +1185,7 @@
                 "habite"
               ],
               "answer": "habitent",
-              "tip": "Ils leva -ent.",
+              "tip": "Com ils e elles, a terminação é -ent, mas ela não se pronuncia: ils habitent soa como il habite.",
               "id": "a1-er-q2"
             },
             {
@@ -1223,7 +1223,7 @@
                 "habitons"
               ],
               "answer": "Nous habitons à Recife",
-              "tip": "Habiter = morar.",
+              "tip": "Habiter é verbo em -er: com nous, fica habitons. Antes de cidade, use à: à Recife.",
               "id": "a1-er-q4"
             },
             {
@@ -1244,7 +1244,7 @@
               "type": "speak",
               "prompt": "Diga “Eu falo francês”.",
               "answer": "Je parle français",
-              "tip": "Parler = falar.",
+              "tip": "Parler com je termina em -e (je parle), e o e final não se pronuncia. Nome de língua vem sem artigo depois de parler: je parle français.",
               "id": "a1-er-q6"
             },
             {
@@ -1360,7 +1360,7 @@
                 "9h45"
               ],
               "answer": "9h30",
-              "tip": "Et demie = e meia.",
+              "tip": "Et demie quer dizer “e meia”: neuf heures et demie = 9h30. Em demie, o e final indica que concorda com heure.",
               "id": "a1-heure-q5"
             },
             {
@@ -1428,7 +1428,7 @@
                 "Qui"
               ],
               "answer": "Comment",
-              "tip": "Comment = como.",
+              "tip": "Comment pergunta “como”: Comment tu t’appelles ? é o jeito comum de perguntar o nome.",
               "id": "a1-questions-q2"
             },
             {
@@ -1631,7 +1631,7 @@
               "type": "type",
               "prompt": "Traduza: “Eles vão à escola.”",
               "answer": "Ils vont à l’école",
-              "tip": "Ils vont = eles vão.",
+              "tip": "Aller é irregular: ils vont. Escola é feminina e começa com vogal, então à + la vira à l’: à l’école.",
               "aliases": [
                 "Elles vont à l’école"
               ],
@@ -1740,7 +1740,7 @@
                 "du café"
               ],
               "answer": "de l’eau",
-              "tip": "De l’eau = água.",
+              "tip": "Para uma quantidade que não se conta, o francês usa o partitivo: de l’eau (antes de vogal), du pain, de la soupe.",
               "id": "a1-manger-q5"
             },
             {
@@ -1845,7 +1845,7 @@
                 "ça"
               ],
               "answer": "Combien ça coûte",
-              "tip": "Combien = quanto.",
+              "tip": "Combien ça coûte ? é o jeito mais comum de perguntar o preço. Combien = quanto.",
               "id": "a1-prix-q4"
             },
             {
@@ -2004,7 +2004,7 @@
                 "Où se trouve la gare",
                 "C’est où la gare"
               ],
-              "tip": "Gare = estação.",
+              "tip": "Para perguntar onde fica algo, use Où est + o lugar: Où est la gare ? Gare é a estação de trem.",
               "id": "a1-directions-q6"
             },
             {
@@ -2106,7 +2106,7 @@
                 "Il"
               ],
               "answer": "Il pleut aujourd’hui",
-              "tip": "Pleuvoir = chover.",
+              "tip": "O tempo se descreve com il: il pleut (chove), il neige (neva). O il não se refere a ninguém, como no português “chove”.",
               "id": "a1-temps-q4"
             },
             {
@@ -2120,7 +2120,7 @@
                 "chaud"
               ],
               "answer": "chaud",
-              "tip": "Chaud = quente.",
+              "tip": "Para o calor, diz-se il fait chaud. Fait vem de faire, o verbo usado para o tempo: il fait froid, il fait beau.",
               "id": "a1-temps-q5"
             },
             {
@@ -2134,7 +2134,7 @@
               "type": "type",
               "prompt": "Traduza: “Neva no inverno.”",
               "answer": "Il neige en hiver",
-              "tip": "Neiger = nevar.",
+              "tip": "Neiger é usado com il impessoal: il neige. Com as estações, use en: en hiver, en été, en automne (mas au printemps).",
               "id": "a1-temps-q7"
             }
           ]
@@ -2227,7 +2227,7 @@
                 "vous"
               ],
               "answer": "Pouvez-vous répéter s’il vous plaît",
-              "tip": "Répéter = repetir.",
+              "tip": "Pouvez-vous répéter ? é o pedido educado, com vous. Entre amigos: Tu peux répéter ?",
               "id": "a1-aide-q4"
             },
             {
@@ -2313,7 +2313,7 @@
                 "de l’"
               ],
               "answer": "de la",
-              "tip": "Confiture é feminino.",
+              "tip": "Confiture é feminino, então o partitivo é de la: de la confiture. Com masculino seria du: du beurre.",
               "id": "a1-partitifs-q1"
             },
             {
@@ -2364,7 +2364,7 @@
                 "du"
               ],
               "answer": "Je mange du riz",
-              "tip": "Riz é masculino.",
+              "tip": "Riz é masculino, então de + le vira du: du riz. Use o partitivo para o que não se conta.",
               "id": "a1-partitifs-q4"
             },
             {
@@ -2390,14 +2390,14 @@
                 "Je voudrais un peu d’eau",
                 "Je veux un peu d’eau"
               ],
-              "tip": "De l’ antes de vogal.",
+              "tip": "Antes de vogal, du e de la viram de l’: de l’eau. Je voudrais é a forma educada de pedir.",
               "id": "a1-partitifs-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Não como peixe.”",
               "answer": "Je ne mange pas de poisson",
-              "tip": "Na negação, de.",
+              "tip": "Na negação, du, de la e des viram só de: je mange du poisson → je ne mange pas de poisson.",
               "id": "a1-partitifs-q7"
             }
           ]
@@ -2491,7 +2491,7 @@
                 "de"
               ],
               "answer": "Je voudrais un kilo de pommes",
-              "tip": "Kilo de + plural.",
+              "tip": "Depois de uma quantidade, use só de, sem artigo: un kilo de pommes, une bouteille d’eau.",
               "id": "a1-quantites-q4"
             },
             {
@@ -2512,7 +2512,7 @@
               "type": "speak",
               "prompt": "Diga “Há gente demais.”",
               "answer": "Il y a trop de monde",
-              "tip": "Trop de = demais.",
+              "tip": "Trop de quer dizer “demais”, e vem sem artigo: trop de monde. Monde, aqui, é “gente”.",
               "id": "a1-quantites-q6"
             },
             {
@@ -2715,7 +2715,7 @@
                 "a"
               ],
               "answer": "a",
-              "tip": "Il y a é invariável.",
+              "tip": "Il y a quer dizer “há” e nunca muda: il y a un canapé, il y a deux chaises.",
               "id": "a1-maison-q2"
             },
             {
@@ -2757,7 +2757,7 @@
                 "la"
               ],
               "answer": "Il y a une table dans la cuisine",
-              "tip": "Il y a + artigo.",
+              "tip": "Depois de il y a, vem o artigo indefinido: il y a une table, il y a des livres.",
               "id": "a1-maison-q4"
             },
             {
@@ -2829,7 +2829,7 @@
                 "chez"
               ],
               "answer": "sur",
-              "tip": "Sur = sobre.",
+              "tip": "Sur quer dizer “em cima de”: sur la table. O contrário é sous (embaixo de).",
               "id": "a1-prepositions-q1"
             },
             {
@@ -2842,7 +2842,7 @@
                 "du"
               ],
               "answer": "du",
-              "tip": "De + le = du.",
+              "tip": "À côté de vem com de, e de + le se junta em du: à côté du musée. Com feminino: à côté de la gare.",
               "id": "a1-prepositions-q2"
             },
             {
@@ -2882,7 +2882,7 @@
                 "la"
               ],
               "answer": "La voiture est derrière la maison",
-              "tip": "Derrière = atrás.",
+              "tip": "Derrière quer dizer “atrás de” e não leva de: derrière la maison. O contrário é devant.",
               "id": "a1-prepositions-q4"
             },
             {
@@ -2896,7 +2896,7 @@
                 "no jardim"
               ],
               "answer": "na frente da porta",
-              "tip": "Devant = na frente.",
+              "tip": "Devant quer dizer “na frente de” e não leva de: devant la porte.",
               "id": "a1-prepositions-q5"
             },
             {
@@ -2967,7 +2967,7 @@
                 "Cette"
               ],
               "answer": "Cette",
-              "tip": "Cuisine é feminino.",
+              "tip": "Cuisine é feminino, então o demonstrativo é cette: cette cuisine. No masculino, ce: ce salon.",
               "id": "a1-demonstratifs-q2"
             },
             {
@@ -3005,7 +3005,7 @@
                 "est"
               ],
               "answer": "Cette maison est jolie",
-              "tip": "Maison é feminino.",
+              "tip": "Maison é feminino: cette maison. Jolie também fica no feminino, com -e.",
               "id": "a1-demonstratifs-q4"
             },
             {
@@ -3026,7 +3026,7 @@
               "type": "speak",
               "prompt": "Diga “Este apartamento é pequeno.”",
               "answer": "Cet appartement est petit",
-              "tip": "Cet antes de vogal.",
+              "tip": "Antes de palavra masculina com vogal, ce vira cet, para ligar o som: cet appartement, cet hôtel.",
               "id": "a1-demonstratifs-q6"
             },
             {
@@ -3102,7 +3102,7 @@
                 "marron"
               ],
               "answer": "marron",
-              "tip": "Marron não varia.",
+              "tip": "Marron e orange vêm de nomes de coisas e não variam: des yeux marron, des chaussures orange.",
               "id": "a1-couleurs-q2"
             },
             {
@@ -3140,7 +3140,7 @@
                 "sac"
               ],
               "answer": "J’ai un sac noir",
-              "tip": "Sac é masculino.",
+              "tip": "Sac é masculino, então a cor fica no masculino: un sac noir. No feminino: une robe noire.",
               "id": "a1-couleurs-q4"
             },
             {
@@ -3154,7 +3154,7 @@
                 "preto"
               ],
               "answer": "azul",
-              "tip": "Bleue = azul.",
+              "tip": "Voiture é feminino, por isso a cor vem como bleue. Bleu e bleue soam iguais.",
               "id": "a1-couleurs-q5"
             },
             {
@@ -3168,7 +3168,7 @@
               "type": "type",
               "prompt": "Traduza: “As flores são amarelas.”",
               "answer": "Les fleurs sont jaunes",
-              "tip": "Plural com -s.",
+              "tip": "A cor concorda com o substantivo: fleurs é feminino plural, então jaunes leva -s.",
               "id": "a1-couleurs-q7"
             }
           ]
@@ -3285,7 +3285,7 @@
               "aliases": [
                 "Mets ton manteau"
               ],
-              "tip": "Imperativo de mettre.",
+              "tip": "Mettez é o imperativo de mettre com vous: Mettez votre manteau. Mettre quer dizer pôr, vestir.",
               "id": "a1-vetements-q6"
             },
             {
@@ -3387,7 +3387,7 @@
                 "est"
               ],
               "answer": "Sa sœur est médecin",
-              "tip": "Sa concorda com sœur.",
+              "tip": "O possessivo concorda com a coisa possuída, não com o dono: sa sœur pode ser a irmã dele ou dela.",
               "id": "a1-possessifs-q4"
             },
             {
@@ -3411,7 +3411,7 @@
               "aliases": [
                 "Où est ton passeport"
               ],
-              "tip": "Votre, formal.",
+              "tip": "Votre é o possessivo de vous, usado com quem você trata por senhor ou senhora: votre passeport.",
               "id": "a1-possessifs-q6"
             },
             {
@@ -3421,7 +3421,7 @@
               "aliases": [
                 "Mes parents vivent ici"
               ],
-              "tip": "Mes no plural.",
+              "tip": "Mes é o possessivo de je no plural, para masculino e feminino: mes parents, mes amies.",
               "id": "a1-possessifs-q7"
             }
           ]
@@ -3474,7 +3474,7 @@
                 "de le"
               ],
               "answer": "du",
-              "tip": "Instrumento pede de.",
+              "tip": "Para instrumentos, use jouer de: jouer du piano (de + le), jouer de la guitare. Para esportes é jouer à: jouer au foot.",
               "id": "a1-loisirs-q1"
             },
             {
@@ -3547,7 +3547,7 @@
               "type": "speak",
               "prompt": "Diga “Eu gosto de ler.”",
               "answer": "J’aime lire",
-              "tip": "Aimer + infinitivo.",
+              "tip": "Depois de aimer, o verbo fica no infinitivo, sem preposição: j’aime lire, j’aime danser.",
               "id": "a1-loisirs-q6"
             },
             {
@@ -3649,7 +3649,7 @@
                 "appeler"
               ],
               "answer": "Je vais appeler demain",
-              "tip": "Aller + infinitivo.",
+              "tip": "O futuro próximo é aller + infinitivo: je vais appeler, como “vou ligar” em português.",
               "id": "a1-futur-proche-q4"
             },
             {
@@ -3673,7 +3673,7 @@
               "aliases": [
                 "On va déjeuner"
               ],
-              "tip": "Allons + infinitivo.",
+              "tip": "Com nous, aller fica allons: nous allons déjeuner. O segundo verbo fica no infinitivo.",
               "id": "a1-futur-proche-q6"
             },
             {
@@ -3739,7 +3739,7 @@
                 "aux"
               ],
               "answer": "aux",
-              "tip": "Plural: aux.",
+              "tip": "Avoir mal à indica onde dói. Com plural, à + les vira aux: mal aux dents. Com masculino, au: mal au dos.",
               "id": "a1-corps-q2"
             },
             {
@@ -3778,7 +3778,7 @@
                 "gorge"
               ],
               "answer": "J’ai mal à la gorge",
-              "tip": "Gorge é feminino.",
+              "tip": "Gorge é feminino, então fica à la gorge: j’ai mal à la gorge.",
               "id": "a1-corps-q4"
             },
             {
@@ -3799,7 +3799,7 @@
               "type": "speak",
               "prompt": "Diga “Preciso de um médico.”",
               "answer": "J’ai besoin d’un médecin",
-              "tip": "Avoir besoin de.",
+              "tip": "Avoir besoin de = precisar de: j’ai besoin d’un médecin. Antes de vogal, de vira d’.",
               "id": "a1-corps-q6"
             },
             {
@@ -3865,7 +3865,7 @@
                 "le juin un"
               ],
               "answer": "le premier juin",
-              "tip": "O dia um é premier.",
+              "tip": "O dia 1 se diz premier; os outros dias usam o número normal: le premier juin, le deux juin.",
               "id": "a1-dates-q1"
             },
             {
@@ -3878,7 +3878,7 @@
                 "en"
               ],
               "answer": "en",
-              "tip": "Antes de mês: en.",
+              "tip": "Antes do nome do mês, use en: en juillet, en mars. Também se diz au mois de juillet.",
               "id": "a1-dates-q2"
             },
             {
@@ -3918,7 +3918,7 @@
                 "trois"
               ],
               "answer": "Aujourd’hui nous sommes le trois mai",
-              "tip": "Le + número + mês.",
+              "tip": "A data é le + número + mês, sem de: le trois mai. Nous sommes le trois mai = Hoje é dia três de maio.",
               "id": "a1-dates-q4"
             },
             {
@@ -3939,7 +3939,7 @@
               "type": "speak",
               "prompt": "Diga “Meu aniversário é em março.”",
               "answer": "Mon anniversaire est en mars",
-              "tip": "En + mês.",
+              "tip": "Mês vem com en: en mars. Anniversaire começa com vogal, por isso o possessivo é mon, mesmo sendo masculino: mon anniversaire.",
               "id": "a1-dates-q6"
             },
             {
@@ -3994,7 +3994,7 @@
                 "Qu’est"
               ],
               "answer": "Quelle",
-              "tip": "Adresse é feminino.",
+              "tip": "Quel concorda com o substantivo: adresse é feminino, então quelle adresse. Todas as formas soam iguais.",
               "id": "a1-quel-q1"
             },
             {
@@ -4081,7 +4081,7 @@
               "type": "type",
               "prompt": "Traduza: “Que horas são?”",
               "answer": "Quelle heure est-il",
-              "tip": "Heure é feminino.",
+              "tip": "Heure é feminino, então quelle heure. Quelle heure est-il ? = Que horas são?",
               "id": "a1-quel-q7"
             }
           ]
@@ -4122,7 +4122,7 @@
                 "aux"
               ],
               "answer": "au",
-              "tip": "Canada é masculino.",
+              "tip": "Países masculinos levam au: au Canada, au Brésil. Femininos levam en: en France.",
               "id": "a1-pays-q1"
             },
             {
@@ -4135,7 +4135,7 @@
                 "en"
               ],
               "answer": "en",
-              "tip": "Espagne é feminino.",
+              "tip": "Países terminados em -e costumam ser femininos e levam en: en Espagne, en Italie.",
               "id": "a1-pays-q2"
             },
             {
@@ -4199,7 +4199,7 @@
               "aliases": [
                 "Je suis du Brésil"
               ],
-              "tip": "Venir de + le = du.",
+              "tip": "Para dizer de onde você vem, use venir de. Brésil é masculino, então de + le vira du: je viens du Brésil.",
               "id": "a1-pays-q6"
             },
             {
@@ -4310,7 +4310,7 @@
                 "une"
               ],
               "answer": "Il a une barbe",
-              "tip": "Barbe é feminino.",
+              "tip": "Barbe é feminino: une barbe. Para traços físicos, use avoir: il a une barbe, elle a les yeux bleus.",
               "id": "a1-portrait-q4"
             },
             {
@@ -4331,7 +4331,7 @@
               "type": "speak",
               "prompt": "Diga “Meu irmão é alto.”",
               "answer": "Mon frère est grand",
-              "tip": "Être + adjetivo.",
+              "tip": "Para descrever alguém, use être + adjetivo: mon frère est grand. No feminino, grande.",
               "id": "a1-portrait-q6"
             },
             {
@@ -4379,7 +4379,7 @@
                 "C’est une"
               ],
               "answer": "Elle",
-              "tip": "Sem artigo: elle est.",
+              "tip": "Com il, elle e je, a profissão vem sem artigo: elle est infirmière, je suis étudiant.",
               "id": "a1-metiers-q1"
             },
             {
@@ -4392,7 +4392,7 @@
                 "C’est"
               ],
               "answer": "C’est",
-              "tip": "Com artigo: c’est.",
+              "tip": "Quando a profissão vem com artigo ou adjetivo, use c’est: c’est un très bon cuisinier.",
               "id": "a1-metiers-q2"
             },
             {
@@ -4430,7 +4430,7 @@
                 "est"
               ],
               "answer": "Ma mère est professeure",
-              "tip": "Profissão sem artigo.",
+              "tip": "Depois de être, a profissão vem sem artigo: ma mère est professeure.",
               "id": "a1-metiers-q4"
             },
             {
@@ -4454,7 +4454,7 @@
               "aliases": [
                 "Je suis étudiante"
               ],
-              "tip": "Sem artigo.",
+              "tip": "Je suis étudiant, sem artigo, como “sou estudante”. No feminino, étudiante.",
               "id": "a1-metiers-q6"
             },
             {
@@ -4464,7 +4464,7 @@
               "aliases": [
                 "C’est un acteur connu"
               ],
-              "tip": "C’est + artigo.",
+              "tip": "Com adjetivo, a profissão precisa de c’est + artigo: c’est un acteur célèbre (não il est un acteur).",
               "id": "a1-metiers-q7"
             }
           ]
@@ -4556,7 +4556,7 @@
                 "à"
               ],
               "answer": "J’y vais à vélo",
-              "tip": "Y = para lá; à vélo.",
+              "tip": "Y substitui o lugar: j’y vais = vou lá. Bicicleta e a pé usam à: à vélo, à pied; carro e ônibus usam en: en voiture, en bus.",
               "id": "a1-transports-q4"
             },
             {
@@ -4657,7 +4657,7 @@
                 "Fermez"
               ],
               "answer": "Fermez",
-              "tip": "Fermer = fechar.",
+              "tip": "Fermez é o imperativo com vous, que o professor usa com a turma: Fermez la porte.",
               "id": "a1-classe-q2"
             },
             {
@@ -4732,7 +4732,7 @@
               "aliases": [
                 "Répète la phrase, s’il te plaît"
               ],
-              "tip": "Imperativo em -ez.",
+              "tip": "O imperativo com vous termina em -ez e vem sem o pronome: Répétez, Écoutez, Écrivez.",
               "id": "a1-classe-q7"
             }
           ]
@@ -4974,14 +4974,14 @@
                 "Comment on dit ça en français",
                 "Comment dit-on cela en français"
               ],
-              "tip": "Dit-on = se diz.",
+              "tip": "Comment dit-on… ? = Como se diz…? On é o “a gente” ou “se” do francês.",
               "id": "a1-comprendre-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Ainda falo pouco francês.”",
               "answer": "Je parle encore peu français",
-              "tip": "Peu = pouco.",
+              "tip": "Encore quer dizer “ainda”, e peu, “pouco”. O nome da língua vem sem artigo: peu français.",
               "id": "a1-comprendre-q7"
             }
           ]
@@ -5047,7 +5047,7 @@
                 "par"
               ],
               "answer": "par",
-              "tip": "Par jour = por dia.",
+              "tip": "Para frequência, use par: trois fois par jour, une fois par semaine.",
               "id": "a1-pharmacie-q2"
             },
             {
@@ -5369,7 +5369,7 @@
                 "J’ai fait une réservation sur internet",
                 "J’ai réservé en ligne"
               ],
-              "tip": "Réservé = reservado.",
+              "tip": "J’ai réservé está no passé composé: avoir + particípio. Para a internet, diz-se sur internet.",
               "id": "a1-hotel-q6"
             },
             {
@@ -5485,7 +5485,7 @@
                 "froid"
               ],
               "answer": "Mon père déteste le froid",
-              "tip": "Détester + artigo.",
+              "tip": "Depois de détester, aimer e adorer, o substantivo leva artigo definido: le froid, la pluie.",
               "id": "a1-gouts-q4"
             },
             {
@@ -5506,7 +5506,7 @@
               "type": "speak",
               "prompt": "Diga “Prefiro o verão.”",
               "answer": "Je préfère l’été",
-              "tip": "Préférer + artigo.",
+              "tip": "Préférer leva artigo definido: je préfère l’été. Antes de vogal, le vira l’.",
               "id": "a1-gouts-q6"
             },
             {
@@ -5516,7 +5516,7 @@
               "aliases": [
                 "On aime voyager"
               ],
-              "tip": "Aimer + infinitivo.",
+              "tip": "Depois de aimer, o verbo fica no infinitivo, sem preposição: nous aimons voyager.",
               "id": "a1-gouts-q7"
             }
           ]
@@ -5609,7 +5609,7 @@
                 "Recife"
               ],
               "answer": "Je suis né à Recife",
-              "tip": "Né à + cidade.",
+              "tip": "Je suis né(e) à + cidade: nascer usa être no passado. Uma mulher escreve née.",
               "id": "a1-formulaire-q4"
             },
             {
@@ -5640,7 +5640,7 @@
               "aliases": [
                 "Quelle est votre situation familiale"
               ],
-              "tip": "Situation de famille.",
+              "tip": "Em formulários franceses, estado civil aparece como situation de famille (ou situation familiale).",
               "id": "a1-formulaire-q7"
             }
           ]

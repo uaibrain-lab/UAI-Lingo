@@ -31,7 +31,7 @@ export const NATURAL_FR_A1={
   quiz:Q('Na mensagem de um amigo: “T’es où ?”. O que ele pergunta?','Onde você está?',['Quem é você?','Você está bem?','Você vem?'],'T’es = tu es; où = onde.')},
  'a1-avoir':{intro:'Avoir aparece em expressões que em português usam ter ou estar: avoir faim, avoir froid, avoir besoin de. Na fala, tu as vira t’as.',lines:[
   L('J’ai trop faim.','Tô morrendo de fome.','Avoir faim = ter fome. Trop reforça.'),
-  L('T’as quel âge ?','Quantos anos você tem?','T’as = tu as.','gíria'),
+  L('T’as quel âge ?','Quantos anos você tem?','Na fala, tu as vira t’as: T’as quel âge ? = Quantos anos você tem? É informal, só com amigos.','gíria'),
   L('J’ai froid, pas toi ?','Tô com frio, você não?','Avoir froid = estar com frio.'),
   L('T’as besoin d’aide ?','Precisa de ajuda?','Avoir besoin de = precisar de.')],
   quiz:Q('Como se diz “estou com frio” em francês?','J’ai froid.',['Je suis froid.','J’ai le froid.','Je fais froid.'],'Sensação = avoir: j’ai froid, j’ai faim, j’ai chaud.')},
@@ -67,7 +67,7 @@ export const NATURAL_FR_A1={
   quiz:Q('Como se diz naturalmente “a gente come às oito”?','On mange à huit heures.',['Nous on mangeons à huit heures.','On mangeons à huit heures.','On manger à huit heures.'],'On leva o verbo na 3ª pessoa do singular: on mange.')},
  'a1-heure':{intro:'Na fala, as horas usam o relógio de 12 horas com du matin, de l’après-midi, du soir, e expressões como et quart, et demie, moins le quart.',lines:[
   L('Il est quelle heure ?','Que horas são?','Ordem mais falada que Quelle heure est-il ?'),
-  L('Il est huit heures et demie.','São oito e meia.','Et demie = e meia.','neutro'),
+  L('Il est huit heures et demie.','São oito e meia.','Et demie = e meia. Em francês, heures aparece sempre: Il est huit heures et demie, não só “huit et demie”.','neutro'),
   L('On se voit vers midi ?','A gente se vê lá pelo meio-dia?','Vers = por volta de.'),
   L('Je suis libre jeudi aprèm.','Tô livre quinta à tarde.','Aprèm = après-midi, bem informal.','gíria')],
   quiz:Q('Como perguntar as horas do jeito mais comum na rua?','Il est quelle heure ?',['Quelle est l’heure il ?','C’est quelle heure il ?','Il fait quelle heure ?'],'Il est quelle heure ? é a forma mais usada na conversa.')},
@@ -90,7 +90,7 @@ export const NATURAL_FR_A1={
   L('C’était super bon !','Estava muito bom!','Elogio comum ao garçom.')],
   quiz:Q('Como pedir a conta num restaurante na França?','L’addition, s’il vous plaît.',['Le compte, s’il vous plaît.','La note, je veux.','Le prix, s’il te plaît.'],'Addition é a conta do restaurante. Compte é conta bancária.')},
  'a1-prix':{intro:'Para preços: Ça coûte combien ?, Ça fait combien ?, e reações como C’est cher ! ou C’est donné ! (está de graça).',lines:[
-  L('Ça fait combien ?','Quanto dá?','No caixa, ao pagar.'),
+  L('Ça fait combien ?','Quanto dá?','Ça fait combien ? é o que se diz no caixa, quando vários itens já foram somados.'),
   L('C’est un peu cher, non ?','É meio caro, não?','Non ? no fim pede confirmação.'),
   L('Je peux payer par carte ?','Posso pagar com cartão?','Par carte = com cartão.','neutro'),
   L('C’est donné !','Está de graça! (muito barato)','Donné = dado: muito barato.')],
@@ -133,12 +133,12 @@ export const NATURAL_FR_A1={
   quiz:Q('Como convidar alguém para tomar algo depois do trabalho?','On boit un verre ?',['On prend un verre de boire ?','Nous boire un verre ?','On boit une tasse ?'],'Boire un verre = sair para beber algo. On no lugar de nous.')},
  'a1-maison':{intro:'Na fala, casa é chez moi muito mais do que ma maison, e apartamento vira appart. Os cômodos: la cuisine, la salle de bains, les toilettes (os WC).',lines:[
   L('Tu viens chez moi ?','Vem lá em casa?','Chez moi = na minha casa.'),
-  L('J’ai un petit appart en ville.','Tenho um apê pequeno na cidade.','Appart = appartement.','gíria'),
+  L('J’ai un petit appart en ville.','Tenho um apê pequeno na cidade.','Na fala, appartement vira appart: J’ai un petit appart en ville.','gíria'),
   L('Les toilettes, c’est où ?','Onde fica o banheiro?','Toilettes = banheiro (vaso). Salle de bains = chuveiro/banheira.','neutro'),
   L('Fais comme chez toi !','Fique à vontade!','Frase de quem recebe visita.')],
   quiz:Q('Você recebe visita. Como dizer “fique à vontade”?','Fais comme chez toi !',['Fais ta maison !','Sois comme maison !','Reste dans ta maison !'],'Faites/fais comme chez vous/toi = sinta-se em casa.')},
  'a1-prepositions':{intro:'Na fala, as preposições de lugar vêm com reforços como juste (bem) e com perguntas curtas como Il est où ?',lines:[
-  L('Tes clés sont sur la table.','Suas chaves estão em cima da mesa.','Sur = em cima de.','neutro'),
+  L('Tes clés sont sur la table.','Suas chaves estão em cima da mesa.','Sur la table = em cima da mesa. Tes clés é informal; com vous seria vos clés.','neutro'),
   L('C’est juste à côté de la pharmacie.','Fica bem do lado da farmácia.','À côté de = ao lado de.','neutro'),
   L('On se retrouve devant le ciné ?','A gente se encontra na frente do cinema?','Se retrouver = se encontrar.'),
   L('Il est où, mon téléphone ? – Sous le canapé.','Cadê meu celular? – Embaixo do sofá.','Il est où ? = cadê?')],
@@ -163,13 +163,13 @@ export const NATURAL_FR_A1={
   quiz:Q('O vendedor pergunta se pode ajudar e você só quer olhar. O que diz?','Je regarde, merci.',['Je vois seulement, merci.','Je cherche rien, merci.','Je suis regardant.'],'Je regarde, merci = só estou olhando.')},
  'a1-possessifs':{intro:'Na fala, a posse aparece muito com c’est à moi / c’est à toi (é meu / é seu), e os possessivos combinam com palavras do dia a dia como mon pote.',lines:[
   L('C’est à toi, ce sac ?','Essa bolsa é sua?','C’est à + pronome = é de alguém.'),
-  L('Non, c’est à moi !','Não, é minha!','À moi = meu, minha.'),
+  L('Non, c’est à moi !','Não, é minha!','C’est à moi = é meu ou é minha. Para dizer de quem é algo, use à + pronome: c’est à toi ?'),
   L('Je viens avec mon pote.','Vou com meu amigo.','Pote = amigo, parceiro.','gíria'),
   L('Notre prof est super sympa.','Nosso professor é super legal.','Prof = professeur.')],
   quiz:Q('Como perguntar “essa caneta é sua?” do jeito mais natural?','C’est à toi, ce stylo ?',['C’est ton à toi stylo ?','Ce stylo est de toi ?','C’est le tien stylo ?'],'C’est à toi ? = é seu? O objeto pode vir no fim.')},
  'a1-loisirs':{intro:'Para lazer: faire du sport, jouer au foot, e convites com Ça te dit ? (você topa?).',lines:[
   L('Ça te dit, un ciné ?','Topa um cinema?','Ça te dit ? = te interessa? você topa?'),
-  L('Je fais du vélo le week-end.','Ando de bicicleta no fim de semana.','Faire du + esporte.','neutro'),
+  L('Je fais du vélo le week-end.','Ando de bicicleta no fim de semana.','Faire du + esporte ou atividade: faire du vélo (andar de bicicleta), faire de la natation.','neutro'),
   L('On joue au foot samedi ?','Bora jogar bola no sábado?','Jouer au + jogo.'),
   L('Grave ! J’adore ça.','Demais! Adoro isso.','Grave = muito, com certeza, na gíria jovem.','gíria')],
   quiz:Q('O que significa “Ça te dit, une pizza ?”','Você topa uma pizza?',['Uma pizza te contou algo?','Você disse pizza?','A pizza te serve?'],'Ça te dit ? = te interessa? Convite informal.')},
@@ -198,8 +198,8 @@ export const NATURAL_FR_A1={
   L('Quel film tu veux voir ?','Que filme você quer ver?','Quel + substantivo no começo.','neutro')],
   quiz:Q('Alguém propõe ir à praia e você aceita. Como responder de forma natural?','Pourquoi pas ?',['Pourquoi non ?','Parce que oui pas.','Pour quoi ?'],'Pourquoi pas ? = por que não? Um sim animado.')},
  'a1-pays':{intro:'Países femininos usam en (en France), masculinos au (au Brésil) e plurais aux (aux États-Unis). Na fala: Je viens du Brésil.',lines:[
-  L('Je viens du Brésil.','Sou do Brasil.','Venir de + le = du.','neutro'),
-  L('T’es déjà allé en Italie ?','Você já foi para a Itália?','Déjà = já.'),
+  L('Je viens du Brésil.','Sou do Brasil.','Je viens du Brésil é o jeito natural de dizer de onde você é. Brésil é masculino: de + le = du.','neutro'),
+  L('T’es déjà allé en Italie ?','Você já foi para a Itália?','Déjà = já. T’es é tu es dito rápido, e Italie é feminino, por isso en Italie.'),
   L('Je pars au Canada cet été.','Vou para o Canadá neste verão.','Au + país masculino.','neutro'),
   L('Il bosse aux États-Unis.','Ele trabalha nos Estados Unidos.','Aux + país plural.')],
   quiz:Q('Como dizer “eu sou do Brasil”?','Je viens du Brésil.',['Je viens de le Brésil.','Je viens en Brésil.','Je suis de Brésil.'],'O Brasil é masculino: de + le = du Brésil.')},
@@ -211,7 +211,7 @@ export const NATURAL_FR_A1={
   quiz:Q('Como dizer “ela tem cabelos longos”?','Elle a les cheveux longs.',['Elle est les cheveux longs.','Elle a des longs cheveux de.','Elle a le cheveu long.'],'Descrição física com avoir + les cheveux (plural).')},
  'a1-metiers':{intro:'Para profissões, o francês diz Il est médecin (sem artigo) ou C’est un médecin. Na conversa: Tu fais quoi dans la vie ?',lines:[
   L('Tu fais quoi dans la vie ?','O que você faz da vida?','Pergunta sobre a profissão.'),
-  L('Je suis étudiant en médecine.','Sou estudante de medicina.','Étudiant en + curso.','neutro'),
+  L('Je suis étudiant en médecine.','Sou estudante de medicina.','Para o curso, use étudiant en: étudiant en médecine, étudiante en droit.','neutro'),
   L('C’est un super prof.','É um professor ótimo.','Com adjetivo, use c’est un.'),
   L('Elle bosse dans une banque.','Ela trabalha num banco.','Bosser = trabalhar.','gíria')],
   quiz:Q('Como perguntar a profissão de alguém de forma natural?','Tu fais quoi dans la vie ?',['Tu fais quoi de la vie ?','Quelle est ta vie ?','Tu travailles quoi ?'],'Faire quoi dans la vie = trabalhar com o quê.')},
@@ -222,7 +222,7 @@ export const NATURAL_FR_A1={
   L('Le prochain bus passe dans dix minutes.','O próximo ônibus passa em dez minutos.','Passer = passar (pelo ponto).','neutro')],
   quiz:Q('Como oferecer carona: “quer que eu te deixe lá?”','Je te dépose ?',['Je te pose ?','Je te conduis à ?','Tu veux je te laisse ?'],'Déposer quelqu’un = deixar alguém num lugar de carro.')},
  'a1-classe':{intro:'Em aula, o professor usa o imperativo: Ouvrez le livre, Écoutez, Répétez. Os alunos dizem Je peux poser une question ?',lines:[
-  L('Ouvrez vos livres page dix.','Abram os livros na página dez.','Imperativo com vous.','neutro'),
+  L('Ouvrez vos livres page dix.','Abram os livros na página dez.','Na sala de aula, as instruções vêm no imperativo com vous: Ouvrez vos livres. A página vem sem preposição: page dix.','neutro'),
   L('Je peux poser une question ?','Posso fazer uma pergunta?','Poser une question = fazer uma pergunta.','neutro'),
   L('Ça veut dire quoi, ce mot ?','O que quer dizer essa palavra?','Vouloir dire = significar.'),
   L('Vous pouvez parler plus lentement ?','Pode falar mais devagar?','Pedido útil para quem aprende.','neutro')],
