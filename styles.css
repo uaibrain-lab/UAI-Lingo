@@ -1222,3 +1222,11 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
  .learn-tools .btn{padding:10px 8px;gap:6px;font-size:13px;white-space:nowrap}
 }
 @media(max-width:380px){.learn-tools .btn[data-action="placement-last"]{white-space:normal;flex-basis:100%}}
+
+/* UI/UX r181: celular pequeno: nome da tela no topo não encosta nos selos de XP (corta com reticências) */
+@media(max-width:850px){
+ .topbar .crumb{flex:1 1 auto;overflow:hidden}
+ .topbar .crumb strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .topbar .top-items{flex:0 0 auto}
+}
+@media(max-width:360px){.topbar .crumb strong{letter-spacing:.4px}}
