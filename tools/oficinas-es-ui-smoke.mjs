@@ -26,5 +26,5 @@ await act('of-list');await act('of-open',{id:'x-bar'});await act('of-next');asse
 await act('nav',{route:'escrever'});for(let i=0;i<150&&!/Um anúncio de quarto/.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(i%20===19)await act('nav',{route:'escrever'});}
 await act('of-level',{id:'todos'});
 assert.match(main.innerHTML,/Um anúncio de quarto/,'escrita nova aparece na lista');
-const wcount=(main.innerHTML.match(/data-action="of-open"/g)||[]).length;assert.equal(wcount,54,`54 propostas de escrita (${wcount})`);
-console.log('PASS: Conversar e Escrever no espanhol com 57 conversas (todas com rumo alternativo) e 54 escritas, filtro por nível e conversa nova aberta.');
+const wcount=(main.innerHTML.match(/data-action="of-open"/g)||[]).length;assert.equal(wcount,57,`57 propostas de escrita (${wcount})`);
+console.log('PASS: Conversar e Escrever no espanhol com 57 conversas (todas com rumo alternativo) e 57 escritas, filtro por nível e conversa nova aberta.');
