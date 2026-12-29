@@ -3,9 +3,9 @@ import assert from 'node:assert/strict';
 import {DETECTIVE,LEVELS,detectiveQuestions} from '../error-detective.js';
 import {english} from '../data.js';
 for(const [course,items] of Object.entries(DETECTIVE)){
- const total=110,low=20;
+ const total=115,low=20;
  assert.equal(items.length,total,course);assert.equal(new Set(items.map(x=>x.id)).size,total);
- for(const lv of LEVELS)assert.equal(items.filter(x=>x.level===lv).length,['A1','A2','B1','B2'].includes(lv)?low:15,`${course} ${lv}`);
+ for(const lv of LEVELS)assert.equal(items.filter(x=>x.level===lv).length,['A1','A2','B1','B2','C1'].includes(lv)?low:15,`${course} ${lv}`);
  for(const x of items){const all=[x.right,x.wrong,...x.others];assert.ok(LEVELS.includes(x.level));
   assert.equal(new Set(all.map(s=>s.toLowerCase())).size,4,`${x.id}: quatro frases diferentes`);
   assert.ok(x.tip.length>=25&&/[.!?]$/.test(x.tip),`${x.id}: explicação`);assert.ok(!/'/.test(all.join('')),`${x.id}: apóstrofo tipográfico`);}
@@ -33,4 +33,4 @@ const wrongChoice=item.wrong;await act('choose',{value:wrongChoice});await act('
 for(let k=0;k<20&&!/finish-wrap/.test(main.innerHTML);k++){await act('next-question');if(/finish-wrap/.test(main.innerHTML))break;const cur=DETECTIVE['en-pt-a1'].find(x=>main.innerHTML.includes(x.wrong));if(cur){await act('choose',{value:cur.right});await act('check-answer');}}
 await act('finish-return');await act('nav',{route:'praticar'});for(let i=0;i<50&&!/data-id="erros"/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
 assert.match(main.innerHTML,/Meus erros<\/strong><small>1 questão/,'a frase errada do detetive entra em Meus erros');
-console.log('PASS: Detetive de erros com 110 frases por idioma (en, fr, es, A1 a C2), liberado pelo nível estudado, jogável no Praticar, e o que se erra volta em Meus erros.');
+console.log('PASS: Detetive de erros com 115 frases por idioma (en, fr, es, A1 a C2), liberado pelo nível estudado, jogável no Praticar, e o que se erra volta em Meus erros.');
