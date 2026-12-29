@@ -98,7 +98,7 @@ export const english={
       t('Escreva: “Eu acordo cedo.”','I wake up early','Early significa cedo.')
     ]),
     lesson('likes','Eu gosto!','Preferências com like','Dizer do que você gosta',[
-      c('Como dizer “Eu gosto de música”?',['I like music','I am music','I have music','I go music'],'I like music','Like pode expressar gosto ou preferência.'),
+      c('Como dizer “Eu gosto de música”?',['I like music','I like of music','I am like music','I likes music'],'I like music','Like vai direto ao que se gosta, sem of: I like music. Com I, o verbo fica sem -s.'),
       m('Associe palavras de preferência',[['Like','Gostar'],['Love','Amar'],['Dislike','Não gostar'],['Favorite','Favorito(a)']],'Love expressa uma preferência mais intensa que like.'),
       o('Monte “Eu gosto de café.”',['coffee','I','like'],'I like coffee','Use I like + objeto para expressar gosto.'),
       l('Qual item foi mencionado?','I love chocolate',['Coffee','Chocolate','Tea','Bread'],'Chocolate','Love expressa gostar muito.'),
@@ -116,7 +116,7 @@ export const english={
   ]},
   {id:'u4',number:'04',title:'Na cidade',subtitle:'Comida, compras e caminhos',color:'#eb81ae',icon:'🏙️',lessons:[
     lesson('food','Na cafeteria','Pedidos simples','Pedir comidas e bebidas',[
-      c('Como pedir “Um café, por favor”?',['One water, please','A coffee, please','I am coffee','Coffee is here'],'A coffee, please','A coffee, please é um pedido comum.'),
+      c('Como pedir “Um café, por favor”?',['One water, please','A coffee, please','A coffee, for favor','A coffee, pleased'],'A coffee, please','A coffee, please é um pedido comum.'),
       m('Associe comidas e bebidas',[['Water','Água'],['Bread','Pão'],['Milk','Leite'],['Coffee','Café']],'Bread é pão; a pronúncia se aproxima de “bréd”.'),
       o('Monte “Eu quero água.”',['water','want','I'],'I want water','I want expressa desejo; I would like é mais educado.'),
       l('O que foi pedido?','I would like some tea',['Milk','Water','Tea','Coffee'],'Tea','I would like é uma forma polida de pedir algo.'),
@@ -158,7 +158,7 @@ export const english={
       t('Traduza: “Até amanhã!”','See you tomorrow','See you é uma despedida informal.')
     ]),
     lesson('help','Preciso de ajuda','Situações práticas','Pedir ajuda e dizer o que precisa',[
-      c('Como dizer “Preciso de ajuda”?',['I have help','I need help','I want hello','I know help'],'I need help','Need significa precisar.'),
+      c('Como dizer “Preciso de ajuda”?',['I need of help','I need help','I am need help','I needs help'],'I need help','Need significa precisar e vai direto ao que se precisa, sem of: I need help.'),
       m('Associe palavras úteis',[['Help','Ajuda'],['Understand','Entender'],['Repeat','Repetir'],['Slowly','Devagar']],'Please speak slowly é útil em conversas reais.'),
       o('Monte “Por favor, fale devagar.”',['slowly','speak','Please'],'Please speak slowly','Slowly significa devagar.'),
       l('O que a pessoa pediu?','Can you repeat please',['Speak louder','Repeat','Stop','Wait'],'Repeat','Repeat significa repetir.'),
