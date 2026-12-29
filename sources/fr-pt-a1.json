@@ -2406,9 +2406,9 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Eu não entendo”.",
-              "answer": "Je ne comprends pas",
-              "tip": "Je ne comprends pas: ne antes do verbo, pas depois. O d de comprends é mudo: “compran”.",
+              "prompt": "Diga “Estou procurando a estação.”",
+              "answer": "Je cherche la gare",
+              "tip": "Je cherche… pede ajuda para achar um lugar: je cherche la gare. O e final de cherche é mudo: soa “chérch”.",
               "id": "a1-aide-q6"
             },
             {
@@ -7787,9 +7787,9 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Com prazer!”",
-              "answer": "Avec plaisir",
-              "tip": "Avec plaisir = com prazer, para aceitar um convite ou um pedido.",
+              "prompt": "Diga “Por que não?” para aceitar o convite.",
+              "answer": "Pourquoi pas",
+              "tip": "Pourquoi pas ? aceita um convite sem muito entusiasmo: por que não? Soa “purquá pá”.",
               "id": "a2-si-q6"
             },
             {
