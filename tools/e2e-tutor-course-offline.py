@@ -21,7 +21,7 @@ with sync_playwright() as p:
     page.on('pageerror',lambda e: errors.append(str(e)))
     page.goto(url+'/#/tutor')
     expect(page.get_by_role('heading',name='Tutor IA',exact=True)).to_be_visible(timeout=30000)
-    expect(page.get_by_text('IA generativa indisponível neste dispositivo.')).to_be_visible()
+    expect(page.get_by_text('A IA não funciona neste aparelho.')).to_be_visible()
     page.get_by_role('button',name='Explicar esta lição').click()
     expect(page.locator('.tutor-message.assistant p').last).to_contain_text('Good morning')
     page.locator('#tutor-input').fill('Como digo bom dia em inglês? Responda em uma frase.')
