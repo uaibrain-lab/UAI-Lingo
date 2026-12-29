@@ -1209,3 +1209,10 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r168: correção da questão: resposta esperada em destaque, dica na linha de baixo */
 .feedback-message .feedback-answer{color:var(--text);font-weight:750}
+
+/* UI/UX r172: celular deitado: título das páginas mais baixo e menos espaço em cima, sobra mais tela para o conteúdo */
+@media(max-height:500px) and (orientation:landscape){
+ .main{padding-top:14px}
+ .page-heading{margin-bottom:16px}
+ .page-heading h1{font-size:26px;margin:4px 0 6px}
+}
