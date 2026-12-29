@@ -27,4 +27,12 @@ for(const [file,name] of files){
 {let longest=0,total=0;const seen=new Set();const walk=o=>{if(!o||typeof o!=='object'||seen.has(o))return;seen.add(o);const ch=o.choices;if(Array.isArray(ch)&&ch.length>2&&ch.every(c=>typeof c==='string')){const a=o.answer??o.correct??o.correctIndex;const ans=typeof a==='number'?ch[a]:(ch.includes(a)?a:null);if(ans!=null){total++;const L=ch.map(c=>c.length),max=Math.max(...L);if(ans.length===max&&L.filter(x=>x===max).length===1)longest++;}}for(const v of Array.isArray(o)?o:Object.values(o))walk(v);};
  for(const f of ['public-domain-library.js','video-assessments.js','music-library.js','contrast-readings.js','advanced-readings.js'])for(const v of Object.values(await import('../'+f)))walk(v);
  assert.ok(longest/total<0.3&&longest/total>0.1,`escutas, vídeos e leituras avançadas do inglês: a certa é a opção mais longa em ${longest} de ${total}`);}
+// Alternativas fora do lugar: nenhuma opção errada pode ser um texto inteiro (muito mais longa que a certa)
+// nem se repetir em várias questões, como acontecia nas unidades u49–u64 do inglês.
+{const fs=await import('node:fs');
+ for(const lang of ['en','fr'])for(const lv of ['a1','a2','b1','b2','c1','c2']){
+  const pack=JSON.parse(fs.readFileSync(new URL(`../content/${lang}-pt-a1-${lv}.json`,import.meta.url),'utf8')),wrong=new Map();
+  for(const u of pack.units)for(const l of u.lessons)for(const q of l.exercises){if(!Array.isArray(q.choices))continue;
+   for(const c of q.choices){if(c===q.answer)continue;assert.ok(c.length<=4*Math.max(q.answer.length,30),`${q.id}: alternativa errada longa demais (${c.slice(0,40)}…)`);if(c.length>25)wrong.set(c,(wrong.get(c)||0)+1);}}
+  for(const [c,n] of wrong)assert.ok(n<=6,`${lang} ${lv}: a alternativa “${c.slice(0,40)}” se repete em ${n} questões`);}}
 console.log('PASS: respostas das oficinas distribuídas entre as quatro posições nos três idiomas, nenhuma oficina com todas as respostas na mesma posição e, no diagnóstico, nas leituras de cultura, nas leituras das lições, nas escutas reais e no simulado TCF, a resposta certa não costuma ser a opção mais longa.');
