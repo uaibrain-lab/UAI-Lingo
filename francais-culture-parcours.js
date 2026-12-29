@@ -18,6 +18,8 @@ export const FRENCH_CULTURE_LINKS=Object.freeze({
  'b2-education':{id:'bac-et-grandes-ecoles',title:'O bac, as classes prépas e as grandes écoles',kind:'Cultura'},
  'b2-actualite':{id:'kiosque-et-la-une',title:'A banca de jornal e a “une”',kind:'Cultura'},
  'b2-lettre-formelle':{id:'veuillez-agreer',title:'As fórmulas da carta formal',kind:'Profissional'},
+ 'c1-conditionnel-journalistique':{id:'conditionnel-de-prudence',title:'O condicional de prudência na imprensa',kind:'Cultura'},
+ 'c1-oral-spontane':{id:'oral-spontane-ne',title:'O francês falado: o “ne” que desaparece',kind:'Léxico'},
  'a2-sante':{id:'soins-et-rendezvous',title:'Na consulta: sintomas e atendimento',kind:'Cotidiano'},
  'a2-travail':{id:'premier-emploi',title:'Primeiro dia no trabalho',kind:'Profissional'},
  'b2-expressions':{id:'images-et-sens',title:'Expressões figuradas sem tradução literal',kind:'Léxico'},
