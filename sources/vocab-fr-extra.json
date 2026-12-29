@@ -6993,6 +6993,97 @@
 "Assine no pé da página."
 ]
 ]
+},
+{
+"id": "x75",
+"level": "A2",
+"name": "Emoções e sentimentos",
+"words": [
+[
+"être de bonne humeur",
+"estar de bom humor",
+"",
+"Ce matin, je suis de bonne humeur.",
+"Hoje de manhã estou de bom humor."
+],
+[
+"être de mauvaise humeur",
+"estar de mau humor",
+"",
+"Il est de mauvaise humeur, laisse-le tranquille.",
+"Ele está de mau humor, deixa ele em paz."
+],
+[
+"avoir le moral",
+"estar animado",
+"",
+"Malgré la pluie, j’ai le moral.",
+"Apesar da chuva, estou animado."
+],
+[
+"être déçu",
+"estar decepcionado",
+"",
+"Je suis déçu, le film était nul.",
+"Estou decepcionado, o filme era ruim."
+],
+[
+"être soulagé",
+"estar aliviado",
+"",
+"Je suis soulagé, l’examen s’est bien passé.",
+"Estou aliviado, a prova foi bem."
+],
+[
+"avoir le trac",
+"estar nervoso (antes de apresentar)",
+"",
+"J’ai le trac avant chaque présentation.",
+"Fico nervoso antes de cada apresentação."
+],
+[
+"être ému",
+"estar emocionado",
+"",
+"Elle était émue pendant le discours.",
+"Ela estava emocionada durante o discurso."
+],
+[
+"en avoir marre",
+"estar de saco cheio",
+"",
+"J’en ai marre de ce bruit !",
+"Estou de saco cheio desse barulho!"
+],
+[
+"se sentir seul",
+"sentir-se sozinho",
+"",
+"Au début, je me sentais seul à Lyon.",
+"No começo, eu me sentia sozinho em Lyon."
+],
+[
+"être jaloux",
+"estar com ciúme",
+"",
+"Il est un peu jaloux de son frère.",
+"Ele tem um pouco de ciúme do irmão."
+],
+[
+"avoir honte",
+"ter vergonha",
+"",
+"J’ai honte, j’ai oublié son anniversaire.",
+"Estou com vergonha, esqueci o aniversário dela."
+],
+[
+"être pressé",
+"estar com pressa",
+"",
+"Désolé, je suis pressé, on se parle ce soir.",
+"Desculpe, estou com pressa, a gente se fala à noite."
+]
+]
 }
 ]
 }
