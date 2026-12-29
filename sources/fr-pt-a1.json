@@ -1291,7 +1291,7 @@
               "choices": [
                 "Où est l’heure ?",
                 "Quelle heure est-il ?",
-                "Quand est-il ?",
+                "Quelle heure fait-il ?",
                 "Quel jour est-il ?"
               ],
               "answer": "Quelle heure est-il ?",
@@ -3216,9 +3216,9 @@
               "type": "choice",
               "prompt": "Como se pergunta o número do calçado?",
               "choices": [
-                "Quelle est votre taille de chaud ?",
-                "Quel est votre nombre de pied ?",
-                "Combien mesurez-vous le soulier ?",
+                "Quel est votre numéro de pied ?",
+                "Quelle est votre taille de pied ?",
+                "Combien mesure votre chaussure ?",
                 "Quelle est votre pointure ?"
               ],
               "answer": "Quelle est votre pointure ?",
@@ -5553,7 +5553,7 @@
               "choices": [
                 "o sobrenome",
                 "o primeiro nome",
-                "o apelido do pai",
+                "o nome do meio",
                 "a profissão"
               ],
               "answer": "o primeiro nome",
@@ -9288,8 +9288,8 @@
               "type": "choice",
               "prompt": "Qual é a ordem correta?",
               "choices": [
-                "J’ai essayé déjà-t.",
-                "Déjà j’essayé ai.",
+                "J’ai essayé déjà.",
+                "J’ai déjà essayer.",
                 "J’ai essayer déjà.",
                 "J’ai déjà essayé."
               ],
