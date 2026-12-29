@@ -3,6 +3,10 @@
 // Uma ausência de vínculo significa "sem oficina diretamente correspondente", não domínio do conteúdo.
 // Não altera a progressão, os IDs, as avaliações ou o formato do progresso salvo.
 export const LESSON_GRAMMAR_MAP=Object.freeze({
+  "c1-humour-ironie": ["negations-registres"],
+  "c2-figures": ["negations-registres", "mise-en-relief"],
+  "c1-collocations": ["precision-nominalisation"],
+  "c2-connotation": ["reformulation-registres"],
   "a2-sante": ["pontes-avoir-expressions", "pratique-depuis-pendant"],
   "a2-travail": ["passe-compose-avoir", "pratique-depuis-pendant"],
   "a2-emotions": ["fondations-pronominaux-routine"],
