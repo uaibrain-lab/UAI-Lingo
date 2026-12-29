@@ -110,7 +110,7 @@
                 "À"
               ],
               "answer": "À bientôt",
-              "tip": "À bientôt significa até breve.",
+              "tip": "À bientôt (até breve) se escreve com acento grave no à e junto em bientôt. Para “até logo” no mesmo dia, diga à tout à l’heure.",
               "id": "a1-salut-q4"
             },
             {
@@ -138,7 +138,7 @@
               "type": "type",
               "prompt": "Escreva em francês: “Tchau” (forma formal).",
               "answer": "Au revoir",
-              "tip": "Au revoir é a despedida padrão.",
+              "tip": "Au revoir é a despedida que serve para qualquer pessoa, mesmo desconhecida. Com amigos, salut ou ciao também servem.",
               "id": "a1-salut-q7"
             }
           ]
@@ -187,7 +187,7 @@
                 "Eu gosto da Ana"
               ],
               "answer": "Meu nome é Ana",
-              "tip": "Je m’appelle = eu me chamo.",
+              "tip": "Je m’appelle vem de s’appeler, “chamar-se”: literalmente “eu me chamo”. É o jeito mais comum de dizer o nome.",
               "id": "a1-nom-q1"
             },
             {
@@ -237,7 +237,7 @@
                 "Léo"
               ],
               "answer": "Je m’appelle Léo",
-              "tip": "Je m’appelle = meu nome é.",
+              "tip": "O me vira m’ antes de vogal: je m’appelle, nunca “je me appelle”. O nome vem no fim, como em português.",
               "id": "a1-nom-q4"
             },
             {
@@ -251,7 +251,7 @@
                 "Où habites-tu ?"
               ],
               "answer": "Comment tu t’appelles ?",
-              "tip": "Essa pergunta quer saber o nome.",
+              "tip": "Comment tu t’appelles ? é a pergunta informal, com tu. Para alguém que você trata por vous: Comment vous appelez-vous ?",
               "id": "a1-nom-q5"
             },
             {
@@ -265,7 +265,7 @@
               "type": "type",
               "prompt": "Escreva em francês: “Prazer” (dito por uma mulher).",
               "answer": "Enchantée",
-              "tip": "O feminino acrescenta -e.",
+              "tip": "Enchanté (prazer) concorda com quem fala: um homem diz enchanté, uma mulher escreve enchantée. Na fala, as duas soam igual.",
               "id": "a1-nom-q7"
             }
           ]
@@ -327,7 +327,7 @@
                 "douze"
               ],
               "answer": "douze",
-              "tip": "Douze = 12; treize = 13.",
+              "tip": "Douze é 12 e treize é 13: o -ze no fim é a marca de 11 a 16 (onze, douze, treize, quatorze, quinze, seize).",
               "id": "a1-nombres-q2"
             },
             {
@@ -364,7 +364,7 @@
                 "deux"
               ],
               "answer": "un deux trois",
-              "tip": "Um, dois, três = un, deux, trois.",
+              "tip": "Na contagem, os números vão sem vírgula e sem et: un, deux, trois. Repare em deux, com x mudo no fim.",
               "id": "a1-nombres-q4"
             },
             {
@@ -389,7 +389,7 @@
                 "1 2 3 4 5",
                 "1, 2, 3, 4, 5"
               ],
-              "tip": "Em cinq, o “q” soa como “k”.",
+              "tip": "Em cinq, o q soa “k” e se pronuncia: “sank”. Em quatre, o “re” final quase some: “katr”.",
               "id": "a1-nombres-q6"
             },
             {
@@ -456,7 +456,7 @@
                 "êtes"
               ],
               "answer": "sommes",
-              "tip": "Nous combina com sommes.",
+              "tip": "Être é irregular: nous sommes (nós somos). Não confunda com sont, que é de ils e elles.",
               "id": "a1-etre-q1"
             },
             {
@@ -469,7 +469,7 @@
                 "es"
               ],
               "answer": "êtes",
-              "tip": "Vous combina com êtes.",
+              "tip": "Vous êtes serve para “vocês são” e para o tratamento formal “o senhor é”. Repare no acento circunflexo em êtes.",
               "id": "a1-etre-q2"
             },
             {
@@ -506,7 +506,7 @@
                 "est"
               ],
               "answer": "Elle est médecin",
-              "tip": "A profissão não leva artigo.",
+              "tip": "Com être, a profissão vem sem artigo: Elle est médecin, e não “Elle est une médecin”. Com c’est, o artigo volta: C’est un médecin.",
               "id": "a1-etre-q4"
             },
             {
@@ -541,7 +541,7 @@
                 "Vous êtes des amis",
                 "Vous êtes amies"
               ],
-              "tip": "Vous êtes = vocês são / o senhor é.",
+              "tip": "Vous êtes amis: com vous, o verbo é êtes, e o adjetivo vai para o plural com -s.",
               "id": "a1-etre-q7"
             }
           ]
@@ -603,7 +603,7 @@
                 "as"
               ],
               "answer": "avez",
-              "tip": "Vous avez = vocês têm.",
+              "tip": "Avoir é ter: vous avez (vocês têm). Na pergunta informal, basta a entonação: Vous avez un chien ?",
               "id": "a1-avoir-q2"
             },
             {
@@ -640,7 +640,7 @@
                 "Nous"
               ],
               "answer": "Nous avons faim",
-              "tip": "Avoir faim = ter fome.",
+              "tip": "Fome em francês se “tem”, como em português antigo: avoir faim. Nous avons faim, e não “nous sommes faim”.",
               "id": "a1-avoir-q4"
             },
             {
@@ -661,14 +661,14 @@
               "type": "speak",
               "prompt": "Diga “Eu tenho vinte anos”.",
               "answer": "J’ai vingt ans",
-              "tip": "Vingt: o “g” e o “t” são mudos.",
+              "tip": "A idade também vai com avoir: j’ai vingt ans. Em vingt, o g e o t são mudos: “van”. E ans é obrigatório no fim.",
               "id": "a1-avoir-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Ela está com frio.”",
               "answer": "Elle a froid",
-              "tip": "Avoir froid = sentir frio.",
+              "tip": "Frio, calor, fome e sede vão com avoir: avoir froid, avoir chaud, avoir faim, avoir soif. Elle a froid = ela está com frio.",
               "id": "a1-avoir-q7"
             }
           ]
@@ -717,7 +717,7 @@
                 "la"
               ],
               "answer": "la",
-              "tip": "Maison é feminino: la maison.",
+              "tip": "Maison é feminina, então leva la. Em francês, o gênero nem sempre bate com o do português, por isso vale decorar o artigo junto com a palavra.",
               "id": "a1-articles-q1"
             },
             {
@@ -730,7 +730,7 @@
                 "la"
               ],
               "answer": "un",
-              "tip": "Ami (homem) é masculino: un ami.",
+              "tip": "Ami é masculino: un ami. Para uma amiga, a palavra ganha -e e o artigo muda: une amie. Na fala, un ami tem ligação: “un-nami”.",
               "id": "a1-articles-q2"
             },
             {
@@ -767,7 +767,7 @@
                 "une"
               ],
               "answer": "J’ai une amie",
-              "tip": "Une indica substantivo feminino.",
+              "tip": "Une é o artigo indefinido feminino: une amie (uma amiga). O e final de amie não se pronuncia.",
               "id": "a1-articles-q4"
             },
             {
@@ -781,21 +781,21 @@
                 "L’enfant mange une pomme"
               ],
               "answer": "Les enfants mangent des pommes",
-              "tip": "Les e des indicam plural.",
+              "tip": "Les é “os/as” e des é “uns/umas”, os dois no plural. O s de les se liga à vogal seguinte: les enfants soa “le-zanfan”.",
               "id": "a1-articles-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “o livro e a mesa”.",
               "answer": "Le livre et la table",
-              "tip": "Livre é masculino; table é feminino.",
+              "tip": "Livre é masculino (le livre) e table é feminino (la table). O et liga os dois, sem vírgula.",
               "id": "a1-articles-q6"
             },
             {
               "type": "type",
               "prompt": "Escreva com artigo definido: “a escola”.",
               "answer": "L’école",
-              "tip": "Antes de vogal, la vira l’.",
+              "tip": "Antes de vogal ou h mudo, le e la viram l’: l’école, l’hôtel. Por isso não se escreve “la école”.",
               "id": "a1-articles-q7"
             }
           ]
@@ -855,7 +855,7 @@
                 "Mon"
               ],
               "answer": "Ma",
-              "tip": "Sœur é feminino: ma sœur.",
+              "tip": "O possessivo concorda com a coisa possuída, não com o dono: ma sœur (minha irmã), mon frère (meu irmão).",
               "id": "a1-famille-q1"
             },
             {
@@ -905,7 +905,7 @@
                 "ma"
               ],
               "answer": "Voici ma mère",
-              "tip": "Voici apresenta alguém ou algo.",
+              "tip": "Voici é “aqui está, este é”, para apresentar alguém: Voici ma mère. Voilà serve para algo um pouco mais longe.",
               "id": "a1-famille-q4"
             },
             {
@@ -926,14 +926,14 @@
               "type": "speak",
               "prompt": "Diga “Meu pai e minha mãe”.",
               "answer": "Mon père et ma mère",
-              "tip": "Père é masculino; mère é feminino.",
+              "tip": "Mon père et ma mère: mon antes do masculino, ma antes do feminino. Os dois soam diferente: “mon” nasal e “ma” aberto.",
               "id": "a1-famille-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Meus irmãos” (homens).",
               "answer": "Mes frères",
-              "tip": "Frères é o plural de frère.",
+              "tip": "Mes é o possessivo plural para masculino e feminino: mes frères, mes sœurs. O s de frères é mudo.",
               "id": "a1-famille-q7"
             }
           ]
@@ -982,7 +982,7 @@
                 "grand"
               ],
               "answer": "grande",
-              "tip": "Feminino singular: grande.",
+              "tip": "Grand vira grande no feminino. Na fala, o d passa a soar: grand (“gran”) e grande (“grand”).",
               "id": "a1-adjectifs-q1"
             },
             {
@@ -1032,7 +1032,7 @@
                 "Ils"
               ],
               "answer": "Ils sont petits",
-              "tip": "Plural masculino: petits.",
+              "tip": "Ils sont petits: o adjetivo vai para o plural com -s, que não se pronuncia. Ils é masculino ou misto.",
               "id": "a1-adjectifs-q4"
             },
             {
@@ -1046,21 +1046,21 @@
                 "Elle est contente"
               ],
               "answer": "Elle est contente",
-              "tip": "Contente é feminino singular.",
+              "tip": "Content vira contente no feminino, e o t passa a soar. Elle est contente = ela está feliz, satisfeita.",
               "id": "a1-adjectifs-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Ela é pequena”.",
               "answer": "Elle est petite",
-              "tip": "Petite = pequena (feminino).",
+              "tip": "Petite é o feminino de petit. Com o e no fim, o t passa a soar: “petit” (“pti”) e “petite” (“ptit”).",
               "id": "a1-adjectifs-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Uma casa pequena.”",
               "answer": "Une petite maison",
-              "tip": "Petit costuma vir antes do substantivo.",
+              "tip": "Alguns adjetivos curtos vêm antes do substantivo: petit, grand, beau, bon, jeune. Une petite maison, e não “une maison petite”.",
               "id": "a1-adjectifs-q7"
             }
           ]
@@ -1109,7 +1109,7 @@
                 "Je ne suis pas français"
               ],
               "answer": "Je ne suis pas français",
-              "tip": "Ne antes do verbo e pas depois.",
+              "tip": "Na negação, ne vem antes do verbo e pas logo depois: je ne suis pas. Ne vira n’ antes de vogal: je n’ai pas.",
               "id": "a1-negation-q1"
             },
             {
@@ -1161,7 +1161,7 @@
                 "anglais"
               ],
               "answer": "Je ne parle pas anglais",
-              "tip": "Ne e pas cercam o verbo.",
+              "tip": "Ne e pas cercam o verbo conjugado: Je ne parle pas anglais. Os nomes de línguas vão com minúscula.",
               "id": "a1-negation-q4"
             },
             {
@@ -1175,14 +1175,14 @@
                 "Il est là"
               ],
               "answer": "Il n’est pas là",
-              "tip": "Il n’est pas = ele não está.",
+              "tip": "Il n’est pas là = ele não está. Ne vira n’ antes de vogal, e là, com acento, quer dizer “aqui, lá”.",
               "id": "a1-negation-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Eu não entendo”.",
               "answer": "Je ne comprends pas",
-              "tip": "Comprendre = entender.",
+              "tip": "Comprendre é entender. Na negação: je ne comprends pas. O d de comprends é mudo: “compran”.",
               "id": "a1-negation-q6"
             },
             {
@@ -1192,7 +1192,7 @@
               "aliases": [
                 "On n’a pas de voiture"
               ],
-              "tip": "Depois de pas, usa-se de.",
+              "tip": "Depois de pas, un, une e des viram de: J’ai une voiture → Je n’ai pas de voiture. Antes de vogal: pas d’argent.",
               "id": "a1-negation-q7"
             }
           ]
@@ -1290,7 +1290,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "São verbos regulares em -er.",
+              "tip": "Os verbos em -er são regulares: tiram o -er e recebem -e, -es, -e, -ons, -ez, -ent. Parler, aimer e habiter seguem esse modelo.",
               "id": "a1-er-q3"
             },
             {
@@ -1317,7 +1317,7 @@
                 "parler"
               ],
               "answer": "travailler",
-              "tip": "Travaillez = vocês trabalham.",
+              "tip": "A terminação -ez é de vous: vous travaillez (vocês trabalham). Ela soa “ê”, como o -er do infinitivo.",
               "id": "a1-er-q5"
             },
             {
@@ -1334,7 +1334,7 @@
               "aliases": [
                 "Elle vit ici"
               ],
-              "tip": "Elle habite = ela mora.",
+              "tip": "Habiter é morar: elle habite ici. O h é mudo, por isso o som liga com elle: “é-labit”.",
               "id": "a1-er-q7"
             }
           ]
@@ -1396,7 +1396,7 @@
                 "lundi"
               ],
               "answer": "mercredi",
-              "tip": "Mardi é terça; depois vem quarta.",
+              "tip": "Mardi é terça e mercredi é quarta. Os dias da semana são masculinos e vão com minúscula: le mercredi.",
               "id": "a1-heure-q2"
             },
             {
@@ -1421,7 +1421,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Os dias não levam maiúscula.",
+              "tip": "Em francês, os dias e os meses vão com minúscula: lundi, mardi, janvier. Com le, indicam hábito: le lundi = às segundas.",
               "id": "a1-heure-q3"
             },
             {
@@ -1434,7 +1434,7 @@
                 "huit"
               ],
               "answer": "Il est huit heures",
-              "tip": "Il est + hora + heures.",
+              "tip": "Para dizer a hora: Il est + número + heures. Il est huit heures. Com une, fica no singular: Il est une heure.",
               "id": "a1-heure-q4"
             },
             {
@@ -1455,7 +1455,7 @@
               "type": "speak",
               "prompt": "Diga “meio-dia e meia-noite”.",
               "answer": "midi et minuit",
-              "tip": "Midi = meio-dia; minuit = meia-noite.",
+              "tip": "Midi é meio-dia e minuit é meia-noite, e nenhum dos dois leva heures: Il est midi, e não “Il est midi heures”.",
               "id": "a1-heure-q6"
             },
             {
@@ -1563,7 +1563,7 @@
                 "tu"
               ],
               "answer": "Est-ce que tu parles français",
-              "tip": "Est-ce que abre a pergunta.",
+              "tip": "Est-ce que abre a pergunta sem mudar a ordem da frase: Est-ce que tu parles français ? Antes de vogal vira est-ce qu’.",
               "id": "a1-questions-q4"
             },
             {
@@ -1584,7 +1584,7 @@
               "type": "speak",
               "prompt": "Pergunte: “Onde você mora?” (tu)",
               "answer": "Où habites-tu",
-              "tip": "Também se aceita Où tu habites.",
+              "tip": "Na inversão, o verbo vem antes do sujeito, ligados por hífen: Où habites-tu ? Na fala, também se diz Tu habites où ?",
               "aliases": [
                 "Où tu habites",
                 "Tu habites où"
@@ -1694,7 +1694,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Aprenda o gênero de cada lugar.",
+              "tip": "Cada lugar tem gênero: le cinéma, la plage, l’école. É o gênero que decide entre au, à la e à l’.",
               "id": "a1-aller-q3"
             },
             {
@@ -1707,7 +1707,7 @@
                 "travailler"
               ],
               "answer": "Elle va travailler demain",
-              "tip": "Futuro próximo: aller + infinitivo.",
+              "tip": "O futuro próximo é aller + infinitivo, como “vou trabalhar”: Elle va travailler demain.",
               "id": "a1-aller-q4"
             },
             {
@@ -1721,14 +1721,14 @@
                 "au cinéma"
               ],
               "answer": "au marché",
-              "tip": "Au marché = ao mercado.",
+              "tip": "À + le vira au: au marché, au cinéma. Com feminino fica à la: à la boulangerie.",
               "id": "a1-aller-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Nós vamos ao cinema”.",
               "answer": "Nous allons au cinéma",
-              "tip": "Nous allons = nós vamos.",
+              "tip": "Aller é irregular: nous allons (nós vamos). Au cinéma porque cinéma é masculino: à + le = au.",
               "id": "a1-aller-q6"
             },
             {
@@ -1787,7 +1787,7 @@
                 "Donne-moi un café."
               ],
               "answer": "Je voudrais un café, s’il vous plaît.",
-              "tip": "Je voudrais é a forma polida.",
+              "tip": "Je voudrais (eu queria) é a forma educada de pedir. Je veux (eu quero) soa seco no café ou na loja.",
               "id": "a1-manger-q1"
             },
             {
@@ -1800,7 +1800,7 @@
                 "des"
               ],
               "answer": "du",
-              "tip": "Pain é masculino: du pain.",
+              "tip": "Para uma quantidade que não se conta, use du, de la ou de l’: du pain, de la confiture, de l’eau.",
               "id": "a1-manger-q2"
             },
             {
@@ -1859,7 +1859,7 @@
               "type": "speak",
               "prompt": "Peça “Um café, por favor”.",
               "answer": "Un café s’il vous plaît",
-              "tip": "S’il vous plaît = por favor.",
+              "tip": "S’il vous plaît é o “por favor” formal; com amigos, s’il te plaît. Na fala soa “sil vu plé”.",
               "id": "a1-manger-q6"
             },
             {
@@ -1919,7 +1919,7 @@
                 "soixante"
               ],
               "answer": "soixante-dix",
-              "tip": "Soixante-dix = 60 + 10.",
+              "tip": "Na França, 70 é soixante-dix, “sessenta e dez”. 71 é soixante et onze, e 80 é quatre-vingts, “quatro vintes”.",
               "id": "a1-prix-q1"
             },
             {
@@ -1932,7 +1932,7 @@
                 "cet"
               ],
               "answer": "cette",
-              "tip": "Chemise é feminino: cette.",
+              "tip": "Cette é “esta, essa” antes de feminino: cette chemise. No masculino é ce (ce pantalon), e antes de vogal, cet (cet hôtel).",
               "id": "a1-prix-q2"
             },
             {
@@ -1983,7 +1983,7 @@
                 "4 euros"
               ],
               "answer": "40 euros",
-              "tip": "Quarante = 40; quatorze = 14.",
+              "tip": "Quarante (40) e quatorze (14) se confundem no ouvido. Quarante tem o “an” nasal; quatorze termina em “orz”.",
               "id": "a1-prix-q5"
             },
             {
