@@ -36,7 +36,7 @@ export const NATURAL_EN_A1={
   quiz:Q('Alguém pergunta “How are you?”. Qual resposta é a mais comum na fala?','I’m good, thanks. You?',['I am being good.','I have good.','I’m well very.'],'I’m good, thanks é a resposta natural. You? devolve a pergunta.')},
  family:{intro:'Para família, nativos usam mom, dad, my folks (meus pais) e my brother/sister. Também é comum perguntar Do you have any siblings?',lines:[
   L('My mom’s a teacher.','Minha mãe é professora.','Mom é americano; mum é britânico.'),
-  L('Do you have any brothers or sisters?','Você tem irmãos?','Any em perguntas.','neutro'),
+  L('Do you have any brothers or sisters?','Você tem irmãos?','Em perguntas e negativas, use any: Do you have any brothers? Em afirmativas, some: I have some friends.','neutro'),
   L('I’m visiting my folks this weekend.','Vou visitar meus pais neste fim de semana.','Folks = pais, família.','gíria'),
   L('She’s my cousin, but we’re like sisters.','Ela é minha prima, mas somos como irmãs.','Like = como.')],
   quiz:Q('O que significa “my folks” numa conversa?','Meus pais.',['Meus garfos.','Meus amigos do trabalho.','Meus vizinhos.'],'Folks = pais ou família, bem informal.')},
@@ -54,7 +54,7 @@ export const NATURAL_EN_A1={
   quiz:Q('Como dizer, de forma educada, que você não gosta muito de café?','I’m not a big fan of coffee.',['I no like coffee.','I don’t fan coffee.','Coffee is not my fan.'],'Not a big fan of = não sou muito fã de. Soa mais gentil que I don’t like.')},
  questions:{intro:'Perguntas do dia a dia são curtas e contraídas: What do you do?, Where are you from?, Do you wanna…?',lines:[
   L('So, what do you do?','E aí, você trabalha com o quê?','What do you do? pergunta a profissão.'),
-  L('Where are you from?','De onde você é?','Preposição from no fim.','neutro'),
+  L('Where are you from?','De onde você é?','Em inglês, a preposição fica no fim da pergunta: Where are you from? (não From where are you?).','neutro'),
   L('Do you wanna come?','Quer vir?','Wanna = want to.','gíria'),
   L('How come?','Como assim? / Por quê?','How come? = why?, bem informal.')],
   quiz:Q('Numa festa, alguém pergunta “What do you do?”. O que ela quer saber?','Com o que você trabalha.',['O que você está fazendo agora.','O que você faz no fim de semana.','O que você quer beber.'],'What do you do? = qual é a sua profissão.')},
@@ -78,7 +78,7 @@ export const NATURAL_EN_A1={
   quiz:Q('Como perguntar o caminho até um museu?','How do I get to the museum?',['How I go the museum?','Where is the way of the museum?','How arrive museum?'],'How do I get to…? = como eu chego a…?')},
  weather:{intro:'O tempo é assunto clássico: It’s freezing, It’s so hot today, Looks like rain.',lines:[
   L('It’s freezing out there!','Tá um gelo lá fora!','Freezing = muito frio.'),
-  L('It’s so hot today.','Tá muito calor hoje.','So reforça o adjetivo.'),
+  L('It’s so hot today.','Tá muito calor hoje.','So reforça o adjetivo: it’s so hot today. Very também serve, mas so é mais comum na fala.'),
   L('Looks like it’s gonna rain.','Parece que vai chover.','Looks like = parece que.'),
   L('What’s the weather like tomorrow?','Como vai estar o tempo amanhã?','What’s… like? pede descrição.','neutro')],
   quiz:Q('Como dizer que está muito frio lá fora, do jeito que se fala?','It’s freezing out there!',['It’s very cold of outside.','It makes cold outside.','It’s ice there.'],'Freezing = congelando, muito frio.')},
@@ -89,19 +89,19 @@ export const NATURAL_EN_A1={
   L('I can’t this time, maybe next week?','Desta vez não dá, quem sabe semana que vem?','Recusa educada.')],
   quiz:Q('Um amigo convida para um café e você aceita. O que diz?','Sounds good!',['It sounds good to me very.','Good sound!','Yes, I accept your invitation.'],'Sounds good! = beleza, fechado. A última opção soa formal demais.')},
  help:{intro:'Para pedir ajuda ou entender melhor: Can you help me?, Sorry, I don’t get it, Could you speak more slowly?',lines:[
-  L('Could you help me with this?','Você pode me ajudar com isso?','Could you…? é educado.','neutro'),
+  L('Could you help me with this?','Você pode me ajudar com isso?','Could you + verbo base é a forma educada de pedir: Could you help me with this? Mais direto: Can you…?','neutro'),
   L('Sorry, I don’t get it.','Desculpa, não entendi.','Get it = entender.'),
   L('Could you speak a little slower?','Pode falar um pouco mais devagar?','Pedido útil para quem aprende.','neutro'),
   L('What does that mean?','O que isso quer dizer?','Mean = significar.','neutro')],
   quiz:Q('Você não entendeu uma piada. O que diz?','Sorry, I don’t get it.',['Sorry, I don’t take it.','Sorry, I no understand.','Sorry, it doesn’t enter.'],'Get it = entender. Muito usado na fala.')},
  time:{intro:'Nas horas, os americanos dizem muito os números direto: It’s seven thirty, It’s ten fifteen. E perguntam What time is it? ou Do you have the time?',lines:[
   L('What time is it?','Que horas são?','A pergunta mais comum.','neutro'),
-  L('It’s seven thirty.','São sete e meia.','Hora + minutos, direto.','neutro'),
+  L('It’s seven thirty.','São sete e meia.','Na fala, é comum dizer a hora e os minutos direto: It’s seven thirty = São sete e meia.','neutro'),
   L('I’ll be there around eight.','Chego lá por volta das oito.','Around = por volta de.'),
   L('We’re running late!','A gente tá atrasado!','Run late = estar atrasado.')],
   quiz:Q('Como dizer “chego por volta das nove”?','I’ll be there around nine.',['I arrive there around of nine.','I’ll be there about the nine hours.','I go there nine around.'],'Around nine = por volta das nove. Não se diz “nine hours” para horas do relógio.')},
  days:{intro:'Dias e meses vêm com on (on Monday), in (in May) e expressões como this weekend, next week, the day after tomorrow.',lines:[
-  L('See you on Monday!','Até segunda!','On + dia da semana.'),
+  L('See you on Monday!','Até segunda!','Dias da semana usam on: on Monday, on Friday. See you on Monday! = Até segunda!'),
   L('What are you doing this weekend?','O que você vai fazer neste fim de semana?','This weekend = este fim de semana.'),
   L('My birthday’s in May.','Meu aniversário é em maio.','In + mês.','neutro'),
   L('TGIF!','Graças a Deus é sexta!','Thank God it’s Friday, gíria de mensagem.','gíria')],
@@ -137,7 +137,7 @@ export const NATURAL_EN_A1={
   L('The kitchen’s a mess.','A cozinha tá uma bagunça.','Mess = bagunça.')],
   quiz:Q('Você recebe um amigo em casa. Como dizer “fique à vontade”?','Make yourself at home.',['Make your house.','Stay comfortable of home.','Be in your home.'],'Make yourself at home = sinta-se em casa.')},
  thereis:{intro:'Na fala, there is vira there’s, até com plural às vezes. Is there…? é a pergunta para procurar algo.',lines:[
-  L('There’s a great café nearby.','Tem um café ótimo aqui perto.','There’s = there is.'),
+  L('There’s a great café nearby.','Tem um café ótimo aqui perto.','There’s é there is: há, tem. Use para dizer que algo existe num lugar: There’s a great café nearby.'),
   L('Is there a pharmacy around here?','Tem uma farmácia aqui por perto?','Around here = por aqui.','neutro'),
   L('There aren’t any seats left.','Não sobrou nenhum lugar.','Any em negativas.','neutro'),
   L('There’s nothing to do here.','Não tem nada para fazer aqui.','Nothing = nada.')],
@@ -150,7 +150,7 @@ export const NATURAL_EN_A1={
   quiz:Q('Como dizer “está bem ali”?','It’s right there.',['It’s correct there.','It’s there right ok.','It’s just place there.'],'Right aqui reforça: right there = bem ali.')},
  does:{intro:'Na pergunta, does you some na fala: “Does she…” soa “Duz she…”. E respostas curtas: Yeah, she does / No, he doesn’t.',lines:[
   L('Does she work here? – Yeah, she does.','Ela trabalha aqui? – Trabalha.','Resposta curta repete does.'),
-  L('He doesn’t eat meat.','Ele não come carne.','Doesn’t + verbo base.','neutro'),
+  L('He doesn’t eat meat.','Ele não come carne.','Com he, she e it, a negação usa doesn’t, e o verbo perde o -s: he doesn’t eat (não doesn’t eats).','neutro'),
   L('Does it matter?','Isso importa?','Matter = importar.'),
   L('It doesn’t matter.','Tanto faz. / Não importa.','Frase muito usada.')],
   quiz:Q('Alguém pergunta qual filme ver e você não tem preferência. O que diz?','It doesn’t matter.',['It don’t matter.','It doesn’t matters.','No matter it.'],'It doesn’t matter = tanto faz. Doesn’t + verbo base: matter.')},
@@ -162,7 +162,7 @@ export const NATURAL_EN_A1={
   quiz:Q('Como dizer “de vez em quando” de forma natural?','every now and then',['each now and after','sometimes and times','one time in a time'],'Every now and then (ou once in a while) = de vez em quando.')},
  workstudy:{intro:'Para trabalho e estudo: I work at…, I’m in med school, I’m a student, I’m studying for a test.',lines:[
   L('I’m in med school.','Faço faculdade de medicina.','Med school = medical school.'),
-  L('I work at a hospital.','Trabalho num hospital.','Work at + lugar.','neutro'),
+  L('I work at a hospital.','Trabalho num hospital.','Para o lugar de trabalho, use at ou in: I work at a hospital. Para a empresa, for: I work for Google.','neutro'),
   L('I’ve got a test tomorrow.','Tenho prova amanhã.','I’ve got = I have, na fala.'),
   L('I’m so busy this week.','Tô muito ocupado essa semana.','Busy = ocupado.')],
   quiz:Q('Como dizer “faço faculdade de medicina” do jeito que se fala nos EUA?','I’m in med school.',['I do medicine faculty.','I make medical school.','I’m in the faculty of medicine.'],'Med school = faculdade de medicina. Faculty em inglês é o corpo docente.')},
@@ -173,14 +173,14 @@ export const NATURAL_EN_A1={
   L('I’m just chilling at home.','Só tô de boa em casa.','Chilling = relaxando.','gíria')],
   quiz:Q('Um amigo manda “What are you up to?”. O que ele pergunta?','O que você está fazendo.',['Para onde você está subindo.','Quanto você mede.','Você está acordado?'],'What are you up to? = o que você está fazendo / aprontando.')},
  actions:{intro:'Para descrever uma cena, nativos usam o -ing com expressões como hanging out, waiting for, looking at.',lines:[
-  L('They’re waiting for the bus.','Eles estão esperando o ônibus.','Wait for = esperar por.','neutro'),
+  L('They’re waiting for the bus.','Eles estão esperando o ônibus.','Wait pede for antes de quem ou do que se espera: wait for the bus. Sem for, só wait: I’m waiting.','neutro'),
   L('The kids are playing outside.','As crianças estão brincando lá fora.','Kids = crianças.'),
   L('She’s looking at her phone.','Ela está olhando o celular.','Look at = olhar para.','neutro'),
   L('Everyone’s just hanging out.','Todo mundo tá só de bobeira.','Hang out = passar o tempo junto.')],
   quiz:Q('Como dizer “eles estão esperando o ônibus”?','They’re waiting for the bus.',['They’re waiting the bus for.','They waiting the bus.','They’re hoping the bus.'],'Wait for + coisa/pessoa. Hope é ter esperança.')},
  nowhabit:{intro:'Diferença na prática: I work from home (sempre) e I’m working from home today (só hoje).',lines:[
   L('I usually drive, but today I’m taking the bus.','Normalmente vou de carro, mas hoje vou de ônibus.','Rotina no simples; exceção no continuous.'),
-  L('I’m working from home today.','Hoje tô trabalhando de casa.','Situação temporária.'),
+  L('I’m working from home today.','Hoje tô trabalhando de casa.','O present continuous indica algo temporário: I’m working from home today. Para hábito, I work from home.'),
   L('She lives in Rio, but she’s staying with us this week.','Ela mora no Rio, mas está ficando com a gente esta semana.','Stay = ficar hospedado.','neutro'),
   L('I don’t usually do this!','Eu não costumo fazer isso!','Usually com o presente simples.')],
   quiz:Q('Você sempre vai a pé, mas hoje pegou um táxi. Como conta?','I usually walk, but today I’m taking a cab.',['I’m usually walking, but today I take a cab.','I walk usually, but today I taking a cab.','I usually am walk, but today I take cab.'],'Hábito: presente simples. O que é só hoje: present continuous.')},
@@ -222,7 +222,7 @@ export const NATURAL_EN_A1={
   quiz:Q('Você vai faltar ao trabalho porque está doente. Como diz?','I need to call in sick.',['I need to call sick in.','I need to telephone my sickness.','I need to say I’m ill to call.'],'Call in sick = ligar avisando que está doente.')},
  'u19-fundamentos':{intro:'Para descrever pessoas na conversa: She’s tall, He’s got curly hair, She’s kind of shy.',lines:[
   L('He’s tall and kind of quiet.','Ele é alto e meio quieto.','Kind of suaviza o adjetivo.'),
-  L('She’s got long curly hair.','Ela tem cabelo comprido e cacheado.','She’s got = she has.'),
+  L('She’s got long curly hair.','Ela tem cabelo comprido e cacheado.','She’s got = she has, comum no inglês britânico. Para cabelo: she’s got long curly hair.'),
   L('He looks just like his dad.','Ele é a cara do pai.','Look like = parecer com.'),
   L('She’s really outgoing.','Ela é muito extrovertida.','Outgoing = extrovertido.','neutro')],
   quiz:Q('Como dizer “ele é a cara do pai”?','He looks just like his dad.',['He has the face of his dad.','He looks his dad face.','He is the dad face.'],'Look like = parecer com. Just like reforça.')},

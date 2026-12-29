@@ -93,7 +93,7 @@ export const NATURAL_EN_A2={
   quiz:Q('Alguém pergunta “Have you finished?” e você não terminou. Qual resposta curta?','Not yet.',['Not already.','No yet.','Still no.'],'Not yet = ainda não. É a resposta curta padrão.')},
  forandsince:{intro:'For mede o tempo (for two years) e since marca o ponto de partida (since 2020). Na pergunta, o nativo diz How long have you…?',lines:[
   L('How long have you been here?','Há quanto tempo você está aqui?','How long have you…? pergunta a duração até agora.','neutro'),
-  L('I’ve known her since high school.','Conheço ela desde o ensino médio.','Since + ponto no tempo.'),
+  L('I’ve known her since high school.','Conheço ela desde o ensino médio.','Since + ponto de início (since 2020, since high school); for + duração (for three years). O verbo vai no present perfect: I’ve known her since…'),
   L('We’ve been waiting for ages!','Estamos esperando há séculos!','For ages = há muito tempo, exagero.'),
   L('It’s been a while!','Quanto tempo!','Cumprimento de quem não se vê faz tempo.')],
   quiz:Q('Você reencontra um amigo depois de muito tempo. O que diz?','Hey, it’s been a while!',['Hey, it was a long time!','Hey, how much time!','Hey, since long time!'],'It’s been a while = faz tempo. Quanto tempo! em português.')},
@@ -146,8 +146,8 @@ export const NATURAL_EN_A2={
   L('What are you gonna do about it?','O que você vai fazer a respeito?','Gonna em pergunta também.')],
   quiz:Q('Como se fala “I am going to call her” no dia a dia?','I’m gonna call her.',['I gonna call her.','I’m gonna to call her.','I going call her.'],'Gonna substitui going to, mas o be continua: I’m gonna.')},
  'mastery-u25':{intro:'A diferença na prática: gonna para o que já estava planejado, I’ll para o que você decide na hora.',lines:[
-  L('I’m gonna study after lunch.','Vou estudar depois do almoço.','Plano já decidido.'),
-  L('The phone’s ringing – I’ll get it.','O telefone tá tocando, deixa que eu atendo.','Decisão na hora: I’ll.'),
+  L('I’m gonna study after lunch.','Vou estudar depois do almoço.','Going to (gonna na fala) indica um plano já decidido: I’m gonna study after lunch.'),
+  L('The phone’s ringing – I’ll get it.','O telefone tá tocando, deixa que eu atendo.','Will (I’ll) é para uma decisão tomada na hora: The phone’s ringing, I’ll get it. Plano já feito usa going to.'),
   L('I think I’ll just stay home.','Acho que vou ficar em casa mesmo.','I think I’ll… = decisão na hora, um pouco hesitante.'),
   L('We were gonna go, but it got cancelled.','A gente ia, mas foi cancelado.','Were gonna = íamos (plano que não aconteceu).')],
   quiz:Q('Alguém bate na porta. Você decide atender agora. O que diz?','I’ll get it.',['I’m going to get it since yesterday.','I get it tomorrow.','I’m gonna to get it.'],'Decisão tomada no momento = I’ll.')},
@@ -176,14 +176,14 @@ export const NATURAL_EN_A2={
   L('Do I have to wear a helmet? – Yeah, it’s the law.','Tenho que usar capacete? – Tem, é lei.','Have to = obrigação externa.','neutro')],
   quiz:Q('Qual frase dá um aviso forte, do tipo “é melhor você…”?','You’d better leave now.',['You’d better to leave now.','You better leaving now.','You had best leaving now.'],'You’d better + verbo base, sem to.')},
  'u28-fundamentos':{intro:'Condições do dia a dia: If…, I’ll…; e o nativo usa muito o unless (a menos que) e as long as (desde que).',lines:[
-  L('If the train’s late, I’ll call you.','Se o trem atrasar, eu te ligo.','Train’s = train is.'),
-  L('We’ll miss it unless we hurry.','Vamos perder a menos que a gente se apresse.','Unless = a menos que.','neutro'),
+  L('If the train’s late, I’ll call you.','Se o trem atrasar, eu te ligo.','Na fala, is se junta ao substantivo: the train’s late. Depois de if, use o presente: if the train’s late, I’ll call you.'),
+  L('We’ll miss it unless we hurry.','Vamos perder a menos que a gente se apresse.','Unless = a menos que, se não. O verbo depois dele fica no presente: unless we hurry.','neutro'),
   L('You can borrow it as long as you bring it back.','Pode pegar emprestado, desde que devolva.','As long as = desde que.','neutro'),
   L('If you’re hungry, there’s pizza in the fridge.','Se estiver com fome, tem pizza na geladeira.','Condição + fato, sem will.')],
   quiz:Q('Como dizer “pode usar, desde que devolva”?','You can use it as long as you return it.',['You can use it as long you will return.','You can use it if long as return.','You can use it as far you return.'],'As long as + presente = desde que.')},
  'mastery-u28':{intro:'Ofertas e avisos usam muito o first conditional, com contrações e entonação de conversa.',lines:[
   L('If you want, I can pick you up.','Se quiser, posso te buscar.','Pick up = buscar alguém.'),
-  L('If you don’t hurry, you’ll miss the bus.','Se não se apressar, vai perder o ônibus.','Aviso.','neutro'),
+  L('If you don’t hurry, you’ll miss the bus.','Se não se apressar, vai perder o ônibus.','If + presente, will na outra parte: if you don’t hurry, you’ll miss the bus. É a forma comum de um aviso.','neutro'),
   L('Text me when you get there.','Me manda mensagem quando chegar.','When para algo que vai acontecer com certeza.'),
   L('If I have time, I’ll swing by.','Se der tempo, passo aí.','Swing by = dar uma passada.','gíria')],
   quiz:Q('O que significa “I’ll swing by later”?','Vou dar uma passada aí mais tarde.',['Vou balançar mais tarde.','Vou ligar mais tarde.','Vou dançar mais tarde.'],'Swing by = passar rapidamente em algum lugar.')},
@@ -212,14 +212,14 @@ export const NATURAL_EN_A2={
   L('Looking forward to it!','Até lá! / Fico no aguardo!','Fecho simpático de e-mail.','neutro')],
   quiz:Q('Como dizer “desculpe avisar em cima da hora” num e-mail?','Sorry for the short notice.',['Sorry for the little warning.','Sorry for the top of the hour.','Sorry for advising late time.'],'Short notice = aviso com pouca antecedência.')},
  'u31-fundamentos':{intro:'Revisão do A2 na fala: present perfect para novidades, passado para o que aconteceu e should para conselho, tudo com contrações.',lines:[
-  L('I’ve already booked the room.','Já reservei o quarto.','I’ve = I have.'),
-  L('Have you bought the tickets yet?','Já comprou os ingressos?','Yet em pergunta = já.'),
+  L('I’ve already booked the room.','Já reservei o quarto.','I’ve é I have no present perfect: I’ve already booked. Already fica entre have e o particípio.'),
+  L('Have you bought the tickets yet?','Já comprou os ingressos?','Em perguntas, yet quer dizer “já” e fica no fim: Have you bought the tickets yet?'),
   L('The early train’s cheaper, so let’s get that one.','O trem cedo é mais barato, então vamos pegar esse.','Let’s get that one = vamos pegar esse.'),
   L('You should totally come with us.','Você devia muito vir com a gente.','Convite entusiasmado.')],
   quiz:Q('Você quer saber se o amigo já comprou os ingressos. O que pergunta?','Have you bought the tickets yet?',['Did you bought the tickets already?','Have you buy the tickets yet?','You have bought yet the tickets?'],'Have + particípio (bought), com yet no fim da pergunta.')},
  'context-u31':{intro:'Resolver um problema em conversa: contar o que aconteceu, dizer o plano e dar um conselho.',lines:[
   L('We missed the bus, so we’re gonna leave earlier tomorrow.','Perdemos o ônibus, então amanhã vamos sair mais cedo.','Passado + plano com gonna.'),
-  L('You should check the new timetable.','Você devia dar uma olhada no horário novo.','Conselho com should.','neutro'),
+  L('You should check the new timetable.','Você devia dar uma olhada no horário novo.','Should + verbo base dá um conselho: you should check the new timetable. Na negativa, shouldn’t.','neutro'),
   L('No big deal, it happens.','Nada demais, acontece.','No big deal = não é nada demais.'),
   L('Let’s just play it by ear.','Vamos decidindo na hora.','Play it by ear = improvisar conforme a situação.','gíria')],
   quiz:Q('O que significa “Let’s play it by ear”?','Vamos decidindo conforme as coisas acontecerem.',['Vamos tocar de ouvido uma música.','Vamos ouvir com atenção.','Vamos ligar depois.'],'Play it by ear = não planejar tudo e decidir na hora.')}

@@ -24,7 +24,7 @@ export const NATURAL_EN_A1_MORE={
  'colors':[L('Do you have it in black?','Tem em preto?','In + cor, na loja.'),L('Her eyes are green.','Os olhos dela são verdes.','Cor depois do verbo to be.','neutro')],
  'thisthat':[L('What’s this called?','Como se chama isso?','Pergunta útil para aprender palavras.'),L('Is this seat free?','Este lugar está livre?','This para algo perto de você.')],
  'rooms':[L('My room’s upstairs.','Meu quarto é lá em cima.','Upstairs = no andar de cima.'),L('Let’s eat in the living room.','Vamos comer na sala.','Living room = sala de estar.')],
- 'thereis':[L('There’s a problem with my room.','Tem um problema no meu quarto.','There’s para apresentar algo novo.'),L('Are there any vegetarian options?','Tem opções vegetarianas?','Any em perguntas.','neutro')],
+ 'thereis':[L('There’s a problem with my room.','Tem um problema no meu quarto.','There’s para apresentar algo novo.'),L('Are there any vegetarian options?','Tem opções vegetarianas?','Em perguntas e negativas, use any: Do you have any brothers? Em afirmativas, some: I have some friends.','neutro')],
  'positions':[L('It’s in the top drawer.','Está na gaveta de cima.','Top drawer = gaveta de cima.'),L('Meet me in front of the station.','Me encontra na frente da estação.','In front of = na frente de.')],
  'does':[L('Does it come with fries?','Vem com batata frita?','Pergunta comum no restaurante.'),L('He doesn’t live here anymore.','Ele não mora mais aqui.','Not… anymore = não mais.')],
  'frequency':[L('I call my mom every day.','Ligo pra minha mãe todo dia.','Every day = todo dia.'),L('We sometimes eat out on Fridays.','Às vezes a gente come fora às sextas.','Eat out = comer fora.')],
