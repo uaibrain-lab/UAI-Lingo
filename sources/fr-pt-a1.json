@@ -131,7 +131,7 @@
               "type": "speak",
               "prompt": "Diga “Boa noite” (ao chegar).",
               "answer": "Bonsoir",
-              "tip": "O “r” francês vem do fundo da garganta.",
+              "tip": "Bonsoir é o cumprimento a partir do fim da tarde, ao chegar. Ao ir embora à noite, diga bonne soirée. O r final sai da garganta.",
               "id": "a1-salut-q6"
             },
             {
@@ -258,7 +258,7 @@
               "type": "speak",
               "prompt": "Apresente-se: “Eu me chamo Ana”.",
               "answer": "Je m’appelle Ana",
-              "tip": "Pronuncie m’appelle como “ma-pél”.",
+              "tip": "Je m’appelle Ana: o e de me cai antes de vogal (m’appelle) e soa “jâ ma-pél ana”. O -le final não se pronuncia.",
               "id": "a1-nom-q6"
             },
             {
@@ -314,7 +314,7 @@
                 "10"
               ],
               "answer": "8",
-              "tip": "Huit = 8; neuf = 9.",
+              "tip": "Huit (8) soa “uít”, com h mudo. Cuidado com neuf (9), que soa “nâf”.",
               "id": "a1-nombres-q1"
             },
             {
@@ -352,7 +352,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Memorize em blocos de cinco.",
+              "tip": "Trois, sept, quinze, vingt: em sept e vingt, o p e o gt finais não se pronunciam (“sét”, “vã”).",
               "id": "a1-nombres-q3"
             },
             {
@@ -378,7 +378,7 @@
                 "seize"
               ],
               "answer": "dix-sept",
-              "tip": "Dix-sept = 17 (dez + sete).",
+              "tip": "De 17 a 19, o francês soma: dix-sept (dez-sete), dix-huit, dix-neuf, sempre com hífen.",
               "id": "a1-nombres-q5"
             },
             {
@@ -396,7 +396,7 @@
               "type": "type",
               "prompt": "Escreva por extenso: 14.",
               "answer": "quatorze",
-              "tip": "14 = quatorze.",
+              "tip": "De 11 a 16 os números têm nome próprio: onze, douze, treize, quatorze, quinze, seize. Quatorze soa “catórz”.",
               "id": "a1-nombres-q7"
             }
           ]
@@ -494,7 +494,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Je suis, tu es, il est, ils sont.",
+              "tip": "Être é irregular: je suis, tu es, il est, nous sommes, vous êtes, ils sont. Tu es e il est soam quase iguais (“é”).",
               "id": "a1-etre-q3"
             },
             {
@@ -520,14 +520,14 @@
                 "Il est étudiant"
               ],
               "answer": "Ils sont étudiants",
-              "tip": "Ils sont = eles são.",
+              "tip": "Ils sont soa “il sõ”: o s de ils se liga à vogal só quando a palavra seguinte começa por vogal, como em ils ont.",
               "id": "a1-etre-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Eu sou brasileiro” (ou brasileira).",
               "answer": "Je suis brésilien",
-              "tip": "Mulheres dizem Je suis brésilienne.",
+              "tip": "O adjetivo concorda com quem fala: je suis brésilien (homem), je suis brésilienne (mulher). Nacionalidade vai com minúscula.",
               "aliases": [
                 "Je suis brésilienne"
               ],
@@ -755,7 +755,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "L’ aparece antes de vogal ou h mudo.",
+              "tip": "Le é masculino, la é feminino, les é plural. Antes de vogal ou h mudo, le e la viram l’: l’école, l’hôtel.",
               "id": "a1-articles-q3"
             },
             {
@@ -893,7 +893,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Frère e sœur são irmão e irmã.",
+              "tip": "Le père, la mère, le frère, la sœur: o artigo mostra o gênero. Em sœur, o œ soa como o “eu” de “europeu”.",
               "id": "a1-famille-q3"
             },
             {
@@ -919,7 +919,7 @@
                 "Le père"
               ],
               "answer": "Le frère",
-              "tip": "Frère = irmão.",
+              "tip": "Mon frère s’appelle Paul: frère é irmão, e mon é o possessivo masculino. Para irmã: ma sœur.",
               "id": "a1-famille-q5"
             },
             {
@@ -1020,7 +1020,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Em geral, o feminino leva -e.",
+              "tip": "O feminino costuma levar -e, e a consoante final passa a soar: petit (“petí”) → petite (“petít”), français → française.",
               "id": "a1-adjectifs-q3"
             },
             {
@@ -1462,7 +1462,7 @@
               "type": "type",
               "prompt": "Escreva em francês: “quinta-feira”.",
               "answer": "jeudi",
-              "tip": "Jeudi = quinta-feira.",
+              "tip": "Os dias da semana vão com minúscula: lundi, mardi, mercredi, jeudi, vendredi. Jeudi vem de Júpiter.",
               "id": "a1-heure-q7"
             }
           ]
@@ -1825,7 +1825,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário do café.",
+              "tip": "No café: l’eau (água, feminino), le pain, le lait, l’addition (a conta, feminino). Antes de vogal, o artigo vira l’ e esconde o gênero.",
               "id": "a1-manger-q3"
             },
             {
@@ -1838,7 +1838,7 @@
                 "plaît"
               ],
               "answer": "L’addition s’il vous plaît",
-              "tip": "Addition = conta.",
+              "tip": "Para pedir a conta: l’addition, s’il vous plaît. Addition aqui é a conta do restaurante, não uma soma.",
               "id": "a1-manger-q4"
             },
             {
@@ -1957,7 +1957,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Dezenas básicas.",
+              "tip": "Dezenas: trente (30), quarante (40), cinquante (50), soixante (60), cent (100). Depois de 60, o francês muda de lógica: 70 é soixante-dix.",
               "id": "a1-prix-q3"
             },
             {
@@ -2001,7 +2001,7 @@
               "type": "type",
               "prompt": "Escreva por extenso: 60.",
               "answer": "soixante",
-              "tip": "60 = soixante.",
+              "tip": "Soixante (60) soa “suassãnt”, com x de “s”. Ele é a base de 70: soixante-dix (sessenta e dez).",
               "id": "a1-prix-q7"
             }
           ]
@@ -2061,7 +2061,7 @@
                 "Siga em frente"
               ],
               "answer": "Vire à esquerda",
-              "tip": "Gauche = esquerda.",
+              "tip": "Tournez à gauche = vire à esquerda. Gauche soa “gôch”. Tout droit é “em frente”.",
               "id": "a1-directions-q1"
             },
             {
@@ -2125,7 +2125,7 @@
                 "à droite"
               ],
               "answer": "à droite",
-              "tip": "Droite = direita.",
+              "tip": "Droite (“druát”) é direita, e tout droit é em frente: não confunda as duas na hora de seguir um caminho.",
               "id": "a1-directions-q5"
             },
             {
@@ -2234,7 +2234,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Estações do ano.",
+              "tip": "As estações são masculinas: l’été, l’hiver, l’automne, le printemps. Com elas, en été, en hiver, mas au printemps.",
               "id": "a1-temps-q3"
             },
             {
@@ -2340,7 +2340,7 @@
                 "Fale mais rápido"
               ],
               "answer": "Fale mais devagar",
-              "tip": "Lentement = devagar.",
+              "tip": "Parlez plus lentement, s’il vous plaît pede para falar devagar. Lentement vem de lent (lento) + -ment.",
               "id": "a1-aide-q2"
             },
             {
@@ -2393,7 +2393,7 @@
                 "pedir a conta"
               ],
               "answer": "pedir ajuda",
-              "tip": "Aider = ajudar.",
+              "tip": "Pouvez-vous m’aider ? = pode me ajudar? O me vira m’ antes de aider. Excusez-moi abre o pedido com educação.",
               "id": "a1-aide-q5"
             },
             {
@@ -2644,7 +2644,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Embalagens e porções.",
+              "tip": "Depois de uma quantidade, use de: une bouteille d’eau, un paquet de pâtes, une tranche de jambon, une boîte de thon.",
               "id": "a1-quantites-q3"
             },
             {
@@ -2673,7 +2673,7 @@
                 "três quilos"
               ],
               "answer": "dois quilos",
-              "tip": "Deux = dois.",
+              "tip": "Deux kilos de pommes de terre: depois de quantidade vem de, sem artigo. Pommes de terre são batatas.",
               "id": "a1-quantites-q5"
             },
             {
@@ -2774,7 +2774,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Formas irregulares.",
+              "tip": "Boire e prendre mudam no plural: je bois, nous buvons; tu prends, ils prennent (com nn, e o e soa “é”).",
               "id": "a1-boire-prendre-q3"
             },
             {
@@ -2886,7 +2886,7 @@
                 "dans l’entrée"
               ],
               "answer": "dans la chambre",
-              "tip": "Chambre = quarto.",
+              "tip": "Chambre é o quarto de dormir; a sala é le salon, e la cuisine, a cozinha. Cuidado: chambre não é “câmara”.",
               "id": "a1-maison-q1"
             },
             {
@@ -2924,7 +2924,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Móveis e aparelhos.",
+              "tip": "Na casa: le lit (cama), la chaise (cadeira), le canapé (sofá), le frigo (geladeira, forma curta de réfrigérateur).",
               "id": "a1-maison-q3"
             },
             {
@@ -2955,7 +2955,7 @@
                 "um"
               ],
               "answer": "três",
-              "tip": "Trois = três.",
+              "tip": "Il y a = há: il y a trois chambres. Trois soa “truá”, e chez nous é “na nossa casa”.",
               "id": "a1-maison-q5"
             },
             {
@@ -3059,7 +3059,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Posições.",
+              "tip": "Posições: devant (na frente), derrière (atrás), entre, sous (embaixo), sur (em cima). Sous e sur são fáceis de trocar.",
               "id": "a1-prepositions-q3"
             },
             {
@@ -3335,7 +3335,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Cores básicas.",
+              "tip": "As cores concordam: vert → verte, gris → grise. Rouge e jaune já terminam em -e e não mudam no feminino.",
               "id": "a1-couleurs-q3"
             },
             {
@@ -3463,7 +3463,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Peças de roupa.",
+              "tip": "Roupas: un manteau (casaco comprido), une jupe (saia), des gants (luvas), un chapeau. Manteau e chapeau fazem plural em -x.",
               "id": "a1-vetements-q3"
             },
             {
@@ -3491,7 +3491,7 @@
                 "um pulôver branco"
               ],
               "answer": "uma camisa branca",
-              "tip": "Chemise = camisa.",
+              "tip": "Porter é “vestir, usar”: il porte une chemise blanche. A cor vem depois do nome e concorda: blanc → blanche.",
               "id": "a1-vetements-q5"
             },
             {
@@ -3598,7 +3598,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Possessivo e número.",
+              "tip": "O possessivo concorda com a coisa, não com o dono: mon sac, ta clé, nos livres; leurs amis = os amigos deles.",
               "id": "a1-possessifs-q3"
             },
             {
@@ -3625,7 +3625,7 @@
                 "sua vizinha"
               ],
               "answer": "nossa vizinha",
-              "tip": "Notre = nossa.",
+              "tip": "Notre é nosso ou nossa no singular; nos, no plural: notre voisine, nos voisins.",
               "id": "a1-possessifs-q5"
             },
             {
@@ -3744,7 +3744,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Passatempos.",
+              "tip": "Passatempos: la natation, la randonnée (trilha), les échecs (xadrez, sempre no plural), la lecture (leitura).",
               "id": "a1-loisirs-q3"
             },
             {
@@ -3772,7 +3772,7 @@
                 "ciclismo"
               ],
               "answer": "dança",
-              "tip": "Danse = dança.",
+              "tip": "Le samedi, com artigo, é “aos sábados”, todo sábado. Faire de la danse = fazer dança.",
               "id": "a1-loisirs-q5"
             },
             {
@@ -3876,7 +3876,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Marcadores de futuro.",
+              "tip": "Marcadores de futuro: ce soir, demain, bientôt, la semaine prochaine. Com eles, use aller + infinitivo: je vais partir.",
               "id": "a1-futur-proche-q3"
             },
             {
@@ -4012,7 +4012,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Partes do corpo.",
+              "tip": "Partes do corpo: la gorge, le bras, la jambe, les yeux. Les yeux é o plural irregular de l’œil (o olho).",
               "id": "a1-corps-q3"
             },
             {
@@ -4040,7 +4040,7 @@
                 "gripe"
               ],
               "answer": "febre",
-              "tip": "Fièvre = febre.",
+              "tip": "Avoir de la fièvre é “ter febre”, com avoir: mon fils a de la fièvre. O mesmo com avoir mal (ter dor).",
               "id": "a1-corps-q5"
             },
             {
@@ -4159,7 +4159,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Meses do ano.",
+              "tip": "Os meses vão com minúscula: janvier, avril, juin, août. Août soa “ut”, como “u” + t.",
               "id": "a1-dates-q3"
             },
             {
@@ -4188,7 +4188,7 @@
                 "10 de outubro"
               ],
               "answer": "12 de outubro",
-              "tip": "Douze = 12.",
+              "tip": "Na data, o francês usa le + número: le douze octobre. Só o dia 1 é diferente: le premier octobre.",
               "id": "a1-dates-q5"
             },
             {
@@ -4271,7 +4271,7 @@
                 "pourquoi"
               ],
               "answer": "pourquoi",
-              "tip": "Pourquoi = por quê.",
+              "tip": "Pourquoi pergunta o motivo, e parce que responde. Pourquoi soa “purcuá”.",
               "id": "a1-quel-q2"
             },
             {
@@ -4296,7 +4296,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Interrogativos.",
+              "tip": "Interrogativos: où (onde, com acento), quand, comment (como), qui (quem). Ou sem acento é “ou”.",
               "id": "a1-quel-q3"
             },
             {
@@ -4325,7 +4325,7 @@
                 "como a pessoa se chama"
               ],
               "answer": "onde a pessoa mora",
-              "tip": "Habiter = morar.",
+              "tip": "Où est-ce que vous habitez ? = onde o senhor mora? Habiter é “morar”, e o h é mudo: vous habitez soa “vuzabitê”.",
               "id": "a1-quel-q5"
             },
             {
@@ -4465,7 +4465,7 @@
                 "à Suíça"
               ],
               "answer": "ao México",
-              "tip": "Mexique = México.",
+              "tip": "Países masculinos usam au: au Mexique, au Brésil, au Canada. Femininos usam en: en France, en Italie.",
               "id": "a1-pays-q5"
             },
             {
@@ -4584,7 +4584,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Cabelos.",
+              "tip": "Cabelos: brun (moreno), blond (loiro), roux (ruivo), chauve (careca). No feminino: brune, blonde, rousse.",
               "id": "a1-portrait-q3"
             },
             {
@@ -4611,7 +4611,7 @@
                 "ruiva de óculos"
               ],
               "answer": "loira de óculos",
-              "tip": "Blonde = loira.",
+              "tip": "Blonde é o feminino de blond. Avec des lunettes = de óculos; lunettes é sempre plural, como “óculos”.",
               "id": "a1-portrait-q5"
             },
             {
@@ -4715,7 +4715,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Profissões.",
+              "tip": "Profissões mudam no feminino: boulanger → boulangère, avocat → avocate, infirmier → infirmière, vendeur → vendeuse.",
               "id": "a1-metiers-q3"
             },
             {
@@ -4742,7 +4742,7 @@
                 "motorista"
               ],
               "answer": "padeiro",
-              "tip": "Boulanger = padeiro.",
+              "tip": "Profissão vem sem artigo depois de être: mon voisin est boulanger (não est un boulanger).",
               "id": "a1-metiers-q5"
             },
             {
@@ -4876,7 +4876,7 @@
                 "da praça"
               ],
               "answer": "da frente do correio",
-              "tip": "Devant = na frente.",
+              "tip": "Devant la poste = na frente do correio. Devant não pede de, diferente do português “na frente de”.",
               "id": "a1-transports-q5"
             },
             {
@@ -4887,7 +4887,7 @@
                 "Où se trouve l’arrêt de bus",
                 "C’est où l’arrêt de bus"
               ],
-              "tip": "Arrêt = ponto.",
+              "tip": "L’arrêt de bus é o ponto de ônibus. Arrêt vem de arrêter (parar), e o t final não soa.",
               "id": "a1-transports-q6"
             },
             {
@@ -4958,7 +4958,7 @@
                 "Fermez."
               ],
               "answer": "Écrivez.",
-              "tip": "Écrire = escrever.",
+              "tip": "Em sala, as instruções vêm no imperativo com vous: écrivez (escrevam), lisez (leiam), écoutez (ouçam).",
               "id": "a1-classe-q1"
             },
             {
@@ -4996,7 +4996,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Material de aula.",
+              "tip": "Material de aula: un stylo (caneta), un cahier (caderno), une gomme (borracha), le tableau (quadro).",
               "id": "a1-classe-q3"
             },
             {
@@ -5025,7 +5025,7 @@
                 "rasgar a folha"
               ],
               "answer": "pegar uma folha",
-              "tip": "Prendre = pegar.",
+              "tip": "Prenez é o imperativo de prendre: prenez une feuille = peguem uma folha. Une feuille é folha de papel ou de árvore.",
               "id": "a1-classe-q5"
             },
             {
@@ -5036,7 +5036,7 @@
                 "Est-ce que je peux effacer le tableau",
                 "Puis-je effacer le tableau"
               ],
-              "tip": "Effacer = apagar.",
+              "tip": "Je peux + infinitivo pede permissão: je peux effacer le tableau ? Effacer é apagar, como com borracha.",
               "id": "a1-classe-q6"
             },
             {
@@ -5095,7 +5095,7 @@
                 "virgule"
               ],
               "answer": "arobase",
-              "tip": "@ = arobase.",
+              "tip": "O @ se chama arobase em francês. Para ditar um e-mail: lucas arobase exemple point fr.",
               "id": "a1-epeler-q1"
             },
             {
@@ -5108,7 +5108,7 @@
                 "cédille"
               ],
               "answer": "cédille",
-              "tip": "Cédille = cedilha.",
+              "tip": "A cédille (cedilha) faz o c soar “s” antes de a, o, u: ça, garçon, reçu.",
               "id": "a1-epeler-q2"
             },
             {
@@ -5133,7 +5133,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Sinais de escrita.",
+              "tip": "Sinais de escrita: accent aigu (é), accent grave (è), trait d’union (hífen), majuscule. Ao soletrar, diga e accent aigu.",
               "id": "a1-epeler-q3"
             },
             {
@@ -5160,7 +5160,7 @@
                 "dizer a idade"
               ],
               "answer": "soletrar o nome",
-              "tip": "Épeler = soletrar.",
+              "tip": "Épeler é soletrar: vous pouvez épeler votre nom ? Responda letra por letra, dizendo os acentos.",
               "id": "a1-epeler-q5"
             },
             {
@@ -5264,7 +5264,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Palavras de apoio.",
+              "tip": "Para pedir ajuda na conversa: répétez, s’il vous plaît; plus lentement; un mot (palavra); une phrase (frase).",
               "id": "a1-comprendre-q3"
             },
             {
@@ -5410,7 +5410,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Itens de farmácia.",
+              "tip": "Na farmácia: un sirop (xarope), un comprimé (comprimido), un pansement (curativo), une ordonnance (receita médica).",
               "id": "a1-pharmacie-q3"
             },
             {
@@ -5429,7 +5429,7 @@
                 "de"
               ],
               "answer": "J’ai besoin de quelque chose contre le mal de tête",
-              "tip": "Contre = contra.",
+              "tip": "Avoir besoin de = precisar de: j’ai besoin de quelque chose contre le mal de tête. Mal de tête é dor de cabeça.",
               "id": "a1-pharmacie-q4"
             },
             {
@@ -5513,7 +5513,7 @@
                 "couloir"
               ],
               "answer": "colis",
-              "tip": "Colis = pacote.",
+              "tip": "Un colis é um pacote enviado pelo correio. Uma carta é une lettre, e o selo, un timbre.",
               "id": "a1-poste-banque-q1"
             },
             {
@@ -5551,7 +5551,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Correio e banco.",
+              "tip": "No correio e no banco: un timbre (selo), un colis, un guichet (guichê), un compte (conta bancária).",
               "id": "a1-poste-banque-q3"
             },
             {
@@ -5566,7 +5566,7 @@
                 "ce"
               ],
               "answer": "Combien coûte l’envoi de ce colis",
-              "tip": "Envoi = envio.",
+              "tip": "Combien coûte… ? pergunta o preço: combien coûte l’envoi de ce colis ? L’envoi é o envio.",
               "id": "a1-poste-banque-q4"
             },
             {
@@ -5580,14 +5580,14 @@
                 "ao caixa 10"
               ],
               "answer": "ao guichê 2",
-              "tip": "Deux = 2.",
+              "tip": "Allez au guichet numéro deux: allez é o imperativo de aller, e au junta à + le.",
               "id": "a1-poste-banque-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Perdi meu cartão do banco.”",
               "answer": "J’ai perdu ma carte bancaire",
-              "tip": "Perdu = perdido.",
+              "tip": "J’ai perdu = perdi, com avoir + particípio. Carte bancaire é cartão do banco; carte de crédit, cartão de crédito.",
               "id": "a1-poste-banque-q6"
             },
             {
@@ -5685,7 +5685,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de hotel.",
+              "tip": "No hotel: une chambre double (de casal), la réception, la clé. Le premier étage é o primeiro andar acima do térreo (le rez-de-chaussée).",
               "id": "a1-hotel-q3"
             },
             {
@@ -5698,7 +5698,7 @@
                 "chambre"
               ],
               "answer": "Avez-vous une chambre libre",
-              "tip": "Libre = livre.",
+              "tip": "Avez-vous… ? pergunta com inversão, educada: avez-vous une chambre libre ? Libre é livre, disponível.",
               "id": "a1-hotel-q4"
             },
             {
@@ -5808,7 +5808,7 @@
                 "adorer"
               ],
               "answer": "adorer",
-              "tip": "Adorer = adorar.",
+              "tip": "Escala do gosto: adorer > aimer > aimer bien > ne pas aimer > détester. Aimer bien gosta menos que aimer, falando de pessoas.",
               "id": "a1-gouts-q2"
             },
             {
@@ -5833,7 +5833,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Escala de gosto.",
+              "tip": "Gostos: j’adore, j’aime bien, je n’aime pas, je déteste. Depois deles vai o artigo: j’aime le café.",
               "id": "a1-gouts-q3"
             },
             {
@@ -5861,7 +5861,7 @@
                 "de desenho"
               ],
               "answer": "de dança",
-              "tip": "Danse = dança.",
+              "tip": "Elle aime beaucoup la danse: depois de aimer, o artigo definido aparece (la danse), mesmo falando em geral.",
               "id": "a1-gouts-q5"
             },
             {
@@ -5965,7 +5965,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Campos de ficha.",
+              "tip": "Na ficha: célibataire (solteiro), marié(e) (casado), l’adresse (com um d só), la signature (assinatura).",
               "id": "a1-formulaire-q3"
             },
             {
@@ -5993,14 +5993,14 @@
                 "a profissão"
               ],
               "answer": "o CEP",
-              "tip": "Code postal = CEP.",
+              "tip": "Code postal é o CEP. Indiquez é o imperativo de indiquer: informe.",
               "id": "a1-formulaire-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Assine aqui, por favor.”",
               "answer": "Signez ici, s’il vous plaît",
-              "tip": "Signer = assinar.",
+              "tip": "Signez ici, s’il vous plaît: signez é o imperativo de signer (assinar). O g de sign soa “nh”: “sinhê”.",
               "id": "a1-formulaire-q6"
             },
             {
@@ -6072,7 +6072,7 @@
                 "Bises"
               ],
               "answer": "Bises",
-              "tip": "Bises = beijos.",
+              "tip": "Bises (beijos) fecha cartões e mensagens entre amigos e família. Mais formal: cordialement.",
               "id": "a1-carte-postale-q2"
             },
             {
@@ -6127,7 +6127,7 @@
                 "ventando"
               ],
               "answer": "muito calor",
-              "tip": "Chaud = calor.",
+              "tip": "O tempo usa il fait: il fait très chaud (está muito calor), il fait froid. Para chuva: il pleut.",
               "id": "a1-carte-postale-q5"
             },
             {
