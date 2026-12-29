@@ -45,12 +45,12 @@ try{
   if(status.includes('indisponível'))throw Error(await page.locator('.tutor-error').innerText());
   await page.waitForTimeout(2000);
  }
- await page.getByText('IA pronta · no dispositivo',{exact:false}).waitFor({timeout:5000});
+ await page.getByText('IA pronta · no aparelho',{exact:false}).waitFor({timeout:5000});
  console.log('MODEL READY: real local GPU engine');
  await context.setOffline(true); // inference must continue with network disabled
  await page.locator('#tutor-input').fill('Explique a diferença entre good morning e good evening em português.');
  await page.getByRole('button',{name:'Enviar',exact:true}).click();
- await page.getByText('IA pronta · no dispositivo',{exact:false}).waitFor({timeout:180000});
+ await page.getByText('IA pronta · no aparelho',{exact:false}).waitFor({timeout:180000});
  const answer=await page.locator('.tutor-message.assistant p').last().innerText();
  assert(answer.trim(),'nonempty real model answer');assert.equal(externalPosts,0,'no inference API call');
  console.log('PASS real generation with network disabled:',answer.slice(0,400));
