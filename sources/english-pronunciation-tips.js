@@ -2,11 +2,26 @@
 // vira uma dica de pronúncia ligada à própria frase, com os pontos que mais pegam
 // para quem fala português: th, -ed do passado, s + consoante no início, r inicial,
 // -ing, consoante final sem "i" de apoio e -tion.
-const GENERIC = ['Compare sua própria gravação', 'A transcrição automática', 'Reconhecimento de fala não mede', 'O reconhecimento automático de palavras'];
+const GENERIC = ['Compare sua própria gravação', 'A transcrição automática', 'Reconhecimento de fala não mede', 'O reconhecimento automático de palavras', 'Reconhecimento de palavras não é avaliação'];
 const VOICELESS_TH = new Set(['think', 'thinks', 'thought', 'three', 'thank', 'thanks', 'thirty', 'thirteen', 'third', 'thing', 'things', 'both', 'month', 'months', 'health', 'birthday', 'theatre', 'theater', 'through', 'thousand', 'truth', 'method', 'methods', 'theme', 'theory', 'thorough', 'growth', 'path', 'thursday', 'nothing', 'something', 'everything', 'anything', 'author', 'authority', 'thin', 'thick', 'throat', 'mouth', 'north', 'south', 'youth', 'faith', 'death', 'breath', 'thrilled', 'threat', 'threats', 'math', 'maths', 'enthusiastic', 'sympathy']);
 const EXTRA_SYLLABLE_ED = /[td]ed$/;
 const NOT_PAST = new Set(['need', 'red', 'bed', 'used', 'tired', 'interested', 'excited', 'bored', 'worried', 'married', 'based', 'related', 'limited', 'detailed', 'indeed', 'speed', 'feed', 'seed', 'hundred', 'shed', 'proceed', 'succeed', 'exceed', 'unstated']);
 const STOP_FINAL = /^[a-z]*[aeiou][a-z]*[kgptdb]$/;
+// Frases em que as regras acima não acham nenhum ponto: dica escrita à mão.
+const BY_SENTENCE = {
+  'It is eight o’clock.': 'Em “o’clock”, a força cai em “clock”, e o o do começo é quase mudo (“uh-CLÓK”). Em “eight”, o som é “eit”, sem “i” no fim.',
+  'Today is Monday.': 'Em “today”, a força cai no fim (“tu-DÊI”). Em “Monday”, o o soa como um “a” curto (“MÂN-dei”), não como o de “mono”.',
+  'I have a bicycle.': 'Em “bicycle”, a força está na primeira sílaba (“BÁI-si-kol”), e o “a” antes dele quase some: “I have uh BÁI-si-kol”.',
+  'I feel tired today.': 'Em “feel”, alongue o i e termine com o l escuro, com a língua recuada, sem virar “fiu”. “Tired” tem uma sílaba só: “TÁIRD”.',
+  'I need a doctor.': 'Em “need”, alongue o i (“niid”) e termine no d. Em “doctor”, a força está em “doc”, e o fim é um “ter” bem curto.',
+  'He wears glasses.': 'Em “wears”, o som é “uérz”, com z no fim. Em “glasses”, o -es forma uma sílaba a mais: “GLÁ-siz”.',
+  'I was at home yesterday.': 'Na frase falada, “was” vira um “uoz” fraco e “at” quase some. A força vai em “home” e em “YES”, a primeira sílaba de “yesterday”.',
+  'Did you call me?': 'Na fala, “did you” se junta e soa “didju”. Em “call”, o a é aberto e longo, como em “cól”, terminando no l escuro.',
+  'How much water do you need?': 'Em “water”, o t do inglês americano vira um r rápido (“uó-der”). “Do you” se junta num som fraco (“duiu”), e a força vai em “need”.',
+  'I will call you later.': 'Na fala natural, “I will” vira “I’ll” (“ail”). Em “later”, o t também pode virar um r rápido (“LEI-der”).',
+  'Where did you go after class?': '“Did you” se junta e soa “didju”. Em “after” e “class”, o a é aberto, entre o “a” e o “é” do português.',
+  'If I had more time, I would learn Arabic.': 'Em “Arabic”, a força está na primeira sílaba (“É-ra-bik”), diferente do português. “I would” costuma virar “I’d” (“aid”).'
+};
 const quote = w => `“${w}”`;
 
 function features(sentence) {
@@ -36,6 +51,7 @@ function features(sentence) {
 }
 
 export function pronunciationTip(sentence) {
+  if (BY_SENTENCE[sentence]) return BY_SENTENCE[sentence];
   const tips = features(sentence).slice(0, 2);
   if (!tips.length) return 'Fale a frase de uma vez só, dando força às palavras principais e reduzindo as pequenas, como a, to e of.';
   return tips.join(' ');

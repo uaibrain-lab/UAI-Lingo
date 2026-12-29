@@ -37,7 +37,7 @@ for(const e of L.flatMap(l=>l.exercises).filter(e=>e.type==='order'&&e.tokens.le
  assert.ok(exact.length>=23&&!english.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).some(e=>(e.tip||'').startsWith('Preste atenção aos marcadores')),'escutas de versão exata sem as palavras que mudam');}
 // Falas de pronúncia: dica ligada à frase (sources/english-pronunciation-tips.js), não o aviso genérico sobre o reconhecimento.
 {const all=english.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).filter(e=>e.type==='speak');
- assert.ok(!all.some(e=>/^(Compare sua própria gravação|A transcrição automática|Reconhecimento de fala não mede|O reconhecimento automático de palavras)/.test(e.tip||'')),'falas com o aviso genérico de reconhecimento');
+ assert.ok(!all.some(e=>/^(Compare sua própria gravação|A transcrição automática|Reconhecimento de fala não mede|O reconhecimento automático de palavras|Reconhecimento de palavras não é avaliação|Fale a frase de uma vez só)/.test(e.tip||'')),'falas com o aviso genérico de reconhecimento');
  const t=all.find(e=>e.answer==='I worked yesterday.');assert.ok(t&&/“worked”/.test(t.tip),'dica de -ed em I worked yesterday.');}
 {const all=english.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises),q=id=>all.find(e=>e.id===id);
  assert.ok(ok(q('help-q5'),'Could you repeat that, please?'));assert.ok(ok(q('polite-q5'),'Thanks!'));assert.ok(ok(q('plans-q5'),'Let’s grab a coffee.'));}
