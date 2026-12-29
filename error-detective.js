@@ -103,6 +103,11 @@ const ROWS={
 ['A2','We was at the cinema.','We were at the cinema.','We are was at the cinema.','We be at the cinema.','No passado de be, we, you e they usam were; was é para I, he, she e it.'],
 ['A2','She is more beautiful that her sister.','She is more beautiful than her sister.','She is more beautiful as her sister.','She is beautifuller than her sister.','A comparação usa than, não that: more beautiful than her sister.'],
 ['A2','I enjoy to cook on weekends.','I enjoy cooking on weekends.','I enjoy cook on weekends.','I enjoy to cooking on weekends.','Enjoy pede o verbo com -ing: I enjoy cooking.'],
+['B1','I am living here since 2019.','I have been living here since 2019.','I live here since 2019.','I was living here since 2019.','Para algo que começou no passado e continua, com since ou for, use o present perfect: I have been living here since 2019.'],
+['B1','She suggested me to take the train.','She suggested that I take the train.','She suggested me taking the train.','She suggested to me take the train.','Suggest não aceita pessoa + to: diga she suggested that I take ou she suggested taking.'],
+['B1','The film was so bored that I fell asleep.','The film was so boring that I fell asleep.','The film was such boring that I fell asleep.','The film was so bore that I fell asleep.','Boring descreve o que causa tédio; bored descreve quem sente: the film was boring, I was bored.'],
+['B1','If I would have more time, I would travel more.','If I had more time, I would travel more.','If I have more time, I would travel more.','If I would had more time, I would travel more.','Na segunda condicional, a oração com if vai para o passado simples: if I had more time.'],
+['B1','He asked me where did I work.','He asked me where I worked.','He asked me where I did work.','He asked me where do I work.','No discurso indireto, a pergunta perde a inversão e o auxiliar: he asked me where I worked.'],
 ],
 'fr-pt-a1':[
 ['A1','Je suis 20 ans.','J’ai 20 ans.','Je suis de 20 ans.','J’ai 20 années.','Idade em francês usa avoir: j’ai 20 ans.'],
@@ -205,6 +210,11 @@ const ROWS={
 ['A2','Je lui ai vu hier.','Je l’ai vu hier.','Je le ai vu hier.','Je lui vu hier.','Voir é transitivo direto (voir quelqu’un): o pronome é le ou la, que vira l’ antes de vogal.'],
 ['A2','C’est le plus bon restaurant de la ville.','C’est le meilleur restaurant de la ville.','C’est le plus bien restaurant de la ville.','C’est le mieux restaurant de la ville.','O superlativo de bon é le meilleur, nunca le plus bon.'],
 ['A2','Ils sont venus avec leur enfants.','Ils sont venus avec leurs enfants.','Ils sont venus avec leurs enfant.','Ils sont venus avec leures enfants.','Com vários filhos, o possessivo vai para o plural: leurs enfants.'],
+['B1','Si j’aurais su, je serais venu plus tôt.','Si j’avais su, je serais venu plus tôt.','Si je savais, je serais venu plus tôt.','Si j’aurais su, je viendrais plus tôt.','Depois de si, nunca se usa o condicional: si j’avais su, je serais venu.'],
+['B1','Il faut que tu viens demain.','Il faut que tu viennes demain.','Il faut que tu venir demain.','Il faut que tu viendras demain.','Il faut que pede o subjuntivo: que tu viennes.'],
+['B1','C’est la ville que j’ai grandi.','C’est la ville où j’ai grandi.','C’est la ville dont j’ai grandi.','C’est la ville qui j’ai grandi.','Para indicar lugar, o pronome relativo é où: la ville où j’ai grandi.'],
+['B1','Je me souviens de cette histoire, je m’en rappelle de tout.','Je me souviens de cette histoire, je me la rappelle bien.','Je me souviens de cette histoire, je me rappelle de elle.','Je me souviens de cette histoire, j’en me rappelle bien.','Se souvenir pede de, mas se rappeler é transitivo direto: je me la rappelle.'],
+['B1','Après avoir mangé, il est parti sans dire au revoir à personne, mais il a pas oublié son sac.','Après avoir mangé, il est parti sans dire au revoir à personne, mais il n’a pas oublié son sac.','Après manger, il est parti sans dire au revoir à personne, mais il n’a pas oublié son sac.','Après avoir mangé, il est parti sans dire au revoir à quelqu’un, mais il n’a pas oublié son sac.','Na escrita, a negação precisa do ne: il n’a pas oublié.'],
 ],
 'es-pt-a1':[
 ['A1','Yo soy 20 años.','Tengo 20 años.','Estoy 20 años.','Tengo 20 de años.','Idade em espanhol usa tener: tengo 20 años.'],
@@ -307,6 +317,11 @@ const ROWS={
 ['A2','El domingo nos vemos en las diez de la mañana.','El domingo nos vemos a las diez de la mañana.','El domingo nos vemos a la diez de la mañana.','El domingo nos vemos en diez de la mañana.','Para marcar a hora de um encontro, use a las + hora: a las diez.'],
 ['A2','Mi madre es enfadada porque llegué tarde.','Mi madre está enfadada porque llegué tarde.','Mi madre está enfadado porque llegué tarde.','Mi madre es enfadado porque llegué tarde.','Para estados de ânimo passageiros, usa-se estar: está enfadada.'],
 ['A2','Me duelen la cabeza desde ayer.','Me duele la cabeza desde ayer.','Me duelo la cabeza desde ayer.','Me duele las cabeza desde ayer.','Doler concorda com o que dói: me duele la cabeza; me duelen los pies.'],
+['B1','Cuando llegaré a casa, te llamo.','Cuando llegue a casa, te llamo.','Cuando llegando a casa, te llamo.','Cuando llegaría a casa, te llamo.','Depois de cuando com valor de futuro, usa-se o presente do subjuntivo: cuando llegue.'],
+['B1','Espero que tienes un buen viaje.','Espero que tengas un buen viaje.','Espero que tendrás un buen viaje.','Espero tienes un buen viaje.','Esperar que expressa desejo e pede subjuntivo: espero que tengas.'],
+['B1','Me he olvidado de que tenía que comprar pan, pero me acordé de la leche.','Se me olvidó que tenía que comprar pan, pero me acordé de la leche.','Me olvidé que tenía que comprar pan, pero me acordé la leche.','Se me olvidó de que tenía que comprar pan, pero me acordé de la leche.','Na forma se me olvidó, não se usa de: se me olvidó que tenía que comprar pan.'],
+['B1','Es la chica que te hablé ayer.','Es la chica de la que te hablé ayer.','Es la chica que te hablé de ella ayer.','Es la chica a que te hablé ayer.','Hablar pede de: es la chica de la que te hablé.'],
+['B1','Si tendría dinero, me compraría un coche.','Si tuviera dinero, me compraría un coche.','Si tengo dinero, me compraría un coche.','Si tendría dinero, me compro un coche.','Na hipótese irreal, depois de si vem o imperfeito do subjuntivo: si tuviera dinero.'],
 ],
 };
 export const LEVELS=['A1','A2','B1','B2','C1','C2'];
