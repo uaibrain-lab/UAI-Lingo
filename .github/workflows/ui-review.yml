@@ -16,6 +16,7 @@ on:
       - 'speech.js'
       - 'escuta-real.js'
       - 'tcf.js'
+      - 'store.js'
       - 'sw.js'
       - 'tools/ui-review.mjs'
       - '.github/workflows/ui-review.yml'
