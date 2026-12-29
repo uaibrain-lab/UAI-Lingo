@@ -87,7 +87,7 @@ export const NATURAL_FR_A2B1={
  'a2-sante':{intro:'No médico: Qu’est-ce qui vous amène ?, J’ai de la fièvre, Ça fait mal quand j’appuie, e a receita é une ordonnance.',lines:[
   L('Qu’est-ce qui vous amène ?','O que o traz aqui?','Qu’est-ce qui vous amène ? é a pergunta do médico: “o que traz o senhor aqui?”.','neutro'),
   L('J’ai de la fièvre depuis hier.','Estou com febre desde ontem.','Avoir de la fièvre = estar com febre. Depuis hier = desde ontem, com o verbo no presente.','neutro'),
-  L('Ça fait mal quand j’appuie.','Dói quando eu aperto.','Appuyer é apertar; ça fait mal = dói.','neutro'),
+  L('Ça fait mal quand j’appuie.','Dói quando eu aperto.','Appuyer é apertar. Ça fait mal quand… diz quando dói: na consulta.','neutro'),
   L('Je suis pas en forme.','Não tô bem / tô meio mal.','Être en forme é estar bem disposto. Je suis pas en forme = tô meio mal.')],
   quiz:Q('O médico pergunta “Qu’est-ce qui vous amène ?”. O que ele quer saber?','O motivo da consulta.',['Quem trouxe você.','Como você chegou.','Seu endereço.'],'Qu’est-ce qui vous amène ? = qual o motivo da sua vinda?')},
  'a2-restaurant':{intro:'No restaurante: Vous avez choisi ?, Je vais prendre…, saignant/à point (ponto da carne), e On peut avoir la carte ?',lines:[
