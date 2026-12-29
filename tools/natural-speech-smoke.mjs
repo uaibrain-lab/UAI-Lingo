@@ -118,4 +118,5 @@ for(const [lang,expect] of [['fr',192],['en',191]]){const fr=['a1','a2','b1','b2
  for(const l of fr){const d=l.exercises.filter(e=>e.id.endsWith('-nat5'));if(!d.length)continue;n++;assert.equal(d.length,1);const q=d[0];assert.equal(q.type,'type');assert.equal(q.answer,q.speech);
   assert.ok([l.natural.lines[3],...(l.natural.more||[])].some(x=>x.source===q.speech),`${l.id}: ditado vem das falas`);assert.doesNotMatch(q.answer,/\d|\b[A-Z]{2,}\b|^[a-z]/,`${l.id}: ditado sem número, sigla ou abreviação`);}
  assert.equal(n,expect,lang);}
+{let n=0;for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const l of JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons)){if(!l.natural)continue;n++;for(const x of [...l.natural.lines,...(l.natural.more||[])])assert.ok(x.note&&x.note.length>=40,`${l.id}: nota curta no espanhol “${x.note}”`);}assert.ok(n>=300,`espanhol com fala natural: ${n}`);}
 console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 310 de espanhol (A1 a C2), com 2055 exercícios novos e títulos preservados.');
