@@ -45,7 +45,7 @@ with sync_playwright() as p:
   click(page,'begin-zero')
   click(page,'nav',route='conversar')
   expect(page.locator('#app')).to_contain_text('Converse em francês',timeout=15000)
-  assert page.locator('button[data-action="fr-open"]').count()==60
+  assert page.locator('button[data-action="fr-open"]').count()==62
   page.screenshot(path='/mnt/data/v41_french_catalog_mobile.png',full_page=False)
   click(page,'fr-level',level='C1')
   assert page.locator('button[data-action="fr-open"]').count()==7
@@ -68,7 +68,7 @@ with sync_playwright() as p:
   expect(page.locator('#app')).to_contain_text('2/3 turnos salvos')
   click(page,'nav',route='escrever')
   expect(page.locator('#app')).to_contain_text('Escreva, revise, reescreva')
-  assert page.locator('button[data-action="fr-writing-open"]').count()==60
+  assert page.locator('button[data-action="fr-writing-open"]').count()==62
   click(page,'fr-writing-open',id='message-presentation')
   page.locator('#fr-draft').fill('Bonjour, je m’appelle Élise. Je viens du Brésil.')
   click(page,'fr-writing-save',part='draft')

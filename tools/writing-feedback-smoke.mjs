@@ -4,7 +4,7 @@ import {writingTasks,writingKey} from '../writing-lab.js';
 import {analyzeComposition,compareCompositions,tokensOf} from '../writing-feedback.js';
 import {blank,sanitizeState} from '../store.js';
 const task=id=>writingTasks.find(t=>t.id===id);
-assert.equal(writingTasks.length,60);
+assert.equal(writingTasks.length,62);
 assert.throws(()=>analyzeComposition({level:'X'},'hello'));
 assert.deepEqual(tokensOf('Don’t, well-known; café — 18'),['don’t','well-known','café','18']);
 assert.equal(analyzeComposition(task('a1-meet'),'Hello there.').words,2);

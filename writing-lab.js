@@ -141,6 +141,20 @@ export const writingTasks=[
   criteria:['Usei going to ou will para falar de planos.','Dei data, lugar e transporte.','Sugeri pelo menos duas atividades.','Pedi uma resposta até uma data.'],
   model:'Hi Mark,\n\nAre you free for the long weekend in November? I’m thinking of going to the coast, and I’d love you to come with me!\n\nWe can take the bus on Friday morning and come back on Sunday night. It takes about four hours. There’s a nice hostel near the beach, and we can rent bikes and visit the old lighthouse. In the evening, there are lots of small restaurants with fresh fish.\n\nI think it will cost about two hundred dollars each, with the bus and the hostel. Let me know by Friday so I can book the tickets.\n\nCheers,\nLucas'
  },
+ {id:'a2-lost',level:'A2',title:'Perdi algo no trem',genre:'E-mail formal curto',min:70,max:125,
+  situation:'Você esqueceu a mochila no trem ontem e vai escrever para o setor de achados e perdidos.',
+  task:'Escreva um e-mail dizendo quando e onde perdeu a mochila, como ela é, o que tinha dentro e como podem falar com você.',
+  plan:['Diga o motivo do e-mail.','Conte quando e em que trem foi.','Descreva a mochila e o que havia nela.','Deixe seu contato e agradeça.'],
+  criteria:['Usei o passado simples para contar o que aconteceu.','Descrevi a cor, o tamanho e o conteúdo.','Dei dia, horário e trajeto.','Fechei com um pedido educado e meu contato.'],
+  model:'Dear Sir or Madam,\n\nI’m writing because I left my backpack on the train yesterday. I took the 6:15 pm train from Central Station to Riverside, and I sat in the second car. I got off in a hurry and forgot the bag under my seat.\n\nIt’s a small black backpack with a red zip. Inside there’s a blue notebook, a water bottle and a grey jacket. There’s also a key with a yellow keyring.\n\nIf someone found it, could you please call me or reply to this e-mail? I can pick it up any day after five.\n\nThank you very much,\nLucas Silva'
+ },
+ {id:'a2-first-week',level:'A2',title:'Conte a primeira semana no curso',genre:'Mensagem para um amigo',min:70,max:125,
+  situation:'Você começou um curso novo e um amigo de outra cidade quer saber como foi a primeira semana.',
+  task:'Conte o que você fez na primeira semana, como são as pessoas e as aulas, o que foi difícil e o que você quer fazer na semana que vem.',
+  plan:['Cumprimente e diga como foi a semana.','Conte duas coisas que aconteceram.','Fale das pessoas e de uma dificuldade.','Diga um plano para a próxima semana.'],
+  criteria:['Usei o passado simples, inclusive verbos irregulares.','Descrevi pessoas e lugares com adjetivos.','Mencionei uma dificuldade e como lidei com ela.','Usei going to para o plano.'],
+  model:'Hi Jess,\n\nMy first week at the course was busy but really good! On Monday we had a tour of the building, and on Wednesday I gave my first short presentation. I was very nervous, but the teacher said I did well.\n\nThe other students are friendly. I had lunch with two of them every day, and on Friday we went to a café near the station. The hardest part was the timetable, because some classes start at half past seven, so I got up really early.\n\nNext week I’m going to join the photography club. Call me on Sunday if you’re free!\n\nLove,\nLucas'
+ },
  {id:'b1-community',level:'B1',title:'Defenda uma melhoria para o bairro',genre:'Carta de opinião',min:130,max:210,
   situation:'O conselho local está reunindo sugestões para melhorar o bairro.',
   task:'Escolha uma melhoria realista, explique dois benefícios, reconheça uma dificuldade e proponha um primeiro passo.',
