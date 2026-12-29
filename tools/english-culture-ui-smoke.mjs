@@ -1,9 +1,9 @@
-// Interface (DOM simulado): Léxico e cultura do inglês lista 60 oficinas, abre uma, corrige as três questões,
+// Interface (DOM simulado): Léxico e cultura do inglês lista 62 oficinas, abre uma, corrige as três questões,
 // e trocar para o francês e voltar não mistura as oficinas dos dois idiomas.
 import assert from 'node:assert/strict';
 import {englishCultureModules,validateCulture} from '../english-culture.js';
-assert.equal(validateCulture(),true);assert.equal(englishCultureModules.length,60);
-for(const l of ['A1','A2','B1','B2','C1','C2'])assert.equal(englishCultureModules.filter(m=>m.level===l).length,10,l);
+assert.equal(validateCulture(),true);assert.equal(englishCultureModules.length,62);
+for(const l of ['A1','A2','B1','B2','C1','C2'])assert.equal(englishCultureModules.filter(m=>m.level===l).length,l==='A2'?12:10,l);
 const fields=new Map();const handlers={};const storage=new Map();
 storage.set('uaibrain-linguas-local',JSON.stringify({schemaVersion:1,sessions:[],reviews:{},mastery:{},waivers:[],courseOnboarding:{'en-pt-a1':{mode:'zero'},'fr-pt-a1':{mode:'zero'}},settings:{name:'Estudante',theme:'dark',dailyGoal:30,courseId:'en-pt-a1'},updatedAt:Date.now()}));
 const main={innerHTML:'',addEventListener(){}};const toast={textContent:'',className:'',classList:{add(){},remove(){}}};
@@ -16,7 +16,7 @@ const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){a
 await import('../app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'cultura'});await until(/INGLÊS · LÉXICO/,()=>act('nav',{route:'cultura'}));
 assert.match(main.innerHTML,/INGLÊS · LÉXICO/);assert.match(main.innerHTML,/Gorjeta numa lanchonete americana/);
-assert.equal((main.innerHTML.match(/data-action="culture-open"/g)||[]).length,60);
+assert.equal((main.innerHTML.match(/data-action="culture-open"/g)||[]).length,62);
 await act('culture-open',{id:'tipping-diner'});assert.match(main.innerHTML,/lang="en"/);assert.match(main.innerHTML,/Ouvir texto em inglês/);assert.match(main.innerHTML,/the tip is not included/);
 for(const [i,c] of englishCultureModules.find(m=>m.id==='tipping-diner').questions.map((q,i)=>[i,q.answer]))await act('culture-choice',{index:String(i),choice:String(c)});
 await act('culture-grade');assert.match(main.innerHTML,/3\/3 respostas corretas/);
@@ -26,4 +26,4 @@ await act('select-course',{id:'fr-pt-a1'});await act('nav',{route:'cultura'});aw
 assert.match(main.innerHTML,/FRANCÊS · LÉXICO/);assert.doesNotMatch(main.innerHTML,/Gorjeta numa lanchonete/);
 await act('select-course',{id:'en-pt-a1'});await act('nav',{route:'cultura'});await until(/INGLÊS · LÉXICO/,()=>act('nav',{route:'cultura'}));
 assert.match(main.innerHTML,/Gorjeta numa lanchonete/);assert.doesNotMatch(main.innerHTML,/FRANCÊS · LÉXICO/);
-console.log('PASS: Léxico e cultura do inglês com 60 oficinas, correção das questões e troca de idioma sem misturar oficinas.');
+console.log('PASS: Léxico e cultura do inglês com 62 oficinas, correção das questões e troca de idioma sem misturar oficinas.');
