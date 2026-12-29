@@ -4,10 +4,10 @@ import {openSpeakingChallenges,getOpenChallenge,openChallengeKey,cleanOpenChecks
 import {conversations} from '../conversation-practice.js';
 import {oralObservations,oralComparison} from '../oral-rehearsal.js';
 import {blank,sanitizeState} from '../store.js';
-assert.equal(openSpeakingChallenges.length,54);
+assert.equal(openSpeakingChallenges.length,57);
 assert.equal(validateOpenChallenges(),true);
-assert.equal(openSpeakingChallenges.reduce((sum,c)=>sum+c.prompts.length,0),108);
-assert.deepEqual(Object.fromEntries(['A1','A2','B1','B2','C1','C2'].map(l=>[l,openSpeakingChallenges.filter(c=>c.level===l).length])),{A1:10,A2:10,B1:10,B2:10,C1:7,C2:7});
+assert.equal(openSpeakingChallenges.reduce((sum,c)=>sum+c.prompts.length,0),114);
+assert.deepEqual(Object.fromEntries(['A1','A2','B1','B2','C1','C2'].map(l=>[l,openSpeakingChallenges.filter(c=>c.level===l).length])),{A1:10,A2:10,B1:10,B2:10,C1:10,C2:7});
 for(const c of openSpeakingChallenges){
  assert.equal(getOpenChallenge(c.scenarioId),c);
  const original=conversations.find(x=>x.id===c.scenarioId);assert.equal(c.level,original.level);
@@ -38,4 +38,4 @@ const comparison=oralComparison(restored.writing[key],restored.writing[retryKey]
 assert.ok(!('speaking:en-pt-a1:greet-a1' in restored.writing));
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/speaking-challenges\.js/);assert.match(sw,/v676-natural/);assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');for(const action of ['challenge-open','challenge-save','challenge-save-retry','challenge-check','challenge-mic','challenge-record','challenge-hear','challenge-next'])assert.ok(app.includes(`'${action}'`),action);
-console.log('PASS open speaking: 108 original open prompts, 6 CEFR levels, source distinction, local state/backup, sanitization, voice and offline pre-cache.');
+console.log('PASS open speaking: 114 original open prompts, 6 CEFR levels, source distinction, local state/backup, sanitization, voice and offline pre-cache.');

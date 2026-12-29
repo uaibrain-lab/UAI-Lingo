@@ -216,6 +216,18 @@ export const alternatePaths={
   f('Frankly, this feels like you changed the terms after we signed.','Acalme a situação sem admitir algo falso.','Use I understand your frustration, but…','I understand your frustration, but the terms haven’t changed; the wording just wasn’t clear enough.',['understand','wording']),
   f('So what are you going to do about it?','Proponha um próximo passo concreto.','Use What I’d suggest is… ou By the end of…','What I’d suggest is a short call with our legal team by the end of the week.',['i’d suggest','by the end'])
  ]),
+ 'landlord-c1':v('Proprietário irredutível','O proprietário se recusa a devolver o valor.',[
+  f('Look, I’ve made my decision. The money’s staying with me.','Mantenha a calma e diga o que vai fazer, sem ser agressivo.','Use I’m sorry to hear that. In that case, I’ll…','I’m sorry to hear that. In that case, I’ll raise a dispute and send them the inventory and photos.',['in that case','dispute']),
+  f('Fine. But that could take weeks.','Mostre que está disposto a esperar, deixando uma porta aberta.','Use I’m prepared to wait, although I’d still prefer…','I’m prepared to wait, although I’d still prefer to settle it directly if you change your mind.',['prepared to wait','settle'])
+ ]),
+ 'feedback-c1':v('Colega na defensiva','O colega reage mal e diz que ninguém o avisou.',[
+  f('Nobody ever told me the figures had to be checked twice.','Reconheça a falha de comunicação sem perder o ponto principal.','Use That’s a fair point, and I should have… That said…','That’s a fair point, and I should have made it clearer. That said, accuracy is what clients notice first.',['fair point','that said']),
+  f('Fine. So what exactly do you want me to do differently?','Seja específico e ofereça apoio.','Use What would really help is… and I’m happy to…','What would really help is a quick checklist before sending, and I’m happy to go through the next one with you.',['would really help','happy to'])
+ ]),
+ 'podcast-c1':v('Pergunta incômoda','A apresentadora pergunta sobre um projeto que fracassou.',[
+  f('I read that your first start-up went bust after a year. Do you mind talking about that?','Aceite falar do assunto e mostre o que aprendeu.','Use Not at all. In hindsight…','Not at all. In hindsight, we were so focused on the product that we forgot to ask whether anyone needed it.',['not at all','in hindsight']),
+  f('That’s refreshingly honest. Would you do it again?','Responda com nuance, sem um sim ou não simples.','Use Probably, but this time I’d…','Probably, but this time I’d spend far longer talking to potential users before writing a single line of code.',['probably','this time'])
+ ]),
  'radio-debate-c2':v('Pergunta de ouvinte','Uma ouvinte liga com uma objeção pessoal.',[
   f('We have a caller, Maria, who runs a bakery. She says she simply can’t afford this.','Responda à ouvinte com empatia e precisão.','Use I hear you, Maria… would…','I hear you, Maria. That’s exactly why the first two years would include support for small shops.',['i hear you','support']),
   f('She’s asking how she can trust that this support will actually arrive.','Reconheça a desconfiança e dê uma garantia verificável.','Use That’s a reasonable doubt… will be published…','That’s a reasonable doubt. The funding will be published every quarter so anyone can check it.',['reasonable','published'])
