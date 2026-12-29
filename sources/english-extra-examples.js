@@ -1,6 +1,15 @@
-// Exemplos a mais na teoria das lições do inglês A2 (u13–u18), com frases do dia a dia.
+// Exemplos a mais na teoria das lições do inglês A2 (u13–u18 e u23–u31), com frases do dia a dia.
 // Entram só em theory.examples, depois que os exercícios já foram gerados.
 export const ENGLISH_EXTRA_EXAMPLES = {
+  "u23-fundamentos": [["How was your trip?", "Como foi a sua viagem?"], ["I didn’t go out last night, I was too tired.", "Não saí ontem à noite, estava cansado demais."]],
+  "u24-fundamentos": [["Before I left, I checked the weather.", "Antes de sair, olhei a previsão do tempo."], ["By the time we got there, the shop was closed.", "Quando a gente chegou, a loja já estava fechada."]],
+  "u25-fundamentos": [["We’re going to visit my parents next month.", "A gente vai visitar meus pais no mês que vem."], ["I’m not going to buy a car this year.", "Não vou comprar carro este ano."]],
+  "u26-fundamentos": [["What time does the film start?", "A que horas começa o filme?"], ["I’m seeing a friend for coffee after work.", "Vou tomar um café com um amigo depois do trabalho."]],
+  "u27-fundamentos": [["You have to show your ticket at the entrance.", "Você tem que mostrar o ingresso na entrada."], ["You can’t use your phone during the exam.", "Não pode usar o celular durante a prova."]],
+  "u28-fundamentos": [["If you need anything, just call me.", "Se precisar de alguma coisa, é só me ligar."], ["If we leave now, we’ll be on time.", "Se a gente sair agora, chega na hora."]],
+  "u29-fundamentos": [["I’d rather stay in tonight.", "Prefiro ficar em casa hoje à noite."], ["It’s a good idea, but it’s a bit expensive.", "É uma boa ideia, mas é um pouco cara."]],
+  "u30-fundamentos": [["Could you send me the details by email?", "Você pode me mandar os detalhes por e-mail?"], ["I’m afraid I can’t make it on Tuesday.", "Infelizmente não vou conseguir na terça."]],
+  "u31-fundamentos": [["Have you ever missed a flight?", "Você já perdeu um voo?"], ["We’ve already paid for the tickets.", "A gente já pagou os ingressos."]],
   waswere: [["Where were you last night?", "Onde você estava ontem à noite?"], ["The movie was really good.", "O filme foi muito bom."]],
   regularpast: [["We stayed at home and watched a series.", "A gente ficou em casa e viu uma série."], ["She called me after work.", "Ela me ligou depois do trabalho."]],
   irregularpast: [["I lost my keys this morning.", "Perdi minhas chaves hoje de manhã."], ["We had dinner at a small restaurant.", "Jantamos num restaurante pequeno."]],
