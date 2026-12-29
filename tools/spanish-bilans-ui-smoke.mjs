@@ -33,7 +33,7 @@ await act('nav',{route:'praticar'});await until(/Seis projetos finais em espanho
 assert.match(main.innerHTML,/ESPANHOL · AVALIAÇÕES A1–C2/);assert.equal((main.innerHTML.match(/data-action="fr-bilan-open"/g)||[]).length,6);
 assert.match(main.innerHTML,/Primera semana en el polideportivo/);
 await act('fr-bilan-open',{level:'B1'});
-assert.match(main.innerHTML,/AVALIAÇÃO FORMATIVA · ESPANHOL/);assert.match(main.innerHTML,/class="reading-passage" lang="es"/);assert.match(main.innerHTML,/El banco de tiempo del barrio/);
+assert.match(main.innerHTML,/PROJETO FINAL · ESPANHOL/);assert.match(main.innerHTML,/class="reading-passage" lang="es"/);assert.match(main.innerHTML,/El banco de tiempo del barrio/);
 assert.equal((main.innerHTML.match(/data-action="fr-bilan-choice"/g)||[]).length,28);assert.doesNotMatch(main.innerHTML,/milestone-transcript/);
 const b1=data[2],keys=[...b1.reading,...b1.listening].map(q=>q.correctIndex);
 for(const [i,k] of keys.entries())await act('fr-bilan-choice',{index:String(i),choice:String(k)});
