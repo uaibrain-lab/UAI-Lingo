@@ -14,7 +14,7 @@ export const frenchDialogues=[
  ],['Usei uma forma de cortesia.','Mantive o pedido claro.','Usei palavras de quantidade ou preço.']),
  d('train-retard','A2','Un train en retard','No balcão de informações da estação','Explicar atraso e reorganizar o trajeto.',[
   ['Agente','Bonjour, quel est votre problème ?','Explique que perdeu a conexão.','J’ai raté ma correspondance.','Bonjour, j’ai raté ma correspondance pour Lyon.'],
-  ['Agente','Le prochain train part à quinze heures.','Pergunte de qual plataforma sairá.','De quel quai part-il ?','Merci. De quel quai part le train de quinze heures ?'],
+  ['Agente','Le prochain train part à quinze heures.','Pergunte de qual plataforma sairá.','De quel quai part le train… ?','Merci. De quel quai part le train de quinze heures ?'],
   ['Agente','Il part du quai six. Il faut arriver dix minutes avant.','Repita a instrução e agradeça.','Je serai au quai six dix minutes avant.','D’accord, je serai au quai six dix minutes avant. Merci !']
  ],['Expressei o problema no passado.','Fiz uma pergunta objetiva.','Confirmei uma informação prática.']),
  d('invitation','A2','Une invitation','Conversando sobre o fim de semana','Aceitar, propor outro horário e combinar local.',[
@@ -44,7 +44,7 @@ export const frenchDialogues=[
  ],['Justifiquei o ponto de vista.','Usei concessão e contraste.','Apresentei proposta viável.']),
  d('recherche','C1','L’évaluation d’une étude','Em um seminário acadêmico','Distinguir resultados, interpretação e limites.',[
   ['Chercheuse','Cette étude montre une association forte. Peut-on parler de causalité ?','Diferencie associação e causalidade.','Une corrélation ne suffit pas à…','Une corrélation, même forte, ne suffit pas à établir un lien causal.'],
-  ['Chercheuse','Quelles autres explications faudrait-il examiner ?','Levante dois fatores alternativos plausíveis.','Il serait pertinent de tenir compte de…','Il faudrait tenir compte des différences initiales entre les groupes et de facteurs sociaux.'],
+  ['Chercheuse','Quelles autres explications faudrait-il examiner ?','Levante dois fatores alternativos plausíveis.','Il faudrait tenir compte de…','Il faudrait tenir compte des différences initiales entre les groupes et de facteurs sociaux.'],
   ['Chercheuse','Comment présenteriez-vous ces résultats au public ?','Faça uma conclusão cautelosa.','Les résultats suggèrent…, sans démontrer…','Les résultats suggèrent une association intéressante, sans démontrer que l’un des facteurs provoque l’autre.']
  ],['Separei resultados e inferências.','Reconheci limitações metodológicas.','Usei formulação prudente.']),
  d('mediation','C1','Une médiation de projet','Parceria entre associações','Reformular posições e negociar compromisso.',[
@@ -58,8 +58,8 @@ export const frenchDialogues=[
   ['Modératrice','Quel principe guiderait votre recommandation ?','Formule princípio e mecanismo de controle.','Je privilégierais…, sous réserve de…','Je privilégierais une mise en œuvre progressive, sous réserve d’un contrôle indépendant et de voies de recours.']
  ],['Identifiquei pressupostos implícitos.','Ponderei valores em tensão.','Propus salvaguardas verificáveis.']),
  d('lecture-critique','C2','L’interprétation d’un récit','Mesa-redonda literária','Comparar interpretações sem reduzir ambiguidades.',[
-  ['Critique','Le narrateur semble fiable. Peut-on le croire sans réserve ?','Questione a confiabilidade a partir da perspectiva narrativa.','La narration peut donner l’impression que…','Le ton assuré du narrateur peut inspirer confiance, sans pour autant garantir l’exactitude de son récit.'],
-  ['Critique','Une lecture opposée serait-elle tout aussi plausible ?','Explique a importância de indícios e contexto.','Une autre lecture reste défendable si…','Une lecture divergente reste défendable si elle s’appuie sur les silences du texte et sur sa construction.'],
+  ['Critique','Le narrateur semble fiable. Peut-on le croire sans réserve ?','Questione a confiabilidade a partir da perspectiva narrativa.','Le ton… peut inspirer confiance, sans pour autant…','Le ton assuré du narrateur peut inspirer confiance, sans pour autant garantir l’exactitude de son récit.'],
+  ['Critique','Une lecture opposée serait-elle tout aussi plausible ?','Explique a importância de indícios e contexto.','Une lecture divergente reste défendable si…','Une lecture divergente reste défendable si elle s’appuie sur les silences du texte et sur sa construction.'],
   ['Critique','Comment conclure sans imposer une seule interprétation ?','Produza uma síntese nuançada.','Plutôt que de trancher…, il conviendrait de…','Plutôt que de trancher définitivement, il conviendrait de comparer les indices qui étayent chaque hypothèse.']
  ],['Evitei uma leitura dogmática.','Apoiei interpretações em indícios.','Produzi síntese nuançada.'])
 ];
@@ -68,23 +68,23 @@ export const frenchDialogues=[
 frenchDialogues.push(
  d('cafe-commande','A1','Au café du quartier','No balcão de um café','Pedir bebida, conferir tamanho e pagar.',[
   ['Serveuse','Bonjour ! Vous prenez quoi ?','Peça um café com leite.','Je voudrais un café au lait.','Bonjour ! Je voudrais un café au lait, s’il vous plaît.'],
-  ['Serveuse','Un grand ou un petit ?','Escolha tamanho e pergunte o preço.','Un petit, combien ça coûte ?','Un petit, s’il vous plaît. Ça coûte combien ?'],
+  ['Serveuse','Un grand ou un petit ?','Escolha tamanho e pergunte o preço.','Un petit, s’il vous plaît. Ça coûte combien ?','Un petit, s’il vous plaît. Ça coûte combien ?'],
   ['Serveuse','Trois euros. Vous payez comment ?','Escolha a forma de pagamento e agradeça.','Je paie par carte.','Je paie par carte. Merci beaucoup !']
  ],['Fiz pedido compreensível.','Confirmei tamanho ou preço.','Usei cortesia e pagamento.']),
  d('bibliotheque','A1','À la bibliothèque','No balcão de uma biblioteca','Pedir informação simples e localizar um livro.',[
   ['Bibliothécaire','Bonjour, vous cherchez quelque chose ?','Diga que procura um dicionário.','Je cherche un dictionnaire.','Bonjour, je cherche un dictionnaire de français.'],
-  ['Bibliothécaire','Il est au deuxième étage.','Peça para repetir o andar.','Vous pouvez répéter ?','Excusez-moi, pouvez-vous répéter l’étage ?'],
+  ['Bibliothécaire','Il est au deuxième étage.','Peça para repetir o andar.','Pouvez-vous répéter… ?','Excusez-moi, pouvez-vous répéter l’étage ?'],
   ['Bibliothécaire','Au deuxième étage, à gauche.','Confirme direção e agradeça.','À gauche, merci !','Au deuxième étage, à gauche. Merci !']
  ],['Expressei meu objetivo.','Pedi esclarecimento.','Confirmei a orientação.']),
  d('pharmacie','A2','À la pharmacie','Conversa cotidiana na farmácia','Descrever necessidade simples sem solicitar diagnóstico.',[
-  ['Pharmacienne','Bonjour, je peux vous aider ?','Diga que procura protetor solar.','Je cherche de la crème solaire.','Bonjour, je cherche une crème solaire pour le visage.'],
-  ['Pharmacienne','Vous préférez quel indice de protection ?','Peça explicação sobre as opções.','Quelle est la différence ?','Pouvez-vous m’expliquer la différence entre les indices ?'],
+  ['Pharmacienne','Bonjour, je peux vous aider ?','Diga que procura protetor solar.','Je cherche une crème solaire…','Bonjour, je cherche une crème solaire pour le visage.'],
+  ['Pharmacienne','Vous préférez quel indice de protection ?','Peça explicação sobre as opções.','Pouvez-vous m’expliquer la différence… ?','Pouvez-vous m’expliquer la différence entre les indices ?'],
   ['Pharmacienne','Je peux vous montrer les produits.','Peça para ver o preço e agradeça.','Je peux voir les prix ?','Merci. Est-ce que je peux voir les prix avant de choisir ?']
  ],['Expliquei a necessidade.','Pedi informação sem pressupor resposta.','Mantive conversa respeitosa.']),
  d('colocation','A2','La colocation','Organizando tarefas numa casa compartilhada','Propor combinados de limpeza e negociação simples.',[
   ['Colocataire','Qui fait la cuisine ce soir ?','Ofereça cozinhar e peça ajuda.','Je peux cuisiner, mais…','Je peux cuisiner ce soir, mais peux-tu faire les courses ?'],
   ['Colocataire','D’accord. Et pour le ménage ?','Sugira uma divisão semanal.','On peut alterner chaque semaine.','On peut alterner les tâches chaque semaine.'],
-  ['Colocataire','Bonne idée ! On écrit le planning ?','Concorde e combine onde registrar.','Oui, sur le frigo.','Oui, écrivons le planning et mettons-le sur le frigo.']
+  ['Colocataire','Bonne idée ! On écrit le planning ?','Concorde e combine onde registrar.','Oui, … mettons-le sur le frigo.','Oui, écrivons le planning et mettons-le sur le frigo.']
  ],['Propus colaboração.','Combinei responsabilidades.','Confirmei o acordo.']),
  d('benevolat','B1','Organiser une collecte','Planejamento de uma ação voluntária','Explicar experiência, tarefas e prazos.',[
   ['Coordinatrice','Pourquoi voulez-vous nous aider ?','Explique sua motivação usando exemplo pessoal.','J’ai déjà participé à…','J’ai déjà participé à une collecte et j’aimerais soutenir le quartier.'],
@@ -98,7 +98,7 @@ frenchDialogues.push(
  ],['Relatei imprevisto.','Argumentei com duas razões.','Formulei uma alternativa.']),
  d('ville-verte','B2','Un quartier plus vert','Conselho de bairro','Confrontar propostas e construir critério público.',[
   ['Conseiller','Faut-il remplacer des places de stationnement par des arbres ?','Defenda posição reconhecendo consequência.','Il me semble que…, même si…','Il me semble que davantage d’arbres amélioreraient l’espace, même si le stationnement serait réduit.'],
-  ['Conseiller','Des habitants ont peur de perdre leur mobilité.','Proponha compensação verificável.','Nous pourrions accompagner…','Nous pourrions améliorer les bus et vérifier leur fréquentation après six mois.'],
+  ['Conseiller','Des habitants ont peur de perdre leur mobilité.','Proponha compensação verificável.','Nous pourrions améliorer… et vérifier…','Nous pourrions améliorer les bus et vérifier leur fréquentation après six mois.'],
   ['Conseiller','Comment décider entre deux scénarios ?','Sugira dois critérios de comparação.','Il faudrait comparer…','Il faudrait comparer les temps de trajet et les températures mesurées en été.']
  ],['Considerei custos e benefícios.','Respondi a uma objeção.','Usei critérios verificáveis.']),
  d('education-medias','B2','Informer sans simplifier','Reunião de redação estudantil','Comparar fontes e discutir como apresentar incerteza.',[
@@ -108,7 +108,7 @@ frenchDialogues.push(
  ],['Identifiquei limites da fonte.','Propus verificações.','Evitei generalização no título.']),
  d('conference-inclusion','C1','Rendre un colloque accessible','Comitê de evento universitário','Mediar objetivos, recursos e acessibilidade.',[
   ['Organisatrice','Nous devons réduire le budget, mais garder l’accessibilité.','Reformule as duas necessidades sem opô-las.','Il s’agit de concilier…','Il s’agit de concilier la maîtrise des coûts et l’accès effectif de tous les participants.'],
-  ['Organisatrice','Le sous-titrage a un coût important.','Apresente opções sem descartar necessidades.','Nous pourrions étudier…','Nous pourrions comparer plusieurs prestataires et prioriser les séances où le besoin est le plus élevé.'],
+  ['Organisatrice','Le sous-titrage a un coût important.','Apresente opções sem descartar necessidades.','Nous pourrions comparer… et prioriser…','Nous pourrions comparer plusieurs prestataires et prioriser les séances où le besoin est le plus élevé.'],
   ['Organisatrice','Comment évaluer l’organisation après le colloque ?','Proponha avaliação com participação das pessoas afetadas.','Il faudrait recueillir…','Il faudrait recueillir les retours des personnes concernées et publier les mesures correctives.']
  ],['Reformulei tensões com respeito.','Considerei alternativas reais.','Incluí avaliação participativa.']),
  d('protocole-scientifique','C1','Discuter une méthode','Laboratório de pesquisa','Distinguir limites do protocolo, riscos e evidência.',[
@@ -164,7 +164,7 @@ frenchDialogues.push(
   ["Marchand","Ça fait quatre euros cinquante.","Pague e agradeça.","Voilà cinq euros. Merci !","Voilà cinq euros. Merci, bonne journée !"]
  ],["Usei je voudrais para pedir.", "Indiquei quantidades com clareza.", "Agradeci e me despedi."]),
  d("nouveau-voisin","A1","Un nouveau voisin","No corredor do prédio","Apresentar-se a um vizinho e trocar informações simples.",[
-  ["Voisine","Bonjour ! Vous êtes le nouveau voisin du troisième ?","Confirme e diga seu nome.","Oui, je suis… Je m’appelle…","Oui, c’est moi. Je m’appelle Lucas, enchanté !"],
+  ["Voisine","Bonjour ! Vous êtes le nouveau voisin du troisième ?","Confirme e diga seu nome.","Oui, c’est moi. Je m’appelle…","Oui, c’est moi. Je m’appelle Lucas, enchanté !"],
   ["Voisine","Enchantée ! Vous êtes ici pour le travail ?","Diga que é estudante.","Non, je suis étudiant(e)…","Non, je suis étudiant à l’université."],
   ["Voisine","Si vous avez besoin de quelque chose, je suis au deuxième.","Agradeça com simpatia.","C’est très gentil, merci.","C’est très gentil, merci beaucoup ! Bonne soirée."]
  ],["Cumprimentei e me apresentei.", "Respondi com frase completa.", "Agradeci com cortesia."]),
@@ -214,7 +214,7 @@ frenchDialogues.push(
   ["Agent","Non, mais on peut vous offrir l’hôtel et le dîner.","Aceite e peça confirmação por escrito.","D’accord, mais pourriez-vous…","D’accord, mais pourriez-vous me donner une confirmation écrite, s’il vous plaît ?"]
  ],["Mantive a calma ao reclamar.", "Expliquei meu problema concreto.", "Pedi confirmação escrita."]),
  d("club-lecture","B1","Un club de lecture","Num clube de leitura","Dar opinião sobre um livro e reagir a outra opinião.",[
-  ["Animatrice","Alors, qu’avez-vous pensé du roman ?","Dê sua opinião com um motivo.","J’ai trouvé que… parce que…","J’ai trouvé le roman passionnant, parce que les personnages sont très crédibles."],
+  ["Animatrice","Alors, qu’avez-vous pensé du roman ?","Dê sua opinião com um motivo.","J’ai trouvé le roman…, parce que…","J’ai trouvé le roman passionnant, parce que les personnages sont très crédibles."],
   ["Animatrice","Certains l’ont trouvé trop lent. Vous êtes d’accord ?","Concorde em parte e explique.","Je comprends, mais…","Je comprends, le début est un peu lent, mais la fin m’a vraiment surpris."],
   ["Animatrice","Vous le recommanderiez à qui ?","Recomende a um tipo de leitor.","Je le conseillerais à…","Je le conseillerais à ceux qui aiment les histoires de famille."]
  ],["Dei opinião justificada.", "Concordei em parte com nuance.", "Fiz uma recomendação clara."]),
