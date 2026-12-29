@@ -189,7 +189,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "Enchanté",
@@ -308,7 +308,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "trois",
@@ -560,7 +560,7 @@
             },
             {
               "type": "match",
-              "prompt": "Ligue",
+              "prompt": "Ligue cada termo em francês ao significado.",
               "pairs": [
                 [
                   "J’ai",
@@ -809,7 +809,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le père",
@@ -1179,7 +1179,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "parler",
@@ -1299,7 +1299,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "lundi",
@@ -1419,7 +1419,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "où",
@@ -1556,7 +1556,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le marché",
@@ -1679,7 +1679,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "l’eau",
@@ -1799,7 +1799,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "trente",
@@ -1929,7 +1929,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "à gauche",
@@ -2052,7 +2052,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "l’été",
@@ -2171,7 +2171,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "répéter",
@@ -2304,7 +2304,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le pain",
@@ -2424,7 +2424,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "une bouteille",
@@ -2546,7 +2546,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "je bois",
@@ -2678,7 +2678,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le lit",
@@ -2802,7 +2802,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "devant",
@@ -2924,7 +2924,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "ce mur",
@@ -3056,7 +3056,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "rouge",
@@ -3176,7 +3176,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un manteau",
@@ -3297,7 +3297,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "mon sac",
@@ -3429,7 +3429,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "la natation",
@@ -3550,7 +3550,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "ce soir",
@@ -3670,7 +3670,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "la gorge",
@@ -3804,7 +3804,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "janvier",
@@ -3926,7 +3926,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "où",
@@ -4048,7 +4048,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "l’Angleterre",
@@ -4182,7 +4182,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "brun",
@@ -4302,7 +4302,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "boulanger",
@@ -4422,7 +4422,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "la gare",
@@ -4554,7 +4554,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un stylo",
@@ -4676,7 +4676,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "accent aigu",
@@ -4796,7 +4796,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "répéter",
@@ -4930,7 +4930,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un sirop",
@@ -5056,7 +5056,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un timbre",
@@ -5178,7 +5178,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "une chambre double",
@@ -5310,7 +5310,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "j’adore",
@@ -5431,7 +5431,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "célibataire",
@@ -5552,7 +5552,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "cher",
@@ -5807,7 +5807,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "aller",
@@ -5930,7 +5930,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "hier",
@@ -6061,7 +6061,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "se lever",
@@ -6183,7 +6183,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "toujours",
@@ -6305,7 +6305,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "je veux",
@@ -6435,7 +6435,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le",
@@ -6558,7 +6558,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "plus que",
@@ -6680,7 +6680,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "j’étais",
@@ -6810,7 +6810,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "je serai",
@@ -6930,7 +6930,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "y",
@@ -7050,7 +7050,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "Avec plaisir",
@@ -7188,7 +7188,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le train",
@@ -7310,7 +7310,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "la tête",
@@ -7431,7 +7431,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "l’entrée",
@@ -7566,7 +7566,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "la cuisine",
@@ -7687,7 +7687,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "l’avocat",
@@ -7808,7 +7808,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "Écoute",
@@ -7943,7 +7943,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "lire",
@@ -8067,7 +8067,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "je viens de",
@@ -8188,7 +8188,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "depuis",
@@ -8321,7 +8321,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "répondre à",
@@ -8441,7 +8441,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "rappeler",
@@ -8564,7 +8564,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "volontiers",
@@ -8698,7 +8698,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le plus cher",
@@ -8822,7 +8822,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "je sais",
@@ -8945,7 +8945,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "ne… plus",
@@ -9077,7 +9077,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "déjà",
@@ -9199,7 +9199,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "hier soir",
@@ -9320,7 +9320,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "au début",
@@ -9455,7 +9455,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "interdit",
@@ -9577,7 +9577,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "se reposer",
@@ -9698,7 +9698,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "content",
@@ -9831,7 +9831,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "à mon avis",
@@ -9953,7 +9953,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un courriel",
@@ -10074,7 +10074,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un cadeau",
@@ -10206,7 +10206,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "d’habitude",
@@ -10327,7 +10327,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "j’avais fini",
@@ -10448,7 +10448,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "d’abord",
@@ -10580,7 +10580,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "je pense que",
@@ -10706,7 +10706,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "qui",
@@ -10829,7 +10829,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "lui",
@@ -10960,7 +10960,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "je voudrais",
@@ -11080,7 +11080,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "Si je gagne",
@@ -11203,7 +11203,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "en parlant",
@@ -11334,7 +11334,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "que je parte",
@@ -11458,7 +11458,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "Je regrette que",
@@ -11715,7 +11715,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "est écrit",
@@ -11836,7 +11836,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "demain",
@@ -11958,7 +11958,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "parce que",
@@ -12097,7 +12097,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "Objet",
@@ -12223,7 +12223,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le CV",
@@ -12346,7 +12346,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "Certes",
@@ -12487,7 +12487,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "les déchets",
@@ -12610,7 +12610,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "couramment",
@@ -12729,7 +12729,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un reportage",
@@ -12866,7 +12866,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un remboursement",
@@ -12987,7 +12987,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le mien",
@@ -13112,7 +13112,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "chacun",
@@ -13245,7 +13245,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "avant de",
@@ -13369,7 +13369,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "souhaiter",
@@ -13492,7 +13492,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "l’intrigue",
@@ -13625,7 +13625,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un malentendu",
@@ -13746,7 +13746,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le loyer",
@@ -13867,7 +13867,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "réviser",
@@ -13998,7 +13998,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "bien que",
@@ -14120,7 +14120,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "afin que",
@@ -14246,7 +14246,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "certes",
@@ -14384,7 +14384,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "il fut",
@@ -14504,7 +14504,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "j’aurais dû",
@@ -14626,7 +14626,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "j’aurai fini",
@@ -14758,7 +14758,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "ce qui",
@@ -14880,7 +14880,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "arriver",
@@ -15002,7 +15002,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "ayant fini",
@@ -15138,7 +15138,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "une enquête",
@@ -15264,7 +15264,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "boulot",
@@ -15383,7 +15383,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "coûter les yeux de la tête",
@@ -15514,7 +15514,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "en outre",
@@ -15636,7 +15636,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "c’est-à-dire",
@@ -15758,7 +15758,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "Permettez-moi",
@@ -15891,7 +15891,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "dès que",
@@ -16013,7 +16013,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "pourvu que",
@@ -16136,7 +16136,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "si bien que",
@@ -16272,7 +16272,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "auquel",
@@ -16395,7 +16395,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "ni… ni",
@@ -16517,7 +16517,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "faire réparer",
@@ -16650,7 +16650,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un compte rendu",
@@ -16769,7 +16769,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "suite à",
@@ -16892,7 +16892,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un compromis",
@@ -17024,7 +17024,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un enjeu",
@@ -17145,7 +17145,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un logiciel",
@@ -17267,7 +17267,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "de plus en plus",
@@ -17402,7 +17402,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "peut-être",
@@ -17522,7 +17522,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "avant que",
@@ -17646,7 +17646,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "pourvu que",
@@ -17783,7 +17783,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "tenir compte de",
@@ -17905,7 +17905,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "attendre",
@@ -18026,7 +18026,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "ironie",
@@ -18160,7 +18160,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "thèse",
@@ -18280,7 +18280,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "en premier lieu",
@@ -18402,7 +18402,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "passons à",
@@ -18534,7 +18534,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "char (Québec)",
@@ -18662,7 +18662,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "métaphore",
@@ -18784,7 +18784,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un enjeu",
@@ -18922,7 +18922,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "quoique",
@@ -19046,7 +19046,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "selon",
@@ -19171,7 +19171,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "or",
@@ -19307,7 +19307,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "cela fait",
@@ -19430,7 +19430,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "qu’il eût",
@@ -19552,7 +19552,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "ce dont",
@@ -19686,7 +19686,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un parti pris",
@@ -19806,7 +19806,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "la hausse",
@@ -19927,7 +19927,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "sans doute",
@@ -20063,7 +20063,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "une réserve",
@@ -20189,7 +20189,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "une problématique",
@@ -20311,7 +20311,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un parcours",
@@ -20445,7 +20445,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "chais pas",
@@ -20567,7 +20567,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "avoir la flemme",
@@ -20691,7 +20691,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le boulot",
@@ -20820,7 +20820,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "imparfait d’atténuation",
@@ -20942,7 +20942,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "j’ai écrit une lettre",
@@ -21063,7 +21063,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "le point-virgule",
@@ -21197,7 +21197,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "éminent",
@@ -21318,7 +21318,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "avoir voix au chapitre",
@@ -21440,7 +21440,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un emprunt",
@@ -21573,7 +21573,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "anaphore",
@@ -21696,7 +21696,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "prétendre",
@@ -21820,7 +21820,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "à la lumière de",
@@ -21956,7 +21956,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "raté son exam",
@@ -22080,7 +22080,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "a",
@@ -22201,7 +22201,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "la compréhension orale",
@@ -22335,7 +22335,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "litote",
@@ -22455,7 +22455,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "ce dernier",
@@ -22579,7 +22579,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "qui ne se voit pas",
@@ -22711,7 +22711,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "demain",
@@ -22834,7 +22834,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "se sont vus",
@@ -22954,7 +22954,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "pieds nus",
@@ -23088,7 +23088,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un présupposé",
@@ -23209,7 +23209,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "économe",
@@ -23330,7 +23330,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "la moquerie",
@@ -23464,7 +23464,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "rendre hommage",
@@ -23588,7 +23588,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "à défaut de",
@@ -23712,7 +23712,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un échantillon",
@@ -23847,7 +23847,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "septante",
@@ -23968,7 +23968,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "un emprunt",
@@ -24090,7 +24090,7 @@
             },
             {
               "type": "match",
-              "prompt": "Associe",
+              "prompt": "Associe cada termo em francês ao significado.",
               "pairs": [
                 [
                   "actuellement",
