@@ -143,12 +143,23 @@ const additionalExamples={
  u87:[{source:'The conclusion should reflect the strength of the evidence.',target:'A conclusão deve refletir a força das evidências.'},{source:'I revised the argument to address the main objection.',target:'Revisei o argumento para responder à principal objeção.'}]
 };
 function objective(bank,id,lessonId,type,stimulus){return bank.map((q,i)=>({id:`depth-${id}-${lessonId}-${type}-${i+1}`,lessonId,type,prompt:q.prompt,choices:q.choices,answer:q.answer,tip:type==='read'?'Releia o trecho e procure a evidência que sustenta a conclusão.':'Ouça novamente e diferencie o que foi afirmado do que foi inferido.',...(type==='read'?{passage:stimulus}:{turns:stimulus})}));}
+// Princípios errados, mas plausíveis, sobre o tema de cada unidade.
+const PRINCIPLE_WRONG={
+ u65:['Numa entrevista, tudo o que a pessoa diz com segurança vale como resultado medido.','Se a entrevistada cita uma experiência pessoal, a hipótese dela já está comprovada.'],
+ u69:['Uma proposta convincente lista o maior número possível de vantagens, sem falar de custos.','Uma proposta convincente pede uma decisão logo no início e deixa as evidências para depois, se perguntarem.'],
+ u70:['Em B2, basta usar muitas palavras de ligação para que o argumento avance.','Um bom parágrafo de B2 evita contra-argumentos para não enfraquecer a tese.'],
+ u75:['Uma escolha pública que traz ganhos gerais é boa para todos os grupos do mesmo jeito.','Quando há um trade-off, a opção mais barata é sempre a mais justa.'],
+ u76:['Uma frase com ênfase sintática prova mais do que a mesma ideia dita de forma neutra.','Pressupostos só aparecem em perguntas, nunca em afirmações.'],
+ u79:['Quando duas fontes discordam, uma delas está necessariamente errada.','Na síntese, vale a fonte com a amostra maior e as outras podem ser descartadas.'],
+ u84:['A escolha de palavras não muda o sentido se os fatos citados forem os mesmos.','Retificar uma afirmação ambígua é admitir que tudo o que foi dito estava falso.'],
+ u87:['Um portfólio avançado mostra só a versão final, sem as revisões que levaram até ela.','Um portfólio avançado esconde os próprios limites para parecer mais convincente.']
+};
 export function applyDeepening(units){const map=new Map(blocks.map(b=>[b.id,b]));return units.map(unit=>{const b=map.get(unit.id);if(!b)return unit;
  const lessonId=`depth-${unit.id}`;
  const read=objective(b.read,unit.id,lessonId,'read',b.passage),dialogue=objective(b.dialogue,unit.id,lessonId,'dialogue',b.turns);
  const lesson={id:lessonId,title:b.title,description:'Interpretação, discurso e produção contextualizada',goal:b.concept,theory:{concept:b.concept,rule:b.rule,examples:[{source:b.example[0],target:b.example[1]},...(additionalExamples[b.id]||[])],mistake:b.mistake,practice:b.task},exercises:[
  {...read[0]}, {...dialogue[0]}, {...read[1]}, {...dialogue[1]},
- {id:`${lessonId}-choice`,type:'choice',prompt:`Qual princípio orienta a unidade: ${b.title}?`,choices:[b.concept,'A resposta mais extensa é necessariamente correta.','Qualquer hipótese é uma evidência comprovada.'],answer:b.concept,tip:b.rule},
+ {id:`${lessonId}-choice`,type:'choice',prompt:`Qual princípio orienta a unidade: ${b.title}?`,choices:[b.concept,...(PRINCIPLE_WRONG[b.id]||['A resposta mais extensa é necessariamente correta.','Qualquer hipótese é uma evidência comprovada.'])],answer:b.concept,tip:b.rule},
  {id:`${lessonId}-type`,type:'type',prompt:`Digite exatamente esta frase em inglês: “${b.example[1]}”`,answer:b.example[0],tip:b.rule},
  {id:`${lessonId}-speak`,type:'speak',prompt:'Leia o exemplo em inglês em voz alta e compare com a voz do dispositivo.',answer:b.example[0],tip:'A transcrição verifica palavras reconhecidas, não pronúncia nem fluência.'}
  ]};
