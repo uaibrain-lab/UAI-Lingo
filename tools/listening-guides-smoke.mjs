@@ -51,7 +51,7 @@ await click('begin-zero');await click('nav',{route:'videos'});
 await click('video-filter',{level:'B2'});
 assert.match(app.innerHTML,/10 ways to have a better conversation/);
 await click('video-open',{id:'ted-conversation-b2'});
-assert.match(app.innerHTML,/Minha hipótese antes da escuta/);
+assert.match(app.innerHTML,/O que eu acho que vou ouvir/);
 assert.match(app.innerHTML,/Escuta investigativa/);
 for(const id of ['listening-before','listening-evidence','listening-after','video-notes'])nodes.set(id,{value:`Notes about ${id}`});
 await click('video-save-notes');await new Promise(r=>setTimeout(r,35));
