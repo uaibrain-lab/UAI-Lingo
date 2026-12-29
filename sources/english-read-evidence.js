@@ -243,15 +243,82 @@ export const ENGLISH_READ_EVIDENCE = {
   "depth-u87-depth-u87-read-2": "Her reflection documented why she changed the claim."
 };
 
+// Diálogos: a fala (ou as falas, separadas por " / ") que responde à pergunta.
+export const ENGLISH_DIALOGUE_EVIDENCE = {
+  "u1-context-dialogue": "I am fine, thanks. See you in class!",
+  "u2-context-dialogue": "Is Clara your sister? / Yes, she is. She works at a hospital.",
+  "u3-context-dialogue": "No, I prefer coffee. What about you?",
+  "u4-context-dialogue": "Water, please. How much is the sandwich?",
+  "u5-context-dialogue": "Can you repeat the meeting time, please?",
+  "u6-context-dialogue": "Monday, at ten thirty.",
+  "u7-context-dialogue": "It is on the table next to the window.",
+  "u8-context-dialogue": "Thanks. I will come back on Saturday.",
+  "u9-context-dialogue": "I am writing a report. I usually play football at this time.",
+  "u10-context-dialogue": "No problem. I will wait at arrivals.",
+  "u11-context-dialogue": "Does it have weekend lessons?",
+  "u12-context-dialogue": "Please have a seat. The doctor will see you soon.",
+  "u19-new-q6": "She is friendly and patient.",
+  "applied-practice-u19-dialogue-1": "Is she wearing a green sweater today? / Yes, and she has a small red backpack.",
+  "applied-practice-u19-dialogue-2": "She is in the music room on the first floor.",
+  "u20-new-q6": "Yes, but you need the next stop.",
+  "lab-practice-u20-dialogue-1": "Yes. Walk straight, then turn left at the bakery.",
+  "lab-practice-u20-dialogue-2": "So I turn left at the bakery?",
+  "u21-new-q6": "Yes. We have a free time at eleven.",
+  "applied-practice-u21-dialogue-1": "Could I reserve a table for two on Saturday?",
+  "applied-practice-u21-dialogue-2": "Seven in the evening, correct? / Yes. We will see you then.",
+  "u22-new-q6": "In a shop near the station.",
+  "mastery-practice-u22-dialogue-1": "Right after the library, correct?",
+  "mastery-practice-u22-dialogue-2": "Yes. The talk begins at eleven.",
+  "u13-context-dialogue": "Yes, I visited my grandmother.",
+  "u14-context-dialogue": "No, I did not. We agreed to send it on Wednesday.",
+  "u15-context-dialogue": "I prefer the cheaper one. I have time today.",
+  "u16-context-dialogue": "Not yet. Could you review them on Friday?",
+  "u17-context-dialogue": "Not yet, but I have posted an announcement.",
+  "u18-context-dialogue": "What evidence do you have?",
+  "u23-new-q6": "Yes, I did. It was fascinating.",
+  "applied-practice-u23-dialogue-1": "No, I was working. Did you enjoy it?",
+  "applied-practice-u23-dialogue-2": "Yes, until nine.",
+  "u24-new-q6": "No, the meeting was in the afternoon.",
+  "applied-practice-u24-dialogue-1": "First I missed my train, so I called a taxi.",
+  "applied-practice-u24-dialogue-2": "No. It started late, and I arrived just in time.",
+  "u25-new-q6": "We are going to rent a small car.",
+  "mastery-practice-u25-dialogue-1": "Yes, I booked my ticket yesterday.",
+  "mastery-practice-u25-dialogue-2": "I will send you a copy right now.",
+  "u26-new-q6": "Yes, we are. My class starts at five.",
+  "context-practice-u26-dialogue-1": "I am meeting Leo on Tuesday at two.",
+  "context-practice-u26-dialogue-2": "Yes, it opens at ten.",
+  "u27-new-q6": "Not on weekdays, but you must follow the pool rules.",
+  "context-practice-u27-dialogue-1": "You must keep your ticket until the end.",
+  "context-practice-u27-dialogue-2": "No, but you should bring one for the outdoor walk.",
+  "u28-new-q6": "That is fine. We can save some lunch for you.",
+  "mastery-practice-u28-dialogue-1": "If the evening class is full, we will open a waiting list.",
+  "mastery-practice-u28-dialogue-2": "Yes, unless your phone number is incorrect.",
+  "u29-new-q6": "I prefer the coast, but the hotel prices are high.",
+  "context-practice-u29-dialogue-1": "Because I work in the afternoon.",
+  "context-practice-u29-dialogue-2": "I see. I prefer evenings, but our schedules differ.",
+  "u30-new-q6": "Of course. We are meeting at two.",
+  "lab-practice-u30-dialogue-1": "I can check the calendar, but I cannot confirm yet.",
+  "lab-practice-u30-dialogue-2": "Of course. Please let me know.",
+  "u31-new-q6": "Yes, but I have not bought the train ticket yet.",
+  "context-practice-u31-dialogue-1": "I booked a room yesterday, but I entered the wrong date.",
+  "context-practice-u31-dialogue-2": "I have updated your booking and emailed confirmation."
+};
+
 export function addReadEvidence(units) {
-  const left = new Set(Object.keys(ENGLISH_READ_EVIDENCE));
+  const left = new Set([...Object.keys(ENGLISH_READ_EVIDENCE), ...Object.keys(ENGLISH_DIALOGUE_EVIDENCE)]);
   for (const unit of units) for (const lesson of unit.lessons || []) for (const q of lesson.exercises || []) {
-    const evidence = ENGLISH_READ_EVIDENCE[q.id];
-    if (q.type !== 'read' || !evidence) continue;
-    if (!String(q.passage || '').includes(evidence)) throw new Error(`Trecho não encontrado no texto de ${q.id}`);
-    q.tip = `O trecho que mostra isso: “${evidence}”`;
-    left.delete(q.id);
+    if (q.type === 'read' && ENGLISH_READ_EVIDENCE[q.id]) {
+      const evidence = ENGLISH_READ_EVIDENCE[q.id];
+      if (!String(q.passage || '').includes(evidence)) throw new Error(`Trecho não encontrado no texto de ${q.id}`);
+      q.tip = `O trecho que mostra isso: “${evidence}”`;
+      left.delete(q.id);
+    } else if (q.type === 'dialogue' && ENGLISH_DIALOGUE_EVIDENCE[q.id]) {
+      const evidence = ENGLISH_DIALOGUE_EVIDENCE[q.id], lines = (q.turns || []).map(t => t.text);
+      if (!evidence.split(' / ').every(part => lines.includes(part))) throw new Error(`Fala não encontrada no diálogo de ${q.id}`);
+      q.tip = `O trecho que mostra isso: “${evidence}”`;
+      left.delete(q.id);
+    }
   }
-  if (left.size) throw new Error(`Leituras sem questão: ${[...left].join(', ')}`);
+  if (left.size) throw new Error(`Trechos sem questão: ${[...left].join(', ')}`);
   return units;
 }
