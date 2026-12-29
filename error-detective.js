@@ -108,6 +108,11 @@ const ROWS={
 ['B1','The film was so bored that I fell asleep.','The film was so boring that I fell asleep.','The film was such boring that I fell asleep.','The film was so bore that I fell asleep.','Boring descreve o que causa tédio; bored descreve quem sente: the film was boring, I was bored.'],
 ['B1','If I would have more time, I would travel more.','If I had more time, I would travel more.','If I have more time, I would travel more.','If I would had more time, I would travel more.','Na segunda condicional, a oração com if vai para o passado simples: if I had more time.'],
 ['B1','He asked me where did I work.','He asked me where I worked.','He asked me where I did work.','He asked me where do I work.','No discurso indireto, a pergunta perde a inversão e o auxiliar: he asked me where I worked.'],
+['B2','Despite of the rain, we went for a walk.','Despite the rain, we went for a walk.','Despite of it rained, we went for a walk.','In spite the rain, we went for a walk.','Despite não leva of; in spite of, sim: despite the rain ou in spite of the rain.'],
+['B2','I wish I would have studied harder at school.','I wish I had studied harder at school.','I wish I studied harder at school yesterday.','I wish I have studied harder at school.','Para lamentar o passado, use wish + past perfect: I wish I had studied.'],
+['B2','The number of tourists have increased a lot.','The number of tourists has increased a lot.','The number of tourists are increasing a lot.','A number of tourist has increased a lot.','O núcleo é the number, singular: the number of tourists has increased.'],
+['B2','She is used to wake up early.','She is used to waking up early.','She used to waking up early.','She is use to wake up early.','Be used to (estar acostumado) pede verbo com -ing: she is used to waking up early.'],
+['B2','Hardly I had arrived when the phone rang.','Hardly had I arrived when the phone rang.','Hardly I arrived when the phone rang.','Hardly had I arrive when the phone rang.','Com hardly no início da frase, há inversão: hardly had I arrived.'],
 ],
 'fr-pt-a1':[
 ['A1','Je suis 20 ans.','J’ai 20 ans.','Je suis de 20 ans.','J’ai 20 années.','Idade em francês usa avoir: j’ai 20 ans.'],
@@ -215,6 +220,11 @@ const ROWS={
 ['B1','C’est la ville que j’ai grandi.','C’est la ville où j’ai grandi.','C’est la ville dont j’ai grandi.','C’est la ville qui j’ai grandi.','Para indicar lugar, o pronome relativo é où: la ville où j’ai grandi.'],
 ['B1','Je me souviens de cette histoire, je m’en rappelle de tout.','Je me souviens de cette histoire, je me la rappelle bien.','Je me souviens de cette histoire, je me rappelle de elle.','Je me souviens de cette histoire, j’en me rappelle bien.','Se souvenir pede de, mas se rappeler é transitivo direto: je me la rappelle.'],
 ['B1','Après avoir mangé, il est parti sans dire au revoir à personne, mais il a pas oublié son sac.','Après avoir mangé, il est parti sans dire au revoir à personne, mais il n’a pas oublié son sac.','Après manger, il est parti sans dire au revoir à personne, mais il n’a pas oublié son sac.','Après avoir mangé, il est parti sans dire au revoir à quelqu’un, mais il n’a pas oublié son sac.','Na escrita, a negação precisa do ne: il n’a pas oublié.'],
+['B2','Bien qu’il est fatigué, il continue à travailler.','Bien qu’il soit fatigué, il continue à travailler.','Bien qu’il sera fatigué, il continue à travailler.','Malgré qu’il est fatigué, il continue à travailler.','Bien que pede o subjuntivo: bien qu’il soit fatigué.'],
+['B2','Les décisions qu’il a pris ont surpris tout le monde.','Les décisions qu’il a prises ont surpris tout le monde.','Les décisions qu’il a prit ont surpris tout le monde.','Les décisions qu’il a pris ont surprises tout le monde.','Com avoir, o particípio concorda com o objeto que vem antes: les décisions qu’il a prises.'],
+['B2','Je doute qu’il peut venir ce soir.','Je doute qu’il puisse venir ce soir.','Je doute qu’il pourra venir ce soir.','Je doute s’il puisse venir ce soir.','Douter que expressa dúvida e pede subjuntivo: qu’il puisse.'],
+['B2','Il est parti sans qu’on le remarque pas.','Il est parti sans qu’on le remarque.','Il est parti sans qu’on le remarquait.','Il est parti sans qu’on ne le remarque pas.','Sans que já tem sentido negativo: não se acrescenta pas.'],
+['B2','C’est lui qui a raison, c’est moi qui a tort.','C’est lui qui a raison, c’est moi qui ai tort.','C’est lui qui as raison, c’est moi qui ai tort.','C’est lui qui a raison, c’est moi que ai tort.','Depois de moi qui, o verbo concorda com moi: c’est moi qui ai tort.'],
 ],
 'es-pt-a1':[
 ['A1','Yo soy 20 años.','Tengo 20 años.','Estoy 20 años.','Tengo 20 de años.','Idade em espanhol usa tener: tengo 20 años.'],
@@ -322,6 +332,11 @@ const ROWS={
 ['B1','Me he olvidado de que tenía que comprar pan, pero me acordé de la leche.','Se me olvidó que tenía que comprar pan, pero me acordé de la leche.','Me olvidé que tenía que comprar pan, pero me acordé la leche.','Se me olvidó de que tenía que comprar pan, pero me acordé de la leche.','Na forma se me olvidó, não se usa de: se me olvidó que tenía que comprar pan.'],
 ['B1','Es la chica que te hablé ayer.','Es la chica de la que te hablé ayer.','Es la chica que te hablé de ella ayer.','Es la chica a que te hablé ayer.','Hablar pede de: es la chica de la que te hablé.'],
 ['B1','Si tendría dinero, me compraría un coche.','Si tuviera dinero, me compraría un coche.','Si tengo dinero, me compraría un coche.','Si tendría dinero, me compro un coche.','Na hipótese irreal, depois de si vem o imperfeito do subjuntivo: si tuviera dinero.'],
+['B2','Aunque llueva ayer, salimos a pasear.','Aunque llovió ayer, salimos a pasear.','Aunque lloverá ayer, salimos a pasear.','Aunque llovía mañana, salimos a pasear.','Para um fato real do passado, aunque vai com indicativo: aunque llovió.'],
+['B2','No creo que tiene razón.','No creo que tenga razón.','No creo que tendrá razón mañana.','No creo de que tenga razón.','No creer que expressa dúvida e pede subjuntivo: no creo que tenga razón.'],
+['B2','Me dijo de que vendría el lunes.','Me dijo que vendría el lunes.','Me dijo que vendrá el lunes pasado.','Me dijo de que viniera el lunes.','Decir algo não pede de; dizer de que é dequeísmo: me dijo que vendría.'],
+['B2','Ojalá que haya venido ayer, pero no vino.','Ojalá hubiera venido ayer, pero no vino.','Ojalá vino ayer, pero no vino.','Ojalá que vendría ayer, pero no vino.','Para um desejo impossível sobre o passado, use ojalá + pluscuamperfecto do subjuntivo: ojalá hubiera venido.'],
+['B2','Cuanto más estudio, más que aprendo.','Cuanto más estudio, más aprendo.','Mientras más estudio, más que aprendo.','Cuanto más estudio, lo más aprendo.','Na construção cuanto más… más…, não se usa que nem lo: cuanto más estudio, más aprendo.'],
 ],
 };
 export const LEVELS=['A1','A2','B1','B2','C1','C2'];
