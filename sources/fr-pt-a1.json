@@ -12015,7 +12015,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Condicional presente.",
+              "tip": "O condicional presente é o radical do futuro + terminações do imparfait: je voudrais, tu devrais, il pourrait, nous aimerions.",
               "id": "b1-conditionnel-q3"
             },
             {
@@ -12284,7 +12284,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Gérondifs frequentes.",
+              "tip": "O gérondif é en + radical de nous + -ant: nous parlons → en parlant. Três irregulares: en étant, en ayant, en sachant.",
               "id": "b1-gerondif-q3"
             },
             {
@@ -12807,7 +12807,7 @@
                 "Le livre a été écrit par Camus."
               ],
               "answer": "Le livre a été écrit par Camus.",
-              "tip": "Être + particípio + par.",
+              "tip": "A voz passiva usa être + particípio, e quem faz a ação vem com par: le livre a été écrit par Camus.",
               "id": "b1-passif-q2"
             },
             {
@@ -13094,7 +13094,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Causa e consequência.",
+              "tip": "Parce que e donc ligam orações; grâce à (causa boa) e à cause de (causa ruim) vêm antes de um nome.",
               "id": "b1-cause-consequence-q3"
             },
             {
@@ -13281,7 +13281,7 @@
               "aliases": [
                 "Bien cordialement"
               ],
-              "tip": "Fecho padrão.",
+              "tip": "Cordialement fecha e-mails e cartas profissionais, como “atenciosamente”. Mais caloroso: bien à vous.",
               "id": "b1-lettre-q6"
             },
             {
@@ -13516,7 +13516,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Fórmulas de debate.",
+              "tip": "No debate: certes concede, pourtant e en revanche contrastam, e que voulez-vous dire ? pede para explicar.",
               "id": "b1-debat-q3"
             },
             {
@@ -13698,7 +13698,7 @@
                 "choverá mais"
               ],
               "answer": "fará menos calor",
-              "tip": "Moins chaud.",
+              "tip": "Si + presente, futuro na principal: si on plante des arbres, il fera moins chaud. Fera é o futuro de faire.",
               "id": "b1-futur-si-q5"
             },
             {
@@ -13805,7 +13805,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Advérbios frequentes.",
+              "tip": "Muitos advérbios vêm do feminino + -ment: courante → couramment, vraie → vraiment, lente → lentement. Souvent é irregular.",
               "id": "b1-adverbes-q3"
             },
             {
@@ -13831,7 +13831,7 @@
                 "raramente"
               ],
               "answer": "muitíssimo bem",
-              "tip": "Remarquablement bien.",
+              "tip": "Remarquablement vem de remarquable + -ment e reforça bien: elle chante remarquablement bien (canta muitíssimo bem).",
               "id": "b1-adverbes-q5"
             },
             {
@@ -13932,7 +13932,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vocabulário de mídia.",
+              "tip": "Mídia: un reportage, une émission (programa de TV ou rádio), les informations (noticiário, ou les infos), un abonnement (assinatura).",
               "id": "b1-medias-q3"
             },
             {
@@ -14108,7 +14108,7 @@
                 "a máquina sumiu"
               ],
               "answer": "a máquina de lavar está vazando",
-              "tip": "Fuir = vazar.",
+              "tip": "Fuir é vazar, além de fugir: la machine à laver fuit. Depuis hier = desde ontem, e o problema continua.",
               "id": "b1-reclamation-q5"
             },
             {
@@ -14216,7 +14216,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Possessivos.",
+              "tip": "O pronome possessivo concorda com a coisa: le mien, la tienne, les siens. Nôtre e vôtre levam acento como pronomes.",
               "id": "b1-pronoms-possessifs-q3"
             },
             {
@@ -14352,7 +14352,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Indefinidos.",
+              "tip": "Indefinidos: chacun (cada um, singular), aucun (nenhum, com ne), plusieurs (vários, invariável), certains (alguns).",
               "id": "b1-indefinis-q3"
             },
             {
@@ -14493,7 +14493,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Sequência.",
+              "tip": "Avant de + infinitivo simples (avant de partir); après + infinitivo passado (après avoir mangé). Pendant que liga duas ações ao mesmo tempo.",
               "id": "b1-avant-apres-q3"
             },
             {
@@ -14632,7 +14632,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Verbos de vontade.",
+              "tip": "Verbos de vontade + que pedem subjonctif: souhaiter que, exiger que, préférer que. Espérer que é exceção e pede indicativo.",
               "id": "b1-souhaits-q3"
             },
             {
@@ -14662,7 +14662,7 @@
                 "que a pessoa ligue"
               ],
               "answer": "que a pessoa volte",
-              "tip": "Revenir = voltar.",
+              "tip": "Aimer que pede subjonctif: mes parents aimeraient que je revienne. Revienne é o subjonctif de revenir.",
               "id": "b1-souhaits-q5"
             },
             {
@@ -14795,7 +14795,7 @@
                 "sem opinião"
               ],
               "answer": "bons atores, filme longo demais",
-              "tip": "Trop long.",
+              "tip": "Mais introduz o ponto fraco: les acteurs sont excellents, mais le film est trop long. Trop é “demais”.",
               "id": "b1-critique-q5"
             },
             {
@@ -14806,7 +14806,7 @@
                 "Je recommande vivement ce documentaire",
                 "Je te recommande vivement ce documentaire"
               ],
-              "tip": "Vivement = muito.",
+              "tip": "Je vous recommande vivement: vivement reforça a recomendação, como “recomendo muito”.",
               "id": "b1-critique-q6"
             },
             {
@@ -14915,7 +14915,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Relações.",
+              "tip": "Relações: un malentendu, vexer (ofender), s’excuser (desculpar-se), se réconcilier (fazer as pazes).",
               "id": "b1-malentendu-q3"
             },
             {
@@ -14943,7 +14943,7 @@
                 "pede para ser avisada"
               ],
               "answer": "reconhece que devia ter avisado",
-              "tip": "Prévenir = avisar.",
+              "tip": "J’aurais dû + infinitivo = eu deveria ter: j’aurais dû te prévenir. Prévenir é avisar, não prevenir.",
               "id": "b1-malentendu-q5"
             },
             {
@@ -14954,7 +14954,7 @@
                 "Si j’ai bien compris, vous êtes fâché",
                 "Si j’ai bien compris, tu es vexé"
               ],
-              "tip": "Si j’ai bien compris.",
+              "tip": "Si j’ai bien compris… reformula antes de responder. Fâché é zangado, chateado com alguém.",
               "id": "b1-malentendu-q6"
             },
             {
@@ -15079,7 +15079,7 @@
                 "silêncio o dia todo"
               ],
               "answer": "sem música após 22h",
-              "tip": "Vingt-deux.",
+              "tip": "Pas de + nome dá uma regra curta: pas de musique après vingt-deux heures. Na França, horários vão de 0 a 24.",
               "id": "b1-colocation-q5"
             },
             {
@@ -15184,7 +15184,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vida de estudante.",
+              "tip": "Estudos: réviser (revisar para prova), échouer (ser reprovado), une bourse (bolsa de estudos), un stage (estágio).",
               "id": "b1-etudes-q3"
             },
             {
@@ -15593,7 +15593,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Fórmulas de nuance.",
+              "tip": "Graus de certeza: sans aucun doute (certeza), apparemment (parece), certes (concessão antes de um mais).",
               "id": "b2-nuance-q3"
             },
             {
@@ -16407,7 +16407,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Formas participiais.",
+              "tip": "Formas participiais: ayant fini (com avoir), étant parti (com être), le travail terminé (particípio absoluto).",
               "id": "b2-participes-q3"
             },
             {
@@ -16567,7 +16567,7 @@
                 "annoncé"
               ],
               "answer": "Le ministre a annoncé de nouvelles mesures",
-              "tip": "Annoncer = anunciar.",
+              "tip": "Nouveau vem antes do nome e vira de nouvelles no plural: de nouvelles mesures. Com adjetivo antes, des vira de.",
               "id": "b2-actualite-q4"
             },
             {
@@ -16815,7 +16815,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Expressões figuradas.",
+              "tip": "Expressões figuradas: coûter les yeux de la tête (custar os olhos da cara), prendre la mouche (irritar-se à toa).",
               "id": "b2-expressions-q3"
             },
             {
@@ -17087,7 +17087,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Fórmulas de síntese.",
+              "tip": "Na síntese: c’est-à-dire (isto é), en résumé, selon l’auteur, il ressort que (conclui-se que).",
               "id": "b2-synthese-q3"
             },
             {
@@ -17123,7 +17123,7 @@
               "type": "speak",
               "prompt": "Diga “Em resumo”.",
               "answer": "En résumé",
-              "tip": "Fórmula de síntese.",
+              "tip": "En résumé abre a frase que resume. Também servem bref, na fala, e en somme, no escrito.",
               "id": "b2-synthese-q6"
             },
             {
@@ -17217,7 +17217,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Fórmulas de debate.",
+              "tip": "No debate oral: permettez-moi (pedir a palavra), je comprends votre point de vue (conceder), pour conclure (fechar).",
               "id": "b2-debat-oral-q3"
             },
             {
@@ -17358,7 +17358,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Conjunções de tempo.",
+              "tip": "Dès que e au moment où pedem indicativo; jusqu’à ce que pede subjonctif. Tandis que pode marcar contraste.",
               "id": "b2-temps-simultaneite-q3"
             },
             {
@@ -17495,7 +17495,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Locuções de condição.",
+              "tip": "Pourvu que e à moins que pedem subjonctif; au cas où pede condicional; sauf si pede indicativo.",
               "id": "b2-condition-q3"
             },
             {
@@ -17630,7 +17630,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Consequência.",
+              "tip": "Consequência: si bien que (de modo que) + indicativo, tellement de + nome, au point de + infinitivo, par conséquent.",
               "id": "b2-consequence-q3"
             },
             {
@@ -17661,7 +17661,7 @@
                 "os ingressos encareceram"
               ],
               "answer": "o show esgotou",
-              "tip": "Complet = esgotado.",
+              "tip": "Si + advérbio + que marca consequência: si vite que le concert est complet. Complet é esgotado ou lotado.",
               "id": "b2-consequence-q5"
             },
             {
@@ -17780,7 +17780,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Formas compostas.",
+              "tip": "Lequel se junta a à e de: auquel, duquel; com outras preposições fica separado: pour laquelle, parmi lesquels.",
               "id": "b2-relatifs-composes-q3"
             },
             {
@@ -17911,7 +17911,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Negações.",
+              "tip": "Ni… ni nega dois termos; sans que e de peur que pedem subjonctif; nullement é “de modo algum”.",
               "id": "b2-negation-complexe-q3"
             },
             {
@@ -18045,7 +18045,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Construções.",
+              "tip": "Faire + infinitivo é mandar fazer (faire réparer); se faire + infinitivo é sofrer a ação (se faire voler).",
               "id": "b2-se-faire-q3"
             },
             {
@@ -18212,7 +18212,7 @@
                 "antecipar o ponto"
               ],
               "answer": "adiar o ponto",
-              "tip": "Reporter = adiar.",
+              "tip": "Reporter é adiar, falso amigo de “reportar”: nous reportons ce point à la semaine prochaine.",
               "id": "b2-reunion-q5"
             },
             {
@@ -18279,7 +18279,7 @@
                 "Allez, salut."
               ],
               "answer": "Veuillez agréer, Madame, mes salutations distinguées.",
-              "tip": "Fórmula consagrada.",
+              "tip": "Veuillez agréer, Madame, l’expression de mes salutations distinguées é o fecho clássico da carta formal.",
               "id": "b2-lettre-formelle-q1"
             },
             {
@@ -18292,7 +18292,7 @@
                 "ci-joint"
               ],
               "answer": "ci-joint",
-              "tip": "Ci-joint = em anexo.",
+              "tip": "Ci-joint é “em anexo”, numa carta ou e-mail: veuillez trouver ci-joint les documents demandés.",
               "id": "b2-lettre-formelle-q2"
             },
             {
@@ -18317,7 +18317,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Fórmulas escritas.",
+              "tip": "Carta formal: suite à (em resposta a, depois de), dans l’attente de, ci-dessous (abaixo), un dossier (processo).",
               "id": "b2-lettre-formelle-q3"
             },
             {
@@ -18451,7 +18451,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Negociação.",
+              "tip": "Negociação: un compromis (acordo com concessões), une remise (desconto), un devis (orçamento), une concession.",
               "id": "b2-negociation-q3"
             },
             {
@@ -18478,7 +18478,7 @@
                 "cem unidades grátis"
               ],
               "answer": "frete grátis acima de cem unidades",
-              "tip": "Offrir la livraison.",
+              "tip": "Si + presente propõe uma condição: nous vous offrons la livraison si vous commandez cent unités.",
               "id": "b2-negociation-q5"
             },
             {
@@ -18569,7 +18569,7 @@
                 "energias renováveis"
               ],
               "answer": "energias renováveis",
-              "tip": "Sol, vento, água.",
+              "tip": "Les énergies renouvelables são as que se renovam: solaire, éolienne (vento), hydraulique (água).",
               "id": "b2-ecologie-q2"
             },
             {
@@ -18622,7 +18622,7 @@
                 "não há objetivos"
               ],
               "answer": "sem investimento, não se cumprem",
-              "tip": "Sans investissements.",
+              "tip": "Sans + nome sem artigo marca a condição: sans investissements, ces objectifs resteront des promesses.",
               "id": "b2-ecologie-q5"
             },
             {
@@ -18726,7 +18726,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Vida digital.",
+              "tip": "Vida digital: un logiciel (programa), un mot de passe (senha), les données (dados, feminino), le télétravail.",
               "id": "b2-numerique-q3"
             },
             {
@@ -18860,7 +18860,7 @@
                 ]
               ],
               "answer": "matched",
-              "tip": "Educação.",
+              "tip": "De plus en plus é “cada vez mais”; le décrochage é a evasão escolar; la scolarité é a escolarização.",
               "id": "b2-education-q3"
             },
             {
@@ -18892,7 +18892,7 @@
                 "escolas maiores"
               ],
               "answer": "turmas menores",
-              "tip": "Réduire le nombre.",
+              "tip": "Il faudrait + infinitivo propõe com cautela: il faudrait réduire le nombre d’élèves par classe.",
               "id": "b2-education-q5"
             },
             {
