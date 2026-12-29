@@ -55,6 +55,8 @@ const fr=JSON.parse(fs.readFileSync(new URL('../content/fr-pt-a1-a1.json',import
 assert.ok(isCorrectForLocale(frq('a1-aide-q7'),'Comment dit-on merci en français ?','fr-FR'));
 assert.ok(isCorrectForLocale(frq('a1-dates-q7'),'On est quel jour aujourd’hui ?','fr-FR'));
 assert.ok(isCorrectForLocale(frq('a1-poste-banque-q7'),'Je veux ouvrir un compte.','fr-FR'));
+assert.ok(isCorrectForLocale(frq('a1-nombres-q6'),'1 2 3 4 5','fr-FR'));
+assert.ok(isCorrectForLocale(frq('a1-prix-q6'),'Ça coûte combien ?','fr-FR'));
 const shell=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(shell,/en-pt-a1-a1\.json/);assert.match(shell,/lesson-search\.js/);
 const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');

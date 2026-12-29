@@ -361,6 +361,10 @@
               "type": "speak",
               "prompt": "Conte de um a cinco em francês.",
               "answer": "un deux trois quatre cinq",
+              "aliases": [
+                "1 2 3 4 5",
+                "1, 2, 3, 4, 5"
+              ],
               "tip": "Em cinq, o “q” soa como “k”.",
               "id": "a1-nombres-q6"
             },
@@ -1862,6 +1866,10 @@
               "type": "speak",
               "prompt": "Pergunte “Quanto custa?”.",
               "answer": "Combien ça coûte",
+              "aliases": [
+                "Ça coûte combien",
+                "C’est combien"
+              ],
               "tip": "Combien ça coûte ? é a forma mais comum.",
               "id": "a1-prix-q6"
             },
@@ -1992,6 +2000,10 @@
               "type": "speak",
               "prompt": "Pergunte “Onde fica a estação?”.",
               "answer": "Où est la gare",
+              "aliases": [
+                "Où se trouve la gare",
+                "C’est où la gare"
+              ],
               "tip": "Gare = estação.",
               "id": "a1-directions-q6"
             },
@@ -2373,6 +2385,11 @@
               "type": "speak",
               "prompt": "Diga “Eu quero um pouco de água.”",
               "answer": "Je voudrais de l’eau",
+              "aliases": [
+                "Je veux de l’eau",
+                "Je voudrais un peu d’eau",
+                "Je veux un peu d’eau"
+              ],
               "tip": "De l’ antes de vogal.",
               "id": "a1-partitifs-q6"
             },
@@ -2615,6 +2632,11 @@
               "type": "speak",
               "prompt": "Diga “Você bebe leite?”",
               "answer": "Tu bois du lait",
+              "aliases": [
+                "Est-ce que tu bois du lait",
+                "Bois-tu du lait",
+                "Vous buvez du lait"
+              ],
               "tip": "Tu bois.",
               "id": "a1-boire-prendre-q6"
             },
@@ -2756,6 +2778,9 @@
               "type": "speak",
               "prompt": "Diga “Minha casa tem um jardim.”",
               "answer": "Dans ma maison, il y a un jardin",
+              "aliases": [
+                "Ma maison a un jardin"
+              ],
               "tip": "Il y a.",
               "id": "a1-maison-q6"
             },
@@ -3257,6 +3282,9 @@
               "type": "speak",
               "prompt": "Diga “Vista o casaco.”",
               "answer": "Mettez votre manteau",
+              "aliases": [
+                "Mets ton manteau"
+              ],
               "tip": "Imperativo de mettre.",
               "id": "a1-vetements-q6"
             },
@@ -3380,6 +3408,9 @@
               "type": "speak",
               "prompt": "Diga “Onde está o seu passaporte?”",
               "answer": "Où est votre passeport",
+              "aliases": [
+                "Où est ton passeport"
+              ],
               "tip": "Votre, formal.",
               "id": "a1-possessifs-q6"
             },
@@ -3639,6 +3670,9 @@
               "type": "speak",
               "prompt": "Diga “Nós vamos almoçar.”",
               "answer": "Nous allons déjeuner",
+              "aliases": [
+                "On va déjeuner"
+              ],
               "tip": "Allons + infinitivo.",
               "id": "a1-futur-proche-q6"
             },
@@ -4034,6 +4068,12 @@
               "type": "speak",
               "prompt": "Diga “Por que você estuda francês?”.",
               "answer": "Pourquoi tu étudies le français",
+              "aliases": [
+                "Pourquoi est-ce que tu étudies le français",
+                "Pourquoi étudies-tu le français",
+                "Pourquoi tu apprends le français",
+                "Pourquoi vous étudiez le français"
+              ],
               "tip": "Pourquoi + sujeito + verbo.",
               "id": "a1-quel-q6"
             },
@@ -4156,6 +4196,9 @@
               "type": "speak",
               "prompt": "Diga “Eu sou do Brasil.”.",
               "answer": "Je viens du Brésil",
+              "aliases": [
+                "Je suis du Brésil"
+              ],
               "tip": "Venir de + le = du.",
               "id": "a1-pays-q6"
             },
@@ -4408,6 +4451,9 @@
               "type": "speak",
               "prompt": "Diga “Sou estudante.”.",
               "answer": "Je suis étudiant",
+              "aliases": [
+                "Je suis étudiante"
+              ],
               "tip": "Sem artigo.",
               "id": "a1-metiers-q6"
             },
@@ -4531,6 +4577,10 @@
               "type": "speak",
               "prompt": "Diga “Onde é o ponto de ônibus?”.",
               "answer": "Où est l’arrêt de bus",
+              "aliases": [
+                "Où se trouve l’arrêt de bus",
+                "C’est où l’arrêt de bus"
+              ],
               "tip": "Arrêt = ponto.",
               "id": "a1-transports-q6"
             },
@@ -4668,6 +4718,10 @@
               "type": "speak",
               "prompt": "Diga “Posso apagar o quadro?”",
               "answer": "Je peux effacer le tableau",
+              "aliases": [
+                "Est-ce que je peux effacer le tableau",
+                "Puis-je effacer le tableau"
+              ],
               "tip": "Effacer = apagar.",
               "id": "a1-classe-q6"
             },
@@ -4791,6 +4845,9 @@
               "type": "speak",
               "prompt": "Diga “Meu nome se escreve com y.”",
               "answer": "Mon prénom s’écrit avec un y",
+              "aliases": [
+                "Mon nom s’écrit avec un y"
+              ],
               "tip": "Avec un y.",
               "id": "a1-epeler-q6"
             },
@@ -4913,6 +4970,10 @@
               "type": "speak",
               "prompt": "Diga “Como se diz isto em francês?”",
               "answer": "Comment dit-on ça en français",
+              "aliases": [
+                "Comment on dit ça en français",
+                "Comment dit-on cela en français"
+              ],
               "tip": "Dit-on = se diz.",
               "id": "a1-comprendre-q6"
             },
@@ -5051,6 +5112,10 @@
               "type": "speak",
               "prompt": "Diga “O senhor tem receita?”",
               "answer": "Avez-vous une ordonnance",
+              "aliases": [
+                "Vous avez une ordonnance",
+                "Est-ce que vous avez une ordonnance"
+              ],
               "tip": "Pergunta com inversão.",
               "id": "a1-pharmacie-q6"
             },
@@ -5300,6 +5365,10 @@
               "type": "speak",
               "prompt": "Diga “Fiz uma reserva pela internet.”",
               "answer": "J’ai réservé sur internet",
+              "aliases": [
+                "J’ai fait une réservation sur internet",
+                "J’ai réservé en ligne"
+              ],
               "tip": "Réservé = reservado.",
               "id": "a1-hotel-q6"
             },
@@ -5687,6 +5756,9 @@
               "type": "speak",
               "prompt": "Diga “A comida é deliciosa.”",
               "answer": "La nourriture est délicieuse",
+              "aliases": [
+                "La cuisine est délicieuse"
+              ],
               "tip": "Nourriture é feminino.",
               "id": "a1-carte-postale-q6"
             },
