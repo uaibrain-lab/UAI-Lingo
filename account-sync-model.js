@@ -39,9 +39,9 @@ export function assertCloudSyncCoverage(state){
 export function validateRestoreOwnership(incoming,local,loggedUid){
  const original=incoming?.ownerUid||null;
  if(loggedUid&&original&&original!==loggedUid)
-  throw Error('Este backup pertence a outra conta. Saia da conta atual e restaure em um dispositivo separado.');
+  throw Error('Este backup pertence a outra conta. Saia da conta atual e restaure em outro aparelho.');
  if(local?.ownerUid&&original!==local.ownerUid)
-  throw Error('Este dispositivo está associado a outra conta. Exporte seus dados, desconecte e redefina o perfil local antes de restaurar.');
+  throw Error('Este aparelho está ligado a outra conta. Exporte seus dados, desconecte e redefina o perfil local antes de restaurar.');
  if(loggedUid&&local?.ownerUid&&local.ownerUid!==loggedUid)
   throw Error('Conta atual não corresponde aos dados locais. Nenhuma restauração foi feita.');
  return true;
@@ -68,5 +68,5 @@ export function mergeWriting(local,remote){const writing={...(local.writing||{})
  else{const backupKey=recoveryKey(k,incoming,writing);if(!Object.hasOwn(writing,backupKey)){writing[backupKey]=incoming;writingUpdatedAt[backupKey]=incomingAt;recovered++;}}
  }
  return {...local,writing,writingUpdatedAt,recoveredCount:recovered};}
-export function accountGuard(local,uid){if(!uid)throw Error('Entre em uma conta primeiro.');if(local.ownerUid&&local.ownerUid!==uid)throw Error('Este dispositivo tem dados de outra conta. Exporte o backup, redefina os dados locais e depois conecte a nova conta. Nenhum dado foi mesclado.');}
+export function accountGuard(local,uid){if(!uid)throw Error('Entre em uma conta primeiro.');if(local.ownerUid&&local.ownerUid!==uid)throw Error('Este aparelho tem dados de outra conta. Exporte o backup, redefina os dados locais e depois conecte a nova conta. Nenhum dado foi mesclado.');}
 export function hasLocalProgress(state){return Boolean((state.sessions||[]).length||Object.keys(state.reviews||{}).length||Object.keys(state.writing||{}).length||(state.customCourses||[]).length||(state.waivers||[]).length);}
