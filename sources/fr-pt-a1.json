@@ -18189,7 +18189,7 @@
                 "prendre"
               ],
               "answer": "prendre",
-              "tip": "Prendre une décision.",
+              "tip": "Em francês, decisão se “toma” com prendre: prendre une décision. Faire une décision é um erro comum de quem fala português.",
               "id": "c1-collocations-q1"
             },
             {
@@ -18273,7 +18273,7 @@
               "type": "type",
               "prompt": "Traduza: “Ele cometeu um erro.”",
               "answer": "Il a fait une erreur",
-              "tip": "Faire une erreur.",
+              "tip": "Erro se “faz” em francês: faire une erreur (ou commettre une erreur, mais formal).",
               "id": "c1-collocations-q7"
             }
           ]
@@ -18327,7 +18327,7 @@
                 "à la librairie"
               ],
               "answer": "à la librairie",
-              "tip": "Librairie = livraria.",
+              "tip": "Falso amigo: librairie é livraria; biblioteca é bibliothèque.",
               "id": "c1-faux-amis-q2"
             },
             {
@@ -18366,7 +18366,7 @@
                 "assisté"
               ],
               "answer": "J’ai assisté à la conférence",
-              "tip": "Assister à + evento.",
+              "tip": "Falso amigo: assister à = estar presente em, assistir a um evento. Ajudar alguém é aider.",
               "id": "c1-faux-amis-q4"
             },
             {
@@ -18387,7 +18387,7 @@
               "type": "speak",
               "prompt": "Diga “Estou aguardando o ônibus”.",
               "answer": "J’attends le bus",
-              "tip": "Attendre = aguardar.",
+              "tip": "Attendre = esperar, aguardar. Entendre é ouvir, não entender (que é comprendre).",
               "id": "c1-faux-amis-q6"
             },
             {
@@ -18503,7 +18503,7 @@
                 "Ce n’est pas mauvais du tout"
               ],
               "answer": "Ce n’est pas mauvais du tout",
-              "tip": "Litote elogiosa.",
+              "tip": "Litote: dizer menos para sugerir mais. Ce n’est pas mauvais du tout = está muito bom.",
               "id": "c1-humour-ironie-q5"
             },
             {
@@ -19401,7 +19401,7 @@
                 "pas"
               ],
               "answer": "Si riche qu’il soit il n’est pas heureux",
-              "tip": "Si… que + subjonctif.",
+              "tip": "Si + adjetivo + que + subjonctif = por mais… que: si riche qu’il soit. Registro cuidado.",
               "id": "c1-concession-soutenue-q4"
             },
             {
@@ -19415,14 +19415,14 @@
                 "todos aprovam a medida"
               ],
               "answer": "a medida vale independentemente das opiniões",
-              "tip": "Quoi qu’on en pense.",
+              "tip": "Quoi qu’on en pense = independentemente do que se pense. Quoi que (separado) + subjonctif.",
               "id": "c1-concession-soutenue-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Embora esteja cansada, ela continua.”",
               "answer": "Quoiqu’elle soit fatiguée, elle continue",
-              "tip": "Quoique + subjonctif.",
+              "tip": "Quoique (junto) = embora, e pede subjonctif: quoiqu’elle soit fatiguée. Equivale a bien que.",
               "id": "c1-concession-soutenue-q6"
             },
             {
@@ -19473,7 +19473,7 @@
                 "Le PDG vendit ses actions."
               ],
               "answer": "Le PDG aurait vendu ses actions.",
-              "tip": "Condicional passado.",
+              "tip": "O condicional passado (aurait vendu) sinaliza informação não confirmada pelo jornalista.",
               "id": "c1-conditionnel-journalistique-q1"
             },
             {
@@ -19529,7 +19529,7 @@
                 "démissionner"
               ],
               "answer": "Selon des sources proches, le ministre envisagerait de démissionner",
-              "tip": "Condicional.",
+              "tip": "Na imprensa, o condicional marca o que ainda não foi confirmado: le ministre envisagerait.",
               "id": "c1-conditionnel-journalistique-q4"
             },
             {
@@ -19601,7 +19601,7 @@
                 "De même"
               ],
               "answer": "Or",
-              "tip": "Or marca a virada.",
+              "tip": "Or introduz o fato que muda o raciocínio: X parece verdade; or, os dados mostram Y.",
               "id": "c1-refutation-q1"
             },
             {
@@ -19656,7 +19656,7 @@
                 "mesure"
               ],
               "answer": "Loin de résoudre le problème, la mesure l’aggrave",
-              "tip": "Loin de + infinitivo.",
+              "tip": "Loin de + infinitivo = longe de: loin de résoudre le problème, la mesure l’aggrave.",
               "id": "c1-refutation-q4"
             },
             {
@@ -19743,7 +19743,7 @@
                 "terminant à"
               ],
               "answer": "terminée",
-              "tip": "Concorda com réunion.",
+              "tip": "No particípio absoluto, o particípio concorda com seu próprio sujeito: la réunion terminée.",
               "id": "c1-participe-absolu-q1"
             },
             {
@@ -19756,7 +19756,7 @@
                 "Le dîner fini, on a débarrassé."
               ],
               "answer": "Le dîner fini, on a débarrassé.",
-              "tip": "Sujeito + particípio.",
+              "tip": "A oração absoluta tem sujeito próprio + particípio: le dîner fini, on a débarrassé.",
               "id": "c1-participe-absolu-q2"
             },
             {
@@ -19825,7 +19825,7 @@
               "type": "type",
               "prompt": "Traduza: “Deus ajudando, conseguiremos.”",
               "answer": "Dieu aidant, nous réussirons",
-              "tip": "Sujeito próprio.",
+              "tip": "Dieu aidant = Deus ajudando: o particípio presente com sujeito próprio, diferente do sujeito principal.",
               "id": "c1-participe-absolu-q7"
             }
           ]
@@ -19919,7 +19919,7 @@
                 "un"
               ],
               "answer": "Il fallait qu’il fît un choix",
-              "tip": "Forma literária.",
+              "tip": "Fît é o subjonctif imparfait de faire, só da escrita literária. Hoje se diz qu’il fasse.",
               "id": "c1-subj-imparfait-lecture-q4"
             },
             {
@@ -19991,7 +19991,7 @@
                 "Ce à quoi"
               ],
               "answer": "Ce dont",
-              "tip": "Avoir besoin de.",
+              "tip": "Avoir besoin de pede dont: ce dont j’ai besoin, c’est de calme.",
               "id": "c1-dont-ou-quoi-q1"
             },
             {
@@ -20004,7 +20004,7 @@
                 "à quoi"
               ],
               "answer": "à quoi",
-              "tip": "S’opposer à.",
+              "tip": "S’opposer à pede à quoi depois de ce: voici ce à quoi nous nous opposons.",
               "id": "c1-dont-ou-quoi-q2"
             },
             {
@@ -20044,7 +20044,7 @@
                 "la"
               ],
               "answer": "Ce qui m’étonne, c’est la rapidité",
-              "tip": "Sujeito: ce qui.",
+              "tip": "Ce qui é sujeito do verbo: ce qui m’étonne, c’est la rapidité. Ce que seria objeto.",
               "id": "c1-dont-ou-quoi-q4"
             },
             {
@@ -20058,7 +20058,7 @@
                 "perder o emprego"
               ],
               "answer": "dar valor à independência",
-              "tip": "Tenir à = prezar.",
+              "tip": "Tenir à = prezar, fazer questão de: ce à quoi elle tient, c’est son indépendance.",
               "id": "c1-dont-ou-quoi-q5"
             },
             {
@@ -20372,7 +20372,7 @@
                 "il se peut"
               ],
               "answer": "sans aucun doute",
-              "tip": "Aucun reforça.",
+              "tip": "Aucun reforça a certeza: sans aucun doute = sem dúvida nenhuma. Sans doute sozinho quer dizer “provavelmente”.",
               "id": "c1-certitude-q1"
             },
             {
@@ -20427,7 +20427,7 @@
                 "soyons"
               ],
               "answer": "Il se peut que nous nous soyons trompés",
-              "tip": "Subjuntivo passado.",
+              "tip": "Il se peut que pede subjonctif; no passado, subjonctif passé: que nous nous soyons trompés.",
               "id": "c1-certitude-q4"
             },
             {
@@ -20455,7 +20455,7 @@
               "type": "type",
               "prompt": "Traduza: “Ela deve estar no escritório.”",
               "answer": "Elle doit être au bureau",
-              "tip": "Devoir de suposição.",
+              "tip": "Devoir pode indicar suposição: elle doit être au bureau = ela deve estar no escritório.",
               "id": "c1-certitude-q7"
             }
           ]
@@ -20589,7 +20589,7 @@
               "aliases": [
                 "J’émettrais quelques réserves"
               ],
-              "tip": "Condicional.",
+              "tip": "O condicional suaviza a crítica: j’aurais quelques réserves soa mais diplomático que j’ai des réserves.",
               "id": "c1-diplomatie-q6"
             },
             {
@@ -20599,7 +20599,7 @@
               "aliases": [
                 "Il serait peut-être bon d’écouter l’équipe"
               ],
-              "tip": "Il serait bon de.",
+              "tip": "Il serait bon de + infinitivo é uma sugestão indireta e educada: talvez fosse bom…",
               "id": "c1-diplomatie-q7"
             }
           ]
@@ -20653,7 +20653,7 @@
                 "accordent"
               ],
               "answer": "accordent",
-              "tip": "S’accorder sur.",
+              "tip": "S’accorder sur = estar de acordo sobre: les auteurs s’accordent sur l’urgence.",
               "id": "c1-synthese-note-q2"
             },
             {
@@ -20815,7 +20815,7 @@
                 "à"
               ],
               "answer": "Cette expérience m’a appris à écouter",
-              "tip": "Apprendre à.",
+              "tip": "Apprendre à + infinitivo = aprender a, ensinar a: cette expérience m’a appris à écouter.",
               "id": "c1-entretien-avance-q4"
             },
             {
@@ -21342,7 +21342,7 @@
                 "service"
               ],
               "answer": "Je voulais vous demander un service",
-              "tip": "Imparfait de polidez.",
+              "tip": "O imparfait de polidez suaviza um pedido: je voulais vous demander = queria lhe pedir.",
               "id": "c2-subtilites-temps-q4"
             },
             {
@@ -21356,7 +21356,7 @@
                 "Un an plus tard il mourra"
               ],
               "answer": "Un an plus tard il mourait",
-              "tip": "Imparfait narrativo.",
+              "tip": "O imparfait narrativo apresenta um fato pontual como cena, com efeito literário: un an plus tard, il mourait.",
               "id": "c2-subtilites-temps-q5"
             },
             {
@@ -21366,7 +21366,7 @@
               "aliases": [
                 "Il doit être en voyage"
               ],
-              "tip": "Futur de conjectura.",
+              "tip": "O futuro pode exprimir suposição sobre o presente: il sera en voyage = ele deve estar viajando.",
               "id": "c2-subtilites-temps-q6"
             },
             {
@@ -21376,7 +21376,7 @@
               "aliases": [
                 "Je voulais une information"
               ],
-              "tip": "Imparfait de polidez.",
+              "tip": "Je voulais é mais delicado que je veux: o imparfait suaviza o pedido.",
               "id": "c2-subtilites-temps-q7"
             }
           ]
@@ -21613,14 +21613,14 @@
               "type": "speak",
               "prompt": "Diga “O sucesso torna às vezes cauteloso”.",
               "answer": "Le succès rend parfois prudent",
-              "tip": "Rendre + adjetivo.",
+              "tip": "Rendre + adjetivo = tornar, deixar: le succès rend prudent. O adjetivo concorda com quem fica assim.",
               "id": "c2-ponctuation-style-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza (passé simple): “Ele hesitou, depois partiu.”",
               "answer": "Il hésita puis partit",
-              "tip": "Passé simple.",
+              "tip": "No passé simple, os verbos em -er terminam em -a (il hésita) e partir faz il partit.",
               "id": "c2-ponctuation-style-q7"
             }
           ]
@@ -21737,14 +21737,14 @@
                 "Il est sensé arriver à midi"
               ],
               "answer": "Il est censé arriver à midi",
-              "tip": "Censé = suposto.",
+              "tip": "Être censé + infinitivo = dever, supostamente: il est censé arriver à midi.",
               "id": "c2-synonymes-q5"
             },
             {
               "type": "speak",
               "prompt": "Diga “Um eminente jurista”.",
               "answer": "Un éminent juriste",
-              "tip": "Éminent = notável.",
+              "tip": "Éminent = notável, ilustre. Não confunda com imminent, que é iminente.",
               "id": "c2-synonymes-q6"
             },
             {
@@ -22225,7 +22225,7 @@
                 "parle"
               ],
               "answer": "On parle français ici",
-              "tip": "On = se impessoal.",
+              "tip": "On traduz o “se” impessoal do português: on parle français ici = fala-se francês aqui.",
               "id": "c2-traduction-q4"
             },
             {
@@ -22249,14 +22249,14 @@
               "aliases": [
                 "Il affirme être malade"
               ],
-              "tip": "Prétendre = alegar.",
+              "tip": "Falso amigo: prétendre = alegar, afirmar. Pretender é avoir l’intention de.",
               "id": "c2-traduction-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “Pretendo viajar em julho.”",
               "answer": "J’ai l’intention de voyager en juillet",
-              "tip": "Avoir l’intention de.",
+              "tip": "Para “pretender fazer”, use avoir l’intention de + infinitivo, não prétendre.",
               "aliases": [
                 "Je compte voyager en juillet",
                 "Je pense voyager en juillet"
@@ -23201,7 +23201,7 @@
                 "revint-il"
               ],
               "answer": "reviendrait",
-              "tip": "Futuro → condicional.",
+              "tip": "No discurso indireto no passado, o futuro vira condicional: « je reviendrai » → il a promis qu’il reviendrait.",
               "id": "c2-concordance-q1"
             },
             {
@@ -23269,7 +23269,7 @@
                 "que talvez houvesse acordo"
               ],
               "answer": "que já tinham chegado a um acordo",
-              "tip": "Mais-que-perfeito.",
+              "tip": "No discurso indireto no passado, o passé composé vira plus-que-parfait: ils avaient trouvé un accord.",
               "id": "c2-concordance-q5"
             },
             {
@@ -23324,7 +23324,7 @@
                 "Les reines se sont succédée."
               ],
               "answer": "Les reines se sont succédé.",
-              "tip": "Succéder à: indireto.",
+              "tip": "Succéder à tem objeto indireto, então o particípio não concorda: elles se sont succédé.",
               "id": "c2-accords-pronominaux-q1"
             },
             {
@@ -23375,7 +23375,7 @@
                 "sont"
               ],
               "answer": "Elles se sont téléphoné",
-              "tip": "Téléphoner à.",
+              "tip": "Téléphoner à é indireto: o se não é objeto direto, e o particípio fica sem acordo: elles se sont téléphoné.",
               "id": "c2-accords-pronominaux-q4"
             },
             {
@@ -23447,7 +23447,7 @@
                 "un demi-heure"
               ],
               "answer": "une demi-heure",
-              "tip": "Antes: invariável.",
+              "tip": "Demi antes do substantivo é invariável e leva hífen: une demi-heure.",
               "id": "c2-pieges-accord-q1"
             },
             {
@@ -23460,7 +23460,7 @@
                 "demi"
               ],
               "answer": "demi",
-              "tip": "Midi é masculino.",
+              "tip": "Depois do substantivo, demi concorda só em gênero. Midi é masculino: midi et demi.",
               "id": "c2-pieges-accord-q2"
             },
             {
@@ -23500,7 +23500,7 @@
                 "et"
               ],
               "answer": "J’ai attendu deux heures et demie",
-              "tip": "Heure é feminino.",
+              "tip": "Heure é feminino, então et demie: deux heures et demie (demi concorda em gênero, não em número).",
               "id": "c2-pieges-accord-q4"
             },
             {
@@ -23528,7 +23528,7 @@
               "type": "type",
               "prompt": "Traduza: “Coloque o máximo de exemplos possível.”",
               "answer": "Mettez le plus d’exemples possible",
-              "tip": "Possible invariável.",
+              "tip": "Depois de le plus de… possible, possible não varia: le plus d’exemples possible.",
               "id": "c2-pieges-accord-q7"
             }
           ]
@@ -23581,7 +23581,7 @@
                 "elle déteste mentir"
               ],
               "answer": "elle mentait",
-              "tip": "Cesser supõe antes.",
+              "tip": "Cesser de pressupõe que a ação existia antes: elle a cessé de mentir → ela mentia.",
               "id": "c2-presupposes-q1"
             },
             {
@@ -23665,7 +23665,7 @@
                 "Qu’entendez-vous par là",
                 "Que voulez-vous dire par là"
               ],
-              "tip": "Entendre par là.",
+              "tip": "Entendre par là = querer dizer com isso: qu’est-ce que vous entendez par là ?",
               "id": "c2-presupposes-q7"
             }
           ]
@@ -23719,7 +23719,7 @@
                 "chauffard"
               ],
               "answer": "chauffard",
-              "tip": "Sufixo -ard.",
+              "tip": "O sufixo -ard costuma ser pejorativo: chauffard (motorista imprudente), froussard (medroso).",
               "id": "c2-connotation-q2"
             },
             {
@@ -23758,7 +23758,7 @@
                 "trop"
               ],
               "answer": "Il est franc, voire trop",
-              "tip": "Voire = até.",
+              "tip": "Voire = e até, ou mesmo, e intensifica: il est franc, voire trop.",
               "id": "c2-connotation-q4"
             },
             {
@@ -23901,14 +23901,14 @@
               "type": "speak",
               "prompt": "Diga “Não leve isso ao pé da letra.”",
               "answer": "Ne prends pas ça au pied de la lettre",
-              "tip": "Au pied de la lettre.",
+              "tip": "Prendre au pied de la lettre = levar ao pé da letra, igual ao português.",
               "id": "c2-ironie-satire-q6"
             },
             {
               "type": "type",
               "prompt": "Traduza: “O autor zomba dos poderosos.”",
               "answer": "L’auteur se moque des puissants",
-              "tip": "Se moquer de.",
+              "tip": "Se moquer de = zombar de, rir de: l’auteur se moque des puissants.",
               "id": "c2-ironie-satire-q7"
             }
           ]
@@ -24016,7 +24016,7 @@
                 "ont"
               ],
               "answer": "Rendons hommage à ceux qui nous ont précédés",
-              "tip": "Rendre hommage à.",
+              "tip": "Rendre hommage à = prestar homenagem a. À + ceux não se contrai: à ceux qui…",
               "id": "c2-discours-officiel-q4"
             },
             {
@@ -24037,7 +24037,7 @@
               "type": "speak",
               "prompt": "Diga “Que ninguém se sinta excluído.”",
               "answer": "Que nul ne se sente exclu",
-              "tip": "Que + subjonctif.",
+              "tip": "Que + subjonctif em frase independente exprime desejo: que nul ne se sente exclu.",
               "id": "c2-discours-officiel-q6"
             },
             {
@@ -24297,7 +24297,7 @@
               "type": "type",
               "prompt": "Traduza: “Convém interpretar esses números com cautela.”",
               "answer": "Il convient d’interpréter ces chiffres avec prudence",
-              "tip": "Il convient de.",
+              "tip": "Il convient de + infinitivo = convém: il convient d’interpréter ces chiffres avec prudence.",
               "id": "c2-scientifique-q7"
             }
           ]

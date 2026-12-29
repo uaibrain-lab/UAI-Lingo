@@ -86,7 +86,7 @@ export const NATURAL_FR_C1C2={
   quiz:Q('Como dizer na fala “por mais que eu tente, não consigo”?','J’ai beau essayer, j’y arrive pas.',['J’ai bien essayer, j’y arrive pas.','J’ai beau d’essayer, arrive pas.','Je suis beau essayer, j’arrive pas.'],'Avoir beau + infinitivo = por mais que.')},
  'c1-conditionnel-journalistique':{intro:'O condicional jornalístico marca informação não confirmada: Le suspect aurait fui, Il y aurait trois blessés.',lines:[
   L('Il y aurait trois blessés.','Haveria três feridos (informação não confirmada).','Condicional = segundo fontes.','neutro'),
-  L('Le ministre aurait démissionné.','O ministro teria renunciado.','Não confirmado.','neutro'),
+  L('Le ministre aurait démissionné.','O ministro teria renunciado.','Le ministre aurait démissionné = o ministro teria renunciado (ainda não confirmado).','neutro'),
   L('Selon nos informations, l’accord serait signé lundi.','Segundo nossas informações, o acordo seria assinado na segunda.','Fórmula de rádio.','neutro'),
   L('Paraît qu’il aurait démissionné.','Dizem que ele teria renunciado.','Versão falada.')],
   quiz:Q('Na notícia “Le chanteur aurait quitté Paris”, o que o condicional indica?','Que a informação não está confirmada.',['Que ele vai sair de Paris.','Que ele queria sair.','Que ele saiu com certeza.'],'Condicional jornalístico = informação atribuída, não confirmada.')},
@@ -97,14 +97,14 @@ export const NATURAL_FR_C1C2={
   L('Admettons, mais ça change rien.','Vamos supor, mas não muda nada.','Admettons = vamos admitir.')],
   quiz:Q('Como dizer “ainda é preciso provar isso”?','Encore faut-il le prouver.',['Encore il faut le prouver.','Encore faut le prouver il.','Toujours faut-il prouver.'],'Encore faut-il… com inversão = ainda é preciso.')},
  'c1-participe-absolu':{intro:'O particípio absoluto é escrito e elegante: La nuit tombée, ils partirent. Na fala: Une fois la nuit tombée…',lines:[
-  L('Le repas terminé, on est allés se promener.','Terminada a refeição, fomos passear.','Particípio absoluto.','neutro'),
-  L('Une fois les enfants couchés, on a soufflé.','Depois que as crianças dormiram, a gente respirou.','Une fois… na fala.'),
+  L('Le repas terminé, on est allés se promener.','Terminada a refeição, fomos passear.','Le repas terminé = terminada a refeição. O particípio concorda com repas (masculino).','neutro'),
+  L('Une fois les enfants couchés, on a soufflé.','Depois que as crianças dormiram, a gente respirou.','Na fala, o particípio absoluto vira une fois que: une fois les enfants couchés, on a…'),
   L('Cela dit, je suis d’accord.','Dito isso, concordo.','Cela dit = dito isso, muito comum.','neutro'),
   L('Tout bien considéré, c’est mieux ainsi.','Pensando bem, é melhor assim.','Tout bien considéré.','neutro')],
   quiz:Q('Qual fórmula significa “dito isso”?','Cela dit',['Ça dire','Cela disant','Dit cela'],'Cela dit = dito isso.')},
  'c1-subj-imparfait-lecture':{intro:'O imperfeito do subjuntivo (qu’il fût, qu’il eût) só aparece na leitura literária. Na fala e na escrita atual, use o presente do subjuntivo.',lines:[
-  L('Il fallait qu’il fût là.','Era preciso que ele estivesse lá (forma literária).','Literário: fût.','neutro'),
-  L('Il fallait qu’il soit là.','Era preciso que ele estivesse lá (forma atual).','Uso atual: soit.','neutro'),
+  L('Il fallait qu’il fût là.','Era preciso que ele estivesse lá (forma literária).','Fût é o subjonctif imparfait de être, só da escrita literária. Na fala: qu’il soit là.','neutro'),
+  L('Il fallait qu’il soit là.','Era preciso que ele estivesse lá (forma atual).','Na fala atual, o subjonctif imparfait foi substituído pelo presente: il fallait qu’il soit là.','neutro'),
   L('Bien qu’il eût raison…','Embora ele tivesse razão… (forma literária)','Literário: eût.','neutro'),
   L('Bien qu’il ait raison…','Embora ele tenha razão… (forma atual)','Uso atual: ait.','neutro')],
   quiz:Q('Hoje, como se escreve “era preciso que ela viesse”?','Il fallait qu’elle vienne.',['Il fallait qu’elle vînt.','Il fallait qu’elle viendrait.','Il fallait qu’elle vient.'],'O imperfeito do subjuntivo (vînt) é literário; o uso atual é vienne.')},
@@ -171,7 +171,7 @@ export const NATURAL_FR_C1C2={
  // ===== C2 =====
  'c2-subtilites-temps':{intro:'Valores dos tempos: o presente narrativo dá vida a histórias; o imperfeito de cortesia suaviza: Je voulais vous demander…',lines:[
   L('Je voulais vous demander un service.','Eu queria lhe pedir um favor.','Imperfeito de cortesia.','neutro'),
-  L('Hier, je sors du métro, et là, qui je vois ?','Ontem, saio do metrô e aí, quem eu vejo?','Presente narrativo.'),
+  L('Hier, je sors du métro, et là, qui je vois ?','Ontem, saio do metrô e aí, quem eu vejo?','O presente narrativo deixa o relato mais vivo: hier, je sors du métro et là, qui je vois ?'),
   L('Un pas de plus, et il tombait.','Um passo a mais e ele caía.','Imperfeito com valor hipotético.','neutro'),
   L('Il était une fois…','Era uma vez…','Imperfeito de conto.','neutro')],
   quiz:Q('Por que se diz “Je voulais vous demander…” em vez de “Je veux…”?','Por cortesia: o imperfeito suaviza o pedido.',['Porque o pedido já passou.','Porque a pessoa mudou de ideia.','Porque é mais informal.'],'O imperfeito de cortesia torna o pedido mais educado.')},
@@ -267,7 +267,7 @@ export const NATURAL_FR_C1C2={
   quiz:Q('Na escrita cuidada, como relatar “Je partirai” dito ontem?','Il a dit qu’il partirait.',['Il a dit qu’il partira hier.','Il a dit qu’il partait demain hier.','Il a dit qu’il serait parti.'],'Futuro no discurso relatado vira condicional: partirait.')},
  'c2-accords-pronominaux':{intro:'Acordos pronominais traiçoeiros: Elles se sont succédé (sem s), Ils se sont parlé, mas Elles se sont lavées.',lines:[
   L('Les crises se sont succédé.','As crises se sucederam.','Succéder à: sem acordo.','neutro'),
-  L('Ils se sont parlé hier.','Eles se falaram ontem.','Parler à: sem acordo.','neutro'),
+  L('Ils se sont parlé hier.','Eles se falaram ontem.','Parler à é indireto, então não há acordo: ils se sont parlé hier.','neutro'),
   L('Elles se sont rencontrées à la fac.','Elas se conheceram na faculdade.','Rencontrer quelqu’un: com acordo.','neutro'),
   L('Elles se sont écrit pendant des années.','Elas se escreveram durante anos.','Écrire à: sem acordo.','neutro')],
   quiz:Q('Qual frase tem o acordo correto?','Ils se sont téléphoné.',['Ils se sont téléphonés.','Elles se sont parlées.','Elles se sont succédées.'],'Téléphoner à, parler à, succéder à: objeto indireto, sem acordo.')},
