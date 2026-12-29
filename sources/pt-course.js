@@ -108,7 +108,9 @@ function addReview(units){
    }
    if(!pairs.length)continue;
    const clean=t=>t.replace(/\s*\([^)]*\)/g,'').trim(),phrase=clean(pairs[0].source),meaning=pairs[0].meaning;
-   const others=[...new Set([...pool,...words.get(level)||[]])].filter(x=>x!==phrase&&gloss.get(x)&&gloss.get(x)!==meaning).slice(0,3);if(others.length<3)continue;
+   // Erradas: frases da unidade e do nível, a partir de um ponto que depende da frase, para não repetir as mesmas três em todas as lições.
+   const cand=[...new Set([...pool,...words.get(level)||[]])].filter(x=>x!==phrase&&gloss.get(x)&&gloss.get(x)!==meaning),start=cand.length?[...phrase].reduce((h,c)=>(h*31+c.codePointAt(0))%100003,7)%cand.length:0;
+   const others=[...cand.slice(start),...cand.slice(0,start)].slice(0,3);if(others.length<3)continue;
    const id=n=>`${lesson.id}-rev${n}`,tokens=phrase.split(' ');
    const meanings=others.map(x=>gloss.get(x));
    const mixed=[...tokens].sort((a,b)=>a.localeCompare(b,lang));if(mixed.join(' ')===phrase)mixed.reverse();
