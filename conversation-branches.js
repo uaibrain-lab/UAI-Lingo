@@ -188,6 +188,14 @@ export const alternatePaths={
   f('We can send it again, or we can give you a refund. Which do you prefer?','Escolha o reembolso e pergunte quanto tempo demora.','Use I would prefer… e How long does it take?','I would prefer a refund. How long does it take?',['prefer','refund','how long']),
   f('It usually takes three to five days.','Agradeça e peça uma confirmação por e-mail.','Use Could you send me… by email?','Thank you. Could you send me a confirmation by email?',['confirmation','email'])
  ]),
+ 'bike-rental-a2':v('Bicicleta com problema','A bicicleta que você recebeu está com o freio fraco.',[
+  f('Is everything okay with the bike? You look a bit worried.','Explique que o freio da frente não está bom.','Use The front brake is not working well.','The front brake is not working very well. Could you check it?',['brake','check']),
+  f('Oh, sorry about that. You can take this one instead, it is brand new.','Agradeça e pergunte se o preço continua o mesmo.','Use Thanks! Is it the same price?','Thanks a lot! Is it still the same price?',['same price','thanks'])
+ ]),
+ 'flat-viewing-a2':v('Sem animais','A proprietária não aceita animais no apartamento.',[
+  f('I am sorry, but pets are not allowed in this building.','Diga que entende e pergunte se há outro apartamento disponível.','Use I understand e Do you have…?','I understand. Do you have another flat where pets are allowed?',['understand','another']),
+  f('I have one on the next street, but it is a little smaller.','Peça para visitar e combine um horário.','Use Could I see it… ? e Is tomorrow okay?','Could I see it this week? Is tomorrow afternoon okay?',['see it','tomorrow'])
+ ]),
  'refund-b1':v('Gerente envolvida','O atendente chama a gerente para decidir.',[
   f('Let me get my manager. She’s the one who decides on refunds.','Agradeça e espere com educação.','Use Sure, no problem ou Thanks, I’ll wait.','Sure, thanks. I’ll wait here.',['thanks','wait']),
   f('Hi, I’m the manager. I can offer a replacement today or a refund in five days.','Escolha uma opção e justifique.','Use I’ll take… because…','I’ll take the refund, because I don’t want the same model again.',['i’ll take','because'])

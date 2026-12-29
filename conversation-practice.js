@@ -113,6 +113,16 @@ export const conversations=[
   t('Atendente','I see. It says it was delivered yesterday at noon.','Diga que não recebeu e pergunte o que você pode fazer.','Use I did not get it e What can I do?','I did not get it. What can I do about it?',['did not','what can']),
   t('Atendente','I can send a new one tomorrow. Is that okay?','Aceite e confirme o endereço de entrega.','Use That is fine e My address is…','That is fine. My address is twelve Oak Street, apartment three.',['fine','address'])
  ]),
+ s('bike-rental-a2','A2','Alugando uma bicicleta','Loja de aluguel de bicicletas perto da praia','Perguntar preços e regras, e combinar a devolução.','Turista',[
+  t('Atendente','Hi there! Are you looking to rent a bike today?','Diga que sim e pergunte quanto custa por dia.','Use Yes, I am e How much is it for…?','Yes, I am. How much is it for a whole day?',['how much','day']),
+  t('Atendente','It is twenty dollars a day, and you have to leave a deposit.','Pergunte se o capacete está incluído e se precisa reservar.','Use Is the helmet included? e Do I have to…?','Is the helmet included? And do I have to book in advance?',['included','have to']),
+  t('Atendente','The helmet is free, and you do not have to book. When are you bringing it back?','Diga que devolve antes das seis e pergunte o que acontece se atrasar.','Use I will bring it back before… e What happens if…?','I will bring it back before six. What happens if I am late?',['bring it back','what happens'])
+ ]),
+ s('flat-viewing-a2','A2','Visitando um apartamento','Visita a um apartamento para alugar','Fazer perguntas sobre o aluguel, as contas e as regras do prédio.','Interessado',[
+  t('Proprietária','So this is the living room. The flat has two bedrooms and a small balcony.','Diga que gostou e pergunte quanto é o aluguel.','Use It is really nice e How much is the rent?','It is really nice and bright. How much is the rent?',['rent','how much']),
+  t('Proprietária','It is nine hundred a month. Water is included, but electricity is not.','Pergunte se pode ter animal de estimação.','Use Are pets allowed? ou Can I have a…?','Okay. Are pets allowed? I have a small cat.',['allowed','pets']),
+  t('Proprietária','A cat is fine. The flat is free from the first of next month.','Diga que está interessado e pergunte quais são os próximos passos.','Use I am interested e What do I need to do next?','I am very interested. What do I need to do next?',['interested','next'])
+ ]),
  s('work-b1','B1','Resolvendo um problema','Trabalho em equipe','Descrever acontecimentos, sugerir medidas e negociar responsabilidades.','Integrante do time',[
   t('Colega','The presentation is tomorrow, but the slides are not ready. What happened?','Explique o problema e o que já foi feito.','Use past simple ou present perfect para situar os fatos.','We finished the research yesterday, but we have not checked the slides yet.',['yesterday','slides']),
   t('Colega','What should we do first?','Proponha duas etapas e uma prioridade.','First… Then… ou We should…','First, we should review the data. Then we can shorten the introduction.',['first','then','should']),
