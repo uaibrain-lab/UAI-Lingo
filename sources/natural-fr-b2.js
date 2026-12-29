@@ -21,7 +21,7 @@ export const NATURAL_FR_B2={
   L('Disons que c’est pas mon truc.','Digamos que não é a minha praia.','Pas mon truc = não é minha praia.'),
   L('Certes, il a des défauts, mais il bosse bien.','É certo que ele tem defeitos, mas trabalha bem.','Certes… mais = concessão.','neutro'),
   L('Ça dépend comment on voit les choses.','Depende de como a gente vê as coisas.','Relativiza.')],
-  quiz:Q('Como dizer “digamos que não é a minha praia”?','Disons que c’est pas mon truc.',['Disons que c’est pas ma plage.','Dis que ce n’est pas mon truc à moi.','Disons c’est pas ma chose de.'],'Pas mon truc = não é minha praia. Disons que = digamos que.')},
+  quiz:Q('Como dizer “digamos que não é a minha praia”?','Disons que c’est pas mon truc.',['Disons que c’est pas ma plage.','Dis que ce n’est pas mon truc à moi.','Disons c’est pas mon truc.'],'Pas mon truc = não é minha praia. Disons que = digamos que.')},
  'b2-passe-simple':{intro:'O passé simple quase não existe na fala: aparece em livros, contos e no rádio. Reconhecer é essencial; na conversa, use o passé composé.',lines:[
   L('Il était une fois une princesse qui vécut seule.','Era uma vez uma princesa que viveu sozinha.','Vécut = passé simple de vivre, só em narrativa escrita.','neutro'),
   L('Il ouvrit la porte et partit.','Ele abriu a porta e partiu.','Ouvrit, partit: passé simple literário.','neutro'),
@@ -81,7 +81,7 @@ export const NATURAL_FR_B2={
   L('D’une part, c’est utile ; d’autre part, c’est coûteux.','Por um lado é útil; por outro, é caro.','Estrutura de contraste.','neutro'),
   L('En somme, les avantages l’emportent.','Em suma, as vantagens prevalecem.','L’emporter = prevalecer.','neutro'),
   L('Bref, pour moi c’est clair.','Enfim, para mim está claro.','Versão falada da conclusão.')],
-  quiz:Q('Como dizer “em suma, as vantagens prevalecem”?','En somme, les avantages l’emportent.',['En somme, les avantages emportent.','En sommet, les avantages gagnent.','Au total, les avantages l’emportent de.'],'L’emporter = vencer, prevalecer.')},
+  quiz:Q('Como dizer “em suma, as vantagens prevalecem”?','En somme, les avantages l’emportent.',['En somme, les avantages emportent.','En sommet, les avantages gagnent.','En somme, les avantages gagnent.'],'L’emporter = vencer, prevalecer.')},
  'b2-synthese':{intro:'Reformular na fala: Autrement dit…, En gros…, Si je résume…, Ce que tu veux dire, c’est que…',lines:[
   L('Autrement dit, on recommence tout.','Em outras palavras, começamos tudo de novo.','Autrement dit = ou seja.','neutro'),
   L('En gros, c’est trop cher.','Basicamente, é caro demais.','En gros = basicamente, resumindo, na fala: en gros, c’est trop cher.'),

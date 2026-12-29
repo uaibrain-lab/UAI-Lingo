@@ -135,7 +135,7 @@ export const NATURAL_EN_B1={
   L('Sorry, go ahead.','Desculpa, pode falar.','Quando duas pessoas falam juntas.','neutro'),
   L('Just to add to that…','Só para complementar…','Acrescenta ao ponto anterior.','neutro'),
   L('Could you clarify what you mean?','Pode esclarecer o que você quer dizer?','Pedido formal de esclarecimento.','neutro')],
-  quiz:Q('Você e outra pessoa começam a falar ao mesmo tempo. O que diz?','Sorry, go ahead.',['Sorry, go front.','Sorry, you first talk.','Sorry, go in.'],'Go ahead = pode falar, vá em frente.')},
+  quiz:Q('Você e outra pessoa começam a falar ao mesmo tempo. O que diz?','Sorry, go ahead.',['Sorry, go front.','Sorry, you first talk.','Sorry, follow.'],'Go ahead = pode falar, vá em frente.')},
  'u67-avancado':{intro:'E-mails com argumento: I’m reaching out because…, I’d appreciate it if…, Would you be open to…?',lines:[
   L('I’m reaching out about the invoice.','Estou entrando em contato sobre a fatura.','Reach out = entrar em contato.','neutro'),
   L('I’d appreciate it if you could check.','Eu agradeceria se você pudesse verificar.','Pedido formal e educado.','neutro'),

@@ -125,7 +125,7 @@ export const NATURAL_FR_C1C2={
   L('Près d’un Français sur trois…','Quase um em cada três franceses…','Un sur trois = um em três.','neutro'),
   L('Le chômage est en légère baisse.','O desemprego está em leve queda.','En baisse = em queda.','neutro'),
   L('C’est énorme !','É muita coisa!','Reação a um número alto.')],
-  quiz:Q('Como dizer “um em cada dois estudantes”?','un étudiant sur deux',['un étudiant de deux','un étudiant pour deux','un sur deux étudiants de'],'X sur Y = X em cada Y.')},
+  quiz:Q('Como dizer “um em cada dois estudantes”?','un étudiant sur deux',['un étudiant de deux','un étudiant pour deux','un de chaque deux étudiants'],'X sur Y = X em cada Y.')},
  'c1-certitude':{intro:'Graus de certeza: sans doute (provavelmente!), sûrement, sans aucun doute (com certeza), peut-être, j’en suis sûr.',lines:[
   L('Il viendra sans doute.','Ele provavelmente vem.','Sans doute = provavelmente, não certeza!'),
   L('Sans aucun doute.','Sem dúvida nenhuma.','Certeza total.','neutro'),

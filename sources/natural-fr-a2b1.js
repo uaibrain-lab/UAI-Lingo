@@ -209,7 +209,7 @@ export const NATURAL_FR_A2B1={
   L('Pour moi, c’est le meilleur.','Pra mim, é o melhor.','Pour moi = na minha opinião.'),
   L('Ça dépend.','Depende.','Resposta curta e comum.','neutro'),
   L('T’as raison.','Você tem razão.','Avoir raison = ter razão.')],
-  quiz:Q('Como dizer “você tem razão”?','T’as raison.',['T’es raison.','Tu fais raison.','T’as la raison de.'],'Avoir raison = ter razão. T’as = tu as.')},
+  quiz:Q('Como dizer “você tem razão”?','T’as raison.',['T’es raison.','Tu fais raison.','T’as la raison.'],'Avoir raison = ter razão. T’as = tu as.')},
  'a2-courriel':{intro:'Mensagens entre amigos em francês: Coucou !, Ça roule ?, Bisous, À plus (A+), e abreviações como stp (s’il te plaît) e mdr (rindo muito).',lines:[
   L('Coucou ! Ça roule ?','Oi! Tudo certo?','Ça roule = tudo certo.','gíria'),
   L('Tu peux m’envoyer l’adresse stp ?','Pode me mandar o endereço, por favor?','Stp = s’il te plaît.','gíria'),
@@ -396,7 +396,7 @@ export const NATURAL_FR_A2B1={
   L('Chacun son tour !','Cada um na sua vez!','Revezamento.'),
   L('Ça me saoule, le bruit.','Esse barulho me enche.','Saouler = encher o saco.','gíria'),
   L('On fait les courses ensemble ?','A gente faz as compras junto?','Faire les courses = fazer compras de mercado.')],
-  quiz:Q('Como dizer “é sua vez de lavar a louça”?','C’est ton tour de faire la vaisselle.',['C’est ta fois de laver la vaisselle.','C’est ton tour à faire la vaisselle de.','C’est à ton tour laver.'],'C’est ton tour de + infinitivo. Faire la vaisselle = lavar a louça.')},
+  quiz:Q('Como dizer “é sua vez de lavar a louça”?','C’est ton tour de faire la vaisselle.',['C’est ta fois de laver la vaisselle.','C’est ton tour pour faire la vaisselle.','C’est à ton tour laver.'],'C’est ton tour de + infinitivo. Faire la vaisselle = lavar a louça.')},
  'b1-etudes':{intro:'Na faculdade: réviser (estudar para prova), les partiels (provas), j’ai raté mon exam, bosser à la BU (biblioteca).',lines:[
   L('Je révise pour mes partiels.','Estou estudando para as provas.','Réviser = estudar para prova.'),
   L('J’ai raté mon exam de chimie.','Rodei na prova de química.','Rater = ir mal, reprovar.'),

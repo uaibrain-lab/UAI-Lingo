@@ -22939,7 +22939,7 @@
               "type": "choice",
               "prompt": "Qual frase usa um inciso corretamente?",
               "choices": [
-                "Le succès rend — prudent le.",
+                "Le succès — rend prudent.",
                 "Le — succès rend et prudent.",
                 "Le succès — et c’est là le paradoxe — rend prudent.",
                 "Le succès et rend prudent — c’est."

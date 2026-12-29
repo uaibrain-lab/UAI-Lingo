@@ -208,7 +208,7 @@ export const NATURAL_FR_A1={
   L('Il est plutôt grand, brun…','Ele é meio alto, moreno…','Plutôt = mais para, bem.'),
   L('Il a une barbe de trois jours.','Ele tem uma barba por fazer.','Expressão fixa: barba de três dias.'),
   L('Elle ressemble à sa mère.','Ela se parece com a mãe.','Ressembler à = parecer com.','neutro')],
-  quiz:Q('Como dizer “ela tem cabelos longos”?','Elle a les cheveux longs.',['Elle est les cheveux longs.','Elle a des longs cheveux de.','Elle a le cheveu long.'],'Descrição física com avoir + les cheveux (plural).')},
+  quiz:Q('Como dizer “ela tem cabelos longos”?','Elle a les cheveux longs.',['Elle est les cheveux longs.','Elle a des longs cheveux.','Elle a le cheveu long.'],'Descrição física com avoir + les cheveux (plural).')},
  'a1-metiers':{intro:'Para profissões, o francês diz Il est médecin (sem artigo) ou C’est un médecin. Na conversa: Tu fais quoi dans la vie ?',lines:[
   L('Tu fais quoi dans la vie ?','O que você faz da vida?','Pergunta sobre a profissão.'),
   L('Je suis étudiant en médecine.','Sou estudante de medicina.','Para o curso, use étudiant en: étudiant en médecine, étudiante en droit.','neutro'),

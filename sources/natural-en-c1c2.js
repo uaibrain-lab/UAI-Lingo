@@ -335,7 +335,7 @@ export const NATURAL_EN_C1C2={
   L('I’ll own that mistake.','Eu assumo esse erro.','Own = assumir responsabilidade.'),
   L('That’s where I’d draw the line.','É aí que eu estabeleço o limite.','Draw the line = impor limite.'),
   L('All things considered, it went well.','Considerando tudo, correu bem.','All things considered.','neutro')],
-  quiz:Q('Como dizer “eu assumo esse erro”?','I’ll own that mistake.',['I’ll have the mistake mine.','I’ll take the mistake to me.','I own up the mistake to.'],'Own a mistake (ou own up to) = assumir a responsabilidade.')},
+  quiz:Q('Como dizer “eu assumo esse erro”?','I’ll own that mistake.',['I’ll have the mistake mine.','I’ll take the mistake to me.','I’ll assume the mistake.'],'Own a mistake (ou own up to it) = assumir a responsabilidade. Assume é falso cognato: quer dizer supor.')},
  'depth-u87':{intro:'Portfólio final: revisar o próprio texto como nativo, cortando excesso e escolhendo a palavra exata.',lines:[
   L('Less is more.','Menos é mais.','Princípio de revisão.','neutro'),
   L('Cut to the chase.','Vá direto ao ponto.','Cut to the chase.'),

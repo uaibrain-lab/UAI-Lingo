@@ -117,7 +117,7 @@ export const NATURAL_EN_A1={
   L('I need an hour.','Preciso de uma hora.','An antes de som de vogal: an hour.','neutro'),
   L('Can you pass me the salt?','Pode me passar o sal?','The para algo que os dois sabem qual é.'),
   L('It’s a long story.','É uma longa história.','Frase comum para não explicar tudo.')],
-  quiz:Q('Como dizer “ele é médico” em inglês?','He’s a doctor.',['He’s doctor.','He’s the doctor of.','He’s one doctor.'],'Profissões levam a/an: he’s a doctor.')},
+  quiz:Q('Como dizer “ele é médico” em inglês?','He’s a doctor.',['He’s doctor.','He’s a medic.','He’s one doctor.'],'Profissões levam a/an: he’s a doctor. Medic é socorrista ou médico militar, não o médico comum.')},
  colors:{intro:'Adjetivos vêm antes do substantivo (a red car) e na fala aparecem reforçados: super cute, really nice, kind of dark.',lines:[
   L('I love your blue jacket!','Amei sua jaqueta azul!','Adjetivo antes do substantivo.'),
   L('It’s kind of dark in here.','Tá meio escuro aqui.','Kind of = meio.'),
@@ -177,7 +177,7 @@ export const NATURAL_EN_A1={
   L('The kids are playing outside.','As crianças estão brincando lá fora.','Kids = crianças.'),
   L('She’s looking at her phone.','Ela está olhando o celular.','Look at = olhar para.','neutro'),
   L('Everyone’s just hanging out.','Todo mundo tá só de bobeira.','Hang out = passar o tempo junto.')],
-  quiz:Q('Como dizer “eles estão esperando o ônibus”?','They’re waiting for the bus.',['They’re waiting the bus for.','They waiting the bus.','They’re hoping the bus.'],'Wait for + coisa/pessoa. Hope é ter esperança.')},
+  quiz:Q('Como dizer “eles estão esperando o ônibus”?','They’re waiting for the bus.',['They’re waiting the bus.','They are expecting the bus.','They’re hoping the bus.'],'Wait for + coisa/pessoa: o for é obrigatório. Expect é esperar que algo aconteça, e hope é ter esperança.')},
  nowhabit:{intro:'Diferença na prática: I work from home (sempre) e I’m working from home today (só hoje).',lines:[
   L('I usually drive, but today I’m taking the bus.','Normalmente vou de carro, mas hoje vou de ônibus.','Rotina no simples; exceção no continuous.'),
   L('I’m working from home today.','Hoje tô trabalhando de casa.','O present continuous indica algo temporário: I’m working from home today. Para hábito, I work from home.'),
@@ -219,7 +219,7 @@ export const NATURAL_EN_A1={
   L('It hurts right here.','Dói bem aqui.','Hurt = doer.','neutro'),
   L('I’ve had a fever since yesterday.','Estou com febre desde ontem.','Have a fever = ter febre.','neutro'),
   L('I need to call in sick.','Preciso avisar que estou doente.','Call in sick = faltar ao trabalho por doença.')],
-  quiz:Q('Você vai faltar ao trabalho porque está doente. Como diz?','I need to call in sick.',['I need to call sick in.','I need to telephone my sickness.','I need to say I’m ill to call.'],'Call in sick = ligar avisando que está doente.')},
+  quiz:Q('Você vai faltar ao trabalho porque está doente. Como diz?','I need to call in sick.',['I need to call sick.','I need to telephone my sickness.','I need to say I’m ill to call.'],'Call in sick = ligar avisando que está doente.')},
  'u19-fundamentos':{intro:'Para descrever pessoas na conversa: She’s tall, He’s got curly hair, She’s kind of shy.',lines:[
   L('He’s tall and kind of quiet.','Ele é alto e meio quieto.','Kind of suaviza o adjetivo.'),
   L('She’s got long curly hair.','Ela tem cabelo comprido e cacheado.','She’s got = she has, comum no inglês britânico. Para cabelo: she’s got long curly hair.'),
@@ -231,7 +231,7 @@ export const NATURAL_EN_A1={
   L('He’s wearing a gray hoodie.','Ele está com um moletom cinza.','Hoodie = moletom com capuz.'),
   L('She’s pretty tall.','Ela é bem alta.','Pretty aqui = bem, bastante.'),
   L('He’s got a beard now.','Ele está de barba agora.','Have got a beard = ter barba.')],
-  quiz:Q('Como apontar alguém numa festa: “é aquele de camisa vermelha”?','He’s the one in the red shirt.',['He’s the who red shirt.','He is one of red shirt.','He’s the red shirt one guy of.'],'The one in/with… identifica alguém por um detalhe.')},
+  quiz:Q('Como apontar alguém numa festa: “é aquele de camisa vermelha”?','He’s the one in the red shirt.',['He’s the who red shirt.','He’s the one with the shirt red.','He’s the one of red shirt.'],'The one in/with… identifica alguém por um detalhe.')},
  'u20-fundamentos':{intro:'Transporte na fala: take the bus, catch a train, get a ride, walk there.',lines:[
   L('I usually take the subway.','Normalmente pego o metrô.','Subway = metrô (EUA).'),
   L('Can you give me a ride?','Você me dá uma carona?','Ride = carona.'),
