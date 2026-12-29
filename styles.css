@@ -1254,3 +1254,7 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r230: espaço entre o tamanho sugerido e o quadro de planejamento */
 .writing-length{margin-bottom:14px!important}
+
+/* UI/UX r237: as quatro provas do TCF cabem em uma linha no celular */
+@media(max-width:480px){.tcf-sets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.tcf-sets .btn{padding:10px 4px;font-size:14px;white-space:nowrap;min-width:0}}
+@media(max-width:360px){.tcf-sets{gap:6px}.tcf-sets .btn{font-size:13px;padding:10px 2px}}
