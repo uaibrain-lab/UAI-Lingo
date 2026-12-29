@@ -1245,3 +1245,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r206: aviso do ditado com espaço acima, longe dos botões */
 .speaking-input-tools + p.muted.small{margin-top:10px}
+
+/* UI/UX r211: Estúdio sem cursos com quadro tracejado, alinhado ao restante */
+.studio-course-grid>.empty{grid-column:1/-1;padding:18px 20px;border:1px dashed var(--border);border-radius:15px}
