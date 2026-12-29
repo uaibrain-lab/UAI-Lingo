@@ -3,8 +3,8 @@ import {readFileSync} from 'node:fs';
 import {writingTasks,writingLevels,getWritingTask,writingKey,validateWritingTasks,sanitizeWritingText,wordTotal,writingSignals,getWritingChecks} from '../writing-lab.js';
 import {blank,sanitizeState} from '../store.js';
 assert.equal(validateWritingTasks(),true);
-assert.equal(writingTasks.length,51);
-for(const level of writingLevels){assert.equal(writingTasks.filter(x=>x.level===level).length,["A1","A2","B1"].includes(level)?10:7);}
+assert.equal(writingTasks.length,54);
+for(const level of writingLevels){assert.equal(writingTasks.filter(x=>x.level===level).length,["A1","A2","B1","B2"].includes(level)?10:7);}
 for(const task of writingTasks){assert.ok(task.min>0&&task.min<task.max);assert.equal(new Set(task.criteria).size,4);assert.equal(new Set(task.plan).size,4);assert.ok(task.model.length>70);}
 for(const task of writingTasks){const n=wordTotal(task.model);assert.ok(n>=task.min*.75&&n<=task.max,`${task.id}: modelo com ${n} palavras (${task.min}–${task.max})`);}
 assert.equal(getWritingTask('fake'),null);
@@ -55,4 +55,4 @@ assert.equal(saved.writing[writingKey(task.id,'reflection')],'I need to make the
 await click('writing-back');await click('writing-open',{id:task.id});assert.match(app.innerHTML,/What hobbies do you like/);
 await click('nav',{route:'inicio'});assert.match(app.innerHTML,/HOJE · \d+ DE \d+ XP|META DE HOJE/);
 const restored=sanitizeState(saved);assert.equal(restored.writing[writingKey(task.id,'revision')],saved.writing[writingKey(task.id,'revision')]);
-console.log('PASS: 51 tarefas, 6 níveis, análise transparente, fluxo completo de escrita e revisão, backup, navegação e cache.');
+console.log('PASS: 54 tarefas, 6 níveis, análise transparente, fluxo completo de escrita e revisão, backup, navegação e cache.');
