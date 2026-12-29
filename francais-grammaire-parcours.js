@@ -7,6 +7,8 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a2-travail": ["passe-compose-avoir", "pratique-depuis-pendant"],
   "a2-emotions": ["fondations-pronominaux-routine"],
   "a2-fetes": ["futur-proche-simple", "pratique-on-nous"],
+  "a2-opinion": ["fondations-connecteurs-raisonnement", "fondations-comparatifs"],
+  "c1-entretien-avance": ["precision-emphase"],
   "b1-critique": ["imparfait-passe"],
   "b1-malentendu": ["plus-que-parfait"],
   "b1-colocation": ["pratique-indefinis"],
