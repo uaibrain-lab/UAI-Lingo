@@ -464,6 +464,48 @@ export const ENGLISH_LISTEN_TIPS={
 "opinions": "Disagree é discordar, e because dá o motivo. Concordo seria agree, e barato, cheap.",
 "messages": "Thank you for your time agradece o tempo da pessoa. Resposta seria reply."
 };
+// Unidades 19–31: a escuta (q4) e as questões de digitar repetiam a dica de outra questão da mesma lição.
+export const ENGLISH_UNIT_TIPS={
+"u19-new-q4": "Repare em “friend is”, no singular, e no “and” sem artigo: friendly and patient. As outras versões trocam por friends are, “a patient” ou isn’t… or.",
+"u20-new-q4": "Repare em “go to” e “by bus”. As outras versões trocam por by bike, go past (passar pela) ou got (passado).",
+"u21-new-q4": "Repare em “Could I book” e “an appointment”, no singular. As outras versões trocam por look for, Can he ou two appointments.",
+"u22-new-q4": "Repare em “work in” e “near”. As outras versões trocam por walk to, in the station ou worked (passado).",
+"u23-new-q4": "Repare em “Did” no começo e “yesterday” no fim. As outras versões trocam por Do… every day, on Saturday ou Didn’t.",
+"u24-new-q4": "Repare em “ate” e “watched”, no passado, e em “then” e “a film”. As outras versões trocam por eat/watch, when ou the film.",
+"u25-new-q4": "Repare em “are going to rent” e no fim “car”. As outras versões trocam por cart, in a rented car ou aren’t.",
+"u26-new-q4": "Repare em “am meeting” e “at four”. As outras versões trocam por before four, was meeting ou tutor’s.",
+"u27-new-q4": "Repare em “must not” e “park”. As outras versões trocam por must (sem not), walk ou don’t have to.",
+"u28-new-q4": "Repare em “is late”, “will” e “you”. As outras versões trocam por him, was… would ou rain (chuva).",
+"u29-new-q4": "Repare em “disagree”, “plan” e “is”. As outras versões trocam por agree, plane (avião) ou isn’t.",
+"u30-new-q4": "Repare em “confirm” e “time” no fim. As outras versões trocam por room, this time ou Can you change.",
+"u31-new-q4": "Repare em “have already booked” e “the”. As outras versões trocam por a cheaper room, haven’t… yet ou looked at.",
+"u19-new-q3": "Friendly termina em -ly, mas é adjetivo: simpático. Patient se escreve com t antes do i: pa-tient.",
+"u20-new-q3": "Escreva by bus sem artigo: não é “by the bus”. School também vai sem artigo: go to school.",
+"u21-new-q3": "Appointment tem pp e termina em -ment. A vírgula vem antes de please no fim do pedido.",
+"u22-new-q3": "Near já é “perto de”, sem of: near the station. E é in a shop, com in para lugar fechado.",
+"u23-new-q3": "Visit fica na forma básica depois de did, sem -ed: Did you visit…? O ponto de interrogação fecha a frase.",
+"u24-new-q3": "Ate é o passado irregular de eat, e watched leva -ed. A vírgula separa as duas partes, antes de then.",
+"u25-new-q3": "Escreva going to separado, e rent na forma básica. Small vem antes de car.",
+"u26-new-q3": "Meeting dobra o e (ee) e termina em -ing. Four é o número; for, sem u, é outra palavra.",
+"u27-new-q3": "Must not pode virar mustn’t, com o t do must mudo na fala. O verbo depois fica na forma básica: park.",
+"u28-new-q3": "A vírgula separa a condição da consequência: If the train is late, I will call you.",
+"u29-new-q3": "Disagree se escreve junto, com um s só. Expensive termina em -ive.",
+"u30-new-q3": "Confirm se escreve com m no fim, sem e. Meeting time é “horário da reunião”: o substantivo principal vem por último.",
+"u31-new-q3": "Booked é o particípio de book, com o -ed soando t. Cheaper é o comparativo de cheap.",
+"applied-u19-type": "Para cabelo, use has: She has curly hair, sem artigo antes de curly hair. Curly vem antes de hair.",
+"lab-u20-type": "Does vai antes de this bus e o verbo fica sem -s: Does this bus go…? Centre é a grafia britânica de center.",
+"applied-u21-type": "Could I…? é um pedido educado, e book aqui é o verbo agendar, na forma básica.",
+"mastery-u22-type": "Na pergunta, does vem antes de the workshop e start fica sem -s: What time does the workshop start?",
+"applied-u23-type": "Depois de did, visit fica na forma básica. Yesterday vai no fim da pergunta.",
+"applied-u24-type": "First abre a frase com vírgula depois. Checked é o passado de check, com o -ed soando t.",
+"mastery-u25-type": "I am going to + verbo básico, e after lunch fecha a frase: I am going to study after lunch.",
+"context-u26-type": "Um encontro já marcado vai no presente contínuo: We are meeting. Os dias da semana vêm com on e maiúscula.",
+"context-u27-type": "Must + verbo básico, sem to: You must wear a helmet. Wear é usar algo no corpo.",
+"mastery-u28-type": "Depois de if, o verbo fica no presente (rains), e a consequência vai com will: we will meet.",
+"context-u29-type": "Prefer + substantivo e because + motivo. Cheaper é o comparativo de cheap: mais barato.",
+"lab-u30-type": "Could we…? propõe com educação. Move é mudar de data ou lugar, e to Friday afternoon diz para quando.",
+"context-u31-type": "Missed é o passado de miss, perder (o ônibus), com o -ed soando t. Yesterday fica no fim."
+};
 export function addEnglishPractice(units){
  const used=new Set();
  for(const u of units)for(const l of u.lessons||[]){
@@ -478,7 +520,8 @@ export function addEnglishPractice(units){
  for(const u of units)for(const l of u.lessons||[]){const a=ENGLISH_ADVANCED_GUIDE[l.id];if(!a||!l.theory)continue;const old=String(l.theory.practice||''),m=old.match(/^Escreva ([\d–]+) palavras em inglês/);if(!m)continue;
   l.goal=a[0];l.theory.practice=`Escreva ${m[1]} palavras em inglês: ${a[1]}.`+(/grave um resumo oral/.test(old)?' Depois grave um resumo oral de 1–3 minutos.':'');
   if(/^(Evite conclusões absolutas|Não trate inferências)/.test(l.theory.mistake||''))l.theory.mistake=a[2];used.add(l.id);}
- const missing=[...Object.keys(ENGLISH_PRACTICE),...Object.keys(ENGLISH_BASE_PRACTICE),...Object.keys(ENGLISH_ADVANCED_GUIDE)].filter(id=>!used.has(id));
+ for(const u of units)for(const l of u.lessons||[])for(const q of l.exercises||[]){const t=ENGLISH_UNIT_TIPS[q.id];if(!t)continue;const twins=(l.exercises||[]).filter(x=>x!==q&&x.tip===q.tip);if(twins.length){q.tip=t;used.add(q.id);}}
+ const missing=[...Object.keys(ENGLISH_UNIT_TIPS),...Object.keys(ENGLISH_PRACTICE),...Object.keys(ENGLISH_BASE_PRACTICE),...Object.keys(ENGLISH_ADVANCED_GUIDE)].filter(id=>!used.has(id));
  if(missing.length)throw Error(`Práticas sem lição: ${missing.join(', ')}`);
  return units;
 }
