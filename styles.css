@@ -1172,3 +1172,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r141: notebook/computador: texto de abertura das páginas em 15 px (estava 13 px, pequeno para ler) */
 @media(min-width:851px){.page-heading p{font-size:15px;line-height:1.5}}
+
+/* UI/UX r142: lista de idiomas: "192 lições" não se parte em duas linhas */
+.nowrap{white-space:nowrap}
