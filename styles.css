@@ -1162,3 +1162,10 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r138: "Por habilidade" no celular: o último cartão sozinho ocupa a linha toda (não fica um buraco ao lado) */
 @media(max-width:480px){.placement-results.placement-skills>div:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* UI/UX r140: correções do diagnóstico: resposta dada com ✗ e esperada com ✓ em destaque */
+.exam-correction .exam-yours>span{color:var(--red)}
+.exam-correction .exam-yours{text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--red) 55%,transparent)}
+.exam-correction .exam-yours>span{display:inline-block;text-decoration:none}
+.exam-correction .exam-expected>span{color:var(--green,#2a9d6f)}
+.exam-correction .exam-expected b{font-weight:700;color:var(--text)}
