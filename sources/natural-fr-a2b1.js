@@ -31,7 +31,7 @@ export const NATURAL_FR_A2B1={
   L('Je m’en fiche.','Tô nem aí.','Expressão informal de indiferença.','gíria')],
   quiz:Q('O que significa “Je m’en fiche” numa conversa?','Que a pessoa não liga, tanto faz.',['Que a pessoa se arrumou.','Que ela vai embora.','Que ela anotou algo.'],'S’en ficher = não ligar. Bem informal.')},
  'a2-frequence':{intro:'Frequência na fala: tout le temps, de temps en temps, ça m’arrive (às vezes acontece), jamais de la vie.',lines:[
-  L('Ça m’arrive de travailler le dimanche.','Às vezes trabalho no domingo.','Ça m’arrive de + infinitivo = às vezes eu…'),
+  L('Ça m’arrive de travailler le dimanche.','Às vezes trabalho no domingo.','Na fala, ça m’arrive soa “sa ma-riv”, com o m’ colado ao verbo e o r no fundo da garganta. O de vem antes do infinitivo: de travailler.'),
   L('Il est tout le temps en retard.','Ele está sempre atrasado.','Tout le temps = o tempo todo.'),
   L('De temps en temps, on va au resto.','De vez em quando a gente vai a um restaurante.','Resto = restaurant.'),
   L('Jamais de la vie !','Nem pensar! / De jeito nenhum!','Recusa enfática.')],

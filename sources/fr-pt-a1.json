@@ -5526,7 +5526,7 @@
                 "le distributeur"
               ],
               "answer": "le distributeur",
-              "tip": "Distributeur = caixa eletrônico.",
+              "tip": "Le distributeur (de billets) é o caixa eletrônico. Le facteur é o carteiro, le timbre é o selo e le colis é o pacote.",
               "id": "a1-poste-banque-q2"
             },
             {
@@ -6820,7 +6820,7 @@
               "aliases": [
                 "Je vais au marché chaque jour"
               ],
-              "tip": "Tous les jours = todos os dias.",
+              "tip": "Tous les jours, “todos os dias”, vem depois do lugar: Je vais au marché tous les jours. No s de tous não se pronuncia: “tu le jur”.",
               "id": "a2-frequence-q6"
             },
             {
@@ -9908,7 +9908,7 @@
                 "toujours"
               ],
               "answer": "encore",
-              "tip": "Pas encore = ainda não.",
+              "tip": "Na negativa do passé composé, ne… pas encore (ainda não) envolve o auxiliar: je n’ai pas encore lu. Déjà é para a afirmativa: j’ai déjà lu.",
               "id": "a2-deja-q1"
             },
             {
@@ -10466,13 +10466,13 @@
               "type": "choice",
               "prompt": "Complete: “À ta place, je ___ un médecin.”",
               "choices": [
-                "vois hier",
+                "vois",
                 "voir",
                 "vu",
                 "verrais"
               ],
               "answer": "verrais",
-              "tip": "À ta place + condicional.",
+              "tip": "Para dar conselho com À ta place, use o condicional: je verrais, j’irais, je prendrais. O presente (je vois) soaria como um fato, não um conselho.",
               "id": "a2-conseils-q2"
             },
             {
