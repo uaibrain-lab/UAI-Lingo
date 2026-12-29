@@ -50,6 +50,11 @@ assert.ok(say('T’as besoin d’aide ?','tu as besoin d’aide'));
 assert.equal(say('Il a vingt ans','il a 22 ans'),false);
 assert.equal(say('Où est la gare ?','ou est la gare'),false);
 assert.equal(isCorrectForLocale({type:'type',answer:'Je ne comprends pas'},'je comprends pas','fr-FR'),false);
+// Ditado: algarismos valem, mas o ne e a escrita do que se ouviu continuam exatos; "escreva por extenso" não aceita algarismo.
+const dict=answer=>({type:'type',speech:answer,answer});
+assert.ok(isCorrectForLocale(dict('Le prochain bus passe dans dix minutes.'),'Le prochain bus passe dans 10 minutes','fr-FR'));
+assert.equal(isCorrectForLocale(dict('Je mange pas de viande.'),'Je ne mange pas de viande','fr-FR'),false);
+assert.equal(isCorrectForLocale({type:'type',answer:'quatorze'},'14','fr-FR'),false);
 // Traduções digitadas aceitam as outras formas certas.
 const fr=JSON.parse(fs.readFileSync(new URL('../content/fr-pt-a1-a1.json',import.meta.url),'utf8')),frq=id=>fr.units.flatMap(u=>u.lessons).flatMap(l=>l.exercises).find(e=>e.id===id);
 assert.ok(isCorrectForLocale(frq('a1-aide-q7'),'Comment dit-on merci en français ?','fr-FR'));

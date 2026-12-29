@@ -103,14 +103,16 @@ export function isCorrectForLocale(q,input,locale='en-US'){
  if([q.answer,...(q.aliases||[])].some(ans=>same(ans,input)))return true;
  // Inglês digitado ou falado: I'm = I am, colour = color. Em questões de escolha a diferença pode ser o assunto, então não vale.
  if(/^fr(?:-|$)/i.test(locale)&&q.type==='speak'){const given=frenchForms(input);return [q.answer,...(q.aliases||[])].some(ans=>frenchForms(ans)===given);}
+ // Ditado do francês: escrever o número com algarismos (10 minutes, 8 h) também vale; o resto continua exato.
+ if(/^fr(?:-|$)/i.test(locale)&&q.type==='type'&&q.speech){const f=v=>frenchForms(v,{spoken:false}),given=f(input);return [q.answer,...(q.aliases||[])].some(ans=>f(ans)===given);}
  if(!/^en(?:-|$)/i.test(locale)||!['type','speak'].includes(q.type))return false;
  const given=englishForms(input,q.type==='speak');return [q.answer,...(q.aliases||[])].some(ans=>englishForms(ans,q.type==='speak').some(f=>given.includes(f)));
 }
 // Francês falado: o reconhecedor de voz escreve números com algarismos (8 h, 10 minutes) e o francês
 // falado de verdade solta o ne (je sais pas) e encurta tu (t'as). Só vale para questões de falar.
-export function frenchForms(value){
+export function frenchForms(value,{spoken=true}={}){
  let t=' '+String(value??'').normalize('NFC').toLocaleLowerCase('fr-FR').replace(/[’‘`´]/g,"'").replace(/[-‑]/g,' ').replace(/\s+/g,' ')+' ';
- t=t.replace(/(?<![\p{L}'])t'(as|es|étais|avais)(?!\p{L})/gu,'tu $1').replace(/(?<![\p{L}'])n'(?=\p{L})/gu,'').replace(/(?<![\p{L}'])ne(?![\p{L}'])/gu,' ');
+ if(spoken)t=t.replace(/(?<![\p{L}'])t'(as|es|étais|avais)(?!\p{L})/gu,'tu $1').replace(/(?<![\p{L}'])n'(?=\p{L})/gu,'').replace(/(?<![\p{L}'])ne(?![\p{L}'])/gu,' ');
  for(const [word,n] of FR_NUMBER_WORDS)t=t.replace(new RegExp(`(?<![\\p{L}'])${word}(?![\\p{L}])`,'gu'),String(n));
  return t.replace(/(\d+) ?h(?:eures?)?(?![\p{L}])/gu,'$1 heures').replace(/[^\p{L}\p{N}\p{M}\s]/gu,' ').replace(/\s+/g,' ').trim();
 }
