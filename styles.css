@@ -1178,3 +1178,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 /* UI/UX r146: ao salvar o plano, o calendário para com uma folga no topo (não fica colado na borda) */
 .study-plan-calendar{scroll-margin-top:16px}
 @media(max-width:850px){.study-plan-calendar{scroll-margin-top:76px}}
+
+/* UI/UX r153: cartões de Gramática: selo de nível pequeno (era uma faixa larga) */
+.grammar-tile>.speaking-level,.speaking-card>.speaking-level{justify-self:start;align-self:flex-start;min-width:44px}
