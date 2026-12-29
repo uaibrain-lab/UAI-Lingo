@@ -1181,3 +1181,7 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r153: cartões de Gramática: selo de nível pequeno (era uma faixa larga) */
 .grammar-tile>.speaking-level,.speaking-card>.speaking-level{justify-self:start;align-self:flex-start;min-width:44px}
+
+/* UI/UX r155: Ajustes > offline: o aviso "Pronto" separado do aviso sobre os dados */
+#offline-status{margin-top:10px}
+#offline-status:empty{display:none}
