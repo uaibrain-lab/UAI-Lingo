@@ -1864,7 +1864,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Pergunte “Quanto custa?”.",
+              "prompt": "Pergunte “Quanto custa?”",
               "answer": "Combien ça coûte",
               "aliases": [
                 "Ça coûte combien",
@@ -1998,7 +1998,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Pergunte “Onde fica a estação?”.",
+              "prompt": "Pergunte “Onde fica a estação?”",
               "answer": "Où est la gare",
               "aliases": [
                 "Où se trouve la gare",
@@ -3937,7 +3937,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Meu aniversário é em março.”.",
+              "prompt": "Diga “Meu aniversário é em março.”",
               "answer": "Mon anniversaire est en mars",
               "tip": "En + mês.",
               "id": "a1-dates-q6"
@@ -4066,7 +4066,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Por que você estuda francês?”.",
+              "prompt": "Diga “Por que você estuda francês?”",
               "answer": "Pourquoi tu étudies le français",
               "aliases": [
                 "Pourquoi est-ce que tu étudies le français",
@@ -4194,7 +4194,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Eu sou do Brasil.”.",
+              "prompt": "Diga “Eu sou do Brasil.”",
               "answer": "Je viens du Brésil",
               "aliases": [
                 "Je suis du Brésil"
@@ -4329,7 +4329,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Meu irmão é alto.”.",
+              "prompt": "Diga “Meu irmão é alto.”",
               "answer": "Mon frère est grand",
               "tip": "Être + adjetivo.",
               "id": "a1-portrait-q6"
@@ -4449,7 +4449,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Sou estudante.”.",
+              "prompt": "Diga “Sou estudante.”",
               "answer": "Je suis étudiant",
               "aliases": [
                 "Je suis étudiante"
@@ -4575,7 +4575,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Onde é o ponto de ônibus?”.",
+              "prompt": "Diga “Onde é o ponto de ônibus?”",
               "answer": "Où est l’arrêt de bus",
               "aliases": [
                 "Où se trouve l’arrêt de bus",
@@ -7276,7 +7276,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Com prazer!”.",
+              "prompt": "Diga “Com prazer!”",
               "answer": "Avec plaisir",
               "tip": "Fórmula para aceitar.",
               "id": "a2-si-q6"
@@ -8051,7 +8051,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Escute bem!”.",
+              "prompt": "Diga “Escute bem!”",
               "answer": "Écoute bien",
               "aliases": [
                 "Écoutez bien"
@@ -8194,7 +8194,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Estamos trabalhando.”.",
+              "prompt": "Diga “Estamos trabalhando.”",
               "answer": "Nous sommes en train de travailler",
               "tip": "Être en train de + infinitivo = estar fazendo algo agora. Com nous: nous sommes en train de.",
               "id": "a2-en-train-q6"
@@ -8315,7 +8315,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Acabei de acordar.”.",
+              "prompt": "Diga “Acabei de acordar.”",
               "answer": "Je viens de me réveiller",
               "tip": "Me antes do infinitivo.",
               "id": "a2-venir-de-q6"
@@ -8436,7 +8436,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Cheguei há dois dias.”.",
+              "prompt": "Diga “Cheguei há dois dias.”",
               "answer": "Je suis arrivé il y a deux jours",
               "aliases": [
                 "Je suis arrivée il y a deux jours"
@@ -8571,7 +8571,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Não respondo a ele.”.",
+              "prompt": "Diga “Não respondo a ele.”",
               "answer": "Je ne lui réponds pas",
               "tip": "Ne + lui + verbo + pas.",
               "id": "a2-coi-q6"
@@ -8698,7 +8698,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Ele não está.”.",
+              "prompt": "Diga “Ele não está.”",
               "answer": "Il n’est pas là",
               "aliases": [
                 "Il n’est pas ici"
@@ -8829,7 +8829,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Com prazer!”.",
+              "prompt": "Diga “Com prazer!”",
               "answer": "Avec plaisir",
               "tip": "Fórmula de aceitação.",
               "id": "a2-invitations-q6"
@@ -8970,7 +8970,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “É o dia mais longo do ano.”.",
+              "prompt": "Diga “É o dia mais longo do ano.”",
               "answer": "C’est le jour le plus long de l’année",
               "tip": "Artigo repetido.",
               "id": "a2-superlatif-q6"
@@ -9096,7 +9096,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Não sei.”.",
+              "prompt": "Diga “Não sei.”",
               "answer": "Je ne sais pas",
               "tip": "Savoir é irregular: je sais. Na negação, ne e pas cercam o verbo: je ne sais pas (na fala, je sais pas).",
               "id": "a2-savoir-connaitre-q6"
@@ -9219,7 +9219,7 @@
             },
             {
               "type": "speak",
-              "prompt": "Diga “Não conheço ninguém.”.",
+              "prompt": "Diga “Não conheço ninguém.”",
               "answer": "Je ne connais personne",
               "tip": "Personne depois do verbo.",
               "id": "a2-negations-q6"
