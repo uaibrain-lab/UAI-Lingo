@@ -19,7 +19,7 @@ const linked={
  'c2-dictee':'precision-homophones'
 };
 for(const [lesson,id] of Object.entries(linked))assert.ok(grammarRecommendations(lesson).some(m=>m.id===id),lesson);
-for(const absent of ['a2-sante','c1-litterature','c2-expressions-litt'])assert.equal(grammarRecommendations(absent).length,0);
+for(const absent of ['c1-litterature','c2-expressions-litt'])assert.equal(grammarRecommendations(absent).length,0);
 for(const module of precisionGrammarModules){
  assert.equal(grammarById(module.id),module);
  assert.equal(module.questions.length,3);
@@ -30,7 +30,7 @@ for(const module of precisionGrammarModules){
 }
 const c=courseManifest.courses['fr-pt-a1'];const lessons=c.units.flatMap(u=>u.lessons.map(l=>({id:l.id,level:u.level})));
 const summary=validateGrammarPathway(lessons,grammarModules);
-assert.deepEqual([summary.lessons,summary.linkedLessons,summary.unlinkedLessons.length,summary.links],[192,165,27,216]);
+assert.deepEqual([summary.lessons,summary.linkedLessons,summary.unlinkedLessons.length,summary.links],[192,170,22,224]);
 const oldKey=grammarKey('etre-identite','production'), newKey=grammarKey('precision-accord-participe','production');
 const original='Je suis étudiant et je prépare mon examen de français.';
 const newer='Les lettres que nous avons écrites montrent cette difficulté.';
@@ -40,6 +40,6 @@ assert.ok(writingShards(state).some(shard=>newKey in shard));
 const merged=mergeWriting(blank(),{[newKey]:{text:newer,at:44}});
 assert.equal(merged.writing[newKey],newer);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r299/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r300/);
 assert.match(sw,/\.\/francais-grammaire-precision\.js/);
 console.log('PASS 9 oficinas autorais, 27 questões, 9 links pertinentes, 13 lacunas deliberadas, persistência legado/novo, offline.');
