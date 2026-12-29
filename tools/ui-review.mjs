@@ -326,6 +326,7 @@ async function runTour(device,courseId,tag){
  try{await click(page,`[data-action="select-course"][data-id="${courseId}"]`);await click(page,'[data-action="begin-zero"]');
   if(device.scheme==='light'){await go(page,'ajustes');await page.selectOption('#theme-input','light').catch(()=>{});await click(page,'[data-action="save-settings"]');}
   for(const r of ['conversar','escrever','gramatica','cultura','videos','musicas','acervo','fontes','tcf','escuta','fala','estudio']){
+   if(r==='estudio'){await go(page,'ajustes');await page.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));await page.selectOption('#author-mode-input','on').catch(()=>{});await click(page,'[data-action="save-settings"]');}
    await go(page,r);await page.waitForTimeout(900);
    const info=await page.evaluate(()=>({h1:(document.querySelector('#app h1')?.textContent||'').trim().slice(0,60),hash:location.hash,stuck:/Preparando|Carregando/.test(document.querySelector('#app')?.textContent||'')}));
    seen.push({route:r,...info});await audit(page,`60-${tag}-${r}`,device);}
