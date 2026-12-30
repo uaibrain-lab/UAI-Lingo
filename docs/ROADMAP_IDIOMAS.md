@@ -18,7 +18,7 @@ O conversor determinístico usa 648 arquivos originais conferidos por SHA Git, 9
 - Idioma de apoio PT-BR opcional e gradual, sem inventar traduções nem bloquear os cursos de imersão. IA local opcional; manter instruções explícitas sobre limitações.
 - Escalar o protocolo de replicação automático sem cobrança. **O limite atual de 500 sessões e 400 anotações permanece**; não descartar histórico, migrar shards com segurança e controlar leituras/escritas Spark. Revisão e teste de regras Firebase de produção antes de deploy.
 - Homologação física do navegador, TTS/microfone por variante e escrita com IMEs. Supertestes independentes e revisão didática de todos os níveis/idiomas.
-- Fonte e créditos: [NOTICE](NOTICE.md). Build sem acesso à internet: `npm run build:packs`.
+- Fonte e créditos: [NOTICE](../NOTICE.md). Build sem acesso à internet: `npm run build:packs`.
 
 ---
 

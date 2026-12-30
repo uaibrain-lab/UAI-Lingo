@@ -57,7 +57,7 @@ O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://gi
 - Palavras no inglês e no francês: temas autorais além dos temas do curso, com frase de exemplo e áudio, do A1 ao C2 (79 no inglês, entre eles, no A2, regras e avisos, dar opinião, e-mails curtos, emoções e roupas no provador, e também anamnese, exame físico, prescrição, comunicação delicada, estatística de artigos médicos e, no C2, eufemismos, conotação, dados e tendências e inglês jurídico; 76 no francês, entre eles, no A1 e no A2, farmácia, emoções, roupas no provador, correio e banco, hotel, formulários, padaria e feira, primeiro dia numa cidade francesa e abreviações de mensagens, e, no C1 e no C2, trabalho na França, debate público, expressões com comida e registro elevado). Vão de sobrevivência, números, restaurante, aeroporto e telefone, passando por verbos irregulares, in/on/at, for/since/ago, à/en/au, c’est ou il est, passé composé com être, subjonctif do dia a dia, used to e get used to, os pronomes y e en, present perfect ou past simple, imparfait ou passé composé, will ou going to, futur proche ou futur simple, hipóteses e desejos (if I were you, si j’avais), expressões com partes do corpo e com animais, medidas americanas (milhas, libras, Fahrenheit), phrasal verbs do trabalho, phrasal verbs, gírias, falsos amigos e pares de pronúncia, o -ed do passado e a liaison (com IPA), até a conversa do dia a dia (quando você não entende, as muletas da fala como like, genre e o sea, pedir desculpas, agradecer, consolar e animar), a vida prática (casa, banco, carro, táxi e carro de aplicativo, compras, emergências, bichos, academia, cozinha, festas e balada, futebol), trabalho e estudo (home office, e-mails, entrevista, reuniões, faculdade, burocracia), saúde e medicina (dentista e oftalmologista, do exame ao plantão e à saúde mental), variações regionais (britânico x americano; Bélgica, Suíça e Quebec), gírias da internet e verlan, artigos científicos e registro culto. Vários desses temas também estão no espanhol.
 - Fala natural: as 192 lições do A1 ao C2 de inglês as 192 do A1 ao C2 de francês e 310 do A1 ao C2 de espanhol (variante da Espanha; inclui as 63 lições de frases prontas e ortografia; só as provas ficam sem a seção) mostram como o ponto é dito no dia a dia (contrações, queda do *ne*, *on*, gírias marcadas por registro) e terminam com três exercícios dessas falas.
 - O protocolo de nuvem permanece o existente: sincronização automática enquanto dentro de seus limites conservadores; a expansão do teto de 500 sessões e 400 anotações é a próxima etapa de escalabilidade.
-- Código e conteúdo importado: [LICENSE](LICENSE), [NOTICE](NOTICE.md) e [especificação técnica](ROADMAP_IDIOMAS.md).
+- Código e conteúdo importado: [LICENSE](LICENSE), [NOTICE](NOTICE.md) e [especificação técnica](docs/ROADMAP_IDIOMAS.md).
 - Rebuild: `npm run build:packs` (Node e Python 3, sem dependências pagas). Revalidação: `npm run check:packs` e `npm run test:immersion`.
 
 ---
@@ -67,7 +67,7 @@ O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://gi
 - Três novos cursos introdutórios A1 com conteúdos autorais: 9 lições, 3 unidades e 63 exercícios cada. Total: 5 idiomas, 312 lições e 2.173 exercícios disponíveis, preservando integralmente inglês/francês. Novos cursos **não cobrem todo o A1**.
 - Catálogo antes do onboarding, conteúdo e dados de estudo separados por idioma, diagnóstico inicial, plano e revisão. Áudio com locale selecionado, preferência por vozes locais e alternativa textual; consulta e tutor local integrados. Progresso individual e XP do idioma na página de estatísticas; cabeçalho ainda mostra XP global.
 - Sem inferência paga, sem novos serviços. Eliminados dois envios de progresso diretos que contornavam a sincronização automática agendada, preservando o agrupamento e a proteção de conta.
-- [Roadmap de idiomas](ROADMAP_IDIOMAS.md) baseado na cobertura de 20 variantes do FreeLingo, sem copiar código/material. Testes: 68/68 suites Node; 15 packs verificados. Homologação em dispositivo real e revisão docente pendentes.
+- [Roadmap de idiomas](docs/ROADMAP_IDIOMAS.md) baseado na cobertura de 20 variantes do FreeLingo, sem copiar código/material. Testes: 68/68 suites Node; 15 packs verificados. Homologação em dispositivo real e revisão docente pendentes.
 
 ---
 
@@ -75,7 +75,7 @@ O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://gi
 
 - Consulta imediata, sem WebGPU e sem transferir pesos: explicação, exemplos, erros comuns e proposta de prática da lição. Traduções exatas de exemplos disponíveis e saudações EN/FR com distinção de contexto; fontes indicadas por lição e respostas desconhecidas explicitamente reconhecidas.
 - A IA generativa continua opcional e local. Perguntas cobertas pelo material recebem resposta determinística; perguntas abertas, conversação e correção usam o motor somente após ativação. O prompt inclui regra e exemplos da lição, com limites de tamanho. Nada é enviado ao Firebase, e não há XP automático.
-- O conteúdo de outros níveis só é pesquisado se já tiver sido carregado no navegador. Não é um dicionário completo nem revisão docente. Veja [relatório v0.59](RELATORIO_AVANCO_V59.md).
+- O conteúdo de outros níveis só é pesquisado se já tiver sido carregado no navegador. Não é um dicionário completo nem revisão docente. Veja [relatório v0.59](docs/RELATORIO_AVANCO_V59.md).
 
 ---
 
@@ -85,7 +85,7 @@ O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://gi
 - Qwen2.5 0.5B Instruct (Apache-2.0; quantização q4f32_1) e WebLLM 0.2.79 em Web Worker/WebGPU. Sem API de inferência, chaves, servidores ou funções pagas. Na primeira ativação, transferência automática estimada em 310 MB de arquivos externos; cache reutilizável, cancelamento e opção de liberar espaço. O navegador pode remover o cache.
 - Runtime JS e biblioteca WASM fixados por SHA-256; revisão do modelo e URLs fixadas. Sem download ao abrir o curso, nem instalação de programas. Em dispositivos sem WebGPU/memória, atividades regulares continuam disponíveis.
 - Conversas em memória, isoladas por idioma/conta e descartadas ao sair; não vão para Firebase, backup ou serviços de IA. Modelo pequeno e experimental, pode errar. O acesso e download dependem de disponibilidade dos distribuidores públicos.
-- Testes: `npm run test:tutor`; `npm run test:tutor:browser` (opcional, Playwright e navegador com WebGPU). Consulte [relatório v0.58](RELATORIO_AVANCO_V58.md). Nenhum deploy.
+- Testes: `npm run test:tutor`; `npm run test:tutor:browser` (opcional, Playwright e navegador com WebGPU). Consulte [relatório v0.58](docs/RELATORIO_AVANCO_V58.md). Nenhum deploy.
 
 ---
 
@@ -96,7 +96,7 @@ O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://gi
 - Conflitos preservam sessões e redações, novas atividades não são sobrescritas por uma resposta atrasada. Erros transitórios usam espera progressiva; quota suspende as tentativas por uma hora; erros permanentes exigem ação.
 - Indicador em Configurações e botão de sincronização manual como contingência. Nenhum serviço pago ou backend novo; Firebase Spark continua previsto, sujeito às quotas compartilhadas.
 - O plano de estudos e preferências continuam locais/no backup. Não há sincronização com o navegador fechado; o progresso pendente permanece no dispositivo.
-- `npm run test:auto-sync`: agendador e integração simulada com a aplicação. As 31 verificações Auth + Firestore do Emulator também foram executadas com sucesso. Firebase de produção permanece desconfigurado; nenhum deploy. Veja [relatório v0.57](RELATORIO_AVANCO_V57.md).
+- `npm run test:auto-sync`: agendador e integração simulada com a aplicação. As 31 verificações Auth + Firestore do Emulator também foram executadas com sucesso. Firebase de produção permanece desconfigurado; nenhum deploy. Veja [relatório v0.57](docs/RELATORIO_AVANCO_V57.md).
 
 ---
 
@@ -105,7 +105,7 @@ O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://gi
 - Na página inicial, **Meu plano de estudos**: escolha meta por nível, 4/8/12/16 semanas, frequência e minutos diários. O calendário usa as lições do curso, atualiza as pendências e alerta quando o objetivo não cabe no tempo disponível.
 - A agenda usa o progresso existente, sem marcar lições como concluídas nem contornar desbloqueios; o plano fica no dispositivo e no backup JSON.
 - Revisão: exercícios que já foram errados voltam na data programada, não por erro histórico permanente. Os lapsos continuam preservados.
-- Nova direção: [roadmap completo de evolução](ROADMAP_EVOLUCAO_FREELINGO.md) inspirado no FreeLingo, com IA executada no navegador como eixo prioritário, sem instalação manual, sem custo de inferência para o mantenedor. **IA generativa ainda não implementada nesta versão**.
+- Nova direção: [roadmap completo de evolução](docs/ROADMAP_EVOLUCAO_FREELINGO.md) inspirado no FreeLingo, com IA executada no navegador como eixo prioritário, sem instalação manual, sem custo de inferência para o mantenedor. **IA generativa ainda não implementada nesta versão**.
 - Teste: `npm run test:study-plan`. Nenhum deploy e nenhuma alteração no currículo, regras ou configuração do Firebase.
 
 ---

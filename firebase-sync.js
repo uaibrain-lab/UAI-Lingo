@@ -36,7 +36,9 @@ export async function login(){
  catch(e){if(e.code==='auth/popup-blocked'){await api.auth.signInWithRedirect(api.authentication,provider);return null;}throw e;}
 }
 export async function loginEmail(email,password){if(!email||!password)throw Error('Preencha e-mail e senha.');const api=await init();const result=await api.auth.signInWithEmailAndPassword(api.authentication,email,password);user=result.user;return user;}
-export async function registerEmail(email,password){if(!email||password.length<6)throw Error('Informe um e-mail e uma senha com pelo menos 6 caracteres.');const api=await init();const result=await api.auth.createUserWithEmailAndPassword(api.authentication,email,password);user=result.user;return user;}
+export async function registerEmail(email,password){if(!email||password.length<6)throw Error('Informe um e-mail e uma senha com pelo menos 6 caracteres.');const api=await init();const result=await api.auth.createUserWithEmailAndPassword(api.authentication,email,password);user=result.user;await api.auth.sendEmailVerification?.(user)?.catch(e=>console.error(e));return user;}
+// A conta só grava na nuvem com o e-mail confirmado: relê o perfil e, se preciso, reenvia o link.
+async function requireVerified(api){const u=api.authentication.currentUser;if(!u||u.emailVerified!==false)return;await api.auth.reload?.(u);if(u.emailVerified){await u.getIdToken(true);return;}await api.auth.sendEmailVerification?.(u)?.catch(e=>console.error(e));throw Object.assign(Error('Confirme seu e-mail para salvar na conta: abra o link que enviamos e tente de novo.'),{code:'auth/email-not-verified'});}
 export async function resetEmailPassword(email){const api=await init();await api.auth.sendPasswordResetEmail(api.authentication,email);}
 export async function logout(){const api=await init();await api.auth.signOut(api.authentication);user=null;context=null;}
 function assertIdentity(api,uid){if(currentUser()?.uid!==uid||api.authentication.currentUser?.uid!==uid)throw Error('A conta mudou enquanto o app salvava. Nada foi alterado.');}
@@ -119,7 +121,7 @@ async function run(local,meta,write,device=null){
  const uid=currentUser()?.uid;if(!uid)throw Error('Entre na sua conta para salvar nela.');
  if(working)throw Error('O progresso já está sendo salvo na conta. Tente de novo daqui a pouco.');
  accountGuard(local,uid);cloudPayload(local);working=true;
- try{const api=await init();assertIdentity(api,uid);return await syncV2({local,meta,backend:firestoreBackend(api,uid),write,device});}
+ try{const api=await init();assertIdentity(api,uid);if(write)await requireVerified(api);return await syncV2({local,meta,backend:firestoreBackend(api,uid),write,device});}
  finally{working=false;}
 }
 // Só leitura incremental: no caso comum custa uma consulta (mínimo de 1 leitura), sem tocar em blocos antigos.
