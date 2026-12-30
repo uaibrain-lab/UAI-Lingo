@@ -379,6 +379,46 @@ _ un nido de [flores]
 text:
 Ha desaparecido el sol tras las cimas del Jabwi, y la sombra de esta montaña envuelve con un velo de crespón a la perla de las ciudades de Orsira, a la gentil Kattak, que duerme a sus pies, entre los bosques de canela y sicomoros, semejante a una paloma que descansa sobre un nido de flores.
 
+@ a-los-ninos | A2 | historia | A los niños que lean La Edad de Oro | A:edad_de_oro_1001_librivox/edaddeoro_00_marti_64kb.mp3 | https://archive.org/details/edad_de_oro_1001_librivox
+credit: José Martí, La Edad de Oro, voluntários do LibriVox · domínio público
+intro: A carta de abertura que José Martí escreveu para as crianças que liam a revista La Edad de Oro (1889). A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Para quién es el periódico? | Para los niños y las niñas | Solo para los padres | Para los maestros | Para los soldados
+= “Para los niños es este periódico, y para las niñas, por supuesto.”
+? ¿Con qué compara Martí a las niñas? | Con la luz de la tierra | Con las flores del campo | Con las estrellas | Con el agua del río
+= “Sin las niñas no se puede vivir, como no puede vivir la tierra sin luz.”
+? Según Martí, ¿qué debe hacer el niño? | Trabajar, estudiar y ser fuerte | Dormir mucho | Jugar todo el día | Obedecer sin preguntar
+= “El niño ha de trabajar, de andar, de estudiar, de ser fuerte”.
+? ¿Qué niño es siempre hermoso? | El niño bueno, inteligente y aseado | El niño más rico | El niño más alto | El niño que no habla
+= “un niño bueno, inteligente y aseado es siempre hermoso”.
+_ y para las niñas, por [supuesto]
+_ la tierra sin [luz]
+_ inteligente y [aseado]
+* por supuesto = é claro
+* haber de + infinitivo = dever, ter de
+* aseado = limpo, asseado
+text:
+Para los niños es este periódico, y para las niñas, por supuesto. Sin las niñas no se puede vivir, como no puede vivir la tierra sin luz. El niño ha de trabajar, de andar, de estudiar, de ser fuerte, de ser hermoso: el niño puede hacerse hermoso aunque sea feo; un niño bueno, inteligente y aseado es siempre hermoso.
+
+@ bebe-pomposo | A2 | historia | Bebé y el señor don Pomposo | A:edad_de_oro_1001_librivox/edaddeoro_07_marti_64kb.mp3 | https://archive.org/details/edad_de_oro_1001_librivox
+credit: José Martí, La Edad de Oro, voluntários do LibriVox · domínio público
+intro: O começo do conto “Bebé y el señor don Pomposo”, de José Martí, que apresenta o menino Bebé. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois e para no meio da segunda frase.
+? ¿Cuántos años tiene Bebé? | Cinco | Siete | Tres | Diez
+= “Bebé es un niño magnífico, de cinco años.”
+? ¿Cómo es el pelo de Bebé? | Muy rubio y con rizos | Negro y corto | Rojo y liso | Castaño y largo
+= “Tiene el pelo muy rubio, que le cae en rizos por la espalda”.
+? ¿Por dónde le cae el pelo? | Por la espalda | Sobre los ojos | Hasta los pies | Solo por la frente
+= “que le cae en rizos por la espalda”.
+? ¿Con qué compara el narrador a Bebé? | Con una lámina de los hijos de un rey | Con un ángel de la iglesia | Con un muñeco de madera | Con su propio padre
+= “como en la lámina de los Hijos del Rey Eduardo”.
+_ un niño [magnífico]
+_ de cinco [años]
+_ le cae en rizos por la [espalda]
+* el rizo = o cacho (de cabelo)
+* la espalda = as costas
+* la lámina = a gravura, a ilustração
+text:
+Bebé es un niño magnífico, de cinco años. Tiene el pelo muy rubio, que le cae en rizos por la espalda, como en la lámina de los Hijos del Rey Eduardo…
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
