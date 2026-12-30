@@ -1,5 +1,5 @@
 PENDÊNCIAS DA AUDITORIA DE SEGURANÇA E ESTRUTURA - FALE FÁCIL
-Atualizado em 30/12/2026. Já aplicado: PRs #6 e #7.
+Atualizado em 30/12/2026. Já aplicado: PRs #6 e #7, itens C e parte do D.
 
 ======================================================================
 PARA O GUSTAVO (precisa do console do Firebase)
@@ -8,7 +8,8 @@ PARA O GUSTAVO (precisa do console do Firebase)
        firebase deploy --only firestore:rules
        O botão "Publicar" do GitHub NÃO publica as regras.
        Com as regras novas, só grava na conta quem confirmou o e-mail.
-[ ] 2. Ligar o App Check: passo a passo em docs/APP_CHECK.md.
+[ ] 2. Ligar o App Check: passo a passo em docs/APP_CHECK.md (reescrito em
+       30/12 para quem não programa; só depois que o projeto existir).
 [ ] 3. Depois de publicar o site, ativar o tutor de IA uma vez para ver
        se carrega (a regra de segurança dele mudou e não foi testada
        num aparelho com WebGPU).
@@ -29,11 +30,27 @@ enviando commits. Mover arquivos com outra sessão ativa gera conflitos.
 [ ] B. Dividir app.js (cerca de 400 KB, linhas com mais de 1.000
        caracteres) em módulos por tela. Fazer em passos pequenos, com os
        testes a cada passo.
-[ ] C. Alertas "high" do npm audit na cadeia do pacote firebase 11.10.0
-       (no npm, usado só em testes). Atualizar é troca de versão maior e
-       deve combinar com a versão carregada em firebase-sync.js.
-[ ] D. Abuso de cota: uma conta verificada ainda pode criar muitos
-       documentos grandes. Reduzido, não resolvido. Depende do item 2.
+[x] C. Feito em 30/12 (9f731b41): npm audit com 0 alertas. Os altos vinham
+       do @grpc/grpc-js 1.9 que o firebase 11.10.0 usa no Node (só nos
+       testes; o navegador não usa gRPC), fixado em 1.14.7 por "overrides"
+       no package.json. Os moderados vinham do glob dentro do
+       firebase-tools, fixado em glob 15 só para archiver-utils e exegesis.
+       O app e os testes continuam no Firebase 11.10.0; o teste no
+       emulador passou no CI. Ao trocar de versão do Firebase no futuro,
+       mudar junto package.json e firebase-sync.js e rever os overrides.
+[~] D. Reduzido mais em 30/12 (d9dcf43d), ainda não resolvido:
+       - blocos de sessões só para dias de 2024 até 3 dias à frente e, desde
+         23/12/2026, só no início de cada quinzena (era qualquer dia até o
+         ano 4700: milhões de documentos possíveis; agora poucos milhares);
+       - rev, wri e mst limitados a 128, 64 e 16 blocos, o que o app usa;
+       - 11 verificações novas em tools/firebase-emulator-integration.mjs.
+       Continua aberto: cada aparelho tem seu "day_XXXXXXXX", e as regras
+       não conseguem contar aparelhos, então um script com conta
+       verificada ainda pode criar muitos desses. Também não dá para
+       limitar no Spark quantas gravações por dia uma conta faz. O App
+       Check (item 2) cobre isso. Ideia para depois, se precisar: um
+       documento "dev_0" com os aparelhos da conta (no máximo ~12, um novo
+       por vez) e a regra do day_ conferindo com get().
 
 ======================================================================
 REGRAS DO PROJETO
