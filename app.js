@@ -1286,7 +1286,7 @@ function finishDay(earned){
  const st=streakNow(),today=todayXP(state.sessions),g=goal(),hit=today-earned<g&&today>=g,todayKey=isoDay(Date.now()),
   firstToday=state.sessions.filter(x=>isoDay(x.timestamp)===todayKey).length===1,n=st.days;
  const days=n===1?'1 dia':`${n} dias`;
- return `<div class="finish-day" role="status"><div class="finish-goal${hit?' is-hit':''}"><span>${hit?'🎉 Meta de hoje cumprida':'Meta de hoje'}</span><strong>${Math.min(today,g)}/${g} XP</strong></div><div class="progress-line" aria-hidden="true"><span style="width:${Math.min(100,percent(today,g))}%"></span></div><p>🔥 ${firstToday&&n>1?`Sequência de ${days}. Hoje já conta!`:n>0?`Sequência de ${days}.`:'Sua sequência começa hoje.'}</p></div>`;
+ return `<div class="finish-day" role="status"><div class="finish-goal${hit?' is-hit':''}"><span>${hit?'🎉 Meta de hoje cumprida':'Meta de hoje'}</span><strong>${Math.min(today,g)}/${g} XP</strong></div><div class="progress-line" aria-hidden="true"><span style="width:${Math.min(100,percent(today,g))}%"></span></div><p>🔥 ${firstToday&&n>1?`Sequência de ${days}. Hoje já conta!`:n===1&&firstToday?'Sua sequência começou hoje.':n>0?`Sequência de ${days}.`:'Sua sequência começa hoje.'}</p></div>`;
 }
 function renderFinish(){const correct=run.correct,total=runTotal(),missed=run.items.filter((x,i)=>!x.retry&&run.results[i]?.correct===false&&x.type!=='match').slice(0,6),upcoming=run.mode==='lesson'?nextLesson():null,earned=correct*10+15,mastered=run.mode!=='lesson'||correct/total>=.7,
  // Fora da lição não há reprovação, mas um treino fraco não merece troféu: os erros voltam logo para a revisão.

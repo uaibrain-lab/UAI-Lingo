@@ -1328,4 +1328,5 @@ section+section.tutor-entry{margin-top:14px}
 .finish-goal.is-hit span{font-weight:800;color:var(--green)}
 .finish-day .progress-line{margin:8px 0 6px}
 .finish-day p{margin:0;font-size:13px;color:var(--muted)}
-@media (orientation:landscape) and (max-height:500px){.finish-day{margin:8px auto 2px;padding:8px 12px}.finish-day p{font-size:12px}}
+/* Deitado: os botões vêm antes, para aparecerem sem rolar; meta e sequência ficam logo abaixo, numa linha. */
+@media (orientation:landscape) and (max-height:500px){.finish-wrap .finish-actions{order:1}.finish-day{order:2;margin:10px auto 2px;padding:8px 12px;display:flex;align-items:center;gap:12px}.finish-day .finish-goal{flex:1}.finish-day .progress-line{display:none}.finish-day p{font-size:12px;white-space:nowrap}.finish-wrap .finish-missed{order:3}}
