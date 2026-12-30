@@ -109,6 +109,9 @@ def example(source, target, **extra):
 
 
 def listen(ls, key, text, pool, filler=(), meaning=""):
+    # As erradas também usam a frase completa das frases-modelo (sources/es-pt/frases-modelo.txt).
+    pool = [DRILLS.get(x, [x])[0] for x in pool]
+    filler = [DRILLS.get(x, [x])[0] for x in filler]
     alternatives = [x for x in uniq(pool) if x != text][:3]
     # Faltando alternativas da própria lição, completa com frases do nível a partir de um ponto que
     # depende da frase, para que as lições não repitam sempre as mesmas três erradas.
@@ -123,17 +126,19 @@ def listen(ls, key, text, pool, filler=(), meaning=""):
                  + " · Ouça de novo acompanhando o texto e compare com as outras opções.")
 
 
-def copy_and_say(ls, text, key, meaning="", label="Situação"):
+def copy_and_say(ls, text, key, meaning="", label="Situação", aliases=(), model=""):
     # Ditado em vez de cópia: a frase é ouvida, não lida no enunciado, e a dica traz o sentido.
+    extra = {"aliases": list(aliases)} if aliases else {}
+    seen = (" Modelo da lição: " + model + "; aqui ele vem completo, e você pode trocar pelos seus dados." if model else "")
     if "[" in text:  # modelos com lacunas, como [cor/tamanho], não se ditam
         question(ls, key + "-copy", "type", "Copie a expressão atentando à escrita: " + text,
                  text, tip="Troque o trecho entre colchetes pelo que você precisa.")
     else:
-        tip = (label + ": " + meaning + ". " if meaning else "") + "Confira a grafia, os acentos e a pontuação: " + text
-        question(ls, key + "-copy", "type", "Ouça e escreva a frase.", text, speech=text, tip=tip)
+        tip = (label + ": " + meaning + ". " if meaning else "") + "Confira a grafia, os acentos e a pontuação: " + text + seen
+        question(ls, key + "-copy", "type", "Ouça e escreva a frase.", text, speech=text, tip=tip, **extra)
     question(ls, key + "-speak", "speak", "Pratique a expressão em voz alta.", text,
              tip="Ouça o áudio-modelo, repita no mesmo ritmo e grave: " + text
-             + (" (" + meaning + ")" if meaning else ""))
+             + (" (" + meaning + ")" if meaning else "") + seen, **extra)
 
 
 def grammar_lesson(cid, uid, t, level_pool):
@@ -153,8 +158,9 @@ def grammar_lesson(cid, uid, t, level_pool):
                      m.correct, choices=[m.correct, m.wrong], tip=m.note or "Confira a regra.")
     for i, e in enumerate(examples[:3]):
         meaning = e.get("providedTranslation") or ""
-        copy_and_say(ls, e["source"], f"ex-{i}", meaning, "Sentido")
-        listen(ls, f"ex-{i}-listen", e["source"], [x["source"] for x in examples], level_pool, meaning)
+        main, *others = DRILLS.get(e["source"], [e["source"]])
+        copy_and_say(ls, main, f"ex-{i}", meaning, "Sentido", aliases=others)
+        listen(ls, f"ex-{i}-listen", main, [DRILLS.get(x["source"], [x["source"]])[0] for x in examples], level_pool, meaning)
     if not ls["exercises"]:
         raise ValueError(f"Grammar topic without practice: {cid} {t.slug}")
     return ls
@@ -221,6 +227,21 @@ def vocabulary_lesson(cid, uid, s, words, idx, total):
     return ls
 
 
+# Frases-modelo com lacunas ou duas formas: os exercícios usam uma frase completa (sources/es-pt/frases-modelo.txt).
+def load_drills():
+    out = {}
+    path = ROOT / "sources" / "es-pt" / "frases-modelo.txt"
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip() or line.startswith("#"):
+                continue
+            parts = [x.strip() for x in line.split(" | ")]
+            assert len(parts) >= 2 and parts[0] not in out and "[" not in "".join(parts[1:]) and "/" not in "".join(parts[1:]), line
+            out[parts[0]] = parts[1:]
+    return out
+DRILLS = load_drills()
+
+
 def phrase_lesson(cid, uid, cat, phrases, idx, total):
     ref = cat.id + (f":part-{idx+1}" if total > 1 else "")
     title = cat.situation + (f" · {idx+1}/{total}" if total > 1 else "")
@@ -232,10 +253,12 @@ def phrase_lesson(cid, uid, cat, phrases, idx, total):
                 "Observe a situação comunicativa, a forma de tratamento e a expressão original.",
                 "Use a expressão de acordo com seu registro e contexto.",
                 practice_phrases([p.text for p in phrases]), examples)
-    pool = uniq(p.text for p in phrases)
+    forms = {p.text: DRILLS.get(p.text, [p.text]) for p in phrases}
+    pool = uniq(forms[p.text][0] for p in phrases)
     for i, p in enumerate(phrases):
-        copy_and_say(ls, p.text, f"phrase-{i}", p.context or "")
-        listen(ls, f"phrase-{i}-listen", p.text, pool, meaning=p.context or "")
+        main, *others = forms[p.text]
+        copy_and_say(ls, main, f"phrase-{i}", p.context or "", aliases=others, model=p.text if main != p.text else "")
+        listen(ls, f"phrase-{i}-listen", main, pool, meaning=p.context or "")
     return ls
 
 

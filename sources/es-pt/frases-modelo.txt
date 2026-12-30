@@ -1,0 +1,67 @@
+# Frases-modelo do guia de conversação do espanhol com lacunas ([nombre]) ou duas formas (contento/a, A / B).
+# A teoria da lição continua mostrando o modelo; o ditado, a fala e a escuta usam uma frase completa e natural.
+# Formato: modelo | frase usada nos exercícios | outras formas aceitas (opcional, separadas por |)
+Encantado/a. | Encantado. | Encantada.
+Me llamo [nombre]. | Me llamo Lucas.
+Soy de [país/ciudad]. | Soy de Brasil.
+¿Cómo se dice [palabra] en español? | ¿Cómo se dice laptop en español?
+¿Qué significa [palabra]? | ¿Qué significa madrugar?
+Disculpa / Disculpe. | Disculpe. | Disculpa.
+Son las [hora]. | Son las tres.
+Son las [hora] y media. | Son las cuatro y media.
+Son las [hora] y cuarto. | Son las cinco y cuarto.
+Son las [hora] menos cuarto. | Son las seis menos cuarto.
+La reunión es a las [hora]. | La reunión es a las diez.
+Cuesta [cantidad] euros. | Cuesta veinte euros.
+Son [cantidad] euros con [céntimos]. | Son tres euros con cincuenta.
+Quería [producto], por favor. | Quería un café con leche, por favor.
+¿Tienen esto en [color/talla]? | ¿Tienen esto en azul?
+Me queda grande / pequeño. | Me queda grande. | Me queda pequeño.
+Disculpe, ¿dónde está [lugar]? | Disculpe, ¿dónde está la estación?
+¿Cómo se va a [lugar]? | ¿Cómo se va al museo?
+Está al lado de [lugar]. | Está al lado del banco.
+Está enfrente de [lugar]. | Está enfrente de la farmacia.
+Está cerca de [lugar]. | Está cerca de la playa.
+Una mesa para [número] personas, por favor. | Una mesa para cuatro personas, por favor.
+Tenemos reserva a nombre de [nombre]. | Tenemos reserva a nombre de Lucas.
+De primero quiero [plato]. | De primero quiero una ensalada.
+De segundo voy a tomar [plato]. | De segundo voy a tomar el pescado.
+Quiero un billete para [destino]. | Quiero un billete para Sevilla.
+¿A qué hora sale el tren/avión? | ¿A qué hora sale el tren? | ¿A qué hora sale el avión?
+La temperatura es de [número] grados. | La temperatura es de veinticinco grados.
+¿Quedamos el [día]? | ¿Quedamos el sábado?
+Me viene bien a las [hora]. | Me viene bien a las siete.
+Quedamos en [lugar]. | Quedamos en la plaza.
+He quedado con [persona] a las [hora]. | He quedado con Marta a las ocho.
+Estoy contento/a. | Estoy contento. | Estoy contenta.
+Estoy cansado/a. | Estoy cansada. | Estoy cansado.
+Estoy un poco preocupado/a. | Estoy un poco preocupado. | Estoy un poco preocupada.
+Estoy aburrido/a. | Estoy aburrida. | Estoy aburrido.
+Estoy nervioso/a. | Estoy nervioso. | Estoy nerviosa.
+¡Estoy ilusionado/a! | ¡Estoy ilusionada! | ¡Estoy ilusionado!
+¿Diga? / ¿Sí? | ¿Diga? | ¿Sí?
+¿Está [nombre]? | ¿Está Marta?
+Soy [nombre]. | Soy Lucas.
+Le paso con él/ella. | Le paso con ella. | Le paso con él.
+Estoy muy interesado/a en el puesto. | Estoy muy interesada en el puesto. | Estoy muy interesado en el puesto.
+Tengo experiencia en [campo]. | Tengo experiencia en atención al cliente.
+Trabajé en [empresa] durante [tiempo]. | Trabajé en una agencia de viajes durante dos años.
+Domino [idiomas/programas]. | Domino el inglés y el portugués.
+Me duele [parte del cuerpo]. | Me duele la cabeza.
+Soy alérgico/a a [medicamento/sustancia]. | Soy alérgico a la penicilina. | Soy alérgica a la penicilina.
+Estimado/a Sr./Sra. [apellido]: | Estimada señora García: | Estimado señor García:
+En relación con su correo del [fecha]... | En relación con su correo del lunes...
+Adjunto le envío [documento]. | Adjunto le envío el presupuesto.
+En este trabajo se analiza [tema]. | En este trabajo se analiza el consumo de agua en las ciudades.
+Según el estudio de [autor]... | Según el estudio de López...
+¿Puedo presentarme? Soy [nombre], de [empresa]. | ¿Puedo presentarme? Soy Lucas, de una empresa de software.
+Me dedico a [sector/especialidad]. | Me dedico a la traducción.
+¿Le importaría ponerme en contacto con [persona]? | ¿Le importaría ponerme en contacto con la directora?
+Me interesa mucho lo que estáis haciendo en [área]. | Me interesa mucho lo que estáis haciendo en energía solar.
+Como bien ha apuntado el Sr. [apellido]... | Como bien ha apuntado el señor Ruiz...
+Si tuviera/tuviese más tiempo, viajaría más. | Si tuviera más tiempo, viajaría más. | Si tuviese más tiempo, viajaría más.
+Me pidió que hablara/hablase más despacio. | Me pidió que hablara más despacio. | Me pidió que hablase más despacio.
+Ojalá lloviera/lloviese mañana. | Ojalá lloviera mañana. | Ojalá lloviese mañana.
+Tengo el vaso lleno. / Tengo pleno conocimiento de los hechos. | Tengo el vaso lleno. Tengo pleno conocimiento de los hechos.
+La fábula enseña una moraleja. / Habla más alto, por favor. | La fábula enseña una moraleja. Habla más alto, por favor.
+Era importante que llegáramos/llegásemos a tiempo. | Era importante que llegáramos a tiempo. | Era importante que llegásemos a tiempo.
