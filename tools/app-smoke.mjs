@@ -53,7 +53,7 @@ assert.match(main.innerHTML,/12 \/ 12/);
 await act('finish-exam');assert.match(main.innerHTML,/Refazer superteste/);
 await act('begin-placement');assert.match(main.innerHTML,/Como você avalia seu Inglês/i);
 await act('placement-set-level',{level:'B2'});assert.match(main.innerHTML,/aria-pressed="true"><strong>B2/);
-await act('placement-start');assert.match(main.innerHTML,/DIAGNÓSTICO ·/);
+await act('placement-start');assert.match(main.innerHTML,/TESTE DE NIVELAMENTO/);assert.match(main.innerHTML,/data-action="cancel-exam"/);
 const diagnostic=createPlacement(english,'B2');assert.equal(diagnostic.questions.length,9);
 const respond=async q=>{
  if(['choice','read','dialogue','listen'].includes(q.type))await act('exam-choice',{value:q.answer});
