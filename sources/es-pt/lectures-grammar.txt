@@ -219,3 +219,70 @@ Mi hermano me preguntó: “¿Tú quieres té o café?”. Le dije que sí, que 
 El jefe de mi hermana es ingeniero y viaja mucho a Japón. Hoy ha traído jamón para todos y una hoja con fotos del viaje. Mi hermana dice que su trabajo es muy exigente.
 ? Para onde o chefe viaja muito? | Para o Japão | Para a Alemanha | Para o México | Para a Argentina => viaja mucho a Japón
 ? O que ele trouxe hoje? | Presunto e uma folha com fotos | Um livro de engenharia | Chá japonês | Um presente para a irmã => ha traído jamón para todos
+@grammar-subjuntivo-pluscuamperfecto
+Si hubiera salido diez minutos antes, no habría perdido el tren. Pero me quedé hablando con el portero y, cuando llegué a la estación, el tren ya se había ido. Ojalá me hubieras llamado para avisarme del cambio de horario.
+? Por que a pessoa perdeu o trem? | Ficou conversando com o porteiro | Dormiu demais e saiu tarde de casa | O trem atrasou | Errou a estação => me quedé hablando con el portero
+? O que ela gostaria que tivesse acontecido? | Que a tivessem avisado da mudança de horário | Que o trem esperasse | Que o porteiro a levasse | Que a estação fosse mais perto => Ojalá me hubieras llamado para avisarme del cambio de horario.
+@grammar-concordancia-temporal
+Cuando era estudiante, mi profesora siempre nos pedía que leyéramos un libro al mes. Hoy soy yo quien da clase y les pido a mis alumnos que lean al menos dos libros por trimestre.
+? O que a professora pedia antigamente? | Um livro por mês | Dois livros por trimestre | Um livro por semana | Resumos de cada capítulo => nos pedía que leyéramos un libro al mes
+? O que quem narra pede hoje aos alunos? | Pelo menos dois livros por trimestre | Um livro por mês | Um livro por ano | Que escrevam um livro => que lean al menos dos libros por trimestre
+@grammar-perifrasis-modales
+Para el viaje a Perú tenemos que sacar el pasaporte y hay que vacunarse contra la fiebre amarilla. No debemos olvidar el seguro médico. El vuelo dura doce horas, así que debe de ser agotador.
+? Contra o que é preciso se vacinar? | Febre amarela | Gripe | Sarampo | Nada, não há exigência => hay que vacunarse contra la fiebre amarilla
+? O que quem narra supõe sobre o voo? | Que deve ser cansativo | Que é curto | Que é barato | Que tem escala em Madri => debe de ser agotador
+@grammar-dejar-de-seguir
+Hace un año dejé de fumar y empecé a correr. Al principio me costaba mucho, pero sigo corriendo tres veces por semana. Mi hermano, en cambio, sigue fumando y no ha dejado de quejarse de la tos.
+? O que quem narra começou a fazer há um ano? | Correr | Fumar | Nadar | Reclamar da tosse => empecé a correr
+? O que o irmão continua fazendo? | Fumando | Correndo três vezes por semana | Treinando | Indo ao médico => sigue fumando
+@grammar-cohesion-textual
+La ciudad aprobó un plan de bicicletas públicas. Dicho plan prevé quinientas bicis en el centro. Sin embargo, los comerciantes temen perder aparcamiento; por ello, el ayuntamiento abrirá un periodo de consulta.
+? Quantas bicicletas o plano prevê? | Quinhentas | Cinquenta | Cinco mil | Não diz => Dicho plan prevé quinientas bicis en el centro.
+? Por que a prefeitura vai abrir uma consulta? | Os comerciantes temem perder estacionamento | Faltam bicicletas | O plano foi recusado | Os moradores pediram mais ônibus => los comerciantes temen perder aparcamiento
+@grammar-registro-formal
+Estimada señora López: le escribo para solicitar información sobre el curso de verano. Le agradecería que me indicara las fechas y el precio. Quedo a la espera de su respuesta. Atentamente, Lucas Pérez.
+? O que Lucas pede no e-mail? | Datas e preço do curso | Uma vaga de emprego | O endereço da escola | Um desconto especial para estudantes estrangeiros => me indicara las fechas y el precio
+? Como ele encerra o e-mail? | Atentamente | Un abrazo | Besos | Hasta luego => Atentamente
+@grammar-puntuacion-avanzada
+Necesitamos tres cosas: paciencia, dinero y tiempo. Lo primero lo tenemos; lo segundo, no tanto. En cualquier caso, empezaremos el proyecto en enero, aunque el presupuesto todavía no está cerrado.
+? O que o grupo já tem? | Paciência | Dinheiro | Tempo | O orçamento fechado => Lo primero lo tenemos
+? Quando o projeto começa? | Em janeiro | Quando o orçamento fechar | Em dezembro | No ano seguinte, sem data => empezaremos el proyecto en enero
+@grammar-c-s-z
+En la plaza del pueblo hay una zapatería, una cervecería y un cine. Los sábados se celebra una feria con música y zumos naturales. Mi vecina, Cecilia, vende allí cerezas de su huerto.
+? O que Cecilia vende na feira? | Cerejas da horta | Sapatos | Cerveja artesanal | Sucos naturais => vende allí cerezas de su huerto
+? Quando acontece a feira? | Aos sábados | Aos domingos | Todo dia | Só no verão => Los sábados se celebra una feria
+@grammar-expresiones-coloquiales
+Elena: Tía, ¿te has enterado? Jorge se va a vivir a Australia.
+Marta: ¡Qué fuerte! ¿En serio?
+Elena: Sí, o sea, se va en marzo, en plan para siempre.
+Marta: ¡Anda ya! Pues vamos a hacerle una fiesta de despedida.
+? Para onde Jorge vai se mudar? | Para a Austrália | Para Madri | Para os Estados Unidos | Para o Chile => Jorge se va a vivir a Australia
+? O que Marta propõe? | Fazer uma festa de despedida | Visitar Jorge em março | Ligar para Jorge | Ir junto com ele => vamos a hacerle una fiesta de despedida
+@grammar-refranes
+Mi abuela siempre dice que “a quien madruga, Dios le ayuda”. Por eso se levanta a las seis. Yo prefiero otro refrán: “No por mucho madrugar amanece más temprano”, y me levanto a las nueve.
+? A que horas a avó se levanta? | Às seis | Às nove | Às sete | Ao meio-dia => se levanta a las seis
+? Qual provérbio quem narra prefere? | Não adianta acordar cedo para o dia nascer antes | Deus ajuda quem cedo madruga | Mais vale um pássaro na mão | Quem espera sempre alcança => No por mucho madrugar amanece más temprano
+@grammar-contraargumentacion
+Es cierto que las clases en línea son cómodas. Sin embargo, muchos estudiantes se sienten solos y pierden la motivación. Por eso, aunque no hay que eliminarlas, conviene combinarlas con clases presenciales.
+? Que vantagem das aulas on-line o texto admite? | São cômodas | São mais baratas | Motivam mais os alunos | Ensinam mais conteúdo => las clases en línea son cómodas
+? O que o texto propõe? | Combinar on-line e presencial | Eliminar as aulas on-line | Só aulas presenciais | Aulas on-line para todos => conviene combinarlas con clases presenciales
+@grammar-matizadores
+A lo mejor me equivoco, pero me parece que el nuevo horario no funciona. Hasta cierto punto entiendo la idea; ahora bien, sin duda tenemos que hablarlo en la próxima reunión.
+? O que quem fala acha do horário novo? | Que não funciona | Que é ótimo | Que é igual ao antigo | Que precisa de mais um mês de teste => me parece que el nuevo horario no funciona
+? Sobre o que tem certeza? | Que é preciso conversar na próxima reunião | Que está errado | Que o horário vai mudar amanhã | Que a ideia é ruim => sin duda tenemos que hablarlo en la próxima reunión
+@grammar-descripcion-literaria
+La casa de mi abuela olía a canela y a ropa limpia. Las paredes, blancas y frescas, guardaban el silencio de las tardes de verano. En el patio, un limonero viejo daba sombra a todo el que se sentaba bajo sus ramas.
+? A que cheirava a casa da avó? | Canela e roupa limpa | Café e pão | Flores do pátio | Limão e hortelã => olía a canela y a ropa limpia
+? O que dava sombra no pátio? | Um limoeiro velho | Uma parede branca | Um toldo | Uma laranjeira nova => un limonero viejo daba sombra
+@grammar-metaforas
+Mi jefe es un volcán: cuando se enfada, echa chispas. Pero su mujer es un ángel y siempre consigue calmarlo. En la oficina decimos que ella es nuestra salvavidas.
+? Como é o chefe quando se irrita? | Explosivo | Calmo | Triste | Silencioso => echa chispas
+? Quem consegue acalmá-lo? | A esposa | Os funcionários | Ninguém | Um colega da oficina => su mujer es un ángel y siempre consigue calmarlo
+@grammar-titulares
+Detenido un ladrón que robaba bicicletas en el campus. Muere el pintor Antonio Gil a los noventa años. Llega la primera nevada a los Pirineos.
+? O que o ladrão roubava? | Bicicletas | Quadros | Carros | Mochilas => robaba bicicletas en el campus
+? Com que idade morreu o pintor? | Noventa anos | Nove anos | Setenta anos | Não diz => a los noventa años
+@grammar-discurso-reportado
+La ministra afirmó ayer que el nuevo tren estará listo en 2028. Sin embargo, la oposición replicó que las obras van muy retrasadas y subrayó que el presupuesto se ha duplicado.
+? Quando o trem fica pronto, segundo a ministra? | Em 2028 | Ano que vem | Em 2026 | Não deu data => el nuevo tren estará listo en 2028
+? O que a oposição destacou? | Que o orçamento dobrou | Que o trem é rápido | Que as obras acabaram | Que a ministra tem razão => subrayó que el presupuesto se ha duplicado
