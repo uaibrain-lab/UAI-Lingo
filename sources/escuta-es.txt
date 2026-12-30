@@ -119,6 +119,46 @@ _ entre el estruendo de las [armas]
 text:
 Yo no sé si esto es una historia que parece cuento o un cuento que parece historia; lo que puedo decir es que en su fondo hay una verdad, una verdad muy triste, de la que acaso yo seré uno de los últimos en aprovecharme, dadas mis condiciones de imaginación. Otro, con esta idea, tal vez hubiera hecho un tomo de filosofía lacrimosa; yo he escrito esta leyenda que, a los que nada vean en su fondo, al menos podrá entretenerles un rato. Era noble, había nacido entre el estruendo de las armas, y el insólito clamor de una trompa de guerra no le hubiera hecho levantar la cabeza un instante ni apartar sus ojos un punto del oscuro pergamino en que leía la última cantiga de un trovador.
 
+@ monte-animas | B2 | historia | El monte de las ánimas | A:leyendas_becquer_1208_librivox/leyendas_07_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “El monte de las ánimas”, a lenda de Soria contada na noite de Finados. A gravação abre com um aviso curto do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Qué despertó al narrador? | El sonido de las campanas | Una tormenta | Un grito en la calle | Un amigo que llamaba
+= “me despertó a no sé qué hora el doble de las campanas”.
+? ¿Qué noche era? | La noche de difuntos | La noche de Navidad | La noche de San Juan | La noche de bodas
+= “La noche de difuntos me despertó…”
+? ¿Dónde oyó el narrador esta tradición? | En Soria | En Sevilla | En Toledo | En Madrid
+= “esta tradición que oí hace poco en Soria”.
+? ¿Con qué compara la imaginación? | Con un caballo desbocado | Con un río tranquilo | Con un pájaro dormido | Con una campana rota
+= “la imaginación es un caballo que se desboca y al que no sirve tirarle de la rienda”.
+_ el doble de las [campanas]
+_ que oí hace poco en [Soria]
+_ me decidí a [escribirla]
+* el tañido = o toque (do sino)
+* desbocarse = disparar (o cavalo)
+* la rienda = a rédea
+text:
+La noche de difuntos me despertó a no sé qué hora el doble de las campanas; su tañido monótono y eterno me trajo a las mientes esta tradición que oí hace poco en Soria. Intenté dormir de nuevo; ¡imposible! Una vez aguijoneada, la imaginación es un caballo que se desboca y al que no sirve tirarle de la rienda. Por pasar el rato me decidí a escribirla, como en efecto lo hice.
+
+@ maese-perez | B2 | historia | Maese Pérez, el organista | A:leyendas_becquer_1208_librivox/leyendas_20_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: A abertura de “Maese Pérez, el organista”, lenda de Sevilla que se passa na Missa do Galo. A gravação abre com um aviso curto do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿En qué ciudad oyó el narrador la tradición? | En Sevilla | En Soria | En Granada | En Toledo
+= “En Sevilla, en el mismo atrio de Santa Inés”.
+? ¿Qué esperaba el narrador? | Que empezara la Misa del Gallo | Que llegara un amigo | Que abrieran el mercado | Que terminara la lluvia
+= “mientras esperaba que comenzase la Misa del Gallo”.
+? ¿Quién le contó la tradición? | Una demandadera del convento | El organista | Un sacerdote | Su abuela
+= “oí esta tradición a una demandadera del convento”.
+? ¿Cómo esperó después la ceremonia? | Impaciente | Aburrido | Dormido | Enfadado
+= “aguardé impaciente que comenzara la ceremonia, ansioso de asistir a un prodigio”.
+_ En [Sevilla], en el mismo atrio
+_ la Misa del [Gallo]
+_ ansioso de asistir a un [prodigio]
+* el atrio = o átrio (pátio da igreja)
+* la demandadera = a mulher que faz recados para um convento
+* el prodigio = o prodígio
+text:
+En Sevilla, en el mismo atrio de Santa Inés, y mientras esperaba que comenzase la Misa del Gallo, oí esta tradición a una demandadera del convento. Como era natural, después de oírla, aguardé impaciente que comenzara la ceremonia, ansioso de asistir a un prodigio.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
