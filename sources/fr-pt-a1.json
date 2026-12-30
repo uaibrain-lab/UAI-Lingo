@@ -2705,7 +2705,10 @@
               "prompt": "Traduza: “Uma garrafa de suco.”",
               "answer": "Une bouteille de jus",
               "tip": "Recipiente + de + conteúdo, sem artigo: une bouteille de jus, une boîte de thon.",
-              "id": "a1-quantites-q7"
+              "id": "a1-quantites-q7",
+              "aliases": [
+                "Une bouteille de jus de fruits"
+              ]
             }
           ]
         },
@@ -2990,7 +2993,10 @@
               "prompt": "Traduza: “Não há elevador.”",
               "answer": "Il n’y a pas d’ascenseur",
               "tip": "Il n’y a pas de vira pas d’ antes de vogal: il n’y a pas d’ascenseur (não há elevador).",
-              "id": "a1-maison-q7"
+              "id": "a1-maison-q7",
+              "aliases": [
+                "Il n’y a aucun ascenseur"
+              ]
             }
           ]
         },
@@ -3808,7 +3814,8 @@
               "prompt": "Traduza: “Eles fazem caminhada.”",
               "answer": "Ils font de la randonnée",
               "aliases": [
-                "Elles font de la randonnée"
+                "Elles font de la randonnée",
+                "Ils font une randonnée"
               ],
               "tip": "Faire de + atividade: faire de la randonnée (fazer trilha, caminhada). Com ils: ils font.",
               "id": "a1-loisirs-q7"
@@ -5212,7 +5219,10 @@
               "prompt": "Traduza: “É tudo em minúsculas.”",
               "answer": "C’est tout en minuscules",
               "tip": "Minuscules são minúsculas e majuscules, maiúsculas. Tout en minuscules = tudo em minúsculas.",
-              "id": "a1-epeler-q7"
+              "id": "a1-epeler-q7",
+              "aliases": [
+                "Tout est en minuscules"
+              ]
             }
           ]
         },
@@ -5346,7 +5356,10 @@
               "prompt": "Traduza: “Ainda falo pouco francês.”",
               "answer": "Je parle encore peu français",
               "tip": "Encore quer dizer “ainda”, e peu, “pouco”. O nome da língua vem sem artigo: peu français.",
-              "id": "a1-comprendre-q7"
+              "id": "a1-comprendre-q7",
+              "aliases": [
+                "Je parle encore peu le français"
+              ]
             }
           ]
         }
