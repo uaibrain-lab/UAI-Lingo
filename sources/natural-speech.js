@@ -2,6 +2,7 @@
 // ou exercícios antigos. Cada lição ganha `natural` (nota + falas com tradução e registro) e três
 // exercícios novos no fim: escolha da forma natural, escuta de uma fala real e produção oral.
 // Usado só no build e nos testes Node.
+import {NATURAL_ORDER_ALIASES} from './natural-order-aliases.js';
 export const REGISTERS=['neutro','informal','gíria'];
 // exercises:false só acrescenta a seção (trilhas cujo número de exercícios é fixo).
 // listen:'text' faz a escuta pedir a frase ouvida, como nos cursos de imersão.
@@ -20,7 +21,9 @@ export function orderNatural(id,line){
  let tokens=[...words].sort((a,b)=>a.localeCompare(b));const ans=words.join(' ');
  // Nem na ordem certa nem invertida: as duas entregariam a resposta.
  if(tokens.join(' ')===ans||[...tokens].reverse().join(' ')===ans)tokens=[...tokens.slice(1),tokens[0]];
- return{id:`${id}-nat4`,type:'order',prompt:`Monte a fala do jeito que um nativo diria: “${line.target}”`,tokens,answer:line.source,tip:line.note,natural:true};
+ const sameWords=v=>v.toLowerCase().replace(/[¿?¡!.,;:]/g,'').split(/\s+/).filter(Boolean).sort().join(' '),alt=NATURAL_ORDER_ALIASES[line.source]||[];
+ for(const a of alt)if(sameWords(a)!==sameWords(ans))throw Error('Ordem alternativa com outras palavras: '+a);
+ return{id:`${id}-nat4`,type:'order',prompt:`Monte a fala do jeito que um nativo diria: “${line.target}”`,tokens,answer:line.source,...(alt.length?{aliases:alt}:{}),tip:line.note,natural:true};
 }
 // Ditado com a quarta fala: ouvir e escrever. A correção ignora maiúsculas e pontuação; no francês e no espanhol
 // os acentos contam (o app avisa “quase” antes), e no inglês as contrações valem como a forma completa.

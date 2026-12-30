@@ -120,4 +120,8 @@ for(const [lang,expect] of [['fr',192],['en',191]]){const fr=['a1','a2','b1','b2
  assert.equal(n,expect,lang);}
 {let n=0;for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const l of JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons)){if(!l.natural)continue;n++;for(const x of [...l.natural.lines,...(l.natural.more||[])])assert.ok(x.note&&x.note.length>=40,`${l.id}: nota curta no espanhol “${x.note}”`);}assert.ok(n>=300,`espanhol com fala natural: ${n}`);}
 {for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const l of JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons))for(const e of l.exercises)if(/-nat\d$/.test(e.id))assert.ok(e.tip&&e.tip.length>=40,`${e.id}: dica curta no espanhol “${e.tip}”`);}
+// Frases de montar do espanhol com outra ordem natural aceita (sources/natural-order-aliases.js): todas viram aliases, com as mesmas palavras.
+{const {NATURAL_ORDER_ALIASES}=await import('../sources/natural-order-aliases.js');const want=new Set(Object.keys(NATURAL_ORDER_ALIASES)),got=new Set();
+ for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const l of JSON.parse(gunzipSync(fs.readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons))for(const e of l.exercises)if(e.id.endsWith('-nat4')&&e.aliases){got.add(e.answer);assert.deepEqual(e.aliases,NATURAL_ORDER_ALIASES[e.answer]);}
+ assert.deepEqual([...want].filter(k=>!got.has(k)),[],'ordem alternativa sem questão');}
 console.log('PASS: fala natural em 192 lições de inglês (A1 a C2), 192 de francês (A1 a C2) e 310 de espanhol (A1 a C2), com 2055 exercícios novos e títulos preservados.');
