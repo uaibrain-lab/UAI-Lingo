@@ -579,6 +579,26 @@ _ durmiendo en aquella [soledad]
 text:
 Paseándose dos caballeros estudiantes por las riberas de Tormes, hallaron en ellas, debajo de un árbol durmiendo, a un muchacho de hasta edad de once años, vestido como labrador. Mandaron a un criado que le despertase; despertó y preguntáronle de adónde era y qué hacía durmiendo en aquella soledad.
 
+@ celoso-extremeno | C2 | historia | El celoso extremeño | A:novelas_ejemplares_1110_librivox/novelasejemplares_01_cervantes_64kb.mp3 | https://archive.org/details/novelas_ejemplares_1110_librivox
+credit: Miguel de Cervantes, Novelas ejemplares (1613), voluntários do LibriVox · domínio público
+intro: O começo de “El celoso extremeño”, de Cervantes: um fidalgo que gastou tudo viajando chega a Sevilha. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois. É uma frase só, longa, em espanhol do século XVII.
+? ¿De dónde salió el hidalgo? | De un lugar de Extremadura | De Sevilla | De Flandes | De Italia
+= “de un lugar de Estremadura salió un hidalgo” (grafia antiga de Extremadura).
+? ¿Con quién lo compara el narrador? | Con el hijo pródigo | Con un rey | Con un santo | Con un soldado valiente
+= “como un otro Pródigo”: como o filho pródigo da parábola, que gasta toda a herança.
+? ¿Qué gastó en sus viajes? | Los años y la hacienda | Solo el dinero de un amigo | Nada, porque trabajaba | El dinero de su mujer
+= “anduvo gastando así los años como la hacienda”.
+? ¿Adónde llegó al final? | A Sevilla | A Madrid | A Flandes | A su pueblo
+= “vino a parar a la gran ciudad de Sevilla”.
+_ nacido de padres [nobles]
+_ gastado su [patrimonio]
+_ la gran ciudad de [Sevilla]
+* la hacienda = os bens, a fortuna
+* las peregrinaciones = as andanças, as viagens
+* venir a parar a = acabar chegando a
+text:
+No ha muchos años que de un lugar de Estremadura salió un hidalgo, nacido de padres nobles, el cual, como un otro Pródigo, por diversas partes de España, Italia y Flandes anduvo gastando así los años como la hacienda; y, al fin de muchas peregrinaciones, muertos ya sus padres y gastado su patrimonio, vino a parar a la gran ciudad de Sevilla, donde halló ocasión muy bastante para acabar de consumir lo poco que le quedaba.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
