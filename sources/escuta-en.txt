@@ -519,6 +519,46 @@ My fellow citizens of the world: ask not what America will do for you, but what 
 
 Finally, whether you are citizens of America or citizens of the world, ask of us the same high standards of strength and sacrifice which we ask of you. With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
 
+@ wind-willows | B2 | historia | The Wind in the Willows: spring cleaning | A:wind_willows_1202_librivox/windinthewillows4_01_grahame_64kb.mp3 | https://archive.org/details/wind_willows_1202_librivox
+credit: Kenneth Grahame, The Wind in the Willows (1908), voluntários do LibriVox · domínio público
+intro: O começo do clássico infantil inglês: a Toupeira faz a faxina de primavera da toca. A gravação começa com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois.
+? What was the Mole doing all morning? | Cleaning his home | Sleeping in the sun | Building a new house | Looking for food
+= “spring-cleaning his little home”: a faxina de primavera.
+? What did he use after the brooms? | Dusters | A vacuum cleaner | His hands only | A garden hose
+= “First with brooms, then with dusters”.
+? How did the Mole feel by the end? | Dirty and tired | Rested and happy | Hungry and cold | Proud and relaxed
+= Poeira na garganta, cal no pelo, costas doendo e braços cansados.
+? What colour is the Mole's fur? | Black | Brown | White | Grey
+= “splashes of whitewash all over his black fur”.
+_ spring-cleaning his little [home]
+_ a pail of [whitewash]
+_ an aching back and weary [arms]
+* spring-cleaning = faxina geral de primavera
+* whitewash = cal (para pintar paredes)
+* weary = cansado, exausto
+text:
+The Mole had been working very hard all the morning, spring-cleaning his little home. First with brooms, then with dusters; then on ladders and steps and chairs, with a brush and a pail of whitewash; till he had dust in his throat and eyes, and splashes of whitewash all over his black fur, and an aching back and weary arms.
+
+@ jane-eyre | C1 | historia | Jane Eyre: the opening | A:jane_eyre_librivox/jane_eyre_01_bronte_64kb.mp3 | https://archive.org/details/jane_eyre_librivox
+credit: Charlotte Brontë, Jane Eyre (1847), voluntários do LibriVox · domínio público
+intro: O começo do romance de Charlotte Brontë, contado pela própria Jane, ainda criança. A gravação começa com um aviso do LibriVox e o número do capítulo; o trecho abaixo vem logo depois.
+? Why was a walk impossible that day? | The weather was cold and wet | Jane was ill | The family had visitors | It was already dark
+= O vento frio trouxe nuvens escuras e uma chuva penetrante.
+? Where had they walked in the morning? | In the leafless shrubbery | Along the river | In the village | Around the lake
+= “wandering… in the leafless shrubbery an hour in the morning”.
+? When did Mrs. Reed have dinner early? | When there were no guests | Every Sunday | On rainy days | When Jane was away
+= “Mrs. Reed, when there was no company, dined early”.
+? What does “out of the question” mean here? | Impossible | Necessary | Forbidden by Mrs. Reed | Surprising
+= Sair de novo para se exercitar já não era possível.
+_ the leafless [shrubbery]
+_ the cold winter [wind]
+_ was now out of the [question]
+* shrubbery = arbustos, um jardim de arbustos
+* company = visitas
+* out of the question = fora de questão, impossível
+text:
+There was no possibility of taking a walk that day. We had been wandering, indeed, in the leafless shrubbery an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further outdoor exercise was now out of the question.
+
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
