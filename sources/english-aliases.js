@@ -259,6 +259,17 @@ export const ENGLISH_TYPE_ALIASES={
   "That was an interesting decision."
  ]
 };
+// Ordenar palavras: outras ordens naturais com as mesmas palavras (advérbio de tempo ou oração com if no começo ou no fim).
+export const ENGLISH_ORDER_ALIASES={
+ "It is cold today":["Today it is cold"],
+ "It will rain tomorrow":["Tomorrow it will rain"],
+ "She is flying next week":["Next week she is flying"],
+ "If you study you will improve":["You will improve if you study"],
+ "If the train is late, I will call you":["I will call you if the train is late"],
+ "If I had more time, I would learn Arabic":["I would learn Arabic if I had more time"],
+ "If we had planned better, we would be ready now":["We would be ready now if we had planned better"],
+ "If we had booked earlier, we would have more money now":["We would have more money now if we had booked earlier"]
+};
 const key=v=>String(v).toLowerCase().replace(/[’‘]/g,"'").replace(/[^\p{L}\p{N}\s']/gu,' ').replace(/\s+/g,' ').trim();
 export function addEnglishAliases(units){
  const table=new Map(Object.entries(ENGLISH_TYPE_ALIASES).map(([k,v])=>[key(k),v])),used=new Set();
@@ -267,4 +278,9 @@ export function addEnglishAliases(units){
   const extra=table.get(key(q.answer));if(!extra)continue;used.add(key(q.answer));
   const have=new Set([q.answer,...(q.aliases||[])].map(key));q.aliases=[...(q.aliases||[]),...extra.filter(a=>!have.has(key(a)))];}
  const missing=[...table.keys()].filter(k=>!used.has(k));if(missing.length)throw Error('Aliases sem questão: '+missing.join('; '));
+ const order=new Map(Object.entries(ENGLISH_ORDER_ALIASES).map(([k,v])=>[key(k),v])),usedOrder=new Set();
+ for(const unit of units)for(const lesson of unit.lessons)for(const q of lesson.exercises){if(q.type!=='order')continue;const extra=order.get(key(q.answer));if(!extra)continue;usedOrder.add(key(q.answer));
+  const words=v=>key(v).split(' ').sort().join(' ');for(const a of extra)if(words(a)!==words(q.answer))throw Error('Ordem alternativa com outras palavras: '+a);
+  const have=new Set([q.answer,...(q.aliases||[])].map(key));q.aliases=[...(q.aliases||[]),...extra.filter(a=>!have.has(key(a)))];}
+ const missingOrder=[...order.keys()].filter(k=>!usedOrder.has(k));if(missingOrder.length)throw Error('Ordens sem questão: '+missingOrder.join('; '));
  return units;}

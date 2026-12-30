@@ -1709,7 +1709,10 @@
               ],
               "answer": "Elle va travailler demain",
               "tip": "O futuro próximo é aller + infinitivo, como “vou trabalhar”: Elle va travailler demain.",
-              "id": "a1-aller-q4"
+              "id": "a1-aller-q4",
+              "aliases": [
+                "Demain elle va travailler"
+              ]
             },
             {
               "type": "listen",
@@ -2255,7 +2258,10 @@
               ],
               "answer": "Il pleut aujourd’hui",
               "tip": "O tempo se descreve com il: il pleut (chove), il neige (neva). O il não se refere a ninguém, como no português “chove”.",
-              "id": "a1-temps-q4"
+              "id": "a1-temps-q4",
+              "aliases": [
+                "Aujourd’hui il pleut"
+              ]
             },
             {
               "type": "listen",
@@ -3905,7 +3911,10 @@
               ],
               "answer": "Je vais appeler demain",
               "tip": "O futuro próximo é aller + infinitivo: je vais appeler, como “vou ligar” em português.",
-              "id": "a1-futur-proche-q4"
+              "id": "a1-futur-proche-q4",
+              "aliases": [
+                "Demain je vais appeler"
+              ]
             },
             {
               "type": "listen",
@@ -4193,7 +4202,10 @@
               ],
               "answer": "Aujourd’hui nous sommes le trois mai",
               "tip": "A data é le + número + mês, sem de: le trois mai. Nous sommes le trois mai = Hoje é dia três de maio.",
-              "id": "a1-dates-q4"
+              "id": "a1-dates-q4",
+              "aliases": [
+                "Nous sommes le trois mai aujourd’hui"
+              ]
             },
             {
               "type": "listen",
@@ -12233,7 +12245,10 @@
               ],
               "answer": "Si j’avais plus de temps je voyagerais",
               "tip": "Depois de si, nunca o condicional: si j’avais, e não “si j’aurais”. O condicional fica na outra parte: je voyagerais.",
-              "id": "b1-hypothese-q4"
+              "id": "b1-hypothese-q4",
+              "aliases": [
+                "Je voyagerais si j’avais plus de temps"
+              ]
             },
             {
               "type": "listen",
@@ -13752,7 +13767,10 @@
               ],
               "answer": "S’il pleut nous resterons à la maison",
               "tip": "Si + presente, depois futuro: s’il pleut, nous resterons. Si + il vira s’il.",
-              "id": "b1-futur-si-q4"
+              "id": "b1-futur-si-q4",
+              "aliases": [
+                "Nous resterons à la maison s’il pleut"
+              ]
             },
             {
               "type": "listen",
@@ -14578,7 +14596,10 @@
               ],
               "answer": "Après être arrivée, elle a pris une douche",
               "tip": "Après + infinitivo passado: après être arrivée. Com être, o particípio concorda com o sujeito (elle).",
-              "id": "b1-avant-apres-q4"
+              "id": "b1-avant-apres-q4",
+              "aliases": [
+                "Elle a pris une douche après être arrivée"
+              ]
             },
             {
               "type": "listen",
@@ -15950,7 +15971,10 @@
               ],
               "answer": "Si j’avais su je serais venu",
               "tip": "Si + plus-que-parfait, condicional passado.",
-              "id": "b2-conditionnel-passe-q4"
+              "id": "b2-conditionnel-passe-q4",
+              "aliases": [
+                "Je serais venu si j’avais su"
+              ]
             },
             {
               "type": "listen",
@@ -16085,7 +16109,10 @@
               ],
               "answer": "Quand j’aurai fini je t’appellerai",
               "tip": "Depois de quand, falando do futuro, o francês usa o futuro, não o presente: quand j’aurai fini, je t’appellerai.",
-              "id": "b2-futur-anterieur-q4"
+              "id": "b2-futur-anterieur-q4",
+              "aliases": [
+                "Je t’appellerai quand j’aurai fini"
+              ]
             },
             {
               "type": "listen",
