@@ -18,6 +18,7 @@ O **pretérito indefinido** apresenta fatos passados como completos. Corresponde
 = Comimos paella el domingo pasado. | Comemos paella no domingo passado.
 = ¿Viviste en Barcelona el año pasado? | Você morou em Barcelona no ano passado?
 = Ellos llegaron a las ocho. | Eles chegaram às oito.
+> Conte em cinco frases o que você fez ontem, com verbos regulares no indefinido.
 @grammar-marcadores-temporales
 # Palavras que situam a ação no passado.
 **Com o indefinido** (fatos concluídos): *ayer, anoche, anteayer, el mes pasado, la semana pasada, hace dos días, en 2019, de repente*.
@@ -31,6 +32,7 @@ O **pretérito indefinido** apresenta fatos passados como completos. Corresponde
 = La semana pasada visité a mis abuelos. | Semana passada visitei meus avós.
 = Hace tres años empecé a estudiar español. | Há três anos comecei a estudar espanhol.
 = En 2015 nos mudamos a Madrid. | Em 2015 nos mudamos para Madri.
+> Conte três coisas do ano passado e três desta semana, cada uma com seu marcador de tempo.
 @grammar-preterito-irregular
 # Os passados irregulares mais frequentes.
 Têm **raiz própria** e terminações **sem acento**: -e, -iste, -o, -imos, -isteis, -ieron.
@@ -59,6 +61,7 @@ Raízes com *j* fazem *-eron* no plural: *dijeron, trajeron, condujeron*.
 = ¿Qué hiciste el fin de semana? | O que você fez no fim de semana?
 = Fui al médico y luego fui muy feliz. | Fui ao médico e depois fiquei muito feliz.
 = Ellos no quisieron venir a la cena. | Eles não quiseram vir ao jantar.
+> Conte sua última viagem em cinco frases com fui, tuve, hice, estuve e pude.
 @grammar-preterito-perfecto
 # He hablado: haber + particípio.
 Forma-se com o presente de **haber** + particípio, que **não muda**: *ella ha comido*.
@@ -76,6 +79,7 @@ Atenção: não equivale ao nosso "tenho falado", que indica repetição. *He ha
 = ¿Has estado alguna vez en México? | Você já esteve no México?
 = Todavía no hemos terminado el proyecto. | Ainda não terminamos o projeto.
 = Ya he visto esa película. | Já vi esse filme.
+> Escreva o que você já fez hoje e o que ainda não fez, com he + particípio.
 @grammar-acentuacion-general
 # Quando a palavra leva acento.
 - **Oxítonas** (*agudas*): acento se terminam em vogal, **n** ou **s**: *café, canción*.
@@ -89,6 +93,7 @@ As regras são diferentes das do português. O acento também distingue tempos: 
 = La canción es bonita. | A canção é bonita.
 = Ese árbol es muy alto. | Essa árvore é muito alta.
 = La música me encanta. | Adoro música.
+> Separe dez palavras em agudas, graves e esdrúxulas e explique por que cada uma leva ou não acento.
 @grammar-imperfecto
 # O imperfeito: hábitos, descrições e ações em andamento no passado.
 | Pessoa | hablar | comer | vivir |
@@ -113,6 +118,7 @@ Repare que em espanhol se escreve com **b**: *hablaba*, não "hablava". Um perí
 = Antes íbamos a la playa todos los veranos. | Antes íamos à praia todo verão.
 = Ella leía mientras yo cocinaba. | Ela lia enquanto eu cozinhava.
 = Hacía frío y llovía sin parar. | Fazia frio e chovia sem parar.
+> Descreva como era sua vida aos dez anos: onde morava, o que fazia e do que gostava.
 @grammar-preterito-vs-imperfecto
 # Indefinido ou imperfeito: depende de como se apresenta o fato.
 - **Indefinido**: fato completo, que faz a história avançar: *Llegué, cené y me acosté.* Pode ser longo: *Viví allí veinte años.*
@@ -127,6 +133,7 @@ A lógica é quase a mesma do português ("eu passeava quando vi"). Alguns verbo
 = De joven, salía todos los viernes. | Quando jovem, eu saía toda sexta.
 = El verano pasado fui a Italia y visité Roma. | No verão passado fui à Itália e visitei Roma.
 = Hacía sol y los pájaros cantaban. De repente, empezó a llover. | Fazia sol e os pássaros cantavam. De repente, começou a chover.
+> Conte um dia em que algo inesperado aconteceu: o cenário no imperfeito e o fato no indefinido.
 @grammar-solia
 # Soler: "costumar".
 **Soler** (o → ue) + **infinitivo** = ter o costume de.
@@ -143,6 +150,7 @@ Quase não se usa em outros tempos. Não há preposição antes do infinitivo.
 = De niño, solía pasar los veranos en el pueblo. | Quando criança, eu costumava passar os verões no povoado.
 = ¿Sueles hacer ejercicio? | Você costuma se exercitar?
 = Antes no solíamos viajar tanto. | Antes não costumávamos viajar tanto.
+> Escreva quatro hábitos que você tinha na infância com solía + infinitivo.
 @grammar-pronombres-objeto-directo
 # Lo, la, los, las: substituir o objeto direto.
 | Pessoa | Pronome |
@@ -165,6 +173,7 @@ Vão **antes** do verbo conjugado (*Lo compré ayer*). Com infinitivo ou gerúnd
 = A María la vi en el supermercado. | A María, eu a vi no supermercado.
 = No puedo encontrarlo. | Não consigo encontrá-lo.
 = Estamos preparándola para la fiesta. | Estamos preparando-a para a festa.
+> Responda a cinco perguntas trocando o objeto por lo, la, los ou las: ¿Compras el pan? Sí, lo compro.
 @grammar-pronombres-objeto-indirecto
 # Le e les: a quem ou para quem.
 me · te · **le** (a ele, ela, você) · nos · os · **les** (a eles, elas, vocês)
@@ -178,6 +187,7 @@ me · te · **le** (a ele, ela, você) · nos · os · **les** (a eles, elas, vo
 = ¿Me puedes prestar tu boli? | Pode me emprestar sua caneta?
 = Les explicamos la situación a los clientes. | Explicamos a situação aos clientes.
 = Voy a darle el regalo mañana. | Vou dar o presente a ele amanhã.
+> Diga o que você deu de presente a três pessoas, com le e les.
 @grammar-doble-objeto
 # Dois pronomes juntos: se lo, me lo.
 Ordem: **indireto + direto + verbo**: *Te lo envío.*
@@ -193,6 +203,7 @@ Para deixar claro a quem: *Se lo di a ella.*
 = Se lo expliqué a mis padres. | Expliquei isso aos meus pais.
 = ¿Me lo puedes repetir? | Pode repetir para mim?
 = No quiero contárselo todavía. | Ainda não quero contar para ele.
+> Responda a quatro pedidos com dois pronomes: ¿Me prestas el libro? Sí, te lo presto.
 @grammar-comparativos
 # Comparar: más que, menos que, tan como.
 - **Superioridade**: *más … que*: *Ella es más alta que yo.*
@@ -208,6 +219,7 @@ Irregulares, sem *más*: **mejor, peor, mayor, menor**.
 = Este ejercicio es menos difícil que el anterior. | Este exercício é menos difícil que o anterior.
 = Ella es tan simpática como su hermana. | Ela é tão simpática quanto a irmã.
 = Esta película es mejor que la otra. | Este filme é melhor que o outro.
+> Compare duas cidades que você conhece em cinco frases com más que, menos que e tan como.
 @grammar-superlativos
 # O grau máximo: el más… e -ísimo.
 - **Relativo** (dentro de um grupo): *el/la/los/las + más/menos + adjetivo + de*: *Es la más inteligente de la clase.*
@@ -222,6 +234,7 @@ Repare: é **-ísimo** com um **s** só, diferente do português "-íssimo".
 = La paella está buenísima. | A paella está ótima.
 = Es la persona menos puntual de la oficina. | É a pessoa menos pontual do escritório.
 = El examen fue facilísimo. | A prova foi facílima.
+> Escreva sobre o melhor restaurante, o dia mais longo e uma comida riquísima da sua vida.
 @grammar-tan-como
 # Tan e tanto… como.
 - **tan + adjetivo/advérbio + como**: *Corre tan rápido como un profesional.*
@@ -235,6 +248,7 @@ Para consequência usa-se **que**: *Es tan gracioso que todos se ríen. Habla ta
 = En esta ciudad hay tanta contaminación como en otras capitales. | Nesta cidade há tanta poluição quanto em outras capitais.
 = No hablo español tan bien como me gustaría. | Não falo espanhol tão bem quanto gostaria.
 = Estaba tan cansado que me dormí en el sofá. | Estava tão cansado que dormi no sofá.
+> Compare você com um amigo usando tan… como e tanto… como em quatro frases.
 @grammar-imperativo-afirmativo
 # Dar ordens, instruções, conselhos e convites.
 | | hablar | comer | escribir |
@@ -255,6 +269,7 @@ Os pronomes vão **depois e grudados**: *cómpralo, siéntate, dime, dáselo*. C
 = Hablad más bajo, por favor. | Falem mais baixo, por favor.
 = Dime la verdad. | Me diga a verdade.
 = Siéntese, por favor. | Sente-se, por favor.
+> Escreva a receita de um prato simples em cinco instruções no imperativo.
 @grammar-imperativo-negativo
 # Proibir: no + subjuntivo.
 Em **todas** as pessoas usa-se o presente do subjuntivo:
@@ -273,6 +288,7 @@ Os pronomes passam para **antes** do verbo: *Cómpralo → No lo compres. Siént
 = No comáis tantos dulces. | Não comam tantos doces.
 = Por favor, no se preocupe. | Por favor, não se preocupe.
 = No lo toques, está caliente. | Não toque nisso, está quente.
+> Escreva cinco regras de uma biblioteca com no + subjuntivo: no hables, no comas…
 @grammar-imperativo-irregular
 # Os oito imperativos irregulares de tú.
 | decir | hacer | ir | poner | salir | ser | tener | venir |
@@ -288,6 +304,7 @@ Na negativa usa-se o subjuntivo: *no digas, no hagas, no vayas, no pongas*.
 = Haz los deberes ahora. | Faça o dever agora.
 = Ten paciencia. | Tenha paciência.
 = Pon la mesa, por favor. | Ponha a mesa, por favor.
+> Dê ordens a um amigo com os oito irregulares: di, haz, ve, pon, sal, sé, ten e ven.
 @grammar-b-v-basico
 # Quando escrever b ou v.
 Em espanhol **b** e **v** têm o mesmo som, por isso vale decorar regras:
@@ -304,6 +321,7 @@ Cuidado com a influência do português: *escribir* (escrever), *iba* (ia).
 = Cuando era niño, jugaba en la plaza. | Quando criança, eu brincava na praça.
 = Voy a escribir un correo. | Vou escrever um e-mail.
 = Tenemos que resolver este problema. | Temos que resolver este problema.
+> Escreva dez palavras com b ou v e aponte a regra que explica cada grafia.
 @grammar-futuro-simple
 # O futuro: infinitivo + terminação.
 As terminações se juntam ao **infinitivo inteiro**, iguais para todos: **-é, -ás, -á, -emos, -éis, -án**.
@@ -320,6 +338,7 @@ Só *nosotros* não leva acento.
 = ¿Vendrás a la boda? | Você virá ao casamento?
 = No podremos llegar a tiempo. | Não conseguiremos chegar a tempo.
 = ¿Dónde estará Juan? — Estará en casa. | Onde será que está o Juan? — Deve estar em casa.
+> Escreva cinco previsões para daqui a dez anos com o futuro simples.
 @grammar-condicional-simple
 # O condicional: o nosso "-ia".
 Infinitivo + **-ía, -ías, -ía, -íamos, -íais, -ían**, sempre com acento. Os irregulares são os mesmos do futuro (*diría, haría, podría, tendría*).
@@ -338,6 +357,7 @@ Depois de *si* não se usa condicional.
 = ¿Podrías pasarme la sal? | Poderia me passar o sal?
 = Deberías dormir más horas. | Você deveria dormir mais.
 = Dijo que llegaría a las ocho. | Disse que chegaria às oito.
+> Diga o que você faria com um ano livre e peça dois favores com podría ou me gustaría.
 @grammar-si-presente-futuro
 # Condições possíveis: si + presente.
 **Si + presente do indicativo**, e na outra parte **futuro, presente ou imperativo**:
@@ -353,6 +373,7 @@ Diferença importante do português: nós dizemos "se chover" (futuro do subjunt
 = Si tienes tiempo, llámame. | Se tiver tempo, me ligue.
 = Te lo compro si no es muy caro. | Compro para você se não for muito caro.
 = Si quieres, vamos al cine. | Se quiser, vamos ao cinema.
+> Complete cinco condições possíveis: si llueve, si tengo tiempo, si me llamas…
 @grammar-por-para
 # Por e para.
 **Por**:
@@ -379,6 +400,7 @@ Atenção: se agradece com **por**: *Gracias por todo.*
 = Gracias por todo. El regalo es para ti. | Obrigado por tudo. O presente é para você.
 = Pasé por tu oficina, pero no estabas. | Passei no seu escritório, mas você não estava.
 = Este informe es para el viernes. | Este relatório é para sexta.
+> Escreva seis frases sobre uma viagem, três com por e três com para, e diga o sentido de cada uma.
 @grammar-conectores-narrativos
 # Ordenar um relato.
 - **Começo**: *primero, en primer lugar, para empezar*
@@ -392,6 +414,7 @@ No passado, costumam vir com o indefinido, porque fazem a história avançar. *A
 = Estaba leyendo cuando de repente se apagó la luz. | Eu estava lendo quando de repente a luz apagou.
 = Entonces decidí llamar a la policía. | Então decidi chamar a polícia.
 = Al final todo salió bien. | No fim deu tudo certo.
+> Conte uma história curta com primero, luego, después, de repente e al final.
 @grammar-secuencia-temporal
 # Os tempos do passado numa narrativa.
 - **Imperfeito**: o cenário: *Era un día soleado. Ana paseaba.*
@@ -405,6 +428,7 @@ No passado, costumam vir com o indefinido, porque fazem a história avançar. *A
 = Mientras desayunaba, leí el periódico. | Enquanto tomava café, li o jornal.
 = Cuando llegamos al cine, ya había empezado la película. | Quando chegamos ao cinema, o filme já tinha começado.
 = Paseaba por la calle cuando me encontré con un viejo amigo. | Eu passeava pela rua quando encontrei um velho amigo.
+> Conte o que aconteceu num dia difícil usando imperfeito, indefinido e mais-que-perfeito.
 @grammar-estilo-indirecto
 # Contar o que alguém disse.
 Com o verbo introdutor no passado, o tempo costuma recuar:
@@ -422,6 +446,7 @@ Não é automático: *Dijo que está cansado* vale se ele ainda está cansado. C
 = Me contó que había vivido en París. | Me contou que tinha morado em Paris.
 = Aseguró que llegaría al día siguiente. | Garantiu que chegaria no dia seguinte.
 = Nos explicaron que no podían ayudarnos. | Nos explicaram que não podiam nos ajudar.
+> Conte o que três pessoas disseram hoje com dijo que, me contó que e me preguntó si.
 @grammar-conectores-argumentativos
 # Ligar ideias: causa, consequência e oposição.
 - **Causa**: *porque, ya que, puesto que, debido a que*
@@ -435,6 +460,7 @@ Não é automático: *Dijo que está cansado* vale se ele ainda está cansado. C
 = Estaba agotado, así que me fui a dormir temprano. | Estava exausto, então fui dormir cedo.
 = Me gusta el chocolate, pero no debo comer tanto. | Gosto de chocolate, mas não devo comer tanto.
 = Hizo mucho esfuerzo; sin embargo, no consiguió el puesto. | Se esforçou muito; no entanto, não conseguiu a vaga.
+> Dê sua opinião sobre o transporte da sua cidade com porque, por eso, sin embargo e además.
 @grammar-cambios-temporales
 # Ajustar tempo e lugar no discurso indireto.
 As referências mudam conforme o **ponto de vista de quem conta**:
@@ -456,3 +482,4 @@ Se o dia ou o lugar continuam os mesmos, pode manter *hoy, mañana, aquí*. Na d
 = Comentó que entonces vivía en Barcelona. | Comentou que na época morava em Barcelona.
 = Explicaron que hacía dos años que no se veían. | Explicaram que fazia dois anos que não se viam.
 ! (contando uma semana depois) Dijo que vendría mañana. → Dijo que vendría al día siguiente. (o mañana dele já passou)
+> Conte uma conversa de semana passada, trocando hoy, mañana e aquí por aquel día, al día siguiente e allí.

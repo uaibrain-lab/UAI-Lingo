@@ -13,6 +13,7 @@ Em português "embora" sempre leva subjuntivo; em espanhol *aunque* admite os do
 = Por más que se lo explico, no lo entiende. | Por mais que eu explique, não entende.
 = Por muy cansado que esté, siempre ayuda a los demás. | Por mais cansado que esteja, sempre ajuda os outros.
 = Aunque me lo hubieras dicho antes, no habría podido ir. | Mesmo que você tivesse me avisado antes, eu não teria podido ir.
+> Escreva cinco frases com aunque, por más que e a pesar de que, alternando fato (indicativo) e hipótese (subjuntivo).
 @grammar-subjuntivo-final
 # Finalidade: para que + subjuntivo.
 - Sujeitos diferentes: *Te llamo para que vengas.*
@@ -27,6 +28,7 @@ Com a principal no passado, usa-se o imperfeito: *Fui para que me vieras.*
 = Habla más alto para que todos te oigan. | Fale mais alto para que todos te ouçam.
 = Salí temprano a fin de que no me pillara el tráfico. | Saí cedo para não pegar trânsito.
 = Lleva el abrigo, no sea que haga frío. | Leve o casaco, caso faça frio.
+> Explique para que servem quatro regras de um condomínio, com para que, a fin de que e con el objeto de que.
 @grammar-subjuntivo-relativo
 # Subjuntivo nas relativas.
 - Antecedente **conhecido**: indicativo: *Busco al profesor que habla japonés.*
@@ -41,6 +43,7 @@ Lembre-se do **a** antes de pessoa: *busco a alguien*.
 = Busco la casa que tiene la puerta azul. | Procuro a casa que tem a porta azul.
 = No hay nadie que sepa tocar el piano aquí. | Não há ninguém aqui que saiba tocar piano.
 = Es lo mejor que me haya pasado en la vida. | É a melhor coisa que já me aconteceu.
+> Descreva o apartamento dos seus sonhos (que tenga…) e o seu de verdade (que tiene…).
 @grammar-pasiva-refleja
 # Passiva com se em nível avançado.
 O verbo concorda com o sujeito: *Se analizaron los datos.* É a passiva preferida no texto acadêmico e jornalístico: *se observó, se comenta que, se oyeron disparos*.
@@ -53,6 +56,7 @@ Verbos que já são pronominais não aceitam outro *se*: usa-se *uno* (*Uno se a
 = En esta revista se publican artículos de divulgación científica. | Nesta revista se publicam artigos de divulgação científica.
 = Se buscan voluntarios para la campaña de verano. | Procuram-se voluntários para a campanha de verão.
 ! Se vende pisos en el centro. → Se venden pisos en el centro. (o verbo concorda com pisos)
+> Escreva um resumo de pesquisa com cinco verbos na passiva com se: se analizaron, se observó…
 @grammar-nominalizacion
 # Transformar ações em substantivos.
 Sufixos: *-ción/-sión* (construcción, decisión), *-miento* (pensamiento), *-dad/-tad* (bondad, libertad), *-eza* (tristeza), *-ancia/-encia* (tolerancia), *-ismo*.
@@ -63,6 +67,7 @@ Condensa a informação e dá tom formal. Em excesso, pesa: *proceder a la reali
 = La falta de comunicación fue la causa del conflicto. | A falta de comunicação foi a causa do conflito.
 = La aprobación de la ley llegó tras meses de negociación. | A aprovação da lei veio depois de meses de negociação.
 ! Se procedió a la realización de una revisión del texto. → Se revisó el texto. (nominalização em excesso pesa)
+> Transforme cinco frases verbais em nominais: Cuando aprobaron la ley → Tras la aprobación de la ley.
 @grammar-impersonalidad
 # Falar sem apontar quem.
 - **se**: *Se recomienda reservar.*
@@ -76,6 +81,7 @@ Condensa a informação e dá tom formal. Em excesso, pesa: *proceder a la reali
 = Dicen que el precio de la vivienda va a bajar. | Dizem que o preço dos imóveis vai cair.
 = Prohibido aparcar delante de la puerta del garaje. | Proibido estacionar em frente ao portão da garagem.
 ! Se se arrepiente de todo. → Uno se arrepiente de todo. (verbo pronominal não aceita outro se)
+> Escreva um aviso oficial sem apontar quem age, usando se, infinitivo e passiva.
 @grammar-ortotipografia-academica
 # Apresentação formal do texto.
 - Meses, dias e gentílicos em **minúscula**.
@@ -90,6 +96,7 @@ O essencial é manter o mesmo critério no texto todo.
 = El concepto de *feedback* se ha integrado en la didáctica actual. | O conceito de *feedback* foi incorporado à didática atual.
 = La autora sostiene: «El cambio no es opcional, sino imprescindible». | A autora afirma: «A mudança não é opcional, mas imprescindível».
 = En abril se publicará un nuevo informe sobre educación superior. | Em abril será publicado um novo relatório sobre o ensino superior.
+> Revise a formatação de um parágrafo acadêmico: citações, aspas, itálico, siglas e números.
 @grammar-campos-semanticos
 # Palavras próximas, sentidos diferentes.
 - **Andar**: *caminar* (neutro), *deambular* (sem rumo), *desfilar* (em formação)
@@ -101,6 +108,7 @@ O essencial é manter o mesmo critério no texto todo.
 = El anciano deambulaba por las calles sin saber adónde ir. | O idoso vagava pelas ruas sem saber para onde ir.
 = Desde la colina se vislumbraban las luces del puerto. | Do alto da colina se entreviam as luzes do porto.
 ! El niño vociferaba un secreto al oído de su madre. → El niño susurraba un secreto al oído de su madre. (vociferar é gritar com raiva)
+> Troque o verbo genérico em cinco frases por um mais preciso do mesmo campo: mirar → contemplar, escrutar.
 @grammar-derivacion
 # Formar palavras.
 **Prefixos**: *re-* (de novo), *des-, in-* (negação), *pre-* (antes), *sobre-* (excesso), *sub-* (abaixo), *inter-, anti-*.
@@ -111,6 +119,7 @@ O essencial é manter o mesmo critério no texto todo.
 = ¡Menudo golazo marcó en el último minuto! | Que golaço ele fez no último minuto!
 = Dio un portazo y se marchó sin despedirse. | Bateu a porta com força e foi embora sem se despedir.
 ! Es una solución inaplicable porque es muy aplicable. → Es una solución aplicable y barata. (in- nega: inaplicable = que não se aplica)
+> Forme duas palavras novas com cada prefixo (re-, des-, pre-) e com cada sufixo (-ble, -dor, -azo).
 @grammar-precision-lexica
 # Trocar palavras genéricas por precisas.
 - *cosa* → elemento, factor, cuestión, asunto
@@ -124,6 +133,7 @@ Não confunda: **escuchar/oír** (escutar/ouvir), **mirar/ver**, **pedir/pregunt
 = La empresa dispone de tres sedes en el extranjero. | A empresa conta com três sedes no exterior.
 = El informe presenta varias deficiencias metodológicas. | O relatório apresenta várias deficiências metodológicas.
 ! Le pregunté un favor a mi vecino. → Le pedí un favor a mi vecino. (pedir é solicitar; preguntar é fazer pergunta)
+> Reescreva um parágrafo trocando cosa, hacer, tener e decir por palavras precisas.
 @grammar-ironia
 # Dizer o contrário do que se pensa.
 A ironia depende do contraste entre as palavras e o contexto: *¡Qué listo eres!* (depois de um erro). Pistas: entonação, elogio fora de lugar, **menudo** e **vaya** (*¡Menudo negocio!* = que belo negócio…).
@@ -134,6 +144,7 @@ Evite em textos formais.
 = Claro, tú siempre tienes razón. | Claro, você sempre tem razão.
 = ¡Vaya día más estupendo para ir a la playa! (diluvia) | Que dia maravilhoso para ir à praia! (está caindo um temporal)
 ! (num relatório formal) ¡Menudo éxito ha tenido el proyecto! → El proyecto no ha alcanzado los resultados esperados.
+> Escreva três frases irônicas para situações do dia a dia e explique o contexto que as torna irônicas.
 @grammar-sarcasmo
 # Sarcasmo: ironia que quer ferir.
 Usa falso elogio, exagero e tom cortante: *No te esfuerces demasiado* (a quem não faz nada). Diferente da ironia, que pode ser afetuosa, tem carga negativa. A percepção varia entre países.
@@ -142,6 +153,7 @@ Usa falso elogio, exagero e tom cortante: *No te esfuerces demasiado* (a quem n�
 = Tranquilo, no te esfuerces demasiado, que te vas a cansar. | Calma, não se esforce demais, que você vai se cansar.
 = Muchas gracias por avisar con tanta antelación. (avisó cinco minutos antes) | Muito obrigado por avisar com tanta antecedência. (avisou cinco minutos antes)
 ! (numa reunião de trabalho) Sí, claro, tu idea es genial, como siempre. → Tengo algunas dudas sobre la propuesta; ¿podemos revisarla juntos?
+> Compare: escreva uma resposta sarcástica e outra educada para o mesmo atraso de um colega.
 @grammar-doble-sentido
 # Duplo sentido.
 Nasce de:
@@ -153,6 +165,7 @@ Nasce de:
 = Me senté en el banco a esperar a que abriera el banco. | Sentei no banco (assento) para esperar o banco (agência) abrir.
 = Vi a tu hermano con prismáticos. | Vi seu irmão com binóculo (quem estava com o binóculo?).
 ! Se venden calcetines para caballeros de lana. → Se venden calcetines de lana para caballeros. (a ordem tira a ambiguidade)
+> Encontre três palavras com dois sentidos e escreva uma frase ambígua com cada uma; depois desfaça a ambiguidade.
 @grammar-recursos-retoricos
 # Técnicas de persuasão no estilo.
 - **Pergunta retórica**: não espera resposta.
@@ -165,6 +178,7 @@ Nasce de:
 = Es la peor de las soluciones, pero es la única que tenemos. | É a pior das soluções, mas é a única que temos.
 = Sin esfuerzo no hay éxito; sin riesgo no hay gloria. | Sem esforço não há sucesso; sem risco não há glória.
 ! Queremos justicia, deseamos paz, pedimos trabajo. (quando se quer anáfora) → Queremos justicia, queremos paz, queremos trabajo.
+> Escreva o começo de um discurso com uma pergunta retórica, uma anáfora e uma regra de três.
 @grammar-persuasion
 # Convencer: razão, emoção e credibilidade.
 - **Logos**: dados e argumentos.
@@ -177,6 +191,7 @@ Recursos: o "nós" inclusivo (*Tenemos que actuar*), exemplos próximos e respos
 = Como médico con veinte años de experiencia, puedo asegurarles que la prevención salva vidas. | Como médico com vinte anos de experiência, posso garantir que a prevenção salva vidas.
 = Algunos dirán que es caro; sin embargo, más caro es no hacer nada. | Alguns vão dizer que é caro; porém, mais caro é não fazer nada.
 ! ¡Todos los que no estén de acuerdo son unos ignorantes! → Entiendo que haya dudas; por eso quiero mostrarles los datos.
+> Escreva um apelo de cinco linhas para uma campanha, com um dado (logos), uma emoção (pathos) e sua credibilidade (ethos).
 @grammar-figuras-literarias
 # Figuras literárias.
 - **Metáfora**: *La vida es un río.*
@@ -191,6 +206,7 @@ Recursos: o "nós" inclusivo (*Tenemos que actuar*), exemplos próximos e respos
 = El dulce sonido del silencio. | O doce som do silêncio.
 = Cien cabezas de ganado pastaban en el valle. | Cem cabeças de gado pastavam no vale (sinédoque: a parte pelo todo).
 ! "Bebió una copa" é metáfora. → "Bebió una copa" é metonímia: o recipiente pelo conteúdo.
+> Identifique as figuras num poema curto e escreva três versos seus com polissíndeto, sinestesia e metáfora.
 @grammar-espanol-latinoamerica
 # O espanhol da América.
 Não é "erro", são normas cultas diferentes.
@@ -204,6 +220,7 @@ Não é "erro", são normas cultas diferentes.
 = Ahorita te llamo. | Já já te ligo.
 = Me compré una computadora nueva y no sé cómo prenderla. | Comprei um computador novo e não sei como ligá-lo.
 ! Vosotros tenéis razón (num discurso em Bogotá). → Ustedes tienen razón. (na América, ustedes serve para todo plural)
+> Escreva a mesma conversa curta em espanhol da Espanha e da Argentina, mudando pronomes e vocabulário.
 @grammar-diferencias-regionales
 # Variação entre países.
 - *coche/carro/auto*, *ordenador/computadora*, *móvil/celular*, *patata/papa*
@@ -217,6 +234,7 @@ Escolha uma variedade-alvo e reconheça as outras.
 = ¿Me pasas la papa, por favor? | Me passa a batata, por favor?
 = En Argentina se dice "tomar el colectivo"; en España, "coger el autobús". | Na Argentina se diz "tomar el colectivo"; na Espanha, "coger el autobús".
 ! A María le vi ayer en el parque. → A María la vi ayer en el parque. (o leísmo aceito é só para homem: a Juan le vi)
+> Faça uma lista de dez palavras que mudam entre a Espanha e a América e escreva uma frase com cada par.
 @grammar-voseo
 # Vos no lugar de tú.
 Culto na Argentina, no Uruguai e no Paraguai; comum na América Central.
@@ -235,6 +253,7 @@ Usa **te** e **tu/tuyo**: *Vos te llamás…* O imperativo perde o *-d* de *voso
 = Hablá más fuerte que no te escucho. | Fala mais alto que não te escuto.
 = Vení cuando quieras, la casa es tuya. | Vem quando quiser, a casa é sua.
 ! Vos tienes razón. → Vos tenés razón. (o voseo muda a forma do verbo e a tônica)
+> Convide um amigo argentino para sair usando vos: presente, imperativo e pronomes (vení, tenés, te).
 @grammar-sintesis-textual
 # Resumir bem.
 1. Separar a ideia principal das secundárias.
@@ -248,6 +267,7 @@ Verbos: *el autor sostiene, cuestiona, propone*. Fecho: *en resumen, en definiti
 = En definitiva, el estudio cuestiona la eficacia de las dietas milagro. | Em suma, o estudo questiona a eficácia das dietas milagrosas.
 = Según el informe, el turismo creció un 8% el año pasado, sobre todo en las islas. | Segundo o relatório, o turismo cresceu 8% no ano passado, sobretudo nas ilhas.
 ! En resumen, yo creo que el autor tiene toda la razón. → En resumen, el autor sostiene que… (o resumo não traz opinião própria)
+> Resuma em cinco linhas um artigo de opinião em espanhol, com el autor sostiene e en definitiva.
 @grammar-critica-constructiva
 # Criticar sem atacar.
 - Atenuar: *Quizás se podría…, Me pregunto si no sería mejor…*
@@ -261,6 +281,7 @@ Comece por um ponto positivo.
 = Convendría revisar los datos de la tabla dos, porque no coinciden con el texto. | Conviria revisar os dados da tabela dois, porque não batem com o texto.
 = Una alternativa sería dividir la tarea en dos fases. | Uma alternativa seria dividir a tarefa em duas fases.
 ! Tu informe es un desastre. → El informe contiene algunos errores que convendría corregir. (fale do problema, não da pessoa)
+> Dê retorno sobre uma apresentação: um ponto positivo, dois problemas atenuados e uma alternativa.
 @grammar-reformulacion
 # Dizer de novo, melhor.
 - **Explicar**: *es decir, o sea, esto es, en otras palabras*
@@ -272,3 +293,4 @@ Comece por um ponto positivo.
 = No estudié nada, llovió todo el día y encima perdí el tren. Total, un desastre de día. | Não estudei nada, choveu o dia todo e ainda perdi o trem. Resumindo: um desastre de dia.
 = Llegó tarde, o sea, perdimos la reserva. | Ele chegou atrasado, ou seja, perdemos a reserva.
 ! Es caro, es decir, mejor dicho, en otras palabras, es caro. → Es caro, mejor dicho, carísimo. (um marcador basta)
+> Explique uma ideia difícil em três passos com es decir, mejor dicho e en definitiva.

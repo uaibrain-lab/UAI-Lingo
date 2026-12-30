@@ -20,6 +20,7 @@ Irregularidades da 1ª pessoa se mantêm: *tengo → tenga, hago → haga, digo 
 = Espero que tengas un buen viaje. | Espero que você faça uma boa viagem.
 = No creo que sea buena idea. | Não acho que seja uma boa ideia.
 = Dudo que llueva hoy. | Duvido que chova hoje.
+> Escreva cinco desejos para um amigo que começa um emprego novo, com espero que, quiero que e para que.
 @grammar-expresiones-deseo
 # Desejo e vontade + que + subjuntivo.
 Verbos como *querer, desear, esperar, necesitar, preferir, pedir, prohibir, permitir* + **que** + subjuntivo, quando os sujeitos são **diferentes**: *Quiero que vayas.*
@@ -31,6 +32,7 @@ Se o sujeito é o mesmo, usa-se o **infinitivo**: *Quiero ir* (e não "quiero qu
 = Mis padres quieren que estudie medicina. | Meus pais querem que eu estude medicina.
 = Necesito que me ayudes con esto. | Preciso que você me ajude com isto.
 = Prefiero que vengáis mañana. | Prefiro que vocês venham amanhã.
+> Diga três coisas que você quer que mudem na sua cidade, com quiero que, me gustaría que e prefiero que.
 @grammar-ojala
 # Ojalá: "tomara".
 **Ojalá** (que) exige **sempre** subjuntivo. O *que* é opcional.
@@ -44,6 +46,7 @@ Se o sujeito é o mesmo, usa-se o **infinitivo**: *Quiero ir* (e não "quiero qu
 = Ojalá no llueva durante las vacaciones. | Tomara que não chova nas férias.
 = Ojalá tuviera más dinero. | Quem me dera ter mais dinheiro.
 = Ojalá hubiera aprendido español de niño. | Quem me dera ter aprendido espanhol quando criança.
+> Escreva cinco frases com ojalá sobre o próximo mês: viagem, estudos, tempo e amigos.
 @grammar-subjuntivo-recomendacion
 # Conselhos e sugestões + que + subjuntivo.
 *Recomendar, sugerir, aconsejar, proponer, pedir, insistir en* + **que** + subjuntivo. Também: *es recomendable, es importante, es necesario, conviene que*.
@@ -59,6 +62,7 @@ No Brasil diz-se "recomendo você ir"; em espanhol se usa *que* + subjuntivo.
 = Es importante que bebas mucha agua en verano. | É importante beber muita água no verão.
 = Sugiero que lleguéis media hora antes. | Sugiro que vocês cheguem meia hora antes.
 = Conviene que reserves con antelación. | Convém reservar com antecedência.
+> Dê quatro conselhos a quem vai estudar espanhol, com te recomiendo que, te aconsejo que e es mejor que.
 @grammar-subjuntivo-duda
 # Dúvida pede subjuntivo; certeza, indicativo.
 | Certeza | Dúvida |
@@ -74,6 +78,7 @@ No Brasil diz-se "recomendo você ir"; em espanhol se usa *que* + subjuntivo.
 = Dudo que puedan terminar a tiempo. | Duvido que consigam terminar a tempo.
 = Es posible que llueva mañana. | É possível que chova amanhã.
 = Quizás vayamos a la playa este fin de semana. | Talvez a gente vá à praia neste fim de semana.
+> Reaja a quatro boatos: duas vezes com dúvida (no creo que, dudo que) e duas com certeza (estoy seguro de que).
 @grammar-subjuntivo-valoracion
 # Opiniões de valor e emoções + que + subjuntivo.
 - **ser/estar + adjetivo + que**: *Es bueno que hayas venido. Es injusto que tengan que pagar tanto.*
@@ -86,6 +91,7 @@ Já *es cierto, es evidente, es obvio que* expressam certeza e levam **indicativ
 = Es increíble que no lo sepas. | É incrível você não saber.
 = Siento que no puedas venir a la boda. | Sinto muito que você não possa vir ao casamento.
 = Es normal que estés cansado después del viaje. | É normal estar cansado depois da viagem.
+> Opine sobre três notícias com es increíble que, me parece bien que e me molesta que.
 @grammar-pluscuamperfecto
 # O passado do passado: había + particípio.
 **había, habías, había, habíamos, habíais, habían** + particípio invariável.
@@ -99,6 +105,7 @@ Aparece muito com *ya* e *todavía no*.
 = Nunca había visto algo tan bonito. | Eu nunca tinha visto algo tão bonito.
 = No habían terminado los deberes cuando llegó su madre. | Não tinham terminado o dever quando a mãe chegou.
 = Me dijo que ya había estado en ese restaurante. | Me disse que já tinha estado nesse restaurante.
+> Conte três situações em que você chegou tarde e algo já tinha acontecido: cuando llegué, ya había…
 @grammar-marcadores-perfecto
 # Marcadores de tempo e a escolha do passado.
 Os marcadores **orientam**, mas não obrigam.
@@ -112,6 +119,7 @@ Na América é comum *Hoy fui al médico*. *Nunca fui* e *nunca he ido* mostram 
 = Todavía no he encontrado las llaves. | Ainda não encontrei as chaves.
 = Últimamente no hemos tenido mucho trabajo. | Ultimamente não temos tido muito trabalho.
 ! (na Espanha) Ayer he ido al médico. → Ayer fui al médico. (ayer é período fechado: indefinido)
+> Escreva três frases com hoy, esta semana ou alguna vez (perfecto) e três com ayer ou el año pasado (indefinido).
 @grammar-voz-pasiva
 # Voz passiva com ser + particípio.
 Aqui o particípio **concorda** com o sujeito:
@@ -128,6 +136,7 @@ Aqui o particípio **concorda** com o sujeito:
 = Las cartas serán enviadas mañana. | As cartas serão enviadas amanhã.
 = La decisión ha sido tomada por el comité. | A decisão foi tomada pelo comitê.
 = Los ladrones fueron detenidos por la policía. | Os ladrões foram presos pela polícia.
+> Transforme quatro notícias para a voz passiva: El museo fue inaugurado por el alcalde.
 @grammar-se-impersonal
 # Se impessoal: ação sem sujeito definido.
 **se + verbo na 3ª pessoa do singular**: *Se vive bien aquí. Se trabaja mucho.*
@@ -141,6 +150,7 @@ Não confunda com a passiva com *se*, em que o verbo concorda: *Se necesitan cam
 = Se come muy bien en este restaurante. | Come-se muito bem neste restaurante.
 = Se vive bien en esta ciudad. | Vive-se bem nesta cidade.
 = Se busca a los criminales. | Procuram-se os criminosos.
+> Escreva cinco regras de um lugar público com se: se come bien, no se puede fumar, se habla bajo.
 @grammar-se-pasivo
 # Passiva com se: o verbo concorda.
 *Se vende piso* (um) / *Se venden pisos* (vários).
@@ -154,6 +164,7 @@ No Brasil é comum "vende-se casas"; em espanhol o plural é obrigatório: *se v
 = Se alquila habitación. | Aluga-se quarto.
 = Se necesitan voluntarios. | Precisa-se de voluntários.
 = Aquí se hablan varios idiomas. | Aqui se falam vários idiomas.
+> Escreva um anúncio de jornal com se + verbo concordando: se alquila piso, se venden bicicletas.
 @grammar-que-relativo
 # O relativo que.
 Serve para pessoas, coisas e ideias, e não muda: *El libro que leí es fascinante.*
@@ -167,6 +178,7 @@ A preposição vem **antes**: *la ciudad **en que** vivo*. **Quien** vale só pa
 = El coche que compré es eléctrico. | O carro que comprei é elétrico.
 = Lo que me contaste es increíble. | O que você me contou é incrível.
 = La ciudad en que vivo es muy tranquila. | A cidade em que moro é muito tranquila.
+> Una pares de frases com que: Tengo un amigo. Mi amigo vive en Lima → Tengo un amigo que vive en Lima.
 @grammar-donde-cuando-relativo
 # Donde (lugar) e cuando (tempo).
 - **donde**: *Esta es la casa donde nací.* Com preposições: *adonde, de donde, por donde*.
@@ -180,6 +192,7 @@ Falando do futuro, *cuando* leva **subjuntivo**: *Cuando llegues, llámame* ("qu
 = Volveré a la ciudad donde crecí. | Vou voltar à cidade onde cresci.
 = Llegó justo cuando empezábamos a comer. | Chegou bem quando começávamos a comer.
 = Cuando termines, avísame. | Quando terminar, me avise.
+> Descreva três lugares e duas datas importantes com donde e cuando: la ciudad donde nací, el día cuando…
 @grammar-cuyo
 # Cuyo: o "cujo" do espanhol.
 **cuyo, cuya, cuyos, cuyas** concordam com a **coisa possuída** (a palavra que vem depois), não com o dono.
@@ -193,6 +206,7 @@ Sem artigo depois, como em português. É formal; na fala informal ouve-se *que 
 = La ciudad cuyas calles son tan estrechas es Toledo. | A cidade cujas ruas são tão estreitas é Toledo.
 = Es una persona de cuya honestidad no dudo. | É uma pessoa de cuja honestidade não duvido.
 = Los estudiantes cuyos trabajos fueron seleccionados recibirán un premio. | Os estudantes cujos trabalhos foram selecionados receberão um prêmio.
+> Escreva três frases formais com cuyo, cuya, cuyos ou cuyas, cuidando da concordância com o que é possuído.
 @grammar-condicional-compuesto
 # Habría + particípio: "teria feito".
 **habría, habrías, habría, habríamos, habríais, habrían** + particípio.
@@ -208,6 +222,7 @@ A parte com **si** nunca leva *habría*.
 = No contestan. Se habrían ido ya. | Não atendem. Já devem ter ido embora.
 = Habrías disfrutado mucho en la fiesta. | Você teria se divertido muito na festa.
 = Dijo que para entonces ya habría llegado. | Disse que até então já teria chegado.
+> Diga o que você teria feito diferente em três situações do passado, com habría + particípio.
 @grammar-si-imperfecto-subjuntivo
 # Hipóteses: si tuviera…, viajaría.
 **si + imperfeito do subjuntivo + condicional**:
@@ -221,6 +236,7 @@ O imperfeito tem duas formas equivalentes, **-ra** (mais comum) e **-se**. Depoi
 = Si fueras más alto, podrías jugar al baloncesto. | Se você fosse mais alto, poderia jogar basquete.
 = Me compraría esa casa si no fuera tan cara. | Eu compraria essa casa se não fosse tão cara.
 = Si vivieras aquí, nos veríamos más a menudo. | Se você morasse aqui, nos veríamos mais.
+> Complete cinco hipóteses: si tuviera más tiempo, si viviera en otro país, si ganara la lotería…
 @grammar-suposiciones-futuro
 # Fazer suposições.
 - **Sobre o presente**: futuro: *Estará en casa.* (deve estar)
@@ -234,6 +250,7 @@ O imperfeito tem duas formas equivalentes, **-ra** (mais comum) e **-se**. Depoi
 = No sé qué le pasaba; tendría un mal día. | Não sei o que ele tinha; devia estar num dia ruim.
 = A lo mejor llueve mañana. | Talvez chova amanhã.
 = Es probable que lleguen tarde. | É provável que cheguem tarde.
+> Faça suposições sobre uma foto: quem serão as pessoas, onde estarão e que horas serão.
 @grammar-estilo-indirecto-pasado
 # Contar no passado o que foi dito.
 | Direto | Indireto |
@@ -251,6 +268,7 @@ Não é obrigatório recuar se a informação ainda vale. **Ordens e pedidos** v
 = Preguntó si íbamos a venir a la cena. | Perguntou se iríamos ao jantar.
 = Me pidió que le ayudara con la mudanza. | Me pediu que ajudasse na mudança.
 = Explicó que para entonces ya habrían terminado. | Explicou que até então já teriam terminado.
+> Reconte uma conversa de ontem, mudando os tempos: me dijo que estaba cansado y que vendría otro día.
 @grammar-tildes-diacriticas
 # Acentos que mudam o sentido.
 | Sem acento | Com acento |
@@ -270,6 +288,7 @@ Interrogativos e exclamativos levam acento, inclusive em perguntas indiretas: **
 = No sé si él vendrá. | Não sei se ele virá.
 = Aún no sé qué hacer. | Ainda não sei o que fazer.
 = Quiero que me dé una respuesta clara. | Quero que me dê uma resposta clara.
+> Escreva cinco pares que mudam de sentido com o acento: tú/tu, él/el, sí/si, más/mas, té/te.
 @grammar-g-j-h
 # Escrever g, j e h.
 - Verbos em **-ger / -gir** trocam *g* por **j** antes de *o* e *a*: *dirigir → dirijo*, *escoger → escoja*. Antes de *e/i* fica *g*: *diriges*.
@@ -283,3 +302,4 @@ Muitas palavras com *h* começam com "f" em português: *hacer* (fazer), *hablar
 = Hoy he hecho la tarea. | Hoje fiz a tarefa.
 = Ellos escogieron una opción más segura. | Eles escolheram uma opção mais segura.
 = La juventud necesita oportunidades. | A juventude precisa de oportunidades.
+> Escreva dez palavras com g, j ou h e explique a regra de cada uma (gue/gui, -aje, hie-/hue-).

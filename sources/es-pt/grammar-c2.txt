@@ -9,6 +9,7 @@
 = Quien bien te quiere te hará llorar. | Quem te quer bem te fará chorar.
 = Busco un piso que tenga terraza, aunque sea pequeño. | Procuro um apartamento que tenha varanda, nem que seja pequeno.
 ! Busco un traductor que sabe japonés (qualquer um serve). → Busco un traductor que sepa japonés. (requisito sem pessoa concreta pede subjuntivo)
+> Escreva pares mínimos que mudam de sentido com o modo: aunque llueve/llueva, que sabe/sepa, quizás tiene/tenga.
 @grammar-repaso-condicional
 # Condicionais mistas e sem si.
 - Mista: *Si hubieras estudiado, ahora tendrías trabajo.*
@@ -21,6 +22,7 @@
 = Si hubieras ahorrado más, ahora no estarías preocupado. | Se você tivesse poupado mais, agora não estaria preocupado.
 = Te lo presto, siempre que me lo devuelvas el lunes. | Te empresto, desde que você me devolva na segunda.
 ! A no ser que llueve, iremos. → A no ser que llueva, iremos. (a no ser que pede subjuntivo)
+> Escreva quatro condicionais sem si: de haberlo sabido, a no ser que, siempre que e con tal de que.
 @grammar-concordancia-de-tiempos
 # Tempos em narrativas complexas.
 Cada fato se situa em relação a um **ponto de referência**; não se recua o tempo automaticamente.
@@ -33,6 +35,7 @@ Cada fato se situa em relação a um **ponto de referência**; não se recua o t
 = Me explicó que su hermana vive en Valencia desde hace años. | Ele me explicou que a irmã mora em Valência há anos (ainda é verdade).
 = Cuando llegamos al cine, la película ya había empezado. | Quando chegamos ao cinema, o filme já tinha começado.
 ! Me dijo ayer que su madre está enferma y que mañana iría al médico. → Me dijo ayer que su madre estaba enferma y que hoy iría al médico. (ajuste a referência de tempo do relato)
+> Conte uma história com três camadas de tempo (antes, durante, depois) usando o ponto de referência certo.
 @grammar-estilo-literario
 # Traços do estilo literário.
 - Vocabulário culto: *efímero, lóbrego, falaz*.
@@ -45,6 +48,7 @@ Cada fato se situa em relação a um **ponto de referência**; não se recua o t
 = La luz, efímera y temblorosa, se deslizaba por los muros del convento. | A luz, efêmera e trêmula, deslizava pelos muros do convento.
 = Terminada la cena, los invitados salieron al jardín. | Terminado o jantar, os convidados saíram para o jardim.
 ! (num e-mail de trabalho) Veíase claramente que el plazo era corto. → Se veía claramente que el plazo era corto. (arcaísmo só em texto literário)
+> Reescreva um parágrafo simples em estilo literário: vocabulário culto, hipérbato e um particípio absoluto.
 @grammar-voz-narrativa
 # Quem conta a história.
 - **1ª pessoa**: protagonista ou testemunha; subjetiva.
@@ -57,6 +61,7 @@ Cada fato se situa em relação a um **ponto de referência**; não se recua o t
 = Yo estaba allí aquella noche y todavía no entiendo lo que pasó. | Eu estava lá naquela noite e ainda não entendo o que aconteceu.
 = Marta sabía que su hermano mentía, aunque él creía que nadie lo notaba. | Marta sabia que o irmão mentia, embora ele achasse que ninguém percebia.
 ! (focalização externa) El hombre entró, pensó que todos lo odiaban y se sentó. → El hombre entró, miró a su alrededor y se sentó. (o narrador externo não lê pensamentos)
+> Conte a mesma cena em primeira pessoa, em terceira onisciente e com focalização externa.
 @grammar-recursos-estilisticos
 # Ritmo e ênfase.
 - **Elipse**: *Él pidió vino; yo, cerveza.*
@@ -70,6 +75,7 @@ Use com moderação.
 = Cuando tú vas, yo vengo. Cuando tú ríes, yo lloro. | Quando você vai, eu venho. Quando você ri, eu choro.
 = Él pidió vino; yo, cerveza. | Ele pediu vinho; eu, cerveja (o verbo fica subentendido).
 ! Él pidió vino; yo pedí cerveza; ella pidió agua. (quando se quer ritmo) → Él pidió vino; yo, cerveza; ella, agua.
+> Escreva um parágrafo com elipse, um quiasmo e um trecho em assíndeto para acelerar o ritmo.
 @grammar-equivalencia
 # Equivalência na tradução.
 - **Formal**: acompanha as palavras.
@@ -82,6 +88,7 @@ Armadilhas entre espanhol e português: *gustar* (o que agrada é o sujeito), di
 = Es pan comido. | É moleza.
 = Llueve a cántaros. | Está chovendo canivete.
 ! Me gustan el chocolate. → Me gusta el chocolate. (com gustar, o verbo concorda com o que agrada)
+> Traduza cinco expressões do espanhol pelo efeito, não pela letra: es pan comido → é moleza.
 @grammar-matices-traduccion
 # Traduzir registro, tom e cultura.
 - **Registro**: *¿Me puede decir la hora?* / *Oye, ¿qué hora es?*
@@ -92,6 +99,7 @@ Armadilhas entre espanhol e português: *gustar* (o que agrada é o sujeito), di
 = ¿Me podría decir dónde está la estación, por favor? | O senhor poderia me dizer onde fica a estação, por favor?
 = Oye, ¿sabes dónde está la estación? | Ei, sabe onde fica a estação?
 ! Después de comer, tomamos sobremesa de chocolate. → Después de comer, tomamos un postre de chocolate. (sobremesa é a conversa; o doce é postre)
+> Traduza o mesmo pedido em registro formal e informal e explique o que mudou.
 @grammar-falsos-amigos
 # Falsos amigos.
 Para quem fala português:
@@ -114,6 +122,7 @@ Para quem fala português:
 = Estoy constipado, no puedo ir. | Estou resfriado, não posso ir.
 = La conferencia fue un éxito. | A conferência foi um sucesso.
 = Espera un rato, que ya voy. | Espera um pouco, que já vou.
+> Escreva uma frase correta com dez falsos amigos da tabela (exquisito, embarazada, oficina…).
 @grammar-lexicon-historico
 # A origem das palavras.
 - **Patrimoniais**: mudaram na boca do povo: *oculum → ojo*.
@@ -125,6 +134,7 @@ Para quem fala português:
 = Del latín "filium" viene "hijo": la f inicial se convirtió en h. | Do latim filium vem hijo: o f inicial virou h.
 = Colgó el abrigo en la percha y luego colocó los libros en la estantería. | Pendurou o casaco no cabide e depois colocou os livros na estante (dubleto colgar e colocar).
 ! "Oculista" es una palabra patrimonial. → "Oculista" es un cultismo; la palabra patrimonial es "ojo".
+> Explique a origem de cinco palavras: uma patrimonial, um cultismo e um dubleto (lleno/pleno).
 @grammar-arabismos
 # Palavras de origem árabe.
 Cerca de 4.000, muitas com **al-** ou **a-**: *aceite* (azeite), *azúcar, algodón, acequia, alcalde* (prefeito), *aduana* (alfândega), *almohada* (travesseiro), *alcoba* (quarto), *ajedrez* (xadrez).
@@ -133,6 +143,7 @@ Cerca de 4.000, muitas com **al-** ou **a-**: *aceite* (azeite), *azúcar, algod
 = El alcalde inauguró el nuevo mercado. | O prefeito inaugurou o novo mercado.
 = Mi abuelo me enseñó a jugar al ajedrez. | Meu avô me ensinou a jogar xadrez.
 ! La almohada del sofá es muy cómoda. → El cojín del sofá es muy cómodo. (almohada é o travesseiro de dormir)
+> Liste dez arabismos que você usa em espanhol e em português e escreva uma frase com cinco deles.
 @grammar-indigenismos
 # Palavras das línguas indígenas americanas.
 - **Taíno**: *canoa, hamaca* (rede), *huracán, maíz*
@@ -144,6 +155,7 @@ Cerca de 4.000, muitas com **al-** ou **a-**: *aceite* (azeite), *azúcar, algod
 = En los Andes cultivan muchas variedades de papa. | Nos Andes cultivam muitas variedades de batata.
 = Cruzamos el lago en una canoa de madera. | Atravessamos o lago numa canoa de madeira.
 ! El aguacate viene del árabe. → El aguacate viene del náhuatl, como el tomate y el chocolate.
+> Escreva um cardápio de cinco pratos usando palavras de origem indígena e diga de que língua vêm.
 @grammar-generos-textuales
 # Convenções dos gêneros.
 - **Ensaio**: tese e reflexão pessoal.
@@ -157,6 +169,7 @@ Cerca de 4.000, muitas com **al-** ou **a-**: *aceite* (azeite), *azúcar, algod
 = En el presente informe se detallan los resultados del primer trimestre. | Neste relatório são detalhados os resultados do primeiro trimestre.
 = Aquella tarde, mientras la ciudad dormía la siesta, el mercado seguía vivo. | Naquela tarde, enquanto a cidade dormia a sesta, o mercado seguia vivo (crónica).
 ! (num artigo acadêmico) Yo creo que los resultados son geniales. → Los resultados obtenidos parecen confirmar la hipótesis inicial.
+> Escreva o primeiro parágrafo de uma resenha e de um artigo acadêmico sobre o mesmo livro.
 @grammar-creatividad-linguistica
 # Brincar com a língua.
 - **Neologismos**: *tuitear, wasapear, ciberactivista*.
@@ -168,6 +181,7 @@ Cerca de 4.000, muitas com **al-** ou **a-**: *aceite* (azeite), *azúcar, algod
 = Y todo es una broma, y todo es una broma que va en serio. | E tudo é uma brincadeira, uma brincadeira que é séria.
 = Dábale arroz a la zorra el abad. | Dava arroz à raposa o abade (palíndromo: lê-se igual de trás para frente).
 ! "Wasapear" no existe porque no está en el diccionario. → "Wasapear" es un neologismo de uso extendido; la lengua crea palabras antes de registrarlas.
+> Invente duas greguerías e um neologismo e explique o jogo de linguagem de cada um.
 @grammar-edicion
 # Revisar um texto.
 1. **Ortotipografia**: acentos, pontuação, maiúsculas, aspas.
@@ -182,6 +196,7 @@ Revise do geral ao detalhe, sem reescrever o autor.
 = Me alegro de que hayas venido. | Fico feliz que você tenha vindo.
 = Los datos de la tabla no coinciden con los del texto; conviene revisarlos. | Os dados da tabela não batem com os do texto; convém revisá-los.
 = El 15 de marzo se celebró la reunión anual de la asociación. | Em 15 de março foi realizada a reunião anual da associação (mês em minúscula).
+> Revise um texto de dez linhas marcando dequeísmo, queísmo, pontuação e repetições.
 @grammar-norma-panhispanica
 # Decidir com critério.
 Distinga **erro**, **preferência editorial** e **variação legítima**. Adapte ao gênero e ao público, mantenha um só critério no texto e saiba justificar a escolha.
@@ -191,6 +206,7 @@ Distinga **erro**, **preferência editorial** e **variação legítima**. Adapte
 = El informe mantiene comillas españolas en citas principales y comillas dobles en citas internas por consistencia editorial. | O relatório mantém aspas angulares nas citações principais e aspas duplas nas internas, por coerência editorial.
 = En textos panhispánicos, se reconocen variantes léxicas regionales siempre que no afecten a la comprensión global. | Em textos pan-hispânicos, aceitam-se variantes regionais desde que não prejudiquem a compreensão.
 = Tanto "computadora" como "ordenador" son correctas; lo importante es mantener una sola forma en el texto. | Tanto computadora quanto ordenador estão corretas; o importante é manter uma só forma no texto.
+> Decida entre duas variantes num texto e justifique a escolha pelo público e pelo gênero.
 @grammar-expresion-matizada
 # Graus de certeza.
 - Dúvida (subjuntivo): *dudo que, puede que, cabe la posibilidad de que, es posible que*.
@@ -202,6 +218,7 @@ Atenuar: futuro de suposição (*Serán las tres*), *yo diría que…*, imperfei
 = Lo que está claro es que tenemos que actuar ya. | O que está claro é que temos que agir já.
 = Serán las tres, más o menos. | Devem ser umas três horas, mais ou menos.
 ! Dudo que tiene razón. → Dudo que tenga razón. (a dúvida pede subjuntivo)
+> Responda a três perguntas difíceis mostrando graus de certeza: seguro que, puede que, dudo que.
 @grammar-integracion-gramatical
 # A gramática automatizada.
 Sinais de domínio: *ser/estar* sem hesitar (*ser listo*, esperto; *estar listo*, pronto), indicativo/subjuntivo, concordância de tempos, pronomes combinados (*se lo, me lo*), locuções verbais, passados e conectivos variados.
@@ -210,6 +227,7 @@ Sinais de domínio: *ser/estar* sem hesitar (*ser listo*, esperto; *estar listo*
 = Estaba listo para salir cuando se dio cuenta de que no era tan listo como creía. | Estava pronto para sair quando percebeu que não era tão esperto quanto pensava.
 = Llevo años intentando que me lo expliquen, pero nadie parece saberlo. | Faz anos que tento que me expliquem isso, mas ninguém parece saber.
 ! Se los lo di ayer. → Se lo di ayer. (le e les viram se diante de lo, e não se repete o pronome)
+> Escreva um parágrafo opinativo que combine ser/estar, subjuntivo, pronomes duplos e conectivos variados.
 @grammar-fluidez-nativa
 # Além da correção.
 Ritmo natural, subentendidos, ironia, referências culturais, humor e gestão da conversa.
@@ -220,6 +238,7 @@ Expressões do dia a dia: *me sabe mal* (fico sem graça), *no me da la vida* (n
 = Me sabe fatal no poder ir a tu cumple. | Fico muito chateado de não poder ir ao seu aniversário.
 = Uf, no me da la vida para todo lo que tengo que hacer esta semana. | Ufa, não dou conta de tudo o que tenho que fazer esta semana.
 ! Me sabe mal la comida. (para dizer que ficou sem graça) → Me sabe mal no haberte llamado. (saber mal, aqui, é ficar sem graça)
+> Escreva um diálogo curto entre amigos com subentendidos, humor e três expressões do dia a dia.
 @grammar-hispanidad-contemporanea
 # O mundo hispânico hoje.
 - **RAE** (1713) e **ASALE** (23 academias) descrevem a norma; o **Instituto Cervantes** promove a língua.
@@ -230,6 +249,7 @@ Expressões do dia a dia: *me sabe mal* (fico sem graça), *no me da la vida* (n
 = El Instituto Cervantes estima que en 2060 Estados Unidos será el segundo país hispanohablante del mundo. | O Instituto Cervantes estima que em 2060 os Estados Unidos serão o segundo país de fala espanhola do mundo.
 = El Instituto Cervantes tiene centros en decenas de países para enseñar español. | O Instituto Cervantes tem centros em dezenas de países para ensinar espanhol.
 ! Solo el español de Madrid es correcto. → El español es policéntrico: cada país tiene su norma culta.
+> Explique em cinco linhas o papel da RAE, da ASALE e do Instituto Cervantes.
 @grammar-politica-linguistica-es
 # Política linguística.
 - **Espanha**: o castelhano é oficial no Estado; catalão, basco e galego são cooficiais em suas regiões.
@@ -242,6 +262,7 @@ Expressões do dia a dia: *me sabe mal* (fico sem graça), *no me da la vida* (n
 = En México, más de 7 millones de personas hablan una lengua indígena, pero muchas de estas lenguas están en peligro de extinción por falta de políticas efectivas de revitalización. | No México, mais de 7 milhões falam uma língua indígena, mas muitas estão ameaçadas por falta de políticas de revitalização.
 = En Cataluña, el catalán y el castellano son lenguas oficiales. | Na Catalunha, o catalão e o castelhano são línguas oficiais.
 ! En España, el gallego es oficial en todo el país. → En España, el gallego es cooficial en Galicia.
+> Compare a situação de duas línguas cooficiais da Espanha ou da América num parágrafo.
 @grammar-evolucion-digital-es
 # O espanhol na era digital.
 - Abreviações: *tqm* (te amo), *xq* (porque), *ntp* (sem problema).
@@ -253,3 +274,4 @@ Expressões do dia a dia: *me sabe mal* (fico sem graça), *no me da la vida* (n
 = Te wasapeo cuando llegue al trabajo, ntp. | Te mando um zap quando chegar no trabalho, sem problema.
 = En Miami, 'voy a parquear la troca detrás del building' muestra la mezcla del Spanglish cotidiano. | Em Miami, "voy a parquear la troca detrás del building" mostra a mistura do Spanglish.
 = Si los corpus digitales en español no incluyen todas las variedades, los modelos de IA generarán un español empobrecido y uniformizante. | Se os corpora digitais não incluírem todas as variedades, a IA vai gerar um espanhol empobrecido e uniforme.
+> Escreva a mesma mensagem como e-mail formal e como mensagem de celular, com as abreviações do chat.

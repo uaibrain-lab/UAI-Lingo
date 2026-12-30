@@ -1,6 +1,6 @@
 // Curso com apoio em português, comum a todos os idiomas. Cada pasta sources/<curso>/ traz:
 // grammar-<nível>.txt, vocab-<nível>.txt, lectures.txt e tests.txt.
-// Gramática: @chave, "# conceito", regra em markdown, "! errado → certo. nota" e "= exemplo | tradução".
+// Gramática: @chave, "# conceito", regra em markdown, "! errado → certo. nota", "= exemplo | tradução" e "> tarefa de prática".
 import {readFileSync,existsSync} from 'node:fs';
 import {parseLectures} from './french-lectures.js';
 const LEVELS=['a1','a2','b1','b2','c1','c2'];
@@ -8,7 +8,8 @@ export function parseGrammar(raw){
  return new Map(raw.split(/^@/m).slice(1).map(block=>{const [key,...lines]=block.trimEnd().split('\n');
   const concept=lines.filter(l=>l.startsWith('# ')).map(l=>l.slice(2)).join(' '),mistakes=lines.filter(l=>l.startsWith('! ')).map(l=>l.slice(2)),
    examples=lines.filter(l=>l.startsWith('= ')).map(l=>{const [source,target]=l.slice(2).split(' | ');return {source,target};});
-  const rule=lines.filter(l=>!/^(# |! |= )/.test(l)).join('\n').trim();return [key.trim(),{concept,rule,mistakes,examples}];}));
+  const practice=lines.filter(l=>l.startsWith('> ')).map(l=>l.slice(2)).join(' ');
+  const rule=lines.filter(l=>!/^(# |! |= |> )/.test(l)).join('\n').trim();return [key.trim(),{concept,rule,mistakes,examples,practice}];}));
 }
 export function ptCourse({dir,courseId,keyPattern,lang,languageName,wrongItems=[],packLevels=[]}){
  const read=name=>{const url=new URL(name,dir);return existsSync(url)?readFileSync(url,'utf8'):'';};
@@ -20,7 +21,7 @@ function addGrammar(units){
   const key=lesson.id.match(keyPattern)?.[1],pt=key&&grammar.get(key);if(!pt)continue;
   const old=lesson.theory;
   lesson.goal=lesson.description=pt.concept;
-  lesson.theory={...old,lang:'pt',concept:pt.concept,rule:pt.rule,mistake:pt.mistakes.join('\n\n'),examples:pt.examples,original:{concept:old.concept,rule:old.rule,mistake:old.mistake}};
+  lesson.theory={...old,lang:'pt',concept:pt.concept,rule:pt.rule,mistake:pt.mistakes.join('\n\n'),examples:pt.examples,...(pt.practice?{practice:pt.practice}:{}),original:{concept:old.concept,rule:old.rule,mistake:old.mistake}};
   lesson.exercises=lesson.exercises.filter(q=>!(q.id.includes('-mistake-')&&q.choices?.some(c=>wrongItems.includes(c))));
   for(const q of lesson.exercises){if(!q.id.includes('-mistake-'))continue;const note=pt.mistakes.find(m=>m.includes('→ '+q.answer));if(note)q.tip=note.replace(/\*/g,'');}
  }

@@ -20,6 +20,7 @@ Usa-se em hipóteses, depois de *ojalá* e no discurso indireto. A forma *-ra* �
 = Me pidió que hablara/hablase más despacio. | Ele me pediu que falasse mais devagar.
 = Ojalá lloviera/lloviese mañana. | Tomara que chovesse amanhã.
 = Era importante que llegáramos/llegásemos a tiempo. | Era importante que chegássemos a tempo.
+> Reconte quatro pedidos que te fizeram, com me pidió que + imperfeito do subjuntivo.
 @grammar-subjuntivo-pluscuamperfecto
 # Hubiera + particípio: o passado que não aconteceu.
 **hubiera** ou **hubiese** + particípio.
@@ -35,6 +36,7 @@ Corresponde ao nosso "tivesse estudado".
 = Ojalá hubiera estudiado español de niño. | Quem me dera ter estudado espanhol quando criança.
 = Me habría gustado que hubieras venido a la boda. | Eu teria gostado que você tivesse vindo ao casamento.
 = Si no hubiese llovido, habríamos ido a la playa. | Se não tivesse chovido, teríamos ido à praia.
+> Escreva três arrependimentos com ojalá hubiera e duas hipóteses com si hubiera… habría.
 @grammar-concordancia-temporal
 # Que tempo do subjuntivo usar.
 | Principal | Subordinada | Exemplo |
@@ -51,6 +53,7 @@ Não é automático: *No creo que viniera ayer* (passado fechado); *Me pidió qu
 = Quería que terminaras el trabajo aquel día. | Eu queria que você terminasse o trabalho naquele dia.
 = No creo que haya llegado todavía. | Não acho que já tenha chegado.
 = No creía que hubiera llegado todavía. | Eu não achava que já tivesse chegado.
+> Transforme cinco frases do presente para o passado: Quiero que vengas → Quería que vinieras.
 @grammar-perifrasis-aspectuales
 # Locuções verbais: começar, continuar, terminar, repetir.
 **Começo**: *empezar a, ponerse a, echarse a* + infinitivo: *Se echó a reír.*
@@ -70,6 +73,7 @@ Não é automático: *No creo que viniera ayer* (passado fechado); *Me pidió qu
 = Llevamos dos horas esperando. | Estamos esperando há duas horas.
 = Sigue trabajando en el mismo sitio. | Continua trabalhando no mesmo lugar.
 = Está a punto de empezar la película. | O filme está prestes a começar.
+> Conte uma tarde com ponerse a, llevar + gerúndio, acabar de e volver a.
 @grammar-perifrasis-modales
 # Obrigação, suposição e capacidade.
 - **tener que** + infinitivo: obrigação pessoal
@@ -84,6 +88,7 @@ Não é automático: *No creo que viniera ayer* (passado fechado); *Me pidió qu
 = Hay que reciclar para proteger el medio ambiente. | É preciso reciclar para proteger o meio ambiente.
 = Deben de estar dormidos, no contestan. | Devem estar dormindo, não respondem.
 = No hace falta que vengas tan temprano. | Não precisa vir tão cedo.
+> Escreva quatro frases sobre o trabalho com tener que, deber, deber de e poder.
 @grammar-dejar-de-seguir
 # Parar de e continuar.
 - **dejar de + infinitivo**: parar de: *Dejé de fumar.*
@@ -98,6 +103,7 @@ Diferente do português, **seguir** não leva *a*: *sigo trabajando*.
 = Sigo pensando que tienes razón. | Continuo achando que você tem razão.
 = No dejes de practicar español todos los días. | Não deixe de praticar espanhol todos os dias.
 = Continuaron hablando hasta muy tarde. | Continuaram conversando até muito tarde.
+> Diga três hábitos que você deixou e três que continua tendo, com dejar de e seguir + gerúndio.
 @grammar-conectores-avanzados
 # Conectivos formais.
 - **Adição**: *asimismo, igualmente, es más*
@@ -112,6 +118,7 @@ Costumam vir entre vírgulas. *No obstante* = no entanto; para "apesar de" + sub
 = A mí me encanta el campo. Mi hermana, en cambio, prefiere la ciudad. | Adoro o campo. Minha irmã, por outro lado, prefere a cidade.
 = No se presentaron pruebas; por consiguiente, el caso fue desestimado. | Não foram apresentadas provas; por conseguinte, o caso foi arquivado.
 = Los resultados han sido positivos. En efecto, hemos superado las expectativas. | Os resultados foram positivos. De fato, superamos as expectativas.
+> Escreva um parágrafo formal sobre a internet com no obstante, por consiguiente, asimismo e en cambio.
 @grammar-cohesion-textual
 # Ligar as partes de um texto.
 - **Anáfora**: pronome que retoma: *María llegó tarde. **Ella** siempre lo hace.*
@@ -126,6 +133,7 @@ Evite pronomes ambíguos: se há duas pessoas, repita o nome.
 = Te lo repito: no voy a ir. | Repito: não vou.
 = El león es un felino. Este animal vive en la sabana. | O leão é um felino. Esse animal vive na savana.
 = — ¿Vas a venir? — Sí. | — Você vem? — Sim.
+> Reescreva um parágrafo trocando as repetições por pronomes, sinônimos e conectivos.
 @grammar-registro-formal
 # Formal e coloquial.
 **Formal**: *usted/ustedes*, vocabulário preciso, frases completas, estruturas impessoais, pedidos no condicional (*¿Podría decirme…?*).
@@ -138,6 +146,7 @@ A escolha depende da situação e da relação. O uso de *tú* e *usted* varia d
 = Oye, ¿sabes dónde está la estación? | Ei, sabe onde fica a estação?
 = Le agradecería que me enviara la documentación. | Eu agradeceria se me enviasse a documentação.
 = Mándame los papeles cuando puedas. | Me manda os papéis quando der.
+> Escreva a mesma mensagem duas vezes: para um amigo e para um professor, mudando tratamento e vocabulário.
 @grammar-puntuacion-avanzada
 # Pontuação que organiza o argumento.
 - **Vírgula**: apostos, vocativos e conectivos (*Sin embargo, no basta.*)
@@ -151,6 +160,7 @@ Não separe sujeito e verbo por vírgula.
 = Hay avances relevantes; no obstante, persisten problemas estructurales. | Há avanços relevantes; no entanto, persistem problemas estruturais.
 = El informe concluye algo esencial: la medida debe aplicarse gradualmente. | O relatório conclui algo essencial: a medida deve ser aplicada aos poucos.
 = María, ven un momento, por favor. | María, venha um instante, por favor.
+> Pontue um parágrafo argumentativo usando ponto e vírgula, dois-pontos e vírgula antes de conectivos.
 @grammar-c-s-z
 # Escrever c, s e z.
 Na maior parte da América, **s, z** e **c** (antes de *e/i*) soam igual; na escrita não.
@@ -167,6 +177,7 @@ Atenção às diferenças do português: *decisión* (decisão), *conozco* (conh
 = Conozco bien esa legislación. | Conheço bem essa legislação.
 = La decisión exige precisión. | A decisão exige precisão.
 = Traduzco textos técnicos cada semana. | Traduzo textos técnicos toda semana.
+> Escreva dez palavras com c, s ou z e explique as regras (z antes de a, o, u; plural de -z em -ces).
 @grammar-modismos-comunes
 # Expressões idiomáticas.
 - *costar un ojo de la cara*: custar os olhos da cara
@@ -187,6 +198,7 @@ Não se alteram as palavras da expressão, e muitas variam entre países.
 = Metí la pata al decirle su edad. | Pisei na bola ao dizer a idade dela.
 = El examen fue pan comido. | A prova foi moleza.
 = ¿Me echas una mano con las cajas? | Me dá uma mão com as caixas?
+> Use quatro expressões idiomáticas numa conversa sobre o trabalho: estar hasta las narices, costar un ojo…
 @grammar-expresiones-coloquiales
 # A conversa informal.
 **Para ganhar tempo ou confirmar**: *pues, bueno, o sea, ¿vale?, ¿sabes?, en plan* (tipo), *venga, vamos*.
@@ -199,6 +211,7 @@ Não se alteram as palavras da expressão, e muitas variam entre países.
 = ¡Qué guay! Me encanta tu casa nueva. | Que legal! Adorei sua casa nova.
 = Estaba en plan "no me hables" y yo en plan "pues vale". | Ela estava tipo "não fala comigo" e eu tipo "então tá".
 ! ¡Qué guay! (num e-mail formal ao chefe) → Me parece una excelente noticia.
+> Escreva um áudio para um amigo contando seu dia com pues, o sea, en plan e ¡qué fuerte!
 @grammar-refranes
 # Provérbios.
 - *A quien madruga, Dios le ayuda*: Deus ajuda quem cedo madruga
@@ -216,6 +229,7 @@ São fórmulas fixas, de uso informal.
 = Más vale tarde que nunca. | Antes tarde do que nunca.
 = No hay mal que por bien no venga. | Há males que vêm para o bem.
 = En boca cerrada no entran moscas. | Em boca fechada não entra mosca.
+> Escolha três provérbios e conte uma situação real em que cada um se aplica.
 @grammar-estructura-argumentativa
 # Organizar um texto argumentativo.
 1. **Introdução**: tema e tese: *En mi opinión…*
@@ -227,6 +241,7 @@ São fórmulas fixas, de uso informal.
 = Algunos sostienen que el teletrabajo reduce la productividad; sin embargo, varios estudios recientes apuntan en la dirección contraria. | Alguns afirmam que o home office reduz a produtividade; porém, vários estudos recentes apontam no sentido contrário.
 = En conclusión, invertir en transporte público no es un gasto, sino una apuesta por una ciudad más habitable. | Em conclusão, investir em transporte público não é um gasto, e sim uma aposta numa cidade mais habitável.
 ! En conclusión, otro dato interesante es que… → En conclusión, como hemos visto, … (a conclusão retoma a tese, não traz ideia nova)
+> Escreva um texto de quatro parágrafos sobre o home office: tese, dois argumentos e conclusão.
 @grammar-contraargumentacion
 # Responder a objeções.
 1. **Conceder**: *Es cierto que…, Admito que…*
@@ -239,6 +254,7 @@ Conectivos: *si bien, a pesar de que, aunque, con todo, aun así, pese a que, po
 = Si bien el proyecto tiene sus riesgos, los datos indican que los beneficios son mayores. | Embora o projeto tenha seus riscos, os dados indicam que os benefícios são maiores.
 = Admito que el horario es incómodo; ahora bien, es el único en que podemos reunirnos todos. | Admito que o horário é ruim; no entanto, é o único em que todos podemos nos reunir.
 ! Aunque es caro, pero merece la pena. → Aunque es caro, merece la pena. (aunque já faz a concessão; não se soma pero)
+> Responda a duas objeções contra uma ideia sua, concedendo e depois rebatendo: es cierto que…, sin embargo…
 @grammar-matizadores
 # Suavizar ou reforçar o que se diz.
 **Atenuar**: *quizás, a lo mejor, en cierto modo, hasta cierto punto, me parece que, diría que, más bien*.
@@ -251,6 +267,7 @@ Em textos acadêmicos prefira atenuar (*parece que*); só use *sin duda* com cer
 = Me parece que no es la mejor solución. | Acho que não é a melhor solução.
 = Está claro que tenemos que actuar ya. | Está claro que temos que agir já.
 ! Sin duda, el fármaco cura la enfermedad en todos los casos. → Los datos parecen indicar que el fármaco es eficaz en la mayoría de los casos.
+> Reescreva três opiniões fortes de forma atenuada e duas de forma reforçada.
 @grammar-tiempos-narrativos
 # Combinar tempos numa história.
 - **Presente histórico**: dá vivacidade: *Colón llega a América en 1492.*
@@ -263,6 +280,7 @@ Em textos acadêmicos prefira atenuar (*parece que*); só use *sin duda* com cer
 = Cuando llegué a la estación, el tren ya había salido, así que tuve que esperar dos horas. | Quando cheguei à estação, o trem já tinha saído, então tive que esperar duas horas.
 = Hacía un frío terrible y nevaba sin parar; aun así, decidimos salir a buscarlo. | Fazia um frio terrível e nevava sem parar; mesmo assim, decidimos sair para procurá-lo.
 ! Era una noche oscura. De repente, se escuchaba un ruido. → Era una noche oscura. De repente, se escuchó un ruido. (o acontecimento pontual vai no indefinido)
+> Conte um susto que você levou combinando imperfeito, indefinido e mais-que-perfeito.
 @grammar-descripcion-literaria
 # Descrever criando impressões.
 - **Adjetivos**: antes do substantivo, costumam ser valorativos; depois, distinguem.
@@ -276,6 +294,7 @@ Verbos típicos no imperfeito: *era, estaba, había, parecía, se alzaba*.
 = La casa, vieja y silenciosa, olía a madera húmeda y a café recién hecho. | A casa, velha e silenciosa, cheirava a madeira úmida e a café recém-passado.
 = El mar parecía un espejo inmenso bajo la luz de la luna. | O mar parecia um espelho imenso sob a luz da lua.
 ! El pueblo fue pequeño y tranquilo. → El pueblo era pequeño y tranquilo. (a descrição pede imperfeito)
+> Descreva um lugar da sua infância com três sentidos, uma comparação e uma metáfora.
 @grammar-metaforas
 # Figuras de linguagem.
 - **Comparação**, com *como*: *Duerme como un lirón.* (dorme como uma pedra)
@@ -290,6 +309,7 @@ Metáforas já incorporadas: *romper el hielo, lluvia de ideas, el tiempo vuela*
 = Eres más lento que una tortuga. | Você é mais lento que uma tartaruga.
 = Las estrellas nos miraban desde el cielo. | As estrelas nos olhavam do céu.
 ! Duerme como lirón. → Duerme como un lirón. (a comparação fixa leva o artigo)
+> Escreva cinco frases com figuras: uma comparação, uma metáfora, uma personificação, uma hipérbole e uma metonímia.
 @grammar-lenguaje-periodistico
 # A linguagem jornalística.
 - Frases curtas, uma ideia por parágrafo.
@@ -303,6 +323,7 @@ A notícia informa; a opinião fica no editorial e na coluna.
 = El incendio, que se declaró a primera hora de la mañana, ha obligado a desalojar a doscientos vecinos. | O incêndio, que começou de manhã cedo, obrigou a retirar duzentos moradores.
 = Al parecer, el acusado abandonó el país dos días antes del juicio. | Ao que parece, o acusado deixou o país dois dias antes do julgamento.
 ! El terrible y lamentable accidente ocurrió ayer. → El accidente ocurrió ayer. (a notícia evita adjetivos de opinião)
+> Escreva uma notícia curta sobre um evento do seu bairro em pirâmide invertida, citando uma fonte.
 @grammar-titulares
 # A gramática das manchetes.
 - Sem artigos: *Gobierno anuncia medidas.*
@@ -316,6 +337,7 @@ A notícia informa; a opinião fica no editorial e na coluna.
 = Aumentar el salario mínimo un 5% el próximo año. | Salário mínimo deve subir 5% no ano que vem.
 = Detenido un hombre por robar en varias farmacias de Sevilla. | Homem é preso por roubar várias farmácias em Sevilha.
 ! El Gobierno ha anunciado hoy que va a subir las pensiones. → El Gobierno anuncia una subida de las pensiones. (manchete curta, no presente)
+> Crie cinco manchetes para notícias do dia: uma nominal, uma com particípio, uma com dois-pontos e duas no presente.
 @grammar-discurso-reportado
 # Atribuir falas na imprensa.
 - Neutros: *decir, declarar, señalar, indicar, afirmar*
@@ -329,3 +351,4 @@ Citação direta vai entre aspas; na indireta, *afirmó que…* ou *según el pr
 = "No vamos a tolerar la violencia", recalcó el alcalde. | "Não vamos tolerar a violência", frisou o prefeito.
 = La portavoz dio a entender que la decisión podría retrasarse hasta el verano. | A porta-voz deu a entender que a decisão poderia ser adiada até o verão.
 ! El alcalde dijo que… El alcalde dijo que… El alcalde dijo que… → El alcalde afirmó que… Además, subrayó que… y recalcó que…
+> Reescreva uma entrevista em discurso indireto variando os verbos: afirmó, subrayó, apuntó, replicó.
