@@ -639,6 +639,26 @@ _ verde como las hojas de las plantas [acuáticas]
 text:
 Los aéreos picos del Himalaya se coronan de nieblas oscuras en cuyo seno hierve el rayo, y sobre las llanuras que se extienden a sus pies flotan nubes de ópalo, que derraman sobre las flores un rocío de perlas. Sobre la onda pura del Ganges se mece la simbólica flor del loto, y en la ribera aguarda su víctima el cocodrilo, verde como las hojas de las plantas acuáticas, que lo esconden a los ojos del viajero.
 
+@ quijote-4 | C2 | historia | Don Quijote, capítulo IV | A:don_quijote_vol1_0706_librivox/quijote_vol1_04_cervantes_64kb.mp3 | https://archive.org/details/don_quijote_vol1_0706_librivox
+credit: Miguel de Cervantes, Don Quijote de la Mancha (1605), voluntários do LibriVox · domínio público
+intro: O começo do capítulo IV: dom Quixote sai da venda já armado cavaleiro e decide voltar para casa. A gravação abre com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois e para no meio da segunda frase.
+? ¿Cuándo salió don Quijote de la venta? | Al amanecer | A mediodía | Por la noche | Al atardecer
+= “La del alba sería”: era a hora do amanhecer.
+? ¿Cómo se sentía? | Muy contento por ser caballero | Triste y cansado | Enfadado con el ventero | Asustado por el viaje
+= “tan contento, tan gallardo, tan alborozado por verse ya armado caballero”.
+? ¿Qué recordó? | Los consejos de su huésped | Una carta de su sobrina | El nombre de su caballo | Una promesa a Dulcinea
+= “viniéndole a la memoria los consejos de su huésped”.
+? ¿Qué decidió hacer? | Volver a su casa a prepararse | Seguir el viaje sin parar | Quedarse en la venta | Buscar un castillo
+= “determinó volver a su casa y acomodarse de todo, y de un escudero”.
+_ salió de la [venta]
+_ especial la de los dineros y [camisas]
+_ y de un [escudero]
+* el alba = o amanhecer
+* alborozado = muito alegre, eufórico
+* el escudero = o escudeiro
+text:
+La del alba sería cuando don Quijote salió de la venta, tan contento, tan gallardo, tan alborozado por verse ya armado caballero, que el gozo le reventaba por las cinchas del caballo. Mas, viniéndole a la memoria los consejos de su huésped cerca de las prevenciones tan necesarias que había de llevar consigo, especial la de los dineros y camisas, determinó volver a su casa y acomodarse de todo, y de un escudero…
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
