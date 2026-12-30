@@ -59,6 +59,66 @@ _ vivía un [hidalgo]
 text:
 En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor.
 
+@ tres-heroes | B1 | historia | Tres héroes | A:edad_de_oro_1001_librivox/edaddeoro_01_marti_64kb.mp3 | https://archive.org/details/edad_de_oro_1001_librivox
+credit: José Martí, La Edad de Oro (1889), voluntários do LibriVox · domínio público
+intro: O começo de “Tres héroes”, que Martí escreveu para crianças. A gravação abre com um aviso curto do LibriVox e o título; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
+? ¿Adónde llegó el viajero? | A Caracas | A Bogotá | A La Habana | A Lima
+= “un viajero llegó un día a Caracas al anochecer”.
+? ¿Qué preguntó el viajero al llegar? | Cómo ir a la estatua de Bolívar | Dónde podía comer | Dónde podía dormir | Cuánto costaba un hotel
+= “no preguntó dónde se comía ni se dormía, sino cómo se iba adonde estaba la estatua de Bolívar”.
+? ¿Qué hacía el viajero frente a la estatua? | Lloraba | Cantaba | Dormía | Dibujaba
+= “lloraba frente a la estatua”.
+? ¿Cómo deben querer a Bolívar los americanos, según el texto? | Como a un padre | Como a un hermano | Como a un rey | Como a un amigo lejano
+= “todos los americanos deben querer a Bolívar como a un padre”.
+_ llegó un día a [Caracas]
+_ sin sacudirse el [polvo] del camino
+_ como a un [padre]
+* el viajero = o viajante
+* anochecer = anoitecer
+* sacudirse el polvo = sacudir a poeira
+text:
+Cuentan que un viajero llegó un día a Caracas al anochecer, y sin sacudirse el polvo del camino, no preguntó dónde se comía ni se dormía, sino cómo se iba adonde estaba la estatua de Bolívar. Y cuentan que el viajero, solo con los árboles altos y olorosos de la plaza, lloraba frente a la estatua, que parecía que se movía, como un padre cuando se le acerca un hijo. El viajero hizo bien, porque todos los americanos deben querer a Bolívar como a un padre. A Bolívar, y a todos los que pelearon como él porque la América fuese del hombre americano.
+
+@ ojos-verdes | C1 | historia | Los ojos verdes | A:leyendas_becquer_1208_librivox/leyendas_19_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: A abertura da lenda “Los ojos verdes”, em que o narrador fala do próprio título. A gravação abre com um aviso curto do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Qué quería hacer el narrador desde hacía mucho tiempo? | Escribir algo con este título | Viajar a Soria | Pintar un cuadro | Conocer a una mujer
+= “Hace mucho tiempo que tenía ganas de escribir cualquier cosa con este título.”
+? ¿Cómo escribió el título? | Con letras grandes | Con tinta verde | En voz baja | En la última página
+= “lo he puesto con letras grandes en la primera cuartilla de papel”.
+? ¿Dónde cree el narrador que vio esos ojos? | Quizá en sueños | En un retrato | En un libro | En una iglesia
+= “No sé si en sueños, pero yo los he visto.”
+? ¿Con qué compara los ojos? | Con gotas de lluvia sobre las hojas | Con el mar en invierno | Con dos estrellas | Con piedras preciosas
+= “transparentes como las gotas de la lluvia que se resbalan sobre las hojas de los árboles”.
+_ tenía ganas de [escribir]
+_ con letras [grandes]
+_ después de una tempestad de [verano]
+* la cuartilla = a folha de papel
+* a capricho = à vontade
+* la tempestad = a tempestade
+text:
+Hace mucho tiempo que tenía ganas de escribir cualquier cosa con este título. Hoy, que se me ha presentado ocasión, lo he puesto con letras grandes en la primera cuartilla de papel, y luego he dejado a capricho volar la pluma. Yo creo que he visto unos ojos como los que he pintado en esta leyenda. No sé si en sueños, pero yo los he visto. De seguro no los podré describir tal cuales ellos eran: luminosos, transparentes como las gotas de la lluvia que se resbalan sobre las hojas de los árboles después de una tempestad de verano.
+
+@ rayo-de-luna | C1 | historia | El rayo de luna | A:leyendas_becquer_1208_librivox/leyendas_08_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: A abertura da lenda “El rayo de luna” e o começo da parte I, com o protagonista. A gravação abre com um aviso curto do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Qué duda tiene el narrador sobre su relato? | Si es una historia o un cuento | Si alguien lo va a leer | Si debe terminarlo | Si lo escribió otra persona
+= “Yo no sé si esto es una historia que parece cuento o un cuento que parece historia”.
+? ¿Qué hay en el fondo del relato, según el narrador? | Una verdad muy triste | Una broma | Un secreto de familia | Una lección de historia
+= “en su fondo hay una verdad, una verdad muy triste”.
+? ¿Qué puede ofrecer la leyenda a quien no vea nada en su fondo? | Entretenerle un rato | Enseñarle filosofía | Hacerle llorar | Darle miedo
+= “al menos podrá entretenerles un rato”.
+? ¿Qué no le haría levantar la cabeza al protagonista mientras leía? | El clamor de una trompa de guerra | La voz de su madre | Un rayo de sol | La llegada de un trovador
+= “el insólito clamor de una trompa de guerra no le hubiera hecho levantar la cabeza un instante”.
+_ una verdad muy [triste]
+_ filosofía [lacrimosa]
+_ entre el estruendo de las [armas]
+* acaso = talvez
+* lacrimoso = choroso
+* el pergamino = o pergaminho
+text:
+Yo no sé si esto es una historia que parece cuento o un cuento que parece historia; lo que puedo decir es que en su fondo hay una verdad, una verdad muy triste, de la que acaso yo seré uno de los últimos en aprovecharme, dadas mis condiciones de imaginación. Otro, con esta idea, tal vez hubiera hecho un tomo de filosofía lacrimosa; yo he escrito esta leyenda que, a los que nada vean en su fondo, al menos podrá entretenerles un rato. Era noble, había nacido entre el estruendo de las armas, y el insólito clamor de una trompa de guerra no le hubiera hecho levantar la cabeza un instante ni apartar sus ojos un punto del oscuro pergamino en que leía la última cantiga de un trovador.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
