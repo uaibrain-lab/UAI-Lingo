@@ -1307,3 +1307,4 @@ section+section.tutor-entry{margin-top:14px}
 .pill-intro,.eyebrow,.section-eyebrow,.nav-section,.copyright,.copyright a,.tiny-progress-label,.foot-note,.panel-head>.muted,.circle-progress span,.run-progress small,.footer-count{font-size:11px}
 .practice-banner p{font-size:12px}
 @media(max-width:480px){.stats-overview .metric>div>small{font-size:11px;letter-spacing:.2px}}
+.run-footer .footer-count,.exam-footer .footer-count,.circle-progress>div>span,.section-title small{font-size:11px}
