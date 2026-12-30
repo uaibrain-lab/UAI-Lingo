@@ -51,4 +51,10 @@ assert.equal(Object.keys(saved().courseOnboarding).length,3);assert.equal(saved(
 {const es=saved().sessions.find(x=>x.courseId==='es-pt-a1').xp,all=saved().sessions.reduce((n,x)=>n+x.xp,0);await act('select-course',{id:'es-pt-a1'});await act('nav',{route:'progresso'});assert.match(main.innerHTML,new RegExp(`<strong>${es}</strong>`));assert.doesNotMatch(main.innerHTML.split('<div class="stat-grid">')[1].split('</div></div>')[0],new RegExp(`<strong>${all}</strong>`));assert.match(main.innerHTML,new RegExp(`xp-pill[^>]*>.*?<strong>${all}</strong> <span>XP`));}
 await act('nav',{route:'cursos'});await act('select-course',{id:'en-pt-a1'});assert.match(main.innerHTML,/Você já sabe um pouco de inglês/i);
 assert.equal(saved().mastery['en-pt-a1'],undefined);assert.equal(saved().sessions.length,3);
+// Prática dentro da trilha: cada unidade de espanhol e francês traz exercícios do seu nível; o botão abre o exercício já no nível.
+for(const id of ['es-pt-a1','fr-pt-a1']){await act('nav',{route:'cursos'});await act('select-course',{id});await act('begin-zero').catch(()=>{});await act('nav',{route:'aprender'});
+ assert.match(main.innerHTML,/class="unit-practice"/,id);const steps=[...main.innerHTML.matchAll(/data-action="path-step" data-route="([a-z]+)" data-level="([A-C][12])"/g)];assert.ok(steps.length>=2,id+' sem prática na unidade');assert.ok(new Set(steps.map(x=>x[1])).size>2,id+' as unidades repetem o mesmo exercício');
+ // fala, escuta e as oficinas buscam arquivos pela rede, que este teste não tem: abre um que vem do próprio app.
+ const m=steps.find(x=>['gramatica','cultura','videos','musicas','acervo'].includes(x[1]));assert.ok(m,id);
+ await act('path-step',{route:m[1],level:m[2]});for(let i=0;i<60&&!location.hash.endsWith('/'+m[1]);i++)await new Promise(r=>setTimeout(r,10));assert.equal(location.hash.replace(/^#/,''),'/'+m[1],id);}
 console.log('PASS catalog before onboarding, 3 language selections, locale audio, tutor, complete 7/7 lessons each, isolated mastery/reviews/stats, return to English');
