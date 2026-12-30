@@ -1313,3 +1313,4 @@ section+section.tutor-entry{margin-top:14px}
 @media(max-width:480px){.exam-page:not(.tcf-page) .study-top>span:last-child:not(:first-child):not(.tcf-timer){display:none}}
 .finish-stats span,.unit-band small,.brand-copy small{font-size:11px}
 .stats-overview .metric>div>small,.stats-overview .metric>div>span,.stat-block>small{font-size:11px}
+.panel-head>span,.speak-target small,.side-course small{font-size:11px}
