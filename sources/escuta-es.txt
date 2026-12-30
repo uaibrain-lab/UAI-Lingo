@@ -439,6 +439,46 @@ _ más ligero que un [resorte]
 text:
 En un país muy extraño vivió hace mucho tiempo un campesino que tenía tres hijos: Pedro, Pablo y Juancito. Pedro era gordo y grande, de cara colorada, y de pocas entendederas; Pablo era canijo y paliducho, lleno de envidias y de celos; Juancito era lindo como una mujer, y más ligero que un resorte, pero tan chiquitín que se podía esconder en una bota de su padre.
 
+@ hormiguita | A1 | historia | La hormiguita | A:cuentos_fernancaballero_1312_librivox/cuentos_01_caballero_64kb.mp3 | https://archive.org/details/cuentos_fernancaballero_1312_librivox
+credit: Fernán Caballero, Cuentos, adivinanzas y refranes populares, voluntários do LibriVox · domínio público
+intro: O começo de “La hormiguita”, conto popular recolhido por Fernán Caballero: uma formiguinha muito caprichosa encontra uma moeda. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Quién es la protagonista? | Una hormiguita | Una gallina | Una niña | Una zorra
+= “Había vez y vez una hormiguita”.
+? ¿Cómo era la hormiguita? | Muy hacendosa y ordenada | Perezosa | Mala y egoísta | Muy triste
+= “tan primorosa, tan concertada, tan hacendosa, que era un encanto”.
+? ¿Qué hacía la hormiguita un día? | Barría la puerta de su casa | Cocinaba la cena | Dormía en el jardín | Iba al mercado
+= “Un día que estaba barriendo la puerta de su casa”.
+? ¿Qué encontró? | Un ochavito, una moneda pequeña | Un pan | Una llave | Una carta
+= “se halló un ochavito”: o ochavo era uma moeda de pouco valor.
+_ tan [hacendosa]
+_ que era un [encanto]
+_ la puerta de su [casa]
+* hacendoso = trabalhador, caprichoso nas tarefas de casa
+* barrer = varrer
+* el ochavo = moeda antiga de pouco valor
+text:
+Había vez y vez una hormiguita tan primorosa, tan concertada, tan hacendosa, que era un encanto. Un día que estaba barriendo la puerta de su casa, se halló un ochavito.
+
+@ lobo-bobo | A1 | historia | El lobo bobo y la zorra astuta | A:cuentos_fernancaballero_1312_librivox/cuentos_02_caballero_64kb.mp3 | https://archive.org/details/cuentos_fernancaballero_1312_librivox
+credit: Fernán Caballero, Cuentos, adivinanzas y refranes populares, voluntários do LibriVox · domínio público
+intro: O começo de “El lobo bobo y la zorra astuta”, conto popular recolhido por Fernán Caballero. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Qué animal tenía dos hijas? | Una zorra | Una loba | Una gallina | Una oveja
+= “Había una vez una zorra que tenía dos zorritas”.
+? ¿Cómo eran las zorritas? | Pequeñas | Muy viejas | Grandes y fuertes | Enfermas
+= “dos zorritas de corta edad”: eram novinhas.
+? ¿Cómo era la casa de la zorra? | Una chocita | Un castillo | Una cueva grande | Una torre
+= “Cerca de su casa, que era una chocita”.
+? ¿Quién vivía cerca? | Un lobo, su compadre | Un cazador | Un pastor con su perro | Nadie
+= “vivía un lobo, su compadre”.
+_ una zorra que tenía dos [zorritas]
+_ de corta [edad]
+_ vivía un lobo, su [compadre]
+* la zorra = a raposa
+* la chocita = a choupana, a casinha pobre
+* el compadre = o compadre, o vizinho amigo
+text:
+Había una vez una zorra que tenía dos zorritas de corta edad. Cerca de su casa, que era una chocita, vivía un lobo, su compadre.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
