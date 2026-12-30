@@ -10,7 +10,10 @@ window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG = {
   storageBucket: "falefacil.firebasestorage.app",
   messagingSenderId: "437179634783",
   appId: "1:437179634783:web:f3ab5909973f037d1cb7ea",
-  measurementId: "G-1P26QV4ZXV"
+  measurementId: "G-1P26QV4ZXV",
+  // App Check com reCAPTCHA Enterprise (chave do SITE, pública). Liga o Tutor online com o Gemini.
+  appCheckSiteKey: "6LeXA1UuAAAAAL0PPZ6oodHa7XY-ymWDhWIrvNCP",
+  appCheckProvider: "enterprise"
 };
 /* Exemplo:
 window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG = {

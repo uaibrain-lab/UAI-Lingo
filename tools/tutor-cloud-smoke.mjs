@@ -40,4 +40,6 @@ let release;const t3=createTutor({supported:()=>false,cloud:{ready:()=>true,gene
 // Plano grátis fora do EEE, Suíça e Reino Unido: pelo fuso do aparelho.
 for(const z of ['America/Sao_Paulo','America/New_York','Asia/Tokyo','Europe/Istanbul','Europe/Moscow','Africa/Lagos',''])assert.equal(freeTierRegion(z),true,z);
 for(const z of ['Europe/Paris','Europe/Lisbon','Europe/London','Europe/Zurich','Europe/Berlin','Atlantic/Canary','Atlantic/Reykjavik'])assert.equal(freeTierRegion(z),false,z);
+{const {readFileSync}=await import('node:fs');const shared=readFileSync(new URL('../src/firebase-shared.js',import.meta.url),'utf8'),cfg=readFileSync(new URL('../firebase-config.js',import.meta.url),'utf8');
+ assert.match(shared,/ReCaptchaEnterpriseProvider/);assert.match(cfg,/appCheckProvider: "enterprise"/);assert.match(cfg,/appCheckSiteKey: "6L[\w-]{30,}"/);assert.doesNotMatch(cfg,/secret/i);}
 console.log('tutor cloud ok');

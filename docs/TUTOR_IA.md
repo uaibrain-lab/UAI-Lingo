@@ -40,11 +40,19 @@ do reCAPTCHA (nunca a chave secreta). Ele cola em `firebase-config.js`, assim:
 window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG = {
   apiKey: "...", authDomain: "seu-projeto.firebaseapp.com",
   projectId: "seu-projeto", appId: "...",
-  appCheckSiteKey: "..."
+  appCheckSiteKey: "...",
+  appCheckProvider: "enterprise"   // só se a chave for do reCAPTCHA Enterprise
 };
 ```
 
 O Tutor online passa a funcionar quando o site for publicado, e publicar continua sendo decisão sua.
+
+## Situação em 30/12/2026
+
+Projeto `falefacil` no Spark, Gemini Developer API ativada, chave do reCAPTCHA Enterprise já no app
+(`appCheckProvider: "enterprise"`). Falta salvar o registro no App Check e ligar a proteção de Firebase AI Logic.
+Tire `localhost` dos domínios da chave antes de publicar: com ele, qualquer pessoa poderia rodar o app no próprio
+computador e gastar a cota grátis.
 
 ## O que saber antes de publicar
 

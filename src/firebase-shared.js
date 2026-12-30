@@ -10,6 +10,8 @@ export async function firebaseApp(load=f=>import(FIREBASE_SDK+f)){
 // Liga o App Check uma vez (chave do reCAPTCHA v3 em firebase-config.js). Devolve false quando não há chave.
 export function ensureAppCheck(firebaseAppInstance,load=f=>import(FIREBASE_SDK+f)){
  const siteKey=firebaseConfig()?.appCheckSiteKey;if(!siteKey)return Promise.resolve(false);
- appCheckPending??=load('firebase-app-check.js').then(check=>{check.initializeAppCheck(firebaseAppInstance,{provider:new check.ReCaptchaV3Provider(siteKey),isTokenAutoRefreshEnabled:true});return true;}).catch(e=>{appCheckPending=null;throw e;});
+ appCheckPending??=load('firebase-app-check.js').then(check=>{// appCheckProvider: 'enterprise' para chave do reCAPTCHA Enterprise; sem ele, reCAPTCHA v3.
+  const Provider=firebaseConfig()?.appCheckProvider==='enterprise'?check.ReCaptchaEnterpriseProvider:check.ReCaptchaV3Provider;
+  check.initializeAppCheck(firebaseAppInstance,{provider:new Provider(siteKey),isTokenAutoRefreshEnabled:true});return true;}).catch(e=>{appCheckPending=null;throw e;});
  return appCheckPending;
 }
