@@ -659,6 +659,66 @@ _ y de un [escudero]
 text:
 La del alba sería cuando don Quijote salió de la venta, tan contento, tan gallardo, tan alborozado por verse ya armado caballero, que el gozo le reventaba por las cinchas del caballo. Mas, viniéndole a la memoria los consejos de su huésped cerca de las prevenciones tan necesarias que había de llevar consigo, especial la de los dineros y camisas, determinó volver a su casa y acomodarse de todo, y de un escudero…
 
+@ tortuga-gigante | A2 | historia | La tortuga gigante | A:cuentosdelaselva_1603_librivox/cuentosdelaselva_04_quiroga_64kb.mp3 | https://archive.org/details/cuentosdelaselva_1603_librivox
+credit: Horacio Quiroga, Cuentos de la selva (1918), voluntários do LibriVox · domínio público
+intro: O começo de “La tortuga gigante”, do uruguaio Horacio Quiroga: um homem de Buenos Aires adoece e precisa ir para o campo. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Dónde vivía el hombre? | En Buenos Aires | En Montevideo | En el campo | En Madrid
+= “un hombre que vivía en Buenos Aires”.
+? ¿Por qué estaba contento? | Era sano y trabajador | Era muy rico | Tenía muchos amigos | Vivía en el campo
+= “porque era un hombre sano y trabajador”.
+? ¿Qué le pasó un día? | Se enfermó | Perdió el trabajo | Se casó | Se fue de viaje
+= “Pero un día se enfermó”.
+? ¿Qué le dijeron los médicos? | Que solo en el campo podría curarse | Que tenía que quedarse en casa | Que no estaba enfermo | Que trabajara más
+= “solamente yéndose al campo podría curarse”.
+_ un hombre sano y [trabajador]
+_ un día se [enfermó]
+_ yéndose al campo podría [curarse]
+* sano = saudável
+* enfermarse = ficar doente
+* curarse = curar-se, sarar
+text:
+Había una vez un hombre que vivía en Buenos Aires, y estaba muy contento porque era un hombre sano y trabajador. Pero un día se enfermó, y los médicos le dijeron que solamente yéndose al campo podría curarse.
+
+@ medias-flamencos | A1 | historia | Las medias de los flamencos | A:cuentosdelaselva_1603_librivox/cuentosdelaselva_03_quiroga_64kb.mp3 | https://archive.org/details/cuentosdelaselva_1603_librivox
+credit: Horacio Quiroga, Cuentos de la selva (1918), voluntários do LibriVox · domínio público
+intro: O começo de “Las medias de los flamencos”, de Horacio Quiroga: as cobras fazem um grande baile. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Quiénes dieron un baile? | Las víboras | Los flamencos | Las ranas | Los yacarés
+= “Cierta vez las víboras dieron un gran baile.”
+? ¿Cómo era el baile? | Grande | Pequeño | Triste | Secreto
+= “un gran baile”.
+? ¿A quiénes invitaron? | A ranas, sapos, flamencos, yacarés y peces | Solo a los flamencos | A los niños del pueblo | A nadie
+= “Invitaron a las ranas y los sapos, a los flamencos, y a los yacarés y los pescados.”
+? ¿Qué es un yacaré? | Un tipo de cocodrilo | Un pájaro | Un pez | Una serpiente
+= O yacaré é o jacaré da América do Sul.
+_ dieron un gran [baile]
+_ las ranas y los [sapos]
+_ los yacarés y los [pescados]
+* la víbora = a cobra (venenosa)
+* la rana = a rã
+* el yacaré = o jacaré
+text:
+Cierta vez las víboras dieron un gran baile. Invitaron a las ranas y los sapos, a los flamencos, y a los yacarés y los pescados.
+
+@ loro-pelado | A2 | historia | El loro pelado | A:cuentosdelaselva_1603_librivox/cuentosdelaselva_06_quiroga_64kb.mp3 | https://archive.org/details/cuentosdelaselva_1603_librivox
+credit: Horacio Quiroga, Cuentos de la selva (1918), voluntários do LibriVox · domínio público
+intro: O começo de “El loro pelado”, de Horacio Quiroga, com palavras do espanhol do Rio da Prata, como choclo e chacra. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Dónde vivían los loros? | En el monte | En una casa | En la ciudad | En una isla
+= “una banda de loros que vivía en el monte”.
+? ¿Qué comían por la mañana? | Choclos | Naranjas | Bananas | Pan
+= “De mañana temprano iban a comer choclos a la chacra”: choclo é milho verde.
+? ¿Adónde iban a comer? | A la chacra | Al mercado | Al río | A la escuela
+= “a la chacra”: o sítio, a roça.
+? ¿Qué comían por la tarde? | Naranjas | Choclos | Semillas | Uvas
+= “y de tarde comían naranjas”.
+_ una banda de [loros]
+_ iban a comer choclos a la [chacra]
+_ de tarde comían [naranjas]
+* el loro = o papagaio
+* el choclo = o milho verde (no Cone Sul)
+* la chacra = o sítio, a pequena fazenda
+text:
+Había una vez una banda de loros que vivía en el monte. De mañana temprano iban a comer choclos a la chacra, y de tarde comían naranjas.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
