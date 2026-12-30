@@ -29,6 +29,6 @@
   "shortcuts": [
     {"name": "Continuar aprendendo", "short_name": "Aprender", "url": "./?r=aprender", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]},
     {"name": "Praticar e revisar", "short_name": "Praticar", "url": "./?r=praticar", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]},
-    {"name": "Minhas palavras", "short_name": "Palavras", "url": "./?r=palavras", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]},
-    {"name": "Caracteres (kana, kanji, hanzi)", "short_name": "Caracteres", "url": "./?r=caracteres", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]}
+    {"name": "Progresso", "short_name": "Progresso", "url": "./?r=progresso", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    {"name": "Tutor", "short_name": "Tutor", "url": "./?r=tutor", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png"}]}
   ]}
