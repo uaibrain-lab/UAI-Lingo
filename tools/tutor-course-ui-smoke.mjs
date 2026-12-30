@@ -1,7 +1,7 @@
 // Application handlers and HTML rendering in a minimal DOM, with WebGPU absent.
 import assert from 'node:assert/strict';
 import {sampleCourses} from '../src/data.js';
-const fields=new Map(),handlers={},storage=new Map();
+const fields=new Map(),handlers={},storage=new Map([['uai-picked','1']]);// idioma já escolhido
 const main={innerHTML:'',addEventListener(){}},tutor={innerHTML:'',querySelector(){return null;}},toast={textContent:'',className:'',classList:{add(){},remove(){}}};
 globalThis.window={location:{hash:'#/tutor'},addEventListener(){},scrollTo(){}};
 globalThis.location={hash:'#/tutor',protocol:'file:'};window.location=location;

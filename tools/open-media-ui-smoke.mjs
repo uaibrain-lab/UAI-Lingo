@@ -26,7 +26,7 @@ for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.
  await act('nav',{route:'fontes'});
  await until(()=>main.innerHTML.includes('Escuta e leitura reais'),'fontes '+course.id);
  assert(main.innerHTML.includes('FONTES ABERTAS'));
- assert(main.innerHTML.includes('data-route="fontes"'));
+ assert(/nav-link active" data-action="nav" data-route="praticar"|mobile-nav-item active" data-action="nav" data-route="praticar"/.test(main.innerHTML));
  assert.equal((main.innerHTML.match(/class="video-card"/g)||[]).length,list.length,course.id);
  assert.doesNotMatch(main.innerHTML,/Ainda sem fontes verificadas|<iframe|<audio|<video[ >]/);
  for(const entry of list){

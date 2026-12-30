@@ -1344,3 +1344,14 @@ section+section.tutor-entry{margin-top:14px}
 .week-days small{font-size:11px;color:var(--muted)}
 .week-days li.is-today small{color:var(--purple);font-weight:800}
 .week-challenge.is-complete .week-head strong{color:var(--green)}
+/* UI/UX r292: menu com poucos destinos; o resto abre de Praticar */
+.practice-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.practice-link{display:flex;align-items:center;gap:10px;min-height:52px;padding:10px 14px;border:1px solid var(--border);border-radius:14px;background:var(--surface);color:var(--text);font:inherit;text-align:left;cursor:pointer}
+.practice-link:hover{border-color:var(--purple)}
+.practice-link>span{font-size:20px;width:26px;text-align:center}
+.practice-link strong{font-size:14px;flex:1}
+.practice-link small{font-size:11px;font-weight:800;color:#fff;background:var(--purple);border-radius:999px;padding:2px 7px}
+.side-course{display:flex;align-items:center;gap:10px;width:100%;border:1px solid var(--border);background:transparent;color:var(--text);font:inherit;border-radius:12px;padding:8px 10px;cursor:pointer;text-align:left}
+.side-course strong{flex:1}
+.top-flag{display:none;min-width:44px;min-height:44px;border:1px solid var(--border);border-radius:12px;background:transparent;font-size:20px;cursor:pointer}
+@media(max-width:1024px){.top-flag{display:inline-grid;place-items:center}}

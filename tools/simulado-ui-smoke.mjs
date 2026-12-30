@@ -18,7 +18,7 @@ const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){a
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'simulado'});await until(/Treine para o SIELE Global/,()=>act('nav',{route:'simulado'}));
-assert.match(main.innerHTML,/Treine para o SIELE Global/);assert.match(main.innerHTML,/Simulado SIELE/);
+assert.match(main.innerHTML,/Treine para o SIELE Global/);assert.match(main.innerHTML,/SIMULADO<\/strong>/);
 assert.match(main.innerHTML,/Compreensão de leitura<\/strong><span>38 questões · 60 min/);assert.match(main.innerHTML,/Compreensão auditiva<\/strong><span>38 questões · 55 min/);
 assert.match(main.innerHTML,/siele\.org/);assert.equal((main.innerHTML.match(/data-action="sim-task"/g)||[]).length,7);
 // Treino da leitura: correção na hora e explicação em português.
