@@ -1923,8 +1923,10 @@ const keepAnswerInView=()=>{const a=document.activeElement;if(!a||typeof a.match
 if(typeof window!=='undefined'&&typeof window.addEventListener==='function'){window.addEventListener('resize',keepAnswerInView);window.visualViewport?.addEventListener?.('resize',keepAnswerInView);}
 document.addEventListener('keydown',dispatchStudyShortcut);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&moreOpen){moreOpen=false;render();}});
-document.addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el||el.disabled)return;Promise.resolve(performAction(el.dataset.action,el)).catch(err=>{console.error(err);notify(err.message||'Ocorreu um erro.',true);});});
+document.addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el||el.disabled)return;Promise.resolve(performAction(el.dataset.action,el)).catch(err=>{console.error(err);notify(err.message||'Algo deu errado. Tente de novo.',true);});});
 document.addEventListener('input',e=>{if(e.target?.id==='tutor-input')localTutor.draft(e.target.value);});
+// Tutor: Ctrl/Cmd+Enter envia; no computador (mouse), Enter sozinho também envia e Shift+Enter quebra linha.
+document.addEventListener('keydown',e=>{if(e.target?.id!=='tutor-input'||e.key!=='Enter'||e.isComposing||e.keyCode===229||e.shiftKey||e.altKey)return;const desk=e.ctrlKey||e.metaKey||matchMedia?.('(hover:hover) and (pointer:fine)')?.matches;if(!desk)return;const b=document.querySelector('button[data-action="tutor-send"]:not([disabled])');if(!b)return;e.preventDefault();b.click();});
 document.addEventListener('change',e=>{if(e.target?.id==='backup-file'||e.target?.id==='course-file')handleFile(e.target);});
 // Teoria, prática e prova ficam sobre a página: o Voltar do aparelho fecha essa camada em vez de sair do app.
 var layerInHistory=false;
