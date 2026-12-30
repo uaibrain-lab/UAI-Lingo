@@ -339,6 +339,46 @@ _ arrancando uno a [uno]
 text:
 Una tarde de verano, y en un jardín de Toledo, me refirió esta singular historia una muchacha muy buena y muy bonita. Mientras me explicaba el misterio de su forma especial, besaba las hojas y los pistilos que iba arrancando uno a uno de la flor que da a su nombre esta leyenda.
 
+@ ajorca-oro | B2 | historia | La ajorca de oro | A:leyendas_becquer_1208_librivox/leyendas_10_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “La ajorca de oro”, que apresenta uma mulher de beleza perigosa e o homem que a ama. A gravação abre com um aviso do LibriVox, o título e o número da parte (I); o trecho abaixo vem logo depois e para no meio da segunda frase.
+? ¿Cómo era ella? | Muy hermosa | Muy anciana | Fea y triste | Pequeña y tímida
+= “Ella era hermosa, hermosa con esa hermosura que inspira el vértigo”.
+? ¿Qué inspira su hermosura? | El vértigo | La calma | La risa | El sueño
+= “esa hermosura que inspira el vértigo”.
+? ¿Cómo llama el narrador a esa hermosura? | Diabólica | Angelical | Común | Infantil
+= “hermosura diabólica, que tal vez presta el demonio a algunos seres”.
+? ¿Qué sentía él por ella? | Un amor sin límite | Miedo y odio | Indiferencia | Una amistad tranquila
+= “El la amaba; la amaba con ese amor que no conoce freno ni límite”.
+_ inspira el [vértigo]
+_ la que soñamos en los [ángeles]
+_ no conoce freno ni [límite]
+* la hermosura = a formosura, a beleza
+* el vértigo = a vertigem
+* el freno = o freio
+text:
+Ella era hermosa, hermosa con esa hermosura que inspira el vértigo, hermosa con esa hermosura que no se parece en nada a la que soñamos en los ángeles y que, sin embargo, es sobrenatural; hermosura diabólica, que tal vez presta el demonio a algunos seres para hacerlos sus instrumentos en la tierra. El la amaba; la amaba con ese amor que no conoce freno ni límite…
+
+@ caudillo-manos-rojas | C1 | historia | El caudillo de las manos rojas | A:leyendas_becquer_1208_librivox/leyendas_04a_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “El caudillo de las manos rojas”, lenda que Bécquer chama de tradição indiana. A gravação abre com um aviso do LibriVox, o título, o subtítulo “Tradición india” e “Canto primero”, I; o trecho abaixo vem logo depois.
+? ¿Qué acaba de pasar? | El sol ha desaparecido | Ha empezado a llover | Ha salido la luna llena | Ha amanecido
+= “Ha desaparecido el sol tras las cimas del Jabwi”.
+? ¿Cómo se llama la ciudad? | Kattak | Jabwi | Orsira | Toledo
+= “a la perla de las ciudades de Orsira, a la gentil Kattak”.
+? ¿Qué hay alrededor de la ciudad? | Bosques de canela y sicomoros | Desiertos de arena | Campos de trigo | Un mar tranquilo
+= “que duerme a sus pies, entre los bosques de canela y sicomoros”.
+? ¿Con qué compara la ciudad? | Con una paloma en su nido | Con un león dormido | Con una joya perdida | Con un barco en el mar
+= “semejante a una paloma que descansa sobre un nido de flores”.
+_ las cimas del [Jabwi]
+_ la gentil [Kattak]
+_ un nido de [flores]
+* la cima = o cume
+* el crespón = o crepe (tecido fino de luto)
+* semejante a = semelhante a, parecido com
+text:
+Ha desaparecido el sol tras las cimas del Jabwi, y la sombra de esta montaña envuelve con un velo de crespón a la perla de las ciudades de Orsira, a la gentil Kattak, que duerme a sus pies, entre los bosques de canela y sicomoros, semejante a una paloma que descansa sobre un nido de flores.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
