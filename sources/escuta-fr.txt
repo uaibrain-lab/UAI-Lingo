@@ -841,6 +841,26 @@ Défilent lentement dans mon âme ; l’Espoir,
 Vaincu, pleure, et l’Angoisse atroce, despotique,
 Sur mon crâne incliné plante son drapeau noir.
 
+@ chaperon | A2 | historia | Le Petit Chaperon rouge | A:contes_temps_passe_librivox/contes_du_temps_passe_02_perrault_64kb.mp3 | https://archive.org/details/contes_temps_passe_librivox
+credit: Charles Perrault, Histoires ou contes du temps passé (1697), voluntários do LibriVox · domínio público
+intro: O começo da Chapeuzinho Vermelho na versão original de Perrault. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? Comment était la petite fille ? | Très jolie | Très méchante | Très grande | Très triste
+= « la plus jolie qu'on eût su voir ».
+? Qui lui a fait le petit chaperon rouge ? | Sa mère-grand | Sa mère | Une voisine | Le loup
+= « Cette bonne femme », a avó, mandou fazer o chapeuzinho.
+? Qu'est-ce que la mère a préparé ? | Des galettes | Une soupe | Un gâteau au chocolat | Du pain
+= « sa mère ayant fait et cuit des galettes ».
+? Pourquoi la petite fille doit-elle aller voir sa mère-grand ? | Elle est malade | C'est son anniversaire | Elle déménage | Elle a peur du loup
+= « on m'a dit qu'elle était malade ».
+_ une petite fille de [village]
+_ un petit chaperon [rouge]
+_ ce petit pot de [beurre]
+* la mère-grand = a avó (forma antiga de grand-mère)
+* seyait = caía bem (do verbo seoir)
+* la galette = um bolinho achatado, uma broa
+text:
+Il était une fois une petite fille de village, la plus jolie qu'on eût su voir: sa mère en était folle, et sa mère-grand plus folle encore. Cette bonne femme lui fit faire un petit chaperon rouge qui lui seyait si bien, que partout on l'appelait le Petit Chaperon Rouge. Un jour, sa mère ayant fait et cuit des galettes, lui dit: Va voir comment se porte ta mère-grand; car on m'a dit qu'elle était malade. Porte-lui une galette et ce petit pot de beurre.
+
 @ bovary | C1 | historia | Madame Bovary : le nouveau | A:madame_bovary_neb_librivox/madamebovary_01_flaubert_64kb.mp3 | https://archive.org/details/madame_bovary_neb_librivox
 credit: Gustave Flaubert, voluntários do LibriVox · domínio público
 intro: A primeira frase do romance: a chegada de um aluno novo. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
