@@ -6,7 +6,7 @@ import {blank,sanitizeState} from '../store.js';
 import {writingShards,mergeWriting} from '../account-sync-model.js';
 assert.equal(validateGrammar(),true);
 assert.equal(perfectionnementModules.length,12);
-assert.equal(grammarModules.length,96);
+assert.equal(grammarModules.length,100);
 const order=['B2','C1','C2'];
 for(const level of order)assert.equal(perfectionnementModules.filter(m=>m.level===level).length,4);
 const counts=[0,0,0,0];

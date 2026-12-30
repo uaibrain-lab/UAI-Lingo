@@ -8,8 +8,8 @@ import {blank,sanitizeState} from '../store.js';
 import {writingShards,mergeWriting} from '../account-sync-model.js';
 assert.equal(validateGrammar(),true);
 assert.equal(precisionGrammarModules.length,9);
-assert.equal(grammarModules.length,96);
-assert.equal(grammarModules.flatMap(m=>m.questions).length,288);
+assert.equal(grammarModules.length,100);
+assert.equal(grammarModules.flatMap(m=>m.questions).length,300);
 assert.deepEqual(['B2','C1','C2'].map(level=>precisionGrammarModules.filter(m=>m.level===level).length),[5,1,3]);
 const linked={
  'b2-passe-simple':'precision-passe-simple','b2-futur-anterieur':'precision-futur-anterieur',
@@ -30,7 +30,7 @@ for(const module of precisionGrammarModules){
 }
 const c=courseManifest.courses['fr-pt-a1'];const lessons=c.units.flatMap(u=>u.lessons.map(l=>({id:l.id,level:u.level})));
 const summary=validateGrammarPathway(lessons,grammarModules);
-assert.deepEqual([summary.lessons,summary.linkedLessons,summary.unlinkedLessons.length,summary.links],[192,182,10,239]);
+assert.deepEqual([summary.lessons,summary.linkedLessons,summary.unlinkedLessons.length,summary.links],[192,190,2,248]);
 const oldKey=grammarKey('etre-identite','production'), newKey=grammarKey('precision-accord-participe','production');
 const original='Je suis étudiant et je prépare mon examen de français.';
 const newer='Les lettres que nous avons écrites montrent cette difficulté.';
@@ -40,6 +40,6 @@ assert.ok(writingShards(state).some(shard=>newKey in shard));
 const merged=mergeWriting(blank(),{[newKey]:{text:newer,at:44}});
 assert.equal(merged.writing[newKey],newer);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r477/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r478/);
 assert.match(sw,/\.\/francais-grammaire-precision\.js/);
-console.log('PASS 9 oficinas autorais, 27 questões, 9 links pertinentes, 10 lacunas deliberadas, persistência legado/novo, offline.');
+console.log('PASS 9 oficinas autorais, 27 questões, 9 links pertinentes, 2 lacunas deliberadas (literatura e provérbios), persistência legado/novo, offline.');

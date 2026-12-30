@@ -12,10 +12,10 @@ assert.equal(validateCulture(index),true);
 assert.equal(frenchCultureModules.length,66);
 assert.equal(frenchCultureModules.reduce((n,m)=>n+m.questions.length,0),198);
 assert.deepEqual([...new Set(frenchCultureModules.map(m=>m.lessonId))].sort(),Object.keys(FRENCH_CULTURE_LINKS).sort());
-assert.equal(index.filter(l=>grammarRecommendations(l.id).length>0).length,182);
-assert.equal(index.filter(l=>grammarRecommendations(l.id).length===0 && cultureForLesson(l.id)).length,10);
+assert.equal(index.filter(l=>grammarRecommendations(l.id).length>0).length,190);
+assert.equal(index.filter(l=>grammarRecommendations(l.id).length===0 && cultureForLesson(l.id)).length,2);
 // Desde a rodada 107, algumas leituras também acompanham lições que já têm oficina de gramática (como no inglês).
-assert.equal(frenchCultureModules.filter(m=>grammarRecommendations(m.lessonId).length>0).length,56);
+assert.equal(frenchCultureModules.filter(m=>grammarRecommendations(m.lessonId).length>0).length,64);
 for(const m of frenchCultureModules){
  assert.equal(cultureById(m.id),m);
  assert.equal(cultureForLesson(m.lessonId),m);

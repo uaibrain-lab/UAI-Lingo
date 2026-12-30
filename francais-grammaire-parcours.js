@@ -325,9 +325,21 @@ export const LESSON_GRAMMAR_MAP=Object.freeze({
   "a2-depuis": ["pratique-depuis-pendant"],
   "a2-savoir-connaitre": ["pratique-savoir-connaitre"],
   "b1-indefinis": ["pratique-indefinis"],
-  "b2-se-faire": ["pratique-faire-causatif"]
+  "b2-se-faire": ["pratique-faire-causatif"],
+  "b2-expressions": ["pratique-pronominaux-figes"],
+  "c1-idiomes": ["pratique-pronominaux-figes"],
+  "c1-faux-amis": ["pratique-constructions-verbales"],
+  "c1-francophonie": ["pratique-variation-regionale"],
+  "c2-variation": ["pratique-variation-regionale"],
+  "c2-synonymes": ["precision-homophones"],
+  "c2-neologismes": ["pratique-feminisation"],
+  "c2-histoire-langue": ["pratique-feminisation", "precision-passe-simple"]
 });
 const MODULE_TITLES=Object.freeze({
+  "pratique-pronominaux-figes": "En e y fixos: s’en aller, en vouloir à, s’y prendre",
+  "pratique-constructions-verbales": "Verbos que enganam: tu me manques, attendre, penser à",
+  "pratique-variation-regionale": "O francês fora da França: septante, souper, tu viens-tu ?",
+  "pratique-feminisation": "Feminização e grafias novas: la ministre, l’autrice, cout",
   "pratique-il-fait": "Il fait beau, il pleut: falar do tempo",
   "pratique-imperatif": "O imperativo: ouvrez, écoute, allons",
   "pratique-pays-villes": "À Paris, en France, au Brésil",
