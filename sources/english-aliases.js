@@ -1,6 +1,16 @@
 // Outras traduções certas para as questões de digitar do inglês (UAI-Lingo). Chave: a resposta do curso; valor: formas que também valem. Contrações e grafia britânica/americana já são aceitas pela correção.
 // A chave é a resposta do curso; vale para as questões de digitar (não para os ditados) e de falar.
 export const ENGLISH_TYPE_ALIASES={
+ "This book is more interesting.": ["This book is much more interesting."],
+ "She was not ready.": ["She wasn't ready yet.", "She was not ready yet."],
+ "He did not buy the ticket.": ["He has not bought the ticket.", "He didn't buy the ticket."],
+ "We missed the bus yesterday.": ["Yesterday we missed the bus."],
+ "We have not started yet.": ["We still have not started.", "We have not begun yet."],
+ "What time does the workshop start?": ["When does the workshop start?", "What time does the workshop begin?"],
+ "Does this bus go to the city centre?": ["Does this bus go downtown?", "Does this bus go into town?", "Does this bus go to the town centre?"],
+ "Please call an ambulance.": ["Call an ambulance, please.", "Please, call an ambulance."],
+ "I wake up early": ["I get up early"],
+ "What time is it?": ["What's the time?", "What is the time?", "Do you have the time?"],
  "Rarely have I heard such a careful answer.": ["Rarely have I heard such a thoughtful answer.", "Seldom have I heard such a careful answer."],
  "The figures may indicate a gradual change.": ["The numbers may indicate a gradual change.", "The figures might indicate a gradual change.", "The figures may point to a gradual change."],
  "The headline subtly framed the decision as a failure": ["The headline subtly presented the decision as a failure", "The headline subtly portrayed the decision as a failure"],
