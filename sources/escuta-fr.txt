@@ -861,6 +861,26 @@ _ ce petit pot de [beurre]
 text:
 Il était une fois une petite fille de village, la plus jolie qu'on eût su voir: sa mère en était folle, et sa mère-grand plus folle encore. Cette bonne femme lui fit faire un petit chaperon rouge qui lui seyait si bien, que partout on l'appelait le Petit Chaperon Rouge. Un jour, sa mère ayant fait et cuit des galettes, lui dit: Va voir comment se porte ta mère-grand; car on m'a dit qu'elle était malade. Porte-lui une galette et ce petit pot de beurre.
 
+@ chat-botte | A2 | historia | Le Chat botté | A:contes_temps_passe_librivox/contes_du_temps_passe_06_perrault_64kb.mp3 | https://archive.org/details/contes_temps_passe_librivox
+credit: Charles Perrault, Histoires ou contes du temps passé (1697), voluntários do LibriVox · domínio público
+intro: O começo do Gato de Botas, de Perrault: um moleiro morre e divide o que tem entre os três filhos. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? Combien d'enfants avait le meunier ? | Trois | Deux | Quatre | Un seul
+= « à trois enfants qu'il avait ».
+? Qu'est-ce que le meunier a laissé ? | Un moulin, un âne et un chat | Une maison et un jardin | Beaucoup d'argent | Un château
+= « que son moulin, son âne et son chat ».
+? Qui a eu le moulin ? | L'aîné | Le second | Le plus jeune | Le notaire
+= « L'aîné eut le moulin. »
+? Qu'est-ce que le plus jeune a reçu ? | Seulement le chat | L'âne | Le moulin | Rien du tout
+= « le plus jeune n'eut que le chat »: ne… que quer dizer só, apenas.
+_ son âne et son [chat]
+_ le pauvre [patrimoine]
+_ Le second eut l'[âne]
+* le meunier = o moleiro
+* le moulin = o moinho
+* ne… que = só, apenas
+text:
+Un meunier ne laissa pour tous biens, à trois enfants qu'il avait, que son moulin, son âne et son chat. Les partages furent bientôt faits: ni le notaire ni le procureur n'y furent point appelés, ils auraient eu bientôt mangé tout le pauvre patrimoine. L'aîné eut le moulin. Le second eut l'âne. Et le plus jeune n'eut que le chat.
+
 @ bovary | C1 | historia | Madame Bovary : le nouveau | A:madame_bovary_neb_librivox/madamebovary_01_flaubert_64kb.mp3 | https://archive.org/details/madame_bovary_neb_librivox
 credit: Gustave Flaubert, voluntários do LibriVox · domínio público
 intro: A primeira frase do romance: a chegada de um aluno novo. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
