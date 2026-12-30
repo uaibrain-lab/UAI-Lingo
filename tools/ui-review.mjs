@@ -166,7 +166,7 @@ async function playLesson(page,device,tag=''){
   if(device.name==='360-escuro'&&await passLesson(page,device)){await click(page,'[data-action="finish-return"]')||await click(page,'[data-action="finish-next"]');
    // Com uma lição concluída: Palavras com cartões e treino de erros em Praticar.
    await go(page,'palavras');await audit(page,'14p-palavras-com-licao',device);
-   if(await click(page,'[data-action="cards-start"]')){await audit(page,'14q-cartao',device);if(await click(page,'[data-action="card-show"]'))await audit(page,'14r-cartao-verso',device);await click(page,'[data-action="card-yes"]');await audit(page,'14s-cartao-seguinte',device);await click(page,'[data-action="cards-close"]');}
+   if(await click(page,'[data-action="cards-start"]')){await audit(page,'14q-cartao',device);await page.locator('.flash.flash-tap .card-word, .flash.flash-tap .card-meaning').first().click().catch(()=>{});await page.waitForTimeout(150);report.cardTap=report.cardTap||{};report.cardTap[device.name]=(await page.locator('[data-action="card-yes"]').count())>0;if((await page.locator('[data-action="card-yes"]').count())>0||await click(page,'[data-action="card-show"]'))await audit(page,'14r-cartao-verso',device);await click(page,'[data-action="card-yes"]');await audit(page,'14s-cartao-seguinte',device);await click(page,'[data-action="cards-close"]');}
    await go(page,'praticar');if(await click(page,'[data-action="start-drill"]')){await page.waitForTimeout(500);await audit(page,'14t-treino-erros',device);await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}
    // Detetive de erros: frases com um erro para achar.
    await go(page,'praticar');if(await click(page,'[data-action="start-drill"][data-id="detetive"]')){await page.waitForTimeout(500);await audit(page,'14u-detetive',device);await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}}}
@@ -529,6 +529,7 @@ lines.push('','## Plano ter, qui e sáb',`- ${JSON.stringify(report.planDays||{}
 lines.push('','## Botão Voltar do celular',...(report.back||[]).map(b=>`- ${b.label}: página ${b.current||'-'} · teoria ${b.theory?'aberta':'fechada'} · exercício ${b.run?'aberto':'fechado'} · confirmação ${b.confirm?'sim':'não'} · no app ${b.inApp?'sim':'NÃO'}`));
 lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
 lines.push('','## Sem internet, nível não baixado',`- ${JSON.stringify(report.offlineLevel||{})}`);
+lines.push('','## Cartão: tocar vira',...Object.entries(report.cardTap||{}).map(([d,v])=>`- ${d}: ${v?'sim':'**não**'}`));
 lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: campo ${k.fieldVisible?'visível':'**encoberto**'} · botão Verificar ${k.checkVisible?'visível':'abaixo (rolar)'}${k.enterChecks===undefined?'':k.enterChecks?' · Enter corrige':' · **Enter não corrige**'}`));
 lines.push('','## Totais axe',...Object.entries(axeTotals).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`));
 lines.push('','## Erros do navegador',...(report.errors.length?report.errors.map(e=>`- ${e.device} ${e.kind}: ${e.message}`):['- nenhum']));
