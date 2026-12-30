@@ -24,7 +24,7 @@ const sh=sessionShards({...initial,sessions});assert.equal(sh.reduce((sum,a)=>su
 const n=mergeProgress({...initial,sessions:sessions.slice(0,250)},{sessions:sessions.slice(250)});assert.equal(n.sessions.length,500);
 const rules=files('firestore.rules');assert.match(rules,/request\.auth\.uid == uid/);assert.match(rules,/writing\/\{shardId\}/);assert.match(rules,/sessions\/\{shardId\}/);assert.match(rules,/sync2\/\{chunkId\}/);assert.match(rules,/allow read, write: if false/);
 const cfg=JSON.parse(files('firebase.json'));assert.equal(cfg.hosting.public,'.');assert.ok(cfg.firestore.rules==='firestore.rules');assert.doesNotMatch(cfg.hosting.headers[0].headers[0].value,/uaibrain\.web\.app/);
-assert.match(files('firebase-config.js'),/CONFIG = null/);
+assert.match(files('firebase-config.js'),/projectId: "falefacil"/);assert.doesNotMatch(files('firebase-config.js'),/private_key|client_secret|BEGIN PRIVATE/i);
 assert.equal(validateFrenchExtension(),true);assert.equal(frenchListening.length,24);assert.equal(frenchListening.filter(x=>x.mediaType==='musica').length,9);
 assert.ok(frenchListening.filter(x=>x.mediaType==='musica').every(x=>x.theory?.explain.length>=80&&x.prompts.length===3));
 const app=appSource();assert.match(app,/action==='link-local-account'/);assert.match(app,/login-email/);assert.match(app,/recovered:/);assert.match(app,/e\.theory\.concept/);

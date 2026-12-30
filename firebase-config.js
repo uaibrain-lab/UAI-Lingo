@@ -1,7 +1,17 @@
 // OPCIONAL: coloque aqui a configuração pública do seu projeto Firebase.
 // Deixe null para usar o aplicativo completamente em modo local/offline.
 // Não coloque segredos ou chaves privadas neste arquivo.
-window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG = null;
+// Projeto falefacil (plano Spark). Estes valores são públicos (vão no site de qualquer jeito); a proteção está
+// nas regras do Firestore e no App Check. O Tutor online só liga quando appCheckSiteKey estiver aqui (docs/TUTOR_IA.md).
+window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG = {
+  apiKey: "AIzaSyA2EjSB_TH4w9Sf8jZDh96wmTpFnRDextU",
+  authDomain: "falefacil.firebaseapp.com",
+  projectId: "falefacil",
+  storageBucket: "falefacil.firebasestorage.app",
+  messagingSenderId: "437179634783",
+  appId: "1:437179634783:web:f3ab5909973f037d1cb7ea",
+  measurementId: "G-1P26QV4ZXV"
+};
 /* Exemplo:
 window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG = {
   apiKey: "...", authDomain: "seu-projeto.firebaseapp.com",
