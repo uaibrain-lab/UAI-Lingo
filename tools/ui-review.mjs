@@ -270,7 +270,7 @@ async function runExtras(device){
  // 9. Uma lição de francês inteira (teclado de acentos, exemplos em francês) e uma de japonês (escrita própria).
  if(device.scheme==='dark'){for(const [id,name] of [['fr-pt-a1','360-frances'],[null,'360-japones']]){({context,page}=await freshContext(device));
   try{const dev={...device,name};
-   if(id)await click(page,`[data-action="select-course"][data-id="${id}"]`);else{const ja=page.locator('[data-action="select-course"]').filter({hasText:/Japon/i}).first();if(!await ja.count())throw Error('sem curso de japonês');await ja.click();await page.waitForTimeout(400);}
+   if(id)await click(page,`[data-action="select-course"][data-id="${id}"]`);else{const ja=page.locator('[data-action="select-course"]').filter({hasText:/Japon/i}).first();if(!await ja.count()){(report.notes=report.notes||[]).push('japonês fora do catálogo enquanto não passa de 75% (course-release.js)');continue;}await ja.click();await page.waitForTimeout(400);}
    await click(page,'[data-action="begin-zero"]');await go(page,'inicio');
    if(await click(page,'[data-action="start-lesson"]')){await audit(page,'40-teoria',dev);if(await click(page,'[data-action="theory-to-practice"]')){await audit(page,'41-exercicio',dev);await playLesson(page,dev);}}
   }catch(e){report.errors.push({device:name,kind:'harness',message:'lição: '+String(e.stack||e).slice(0,300)});}
