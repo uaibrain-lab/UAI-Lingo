@@ -15,15 +15,27 @@ export function onSpeechSilent(callback){onSilent=callback;}
 function watch(utter){clearTimeout(speechWatch);const done=()=>clearTimeout(speechWatch);utter.onstart=done;utter.onerror=done;speechWatch=setTimeout(()=>onSilent?.(),5000);}
 export function speak(text,lang='en-US',rate=.88){
  if(!('speechSynthesis' in window))throw Error('Seu navegador não oferece leitura de voz.');
- speechSynthesis.cancel();const utter=new SpeechSynthesisUtterance(text);utter.lang=lang;utter.rate=rate;utter.pitch=1;
+ const utter=new SpeechSynthesisUtterance(text);utter.lang=lang;utter.rate=rate;utter.pitch=1;
  const list=speechSynthesis.getVoices(),choice=matchingVoices(list,lang)[0];if(list.length&&!choice)throw Error('Seu aparelho não tem voz neste idioma. Leia o texto escrito.');if(choice)utter.voice=choice;
- watch(utter);speechSynthesis.speak(utter);return utter;
+ watch(utter);say(utter);return utter;
+}
+// Celular: o Chrome do Android às vezes engole uma fala pedida logo depois de cancel(), e fica em pausa
+// depois de trocar de aba; o Safari do iPhone só libera a voz depois de uma fala feita dentro de um toque.
+let lastUtter=null,speechUnlocked=false;
+function say(utter){
+ lastUtter=utter;// guarda a referência: sem ela o iPhone pode descartar a fala antes de terminar
+ try{speechSynthesis.resume?.();}catch{}
+ const busy=speechSynthesis.speaking||speechSynthesis.pending;speechSynthesis.cancel();
+ if(busy)setTimeout(()=>{if(lastUtter===utter)speechSynthesis.speak(utter);},90);else speechSynthesis.speak(utter);
+}
+export function unlockSpeech(){
+ if(speechUnlocked||typeof window==='undefined'||!('speechSynthesis' in window))return;speechUnlocked=true;
+ try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;u.rate=10;speechSynthesis.speak(u);}catch{}
 }
 // Sequência de falas com pausa natural e vozes distintas quando disponíveis.
 // Não usa IA paga nem produz arquivo MP3; a qualidade depende das vozes instaladas.
 export function speakConversation(turns,lang='en-US',rate=.86){
  if(!('speechSynthesis' in window))throw Error('Seu aparelho não tem voz para ler em voz alta.');
- speechSynthesis.cancel();
  const list=speechSynthesis.getVoices(),matched=matchingVoices(list,lang);if(list.length&&!matched.length)throw Error('Seu aparelho não tem voz neste idioma. Leia o diálogo escrito.');
  const installed=matched.filter(v=>v.localService===true),all=installed.length?installed:matched;
  const labels=[...new Set(turns.map(x=>x.speaker))];
@@ -31,7 +43,7 @@ export function speakConversation(turns,lang='en-US',rate=.86){
  const play=i=>{if(i>=turns.length)return;const turn=turns[i];
   const utter=new SpeechSynthesisUtterance(turn.text);utter.lang=lang;utter.rate=rate;
   const voice=voices[labels.indexOf(turn.speaker)];if(voice)utter.voice=voice;
-  utter.onend=()=>play(i+1);speechSynthesis.speak(utter);
+  utter.onend=()=>play(i+1);if(i===0)say(utter);else{lastUtter=utter;speechSynthesis.speak(utter);}
  };
  play(0);
 }

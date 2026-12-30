@@ -69,12 +69,17 @@ export function chime(kind='ok'){
  try{
   if(globalThis.localStorage?.getItem('uai-sound')==='0')return;
   const AC=globalThis.AudioContext||globalThis.webkitAudioContext;if(!AC)return;
-  audio=audio||new AC();const t=audio.currentTime;
+  audio=audio||new AC();if(audio.state==='suspended')audio.resume?.();const t=audio.currentTime;
   const notes=kind==='combo'?[660,880,1175]:kind==='level'?[523,659,784,1047]:kind==='chest'?[784,988,1319]:[660,880];
-  notes.forEach((f,i)=>{const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t+i*.07);g.gain.linearRampToValueAtTime(.06,t+i*.07+.01);g.gain.exponentialRampToValueAtTime(.0001,t+i*.07+.22);o.connect(g).connect(audio.destination);o.start(t+i*.07);o.stop(t+i*.07+.25);});
+  notes.forEach((f,i)=>{const o=audio.createOscillator(),g=audio.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,t+i*.07);g.gain.linearRampToValueAtTime(.22,t+i*.07+.01);g.gain.exponentialRampToValueAtTime(.0001,t+i*.07+.22);o.connect(g).connect(audio.destination);o.start(t+i*.07);o.stop(t+i*.07+.25);});
  }catch{}
 }
 
+// O celular só deixa tocar som depois de um toque na tela: o primeiro toque prepara o áudio (em silêncio).
+export function unlockAudio(){
+ try{const AC=globalThis.AudioContext||globalThis.webkitAudioContext;if(!AC)return;audio=audio||new AC();if(audio.state==='suspended')audio.resume?.();
+  const b=audio.createBuffer(1,1,22050),s=audio.createBufferSource();s.buffer=b;s.connect(audio.destination);s.start(0);}catch{}
+}
 // Confete em CSS: some sozinho; com "reduzir movimento" não aparece.
 export function confetti(host=globalThis.document?.body){
  try{

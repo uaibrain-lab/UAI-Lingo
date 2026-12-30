@@ -36,8 +36,8 @@ import {courseManifest,sampleCourses,allLessons,isCorrectForLocale,normalise,val
 import {THEME_COURSES,themeWords,themeProgress,spokenForm,collectWords,wordStatus,STATUS_LABEL,buildDeck,dueWords,studyReminder} from './word-bank.js';
 import {reading as ptReading,PT_PACKS,EN_PACKS,isEnglishHelp,helpLevels,hasPt,isPtLoaded,ensurePt,translation,markdown,block as ptBlock,toolbar as ptToolbar,examplesHTML,promptText,tipText,support as ptSupport} from './theory-pt.js';
 import {markCoursesDirty,getCourseRevision,prepareSave,blank,load,save,sanitizeState,recordReview,streak,streakInfo,bestStreak,completedMap,sessionXP,todayXP,isoDay,mergeProgress} from './store.js';
-import {playerLevel,comboBonus,chestFor,dailyMissions,missionsDone,chime,confetti,accentFor} from './rewards.js';
-import {voiceStatus,onSpeechSilent,speak,speakConversation,canRecognize,startRecognition,stopRecognition,startRecording,stopRecording,cleanupSpeech} from './speech.js';
+import {playerLevel,comboBonus,chestFor,dailyMissions,missionsDone,chime,confetti,accentFor,unlockAudio} from './rewards.js';
+import {voiceStatus,onSpeechSilent,speak,speakConversation,canRecognize,startRecognition,stopRecognition,startRecording,stopRecording,cleanupSpeech,unlockSpeech} from './speech.js';
 import {isRenderableCourse} from './course-validate.js';
 import {configured,currentUser,login,loginEmail,registerEmail,resetEmailPassword,logout,deleteAccount,pullAndMerge,push,resume,cloudPayload} from './firebase-sync.js';
 import {accountGuard,hasLocalProgress,validateRestoreOwnership} from './account-sync-model.js';
@@ -1102,6 +1102,8 @@ let audioSilent=false;
 // Escuta e ditado (escrever o que ouviu) mostram o mesmo botão de áudio.
 const hearsAudio=q=>q?.type==='listen'||(q?.type==='type'&&!!q.speech);
 onSpeechSilent(()=>{audioSilent=true;if(run&&!run.finished&&!run.feedback&&hearsAudio(currentQ()))render();});
+// Primeiro toque na tela libera voz e sons no celular (iPhone e Android só tocam depois de um gesto).
+{const unlock=()=>{unlockSpeech();unlockAudio();for(const e of ['pointerdown','touchend','keydown'])globalThis.removeEventListener?.(e,unlock,true);};for(const e of ['pointerdown','touchend','keydown'])globalThis.addEventListener?.(e,unlock,true);}
 globalThis.speechSynthesis?.addEventListener?.('voiceschanged',()=>{if(run&&!run.finished&&!run.feedback&&hearsAudio(currentQ())&&voiceStatus(course().locale)==='missing')render();});
 function voiceSteps(){const ua=navigator.userAgent||'';if(isIOS())return 'Ajustes → Acessibilidade → Conteúdo Falado → Vozes.';if(/android/i.test(ua))return 'Abra Configurações, busque “texto para fala” e baixe os dados de voz do idioma.';if(/mac os/i.test(ua))return 'Ajustes do Sistema → Acessibilidade → Conteúdo Falado → Voz do sistema.';if(/linux|cros/i.test(ua))return 'Use o Chrome ou o Edge, que trazem vozes on-line.';return 'Configurações → Hora e idioma → Fala → Adicionar vozes. O Edge já traz vozes on-line.';}
 function soundHelp(){const missing=voiceStatus(course().locale)==='missing';if(!missing&&!audioSilent)return '';const lang=course().language.toLowerCase();
