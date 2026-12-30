@@ -11316,7 +11316,10 @@
               "prompt": "Traduza: “Era noite e chovia.”",
               "answer": "Il faisait nuit et il pleuvait",
               "tip": "O cenário de uma história vai no imparfait: il faisait nuit, il pleuvait. O que acontece de repente vai no passé composé.",
-              "id": "b1-pc-imparfait-q7"
+              "id": "b1-pc-imparfait-q7",
+              "aliases": [
+                "C’était la nuit et il pleuvait"
+              ]
             }
           ]
         },
@@ -12280,7 +12283,10 @@
               "prompt": "Traduza: “Se eu fosse rico, viajaria muito.”",
               "answer": "Si j’étais riche je voyagerais beaucoup",
               "tip": "Être no imparfait é j’étais: si j’étais riche. A consequência vai no condicional: je voyagerais.",
-              "id": "b1-hypothese-q7"
+              "id": "b1-hypothese-q7",
+              "aliases": [
+                "Je voyagerais beaucoup si j’étais riche"
+              ]
             }
           ]
         },
@@ -12408,7 +12414,10 @@
               "prompt": "Traduza: “Ele saiu correndo.”",
               "answer": "Il est sorti en courant",
               "tip": "En courant indica o modo: saiu correndo. Sortir usa être no passé composé: il est sorti.",
-              "id": "b1-gerondif-q7"
+              "id": "b1-gerondif-q7",
+              "aliases": [
+                "Il est parti en courant"
+              ]
             }
           ]
         }
@@ -12682,7 +12691,10 @@
               "prompt": "Traduza: “Tenho medo de que ele esteja doente.”",
               "answer": "J’ai peur qu’il soit malade",
               "tip": "Avoir peur que pede subjonctif: j’ai peur qu’il soit malade. Que vira qu’ antes de il.",
-              "id": "b1-subjonctif2-q7"
+              "id": "b1-subjonctif2-q7",
+              "aliases": [
+                "J’ai peur qu’il ne soit malade"
+              ]
             }
           ]
         },
@@ -12957,7 +12969,11 @@
               "prompt": "Traduza: “A porta é fechada às seis horas.”",
               "answer": "La porte est fermée à six heures",
               "tip": "Na passiva, fermée concorda com la porte. À six heures marca o horário.",
-              "id": "b1-passif-q7"
+              "id": "b1-passif-q7",
+              "aliases": [
+                "La porte est fermée à 6 heures",
+                "On ferme la porte à six heures"
+              ]
             }
           ]
         },
@@ -13931,7 +13947,10 @@
               "prompt": "Traduza: “Entendi perfeitamente a explicação.”",
               "answer": "J’ai parfaitement compris l’explication",
               "tip": "Advérbios em -ment também podem ir entre o auxiliar e o particípio: j’ai parfaitement compris.",
-              "id": "b1-adverbes-q7"
+              "id": "b1-adverbes-q7",
+              "aliases": [
+                "J’ai très bien compris l’explication"
+              ]
             }
           ]
         },
@@ -14480,7 +14499,10 @@
               "prompt": "Traduza: “Cada um deve levar alguma coisa.”",
               "answer": "Chacun doit apporter quelque chose",
               "tip": "Chacun = cada um, sempre com o verbo no singular. Apporter = levar, trazer (algo).",
-              "id": "b1-indefinis-q7"
+              "id": "b1-indefinis-q7",
+              "aliases": [
+                "Chacun doit amener quelque chose"
+              ]
             }
           ]
         }
@@ -14769,7 +14791,10 @@
               "prompt": "Traduza: “Prefiro que você não fume aqui.”",
               "answer": "Je préfère que tu ne fumes pas ici",
               "tip": "Préférer que pede subjonctif: je préfère que tu ne fumes pas. Nos verbos em -er, soa igual ao presente.",
-              "id": "b1-souhaits-q7"
+              "id": "b1-souhaits-q7",
+              "aliases": [
+                "Je préfère que vous ne fumiez pas ici"
+              ]
             }
           ]
         },
@@ -15186,7 +15211,11 @@
               "prompt": "Traduza: “Posso convidar amigos, contanto que avise.”",
               "answer": "Je peux inviter des amis à condition de prévenir",
               "tip": "À condition de + infinitivo = contanto que, desde que (mesmo sujeito). Prévenir = avisar.",
-              "id": "b1-colocation-q7"
+              "id": "b1-colocation-q7",
+              "aliases": [
+                "Je peux inviter des amis à condition que je prévienne",
+                "Je peux inviter des amis pourvu que je prévienne"
+              ]
             }
           ]
         },
@@ -15458,7 +15487,11 @@
               "prompt": "Traduza: “Embora ela esteja doente, ela trabalha.”",
               "answer": "Bien qu’elle soit malade elle travaille",
               "tip": "Bien que + subjonctif na concessão: bien qu’elle soit malade. A oração principal fica no indicativo: elle travaille.",
-              "id": "b2-concession-q7"
+              "id": "b2-concession-q7",
+              "aliases": [
+                "Même si elle est malade, elle travaille",
+                "Elle travaille bien qu’elle soit malade"
+              ]
             }
           ]
         },
@@ -16144,7 +16177,10 @@
               "prompt": "Traduza: “Ele não respondeu: deve ter esquecido.”",
               "answer": "Il n’a pas répondu il aura oublié",
               "tip": "O futur antérieur também faz suposição sobre o passado: il aura oublié (ele deve ter esquecido).",
-              "id": "b2-futur-anterieur-q7"
+              "id": "b2-futur-anterieur-q7",
+              "aliases": [
+                "Il n’a pas répondu, il a dû oublier"
+              ]
             }
           ]
         }
@@ -17638,7 +17674,11 @@
               "prompt": "Traduza: “Caso haja atraso, avisaremos.”",
               "answer": "Au cas où il y aurait un retard, nous préviendrons",
               "tip": "Au cas où = caso, e pede o condicional: au cas où il y aurait un retard.",
-              "id": "b2-condition-q7"
+              "id": "b2-condition-q7",
+              "aliases": [
+                "En cas de retard, nous préviendrons",
+                "Au cas où il y aurait du retard, nous préviendrons"
+              ]
             }
           ]
         },
@@ -18325,7 +18365,10 @@
               "prompt": "Traduza: “Cada um enviará suas propostas até sexta.”",
               "answer": "Chacun enverra ses propositions d’ici vendredi",
               "tip": "D’ici vendredi = até sexta (prazo). Chacun pede verbo no singular: chacun enverra.",
-              "id": "b2-reunion-q7"
+              "id": "b2-reunion-q7",
+              "aliases": [
+                "Chacun enverra ses propositions avant vendredi"
+              ]
             }
           ]
         },
@@ -18459,7 +18502,11 @@
               "prompt": "Traduza: “Peço que aceite minhas desculpas.”",
               "answer": "Je vous prie d’accepter mes excuses",
               "tip": "Prier quelqu’un de + infinitivo = pedir a alguém (formal): je vous prie d’accepter.",
-              "id": "b2-lettre-formelle-q7"
+              "id": "b2-lettre-formelle-q7",
+              "aliases": [
+                "Je vous prie d’agréer mes excuses",
+                "Veuillez accepter mes excuses"
+              ]
             }
           ]
         },
@@ -18590,7 +18637,11 @@
               "prompt": "Traduza: “Se vocês pagarem à vista, faremos um desconto.”",
               "answer": "Si vous payez comptant, nous ferons une remise",
               "tip": "Si + presente, futuro: si vous payez comptant, nous ferons une remise. Comptant = à vista.",
-              "id": "b2-negociation-q7"
+              "id": "b2-negociation-q7",
+              "aliases": [
+                "Si vous payez comptant, nous vous ferons une remise",
+                "Si vous payez comptant, nous ferons une réduction"
+              ]
             }
           ]
         }
@@ -18868,7 +18919,10 @@
               "prompt": "Traduza: “Quem controla essas informações?”",
               "answer": "Qui contrôle ces informations",
               "tip": "Qui como sujeito da pergunta não precisa de inversão: qui contrôle ces informations ?",
-              "id": "b2-numerique-q7"
+              "id": "b2-numerique-q7",
+              "aliases": [
+                "Qui contrôle ces données"
+              ]
             }
           ]
         },
@@ -19138,7 +19192,9 @@
               "prompt": "Traduza com inversão: “Talvez ela saiba.”",
               "answer": "Peut-être sait-elle",
               "tip": "O enunciado exige inversão: Peut-être sait-elle. A alternativa Peut-être qu’elle sait também pode ser gramatical, mas não apresenta inversão e, por isso, não atende à tarefa.",
-              "aliases": [],
+              "aliases": [
+                "Sans doute sait-elle"
+              ],
               "id": "c1-inversion-q7"
             }
           ]
@@ -19554,7 +19610,10 @@
               "prompt": "Traduza: “Ele cometeu um erro.”",
               "answer": "Il a fait une erreur",
               "tip": "Erro se “faz” em francês: faire une erreur (ou commettre une erreur, mais formal).",
-              "id": "c1-collocations-q7"
+              "id": "c1-collocations-q7",
+              "aliases": [
+                "Il a commis une erreur"
+              ]
             }
           ]
         },
@@ -20089,7 +20148,10 @@
               "prompt": "Traduza: “Esses dados parecem indicar uma tendência.”",
               "answer": "Ces données semblent indiquer une tendance",
               "tip": "Ces données semblent indiquer une tendance: sembler atenua, e semblent concorda com données, plural.",
-              "id": "c1-academique-q7"
+              "id": "c1-academique-q7",
+              "aliases": [
+                "Ces données semblent montrer une tendance"
+              ]
             }
           ]
         },
@@ -21611,7 +21673,10 @@
               "prompt": "Traduza: “Essa decisão levanta mais perguntas do que respostas.”",
               "answer": "Cette décision soulève plus de questions que de réponses",
               "tip": "Soulever une question = levantar uma questão. Plus de… que de… = mais… do que….",
-              "id": "c1-editorial-q7"
+              "id": "c1-editorial-q7",
+              "aliases": [
+                "Cette décision pose plus de questions que de réponses"
+              ]
             }
           ]
         },
@@ -21740,7 +21805,10 @@
               "prompt": "Traduza: “O desemprego recuou um ponto.”",
               "answer": "Le chômage a reculé d’un point",
               "tip": "Reculer de + quantidade = recuar, diminuir em: le chômage a reculé d’un point.",
-              "id": "c1-chiffres-q7"
+              "id": "c1-chiffres-q7",
+              "aliases": [
+                "Le chômage a baissé d’un point"
+              ]
             }
           ]
         },
@@ -21872,7 +21940,10 @@
               "prompt": "Traduza: “Ela deve estar no escritório.”",
               "answer": "Elle doit être au bureau",
               "tip": "Devoir pode indicar suposição: elle doit être au bureau = ela deve estar no escritório.",
-              "id": "c1-certitude-q7"
+              "id": "c1-certitude-q7",
+              "aliases": [
+                "Elle est sans doute au bureau"
+              ]
             }
           ]
         }
@@ -22154,7 +22225,11 @@
               "prompt": "Traduza: “Em resumo, nenhuma solução se impõe.”",
               "answer": "En somme, aucune solution ne s’impose",
               "tip": "S’imposer = impor-se, parecer evidente. Aucune solution ne s’impose = nenhuma solução se destaca.",
-              "id": "c1-synthese-note-q7"
+              "id": "c1-synthese-note-q7",
+              "aliases": [
+                "Bref, aucune solution ne s’impose",
+                "En résumé, aucune solution ne s’impose"
+              ]
             }
           ]
         },
@@ -22569,7 +22644,10 @@
               "prompt": "Traduza: “Ele está sempre no mundo da lua.”",
               "answer": "Il est toujours dans la lune",
               "tip": "Être dans la lune = estar no mundo da lua, distraído.",
-              "id": "c1-idiomes-q7"
+              "id": "c1-idiomes-q7",
+              "aliases": [
+                "Il est toujours dans les nuages"
+              ]
             }
           ]
         },
@@ -22978,7 +23056,10 @@
               "prompt": "Traduza: “A casa que eles compraram.”",
               "answer": "La maison qu’ils ont achetée",
               "tip": "Que retoma la maison, objeto direto antes do verbo: la maison qu’ils ont achetée.",
-              "id": "c2-accord-participe-q7"
+              "id": "c2-accord-participe-q7",
+              "aliases": [
+                "La maison qu’elles ont achetée"
+              ]
             }
           ]
         },
@@ -23109,7 +23190,11 @@
               "prompt": "Traduza (passé simple): “Ele hesitou, depois partiu.”",
               "answer": "Il hésita puis partit",
               "tip": "No passé simple, os verbos em -er terminam em -a (il hésita) e partir faz il partit.",
-              "id": "c2-ponctuation-style-q7"
+              "id": "c2-ponctuation-style-q7",
+              "aliases": [
+                "Il hésita, puis partit",
+                "Il hésita, puis il partit"
+              ]
             }
           ]
         }
@@ -23654,7 +23739,10 @@
               "prompt": "Traduza (quiasmo): “Comer para viver, e não viver para comer.”",
               "answer": "Manger pour vivre et non vivre pour manger",
               "tip": "O quiasmo reorganiza termos em ordem cruzada: vivre / manger torna-se manger / vivre, produzindo contraste de prioridades.",
-              "id": "c2-rhetorique-q7"
+              "id": "c2-rhetorique-q7",
+              "aliases": [
+                "Il faut manger pour vivre et non vivre pour manger"
+              ]
             }
           ]
         },
@@ -23925,7 +24013,10 @@
               "prompt": "Traduza: “É forçoso reconhecer que o problema persiste.”",
               "answer": "Force est de constater que le problème persiste",
               "tip": "Persister é “persistir”: le problème persiste. Force est de constater que abre a frase no registro formal.",
-              "id": "c2-synthese-critique-q7"
+              "id": "c2-synthese-critique-q7",
+              "aliases": [
+                "Force est de reconnaître que le problème persiste"
+              ]
             }
           ]
         }
@@ -24329,7 +24420,10 @@
               "prompt": "Traduza: “Releio para corrigir as concordâncias.”",
               "answer": "Je relis pour corriger les accords",
               "tip": "Les accords são as concordâncias. Relire pour corriger é a última etapa de qualquer produção escrita.",
-              "id": "c2-examen-q7"
+              "id": "c2-examen-q7",
+              "aliases": [
+                "Je me relis pour corriger les accords"
+              ]
             }
           ]
         }
@@ -24470,7 +24564,11 @@
               "prompt": "Traduza: “A repetição dá força ao discurso.”",
               "answer": "La répétition donne de la force au discours",
               "tip": "Donner de la force à = dar força a. O partitivo de la acompanha force aqui.",
-              "id": "c2-figures-q7"
+              "id": "c2-figures-q7",
+              "aliases": [
+                "La répétition donne du poids au discours",
+                "La répétition renforce le discours"
+              ]
             }
           ]
         },
@@ -24602,7 +24700,10 @@
               "prompt": "Traduza: “No caso, trata-se de um erro.”",
               "answer": "En l’occurrence, il s’agit d’une erreur",
               "tip": "En l’occurrence = no caso, neste caso específico. Il s’agit de = trata-se de.",
-              "id": "c2-cohesion-q7"
+              "id": "c2-cohesion-q7",
+              "aliases": [
+                "En l’espèce, il s’agit d’une erreur"
+              ]
             }
           ]
         },
@@ -24876,7 +24977,10 @@
               "prompt": "Traduza: “Ela pensava que era tarde demais.”",
               "answer": "Elle pensait qu’il était trop tard",
               "tip": "Pensar no passado pede imparfait na oração seguinte: elle pensait qu’il était trop tard.",
-              "id": "c2-concordance-q7"
+              "id": "c2-concordance-q7",
+              "aliases": [
+                "Elle croyait qu’il était trop tard"
+              ]
             }
           ]
         },
@@ -25137,7 +25241,11 @@
               "prompt": "Traduza: “Coloque o máximo de exemplos possível.”",
               "answer": "Mettez le plus d’exemples possible",
               "tip": "Depois de le plus de… possible, possible não varia: le plus d’exemples possible.",
-              "id": "c2-pieges-accord-q7"
+              "id": "c2-pieges-accord-q7",
+              "aliases": [
+                "Mettez le maximum d’exemples possible",
+                "Mettez autant d’exemples que possible"
+              ]
             }
           ]
         }
@@ -25541,7 +25649,11 @@
               "prompt": "Traduza: “O autor zomba dos poderosos.”",
               "answer": "L’auteur se moque des puissants",
               "tip": "Se moquer de = zombar de, rir de: l’auteur se moque des puissants.",
-              "id": "c2-ironie-satire-q7"
+              "id": "c2-ironie-satire-q7",
+              "aliases": [
+                "L’auteur raille les puissants",
+                "L’auteur tourne en dérision les puissants"
+              ]
             }
           ]
         }
@@ -25954,7 +26066,10 @@
               "prompt": "Traduza: “Convém interpretar esses números com cautela.”",
               "answer": "Il convient d’interpréter ces chiffres avec prudence",
               "tip": "Il convient de + infinitivo = convém: il convient d’interpréter ces chiffres avec prudence.",
-              "id": "c2-scientifique-q7"
+              "id": "c2-scientifique-q7",
+              "aliases": [
+                "Il convient d’interpréter ces chiffres avec précaution"
+              ]
             }
           ]
         }
@@ -26359,7 +26474,10 @@
               "prompt": "Traduza: “Essa expressão não tem equivalente exato.”",
               "answer": "Cette expression n’a pas d’équivalent exact",
               "tip": "Na negação, un/une vira de: cette expression n’a pas d’équivalent exact.",
-              "id": "c2-mediation-q7"
+              "id": "c2-mediation-q7",
+              "aliases": [
+                "Cette expression n’a aucun équivalent exact"
+              ]
             }
           ]
         }
