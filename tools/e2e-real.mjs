@@ -7,7 +7,7 @@ try{
  page.on('pageerror',e=>failed.push(e.message));
  await page.goto('http://127.0.0.1:8017/',{waitUntil:'domcontentloaded',timeout:15000});
  await page.waitForSelector('#app .layout, #app .welcome-learning',{timeout:10000});
- assert.match(await page.title(),/UaiBrain Línguas/);
+ assert.match(await page.title(),/Fala Fácil/);
  // First load is English; course switch is available under Idiomas.
  await page.locator('button[data-action="nav"][data-route="cursos"]:visible').first().click();
  await page.locator('button[data-action="select-course"][data-id="fr-pt-a1"]').first().click();
