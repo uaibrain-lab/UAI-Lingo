@@ -39,10 +39,18 @@ try{
 
  // 2. Publica a nova versão no mesmo endereço e pede a atualização, como o navegador faz.
  point(NEW);
- await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg?.update();});
+ // Confere, fora do navegador, que todos os arquivos que o service worker novo pré-carrega existem no servidor.
+ {const sw=fs.readFileSync(path.join(NEW,'sw.js'),'utf8'),list=[...sw.match(/const SHELL=\[([\s\S]*?)\];/)[1].matchAll(/'([^']+)'/g)].map(m=>m[1]);const bad=[];
+  for(const f of list){const r=await fetch(new URL(f,URL_)).catch(e=>({ok:false,status:String(e)}));if(!r.ok)bad.push(f+':'+r.status);}
+  ok('arquivos do pré-carregamento existem',!bad.length,bad.slice(0,8).join(', '));}
+ await page.evaluate(()=>{window.__sw=[];navigator.serviceWorker.getRegistration().then(reg=>{reg.addEventListener('updatefound',()=>{const w=reg.installing;window.__sw.push('updatefound');w?.addEventListener('statechange',()=>window.__sw.push(w.state));});});});
+ await page.waitForTimeout(300);
+ const upd=await page.evaluate(async()=>{try{const reg=await navigator.serviceWorker.getRegistration();await reg?.update();return 'ok';}catch(e){return String(e);}});
+ console.log('update():',upd);
  const banner=await page.waitForSelector('#update-banner',{timeout:45000}).then(()=>true).catch(()=>false);
  const swState=await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();const sw=await fetch('./sw.js',{cache:'no-store'}).then(r=>r.text()).catch(e=>String(e));return {installing:reg?.installing?.state||null,waiting:reg?.waiting?.state||null,active:reg?.active?.scriptURL||null,cacheLine:(sw.match(/const CACHE='[^']+'/)||[''])[0]};});
  console.log('estado do service worker:',JSON.stringify(swState));
+ console.log('eventos do service worker:',JSON.stringify(await page.evaluate(()=>window.__sw)));
  ok('aviso de nova versão aparece',banner);
  // Antes de trocar: a página antiga ainda aberta pede um módulo no endereço antigo e recebe o de src/.
  if(banner){await Promise.all([page.waitForEvent('load',{timeout:20000}).catch(()=>{}),page.click('#update-banner [data-action="pwa-update"]')]);}
