@@ -18,7 +18,7 @@ export function leave(){open=null;work=null;}
 const scenes=()=>packs.get(lang)?.scenes||[];
 const sub=(text,cl)=>text?`<small class="${cl}">${host.esc(text)}</small>`:'';
 function talk(){const {esc,btn}=host,x=open,w=work;
- return `<div class="fala-tools">${btn('fala-play-all','♫ Ouvir a conversa','btn primary')}${btn('fala-pt',w.pt?'✓ Tradução':'Tradução','btn secondary',`aria-pressed="${w.pt}"`)}${btn('fala-role',w.role?'✓ Eu sou o B':'Eu sou o B','btn secondary',`aria-pressed="${w.role}"`)}</div>
+ return `<div class="fala-tools">${btn('fala-play-all','♫ Ouvir a conversa','btn primary')}${btn('fala-pt',w.pt?'<b aria-hidden="true">✓</b> Tradução':'Tradução','btn secondary',`aria-pressed="${w.pt}"`)}${btn('fala-role',w.role?'<b aria-hidden="true">✓</b> Eu sou o B':'Eu sou o B','btn secondary',`aria-pressed="${w.role}"`)}</div>
  ${w.role?'<p class="muted small">Diga a fala de B em voz alta antes de revelar. Vale dizer de outro jeito.</p>':''}
  <ol class="fala-lines">${x.lines.map((l,i)=>{const hidden=w.role&&l.who==='B'&&!w.shown[i];return `<li class="fala-line ${l.who==='B'?'b':'a'}"><span class="fala-who" aria-hidden="true">${l.who}</span><div>${hidden?`<p class="fala-hint">${esc(l.pt)}</p>${btn('fala-show','Revelar fala','btn secondary',`data-index="${i}"`)}`:`<p lang="${lang}">${esc(l.text)}</p>${sub(l.reading,'fala-reading')}${w.pt?sub(l.pt,'fala-meaning'):''}`}</div>${hidden?'':btn('fala-play','♫','btn secondary fala-say',`data-index="${i}" aria-label="Ouvir a fala ${i+1}"`)}</li>`;}).join('')}</ol>`;}
 function quiz(){const {esc,btn}=host,w=work,list=exercises(open),ready=list.every((q,i)=>w.answers[i]),right=list.filter((q,i)=>w.answers[i]===q.answer).length;
