@@ -22,7 +22,7 @@ on:
       - '.github/workflows/ui-review.yml'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: ui-review-${{ github.ref }}
   cancel-in-progress: false
@@ -32,9 +32,10 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
+        with: {persist-credentials: false}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
-      - run: npm install --no-save --no-package-lock playwright-core@1.63.0 axe-core@4.10.3
+      - run: npm install --ignore-scripts --no-save --no-package-lock playwright-core@1.63.0 axe-core@4.10.3
       # Usa o Chrome que já vem no runner (o instalador do Playwright não cobre todas as versões do Ubuntu).
       # Fontes para japonês, chinês e coreano: sem elas os caracteres viram quadrados nas fotos.
       - run: timeout 150 sh -c "sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk" >/dev/null 2>&1 || true
@@ -46,8 +47,24 @@ jobs:
           UI_REVIEW_URL=http://127.0.0.1:8017/ UI_REVIEW_APP_DIR=. node tools/ui-review.mjs
       - if: always()
         run: cat ui-review/report.md >> "$GITHUB_STEP_SUMMARY" || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-review
+          path: ui-review/
+          retention-days: 14
+  # Só este job pode escrever no repositório, e ele não instala nada: apenas envia as fotos prontas.
+  fotos:
+    needs: ui
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: ui-review, path: ui-review}
       # Fotos também num ramo à parte (sempre substituído), para revisão sem baixar artefatos.
-      - if: always() && github.ref == 'refs/heads/main'
+      - if: always()
         run: |
           [ -d ui-review ] || exit 0
           cd ui-review
@@ -57,9 +74,3 @@ jobs:
           echo "Fotos geradas por .github/workflows/ui-review.yml a partir de ${GITHUB_SHA}. Ramo substituído a cada execução." > README.md
           git add -A && git commit -q -m "Fotos da revisão de UI (${GITHUB_SHA::7})"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" HEAD:ui-review-fotos
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: ui-review
-          path: ui-review/
-          retention-days: 14

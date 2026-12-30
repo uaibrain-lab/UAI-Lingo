@@ -22,12 +22,18 @@ const data={
 };
 const writing={schemaVersion:{integerValue:'1'},writing:{mapValue:{fields:{}}}};
 const sessions={schemaVersion:{integerValue:'1'},sessions:{arrayValue:{values:[]}}};
-async function user(label){
+async function user(label,{verified=true}={}){
  const email=`f55-${label}-${randomUUID().slice(0,8)}@example.test`;
  const result=await request(`${authBase}/identitytoolkit.googleapis.com/v1/accounts:signUp?key=fake-key`,{method:'POST',body:{email,password:'TestPass#2026!',returnSecureToken:true}});
  assert.equal(result.status,200,`Auth Emulator signup ${label}: ${JSON.stringify(result.body)}`);
  assert(result.body?.idToken && result.body?.localId);
- return {token:result.body.idToken,uid:result.body.localId};
+ if(!verified)return {token:result.body.idToken,uid:result.body.localId};
+ // As regras só aceitam gravação com e-mail verificado: marca no emulador e entra de novo para renovar o token.
+ const update=await request(`${authBase}/identitytoolkit.googleapis.com/v1/projects/demo-uaibrain-linguas/accounts:update`,{method:'POST',token:'owner',body:{localId:result.body.localId,emailVerified:true}});
+ assert.equal(update.status,200,`Auth Emulator verify ${label}: ${JSON.stringify(update.body)}`);
+ const signed=await request(`${authBase}/identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=fake-key`,{method:'POST',body:{email,password:'TestPass#2026!',returnSecureToken:true}});
+ assert.equal(signed.status,200);
+ return {token:signed.body.idToken,uid:result.body.localId};
 }
 async function expect(label,expected,url,opt){
  const r=await request(url,opt);
@@ -42,6 +48,8 @@ try{
  const mainB=`${dbBase}/users/${B.uid}/progress/main`;
  const notes=`${dbBase}/users/${A.uid}/writing/shard_0`;
  const sess=`${dbBase}/users/${A.uid}/sessions/shard_1`;
+ const C=await user('sem-verificacao',{verified:false});
+ await expect('conta sem e-mail verificado não grava',403,`${dbBase}/users/${C.uid}/progress/main`,{method:'PATCH',token:C.token,body:{fields:data}});
  await expect('A grava progresso próprio',200,main,{method:'PATCH',token:A.token,body:{fields:data}});
  await expect('A lê progresso próprio',200,main,{token:A.token});
  await expect('B grava progresso próprio',200,mainB,{method:'PATCH',token:B.token,body:{fields:data}});

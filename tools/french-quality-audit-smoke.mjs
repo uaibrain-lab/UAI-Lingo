@@ -111,7 +111,7 @@ const report=['# Auditoria automática do francês — v0.54.0','',
  '## Limitações e pendências','',
  '- O validador não comprova naturalidade, unicidade semântica das alternativas, precisão de todo o conteúdo, acessibilidade nem correspondência efetiva a CEFR.','- Gravações autênticas vinculadas externamente requerem conferência de disponibilidade/licença por humanos.',
  '- É necessária revisão por professor(a) com protocolo de dupla verificação dos níveis A1–C2 e correção de redação/fala reais.','- Homologação Firebase, PWA e testes físicos seguem pendentes.',''];
-if(process.argv.includes('--report'))writeFileSync(new URL('../AUDITORIA_FRANCES_V54.md',import.meta.url),report.join('\n'),'utf8');
+if(process.argv.includes('--report'))writeFileSync(new URL('../docs/AUDITORIA_FRANCES_V54.md',import.meta.url),report.join('\n'),'utf8');
 // Alternativas de lacuna não podem ganhar um "à", "de" ou "hier" solto no fim só para ficarem mais longas.
 for(const level of ['a1','a2','b1','b2','c1','c2']){const pack=JSON.parse(readFileSync(new URL(`../content/fr-pt-a1-${level}.json`,import.meta.url)));for(const u of pack.units)for(const l of u.lessons)for(const q of l.exercises)if(q.type==='choice'&&/___/.test(q.prompt||''))for(const c of q.choices)if(c!==q.answer&&c!=='pas de'&&/\s(à|de|hier)$/.test(c)&&!/\s(à|de)$/.test(q.answer))throw Error(`Alternativa artificial em ${q.id}: ${c}`);}
 console.log(`PASS francês: ${lessonCount} lições, ${exerciseCount} exercícios, ${grammarModules.length} oficinas de gramática, ${frenchCultureModules.length} contextuais, seis bilans; seis erratas e acentos verificados; ${flagged.length} itens para triagem.`);

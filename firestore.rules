@@ -1,9 +1,11 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    // Gravar exige e-mail verificado (o login com Google já vem verificado): dificulta contas descartáveis.
+    function verified() { return request.auth.token.email_verified == true; }
     match /users/{uid}/progress/{docId} {
       allow read: if request.auth != null && request.auth.uid == uid && docId == 'main';
-      allow create, update: if request.auth != null && request.auth.uid == uid && docId == 'main'
+      allow create, update: if request.auth != null && request.auth.uid == uid && verified() && docId == 'main'
         && request.resource.data.keys().hasOnly(['sessions','reviews','updatedAt','schemaVersion','waivers','courseOnboarding','mastery','videoWatched'])
         && request.resource.data.schemaVersion == 1
         && request.resource.data.sessions is list
@@ -25,7 +27,7 @@ service cloud.firestore {
     match /users/{uid}/writing/{shardId} {
       allow read: if request.auth != null && request.auth.uid == uid
         && shardId.matches('^shard_[0-7]$');
-      allow create, update: if request.auth != null && request.auth.uid == uid
+      allow create, update: if request.auth != null && request.auth.uid == uid && verified()
         && shardId.matches('^shard_[0-7]$')
         && request.resource.data.keys().hasOnly(['schemaVersion','writing'])
         && request.resource.data.schemaVersion == 1
@@ -37,7 +39,7 @@ service cloud.firestore {
     match /users/{uid}/sessions/{shardId} {
       allow read: if request.auth != null && request.auth.uid == uid
         && shardId.matches('^shard_[0-7]$');
-      allow create, update: if request.auth != null && request.auth.uid == uid
+      allow create, update: if request.auth != null && request.auth.uid == uid && verified()
         && shardId.matches('^shard_[0-7]$')
         && request.resource.data.keys().hasOnly(['schemaVersion','sessions'])
         && request.resource.data.schemaVersion == 1
@@ -54,7 +56,7 @@ service cloud.firestore {
     match /users/{uid}/sync2/{chunkId} {
       // Leitura sem depender do ID: consultas por "rev" precisam ser provadas apenas pelo dono.
       allow read: if request.auth != null && request.auth.uid == uid;
-      allow create, update: if request.auth != null && request.auth.uid == uid
+      allow create, update: if request.auth != null && request.auth.uid == uid && verified()
         && chunkId.matches('^(ses_[0-9]{6}_[0-3]|rev_[0-9]{3}|wri_[0-9]{2}|mst_[0-9]{2}|wav_[0-7]|onb_0|vid_0|day_[a-z0-9]{8})$')
         && request.resource.data.keys().hasOnly(['schemaVersion','kind','items','rev'])
         && request.resource.data.schemaVersion == 2
