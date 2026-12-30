@@ -97,7 +97,7 @@ export async function action(name,el){const id=el?.dataset?.id;
   case 'tcf-go':host.stop();run.i=Math.min(list().length-1,Math.max(0,Number(id)||0));store();break;
   case 'tcf-flag':{const k=question().id;if(run.flags[k])delete run.flags[k];else run.flags[k]=1;store();break;}
   case 'tcf-close':{const blank=list().filter(q=>!run.answers[q.id]).length,done=()=>{closeSection();host.render();};if(blank)host.confirm('Encerrar esta parte?',`${blank} ${blank===1?'questão está':'questões estão'} em branco. Aqui, chutar não tira pontos.`,done);else done();return;}
-  case 'tcf-leave':host.stop();view='home';if(run?.stage==='run'&&run.ends)host.notify('Simulado guardado. O relógio continua correndo.');break;
+  case 'tcf-leave':host.stop();view='home';if(run?.stage==='run'&&run.ends)host.notify('Simulado guardado. Dá para continuar daqui.');break;
   case 'tcf-home':view='home';openResult='';break;
   case 'tcf-open':openResult=id;view='result';break;
   case 'tcf-task':openTask(id);break;
