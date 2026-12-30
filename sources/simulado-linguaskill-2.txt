@@ -1,0 +1,279 @@
+#ce
+@A1
+% Read and select · Avisos e mensagens
+[Sign in a park] Please keep dogs on a lead near the children's play area.
+? What does the sign ask dog owners to do? | Control their dogs near the play area | Keep their dogs out of the park | Let their dogs play with the children
+= “Keep dogs on a lead”: com coleira perto da área das crianças.
+@A1
+[Text message] Mum, I've missed the last bus. Can you pick me up from the station at 11? Sorry! Ben
+? Why is Ben writing? | He needs a lift home | He wants to stay out late | He has lost his phone
+= Ele perdeu o último ônibus e pede que a mãe o busque.
+@A1
+[Notice in a hotel lift] Breakfast is served in the garden restaurant from 7:00 to 10:30. Room service is available all day.
+? Where can guests have breakfast? | In the garden restaurant | Only in their rooms | In the hotel lift on the way down
+= “Breakfast is served in the garden restaurant.”
+@A1
+[Label on a bottle] Shake well before use. Do not give to children under 12.
+? What does the label say? | Children under 12 should not take it | Children under 12 must take it daily | Shake the bottle after you use it
+= Não dar a menores de doze anos e agitar antes de usar.
+@A1
+[Email] Hi Lucy, the yoga class is cancelled tonight because the teacher is ill. We'll meet again next Wednesday at the usual time. Jen
+? What is happening tonight? | There is no yoga class | The class starts later | There is a new teacher
+= A aula de hoje foi cancelada porque a professora está doente.
+@A2
+[Notice at a museum] Free entry on the first Sunday of every month. Photographs are allowed, but please do not use flash.
+? What can visitors do in the museum? | Take photos without flash | Visit free of charge every Sunday of the month | Use flash in some rooms
+= Fotos são permitidas, mas sem flash; a entrada é grátis só no primeiro domingo do mês.
+@A2
+[Message on a noticeboard] Lost: small black cat with a white face, near Green Street on Monday evening. She is very friendly. Please call Maria on 07700 900123.
+? Why has Maria written this message? | She is looking for her cat | She wants to give away a cat | She found a cat on Green Street
+= “Lost”: ela perdeu a gata e pede que liguem.
+@A2
+[Notice at a train station] Due to engineering work, there will be no trains between Oxford and Reading this weekend. A replacement bus service will run every 30 minutes.
+? How can passengers travel between Oxford and Reading this weekend? | By replacement bus | By train every 30 minutes | They cannot travel at all
+= Não haverá trens; um ônibus substituto passa a cada 30 minutos.
+@A2
+% Gapped sentences · Uma lacuna
+[Choose the word that best fills the gap.] I'm not used ___ getting up so early.
+? Choose the missing word. | to | for | with
+= “Be used to” + -ing: estar acostumado a.
+@A2
+[Choose the word that best fills the gap.] We ran ___ of milk, so I went to the shop.
+? Choose the missing word. | out | off | away
+= “Run out of”: ficar sem; acabou o leite, então foi à loja.
+@A2
+[Choose the word that best fills the gap.] It's the ___ restaurant in town. Everyone loves it.
+? Choose the missing word. | best | better | good
+= Superlativo de good: the best.
+@B1
+[Choose the word that best fills the gap.] She asked me ___ I could help her with the boxes.
+? Choose the missing word. | if | that | what
+= Pergunta indireta de sim ou não: “asked me if”.
+@B1
+[Choose the word that best fills the gap.] I'd rather you ___ smoke in the house.
+? Choose the missing word. | didn't | don't | won't
+= “I'd rather you” + passado: didn't.
+@B1
+% Multiple-choice gap-fill · Texto com lacunas
+[Email: A new neighbour] Hi Tom, I just wanted to say hello. I've (1) ___ moved into the flat downstairs, number 4. I'm a nurse, so I sometimes work night shifts and sleep during the day. I'll try not to make any noise when I come home, but please (2) ___ me know if I disturb you. I'm also (3) ___ to find a good gym nearby. Do you know one? By the way, I've got a parcel that was delivered to my door by (4) ___. It's got your name on it, so I'll leave it outside your flat this evening. Looking forward to meeting you (5) ___ person. Best wishes, Sam
+? Gap (1) | just | yet | still
+= Ação acabada de acontecer no present perfect: “I've just moved”.
+@B1 +
+? Gap (2) | let | make | give
+= “Let me know”: me avise se eu incomodar.
+@B1 +
+? Gap (3) | trying | looking | searching
+= “Trying to find”: tentar encontrar. “Looking to find” soa estranho aqui.
+@B1 +
+? Gap (4) | mistake | error | fault
+= “By mistake”: por engano.
+@B1 +
+? Gap (5) | in | on | at
+= “Meet in person”: pessoalmente.
+@B2
+[Choose the word that best fills the gap.] The new manager has a lot of experience, but she lacks the ___ to make quick decisions.
+? Choose the missing word. | confidence | trust | belief
+= Falta-lhe confiança em si mesma: confidence. Trust é confiar em alguém.
+@B2
+[Choose the word that best fills the gap.] We need to ___ a decision by the end of the week.
+? Choose the missing word. | reach | do | get to
+= A colocação é “reach a decision” (ou make a decision).
+@B2
+% Extended reading · Texto longo
+[Article: The four-day week trial] Last year, around sixty companies in the UK took part in a six-month trial of a four-day working week. Employees kept their full salary but worked about twenty per cent fewer hours. The idea was not simply to give people a day off, but to test whether they could achieve the same results in less time.
+At the end of the trial, most of the companies decided to continue with the new schedule. Managers reported that staff took fewer sick days and that it was easier to recruit new people. Many employees said they felt less stressed and had more time for their families and hobbies.
+However, the results were not equally positive everywhere. Some businesses, especially those where customers expect a service every day, found it hard to organise shifts. A few companies said that staff felt more pressure because they had to fit the same amount of work into fewer hours.
+Researchers point out that the trial involved companies that volunteered to take part, which may have made the results look better than they would be across the whole economy. Even so, the experiment has changed the debate: the question is no longer whether a shorter week is possible, but for whom it works.
+? What was the main aim of the trial? | To see if people could do the same work in less time | To find out whether employees would accept a higher salary for working longer hours | To reduce the number of employees
+= Testar se dava para obter os mesmos resultados em menos tempo.
+@B2 +
+? What did managers notice after the trial? | Fewer employees were off sick | Customers complained more | Productivity fell sharply in most companies
+= Os funcionários faltaram menos por doença e ficou mais fácil contratar.
+@B2 +
+? Which businesses found the change difficult? | Those that serve customers every day | Those with many young employees | Those based in large cities with expensive offices
+= Empresas em que o cliente espera atendimento todos os dias tiveram dificuldade com os turnos.
+@B2 +
+? Why might the results look better than reality, according to researchers? | The companies chose to take part | The trial lasted too long for people to remember the details | Only small companies took part
+= As empresas se ofereceram para participar, o que pode ter melhorado os números.
+@B2 +
+? What does the writer say about the debate now? | It is about who benefits from a shorter week | It has ended because the trial clearly failed in most companies | It is mainly about salaries
+= A pergunta agora não é se é possível, e sim para quem funciona.
+@C1
+[Article: In praise of the unfinished] There is a peculiar satisfaction in finishing things, and our culture is quick to reward it. We tick boxes, close tabs and archive emails with a small sense of triumph. Yet some of the most valuable activities in a life resist completion altogether. A friendship is not something one finishes; nor, for that matter, is a garden, a language or a craft.
+The danger of treating everything as a task to be completed is that we begin to value activities only for their endpoints. A novel becomes a number on a reading challenge rather than an experience; a walk becomes a step count. In the process, the very things that were meant to enrich our time are converted into further obligations.
+None of this is an argument against goals. Deadlines concentrate the mind, and a project without any end in sight can easily drift. The point is rather that some pursuits are better understood as practices than as projects: their value lies in being returned to, not in being done.
+Perhaps the test is a simple one. If finishing something would come as a relief, it is probably a task. If finishing it would feel like a loss, it may be something worth keeping unfinished.
+? What point does the writer make about friendships and gardens? | They are never really completed | They are harder than most tasks | They should have clear goals
+= Amizade, jardim e língua são atividades que não se terminam.
+@C1 +
+? According to the writer, what happens when we focus only on endpoints? | Enjoyable activities turn into duties | We finish more projects successfully | We read more books and walk more than before
+= O que devia enriquecer o tempo vira mais uma obrigação.
+@C1 +
+? What is the writer's attitude to goals and deadlines? | They are useful in their place | They should be avoided | They are the main cause of stress
+= O texto não é contra metas: prazos concentram a mente.
+@C1 +
+? What does the writer mean by “practices” rather than “projects”? | Activities valued for being repeated | Activities that are done at work | Activities that need careful planning
+= Seu valor está em voltar a elas, não em concluí-las.
+@C1 +
+? According to the final paragraph, how can you tell that something is worth keeping unfinished? | Finishing it would feel like losing something | It takes a very long time | Other people around you consider it very important
+= Se terminar pareceria uma perda, talvez valha a pena não terminar.
+#co
+@A1
+% Listen and select · Conversas curtas
+Woman: Where are my glasses? I can't find them anywhere.
+Man: They're on your head!
+? Where are the woman's glasses? | On her head | In her bag | On the table
+= “They're on your head!”: os óculos estão na cabeça dela.
+@A1
+Man: How much is this T-shirt?
+Shop assistant: It's twelve pounds, but today everything is half price.
+? How much does the man pay for the T-shirt? | Six pounds | Twelve pounds | Twenty pounds
+= Custa doze libras, mas hoje tudo está pela metade: seis.
+@A1
+Girl: Can we go to the beach tomorrow, Dad?
+Father: I'd like to, but it's going to be cold and windy. Let's go to the cinema instead.
+? What will they probably do tomorrow? | Go to the cinema | Go to the beach | Stay at home
+= O pai propõe ir ao cinema por causa do frio e do vento.
+@A1
+Woman: Is this the bus to the hospital?
+Driver: No, you need the number 15. It stops over there, across the road.
+? Which bus goes to the hospital? | Number 15 | Number 50 | The bus she is on
+= “You need the number 15.”
+@A1
+Man: Would you like tea or coffee?
+Woman: Neither, thanks. Just a glass of water, please.
+? What does the woman want to drink? | Water | Tea | Coffee
+= “Neither… Just a glass of water.”
+@A2
+Woman: I'm going to the supermarket. Do we need anything?
+Man: We've got plenty of bread, but we're out of eggs. Oh, and get some bananas for the kids.
+? What does the man ask the woman to buy? | Eggs and bananas | Bread and eggs | Bread and bananas
+= O pão sobra; faltam ovos, e ele pede bananas para as crianças.
+@A2
+Announcer: This is a message for passengers on flight BA 214 to Dublin. The flight is delayed by forty minutes. Passengers are asked to wait in the departure lounge.
+? What are passengers on the Dublin flight asked to do? | Wait in the departure lounge | Go to gate forty | Book another flight at the information desk
+= O voo atrasou quarenta minutos e pedem que esperem na sala de embarque.
+@A2
+Man: How was the job interview?
+Woman: It went quite well, I think. They asked lots of questions about my experience. They'll call me on Friday to tell me if I've got the job.
+? When will the woman hear about the job? | On Friday | Today | Next month
+= “They'll call me on Friday.”
+@A2
+Woman: Shall we walk to the restaurant?
+Man: It's a bit far, and it looks like it's going to rain. Let's get a taxi.
+? Why does the man want to take a taxi? | The weather might be bad | He is very tired | The restaurant is closing soon
+= É meio longe e parece que vai chover.
+@A2
+Teacher: For homework, read pages 20 to 25 and answer the questions at the end. You don't need to write an essay this week.
+? What is the homework? | Reading and answering questions | Writing an essay | Reading pages 25 to 30
+= Ler as páginas 20 a 25 e responder às perguntas; não há redação esta semana.
+@A2
+Man: Did you like the new Italian restaurant?
+Woman: The food was delicious, but the service was really slow. We waited almost an hour for our main course.
+? What did the woman not like? | How long they waited | The taste of the food | The price of the meal
+= A comida estava ótima, mas esperaram quase uma hora pelo prato principal.
+@B1
+Woman: I hear you've started learning the guitar.
+Man: Yes, I've been having lessons for a month. My fingers really hurt at first, but it's getting easier. My teacher says I should practise for twenty minutes every day rather than for two hours at the weekend.
+? What advice did the man's teacher give him? | Practise a little every day | Practise more at weekends | Stop practising if it hurts
+= Vinte minutos por dia em vez de duas horas no fim de semana.
+@B1
+Man: Are you going to Sarah's leaving party?
+Woman: I wasn't going to, because I've got an early meeting the next day. But she's been such a good friend at work, so I'll go for an hour or so.
+? Why has the woman decided to go to the party? | Sarah has been a good colleague | Her early meeting the next day has been cancelled | She wants to meet new people
+= Ia faltar pela reunião cedo, mas vai porque Sarah foi uma ótima amiga no trabalho.
+@B1
+% Extended listening · Conversa longa
+Presenter: Today we're talking to Dan, who cycled from London to Istanbul last summer. Dan, why did you decide to do it?
+Dan: Honestly, it started as a joke. A friend said I'd never manage it, and I wanted to prove him wrong. But once I started planning, it became something much more serious. I'd just left my job, and I wanted time to think about what to do next.
+Presenter: How long did it take?
+Dan: Just under three months. I cycled about a hundred kilometres a day, and every week I had one day off to rest and wash my clothes.
+Presenter: What was the hardest part?
+Dan: People always expect me to say the mountains, but actually it was the loneliness. In the first few weeks I really missed my family. Things got better when I started staying with local families through a website for cyclists. I met some incredible people.
+Presenter: Did anything go wrong?
+Dan: In Serbia my bike was stolen while I was buying food. I was devastated. But the owner of the shop called his brother, who had a bike shop, and in two days I had a second-hand bike and a lot of new friends.
+Presenter: And what did you learn from the trip?
+Dan: That most people are kind. And that I didn't want to go back to an office. I'm now training to be a cycling instructor.
+? Why did Dan first decide to cycle to Istanbul? | A friend said he couldn't do it | His company paid for the trip | He wanted to raise money for a charity he works with
+= Começou como piada: um amigo disse que ele nunca conseguiria.
+@B1 +
+? How often did Dan take a day off? | Once a week | Every three days | Once a month
+= “Every week I had one day off.”
+@B1 +
+? What did Dan find most difficult? | Feeling lonely | Cycling in the mountains | Finding food
+= Todos esperam as montanhas, mas o mais difícil foi a solidão.
+@B1 +
+? What happened in Serbia? | Someone helped him get another bike | He decided to stop the trip | He had an accident on the road and went to hospital
+= A bicicleta foi roubada, e o dono da loja e o irmão arranjaram outra usada.
+@B1 +
+? What is Dan doing now? | Training for a new career | Planning another long trip | Working in an office again
+= Está se formando como instrutor de ciclismo.
+@B2
+Woman: Did you see that the library is going to open on Sundays?
+Man: About time. Though I read they're only managing it by using volunteers, which seems a bit unfair on the paid staff.
+? How does the man feel about the news? | Pleased, but with some concerns | Completely against it | Not interested at all
+= Ele acha que já era hora, mas se incomoda com o uso de voluntários.
+@B2
+Man: I thought the documentary would be just another nature programme, but it really made me rethink how much plastic I use.
+Woman: Same here. I've already swapped to a refillable water bottle.
+? What effect did the documentary have on both speakers? | It changed their habits or thinking | It made them want to travel | It bored them
+= Ele repensou o uso de plástico, e ela já trocou a garrafa.
+@B2
+% Extended listening · Entrevista
+Interviewer: My guest is Dr Amira Hassan, who studies how children learn languages. Amira, parents often ask whether raising a child with two languages can confuse them. What does the research say?
+Amira: It's a very common worry, and it's largely unfounded. Bilingual children sometimes mix words from both languages in the same sentence, especially when they're small, and parents can find that alarming. But it isn't a sign of confusion. It's actually a sign that the child is using everything they know to communicate.
+Interviewer: Do bilingual children start speaking later?
+Amira: On average, they may have slightly fewer words in each language at first, but if you count both languages together, they're usually at the same level as their monolingual friends. By school age, the difference tends to disappear.
+Interviewer: What's the best strategy for parents?
+Amira: There used to be a strict rule: one parent, one language. It can work well, but it isn't the only way. What matters most is how much contact the child has with each language, and whether that contact is meaningful. Playing, reading stories and talking about everyday things are far more useful than flashcards.
+Interviewer: And what about children who stop speaking one of the languages?
+Amira: That happens a lot, particularly when they start school and the other language becomes dominant. Children are very practical. If they feel a language isn't useful, they'll stop using it. Visits to relatives, friends who speak the language, even films and music can give them a reason to keep it.
+Interviewer: Any final advice?
+Amira: Don't turn it into a test. If every conversation becomes a correction, the child will start to associate the language with pressure rather than pleasure.
+? What does Amira say about children mixing languages? | It shows they are using all their resources | It means they are confused | It should be corrected immediately so that it doesn't become a habit
+= Misturar não é confusão: a criança usa tudo o que sabe para se comunicar.
+@B2 +
+? According to Amira, how do bilingual children's vocabularies compare overall? | They are similar when both languages are counted | They are much smaller for many years | They are always larger in both languages from the start
+= Somando as duas línguas, ficam no mesmo nível das crianças monolíngues.
+@B2 +
+? What does Amira say about the “one parent, one language” rule? | It is one possible approach among others | It is the only method that works | It usually confuses children more than mixing languages does
+= Pode funcionar, mas não é a única forma; importa a quantidade e a qualidade do contato.
+@B2 +
+? Why do some children stop speaking one of their languages? | They feel it is not useful | Their parents stop speaking it | They find it too difficult
+= As crianças são práticas: se a língua parece inútil, deixam de usar.
+@B2 +
+? What is Amira's final advice? | Avoid making the language feel like pressure | Correct every mistake the child makes | Test the child regularly to check the progress in both languages
+= “Don't turn it into a test”: correção constante associa a língua a pressão.
+@C1
+% Extended listening · Podcast
+Host: This week's question: should museums return objects to the countries they came from? I'm joined by Grace, a museum curator, and Paul, a historian. Grace, where do you stand?
+Grace: My view has shifted over the years. I used to argue that museums like ours keep objects safe and make them available to millions of visitors. That's still true, but it's no longer a sufficient answer. When an object was taken by force, “we look after it well” sounds a bit like saying a stolen car is in good condition.
+Paul: I'd agree with much of that, but I'd add a note of caution. The history of many objects is genuinely complicated. Some were bought, some were gifts, some were taken in ways we'd now consider unacceptable. Treating every case the same, in either direction, risks replacing one injustice with a simplification.
+Grace: That's fair. And it's why provenance research, tracing exactly how each object arrived, has become such a central part of my job. It's slow, unglamorous work, but without it the debate is just slogans.
+Paul: And it often turns up surprises. In some cases the community of origin doesn't want the object back permanently; they want a say in how it's displayed and described.
+Host: So is the future returns, or something more nuanced?
+Grace: Both, probably. Some objects should go home, full stop. For others, the answer may be shared ownership or long-term loans.
+Paul: The one thing that's clear is that museums can no longer decide this on their own.
+? How has Grace's view changed? | She no longer thinks good care is enough of a reason to keep objects | She now believes museums should close | She has always supported returning everything
+= Antes dizia que os museus guardam bem os objetos; hoje isso não basta.
+@C1 +
+? What is the point of Grace's comparison with a stolen car? | Looking after something well does not make taking it acceptable | Museums should be more careful with objects | Many objects are damaged when they are transported back to their countries
+= Cuidar bem de algo tirado à força não justifica tê-lo tirado.
+@C1 +
+? What caution does Paul add? | The history of objects varies and should not be simplified | Museums should never return any object | Most objects were bought legally
+= Cada caso tem uma história; tratar todos igual troca uma injustiça por uma simplificação.
+@C1 +
+? Why does Grace consider provenance research important? | It provides facts for the debate | It attracts more visitors | It is quick and inexpensive compared with other kinds of research
+= Sem rastrear como cada objeto chegou, o debate vira só slogans.
+@C1 +
+? What do Grace and Paul agree on at the end? | Museums cannot decide alone | Every object should be returned | Loans are never a good solution
+= Paul diz, e Grace concorda nas soluções, que os museus não podem mais decidir sozinhos.
+#ee
+Part 1 · Email. You borrowed a book from your friend Chris and you have lost it. Write an email to Chris. Apologise, explain what happened and say what you will do to solve the problem. Write at least 50 words.|50|100
+Part 2 · Essay. Your teacher has asked you to write an essay with the title: “Public transport in cities should be free for everyone.” Do you agree? Give reasons and examples, consider the other side of the argument and reach a clear conclusion. Write at least 250 words.|250|320
+#eo
+Part 1 · Presentation. Talk about a skill you would like to learn. Say what it is, why you want to learn it, and how you plan to learn it. You have 40 seconds to prepare and 1 minute to speak.|40|100
+Part 2.1 · Summary. A classmate missed a lecture. These were the four main points: the exam has moved to the first week of June; it will include an oral part; the library will open until midnight during exam weeks; and past papers are available online. Summarise the points for your classmate in your own words.|30|70
+Part 2.2 · Discussion. Answer these questions: How do you prefer to prepare for an exam? Are oral exams fairer than written ones? Should libraries be open twenty-four hours a day?|20|110
+Part 3 · Recommendation. Your colleague writes: “I want to get fitter, but I work long hours and don't like gyms. I could try running, swimming or an online exercise class. What do you think?” Think about what your colleague needs and make a recommendation, explaining your reasons.|40|100
+Part 4 · Argument. Look at this statement: “Children should start learning a foreign language at primary school.” Consider arguments for and against, reach a conclusion and give reasons for your opinion.|60|180
