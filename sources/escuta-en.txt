@@ -599,6 +599,26 @@ _ flushed and [animated]
 text:
 The Time Traveller (for so it will be convenient to speak of him) was expounding a recondite matter to us. His grey eyes shone and twinkled, and his usually pale face was flushed and animated.
 
+@ peter-rabbit | A2 | historia | The Tale of Peter Rabbit | A:thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_01_potter_64kb.mp3 | https://archive.org/details/thetaleofpeterrabbitandothers_2008_librivox
+credit: Beatrix Potter, The Tale of Peter Rabbit (1902), voluntários do LibriVox · domínio público
+intro: O começo da história de Pedro Coelho, de Beatrix Potter. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? How many little rabbits were there? | Four | Three | Two | Five
+= “there were four little Rabbits”: Flopsy, Mopsy, Cotton-tail e Peter.
+? Where did they live? | Under the root of a big tree | In a house in the village | In Mr. McGregor's garden | Next to the river
+= “in a sand-bank, underneath the root of a very big fir-tree”.
+? Where can the young rabbits go? | Into the fields or down the lane | Into Mr. McGregor's garden | Only to the river | To the shop with their mother
+= “you may go into the fields or down the lane”.
+? Why must they stay out of Mr. McGregor's garden? | Their father had an accident there | The garden is closed | Mr. McGregor has a dog | There is nothing to eat there
+= O pai deles sofreu um “acidente” lá e virou torta.
+_ four little [Rabbits]
+_ a very big [fir-tree]
+_ he was put in a [pie]
+* a sand-bank = um banco de areia
+* the lane = a estradinha, a vereda
+* fir-tree = abeto, um tipo de pinheiro
+text:
+Once upon a time there were four little Rabbits, and their names were Flopsy, Mopsy, Cotton-tail, and Peter. They lived with their Mother in a sand-bank, underneath the root of a very big fir-tree. ‘Now my dears,’ said old Mrs. Rabbit one morning, ‘you may go into the fields or down the lane, but don't go into Mr. McGregor's garden: your Father had an accident there; he was put in a pie by Mrs. McGregor.’
+
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
