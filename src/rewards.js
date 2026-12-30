@@ -85,3 +85,8 @@ export function confetti(host=globalThis.document?.body){
   host.appendChild(box);setTimeout(()=>box.remove(),2600);
  }catch{}
 }
+
+// Cores do app que se desbloqueiam subindo de nível (só aparência, nada de vantagem).
+export const ACCENTS=[{id:'roxo',name:'Roxo',level:1,color:'#9b82ff'},{id:'oceano',name:'Oceano',level:3,color:'#38bdf8'},{id:'floresta',name:'Floresta',level:5,color:'#34d399'},{id:'por-do-sol',name:'Pôr do sol',level:8,color:'#fb923c'},{id:'rosa',name:'Rosa',level:12,color:'#f472b6'},{id:'ouro',name:'Ouro',level:16,color:'#facc15'}];
+export function accentFor(level,chosen){const a=ACCENTS.find(x=>x.id===chosen);return a&&a.level<=level?a.id:'roxo';}
+export const newAccents=(before,after)=>ACCENTS.filter(a=>a.level>before&&a.level<=after);

@@ -36,7 +36,7 @@ import {courseManifest,sampleCourses,allLessons,isCorrectForLocale,normalise,val
 import {THEME_COURSES,themeWords,themeProgress,spokenForm,collectWords,wordStatus,STATUS_LABEL,buildDeck,dueWords,studyReminder} from './word-bank.js';
 import {reading as ptReading,PT_PACKS,EN_PACKS,isEnglishHelp,helpLevels,hasPt,isPtLoaded,ensurePt,translation,markdown,block as ptBlock,toolbar as ptToolbar,examplesHTML,promptText,tipText,support as ptSupport} from './theory-pt.js';
 import {markCoursesDirty,getCourseRevision,prepareSave,blank,load,save,sanitizeState,recordReview,streak,streakInfo,bestStreak,completedMap,sessionXP,todayXP,isoDay,mergeProgress} from './store.js';
-import {playerLevel,comboBonus,chestFor,dailyMissions,missionsDone,chime,confetti} from './rewards.js';
+import {playerLevel,comboBonus,chestFor,dailyMissions,missionsDone,chime,confetti,accentFor} from './rewards.js';
 import {voiceStatus,onSpeechSilent,speak,speakConversation,canRecognize,startRecognition,stopRecognition,startRecording,stopRecording,cleanupSpeech} from './speech.js';
 import {isRenderableCourse} from './course-validate.js';
 import {configured,currentUser,login,loginEmail,registerEmail,resetEmailPassword,logout,deleteAccount,pullAndMerge,push,resume,cloudPayload} from './firebase-sync.js';
@@ -333,7 +333,7 @@ function render(){const token=focusToken(),side=document.querySelector?.('#app .
 // No celular os filtros rolam de lado: depois de redesenhar, deixa o filtro escolhido à vista.
 function revealPressedFilters(){try{document.querySelectorAll?.('.speaking-filters,.video-filters')?.forEach(row=>{if(row.scrollWidth<=row.clientWidth)return;const b=row.querySelector('[aria-pressed="true"]');if(b&&b.offsetLeft+b.offsetWidth>row.clientWidth)row.scrollLeft=b.offsetLeft-row.offsetLeft-16;});}catch{}}
 const prefersLight=globalThis.matchMedia?.('(prefers-color-scheme: light)');
-function applyTheme(){const t=state.settings.theme,light=t==='light'||t==='auto'&&Boolean(prefersLight?.matches);document.documentElement.dataset.theme=light?'light':'dark';document.querySelector?.('meta[name="theme-color"]')?.setAttribute?.('content',light?'#f4f6fd':'#0c1124');}
+function applyTheme(){const t=state.settings.theme,light=t==='light'||t==='auto'&&Boolean(prefersLight?.matches);document.documentElement.dataset.theme=light?'light':'dark';try{const a=accentFor(playerLevel(totalXP()).level,lsGet('uai-accent'));if(a==='roxo')delete document.documentElement.dataset.accent;else document.documentElement.dataset.accent=a;}catch{}document.querySelector?.('meta[name="theme-color"]')?.setAttribute?.('content',light?'#f4f6fd':'#0c1124');}
 prefersLight?.addEventListener?.('change',()=>{if(state?.settings?.theme==='auto')applyTheme();});
 // Nível que não pôde ser carregado (em geral, sem internet e ainda não baixado): explica e oferece saída, sem prender a pessoa numa tela vazia.
 function renderPage(){document.documentElement.lang='pt-BR';document.documentElement.dataset.courseLocale=course().locale;applyTheme();
@@ -1693,6 +1693,7 @@ async function performAction(action,el){
  if(action==='resume-run'){const r=JSON.parse(lsGet(runKey())||'null'),u=r&&course().units.find(u=>u.lessons.some(l=>l.id===r.lessonId));if(u)await ensureBuiltInLevel(course().id,u.level);resumeRun();return;}
  if(action==='type-char'){const t=$('#answer-input');if(!t||t.disabled)return;const ch=el.dataset.char;if(ch==='\b'){const e=t.selectionStart??t.value.length,b=t.selectionEnd>e?e:Math.max(0,e-([...t.value.slice(0,e)].pop()||'').length);t.setRangeText('',b,Math.max(e,t.selectionEnd),'end');}else t.setRangeText(ch,t.selectionStart??t.value.length,t.selectionEnd??t.value.length,'end');t.dispatchEvent(new Event('input',{bubbles:true}));return;}
  if(action==='listen-slow'){audioSilent=false;try{speak(currentQ().speech,course().locale,.55);}catch(e){notify(e.message,true);}return;}
+ if(action==='set-accent'){lsSet('uai-accent',el.dataset.id||'roxo');applyTheme();render();return;}
  if(action==='toggle-sound'){const on=lsGet('uai-sound')==='0';lsSet('uai-sound',on?'1':'0');if(on)chime('ok');render();return;}
  if(action==='open-chest'){if(run?.reward&&!run.reward.chestOpen){run.reward.chestOpen=true;chime('chest');render();if(run.reward.chest.kind!=='comum')confetti();}return;}
  if(action==='toggle-haptics'){const on=lsGet('uai-haptics')==='0';lsSet('uai-haptics',on?'1':'0');if(on)try{navigator.vibrate?.(15);}catch{}render();return;}

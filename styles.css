@@ -1458,3 +1458,22 @@ button.chest .chest-icon{animation:chestWiggle 1.6s ease-in-out infinite}
 .confetti i{position:absolute;top:-12px;width:8px;height:14px;border-radius:2px;animation:confettiFall 2.2s cubic-bezier(.25,.6,.4,1) forwards}
 @keyframes confettiFall{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx),105vh) rotate(var(--r));opacity:.9}}
 @media(prefers-reduced-motion:reduce){.xp-float,.combo-chip,.level-up,.chest,.chest .chest-icon,.xp-bump,.mission-list li.is-done .mission-icon{animation:none!important}.confetti{display:none}}
+/* r296: cores desbloqueáveis por nível */
+.accent-row{display:flex;flex-wrap:wrap;gap:8px}
+.accent-swatch{display:grid;justify-items:center;gap:4px;min-width:56px;min-height:56px;padding:6px;border-radius:12px;border:2px solid var(--border);background:var(--surface-2);color:var(--text)}
+.accent-swatch>span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--sw);color:#fff;font-weight:800}
+.accent-swatch small{font-size:11px;color:var(--muted)}.accent-swatch.is-on{border-color:var(--sw)}
+.accent-swatch:disabled{opacity:.55}.accent-swatch:disabled>span{filter:grayscale(.7);font-size:13px}
+[data-accent]{--purple:var(--ac);--purple-deep:var(--ac-deep)}
+[data-accent=oceano]{--ac:#38bdf8;--ac-deep:#0284c7;--ac-2:#7dd3fc}
+[data-accent=floresta]{--ac:#34d399;--ac-deep:#059669;--ac-2:#6ee7b7}
+[data-accent=por-do-sol]{--ac:#fb923c;--ac-deep:#ea580c;--ac-2:#fdba74}
+[data-accent=rosa]{--ac:#f472b6;--ac-deep:#db2777;--ac-2:#f9a8d4}
+[data-accent=ouro]{--ac:#facc15;--ac-deep:#ca8a04;--ac-2:#fde047}
+[data-theme=light][data-accent=oceano]{--ac:#0369a1}[data-theme=light][data-accent=floresta]{--ac:#047857}[data-theme=light][data-accent=por-do-sol]{--ac:#c2410c}[data-theme=light][data-accent=rosa]{--ac:#be185d}[data-theme=light][data-accent=ouro]{--ac:#a16207}
+[data-accent] .btn.primary{background:linear-gradient(135deg,var(--ac-deep),var(--ac));border-color:var(--ac-2);color:#fff}
+[data-accent=ouro] .btn.primary{color:#1c1400}
+[data-accent] .progress-line span,[data-accent] .run-meter span{background:linear-gradient(90deg,var(--ac-deep),var(--ac-2))}
+[data-accent] .level-ring{background:conic-gradient(var(--ac) var(--p),rgba(148,163,184,.25) 0)}
+[data-accent] .nav-link.active{color:var(--ac);background:color-mix(in srgb,var(--ac) 14%,var(--surface));border-color:color-mix(in srgb,var(--ac) 40%,transparent)}
+.new-accent{display:block;margin-top:4px;color:var(--sw)!important;font-weight:700}
