@@ -1289,3 +1289,4 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 html:has(#app .run-wrap),html:has(#app .exam-page){overscroll-behavior-y:none}
 /* UI/UX r263: na associação do celular, sem nada para tocar no rodapé (1ª questão), a faixa vazia some */
 @media(max-width:1024px){.run-footer:not(.correct):not(.incorrect):has(>span.muted):not(:has(.btn:not(:disabled))){display:none}}
+@media(max-width:480px){.xp-day small.xp-alt{visibility:hidden}.xp-day small{font-size:11px}}
