@@ -679,6 +679,26 @@ _ she had been born in [India]
 text:
 When Mary Lennox was sent to Misselthwaite Manor to live with her uncle everybody said she was the most disagreeable-looking child ever seen. It was true, too. She had a little thin face and a little thin body, thin light hair and a sour expression. Her hair was yellow, and her face was yellow because she had been born in India and had always been ill in one way or another.
 
+@ moby-dick | C1 | historia | Moby-Dick: Call me Ishmael | A:moby_dick_librivox/mobydick_001_002_melville_64kb.mp3 | https://archive.org/details/moby_dick_librivox
+credit: Herman Melville, Moby-Dick (1851), voluntários do LibriVox · domínio público
+intro: Um dos começos mais famosos da literatura em inglês. A gravação começa com um aviso do LibriVox e o título do capítulo 1, “Loomings”; o trecho abaixo vem logo depois.
+? How does the narrator want to be called? | Ishmael | Moby | Ahab | Captain
+= “Call me Ishmael.”
+? What was his situation some years ago? | He had little or no money | He was very rich | He was a famous sailor | He was ill in hospital
+= “having little or no money in my purse”.
+? What did he decide to do? | Go to sea for a while | Find a job in town | Visit his family | Write a book
+= “I thought I would sail about a little and see the watery part of the world”.
+? Why does he go to sea, in his words? | To drive away his bad mood | To get rich quickly | To escape the police | To find a lost friend
+= “a way I have of driving off the spleen”: espantar o mau humor, a melancolia.
+_ never mind how long [precisely]
+_ the watery part of the [world]
+_ regulating the [circulation]
+* never mind = não importa
+* on shore = em terra firme
+* the spleen = aqui, a melancolia, o mau humor
+text:
+Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation.
+
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
