@@ -7,6 +7,8 @@
 = Sea como fuere, debemos tomar una decisión. | Seja como for, temos que tomar uma decisão.
 = No es que no quisiera ir, es que no pude. | Não é que eu não quisesse ir, é que não pude.
 = Quien bien te quiere te hará llorar. | Quem te quer bem te fará chorar.
+= Busco un piso que tenga terraza, aunque sea pequeño. | Procuro um apartamento que tenha varanda, nem que seja pequeno.
+! Busco un traductor que sabe japonés (qualquer um serve). → Busco un traductor que sepa japonés. (requisito sem pessoa concreta pede subjuntivo)
 @grammar-repaso-condicional
 # Condicionais mistas e sem si.
 - Mista: *Si hubieras estudiado, ahora tendrías trabajo.*
@@ -17,6 +19,8 @@
 = De haberlo sabido, te habría avisado antes. | Se eu soubesse, teria te avisado antes.
 = Iré a la playa el sábado, a no ser que llueva. | Vou à praia no sábado, a não ser que chova.
 = Si hubieras ahorrado más, ahora no estarías preocupado. | Se você tivesse poupado mais, agora não estaria preocupado.
+= Te lo presto, siempre que me lo devuelvas el lunes. | Te empresto, desde que você me devolva na segunda.
+! A no ser que llueve, iremos. → A no ser que llueva, iremos. (a no ser que pede subjuntivo)
 @grammar-concordancia-de-tiempos
 # Tempos em narrativas complexas.
 Cada fato se situa em relação a um **ponto de referência**; não se recua o tempo automaticamente.
@@ -26,6 +30,9 @@ Cada fato se situa em relação a um **ponto de referência**; não se recua o t
 - Registro literário: *el que **fuera** presidente* (o que foi presidente).
 = Dijo que le habían asegurado que el problema ya se habría resuelto para cuando él llegara. | Disse que tinham lhe garantido que o problema já estaria resolvido quando ele chegasse.
 = El que fuera ministro de Economía ha publicado sus memorias. | O ex-ministro da Economia publicou suas memórias.
+= Me explicó que su hermana vive en Valencia desde hace años. | Ele me explicou que a irmã mora em Valência há anos (ainda é verdade).
+= Cuando llegamos al cine, la película ya había empezado. | Quando chegamos ao cinema, o filme já tinha começado.
+! Me dijo ayer que su madre está enferma y que mañana iría al médico. → Me dijo ayer que su madre estaba enferma y que hoy iría al médico. (ajuste a referência de tempo do relato)
 @grammar-estilo-literario
 # Traços do estilo literário.
 - Vocabulário culto: *efímero, lóbrego, falaz*.
@@ -35,6 +42,9 @@ Cada fato se situa em relação a um **ponto de referência**; não se recua o t
 - Arcaísmos para evocar época: *veíase*.
 = Del salón en el ángulo oscuro, de su dueño tal vez olvidada, silenciosa y cubierta de polvo veíase el arpa. | No canto escuro do salão, talvez esquecida pelo dono, silenciosa e coberta de pó, via-se a harpa.
 = Macondo era entonces una aldea de veinte casas de barro y cañabrava construidas a la orilla de un río de aguas diáfanas. | Macondo era então uma aldeia de vinte casas de barro e taquara, à beira de um rio de águas cristalinas.
+= La luz, efímera y temblorosa, se deslizaba por los muros del convento. | A luz, efêmera e trêmula, deslizava pelos muros do convento.
+= Terminada la cena, los invitados salieron al jardín. | Terminado o jantar, os convidados saíram para o jardim.
+! (num e-mail de trabalho) Veíase claramente que el plazo era corto. → Se veía claramente que el plazo era corto. (arcaísmo só em texto literário)
 @grammar-voz-narrativa
 # Quem conta a história.
 - **1ª pessoa**: protagonista ou testemunha; subjetiva.
@@ -44,6 +54,9 @@ Cada fato se situa em relação a um **ponto de referência**; não se recua o t
 - **Focalização externa**: só o observável.
 = Cierras los ojos y respiras hondo. Sabes que no hay vuelta atrás. | Você fecha os olhos e respira fundo. Sabe que não há volta.
 = Nadie lo vio llegar, pero todos supieron que algo había cambiado en el pueblo. | Ninguém o viu chegar, mas todos souberam que algo tinha mudado na cidade.
+= Yo estaba allí aquella noche y todavía no entiendo lo que pasó. | Eu estava lá naquela noite e ainda não entendo o que aconteceu.
+= Marta sabía que su hermano mentía, aunque él creía que nadie lo notaba. | Marta sabia que o irmão mentia, embora ele achasse que ninguém percebia.
+! (focalização externa) El hombre entró, pensó que todos lo odiaban y se sentó. → El hombre entró, miró a su alrededor y se sentó. (o narrador externo não lê pensamentos)
 @grammar-recursos-estilisticos
 # Ritmo e ênfase.
 - **Elipse**: *Él pidió vino; yo, cerveza.*
@@ -55,6 +68,8 @@ Use com moderação.
 = Llegué, vi, vencí. | Vim, vi, venci.
 = Y los días pasan, y las horas vuelan, y el silencio crece, y el eco de tu voz se apaga. | E os dias passam, e as horas voam, e o silêncio cresce, e o eco da sua voz se apaga.
 = Cuando tú vas, yo vengo. Cuando tú ríes, yo lloro. | Quando você vai, eu venho. Quando você ri, eu choro.
+= Él pidió vino; yo, cerveza. | Ele pediu vinho; eu, cerveja (o verbo fica subentendido).
+! Él pidió vino; yo pedí cerveza; ella pidió agua. (quando se quer ritmo) → Él pidió vino; yo, cerveza; ella, agua.
 @grammar-equivalencia
 # Equivalência na tradução.
 - **Formal**: acompanha as palavras.
@@ -65,6 +80,8 @@ Armadilhas entre espanhol e português: *gustar* (o que agrada é o sujeito), di
 = Tengo 25 años. | Tenho 25 anos.
 = Me gusta bailar. | Gosto de dançar.
 = Es pan comido. | É moleza.
+= Llueve a cántaros. | Está chovendo canivete.
+! Me gustan el chocolate. → Me gusta el chocolate. (com gustar, o verbo concorda com o que agrada)
 @grammar-matices-traduccion
 # Traduzir registro, tom e cultura.
 - **Registro**: *¿Me puede decir la hora?* / *Oye, ¿qué hora es?*
@@ -72,6 +89,9 @@ Armadilhas entre espanhol e português: *gustar* (o que agrada é o sujeito), di
 - **Estratégias**: empréstimo, decalque, adaptação, compensação.
 = Después de comer nos quedamos de sobremesa un buen rato. | Depois de comer ficamos um bom tempo conversando à mesa.
 = Hoy estreno zapatos. | Hoje estou estreando sapatos.
+= ¿Me podría decir dónde está la estación, por favor? | O senhor poderia me dizer onde fica a estação, por favor?
+= Oye, ¿sabes dónde está la estación? | Ei, sabe onde fica a estação?
+! Después de comer, tomamos sobremesa de chocolate. → Después de comer, tomamos un postre de chocolate. (sobremesa é a conversa; o doce é postre)
 @grammar-falsos-amigos
 # Falsos amigos.
 Para quem fala português:
@@ -93,6 +113,7 @@ Para quem fala português:
 = Actualmente vivo en Madrid. | Atualmente moro em Madri.
 = Estoy constipado, no puedo ir. | Estou resfriado, não posso ir.
 = La conferencia fue un éxito. | A conferência foi um sucesso.
+= Espera un rato, que ya voy. | Espera um pouco, que já vou.
 @grammar-lexicon-historico
 # A origem das palavras.
 - **Patrimoniais**: mudaram na boca do povo: *oculum → ojo*.
@@ -101,12 +122,17 @@ Para quem fala português:
 - **Dubletos**: *lleno* e *pleno*; *colgar* e *colocar*.
 = Tengo el vaso lleno. / Tengo pleno conocimiento de los hechos. | Estou com o copo cheio. / Tenho pleno conhecimento dos fatos.
 = La fábula enseña una moraleja. / Habla más alto, por favor. | A fábula ensina uma moral. / Fale mais alto, por favor.
+= Del latín "filium" viene "hijo": la f inicial se convirtió en h. | Do latim filium vem hijo: o f inicial virou h.
+= Colgó el abrigo en la percha y luego colocó los libros en la estantería. | Pendurou o casaco no cabide e depois colocou os livros na estante (dubleto colgar e colocar).
+! "Oculista" es una palabra patrimonial. → "Oculista" es un cultismo; la palabra patrimonial es "ojo".
 @grammar-arabismos
 # Palavras de origem árabe.
 Cerca de 4.000, muitas com **al-** ou **a-**: *aceite* (azeite), *azúcar, algodón, acequia, alcalde* (prefeito), *aduana* (alfândega), *almohada* (travesseiro), *alcoba* (quarto), *ajedrez* (xadrez).
 = El aceite de oliva es fundamental en la dieta mediterránea. | O azeite é fundamental na dieta mediterrânea.
 = Se sentó en la alcoba a leer un rato. | Sentou-se no quarto para ler um pouco.
 = El alcalde inauguró el nuevo mercado. | O prefeito inaugurou o novo mercado.
+= Mi abuelo me enseñó a jugar al ajedrez. | Meu avô me ensinou a jogar xadrez.
+! La almohada del sofá es muy cómoda. → El cojín del sofá es muy cómodo. (almohada é o travesseiro de dormir)
 @grammar-indigenismos
 # Palavras das línguas indígenas americanas.
 - **Taíno**: *canoa, hamaca* (rede), *huracán, maíz*
@@ -116,6 +142,8 @@ Cerca de 4.000, muitas com **al-** ou **a-**: *aceite* (azeite), *azúcar, algod
 = El huracán arrasó la costa caribeña. | O furacão arrasou a costa do Caribe.
 = Me encanta el chocolate con churros. | Adoro chocolate com churros.
 = En los Andes cultivan muchas variedades de papa. | Nos Andes cultivam muitas variedades de batata.
+= Cruzamos el lago en una canoa de madera. | Atravessamos o lago numa canoa de madeira.
+! El aguacate viene del árabe. → El aguacate viene del náhuatl, como el tomate y el chocolate.
 @grammar-generos-textuales
 # Convenções dos gêneros.
 - **Ensaio**: tese e reflexão pessoal.
@@ -126,6 +154,9 @@ Cerca de 4.000, muitas com **al-** ou **a-**: *aceite* (azeite), *azúcar, algod
 - **Columna**: opinião periódica.
 = El presente estudio analiza la relación entre el bilingüismo y el desarrollo cognitivo en niños de 3 a 6 años. | Este estudo analisa a relação entre bilinguismo e desenvolvimento cognitivo em crianças de 3 a 6 anos.
 = La obra, aunque irregular en su ritmo, ofrece una mirada conmovedora sobre la condición humana. | A obra, embora irregular no ritmo, oferece um olhar comovente sobre a condição humana.
+= En el presente informe se detallan los resultados del primer trimestre. | Neste relatório são detalhados os resultados do primeiro trimestre.
+= Aquella tarde, mientras la ciudad dormía la siesta, el mercado seguía vivo. | Naquela tarde, enquanto a cidade dormia a sesta, o mercado seguia vivo (crónica).
+! (num artigo acadêmico) Yo creo que los resultados son geniales. → Los resultados obtenidos parecen confirmar la hipótesis inicial.
 @grammar-creatividad-linguistica
 # Brincar com a língua.
 - **Neologismos**: *tuitear, wasapear, ciberactivista*.
@@ -135,6 +166,8 @@ Cerca de 4.000, muitas com **al-** ou **a-**: *aceite* (azeite), *azúcar, algod
 = ¿Te wasapeo luego y quedamos? | Te mando um zap depois e a gente marca?
 = El amor es un intento de desayunar dos veces. | O amor é uma tentativa de tomar café da manhã duas vezes.
 = Y todo es una broma, y todo es una broma que va en serio. | E tudo é uma brincadeira, uma brincadeira que é séria.
+= Dábale arroz a la zorra el abad. | Dava arroz à raposa o abade (palíndromo: lê-se igual de trás para frente).
+! "Wasapear" no existe porque no está en el diccionario. → "Wasapear" es un neologismo de uso extendido; la lengua crea palabras antes de registrarlas.
 @grammar-edicion
 # Revisar um texto.
 1. **Ortotipografia**: acentos, pontuação, maiúsculas, aspas.
@@ -147,6 +180,8 @@ Revise do geral ao detalhe, sem reescrever o autor.
 ! Me alegro que hayas venido. → Me alegro de que hayas venido.
 = «No estoy de acuerdo», replicó el ministro. | «Não concordo», retrucou o ministro.
 = Me alegro de que hayas venido. | Fico feliz que você tenha vindo.
+= Los datos de la tabla no coinciden con los del texto; conviene revisarlos. | Os dados da tabela não batem com os do texto; convém revisá-los.
+= El 15 de marzo se celebró la reunión anual de la asociación. | Em 15 de março foi realizada a reunião anual da associação (mês em minúscula).
 @grammar-norma-panhispanica
 # Decidir com critério.
 Distinga **erro**, **preferência editorial** e **variação legítima**. Adapte ao gênero e ao público, mantenha um só critério no texto e saiba justificar a escolha.
@@ -155,6 +190,7 @@ Distinga **erro**, **preferência editorial** e **variação legítima**. Adapte
 = En una edición para público general, se prioriza claridad sintáctica y puntuación de lectura rápida. | Numa edição para o público geral, priorizam-se sintaxe clara e pontuação de leitura fácil.
 = El informe mantiene comillas españolas en citas principales y comillas dobles en citas internas por consistencia editorial. | O relatório mantém aspas angulares nas citações principais e aspas duplas nas internas, por coerência editorial.
 = En textos panhispánicos, se reconocen variantes léxicas regionales siempre que no afecten a la comprensión global. | Em textos pan-hispânicos, aceitam-se variantes regionais desde que não prejudiquem a compreensão.
+= Tanto "computadora" como "ordenador" son correctas; lo importante es mantener una sola forma en el texto. | Tanto computadora quanto ordenador estão corretas; o importante é manter uma só forma no texto.
 @grammar-expresion-matizada
 # Graus de certeza.
 - Dúvida (subjuntivo): *dudo que, puede que, cabe la posibilidad de que, es posible que*.
@@ -164,10 +200,16 @@ Atenuar: futuro de suposição (*Serán las tres*), *yo diría que…*, imperfei
 = Cabe la posibilidad de que la reunión se aplace hasta el lunes. | Existe a possibilidade de a reunião ser adiada para segunda.
 = Yo diría que lo mejor es esperar unos días antes de decidir. | Eu diria que o melhor é esperar uns dias antes de decidir.
 = Lo que está claro es que tenemos que actuar ya. | O que está claro é que temos que agir já.
+= Serán las tres, más o menos. | Devem ser umas três horas, mais ou menos.
+! Dudo que tiene razón. → Dudo que tenga razón. (a dúvida pede subjuntivo)
 @grammar-integracion-gramatical
 # A gramática automatizada.
 Sinais de domínio: *ser/estar* sem hesitar (*ser listo*, esperto; *estar listo*, pronto), indicativo/subjuntivo, concordância de tempos, pronomes combinados (*se lo, me lo*), locuções verbais, passados e conectivos variados.
 = De haberlo sabido, no habría venido; pero, ya que estoy aquí, lo mejor será que me quede y eche una mano, a no ser que prefieras que me vaya. | Se eu soubesse, não teria vindo; mas, já que estou aqui, é melhor eu ficar e ajudar, a não ser que você prefira que eu vá embora.
+= Si me lo hubieras dicho antes, te lo habría traído. | Se você tivesse me dito antes, eu teria trazido para você.
+= Estaba listo para salir cuando se dio cuenta de que no era tan listo como creía. | Estava pronto para sair quando percebeu que não era tão esperto quanto pensava.
+= Llevo años intentando que me lo expliquen, pero nadie parece saberlo. | Faz anos que tento que me expliquem isso, mas ninguém parece saber.
+! Se los lo di ayer. → Se lo di ayer. (le e les viram se diante de lo, e não se repete o pronome)
 @grammar-fluidez-nativa
 # Além da correção.
 Ritmo natural, subentendidos, ironia, referências culturais, humor e gestão da conversa.
@@ -175,6 +217,9 @@ Ritmo natural, subentendidos, ironia, referências culturais, humor e gestão da
 Expressões do dia a dia: *me sabe mal* (fico sem graça), *no me da la vida* (não dou conta), *estoy de bajón* (estou para baixo).
 = O sea, que al final no vienes... pues nada, otro día será, no pasa nada. | Então no fim você não vem... tudo bem, fica para outro dia.
 = — Qué, ¿nos tomamos algo? — Me sabe mal, pero es que no me da la vida. — Venga, va, un ratito nada más. | — E aí, vamos tomar alguma coisa? — Fico sem graça, mas não dou conta. — Vai, só um pouquinho.
+= Me sabe fatal no poder ir a tu cumple. | Fico muito chateado de não poder ir ao seu aniversário.
+= Uf, no me da la vida para todo lo que tengo que hacer esta semana. | Ufa, não dou conta de tudo o que tenho que fazer esta semana.
+! Me sabe mal la comida. (para dizer que ficou sem graça) → Me sabe mal no haberte llamado. (saber mal, aqui, é ficar sem graça)
 @grammar-hispanidad-contemporanea
 # O mundo hispânico hoje.
 - **RAE** (1713) e **ASALE** (23 academias) descrevem a norma; o **Instituto Cervantes** promove a língua.
@@ -183,6 +228,8 @@ Expressões do dia a dia: *me sabe mal* (fico sem graça), *no me da la vida* (n
 = La ASALE, que reúne a 23 academias, publicó la Nueva gramática de la lengua española, primera gramática panhispánica. | A ASALE, que reúne 23 academias, publicou a Nova gramática da língua espanhola, a primeira gramática pan-hispânica.
 = El español es una lengua policéntrica: tan válido es el yeísmo de Buenos Aires como la distinción de Madrid. | O espanhol é policêntrico: o yeísmo de Buenos Aires vale tanto quanto a distinção de Madri.
 = El Instituto Cervantes estima que en 2060 Estados Unidos será el segundo país hispanohablante del mundo. | O Instituto Cervantes estima que em 2060 os Estados Unidos serão o segundo país de fala espanhola do mundo.
+= El Instituto Cervantes tiene centros en decenas de países para enseñar español. | O Instituto Cervantes tem centros em dezenas de países para ensinar espanhol.
+! Solo el español de Madrid es correcto. → El español es policéntrico: cada país tiene su norma culta.
 @grammar-politica-linguistica-es
 # Política linguística.
 - **Espanha**: o castelhano é oficial no Estado; catalão, basco e galego são cooficiais em suas regiões.
@@ -193,6 +240,8 @@ Expressões do dia a dia: *me sabe mal* (fico sem graça), *no me da la vida* (n
 = En Paraguay, el guaraní no solo es cooficial sino que es lengua de uso cotidiano para más del 80 % de la población, un caso único en América. | No Paraguai, o guarani é cooficial e usado no dia a dia por mais de 80% da população, caso único na América.
 = La Ley de Normalización Lingüística de Galicia establece el gallego como lengua propia de la comunidad, junto al castellano como oficial del Estado. | A Lei de Normalização Linguística da Galícia define o galego como língua própria da comunidade, ao lado do castelhano, oficial do Estado.
 = En México, más de 7 millones de personas hablan una lengua indígena, pero muchas de estas lenguas están en peligro de extinción por falta de políticas efectivas de revitalización. | No México, mais de 7 milhões falam uma língua indígena, mas muitas estão ameaçadas por falta de políticas de revitalização.
+= En Cataluña, el catalán y el castellano son lenguas oficiales. | Na Catalunha, o catalão e o castelhano são línguas oficiais.
+! En España, el gallego es oficial en todo el país. → En España, el gallego es cooficial en Galicia.
 @grammar-evolucion-digital-es
 # O espanhol na era digital.
 - Abreviações: *tqm* (te amo), *xq* (porque), *ntp* (sem problema).

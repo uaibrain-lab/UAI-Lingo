@@ -111,6 +111,7 @@ Na América é comum *Hoy fui al médico*. *Nunca fui* e *nunca he ido* mostram 
 = ¿Alguna vez has probado el ceviche? | Você já experimentou ceviche?
 = Todavía no he encontrado las llaves. | Ainda não encontrei as chaves.
 = Últimamente no hemos tenido mucho trabajo. | Ultimamente não temos tido muito trabalho.
+! (na Espanha) Ayer he ido al médico. → Ayer fui al médico. (ayer é período fechado: indefinido)
 @grammar-voz-pasiva
 # Voz passiva com ser + particípio.
 Aqui o particípio **concorda** com o sujeito:

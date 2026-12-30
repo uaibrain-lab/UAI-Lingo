@@ -455,3 +455,4 @@ Se o dia ou o lugar continuam os mesmos, pode manter *hoy, mañana, aquí*. Na d
 = Aseguró que la semana anterior había estado de vacaciones. | Garantiu que na semana anterior tinha estado de férias.
 = Comentó que entonces vivía en Barcelona. | Comentou que na época morava em Barcelona.
 = Explicaron que hacía dos años que no se veían. | Explicaram que fazia dois anos que não se viam.
+! (contando uma semana depois) Dijo que vendría mañana. → Dijo que vendría al día siguiente. (o mañana dele já passou)

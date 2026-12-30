@@ -75,7 +75,7 @@ Condensa a informação e dá tom formal. Em excesso, pesa: *proceder a la reali
 = Cuando uno aprende un idioma, descubre otra cultura. | Quando a gente aprende um idioma, descobre outra cultura.
 = Dicen que el precio de la vivienda va a bajar. | Dizem que o preço dos imóveis vai cair.
 = Prohibido aparcar delante de la puerta del garaje. | Proibido estacionar em frente ao portão da garagem.
-! Se arrepiente uno… → Uno se arrepiente. / Se arrepienten se dice… → Uno se arrepiente de lo que dice. (verbo pronominal não leva outro se)
+! Se se arrepiente de todo. → Uno se arrepiente de todo. (verbo pronominal não aceita outro se)
 @grammar-ortotipografia-academica
 # Apresentação formal do texto.
 - Meses, dias e gentílicos em **minúscula**.

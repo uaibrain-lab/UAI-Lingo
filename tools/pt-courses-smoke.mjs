@@ -20,3 +20,5 @@ for(const {courseId,lectures,unitTests} of [...PT_COURSES,...PT_TEXTS]){
  assert.equal(covered,count,courseId);
  console.log(`${courseId}: ${count} textos de prática + ${count*2} de prova ok`);
 }
+{let n=0;for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const l of JSON.parse(gunzipSync(readFileSync(new URL(`../content/es-pt-a1-${lv}.json.gz`,import.meta.url)))).units.flatMap(u=>u.lessons)){if(l.sourceRef?.kind!=='grammar')continue;n++;assert.ok(l.theory.examples.length>=4&&l.theory.examples.every(e=>e.source&&e.target),`${l.id}: quatro exemplos traduzidos`);assert.ok(l.theory.mistake?.includes('→'),`${l.id}: erro comum`);}
+ assert.equal(n,137,'lições de gramática do espanhol');console.log(`espanhol: ${n} lições de gramática com 4 exemplos traduzidos e erro comum`);}
