@@ -24,6 +24,6 @@ assert.match(main.innerHTML,/PONTO DE PARTIDA SUGERIDO/);assert.match(main.inner
 assert.match(main.innerHTML,/Questões que você errou \(7\)/);assert.match(main.innerHTML,/Ver a lição/);
 const saved=JSON.parse(storage.get('uai-diagnostic:fr-pt-a1'));assert.equal(saved.items.length,9);assert.equal(saved.mode,'quick');
 assert.equal(storage.get('uai-diagnostic:en-pt-a1')??null,null,'resultado do francês não se mistura com o do inglês');
-await act('finish-exam');assert.match(main.innerHTML,/Resultado do último diagnóstico/);
+await act('finish-exam');assert.match(main.innerHTML,/data-action="placement-last"/);
 await act('placement-last');assert.match(main.innerHTML,/FEITO EM/);
 console.log('PASS: diagnóstico rápido de francês na interface, com erros listados, resultado salvo à parte do inglês e reaberto.');

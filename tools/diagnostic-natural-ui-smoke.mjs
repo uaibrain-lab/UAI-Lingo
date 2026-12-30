@@ -25,7 +25,7 @@ assert.match(main.innerHTML,/Por habilidade/);assert.match(main.innerHTML,/Uso n
 assert.match(main.innerHTML,new RegExp(`Questões que você errou \\(${wrongIds.size}\\)`));
 assert.match(main.innerHTML,/Ver a lição/);assert.match(main.innerHTML,/Áudio:/);
 const saved=JSON.parse(storage.get('uai-diagnostic:en-pt-a1'));assert.equal(saved.items.length,24);assert.equal(saved.mode,'full');
-await act('finish-exam');assert.match(main.innerHTML,/Resultado do último diagnóstico/);
+await act('finish-exam');assert.match(main.innerHTML,/data-action="placement-last"/);
 await act('placement-last');assert.match(main.innerHTML,/FEITO EM/);assert.match(main.innerHTML,new RegExp(`Questões que você errou \\(${wrongIds.size}\\)`));
 await act('finish-exam');
 // A próxima tentativa usa outras questões.

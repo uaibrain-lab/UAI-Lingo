@@ -30,11 +30,11 @@ for(let i=0;i<lesson.exercises.length;i++){
  assert.match(main.innerHTML,/Continuar|Ver resultado|Boa!/);
  await act('next-question');
 }
-assert.match(main.innerHTML,/Você chegou mais longe/);await act('finish-return');assert.match(main.innerHTML,/CONCLUÍDA/);
+assert.match(main.innerHTML,/Você chegou mais longe/);await act('finish-return');assert.match(main.innerHTML,/lesson-row done/);
 await act('nav',{route:'progresso'});assert.match(main.innerHTML,/Como você vai em cada habilidade/);assert.match(main.innerHTML,/Compreensão escrita/);assert.match(main.innerHTML,/Reconhecimento de palavras faladas/);await act('nav',{route:'aprender'});
 // Superteste contém 12 itens: 4 por lição da primeira unidade.
 await act('nav',{route:'aprender'});
-assert.match(main.innerHTML,/Superteste da unidade/);
+assert.match(main.innerHTML,/data-action="start-unit-test"/);
 await act('start-unit-test',{id:'u1'});
 assert.match(main.innerHTML,/SUPERTESTE DA UNIDADE/);
 // Superteste agora usa banco independente por lição, em vez da prática.
@@ -66,7 +66,7 @@ await act('exam-submit'); // resposta anterior preservada
 for(const q of diagnostic.questions.slice(1)){await respond(q);await act('exam-submit');}
 assert.match(main.innerHTML,/PONTO DE PARTIDA SUGERIDO/);
 assert.match(main.innerHTML,/C1/);
-await act('finish-exam');assert.match(main.innerHTML,/Seu ponto de partida/);
+await act('finish-exam');assert.match(main.innerHTML,/aria-label="Nível C1/);
 const startUnit=english.units.find(u=>u.level==='C1');
 await act('start-lesson',{id:startUnit.lessons[0].id});assert.match(main.innerHTML,/GUIA DE ESTUDOS/);
 await act('close-theory');
