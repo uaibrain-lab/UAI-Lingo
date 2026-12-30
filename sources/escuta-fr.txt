@@ -901,6 +901,26 @@ _ la meilleure personne du [monde]
 text:
 Il était une fois un gentilhomme qui épousa en secondes noces une femme, la plus hautaine et la plus fière qu'on eût jamais vue. Elle avait deux filles de son humeur, et qui lui ressemblaient en toutes choses. Le mari avait de son côté une jeune fille, mais d'une douceur et d'une bonté sans exemple: elle tenait cela de sa mère, qui était la meilleure personne du monde.
 
+@ les-fees | A2 | historia | Les Fées | A:contes_temps_passe_librivox/contes_du_temps_passe_03_perrault_64kb.mp3 | https://archive.org/details/contes_temps_passe_librivox
+credit: Charles Perrault, Histoires ou contes du temps passé (1697), voluntários do LibriVox · domínio público
+intro: O começo de “Les Fées”, de Perrault: uma viúva tem duas filhas muito diferentes. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? Combien de filles avait la veuve ? | Deux | Une | Trois | Quatre
+= « une veuve qui avait deux filles ».
+? À qui ressemblait l'aînée ? | À sa mère | À son père | À sa sœur | À une fée
+= « l'aînée lui ressemblait si fort… que qui la voyait voyait la mère ».
+? Comment étaient la mère et l'aînée ? | Désagréables et orgueilleuses | Douces et gentilles | Pauvres et tristes | Belles et timides
+= « si désagréables et si orgueilleuses, qu'on ne pouvait vivre avec elles ».
+? Comment était la cadette ? | Douce, honnête et très belle | Orgueilleuse comme sa mère | Laide mais gentille | Méchante avec sa sœur
+= Retrato do pai: doce, honesta e « une des plus belles filles ».
+_ une veuve qui avait deux [filles]
+_ on ne pouvait vivre avec [elles]
+_ le vrai portrait de son [père]
+* la veuve = a viúva
+* l'aînée / la cadette = a mais velha / a mais nova
+* orgueilleux = orgulhoso, arrogante
+text:
+Il était une fois une veuve qui avait deux filles: l'aînée lui ressemblait si fort et d'humeur et de visage, que qui la voyait voyait la mère: elles étaient toutes deux si désagréables et si orgueilleuses, qu'on ne pouvait vivre avec elles. La cadette qui était le vrai portrait de son père pour la douceur et pour l'honnêteté, était avec cela une des plus belles filles qu'on eût su voir.
+
 @ bovary | C1 | historia | Madame Bovary : le nouveau | A:madame_bovary_neb_librivox/madamebovary_01_flaubert_64kb.mp3 | https://archive.org/details/madame_bovary_neb_librivox
 credit: Gustave Flaubert, voluntários do LibriVox · domínio público
 intro: A primeira frase do romance: a chegada de um aluno novo. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
