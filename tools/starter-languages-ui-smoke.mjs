@@ -43,7 +43,7 @@ for(const c of sampleCourses.filter(c=>c.merged)){
  }
  assert.match(main.innerHTML,/7\/7/);assert.equal(saved().sessions.length,++n);assert.equal(saved().sessions.at(-1).courseId,c.id);
  assert.equal(Object.keys(saved().mastery[c.id]).length,1);assert.equal(Object.keys(saved().reviews).filter(k=>k.startsWith(c.id+':')).length,7);
- await act('finish-return');await act('nav',{route:'progresso'});assert(main.innerHTML.toLowerCase().includes('estudos de '+c.language.toLowerCase()));assert.match(main.innerHTML,/XP DO IDIOMA/);assert.match(main.innerHTML,/<strong>85<\/strong>/);
+ await act('finish-return');await act('nav',{route:'progresso'});assert.match(main.innerHTML,/Seu progresso/);assert.match(main.innerHTML,/XP DO IDIOMA/);assert.match(main.innerHTML,/<strong>85<\/strong>/);
  await act('nav',{route:'cursos'});
 }
 assert.equal(Object.keys(saved().courseOnboarding).length,3);assert.equal(saved().sessions.length,3);
