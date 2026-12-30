@@ -23,3 +23,8 @@ const wk=weekSummary([...ses,{id:'c',timestamp:t-7*86400000,mode:'lesson',correc
 // Cores: só valem a partir do nível delas; uma escolhida e ainda trancada volta ao roxo.
 assert.equal(accentFor(1,'oceano'),'roxo');assert.equal(accentFor(3,'oceano'),'oceano');assert.equal(accentFor(20,'nada'),'roxo');assert.deepEqual(newAccents(2,5).map(a=>a.id),['oceano','floresta']);assert.ok(ACCENTS.every((a,i)=>!i||a.level>ACCENTS[i-1].level));
 console.log('rewards ok');
+{const {rewardMedals,newMedals}=await import('../src/rewards.js');
+ const t=Date.UTC(2027,0,4,15),a={id:'a',timestamp:t,mode:'lesson',correct:7,total:7,xp:120,combo:7},b={id:'b',timestamp:t,mode:'review',correct:20,total:22,xp:215,combo:10,chest:30};
+ assert.equal(rewardMedals([]).filter(m=>m.earned).length,0);
+ assert.deepEqual(newMedals([a],[a,b]).map(m=>m.id).sort(),['combo10','missoes1','raro']);
+ console.log('medals ok');}

@@ -95,3 +95,18 @@ export function confetti(host=globalThis.document?.body){
 export const ACCENTS=[{id:'roxo',name:'Roxo',level:1,color:'#9b82ff'},{id:'oceano',name:'Oceano',level:3,color:'#38bdf8'},{id:'floresta',name:'Floresta',level:5,color:'#34d399'},{id:'por-do-sol',name:'Pôr do sol',level:8,color:'#fb923c'},{id:'rosa',name:'Rosa',level:12,color:'#f472b6'},{id:'ouro',name:'Ouro',level:16,color:'#facc15'}];
 export function accentFor(level,chosen){const a=ACCENTS.find(x=>x.id===chosen);return a&&a.level<=level?a.id:'roxo';}
 export const newAccents=(before,after)=>ACCENTS.filter(a=>a.level>before&&a.level<=after);
+
+// Medalhas das recompensas (valem para todos os idiomas). Saem só das sessões guardadas.
+export function rewardMedals(sessions){
+ const all=(sessions||[]).filter(Boolean),lv=playerLevel(sessionXP(all)).level,combo=Math.max(0,...all.map(x=>Number(x.combo)||0));
+ const days=[...new Set(all.map(x=>isoDay(x.timestamp)))],fullDays=days.filter(d=>{const s=all.filter(x=>isoDay(x.timestamp)===d);return dailyMissions(s,new Date(d+'T12:00:00').getTime()).every(m=>m.done);}).length;
+ return [
+  {id:'nivel5',icon:'⭐',label:'Nível 5',earned:lv>=5},
+  {id:'nivel10',icon:'🌠',label:'Nível 10',earned:lv>=10},
+  {id:'combo10',icon:'⚡',label:'Combo de 10 acertos',earned:combo>=10},
+  {id:'raro',icon:'💎',label:'Achou um baú raro',earned:all.some(x=>Number(x.chest)>=30)},
+  {id:'missoes1',icon:'🎯',label:'Todas as missões de um dia',earned:fullDays>=1},
+  {id:'missoes7',icon:'🏹',label:'Missões completas em 7 dias',earned:fullDays>=7},
+ ];
+}
+export function newMedals(before,after){const had=new Set(rewardMedals(before).filter(m=>m.earned).map(m=>m.id));return rewardMedals(after).filter(m=>m.earned&&!had.has(m.id));}
