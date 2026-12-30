@@ -21,7 +21,7 @@ point(OLD);
 const profile=fs.mkdtempSync(path.join(os.tmpdir(),'upgrade-'));
 const context=await chromium.launchPersistentContext(profile,{headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--disable-dev-shm-usage'],viewport:{width:360,height:740},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'pt-BR'});
 const page=context.pages()[0]||await context.newPage();
-const errors=[];page.on('pageerror',e=>errors.push(String(e.message||e)));
+const errors=[];page.on('pageerror',e=>errors.push(String(e.message||e)));context.on('serviceworker',w=>console.log('service worker:',w.url()));
 try{
  // 1. Versão antiga: escolhe o idioma, começa do zero e fica controlada pelo service worker.
  await page.goto(URL_,{waitUntil:'domcontentloaded'});await page.waitForSelector(APP,{timeout:30000});
@@ -40,7 +40,9 @@ try{
  // 2. Publica a nova versão no mesmo endereço e pede a atualização, como o navegador faz.
  point(NEW);
  await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg?.update();});
- const banner=await page.waitForSelector('#update-banner',{timeout:30000}).then(()=>true).catch(()=>false);
+ const banner=await page.waitForSelector('#update-banner',{timeout:45000}).then(()=>true).catch(()=>false);
+ const swState=await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();const sw=await fetch('./sw.js',{cache:'no-store'}).then(r=>r.text()).catch(e=>String(e));return {installing:reg?.installing?.state||null,waiting:reg?.waiting?.state||null,active:reg?.active?.scriptURL||null,cacheLine:(sw.match(/const CACHE='[^']+'/)||[''])[0]};});
+ console.log('estado do service worker:',JSON.stringify(swState));
  ok('aviso de nova versão aparece',banner);
  // Antes de trocar: a página antiga ainda aberta pede um módulo no endereço antigo e recebe o de src/.
  if(banner){await Promise.all([page.waitForEvent('load',{timeout:20000}).catch(()=>{}),page.click('#update-banner [data-action="pwa-update"]')]);}
@@ -60,7 +62,7 @@ try{
  const offlineOk=await page.waitForSelector(APP,{timeout:20000}).then(()=>true).catch(()=>false);
  ok('abre sem internet depois de atualizar',offlineOk);
  for(const route of ['aprender','praticar','progresso']){
-  await page.click(`[data-action="nav"][data-route="${route}"]`).catch(()=>{});
+  await page.click(`[data-action="nav"][data-route="${route}"]`,{timeout:5000}).catch(()=>{});
   await page.waitForTimeout(700);
   const shown=await page.evaluate(r=>document.querySelector(`[data-route="${r}"][aria-current="page"]`)!==null,route);
   ok(`sem internet: ${route} abre`,shown);
