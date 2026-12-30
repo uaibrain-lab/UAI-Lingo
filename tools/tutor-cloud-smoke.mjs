@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 globalThis.window=globalThis;Object.defineProperty(globalThis,'navigator',{value:{onLine:true},configurable:true,writable:true});
 const {freeTierRegion,cloudSettings,cloudReady,toGemini,cloudError,cloudGenerate,DEFAULT_CLOUD_MODEL}=await import('../src/tutor-cloud.js');
-const {createTutor}=await import('../src/tutor.js');
+const {createTutor,tutorMessages}=await import('../src/tutor.js');
 const base={apiKey:'k',projectId:'p',appId:'a'};
 window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG=null;assert.equal(cloudSettings(),null);assert.equal(cloudReady(),false);
 window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG={...base};assert.equal(cloudSettings(),null,'sem App Check não liga a IA online');
@@ -42,4 +42,8 @@ for(const z of ['America/Sao_Paulo','America/New_York','Asia/Tokyo','Europe/Ista
 for(const z of ['Europe/Paris','Europe/Lisbon','Europe/London','Europe/Zurich','Europe/Berlin','Atlantic/Canary','Atlantic/Reykjavik'])assert.equal(freeTierRegion(z),false,z);
 {const {readFileSync}=await import('node:fs');const shared=readFileSync(new URL('../src/firebase-shared.js',import.meta.url),'utf8'),cfg=readFileSync(new URL('../firebase-config.js',import.meta.url),'utf8');
  assert.match(shared,/ReCaptchaEnterpriseProvider/);assert.match(cfg,/appCheckProvider: "enterprise"/);assert.match(cfg,/appCheckSiteKey: "6L[\w-]{30,}"/);assert.doesNotMatch(cfg,/secret/i);}
+// Tom: responde direto qualquer dúvida do idioma, curto, sem hesitar, sem puxar para a lição nem empurrar exercício.
+{const sys=tutorMessages({language:'Francês',level:'A1',lesson:'Bonjour !',material:{rule:'Saudações',examples:[{source:'Bonjour',target:'Olá'}]}},'explain',[],'Como fala prazer em te conhecer?')[0].content;
+ assert.match(sys,/com segurança qualquer dúvida/);assert.match(sys,/não proponha exercício/);assert.match(sys,/sem markdown/);assert.match(sys,/primeira linha/);
+ assert.doesNotMatch(sys,/não tem certeza|indique a incerteza|atividade curta|tutor experimental/);}
 console.log('tutor cloud ok');
