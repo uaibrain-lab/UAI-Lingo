@@ -149,7 +149,10 @@ async function playLesson(page,device,tag=''){
     // O campo em foco precisa ficar visível acima do rodapé (fixo ou não).
     const fieldOk=await page.evaluate(()=>{const f=document.querySelector('.run-main .answer-input, .run-main input[type=text]');if(!f)return null;const r=f.getBoundingClientRect(),foot=document.querySelector('.run-footer');const ft=foot&&getComputedStyle(foot).position==='fixed'?foot.getBoundingClientRect().top:innerHeight;return r.top>=0&&r.top+Math.min(r.height,48)<=ft;});
     report.keyboard=report.keyboard||[];report.keyboard.push({device:device.name,kind,checkVisible:ok,fieldVisible:fieldOk});
-    await audit(page,`${tag}10b-teclado-aberto-${kind}`,device);await page.setViewportSize(vp);await page.waitForTimeout(150);}}
+    await audit(page,`${tag}10b-teclado-aberto-${kind}`,device);
+    // Enter no campo de resposta corrige direto (sem precisar rolar até Verificar).
+    const ta=page.locator('.run-main textarea.answer-input').first();if(await ta.count()){await ta.focus().catch(()=>{});await page.keyboard.press('Enter');await page.waitForTimeout(300);report.keyboard[report.keyboard.length-1].enterChecks=(await page.locator('[data-action="next-question"]').filter({visible:true}).count())>0;}
+    await page.setViewportSize(vp);await page.waitForTimeout(150);}}
   else await click(page,'.choice-grid [data-action="choose"]');
   await click(page,'[data-action="check-answer"]:not([disabled])');
   if(await page.locator('[data-action="next-question"]').filter({visible:true}).count()){
@@ -526,7 +529,7 @@ lines.push('','## Plano ter, qui e sáb',`- ${JSON.stringify(report.planDays||{}
 lines.push('','## Botão Voltar do celular',...(report.back||[]).map(b=>`- ${b.label}: página ${b.current||'-'} · teoria ${b.theory?'aberta':'fechada'} · exercício ${b.run?'aberto':'fechado'} · confirmação ${b.confirm?'sim':'não'} · no app ${b.inApp?'sim':'NÃO'}`));
 lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
 lines.push('','## Sem internet, nível não baixado',`- ${JSON.stringify(report.offlineLevel||{})}`);
-lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: campo ${k.fieldVisible?'visível':'**encoberto**'} · botão Verificar ${k.checkVisible?'visível':'abaixo (rolar)'}`));
+lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: campo ${k.fieldVisible?'visível':'**encoberto**'} · botão Verificar ${k.checkVisible?'visível':'abaixo (rolar)'}${k.enterChecks===undefined?'':k.enterChecks?' · Enter corrige':' · **Enter não corrige**'}`));
 lines.push('','## Totais axe',...Object.entries(axeTotals).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`));
 lines.push('','## Erros do navegador',...(report.errors.length?report.errors.map(e=>`- ${e.device} ${e.kind}: ${e.message}`):['- nenhum']));
 fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(report,null,1));

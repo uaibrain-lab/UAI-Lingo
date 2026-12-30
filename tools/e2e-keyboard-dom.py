@@ -77,12 +77,14 @@ with sync_playwright() as p:
    page.keyboard.press('Enter')
    assert page.evaluate('window.__keyboardHarness.isRunFeedback()')
    checks+=3
-   # Enter inside a textarea must make a newline, not submit or advance.
+   # Short answer field: Shift+Enter keeps a newline; Enter checks the answer (no need to scroll to Verificar).
    qtype=samples(code)['type'];page.evaluate('([q,c])=>window.__keyboardHarness.show(q,c)',[qtype,code]);
-   area=page.locator('#answer-input');area.fill('bonjour');area.press('Enter')
-   assert '\n' in area.input_value(),(code,'Enter in textarea')
+   area=page.locator('#answer-input');area.fill('bonjour');area.press('Shift+Enter')
+   assert '\n' in area.input_value(),(code,'Shift+Enter in textarea')
    assert not page.evaluate('window.__keyboardHarness.isRunFeedback()')
-   checks+=2
+   area.press('Enter')
+   assert page.evaluate('window.__keyboardHarness.isRunFeedback()'),(code,'Enter checks the typed answer')
+   checks+=3
   page.evaluate('window.__keyboardHarness.sound()');page.locator('body').focus();page.keyboard.press('1')
   assert page.locator('button[data-action="fr-sound-choice"].selected').count()==1
   page.keyboard.press('Enter');assert page.locator('.reading-feedback').count()==1
