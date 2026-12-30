@@ -479,6 +479,26 @@ _ vivía un lobo, su [compadre]
 text:
 Había una vez una zorra que tenía dos zorritas de corta edad. Cerca de su casa, que era una chocita, vivía un lobo, su compadre.
 
+@ quijote-1 | C2 | historia | Don Quijote, capítulo primero | A:don_quijote_vol1_0706_librivox/quijote_vol1_03_cervantes_64kb.mp3 | https://archive.org/details/don_quijote_vol1_0706_librivox
+credit: Miguel de Cervantes, Don Quijote de la Mancha (1605), voluntários do LibriVox · domínio público
+intro: O começo mais famoso da literatura em espanhol, de 1605. A gravação abre com um aviso do LibriVox e o título do capítulo primeiro; o trecho abaixo vem logo depois. O espanhol é do século XVII.
+? ¿Dónde vivía el hidalgo? | En un lugar de la Mancha | En una ciudad de Andalucía | En la corte de Madrid | En un puerto de Galicia
+= “En un lugar de la Mancha, de cuyo nombre no quiero acordarme”.
+? ¿Qué dice el narrador sobre el nombre del lugar? | Que no quiere acordarse de él | Que es muy famoso | Que es difícil de pronunciar | Que ya no existe
+= “de cuyo nombre no quiero acordarme”.
+? ¿Cómo es el caballo del hidalgo? | Un rocín flaco | Un caballo blanco y rápido | Un caballo de guerra | Un burro viejo
+= “rocín flaco y galgo corredor”: o rocín é um cavalo magro e sem valor.
+? ¿En qué gastaba la mayor parte de su dinero? | En la comida de cada día | En libros | En ropa | En viajes
+= “Una olla… salpicón las más noches… consumían las tres partes de su hacienda”.
+_ de cuyo nombre no quiero [acordarme]
+_ rocín flaco y galgo [corredor]
+_ las tres partes de su [hacienda]
+* el hidalgo = o fidalgo, nobre de baixa categoria
+* el rocín = o rocim, cavalo magro
+* la hacienda = os bens, a renda
+text:
+En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. Una olla de algo más vaca que carnero, salpicón las más noches, duelos y quebrantos los sábados, lantejas los viernes, algún palomino de añadidura los domingos, consumían las tres partes de su hacienda.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
