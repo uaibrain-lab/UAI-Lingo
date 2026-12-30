@@ -39,7 +39,7 @@ investigar~Buscar información de forma sistemática | pesquisar
 vivencia~Experiencia personal significativa | vivência
 recuerdo~Memoria de algo vivido | lembrança
 etapa~Período de la vida | etapa, fase
-anecdota~Relato breve de un suceso curioso | história curiosa
+anécdota~Relato breve de un suceso curioso | história curiosa
 superar~Vencer un obstáculo o dificultad | superar
 fracasar~No conseguir el resultado esperado | fracassar
 arrepentirse~Lamentar haber hecho algo | arrepender-se

@@ -187,7 +187,14 @@ def practice_phrases(texts):
     return ("Monte um diálogo curto em que você usa " + " e ".join("“" + p + "”" for p in ps)
             + "; grave-se dizendo as falas no tom da situação." + tail)
 
+# Grafia corrigida em palavras do snapshot do FreeLingo (que fica intacto): palavra original -> forma correta.
+SPELLING = {"fl-es-es": {"anecdota": "anécdota"}}
+
 def vocabulary_lesson(cid, uid, s, words, idx, total):
+    fix = SPELLING.get(cid, {})
+    if fix:
+        import dataclasses
+        words = [dataclasses.replace(w, word=fix[w.word]) if w.word in fix else w for w in words]
     ref = s.id + (f":part-{idx+1}" if total > 1 else "")
     title = s.topic + (f" · {idx+1}/{total}" if total > 1 else "")
     ex = [example(w.word, "\n".join(x for x in (w.definition, w.example,
