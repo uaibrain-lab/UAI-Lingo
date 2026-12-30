@@ -659,6 +659,26 @@ _ known them all her [life]
 text:
 They were a queer looking crowd as they stood or sat on the bank—the wings and tails of the birds drooped to the earth; the fur of the beasts clung close to them, and all were as wet and cross as could be. The first thought, of course, was how to get dry. They had a long talk about this, and Alice joined with them as if she had known them all her life.
 
+@ secret-garden | B1 | historia | The Secret Garden: the opening | A:secret_garden_1105_librivox/secretgarden_01_burnett_64kb.mp3 | https://archive.org/details/secret_garden_1105_librivox
+credit: Frances Hodgson Burnett, The Secret Garden (1911), voluntários do LibriVox · domínio público
+intro: O começo de “O Jardim Secreto”, que apresenta a menina Mary Lennox. A gravação começa com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois.
+? Where was Mary sent to live? | With her uncle at Misselthwaite Manor | With her parents in India | At a school in London | With her grandmother
+= “sent to Misselthwaite Manor to live with her uncle”.
+? What did everybody say about her? | She looked very unpleasant | She was very beautiful | She was very clever | She was always happy
+= “the most disagreeable-looking child ever seen”.
+? What was her expression like? | Sour | Kind | Excited | Calm
+= “a sour expression”: uma cara azeda, emburrada.
+? Why was her face yellow? | She had been ill in India | She ate too much fruit | She spent all day in the sun | She was cold
+= Ela nasceu na Índia e sempre esteve doente de algum jeito.
+_ to live with her [uncle]
+_ It was true, [too]
+_ she had been born in [India]
+* disagreeable = desagradável
+* sour = azedo
+* in one way or another = de um jeito ou de outro
+text:
+When Mary Lennox was sent to Misselthwaite Manor to live with her uncle everybody said she was the most disagreeable-looking child ever seen. It was true, too. She had a little thin face and a little thin body, thin light hair and a sour expression. Her hair was yellow, and her face was yellow because she had been born in India and had always been ill in one way or another.
+
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
