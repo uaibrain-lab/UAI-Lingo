@@ -159,6 +159,46 @@ _ ansioso de asistir a un [prodigio]
 text:
 En Sevilla, en el mismo atrio de Santa Inés, y mientras esperaba que comenzase la Misa del Gallo, oí esta tradición a una demandadera del convento. Como era natural, después de oírla, aguardé impaciente que comenzara la ceremonia, ansioso de asistir a un prodigio.
 
+@ miserere | C1 | historia | El Miserere | A:leyendas_becquer_1208_librivox/leyendas_06_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “El Miserere”, em que o narrador encontra uma partitura antiga numa abadia de Navarra. A gravação abre com um aviso curto do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Qué lugar visitaba el narrador? | La abadía de Fitero | La catedral de Sevilla | Un teatro de ópera | Una librería de Madrid
+= “visitando la célebre abadía de Fitero”.
+? ¿Qué descubrió en la biblioteca? | Unos cuadernos de música antiguos | Un mapa del monasterio | Una carta de amor | Un libro de recetas
+= “descubrí en uno de sus rincones dos o tres cuadernos de música bastante antiguos”.
+? ¿En qué estado estaban los cuadernos? | Llenos de polvo y roídos por ratones | Nuevos y bien guardados | Mojados por la lluvia | Quemados en parte
+= “cubiertos de polvo y hasta comenzados a roer por los ratones”.
+? ¿Qué obra era? | Un Miserere | Una ópera | Una canción popular | Una misa de difuntos
+= “Era un Miserere.”
+_ la célebre abadía de [Fitero]
+_ en su abandonada [biblioteca]
+_ roer por los [ratones]
+* la abadía = a abadia
+* revolver = remexer
+* el volumen = o volume (livro)
+text:
+Hace algunos meses que visitando la célebre abadía de Fitero y ocupándome en revolver algunos volúmenes en su abandonada biblioteca, descubrí en uno de sus rincones dos o tres cuadernos de música bastante antiguos, cubiertos de polvo y hasta comenzados a roer por los ratones. Era un Miserere.
+
+@ cruz-diablo | C1 | historia | La cruz del diablo | A:leyendas_becquer_1208_librivox/leyendas_14_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “La cruz del diablo”, quando os viajantes chegam a uma vila dos Pireneus. A gravação abre com um aviso do LibriVox, o título e uma epígrafe curta; o trecho abaixo vem logo depois da epígrafe.
+? ¿A qué hora del día llegaron los viajeros? | Al atardecer | A mediodía | Al amanecer | A medianoche
+= “El crepúsculo comenzaba a extender sus ligeras alas de vapor”.
+? ¿Cómo había sido el viaje? | Cansado | Corto y fácil | Muy divertido | Peligroso por la nieve
+= “después de una fatigosa jornada llegamos a Bellver”.
+? ¿Qué es Bellver? | Una pequeña población | Una gran ciudad | Un castillo | Un río
+= “Bellver es una pequeña población situada a la falda de una colina”.
+? ¿Con qué compara las montañas que se ven detrás? | Con las gradas de un anfiteatro | Con las olas del mar | Con las torres de una iglesia | Con un muro de ladrillo
+= “se ven elevarse, como las gradas de un colosal anfiteatro de granito, las empinadas y nebulosas crestas de los Pirineos”.
+_ las pintorescas orillas del [Segre]
+_ término de nuestro [viaje]
+_ nebulosas crestas de los [Pirineos]
+* el crepúsculo = o crepúsculo, o entardecer
+* la jornada = a jornada, o dia de viagem
+* la falda (de una colina) = a encosta, o sopé
+text:
+El crepúsculo comenzaba a extender sus ligeras alas de vapor sobre las pintorescas orillas del Segre, cuando después de una fatigosa jornada llegamos a Bellver, término de nuestro viaje. Bellver es una pequeña población situada a la falda de una colina, por detrás de la cual se ven elevarse, como las gradas de un colosal anfiteatro de granito, las empinadas y nebulosas crestas de los Pirineos.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
