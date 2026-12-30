@@ -1290,3 +1290,5 @@ html:has(#app .run-wrap),html:has(#app .exam-page){overscroll-behavior-y:none}
 /* UI/UX r263: na associação do celular, sem nada para tocar no rodapé (1ª questão), a faixa vazia some */
 @media(max-width:1024px){.run-footer:not(.correct):not(.incorrect):has(>span.muted):not(:has(.btn:not(:disabled))){display:none}}
 @media(max-width:480px){.xp-day small.xp-alt{visibility:hidden}.xp-day small{font-size:11px}}
+/* UI/UX r275: Início no celular: "Hora de revisar?" não encosta no cartão de baixo */
+@media(max-width:850px){.home-grid+section{margin-top:14px}}
