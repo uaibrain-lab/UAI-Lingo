@@ -103,11 +103,23 @@ try{
  await commit(A.token,A.uid,'wri_02',chunk('wri',Object.fromEntries(Array.from({length:100},(_,i)=>[`k${i}`,{mapValue:{fields:{}}}]))),200,'100 anotações cabem no bloco');
  await expect('rev manual (não request.time) bloqueado',403,v2('rev_006'),{method:'PATCH',token:A.token,body:{fields:{...chunk('rev'),rev:{timestampValue:'2026-12-16T12:00:00Z'}}}});
  await expect('B não apaga bloco v2 de A',403,v2('rev_001'),{method:'DELETE',token:B.token});
+ // Limites de quantidade de blocos que uma conta pode criar (abuso de cota).
+ await commit(A.token,A.uid,'ses_020810_0',chunk('ses'),200,'bloco de sessões no início da quinzena');
+ await commit(A.token,A.uid,'ses_020500_1',chunk('ses'),200,'bloco de sessões de um dia antes das quinzenas');
+ await commit(A.token,A.uid,'ses_000000_0',chunk('ses'),200,'bloco de sessões sem data (dia 0)');
+ await commit(A.token,A.uid,'ses_020811_0',chunk('ses'),403,'dia que não é início de quinzena');
+ await commit(A.token,A.uid,'ses_019000_0',chunk('ses'),403,'dia anterior a 2024');
+ await commit(A.token,A.uid,'ses_090810_0',chunk('ses'),403,'quinzena no futuro');
+ await commit(A.token,A.uid,'rev_127',chunk('rev'),200,'último bloco de revisões');
+ await commit(A.token,A.uid,'rev_128',chunk('rev'),403,'bloco de revisões além dos 128');
+ await commit(A.token,A.uid,'wri_63',chunk('wri'),200,'último bloco de anotações');
+ await commit(A.token,A.uid,'wri_64',chunk('wri'),403,'bloco de anotações além dos 64');
+ await commit(A.token,A.uid,'mst_16',chunk('mst'),403,'bloco de domínio além dos 16');
  await commit(A.token,A.uid,'day_abcdefgh',chunk('day',{'rev|k':{mapValue:{fields:{last:{integerValue:'1'}}}}}),200,'A grava o arquivo de mudanças do aparelho');
  await commit(A.token,A.uid,'day_ABC',chunk('day'),403,'arquivo de mudanças com ID inválido');
  await commit(B.token,A.uid,'day_abcdefgh',chunk('day'),403,'B não grava o arquivo de mudanças de A');
  await expect('Dono apaga bloco v2',200,v2('rev_001'),{method:'DELETE',token:A.token});
- console.log('PASS integração real Auth+Firestore Emulators — 31 verificações v1 + 19 verificações v2');
+ console.log('PASS integração real Auth+Firestore Emulators — 31 verificações v1 + 30 verificações v2');
 }catch(e){
  console.error('FAIL integração Auth/Firestore:',e?.message||e);
  console.error('Verifique emulators:start --project demo-uaibrain-linguas --only auth,firestore, Java 21 e portas 9099/8080. Não usar Firebase real.');

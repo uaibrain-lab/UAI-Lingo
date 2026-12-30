@@ -53,14 +53,22 @@ service cloud.firestore {
       return kind == 'ses' ? 600 : kind == 'rev' ? 1500 : kind == 'wri' ? 100
         : kind == 'mst' ? 1500 : kind == 'wav' ? 400 : kind == 'onb' ? 200 : kind == 'day' ? 2000 : 2000;
     }
+    // Blocos de sessões: o número do dia (desde 1970) fica entre 2024 e daqui a 3 dias, e desde 23/12/2026 (dia 20810)
+    // só o início de cada quinzena, como o app faz (SESSION_WINDOW_* em sync-v2-model.js). O dia 0 é o de sessões sem data.
+    // Isso limita a poucos milhares os blocos de sessões que uma conta pode criar.
+    function sessionDayOk(day) {
+      return day == 0 || (day >= 19723 && day * 86400000 <= request.time.toMillis() + 3 * 86400000
+        && (day < 20810 || (day - 20810) % 14 == 0));
+    }
     match /users/{uid}/sync2/{chunkId} {
       // Leitura sem depender do ID: consultas por "rev" precisam ser provadas apenas pelo dono.
       allow read: if request.auth != null && request.auth.uid == uid;
       allow create, update: if request.auth != null && request.auth.uid == uid && verified()
-        && chunkId.matches('^(ses_[0-9]{6}_[0-3]|rev_[0-9]{3}|wri_[0-9]{2}|mst_[0-9]{2}|wav_[0-7]|onb_0|vid_0|day_[a-z0-9]{8})$')
+        && chunkId.matches('^(ses_[0-9]{6}_[0-3]|rev_(0[0-9]{2}|1[01][0-9]|12[0-7])|wri_([0-5][0-9]|6[0-3])|mst_(0[0-9]|1[0-5])|wav_[0-7]|onb_0|vid_0|day_[a-z0-9]{8})$')
         && request.resource.data.keys().hasOnly(['schemaVersion','kind','items','rev'])
         && request.resource.data.schemaVersion == 2
         && request.resource.data.kind == chunkId.split('_')[0]
+        && (chunkId.split('_')[0] != 'ses' || sessionDayOk(int(chunkId.split('_')[1])))
         && request.resource.data.items is map
         && request.resource.data.items.size() <= maxItems(request.resource.data.kind)
         && request.resource.data.rev == request.time;

@@ -26,7 +26,7 @@ export const SYNC2=Object.freeze({
  limits:Object.freeze({ses:600,rev:1500,wri:100,mst:1500,wav:400,onb:200,day:2000,vid:2000}),
  shards:Object.freeze({ses:4,rev:128,wri:64,mst:16,wav:8})
 });
-export const CHUNK_ID_PATTERN=/^(ses_[0-9]{6}_[0-3]|rev_[0-9]{3}|wri_[0-9]{2}|mst_[0-9]{2}|wav_[0-7]|onb_0|vid_0|day_[a-z0-9]{8})$/;
+export const CHUNK_ID_PATTERN=/^(ses_[0-9]{6}_[0-3]|rev_(0[0-9]{2}|1[01][0-9]|12[0-7])|wri_([0-5][0-9]|6[0-3])|mst_(0[0-9]|1[0-5])|wav_[0-7]|onb_0|vid_0|day_[a-z0-9]{8})$/;
 const KEY_PATTERN=/^(?!__.*__$).{1,180}$/s;
 const NOTE_PATTERN=/^[a-z0-9:_-]{1,130}$/i;
 const SLUG_PATTERN=/^[a-z0-9-]{1,70}$/;
@@ -52,7 +52,9 @@ export function sessionDay(timestamp){return Math.min(999999,Math.max(0,Math.flo
 // Desde 23/12/2026 as sessões são agrupadas por quinzena: um aparelho novo lê ~100 blocos por ano, não um por dia.
 // Dias anteriores mantêm o endereço antigo: nada é reenviado.
 export const SESSION_WINDOW_FROM=20810,SESSION_WINDOW_DAYS=14;
-export function sessionChunkId(session){const day=sessionDay(session.timestamp),start=day>=SESSION_WINDOW_FROM?SESSION_WINDOW_FROM+Math.floor((day-SESSION_WINDOW_FROM)/SESSION_WINDOW_DAYS)*SESSION_WINDOW_DAYS:day;return `ses_${pad(start,6)}_${fnv32(session.id)%SYNC2.shards.ses}`;}
+// Sessões com data anterior a 2024 (relógio errado) vão para o bloco do dia 0, como as sem data: as regras só aceitam dias de 2024 em diante.
+export const SESSION_MIN_DAY=19723;
+export function sessionChunkId(session){const raw=sessionDay(session.timestamp),day=raw<SESSION_MIN_DAY?0:raw,start=day>=SESSION_WINDOW_FROM?SESSION_WINDOW_FROM+Math.floor((day-SESSION_WINDOW_FROM)/SESSION_WINDOW_DAYS)*SESSION_WINDOW_DAYS:day;return `ses_${pad(start,6)}_${fnv32(session.id)%SYNC2.shards.ses}`;}
 export const reviewChunkId=key=>`rev_${pad(fnv32(reviewGroup(key))%SYNC2.shards.rev,3)}`;
 // Progresso de caracteres ("chr:<idioma>:u<hex>"): 4 blocos por idioma, para um treino gravar poucos documentos.
 export function writingChunkId(key){const c=/^(chr:[a-z]{2}):u([0-9a-f]+)$/.exec(key);return `wri_${pad(c?fnv32(c[1])%16*4+(fnv32(key)>>>8)%4:fnv32(key)%SYNC2.shards.wri,2)}`;}
