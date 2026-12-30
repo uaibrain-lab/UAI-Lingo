@@ -348,3 +348,66 @@ Tu presentación ha sido muy clara y los gráficos son excelentes. Quizás podr�
 El proyecto no es rentable, es decir, cuesta más de lo que gana. Mejor dicho: de momento no es rentable, pero podría serlo en dos años. En definitiva, necesitamos paciencia.
 ? O que significa que o projeto não é rentável? | Custa mais do que rende | É ilegal e precisa de licença da prefeitura | É lento | Ninguém o conhece => cuesta más de lo que gana
 ? Em quanto tempo poderia ser rentável? | Dois anos | Dois meses | Dez anos | Nunca => podría serlo en dos años
+@grammar-repaso-condicional
+De haber sabido que el museo cerraba los lunes, habríamos ido el domingo. Ahora no podremos verlo, a no ser que cambiemos el vuelo, y eso cuesta cien euros. Iremos la próxima vez, siempre que no suban los precios.
+? Por que não puderam ver o museu? | Fecha às segundas | Estava em obras | Os ingressos esgotaram no domingo | Chegaram tarde demais => el museo cerraba los lunes
+? Quanto custa mudar o voo? | Cem euros | Cinquenta euros | Nada, é grátis | Duzentos euros => eso cuesta cien euros
+@grammar-concordancia-de-tiempos
+Mi abuelo me contó que, cuando llegó a Buenos Aires en 1950, ya había trabajado varios años en un barco. Me dijo también que la ciudad le pareció enorme y que, de haber podido, se habría quedado allí para siempre.
+? O que o avô tinha feito antes de chegar a Buenos Aires? | Trabalhado num navio | Estudado medicina | Morado em Madri | Aberto uma loja => ya había trabajado varios años en un barco
+? Como a cidade lhe pareceu? | Enorme | Pequena e tranquila | Fria e triste | Igual à cidade natal => la ciudad le pareció enorme
+@grammar-voz-narrativa
+Abres la puerta y la casa huele a humedad. Nadie ha vivido aquí en años. Subes la escalera despacio, como si alguien pudiera oírte, y en el último escalón encuentras una carta con tu nombre.
+? A que cheira a casa? | Umidade | Café | Flores | Tinta fresca => la casa huele a humedad
+? O que aparece no último degrau? | Uma carta com o seu nome | Uma chave antiga | Uma foto da família | Um gato => encuentras una carta con tu nombre
+@grammar-recursos-estilisticos
+Él quería quedarse; ella, marcharse. Él hablaba de raíces; ella, de alas. Al final se fueron juntos, sin maletas, sin planes, sin miedo.
+? O que ela queria? | Ir embora | Ficar | Comprar uma casa | Voltar para a família => ella, marcharse
+? Como foram embora no fim? | Juntos e sem malas | Separados | Com muitos planos | De carro, com malas => se fueron juntos, sin maletas
+@grammar-matices-traduccion
+En la traducción de la novela, “estrenar zapatos” se convirtió en “usar sapatos novos pela primeira vez”. El traductor explicó que “estrear” sonaba demasiado formal en portugués de Brasil y prefirió una frase más larga pero natural.
+? Por que o tradutor não usou estrear? | Soava formal demais | Não existe em português | O editor proibiu | Era longa demais => sonaba demasiado formal en portugués de Brasil
+? O que ele preferiu? | Uma frase mais longa, porém natural | Uma palavra estrangeira | Deixar em espanhol | Cortar a frase => prefirió una frase más larga pero natural
+@grammar-falsos-amigos
+Ayer comí en un restaurante y la comida estaba exquisita. Al salir, una señora embarazada me pidió ayuda porque se le había caído el bolso. Después fui a la oficina, donde trabajé hasta las siete.
+? Como estava a comida? | Deliciosa | Estranha | Fria | Salgada demais => la comida estaba exquisita
+? Até que horas a pessoa trabalhou? | Até as sete | Até as cinco | Até a meia-noite | Não trabalhou => trabajé hasta las siete
+@grammar-arabismos
+En casa de mis abuelos, en Granada, había una alfombra enorme en el salón y una almohada bordada en cada cama. Mi abuelo, que fue alcalde del pueblo, jugaba al ajedrez todas las tardes.
+? Que cargo o avô teve? | Prefeito | Juiz | Professor | Médico => fue alcalde del pueblo
+? O que o avô fazia toda tarde? | Jogava xadrez | Lia o jornal | Cuidava da horta | Dormia a sesta => jugaba al ajedrez todas las tardes
+@grammar-indigenismos
+En el mercado de Oaxaca compramos aguacates, tomates y chocolate para hacer mole. Por la tarde llegó un huracán y tuvimos que refugiarnos en la casa de una familia que nos ofreció hamacas para dormir.
+? Para que compraram os ingredientes? | Para fazer mole | Para uma salada | Para vender | Para levar ao hotel => para hacer mole
+? O que a família ofereceu? | Redes para dormir | Um carro | Comida de graça | Um mapa => nos ofreció hamacas para dormir
+@grammar-creatividad-linguistica
+En su columna, la escritora inventó la palabra “whatsappdependiente” para describir a quien mira el móvil cada dos minutos. Los lectores la adoptaron enseguida y hoy aparece incluso en algunos anuncios.
+? O que significa a palavra inventada? | Quem olha o celular a cada dois minutos | Quem não usa celular | Um aplicativo novo | Um tipo de anúncio => describir a quien mira el móvil cada dos minutos
+? Onde a palavra aparece hoje? | Em alguns anúncios | No dicionário oficial | Só na coluna | Em livros escolares => hoy aparece incluso en algunos anuncios
+@grammar-edicion
+La correctora marcó en rojo tres errores del texto: un dequeísmo en “pienso de que”, una coma entre sujeto y verbo y la palabra “sinembargo”, que se escribe separada. El autor aceptó los cambios sin discutir.
+? Quantos erros a revisora marcou? | Três | Dois | Cinco | Nenhum => marcó en rojo tres errores del texto
+? Como o autor reagiu? | Aceitou as mudanças | Discutiu cada uma | Pediu outra revisora | Reescreveu o texto todo => El autor aceptó los cambios sin discutir.
+@grammar-norma-panhispanica
+La editorial publica libros en México y en España. Para la versión mexicana usan “computadora” y para la española, “ordenador”. Lo importante, dice la editora, es no mezclar las dos formas en el mismo libro.
+? Que palavra usam na versão espanhola? | Ordenador | Computadora | Computador | Portátil => para la española, “ordenador”
+? Qual é a regra principal da editora? | Não misturar as duas formas no mesmo livro | Usar só a forma espanhola | Usar só a forma mexicana | Explicar cada palavra em nota => es no mezclar las dos formas en el mismo libro
+@grammar-expresion-matizada
+Puede que llueva mañana, pero lo dudo: el cielo está despejado. Lo que sí está claro es que hará frío, así que conviene llevar abrigo. Yo diría que la excursión sigue en pie.
+? A pessoa acredita que vai chover? | Duvida | Tem certeza | Acha muito provável | Não diz nada => pero lo dudo
+? O que é certo, segundo ela? | Que vai fazer frio | Que vai chover | Que a excursão foi cancelada | Que o céu vai fechar => está claro es que hará frío
+@grammar-fluidez-nativa
+Marta: ¿Te vienes a cenar el viernes?
+Lucas: Me sabe fatal, pero no me da la vida esta semana.
+Marta: Venga, hombre, un ratito.
+Lucas: Vale, vale, pero me voy pronto, ¿eh?
+? Por que Lucas hesita em ir? | Está sem tempo esta semana | Não gosta de jantar fora | Está doente | Não conhece Marta direito => no me da la vida esta semana
+? O que Lucas decide? | Ir, mas sair cedo | Não ir de jeito nenhum | Ir e ficar até tarde | Ir no sábado => Vale, vale, pero me voy pronto
+@grammar-politica-linguistica-es
+En Galicia, los niños estudian en gallego y en castellano. En los carteles de la calle aparecen las dos lenguas. Mi amiga Uxía habla gallego con su abuela y castellano con sus compañeros de trabajo.
+? Em que línguas as crianças estudam? | Galego e castelhano | Só galego | Só castelhano | Galego e português => estudian en gallego y en castellano
+? Com quem Uxía fala galego? | Com a avó | Com os colegas de trabalho | Com todos | Com ninguém => habla gallego con su abuela
+@grammar-evolucion-digital-es
+Mi madre me escribió: “q tal el viaje? llámame cuando llegues xfa”. Le respondí con un audio de dos minutos. Ella prefiere los mensajes cortos; yo, los audios largos.
+? O que a mãe pediu na mensagem? | Que ligasse ao chegar | Que mandasse fotos | Que voltasse cedo | Que comprasse algo => llámame cuando llegues
+? Como quem narra respondeu? | Com um áudio de dois minutos | Com uma mensagem curta | Com uma ligação | Não respondeu => Le respondí con un audio de dos minutos.
