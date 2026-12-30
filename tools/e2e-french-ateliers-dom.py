@@ -87,7 +87,7 @@ with sync_playwright() as p:
   click(page,'fr-writing-back')
   with page.expect_download() as dl:
    click(page,'fr-export')
-  assert dl.value.suggested_filename=='portfolio-frances-uaibrain.md'
+  assert dl.value.suggested_filename=='portfolio-frances-fala-facil.md'
   click(page,'nav',route='cursos')
   click(page,'select-course',id='en-pt-a1')
   click(page,'nav',route='conversar')

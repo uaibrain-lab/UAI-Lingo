@@ -1,5 +1,5 @@
 // Esboços didáticos dos objetos que inspiraram alguns pictogramas. NÃO são as formas históricas dos caracteres:
-// servem só para ligar o desenho do objeto ao desenho do caractere. Autoria própria do UAI-Lingo.
+// servem só para ligar o desenho do objeto ao desenho do caractere. Autoria própria do Fala Fácil.
 const S=(body)=>`<svg viewBox="0 0 100 100" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
 const SUN=S('<circle cx="50" cy="50" r="22"/><circle cx="50" cy="50" r="4" fill="currentColor"/><path d="M50 10v10M50 80v10M10 50h10M80 50h10M22 22l7 7M71 71l7 7M78 22l-7 7M29 71l-7 7"/>');
 const MOON=S('<path d="M64 12A40 40 0 1 0 64 88 32 32 0 1 1 64 12Z" fill="currentColor" fill-opacity=".25"/>');

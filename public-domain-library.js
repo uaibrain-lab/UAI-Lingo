@@ -5,7 +5,7 @@ import {internationalListening} from './international-listening.js';
 // Acervo curado de obras e gravacoes antigas. Sem arquivos de terceiros incorporados.
 // Status juridico em suas fontes deve ser novamente conferido antes de hospedagem/redistribuicao.
 // O texto curto dos livros foi publicado originalmente em ingles por autores falecidos ha mais de 70 anos.
-// Enunciados, perguntas e orientacoes de estudo foram escritos para UaiBrain.
+// Enunciados, perguntas e orientacoes de estudo foram escritos para o Fala Fácil.
 export const ARCHIVE_TYPES=Object.freeze({text:'Literatura',audio:'Audiolivros',film:'Filmes históricos',music:'Música',spoken:'Fala humana'});
 const text=(id,level,title,creator,year,source,excerpt,objective,questions)=>({
  id,type:'text',level,title,creator,year,source,rightsSource:source,rights:'Texto original antigo; domínio público indicado pelo Project Gutenberg para os EUA. Autor falecido há mais de 70 anos; conferir edição e país.',

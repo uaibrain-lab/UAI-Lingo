@@ -1,4 +1,4 @@
-// UaiBrain Línguas — oficinas aplicadas v0.15.0.
+// Fala Fácil — oficinas aplicadas v0.15.0.
 // Textos e diálogos autorais. Exames inéditos, sem reutilizar a prática.
 // Conteúdo em expansão, não homologação de proficiência pelo CEFR.
 const workshops = [

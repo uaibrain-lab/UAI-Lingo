@@ -959,7 +959,7 @@ function renderMilestone(){
  <section class="reading-reflection"><h2>3 · Escrever um texto</h2><p lang="en">${esc(m.writing.prompt)}</p><p class="muted small">Extensão sugerida: ${esc(m.writing.target)}. Escreva pelo menos ${m.writing.minWords} palavras.</p><label for="milestone-writing">Meu texto em inglês</label><textarea id="milestone-writing" lang="en" maxlength="5900" rows="8" placeholder="Write your response here…">${esc(written)}</textarea><p class="muted small">Último texto salvo: ${milestoneCountWords(written)} palavras.</p></section>
  <section class="reading-reflection"><h2>4 · Responder oralmente e revisar</h2><p lang="en">${esc(m.oral.prompt)}</p><p class="muted small">${esc(m.oral.target)}. Grave sua própria voz com o gravador do aparelho ou use o ditado, se disponível. A transcrição/digitação não permite aferir pronúncia.</p><label for="milestone-oral">O que eu falei, ou meu roteiro em inglês</label><textarea id="milestone-oral" lang="en" maxlength="5900" rows="5" placeholder="Type a transcript or notes about your answer…">${esc(spoken)}</textarea><h3>Confira antes de salvar</h3>${m.checks.map((c,i)=>`<label class="milestone-check"><input type="checkbox" class="milestone-check-item" data-index="${i}" ${checklist[i]?'checked':''}> ${esc(c)}</label>`).join('')}${btn('milestone-save-production','Salvar texto, fala e itens conferidos','btn primary wide')}<p class="muted small">Seus textos entram no backup. A gravação de voz não fica guardada aqui. Para avaliar gramática, argumentos e fala, peça a um professor.</p></section></section>`;
 }
-const bilanLab=()=>hasSpanishGrammar()?{lang:'es',voice:'es-ES',up:'ESPANHOL',name:'espanhol',write:'Escribe tu respuesta aquí…',oral:'Anota tu respuesta…',file:'uaibrain-portfolio-espanhol.md'}:{lang:'fr',voice:'fr-FR',up:'FRANCÊS',name:'francês',write:'Rédigez votre réponse ici…',oral:'Notez votre réponse…',file:'uaibrain-portfolio-frances.md'};
+const bilanLab=()=>hasSpanishGrammar()?{lang:'es',voice:'es-ES',up:'ESPANHOL',name:'espanhol',write:'Escribe tu respuesta aquí…',oral:'Anota tu respuesta…',file:'fala-facil-portfolio-espanhol.md'}:{lang:'fr',voice:'fr-FR',up:'FRANCÊS',name:'francês',write:'Rédigez votre réponse ici…',oral:'Notez votre réponse…',file:'fala-facil-portfolio-frances.md'};
 function frenchStoredBilan(level,part){return state.writing?.[frenchBilanKey(level,part)]||'';}
 function frenchBilanResult(m){try{const x=JSON.parse(frenchStoredBilan(m.level,'objective')||'null');return x?.version===1?gradeFrenchBilan(m,x.answers):null;}catch{return null;}}
 function renderFrenchBilanCatalog(){
@@ -1396,7 +1396,7 @@ async function performAction(action,el){
    }
    persist();
    if(action==='fr-listen-export'){
-    download('diario-escuta-frances-uaibrain.md',frenchListeningPortfolioMarkdown(state.writing),'text/markdown;charset=utf-8');
+    download('diario-escuta-frances-fala-facil.md',frenchListeningPortfolioMarkdown(state.writing),'text/markdown;charset=utf-8');
     render();notify('Diário de escuta baixado.');return;
    }
    render();notify(action==='fr-listen-done'?'Escuta revisada e registrada.':'Anotações salvas neste aparelho.');return;
@@ -1408,7 +1408,7 @@ async function performAction(action,el){
  }
 
  if(course().id==='fr-pt-a1'&&action.startsWith('fr-')){
-  if(action==='fr-export'){download('portfolio-frances-uaibrain.md',frenchPortfolioMarkdown(state.writing),'text/markdown;charset=utf-8');notify('Seus textos foram baixados.');return;}
+  if(action==='fr-export'){download('portfolio-frances-fala-facil.md',frenchPortfolioMarkdown(state.writing),'text/markdown;charset=utf-8');notify('Seus textos foram baixados.');return;}
   if(action==='fr-level'){frLevel=['todos',...frenchLevels].includes(el.dataset.level)?el.dataset.level:'todos';render();return;}
   if(action==='fr-writing-level'){frWritingLevel=['todos',...frenchLevels].includes(el.dataset.level)?el.dataset.level:'todos';render();return;}
   if(action==='fr-open'){if(!frenchDialogue(id))return;frDialogueId=id;frTurn=0;render();window.scrollTo(0,0);return;}
@@ -1502,9 +1502,9 @@ async function performAction(action,el){
  if(action==='archive-retry'){const e=activeArchive();if(!e)return;captureArchiveNotes(e);
   const last=archiveQuizRecord(e);if(last&&!readArchiveAttempts(state.writing[archiveStorageKey(e,'attempts')]).length)state.writing[archiveStorageKey(e,'attempts')]=appendArchiveAttempt('',archiveAttempt(e,last.answers,Array.isArray(last.indices)?last.indices:null,last.at));
   delete state.writing[archiveStorageKey(e,'quiz')];archiveAnswers=[];archiveReviewIndices=null;persist();render();return;}
- if(action==='archive-export'){const e=activeArchive();if(!e||e.type!=='spoken')return;captureArchiveNotes(e);persist();download(`uaibrain-escuta-${e.id}.md`,archiveReflectionMarkdown(e,state.writing),'text/markdown;charset=utf-8');notify('Atividades de escuta baixadas.');return;}
+ if(action==='archive-export'){const e=activeArchive();if(!e||e.type!=='spoken')return;captureArchiveNotes(e);persist();download(`fala-facil-escuta-${e.id}.md`,archiveReflectionMarkdown(e,state.writing),'text/markdown;charset=utf-8');notify('Atividades de escuta baixadas.');return;}
  if(action==='archive-save'||action==='archive-mark'){const e=activeArchive();if(!e)return;state.writing=state.writing||{};captureArchiveNotes(e);if(action==='archive-mark')state.writing[archiveStorageKey(e,'seen')]=String(Date.now());persist();render();notify(action==='archive-mark'?'Material marcado como consultado.':'Anotações preservadas neste aparelho.');return;}
- if(action==='milestone-export'){download('uaibrain-portfolio-ingles.md',milestonePortfolioMarkdown(levelMilestones,state.writing),'text/markdown;charset=utf-8');return;}
+ if(action==='milestone-export'){download('fala-facil-portfolio-ingles.md',milestonePortfolioMarkdown(levelMilestones,state.writing),'text/markdown;charset=utf-8');return;}
  if(action==='milestone-open'){
   const m=getMilestone(levelMilestones,el.dataset.level);if(!hasEnglishExtras()||!m)return;
   activeReadingId=null;activeMilestoneLevel=m.level;milestoneAnswers=Array(7).fill(null);render();window.scrollTo(0,0);return;

@@ -4,7 +4,7 @@ import {foundationalGrammarModules} from './francais-grammaire-fondamentaux.js';
 import {bridgeGrammarModules} from './francais-grammaire-pontes.js';
 import {precisionGrammarModules} from './francais-grammaire-precision.js';
 import {practiceGrammarModules} from './francais-grammaire-pratique.js';
-// Conteúdo pedagógico original UaiBrain Línguas v0.42.0.
+// Conteúdo pedagógico original Fala Fácil v0.42.0.
 // Fontes bibliográficas consultadas apenas como referência de progressão; nenhuma página,
 // exercício, ilustração ou texto do material CLE é redistribuído.
 const g=(id,level,title,objective,theory,contrast,pitfall,examples,questions,production)=>({

@@ -137,7 +137,7 @@ with sync_playwright() as p:
   with page.expect_download(timeout=10000) as download_event:
    click(page,'archive-export')
   exported=download_event.value
-  assert exported.suggested_filename=='uaibrain-escuta-bc-project-meeting.md'
+  assert exported.suggested_filename=='fala-facil-escuta-bc-project-meeting.md'
 
   # v35: distinguir fala espontânea, entrevista guiada e depoimento preparado.
   click(page,'archive-back')
@@ -163,7 +163,7 @@ with sync_playwright() as p:
   assert 'limited sample' in page.locator('#archive-limits').input_value()
   with page.expect_download(timeout=10000) as download_event:
    click(page,'archive-export')
-  assert download_event.value.suggested_filename=='uaibrain-escuta-abc-sydney-voxpop.md'
+  assert download_event.value.suggested_filename=='fala-facil-escuta-abc-sydney-voxpop.md'
   click(page,'archive-back')
   click(page,'archive-mode',mode='guided-interview')
   assert page.locator('button[data-action="archive-open"]').count()==4
@@ -194,7 +194,7 @@ with sync_playwright() as p:
   assert page.locator('button[data-action="archive-relisten-done"]').count()==1
   with page.expect_download(timeout=10000) as download_event:
    click(page,'archive-export')
-  assert download_event.value.suggested_filename=='uaibrain-escuta-bc-global-english-voices.md'
+  assert download_event.value.suggested_filename=='fala-facil-escuta-bc-global-english-voices.md'
   click(page,'archive-back')
   click(page,'archive-due-only')
   assert page.locator('button[data-action="archive-open"]').count()==0

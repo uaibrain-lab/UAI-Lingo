@@ -1,4 +1,4 @@
-// UaiBrain Línguas v0.50.0 — exercícios, explicações e gabaritos inteiramente autorais.
+// Fala Fácil v0.50.0 — exercícios, explicações e gabaritos inteiramente autorais.
 // Referências bibliográficas temáticas: CLE Grammaire progressive, avançado e perfectionnement.
 // Não reproduz textos, tabelas, questões nem imagens dos livros.
 const g=(id,level,title,objective,theory,contrast,pitfall,examples,questions,production,reviewPoints)=>({

@@ -76,7 +76,7 @@ with sync_playwright() as p:
   assert page.locator('input.fr-bilan-check-item').first.is_checked()
   click(page,'fr-bilan-back')
   with page.expect_download() as downloading:click(page,'fr-bilan-export')
-  assert downloading.value.suggested_filename=='uaibrain-portfolio-frances.md'
+  assert downloading.value.suggested_filename=='fala-facil-portfolio-frances.md'
   click(page,'fr-bilan-open',level='C2')
   click(page,'fr-bilan-retry')
   assert page.locator('button[data-action="fr-bilan-grade"]').is_disabled()

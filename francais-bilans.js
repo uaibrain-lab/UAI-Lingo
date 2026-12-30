@@ -45,7 +45,7 @@ export function frenchBilanProgress(items,writing={},level){
 }
 export function frenchBilanPortfolio(items,writing={}){
  validateFrenchBilans(items);
- const out=['# Portfólio integrador de francês — UaiBrain Línguas','','Atividades originais, formativas. **Não constituem certificação CEFR e não avaliam automaticamente escrita ou pronúncia.**','','Áudio sintético e transcrições de respostas não equivalem a uma prova oral humana.',''];
+ const out=['# Portfólio integrador de francês — Fala Fácil','','Atividades originais, formativas. **Não constituem certificação CEFR e não avaliam automaticamente escrita ou pronúncia.**','','Áudio sintético e transcrições de respostas não equivalem a uma prova oral humana.',''];
  for(const m of items){
   const info=frenchBilanProgress(items,writing,m.level),hist=frenchBilanHistory(writing,m.level);
   const note=part=>String(writing[frenchBilanKey(m.level,part)]||'').replace(/\r/g,'').slice(0,5900);

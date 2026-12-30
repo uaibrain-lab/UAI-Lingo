@@ -1,4 +1,4 @@
-// UaiBrain Línguas — v0.39.0. Conteúdo autoral; áudio/vídeo de terceiros somente na fonte.
+// Fala Fácil — v0.39.0. Conteúdo autoral; áudio/vídeo de terceiros somente na fonte.
 // Não confundir região retratada, instituição e origem do sotaque de quem fala.
 const item=(id,level,title,context,format,source,focus,prompts,meta={})=>Object.freeze({id,level,title,context,format,source,focus,prompts:Object.freeze(prompts),sourceLevel:meta.sourceLevel||null,sourceRegion:meta.sourceRegion||null,mediaType:meta.mediaType||"reportage",theory:meta.theory||null});
 export const frenchListening=[
@@ -167,7 +167,7 @@ Object.freeze(frenchListening);
 
 // Exportação local somente de respostas escritas pelo estudante; não inclui trechos protegidos.
 export function frenchListeningPortfolioMarkdown(writing={}){
- const lines=['# Diário de escuta francesa — UaiBrain Línguas','','Respostas pessoais para revisão humana. Sem nota automática ou certificação CEFR.',''];
+ const lines=['# Diário de escuta francesa — Fala Fácil','','Respostas pessoais para revisão humana. Sem nota automática ou certificação CEFR.',''];
  for(const item of frenchListening){
   const parts=[['Notas de compreensão','notes'],['Hipótese inicial','hypothesis'],['Evidência confrontada com a fonte','evidence'],['Limites e alternativas','limits']];
   const saved=parts.map(([title,field])=>[title,String(writing[frenchStudyKey('listen',item.id,field)]||'').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g,' ').slice(0,3500)]).filter(([_,value])=>value.trim());

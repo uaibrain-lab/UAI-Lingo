@@ -1,4 +1,4 @@
-// UaiBrain Línguas v0.17: oficinas contextuais autorais para A2–C2.
+// Fala Fácil v0.17: oficinas contextuais autorais para A2–C2.
 // Material de prática e de prova é distinto. Não equivale a certificação CEFR.
 export const contextLabContent = [
 {

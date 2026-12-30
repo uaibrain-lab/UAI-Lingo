@@ -1,4 +1,4 @@
-// UaiBrain Línguas 0.16 — 12 oficinas autorais, exames independentes.
+// Fala Fácil 0.16 — 12 oficinas autorais, exames independentes.
 // Questões objetivas medem compreensão específica; não certificam nível CEFR.
 export const masteryLabContent = [
 {

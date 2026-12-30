@@ -1,4 +1,4 @@
-// Oficinas originais UaiBrain Línguas v0.48.0. Referências bibliográficas CLE apenas como matriz de tópicos.
+// Oficinas originais Fala Fácil v0.48.0. Referências bibliográficas CLE apenas como matriz de tópicos.
 // Não incorpora páginas, enunciados, gabaritos ou trechos dos livros.
 export const foundationalGrammarModules=Object.freeze([
   {
