@@ -31,7 +31,7 @@ const appCode=appSource();
 assert.match(appCode,/media-answer-expected/);assert.match(appCode,/media-answer-incorrect/);
 assert.match(appCode,/saveListeningNotes\(media\)/);assert.match(appCode,/getListeningGuide\(v\)/);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r494/);assert.match(sw,/\.\/src\/listening-guides\.js/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r495/);assert.match(sw,/\.\/src\/listening-guides\.js/);
 // Simulação da interface: salva o roteiro e confirma revisão visual com escolhas marcadas.
 const nodes=new Map(),handlers={};const local=new Map();
 const app={innerHTML:''};const toast={textContent:'',className:'',classList:{add(){},remove(){}}};

@@ -419,6 +419,26 @@ _ le cae en rizos por la [espalda]
 text:
 Bebé es un niño magnífico, de cinco años. Tiene el pelo muy rubio, que le cae en rizos por la espalda, como en la lámina de los Hijos del Rey Eduardo…
 
+@ menique | A2 | historia | Meñique | A:edad_de_oro_1001_librivox/edaddeoro_03_marti_64kb.mp3 | https://archive.org/details/edad_de_oro_1001_librivox
+credit: José Martí, La Edad de Oro (conto adaptado de Laboulaye), voluntários do LibriVox · domínio público
+intro: O começo de “Meñique”, conto de magia que José Martí adaptou do francês. A gravação abre com um aviso do LibriVox, o título, a nota de origem, um resumo curto e o número da parte (I); o trecho abaixo vem logo depois.
+? ¿Cuántos hijos tenía el campesino? | Tres | Dos | Cinco | Uno
+= “un campesino que tenía tres hijos: Pedro, Pablo y Juancito”.
+? ¿Cómo era Pedro? | Gordo y grande, de pocas entendederas | Pequeño y muy listo | Delgado y envidioso | Pálido y tímido
+= “Pedro era gordo y grande, de cara colorada, y de pocas entendederas”.
+? ¿Qué defecto tenía Pablo? | Estaba lleno de envidias y de celos | Era muy perezoso | Mentía siempre | Comía demasiado
+= “Pablo era canijo y paliducho, lleno de envidias y de celos”.
+? ¿Qué tan pequeño era Juancito? | Cabía en una bota de su padre | Cabía en la mano de su madre | Era del tamaño de un gato | Era tan alto como Pedro
+= “tan chiquitín que se podía esconder en una bota de su padre”.
+_ un país muy [extraño]
+_ de cara [colorada]
+_ más ligero que un [resorte]
+* las entendederas = o entendimento (pocas entendederas: pouco juízo)
+* canijo = franzino, fraco
+* el resorte = a mola
+text:
+En un país muy extraño vivió hace mucho tiempo un campesino que tenía tres hijos: Pedro, Pablo y Juancito. Pedro era gordo y grande, de cara colorada, y de pocas entendederas; Pablo era canijo y paliducho, lleno de envidias y de celos; Juancito era lindo como una mujer, y más ligero que un resorte, pero tan chiquitín que se podía esconder en una bota de su padre.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
