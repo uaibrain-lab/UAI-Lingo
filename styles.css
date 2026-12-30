@@ -1292,3 +1292,13 @@ html:has(#app .run-wrap),html:has(#app .exam-page){overscroll-behavior-y:none}
 @media(max-width:480px){.xp-day small.xp-alt{visibility:hidden}.xp-day small{font-size:11px}}
 /* UI/UX r275: Início no celular: "Hora de revisar?" não encosta no cartão de baixo */
 @media(max-width:850px){.home-grid+section{margin-top:14px}}
+/* UI/UX r276: fim da lição com o celular deitado: medalha e números menores para os botões aparecerem sem rolar */
+@media(max-height:500px) and (orientation:landscape){
+ .finish-wrap{min-height:0;padding:12px 20px 20px}
+ .finish-wrap .finish-medal{font-size:46px}
+ .finish-wrap .finish-medal span{font-size:24px;right:-16px;top:0}
+ .finish-wrap h1{font-size:26px;margin:4px 0 4px}
+ .finish-wrap .finish-stats{margin:12px 0}
+ .finish-wrap .finish-stats>div{padding:8px 10px;gap:2px}
+ .finish-wrap .finish-stats strong{font-size:20px}
+}
