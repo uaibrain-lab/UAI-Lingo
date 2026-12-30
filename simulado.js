@@ -1,4 +1,4 @@
-// Simulado no formato de uma prova oficial (SIELE no espanhol). Questões originais do projeto; não é o exame oficial nem tem vínculo com ele.
+// Simulado no formato de uma prova oficial (SIELE no espanhol, Linguaskill no inglês). Questões originais do projeto; não é o exame oficial nem tem vínculo com ele.
 // Carregado só na página "simulado". O estado em andamento fica neste aparelho; os resultados vão ao histórico.
 import {EXAMS,examFor} from './simulado-exams.js';
 export {EXAMS,examFor};

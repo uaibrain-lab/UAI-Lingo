@@ -91,7 +91,7 @@ const routes=['inicio','plano','aprender','tutor','conversar','escrever','gramat
 // Offline-first PWA precaches the module files, so first offline navigation works.
 const optionalLoaded=new Set();
 const optionalPending=new Map();
-const optionalKey=pageName=>['conversar','escrever','praticar','acervo','cultura','caracteres','escuta','fala','gramatica'].includes(pageName)?course().id+':'+pageName:pageName;
+const optionalKey=pageName=>['conversar','escrever','praticar','acervo','cultura','caracteres','escuta','fala','gramatica','simulado'].includes(pageName)?course().id+':'+pageName:pageName;
 // A tradução é um complemento: se faltar (ex.: offline na primeira vez), a lição original continua abrindo.
 async function withPt(id,level,target){if(hasPt(id,level)&&!isPtLoaded(id,level)){try{await ensurePt(id,level,target);}catch(e){console.warn('Tradução:',e.message);}}return target;}
 async function ensureBuiltInLevel(id,level){return withPt(id,level,await loadLevelPack(id,level));}

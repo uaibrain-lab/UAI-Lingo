@@ -1,0 +1,280 @@
+#ce
+@A1
+% Read and select · Avisos e mensagens
+[Sign on a door] STAFF ONLY. Visitors please use the main entrance on Park Street.
+? What does the sign say? | Visitors must go in another way | Visitors can use this door | The main entrance is closed today
+= “Staff only”: só funcionários; visitantes entram pela Park Street.
+@A1
+[Text message] Hi Sam! The bus is late, sorry. I'll be at the café at 6:30, not 6. Can you order me a tea? Thanks! Jo
+? What does Jo want Sam to do? | Order a drink for her | Wait at the bus stop | Meet her at six o'clock
+= “Can you order me a tea?”; ela chega às 6h30, não às 6h.
+@A1
+[Notice in a gym] Towels are free for members. Please put used towels in the blue box next to the showers.
+? Where should people put used towels? | In a box near the showers | At the gym reception desk downstairs | In their own bags
+= “In the blue box next to the showers.”
+@A1
+[Label on a food packet] Keep in the fridge. Eat within three days of opening.
+? What does the label tell you? | Finish the food soon after you open it | Eat all of the food within three hours of buying it | Keep the food in a warm place
+= Depois de aberto, consumir em até três dias e guardar na geladeira.
+@A1
+[Email] Dear parents, there is no school on Friday because of the teachers' meeting. Classes start again on Monday at 8:30. Ms Clarke
+? Why is there no school on Friday? | The teachers have a meeting | The school is being painted | It is a public holiday
+= “Because of the teachers' meeting.”
+@A2
+[Notice in a shop window] SALE ENDS SUNDAY. Up to 50% off winter coats. Shoes and bags are not included in the sale.
+? What can you buy at a lower price? | A winter coat | A pair of shoes | A new bag
+= Só os casacos de inverno estão com desconto; sapatos e bolsas ficam de fora.
+@A2
+[Message from a colleague] Tom, I can't make the 10 o'clock meeting because my train's been cancelled. Could you take notes for me? I'll call you at lunchtime. Priya
+? Why is Priya writing to Tom? | To ask him for help with the meeting | To ask him to change the time of the meeting to the afternoon | To invite him to lunch after the meeting
+= Ela não chega a tempo e pede que Tom tome notas.
+@A2
+[Notice at a swimming pool] Children under 8 must be accompanied by an adult in the water at all times.
+? What does the notice mean? | Young children cannot swim alone | Adults cannot swim with children | Children under 8 cannot use the pool
+= Crianças com menos de oito anos só entram na água com um adulto.
+@A2
+% Gapped sentences · Uma lacuna
+[Choose the word that best fills the gap.] I'm really looking forward ___ seeing you next week.
+? Choose the missing word. | to | for | at
+= “Look forward to” + -ing: a preposição é “to”.
+@A2
+[Choose the word that best fills the gap.] Could you ___ me a favour and close the window?
+? Choose the missing word. | do | make | give
+= A colocação é “do someone a favour”.
+@A2
+[Choose the word that best fills the gap.] She's been working here ___ 2019.
+? Choose the missing word. | since | for | from
+= Com um ponto de partida no tempo, usa-se “since”; “for” vem com duração.
+@B1
+[Choose the word that best fills the gap.] If you'd told me earlier, I ___ have helped you.
+? Choose the missing word. | could | can | will
+= Hipótese sobre o passado: “could have” + particípio.
+@B1
+[Choose the word that best fills the gap.] We had to ___ the picnic because of the rain.
+? Choose the missing word. | call off | call up | call in
+= “Call off” é cancelar; “call up” é telefonar ou convocar.
+@B1
+% Multiple-choice gap-fill · Texto com lacunas
+[Blog post: My first month as a volunteer] Last month I started volunteering at an animal shelter near my flat. I'd been (1) ___ about it for ages, but I always found an excuse. In the end, a friend persuaded me to (2) ___ along to an open day. The staff were so friendly that I signed up the same afternoon. Now I spend every Saturday morning walking dogs and cleaning cages. It's hard work, but I've (3) ___ a lot about animal care. The best moment so far was when a dog I'd been looking after was finally (4) ___ by a lovely family. I didn't expect to feel so emotional! If you're thinking of volunteering, my advice is simple: stop thinking and just (5) ___ it a go.
+? Gap (1) | thinking | considering | wondering
+= “Think about”: combina com a preposição “about”. “Considering about” não existe.
+@B1 +
+? Gap (2) | come | arrive | reach
+= “Come along to” é ir junto a um evento; “arrive” pediria “at”.
+@B1 +
+? Gap (3) | learnt | taught | studied
+= Aprender com a experiência: “learn a lot about”. “Taught” é ensinar.
+@B1 +
+? Gap (4) | adopted | accepted | received
+= Um animal que ganha uma família é “adopted”.
+@B1 +
+? Gap (5) | give | make | take
+= A expressão é “give it a go”: tentar.
+@B2
+[Choose the word that best fills the gap.] The report was so long that I only had time to ___ through it before the meeting.
+? Choose the missing word. | skim | scan | browse
+= “Skim through” é ler por cima para pegar a ideia geral.
+@B2
+[Choose the word that best fills the gap.] Despite the delays, the project was completed ___ budget.
+? Choose the missing word. | within | under of | inside
+= “Within budget”: dentro do orçamento.
+@B2
+% Extended reading · Texto longo
+[Article: The return of the repair shop] For decades, when a kettle, a phone or a pair of shoes broke, most of us simply bought a new one. Repairing things seemed old-fashioned and, more importantly, it was often more expensive than replacing them. That attitude is starting to change.
+Across Europe, so-called repair cafés have opened in libraries, church halls and community centres. Volunteers with practical skills help visitors fix their own broken items, usually for free. The organisers are keen to point out that the aim is not only to save money. Visitors learn how their belongings work, and many say that they are less likely to throw things away afterwards.
+Governments have also become involved. New rules in several countries require manufacturers to make spare parts available for a number of years and to design products that can be opened without special tools. Critics argue that these measures will push up prices, but supporters say that consumers will save money in the long run.
+Not everyone is convinced that repair can solve the problem of waste on its own. Some environmental groups point out that the biggest impact comes from buying less in the first place. Still, for many people, repair has become a small but meaningful way of taking control.
+? Why did people stop repairing things in the past? | Buying new things was often cheaper | Repair shops had all closed down | People did not have the right tools
+= Consertar parecia antiquado e muitas vezes saía mais caro do que trocar.
+@B2 +
+? What do the organisers of repair cafés say about their aims? | Saving money is not the only goal | They want to train professional repairers | Their main purpose is to make a profit
+= “The aim is not only to save money”: também ensinar como as coisas funcionam.
+@B2 +
+? What effect do repair cafés seem to have on visitors? | They throw away fewer things | They buy more new products | They become volunteers themselves
+= Muitos dizem que depois jogam menos coisas fora.
+@B2 +
+? What do critics say about the new rules? | Products may become more expensive | Manufacturers will stop making spare parts | The rules are too difficult to understand
+= “Critics argue that these measures will push up prices.”
+@B2 +
+? What point do some environmental groups make? | Consuming less matters more than repairing | Repair is the best solution to waste | Repair cafés should be run by the government
+= O maior impacto vem de comprar menos, antes de tudo.
+@C1
+[Article: Why we overestimate our future selves] Ask people how much free time they will have next month and most will give a far more generous answer than they would for the coming week. This is not because they expect next month to be quieter; when pressed, they usually admit that it will be just as busy. The problem is that the future looks deceptively empty. Today's commitments are vivid and detailed, whereas next month's have yet to materialise, so we mistake a lack of information for a lack of obligations.
+Psychologists have labelled this the “yes, damn” effect: we cheerfully agree to things in the distant future and then curse ourselves when the date arrives. One remedy, oddly enough, is not to think harder about the future but to imagine it as if it were tomorrow. If an invitation would be unappealing next Tuesday, the theory goes, it will be no more appealing in six weeks' time.
+None of this means that optimism about the future is entirely misplaced. A degree of overconfidence may be what persuades us to take on ambitious projects in the first place. The trick, perhaps, is to know when we are making a commitment and when we are merely expressing a hope.
+? Why, according to the writer, do people expect to have more free time in the future? | They have less information about future commitments | They really believe next month will be quieter | They plan their time more carefully than before
+= O futuro parece vazio porque os compromissos ainda não apareceram: falta de informação vira falta de obrigações.
+@C1 +
+? What does the “yes, damn” effect describe? | Agreeing to plans and later regretting it | Refusing invitations out of fear | Forgetting the promises we have made to close friends
+= Aceitamos com alegria algo distante e nos arrependemos quando a data chega.
+@C1 +
+? What remedy does the writer mention? | Picturing a future event as if it were very soon | Writing down every commitment in a diary | Saying no to every single invitation for the next six weeks
+= Imaginar o convite como se fosse amanhã.
+@C1 +
+? The phrase “oddly enough” suggests that the remedy is… | surprising | ineffective | well known
+= “Oddly enough”: curiosamente, contra o que se esperaria.
+@C1 +
+? What is the writer's final view of optimism about the future? | It can be useful if we recognise it for what it is | It should be avoided completely if we want to be productive at work | It is the main cause of stress at work
+= Certo excesso de confiança ajuda a começar projetos; o truque é distinguir compromisso de esperança.
+#co
+@A1
+% Listen and select · Conversas curtas
+Man: Excuse me, is there a bank near here?
+Woman: Yes, there's one on the corner, next to the supermarket.
+? Where is the bank? | Next to the supermarket | Opposite the station | Inside the shopping centre
+= “On the corner, next to the supermarket.”
+@A1
+Woman: What time does the film start?
+Man: At quarter to eight. Let's meet at half past seven outside the cinema.
+? When does the film start? | At 7:45 | At 7:30 | At 8:15
+= “Quarter to eight” é 7h45; 7h30 é a hora do encontro.
+@A1
+Boy: Mum, can I have a sandwich?
+Mother: There's no bread, sorry. You can have some soup or an apple.
+? Why can't the boy have a sandwich? | There isn't any bread | He doesn't like sandwiches | It's too late to eat
+= “There's no bread”: não tem pão, então ela oferece sopa ou maçã.
+@A1
+Woman: How was your holiday?
+Man: Great, thanks. The hotel was lovely, but it rained every day, so we visited lots of museums.
+? What did the man do on holiday? | He went to museums | He stayed at the beach | He went walking in the mountains
+= Choveu todos os dias, então visitaram muitos museus.
+@A1
+Receptionist: Good morning, Dr Patel's surgery.
+Man: Hello, I'd like to make an appointment, please. Is Thursday possible?
+Receptionist: Thursday's full, I'm afraid. How about Friday morning?
+? When can the man see the doctor? | On Friday | On Thursday | Next week
+= Quinta está lotada; a recepcionista oferece sexta de manhã.
+@A2
+Woman: Are you coming to Kate's party on Saturday?
+Man: I'd love to, but I promised to help my brother move house. I might come later in the evening, though.
+? What will the man do on Saturday? | Help his brother first | Stay at home all day and rest | Go to the party early
+= Ele prometeu ajudar na mudança e talvez apareça mais tarde.
+@A2
+Announcer: Passengers for the 10:20 train to Leeds, please note that this train will now depart from platform 6, not platform 2. The train is on time.
+? What has changed? | The platform | The departure time | The destination
+= O trem sai no horário, mas da plataforma 6, não da 2.
+@A2
+Man: I'm thinking of getting a bike to go to work.
+Woman: Good idea. It's cheaper than the bus, and you'll get fit. Just make sure you buy a good lock. Mine was stolen last year.
+? What does the woman advise the man to do? | Buy a good lock | Take the bus instead | Buy a second-hand bike
+= “Make sure you buy a good lock”: a bicicleta dela foi roubada.
+@A2
+Woman: Hi, I bought this jacket last week, but the zip's broken.
+Shop assistant: Oh, I'm sorry. Have you got the receipt? We can repair it or give you your money back.
+Woman: I'd rather have a refund, please.
+? What does the woman want? | Her money back | A different jacket | The zip repaired
+= “I'd rather have a refund.”
+@A2
+Teacher: Remember, the test next Monday is on chapters four and five. You don't need to study chapter six yet. And bring a pencil, not a pen.
+? What should students study for the test? | Chapters four and five | Chapters five and six | Chapters four, five and six
+= O capítulo seis ainda não entra.
+@A2
+Man: Did you enjoy the concert last night?
+Woman: The music was fantastic, but we were right at the back, so we couldn't see much. Next time I'll pay a bit more for better seats.
+? What was the problem at the concert? | The woman's seats were too far back | The music was too loud | The band started much later than planned
+= Elas ficaram lá no fundo e quase não viram nada.
+@B1
+Woman: So, how's the new job going?
+Man: Better than I expected, actually. The hours are long, but my manager's really supportive, and I'm learning a lot. The only thing is the journey, it takes me over an hour each way.
+? How does the man feel about his new job? | Mostly positive | Disappointed | Worried about his manager
+= Melhor do que esperava; só reclama do trajeto longo.
+@B1
+Man: Have you decided where to go this summer?
+Woman: Well, I was going to book Spain again, but flights have gone up so much that we're thinking of taking the train to Scotland instead. It'll be a change, anyway.
+? Why might the woman change her holiday plans? | Flights have become more expensive | She has been to Spain too many times | The train to Spain is too slow
+= As passagens aéreas subiram muito.
+@B1
+% Extended listening · Conversa longa
+Presenter: Today on “Local Lives” I'm talking to Hannah, who runs a community garden in the city centre. Hannah, how did it all start?
+Hannah: Well, about five years ago there was an empty piece of land behind our block of flats. It was full of rubbish, and people used to complain about it all the time. One day a neighbour and I just decided to clean it up. We thought it would take a weekend. It actually took three months!
+Presenter: And now it's a garden.
+Hannah: Yes. We grow vegetables, herbs and flowers, and anyone in the area can join. We've got about forty members now, from children to people in their eighties. The older members are brilliant, actually. They know so much more about growing food than the rest of us.
+Presenter: What's been the biggest challenge?
+Hannah: Water, definitely. There's no tap on the site, so in the first year we were carrying buckets from our kitchens. Then the council agreed to put in a water supply, which made a huge difference.
+Presenter: And what do you do with everything you grow?
+Hannah: Members take some home, and the rest goes to a food bank down the road. Last summer we gave them over two hundred kilos of vegetables.
+Presenter: That's impressive. What would you say to someone thinking of starting a garden like yours?
+Hannah: Start small and don't try to do everything yourself. The best thing about the garden isn't the vegetables. It's that neighbours who never used to speak to each other are now friends.
+? Why did Hannah and her neighbour clean up the land? | People were unhappy about the rubbish there | The council asked all the residents to do it | They wanted to build a playground
+= O terreno estava cheio de lixo e as pessoas viviam reclamando.
+@B1 +
+? What does Hannah say about the older members? | They have a lot of useful knowledge | They only come at weekends | They find the physical work in the garden too hard
+= “They know so much more about growing food than the rest of us.”
+@B1 +
+? What was the main problem in the first year? | There was no water on the site | There were not enough members to do the work | The vegetables did not grow
+= Não havia torneira; carregavam baldes de casa até a prefeitura instalar água.
+@B1 +
+? What happens to most of the food that members don't take home? | It is given to a food bank | It is sold at a local market | It is used in a school kitchen
+= O resto vai para um banco de alimentos perto dali.
+@B1 +
+? According to Hannah, what is the best thing about the garden? | It has brought neighbours together | It produces a lot of vegetables | It has made the area more beautiful
+= O melhor não são os legumes, e sim vizinhos que viraram amigos.
+@B2
+Woman: I've just read that the company's moving to a four-day week from next year.
+Man: Really? Same pay?
+Woman: Same pay, but longer days. Nine hours instead of seven and a half.
+Man: Hmm. I'm not sure I'd want that, to be honest. By the end of a normal day I'm already exhausted.
+? What is the man's attitude to the change? | He has doubts about it | He is very enthusiastic | He thinks the pay should be higher
+= Ele não tem certeza: já termina o dia normal exausto.
+@B2
+Man: Did you hear the council's decided against the new stadium?
+Woman: I did. I can't say I'm surprised. Once the residents' group published those traffic figures, it was always going to be a hard sell.
+? Why does the woman think the stadium was rejected? | Local people raised concerns about traffic | The council had completely run out of money for the project | The stadium design was unpopular
+= Os números de trânsito do grupo de moradores tornaram o projeto difícil de defender.
+@B2
+% Extended listening · Entrevista
+Interviewer: My guest today is Dr Leo Martins, who studies sleep. Leo, a lot of people say they simply don't have time to sleep eight hours. Is that a real problem?
+Leo: It is. Most adults need between seven and nine hours, and surveys suggest that around a third of us regularly get less than that. What people often don't realise is that you can't really “catch up” at the weekend. A long lie-in on Sunday helps a little, but it doesn't undo a week of short nights.
+Interviewer: What about screens? We're always told not to look at our phones before bed.
+Leo: The research there is more mixed than the headlines suggest. The light from screens does have some effect, but in most studies it's quite small. The bigger issue is what we're doing on the phone. Answering work emails or reading the news at midnight keeps the brain alert. Watching something calm is much less of a problem.
+Interviewer: So what would you recommend?
+Leo: The single most useful thing is a regular wake-up time, even at weekends. It sounds boring, but the body clock depends on it. I'd also say: if you can't sleep, get up. Lying in bed worrying teaches your brain that bed is a place for worrying.
+Interviewer: And naps?
+Leo: Short naps, twenty minutes or so, can be very helpful. Longer ones, especially late in the afternoon, can make it harder to fall asleep at night.
+? What does Leo say about sleeping longer at the weekend? | It does not fully make up for lost sleep | It is the best way to recover | It makes people feel more tired when they start work on Monday
+= Dormir até tarde no domingo ajuda um pouco, mas não desfaz uma semana de noites curtas.
+@B2 +
+? What is Leo's view of research on screens before bed? | The effect of the light is smaller than people think | It proves that phone light is the main cause of insomnia | There has been no research on it yet
+= “More mixed than the headlines suggest”: o efeito da luz é pequeno na maioria dos estudos.
+@B2 +
+? According to Leo, what matters most about phone use at night? | What people are doing on the phone | How bright the screen is | How many hours people use it for every evening
+= O problema maior é o que se faz: e-mails de trabalho ou notícias deixam o cérebro alerta.
+@B2 +
+? What does Leo recommend as the most useful habit? | Waking up at the same time every day | Going to bed a lot earlier than usual at weekends | Avoiding coffee after lunch
+= “A regular wake-up time, even at weekends.”
+@B2 +
+? Why does Leo advise people who can't sleep to get up? | So the brain doesn't link bed with worrying | Because exercise helps people fall asleep | So they can finish any work they have left from the day
+= Ficar na cama preocupado ensina ao cérebro que a cama é lugar de preocupação.
+@C1
+% Extended listening · Podcast
+Host: Welcome back. This week we're asking whether cities should ban cars from their centres. With me are Ana, an urban planner, and Rob, who runs a small business in the city. Ana, you're in favour.
+Ana: Broadly, yes, though “ban” is a slightly unhelpful word. What most cities are actually doing is reallocating space. Streets that were ninety per cent for cars become places where people can walk, cycle and sit. And the evidence from cities that have done it is fairly consistent: after an initial dip, footfall in shops tends to go up, not down.
+Rob: That's the bit I struggle with. I'm sure it's true on average, but averages hide a lot. My customers include older people and tradespeople who need to park outside. If they can't, they'll go to the retail park on the ring road, and I won't get them back.
+Ana: That's a fair point, and it's why the details matter. Good schemes keep access for deliveries, disabled drivers and residents. The ones that fail are usually the ones that were rushed through without talking to businesses like Rob's.
+Rob: I'd go along with that. My objection isn't to the idea, it's to being told about it a fortnight before it happens.
+Host: So is there common ground here?
+Ana: I think so. Nobody really wants a city centre that's a car park. The question is how quickly you get there and who you bring with you.
+Rob: And whether you're prepared to admit when something isn't working and change it.
+? Why does Ana say “ban” is an unhelpful word? | Cities are mainly redistributing space rather than forbidding cars | Most cities have decided not to restrict cars | The word frightens shop owners and makes them oppose any change at all
+= Ela diz que as cidades estão “reallocating space”, redistribuindo o espaço.
+@C1 +
+? What does Rob mean when he says “averages hide a lot”? | Some businesses may lose out even if most gain | The statistics on footfall have been invented by planners | Average shop prices are rising
+= Mesmo que a média melhore, alguns negócios, como o dele, podem perder clientes.
+@C1 +
+? According to Ana, why do some schemes fail? | Businesses were not consulted properly | They allowed too many deliveries | They were introduced far too slowly to make any difference
+= As que falham costumam ter sido aprovadas às pressas, sem conversar com comerciantes.
+@C1 +
+? What is Rob's main objection? | The way changes are introduced | The idea of reducing traffic | The cost of parking in the centre
+= “My objection isn't to the idea, it's to being told about it a fortnight before.”
+@C1 +
+? What does Rob add to Ana's final point? | Plans should be adjusted if they don't work | The changes should happen as fast as possible | Car parks should be built outside the centre
+= Ele acrescenta que é preciso admitir quando algo não funciona e mudar.
+#ee
+Part 1 · Email. You recently joined a sports club. Write an email to your friend Alex. Tell Alex which club you joined, what you do there and invite Alex to come with you one day. Write at least 50 words.|50|100
+Part 2 · Essay. Your teacher has asked you to write an essay with the title: “Working from home is better for employees than working in an office.” Do you agree? Give reasons and examples, consider the other side of the argument and reach a clear conclusion. Write at least 250 words.|250|320
+#eo
+Part 1 · Presentation. Talk about a place you like to visit in your free time. Say where it is and how you get there, what you do there, and why you like it. You have 40 seconds to prepare and 1 minute to speak.|40|100
+Part 2.1 · Summary. A colleague missed a team meeting. These were the four main points: the office will close for two days next month for repairs; everyone should work from home on those days; the team trip has moved from June to September; and the new booking system starts on Monday. Summarise the points for your colleague in your own words.|30|70
+Part 2.2 · Discussion. Answer these questions about the meeting topics: Do you prefer working at home or in an office, and why? What makes a team trip successful? How do you usually learn to use a new system at work or school?|20|110
+Part 3 · Recommendation. Your friend writes: “I want to start learning a musical instrument, but I only have about two hours a week and not much money. Which should I choose: guitar, piano or drums?” Think about what your friend needs and make a recommendation, explaining your reasons.|40|100
+Part 4 · Argument. Look at this statement: “Schools should stop giving homework.” Consider arguments for and against, reach a conclusion and give reasons for your opinion.|60|180

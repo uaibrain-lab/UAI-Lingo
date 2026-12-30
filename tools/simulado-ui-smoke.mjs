@@ -43,5 +43,11 @@ await act('sim-home');assert.match(main.innerHTML,/Seus resultados/);assert.matc
 const fr=JSON.parse(storage.get('uaibrain-linguas-local'));fr.settings.courseId='fr-pt-a1';storage.set('uaibrain-linguas-local',JSON.stringify(fr));
 await act('select-course',{id:'fr-pt-a1'});await act('nav',{route:'simulado'});await until(/ainda não tem simulado/,()=>act('nav',{route:'simulado'}));
 assert.match(main.innerHTML,/ainda não tem simulado/);assert.doesNotMatch(main.innerHTML,/SIELE/);
-console.log('PASS: simulado SIELE do espanhol com treino, prova completa com relógio, nível estimado e francês sem o simulado do espanhol.');
+// O inglês tem o simulado no formato Linguaskill, com as próprias questões.
+const en=JSON.parse(storage.get('uaibrain-linguas-local'));en.settings.courseId='en-pt-a1';storage.set('uaibrain-linguas-local',JSON.stringify(en));
+await act('select-course',{id:'en-pt-a1'});await act('nav',{route:'simulado'});await until(/Treine para o Linguaskill/,()=>act('nav',{route:'simulado'}));
+assert.match(main.innerHTML,/Leitura<\/strong><span>30 questões · 40 min/);assert.doesNotMatch(main.innerHTML,/SIELE/);
+await act('sim-start',{id:'co',mode:'treino'});await act('sim-section');assert.match(main.innerHTML,/Listen and select/);assert.match(main.innerHTML,/lang="en"/);
+await act('sim-leave');
+console.log('PASS: simulado SIELE do espanhol com treino, prova completa com relógio, nível estimado, francês sem o simulado do espanhol e inglês com o Linguaskill.');
 process.exit(0);
