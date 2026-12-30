@@ -29,7 +29,7 @@ globalThis.localStorage={getItem(k){return memory.get(k)||null},setItem(k,v){mem
 await import('../src/app.js');
 const pause=()=>new Promise(resolve=>setTimeout(resolve,45));await pause();
 async function click(action,dataset={}){handlers.click({target:{closest:()=>({disabled:false,dataset:{action,...dataset},classList:{toggle(){}},setAttribute(){},querySelector(){return {textContent:''}}})}});await pause();}
-await click('begin-zero');await click('nav',{route:'praticar'});assert.match(app.innerHTML,/Entenda além das palavras/);
+await click('begin-zero');await click('nav',{route:'praticar'});assert.match(app.innerHTML,/Leitura crítica · B2 a C2/);
 const r=advancedReadings[0];await click('reading-open',{id:r.id});assert.match(app.innerHTML,/When the timetable changed/);
 for(const [i,q] of r.questions.entries())await click('reading-answer',{index:String(i),choice:String(q.correctIndex)});
 await click('reading-grade');assert.match(app.innerHTML,/4\/4 respostas corretas/);
@@ -37,8 +37,8 @@ nodes.set('reading-reflection-text',{value:'The statistical average hides the wa
 let saved=JSON.parse(memory.get('uaibrain-linguas-local'));assert.ok(saved.writing[`advanced-reading:${r.id}:answers`]);assert.match(saved.writing[`advanced-reading:${r.id}:reflection`],/average/);
 await click('reading-back');await click('nav',{route:'cursos'});assert.match(app.innerHTML,/<strong>Francês<\/strong>/);assert.ok(!app.innerHTML.includes('AINDA SEM CONTEÚDO</span><h2>Francês</h2>'));
 await click('select-course',{id:fr.id});await click('nav',{route:'aprender'});assert.match(app.innerHTML,/Premiers contacts|testar|Escolher meu nível/i);assert.doesNotMatch(app.innerHTML,/Compreenda em profundidade/);
-await click('nav',{route:'praticar'});assert.doesNotMatch(app.innerHTML,/Entenda além das palavras/);
+await click('nav',{route:'praticar'});assert.doesNotMatch(app.innerHTML,/Leitura crítica · B2 a C2/);
 await click('begin-zero');await click('nav',{route:'conversar'});assert.match(app.innerHTML,/Converse em francês/);assert.match(app.innerHTML,/Premier contact/);
-await click('nav',{route:'cursos'});await click('select-course',{id:en.id});await click('nav',{route:'praticar'});assert.match(app.innerHTML,/Entenda além das palavras/);
+await click('nav',{route:'cursos'});await click('select-course',{id:en.id});await click('nav',{route:'praticar'});assert.match(app.innerHTML,/Leitura crítica · B2 a C2/);
 saved=JSON.parse(memory.get('uaibrain-linguas-local'));assert.equal(saved.settings.courseId,en.id);assert.ok(saved.writing[`advanced-reading:${r.id}:answers`]);
 console.log('PASS: cursos isolados; francês A1–C2 com oficinas de conversação, navegação e cache.');

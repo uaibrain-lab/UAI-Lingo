@@ -9,7 +9,7 @@ Object.defineProperty(globalThis,'navigator',{configurable:true,value:{onLine:fa
 globalThis.localStorage={getItem(k){return storage.get(k)||null},setItem(k,v){storage.set(k,v)}};
 await import('../src/app.js');const sleep=()=>new Promise(r=>setTimeout(r,60));await sleep();
 async function click(action,extra={}){const target={disabled:false,dataset:{action,...extra},classList:{toggle(){}},querySelector(){return {textContent:''}},setAttribute(){}};handlers.click({target:{closest:()=>target}});await sleep();}
-await click('begin-zero');await click('nav',{route:'praticar'});assert.match(app.innerHTML,/Entenda além das palavras/);
+await click('begin-zero');await click('nav',{route:'praticar'});assert.match(app.innerHTML,/Leitura crítica · B2 a C2/);
 const id='c2-consensus',r=getAdvancedReading(id),b=getContrast(id);
 await click('reading-open',{id});assert.match(app.innerHTML,/Uma segunda perspectiva/);assert.match(app.innerHTML,/Negotiator’s dissenting note/);
 for(const [i,q] of b.questions.entries())await click('contrast-answer',{index:String(i),choice:String(q.correctIndex)});
