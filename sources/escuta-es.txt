@@ -199,6 +199,46 @@ _ nebulosas crestas de los [Pirineos]
 text:
 El crepúsculo comenzaba a extender sus ligeras alas de vapor sobre las pintorescas orillas del Segre, cuando después de una fatigosa jornada llegamos a Bellver, término de nuestro viaje. Bellver es una pequeña población situada a la falda de una colina, por detrás de la cual se ven elevarse, como las gradas de un colosal anfiteatro de granito, las empinadas y nebulosas crestas de los Pirineos.
 
+@ el-beso | C1 | historia | El beso | A:leyendas_becquer_1208_librivox/leyendas_03_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “El beso”, lenda de Toledo na época da ocupação francesa. A gravação abre com um aviso do LibriVox, o título e o número da parte (I); o trecho abaixo vem logo depois.
+? ¿Qué ciudad ocupó el ejército francés? | Toledo | Sevilla | Soria | Madrid
+= “se apoderó a principios de este siglo de la histórica Toledo”.
+? ¿Cuándo ocurrió, según el narrador? | A principios de su siglo | Hace mil años | En la Edad Media | El año anterior
+= “a principios de este siglo”: Bécquer escreve no século XIX.
+? ¿Qué peligro conocían los jefes? | Dispersar a los soldados en casas separadas | Quedarse sin comida | Perderse en la ciudad | Enfermar por el frío
+= “el peligro a que se exponían… diseminándose en alojamientos separados”.
+? ¿Qué decidieron usar como cuarteles? | Los edificios más grandes de la ciudad | Las casas de los campesinos | Tiendas en las afueras | Los barcos del río
+= “comenzaron por habilitar para cuarteles los más grandes y mejores edificios de la ciudad”.
+_ la histórica [Toledo]
+_ alojamientos [separados]
+_ habilitar para [cuarteles]
+* apoderarse de = apoderar-se de, tomar
+* el cuartel = o quartel
+* diseminarse = espalhar-se
+text:
+Cuando una parte del ejército francés se apoderó a principios de este siglo de la histórica Toledo, sus jefes, que no ignoraban el peligro a que se exponían en las poblaciones españolas diseminándose en alojamientos separados, comenzaron por habilitar para cuarteles los más grandes y mejores edificios de la ciudad.
+
+@ la-promesa | B2 | historia | La promesa | A:leyendas_becquer_1208_librivox/leyendas_16_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “La promesa”: Margarita chora e Pedro, ao lado dela, não diz nada. A gravação abre com um aviso do LibriVox, o título e o número da parte (I); o trecho abaixo vem logo depois.
+? ¿Qué hacía Margarita? | Lloraba en silencio | Cantaba en voz baja | Gritaba de rabia | Se reía de Pedro
+= “lloraba sin gemir, pero las lágrimas corrían silenciosas”.
+? ¿Dónde tenía Margarita el rostro? | Entre las manos | Sobre la mesa | Junto a la ventana | Contra el pecho de Pedro
+= “Margarita lloraba con el rostro oculto entre las manos”.
+? ¿Quién estaba junto a ella? | Pedro | Su madre | Un soldado | Nadie
+= “Junto a Margarita estaba Pedro”.
+? ¿Qué hacía Pedro cuando la veía llorar? | Bajaba los ojos y callaba | La abrazaba | Le pedía perdón en voz alta | Salía de la habitación
+= “viéndola llorar tornaba a bajarlos, guardando a su vez un silencio profundo”.
+_ lloraba sin [gemir]
+_ a lo largo de sus [mejillas]
+_ un silencio [profundo]
+* gemir = gemer
+* la mejilla = a bochecha
+* tornar a = voltar a
+text:
+Margarita lloraba con el rostro oculto entre las manos; lloraba sin gemir, pero las lágrimas corrían silenciosas a lo largo de sus mejillas, deslizándose por entre sus dedos para caer en la tierra hacia la que había doblado su frente. Junto a Margarita estaba Pedro, quien levantaba de cuando en cuando los ojos para mirarla, y viéndola llorar tornaba a bajarlos, guardando a su vez un silencio profundo.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
