@@ -506,7 +506,7 @@ const lines=[`# Revisão de UI — ${report.date}`,'',`Base: ${BASE}`,'','## PWA
  `- Erros de instalabilidade: ${JSON.stringify(report.pwa.installabilityErrors||[])}`,
  `- Erros do manifesto: ${JSON.stringify(report.pwa.manifestErrors||[])}`,
  `- Service worker: ${JSON.stringify(report.pwa.serviceWorker||{})}`,
- `- Recarga offline: ${report.pwa.offlineReload||'não testada'}${report.pwa.offlineBanner?` · navigator.onLine ${report.pwa.offlineBanner.onLine} · faixa "sem internet" ${report.pwa.offlineBanner.faixa?'sim':'**não**'}`:''}`,
+ `- Recarga offline: ${report.pwa.offlineReload||'não testada'}${report.pwa.offlineBanner?` · navigator.onLine ${report.pwa.offlineBanner.onLine} · faixa "sem internet" ${report.pwa.offlineBanner.faixa?'sim':report.pwa.offlineBanner.onLine?'não (o Chrome de teste diz que está online)':'**não**'}`:''}`,
  `- Aviso de nova versão: ${report.pwa.updateBanner||'não testado'}${report.pwa.afterUpdate?' · depois de atualizar: '+JSON.stringify(report.pwa.afterUpdate):''}`,'','## Telas'];
 const axeTotals={};
 for(const s of report.screens){
