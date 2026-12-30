@@ -2,7 +2,7 @@
 // O mesmo arquivo serve ao app (simulado.js) e ao gerador (tools/build-simulado.mjs).
 // plan: quantas questões de cada nível, na ordem de levels. Os números do SIELE seguem a guia oficial de preparadores (2016).
 export const EXAMS={
- 'en-pt-a1':{id:'linguaskill',title:'Linguaskill',short:'Linguaskill',lang:'en-GB',sets:[1,2],levels:['A1','A2','B1','B2','C1'],options:3,
+ 'en-pt-a1':{id:'linguaskill',title:'Linguaskill',short:'Linguaskill',lang:'en-GB',sets:[1,2,3],levels:['A1','A2','B1','B2','C1'],options:3,
   sections:{ce:{name:'Reading',pt:'Leitura',count:30,minutes:40,plan:[5,6,7,7,5]},
    co:{name:'Listening',pt:'Escuta',count:30,minutes:40,plays:2,plan:[5,6,7,7,5]}},
   order:['ce','co'],tasks:{ee:2,eo:5},writeMinutes:27,

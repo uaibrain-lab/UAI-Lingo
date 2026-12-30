@@ -1,0 +1,274 @@
+#ce
+@A1
+% Read and select · Avisos e mensagens
+[Sign on a shop door] Back in 15 minutes. Please wait or ring the bell.
+? What should customers do? | Wait or ring the bell | Come back tomorrow | Go to another shop nearby
+= “Back in 15 minutes”: o dono volta logo; espere ou toque a campainha.
+@A1
+[Text message] Hi Sara, I'm at the café but I can't see you. Are you inside or in the garden? Kate
+? Why is Kate writing? | She can't find Sara | The café is closed today | She is going to be late for the meeting
+= Ela já está no café e não encontra a amiga.
+@A1
+[Notice in a gym] Towels are not provided. Please bring your own.
+? What does the notice say? | You need to bring a towel | You can buy a towel here | The gym gives you a free towel
+= “Not provided… bring your own”: a academia não fornece toalhas.
+@A1
+[Note on a fridge] Dinner is in the oven. Don't wait for me, I'm working late. Love, Dad
+? What does Dad want? | His family to eat without him | Someone to cook dinner for the family | Help with his work
+= “Don't wait for me”: o jantar está no forno e ele vai chegar tarde.
+@A1
+[Sign at a swimming pool] No running. Children under 8 must be with an adult.
+? Who must be with an adult? | Young children | All swimmers | People who are running
+= Crianças com menos de oito anos precisam de um adulto junto.
+@A2
+[Notice at a library] Books can be borrowed for three weeks. You can renew them online if nobody else has asked for them.
+? When can you renew a book online? | If no one else wants it | Only after the first three weeks | Every week of the year
+= Dá para renovar on-line se ninguém mais pediu o livro.
+@A2
+[Email] Dear parents, the school trip to the science museum is on Friday. Children should bring a packed lunch, as the museum café will be closed. Mrs Lee
+? What does Mrs Lee ask parents to do? | Give their children food to take | Pay for lunch at the café | Collect the children from the museum
+= O café do museu estará fechado, então as crianças levam lanche.
+@A2
+[Message on a website] Sorry, this item is out of stock. Enter your email address and we will tell you when it is available again.
+? What can customers do? | Ask to be told when it is back | Buy the item at a lower price | Collect the item from the shop
+= Fora de estoque: deixe o e-mail para ser avisado quando voltar.
+@A2
+% Gapped sentences · Uma lacuna
+[Choose the word that best fills the gap.] My brother is very good ___ fixing bikes.
+? Choose the missing word. | at | in | on
+= “Good at” + -ing: ser bom em alguma coisa.
+@A2
+[Choose the word that best fills the gap.] Could you turn ___ the music? I'm trying to sleep.
+? Choose the missing word. | down | off | out
+= “Turn down”: abaixar o volume. “Turn off” seria desligar.
+@A2
+[Choose the word that best fills the gap.] I haven't seen her ___ last summer.
+? Choose the missing word. | since | for | from
+= “Since” + ponto no tempo: desde o verão passado.
+@B1
+[Choose the word that best fills the gap.] If I ___ more time, I would learn to play the piano.
+? Choose the missing word. | had | have | will have
+= Segunda condicional: if + passado, would + verbo.
+@B1
+[Choose the word that best fills the gap.] The concert was so popular that all the tickets were sold ___ in an hour.
+? Choose the missing word. | out | off | over
+= “Sold out”: esgotado; todos os ingressos foram vendidos.
+@B1
+% Multiple-choice gap-fill · Texto com lacunas
+[Email: Thank you] Dear Mrs Clark, thank you so much for having me to stay last week. I really (1) ___ the walks by the lake and your wonderful cooking. I'm sorry I broke the glass in the kitchen; I hope it wasn't too (2) ___. I've (3) ___ a few photos from the trip and I'll send them to you this weekend. My parents (4) ___ to say thank you too. I hope I can (5) ___ you again next summer. With best wishes, Lucas
+? Gap (1) | enjoyed | liked to | pleased
+= “Enjoy” + objeto direto: “I really enjoyed the walks”.
+@B1 +
+? Gap (2) | expensive | dear to | worthy
+= Ele espera que o copo quebrado não tenha sido caro.
+@B1 +
+? Gap (3) | printed | written | drawn
+= Imprimiu algumas fotos para mandar no fim de semana.
+@B1 +
+? Gap (4) | would like | would like that | are liking
+= “Would like to say”: gostariam de agradecer também.
+@B1 +
+? Gap (5) | visit | meet up | stay
+= “Visit you again”: visitar alguém de novo.
+@B2
+[Choose the word that best fills the gap.] Despite the rain, the match went ___ as planned.
+? Choose the missing word. | ahead | on with | forward
+= “Go ahead”: acontecer como previsto, apesar da chuva.
+@B2
+[Choose the word that best fills the gap.] She was ___ for the job because she had no experience with children.
+? Choose the missing word. | turned down | turned off | turned away from
+= “Be turned down”: ser recusado para uma vaga.
+@B2
+% Extended reading · Texto longo
+[Article: Libraries of things] In a growing number of towns, it is now possible to borrow a drill, a tent or a sewing machine in the same way you would borrow a book. These “libraries of things” are usually run by volunteers and charge a small fee for each item.
+The idea is simple. Most households own tools that they use only a few times a year. A drill, for example, is used for an average of just a few minutes in its whole life. Sharing such items saves money, space and the resources needed to make new ones.
+Organisers say the libraries have another, less obvious benefit. People who come to borrow a ladder often stay to chat, ask for advice or offer to repair broken items. In several towns, the library has become a meeting point for neighbours who had never spoken before.
+There are challenges, of course. Items get damaged, and some people forget to return them. Most libraries ask members to pay a small deposit, which they get back when the item comes home safely.
+? What is a “library of things”? | A place to borrow useful objects | A shop that sells second-hand tools | A library that keeps very old books
+= Empresta furadeira, barraca ou máquina de costura como se fossem livros.
+@B2 +
+? Why does the writer mention the drill? | To show how little some tools are used | To explain how to use one safely | To say it is the most popular item
+= Uma furadeira é usada só alguns minutos na vida toda.
+@B2 +
+? What unexpected benefit do organisers describe? | Neighbours get to know each other | Members learn to build furniture | Shops in the town sell more tools
+= A biblioteca virou ponto de encontro de vizinhos que nunca tinham se falado.
+@B2 +
+? How do most libraries deal with damage and late returns? | They ask for a deposit | They close the account at once | They only lend to volunteers
+= Cobram um pequeno depósito, devolvido quando o item volta inteiro.
+@B2 +
+? What is the writer's overall view of these libraries? | Positive, while admitting some problems | Completely negative | Uncertain, because there is no data yet
+= O texto mostra vantagens e reconhece desafios, como danos e atrasos.
+@C1
+[Article: The case for boredom] We have never had fewer reasons to be bored. A phone in every pocket means that a queue, a bus journey or a delayed train can be filled instantly with news, messages and videos. And yet some psychologists argue that we may be losing something valuable.
+Boredom, they suggest, is not simply an empty state but a signal. It tells us that what we are doing is no longer meeting our needs and pushes us to look for something more meaningful. When we silence that signal the moment it appears, we may never reach the point where a new idea or plan begins to form.
+Studies have tried to measure this. In one experiment, people who first completed a dull task, such as copying numbers from a phone book, later came up with more creative uses for everyday objects than those who had not. The effect was modest, and researchers warn against reading too much into a single study.
+Nor is boredom always harmless. Chronic boredom has been linked to poor concentration and risky behaviour. The argument, then, is not that we should seek it out, but that brief moments of it might be worth tolerating rather than escaping.
+? According to the writer, why do we rarely feel bored today? | Our phones fill every spare moment | We have more free time than before | Work has become more interesting
+= Fila, ônibus ou trem atrasado são preenchidos na hora pelo celular.
+@C1 +
+? What do some psychologists say boredom does? | It pushes us to find something better to do | It always leads to bad decisions | It makes us much more patient with other people
+= O tédio é um sinal de que precisamos de algo com mais sentido.
+@C1 +
+? What does the writer say about the experiment? | Its results should be treated with caution | It proved that boredom causes creativity | It was repeated many times with the same result
+= O efeito foi pequeno, e os pesquisadores pedem cautela com um único estudo.
+@C1 +
+? What is the writer's final position? | Short periods of boredom may be worth accepting | People should look for boredom every single day | Boredom is dangerous and should be avoided
+= Não é para buscar o tédio, mas talvez valha a pena tolerar momentos breves.
+@C1 +
+? What does the writer suggest happens when we silence boredom too quickly? | We may miss the start of new ideas | We become more creative | We lose concentration at work and at school
+= Calar o sinal na hora pode impedir que uma ideia nova comece a se formar.
+#co
+@A1
+% Listen and select · Conversas curtas
+Man: What time does the film start?
+Woman: At half past seven. Let's meet outside at quarter past.
+? What time will they meet? | At quarter past seven | At half past seven | At eight o'clock, after the film
+= O filme começa às sete e meia; eles se encontram às sete e quinze.
+@A1
+Woman: Is your sister older than you?
+Boy: No, she's two years younger. She's nine.
+? How old is the boy? | Eleven | Nine | Seven
+= A irmã tem nove anos e é dois anos mais nova: ele tem onze.
+@A1
+Man: Excuse me, where's the post office?
+Woman: Go straight on and it's next to the bank, opposite the park.
+? Where is the post office? | Next to the bank | Inside the park | Behind the station
+= “It's next to the bank, opposite the park.”
+@A1
+Girl: Mum, can I have a pet?
+Mother: Not a dog, we don't have a garden. Maybe a fish.
+? What pet might the girl have? | A fish | A dog | A cat
+= Cachorro não, porque não há quintal; talvez um peixe.
+@A1
+Woman: How do you go to work?
+Man: I usually take the train, but on sunny days I ride my bike.
+? How does the man travel on sunny days? | By bike | By train | By car
+= Normalmente de trem, mas de bicicleta quando faz sol.
+@A2
+Man: Can I book a table for four for Saturday evening?
+Woman: I'm sorry, we're full on Saturday. We have a table on Sunday at eight, if that's any good.
+? What does the woman offer? | A table on Sunday | A table for two | A table on Saturday at six
+= Sábado está lotado; ela oferece domingo às oito.
+@A2
+Announcer: Attention, shoppers. The store will close in fifteen minutes. Please take your items to the checkouts on the ground floor.
+? What are shoppers asked to do? | Go to the checkouts downstairs | Leave the store at once | Pay at the information desk on the first floor
+= A loja fecha em quinze minutos; levem as compras aos caixas do térreo.
+@A2
+Woman: Did you have a good holiday?
+Man: The hotel was lovely, but it rained every day, so we spent most of the time in museums.
+? What did the man do on holiday? | He visited museums | He went to the beach | He stayed in his room
+= Choveu todo dia, então passaram quase todo o tempo em museus.
+@A2
+Man: Have you finished the report?
+Woman: Almost. I just need to add the figures from last month. I'll send it to you after lunch.
+? When will the woman send the report? | After lunch | This morning | Next week
+= Falta só pôr os números do mês passado; ela manda depois do almoço.
+@A2
+Doctor: Take one tablet twice a day, after meals, for a week. Come back if you don't feel better.
+? How often should the patient take a tablet? | Twice a day | Once a week | Before every meal
+= Um comprimido duas vezes por dia, depois das refeições, por uma semana.
+@A2
+Woman: Shall I buy the blue jacket or the black one?
+Man: The blue one looks better, but the black one is warmer. It's going to be a cold winter.
+? Which jacket does the man suggest? | The black one | The blue one | Neither of them
+= A azul fica melhor, mas a preta esquenta mais, e o inverno vai ser frio.
+@B1
+Man: You look tired.
+Woman: I am. My neighbours had a party until three in the morning. I'm going to talk to them about it tonight, politely.
+? What is the woman going to do? | Speak to her neighbours | Call the police | Move to another flat in the same street
+= Ela vai conversar com os vizinhos, com educação, à noite.
+@B1
+Woman: Are you still thinking of studying abroad?
+Man: I'd love to, but the fees are really high. I'm going to apply for a scholarship first and decide after that.
+? What will the man do first? | Apply for a scholarship | Choose a university abroad | Find a part-time job to pay the fees
+= As taxas são altas; primeiro ele vai pedir uma bolsa e depois decidir.
+@B1
+% Extended listening · Conversa longa
+Presenter: Today I'm talking to Rosa, who opened a bakery in her village three years ago. Rosa, what made you do it?
+Rosa: I'd worked in an office for ten years and I always baked at weekends. When the village bakery closed, people kept saying they missed fresh bread, so I thought: why not me?
+Presenter: Was it difficult at first?
+Rosa: Very. I had to get up at four every morning, and for the first six months I hardly made any money. My husband helped in the shop at weekends.
+Presenter: What's your best seller?
+Rosa: Surprisingly, it isn't bread. It's a cinnamon roll from my grandmother's recipe. People drive from other towns just for that.
+Presenter: Any plans for the future?
+Rosa: I'd like to run baking classes for children on Saturday afternoons, when the shop is quieter.
+? Why did Rosa open the bakery? | The village had lost its bakery | Her office closed down | She wanted to work fewer hours than before
+= A padaria da vila fechou e as pessoas sentiam falta de pão fresco.
+@B1 +
+? What was hard at the beginning? | Starting very early and earning little | Finding a place for the shop | Learning to bake bread
+= Acordava às quatro e quase não ganhou dinheiro nos primeiros seis meses.
+@B1 +
+? What is Rosa's best-selling product? | A cinnamon roll | Fresh bread | A chocolate cake
+= O mais vendido é um rolinho de canela da receita da avó.
+@B1 +
+? What would Rosa like to do in the future? | Teach children to bake | Open a second shop in the town | Sell bread online
+= Quer dar aulas de confeitaria para crianças no sábado à tarde.
+@B1 +
+? Who helped Rosa in the shop at weekends? | Her husband | Her grandmother | A neighbour from the village
+= “My husband helped in the shop at weekends.”
+@B2
+Woman: I heard the council wants to turn the old cinema into flats.
+Man: I know. I'd rather they kept it as a cinema, but honestly, the building's been empty for years, so flats are better than nothing.
+? What is the man's opinion? | Flats are an acceptable option | The cinema should be pulled down | The council has made a terrible mistake
+= Ele preferia o cinema, mas apartamentos são melhores do que nada.
+@B2
+Man: Did you sign up for the online course in the end?
+Woman: I did, but I'm finding it hard to keep going. Without a teacher in the room, it's easy to put things off.
+? What problem does the woman have? | Staying motivated | Understanding the content | Paying for the lessons
+= Sem professor na sala, é fácil deixar para depois.
+@B2
+% Extended listening · Entrevista
+Interviewer: My guest is Tom Reed, who researches sleep. Tom, how much sleep do adults really need?
+Tom: For most adults, between seven and nine hours. There are a few people who genuinely need less, but they're much rarer than people think. Many who say they're fine on five hours are simply used to being tired.
+Interviewer: Does it matter when we sleep, or just how much?
+Tom: Both matter. Our body clock likes regular times, so going to bed at midnight on weekdays and at three on Saturdays is a bit like flying to another country every weekend.
+Interviewer: What about phones in the bedroom?
+Tom: The light from screens is part of the problem, but the bigger issue is what we're doing on them. Reading work emails or arguing on social media wakes the brain up just when it should be slowing down.
+Interviewer: And naps, are they a good idea?
+Tom: A short nap, twenty minutes or so, can help. Longer than that, and you may wake up feeling worse and find it harder to sleep at night.
+? What does Tom say about people who sleep five hours? | Many of them are used to feeling tired | Most of them really need less sleep | They are usually healthier than other people
+= Muitos que dizem estar bem com cinco horas só se acostumaram ao cansaço.
+@B2 +
+? Why does Tom mention flying to another country? | To compare irregular sleep times to travel | To say that travel ruins sleep | To recommend sleeping on planes during long trips
+= Mudar o horário de dormir no fim de semana é como trocar de fuso.
+@B2 +
+? What is the main problem with phones, according to Tom? | The activities that excite the brain | The light from the screen | The sound of messages arriving late at night
+= O maior problema é o que fazemos no celular, como e-mails de trabalho.
+@B2 +
+? What does Tom say about naps? | Short ones can help | They should be avoided | Longer ones are better
+= Um cochilo de uns vinte minutos ajuda; mais que isso pode piorar.
+@B2 +
+? How much sleep do most adults need, according to Tom? | Between seven and nine hours | About five hours | At least ten hours every single night
+= Para a maioria dos adultos, entre sete e nove horas.
+@C1
+% Extended listening · Podcast
+Host: Today's topic: is working from home here to stay? I'm with Nadia, who runs a design studio, and Ken, an economist. Nadia, your team went fully remote. How has it worked?
+Nadia: Better than I feared, worse than I hoped. People are more productive on focused tasks, and nobody misses the commute. But we've lost the small, unplanned conversations where a lot of our best ideas used to come from.
+Ken: That matches the research. Remote work seems to help with individual tasks, but it can slow down the kind of learning that happens when junior staff watch experienced colleagues. That cost doesn't show up in this year's figures, but it may show up in five years.
+Nadia: Which is why we now meet in person two days a week. We don't use those days for emails; we use them for planning, training and lunch together.
+Ken: I think that's where most companies will end up. The question isn't office or home any more; it's what each kind of work actually needs.
+Host: So the office isn't dead?
+Nadia: No, but its job has changed. It's a place for people, not for desks.
+? What does Nadia say her team has lost? | Informal conversations that led to ideas | The ability to concentrate on difficult tasks | Several of their best designers
+= Perderam as conversas pequenas e não planejadas de onde vinham boas ideias.
+@C1 +
+? What cost of remote work does Ken mention? | Younger staff may learn more slowly | Companies spend more on technology | Workers become less productive
+= Os mais novos aprendem menos sem ver colegas experientes trabalhando.
+@C1 +
+? How does Nadia's team use its office days? | For planning, training and eating together | For answering emails | For meeting clients and answering emails
+= Nos dias presenciais: planejamento, treinamento e almoço juntos.
+@C1 +
+? What does Ken think most companies will do? | Decide according to the type of work | Return fully to the office | Close their offices completely within a few years
+= A pergunta não é escritório ou casa, e sim o que cada trabalho precisa.
+@C1 +
+? What does Nadia mean when she says the office is “a place for people, not for desks”? | Its main purpose is now bringing people together | It should have fewer chairs and tables | Only managers should work there from now on
+= O escritório serve para as pessoas se encontrarem, não para trabalhar sozinho.
+#ee
+Part 1 · Email. Your English-speaking friend Alex is coming to stay with you next month. Write an email to Alex. Say how to get to your home from the airport, suggest one thing to do together and ask what food Alex likes. Write at least 50 words.|50|100
+Part 2 · Essay. Your teacher has asked you to write an essay with the title: “Every young person should spend a year working before going to university.” Do you agree? Give reasons and examples, consider the other side of the argument and reach a clear conclusion. Write at least 250 words.|250|320
+#eo
+Part 1 · Presentation. Talk about a place in your town that you like to visit. Say where it is, what you do there, and why you like it. You have 40 seconds to prepare and 1 minute to speak.|40|100
+Part 2.1 · Summary. A colleague missed a meeting. These were the four main points: the office will be closed on Monday for repairs; everyone should work from home that day; the new printer arrives on Tuesday; and the team lunch has moved to Friday. Summarise the points for your colleague in your own words.|30|70
+Part 2.2 · Discussion. Answer these questions: Do you prefer working alone or in a team? Is it better to have one long holiday or several short ones? Should companies let staff choose their own working hours?|20|110
+Part 3 · Recommendation. Your friend writes: “I want to learn to cook, but I don't have much time or money. I could take a class, watch online videos or ask my grandmother to teach me. What do you think?” Think about what your friend needs and make a recommendation, explaining your reasons.|40|100
+Part 4 · Argument. Look at this statement: “Cars should be banned from city centres.” Consider arguments for and against, reach a conclusion and give reasons for your opinion.|60|180
