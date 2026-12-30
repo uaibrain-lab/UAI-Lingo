@@ -1263,3 +1263,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 .placement-results span{white-space:nowrap}
 @media(max-width:380px){.placement-results span{font-size:12px}}
 @media(max-width:340px){.placement-results span{white-space:normal}}
+
+/* UI/UX r241: números do Início no celular com rótulos menos espaçados */
+@media(max-width:480px){.stats-overview .metric>div>small{letter-spacing:.3px;font-size:9.5px;line-height:1.3}}
