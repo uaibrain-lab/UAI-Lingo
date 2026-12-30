@@ -921,6 +921,26 @@ _ le vrai portrait de son [père]
 text:
 Il était une fois une veuve qui avait deux filles: l'aînée lui ressemblait si fort et d'humeur et de visage, que qui la voyait voyait la mère: elles étaient toutes deux si désagréables et si orgueilleuses, qu'on ne pouvait vivre avec elles. La cadette qui était le vrai portrait de son père pour la douceur et pour l'honnêteté, était avec cela une des plus belles filles qu'on eût su voir.
 
+@ tour-du-monde | B2 | historia | Le Tour du monde en quatre-vingts jours | A:tour_du_monde_en_80_jours_librivox/tour_monde_01_verne_64kb.mp3 | https://archive.org/details/tour_du_monde_en_80_jours_librivox
+credit: Jules Verne, Le Tour du monde en quatre-vingts jours (1873), voluntários do LibriVox · domínio público
+intro: O começo de “A Volta ao Mundo em 80 Dias”, que apresenta Phileas Fogg. A gravação começa com um aviso do LibriVox e o título longo do capítulo I; o trecho abaixo vem logo depois. É uma frase só.
+? En quelle année commence l'histoire ? | En 1872 | En 1814 | En 1900 | En 1780
+= « En l'année 1872 ».
+? Qui est mort dans cette maison ? | Sheridan | Phileas Fogg | Passepartout | Un membre du Reform-Club
+= « maison dans laquelle Sheridan mourut en 1814 ».
+? Qui habitait la maison ? | Phileas Fogg | Sheridan | Burlington | Le Reform-Club
+= « était habitée par Phileas Fogg ».
+? Comment est Phileas Fogg au Reform-Club ? | Singulier, mais il évite d'attirer l'attention | Très bavard et célèbre | Nouveau et timide | Le président du club
+= Um dos membros mais singulares, embora pareça não querer chamar a atenção.
+_ la maison portant le [numéro] 7
+_ était habitée par Phileas [Fogg]
+_ qui pût attirer l'[attention]
+* esq. = abreviação de esquire, título de cavalheiro inglês
+* prendre à tâche de = fazer questão de, empenhar-se em
+* singulier = singular, peculiar
+text:
+En l'année 1872, la maison portant le numéro 7 de Saville-row, Burlington Gardens, maison dans laquelle Sheridan mourut en 1814, était habitée par Phileas Fogg, esq., l'un des membres les plus singuliers et les plus remarqués du Reform-Club de Londres, bien qu'il semblât prendre à tâche de ne rien faire qui pût attirer l'attention.
+
 @ bovary | C1 | historia | Madame Bovary : le nouveau | A:madame_bovary_neb_librivox/madamebovary_01_flaubert_64kb.mp3 | https://archive.org/details/madame_bovary_neb_librivox
 credit: Gustave Flaubert, voluntários do LibriVox · domínio público
 intro: A primeira frase do romance: a chegada de um aluno novo. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
