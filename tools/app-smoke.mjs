@@ -27,7 +27,7 @@ for(let i=0;i<lesson.exercises.length;i++){
  if(q.type==='type'){typeField.value=q.answer;typeField.listeners.input?.();}
  if(q.type!=='match'&&q.type!=='speak')await act('check-answer');
 
- assert.match(main.innerHTML,/Continuar|Finalizar sessão|Boa!/);
+ assert.match(main.innerHTML,/Continuar|Ver resultado|Boa!/);
  await act('next-question');
 }
 assert.match(main.innerHTML,/Você chegou mais longe/);await act('finish-return');assert.match(main.innerHTML,/CONCLUÍDA/);

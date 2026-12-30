@@ -32,7 +32,7 @@ for(const q of lesson.exercises){
  if(q.type==='read')assert.match(main.innerHTML,/reading-passage/);
  if(q.type==='dialogue'){assert.match(main.innerHTML,/Ouvir diálogo/);await click('toggle-transcript');assert.match(main.innerHTML,/Nora/);}
  if(q.type!=='speak')await click('check-answer');
- assert.match(main.innerHTML,/Boa!|Continuar|Finalizar sessão/);await click('next-question');
+ assert.match(main.innerHTML,/Boa!|Continuar|Ver resultado/);await click('next-question');
 }
 assert.match(main.innerHTML,/Você chegou mais longe/);
 await click('finish-return');
