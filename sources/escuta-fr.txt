@@ -941,6 +941,26 @@ _ qui pût attirer l'[attention]
 text:
 En l'année 1872, la maison portant le numéro 7 de Saville-row, Burlington Gardens, maison dans laquelle Sheridan mourut en 1814, était habitée par Phileas Fogg, esq., l'un des membres les plus singuliers et les plus remarqués du Reform-Club de Londres, bien qu'il semblât prendre à tâche de ne rien faire qui pût attirer l'attention.
 
+@ centre-terre | B1 | historia | Voyage au centre de la Terre | A:voyageaucentredelaterre_1210_librivox/voyageaucentredelaterre_01_verne_64kb.mp3 | https://archive.org/details/voyageaucentredelaterre_1210_librivox
+credit: Jules Verne, Voyage au centre de la Terre (1864), voluntários do LibriVox · domínio público
+intro: O começo de “Viagem ao Centro da Terra”, contado pelo sobrinho do professor Lidenbrock. A gravação começa com um aviso do LibriVox e o número do capítulo; o trecho abaixo vem logo depois.
+? Quel jour se passe la scène ? | Un dimanche de mai | Un lundi de juin | Un samedi de mars | Un vendredi d'avril
+= « Le 24 mai 1863, un dimanche ».
+? Qui est le professeur Lidenbrock pour le narrateur ? | Son oncle | Son père | Son voisin | Son professeur à l'école
+= « mon oncle, le professeur Lidenbrock ».
+? Dans quelle ville habite-t-il ? | À Hambourg | À Paris | À Berlin | À Londres
+= « l'une des plus anciennes rues du vieux quartier de Hambourg ».
+? Pourquoi Marthe était-elle surprise ? | Le dîner n'était pas encore prêt | Le professeur était malade | La maison était fermée | Il pleuvait très fort
+= O professor chegou cedo demais: o jantar mal começava a cozinhar.
+_ revint précipitamment vers sa petite [maison]
+_ du vieux quartier de [Hambourg]
+_ sur le fourneau de la [cuisine]
+* précipitamment = às pressas
+* fort en retard = muito atrasada
+* le fourneau = o fogão
+text:
+Le 24 mai 1863, un dimanche, mon oncle, le professeur Lidenbrock, revint précipitamment vers sa petite maison située au numéro 19 de König-strasse, l'une des plus anciennes rues du vieux quartier de Hambourg. La bonne Marthe dut se croire fort en retard, car le dîner commençait à peine à chanter sur le fourneau de la cuisine.
+
 @ bovary | C1 | historia | Madame Bovary : le nouveau | A:madame_bovary_neb_librivox/madamebovary_01_flaubert_64kb.mp3 | https://archive.org/details/madame_bovary_neb_librivox
 credit: Gustave Flaubert, voluntários do LibriVox · domínio público
 intro: A primeira frase do romance: a chegada de um aluno novo. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
