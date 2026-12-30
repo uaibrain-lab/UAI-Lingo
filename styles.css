@@ -1302,3 +1302,4 @@ html:has(#app .run-wrap),html:has(#app .exam-page){overscroll-behavior-y:none}
  .finish-wrap .finish-stats>div{padding:8px 10px;gap:2px}
  .finish-wrap .finish-stats strong{font-size:20px}
 }
+@media(max-width:850px){section+section.tutor-entry{margin-top:14px}}
