@@ -31,7 +31,7 @@ jobs:
         run: |
           git worktree add /tmp/old 1de13bfa^
           # A cópia antiga é criada depois; sem isto o servidor responderia 304 (arquivo novo mais velho) e o navegador nem veria a versão nova.
-          find . -path ./node_modules -prune -o -path ./.git -prune -o -type f -print0 | xargs -0 touch
+          find . -path ./node_modules -prune -o -path ./.git -prune -o -type f -print0 | xargs -0 touch -d "@$(( $(date +%s) + 3600 ))"
           ln -s /tmp/old /tmp/site
           python3 -m http.server 8019 --bind 127.0.0.1 --directory /tmp/site >/dev/null 2>&1 &
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:8019/ >/dev/null && break; sleep 1; done
