@@ -1,0 +1,39 @@
+name: Atualização da versão antiga
+# Instala a versão de antes da mudança de pastas (módulos na raiz), troca pela atual no mesmo endereço,
+# aceita a atualização e confere progresso, cache e uso sem internet num Chromium real. Não publica nada.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sw.js'
+      - 'index.html'
+      - 'src/app.js'
+      - 'tools/upgrade-review.mjs'
+      - '.github/workflows/atualizacao.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: atualizacao-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  atualizacao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false, fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm ci --ignore-scripts
+      - run: echo "CHROMIUM_PATH=$(command -v google-chrome || command -v chromium || command -v chromium-browser)" >> "$GITHUB_ENV"
+      - name: Versão antiga (antes de src/) e servidor
+        run: |
+          git worktree add /tmp/old 1de13bfa^
+          ln -s /tmp/old /tmp/site
+          python3 -m http.server 8019 --bind 127.0.0.1 --directory /tmp/site >/dev/null 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8019/ >/dev/null && break; sleep 1; done
+      - name: Atualizar e conferir
+        run: UPGRADE_URL=http://127.0.0.1:8019/ UPGRADE_LINK=/tmp/site UPGRADE_OLD=/tmp/old UPGRADE_NEW=. node tools/upgrade-review.mjs
+      - if: always()
+        run: cat ui-review/upgrade.md >> "$GITHUB_STEP_SUMMARY" || true
