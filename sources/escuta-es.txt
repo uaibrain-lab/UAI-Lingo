@@ -239,6 +239,46 @@ _ un silencio [profundo]
 text:
 Margarita lloraba con el rostro oculto entre las manos; lloraba sin gemir, pero las lágrimas corrían silenciosas a lo largo de sus mejillas, deslizándose por entre sus dedos para caer en la tierra hacia la que había doblado su frente. Junto a Margarita estaba Pedro, quien levantaba de cuando en cuando los ojos para mirarla, y viéndola llorar tornaba a bajarlos, guardando a su vez un silencio profundo.
 
+@ cueva-mora | B2 | historia | La cueva de la mora | A:leyendas_becquer_1208_librivox/leyendas_15_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “La cueva de la mora”, que descreve as ruínas de um castelo árabe em Navarra. A gravação abre com um aviso do LibriVox, o título e o número da parte (I); o trecho abaixo vem logo depois.
+? ¿Frente a qué lugar están los restos? | Un establecimiento de baños | Una iglesia | Un mercado | Una universidad
+= “Frente al establecimiento de baños de Fitero”.
+? ¿Qué río corre al pie de las rocas? | El Alhama | El Ebro | El Tajo | El Segre
+= “a cuyos pies corre el río Alhama”.
+? ¿Qué queda allí? | Los restos de un castillo árabe | Un palacio nuevo | Una torre de iglesia | Un puente romano
+= “se ven todavía los restos abandonados de un castillo árabe”.
+? ¿Por qué es célebre el castillo? | Por las hazañas de la Reconquista | Por su biblioteca | Por sus jardines | Por una boda real
+= “célebre en los fastos gloriosos de la Reconquista, por haber sido teatro de grandes y memorables hazañas”.
+_ corre el río [Alhama]
+_ un castillo [árabe]
+_ el estandarte de la [cruz]
+* cortado a pico = a pique, íngreme
+* la hazaña = a façanha
+* la almena = a ameia (das muralhas)
+text:
+Frente al establecimiento de baños de Fitero, y sobre unas rocas cortadas a pico, a cuyos pies corre el río Alhama, se ven todavía los restos abandonados de un castillo árabe, célebre en los fastos gloriosos de la Reconquista, por haber sido teatro de grandes y memorables hazañas, así por parte de los que le defendieron, como los que valerosamente clavaron sobre sus almenas el estandarte de la cruz.
+
+@ cristo-calavera | B2 | historia | El Cristo de la calavera | A:leyendas_becquer_1208_librivox/leyendas_02_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “El Cristo de la calavera”, lenda de Toledo em tempo de guerra. A gravação abre com um aviso do LibriVox, o título e o número da parte (I); o trecho abaixo vem logo depois e para no meio da segunda frase.
+? ¿Adónde marchaba el rey de Castilla? | A la guerra contra los moros | A una boda en Toledo | A un viaje por el mar | A una fiesta en la corte
+= “El rey de Castilla marchaba a la guerra de moros”.
+? ¿A quién había llamado el rey? | A la nobleza de sus reinos | A los campesinos | A los comerciantes | A un rey extranjero
+= “había apellidado en son de guerra a todo lo más florido de la nobleza de sus reinos”.
+? ¿En qué ciudad pasa la historia? | En Toledo | En Sevilla | En Soria | En Granada
+= “Las silenciosas calles de Toledo resonaban noche y día”.
+? ¿Qué sonidos se oían en las calles? | Atabales y clarines | Campanas de boda | Canciones de niños | El ruido del mercado
+= “con el marcial rumor de los atabales y los clarines”.
+_ marchaba a la guerra de [moros]
+_ la nobleza de sus [reinos]
+_ las silenciosas calles de [Toledo]
+* apellidar en son de guerra = convocar para a guerra
+* el atabal = o tambor (atabaque)
+* el clarín = o clarim
+text:
+El rey de Castilla marchaba a la guerra de moros, y para combatir con los enemigos de la religión había apellidado en son de guerra a todo lo más florido de la nobleza de sus reinos. Las silenciosas calles de Toledo resonaban noche y día con el marcial rumor de los atabales y los clarines…
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
