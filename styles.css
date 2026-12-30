@@ -1273,3 +1273,5 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 /* UI/UX r249: nas lições e treinos do celular, o aviso aparece acima do rodapé e não cobre a pergunta */
 @media(max-width:850px){body:has(#app .run-wrap) #toast.toast{top:auto;bottom:calc(104px + env(safe-area-inset-bottom));box-shadow:0 8px 24px #0004}}
 @media(max-height:440px) and (orientation:landscape){body:has(#app .run-wrap) #toast.toast{bottom:calc(76px + env(safe-area-inset-bottom));left:auto;right:16px;max-width:360px}}
+/* Com a correção aberta no rodapé, o aviso antigo (ex.: "Tente outro par.") some para não cobrir a explicação */
+@media(max-width:850px),(max-height:440px){body:has(#app .run-footer.correct,#app .run-footer.incorrect) #toast.toast{opacity:0!important;visibility:hidden}}
