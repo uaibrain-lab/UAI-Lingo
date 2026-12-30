@@ -499,6 +499,26 @@ _ las tres partes de su [hacienda]
 text:
 En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. Una olla de algo más vaca que carnero, salpicón las más noches, duelos y quebrantos los sábados, lantejas los viernes, algún palomino de añadidura los domingos, consumían las tres partes de su hacienda.
 
+@ ilustre-fregona | C2 | historia | La ilustre fregona | A:novelas_ejemplares_1110_librivox/novelasejemplares_15_cervantes_64kb.mp3 | https://archive.org/details/novelas_ejemplares_1110_librivox
+credit: Miguel de Cervantes, Novelas ejemplares (1613), voluntários do LibriVox · domínio público
+intro: O começo de “La ilustre fregona”, uma das Novelas ejemplares de Cervantes, de 1613. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois. O espanhol é do século XVII.
+? ¿En qué ciudad vivían los caballeros? | En Burgos | En Toledo | En Sevilla | En Salamanca
+= “En Burgos, ciudad ilustre y famosa”.
+? ¿Cómo eran los dos caballeros? | Principales y ricos | Pobres y viejos | Soldados heridos | Estudiantes jóvenes
+= “vivían dos caballeros principales y ricos”.
+? ¿Qué nombre le puso don Diego a su hijo? | Su mismo nombre, Diego | Tomás | Juan | Carriazo
+= “El don Diego tuvo un hijo, a quien llamó de su mismo nombre”.
+? ¿Cómo se llamaba el hijo de don Juan? | Don Tomás de Avendaño | Don Diego de Carriazo | Don Juan, como su padre | No se dice
+= “y el don Juan otro, a quien puso don Tomás de Avendaño”.
+_ ciudad ilustre y [famosa]
+_ dos caballeros principales y [ricos]
+_ a quien puso don [Tomás] de Avendaño
+* no ha muchos años = não faz muitos anos
+* principal = nobre, de boa família
+* poner (un nombre) = dar (um nome)
+text:
+En Burgos, ciudad ilustre y famosa, no ha muchos años que en ella vivían dos caballeros principales y ricos: el uno se llamaba don Diego de Carriazo, y el otro, don Juan de Avendaño. El don Diego tuvo un hijo, a quien llamó de su mismo nombre, y el don Juan otro, a quien puso don Tomás de Avendaño.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
