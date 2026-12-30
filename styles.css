@@ -1316,3 +1316,4 @@ section+section.tutor-entry{margin-top:14px}
 .panel-head>span,.speak-target small,.side-course small{font-size:11px}
 @media(min-width:761px){.lesson-context>span{font-size:11px}}
 @media(min-width:851px){.award small{font-size:11px}}
+@media(min-width:481px){.stat-block>span{font-size:11px}}
