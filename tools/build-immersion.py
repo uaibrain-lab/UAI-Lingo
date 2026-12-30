@@ -145,6 +145,16 @@ def grammar_lesson(cid, uid, t, level_pool):
     examples = [example(e.text, " · ".join(x for x in (e.translation, e.note) if x),
                         **({"providedTranslation": e.translation} if e.translation else {}))
                 for e in t.examples]
+    # Erros comuns revistos (o snapshot fica intacto): (errada, certa) originais -> (errada, certa) usadas.
+    fixes = MISTAKES.get(cid, {})
+    if fixes:
+        import dataclasses
+        mistakes = []
+        for m in t.common_mistakes:
+            fix = fixes.get((m.wrong, m.correct), (m.wrong, m.correct))
+            if fix is not None:
+                mistakes.append(dataclasses.replace(m, wrong=fix[0], correct=fix[1]))
+        t = dataclasses.replace(t, common_mistakes=mistakes)
     wrong = "\n".join(f"{m.wrong} → {m.correct}\n{m.note}" for m in t.common_mistakes)
     rule = "\n\n".join(x for x in (t.explanation, t.structure or "", "\n".join(t.rules)) if x)
     ls = lesson(cid, uid, "grammar", t.slug, t.title, t.summary or t.title, rule or t.title,
@@ -189,6 +199,13 @@ def practice_phrases(texts):
 
 # Grafia corrigida em palavras do snapshot do FreeLingo (que fica intacto): palavra original -> forma correta.
 SPELLING = {"fl-es-es": {"anecdota": "anécdota"}}
+# Erros comuns do espanhol em que a forma “errada” também é correta, ou a “certa” tem erro (None tira o item).
+MISTAKES = {"fl-es-es": {
+    ("Vamos a la playa mañana.", "Vamos a ir a la playa mañana."): ("Vamos ir a la playa mañana.", "Vamos a ir a la playa mañana."),
+    ("Si yo sería tú, estudiaría más.", "Si yo fuera tú, estudiaba más. / Yo que tú, estudiaría más."): ("Si yo sería tú, estudiaría más.", "Si yo fuera tú, estudiaría más. / Yo que tú, estudiaría más."),
+    ("¡Qué guay! Me encanta tu casa.", "¡Qué guay! / ¡Qué chévere! / ¡Qué padre!"): None,  # as duas formas estão certas
+    ("Tu tienes razon, mas yo no.", "Tú tienes razón, más yo no."): ("Tu tienes razon, mas yo no.", "Tú tienes razón, mas yo no."),
+}}
 
 def vocabulary_lesson(cid, uid, s, words, idx, total):
     fix = SPELLING.get(cid, {})
