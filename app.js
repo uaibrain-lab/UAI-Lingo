@@ -289,13 +289,15 @@ let lastScreen='';
 function screenKey(){if(page==='tcf'&&tcf)return tcf.screenId();if(page==='escuta'&&real)return real.screenId();if(page==='fala'&&fala)return fala.screenId();if((page==='conversar'||page==='escrever')&&hasOficinas()&&office)return office.screenId();if(deck)return `cartao:${deck.i}:${deck.shown?1:0}:${deck.done?1:0}`;if(exam)return `exam:${exam.finished?'fim':exam.index}:${exam.stage||''}`;if(theoryLessonId)return `teoria:${theoryLessonId}`;if(run)return run.finished?'run:fim':Number.isInteger(run.reviewIndex)?`rever:${run.reviewIndex}`:`run:${run.lessonId||run.mode}:${run.index}:${run.feedback?1:0}`;return `pagina:${page}:${course().id}`;}
 function focusToken(){const e=document.activeElement;if(!e||!e.dataset||!e.closest?.('#app'))return null;if(e.tagName==='H1')return {heading:true};return e.id?{id:e.id}:e.dataset.action?{action:e.dataset.action,data:JSON.stringify(e.dataset)}:null;}
 function announce(text){const live=document.getElementById?.('sr-live');if(live){live.textContent='';setTimeout(()=>{live.textContent=text;},60);}}
+// Celular deitado: o rodapé fica no fluxo da página; depois de corrigir, rola até a explicação e o Continuar ficarem à vista.
+function revealStaticFooter(el){try{const f=el.closest?.('.run-footer');if(!f||getComputedStyle(f).position==='fixed')return;const r=f.getBoundingClientRect();if(r.bottom>innerHeight||r.top<0)f.scrollIntoView({block:'end',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}catch{}}
 function settleFocus(token){
  const heading=document.querySelector?.('#app main h1, #app .finish-wrap h1');if(!heading?.focus)return;
  const key=screenKey(),changed=key!==lastScreen,first=!lastScreen;lastScreen=key;
  if(first||document.getElementById('confirm-dialog'))return;
  if(changed){
   if(deck?.shown&&!deck.done){announce(`Resposta: ${deck.cards[deck.i].produce?deck.cards[deck.i].source:deck.cards[deck.i].meaning}`);const know=document.querySelector('[data-action="card-yes"]');if(know){know.focus({preventScroll:true});return;}}
-  if(run&&!run.finished&&run.feedback){const q=currentQ();announce(run.feedback.correct?'Certo.':`Não foi desta vez. Resposta: ${q?.type==='match'?'confira os pares':q?.answer}.`);const next=document.querySelector('[data-action="next-question"]');if(next){next.focus({preventScroll:true});return;}}
+  if(run&&!run.finished&&run.feedback){const q=currentQ();announce(run.feedback.correct?'Certo.':`Não foi desta vez. Resposta: ${q?.type==='match'?'confira os pares':q?.answer}.`);const next=document.querySelector('[data-action="next-question"]');if(next){next.focus({preventScroll:true});revealStaticFooter(next);return;}}
   heading.setAttribute('tabindex','-1');heading.focus({preventScroll:true});return;}
  if(!token||document.activeElement&&document.activeElement!==document.body)return;
  const again=token.heading?heading:token.id?document.getElementById(token.id):[...document.querySelectorAll(`#app [data-action="${token.action}"]`)].find(b=>JSON.stringify(b.dataset)===token.data)||document.querySelector(`#app [data-action="${token.action}"]`);
