@@ -15,7 +15,7 @@ await import('../src/app.js');
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
 const until=async(check,label)=>{for(let i=0;i<150;i++){if(check())return;await delay(10);}assert.fail(label+'\n'+main.innerHTML.slice(0,1000));};
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await delay(10);};
-await until(()=>main.innerHTML.includes('Um mundo de idiomas'),'catálogo inicial');
+await until(()=>main.innerHTML.includes('Seus idiomas'),'catálogo inicial');
 let variants=0,players=0;
 const labels={music:'Música',podcast:'Podcast',video:'Vídeo',audio:'Áudio'};
 for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.id))){
@@ -86,7 +86,7 @@ for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.
  assert.equal(countCards(),list.length,course.id+' restauração ao navegar');
  assert.doesNotMatch(main.innerHTML,/<iframe|<audio|<video[ >]/);
  await act('nav',{route:'cursos'});
- await until(()=>main.innerHTML.includes('Um mundo de idiomas'),'retorno aos idiomas');
+ await until(()=>main.innerHTML.includes('Seus idiomas'),'retorno aos idiomas');
  variants++;
 }
 assert.equal(variants,sampleCourses.length-2);

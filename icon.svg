@@ -4,9 +4,8 @@
 <linearGradient id="bu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a996ff"/><stop offset="1" stop-color="#6b52dc"/></linearGradient>
 </defs>
 <rect width="512" height="512" rx="116" fill="url(#bg)"/>
-<g transform="translate(0.0 0.0) scale(1.0)">
-<path d="M210 132h170a66 66 0 0 1 66 66v100a66 66 0 0 1-66 66h-6l16 58-74-58h-106a66 66 0 0 1-66-66v-100a66 66 0 0 1 66-66z" fill="#4b3fa8" stroke="#4b3fa8" stroke-width="16" stroke-linejoin="round"/>
+<g transform="translate(0.0 0.0) scale(1.0)"><g transform="translate(12 -6)">
 <path d="M150 96h190a80 80 0 0 1 80 80v112a80 80 0 0 1-80 80h-110l-76 62 10-62h-14a80 80 0 0 1-80-80v-112a80 80 0 0 1 80-80z" fill="url(#bu)" stroke="url(#bu)" stroke-width="16" stroke-linejoin="round"/>
 <path d="M192 170h122M192 170v148M192 240h90" stroke="#fff" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <circle cx="346" cy="300" r="20" fill="#ffd166"/>
-</g></svg>
+</g></g></svg>

@@ -16,7 +16,7 @@ window.speechSynthesis=speechSynthesis;
 await import('../src/app.js');await new Promise(r=>setTimeout(r,20));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,8));};
 const saved=()=>JSON.parse(storage.get('uaibrain-linguas-local'));
-assert.match(main.innerHTML,/Um mundo de idiomas/);
+assert.match(main.innerHTML,/Seus idiomas/);
 // Só inglês, francês e espanhol passaram de 75% (course-release.js); as outras línguas continuam abrindo pelo id.
 assert.equal((main.innerHTML.match(/data-action="select-course"/g)||[]).length,3);assert.doesNotMatch(main.innerHTML,/data-id="(it-pt-a1|de-pt-a1|fl-ja-jp|fl-ru-ru|fl-zh-cn)"/);
 assert.doesNotMatch(main.innerHTML,/AINDA SEM CONTEÚDO/);

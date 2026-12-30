@@ -35,7 +35,7 @@ for(const [i,q] of r.questions.entries())await click('reading-answer',{index:Str
 await click('reading-grade');assert.match(app.innerHTML,/4\/4 respostas corretas/);
 nodes.set('reading-reflection-text',{value:'The statistical average hides the waiting time.'});await click('reading-save-reflection');
 let saved=JSON.parse(memory.get('uaibrain-linguas-local'));assert.ok(saved.writing[`advanced-reading:${r.id}:answers`]);assert.match(saved.writing[`advanced-reading:${r.id}:reflection`],/average/);
-await click('reading-back');await click('nav',{route:'cursos'});assert.match(app.innerHTML,/Francês do zero ao avançado/);assert.ok(!app.innerHTML.includes('AINDA SEM CONTEÚDO</span><h2>Francês</h2>'));
+await click('reading-back');await click('nav',{route:'cursos'});assert.match(app.innerHTML,/<strong>Francês<\/strong>/);assert.ok(!app.innerHTML.includes('AINDA SEM CONTEÚDO</span><h2>Francês</h2>'));
 await click('select-course',{id:fr.id});await click('nav',{route:'aprender'});assert.match(app.innerHTML,/Premiers contacts|testar|Escolher meu nível/i);assert.doesNotMatch(app.innerHTML,/Compreenda em profundidade/);
 await click('nav',{route:'praticar'});assert.doesNotMatch(app.innerHTML,/Entenda além das palavras/);
 await click('begin-zero');await click('nav',{route:'conversar'});assert.match(app.innerHTML,/Converse em francês/);assert.match(app.innerHTML,/Premier contact/);

@@ -51,7 +51,7 @@ export async function deleteAccount(){requests.push({kind:'delete'});}
  await import(pathToFileURL(path.join(dir,'src/app.js')));await wait();
  async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await wait();}
  const stored=()=>JSON.parse(storage.get('uaibrain-linguas-local'));
- assert.match(main.innerHTML,/BOAS-VINDAS/);
+ assert.match(main.innerHTML,/Que idioma você quer aprender/);
  await act('begin-zero');assert.ok(stored().courseOnboarding['en-pt-a1']);assert.equal(stored().settings.cloudSync.dirty,true);assert.equal(cloud.requests.length,0);
  online=true;events.online();await wait();await wait();assert.equal(cloud.requests.length,1,'reconnection automatically pushes pending changes');
  assert.ok(cloud.requests[0].snapshot.courseOnboarding['en-pt-a1']);

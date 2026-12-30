@@ -16,7 +16,7 @@ window.speechSynthesis=speechSynthesis;
 await import('../src/app.js');await new Promise(r=>setTimeout(r,3));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,12));};
 const saved=()=>JSON.parse(storage.get('uaibrain-linguas-local'));
-assert.match(main.innerHTML,/Um mundo de idiomas/);
+assert.match(main.innerHTML,/Seus idiomas/);
 // Só inglês, francês e espanhol passaram de 75% (course-release.js); as outras línguas continuam abrindo pelo id.
 assert.equal((main.innerHTML.match(/data-action="select-course"/g)||[]).length,3);assert.doesNotMatch(main.innerHTML,/data-id="(it-pt-a1|de-pt-a1|fl-ja-jp|fl-ru-ru|fl-zh-cn)"/);
 assert.doesNotMatch(main.innerHTML,/AINDA SEM CONTEÚDO/);
@@ -41,7 +41,7 @@ for(const c of sampleCourses.filter(c=>c.coverage==='immersion'&&!c.merged)){
  assert(main.innerHTML.includes(l.exercises.length+'/'+l.exercises.length));assert.equal(saved().sessions.length,++n);assert.equal(saved().sessions.at(-1).courseId,c.id);
  assert.equal(Object.keys(saved().mastery[c.id]).length,1);
  await act('finish-return');await act('nav',{route:'cursos'});// A língua oculta que a pessoa começou volta à lista: a contagem cresce a cada curso estudado.
- assert.ok(main.innerHTML.includes(n===1?'1 destes cursos usa lições de imersão':`${n} destes cursos usam lições de imersão`));assert.match(main.innerHTML,/Em desenvolvimento · /);
+ assert.ok(main.innerHTML.includes(`data-action="select-course" data-id="${c.id}"`));assert.match(main.innerHTML,/<small>Em desenvolvimento<\/small>/);
 }
 assert.equal(Object.keys(saved().courseOnboarding).length,3);assert.equal(saved().sessions.length,3);
 console.log('PASS real handlers: catalog, onboarding, theory/voice locale, first lesson completed with full score in every immersion variant, isolated progress');

@@ -11,6 +11,6 @@ assert.deepEqual(sampleCourses.filter(c=>isReleased(c.id)).map(c=>c.id).sort(),[
 assert.equal(isReleased('meu-curso-do-estudio'),true,'curso do estúdio aparece sempre');
 assert.equal(isReleased('fl-ja-jp'),false);assert.ok(sampleCourses.some(c=>c.id==='fl-ja-jp'),'o curso continua no app');
 const app=read('src/app.js');
-assert.match(app,/function catalogCourses\(\)/);assert.match(app,/const all=catalogCourses\(\)/);assert.match(app,/Em desenvolvimento · /);
+assert.match(app,/function catalogCourses\(\)/);assert.match(app,/const all=catalogCourses\(\)/);assert.match(app,/<small>Em desenvolvimento<\/small>/);
 assert.match(read('sw.js'),/\.\/src\/course-release\.js/);assert.match(read('README.md'),/course-release\.js/);
 console.log(`PASS línguas liberadas: ${sampleCourses.filter(c=>isReleased(c.id)).length} de ${sampleCourses.length} (acima de ${RELEASE_MIN}%)`);
