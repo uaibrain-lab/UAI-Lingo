@@ -57,7 +57,7 @@ async function audit(page,label,device){
   if(nav&&visible(nav)){const nr=nav.getBoundingClientRect();
    covered=interactive.filter(el=>!nav.contains(el)&&!el.closest('.mobile-sheet,.more-sheet,[role=dialog]')).filter(el=>{const r=el.getBoundingClientRect();return r.bottom>nr.top+2&&r.top<nr.bottom&&document.scrollingElement.scrollHeight-window.scrollY-vh<=1;}).slice(0,6).map(el=>({el:sel(el),name:name(el)}));}
   // Texto visível com letra menor que 11 px (difícil de ler no celular).
-  const tiny=[];for(const el of document.querySelectorAll('body *')){if(tiny.length>=8)break;const own=[...el.childNodes].some(n=>n.nodeType===3&&n.textContent.trim().length>1);if(!own||!visible(el))continue;const fs=parseFloat(getComputedStyle(el).fontSize);if(fs<11)tiny.push({el:sel(el),size:Math.round(fs*10)/10,text:el.textContent.replace(/\s+/g,' ').trim().slice(0,40)});}
+  const tiny=[];for(const el of document.querySelectorAll('body *')){if(tiny.length>=8)break;const own=[...el.childNodes].some(n=>n.nodeType===3&&n.textContent.trim().length>1);if(!own||!visible(el))continue;const fs=parseFloat(getComputedStyle(el).fontSize);if(fs>0&&fs<11)tiny.push({el:sel(el),size:Math.round(fs*10)/10,text:el.textContent.replace(/\s+/g,' ').trim().slice(0,40)});}
   return {scrollWidth:document.documentElement.scrollWidth,viewport:vw,overflow,small,tiny,coveredByNav:covered,title:document.title,h1:document.querySelector('h1')?.textContent?.trim()?.slice(0,80)||null,theme:document.documentElement.dataset.theme||null};
  },MIN_TARGET);
  let axe=null;

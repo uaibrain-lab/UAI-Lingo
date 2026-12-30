@@ -1303,3 +1303,7 @@ html:has(#app .run-wrap),html:has(#app .exam-page){overscroll-behavior-y:none}
  .finish-wrap .finish-stats strong{font-size:20px}
 }
 section+section.tutor-entry{margin-top:14px}
+/* UI/UX r279: piso de 11 px para textos pequenos que a revisão no Chrome achou (rótulos, rodapés, contadores) */
+.pill-intro,.eyebrow,.section-eyebrow,.nav-section,.copyright,.copyright a,.tiny-progress-label,.foot-note,.panel-head>.muted,.circle-progress span,.run-progress small,.footer-count{font-size:11px}
+.practice-banner p{font-size:12px}
+@media(max-width:480px){.stats-overview .metric>div>small{font-size:11px;letter-spacing:.2px}}
