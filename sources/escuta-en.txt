@@ -619,6 +619,26 @@ _ he was put in a [pie]
 text:
 Once upon a time there were four little Rabbits, and their names were Flopsy, Mopsy, Cotton-tail, and Peter. They lived with their Mother in a sand-bank, underneath the root of a very big fir-tree. ‘Now my dears,’ said old Mrs. Rabbit one morning, ‘you may go into the fields or down the lane, but don't go into Mr. McGregor's garden: your Father had an accident there; he was put in a pie by Mrs. McGregor.’
 
+@ alice-one-syllable | A1 | historia | Alice in Wonderland, in words of one syllable | A:aliceinwonderlandinwordsofonesyllable_1604_librivox/aliceinwonderlandinwordsofonesyllable_01_gorham_64kb.mp3 | https://archive.org/details/aliceinwonderlandinwordsofonesyllable_1604_librivox
+credit: Lewis Carroll, recontado por J. C. Gorham em palavras de uma sílaba (1905), voluntários do LibriVox · domínio público
+intro: O começo de “Alice no País das Maravilhas” numa versão para crianças, quase só com palavras curtas. A gravação começa com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois.
+? Where was Alice sitting? | On the bank, by her sister | In her bedroom | In a big tree | At school
+= “Alice had sat on the bank by her sister”.
+? How did Alice feel? | Tired | Happy | Hungry | Cold
+= “till she was tired”.
+? What was wrong with her sister's book? | It had no pictures | It was too long | It was in French | It had no words
+= “there were no pictures in it”.
+? What ran close by her? | A white rabbit with pink eyes | A black cat | A small dog | A brown mouse
+= “Just then a white rabbit with pink eyes ran close by her.”
+_ till she was [tired]
+_ some daisies to make a [chain]
+_ a white rabbit with pink [eyes]
+* the bank = a margem (do rio)
+* dull = entediada, sem ânimo
+* daisies = margaridas
+text:
+Alice had sat on the bank by her sister till she was tired. Once or twice she had looked at the book her sister held in her hand, but there were no pictures in it, “and what is the use of a book,” thought Alice, “without pictures?” She asked herself as well as she could, for the hot day made her feel quite dull, if it would be worth while to get up and pick some daisies to make a chain. Just then a white rabbit with pink eyes ran close by her.
+
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
