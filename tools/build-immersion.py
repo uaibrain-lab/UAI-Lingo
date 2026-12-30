@@ -160,6 +160,27 @@ def grammar_lesson(cid, uid, t, level_pool):
     return ls
 
 
+
+def practice_words(words):
+    # Tarefa concreta com as palavras da própria lição, no lugar de uma instrução genérica.
+    ws = uniq(words)[:3]
+    if not ws:
+        return "Pratique a identificação, a escrita e a escuta das palavras."
+    if all(len(w) == 1 for w in ws):
+        return ("Soletre em voz alta seu nome e o de uma cidade, dizendo o nome de cada letra como na lição ("
+                + ", ".join(ws) + "…).")
+    return ("Escreva uma frase sua com cada palavra (" + ", ".join(ws)
+            + "); depois leia em voz alta e grave para comparar com o áudio.")
+
+
+def practice_phrases(texts):
+    ps = uniq(texts)[:2]
+    if not ps:
+        return "Ouça as expressões e pratique a fala e a escrita."
+    tail = " Troque o que está entre colchetes pelos seus dados." if any("[" in p for p in ps) else ""
+    return ("Monte um diálogo curto em que você usa " + " e ".join("“" + p + "”" for p in ps)
+            + "; grave-se dizendo as falas no tom da situação." + tail)
+
 def vocabulary_lesson(cid, uid, s, words, idx, total):
     ref = s.id + (f":part-{idx+1}" if total > 1 else "")
     title = s.topic + (f" · {idx+1}/{total}" if total > 1 else "")
@@ -170,7 +191,7 @@ def vocabulary_lesson(cid, uid, s, words, idx, total):
     ls = lesson(cid, uid, "vocabulary", ref, title, s.topic,
                 "Estude cada palavra, seu significado e a frase de exemplo no idioma-alvo.",
                 "Observe o contexto e a grafia; palavras próximas nem sempre são intercambiáveis.",
-                "Pratique a identificação, a escrita e a escuta das palavras.", ex)
+                practice_words([w.word for w in words]), ex)
     allwords = uniq(w.word for w in words)
     definitions = defaultdict(set)
     for w in words:
@@ -210,7 +231,7 @@ def phrase_lesson(cid, uid, cat, phrases, idx, total):
     ls = lesson(cid, uid, "phrasebook", ref, title, cat.situation,
                 "Observe a situação comunicativa, a forma de tratamento e a expressão original.",
                 "Use a expressão de acordo com seu registro e contexto.",
-                "Ouça as expressões e pratique a fala e a escrita.", examples)
+                practice_phrases([p.text for p in phrases]), examples)
     pool = uniq(p.text for p in phrases)
     for i, p in enumerate(phrases):
         copy_and_say(ls, p.text, f"phrase-{i}", p.context or "")
