@@ -1,0 +1,45 @@
+PENDÊNCIAS DA AUDITORIA DE SEGURANÇA E ESTRUTURA - FALA FÁCIL
+Atualizado em 30/12/2026. Já aplicado: PRs #6 e #7.
+
+======================================================================
+PARA O GUSTAVO (precisa do console do Firebase)
+======================================================================
+[ ] 1. Publicar as regras do banco, se o projeto Firebase existir:
+       firebase deploy --only firestore:rules
+       O botão "Publicar" do GitHub NÃO publica as regras.
+       Com as regras novas, só grava na conta quem confirmou o e-mail.
+[ ] 2. Ligar o App Check: passo a passo em docs/APP_CHECK.md.
+[ ] 3. Depois de publicar o site, ativar o tutor de IA uma vez para ver
+       se carrega (a regra de segurança dele mudou e não foi testada
+       num aparelho com WebGPU).
+
+======================================================================
+PARA O PRÓXIMO AGENTE (código)
+======================================================================
+Antes de começar: confirme com o Gustavo que nenhuma outra sessão está
+enviando commits. Mover arquivos com outra sessão ativa gera conflitos.
+
+[ ] A. Organizar os arquivos .js da raiz (mais de 100) em pastas, como src/.
+       Atualizar junto: index.html (modulepreload), sw.js (lista SHELL e
+       padrões de cache), firebase.json (ignore e CSP do tutor-worker.js),
+       tools/ (testes e scripts leem os arquivos por caminho),
+       .github/workflows/ui-review.yml (filtro "paths") e os imports.
+       Cuidado: o app é PWA instalado; subir a versão do CACHE e testar a
+       atualização a partir da versão antiga, inclusive sem internet.
+[ ] B. Dividir app.js (cerca de 400 KB, linhas com mais de 1.000
+       caracteres) em módulos por tela. Fazer em passos pequenos, com os
+       testes a cada passo.
+[ ] C. Alertas "high" do npm audit na cadeia do pacote firebase 11.10.0
+       (no npm, usado só em testes). Atualizar é troca de versão maior e
+       deve combinar com a versão carregada em firebase-sync.js.
+[ ] D. Abuso de cota: uma conta verificada ainda pode criar muitos
+       documentos grandes. Reduzido, não resolvido. Depende do item 2.
+
+======================================================================
+REGRAS DO PROJETO
+======================================================================
+- Gratuito, sem API paga; Firebase só no plano Spark; offline-first.
+- Preservar os dados e o progresso de quem já usa.
+- Não publicar em produção sem autorização do Gustavo.
+- Testes: python3 tools/run-smokes-v37.py (todos devem passar) e o CI,
+  que também testa as regras no emulador.
