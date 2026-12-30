@@ -1,6 +1,10 @@
 // Frases para montar da fala natural que têm outra ordem igualmente natural (só do espanhol, por enquanto).
 // Chave: a frase da fala; valor: as outras ordens aceitas, sempre com as mesmas palavras (orderNatural confere).
 export const NATURAL_ORDER_ALIASES={
+ 'Mañana voy al médico, que no me encuentro bien.':['Voy al médico mañana, que no me encuentro bien.'],
+ 'Me había dejado las llaves en casa.':['Me había dejado en casa las llaves.'],
+ 'Aquí se venden entradas.':['Se venden entradas aquí.'],
+ 'Antes había un bar aquí.':['Antes aquí había un bar.','Aquí antes había un bar.'],
  'Pasado mañana es fiesta.':['Es fiesta pasado mañana.'],
  'Todavía no he terminado.':['No he terminado todavía.'],
   'La vi ayer en el metro.':['Ayer la vi en el metro.','La vi en el metro ayer.'],
