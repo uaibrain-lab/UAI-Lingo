@@ -1,4 +1,4 @@
-// Fala Fácil v0.51.0 — leituras e práticas autorais, independentes de gramática.
+// Fale Fácil v0.51.0 — leituras e práticas autorais, independentes de gramática.
 // Os 57 textos abaixo são originais e ficcionais (salvo conceitos linguísticos gerais).
 // Conteúdo cultural evita representar toda a francofonia como um bloco homogêneo.
 const entry=(id,lessonId,level,kind,title,goal,guide,passage,glossary,questions,production,reviewPoints)=>({

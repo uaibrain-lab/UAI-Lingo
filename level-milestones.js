@@ -57,7 +57,7 @@ export function milestoneHistory(writing,level){
 // Local, voluntary export for teacher review; never claims to evaluate open responses.
 export function milestonePortfolioMarkdown(items,writing={}){
  validateMilestones(items);
- const out=['# Portfólio integrador de inglês — Fala Fácil','','Material autoral de treino. **Não constitui certificação CEFR nem avaliação automática de escrita/fala.**','','Não inclui áudios ou dados pessoais de conta; só respostas locais escolhidas para exportação.',''];
+ const out=['# Portfólio integrador de inglês — Fale Fácil','','Material autoral de treino. **Não constitui certificação CEFR nem avaliação automática de escrita/fala.**','','Não inclui áudios ou dados pessoais de conta; só respostas locais escolhidas para exportação.',''];
  for (const m of items){
   const p=milestoneProgress(items,writing,m.level),history=milestoneHistory(writing,m.level);
   const note=s=>String(s||'').replace(/\r/g,'').slice(0,5900);

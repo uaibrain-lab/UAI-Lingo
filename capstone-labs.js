@@ -1,4 +1,4 @@
-// Fala Fácil v0.18.0 — oficinas autorais de aprofundamento B1–C2.
+// Fale Fácil v0.18.0 — oficinas autorais de aprofundamento B1–C2.
 // Nunca reutilizar estímulos de treino nos supertestes; não representa certificação CEFR.
 export const capstoneLabContent = [
   {

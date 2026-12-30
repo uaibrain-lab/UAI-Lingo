@@ -1,4 +1,4 @@
-// Fala Fácil v0.40 — política declarativa de atalhos.
+// Fale Fácil v0.40 — política declarativa de atalhos.
 // Números escolhem, Enter verifica/continua; nada dispara em um campo de escrita.
 const SCREENS=new Set(['run','exam','review','sound','atelier']);
 export function resolveStudyShortcut({key,screen,editing=false,actionButton=false,answered=false,isLastTurn=false}={}){

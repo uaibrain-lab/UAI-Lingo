@@ -1,4 +1,4 @@
-// Conteúdo pedagógico original Fala Fácil v0.43.0.
+// Conteúdo pedagógico original Fale Fácil v0.43.0.
 // Temas do nível avançado de gramática consultados apenas como referência; nenhuma página,
 // exercício, exemplo, figura ou redação da CLE International foi reproduzida.
 export const advancedGrammarModules = Object.freeze([

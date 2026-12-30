@@ -1,4 +1,4 @@
-# Fala Fácil
+# Fale Fácil
 
 Aplicativo gratuito e de código aberto para aprender idiomas, que funciona sem internet. Antes se chamava UAI-Lingo (e, nas primeiras versões, UaiBrain Línguas); o repositório continua sendo `uaibrain-lab/UAI-Lingo`, e o progresso salvo nos aparelhos não muda com o novo nome. As seções abaixo guardam o histórico das versões com os nomes da época.
 

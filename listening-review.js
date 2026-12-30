@@ -28,7 +28,7 @@ export function archiveReflectionMarkdown(entry,writing={}){
   const old=JSON.parse(get('quiz')||'null');
   if(old?.answers)attempts=[archiveAttempt(entry,old.answers,Array.isArray(old.indices)?old.indices:null,old.at)];
  }catch{}
- const lines=[`# Fala Fácil — Portfólio de escuta`,
+ const lines=[`# Fale Fácil — Portfólio de escuta`,
   '',`**Atividade:** ${entry.title}`,`**Nível editorial:** ${entry.level} (não certifica proficiência)`,
   `**Origem:** ${entry.creator}`,`**Fonte do áudio/transcrição:** ${entry.source}`,
   '',`> As respostas abaixo são anotações do estudante. Avaliação de língua, evidências e pronúncia exige revisão humana.`,

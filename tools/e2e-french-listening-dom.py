@@ -72,7 +72,7 @@ with sync_playwright() as p:
   assert 'ne suffit pas' in page.locator('#fr-listening-limits').input_value()
   with page.expect_download() as d:
    click(page,'fr-listen-export')
-  assert d.value.suggested_filename=='diario-escuta-frances-fala-facil.md'
+  assert d.value.suggested_filename=='diario-escuta-frances-fale-facil.md'
 
   click(page,'fr-listen-back')
   click(page,'fr-library-level',level='todos')

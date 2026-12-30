@@ -1,4 +1,4 @@
-// Fala Fácil v0.49.0 — relações pedagógicas autorais.
+// Fale Fácil v0.49.0 — relações pedagógicas autorais.
 // Mapa curado das lições do currículo para oficinas complementares.
 // Uma ausência de vínculo significa "sem oficina diretamente correspondente", não domínio do conteúdo.
 // Não altera a progressão, os IDs, as avaliações ou o formato do progresso salvo.

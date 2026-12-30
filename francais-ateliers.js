@@ -558,7 +558,7 @@ export function validateFrenchAteliers(){
 
 // Portfólio exportável sem IA, mídia nem dado do curso de inglês.
 export function frenchPortfolioMarkdown(writing={}){
- const lines=['# Portfólio de francês — Fala Fácil','','Produções pessoais de estudo. Nenhuma resposta foi avaliada automaticamente e este documento não certifica proficiência.',''];
+ const lines=['# Portfólio de francês — Fale Fácil','','Produções pessoais de estudo. Nenhuma resposta foi avaliada automaticamente e este documento não certifica proficiência.',''];
  for(const d of frenchDialogues){
   const stored=d.turns.map((_,i)=>String(writing[frenchAtelierKey('dialogue',d.id,i)]||'').slice(0,1200));
   if(!stored.some(Boolean))continue;

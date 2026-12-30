@@ -1,4 +1,4 @@
-// Fala Fácil — oficinas de prática do francês falado e escrito, autorais (rodadas 115 e 117).
+// Fale Fácil — oficinas de prática do francês falado e escrito, autorais (rodadas 115 e 117).
 // Foco no francês como se fala hoje: on no lugar de nous, perguntas informais, queda do ne na conversa.
 const g=(id,level,title,objective,theory,contrast,pitfall,examples,questions,production,reviewPoints)=>({
   id,level,title,objective,theory,contrast,pitfall,

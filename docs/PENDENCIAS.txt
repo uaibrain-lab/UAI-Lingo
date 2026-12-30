@@ -1,4 +1,4 @@
-PENDÊNCIAS DA AUDITORIA DE SEGURANÇA E ESTRUTURA - FALA FÁCIL
+PENDÊNCIAS DA AUDITORIA DE SEGURANÇA E ESTRUTURA - FALE FÁCIL
 Atualizado em 30/12/2026. Já aplicado: PRs #6 e #7.
 
 ======================================================================

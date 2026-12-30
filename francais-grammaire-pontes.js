@@ -1,4 +1,4 @@
-// Exercícios e explicações originais Fala Fácil v0.49.0.
+// Exercícios e explicações originais Fale Fácil v0.49.0.
 // Referência geral de sequenciamento: CLE Grammaire progressive du français,
 // volumes débutant e intermédiaire. Sem transcrição de páginas, exemplos ou gabaritos.
 const g=(id,level,title,objective,theory,contrast,pitfall,examples,questions,production)=>({
