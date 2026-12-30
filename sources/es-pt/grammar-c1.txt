@@ -51,6 +51,8 @@ Verbos que já são pronominais não aceitam outro *se*: usa-se *uno* (*Uno se a
 = Se analizaron más de mil muestras en el laboratorio. | Mais de mil amostras foram analisadas no laboratório.
 = Se espera que las temperaturas bajen en los próximos días. | Espera-se que as temperaturas caiam nos próximos dias.
 = En esta revista se publican artículos de divulgación científica. | Nesta revista se publicam artigos de divulgação científica.
+= Se buscan voluntarios para la campaña de verano. | Procuram-se voluntários para a campanha de verão.
+! Se vende pisos en el centro. → Se venden pisos en el centro. (o verbo concorda com pisos)
 @grammar-nominalizacion
 # Transformar ações em substantivos.
 Sufixos: *-ción/-sión* (construcción, decisión), *-miento* (pensamiento), *-dad/-tad* (bondad, libertad), *-eza* (tristeza), *-ancia/-encia* (tolerancia), *-ismo*.
@@ -59,6 +61,8 @@ Condensa a informação e dá tom formal. Em excesso, pesa: *proceder a la reali
 = La destrucción del hábitat natural es una amenaza grave. | A destruição do habitat natural é uma ameaça grave.
 = Se ha producido un aumento significativo de la demanda. | Houve um aumento significativo da demanda.
 = La falta de comunicación fue la causa del conflicto. | A falta de comunicação foi a causa do conflito.
+= La aprobación de la ley llegó tras meses de negociación. | A aprovação da lei veio depois de meses de negociação.
+! Se procedió a la realización de una revisión del texto. → Se revisó el texto. (nominalização em excesso pesa)
 @grammar-impersonalidad
 # Falar sem apontar quem.
 - **se**: *Se recomienda reservar.*
@@ -70,6 +74,8 @@ Condensa a informação e dá tom formal. Em excesso, pesa: *proceder a la reali
 = Se ha demostrado que el ejercicio regular mejora la salud mental. | Demonstrou-se que o exercício regular melhora a saúde mental.
 = Cuando uno aprende un idioma, descubre otra cultura. | Quando a gente aprende um idioma, descobre outra cultura.
 = Dicen que el precio de la vivienda va a bajar. | Dizem que o preço dos imóveis vai cair.
+= Prohibido aparcar delante de la puerta del garaje. | Proibido estacionar em frente ao portão da garagem.
+! Se arrepiente uno… → Uno se arrepiente. / Se arrepienten se dice… → Uno se arrepiente de lo que dice. (verbo pronominal não leva outro se)
 @grammar-ortotipografia-academica
 # Apresentação formal do texto.
 - Meses, dias e gentílicos em **minúscula**.
@@ -92,6 +98,9 @@ O essencial é manter o mesmo critério no texto todo.
 - **Temperatura**: *tibio* (morno), *cálido*, *gélido* (gelado)
 = No es lo mismo decir "hace frío" que "hace un frío gélido". La segunda opción intensifica. | Dizer "faz frio" não é o mesmo que "faz um frio de rachar". A segunda intensifica.
 = En el artículo el periodista no "dice", sino que "sostiene" o "argumenta". | No artigo, o jornalista não "diz": ele "sustenta" ou "argumenta".
+= El anciano deambulaba por las calles sin saber adónde ir. | O idoso vagava pelas ruas sem saber para onde ir.
+= Desde la colina se vislumbraban las luces del puerto. | Do alto da colina se entreviam as luzes do porto.
+! El niño vociferaba un secreto al oído de su madre. → El niño susurraba un secreto al oído de su madre. (vociferar é gritar com raiva)
 @grammar-derivacion
 # Formar palavras.
 **Prefixos**: *re-* (de novo), *des-, in-* (negação), *pre-* (antes), *sobre-* (excesso), *sub-* (abaixo), *inter-, anti-*.
@@ -100,6 +109,8 @@ O essencial é manter o mesmo critério no texto todo.
 = Es imposible predecir el resultado con exactitud. | É impossível prever o resultado com exatidão.
 = Tendrás que reescribir el informe porque está incompleto. | Você vai ter que reescrever o relatório porque está incompleto.
 = ¡Menudo golazo marcó en el último minuto! | Que golaço ele fez no último minuto!
+= Dio un portazo y se marchó sin despedirse. | Bateu a porta com força e foi embora sem se despedir.
+! Es una solución inaplicable porque es muy aplicable. → Es una solución aplicable y barata. (in- nega: inaplicable = que não se aplica)
 @grammar-precision-lexica
 # Trocar palavras genéricas por precisas.
 - *cosa* → elemento, factor, cuestión, asunto
@@ -110,6 +121,9 @@ O essencial é manter o mesmo critério no texto todo.
 Não confunda: **escuchar/oír** (escutar/ouvir), **mirar/ver**, **pedir/preguntar** (pedir/perguntar), **conocer/saber**.
 = El gobierno implementó nuevas medidas para paliar la crisis. | O governo implementou novas medidas para amenizar a crise.
 = Escucho música mientras trabajo, pero oigo el ruido del tráfico de fondo. | Escuto música enquanto trabalho, mas ouço o barulho do trânsito ao fundo.
+= La empresa dispone de tres sedes en el extranjero. | A empresa conta com três sedes no exterior.
+= El informe presenta varias deficiencias metodológicas. | O relatório apresenta várias deficiências metodológicas.
+! Le pregunté un favor a mi vecino. → Le pedí un favor a mi vecino. (pedir é solicitar; preguntar é fazer pergunta)
 @grammar-ironia
 # Dizer o contrário do que se pensa.
 A ironia depende do contraste entre as palavras e o contexto: *¡Qué listo eres!* (depois de um erro). Pistas: entonação, elogio fora de lugar, **menudo** e **vaya** (*¡Menudo negocio!* = que belo negócio…).
@@ -118,11 +132,16 @@ Evite em textos formais.
 = ¡Qué bien! Justo lo que necesitaba. | Que ótimo! Era só o que me faltava.
 = Menudo amigo estás hecho. | Belo amigo você, hein.
 = Claro, tú siempre tienes razón. | Claro, você sempre tem razão.
+= ¡Vaya día más estupendo para ir a la playa! (diluvia) | Que dia maravilhoso para ir à praia! (está caindo um temporal)
+! (num relatório formal) ¡Menudo éxito ha tenido el proyecto! → El proyecto no ha alcanzado los resultados esperados.
 @grammar-sarcasmo
 # Sarcasmo: ironia que quer ferir.
 Usa falso elogio, exagero e tom cortante: *No te esfuerces demasiado* (a quem não faz nada). Diferente da ironia, que pode ser afetuosa, tem carga negativa. A percepção varia entre países.
 = No, si tú eres muy listo. | Não, porque você é muito esperto, né.
 = Sí, claro, ahora mismo lo hago. | Ah, claro, vou fazer agora mesmo.
+= Tranquilo, no te esfuerces demasiado, que te vas a cansar. | Calma, não se esforce demais, que você vai se cansar.
+= Muchas gracias por avisar con tanta antelación. (avisó cinco minutos antes) | Muito obrigado por avisar com tanta antecedência. (avisou cinco minutos antes)
+! (numa reunião de trabalho) Sí, claro, tu idea es genial, como siempre. → Tengo algunas dudas sobre la propuesta; ¿podemos revisarla juntos?
 @grammar-doble-sentido
 # Duplo sentido.
 Nasce de:
@@ -131,6 +150,9 @@ Nasce de:
 - **trocadilhos**: *es coja / escoja*
 = Como siempre, llega a la hora. | Como sempre, chega na hora (pode ser irônico).
 = Se venden calcetines para caballeros de lana. | "Vendem-se meias para cavalheiros de lã" (ambíguo: quem é de lã?).
+= Me senté en el banco a esperar a que abriera el banco. | Sentei no banco (assento) para esperar o banco (agência) abrir.
+= Vi a tu hermano con prismáticos. | Vi seu irmão com binóculo (quem estava com o binóculo?).
+! Se venden calcetines para caballeros de lana. → Se venden calcetines de lana para caballeros. (a ordem tira a ambiguidade)
 @grammar-recursos-retoricos
 # Técnicas de persuasão no estilo.
 - **Pergunta retórica**: não espera resposta.
@@ -141,6 +163,8 @@ Nasce de:
 = ¿Cuántas veces tenemos que repetir lo mismo? | Quantas vezes temos que repetir a mesma coisa?
 = Trabajamos sin descanso, luchamos sin tregua, soñamos sin límites. | Trabalhamos sem descanso, lutamos sem trégua, sonhamos sem limites.
 = Es la peor de las soluciones, pero es la única que tenemos. | É a pior das soluções, mas é a única que temos.
+= Sin esfuerzo no hay éxito; sin riesgo no hay gloria. | Sem esforço não há sucesso; sem risco não há glória.
+! Queremos justicia, deseamos paz, pedimos trabajo. (quando se quer anáfora) → Queremos justicia, queremos paz, queremos trabajo.
 @grammar-persuasion
 # Convencer: razão, emoção e credibilidade.
 - **Logos**: dados e argumentos.
@@ -150,6 +174,9 @@ Nasce de:
 Recursos: o "nós" inclusivo (*Tenemos que actuar*), exemplos próximos e resposta antecipada a objeções.
 = Todos sabemos que el cambio climático es real. Como sociedad, tenemos la responsabilidad de actuar. No podemos mirar hacia otro lado. | Todos sabemos que a mudança climática é real. Como sociedade, temos a responsabilidade de agir. Não podemos fingir que não vemos.
 = Según los últimos datos del INE, la pobreza infantil ha aumentado un 12%. Detrás de cada cifra hay un niño que no tiene para comer. | Segundo os últimos dados do INE, a pobreza infantil subiu 12%. Atrás de cada número há uma criança sem ter o que comer.
+= Como médico con veinte años de experiencia, puedo asegurarles que la prevención salva vidas. | Como médico com vinte anos de experiência, posso garantir que a prevenção salva vidas.
+= Algunos dirán que es caro; sin embargo, más caro es no hacer nada. | Alguns vão dizer que é caro; porém, mais caro é não fazer nada.
+! ¡Todos los que no estén de acuerdo son unos ignorantes! → Entiendo que haya dudas; por eso quiero mostrarles los datos.
 @grammar-figuras-literarias
 # Figuras literárias.
 - **Metáfora**: *La vida es un río.*
@@ -162,6 +189,8 @@ Recursos: o "nós" inclusivo (*Tenemos que actuar*), exemplos próximos e respos
 = Y los niños corren, y los perros ladran, y los coches pitan, y el mundo sigue girando. | E as crianças correm, e os cães latem, e os carros buzinam, e o mundo continua girando.
 = Llegué, vi, vencí. | Vim, vi, venci.
 = El dulce sonido del silencio. | O doce som do silêncio.
+= Cien cabezas de ganado pastaban en el valle. | Cem cabeças de gado pastavam no vale (sinédoque: a parte pelo todo).
+! "Bebió una copa" é metáfora. → "Bebió una copa" é metonímia: o recipiente pelo conteúdo.
 @grammar-espanol-latinoamerica
 # O espanhol da América.
 Não é "erro", são normas cultas diferentes.
@@ -173,6 +202,8 @@ Não é "erro", são normas cultas diferentes.
 = Ustedes tienen razón. | Vocês têm razão.
 = Vos sabés lo que hiciste. | Você sabe o que fez.
 = Ahorita te llamo. | Já já te ligo.
+= Me compré una computadora nueva y no sé cómo prenderla. | Comprei um computador novo e não sei como ligá-lo.
+! Vosotros tenéis razón (num discurso em Bogotá). → Ustedes tienen razón. (na América, ustedes serve para todo plural)
 @grammar-diferencias-regionales
 # Variação entre países.
 - *coche/carro/auto*, *ordenador/computadora*, *móvil/celular*, *patata/papa*
@@ -184,6 +215,8 @@ Escolha uma variedade-alvo e reconheça as outras.
 = Voy a coger el autobús. | Vou pegar o ônibus (Espanha).
 = Manejo hasta tu casa en media hora. | Dirijo até sua casa em meia hora (América).
 = ¿Me pasas la papa, por favor? | Me passa a batata, por favor?
+= En Argentina se dice "tomar el colectivo"; en España, "coger el autobús". | Na Argentina se diz "tomar el colectivo"; na Espanha, "coger el autobús".
+! A María le vi ayer en el parque. → A María la vi ayer en el parque. (o leísmo aceito é só para homem: a Juan le vi)
 @grammar-voseo
 # Vos no lugar de tú.
 Culto na Argentina, no Uruguai e no Paraguai; comum na América Central.
@@ -200,6 +233,8 @@ Usa **te** e **tu/tuyo**: *Vos te llamás…* O imperativo perde o *-d* de *voso
 = Vos tenés que venir a conocer Buenos Aires. | Você tem que vir conhecer Buenos Aires.
 = ¿De dónde sos? | De onde você é?
 = Hablá más fuerte que no te escucho. | Fala mais alto que não te escuto.
+= Vení cuando quieras, la casa es tuya. | Vem quando quiser, a casa é sua.
+! Vos tienes razón. → Vos tenés razón. (o voseo muda a forma do verbo e a tônica)
 @grammar-sintesis-textual
 # Resumir bem.
 1. Separar a ideia principal das secundárias.
@@ -209,6 +244,10 @@ Usa **te** e **tu/tuyo**: *Vos te llamás…* O imperativo perde o *-d* de *voso
 
 Verbos: *el autor sostiene, cuestiona, propone*. Fecho: *en resumen, en definitiva*. Sem opinião própria e citando a fonte.
 = En resumen, el artículo plantea que el bilingüismo aporta beneficios cognitivos medibles, aunque advierte de la necesidad de más estudios longitudinales. | Em resumo, o artigo propõe que o bilinguismo traz benefícios cognitivos mensuráveis, mas alerta para a necessidade de mais estudos longitudinais.
+= El autor sostiene que las ciudades deben priorizar al peatón y propone reducir el tráfico en el centro. | O autor defende que as cidades devem priorizar o pedestre e propõe reduzir o trânsito no centro.
+= En definitiva, el estudio cuestiona la eficacia de las dietas milagro. | Em suma, o estudo questiona a eficácia das dietas milagrosas.
+= Según el informe, el turismo creció un 8% el año pasado, sobre todo en las islas. | Segundo o relatório, o turismo cresceu 8% no ano passado, sobretudo nas ilhas.
+! En resumen, yo creo que el autor tiene toda la razón. → En resumen, el autor sostiene que… (o resumo não traz opinião própria)
 @grammar-critica-constructiva
 # Criticar sem atacar.
 - Atenuar: *Quizás se podría…, Me pregunto si no sería mejor…*
@@ -219,6 +258,9 @@ Verbos: *el autor sostiene, cuestiona, propone*. Fecho: *en resumen, en definiti
 Comece por um ponto positivo.
 = Me ha gustado mucho tu presentación. Quizás podrías añadir más ejemplos para hacerla aún más clara. | Gostei muito da sua apresentação. Talvez você possa acrescentar exemplos para deixá-la ainda mais clara.
 = Entiendo tu enfoque, pero me pregunto si no sería mejor considerar otras opciones. | Entendo sua abordagem, mas me pergunto se não seria melhor considerar outras opções.
+= Convendría revisar los datos de la tabla dos, porque no coinciden con el texto. | Conviria revisar os dados da tabela dois, porque não batem com o texto.
+= Una alternativa sería dividir la tarea en dos fases. | Uma alternativa seria dividir a tarefa em duas fases.
+! Tu informe es un desastre. → El informe contiene algunos errores que convendría corregir. (fale do problema, não da pessoa)
 @grammar-reformulacion
 # Dizer de novo, melhor.
 - **Explicar**: *es decir, o sea, esto es, en otras palabras*
@@ -228,3 +270,5 @@ Comece por um ponto positivo.
 = El proyecto es viable, es decir, contamos con los recursos necesarios para llevarlo a cabo. | O projeto é viável, ou seja, temos os recursos necessários para realizá-lo.
 = No me gusta la idea. Mejor dicho, me parece terrible. | Não gosto da ideia. Melhor dizendo, acho péssima.
 = No estudié nada, llovió todo el día y encima perdí el tren. Total, un desastre de día. | Não estudei nada, choveu o dia todo e ainda perdi o trem. Resumindo: um desastre de dia.
+= Llegó tarde, o sea, perdimos la reserva. | Ele chegou atrasado, ou seja, perdemos a reserva.
+! Es caro, es decir, mejor dicho, en otras palabras, es caro. → Es caro, mejor dicho, carísimo. (um marcador basta)
