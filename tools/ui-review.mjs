@@ -279,7 +279,8 @@ async function runExtras(device){
   const ja=page.locator('[data-action="select-course"]').filter({hasText:/Japon/i}).first();
   if(await ja.count()){await ja.click();await page.waitForTimeout(400);await click(page,'[data-action="begin-zero"]');
    await go(page,'caracteres');await page.waitForTimeout(1200);await audit(page,'25-caracteres',device);
-   if(await click(page,'#app [data-action^="chr-"]')){await page.waitForTimeout(600);await audit(page,'25b-caracteres-pratica',device);}}
+   if(await click(page,'#app [data-action="chr-train"]')){await page.waitForTimeout(600);await audit(page,'25b-caracteres-pratica',device);await click(page,'#app [data-action="chr-train-exit"]');await page.waitForTimeout(300);}
+   if(await click(page,'#app [data-action="chr-open"]')){await page.waitForTimeout(800);await audit(page,'25c-caractere-detalhe',device);}}
  }catch(e){report.errors.push({device:device.name,kind:'harness',message:'caracteres: '+String(e.stack||e).slice(0,400)});}
  finally{await context.close();}
 }
