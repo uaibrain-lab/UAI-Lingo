@@ -74,7 +74,7 @@ try{
  const offlineOk=await page.waitForSelector(APP,{timeout:20000}).then(()=>true).catch(()=>false);
  ok('abre sem internet depois de atualizar',offlineOk);
  for(const route of ['aprender','praticar','progresso']){
-  await page.click(`[data-action="nav"][data-route="${route}"]`,{timeout:5000}).catch(()=>{});
+  await page.locator(`.mobile-nav [data-action="nav"][data-route="${route}"]`).first().click({timeout:5000}).catch(()=>{});
   await page.waitForTimeout(700);
   const seen=await page.evaluate(r=>({shown:document.querySelector(`[data-route="${r}"][aria-current="page"]`)!==null,crumb:document.querySelector('.crumb strong')?.textContent||'',h1:document.querySelector('h1')?.textContent?.slice(0,80)||'',boot:document.querySelector('#app .boot')?.textContent||'',hash:location.hash}),route);
   ok(`sem internet: ${route} abre`,seen.shown,JSON.stringify(seen));
