@@ -719,6 +719,26 @@ _ de tarde comían [naranjas]
 text:
 Había una vez una banda de loros que vivía en el monte. De mañana temprano iban a comer choclos a la chacra, y de tarde comían naranjas.
 
+@ abeja-haragana | A2 | historia | La abeja haragana | A:cuentosdelaselva_1603_librivox/cuentosdelaselva_01_quiroga_64kb.mp3 | https://archive.org/details/cuentosdelaselva_1603_librivox
+credit: Horacio Quiroga, Cuentos de la selva (1918), voluntários do LibriVox · domínio público
+intro: O começo de “La abeja haragana”, de Horacio Quiroga: uma abelha que não quer trabalhar. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Dónde vivía la abeja? | En una colmena | En un árbol | En una casa | En una flor
+= “Había una vez en una colmena una abeja”.
+? ¿Qué no quería hacer? | Trabajar | Volar | Comer | Dormir
+= “una abeja que no quería trabajar”.
+? ¿Qué hacía con el jugo de las flores? | Se lo tomaba todo | Hacía miel | Lo guardaba en la colmena | Lo daba a las otras abejas
+= Em vez de guardar o néctar para fazer mel, “se lo tomaba del todo”.
+? ¿Qué quiere decir “haragana”? | Perezosa | Trabajadora | Pequeña | Valiente
+= Haragán é preguiçoso, folgado.
+_ en una [colmena]
+_ convertirlo en [miel]
+_ una abeja [haragana]
+* la colmena = a colmeia
+* el jugo = o suco, aqui o néctar
+* haragán = preguiçoso
+text:
+Había una vez en una colmena una abeja que no quería trabajar, es decir, recorría los árboles uno por uno para tomar el jugo de las flores; pero en vez de conservarlo para convertirlo en miel, se lo tomaba del todo. Era, pues, una abeja haragana.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
