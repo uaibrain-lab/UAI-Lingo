@@ -33,7 +33,7 @@ export function assertCloudSyncCoverage(state){
  }
  for(const [key,value] of Object.entries(state.writing||{})){
   if(!/^[a-z0-9:_-]{1,130}$/i.test(key)||typeof value!=='string'||value.length>6000)
-   throw Error('Uma anotação não cabe no formato de sincronização. Exporte o backup JSON; nada foi enviado.');
+   throw Error('Uma anotação não cabe na conta de tão grande. Nada foi enviado. Baixe um backup em Ajustes para guardá-la.');
  }
 }
 export function validateRestoreOwnership(incoming,local,loggedUid){
@@ -55,7 +55,7 @@ export function sessionShards(state){
 }
 export function safeSessionPayload(sessions){const payload={schemaVersion:1,sessions};if(sessions.length>120||new TextEncoder().encode(JSON.stringify(payload)).length>300000)throw Error('Bloco de sessões remoto acima do limite seguro. Exporte o backup antes de continuar.');return payload;}
 const bytes=x=>new TextEncoder().encode(JSON.stringify(x)).length;
-export function safeWritingPayload(writing){const payload={schemaVersion:1,writing};if(Object.keys(writing).length>120||bytes(payload)>600000)throw Error('Bloco de anotações acima do limite seguro. Exporte o backup JSON e revise o tamanho antes de sincronizar.');return payload;}
+export function safeWritingPayload(writing){const payload={schemaVersion:1,writing};if(Object.keys(writing).length>120||bytes(payload)>600000)throw Error('Suas anotações passaram do limite que a conta aceita. Baixe um backup em Ajustes e encurte algumas antes de salvar na conta.');return payload;}
 function recoveryKey(k,text,existing){let i=1,key;do{key=`recovered:${k}`.slice(0,114)+':'+String(i++);}while(Object.hasOwn(existing,key)&&existing[key]!==text);return key;}
 export function mergeWriting(local,remote){const writing={...(local.writing||{})},writingUpdatedAt={...(local.writingUpdatedAt||{})};let recovered=0;
  for(const [k,v] of Object.entries(remote||{})){if(!/^[a-z0-9:_-]{1,130}$/i.test(k)||!v||typeof v.text!=='string')continue;const incoming=v.text.slice(0,6000),incomingAt=Math.max(0,Number(v.at)||0);const old=writing[k];if(old===undefined){writing[k]=incoming;writingUpdatedAt[k]=incomingAt;continue;}

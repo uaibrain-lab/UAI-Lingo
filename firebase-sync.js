@@ -39,14 +39,14 @@ export async function loginEmail(email,password){if(!email||!password)throw Erro
 export async function registerEmail(email,password){if(!email||password.length<6)throw Error('Informe um e-mail e uma senha com pelo menos 6 caracteres.');const api=await init();const result=await api.auth.createUserWithEmailAndPassword(api.authentication,email,password);user=result.user;return user;}
 export async function resetEmailPassword(email){const api=await init();await api.auth.sendPasswordResetEmail(api.authentication,email);}
 export async function logout(){const api=await init();await api.auth.signOut(api.authentication);user=null;context=null;}
-function assertIdentity(api,uid){if(currentUser()?.uid!==uid||api.authentication.currentUser?.uid!==uid)throw Error('Conta alterada durante a sincronização. Nenhum dado foi aplicado.');}
+function assertIdentity(api,uid){if(currentUser()?.uid!==uid||api.authentication.currentUser?.uid!==uid)throw Error('A conta mudou enquanto o app salvava. Nada foi alterado.');}
 // Valida o estado inteiro antes de qualquer leitura remota (falha fechada, nada é cortado).
 export function cloudPayload(state){return validateForCloud(state);}
 // Exclui a conta e tudo o que ela guardou na nuvem (LGPD). Os estudos salvos no aparelho não são tocados.
 // Exige login recente ANTES de apagar qualquer coisa: o Firebase recusaria excluir a conta depois, deixando-a vazia.
 export async function deleteAccount({now=Date.now()}={}){
  const api=await init(),u=api.authentication.currentUser;if(!u)throw Error('Entre em sua conta para excluí-la.');
- if(working)throw Error('Aguarde a sincronização terminar e tente de novo.');
+ if(working)throw Error('Espere o app terminar de salvar na conta e tente de novo.');
  const {authTime}=await u.getIdTokenResult(),age=now-Date.parse(authTime);
  if(!(age<240_000))throw Object.assign(Error('Por segurança, saia e entre de novo na conta e repita a exclusão em até 4 minutos.'),{code:'auth/requires-recent-login'});
  working=true;
@@ -116,7 +116,7 @@ function firestoreBackend(api,uid){
  };
 }
 async function run(local,meta,write,device=null){
- const uid=currentUser()?.uid;if(!uid)throw Error('Entre em sua conta para sincronizar.');
+ const uid=currentUser()?.uid;if(!uid)throw Error('Entre na sua conta para salvar nela.');
  if(working)throw Error('O progresso já está sendo salvo na conta. Tente de novo daqui a pouco.');
  accountGuard(local,uid);cloudPayload(local);working=true;
  try{const api=await init();assertIdentity(api,uid);return await syncV2({local,meta,backend:firestoreBackend(api,uid),write,device});}
