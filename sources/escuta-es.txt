@@ -619,6 +619,26 @@ _ hasta cierto punto [insignificantes]
 text:
 En una cartera de dibujo que conservo aún llena de ligeros apuntes, hechos durante algunas de mis excursiones semiartísticas a la ciudad de Toledo, hay escritas tres fechas. Los sucesos de que guardan la memoria estos números, son hasta cierto punto insignificantes.
 
+@ la-creacion | C1 | historia | La creación | A:leyendas_becquer_1208_librivox/leyendas_13_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “La creación”, lenda de Bécquer ambientada na Índia, com descrições cheias de imagens. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois do número da parte (I).
+? ¿Qué montañas describe el narrador? | El Himalaya | Los Andes | Los Pirineos | Los Alpes
+= “Los aéreos picos del Himalaya se coronan de nieblas oscuras”.
+? ¿Qué hay sobre las llanuras? | Nubes que dejan rocío sobre las flores | Ríos de lava | Pueblos llenos de gente | Desiertos de arena
+= “flotan nubes de ópalo, que derraman sobre las flores un rocío de perlas”.
+? ¿Qué flor se mece sobre el Ganges? | La flor del loto | La rosa | El lirio | La flor del almendro
+= “Sobre la onda pura del Ganges se mece la simbólica flor del loto”.
+? ¿Qué animal espera en la ribera? | Un cocodrilo | Un tigre | Un elefante | Una serpiente
+= “en la ribera aguarda su víctima el cocodrilo”.
+_ se coronan de nieblas [oscuras]
+_ la simbólica flor del [loto]
+_ verde como las hojas de las plantas [acuáticas]
+* el rocío = o orvalho
+* mecerse = balançar-se
+* aguardar = esperar
+text:
+Los aéreos picos del Himalaya se coronan de nieblas oscuras en cuyo seno hierve el rayo, y sobre las llanuras que se extienden a sus pies flotan nubes de ópalo, que derraman sobre las flores un rocío de perlas. Sobre la onda pura del Ganges se mece la simbólica flor del loto, y en la ribera aguarda su víctima el cocodrilo, verde como las hojas de las plantas acuáticas, que lo esconden a los ojos del viajero.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
