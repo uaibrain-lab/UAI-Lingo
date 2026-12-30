@@ -1979,7 +1979,7 @@ function registerServiceWorker(){
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;if(page==='ajustes'&&!run&&!exam)render();});
 window.addEventListener('appinstalled',()=>{installPrompt=null;notify('App instalado. Ele abre direto da sua tela inicial.');});
 async function installApp(){
- if(!installPrompt){notify('Para instalar, use o menu do navegador e escolha “Instalar app” ou “Adicionar à tela inicial”.');return;}
+ if(!installPrompt){notify(isIOS()?'No iPhone ou iPad: toque em Compartilhar (□↑) e depois em “Adicionar à Tela de Início”.':'Para instalar, abra o menu do navegador (⋮) e escolha “Instalar app” ou “Adicionar à tela inicial”.');return;}
  installPrompt.prompt();try{await installPrompt.userChoice;}catch{}
  installPrompt=null;render();
 }
