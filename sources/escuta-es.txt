@@ -519,6 +519,46 @@ _ a quien puso don [Tomás] de Avendaño
 text:
 En Burgos, ciudad ilustre y famosa, no ha muchos años que en ella vivían dos caballeros principales y ricos: el uno se llamaba don Diego de Carriazo, y el otro, don Juan de Avendaño. El don Diego tuvo un hijo, a quien llamó de su mismo nombre, y el don Juan otro, a quien puso don Tomás de Avendaño.
 
+@ si-dios-quiere | A1 | historia | Si Dios quiere | A:cuentos_fernancaballero_1312_librivox/cuentos_24_caballero_64kb.mp3 | https://archive.org/details/cuentos_fernancaballero_1312_librivox
+credit: Fernán Caballero, Cuentos, adivinanzas y refranes populares, voluntários do LibriVox · domínio público
+intro: O começo de “Si Dios quiere”, conto popular recolhido por Fernán Caballero: um homem da Galícia volta para casa depois de trabalhar em Sevilha. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Adónde volvía el hombre? | A Galicia | A Sevilla | A Madrid | A América
+= “un gallego que se volvía a Galicia”.
+? ¿Dónde había ganado dinero? | En Sevilla | En Galicia | En el campo | En el mar
+= “después de haber juntado unos cuartos en Sevilla”: “unos cuartos” é um pouco de dinheiro.
+? ¿Dónde estaba cuando se encontró a alguien? | Muy cerca de su pueblo | En el centro de Sevilla | En un barco | En la iglesia
+= “Ya muy cerca de su pueblo se encontró a uno”.
+? ¿Qué le preguntó la persona? | Adónde iba | Cómo se llamaba | Cuánto dinero tenía | Qué hora era
+= “le preguntó dónde iba”.
+_ se volvía a [Galicia]
+_ unos cuartos en [Sevilla]
+_ muy cerca de su [pueblo]
+* un gallego = um galego, alguém da Galícia
+* juntar unos cuartos = juntar um dinheirinho
+* encontrarse a alguien = topar com alguém
+text:
+Había una vez un gallego que se volvía a Galicia, después de haber juntado unos cuartos en Sevilla. Ya muy cerca de su pueblo se encontró a uno, que le preguntó dónde iba.
+
+@ dos-caminitos | A2 | historia | Los dos caminitos | A:cuentos_fernancaballero_1312_librivox/cuentos_27_caballero_64kb.mp3 | https://archive.org/details/cuentos_fernancaballero_1312_librivox
+credit: Fernán Caballero, Cuentos, adivinanzas y refranes populares, voluntários do LibriVox · domínio público
+intro: O começo de “Los dos caminitos”, conto popular recolhido por Fernán Caballero. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Cuántos hijos tenía el hombre? | Dos, un niño y una niña | Tres niños | Una sola niña | Ninguno
+= “dos hijitos, un niño y una niña”.
+? ¿Cómo era su primera mujer? | Muy buena | Muy mala | Muy rica | Muy triste
+= “tenía una mujer muy buena”.
+? ¿Qué pasó con la primera mujer? | Murió | Se fue de viaje | Se volvió mala | Se casó con otro
+= “Murió su mujer, y se volvió a casar con otra”.
+? ¿Cómo trataba la nueva mujer a los niños? | Los aborrecía | Los quería mucho | Los cuidaba bien | No los conocía
+= “era muy mala, y aborrecía a sus pobrecitos entenados”: os enteados.
+_ una mujer muy [buena]
+_ un niño y una [niña]
+_ sus pobrecitos [entenados]
+* volver a casarse = casar-se de novo
+* aborrecer = detestar
+* el entenado = o enteado
+text:
+Había una vez un hombre que tenía una mujer muy buena y dos hijitos, un niño y una niña. Murió su mujer, y se volvió a casar con otra que era muy mala, y aborrecía a sus pobrecitos entenados.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
