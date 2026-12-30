@@ -279,6 +279,66 @@ _ las silenciosas calles de [Toledo]
 text:
 El rey de Castilla marchaba a la guerra de moros, y para combatir con los enemigos de la religión había apellidado en son de guerra a todo lo más florido de la nobleza de sus reinos. Las silenciosas calles de Toledo resonaban noche y día con el marcial rumor de los atabales y los clarines…
 
+@ el-gnomo | B2 | historia | El gnomo | A:leyendas_becquer_1208_librivox/leyendas_05_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “El gnomo”: as moças da aldeia voltam da fonte cantando, e o velho Gregorio está sentado na frente da igreja. A gravação abre com um aviso do LibriVox, o título e o número da parte (I); o trecho abaixo vem logo depois.
+? ¿De dónde volvían las muchachas? | De la fuente | Del mercado | De la iglesia | Del campo de trigo
+= “Las muchachas del lugar volvían de la fuente con sus cántaros en la cabeza”.
+? ¿Cómo volvían? | Cantando y riendo | En silencio | Llorando | Corriendo asustadas
+= “volvían cantando y riendo con un ruido y una algazara”.
+? ¿Con qué compara su alegría? | Con una banda de golondrinas | Con un río crecido | Con una fiesta de boda | Con las campanas de la iglesia
+= “la alegre algarabía de una banda de golondrinas”.
+? ¿Dónde estaba el tío Gregorio? | En el pórtico de la iglesia | En la fuente | En su casa | En el monte
+= “En el pórtico de la iglesia, y sentado al pie de un enebro, estaba el tío Gregorio.”
+_ con sus [cántaros] en la cabeza
+_ una banda de [golondrinas]
+_ estaba el tío [Gregorio]
+* el cántaro = o cântaro, o jarro de barro
+* la golondrina = a andorinha
+* la veleta = o cata-vento
+text:
+Las muchachas del lugar volvían de la fuente con sus cántaros en la cabeza, volvían cantando y riendo con un ruido y una algazara que sólo pudieran compararse a la alegre algarabía de una banda de golondrinas cuando revolotean espesas como el granizo alrededor de la veleta de un campanario. En el pórtico de la iglesia, y sentado al pie de un enebro, estaba el tío Gregorio.
+
+@ corza-blanca | C1 | historia | La corza blanca | A:leyendas_becquer_1208_librivox/leyendas_12_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “La corza blanca”, sobre um cavaleiro de Aragão que caça com a filha. A gravação abre com um aviso do LibriVox, o título e o número da parte (I); o trecho abaixo vem logo depois e para no meio da segunda frase.
+? ¿Dónde vivía el caballero? | En un pequeño lugar de Aragón | En la corte de Madrid | En un puerto de Galicia | En un convento de Toledo
+= “En un pequeño lugar de Aragón… vivía retirado en su torre señorial”.
+? ¿Cuándo pasa la historia? | Hacia el año mil trescientos | En el siglo de Bécquer | En la época romana | Hace pocos años
+= “allá por los años de mil trescientos y pico”.
+? ¿Qué había hecho antes don Dionís? | Servir a su rey en la guerra | Viajar por América | Estudiar en la universidad | Trabajar como comerciante
+= “después de haber servido a su rey en la guerra contra infieles”.
+? ¿Con quién iba de caza aquella vez? | Con su hija | Con su rey | Con un monje | Solo
+= “hallándose en su favorita diversión acompañado de su hija”.
+_ un pequeño lugar de [Aragón]
+_ llamado don [Dionís]
+_ al alegre ejercicio de la [caza]
+* a la sazón = naquela época, então
+* la caza = a caça
+* las fatigas = os cansaços
+text:
+En un pequeño lugar de Aragón; y allá por los años de mil trescientos y pico, vivía retirado en su torre señorial un famoso caballero llamado don Dionís, el cual después de haber servido a su rey en la guerra contra infieles, descansaba a la sazón, entregado al alegre ejercicio de la caza, de las rudas fatigas de los combates. Aconteció una vez a este caballero, hallándose en su favorita diversión acompañado de su hija, cuya belleza singular…
+
+@ rosa-pasion | B1 | historia | La rosa de pasión | A:leyendas_becquer_1208_librivox/leyendas_17_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “La rosa de pasión”: o narrador conta quem lhe contou a história e onde. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Cuándo le contaron la historia? | Una tarde de verano | Una noche de invierno | Una mañana de lluvia | Un domingo de Pascua
+= “Una tarde de verano, y en un jardín de Toledo”.
+? ¿Dónde estaban? | En un jardín de Toledo | En una iglesia de Sevilla | En un barco | En una biblioteca
+= “en un jardín de Toledo, me refirió esta singular historia”.
+? ¿Quién le contó la historia? | Una muchacha muy buena y muy bonita | Un viejo pastor | Un monje | Su madre
+= “me refirió esta singular historia una muchacha muy buena y muy bonita”.
+? ¿Qué hacía ella mientras hablaba? | Besaba las hojas de una flor | Cantaba en voz baja | Escribía en un cuaderno | Tocaba el piano
+= “besaba las hojas y los pistilos que iba arrancando uno a uno de la flor”.
+_ en un jardín de [Toledo]
+_ una muchacha muy buena y muy [bonita]
+_ arrancando uno a [uno]
+* referir = contar, relatar
+* el pistilo = o pistilo (da flor)
+* arrancar = arrancar, tirar
+text:
+Una tarde de verano, y en un jardín de Toledo, me refirió esta singular historia una muchacha muy buena y muy bonita. Mientras me explicaba el misterio de su forma especial, besaba las hojas y los pistilos que iba arrancando uno a uno de la flor que da a su nombre esta leyenda.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
