@@ -43,11 +43,12 @@ for(const c of sampleCourses.filter(c=>c.merged)){
  }
  assert.match(main.innerHTML,/7\/7/);assert.equal(saved().sessions.length,++n);assert.equal(saved().sessions.at(-1).courseId,c.id);
  assert.equal(Object.keys(saved().mastery[c.id]).length,1);assert.equal(Object.keys(saved().reviews).filter(k=>k.startsWith(c.id+':')).length,7);
- await act('finish-return');await act('nav',{route:'progresso'});assert.match(main.innerHTML,/Seu progresso/);assert.match(main.innerHTML,/XP DO IDIOMA/);assert.match(main.innerHTML,/<strong>85<\/strong>/);
+ await act('finish-return');await act('nav',{route:'progresso'});assert.match(main.innerHTML,/Seu progresso/);assert.match(main.innerHTML,/XP DO IDIOMA/);{const x=saved().sessions.at(-1);// 7 acertos: 85 de base, +10 de combo (do 3º ao 7º) e o baú, que varia de 5 a 30.
+  assert.equal(x.correct*10+15,85);assert.equal(x.comboXP,10);assert.equal(x.combo,7);assert.ok(x.chest>=5&&x.chest<=30);assert.equal(x.xp,95+x.chest);assert.match(main.innerHTML,new RegExp(`<strong>${x.xp}</strong>`));}
  await act('nav',{route:'cursos'});
 }
 assert.equal(Object.keys(saved().courseOnboarding).length,3);assert.equal(saved().sessions.length,3);
-await act('select-course',{id:'es-pt-a1'});await act('nav',{route:'progresso'});assert.match(main.innerHTML,/<strong>85<\/strong>/);assert.doesNotMatch(main.innerHTML.split('<main class="main"')[1],/<strong>255<\/strong>/);assert.match(main.innerHTML,/xp-pill[^>]*>✦ <strong>255<\/strong>/);
+{const es=saved().sessions.find(x=>x.courseId==='es-pt-a1').xp,all=saved().sessions.reduce((n,x)=>n+x.xp,0);await act('select-course',{id:'es-pt-a1'});await act('nav',{route:'progresso'});assert.match(main.innerHTML,new RegExp(`<strong>${es}</strong>`));assert.doesNotMatch(main.innerHTML.split('<div class="stat-grid">')[1].split('</div></div>')[0],new RegExp(`<strong>${all}</strong>`));assert.match(main.innerHTML,new RegExp(`xp-pill[^>]*>.*?<strong>${all}</strong> <span>XP`));}
 await act('nav',{route:'cursos'});await act('select-course',{id:'en-pt-a1'});assert.match(main.innerHTML,/Você já sabe um pouco de inglês/i);
 assert.equal(saved().mastery['en-pt-a1'],undefined);assert.equal(saved().sessions.length,3);
 console.log('PASS catalog before onboarding, 3 language selections, locale audio, tutor, complete 7/7 lessons each, isolated mastery/reviews/stats, return to English');

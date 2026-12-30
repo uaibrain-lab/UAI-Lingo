@@ -1411,3 +1411,50 @@ section+section.tutor-entry{margin-top:14px}
 .practice-fold{margin-top:14px;border:1px solid var(--border);border-radius:14px;background:var(--surface)}
 .practice-fold>summary{cursor:pointer;min-height:52px;display:flex;align-items:center;padding:0 16px;font-weight:800}
 .practice-fold>*:not(summary){padding:0 14px 14px}
+/* r295: recompensas (nível, combo, baú, missões, semana, confete) */
+.level-ring{--p:0%;position:relative;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font-weight:800;font-size:.8rem;color:var(--text,#fff);background:conic-gradient(#a78bfa var(--p),rgba(148,163,184,.25) 0);flex:none}
+.level-ring:before{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--surface,#151a36)}
+.level-ring{isolation:isolate}.level-ring:before{z-index:-1}
+.level-ring.big{width:64px;height:64px;font-size:1.5rem}.level-ring.big:before{inset:6px}
+.xp-pill{gap:6px;cursor:pointer;font:inherit;color:inherit;border:0}
+.run-xp{position:relative;display:inline-flex;align-items:center;gap:6px}
+.combo-chip{font-style:normal;font-weight:800;color:#f59e0b;padding:2px 8px;border-radius:99px;background:rgba(245,158,11,.15);animation:comboPop .35s ease-out}
+.run-xp.is-combo{color:#fbbf24}
+.xp-float{position:absolute;right:0;top:-4px;font-style:normal;font-weight:800;color:#a78bfa;pointer-events:none;animation:xpFloat 1s ease-out forwards}
+@keyframes xpFloat{0%{opacity:0;transform:translateY(8px) scale(.8)}20%{opacity:1;transform:translateY(0) scale(1.1)}100%{opacity:0;transform:translateY(-26px) scale(1)}}
+@keyframes comboPop{0%{transform:scale(.6)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+.finish-rewards{display:grid;gap:12px;width:100%;max-width:520px;margin:4px auto 0}
+.level-line,.level-up{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:rgba(139,92,246,.10);text-align:left}
+.level-line>div{flex:1;display:grid;gap:4px}.level-line small{color:var(--muted,#94a3b8)}
+.level-up{background:linear-gradient(135deg,rgba(139,92,246,.30),rgba(245,158,11,.22));animation:levelIn .6s cubic-bezier(.2,1.4,.4,1)}
+.level-up small{letter-spacing:.08em;font-weight:800;color:#fbbf24}.level-up strong{display:block;font-size:1.15rem}
+@keyframes levelIn{0%{opacity:0;transform:scale(.85)}100%{opacity:1;transform:scale(1)}}
+.combo-line,.missions-line{margin:0;font-weight:600}.missions-line.is-all{color:#10b981}
+.chest{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:12px 14px;border-radius:16px;border:1px dashed rgba(245,158,11,.6);background:rgba(245,158,11,.08);color:inherit;font:inherit;text-align:left;cursor:pointer}
+.chest .chest-icon{font-size:1.8rem}.chest>div{display:grid}.chest small{color:var(--muted,#94a3b8)}
+button.chest .chest-icon{animation:chestWiggle 1.6s ease-in-out infinite}
+.chest.is-open{border-style:solid;animation:levelIn .45s cubic-bezier(.2,1.4,.4,1)}.chest.is-open.is-raro{border-color:#ec4899;background:rgba(236,72,153,.12)}.chest.is-open.is-bom{background:rgba(245,158,11,.16)}
+@keyframes chestWiggle{0%,70%,100%{transform:rotate(0)}75%{transform:rotate(-10deg)}85%{transform:rotate(10deg)}92%{transform:rotate(-4deg)}}
+.xp-bump{display:inline-block;animation:comboPop .45s ease-out}
+.missions-head{display:flex;align-items:center;gap:12px}.missions-head>div{flex:1;display:grid}.missions-head small{color:var(--muted,#94a3b8)}
+.missions-count{font-size:1.1rem}.missions h2{margin:14px 0 8px;font-size:1.05rem}
+.mission-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.mission-list li{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:rgba(148,163,184,.08)}
+.mission-list li>div{flex:1;display:grid;gap:4px}.mission-list li small{color:var(--muted,#94a3b8);font-variant-numeric:tabular-nums}
+.mission-icon{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(139,92,246,.18);font-weight:800}
+.mission-list li.is-done .mission-icon{background:#10b981;color:#fff;animation:comboPop .4s ease-out}
+.mission-list li.is-done>div>span{text-decoration:line-through;opacity:.75}
+.missions.is-complete{box-shadow:0 0 0 2px rgba(16,185,129,.45) inset}
+.level-card{display:flex;align-items:center;gap:16px;padding:16px;margin:0 0 16px;border-radius:20px;background:linear-gradient(135deg,rgba(139,92,246,.22),rgba(56,189,248,.10))}
+.level-card>div{flex:1;display:grid;gap:6px}.level-card small{color:var(--muted,#94a3b8)}.level-card>div>small:first-child{letter-spacing:.08em;font-weight:800;color:#a78bfa}.level-card strong{font-size:1.25rem}
+.week-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+.week-summary div{display:grid;padding:10px;border-radius:12px;background:rgba(148,163,184,.08);text-align:center}.week-summary strong{font-size:1.3rem}.week-summary small{color:var(--muted,#94a3b8)}
+.streak-cal{display:grid;gap:4px;margin-top:10px}.cal-row{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal-row span{display:grid;place-items:center;aspect-ratio:1;max-height:38px;border-radius:8px;font-size:.75rem;background:rgba(148,163,184,.10);color:var(--muted,#94a3b8)}
+.cal-row span.is-on{background:linear-gradient(135deg,#f59e0b,#f97316);color:#fff;font-weight:800}
+.cal-row span.is-today{box-shadow:0 0 0 2px #a78bfa inset}.cal-row span.is-future{opacity:.35}
+.cal-names small{text-align:center;color:var(--muted,#94a3b8);font-size:.75rem}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9999}
+.confetti i{position:absolute;top:-12px;width:8px;height:14px;border-radius:2px;animation:confettiFall 2.2s cubic-bezier(.25,.6,.4,1) forwards}
+@keyframes confettiFall{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx),105vh) rotate(var(--r));opacity:.9}}
+@media(prefers-reduced-motion:reduce){.xp-float,.combo-chip,.level-up,.chest,.chest .chest-icon,.xp-bump,.mission-list li.is-done .mission-icon{animation:none!important}.confetti{display:none}}
