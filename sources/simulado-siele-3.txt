@@ -1,0 +1,332 @@
+#ce
+@A1
+% Tarea 1 · Textos breves
+[Cartel en un supermercado] HORARIO DE NAVIDAD. El 24 y el 31 de diciembre cerramos a las 18:00. El 25 de diciembre y el 1 de enero, cerrado. El resto de los días, horario normal: de 9:00 a 21:30.
+? ¿Qué pasa el 31 de diciembre? | El supermercado cierra antes | El supermercado no abre | El supermercado abre hasta las 21:30
+= Nos dias 24 e 31 fecha às 18h; fechado mesmo só nos dias 25 e 1º.
+@A1
+[Mensaje de móvil] Hola, Raúl. Mañana no hay clase de guitarra porque el profesor está de viaje. La próxima clase es el jueves a la misma hora. ¡No olvides la guitarra! Marta.
+? ¿Por qué no hay clase mañana? | El profesor no está | La sala está cerrada | Raúl está enfermo
+= “Porque el profesor está de viaje.”
+@A1
+[Anuncio] Vendo bicicleta de niño, para niños de 6 a 9 años. Color verde, en muy buen estado. Precio: 40 euros. Regalo el casco. Llamar a Pilar por las tardes.
+? ¿Qué regala Pilar con la bicicleta? | Un casco | Una cesta | Unas ruedas nuevas
+= “Regalo el casco”: o capacete vai de presente com a bicicleta.
+@A1
+[Nota en el ascensor] El ascensor no funciona hoy. El técnico viene mañana por la mañana. Perdonen las molestias. La comunidad de vecinos.
+? ¿Qué dice la nota? | Hoy hay que usar las escaleras | El ascensor funciona solo por la mañana | El técnico viene hoy
+= O elevador não funciona hoje; o técnico vem amanhã.
+@A1
+[Correo electrónico] Hola, Lucas: te escribo de la escuela de idiomas. Tu curso de español empieza el lunes 12 a las diez. Tienes que traer una foto y tu pasaporte el primer día. Saludos, Ana.
+? ¿Qué tiene que llevar Lucas el primer día? | Una foto y el pasaporte | El libro del curso | Dinero para la matrícula
+= “Tienes que traer una foto y tu pasaporte el primer día.”
+@A2
+% Tarea 2 · Carta personal
+[Correo de Irene a su abuela] Querida abuela: ¿cómo estás? Mamá me ha dicho que ya estás mejor de la rodilla y que has vuelto a salir a pasear con tus amigas. ¡Me alegro mucho!
+Yo estoy muy bien en Bruselas. Hace ya cuatro meses que estoy aquí con la beca Erasmus, y el tiempo pasa volando. Vivo en una residencia de estudiantes con chicos y chicas de muchos países. Mi compañera de habitación es de Finlandia y se llama Aino. Al principio hablábamos en inglés, pero ahora me pide que le hable en español porque quiere aprender.
+Las clases son más difíciles que en Sevilla. Los profesores piden muchos trabajos en grupo, y yo no estaba acostumbrada. Pero estoy aprendiendo mucho, sobre todo a organizarme mejor.
+Lo que peor llevo es el clima: llueve casi todos los días y a las cinco de la tarde ya es de noche. Echo de menos el sol y, sobre todo, tus croquetas. Aquí he intentado hacerlas con tu receta, pero me salieron fatal.
+Vuelvo a casa el 20 de diciembre. ¿Me enseñas a hacer las croquetas en Navidad? Te mando muchos besos. Irene.
+? ¿Por qué escribe Irene que se alegra? | Porque su abuela está mejor | Porque ha aprobado los exámenes | Porque vuelve a Sevilla
+= A avó melhorou do joelho e voltou a passear.
+@A2 +
+? ¿Qué dice Irene de su compañera de habitación? | Quiere aprender español | No habla inglés | Es de Sevilla, como Irene
+= Aino pede que Irene fale em espanhol porque quer aprender.
+@A2 +
+? ¿Qué es diferente en las clases de Bruselas? | Hay muchos trabajos en grupo | Hay menos profesores | Son todas en español y en grupos pequeños
+= Os professores pedem muitos trabalhos em grupo, e ela não estava acostumada.
+@A2 +
+? ¿Qué es lo que menos le gusta a Irene de Bruselas? | El tiempo | La comida de la residencia | Sus compañeros
+= “Lo que peor llevo es el clima.”
+@A2 +
+? ¿Qué le pide Irene a su abuela? | Que le enseñe a cocinar algo | Que vaya a visitarla a Bruselas | Que le mande la receta por correo
+= Pede que a avó a ensine a fazer croquetes no Natal.
+@B1
+% Tarea 3 · Tres textos
+[Tres personas cuentan por qué se mudaron al campo]
+CARLOS: Viví quince años en Madrid trabajando en un banco. Cuando nació mi segunda hija, decidimos irnos a un pueblo de Teruel. Ahora tengo una pequeña tienda de productos locales. Gano menos, pero veo a mis hijas crecer, y eso no tiene precio. Lo único que echo de menos es el cine.
+SOFÍA: Yo me fui al pueblo de mis abuelos para cuidar a mi abuelo cuando enfermó. Pensaba quedarme unos meses, pero ya llevo tres años. Trabajo en línea como diseñadora, aunque la conexión a internet a veces me da problemas. He descubierto que me gusta el silencio.
+TOMÁS: Me jubilé y quería un huerto. En la ciudad era imposible, así que compré una casa antigua y la arreglé yo mismo. Me costó dos años y mucho más dinero del previsto. Ahora cultivo tomates y pimientos, y los vecinos vienen a pedirme consejos.
+? ¿Quién se mudó para atender a un familiar? | Sofía | Carlos | Tomás
+= Sofía foi cuidar do avô quando ele adoeceu.
+@B1 +
+? ¿Quién gastó más de lo que pensaba? | Tomás | Sofía | Carlos
+= A reforma levou dois anos e custou “mucho más dinero del previsto”.
+@B1 +
+? ¿Quién tiene problemas técnicos con su trabajo? | Sofía | Tomás | Carlos
+= A conexão com a internet às vezes falha para o trabalho on-line dela.
+@B1 +
+? ¿Quién cambió de profesión? | Carlos | Tomás | Sofía
+= Era bancário em Madri e agora tem uma lojinha de produtos locais.
+@B1 +
+? ¿Quién ya no trabaja? | Tomás | Carlos | Sofía
+= Tomás se aposentou (“me jubilé”) e quis ter uma horta.
+@B1 +
+? ¿Quién echa de menos algo de la ciudad? | Carlos | Sofía | Tomás
+= “Lo único que echo de menos es el cine.”
+@B1 +
+? ¿Quién se ha quedado más tiempo del que pensaba? | Sofía | Carlos | Tomás
+= Ia ficar alguns meses e já está há três anos.
+@B1 +
+? ¿A quién le piden ayuda otras personas del pueblo? | Tomás | Sofía | Carlos
+= Os vizinhos vêm pedir conselhos sobre a horta.
+@B2
+% Tarea 4 · Fragmentos que faltan
+[Texto 1: Volver a escribir a mano] En plena era digital, cada vez más profesores animan a sus alumnos a tomar apuntes a mano. [1] Varios estudios han comparado a estudiantes que escriben en papel con otros que usan el ordenador durante una clase.
+Los resultados sorprenden a muchos. [2] La explicación más aceptada es que, como no pueden copiar todo palabra por palabra, quienes escriben a mano se ven obligados a resumir y a reformular, y eso les ayuda a entender.
+[3] Para personas con dificultades motoras o con dislexia, el teclado puede ser una herramienta imprescindible, y obligarles a escribir a mano sería injusto.
+Lo más razonable, según los expertos, no es elegir un bando. [4] Al final, lo que importa no es el bolígrafo o el teclado, sino lo que hacemos con la información.
+Fragmentos: A) Quienes escriben en papel recuerdan mejor el contenido, aunque anoten menos. B) No es una cuestión de nostalgia, sino de memoria. C) Eso no significa que el ordenador deba desaparecer de las aulas. D) Se trata de saber qué herramienta conviene en cada momento. E) Por eso los ordenadores se han prohibido en todas las universidades.
+? ¿Qué fragmento va en el hueco [1]? | B | E | A
+= Antes de falar dos estudos, o texto explica que não é nostalgia: é memória. E é falso.
+@B2 +
+? ¿Qué fragmento va en el hueco [2]? | A | C | D
+= “Los resultados sorprenden”: quem escreve no papel lembra mais, mesmo anotando menos.
+@B2 +
+? ¿Qué fragmento va en el hueco [3]? | C | A | E
+= O parágrafo traz a ressalva: isso não quer dizer que o computador deva sumir.
+@B2 +
+? ¿Qué fragmento va en el hueco [4]? | D | B | E
+= “No elegir un bando” se completa com saber que ferramenta convém em cada momento.
+@B2
+[Texto 2: El voluntariado de los mayores] Cada vez más personas jubiladas dedican parte de su tiempo al voluntariado. [1] Acompañan a enfermos en los hospitales, dan clases de refuerzo a niños o ayudan a organizar bancos de alimentos.
+Los beneficios no son solo para quienes reciben la ayuda. [2] Los médicos insisten en que mantenerse activo y sentirse útil es una de las mejores formas de envejecer bien.
+Sin embargo, las organizaciones advierten de un problema. [3] Muchas veces se les encargan las tareas más sencillas, sin tener en cuenta que tienen décadas de experiencia profesional.
+[4] Un ingeniero jubilado puede asesorar a una pequeña asociación; una enfermera retirada puede formar a voluntarios más jóvenes.
+Fragmentos: A) No siempre se aprovecha bien el talento de los voluntarios mayores. B) Según varias encuestas, uno de cada cuatro mayores de sesenta y cinco años colabora con alguna organización. C) Los propios voluntarios dicen sentirse más felices y menos solos. D) La clave está en asignar tareas que aprovechen lo que cada persona sabe hacer. E) Por eso las organizaciones ya no aceptan voluntarios mayores.
+? ¿Qué fragmento va en el hueco [1]? | B | C | E
+= O dado da pesquisa sustenta “cada vez más personas jubiladas”.
+@B2 +
+? ¿Qué fragmento va en el hueco [2]? | C | D | B
+= Os benefícios para os próprios voluntários: mais felizes e menos sozinhos.
+@B2 +
+? ¿Qué fragmento va en el hueco [3]? | A | E | C
+= O problema anunciado é o talento mal aproveitado, explicado em seguida.
+@B2 +
+? ¿Qué fragmento va en el hueco [4]? | D | A | B
+= Os exemplos do engenheiro e da enfermeira ilustram a chave: tarefas que aproveitem o que cada um sabe.
+@B2
+% Tarea 5 · Texto con huecos
+[Artículo: La lentitud como virtud] Vivimos en una época obsesionada con la rapidez. Queremos que los envíos (1) ___ en un día, que las páginas web se carguen al instante y que los resultados de cualquier esfuerzo se vean de inmediato. En ese contexto, (2) ___ ha nacido un movimiento que reivindica justo lo contrario: la lentitud.
+El llamado movimiento “slow” surgió en Italia en los años ochenta como reacción a la apertura de un restaurante de comida rápida en pleno centro de Roma. (3) ___ entonces, la idea se ha extendido a ámbitos muy diversos: la alimentación, el turismo, la educación e incluso la moda.
+Sus defensores no proponen hacerlo todo despacio, (4) ___ hacer cada cosa a la velocidad adecuada. Comer sin prisa permite disfrutar de los alimentos y, según algunos estudios, también comer menos. Viajar sin un itinerario apretado facilita conocer a la gente del lugar en vez de limitarse a (5) ___ fotos de los monumentos.
+Las críticas, por supuesto, no han tardado en llegar. Hay quien considera que se trata de un lujo al alcance de pocos: no todo el mundo (6) ___ permitirse trabajar menos horas o comprar productos artesanos, más caros que los industriales. (7) ___ razón no les falta, los partidarios del movimiento responden que muchos de sus principios no cuestan dinero: apagar el móvil durante la cena o caminar en lugar de coger el coche están al alcance de casi todos.
+Quizá la aportación más valiosa del movimiento sea recordarnos que la velocidad no es un valor en sí misma. Ir rápido tiene sentido cuando sabemos (8) ___ vamos; de lo contrario, (9) ___ es correr sin rumbo. Y, como dice un refrán, “vísteme despacio, que tengo prisa”: a veces, la forma más eficaz de llegar a tiempo es no (10) ___ .
+No se trata, por tanto, de (11) ___ el progreso, sino de decidir conscientemente qué ritmo queremos para nuestra vida. Una decisión que, paradójicamente, conviene tomar (12) ___ calma.
+? Hueco (1) | lleguen | llegan | llegarán
+= Depois de “queremos que”, o verbo vai para o subjuntivo: lleguen.
+@B2 +
+? Hueco (2) | sin embargo | por lo tanto | es decir
+= Contraste: numa época obcecada pela rapidez, surge o movimento contrário.
+@C1 +
+? Hueco (3) | Desde | Hasta | Durante
+= “Desde entonces”: a partir daquele momento até hoje.
+@C1 +
+? Hueco (4) | sino | pero | sin
+= Correção depois de negação: “no proponen… sino hacer”.
+@C1 +
+? Hueco (5) | sacar | sacando | sacado
+= Depois da preposição “a” em “limitarse a”, vai o infinitivo.
+@C1 +
+? Hueco (6) | puede | pueda | podría
+= Afirmação de fato na oração principal: “no todo el mundo puede permitirse”.
+@C1 +
+? Hueco (7) | Aunque | Porque | Como
+= Concessão: embora tenham certa razão, os partidários respondem que…
+@C1 +
+? Hueco (8) | adónde | dónde | cuándo
+= Direção com verbo de movimento: “sabemos adónde vamos”.
+@C1 +
+? Hueco (9) | lo único que hacemos | lo que hicimos | el único hacer
+= “Lo único que hacemos es correr sin rumbo.”
+@C1 +
+? Hueco (10) | precipitarse | precipitado | precipitando
+= Depois de “es no”, como sujeito da frase, vai o infinitivo pronominal: “no precipitarse”.
+@C1 +
+? Hueco (11) | rechazar | rechazando | rechazado
+= Depois de “se trata de”, infinitivo: “no se trata de rechazar el progreso”.
+@C1 +
+? Hueco (12) | con | en | a
+= “Con calma”: com calma, sem pressa.
+#co
+@A1
+% Tarea 1 · Conversación breve
+Médica: Buenos días. Siéntese, por favor. ¿Qué le pasa?
+Paciente: Buenos días, doctora. Me duele mucho la garganta desde hace tres días.
+Médica: ¿Tiene fiebre?
+Paciente: Un poco. Ayer por la noche tenía treinta y ocho.
+Médica: A ver, abra la boca... Sí, tiene la garganta bastante roja. ¿Toma algún medicamento?
+Paciente: No, ninguno.
+Médica: Muy bien. Le voy a dar un jarabe. Tómelo tres veces al día, después de las comidas.
+Paciente: ¿Durante cuántos días?
+Médica: Una semana. Y beba mucha agua. Si no está mejor el viernes, vuelva a la consulta.
+Paciente: ¿Puedo ir a trabajar?
+Médica: Mejor quédese en casa hasta mañana. Le hago un justificante para el trabajo.
+? Al paciente le duele… | la garganta | la cabeza | el estómago
+= “Me duele mucho la garganta desde hace tres días.”
+@A1 +
+? Ayer por la noche el paciente tenía… | treinta y ocho de fiebre | tres días de fiebre | ocho días de fiebre alta
+= “Ayer por la noche tenía treinta y ocho.”
+@A1 +
+? Tiene que tomar el jarabe… | tres veces al día | una vez al día | solo antes de irse a dormir
+= “Tómelo tres veces al día, después de las comidas.”
+@A1 +
+? Si no está mejor, tiene que volver… | el viernes | mañana | dentro de un mes
+= “Si no está mejor el viernes, vuelva a la consulta.”
+@A1 +
+? La médica le dice que… | se quede en casa hasta mañana | vaya a trabajar hoy | compre agua y fruta en la farmacia de enfrente
+= “Mejor quédese en casa hasta mañana.”
+@A2
+% Tarea 2 · Anuncios y noticias
+Locutor: Buenos días. Les recordamos que esta noche se cambia la hora: a las tres de la madrugada serán las dos. Así que esta noche podrán dormir una hora más.
+? ¿Qué pasa esta noche? | Se atrasa el reloj una hora | Se adelanta el reloj una hora | Hay un apagón a las tres
+= Às três serão duas: o relógio atrasa e se dorme uma hora a mais.
+@A2
+Locutora: Atención, por favor. Se ha encontrado una cartera marrón en la sala de espera. Su propietario puede recogerla en el mostrador de información, junto a la salida.
+? ¿Dónde se puede recoger la cartera? | En el mostrador de información | En la sala de espera | En la comisaría que hay junto a la estación
+= No balcão de informações, ao lado da saída.
+@A2
+Locutor: Llega el buen tiempo y vuelve el cine de verano al parque del Retiro. Todas las noches, a las diez, una película diferente. Traigan una silla o una manta. La entrada cuesta tres euros.
+? ¿Qué recomienda el anuncio? | Llevar algo para sentarse | Llegar a las nueve | Comprar la entrada por internet
+= “Traigan una silla o una manta.”
+@A2
+Locutora: La biblioteca central permanecerá cerrada del 1 al 15 de agosto por obras de mejora. Durante esos días, los usuarios podrán devolver los libros en el buzón de la entrada principal.
+? ¿Qué pueden hacer los usuarios durante esos días? | Devolver libros en un buzón | Sacar libros por internet | Estudiar en la sala de lectura
+= Podem devolver os livros na caixa da entrada principal.
+@A2
+Locutor: Y ahora, deportes. El equipo femenino de baloncesto de la ciudad ha ganado esta tarde la final del campeonato. Miles de aficionados las esperan mañana a las doce en la plaza Mayor para celebrarlo.
+? ¿Qué va a pasar mañana? | Una celebración en la plaza | La final del campeonato | Un partido contra otro equipo
+= Torcedores esperam o time amanhã ao meio-dia na plaza Mayor para comemorar.
+@B1
+% Tarea 3 · Ocho personas, un tema: el primer viaje solos
+Persona 1: Mi primer viaje sola fue a Lisboa. Al principio me daba miedo comer sola en los restaurantes, pensaba que todo el mundo me miraba. Al tercer día ya me daba igual, y hasta lo disfrutaba.
+? ¿Qué le costó al principio a esta persona? | Comer sola en público | Entender el idioma | Encontrar alojamiento
+= Tinha medo de comer sozinha nos restaurantes.
+@B1
+Persona 2: Yo me fui a recorrer Marruecos con la mochila. Lo mejor fue que, como iba solo, la gente se acercaba a hablar conmigo. Me invitaron a comer en varias casas. Con amigos, eso no habría pasado.
+? ¿Qué destaca esta persona de viajar solo? | Que conoció a más gente | Que gastó menos dinero | Que pudo descansar más que en otros viajes
+= Sozinho, as pessoas se aproximavam e o convidaram para comer em casa.
+@B1
+Persona 3: Lo pasé fatal. Me fui a Berlín una semana y llovió todos los días. No conocía a nadie y me sentí muy sola. Volví antes de tiempo. Quizá lo intente otra vez, pero en verano.
+? ¿Cómo fue la experiencia de esta persona? | Negativa | Muy divertida | Normal, sin más
+= “Lo pasé fatal”: chuva, solidão e volta antecipada.
+@B1
+Persona 4: Lo que aprendí es a organizarme. Antes siempre dependía de mis padres o de mi pareja para todo. En ese viaje tuve que buscar trenes, reservar hoteles y resolver problemas yo solo. Volví mucho más seguro de mí mismo.
+? ¿Qué cambió en esta persona después del viaje? | Ganó confianza en sí misma | Decidió vivir en otro país | Dejó de viajar
+= Teve de resolver tudo sozinho e voltou mais seguro de si.
+@B1
+Persona 5: A mí me encantó poder decidir todo sin consultar a nadie. Si un sitio me gustaba, me quedaba dos días más. Si no, me iba. Esa libertad no la tienes cuando viajas en grupo.
+? ¿Qué le gustó más a esta persona? | Tener libertad para decidir | Viajar en grupo | Conocer a su pareja durante el viaje
+= Podia decidir tudo sem consultar ninguém.
+@B1
+Persona 6: Tuve un problema serio: me robaron el pasaporte en Roma. Pasé dos días entre la comisaría y el consulado. Fue muy estresante, pero el personal del consulado me ayudó mucho y al final todo salió bien.
+? ¿Qué le pasó a esta persona? | Le robaron un documento | Perdió el avión | Se puso enferma en el hotel
+= Roubaram o passaporte dela em Roma.
+@B1
+Persona 7: Yo viajé solo, pero no me sentí solo en ningún momento, porque me alojé en albergues. Allí siempre hay gente con ganas de hacer planes. Todavía tengo contacto con algunos de ellos.
+? ¿Por qué no se sintió solo esta persona? | Porque se alojó en albergues con mucha gente | Porque viajó con su familia | Porque hablaba todos los días con sus amigos por teléfono
+= Nos albergues sempre havia gente para fazer planos.
+@B1
+Persona 8: Mi consejo es empezar por algo corto y cerca. Mi primer viaje sola fue un fin de semana a una ciudad a dos horas de casa. Así ves si te gusta sin arriesgar mucho.
+? ¿Qué recomienda esta persona? | Empezar con un viaje corto | Ir siempre al extranjero | Viajar con un grupo organizado
+= Começar por algo curto e perto, como um fim de semana.
+@B2
+% Tarea 4 · Entrevista
+Entrevistadora: Hoy hablamos con Andrés Molina, apicultor desde hace treinta años. Andrés, ¿cómo empezó en esto?
+Andrés: Por casualidad, como casi todo en la vida. Mi suegro tenía unas colmenas y, cuando se hizo mayor, me pidió que le ayudara. Al principio me daban un miedo terrible las abejas. Hoy no podría vivir sin ellas.
+Entrevistadora: Se habla mucho de que las abejas están desapareciendo. ¿Es verdad?
+Andrés: Es verdad que tenemos un problema serio. Cada invierno perdemos más colmenas que antes. Hace veinte años, perder un diez por ciento era normal. Ahora hay años en los que pierdo un treinta. Las causas son varias: algunos pesticidas, un parásito que llegó de Asia y el cambio en las temperaturas.
+Entrevistadora: ¿Cómo afecta el clima a las abejas?
+Andrés: Mucho más de lo que la gente piensa. Si en febrero hace un calor de primavera, las abejas salen y empiezan a trabajar, pero todavía no hay flores. Gastan energía, no encuentran alimento y la colmena se debilita. Luego llega una helada en marzo y es un desastre.
+Entrevistadora: ¿Y qué puede hacer una persona normal para ayudar?
+Andrés: Más de lo que parece. Plantar flores variadas en el balcón o en el jardín, evitar los pesticidas en casa y, sobre todo, comprar miel local. Mucha de la miel barata del supermercado viene mezclada y no se sabe muy bien de dónde. Cuando compras al apicultor de tu zona, estás ayudando a que siga habiendo abejas cerca de ti.
+Entrevistadora: Muchas personas tienen miedo a las abejas. ¿Qué les diría?
+Andrés: Que una abeja que está buscando flores no tiene ningún interés en picar a nadie. Solo pica si se siente amenazada, porque además muere al hacerlo. Si una abeja se te acerca, lo mejor es quedarse quieto y no hacer movimientos bruscos.
+Entrevistadora: ¿Tiene relevo? ¿Alguien seguirá con sus colmenas?
+Andrés: Mi hija se ha formado como bióloga y está muy interesada. Eso me hace mucha ilusión. Durante años pensé que este oficio iba a desaparecer conmigo.
+? ¿Cómo empezó Andrés a trabajar con abejas? | Ayudando a un familiar | Estudiando biología | Comprando colmenas en una feria
+= O sogro tinha colmeias e pediu ajuda quando envelheceu.
+@B2 +
+? ¿Qué ha cambiado en los últimos veinte años? | Se pierden muchas más colmenas cada invierno | Hay menos apicultores en su zona | La miel se vende mucho más cara que antes en los mercados
+= Antes perder dez por cento era normal; hoje há anos de trinta.
+@B2 +
+? ¿Por qué un febrero caluroso perjudica a las abejas? | Salen a trabajar y no encuentran flores | Se quedan dentro de la colmena | Producen demasiada miel y la colmena se rompe
+= Saem, gastam energia e ainda não há flores; depois a geada piora tudo.
+@B2 +
+? ¿Qué recomienda especialmente Andrés a los consumidores? | Comprar miel a apicultores de la zona | Comprar miel en el supermercado | Dejar de comer miel durante el invierno
+= “Sobre todo, comprar miel local.”
+@B2 +
+? ¿Qué dice sobre la miel barata del supermercado? | A veces su origen no está claro | Es igual que la miel local | Siempre es de mala calidad y está prohibida
+= “Viene mezclada y no se sabe muy bien de dónde.”
+@B2 +
+? Según Andrés, ¿cuándo pica una abeja? | Cuando se siente en peligro | Cuando busca flores | Siempre que ve a una persona
+= Só pica se se sente ameaçada, porque morre ao picar.
+@B2 +
+? ¿Qué aconseja hacer si se acerca una abeja? | No moverse bruscamente | Alejarla con la mano | Correr hacia otro lugar
+= “Quedarse quieto y no hacer movimientos bruscos.”
+@B2 +
+? ¿Qué siente Andrés respecto al futuro de su oficio? | Ilusión, porque su hija quiere continuar | Tristeza, porque nadie seguirá | Indiferencia
+= A filha bióloga se interessa, e isso o anima: achava que o ofício morreria com ele.
+@B2
+% Tarea 5 · Conferencia
+Conferenciante: Buenas tardes. Hoy quiero hablarles de la confianza en los desconocidos, algo en lo que pensamos poco, aunque dependemos de ella constantemente. Cada vez que subimos a un taxi, comemos en un restaurante o compramos algo por internet, confiamos en personas a las que nunca hemos visto.
+Conferenciante: Durante la mayor parte de la historia, la confianza era sobre todo local. Confiábamos en el panadero del barrio porque lo conocíamos a él, a su familia y su reputación. Si nos engañaba, todo el pueblo lo sabría. Esa forma de confianza funcionaba bien en comunidades pequeñas, pero no servía para relacionarse con extraños.
+Conferenciante: Con el crecimiento de las ciudades y del comercio, apareció un segundo tipo de confianza: la institucional. Ya no confiábamos en el panadero, sino en el sistema que lo controlaba: las inspecciones sanitarias, los bancos, los tribunales. No hacía falta conocer a nadie; bastaba con confiar en las reglas.
+Conferenciante: Hoy estamos viviendo un tercer cambio. Plataformas de alquiler de pisos o de viajes compartidos nos piden que confiemos en desconocidos basándonos en las valoraciones de otros desconocidos. Es una confianza distribuida, que no depende de conocer a la persona ni de una institución, sino de miles de opiniones.
+Conferenciante: Este modelo tiene ventajas evidentes, pero también riesgos. Las valoraciones se pueden falsificar, y tendemos a fiarnos más de quien tiene muchas estrellas aunque no sepamos nada de cómo las ha conseguido. Además, quienes no tienen historial, por ejemplo los recién llegados, lo tienen mucho más difícil para ganarse la confianza de los demás.
+Conferenciante: Mi conclusión es que no debemos elegir entre estos tres tipos de confianza. Necesitamos los tres, y necesitamos saber en cuál nos estamos apoyando en cada momento.
+? ¿De qué trata la conferencia? | De cómo confiamos en personas que no conocemos | De cómo protegernos de los estafadores | De la historia de los taxis y del comercio en las ciudades
+= O tema é a confiança em desconhecidos, da qual dependemos o tempo todo.
+@B2 +
+? ¿En qué se basaba la confianza local? | En conocer a la persona y su reputación | En las reglas del comercio | En las opiniones que se publican en internet
+= Confiávamos no padeiro porque conhecíamos ele, a família e a reputação.
+@C1 +
+? ¿Qué caracteriza a la confianza institucional? | Se confía en las reglas y en quien las controla | Se confía solo en los vecinos | Se confía en las valoraciones de los clientes
+= Não era preciso conhecer ninguém: bastava confiar nas regras e nos sistemas de controle.
+@C1 +
+? ¿Cómo describe la conferenciante el tercer tipo de confianza? | Basada en muchas opiniones de desconocidos | Basada en contratos firmados | Basada en la amistad personal entre comprador y vendedor
+= “Una confianza distribuida… de miles de opiniones.”
+@C1 +
+? ¿Qué riesgo menciona sobre las valoraciones? | Pueden ser falsas | Son demasiado pocas | Solo valoran el precio
+= “Las valoraciones se pueden falsificar.”
+@C1 +
+? ¿Cuál es la conclusión de la conferenciante? | Los tres tipos de confianza son necesarios | La confianza distribuida es la mejor | Hay que volver a la confianza local de los pueblos pequeños
+= Não devemos escolher: precisamos dos três e saber em qual nos apoiamos.
+@C1
+% Tarea 6 · Debate radiofónico
+Moderador: Bienvenidos a “Hoy debatimos”. El tema: ¿deberían los colegios eliminar los deberes? Nos acompañan Rosa Gil, maestra de primaria, y Alberto Cano, padre y miembro de una asociación de familias.
+Rosa: Yo no hablaría de eliminarlos, sino de repensarlos. Los deberes repetitivos, hacer veinte cuentas iguales, aportan poco. En cambio, leer un rato cada día o preguntar a los abuelos cómo era el barrio hace cincuenta años puede ser muy valioso.
+Alberto: Estoy de acuerdo en que no todos los deberes son iguales, pero el problema que vemos las familias es otro: la cantidad. Hay niños de ocho años que llegan a casa a las cinco y tienen dos horas de tareas. Eso les quita tiempo para jugar, que también es una forma de aprender.
+Rosa: Totalmente. Y añadiría un problema de equidad. No todos los niños tienen en casa a alguien que pueda ayudarles. Si los deberes son difíciles, acaban midiendo más la situación familiar que el esfuerzo del niño.
+Alberto: Por eso algunas familias proponemos que la mayor parte del trabajo se haga en el colegio, y que en casa solo se lea.
+Rosa: Esa propuesta me parece razonable para primaria. En secundaria es distinto: los alumnos necesitan aprender a trabajar solos, y eso no se consigue si todo se hace en clase.
+Alberto: Puedo aceptar eso, siempre que los profesores se coordinen. Muchas veces el problema es que cada profesor manda su tarea sin saber lo que han mandado los demás.
+Moderador: ¿Un punto de acuerdo para terminar?
+Rosa: Que los deberes, si existen, tienen que tener sentido para el niño, no solo para el horario del colegio.
+Alberto: Y que el tiempo libre de los niños también merece respeto.
+? ¿Cuál es la postura de Rosa sobre los deberes? | Cambiarlos por tareas con más sentido | Eliminarlos por completo | Aumentarlos en primaria para preparar la secundaria
+= Ela prefere “repensarlos”, não eliminá-los: menos repetição, mais leitura e pesquisa.
+@C1 +
+? ¿Qué problema destaca Alberto? | El exceso de tiempo dedicado a los deberes | La dificultad de los deberes | La falta de profesores en los colegios públicos
+= O problema das famílias é a quantidade: duas horas de tarefa aos oito anos.
+@C1 +
+? ¿Qué quiere decir Rosa con el “problema de equidad”? | Los deberes reflejan la ayuda que el niño tiene en casa | Los deberes son iguales para todos | Los niños ricos hacen menos deberes
+= Se a tarefa é difícil, mede mais a situação familiar do que o esforço da criança.
+@C1 +
+? ¿Por qué Rosa ve diferente la secundaria? | Los alumnos deben aprender a trabajar de forma autónoma | Los alumnos tienen más tiempo libre | Los profesores de secundaria son más exigentes con las notas
+= No ensino médio, os alunos precisam aprender a trabalhar sozinhos.
+@C1 +
+? ¿Qué condición pone Alberto? | Que los profesores se pongan de acuerdo | Que no haya exámenes | Que las familias elijan las tareas que hacen sus hijos
+= “Siempre que los profesores se coordinen.”
+@C1 +
+? ¿En qué coinciden al final? | Los deberes deben tener sentido y respetar el tiempo libre | Hay que eliminar los deberes en secundaria | Las familias deben corregir los deberes
+= Rosa pede tarefas com sentido para a criança; Alberto, respeito ao tempo livre.
+#ee
+Has recibido este correo de tu vecino Pedro: «Hola, la semana que viene me voy de vacaciones diez días. ¿Podrías regar mis plantas y recoger el correo? Te dejo las llaves si te parece bien. Dime qué días te vienen mejor.» Respóndele: dile si puedes ayudarle, explica qué días puedes pasar por su casa, pregúntale qué tienes que hacer exactamente y dile cómo quedáis para las llaves.|100|150
+Elige una de estas dos opciones. A) Escribe un artículo para una revista de estudiantes con el título «Lo que aprendí viviendo fuera de casa»: cuenta tu experiencia o la de alguien que conoces y da consejos. B) Escribe una reseña de un libro, una película o una serie que te haya gustado: resume el argumento sin contar el final, valora sus puntos fuertes y débiles y di a quién se la recomiendas.|150|200
+#eo
+Tarea 1 · Responde a unas preguntas sobre ti: ¿cómo es un día normal para ti?, ¿qué comida te gusta más?, ¿adónde te gustaría viajar y por qué?|0|60
+Tarea 2 · Describe esta escena como si la vieras en una foto: una cocina de casa familiar a la hora de la cena, con una persona cocinando, dos niños poniendo la mesa, un perro esperando junto a la puerta y la televisión encendida. Di qué ves, qué está haciendo cada uno y cómo crees que es esa familia.|60|180
+Tarea 3 · Imagina que llamas a una tienda porque el teléfono que compraste por internet llegó roto. Explica el problema, pregunta qué opciones tienes (cambio, reparación o devolución) y cuánto tiempo tardarán. Habla como si el empleado te respondiera.|60|150
+Tarea 4 · Habla sobre una decisión importante que hayas tomado: qué tenías que decidir, qué opciones había, qué elegiste y cómo te sientes ahora con esa decisión.|90|210
+Tarea 5 · Un ayuntamiento quiere convertir un parque en un aparcamiento para los comercios del centro. Da tu opinión: explica las ventajas y los inconvenientes, pon ejemplos y propón una solución equilibrada.|90|210
