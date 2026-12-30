@@ -418,6 +418,7 @@ function renderHome(){const done=completed().size,all=countLessons(),today=today
  ${chrStats()?`<section class="chr-home" aria-label="Escrita de caracteres"><div><span class="eyebrow">ESCRITA</span><h2>Desenhe e entenda os caracteres</h2><p>${chrStats().seen} de ${chrStats().total} praticados${chrStats().due?` · <strong>${chrStats().due} para revisar hoje</strong>`:''}</p></div>${btn('nav',chrStats().due?'Revisar caracteres':'Praticar caracteres','btn primary','data-route="caracteres"')}</section>`:''}
  <section class="stats-overview"><div class="metric"><span class="metric-icon purple">✦</span><div><small>XP CONQUISTADO</small><strong>${totalXP().toLocaleString('pt-BR')}</strong><span>Seu esforço acumulado</span></div></div><div class="metric"><span class="metric-icon orange">🔥</span><div><small>SEQUÊNCIA ATUAL</small><strong>${streakNow().days} <small>${streakNow().days===1?'dia':'dias'}</small></strong><span>${streakOpts().planDays?'Dias fora do seu plano e uma folga por semana não quebram a sequência.':'Uma folga por semana não quebra a sequência.'}${streakNow().restUsedThisWeek?' A folga desta semana já foi usada.':''}</span></div></div><div class="metric"><span class="metric-icon teal">◈</span><div><small>LIÇÕES CONCLUÍDAS</small><strong>${done}<small> / ${all}</small></strong><span>Na trilha atual</span></div></div></section>
  ${hasFrenchAteliers()?`<section class="french-home-actions" aria-label="Práticas de francês"><div><span class="eyebrow">CONTINUE EM FRANCÊS</span><h2>Escolha uma habilidade</h2></div><div class="french-home-links">${btn('nav','🎙 Conversar','btn secondary', 'data-route="conversar"')}${btn('nav','✎ Escrever','btn secondary','data-route="escrever"')}${btn('nav','♫ Escutar e pronunciar','btn secondary','data-route="acervo"')}${btn('nav','📖 Gramática aplicada','btn secondary','data-route="gramatica"')}</div></section>`:''}
+ ${weekChallenge()}
  ${studyPlanHome()}
  <section class="home-grid"><div><div class="tip-card"><span>💡</span><div><strong>Dica de aprendizado</strong><p>Ouvir, falar e revisar com frequência ajuda a fixar o que você estudou.</p></div></div></div><div><div class="section-title"><div><small>PEQUENOS PASSOS</small><h2>Seu foco de hoje</h2></div></div>${progressCard()}<div class="practice-banner"><div class="practice-bubble">◎</div><div><strong>Hora de revisar?</strong><p>${dueCount()?`${plural(dueCount(),'exercício','exercícios')} para praticar`:'Treine o que você já aprendeu'}</p></div>${btn('nav','→','btn primary small-square','data-route="praticar" aria-label="Ir para Praticar"')}</div></div></section>
  ${hasReal()?`<section class="white-panel tutor-entry"><div><h2>Fala de verdade</h2><p>Conversas do dia a dia com o jeito que as pessoas falam.</p></div>${btn('nav','Ver cenas','btn primary','data-route="fala"')}</section>`:''}
@@ -429,6 +430,18 @@ function planProgress(plan){
  const doneToday=new Set(state.sessions.filter(s=>s.courseId===cid&&s.mode==='lesson'&&s.total>0&&s.correct/s.total>=.7&&isoDay(s.timestamp)===today).map(s=>s.lessonId));
  for(const [id,at] of Object.entries(state.mastery?.[cid]||{}))if(isoDay(at)===today)doneToday.add(id);
  return buildStudyPlan(course(),plan,{today,completed:completed(),completedToday:doneToday});
+}
+// Desafio da semana (segunda a domingo): estudar em alguns dias da semana. A meta é o número de dias do plano de
+// estudos, ou 4 sem plano. Calculado das sessões: nada para salvar ou sincronizar, e recomeça toda segunda.
+function weekChallenge(){
+ const plan=streakOpts().planDays,target=plan&&plan.length<7?plan.length:plan?5:4,now=new Date(),monday=new Date(now);
+ monday.setHours(0,0,0,0);monday.setDate(monday.getDate()-((monday.getDay()+6)%7));
+ const studied=new Set(state.sessions.filter(s=>Number(s.timestamp)>=monday.getTime()).map(s=>isoDay(s.timestamp)));
+ const names=['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'],todayKey=isoDay(now);
+ const days=names.map((name,i)=>{const d=new Date(monday);d.setDate(monday.getDate()+i);const key=isoDay(d);return {name,done:studied.has(key),today:key===todayKey,planned:!plan||plan.includes(d.getDay())};});
+ const count=days.filter(d=>d.done).length,complete=count>=target;
+ const left=target-count;
+ return `<section class="white-panel week-challenge${complete?' is-complete':''}"><div class="week-head"><h2>${complete?'🏁 Desafio da semana cumprido':'Desafio da semana'}</h2><strong>${Math.min(count,target)}/${target}</strong></div><p class="muted">${complete?'Você estudou em '+plural(count,'dia','dias')+' esta semana. Um novo desafio começa na segunda.':'Estude em '+plural(target,'dia','dias')+' até domingo'+(plan?', como no seu plano':'')+'. Falta'+(left===1?'':'m')+' '+plural(left,'dia','dias')+'.'}</p><ol class="week-days" aria-label="Dias desta semana">${days.map(d=>`<li class="${d.done?'is-done':''}${d.today?' is-today':''}${d.planned?'':' is-rest'}"><span aria-hidden="true">${d.done?'✓':''}</span><small>${d.today?'hoje':d.name}</small><span class="sr-only">${d.name}: ${d.done?'estudou':d.planned?'ainda não':'descanso do plano'}</span></li>`).join('')}</ol></section>`;
 }
 function studyPlanHome(){
  const plan=readPlan(course(),state.settings);
@@ -1286,7 +1299,7 @@ function finishDay(earned){
  const st=streakNow(),today=todayXP(state.sessions),g=goal(),hit=today-earned<g&&today>=g,todayKey=isoDay(Date.now()),
   firstToday=state.sessions.filter(x=>isoDay(x.timestamp)===todayKey).length===1,n=st.days;
  const days=n===1?'1 dia':`${n} dias`;
- return `<div class="finish-day" role="status"><div class="finish-goal${hit?' is-hit':''}"><span>${hit?'🎉 Meta de hoje cumprida':'Meta de hoje'}</span><strong>${Math.min(today,g)}/${g} XP</strong></div><div class="progress-line" aria-hidden="true"><span style="width:${Math.min(100,percent(today,g))}%"></span></div><p>🔥 ${firstToday&&n>1?`Sequência de ${days}. Hoje já conta!`:n===1&&firstToday?'Sua sequência começou hoje.':n>0?`Sequência de ${days}.`:'Sua sequência começa hoje.'}</p></div>`;
+ return `<div class="finish-day" role="status"><div class="finish-goal${hit?' is-hit':''}"><span>${hit?'🎉 Meta de hoje cumprida':'Meta de hoje'}</span><strong>${Math.min(today,g)}/${g} XP</strong></div><div class="progress-line" aria-hidden="true"><span style="width:${Math.min(100,percent(today,g))}%"></span></div><p>${firstToday&&[3,7,14,30,60,100,200,365].includes(n)?`🎉 Você chegou a ${days} seguidos!`:'🔥 '+(firstToday&&n>1?`Sequência de ${days}. Hoje já conta!`:n===1&&firstToday?'Sua sequência começou hoje.':n>0?`Sequência de ${days}.`:'Sua sequência começa hoje.')}</p></div>`;
 }
 function renderFinish(){const correct=run.correct,total=runTotal(),missed=run.items.filter((x,i)=>!x.retry&&run.results[i]?.correct===false&&x.type!=='match').slice(0,6),upcoming=run.mode==='lesson'?nextLesson():null,earned=correct*10+15,mastered=run.mode!=='lesson'||correct/total>=.7,
  // Fora da lição não há reprovação, mas um treino fraco não merece troféu: os erros voltam logo para a revisão.

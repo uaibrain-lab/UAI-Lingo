@@ -1330,3 +1330,17 @@ section+section.tutor-entry{margin-top:14px}
 .finish-day p{margin:0;font-size:13px;color:var(--muted)}
 /* Deitado: os botões vêm antes, para aparecerem sem rolar; meta e sequência ficam logo abaixo, numa linha. */
 @media (orientation:landscape) and (max-height:500px){.finish-wrap .finish-actions{order:1}.finish-day{order:2;margin:10px auto 2px;padding:8px 12px;display:flex;align-items:center;gap:12px}.finish-day .finish-goal{flex:1}.finish-day .progress-line{display:none}.finish-day p{font-size:12px;white-space:nowrap}.finish-wrap .finish-missed{order:3}}
+/* UI/UX r291: desafio da semana no Início */
+.week-challenge .week-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.week-challenge .week-head h2{margin:0}
+.week-challenge .week-head strong{font-size:18px;font-variant-numeric:tabular-nums;color:var(--purple)}
+.week-challenge>p{margin:6px 0 12px}
+.week-days{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:460px}
+.week-days li{display:flex;flex-direction:column;align-items:center;gap:4px}
+.week-days li>span:first-child{width:34px;height:34px;border-radius:50%;border:2px solid var(--border);display:grid;place-items:center;font-weight:900;color:#fff}
+.week-days li.is-done>span:first-child{background:var(--purple);border-color:var(--purple)}
+.week-days li.is-today>span:first-child{border-color:var(--purple)}
+.week-days li.is-rest>span:first-child{border-style:dashed;opacity:.6}
+.week-days small{font-size:11px;color:var(--muted)}
+.week-days li.is-today small{color:var(--purple);font-weight:800}
+.week-challenge.is-complete .week-head strong{color:var(--green)}
