@@ -28,6 +28,10 @@
     "test:media": "node tools/open-media-catalog-smoke.mjs && node tools/open-media-ui-smoke.mjs"
   },
   "devDependencies": {
-    "playwright": "^1.56.1"
+    "axe-core": "4.10.3",
+    "firebase": "11.10.0",
+    "firebase-tools": "16.0.1",
+    "playwright": "^1.56.1",
+    "playwright-core": "1.63.0"
   }
 }

@@ -5,7 +5,9 @@ window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG = null;
 /* Exemplo:
 window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG = {
   apiKey: "...", authDomain: "seu-projeto.firebaseapp.com",
-  projectId: "seu-projeto", appId: "..."
+  projectId: "seu-projeto", appId: "...",
+  // Recomendado: chave de site do reCAPTCHA v3 registrada no App Check (ver docs/APP_CHECK.md).
+  appCheckSiteKey: "..."
 };
 */
 
