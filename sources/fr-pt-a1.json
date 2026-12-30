@@ -6286,7 +6286,10 @@
               ],
               "answer": "Hier j’ai travaillé",
               "tip": "Passé composé = avoir no presente + particípio: j’ai travaillé. Hier pode vir no começo ou no fim da frase.",
-              "id": "a2-pc-avoir-q4"
+              "id": "a2-pc-avoir-q4",
+              "aliases": [
+                "J’ai travaillé hier"
+              ]
             },
             {
               "type": "listen",
@@ -6420,7 +6423,10 @@
               ],
               "answer": "Ils sont arrivés hier",
               "tip": "Com être, o particípio concorda com o sujeito: ils sont arrivés (masculino plural, com -s).",
-              "id": "a2-pc-etre-q4"
+              "id": "a2-pc-etre-q4",
+              "aliases": [
+                "Hier ils sont arrivés"
+              ]
             },
             {
               "type": "listen",
@@ -6579,7 +6585,10 @@
               "prompt": "Traduza: “Ela não chegou ontem.”",
               "answer": "Elle n’est pas arrivée hier",
               "tip": "Arriver usa être, então o particípio concorda: elle n’est pas arrivée. A negação cerca o est.",
-              "id": "a2-pc-details-q7"
+              "id": "a2-pc-details-q7",
+              "aliases": [
+                "Hier elle n’est pas arrivée"
+              ]
             }
           ]
         }
@@ -7398,7 +7407,10 @@
               "prompt": "Traduza: “Nós éramos jovens.”",
               "answer": "Nous étions jeunes",
               "tip": "Être é o único com radical irregular no imparfait: ét-. Nous étions, vous étiez.",
-              "id": "a2-imparfait-q7"
+              "id": "a2-imparfait-q7",
+              "aliases": [
+                "On était jeunes"
+              ]
             }
           ]
         }
@@ -7509,7 +7521,10 @@
               ],
               "answer": "Il fera beau samedi",
               "tip": "Fera é o futuro simples de faire com il. “Il fera beau samedi” é uma previsão sobre o tempo no sábado.",
-              "id": "a2-futur-q4"
+              "id": "a2-futur-q4",
+              "aliases": [
+                "Samedi il fera beau"
+              ]
             },
             {
               "type": "listen",
@@ -7537,7 +7552,10 @@
               "prompt": "Traduza: “Eu serei médico.”",
               "answer": "Je serai médecin",
               "tip": "Être tem futuro irregular: je serai, tu seras, il sera. Profissão continua sem artigo: je serai médecin.",
-              "id": "a2-futur-q7"
+              "id": "a2-futur-q7",
+              "aliases": [
+                "Je vais être médecin"
+              ]
             }
           ]
         },
@@ -7665,7 +7683,9 @@
               "answer": "J’en veux un peu",
               "tip": "En retoma um complemento introduzido por de; un peu deixa clara a quantidade: “J’en veux un peu” significa “quero um pouco disso”.",
               "id": "a2-y-en-q7",
-              "aliases": []
+              "aliases": [
+                "J’en voudrais un peu"
+              ]
             }
           ]
         },
@@ -7769,7 +7789,10 @@
               ],
               "answer": "S’il fait beau nous irons à la plage",
               "tip": "Si se encurta para s’ só antes de il e ils: s’il fait beau. Antes de elle, fica si elle.",
-              "id": "a2-si-q4"
+              "id": "a2-si-q4",
+              "aliases": [
+                "Nous irons à la plage s’il fait beau"
+              ]
             },
             {
               "type": "listen",
@@ -8364,7 +8387,10 @@
               "prompt": "Traduza: “O livro está sobre a mesa.”",
               "answer": "Le livre est sur la table",
               "tip": "Sur indica posição sobre uma superfície: “Le livre est sur la table”. Não confunda com sous, que significa “debaixo de”.",
-              "id": "a2-logement-q7"
+              "id": "a2-logement-q7",
+              "aliases": [
+                "Le livre se trouve sur la table"
+              ]
             }
           ]
         },
@@ -8409,7 +8435,7 @@
                 "depuis",
                 "dans",
                 "il y a",
-                "pendant"
+                "en"
               ],
               "answer": "depuis",
               "tip": "Depuis + duração, com o verbo no presente, para algo que continua: je travaille ici depuis deux ans.",
@@ -8498,7 +8524,8 @@
               "tip": "Pendant indica uma duração terminada, com o verbo no passé composé: il a travaillé pendant dix ans.",
               "id": "a2-travail-q7",
               "aliases": [
-                "Il a travaillé dix ans"
+                "Il a travaillé dix ans",
+                "Il a travaillé pendant 10 ans"
               ]
             }
           ]
@@ -8630,7 +8657,8 @@
               "answer": "Mangeons",
               "tip": "O imperativo com nous equivale a “vamos + verbo”: mangeons ! = vamos comer!",
               "aliases": [
-                "Allons manger"
+                "Allons manger",
+                "On mange"
               ],
               "id": "a2-imperatif-q7"
             }
@@ -8970,7 +8998,7 @@
               "choices": [
                 "depuis",
                 "dans",
-                "il y a",
+                "pour",
                 "pendant"
               ],
               "answer": "pendant",
@@ -9014,7 +9042,10 @@
               ],
               "answer": "Je travaille ici depuis janvier",
               "tip": "Com depuis, o verbo fica no presente porque a ação continua: je travaille ici depuis janvier.",
-              "id": "a2-depuis-q4"
+              "id": "a2-depuis-q4",
+              "aliases": [
+                "Depuis janvier je travaille ici"
+              ]
             },
             {
               "type": "listen",
@@ -9803,7 +9834,7 @@
               "type": "choice",
               "prompt": "Complete: “Il ___ reste que deux places.” (só)",
               "choices": [
-                "n’y",
+                "ne pas",
                 "pas",
                 "ni",
                 "ne"
@@ -10259,7 +10290,10 @@
               ],
               "answer": "Un jour, j’ai rencontré un vieil ami",
               "tip": "Vieux vira vieil antes de substantivo masculino com vogal: un vieil ami. O mesmo vale para beau → bel.",
-              "id": "a2-recit-q4"
+              "id": "a2-recit-q4",
+              "aliases": [
+                "J’ai rencontré un vieil ami un jour"
+              ]
             },
             {
               "type": "listen",
@@ -10989,7 +11023,9 @@
               "prompt": "Traduza: “Aguardo notícias suas.”",
               "answer": "J’attends de tes nouvelles",
               "aliases": [
-                "J’attends de vos nouvelles"
+                "J’attends de vos nouvelles",
+                "Dans l’attente de tes nouvelles",
+                "Dans l’attente de vos nouvelles"
               ],
               "tip": "Attendre des nouvelles de quelqu’un: j’attends de tes nouvelles (com tu) ou de vos nouvelles (com vous).",
               "id": "a2-courriel-q7"
@@ -11048,7 +11084,7 @@
               "prompt": "Complete: “___ Noël !”",
               "choices": [
                 "Joyeuse",
-                "Bon",
+                "Joyeuses",
                 "Heureuse",
                 "Joyeux"
               ],
@@ -11094,7 +11130,10 @@
               ],
               "answer": "La veille, nous dînons en famille",
               "tip": "La veille é a véspera: la veille de Noël. Le lendemain é o dia seguinte.",
-              "id": "a2-fetes-q4"
+              "id": "a2-fetes-q4",
+              "aliases": [
+                "Nous dînons en famille la veille"
+              ]
             },
             {
               "type": "listen",
