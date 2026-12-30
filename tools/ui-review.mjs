@@ -56,7 +56,9 @@ async function audit(page,label,device){
   const nav=document.querySelector('.mobile-nav');let covered=[];
   if(nav&&visible(nav)){const nr=nav.getBoundingClientRect();
    covered=interactive.filter(el=>!nav.contains(el)&&!el.closest('.mobile-sheet,.more-sheet,[role=dialog]')).filter(el=>{const r=el.getBoundingClientRect();return r.bottom>nr.top+2&&r.top<nr.bottom&&document.scrollingElement.scrollHeight-window.scrollY-vh<=1;}).slice(0,6).map(el=>({el:sel(el),name:name(el)}));}
-  return {scrollWidth:document.documentElement.scrollWidth,viewport:vw,overflow,small,coveredByNav:covered,title:document.title,h1:document.querySelector('h1')?.textContent?.trim()?.slice(0,80)||null,theme:document.documentElement.dataset.theme||null};
+  // Texto visível com letra menor que 11 px (difícil de ler no celular).
+  const tiny=[];for(const el of document.querySelectorAll('body *')){if(tiny.length>=8)break;const own=[...el.childNodes].some(n=>n.nodeType===3&&n.textContent.trim().length>1);if(!own||!visible(el))continue;const fs=parseFloat(getComputedStyle(el).fontSize);if(fs<11)tiny.push({el:sel(el),size:Math.round(fs*10)/10,text:el.textContent.replace(/\s+/g,' ').trim().slice(0,40)});}
+  return {scrollWidth:document.documentElement.scrollWidth,viewport:vw,overflow,small,tiny,coveredByNav:covered,title:document.title,h1:document.querySelector('h1')?.textContent?.trim()?.slice(0,80)||null,theme:document.documentElement.dataset.theme||null};
  },MIN_TARGET);
  let axe=null;
  if(axeSource){
@@ -530,6 +532,8 @@ lines.push('','## Plano ter, qui e sáb',`- ${JSON.stringify(report.planDays||{}
 lines.push('','## Botão Voltar do celular',...(report.back||[]).map(b=>`- ${b.label}: página ${b.current||'-'} · teoria ${b.theory?'aberta':'fechada'} · exercício ${b.run?'aberto':'fechado'} · confirmação ${b.confirm?'sim':'não'} · no app ${b.inApp?'sim':'NÃO'}`));
 lines.push('','## Baixar curso para uso offline',`- ${report.offlineDownload||'não testado'}`);
 lines.push('','## Sem internet, nível não baixado',`- ${JSON.stringify(report.offlineLevel||{})}`);
+{const seen=new Map();for(const sc of report.screens||[])for(const t of sc.tiny||[]){const k=t.el+' '+t.size;if(!seen.has(k))seen.set(k,{...t,where:`${sc.device} · ${sc.label}`});}
+ lines.push('','## Texto pequeno (menos de 11 px)',...([...seen.values()].slice(0,40).map(t=>`- ${t.size}px \`${t.el}\` “${t.text}” (${t.where})`)),seen.size?'':'- nenhum');}
 lines.push('','## Cartão: tocar vira',...Object.entries(report.cardTap||{}).map(([d,v])=>`- ${d}: ${v?'sim':'**não**'}`));
 lines.push('','## Teclado aberto',...(report.keyboard||[]).map(k=>`- ${k.device} ${k.kind}: campo ${k.fieldVisible?'visível':'**encoberto**'} · botão Verificar ${k.checkVisible?'visível':'abaixo (rolar)'}${k.enterChecks===undefined?'':k.enterChecks?' · Enter corrige':' · **Enter não corrige**'}`));
 lines.push('','## Totais axe',...Object.entries(axeTotals).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`));
