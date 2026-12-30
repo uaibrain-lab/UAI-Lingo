@@ -599,6 +599,26 @@ _ la gran ciudad de [Sevilla]
 text:
 No ha muchos años que de un lugar de Estremadura salió un hidalgo, nacido de padres nobles, el cual, como un otro Pródigo, por diversas partes de España, Italia y Flandes anduvo gastando así los años como la hacienda; y, al fin de muchas peregrinaciones, muertos ya sus padres y gastado su patrimonio, vino a parar a la gran ciudad de Sevilla, donde halló ocasión muy bastante para acabar de consumir lo poco que le quedaba.
 
+@ tres-fechas | B1 | historia | Tres fechas | A:leyendas_becquer_1208_librivox/leyendas_21_becquer_64kb.mp3 | https://archive.org/details/leyendas_becquer_1208_librivox
+credit: Gustavo Adolfo Bécquer, Leyendas, voluntários do LibriVox · domínio público
+intro: O começo de “Tres fechas”, de Bécquer: o narrador guarda três datas anotadas num caderno de desenhos de Toledo. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Dónde están escritas las tres fechas? | En una cartera de dibujo | En una carta de amor | En la pared de una iglesia | En un libro de historia
+= “En una cartera de dibujo que conservo aún… hay escritas tres fechas”.
+? ¿Qué más hay en la cartera? | Apuntes ligeros | Fotos antiguas | Dinero | Cartas de su familia
+= “llena de ligeros apuntes”: esboços rápidos.
+? ¿Dónde hizo esos apuntes? | En sus excursiones a Toledo | En su casa de Sevilla | En un viaje a Francia | En la universidad
+= “durante algunas de mis excursiones semiartísticas a la ciudad de Toledo”.
+? ¿Cómo describe el narrador lo que pasó en esas fechas? | Como algo poco importante | Como algo terrible | Como el mejor día de su vida | Como un secreto de Estado
+= “son hasta cierto punto insignificantes”.
+_ llena de ligeros [apuntes]
+_ hay escritas tres [fechas]
+_ hasta cierto punto [insignificantes]
+* la cartera de dibujo = a pasta de desenhos
+* el apunte = o esboço, a anotação
+* hasta cierto punto = até certo ponto
+text:
+En una cartera de dibujo que conservo aún llena de ligeros apuntes, hechos durante algunas de mis excursiones semiartísticas a la ciudad de Toledo, hay escritas tres fechas. Los sucesos de que guardan la memoria estos números, son hasta cierto punto insignificantes.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
