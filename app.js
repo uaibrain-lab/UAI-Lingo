@@ -892,7 +892,7 @@ function renderPicker(){return `<section class="picker"><span class="eyebrow">BO
 function renderCourses(){
  const immersion=allCourses().filter(c=>c.coverage==='immersion'&&!c.merged).length;
  return `<div class="page-heading"><div><span class="eyebrow">▦ SEUS IDIOMAS</span><h1>Um mundo de idiomas.</h1><p>Cada idioma guarda o próprio progresso.</p></div>${freeChip()}</div>
- ${courseList()}<p class="muted small">Imersão · ${immersion} variantes, com currículo A1–C2 do FreeLingo adaptado para estudo local.</p>
+ ${courseList()}${immersion?`<p class="muted small">${immersion===1?'1 destes cursos usa':immersion+' destes cursos usam'} lições de imersão do A1 ao C2, adaptadas do FreeLingo.</p>`:''}
  <div class="callout"><span>✦</span><div><strong>Quer criar um novo idioma?</strong><p>No estúdio, você monta suas próprias lições sem precisar programar.</p></div>${btn('nav','Abrir estúdio →','btn secondary','data-route="estudio"')}</div>
  <p class="muted small open-source-attribution">UAI-Lingo · <a href="https://github.com/uaibrain-lab/UAI-Lingo/tree/main" target="_blank" rel="noopener noreferrer">Código-fonte (AGPL-3.0)</a> · Conteúdo de imersão adaptado de <a href="https://github.com/ArtCC/freelingo/tree/3eb525375ca7285c8443dc1fd66bd39321332970" target="_blank" rel="noopener noreferrer">FreeLingo / ArtCC</a>.</p>`;
 }

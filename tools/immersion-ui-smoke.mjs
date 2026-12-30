@@ -39,7 +39,7 @@ for(const c of sampleCourses.filter(c=>c.coverage==='immersion'&&!c.merged)){
  }
  assert(main.innerHTML.includes(l.exercises.length+'/'+l.exercises.length));assert.equal(saved().sessions.length,++n);assert.equal(saved().sessions.at(-1).courseId,c.id);
  assert.equal(Object.keys(saved().mastery[c.id]).length,1);
- await act('finish-return');await act('nav',{route:'cursos'});assert.match(main.innerHTML,/Imersão · 3 variantes/);
+ await act('finish-return');await act('nav',{route:'cursos'});assert.match(main.innerHTML,/3 destes cursos usam lições de imersão/);
 }
 assert.equal(Object.keys(saved().courseOnboarding).length,3);assert.equal(saved().sessions.length,3);
 console.log('PASS real handlers: catalog, onboarding, theory/voice locale, first lesson completed with full score in every immersion variant, isolated progress');
