@@ -76,8 +76,8 @@ try{
  for(const route of ['aprender','praticar','progresso']){
   await page.click(`[data-action="nav"][data-route="${route}"]`,{timeout:5000}).catch(()=>{});
   await page.waitForTimeout(700);
-  const shown=await page.evaluate(r=>document.querySelector(`[data-route="${r}"][aria-current="page"]`)!==null,route);
-  ok(`sem internet: ${route} abre`,shown);
+  const seen=await page.evaluate(r=>({shown:document.querySelector(`[data-route="${r}"][aria-current="page"]`)!==null,crumb:document.querySelector('.crumb strong')?.textContent||'',h1:document.querySelector('h1')?.textContent?.slice(0,80)||'',boot:document.querySelector('#app .boot')?.textContent||'',hash:location.hash}),route);
+  ok(`sem internet: ${route} abre`,seen.shown,JSON.stringify(seen));
  }
  const legacyOffline=await page.evaluate(async()=>{try{const r=await fetch('./store.js');return r.status;}catch(e){return String(e);}});
  ok('sem internet: endereço antigo de módulo vem do cache novo',legacyOffline===200,String(legacyOffline));
