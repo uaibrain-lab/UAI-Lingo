@@ -18,7 +18,7 @@ export const NATURAL_EN_A1={
   quiz:Q('Alguém diz “Nice to meet you!”. O que responder?','You too!',['Me too meet!','Nice to meet me!','Yes, nice.'],'You too = igualmente. Também vale Nice to meet you too.')},
  polite:{intro:'Educação em inglês é muito marcada: please e thank you aparecem o tempo todo, e Sorry serve para pedir desculpa e para pedir licença.',lines:[
   L('Thanks a lot!','Valeu! / Muito obrigado!','Thanks é mais comum que Thank you entre amigos.'),
-  L('No problem! / No worries!','Imagina! / De nada!','Respostas comuns a Thanks; You’re welcome é mais formal.'),
+  L('No worries!','Imagina! / De nada!','Resposta comum a Thanks, como No problem!; You’re welcome é mais formal.'),
   L('Sorry, can I get past?','Com licença, posso passar?','Sorry também pede passagem, como “com licença”. Get past = passar por alguém.'),
   L('Excuse me, is this seat taken?','Com licença, esse lugar está ocupado?','Excuse me para chamar a atenção de alguém.','neutro')],
   quiz:Q('Seu amigo diz “Thanks!”. Qual resposta soa mais natural entre amigos?','No worries!',['You are welcome very much.','Not thanks.','Of nothing!'],'No worries e No problem são as respostas mais comuns no dia a dia.')},
