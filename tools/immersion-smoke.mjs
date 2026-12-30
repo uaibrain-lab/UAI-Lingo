@@ -1,14 +1,14 @@
 // Validate all 36 real packs and the same lazy browser loader, not synthetic data.
 import assert from 'node:assert/strict';
-import {diagnosticBank} from '../diagnostic-bank.js';
+import {diagnosticBank} from '../src/diagnostic-bank.js';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {gunzipSync} from 'node:zlib';
-import {sampleCourses,courseManifest,ensureAllBuiltInLevels,allLessons,isBuiltInLevelLoaded,isCorrectForLocale} from '../data.js';
-import {createPlacement,gradePlacement} from '../placement.js';
-import {tutorMaterial,lookupCoursePhrase} from '../tutor-course.js';
-import {blank,completedMap,mergeProgress,recordReview} from '../store.js';
-import {sessionShards} from '../account-sync-model.js';
+import {sampleCourses,courseManifest,ensureAllBuiltInLevels,allLessons,isBuiltInLevelLoaded,isCorrectForLocale} from '../src/data.js';
+import {createPlacement,gradePlacement} from '../src/placement.js';
+import {tutorMaterial,lookupCoursePhrase} from '../src/tutor-course.js';
+import {blank,completedMap,mergeProgress,recordReview} from '../src/store.js';
+import {sessionShards} from '../src/account-sync-model.js';
 const locales=['es-ES','it-IT','de-DE','ja-JP','ru-RU','zh-CN'];
 const levels=['A1','A2','B1','B2','C1','C2'], courses=sampleCourses.filter(c=>c.coverage==='immersion');
 assert.deepEqual(courses.map(c=>c.locale),locales);
@@ -71,7 +71,7 @@ assert(!isCorrectForLocale({answer:'가'},'카','ko-KR'));
 const processBackup=globalThis.process;
 try {
  globalThis.process=undefined;
- const runtime=await import('../data.js?immersion-browser');
+ const runtime=await import('../src/data.js?immersion-browser');
  const c=runtime.sampleCourses.find(x=>x.locale==='ja-JP');
  assert(!runtime.isBuiltInLevelLoaded(c.id,'A1'));assert(runtime.needsOutline(c)&&c.lessonCount>200);
  await assert.rejects(()=>runtime.ensureOutline(c.id,async url=>{const bad=fs.readFileSync(url);bad[40]^=1;return new Response(bad);}),/Integridade/);assert(runtime.needsOutline(c));

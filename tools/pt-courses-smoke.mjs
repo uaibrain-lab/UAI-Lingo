@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {gunzipSync} from 'node:zlib';
-import {unitTestQuestions,scoreUnitTest} from '../learning.js';
+import {unitTestQuestions,scoreUnitTest} from '../src/learning.js';
 import {PT_COURSES,PT_TEXTS} from '../sources/pt-courses.js';
 for(const {courseId,lectures,unitTests} of [...PT_COURSES,...PT_TEXTS]){
  const textsOnly=PT_TEXTS.some(c=>c.courseId===courseId),cjk=/-(ja|zh)-/.test(courseId),count=courseId==='fl-ru-ru'?48:42;// o russo tem 8 unidades por nível

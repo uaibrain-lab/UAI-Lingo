@@ -2,13 +2,13 @@
 // abre a oficina e volta para a mesma lição, sem mudar IDs nem progresso das trilhas.
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {ENGLISH_GRAMMAR_LINKS,ENGLISH_CULTURE_LINKS,englishGrammarStatus} from '../english-parcours.js';
-import {ENGLISH_SOUND_LINKS} from '../english-sons-parcours.js';
-import {englishSounds} from '../english-sons.js';
+import {ENGLISH_GRAMMAR_LINKS,ENGLISH_CULTURE_LINKS,englishGrammarStatus} from '../src/english-parcours.js';
+import {ENGLISH_SOUND_LINKS} from '../src/english-sons-parcours.js';
+import {englishSounds} from '../src/english-sons.js';
 // Oficinas de sons: todas as 192 lições têm pelo menos uma, e só com oficinas que existem.
 {const ids=new Set(englishSounds.map(x=>x.id));for(const lv of ['a1','a2','b1','b2','c1','c2'])for(const u of JSON.parse(readFileSync(new URL(`../content/en-pt-a1-${lv}.json`,import.meta.url),'utf8')).units)for(const l of u.lessons){assert.ok(ENGLISH_SOUND_LINKS[l.id]?.length,`lição ${lv} sem oficina de sons: ${l.id}`);for(const x of ENGLISH_SOUND_LINKS[l.id])assert.ok(ids.has(x.id),x.id);}}
-import {grammarModules} from '../english-grammar.js';
-import {englishCultureModules} from '../english-culture.js';
+import {grammarModules} from '../src/english-grammar.js';
+import {englishCultureModules} from '../src/english-culture.js';
 const ids=new Set(grammarModules.map(m=>m.id));
 assert.ok(Object.keys(ENGLISH_GRAMMAR_LINKS).length>=192);assert.equal(new Set(Object.values(ENGLISH_GRAMMAR_LINKS).flat().map(m=>m.id)).size,grammarModules.length,'toda oficina ligada a uma lição');
 for(const list of Object.values(ENGLISH_GRAMMAR_LINKS))for(const m of list){assert.ok(ids.has(m.id),m.id);assert.equal(m.title,grammarModules.find(x=>x.id===m.id).title);}
@@ -25,7 +25,7 @@ globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('read-theory',{id:'thereis'});await until(/GRAMÁTICA DO INGLÊS/,()=>act('read-theory',{id:'thereis'}));
 assert.match(main.innerHTML,/REFORÇO OPCIONAL · GRAMÁTICA DO INGLÊS/);assert.match(main.innerHTML,/There is e there are/);
 await act('lesson-grammar-open',{id:'there-is',lesson:'thereis'});await until(/There’s a great café on the corner/,()=>act('nav',{route:'gramatica'}));

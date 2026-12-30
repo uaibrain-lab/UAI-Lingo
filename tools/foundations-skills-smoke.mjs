@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
-import {english} from '../data.js';
-import {independentFoundationIds} from '../independent-foundations.js';
-import {unitTestQuestions,scoreUnitTest,displayChoices} from '../learning.js';
-import {competencyStats} from '../skills.js';
-import {blank,sanitizeState,mergeProgress} from '../store.js';
+import {english} from '../src/data.js';
+import {independentFoundationIds} from '../src/independent-foundations.js';
+import {unitTestQuestions,scoreUnitTest,displayChoices} from '../src/learning.js';
+import {competencyStats} from '../src/skills.js';
+import {blank,sanitizeState,mergeProgress} from '../src/store.js';
 
 // Recorte apenas da lição original: novo teste verifica o banco composto completo.
 const legacyUnit=(u)=>{const first=u.lessons[0].id;return {...u,lessons:[u.lessons[0]],independentAssessment:{...u.independentAssessment,skip:u.independentAssessment.skip.filter(q=>q.lessonId===first),placement:u.independentAssessment.placement.filter(q=>q.lessonId===first)}};};

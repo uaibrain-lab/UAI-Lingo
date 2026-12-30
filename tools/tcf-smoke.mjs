@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
-import {estimateLevel,countWords,clock,readResults,SECTIONS,SETS,CANADA,canadaPack,sectionSpec} from '../tcf.js';
+import {estimateLevel,countWords,clock,readResults,SECTIONS,SETS,CANADA,canadaPack,sectionSpec} from '../src/tcf.js';
 const root=new URL('../',import.meta.url);execFileSync(process.execPath,['tools/build-tcf.mjs','--check'],{cwd:root});
 const course=JSON.stringify([1,2].map(n=>fs.readFileSync(new URL(`sources/fr-lectures-${n}.txt`,root),'utf8')));
 for(const n of SETS){const p=JSON.parse(fs.readFileSync(new URL(`content/tcf/${n}.json`,root)));const ids=new Set(),pos=[0,0,0,0];

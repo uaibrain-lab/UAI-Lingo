@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {blank,sanitizeState,mergeProgress} from '../store.js';
-import {SHARDS,shardFor,writingShards,safeWritingPayload,mergeWriting,accountGuard,hasLocalProgress,sessionShards,safeSessionPayload,serializeCloudSession,assertCloudSyncCoverage} from '../account-sync-model.js';
-import {frenchListening,validateFrenchExtension} from '../francais-escuta.js';
+import {blank,sanitizeState,mergeProgress} from '../src/store.js';
+import {SHARDS,shardFor,writingShards,safeWritingPayload,mergeWriting,accountGuard,hasLocalProgress,sessionShards,safeSessionPayload,serializeCloudSession,assertCloudSyncCoverage} from '../src/account-sync-model.js';
+import {frenchListening,validateFrenchExtension} from '../src/francais-escuta.js';
 const files=name=>readFileSync(new URL('../'+name,import.meta.url),'utf8');
 const initial=blank();assert.equal(hasLocalProgress(initial),false);assert.equal(initial.ownerUid,null);
 let a=sanitizeState({...initial,ownerUid:'UidAa55',writing:{'francais38:fr-pt-a1:listen:tv5-ne:notes':'Texto original'},writingUpdatedAt:{'francais38:fr-pt-a1:listen:tv5-ne:notes':100}});
@@ -26,8 +26,8 @@ const cfg=JSON.parse(files('firebase.json'));assert.equal(cfg.hosting.public,'.'
 assert.match(files('firebase-config.js'),/CONFIG = null/);
 assert.equal(validateFrenchExtension(),true);assert.equal(frenchListening.length,24);assert.equal(frenchListening.filter(x=>x.mediaType==='musica').length,9);
 assert.ok(frenchListening.filter(x=>x.mediaType==='musica').every(x=>x.theory?.explain.length>=80&&x.prompts.length===3));
-const app=files('app.js');assert.match(app,/action==='link-local-account'/);assert.match(app,/login-email/);assert.match(app,/recovered:/);assert.match(app,/e\.theory\.concept/);
-const backend=files('firebase-sync.js');assert.match(backend,/signInWithEmailAndPassword/);assert.match(backend,/sendPasswordResetEmail/);assert.match(backend,/runTransaction/);assert.match(backend,/queryChanged/);assert.match(backend,/SYNC2\.collection/);assert.match(backend,/readLegacy/);
+const app=files('src/app.js');assert.match(app,/action==='link-local-account'/);assert.match(app,/login-email/);assert.match(app,/recovered:/);assert.match(app,/e\.theory\.concept/);
+const backend=files('src/firebase-sync.js');assert.match(backend,/signInWithEmailAndPassword/);assert.match(backend,/sendPasswordResetEmail/);assert.match(backend,/runTransaction/);assert.match(backend,/queryChanged/);assert.match(backend,/SYNC2\.collection/);assert.match(backend,/readLegacy/);
 
 // Detailed response IDs cannot be lost when session history moves between devices.
 const trace={id:'s-detailed',courseId:'fr-pt-a1',lessonId:'l1',mode:'lesson',timestamp:111,correct:1,total:2,xp:15,details:[{id:'q1',type:'choice',correct:true},{id:'q2',type:'listen',correct:false}]};

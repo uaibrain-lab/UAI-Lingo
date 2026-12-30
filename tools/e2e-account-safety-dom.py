@@ -4,7 +4,7 @@ from playwright.sync_api import sync_playwright, expect
 import re,shutil
 r=Path(__file__).resolve().parents[1]
 sources={f.name:f.read_text('utf-8') for f in r.glob('*.js')}
-sources['data.js']=sources['data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
+sources['src/data.js']=sources['src/data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
 packs={str(f.relative_to(r)).replace('\\','/'):f.read_text('utf-8') for f in (r/'content').glob('*.json')}
 h=(r/'index.html').read_text('utf-8')
 h=re.sub(r'<script[^>]*>.*?</script>','',h,flags=re.S)
@@ -19,7 +19,7 @@ bootstrap=r'''(payload) => {
  const local=new Map();Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>local.get(k)||null,setItem:(k,v)=>local.set(k,String(v)),removeItem:k=>local.delete(k)}});
  window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG=null;
  window.fetch=request=>{const key=new URL(String(request)).pathname.slice(1);return Promise.resolve(key in packs?new Response(packs[key],{status:200,headers:{'Content-Type':'application/json'}}):new Response('missing',{status:404}));};
- return import(urlFor('app.js')).then(()=>true);
+ return import(urlFor('src/app.js')).then(()=>true);
 }'''
 with sync_playwright() as p:
  b=p.chromium.launch(headless=True,executable_path=shutil.which('chromium'),args=['--no-sandbox','--disable-dev-shm-usage'])

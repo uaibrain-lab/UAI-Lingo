@@ -31,7 +31,7 @@ const idb=new FakeIDB();
 const ls=new Map();
 globalThis.window=globalThis;globalThis.indexedDB=idb;
 globalThis.localStorage={getItem:k=>ls.get(k)??null,setItem:(k,v)=>ls.set(k,v)};
-const {blank,load,save,prepareSave,sanitizeState,recordReview}=await import('../store.js');
+const {blank,load,save,prepareSave,sanitizeState,recordReview}=await import('../src/store.js');
 
 const T0=1_800_000_000_000;
 const big=()=>{

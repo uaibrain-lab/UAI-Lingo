@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {oralFocus,oralRetryKey,oralObservations,oralComparison} from '../oral-rehearsal.js';
-import {conversations} from '../conversation-practice.js';
-import {blank,sanitizeState} from '../store.js';
+import {oralFocus,oralRetryKey,oralObservations,oralComparison} from '../src/oral-rehearsal.js';
+import {conversations} from '../src/conversation-practice.js';
+import {blank,sanitizeState} from '../src/store.js';
 assert.equal(Object.keys(oralFocus).length,6);
 assert.equal(conversations.length,64);
 for(const c of conversations){const result=oralObservations(c.level,c.turns[0].example);assert.ok(result.words>0);assert.ok(result.focus.length>25);assert.match(result.note,/não medem pronúncia/);}
@@ -27,5 +27,5 @@ const restored=sanitizeState(JSON.parse(JSON.stringify(state)));
 assert.equal(restored.writing[original],state.writing[original]);assert.equal(restored.writing[retry],state.writing[retry]);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/oral-rehearsal\.js/);assert.match(sw,/v676-natural/);
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
-assert.match(readFileSync(new URL('../app.js',import.meta.url),'utf8'),/speaking-save-retry/);
+assert.match(readFileSync(new URL('../src/app.js',import.meta.url),'utf8'),/speaking-save-retry/);
 console.log('PASS oral-rehearsal: all levels, text-only indicators, revision deltas, user data separation, bounded input and offline cache.');

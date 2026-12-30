@@ -1,6 +1,6 @@
 import fs from 'node:fs';
-import {mediaCatalog,mediaPlayback,validateMediaCatalog,validateMediaEntry,mediaForLang,filterMediaForLang,courseLang,MEDIA_LANGS,MEDIA_KINDS} from '../open-media-catalog.js';
-import {courseManifest} from '../course-manifest.js';
+import {mediaCatalog,mediaPlayback,validateMediaCatalog,validateMediaEntry,mediaForLang,filterMediaForLang,courseLang,MEDIA_LANGS,MEDIA_KINDS} from '../src/open-media-catalog.js';
+import {courseManifest} from '../src/course-manifest.js';
 const ok=(c,m)=>{if(!c){console.error('FAIL',m);process.exit(1);}};
 ok(validateMediaCatalog().length===0,'catálogo válido: '+validateMediaCatalog().join('; '));
 ok(mediaCatalog.length>=295,'catálogo multimídia expandido');
@@ -91,8 +91,8 @@ for(const id of ['it-easy-248','it-easy-247']){
 const restricted=mediaCatalog.find(e=>e.id==='fr-innerfrench-08');
 ok(restricted?.licenseClass==='link-only'&&!mediaPlayback(restricted),'Apple Podcasts sem iframe');
 // integração
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 ok(app.includes("music:'Música',podcast:'Podcast'"),'categorias na página de fontes');
 ok(/renderSources/.test(app)&&/fontes:renderSources/.test(app)&&app.includes("'fontes'"),'página fontes ligada no app');
-ok(fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8').includes('./open-media-catalog.js'),'precache do catálogo');
+ok(fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8').includes('./src/open-media-catalog.js'),'precache do catálogo');
 console.log('open-media-catalog-smoke OK',mediaCatalog.length,'entradas');

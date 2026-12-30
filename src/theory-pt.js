@@ -15,7 +15,7 @@ export async function ensurePt(courseId,level,course,fetcher=(...a)=>fetch(...a)
  const key=`${courseId}:${level}`;
  if(!hasPt(courseId,level)||packs.has(key))return packs.get(key)||null;
  if(!pending.has(key))pending.set(key,(async()=>{
-  const response=await fetcher(new URL(`./content/${isEnglishHelp(courseId)?'en':'pt'}/${courseId}-${level.toLowerCase()}.json`,import.meta.url));
+  const response=await fetcher(new URL(`../content/${isEnglishHelp(courseId)?'en':'pt'}/${courseId}-${level.toLowerCase()}.json`,import.meta.url));
   if(!response.ok)throw Error(`Tradução indisponível (${response.status}).`);
   const pack=await response.json();
   if(pack.schemaVersion!==1||pack.courseId!==courseId||pack.level!==level)throw Error('Tradução incompatível.');

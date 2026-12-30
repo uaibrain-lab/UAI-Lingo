@@ -12,7 +12,7 @@ if(isNode){
  ({frenchCourse:frenchPreview}=await import('./francais-a1.js'));
  additionalCourses=fromManifest();
  const {readFileSync}=await import('node:fs');
- for(const c of additionalCourses)if(c.outline)c.units=JSON.parse(readFileSync(new URL(c.outline.file,import.meta.url),'utf8')).units;
+ for(const c of additionalCourses)if(c.outline)c.units=JSON.parse(readFileSync(new URL(c.outline.file,new URL('../',import.meta.url)),'utf8')).units;
 }else{
  english=deepClone(courseManifest.courses['en-pt-a1']);
  frenchPreview=deepClone(courseManifest.courses['fr-pt-a1']);
@@ -39,7 +39,7 @@ export async function ensureOutline(id,fetcher=defaultFetcher){
  const target=builtin(id);if(!needsOutline(target))return target;
  const key=`outline:${id}`;
  if(!pending.has(key))pending.set(key,(async()=>{
-  const bytes=await verified(await fetcher(new URL(target.outline.file,import.meta.url)),target.outline.sha256,'o índice do curso');
+  const bytes=await verified(await fetcher(new URL(target.outline.file,new URL('../',import.meta.url))),target.outline.sha256,'o índice do curso');
   const parsed=JSON.parse(new TextDecoder().decode(bytes));
   if(parsed.courseId!==id||!Array.isArray(parsed.units)||!parsed.units.length)throw Error('Índice do curso incompatível.');
   if(!target.units.length)target.units.push(...parsed.units);return target;
@@ -54,7 +54,7 @@ export async function ensureBuiltInLevel(id,level,fetcher=defaultFetcher){
  if(!pack||loaded.has(key))return builtin(id);
  if(!pending.has(key)){
   const request=(async()=>{
-   const response=await fetcher(new URL(pack.file,import.meta.url));
+   const response=await fetcher(new URL(pack.file,new URL('../',import.meta.url)));
    if(!response.ok)throw Error(`Falha ao carregar ${level} (${response.status}).`);
    const bytes=new Uint8Array(await response.arrayBuffer());
    if(bytes.byteLength!==pack.bytes)throw Error(`Pacote ${level} incompleto.`);

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {blank} from '../store.js';
-import {createAutoSyncScheduler,cloudProgressSignature,syncMetadata,setSyncMetadata,mergeSyncResponse,classifySyncError,SYNC_POLICY,validRemoteRevision,canSkipRemoteShards,nextRemoteRevision} from '../auto-sync.js';
+import {blank} from '../src/store.js';
+import {createAutoSyncScheduler,cloudProgressSignature,syncMetadata,setSyncMetadata,mergeSyncResponse,classifySyncError,SYNC_POLICY,validRemoteRevision,canSkipRemoteShards,nextRemoteRevision} from '../src/auto-sync.js';
 
 let t=1_000_000,eligible=true,dirty=false,lastSyncedAt=t,lastResult=null, calls=[],fail=null;
 const tasks=new Map();let id=0;

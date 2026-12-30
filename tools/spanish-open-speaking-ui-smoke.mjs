@@ -1,7 +1,7 @@
 // Interface (DOM simulado): Conversar do espanhol mostra 128 desafios abertos (64 cenários), abre um em espanhol,
 // salva uma resposta e, ao trocar para o inglês e voltar, cada curso mostra só os seus desafios.
 import assert from 'node:assert/strict';
-import {openSpeakingChallenges,validateOpenChallenges} from '../spanish-defis.js';
+import {openSpeakingChallenges,validateOpenChallenges} from '../src/spanish-defis.js';
 import {readFileSync} from 'node:fs';
 const esPack=JSON.parse(readFileSync(new URL('../content/oficinas/es.json',import.meta.url),'utf8'));const frenchDialogue=id=>esPack.conversations.find(c=>c.id===id);
 assert.equal(validateOpenChallenges(),true);assert.equal(openSpeakingChallenges.length,64);
@@ -18,7 +18,7 @@ globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'conversar'});await until(/Desafios abertos — 128 situações/,()=>act('nav',{route:'conversar'}));
 assert.match(main.innerHTML,/Conversas guiadas/);assert.match(main.innerHTML,/Desafios abertos — 128 situações/);
 assert.equal((main.innerHTML.match(/data-action="challenge-open"/g)||[]).length,64);

@@ -12,7 +12,7 @@ globalThis.location={hash:'',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#app')return main;if(sel==='#toast')return toast;return null;},querySelectorAll(){return [];},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'conversar'});for(let i=0;i<150&&!/No bar de tapas/.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(i%20===19)await act('nav',{route:'conversar'});}
 assert.match(main.innerHTML,/No bar de tapas/,'conversa nova aparece na lista');assert.match(main.innerHTML,/Primeiro encontro/);
 const count=(main.innerHTML.match(/data-action="of-open"/g)||[]).length;assert.equal(count,64,`64 conversas na lista (${count})`);

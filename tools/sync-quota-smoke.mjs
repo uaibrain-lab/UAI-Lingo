@@ -2,12 +2,12 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {gunzipSync} from 'node:zlib';
-import {blank,recordReview} from '../store.js';
-import {SYNC2,buildChunks,chunkHash,mergeItems,validateChunkDoc,reviewChunkId,writingChunkId} from '../sync-v2-model.js';
-import {syncV2,V2_POLICY} from '../sync-v2-engine.js';
-import {mergeWriting} from '../account-sync-model.js';
-import {cardKey} from '../word-bank.js';
-import * as chars from '../character-data.js';
+import {blank,recordReview} from '../src/store.js';
+import {SYNC2,buildChunks,chunkHash,mergeItems,validateChunkDoc,reviewChunkId,writingChunkId} from '../src/sync-v2-model.js';
+import {syncV2,V2_POLICY} from '../src/sync-v2-engine.js';
+import {mergeWriting} from '../src/account-sync-model.js';
+import {cardKey} from '../src/word-bank.js';
+import * as chars from '../src/character-data.js';
 const DAY=864e5,T0=Date.UTC(2028,0,10,12),clone=x=>JSON.parse(JSON.stringify(x));
 class Server{docs=new Map();reads=0;writes=0;clock=0;
  async queryChanged(c){const o=[...this.docs].filter(([,d])=>d.rev>c).map(([id,d])=>({id,...clone(d)})).sort((a,b)=>a.rev-b.rev);this.reads+=Math.max(1,o.length);return o;}

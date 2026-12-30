@@ -1,6 +1,6 @@
 // Real app handlers/rendering on minimal DOM; no physical browser or microphone.
 import assert from 'node:assert/strict';
-import {sampleCourses,ensureAllBuiltInLevels} from '../data.js';
+import {sampleCourses,ensureAllBuiltInLevels} from '../src/data.js';
 for(const c of sampleCourses)if(c.coverage==='immersion')await ensureAllBuiltInLevels(c.id);
 const fields=new Map(),handlers={},storage=new Map(),utterances=[];
 const main={innerHTML:'',addEventListener(){}},tutor={innerHTML:'',querySelector(){return null;}},toast={textContent:'',className:'',classList:{add(){},remove(){}}};
@@ -13,7 +13,7 @@ globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.
 globalThis.SpeechSynthesisUtterance=class {constructor(text){this.text=text;}};
 globalThis.speechSynthesis={cancel(){},getVoices(){return sampleCourses.map(c=>({lang:c.locale}));},speak(utter){utterances.push(utter);}};
 window.speechSynthesis=speechSynthesis;
-await import('../app.js');await new Promise(r=>setTimeout(r,3));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,3));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,12));};
 const saved=()=>JSON.parse(storage.get('uaibrain-linguas-local'));
 assert.match(main.innerHTML,/Um mundo de idiomas/);

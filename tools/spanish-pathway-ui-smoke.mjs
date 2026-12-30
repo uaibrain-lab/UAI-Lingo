@@ -2,11 +2,11 @@
 // abre a oficina e volta para a mesma lição, sem mudar IDs nem progresso das trilhas.
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {SPANISH_GRAMMAR_LINKS,SPANISH_CULTURE_LINKS,spanishGrammarStatus} from '../spanish-parcours.js';
-import {grammarModules} from '../spanish-grammar.js';
-import {spanishCultureModules} from '../spanish-culture.js';
-import {SPANISH_SOUND_LINKS} from '../spanish-sons-parcours.js';
-import * as SONS from '../spanish-sons.js';
+import {SPANISH_GRAMMAR_LINKS,SPANISH_CULTURE_LINKS,spanishGrammarStatus} from '../src/spanish-parcours.js';
+import {grammarModules} from '../src/spanish-grammar.js';
+import {spanishCultureModules} from '../src/spanish-culture.js';
+import {SPANISH_SOUND_LINKS} from '../src/spanish-sons-parcours.js';
+import * as SONS from '../src/spanish-sons.js';
 import {gunzipSync} from 'node:zlib';
 // Oficinas de sons: toda lição do espanhol com fala natural (312) tem uma, e só com oficinas que existem.
 {const sids=new Set(Object.values(SONS).find(Array.isArray).map(x=>x.id));let n=0;
@@ -34,7 +34,7 @@ globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('read-theory',{id:SER});await until(/GRAMÁTICA DO ESPANHOL/,()=>act('read-theory',{id:SER}));
 assert.match(main.innerHTML,/REFORÇO OPCIONAL · GRAMÁTICA DO ESPANHOL/);assert.match(main.innerHTML,/Ser y estar: identidade e estado/);
 await act('lesson-grammar-open',{id:'ser-estar-basico',lesson:SER});await until(/Soy de Recife/,()=>act('nav',{route:'gramatica'}));

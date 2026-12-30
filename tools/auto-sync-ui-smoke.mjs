@@ -1,12 +1,12 @@
 // Teste de integração do app com transporte simulado (não é Firebase real/DOM real).
 import assert from 'node:assert/strict';
-import {mkdtemp,symlink,writeFile,rm,readdir,readFile} from 'node:fs/promises';
+import {mkdtemp,mkdir,symlink,writeFile,rm,readdir,readFile} from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {blank} from '../store.js';
-import {SYNC_POLICY} from '../auto-sync.js';
-import {sampleCourses,ensureAllBuiltInLevels} from '../data.js';
+import {blank} from '../src/store.js';
+import {SYNC_POLICY} from '../src/auto-sync.js';
+import {sampleCourses,ensureAllBuiltInLevels} from '../src/data.js';
 await ensureAllBuiltInLevels('es-pt-a1');
 const root=fileURLToPath(new URL('../',import.meta.url)),dir=await mkdtemp(path.join(os.tmpdir(),'lingo-auto-sync-'));
 const fields=new Map(),handlers={},events={},storage=new Map();
@@ -24,10 +24,11 @@ globalThis.clearTimeout=key=>{if(!scheduled.delete(key))realClear(key);};
 const wait=()=>new Promise(r=>realTimeout(r,20));
 async function tick(ms){const until=t+ms;while(scheduled.size){const [key,task]=[...scheduled].sort((a,b)=>a[1].at-b[1].at)[0];if(task.at>until)break;t=task.at;scheduled.delete(key);task.fn();await wait();}t=until;await wait();}
 try{
- for(const entry of await readdir(root))if(entry.endsWith('.js')&&!['app.js','firebase-sync.js'].includes(entry))await symlink(path.join(root,entry),path.join(dir,entry));
+ await mkdir(path.join(dir,'src'));for(const d of ['sources','content','vendor'])await symlink(path.join(root,d),path.join(dir,d));
+ for(const entry of await readdir(path.join(root,'src')))if(entry.endsWith('.js')&&!['app.js','firebase-sync.js'].includes(entry))await symlink(path.join(root,'src',entry),path.join(dir,'src',entry));
  await writeFile(path.join(dir,'package.json'),'{"type":"module"}');
- await writeFile(path.join(dir,'app.js'),await readFile(path.join(root,'app.js')));
- await writeFile(path.join(dir,'firebase-sync.js'),`
+ await writeFile(path.join(dir,'src/app.js'),await readFile(path.join(root,'src/app.js')));
+ await writeFile(path.join(dir,'src/firebase-sync.js'),`
  let user=null;export const requests=[];let resolveFirst;
  export const configured=()=>true;export const currentUser=()=>user;
  export async function resume(){user={uid:'uidA',email:'test@example.test'};return user;}
@@ -46,8 +47,8 @@ export async function deleteAccount(){requests.push({kind:'delete'});}
  globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
  const initial={...blank(),ownerUid:'uidA'};initial.settings.cloudSync={ownerUid:'uidA',dirty:false,lastSyncedAt:0};
  storage.set('uaibrain-linguas-local',JSON.stringify(initial));
- const cloud=await import(pathToFileURL(path.join(dir,'firebase-sync.js')));
- await import(pathToFileURL(path.join(dir,'app.js')));await wait();
+ const cloud=await import(pathToFileURL(path.join(dir,'src/firebase-sync.js')));
+ await import(pathToFileURL(path.join(dir,'src/app.js')));await wait();
  async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await wait();}
  const stored=()=>JSON.parse(storage.get('uaibrain-linguas-local'));
  assert.match(main.innerHTML,/BOAS-VINDAS/);

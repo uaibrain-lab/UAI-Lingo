@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {english} from '../data.js';
-import {advancedIndependentIds} from '../independent-advanced.js';
-import {unitTestQuestions,scoreUnitTest} from '../learning.js';
+import {english} from '../src/data.js';
+import {advancedIndependentIds} from '../src/independent-advanced.js';
+import {unitTestQuestions,scoreUnitTest} from '../src/learning.js';
 
 // Recorte apenas da lição original: novo teste verifica o banco composto completo.
 const legacyUnit=(u)=>{const first=u.lessons[0].id;return {...u,lessons:[u.lessons[0]],independentAssessment:{...u.independentAssessment,skip:u.independentAssessment.skip.filter(q=>q.lessonId===first),placement:u.independentAssessment.placement.filter(q=>q.lessonId===first)}};};
@@ -31,11 +31,11 @@ for(const id of advancedIndependentIds){
  assert.ok(!scoreUnitTest(unit,skip.map((q,i)=>({questionId:q.id,correct:i!==3})),'skip').pass);
 }
 assert.equal(count,32);
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8'),css=fs.readFileSync(new URL('../styles.css',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8'),css=fs.readFileSync(new URL('../styles.css',import.meta.url),'utf8');
 assert.match(app,/level-selector/);assert.match(app,/data-action="learn-level"/);assert.match(app,/searchableUnits\(\[u\],learnQuery,visibleLevel\)/);
 assert.match(app,/author-mode-input/);assert.match(app,/state.settings.authorMode/);
 assert.doesNotMatch(app,/unidades em desenvolvimento|cobertura estrutural completa|versão inicial/);
 assert.match(css,/\.level-tabs/);assert.match(css,/\.run-footer,\.exam-footer/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/en-pt-a1-a1\.json/);assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r484/);
+assert.match(sw,/en-pt-a1-a1\.json/);assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);
 console.log(`PASS: UI focada no aluno; autoria opcional; 8 provas inéditas, ${count} questões, ${Math.round(87/87*1000)/10}% das unidades com avaliações independentes.`);

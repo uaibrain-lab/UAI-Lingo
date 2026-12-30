@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
-import {sampleCourses} from '../data.js';
-import {buildStudyPlan,savePlan,readPlan,validatePlan,planLevels} from '../study-plan.js';
-import {dueReviewItems,reviewIsDue} from '../review-queue.js';
-import {recordReview,sanitizeState,blank} from '../store.js';
+import {sampleCourses} from '../src/data.js';
+import {buildStudyPlan,savePlan,readPlan,validatePlan,planLevels} from '../src/study-plan.js';
+import {dueReviewItems,reviewIsDue} from '../src/review-queue.js';
+import {recordReview,sanitizeState,blank} from '../src/store.js';
 const [en,fr]=sampleCourses;
 const mk=(course,opts={})=>({version:1,startDate:'2026-12-14',startUnit:course.units[0].id,targetLevel:'A1',weeks:8,days:5,minutes:25,...opts});
 const today='2026-12-14';

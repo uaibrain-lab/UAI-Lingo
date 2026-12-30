@@ -5,7 +5,7 @@ export const KINDS={palavras:['◔','Palavras'],musica:['♫','Música'],histori
 const LEVELS=['A1','A2','B1','B2','C1','C2'],packs=new Map();
 let host=null,lang='',level='todos',kind='todos',open=null,work=null;
 export const realKey=(l,id)=>`real:${l}:${id}`;
-export async function loadReal(l){if(packs.has(l))return packs.get(l);const r=await fetch(new URL(`./content/real/${l}.json`,import.meta.url));if(!r.ok)throw Error(`Escuta indisponível (${r.status}).`);const p=await r.json();if(p.schemaVersion!==1||p.lang!==l)throw Error('Arquivo de escuta inválido.');packs.set(l,p);return p;}
+export async function loadReal(l){if(packs.has(l))return packs.get(l);const r=await fetch(new URL(`../content/real/${l}.json`,import.meta.url));if(!r.ok)throw Error(`Escuta indisponível (${r.status}).`);const p=await r.json();if(p.schemaVersion!==1||p.lang!==l)throw Error('Arquivo de escuta inválido.');packs.set(l,p);return p;}
 export async function init(h){host=h;const l=h.lang();await loadReal(l);use(l);}
 function use(l){if(l!==lang&&packs.has(l)){lang=l;open=null;work=null;level='todos';kind='todos';}}
 export function readReal(writing,l,id){try{const r=JSON.parse(writing?.[realKey(l,id)]||'null');return r?.v===1&&Number.isFinite(r.total)?r:null;}catch{return null;}}

@@ -1,8 +1,8 @@
 // Exercita os handlers reais do app e a renderização das fontes em DOM mínimo.
 // Não abre sites de terceiros; verifica ativação explícita, player correto e fallback.
 import assert from 'node:assert/strict';
-import {sampleCourses} from '../data.js';
-import {mediaForLang,courseLang,mediaPlayback} from '../open-media-catalog.js';
+import {sampleCourses} from '../src/data.js';
+import {mediaForLang,courseLang,mediaPlayback} from '../src/open-media-catalog.js';
 const handlers={},storage=new Map();
 const main={innerHTML:'',addEventListener(){}};
 const toast={textContent:'',className:'',classList:{add(){},remove(){}}};
@@ -11,7 +11,7 @@ globalThis.location={hash:'#/cursos',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?main:s==='#toast'?toast:null;},getElementById(){return null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});
 globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
-await import('../app.js');
+await import('../src/app.js');
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
 const until=async(check,label)=>{for(let i=0;i<150;i++){if(check())return;await delay(10);}assert.fail(label+'\n'+main.innerHTML.slice(0,1000));};
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await delay(10);};

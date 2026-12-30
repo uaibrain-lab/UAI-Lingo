@@ -2,8 +2,8 @@
 // This test can establish stable fixtures; it cannot prove naturalness or CEFR level.
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {frenchCourse} from '../francais-a1.js';
-import {courseManifest} from '../course-manifest.js';
+import {frenchCourse} from '../src/francais-a1.js';
+import {courseManifest} from '../src/course-manifest.js';
 const byId=new Map(frenchCourse.units.flatMap(u=>u.lessons.flatMap(l=>l.exercises.map(q=>[q.id,q]))));
 const fixtures=[
  ['a1-negation-q2','de',/não tem cachorro algum/i,/Un pode surgir/],
@@ -42,6 +42,6 @@ for(const level of ['A1','A2','B1','B2','C1','C2']){
  assert.deepEqual(unitQuestions.map(q=>q.id), frenchCourse.units.filter(u=>u.level===level).flatMap(u=>u.lessons.flatMap(l=>l.exercises.map(q=>q.id))),level);
 }
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r484/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 console.log(`PASS editorial French v53: ${fixtures.length} contextualized choices, 3 theory nuances, 192 lessons, 2496 IDs, 6 deterministic level packs`);

@@ -1,7 +1,7 @@
 // Interface (DOM simulado): numa lição do espanhol, a frase para montar e o ditado feitos com as falas
 // de "Como se fala de verdade" aparecem no fim; o ditado tem o botão de áudio na voz do espanhol.
 import assert from 'node:assert/strict';
-import {sampleCourses,ensureAllBuiltInLevels} from '../data.js';
+import {sampleCourses,ensureAllBuiltInLevels} from '../src/data.js';
 const es=sampleCourses.find(c=>c.id==='es-pt-a1');await ensureAllBuiltInLevels(es.id);
 const fields=new Map(),handlers={},storage=new Map(),utterances=[];
 const main={innerHTML:'',addEventListener(){}},toast={textContent:'',className:'',classList:{add(){},remove(){}}};
@@ -16,7 +16,7 @@ globalThis.speechSynthesis={cancel(){},getVoices(){return [{lang:'es-ES'}];},spe
 // As lições anteriores já estudadas, para a lição escolhida estar liberada.
 const all=es.units.flatMap(u=>u.lessons),target=all.findIndex(x=>x.id.startsWith('fl-es-es-vocabulary-nacionalidades-a1-')),now=Date.now();
 storage.set('uaibrain-linguas-local',JSON.stringify({schemaVersion:1,sessions:all.slice(0,target).map((x,i)=>({id:`s${i}`,lessonId:x.id,courseId:es.id,mode:'lesson',total:10,correct:10,xp:10,date:new Date(now).toISOString(),at:now})),reviews:{},mastery:{},waivers:[],courseOnboarding:{[es.id]:{mode:'zero'}},settings:{name:'Estudante',theme:'dark',dailyGoal:30,courseId:es.id},updatedAt:now}));
-await import('../app.js');await new Promise(r=>setTimeout(r,3));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,3));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,12));};
 await act('nav',{route:'aprender'});
 const l=es.units.flatMap(u=>u.lessons).find(x=>x.id.startsWith('fl-es-es-vocabulary-nacionalidades-a1-'));

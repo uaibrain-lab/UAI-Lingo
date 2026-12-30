@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {curatedVideos,parseYouTubeId,normalizeVideo,embedUrl,watchUrl,levels} from '../youtube-library.js';
-import {blank,sanitizeState,mergeProgress} from '../store.js';
+import {curatedVideos,parseYouTubeId,normalizeVideo,embedUrl,watchUrl,levels} from '../src/youtube-library.js';
+import {blank,sanitizeState,mergeProgress} from '../src/store.js';
 assert.equal(parseYouTubeId('https://youtu.be/GK0yMNnOeHA?t=12'),'GK0yMNnOeHA');
 assert.equal(parseYouTubeId('https://www.youtube.com/watch?v=YAsDeXcYyTg'),'YAsDeXcYyTg');
 assert.equal(parseYouTubeId('https://www.youtube.com/shorts/oeoQU26Lx0A'),'oeoQU26Lx0A');
@@ -25,7 +25,7 @@ globalThis.window={location:{hash:''},addEventListener(){},scrollTo(){}};
 globalThis.location={hash:'',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#app')return main;if(sel==='#toast')return toast;if(sel==='#video-notes')return fields.get('video-notes')||null;return null;},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
-await import('../app.js');
+await import('../src/app.js');
 await new Promise(r=>setTimeout(r,30));
 async function act(action,data={}){handlers.click({target:{closest:()=>({disabled:false,dataset:{action,...data}})}});await new Promise(r=>setTimeout(r,12));}
 await act('begin-zero');await act('nav',{route:'videos'});

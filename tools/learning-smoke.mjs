@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
-import {english} from '../data.js';
-import {guides,lessonGuide,unitTestQuestions,scoreUnitTest} from '../learning.js';
-import {blank,completedMap,mergeProgress,sanitizeState} from '../store.js';
+import {english} from '../src/data.js';
+import {guides,lessonGuide,unitTestQuestions,scoreUnitTest} from '../src/learning.js';
+import {blank,completedMap,mergeProgress,sanitizeState} from '../src/store.js';
 const all=english.units.flatMap(unit=>unit.lessons);
 assert.equal(Object.keys(guides).length,15);
 for(const lesson of all){const g=lessonGuide(lesson);assert.ok(g.concept.length>=20);assert.ok(g.rule.length>=60);assert.ok(g.examples.length>=3);assert.ok(g.mistake.length>=30);assert.ok(g.practice.length>=20);}

@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {foundationalGrammarModules} from '../francais-grammaire-fondamentaux.js';
-import {grammarModules,grammarKey,grammarById,gradeGrammar,validateGrammar} from '../francais-grammaire.js';
-import {blank,sanitizeState} from '../store.js';
-import {writingShards,mergeWriting} from '../account-sync-model.js';
+import {foundationalGrammarModules} from '../src/francais-grammaire-fondamentaux.js';
+import {grammarModules,grammarKey,grammarById,gradeGrammar,validateGrammar} from '../src/francais-grammaire.js';
+import {blank,sanitizeState} from '../src/store.js';
+import {writingShards,mergeWriting} from '../src/account-sync-model.js';
 
 assert.equal(validateGrammar(),true);
 assert.equal(foundationalGrammarModules.length,12);
@@ -30,9 +30,9 @@ assert.ok(all.includes(oldKey)&&all.includes(newKey));
 const cloud=mergeWriting(blank(),{[newKey]:{text:state.writing[newKey],at:123}});
 assert.equal(cloud.writing[newKey],state.writing[newKey]);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 assert.match(sw,/francais-grammaire-fondamentaux\.js/);
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r484/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);
 assert.match(app,/grammarModules\.length/);
 assert.match(app,/grammar-mistakes/);
 assert.ok(app.indexOf('<h2>1. Entenda a ideia</h2>')<app.indexOf('<h2>2. Pratique o que aprendeu</h2>'));

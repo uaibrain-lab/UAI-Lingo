@@ -4,9 +4,9 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parents[1]
 sources={p.name:p.read_text(encoding='utf8') for p in ROOT.glob('*.js')}
-sources['data.js']=sources['data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
-sources['level-milestones.js']=sources['level-milestones.js'].replace("new URL('./content/english-milestones.json',import.meta.url)","'https://lessons.example/content/english-milestones.json'")
-sources['app.js']+='''\nwindow.__keyboardHarness={
+sources['src/data.js']=sources['src/data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
+sources['src/level-milestones.js']=sources['src/level-milestones.js'].replace("new URL('./content/english-milestones.json',import.meta.url)","'https://lessons.example/content/english-milestones.json'")
+sources['src/app.js']+='''\nwindow.__keyboardHarness={
  async show(q,code){
   await ensureBuiltInLevel(code,'A1');state.settings.courseId=code;exam=null;theoryLessonId=null;
   run={mode:'review',lessonId:null,items:[q],index:0,correct:0,results:[],answer:null,order:[],matched:[],matchLeft:null,feedback:null,showTranscript:false,manualRecording:false};
@@ -34,7 +34,7 @@ bootstrap=r'''(payload)=>{
  const records=new Map();Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>records.get(k)||null,setItem:(k,v)=>records.set(k,String(v)),removeItem:k=>records.delete(k)}});
  window.UAIBRAIN_FIREBASE_CONFIG=null;
  window.fetch=request=>{const key=new URL(String(request)).pathname.slice(1);return Promise.resolve(key in packs?new Response(packs[key],{status:200,headers:{'Content-Type':'application/json'}}):new Response('missing',{status:404}));};
- return import(urlFor('app.js')).then(()=>true);
+ return import(urlFor('src/app.js')).then(()=>true);
 }'''
 def samples(code):
  p=json.loads((ROOT/'content'/f'{code}-a1.json').read_text(encoding='utf8'))

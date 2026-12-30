@@ -2,8 +2,8 @@
 // abre a oficina na página Escuta e sons e volta para a mesma lição, sem mudar IDs nem progresso.
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {FRENCH_SOUND_LINKS,frenchSoundsForLesson} from '../francais-sons-parcours.js';
-import {frenchSounds} from '../francais-escuta.js';
+import {FRENCH_SOUND_LINKS,frenchSoundsForLesson} from '../src/francais-sons-parcours.js';
+import {frenchSounds} from '../src/francais-escuta.js';
 import fs from 'node:fs';
 const root=new URL('../',import.meta.url),realFetch=globalThis.fetch;
 globalThis.fetch=async(url,...rest)=>{const m=String(url).match(/content\/[A-Za-z0-9_./-]+\.json(\.gz)?$/);if(m)return new Response(fs.readFileSync(new URL(m[0],root)));return realFetch(url,...rest);};
@@ -20,7 +20,7 @@ globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('read-theory',{id:'a1-salut'});await until(/SONS DO FRANCÊS/,()=>act('read-theory',{id:'a1-salut'}));
 assert.match(main.innerHTML,/REFORÇO OPCIONAL · SONS DO FRANCÊS/);assert.match(main.innerHTML,/O som de oi/);
 assert.match(main.innerHTML,/Mais 2 falas do dia a dia/);assert.match(main.innerHTML,/Bisous, à demain !/);

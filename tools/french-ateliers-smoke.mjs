@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {frenchDialogues,frenchWritings,frenchLevels,frenchDialogue,frenchWriting,frenchAtelierKey,frenchCleanText,frenchChecks,frenchPortfolioMarkdown,validateFrenchAteliers,frenchTurn,frenchPathOf} from '../francais-ateliers.js';
-import {blank,sanitizeState} from '../store.js';
+import {frenchDialogues,frenchWritings,frenchLevels,frenchDialogue,frenchWriting,frenchAtelierKey,frenchCleanText,frenchChecks,frenchPortfolioMarkdown,validateFrenchAteliers,frenchTurn,frenchPathOf} from '../src/francais-ateliers.js';
+import {blank,sanitizeState} from '../src/store.js';
 assert.equal(validateFrenchAteliers(),true);
 assert.deepEqual(frenchLevels,['A1','A2','B1','B2','C1','C2']);
 assert.equal(frenchDialogues.length,64);assert.equal(frenchWritings.length,64);
@@ -31,7 +31,7 @@ globalThis.location={get hash(){return currentHash;},set hash(v){currentHash=v;}
 globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?app:s==='#toast'?toast:null;},getElementById(id){return nodes.get(id)||null;},addEventListener(k,fn){handlers[k]=fn;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{configurable:true,value:{onLine:false}});
 globalThis.localStorage={getItem(k){return memory.get(k)||null;},setItem(k,v){memory.set(k,v);}};
-await import('../app.js');
+await import('../src/app.js');
 const pause=()=>new Promise(resolve=>setTimeout(resolve,80));await pause();
 async function click(action,dataset={}){handlers.click({target:{closest:()=>({disabled:false,dataset:{action,...dataset},setAttribute(){},classList:{toggle(){}},querySelector(){return {textContent:''};}})}});await pause();}
 await click('begin-zero');await click('nav',{route:'cursos'});await click('select-course',{id:'fr-pt-a1'});

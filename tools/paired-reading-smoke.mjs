@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {advancedReadings} from '../advanced-readings.js';
-import {contrasts,getContrast,gradeContrast,verifyQuotedEvidence,synthesisGuidance,validateContrasts} from '../contrast-readings.js';
-import {blank,sanitizeState} from '../store.js';
-import {english} from '../data-source.js';
-import {frenchCourse} from '../francais-a1.js';
-import {createPlacement} from '../placement.js';
+import {advancedReadings} from '../src/advanced-readings.js';
+import {contrasts,getContrast,gradeContrast,verifyQuotedEvidence,synthesisGuidance,validateContrasts} from '../src/contrast-readings.js';
+import {blank,sanitizeState} from '../src/store.js';
+import {english} from '../src/data-source.js';
+import {frenchCourse} from '../src/francais-a1.js';
+import {createPlacement} from '../src/placement.js';
 assert.equal(validateContrasts(advancedReadings),true);
 assert.equal(contrasts.length,6);
 const allIds=new Set();

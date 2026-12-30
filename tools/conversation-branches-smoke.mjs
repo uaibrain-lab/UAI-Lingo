@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {conversations,validateConversations} from '../conversation-practice.js';
-import {alternatePaths,RUBRICS,getConversationTurn,getSelfReview,validateAlternatePaths} from '../conversation-branches.js';
+import {conversations,validateConversations} from '../src/conversation-practice.js';
+import {alternatePaths,RUBRICS,getConversationTurn,getSelfReview,validateAlternatePaths} from '../src/conversation-branches.js';
 assert.equal(validateConversations(),true);
 assert.equal(validateAlternatePaths(conversations),true);
 assert.deepEqual(Object.keys(alternatePaths).sort(),conversations.map(c=>c.id).sort());
@@ -30,7 +30,7 @@ globalThis.location={hash:'',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?app:s==='#toast'?toast:null;},getElementById(k){return nodes[k]||null;},addEventListener(n,fn){callbacks[n]=fn;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});
 globalThis.localStorage={getItem:k=>cache.get(k)||null,setItem:(k,v)=>cache.set(k,v)};
-await import('../app.js');
+await import('../src/app.js');
 const pause=()=>new Promise(r=>setTimeout(r,35));await pause();
 async function click(action,data={}){
  await callbacks.click({target:{closest:()=>({disabled:false,dataset:{action,...data},classList:{toggle(){}},setAttribute(){},querySelector(){return null;}})}});
@@ -82,7 +82,7 @@ assert.ok(!JSON.stringify(before).includes('recorded audio'));
 assert.equal(before.writing['speaking:branch:en-pt-a1:coffee-a1'],'alternate');
 await click('speaking-back'); // revoga URL ao sair.
 assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/conversation-branches\.js/);
-assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/uaibrain-linguas-v676-natural-20261226-r484/);
+assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/uaibrain-linguas-v676-natural-20261226-r485/);
 // Alterar percurso após ter respondido mais adiante requer confirmação e preserva o turno 1.
 await click('speaking-open',{id:'coffee-a1'});
 await click('speaking-prev');await click('speaking-prev');await click('speaking-prev');

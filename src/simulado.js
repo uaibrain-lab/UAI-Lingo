@@ -4,7 +4,7 @@ import {EXAMS,examFor} from './simulado-exams.js';
 export {EXAMS,examFor};
 let exam=null,host=null,run=null,tick=null,view='home',openResult='',taskId='',chosen=0,task=null;const packs=new Map();
 const RUN=()=>`uai-sim-run-${exam.id}`,CHOSEN=()=>`uai-sim-set-${exam.id}`,PREFIX=()=>`sim:${exam.id}`;
-export const loadSet=async(e,n)=>{const key=`${e.id}-${n}`;if(packs.has(key))return packs.get(key);const r=await fetch(new URL(`./content/simulado/${key}.json`,import.meta.url));if(!r.ok)throw Error(`Simulado indisponível (${r.status}).`);const p=await r.json();if(p.schemaVersion!==1||p.exam!==e.id||p.id!==n)throw Error('Simulado incompatível.');packs.set(key,p);return p;};
+export const loadSet=async(e,n)=>{const key=`${e.id}-${n}`;if(packs.has(key))return packs.get(key);const r=await fetch(new URL(`../content/simulado/${key}.json`,import.meta.url));if(!r.ok)throw Error(`Simulado indisponível (${r.status}).`);const p=await r.json();if(p.schemaVersion!==1||p.exam!==e.id||p.id!==n)throw Error('Simulado incompatível.');packs.set(key,p);return p;};
 // Estimativa simples e transparente: o nível mais alto em que a pessoa acertou ao menos metade, sem falhar nos anteriores.
 export function estimateLevel(questions,answers,levels=['A1','A2','B1','B2','C1','C2']){const rows=levels.map(level=>{const q=questions.filter(x=>x.level===level);return {level,total:q.length,correct:q.filter(x=>answers[x.id]===x.answer).length};}).filter(r=>r.total);let best=null;for(const r of rows){if(r.correct/r.total<.5)break;best=r.level;}return {level:best,rows};}
 export const countWords=t=>(String(t||'').trim().match(/\S+/g)||[]).length;

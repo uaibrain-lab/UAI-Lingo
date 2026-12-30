@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {writingTasks,writingLevels,getWritingTask,writingKey,validateWritingTasks,sanitizeWritingText,wordTotal,writingSignals,getWritingChecks} from '../writing-lab.js';
-import {blank,sanitizeState} from '../store.js';
+import {writingTasks,writingLevels,getWritingTask,writingKey,validateWritingTasks,sanitizeWritingText,wordTotal,writingSignals,getWritingChecks} from '../src/writing-lab.js';
+import {blank,sanitizeState} from '../src/store.js';
 assert.equal(validateWritingTasks(),true);
 assert.equal(writingTasks.length,64);
 for(const level of writingLevels){assert.equal(writingTasks.filter(x=>x.level===level).length,level==="A2"?14:10);}
@@ -24,7 +24,7 @@ state.writing[writingKey(task.id,'checks')]='[true,false,false,true]';
 state=sanitizeState(JSON.parse(JSON.stringify(state)));
 assert.equal(state.writing[writingKey(task.id,'draft')],'My first composition.');
 assert.equal(state.writing[writingKey(task.id,'revision')],'My revised composition with more details.');
-assert.ok(readFileSync(new URL('../sw.js',import.meta.url),'utf8').includes('./writing-lab.js'));
+assert.ok(readFileSync(new URL('../sw.js',import.meta.url),'utf8').includes('./src/writing-lab.js'));
 // Execute navegação e persistência usando DOM simulado, sem confundir com teste visual ou físico.
 const memory=new Map(),handlers={},nodes=new Map();
 const app={innerHTML:''},toast={textContent:'',className:'',classList:{remove(){}}};
@@ -33,7 +33,7 @@ globalThis.location={hash:'',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(sel){return sel==='#app'?app:sel==='#toast'?toast:null;},getElementById(id){return nodes.get(id)||null;},addEventListener(k,fn){handlers[k]=fn;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{configurable:true,value:{onLine:false}});
 globalThis.localStorage={getItem(k){return memory.get(k)||null;},setItem(k,v){memory.set(k,v);}};
-await import('../app.js');
+await import('../src/app.js');
 const pause=()=>new Promise(r=>setTimeout(r,45));await pause();
 async function click(action,dataset={}){handlers.click({target:{closest:()=>({disabled:false,dataset:{action,...dataset},classList:{toggle(){}},setAttribute(){},querySelector(){return {textContent:''};}})}});await pause();}
 await click('begin-zero');await click('nav',{route:'escrever'});

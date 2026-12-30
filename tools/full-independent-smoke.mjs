@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {english,allLessons} from '../data.js';
-import {newIndependentUnitIds,newIndependentScenarios} from '../independent-complete.js';
-import {unitTestQuestions,scoreUnitTest,displayChoices} from '../learning.js';
-import {assessmentReviewPlan} from '../assessment-feedback.js';
-import {blank,mergeProgress,completedMap,sanitizeState} from '../store.js';
+import {english,allLessons} from '../src/data.js';
+import {newIndependentUnitIds,newIndependentScenarios} from '../src/independent-complete.js';
+import {unitTestQuestions,scoreUnitTest,displayChoices} from '../src/learning.js';
+import {assessmentReviewPlan} from '../src/assessment-feedback.js';
+import {blank,mergeProgress,completedMap,sanitizeState} from '../src/store.js';
 
 // Recorte apenas da lição original: novo teste verifica o banco composto completo.
 const legacyUnit=(u)=>{const lessons=u.lessons.filter(l=>!l.id.startsWith('lab-')&&!l.id.startsWith('applied-')&&!l.id.startsWith('mastery-')&&!l.id.startsWith('context-')&&!l.id.startsWith('capstone-'));const originalIds=new Set(lessons.map(l=>l.id));return {...u,lessons,independentAssessment:{...u.independentAssessment,skip:u.independentAssessment.skip.filter(q=>originalIds.has(q.lessonId)),placement:u.independentAssessment.placement.filter(q=>originalIds.has(q.lessonId))}};};
@@ -55,5 +55,5 @@ prog.waivers.push({courseId:english.id,unitId:u.id,lessonIds:u.lessons.map(l=>l.
 assert.equal(completedMap([],english.id,prog.waivers).size,3);
 assert.equal(completedMap([],english.id,sanitizeState(mergeProgress(blank(),prog)).waivers).size,3);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r484/);assert.match(sw,/en-pt-a1-a1\.json/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);assert.match(sw,/en-pt-a1-a1\.json/);
 console.log(`PASS: ${newIndependentUnitIds.length} unidades inéditas, ${newIndependentScenarios.length} cenários de leitura e escuta, ${count} questões, revisão, progresso e PWA.`);

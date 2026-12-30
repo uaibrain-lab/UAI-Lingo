@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {collectWords,buildDeck,wordStatus,studyReminder,cardKey,dueWords} from '../word-bank.js';
+import {collectWords,buildDeck,wordStatus,studyReminder,cardKey,dueWords} from '../src/word-bank.js';
 const L=[{id:'a',title:'A',sourceRef:{kind:'vocabulary'},ex:[{source:'水',definition:'飲む',usage:'水を飲む'},{source:'水',definition:'x'},{source:'火',definition:'熱い'}]},{id:'b',sourceRef:{kind:'grammar'},ex:[{source:'x y',target:'z'}]},{id:'c',sourceRef:{kind:'vocabulary'},ex:[{source:'木',definition:'w'}]}];
 const o={courseId:'k',immersion:true,guide:l=>({examples:l.ex}),translate:t=>({'水':'água'})[t]||null};
 const w=collectWords(L,new Set(['a','b']),o);assert.deepEqual(w.map(x=>[x.source,x.meaning,x.native]),[['水','água',true],['火','熱い',false]]);

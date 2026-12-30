@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {english,allLessons,isCorrect,validateCourse} from '../data.js';
-import {blank,recordReview,streak,completedMap,sessionXP,mergeProgress,sanitizeState} from '../store.js';
+import {english,allLessons,isCorrect,validateCourse} from '../src/data.js';
+import {blank,recordReview,streak,completedMap,sessionXP,mergeProgress,sanitizeState} from '../src/store.js';
 const all=allLessons(english);
 assert.equal(english.units.length,87);
 assert.equal(all.length,192);

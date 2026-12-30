@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {english} from '../data.js';
-import {independentA1NextIds} from '../independent-a1-next.js';
-import {unitTestQuestions,scoreUnitTest} from '../learning.js';
-import {assessmentReviewPlan} from '../assessment-feedback.js';
+import {english} from '../src/data.js';
+import {independentA1NextIds} from '../src/independent-a1-next.js';
+import {unitTestQuestions,scoreUnitTest} from '../src/learning.js';
+import {assessmentReviewPlan} from '../src/assessment-feedback.js';
 
 assert.deepEqual(independentA1NextIds,['u7','u8','u9','u10','u11','u12']);
 assert.equal(english.units.filter(u=>u.independentAssessment?.skip).length,87);
@@ -34,9 +34,9 @@ for(const id of independentA1NextIds){
  assert.equal(assessmentReviewPlan(u,skip,skip.map(()=>({correct:true}))).length,0);
 }
 assert.equal(count,72);assert.equal(passages.size,18);assert.equal(dialogues.size,18);
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 assert.match(app,/assessmentReviewPlan\(unit,exam\.questions,exam\.answers\)/);
 assert.match(app,/Seu próximo passo/);assert.match(app,/Como revisar:/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r484/);assert.match(sw,/en-pt-a1-a1\.json/);assert.match(sw,/assessment-feedback\.js/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);assert.match(sw,/en-pt-a1-a1\.json/);assert.match(sw,/assessment-feedback\.js/);
 console.log(`PASS: ${independentA1NextIds.length} novas unidades, ${count} questões, 18 textos inéditos, 18 diálogos, plano de revisão e PWA.`);

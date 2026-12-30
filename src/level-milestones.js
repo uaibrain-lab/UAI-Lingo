@@ -22,7 +22,7 @@ export function validateMilestones(items){
 }
 export async function loadMilestones(){
  if(cached)return cached;
- const response=await fetch(new URL('./content/english-milestones.json',import.meta.url));
+ const response=await fetch(new URL('../content/english-milestones.json',import.meta.url));
  if(!response.ok)throw Error('Projetos finais indisponíveis offline. Conecte-se uma vez para baixar o pacote.');
  const data=await response.json();validateMilestones(data);cached=data;return cached;
 }

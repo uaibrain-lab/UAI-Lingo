@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
-import {curatedSongs,gradeMediaQuiz,validateSongs} from '../music-library.js';
-import {curatedVideos,embedUrl} from '../youtube-library.js';
-import {blank,sanitizeState} from '../store.js';
+import {curatedSongs,gradeMediaQuiz,validateSongs} from '../src/music-library.js';
+import {curatedVideos,embedUrl} from '../src/youtube-library.js';
+import {blank,sanitizeState} from '../src/store.js';
 assert.equal(validateSongs(curatedSongs),true);
 assert.equal(curatedSongs.length,6);
 assert.deepEqual(new Set(curatedSongs.map(x=>x.level)),new Set(['A1','A2','B1','B2','C1','C2']));
@@ -26,7 +26,7 @@ globalThis.document={documentElement:{dataset:{}},querySelector(s){
 },getElementById(k){return fixtures.get(k)||null;},addEventListener(name,fn){callbacks[name]=fn;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});
 globalThis.localStorage={getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)};
-await import('../app.js');await new Promise(r=>setTimeout(r,20));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,20));
 async function click(action,data={}){callbacks.click({target:{closest:()=>({disabled:false,dataset:{action,...data}})}});await new Promise(r=>setTimeout(r,15))}
 await click('begin-zero');await click('nav',{route:'musicas'});
 assert.match(main.innerHTML,/Inglês com músicas de verdade/);

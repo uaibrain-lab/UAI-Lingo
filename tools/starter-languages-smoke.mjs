@@ -1,16 +1,16 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-import {sampleCourses,courseManifest,validateCourse,allLessons,isCorrectForLocale,ensureAllBuiltInLevels} from '../data.js';
+import {sampleCourses,courseManifest,validateCourse,allLessons,isCorrectForLocale,ensureAllBuiltInLevels} from '../src/data.js';
 import {starterCourses} from '../sources/starter-courses.js';
-import {unitTestQuestions,scoreUnitTest} from '../learning.js';
-import {createPlacement} from '../placement.js';
-import {tutorMaterial,answerCourseQuestion} from '../tutor-course.js';
-import {blank,completedMap,mergeProgress,recordReview} from '../store.js';
-import {dueReviewItems} from '../review-queue.js';
-import {sessionShards} from '../account-sync-model.js';
-import {savePlan,readPlan,planLevels,buildStudyPlan} from '../study-plan.js';
-import {matchingVoices} from '../speech.js';
+import {unitTestQuestions,scoreUnitTest} from '../src/learning.js';
+import {createPlacement} from '../src/placement.js';
+import {tutorMaterial,answerCourseQuestion} from '../src/tutor-course.js';
+import {blank,completedMap,mergeProgress,recordReview} from '../src/store.js';
+import {dueReviewItems} from '../src/review-queue.js';
+import {sessionShards} from '../src/account-sync-model.js';
+import {savePlan,readPlan,planLevels,buildStudyPlan} from '../src/study-plan.js';
+import {matchingVoices} from '../src/speech.js';
 assert.equal(sampleCourses.length,8);
 const fixtures=[['es-pt-a1','es-ES','Espanhol','Buenos días.'],['it-pt-a1','it-IT','Italiano','Buongiorno.'],['de-pt-a1','de-DE','Alemão','Guten Morgen']];
 const state=blank(),allIds=new Set();
@@ -62,7 +62,7 @@ const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');for(const [
 const savedProcess=globalThis.process;
 try{
  globalThis.process=undefined;
- const runtime=await import('../data.js?browser-starter-test');
+ const runtime=await import('../src/data.js?browser-starter-test');
  assert.equal(runtime.sampleCourses.length,8);
  for(const [id] of fixtures){
   const c=runtime.sampleCourses.find(c=>c.id===id);assert(runtime.needsOutline(c));

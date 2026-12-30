@@ -3,7 +3,7 @@
 // Requer o pacote npm "firebase" (só para o teste): npm install --no-save firebase@11.10.0
 import assert from 'node:assert/strict';
 globalThis.window={UAIBRAIN_LINGUAS_FIREBASE_CONFIG:{apiKey:'fake',projectId:'demo-uaibrain-linguas'},location:{hostname:'127.0.0.1'}};
-const [app,auth,db,sync,store,bank]=await Promise.all([import('firebase/app'),import('firebase/auth'),import('firebase/firestore'),import('../firebase-sync.js'),import('../store.js'),import('../word-bank.js')]);
+const [app,auth,db,sync,store,bank]=await Promise.all([import('firebase/app'),import('firebase/auth'),import('firebase/firestore'),import('../src/firebase-sync.js'),import('../src/store.js'),import('../src/word-bank.js')]);
 const sdk=name=>{const a=app.initializeApp({apiKey:'fake',projectId:'demo-uaibrain-linguas'},name),authentication=auth.getAuth(a),firestore=db.getFirestore(a);auth.connectAuthEmulator(authentication,'http://127.0.0.1:9099',{disableWarnings:true});db.connectFirestoreEmulator(firestore,'127.0.0.1',8080);return {app:a,auth,db,authentication,firestore};};
 const email=`sync-${Date.now()}@example.test`,password='TestPass#2026!',A=sdk('celular'),B=sdk('tablet'),other=sdk('outra');
 await auth.createUserWithEmailAndPassword(A.authentication,email,password);// As regras só aceitam gravação com e-mail verificado.

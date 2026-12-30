@@ -1,8 +1,8 @@
 // Interface (DOM simulado): Conversar do francês mostra 128 desafios abertos (64 cenários), abre um em francês,
 // salva uma resposta e, ao trocar para o inglês e voltar, cada curso mostra só os seus desafios.
 import assert from 'node:assert/strict';
-import {openSpeakingChallenges,validateOpenChallenges} from '../francais-defis.js';
-import {frenchDialogue} from '../francais-ateliers.js';
+import {openSpeakingChallenges,validateOpenChallenges} from '../src/francais-defis.js';
+import {frenchDialogue} from '../src/francais-ateliers.js';
 assert.equal(validateOpenChallenges(),true);assert.equal(openSpeakingChallenges.length,64);
 for(const l of ['A1','A2','B1','B2','C1','C2'])assert.equal(openSpeakingChallenges.filter(c=>c.level===l).length,l==='A1'?14:10,l);
 for(const c of openSpeakingChallenges){const d=frenchDialogue(c.scenarioId);assert.ok(d,c.scenarioId);assert.equal(d.level,c.level);assert.ok(c.prompts.every(p=>!d.turns.some(t=>t.line===p.prompt)));}
@@ -15,7 +15,7 @@ globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'conversar'});await until(/Desafios abertos — 128 situações/,()=>act('nav',{route:'conversar'}));
 assert.match(main.innerHTML,/Converse em francês/);assert.match(main.innerHTML,/Desafios abertos — 128 situações/);
 assert.equal((main.innerHTML.match(/data-action="challenge-open"/g)||[]).length,64);

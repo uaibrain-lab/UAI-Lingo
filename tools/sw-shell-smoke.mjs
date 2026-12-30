@@ -8,7 +8,7 @@ assert.equal(new Set(shell).size,shell.length,'SHELL com duplicatas');
 for(const f of shell)if(f!=='./')assert.ok(existsSync(new URL('../'+f.slice(2),import.meta.url)),f);
 // Todo módulo importado de forma fixa a partir do app.js precisa estar no SHELL; senão, quem instala
 // e abre o app sem internet fica sem o módulo e o app não carrega.
-const seen=new Set(),todo=['app.js'];
+const seen=new Set(),todo=['src/app.js'];
 while(todo.length){const f=todo.pop();if(seen.has(f)||!existsSync(new URL('../'+f,import.meta.url)))continue;seen.add(f);
  const code=readFileSync(new URL('../'+f,import.meta.url),'utf8');
  for(const m of code.matchAll(/(?:import[^'"]*?from\s*|import\s*)['"]\.\/([\w./-]+\.js)['"]/g))todo.push(m[1]);}

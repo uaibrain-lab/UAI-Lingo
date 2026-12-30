@@ -4,7 +4,7 @@ export const OFICINA_LANGS=['es','it','de','ru','ja','zh'];
 const LEVELS=['A1','A2','B1','B2','C1','C2'],packs=new Map();
 let host=null,view={mode:'',lang:'',id:null,step:0,level:'todos',shown:false},work=null;
 export const officeKey=(lang,kind,id)=>`of:${lang}:${kind}:${id}`;
-export async function load(lang){if(packs.has(lang))return packs.get(lang);const r=await fetch(new URL(`./content/oficinas/${lang}.json`,import.meta.url));if(!r.ok)throw Error(`Oficina indisponível (${r.status}).`);const p=await r.json();if(p.schemaVersion!==1||p.lang!==lang)throw Error('Arquivo de oficina inválido.');packs.set(lang,p);return p;}
+export async function load(lang){if(packs.has(lang))return packs.get(lang);const r=await fetch(new URL(`../content/oficinas/${lang}.json`,import.meta.url));if(!r.ok)throw Error(`Oficina indisponível (${r.status}).`);const p=await r.json();if(p.schemaVersion!==1||p.lang!==lang)throw Error('Arquivo de oficina inválido.');packs.set(lang,p);return p;}
 export async function init(h){host=h;await load(h.lang());}
 export function read(writing,lang,kind,id){try{const r=JSON.parse(writing?.[officeKey(lang,kind,id)]||'null');return r?.v===1?r:null;}catch{return null;}}
 const fold=s=>String(s??'').normalize('NFC').toLocaleLowerCase().replace(/ё/g,'е').replace(/\s+/g,' ');

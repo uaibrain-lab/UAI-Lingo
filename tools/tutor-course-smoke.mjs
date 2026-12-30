@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {tutorMaterial,guideAnswer,lookupCoursePhrase,answerCourseQuestion,promptMaterial,COURSE_ACTIONS} from '../tutor-course.js';
-import {createTutor,tutorMessages} from '../tutor.js';
+import {tutorMaterial,guideAnswer,lookupCoursePhrase,answerCourseQuestion,promptMaterial,COURSE_ACTIONS} from '../src/tutor-course.js';
+import {createTutor,tutorMessages} from '../src/tutor.js';
 const context=(id,language)=>{
  const pack=JSON.parse(fs.readFileSync(new URL('../content/'+id+'-a1.json',import.meta.url)));
  const materials=pack.units.flatMap(u=>u.lessons.map(l=>tutorMaterial(l,l.theory))).filter(Boolean);

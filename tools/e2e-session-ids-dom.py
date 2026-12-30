@@ -7,12 +7,12 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 R=Path(__file__).resolve().parents[1]
 sources={p.name:p.read_text(encoding='utf8') for p in R.glob('*.js')}
-sources['data.js']=sources['data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
-sources['level-milestones.js']=sources['level-milestones.js'].replace("new URL('./content/english-milestones.json',import.meta.url)","'https://lessons.example/content/english-milestones.json'")
-sources['francais-bilans.js']=sources['francais-bilans.js'].replace("new URL('./content/french-milestones.json',import.meta.url)","'https://lessons.example/content/french-milestones.json'")
-sources['app.js']+='''\nwindow.__traceHarness={
+sources['src/data.js']=sources['src/data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
+sources['src/level-milestones.js']=sources['src/level-milestones.js'].replace("new URL('./content/english-milestones.json',import.meta.url)","'https://lessons.example/content/english-milestones.json'")
+sources['src/francais-bilans.js']=sources['src/francais-bilans.js'].replace("new URL('./content/french-milestones.json',import.meta.url)","'https://lessons.example/content/french-milestones.json'")
+sources['src/app.js']+='''\nwindow.__traceHarness={
  async finish(){
-  const courseData=await (await import('./data.js')).ensureBuiltInLevel('fr-pt-a1','A1');
+  const courseData=await (await import('./src/data.js')).ensureBuiltInLevel('fr-pt-a1','A1');
   const q=course().units[0].lessons[0].exercises[0];
   state.settings.courseId='fr-pt-a1';
   run={mode:'lesson',lessonId:course().units[0].lessons[0].id,items:[q],index:0,correct:1,
@@ -37,7 +37,7 @@ boot=r'''(payload)=>{
  const m=new Map();Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>m.get(k)||null,setItem:(k,v)=>m.set(k,String(v)),removeItem:k=>m.delete(k)}});
  window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG=null;
  window.fetch=req=>{const key=new URL(String(req)).pathname.slice(1);return Promise.resolve(key in packs?new Response(packs[key],{status:200,headers:{'Content-Type':'application/json'}}):new Response('missing',{status:404}));};
- return import(urlFor('app.js')).then(()=>true);
+ return import(urlFor('src/app.js')).then(()=>true);
 }'''
 with sync_playwright() as p:
  browser=p.chromium.launch(headless=True,executable_path=shutil.which('chromium'),args=['--no-sandbox','--disable-dev-shm-usage'])

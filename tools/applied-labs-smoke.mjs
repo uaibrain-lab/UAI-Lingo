@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {english,allLessons,validateCourse} from '../data.js';
-import {appliedLabUnitIds} from '../applied-labs.js';
-import {unitTestQuestions,scoreUnitTest,displayChoices} from '../learning.js';
-import {blank,sanitizeState,completedMap,mergeProgress} from '../store.js';
-import {assessmentReviewPlan} from '../assessment-feedback.js';
+import {english,allLessons,validateCourse} from '../src/data.js';
+import {appliedLabUnitIds} from '../src/applied-labs.js';
+import {unitTestQuestions,scoreUnitTest,displayChoices} from '../src/learning.js';
+import {blank,sanitizeState,completedMap,mergeProgress} from '../src/store.js';
+import {assessmentReviewPlan} from '../src/assessment-feedback.js';
 
 const expected=['u19','u21','u23','u24','u32','u49','u35','u55','u45','u59','u39','u64'];
 assert.deepEqual(appliedLabUnitIds,expected);
@@ -57,7 +57,7 @@ assert.deepEqual(stored.waivers[0].lessonIds,['u19-fundamentos']);
 assert.ok(completedMap([],english.id,stored.waivers).has('u19-fundamentos'));
 assert.ok(!completedMap([],english.id,stored.waivers).has('applied-u19'),'Novas lições não devem aparecer dominadas pela dispensa antiga');
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r484/);assert.match(sw,/en-pt-a1-a1\.json/);
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);assert.match(sw,/en-pt-a1-a1\.json/);
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 assert.match(app,/Ouvir devagar/);assert.match(app,/hear-dialogue-slow/);assert.match(app,/speakConversation\(currentQ\(\)\.turns,course\(\)\.locale,\.68\)/);
 console.log(`PASS: ${expected.length} oficinas em seis níveis, ${practice} práticas, ${exams} questões inéditas, testes, PWA, escuta lenta e progresso legado.`);

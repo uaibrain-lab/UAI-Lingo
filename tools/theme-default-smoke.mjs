@@ -1,6 +1,6 @@
 // Tema: quem abre o app pela primeira vez segue o tema do aparelho; quem já tinha dados salvos sem tema continua no escuro, e a escolha salva nunca muda.
 import assert from 'node:assert/strict';
-import {blank,sanitizeState} from '../store.js';
+import {blank,sanitizeState} from '../src/store.js';
 assert.equal(blank().settings.theme,'auto');
 assert.equal(sanitizeState(null).settings.theme,'auto');
 assert.equal(sanitizeState({sessions:[],settings:{name:'Ana'}}).settings.theme,'dark');

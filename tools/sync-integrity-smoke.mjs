@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
-import {blank,sanitizeState,mergeProgress} from '../store.js';
-import {competencyStats} from '../skills.js';
-import {cloudPayload} from '../firebase-sync.js';
-import {writingShards,sessionShards,assertCloudSyncCoverage,validateRestoreOwnership,mergeWriting} from '../account-sync-model.js';
-import {buildChunks} from '../sync-v2-model.js';
+import {blank,sanitizeState,mergeProgress} from '../src/store.js';
+import {competencyStats} from '../src/skills.js';
+import {cloudPayload} from '../src/firebase-sync.js';
+import {writingShards,sessionShards,assertCloudSyncCoverage,validateRestoreOwnership,mergeWriting} from '../src/account-sync-model.js';
+import {buildChunks} from '../src/sync-v2-model.js';
 import {readFileSync} from 'node:fs';
 const local=blank();local.ownerUid='UidAa55';
 local.sessions=[{id:'s1',courseId:'fr-pt-a1',lessonId:'a',timestamp:99,total:3,correct:2,mode:'lesson',xp:20}];
@@ -38,7 +38,7 @@ const repeated=mergeWriting(conflicted,{'fr:essai:c1':{text:'Versão do segundo 
 assert.deepEqual(repeated.writing,conflicted.writing,'repeated merges cannot clone recovery entries');
 const durable=sanitizeState({...local,...mergeProgress(local,{sessions:[{id:'s2',courseId:'fr-pt-a1',lessonId:'b',timestamp:100,total:3,correct:3,mode:'lesson',xp:35}]})});
 assert.equal(durable.sessions.length,2);assert.equal(durable.writing['fr:essai:c1'],local.writing['fr:essai:c1']);
-const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 assert.match(app,/async function synchronizeAccount/);
 assert.match(app,/await saveQueue;/);
 assert.match(app,/validateRestoreOwnership\(data,state,currentUser\(\)\?\.uid\)/);

@@ -1,7 +1,7 @@
 // Interface (DOM simulado): diagnóstico rápido de espanhol, com resultado salvo e erros listados.
 import assert from 'node:assert/strict';
-import {sampleCourses,ensureAllBuiltInLevels} from '../data.js';
-import {createPlacement} from '../placement.js';
+import {sampleCourses,ensureAllBuiltInLevels} from '../src/data.js';
+import {createPlacement} from '../src/placement.js';
 const fields=new Map();const handlers={};const storage=new Map();
 const main={innerHTML:'',addEventListener(){}};const typeField={value:'',listeners:{},addEventListener(event,handler){this.listeners[event]=handler;}};
 const toast={textContent:'',className:'',classList:{add(){},remove(){}}};
@@ -10,7 +10,7 @@ globalThis.location={hash:'',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#app')return main;if(sel==='#toast')return toast;if(sel==='#answer-input')return typeField;return null;},querySelectorAll(){return [];},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
-await import('../app.js');await new Promise(r=>setTimeout(r,20));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,20));
 await act('select-course',{id:'es-pt-a1'});await new Promise(r=>setTimeout(r,20));
 await act('begin-placement');for(let i=0;i<200&&!(/24 questões do A1 ao C2/.test(main.innerHTML)&&/data-level="C2"/.test(main.innerHTML));i++){await new Promise(r=>setTimeout(r,50));if(i%20===19)await act('begin-placement');}assert.match(main.innerHTML,/24 questões do A1 ao C2/);assert.match(main.innerHTML,/data-level="C2"/);
 await act('placement-set-level',{level:'A1'});await act('placement-set-mode',{mode:'quick'});

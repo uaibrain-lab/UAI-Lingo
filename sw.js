@@ -1,18 +1,18 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v676-natural-20261226-r484';
+const CACHE='uaibrain-linguas-v676-natural-20261226-r485';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 // Módulo de caracteres (kana, kanji, hanzi): baixado sob demanda e mantido offline depois.
 const CHARACTER_ASSETS=/\/(?:content\/(?:(?:chars|pt|en|vocab|tcf|simulado|real|oficinas|fala)\/|outline-)[a-z0-9-]+\.json|open-media-catalog\.js|tcf\.js|simulado\.js|escuta-real\.js|oficinas\.js|fala\.js|vendor\/hanzi-writer\.esm\.js|character-(?:lab|data|art)\.js)$/;
 const OPTIONAL_FRENCH_LEVELS=['a2','b1','b2','c1','c2'];
 const SHELL=[
- './','./index.html','./privacidade.html','./styles.css','./app.js','./data.js','./course-validate.js','./course-manifest.js',
- './keyboard-navigation.js','./learning.js','./store.js','./persistence-snapshot.js','./speech.js','./placement.js','./diagnostic-bank.js',
- './curriculum.js','./study-plan.js','./review-queue.js','./auto-sync.js','./tutor.js','./tutor-course.js','./tutor-assets.js','./tutor-worker.js','./francais-culture-parcours.js','./english-parcours.js','./english-sons.js','./francais-sons-parcours.js','./english-sons-parcours.js','./spanish-sons-parcours.js','./spanish-sons.js','./spanish-parcours.js','./francais-lexique-culture.js','./firebase-config.js','./firebase-sync.js','./firebase-emulator-mode.js','./account-sync-model.js','./sync-v2-model.js','./sync-v2-engine.js','./open-media-catalog.js','./skills.js',
- './assessment-feedback.js','./error-detective.js','./lesson-search.js','./writing-rubrics.js','./francais-grammaire-parcours.js',
- './youtube-library.js','./music-library.js','./video-assessments.js',
- './listening-guides.js','./listening-review.js','./regional-listening.js','./international-listening.js','./writing-lab.js','./advanced-readings.js','./contrast-readings.js',
- './francais-ateliers.js','./francais-escuta.js','./francais-grammaire.js','./english-grammar.js','./english-culture.js','./spanish-grammar.js','./spanish-culture.js','./simulado-exams.js','./course-release.js','./francais-defis.js','./spanish-defis.js','./francais-grammaire-fondamentaux.js','./francais-grammaire-pontes.js','./francais-grammaire-avance.js','./francais-grammaire-perfectionnement.js','./francais-grammaire-precision.js','./francais-grammaire-pratique.js','./conversation-practice.js','./conversation-branches.js','./oral-rehearsal.js','./speaking-challenges.js','./writing-feedback.js',
- './theory-pt.js','./word-bank.js','./level-milestones.js','./content/english-milestones.json','./francais-bilans.js','./content/french-milestones.json','./spanish-bilans.js','./content/spanish-milestones.json','./public-domain-library.js','./nasa-listening.js','./everyday-listening.js',
+ './','./index.html','./privacidade.html','./styles.css','./src/app.js','./src/data.js','./src/course-validate.js','./src/course-manifest.js',
+ './src/keyboard-navigation.js','./src/learning.js','./src/store.js','./src/persistence-snapshot.js','./src/speech.js','./src/placement.js','./src/diagnostic-bank.js',
+ './src/curriculum.js','./src/study-plan.js','./src/review-queue.js','./src/auto-sync.js','./src/tutor.js','./src/tutor-course.js','./src/tutor-assets.js','./src/tutor-worker.js','./src/francais-culture-parcours.js','./src/english-parcours.js','./src/english-sons.js','./src/francais-sons-parcours.js','./src/english-sons-parcours.js','./src/spanish-sons-parcours.js','./src/spanish-sons.js','./src/spanish-parcours.js','./src/francais-lexique-culture.js','./firebase-config.js','./src/firebase-sync.js','./src/firebase-emulator-mode.js','./src/account-sync-model.js','./src/sync-v2-model.js','./src/sync-v2-engine.js','./src/open-media-catalog.js','./src/skills.js',
+ './src/assessment-feedback.js','./src/error-detective.js','./src/lesson-search.js','./src/writing-rubrics.js','./src/francais-grammaire-parcours.js',
+ './src/youtube-library.js','./src/music-library.js','./src/video-assessments.js',
+ './src/listening-guides.js','./src/listening-review.js','./src/regional-listening.js','./src/international-listening.js','./src/writing-lab.js','./src/advanced-readings.js','./src/contrast-readings.js',
+ './src/francais-ateliers.js','./src/francais-escuta.js','./src/francais-grammaire.js','./src/english-grammar.js','./src/english-culture.js','./src/spanish-grammar.js','./src/spanish-culture.js','./src/simulado-exams.js','./src/course-release.js','./src/francais-defis.js','./src/spanish-defis.js','./src/francais-grammaire-fondamentaux.js','./src/francais-grammaire-pontes.js','./src/francais-grammaire-avance.js','./src/francais-grammaire-perfectionnement.js','./src/francais-grammaire-precision.js','./src/francais-grammaire-pratique.js','./src/conversation-practice.js','./src/conversation-branches.js','./src/oral-rehearsal.js','./src/speaking-challenges.js','./src/writing-feedback.js',
+ './src/theory-pt.js','./src/word-bank.js','./src/level-milestones.js','./content/english-milestones.json','./src/francais-bilans.js','./content/french-milestones.json','./src/spanish-bilans.js','./content/spanish-milestones.json','./src/public-domain-library.js','./src/nasa-listening.js','./src/everyday-listening.js',
  './icon.svg','./icon-192.png','./icon-512.png','./icon-maskable-192.png','./icon-maskable-512.png','./apple-touch-icon.png','./manifest.webmanifest',
  './content/en-pt-a1-a1.json','./content/en-pt-a1-a2.json','./content/en-pt-a1-b1.json',
  './content/en-pt-a1-b2.json','./content/en-pt-a1-c1.json','./content/en-pt-a1-c2.json',
@@ -32,6 +32,15 @@ self.addEventListener('fetch',event=>{
   if(req.mode==='navigate'){
    const index=await cache.match('./index.html');
    return index||fetch(req);
+  }
+  // Até 30/12/2026 os módulos ficavam na raiz; desde então ficam em src/. Uma página da versão antiga ainda aberta
+  // pede o endereço antigo: entrega o arquivo novo (inclusive sem internet). O endereço da resposta é o de src/,
+  // então os imports relativos dentro dele continuam certos.
+  const rel=path.slice(new URL(self.registration.scope).pathname.length);
+  if(/^[a-z0-9-]+\.js$/.test(rel)&&rel!=='sw.js'&&rel!=='firebase-config.js'){
+   const moved=new URL('./src/'+rel,self.registration.scope).href;
+   const hit=await cache.match(moved);if(hit)return hit;
+   try{const r=await fetch(moved);if(r.ok)return r;}catch{}
   }
   const cached=await cache.match(req);
   if(cached)return cached;

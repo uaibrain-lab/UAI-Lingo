@@ -4,7 +4,7 @@
 // "% Tarea 3 · …" dá o nome da tarefa às questões seguintes; "? pergunta | certa | errada | …"; "= por quê" (em português).
 // Na escuta, cada linha "Nome: fala" é um turno; na leitura, as linhas viram o texto. "#ee" e "#eo": "enunciado|mín|máx".
 import fs from 'node:fs';
-import {EXAMS} from '../simulado-exams.js';
+import {EXAMS} from '../src/simulado-exams.js';
 const root=new URL('../',import.meta.url),fail=m=>{throw Error(m);};let bad=0;
 const byId=Object.fromEntries(Object.values(EXAMS).map(e=>[e.id,e]));
 for(const file of fs.readdirSync(new URL('sources/',root)).filter(f=>/^simulado-[a-z]+-\d+\.txt$/.test(f)).sort()){

@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {english,allLessons,validateCourse} from '../data.js';
-import {capstoneLabUnitIds,capstoneLabContent} from '../capstone-labs.js';
-import {unitTestQuestions,scoreUnitTest,displayChoices} from '../learning.js';
-import {blank,mergeProgress,sanitizeState,completedMap} from '../store.js';
-import {assessmentReviewPlan} from '../assessment-feedback.js';
+import {english,allLessons,validateCourse} from '../src/data.js';
+import {capstoneLabUnitIds,capstoneLabContent} from '../src/capstone-labs.js';
+import {unitTestQuestions,scoreUnitTest,displayChoices} from '../src/learning.js';
+import {blank,mergeProgress,sanitizeState,completedMap} from '../src/store.js';
+import {assessmentReviewPlan} from '../src/assessment-feedback.js';
 
 const ids=['u50','u51','u67','u53','u56','u71','u72','u57','u60','u77','u80','u81','u61','u62','u82','u83','u86'];
 assert.deepEqual(capstoneLabUnitIds,ids);
@@ -70,6 +70,6 @@ for(const id of ids){
 }
 assert.equal(practice,119);assert.equal(exam,68);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r484/);
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);
 assert.match(sw,/en-pt-a1-a1\.json/);
 console.log(`PASS: ${ids.length} oficinas, ${practice} práticas, ${exam} itens de prova inéditos; 87/87 com ≥2 aulas, integridade e progresso legado.`);

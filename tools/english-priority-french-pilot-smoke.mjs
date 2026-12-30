@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {sampleCourses,allLessons,validateCourse,isCorrectForLocale} from '../data.js';
-import {advancedReadings,gradeAdvancedReading} from '../advanced-readings.js';
-import {unitTestQuestions} from '../learning.js';
-import {blank,sanitizeState} from '../store.js';
+import {sampleCourses,allLessons,validateCourse,isCorrectForLocale} from '../src/data.js';
+import {advancedReadings,gradeAdvancedReading} from '../src/advanced-readings.js';
+import {unitTestQuestions} from '../src/learning.js';
+import {blank,sanitizeState} from '../src/store.js';
 const en=sampleCourses[0],fr=sampleCourses[1];
 assert.equal(en.id,'en-pt-a1');assert.equal(en.units.length,87);assert.equal(allLessons(en).length,192);
 assert.equal(fr.id,'fr-pt-a1');assert.equal(validateCourse(fr).id,fr.id);assert.equal(fr.units.length,64);assert.equal(allLessons(fr).length,192);
@@ -26,7 +26,7 @@ globalThis.location={get hash(){return currentHash},set hash(x){currentHash=x},p
 globalThis.document={documentElement:{dataset:{}},querySelector(sel){return sel==='#app'?app:sel==='#toast'?toast:null;},getElementById(id){return nodes.get(id)||null;},addEventListener(k,fn){handlers[k]=fn;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{configurable:true,value:{onLine:false}});
 globalThis.localStorage={getItem(k){return memory.get(k)||null},setItem(k,v){memory.set(k,v)}};
-await import('../app.js');
+await import('../src/app.js');
 const pause=()=>new Promise(resolve=>setTimeout(resolve,45));await pause();
 async function click(action,dataset={}){handlers.click({target:{closest:()=>({disabled:false,dataset:{action,...dataset},classList:{toggle(){}},setAttribute(){},querySelector(){return {textContent:''}}})}});await pause();}
 await click('begin-zero');await click('nav',{route:'praticar'});assert.match(app.innerHTML,/Entenda além das palavras/);

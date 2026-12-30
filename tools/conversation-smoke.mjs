@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {conversations,conversationLevels,findConversation,cleanConversation,reflection,validateConversations} from '../conversation-practice.js';
-import {sanitizeState,blank} from '../store.js';
+import {conversations,conversationLevels,findConversation,cleanConversation,reflection,validateConversations} from '../src/conversation-practice.js';
+import {sanitizeState,blank} from '../src/store.js';
 assert.equal(validateConversations(),true);
 assert.equal(conversations.length,64);
 assert.deepEqual(new Set(conversations.map(x=>x.level)),new Set(conversationLevels));
@@ -29,7 +29,7 @@ globalThis.location={hash:'',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?main:s==='#toast'?toast:null;},getElementById(k){return k==='speaking-text'?textarea:null;},addEventListener(n,fn){callbacks[n]=fn;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});
 globalThis.localStorage={getItem:k=>cache.get(k)||null,setItem:(k,v)=>cache.set(k,v)};
-await import('../app.js');await new Promise(r=>setTimeout(r,40));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,40));
 async function click(action,data={}){await callbacks.click({target:{closest:()=>({disabled:false,dataset:{action,...data}})}});await new Promise(r=>setTimeout(r,15));}
 await click('begin-zero');await click('nav',{route:'conversar'});
 assert.match(main.innerHTML,/Conversas para a vida real/);
@@ -70,5 +70,5 @@ assert.equal(saved.sessions.length,0);
 assert.equal(saved.waivers.length,0);
 assert.equal(JSON.parse(saved.writing['speaking:en-pt-a1:greet-a1']).length,3);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/conversation-practice\.js/);assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r484/);
+assert.match(sw,/conversation-practice\.js/);assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);
 console.log('PASS: 64 diálogos, 192 turnos, A1–C2, navegação, feedback limitado, persistência, portabilidade e cache offline.');

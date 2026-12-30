@@ -2,7 +2,7 @@
 // no aparelho; o francês continua com as próprias oficinas de sons.
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {englishSounds,englishSoundById,englishSoundKey,validateEnglishSounds} from '../english-sons.js';
+import {englishSounds,englishSoundById,englishSoundKey,validateEnglishSounds} from '../src/english-sons.js';
 assert.equal(validateEnglishSounds(),true);assert.equal(englishSounds.length,36);
 const counts=[0,0,0,0];for(const x of englishSounds)counts[x.answer]++;assert.ok(Math.max(...counts)<=englishSounds.length*.45,'respostas variadas');
 assert.match(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/english-sons\.js/);
@@ -15,7 +15,7 @@ globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'acervo'});await until(/Oficinas de sons do inglês \(36\)/,()=>act('nav',{route:'acervo'}));
 assert.match(main.innerHTML,/Oficinas de sons do inglês \(36\)/);assert.match(main.innerHTML,/TH surdo: think, three/);
 assert.equal((main.innerHTML.match(/data-action="en-sound-open"/g)||[]).length,36);

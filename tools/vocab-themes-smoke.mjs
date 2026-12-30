@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
-import {THEME_COURSES,themeWords,themeProgress,spokenForm,buildDeck} from '../word-bank.js';
+import {THEME_COURSES,themeWords,themeProgress,spokenForm,buildDeck} from '../src/word-bank.js';
 const root=new URL('../',import.meta.url);execFileSync(process.execPath,['tools/build-vocab.mjs','--check'],{cwd:root});let total=0;
 for(const id of THEME_COURSES){const p=JSON.parse(fs.readFileSync(new URL(`content/vocab/${id}.json`,root)));assert.equal(p.courseId,id);const seen=new Set();
  assert.deepEqual([...new Set(p.themes.map(t=>t.level))],['A1','A2','B1','B2','C1','C2']);assert.equal(new Set(p.themes.map(t=>t.level+t.name)).size,p.themes.length,'nome repetido');

@@ -1,8 +1,8 @@
 // Regressão da auditoria de 30/12/2026: backup hostil não injeta HTML nem trava o app, e o deploy não leva o .git.
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {sanitizeState} from '../store.js';
-import {isRenderableCourse} from '../course-validate.js';
+import {sanitizeState} from '../src/store.js';
+import {isRenderableCourse} from '../src/course-validate.js';
 const evil='<img src=x onerror=alert(1)>';
 const s=sanitizeState({sessions:[{id:'s',lessonId:'l',courseId:'c',xp:evil,correct:evil,total:'7',timestamp:5}],customCourses:[null,{id:'x'}],settings:{courseId:'x',name:{},dailyGoal:evil,theme:evil}});
 assert.deepEqual([s.sessions[0].xp,s.sessions[0].correct,s.sessions[0].total],[0,0,7]);

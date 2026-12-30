@@ -1,8 +1,8 @@
-import {courseManifest} from '../course-manifest.js';
+import {courseManifest} from '../src/course-manifest.js';
 import assert from 'node:assert/strict';
-import {english,allLessons} from '../data.js';
-import {createPlacement,gradePlacement,placementLessonAllowed,recommendedUnitIndex} from '../placement.js';
-import {completedMap,blank,sanitizeState} from '../store.js';
+import {english,allLessons} from '../src/data.js';
+import {createPlacement,gradePlacement,placementLessonAllowed,recommendedUnitIndex} from '../src/placement.js';
+import {completedMap,blank,sanitizeState} from '../src/store.js';
 
 for(const selected of ['A1','A2','B1','B2','C1','C2']){
  const diagnostic=createPlacement(english,selected);

@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {frenchCourse as c} from '../francais-a1.js';
+import {frenchCourse as c} from '../src/francais-a1.js';
 import {assessments} from '../sources/french-assessments.js';
-import {unitTestQuestions} from '../learning.js';
-import {createPlacement} from '../placement.js';
+import {unitTestQuestions} from '../src/learning.js';
+import {createPlacement} from '../src/placement.js';
 const lessons=c.units.flatMap(u=>u.lessons),raw=s=>s.trim().toLowerCase(),norm=s=>raw(s).replace(/[’']/g,"'").replace(/[^\p{L}\p{N}' ]/gu,' ').replace(/ +/g,' ').trim(),bad=[];
 assert.deepEqual([...assessments.keys()].sort(),lessons.map(l=>l.id).sort());
 const used=new Set();for(const l of lessons){for(const e of l.theory.examples)used.add(norm(e.source));for(const e of l.exercises)for(const t of [e.answer,e.speech])if(t)used.add(norm(t));}

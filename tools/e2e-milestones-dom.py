@@ -4,8 +4,8 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 R=Path(__file__).resolve().parents[1]
 sources={p.name:p.read_text(encoding='utf8') for p in R.glob('*.js')}
-sources['data.js']=sources['data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
-sources['level-milestones.js']=sources['level-milestones.js'].replace("new URL('./content/english-milestones.json',import.meta.url)","'https://lessons.example/content/english-milestones.json'")
+sources['src/data.js']=sources['src/data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
+sources['src/level-milestones.js']=sources['src/level-milestones.js'].replace("new URL('./content/english-milestones.json',import.meta.url)","'https://lessons.example/content/english-milestones.json'")
 packs={str(p.relative_to(R)).replace('\\','/'):p.read_text(encoding='utf8') for p in (R/'content').glob('*.json')}
 packs['content/english-milestones.json']=(R/'content/english-milestones.json').read_text(encoding='utf8')
 html=(R/'index.html').read_text(encoding='utf8')
@@ -25,7 +25,7 @@ bootstrap=r'''(payload) => {
  const local=new Map();Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>local.get(k)||null,setItem:(k,v)=>local.set(k,String(v)),removeItem:k=>local.delete(k)}});
  window.UAIBRAIN_FIREBASE_CONFIG=null;
  window.fetch=request=>{const key=new URL(String(request)).pathname.slice(1);return Promise.resolve(key in packs?new Response(packs[key],{status:200,headers:{'Content-Type':'application/json'}}):new Response('missing',{status:404}));};
- return import(urlFor('app.js')).then(()=>true);
+ return import(urlFor('src/app.js')).then(()=>true);
 }'''
 def click(page,action,**attrs):
  sel='button[data-action="'+action+'"]'+''.join('[data-'+k.replace('_','-')+'="'+str(v)+'"]' for k,v in attrs.items())

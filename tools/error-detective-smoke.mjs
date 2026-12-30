@@ -1,7 +1,7 @@
 // Detetive de erros: banco válido (en, fr, es) e treino na interface (DOM simulado), liberado pelo nível estudado.
 import assert from 'node:assert/strict';
-import {DETECTIVE,LEVELS,detectiveQuestions} from '../error-detective.js';
-import {english} from '../data.js';
+import {DETECTIVE,LEVELS,detectiveQuestions} from '../src/error-detective.js';
+import {english} from '../src/data.js';
 for(const [course,items] of Object.entries(DETECTIVE)){
  const total=120,low=20;
  assert.equal(items.length,total,course);assert.equal(new Set(items.map(x=>x.id)).size,total);
@@ -21,7 +21,7 @@ globalThis.window={location:{hash:''},addEventListener(){},scrollTo(){}};globalT
 globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?main:s==='#toast'?toast:null;},querySelectorAll(){return [];},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});
 globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,10));};
 await act('nav',{route:'praticar'});for(let i=0;i<100&&!/data-id="detetive"/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
 assert.match(main.innerHTML,/Detetive de erros<\/strong><small>20 questões/,'o treino mostra as 20 questões do A1');

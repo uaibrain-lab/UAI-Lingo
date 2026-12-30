@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {createProgressSnapshotter} from '../persistence-snapshot.js';
-import {blank,markCoursesDirty,getCourseRevision} from '../store.js';
+import {createProgressSnapshotter} from '../src/persistence-snapshot.js';
+import {blank,markCoursesDirty,getCourseRevision} from '../src/store.js';
 
 const snapshot=createProgressSnapshotter();
 const state=blank();
@@ -38,7 +38,7 @@ try{
  const removed=snapshot(state,getCourseRevision());
  assert.deepEqual(removed.customCourses,[]);
 }finally{globalThis.structuredClone=original;}
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 assert.match(app,/prepareSave\(state,getCourseRevision\(\)/);
 assert.match(app,/markCoursesDirty\(\)/);
 console.log('PASS stable queued progress snapshots, no redundant 350KB course clones, course edits and removals preserve snapshots.');

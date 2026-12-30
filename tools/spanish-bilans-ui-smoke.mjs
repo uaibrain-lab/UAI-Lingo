@@ -2,7 +2,7 @@
 // correção, produções salvas no aparelho e troca para o francês sem misturar os projetos.
 import assert from 'node:assert/strict';
 import fs,{readFileSync} from 'node:fs';
-import {validateFrenchBilans as validate,getFrenchBilan,frenchBilanKey,gradeFrenchBilan,frenchBilanPortfolio} from '../spanish-bilans.js';
+import {validateFrenchBilans as validate,getFrenchBilan,frenchBilanKey,gradeFrenchBilan,frenchBilanPortfolio} from '../src/spanish-bilans.js';
 const data=JSON.parse(readFileSync(new URL('../content/spanish-milestones.json',import.meta.url),'utf8'));
 assert.equal(validate(data),true);assert.deepEqual(data.map(x=>x.level),['A1','A2','B1','B2','C1','C2']);
 const used=new Set(),counts=[0,0,0,0];
@@ -16,7 +16,7 @@ for(const m of data){
 }
 assert.equal(used.size,42);assert.ok(Math.max(...counts)<=42*.45,JSON.stringify(counts));
 assert.match(frenchBilanPortfolio(data,{}),/Portfólio integrador de espanhol/);
-const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/\.\/spanish-bilans\.js/);assert.match(sw,/\.\/content\/spanish-milestones\.json/);
+const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/\.\/src\/spanish-bilans\.js/);assert.match(sw,/\.\/content\/spanish-milestones\.json/);
 const root=new URL('../',import.meta.url),realFetch=globalThis.fetch;
 globalThis.fetch=async(url,...rest)=>{const m=String(url).match(/content\/[A-Za-z0-9_./-]+\.json(\.gz)?$/);if(m)return new Response(fs.readFileSync(new URL(m[0],root)));return realFetch(url,...rest);};
 const fields=new Map();const handlers={};const storage=new Map();
@@ -28,7 +28,7 @@ globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'praticar'});await until(/Seis projetos finais em espanhol/,()=>act('nav',{route:'praticar'}));
 assert.match(main.innerHTML,/ESPANHOL · AVALIAÇÕES A1–C2/);assert.equal((main.innerHTML.match(/data-action="fr-bilan-open"/g)||[]).length,6);
 assert.match(main.innerHTML,/Primera semana en el polideportivo/);

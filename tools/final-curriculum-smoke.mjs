@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
-import {english,allLessons,validateCourse} from '../data.js';
-import {finalEnglishUnits} from '../final-english-units.js';
-import {unitTestQuestions,displayChoices,scoreUnitTest} from '../learning.js';
+import {english,allLessons,validateCourse} from '../src/data.js';
+import {finalEnglishUnits} from '../src/final-english-units.js';
+import {unitTestQuestions,displayChoices,scoreUnitTest} from '../src/learning.js';
 const expected={A1:16,A2:15,B1:14,B2:14,C1:14,C2:14},counts={};
 for(const u of english.units)counts[u.level]=(counts[u.level]||0)+1;
 assert.deepEqual(counts,expected);

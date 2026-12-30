@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {english} from '../data.js';
-import {blank,sanitizeState} from '../store.js';
+import {english} from '../src/data.js';
+import {blank,sanitizeState} from '../src/store.js';
 const handlers={},storage=new Map(),main={innerHTML:''},toast={textContent:'',className:'',classList:{add(){},remove(){}}};
 const text={value:'The evidence is limited; therefore, I would revise the argument.',addEventListener(){}};
 const checks=[{checked:true},{checked:false},{checked:true},{checked:true}];
@@ -12,7 +12,7 @@ globalThis.window={location,addEventListener(){},scrollTo(){},SpeechRecognition:
 globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?main:s==='#toast'?toast:s==='#essay-draft'?text:s==='#draft-word-count'?draftMeter:null;},querySelectorAll(s){return s==='.essay-rubric'?checks:[];},getElementById(id){return id==='essay-draft'?text:null;},addEventListener(e,fn){handlers[e]=fn;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});
 globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
-await import('../app.js');await new Promise(r=>setTimeout(r,25));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,25));
 const act=async(action,id)=>{handlers.click({target:{closest:()=>({disabled:false,dataset:{action,id}})}});await new Promise(r=>setTimeout(r,20));};
 await act('read-theory','lab-u85');
 assert.match(main.innerHTML,/Confira seu próprio texto/);assert.match(main.innerHTML,/C2/);assert.match(main.innerHTML,/id="draft-word-count"/);assert.match(main.innerHTML,/data-action="save-writing"/);

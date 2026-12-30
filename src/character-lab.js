@@ -12,11 +12,11 @@ const loaded={};
 let HW=null,writer=null;
 
 export function characterLang(locale){const base=String(locale||'').toLowerCase().split(/[-_]/)[0];return base==='ja'||base==='zh'?base:null;}
-export function charAssetUrls(lang){return [...(FILES[lang]||[]).map(f=>`./content/chars/${f}.json`),'./vendor/hanzi-writer.esm.js','./character-lab.js','./character-data.js','./character-art.js'];}
+export function charAssetUrls(lang){return [...(FILES[lang]||[]).map(f=>`./content/chars/${f}.json`),'./vendor/hanzi-writer.esm.js','./src/character-lab.js','./src/character-data.js','./src/character-art.js'];}
 export async function ensureLoaded(lang){
  if(!FILES[lang]||loaded[lang])return;
  await Promise.all(FILES[lang].map(async name=>{const res=await fetch(`./content/chars/${name}.json`);if(!res.ok)throw Error('Os traços ainda não foram baixados. Conecte-se à internet uma vez para baixar.');Object.assign(strokeData,await res.json());}));
- if(!HW)HW=(await import('./vendor/hanzi-writer.esm.js')).default;
+ if(!HW)HW=(await import('../vendor/hanzi-writer.esm.js')).default;
  loaded[lang]=true;
 }
 

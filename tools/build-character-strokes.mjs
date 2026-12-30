@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {KANJI,HANZI,HIRAGANA,KATAKANA} from '../character-data.js';
+import {KANJI,HANZI,HIRAGANA,KATAKANA} from '../src/character-data.js';
 const [,, zhDir, jaDir, kanaFile]=process.argv;
 if(!zhDir||!jaDir||!kanaFile){console.error('Uso: node tools/build-character-strokes.mjs <zh-dir> <ja-dir> <graphicsJaKana.txt>');process.exit(2);}
 const out=path.join(path.dirname(fileURLToPath(import.meta.url)),'..','content','chars');

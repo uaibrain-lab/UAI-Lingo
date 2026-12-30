@@ -2,11 +2,11 @@
 // it does NOT replace linguistic review by a qualified teacher.
 import assert from 'node:assert/strict';
 import {readFileSync,writeFileSync} from 'node:fs';
-import {frenchCourse} from '../francais-a1.js';
-import {courseManifest,isCorrectForLocale} from '../data.js';
-import {grammarModules,validateGrammar} from '../francais-grammaire.js';
-import {frenchCultureModules,validateCulture} from '../francais-lexique-culture.js';
-import {validateFrenchBilans} from '../francais-bilans.js';
+import {frenchCourse} from '../src/francais-a1.js';
+import {courseManifest,isCorrectForLocale} from '../src/data.js';
+import {grammarModules,validateGrammar} from '../src/francais-grammaire.js';
+import {frenchCultureModules,validateCulture} from '../src/francais-lexique-culture.js';
+import {validateFrenchBilans} from '../src/francais-bilans.js';
 
 const levels=['A1','A2','B1','B2','C1','C2'];
 const clean=s=>String(s).normalize('NFC').trim().toLocaleLowerCase('fr-FR');

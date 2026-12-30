@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {frenchPreview as french,allLessons} from '../data.js';
-import {DIAGNOSTIC_BANKS,FULL_SKILLS,diagnosticItemById} from '../diagnostic-bank.js';
-import {createPlacement,gradePlacement} from '../placement.js';
-import {unitTestQuestions,displayChoices} from '../learning.js';
+import {frenchPreview as french,allLessons} from '../src/data.js';
+import {DIAGNOSTIC_BANKS,FULL_SKILLS,diagnosticItemById} from '../src/diagnostic-bank.js';
+import {createPlacement,gradePlacement} from '../src/placement.js';
+import {unitTestQuestions,displayChoices} from '../src/learning.js';
 
 // Diagnóstico de francês: mesmo formato do inglês, com 72 questões próprias.
 const bank=DIAGNOSTIC_BANKS['fr-pt-a1'];assert.ok(bank,'banco de francês registrado');
@@ -44,7 +44,7 @@ assert.equal(french.units[beginner.recommendedUnit].id,'a1-u1');
 // A trilha do A1 da agenda continua igual.
 assert.deepEqual(french.units.slice(0,15).map(u=>u.id),Array.from({length:15},(_,i)=>`a1-u${i+1}`));
 assert.deepEqual(french.units[0].lessons.map(l=>l.title),['Bonjour !','Je m’appelle…','Les nombres']);
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 assert.doesNotMatch(app,/french\?'Testar o A1 →'/,'o francês agora tem diagnóstico do A1 ao C2');
 {const used=new Set();for(const attempt of [0,1,2,3,4])for(const q of createPlacement(french,'A1',{mode:'full',attempt}).questions){assert.ok(!used.has(q.id),`${q.id} repetida`);used.add(q.id);}assert.equal(used.size,120);}
 console.log('PASS: diagnóstico de francês com 120 questões próprias (cinco completos sem repetir) (A1 a C2), modo rápido (9) e completo (24), separado do inglês e sem mexer na trilha do A1.');

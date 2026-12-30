@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
-import {english,allLessons} from '../data.js';
-import {blank,sanitizeState} from '../store.js';
-import {unitTestQuestions} from '../learning.js';
+import {english,allLessons} from '../src/data.js';
+import {blank,sanitizeState} from '../src/store.js';
+import {unitTestQuestions} from '../src/learning.js';
 const handlers={};const storage=new Map();const inputs=new Map();
 const main={innerHTML:'',addEventListener(){}};
 const typeField={value:'',listeners:{},addEventListener(ev,fn){this.listeners[ev]=fn;}};
@@ -13,7 +13,7 @@ globalThis.location={hash:'',protocol:'file:'};globalThis.window={location,addEv
 globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#app')return main;if(sel==='#toast')return toast;if(sel==='#answer-input')return typeField;return null;},getElementById(id){return inputs.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});
 globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 async function click(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,8));}
 await click('nav',{route:'aprender'});
 await click('read-theory',{id:'u19-fundamentos'});

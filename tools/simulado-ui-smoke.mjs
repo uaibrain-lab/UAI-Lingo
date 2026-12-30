@@ -16,7 +16,7 @@ Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false,textContent:''};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'simulado'});await until(/Treine para o SIELE Global/,()=>act('nav',{route:'simulado'}));
 assert.match(main.innerHTML,/Treine para o SIELE Global/);assert.match(main.innerHTML,/Simulado SIELE/);
 assert.match(main.innerHTML,/Compreensão de leitura<\/strong><span>38 questões · 60 min/);assert.match(main.innerHTML,/Compreensão auditiva<\/strong><span>38 questões · 55 min/);

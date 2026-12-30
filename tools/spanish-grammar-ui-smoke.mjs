@@ -1,7 +1,7 @@
 // Interface (DOM simulado): Gramática aplicada do espanhol lista 95 oficinas, abre uma, corrige as três questões,
 // e trocar para o inglês e voltar não mistura as oficinas dos dois idiomas.
 import assert from 'node:assert/strict';
-import {grammarModules,validateGrammar} from '../spanish-grammar.js';
+import {grammarModules,validateGrammar} from '../src/spanish-grammar.js';
 assert.equal(validateGrammar(),true);assert.equal(grammarModules.length,95);
 for(const [l,n] of [['A1',17],['A2',18],['B1',15],['B2',15],['C1',15],['C2',15]])assert.equal(grammarModules.filter(m=>m.level===l).length,n,l);
 const fields=new Map();const handlers={};const storage=new Map();
@@ -13,7 +13,7 @@ globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'gramatica'});await until(/GRAMÁTICA DO ESPANHOL/,()=>act('nav',{route:'gramatica'}));
 assert.match(main.innerHTML,/GRAMÁTICA DO ESPANHOL/);assert.match(main.innerHTML,/Ser y estar: identidade e estado/);
 assert.equal((main.innerHTML.match(/data-action="grammar-open"/g)||[]).length,95);

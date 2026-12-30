@@ -1,8 +1,8 @@
 // Interface (DOM simulado): diagnóstico completo de inglês com correção por habilidade, resultado salvo
 // e reaberto, e a lição A2 com a seção de fala natural e seus três exercícios.
 import assert from 'node:assert/strict';
-import {allLessons,english} from '../data.js';
-import {createPlacement} from '../placement.js';
+import {allLessons,english} from '../src/data.js';
+import {createPlacement} from '../src/placement.js';
 const fields=new Map();const handlers={};const storage=new Map();
 const main={innerHTML:'',addEventListener(){}};const typeField={value:'',listeners:{},addEventListener(event,handler){this.listeners[event]=handler;}};
 const toast={textContent:'',className:'',classList:{add(){},remove(){}}};
@@ -11,7 +11,7 @@ globalThis.location={hash:'',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#app')return main;if(sel==='#toast')return toast;if(sel==='#answer-input')return typeField;return null;},querySelectorAll(){return [];},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
-await import('../app.js');await new Promise(r=>setTimeout(r,20));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,20));
 await act('select-course',{id:'en-pt-a1'});await new Promise(r=>setTimeout(r,20));
 await act('begin-placement');assert.match(main.innerHTML,/Rápido/);assert.match(main.innerHTML,/24 questões do A1 ao C2/);
 await act('placement-set-level',{level:'A2'});await act('placement-set-mode',{mode:'full'});assert.match(main.innerHTML,/data-mode="full" aria-pressed="true"/);

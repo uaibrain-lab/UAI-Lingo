@@ -1,6 +1,6 @@
 // Teste do fluxo real de handlers/renderização com DOM mínimo, sem servidor/browser.
 import assert from 'node:assert/strict';
-import {sampleCourses} from '../data.js';
+import {sampleCourses} from '../src/data.js';
 const fields=new Map(),handlers={},storage=new Map();
 const main={innerHTML:'',addEventListener(){}},toast={textContent:'',className:'',classList:{add(){},remove(){}}};
 globalThis.window={location:{hash:''},addEventListener(){},scrollTo(){}};
@@ -8,7 +8,7 @@ globalThis.location={hash:'',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?main:s==='#toast'?toast:null;},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});
 globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
-await import('../app.js');await new Promise(r=>setTimeout(r,20));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,20));
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,15));}
 await act('begin-zero');await act('nav',{route:'inicio'});
 assert.match(main.innerHTML,/Criar plano/);

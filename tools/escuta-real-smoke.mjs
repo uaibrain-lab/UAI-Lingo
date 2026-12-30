@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
-import {gradeGap,score,order,readReal,realKey,KINDS} from '../escuta-real.js';
+import {gradeGap,score,order,readReal,realKey,KINDS} from '../src/escuta-real.js';
 const root=new URL('../',import.meta.url),read=f=>fs.readFileSync(new URL(f,root),'utf8');execFileSync(process.execPath,['tools/build-real.mjs','--check'],{cwd:root});
 const csp=/"value": "(default-src[^"]+)"/.exec(read('firebase.json'))[1],rule=n=>csp.split(';').map(s=>s.trim()).find(s=>s.startsWith(n+' ')).split(' ').slice(1);
 const allowed=(url,n)=>rule(n).some(r=>r.startsWith('https://')&&(r.includes('*.')?new URL(url).hostname.endsWith(r.split('*')[1]):new URL(url).origin===r));

@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {english,allLessons} from '../data.js';
-import {DIAGNOSTIC_BANKS,FULL_SKILLS,diagnosticItemById} from '../diagnostic-bank.js';
-import {createPlacement,gradePlacement} from '../placement.js';
-import {unitTestQuestions,displayChoices} from '../learning.js';
+import {english,allLessons} from '../src/data.js';
+import {DIAGNOSTIC_BANKS,FULL_SKILLS,diagnosticItemById} from '../src/diagnostic-bank.js';
+import {createPlacement,gradePlacement} from '../src/placement.js';
+import {unitTestQuestions,displayChoices} from '../src/learning.js';
 
 const bank=DIAGNOSTIC_BANKS['en-pt-a1'];
 const lessonIds=new Set(allLessons(english).map(l=>l.id));
@@ -52,7 +52,7 @@ assert.equal(english.units[graded.recommendedUnit].level,'B2');
 const weak=gradePlacement(full,full.questions.map(q=>({questionId:q.id,correct:q.assessmentLevel==='A1'||(q.assessmentLevel==='A2'&&q.skill==='leitura')})),english);
 assert.equal(weak.recommendedLevel,'A2');
 // O app guarda o resultado localmente e mostra as questões erradas.
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 assert.match(app,/Questões que você errou/);assert.match(app,/placement-set-mode/);assert.match(app,/uai-diagnostic:/);
 assert.match(fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8'),/diagnostic-bank\.js/);
 console.log('PASS: diagnóstico de inglês com 120 questões próprias (cinco completos sem repetir), modo rápido (9) e completo (24), variação entre tentativas e correção por habilidade.');

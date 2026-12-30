@@ -4,7 +4,7 @@ export const FALA_LANGS=['en','fr','es','it','de','ru','ja','zh'];
 const LEVELS=['A1','A2','B1','B2','C1','C2'],packs=new Map(),REGISTER={n:'neutro',i:'informal',g:'gíria'};
 let host=null,lang='',level='todos',open=null,work=null;
 export const falaKey=(l,id)=>`fala:${l}:${id}`;
-export async function loadFala(l){if(packs.has(l))return packs.get(l);const r=await fetch(new URL(`./content/fala/${l}.json`,import.meta.url));if(!r.ok)throw Error(`Conteúdo indisponível (${r.status}).`);const p=await r.json();if(p.schemaVersion!==1||p.lang!==l)throw Error('Arquivo de fala inválido.');packs.set(l,p);return p;}
+export async function loadFala(l){if(packs.has(l))return packs.get(l);const r=await fetch(new URL(`../content/fala/${l}.json`,import.meta.url));if(!r.ok)throw Error(`Conteúdo indisponível (${r.status}).`);const p=await r.json();if(p.schemaVersion!==1||p.lang!==l)throw Error('Arquivo de fala inválido.');packs.set(l,p);return p;}
 function use(l){if(l!==lang&&packs.has(l)){lang=l;level='todos';open=null;work=null;}}
 export async function init(h){host=h;const l=h.lang();await loadFala(l);use(l);}
 export function readFala(writing,l,id){try{const r=JSON.parse(writing?.[falaKey(l,id)]||'null');return r?.v===1&&Number.isFinite(r.total)?r:null;}catch{return null;}}

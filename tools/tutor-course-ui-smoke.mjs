@@ -1,6 +1,6 @@
 // Application handlers and HTML rendering in a minimal DOM, with WebGPU absent.
 import assert from 'node:assert/strict';
-import {sampleCourses} from '../data.js';
+import {sampleCourses} from '../src/data.js';
 const fields=new Map(),handlers={},storage=new Map();
 const main={innerHTML:'',addEventListener(){}},tutor={innerHTML:'',querySelector(){return null;}},toast={textContent:'',className:'',classList:{add(){},remove(){}}};
 globalThis.window={location:{hash:'#/tutor'},addEventListener(){},scrollTo(){}};
@@ -8,7 +8,7 @@ globalThis.location={hash:'#/tutor',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?main:s==='#toast'?toast:s==='#tutor-view'&&main.innerHTML.includes('id="tutor-view"')?tutor:s==='#tutor-input'?fields.get(s):null;},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});
 globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
-await import('../app.js');await new Promise(r=>setTimeout(r,20));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,20));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,20));};
 const send=async(value)=>{fields.set('#tutor-input',{value});await act('tutor-send');};
 assert.match(main.innerHTML,/Material do curso · sem IA neste navegador/);

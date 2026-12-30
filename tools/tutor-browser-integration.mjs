@@ -5,7 +5,7 @@ import {readFile} from 'node:fs/promises';
 import {resolve,extname,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import assert from 'node:assert/strict';
-import {MODEL,RUNTIME_ASSET} from '../tutor-assets.js';
+import {MODEL,RUNTIME_ASSET} from '../src/tutor-assets.js';
 const root=resolve(fileURLToPath(new URL('..',import.meta.url)));
 const config=JSON.parse(await readFile(root+'/firebase.json','utf8'));
 const csp=config.hosting.headers[0].headers[0].value;

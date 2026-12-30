@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {resolveFirebaseEmulators} from '../firebase-emulator-mode.js';
+import {resolveFirebaseEmulators} from '../src/firebase-emulator-mode.js';
 const emu={enabled:true};
 const localhost={hostname:'localhost',protocol:'http:'};
 assert.equal(resolveFirebaseEmulators(null,localhost),null);
@@ -11,7 +11,7 @@ for(const place of [{hostname:'uaibrain-linguas.web.app',protocol:'https:'},{hos
  assert.throws(()=>resolveFirebaseEmulators(emu,place),/apenas via HTTP em localhost/);
 for(const port of [0,80,65536,'9099',-1,NaN])assert.throws(()=>resolveFirebaseEmulators({...emu,authPort:port},localhost),/Porta/);
 assert.equal(resolveFirebaseEmulators({...emu,firestorePort:8181},localhost).firestorePort,8181);
-const sync=readFileSync(new URL('../firebase-sync.js',import.meta.url),'utf8');
+const sync=readFileSync(new URL('../src/firebase-sync.js',import.meta.url),'utf8');
 assert.match(sync,/connectAuthEmulator/);assert.match(sync,/Emulator requer um projectId demo/);assert.match(sync,/connectFirestoreEmulator/);
 const config=readFileSync(new URL('../firebase-config.js',import.meta.url),'utf8');
 assert.match(config,/FIREBASE_CONFIG = null/);assert.match(config,/FIREBASE_EMULATORS = null/);

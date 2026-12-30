@@ -6,7 +6,7 @@ import json,re,os,shutil
 from playwright.sync_api import sync_playwright,expect
 R=Path(__file__).resolve().parents[1]
 sources={p.name:p.read_text(encoding='utf-8') for p in R.glob('*.js')}
-sources['data.js']=sources['data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
+sources['src/data.js']=sources['src/data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
 packs={str(p.relative_to(R)).replace('\\','/'):p.read_text(encoding='utf-8') for p in (R/'content').glob('*.json')}
 html=(R/'index.html').read_text(encoding='utf-8')
 html=re.sub(r'<script[^>]*>.*?</script>','',html,flags=re.S)
@@ -32,7 +32,7 @@ bootstrap=r'''(payload) => {
   return Promise.resolve(key in packs?new Response(packs[key],{status:200,headers:{'Content-Type':'application/json'}}):new Response('missing',{status:404}));
  };
  window.__packRequests=requests;
- return import(urlFor('app.js')).then(()=>true);
+ return import(urlFor('src/app.js')).then(()=>true);
 }'''
 def click(page, action,**attrs):
  sel='button[data-action="'+action+'"]'+''.join('[data-'+key.replace('_','-')+'="'+val+'"]' for key,val in attrs.items())

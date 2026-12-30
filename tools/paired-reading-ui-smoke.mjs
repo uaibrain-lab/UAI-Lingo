@@ -1,13 +1,13 @@
 import assert from 'node:assert/strict';
-import {getContrast} from '../contrast-readings.js';
-import {getAdvancedReading} from '../advanced-readings.js';
+import {getContrast} from '../src/contrast-readings.js';
+import {getAdvancedReading} from '../src/advanced-readings.js';
 const storage=new Map(),nodes=new Map(),handlers={};const app={innerHTML:''};const toast={textContent:'',className:'',classList:{remove(){}}};let hash='';
 globalThis.window={location:{get hash(){return hash},set hash(v){hash=v}},addEventListener(){},scrollTo(){}};
 globalThis.location={get hash(){return hash},set hash(v){hash=v},protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(s){return s==='#app'?app:s==='#toast'?toast:null},getElementById(id){return nodes.get(id)||null},addEventListener(t,h){handlers[t]=h},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{configurable:true,value:{onLine:false}});
 globalThis.localStorage={getItem(k){return storage.get(k)||null},setItem(k,v){storage.set(k,v)}};
-await import('../app.js');const sleep=()=>new Promise(r=>setTimeout(r,60));await sleep();
+await import('../src/app.js');const sleep=()=>new Promise(r=>setTimeout(r,60));await sleep();
 async function click(action,extra={}){const target={disabled:false,dataset:{action,...extra},classList:{toggle(){}},querySelector(){return {textContent:''}},setAttribute(){}};handlers.click({target:{closest:()=>target}});await sleep();}
 await click('begin-zero');await click('nav',{route:'praticar'});assert.match(app.innerHTML,/Entenda além das palavras/);
 const id='c2-consensus',r=getAdvancedReading(id),b=getContrast(id);

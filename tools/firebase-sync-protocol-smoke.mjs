@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
-import {blank,mergeProgress} from '../store.js';
-import {cloudPayload} from '../firebase-sync.js';
-import {SHARDS,writingShards,sessionShards,mergeWriting,assertCloudSyncCoverage} from '../account-sync-model.js';
-import {buildChunks} from '../sync-v2-model.js';
+import {blank,mergeProgress} from '../src/store.js';
+import {cloudPayload} from '../src/firebase-sync.js';
+import {SHARDS,writingShards,sessionShards,mergeWriting,assertCloudSyncCoverage} from '../src/account-sync-model.js';
+import {buildChunks} from '../src/sync-v2-model.js';
 const a={...blank(),ownerUid:'AlunoA',writing:{'fr:a1:essay':'Primeiro texto'},writingUpdatedAt:{'fr:a1:essay':100},sessions:[{id:'s1',courseId:'fr-pt-a1',lessonId:'a1-greetings',correct:1,total:2,xp:20,mode:'lesson',timestamp:100,details:[{id:'q1',type:'choice',correct:true},{id:'q2',type:'listen',correct:false}]}]};
 const stored=cloudPayload(a);assert.equal(stored.items,2);const storedSession=[...buildChunks(a).values()].flatMap(c=>Object.values(c.items)).find(x=>x.id==='s1');assert.deepEqual(storedSession.details,a.sessions[0].details);
 const notes=writingShards(a),history=sessionShards(a);

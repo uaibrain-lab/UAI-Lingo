@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateMilestones,LEVEL_ORDER,getMilestone,gradeMilestone,milestoneKey,milestoneProgress,countWords,milestoneHistory,milestonePortfolioMarkdown} from '../level-milestones.js';
-import {blank,sanitizeState} from '../store.js';
+import {validateMilestones,LEVEL_ORDER,getMilestone,gradeMilestone,milestoneKey,milestoneProgress,countWords,milestoneHistory,milestonePortfolioMarkdown} from '../src/level-milestones.js';
+import {blank,sanitizeState} from '../src/store.js';
 const data=JSON.parse(fs.readFileSync(new URL('../content/english-milestones.json',import.meta.url),'utf8'));
 assert.equal(validateMilestones(data),true);
 assert.deepEqual(data.map(x=>x.level),LEVEL_ORDER);
@@ -41,7 +41,7 @@ for (const m of data){
 for (const bad of ['', 'B3','../../a',null])assert.throws(()=>milestoneKey(bad,'oral'));
 assert.throws(()=>milestoneKey('B2','evil'));
 const broken=structuredClone(data);broken[2].reading[0].choices[2]=broken[2].reading[0].choices[0];assert.throws(()=>validateMilestones(broken));
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 for (const act of ['milestone-open','milestone-choice','milestone-grade','milestone-retry','milestone-save-production','milestone-listen','milestone-back'])assert.match(app,new RegExp("'"+act+"'"));
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/english-milestones\.json/);assert.match(sw,/level-milestones\.js/);assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 const report=milestonePortfolioMarkdown(data,{[milestoneKey('C2','writing')]:'My critical note about contested historical interpretation.',[milestoneKey('C2','oral')]:'My response to the editorial panel.'});

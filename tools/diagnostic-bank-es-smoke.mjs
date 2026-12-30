@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {sampleCourses,ensureAllBuiltInLevels,allLessons} from '../data.js';
-import {DIAGNOSTIC_BANKS,FULL_SKILLS,diagnosticItemById} from '../diagnostic-bank.js';
-import {createPlacement,gradePlacement} from '../placement.js';
-import {unitTestQuestions,displayChoices} from '../learning.js';
+import {sampleCourses,ensureAllBuiltInLevels,allLessons} from '../src/data.js';
+import {DIAGNOSTIC_BANKS,FULL_SKILLS,diagnosticItemById} from '../src/diagnostic-bank.js';
+import {createPlacement,gradePlacement} from '../src/placement.js';
+import {unitTestQuestions,displayChoices} from '../src/learning.js';
 
 // Diagnóstico de espanhol: mesmo formato do inglês e do francês, com 120 questões próprias (cinco completos sem repetir).
 await ensureAllBuiltInLevels('es-pt-a1');const es=sampleCourses.find(c=>c.id==='es-pt-a1');

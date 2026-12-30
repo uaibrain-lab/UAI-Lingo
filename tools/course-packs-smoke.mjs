@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-import {courseManifest,validateCourse} from '../data.js';
-import {english} from '../data-source.js';
-import {frenchCourse} from '../francais-a1.js';
-import {createPlacement} from '../placement.js';
+import {courseManifest,validateCourse} from '../src/data.js';
+import {english} from '../src/data-source.js';
+import {frenchCourse} from '../src/francais-a1.js';
+import {createPlacement} from '../src/placement.js';
 const totals={
  'en-pt-a1':{units:87,lessons:192,exercises:2295,levels:[16,15,14,14,14,14]},
  'fr-pt-a1':{units:64,lessons:192,exercises:2496,levels:[15,12,10,9,9,9]},
@@ -51,7 +51,7 @@ const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/cache\.put\(req,response\.clone\(\)\)/);
 assert.match(sw,/fr-pt-a1-a1\.json/);
 assert.doesNotMatch(sw,/['"]\.\/content\/fr-pt-a1-c2\.json['"]/); // C2 is truly loaded on demand.
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 assert.match(app,/placementPicker=true;render\(\);return;/);
 assert.doesNotMatch(app,/módulo complementar A1|desta prévia|Testar conhecimentos A1/);
 console.log('PASS: 2 courses, all 12 packs byte-for-byte faithful to authored content; full French A1–C2 (64/192/2496), level-specific 9-item placement, hashes, identities, optional French caching.');

@@ -20,7 +20,7 @@ try:
         page.goto(f'http://127.0.0.1:{port}/',wait_until='domcontentloaded')
         page.locator('button[data-action="nav"][data-route="ajustes"]:visible').first.wait_for(timeout=12000)
         payload={'id':'e2e-v47-fr','courseId':'fr-pt-a1','lessonId':'fr-a1-01','correct':3,'total':4,'xp':45,'mode':'lesson','timestamp':1760000000000}
-        page.evaluate('''async (item)=>{const m=await import('./store.js');const s=await m.load();s.sessions.push(item);s.writing['francais38:fr-pt-a1:listen:e2e:evidence']='Une preuve linguistique vérifiable.';s.writingUpdatedAt['francais38:fr-pt-a1:listen:e2e:evidence']=1760000000100;await m.save(s);}''',payload)
+        page.evaluate('''async (item)=>{const m=await import('./src/store.js');const s=await m.load();s.sessions.push(item);s.writing['francais38:fr-pt-a1:listen:e2e:evidence']='Une preuve linguistique vérifiable.';s.writingUpdatedAt['francais38:fr-pt-a1:listen:e2e:evidence']=1760000000100;await m.save(s);}''',payload)
         page.reload(wait_until='domcontentloaded')
         page.locator('button[data-action="nav"][data-route="ajustes"]:visible').first.click()
         page.get_by_text('Seus dados e backup').wait_for(timeout=12000)
@@ -42,20 +42,20 @@ try:
         page.wait_for_timeout(650)
         page.reload(wait_until='domcontentloaded')
         page.locator('button[data-action="nav"][data-route="ajustes"]:visible').first.wait_for(timeout=12000)
-        restored=page.evaluate('''async()=>await (await import('./store.js')).load()''')
+        restored=page.evaluate('''async()=>await (await import('./src/store.js')).load()''')
         assert any(s['id']=='e2e-v47-fr' for s in restored['sessions'])
         assert restored['writing']['francais38:fr-pt-a1:listen:e2e:evidence']=='Une preuve linguistique vérifiable.'
         # Import de UID diferente deve ser bloqueado antes de exibir a caixa de confirmação.
         owned={**original,'ownerUid':'OtherUid123'}
         original_local={**original,'ownerUid':'LocalUid123'}
-        page.evaluate('''async (state)=>{const m=await import('./store.js');await m.save(state);}''',original_local)
+        page.evaluate('''async (state)=>{const m=await import('./src/store.js');await m.save(state);}''',original_local)
         page.reload(wait_until='domcontentloaded')
         page.locator('button[data-action="nav"][data-route="ajustes"]:visible').first.click()
         foreign=path.parent/'different-account.json';foreign.write_text(json.dumps(owned),encoding='utf-8')
         page.locator('#backup-file').set_input_files(str(foreign))
         assert page.locator('#confirm-dialog').count()==0,'cross-account restore must stop without prompt'
         assert 'outra conta' in page.locator('#toast').inner_text().lower()
-        assert page.evaluate('''async()=> (await (await import('./store.js')).load()).ownerUid''')=='LocalUid123'
+        assert page.evaluate('''async()=> (await (await import('./src/store.js')).load()).ownerUid''')=='LocalUid123'
         assert not errors,errors
         assert page.evaluate('''()=>document.documentElement.scrollWidth <= window.innerWidth+5''')
         print('PASS Chromium real HTTP: IndexedDB -> download JSON -> reset -> restore -> reload; cross-account backup rejected; 390px no overflow')

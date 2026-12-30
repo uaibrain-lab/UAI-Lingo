@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {english,allLessons,validateCourse} from '../data.js';
-import {masteryLabUnitIds,masteryLabContent} from '../mastery-labs.js';
-import {unitTestQuestions,scoreUnitTest,displayChoices} from '../learning.js';
-import {blank,sanitizeState,mergeProgress,completedMap} from '../store.js';
-import {assessmentReviewPlan} from '../assessment-feedback.js';
+import {english,allLessons,validateCourse} from '../src/data.js';
+import {masteryLabUnitIds,masteryLabContent} from '../src/mastery-labs.js';
+import {unitTestQuestions,scoreUnitTest,displayChoices} from '../src/learning.js';
+import {blank,sanitizeState,mergeProgress,completedMap} from '../src/store.js';
+import {assessmentReviewPlan} from '../src/assessment-feedback.js';
 
 const expected=['u22','u25','u28','u33','u42','u52','u36','u54','u37','u58','u40','u63'];
 assert.deepEqual(masteryLabUnitIds,expected);
@@ -68,7 +68,7 @@ for(const id of expected){
 }
 assert.equal(practice,84);assert.equal(examQuestions,48);assert.equal(reviewed.size,12);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r484/);assert.match(sw,/en-pt-a1-a1\.json/);
-const data=fs.readFileSync(new URL('../data-source.js',import.meta.url),'utf8');
+assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);assert.match(sw,/en-pt-a1-a1\.json/);
+const data=fs.readFileSync(new URL('../src/data-source.js',import.meta.url),'utf8');
 assert.match(data,/applyMasteryLabs/);
 console.log('PASS: 12 oficinas em A1–C2, 84 práticas, 48 questões inéditas, 6 níveis, bancos completos, gabaritos, revisão, offline e progresso legado.');

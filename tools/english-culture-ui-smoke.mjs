@@ -1,7 +1,7 @@
 // Interface (DOM simulado): Léxico e cultura do inglês lista 62 oficinas, abre uma, corrige as três questões,
 // e trocar para o francês e voltar não mistura as oficinas dos dois idiomas.
 import assert from 'node:assert/strict';
-import {englishCultureModules,validateCulture} from '../english-culture.js';
+import {englishCultureModules,validateCulture} from '../src/english-culture.js';
 assert.equal(validateCulture(),true);assert.equal(englishCultureModules.length,62);
 for(const l of ['A1','A2','B1','B2','C1','C2'])assert.equal(englishCultureModules.filter(m=>m.level===l).length,l==='A2'?12:10,l);
 const fields=new Map();const handlers={};const storage=new Map();
@@ -13,7 +13,7 @@ globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
 const until=async(re,again)=>{for(let i=0;i<150&&!re.test(main.innerHTML);i++){await new Promise(r=>setTimeout(r,30));if(again&&i%20===19)await again();}};
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'cultura'});await until(/INGLÊS · LÉXICO/,()=>act('nav',{route:'cultura'}));
 assert.match(main.innerHTML,/INGLÊS · LÉXICO/);assert.match(main.innerHTML,/Gorjeta numa lanchonete americana/);
 assert.equal((main.innerHTML.match(/data-action="culture-open"/g)||[]).length,62);

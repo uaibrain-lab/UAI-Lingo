@@ -21,7 +21,7 @@ export function validateFrenchBilans(data){
 }
 export async function loadFrenchBilans(){
  if(cache)return cache;
- const res=await fetch(new URL('./content/french-milestones.json',import.meta.url));
+ const res=await fetch(new URL('../content/french-milestones.json',import.meta.url));
  if(!res.ok)throw Error('Projetos franceses ainda não armazenados. Conecte-se uma vez.');
  const data=await res.json();validateFrenchBilans(data);cache=data;return data;
 }

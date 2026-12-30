@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {openArchive,archiveById,validateArchive,gradeArchiveQuestions} from '../public-domain-library.js';
-import {blank,sanitizeState} from '../store.js';
+import {openArchive,archiveById,validateArchive,gradeArchiveQuestions} from '../src/public-domain-library.js';
+import {blank,sanitizeState} from '../src/store.js';
 assert.equal(validateArchive(),true);
 assert.equal(openArchive.length,40);
 assert.deepEqual(openArchive.reduce((o,e)=>({...o,[e.type]:(o[e.type]||0)+1}),{}),{text:5,audio:3,film:3,music:2,spoken:27});
@@ -32,14 +32,14 @@ const state=blank();state.writing['archive:alice-bank:notes']='My reading notes'
 const copy=sanitizeState(JSON.parse(JSON.stringify(state)));
 assert.equal(copy.writing['archive:alice-bank:notes'],'My reading notes');
 assert.ok(copy.writing['archive:alice-bank:quiz'].includes('answers'));
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 assert.match(app,/import\('\.\/public-domain-library\.js'\)/);
-assert.doesNotMatch(app,/from '\.\/public-domain-library\.js'/);
+assert.doesNotMatch(app,/from '\.\/src\/public-domain-library\.js'/);
 for(const action of ['archive-open','archive-back','archive-choice','archive-grade','archive-save','archive-mark','archive-retry','archive-kind','archive-level','archive-hear','archive-hear-slow'])assert.ok(app.includes(`'${action}'`),`missing action ${action}`);
 assert.ok(app.includes('lang="en"'));
-const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.ok(sw.includes("'./public-domain-library.js'"));
+const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.ok(sw.includes("'./src/public-domain-library.js'"));
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 const firebase=JSON.parse(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8'));
 assert.ok(firebase.hosting.ignore.includes('sources/**'));
-assert.ok(!firebase.hosting.ignore.includes('public-domain-library.js'));
+assert.ok(!firebase.hosting.ignore.includes('src/public-domain-library.js'));
 console.log('PASS 40 rights-documented archive records, eleven quizzes, safe external URLs, offline lazy-load and backup.');

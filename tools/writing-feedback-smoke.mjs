@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {writingTasks,writingKey} from '../writing-lab.js';
-import {analyzeComposition,compareCompositions,tokensOf} from '../writing-feedback.js';
-import {blank,sanitizeState} from '../store.js';
+import {writingTasks,writingKey} from '../src/writing-lab.js';
+import {analyzeComposition,compareCompositions,tokensOf} from '../src/writing-feedback.js';
+import {blank,sanitizeState} from '../src/store.js';
 const task=id=>writingTasks.find(t=>t.id===id);
 assert.equal(writingTasks.length,64);
 assert.throws(()=>analyzeComposition({level:'X'},'hello'));
@@ -26,5 +26,5 @@ const same=compareCompositions('Hello.',' Hello. ');assert.equal(same.unchanged,
 const budget=analyzeComposition(task('b2-remote'),'education '.repeat(10000));assert.ok(budget.words<=5500/9+1); // bounded input budget
 const state=blank();state.writing[writingKey('b2-remote','draft')]=d;state.writing[writingKey('b2-remote','revision')]=r;
 const loaded=sanitizeState(JSON.parse(JSON.stringify(state)));assert.equal(loaded.writing[writingKey('b2-remote','revision')],r);
-const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.ok(sw.includes('./writing-feedback.js'));
+const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.ok(sw.includes('./src/writing-feedback.js'));
 console.log('PASS writing-feedback: offline bounded analysis, neutral structural signals, long sentences, frequent terms, revision deltas, safe persistence and precache.');

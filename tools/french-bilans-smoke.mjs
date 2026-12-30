@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {validateFrenchBilans,FRENCH_LEVELS,getFrenchBilan,frenchBilanKey,gradeFrenchBilan,frenchBilanHistory,frenchBilanProgress,frenchBilanPortfolio} from '../francais-bilans.js';
-import {blank,sanitizeState} from '../store.js';
-import {writingShards,mergeWriting} from '../account-sync-model.js';
+import {validateFrenchBilans,FRENCH_LEVELS,getFrenchBilan,frenchBilanKey,gradeFrenchBilan,frenchBilanHistory,frenchBilanProgress,frenchBilanPortfolio} from '../src/francais-bilans.js';
+import {blank,sanitizeState} from '../src/store.js';
+import {writingShards,mergeWriting} from '../src/account-sync-model.js';
 const data=JSON.parse(readFileSync(new URL('../content/french-milestones.json',import.meta.url),'utf8'));
 assert.equal(validateFrenchBilans(data),true);
 assert.deepEqual(data.map(x=>x.level),FRENCH_LEVELS);
@@ -37,10 +37,10 @@ assert.equal(mergeWriting(blank(),{[frenchBilanKey(level,'oral')]:{text:'Texte r
 assert.match(frenchBilanPortfolio(data,copy.writing),/Je voudrais défendre une évaluation nuancée/);
 const broken=structuredClone(data);broken[0].reading[0].choices[2]=broken[0].reading[0].choices[1];assert.throws(()=>validateFrenchBilans(broken));
 for(const bad of ['B3','../../C2',null])assert.throws(()=>frenchBilanKey(bad,'writing'));
-const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 for(const action of ['fr-bilan-open','fr-bilan-choice','fr-bilan-grade','fr-bilan-retry','fr-bilan-read','fr-bilan-listen','fr-bilan-save','fr-bilan-export','fr-bilan-back'])assert.match(app,new RegExp(action));
 assert.match(app,/lang="fr"/);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-assert.match(sw,/\.\/francais-bilans\.js/);assert.match(sw,/\.\/content\/french-milestones\.json/);
+assert.match(sw,/\.\/src\/francais-bilans\.js/);assert.match(sw,/\.\/content\/french-milestones\.json/);
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 console.log('PASS 6 avaliações integradoras FR A1–C2, 42 questões, 12 produções, 42 feedbacks, progresso isolado, exportação e pré-cache.');

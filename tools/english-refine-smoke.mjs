@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
-import {english} from '../data-source.js';
+import {english} from '../src/data-source.js';
 import {REFINED} from '../sources/english-refine.js';
-import {isCorrectForLocale as ok,validateCourse} from '../data.js';
+import {isCorrectForLocale as ok,validateCourse} from '../src/data.js';
 const L=english.units.flatMap(u=>u.lessons),mine=L.filter(l=>/^u\d+-fundamentos$/.test(l.id));assert.equal(REFINED.length,30);assert.equal(mine.length,30);
 for(const l of L)for(const e of l.theory?.examples||[])assert.ok(!/^(Observe o sentido|Resposta contextual)/.test(e.target),l.id);
 assert.equal(new Set(mine.map(l=>l.theory.mistake)).size,30);

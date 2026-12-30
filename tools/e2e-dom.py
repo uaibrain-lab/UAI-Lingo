@@ -17,8 +17,8 @@ from playwright.sync_api import sync_playwright, expect
 ROOT = Path(__file__).resolve().parents[1]
 sources = {p.name:p.read_text(encoding='utf-8') for p in ROOT.glob('*.js')}
 # Fetches through an opaque Blob origin cannot read packaged JSON; mock only the packs.
-sources['data.js']=sources['data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
-sources['level-milestones.js']=sources['level-milestones.js'].replace("new URL('./content/english-milestones.json',import.meta.url)","'https://lessons.example/content/english-milestones.json'")
+sources['src/data.js']=sources['src/data.js'].replace('new URL(pack.file,import.meta.url)',"new URL(pack.file,'https://lessons.example/')")
+sources['src/level-milestones.js']=sources['src/level-milestones.js'].replace("new URL('./content/english-milestones.json',import.meta.url)","'https://lessons.example/content/english-milestones.json'")
 packs={str(p.relative_to(ROOT)).replace('\\','/'):p.read_text(encoding='utf-8') for p in (ROOT/'content').glob('*.json')}
 
 html = (ROOT/'index.html').read_text(encoding='utf-8')
@@ -53,7 +53,7 @@ bootstrap = r'''(payload) => {
   }});
   window.__e2e_module_urls=urls;
   window.__e2eStorage=records;
-  return import(moduleUrl('app.js')).then(()=>true);
+  return import(moduleUrl('src/app.js')).then(()=>true);
 }'''
 
 def click_action(page, action, **attrs):

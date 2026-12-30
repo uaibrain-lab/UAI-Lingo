@@ -4,7 +4,7 @@
 //        node --use-env-proxy tools/verify-media-references.mjs --id es-podcast-easy-28,ja-shun-podcast-intro
 // HTTP success verifies a reference, not playback in every country/device.
 // Uncertain responses (e.g. 403, 429) are reported, never used to delete content.
-import {mediaCatalog,mediaPlayback,validateMediaCatalog} from '../open-media-catalog.js';
+import {mediaCatalog,mediaPlayback,validateMediaCatalog} from '../src/open-media-catalog.js';
 
 const args=process.argv.slice(2);
 const option=name=>{const i=args.indexOf(name);return i<0?null:args[i+1];};

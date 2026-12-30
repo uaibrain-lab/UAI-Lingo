@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {createTutor,tutorMessages,tutorInput,canUseTutor} from '../tutor.js';
-import {MODEL,RUNTIME_ASSET,modelConfig,verifiedAsset,removeTutorCache} from '../tutor-assets.js';
+import {createTutor,tutorMessages,tutorInput,canUseTutor} from '../src/tutor.js';
+import {MODEL,RUNTIME_ASSET,modelConfig,verifiedAsset,removeTutorCache} from '../src/tutor-assets.js';
 import {webcrypto} from 'node:crypto';
 let sent=[],workers=[],cleared=false;
 const w=()=>{const worker={postMessage:m=>sent.push(m),terminate(){this.dead=true;}};workers.push(worker);return worker;};

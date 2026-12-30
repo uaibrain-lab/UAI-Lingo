@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
-import {everydayListening} from '../everyday-listening.js';
-import {openArchive,validateArchive} from '../public-domain-library.js';
-import {readArchiveAttempts,archiveAttempt,appendArchiveAttempt,archiveMissedIndices,archiveReflectionMarkdown} from '../listening-review.js';
-import {blank,sanitizeState} from '../store.js';
+import {everydayListening} from '../src/everyday-listening.js';
+import {openArchive,validateArchive} from '../src/public-domain-library.js';
+import {readArchiveAttempts,archiveAttempt,appendArchiveAttempt,archiveMissedIndices,archiveReflectionMarkdown} from '../src/listening-review.js';
+import {blank,sanitizeState} from '../src/store.js';
 import fs from 'node:fs';
 assert.equal(validateArchive(),true);
 assert.equal(everydayListening.length,13);
@@ -39,10 +39,10 @@ assert.deepEqual(readArchiveAttempts('INVALID'),[]);
 assert.deepEqual(readArchiveAttempts('null'),[]);
 assert.equal(readArchiveAttempts(JSON.stringify(Array(15).fill({at:1000,correct:3,total:4,mode:'full'}))).length,12);
 assert.equal(readArchiveAttempts('[{"at":"2020","correct":10,"total":2,"mode":"full"}]').length,0);
-for(const filename of ['app.js','sw.js']){
+for(const filename of ['src/app.js','sw.js']){
  const code=fs.readFileSync(new URL('../'+filename,import.meta.url),'utf8');
  assert.match(code,/listening-review\.js/);
 }
-const app=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 for(const name of ['archive-retry-errors','archiveReviewIndices','archiveRecordAttempt','archive-history','archive-export','claim','limits','transfer'])assert.ok(app.includes(name),name);
 console.log('PASS v34: 5 C1 references, 20 questions, error-only review, bounded history, backups, critical-writing hooks.');

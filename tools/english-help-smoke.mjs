@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import zlib from 'node:zlib';
-import {EN_PACKS,PT_PACKS,ensurePt,translation,situation,toolbar} from '../theory-pt.js';
+import {EN_PACKS,PT_PACKS,ensurePt,translation,situation,toolbar} from '../src/theory-pt.js';
 const root=new URL('../',import.meta.url),read=p=>fs.readFileSync(new URL(p,root));let items=0,extras=0;
 for(const [id,levels] of Object.entries(EN_PACKS)){assert.ok(!PT_PACKS[id]);for(const level of levels){
  const pack=JSON.parse(read(`content/en/${id}-${level.toLowerCase()}.json`)),course=JSON.parse(zlib.gunzipSync(read(`content/${id}-${level.toLowerCase()}.json.gz`)));course.id=id;

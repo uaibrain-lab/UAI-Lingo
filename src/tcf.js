@@ -18,7 +18,7 @@ let chosen=0;
 function chosenSet(){if(SETS.includes(chosen))return chosen;let saved=0;try{saved=Number(localStorage.getItem(CHOSEN));}catch{}
  if(SETS.includes(saved))return chosen=saved;const done=new Set(readResults(host?.writing()).map(r=>r.set));return chosen=SETS.find(n=>!done.has(n))||SETS[0];}
 let host=null,run=null,tick=null,view='home',openResult='',taskId='';
-export const loadSet=async n=>{if(packs.has(n))return packs.get(n);const r=await fetch(new URL(`./content/tcf/${n}.json`,import.meta.url));if(!r.ok)throw Error(`Simulado indisponível (${r.status}).`);const p=await r.json();if(p.schemaVersion!==1||p.id!==n)throw Error('Simulado incompatível.');packs.set(n,p);return p;};
+export const loadSet=async n=>{if(packs.has(n))return packs.get(n);const r=await fetch(new URL(`../content/tcf/${n}.json`,import.meta.url));if(!r.ok)throw Error(`Simulado indisponível (${r.status}).`);const p=await r.json();if(p.schemaVersion!==1||p.id!==n)throw Error('Simulado incompatível.');packs.set(n,p);return p;};
 // Estimativa simples e transparente: o nível mais alto em que a pessoa acertou ao menos metade, sem falhar nos anteriores.
 export function estimateLevel(questions,answers){const rows=LEVELS.map(level=>{const q=questions.filter(x=>x.level===level);return {level,total:q.length,correct:q.filter(x=>answers[x.id]===x.answer).length};}).filter(r=>r.total);let best=null;for(const r of rows){if(r.correct/r.total<.5)break;best=r.level;}return {level:best,rows};}
 export const countWords=t=>(String(t||'').trim().match(/\S+/g)||[]).length;

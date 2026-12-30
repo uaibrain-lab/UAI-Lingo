@@ -1,6 +1,6 @@
 // Interface (DOM simulado): treino "Como se fala de verdade" com os exercícios de fala natural das lições já estudadas.
 import assert from 'node:assert/strict';
-import {english} from '../data.js';
+import {english} from '../src/data.js';
 const fields=new Map();const handlers={};const storage=new Map();
 const now=Date.now();
 const session=(lessonId,i)=>({id:`s${i}`,lessonId,courseId:'en-pt-a1',mode:'lesson',total:10,correct:10,xp:10,date:new Date(now).toISOString(),at:now});
@@ -12,7 +12,7 @@ globalThis.location={hash:'',protocol:'file:'};window.location=location;
 globalThis.document={documentElement:{dataset:{}},querySelector(sel){if(sel==='#app')return main;if(sel==='#toast')return toast;if(sel==='#answer-input')return typeField;return null;},querySelectorAll(){return [];},getElementById(id){return fields.get(id)||null;},addEventListener(ev,cb){handlers[ev]=cb;},body:{appendChild(){}}};
 Object.defineProperty(globalThis,'navigator',{value:{onLine:false},configurable:true});globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
 async function act(action,dataset={}){const el={dataset:{action,...dataset},disabled:false};handlers.click({target:{closest:()=>el}});await new Promise(r=>setTimeout(r,5));}
-await import('../app.js');await new Promise(r=>setTimeout(r,30));
+await import('../src/app.js');await new Promise(r=>setTimeout(r,30));
 await act('nav',{route:'praticar'});for(let i=0;i<100&&!/data-id="nativo"/.test(main.innerHTML);i++)await new Promise(r=>setTimeout(r,30));
 assert.match(main.innerHTML,/data-action="start-drill" data-id="nativo" >/,'o treino de fala natural fica liberado depois de estudar lições');
 assert.match(main.innerHTML,/Como se fala de verdade/);
