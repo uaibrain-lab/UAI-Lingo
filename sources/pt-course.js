@@ -74,6 +74,17 @@ function addLectures(units){
  }
 }
 
+// Falsos amigos (false-friends.txt, "palavra | nota"): a lição de vocabulário ou de frases que usa a palavra avisa no "erro comum".
+const falseFriends=read('false-friends.txt').split('\n').filter(Boolean).map(l=>l.split(' | '));
+function addFalseFriends(units){
+ if(!falseFriends.length)return;
+ for(const lesson of units.flatMap(u=>u.lessons)){if(!['vocabulary','phrasebook'].includes(lesson.sourceRef?.kind))continue;
+  const text=(lesson.theory?.examples||[]).map(e=>`${e.source} ${e.usage||''}`).join(' ').toLowerCase();
+  const hits=falseFriends.filter(([w])=>new RegExp(`(^|[^\\p{L}])${w}([^\\p{L}]|$)`,'u').test(text));
+  if(hits.length)lesson.theory.mistake=hits.map(([w,note])=>`Falso amigo: ${w} ${note}.`).join(' ');
+ }
+}
+
 // Questões do banco de avaliação: a dica explica o tema em vez de só repetir a resposta.
 function addAssessmentTips(units){
  for(const lesson of units.flatMap(u=>u.lessons)){if(lesson.sourceRef?.kind!=='assessment')continue;
@@ -153,6 +164,6 @@ function addReview(units){
  }
 }
 
- return {courseId,packLevels,grammar,lectures,grammarLectures,unitTests,ptPack,apply(units){addGrammar(units);addAssessmentTips(units);addLectures(units);addGrammarLectures(units);addTests(units);addReview(units);},
-  applyTexts(units){addGrammar(units);addAssessmentTips(units);addLectures(units);addGrammarLectures(units);addTests(units);addReview(units);}};
+ return {courseId,packLevels,grammar,lectures,grammarLectures,unitTests,ptPack,apply(units){addGrammar(units);addAssessmentTips(units);addFalseFriends(units);addLectures(units);addGrammarLectures(units);addTests(units);addReview(units);},
+  applyTexts(units){addGrammar(units);addAssessmentTips(units);addFalseFriends(units);addLectures(units);addGrammarLectures(units);addTests(units);addReview(units);}};
 }
