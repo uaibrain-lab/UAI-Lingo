@@ -1946,7 +1946,7 @@ window.addEventListener('popstate',()=>{if(!layerInHistory)return;layerInHistory
 window.addEventListener('hashchange',()=>{if(run||exam||theoryLessonId||deck)return;const selected=location.hash.replace(/^#\/?/,'');if(routes.includes(selected)&&page!==selected){resetSourceSelection();if(page==='tutor'){localTutor.close();tutorLessonId=null;}page=selected;render();scrollTo({top:0,behavior:'instant'});}});
 document.addEventListener('toggle',event=>{const id=event.target?.dataset?.settings;if(!id)return;if(event.target.open)settingsOpen.add(id);else settingsOpen.delete(id);},true);
 window.addEventListener('beforeunload',()=>{cleanupSpeech();localTutor.close();});
-document.body?.classList?.toggle('is-offline',navigator.onLine===false);
+document.body?.classList?.toggle('is-offline',navigator.onLine===false);window.addEventListener('pageshow',()=>document.body?.classList?.toggle('is-offline',navigator.onLine===false));
 window.addEventListener('online',()=>{document.body?.classList?.remove('is-offline');void resumeAccountSession();autoSync.schedule('resume');refreshCloudStatus();notify('Conexão restabelecida.');});
 window.addEventListener('offline',()=>{document.body?.classList?.add('is-offline');autoSync.pause();refreshCloudStatus();notify('Sem internet. O que já foi baixado continua funcionando.');});
 window.addEventListener('focus',()=>{void resumeAccountSession();autoSync.schedule('resume');refreshCloudStatus();});

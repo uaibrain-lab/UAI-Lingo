@@ -461,7 +461,7 @@ async function runDevice(device){
    report.pwa.serviceWorker=sw;
    if(!sw.controlled){await page.reload({waitUntil:'domcontentloaded'});await page.waitForTimeout(800);}
    await context.setOffline(true);
-   try{await page.reload({waitUntil:'domcontentloaded',timeout:15000});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000});report.pwa.offlineReload='ok';await audit(page,'17-offline-inicio',device);
+   try{await page.reload({waitUntil:'domcontentloaded',timeout:15000});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000});report.pwa.offlineReload='ok';report.pwa.offlineBanner=await page.evaluate(()=>({onLine:navigator.onLine,faixa:document.body.classList.contains('is-offline')}));await audit(page,'17-offline-inicio',device);
     await go(page,'aprender');await audit(page,'18-offline-aprender',device);
     await go(page,'inicio');if(await click(page,'[data-action="start-lesson"]')&&await click(page,'[data-action="theory-to-practice"]')){await audit(page,'19-offline-exercicio',device);await click(page,'[data-action="leave-run"], .run-back');await click(page,'[data-action="accept-confirm"]');}}
    catch(e){report.pwa.offlineReload='falhou: '+e.message.slice(0,200);await page.screenshot({path:path.join(OUT,`${device.name}--17-offline-falha.png`)}).catch(()=>{});}
@@ -506,7 +506,7 @@ const lines=[`# Revisão de UI — ${report.date}`,'',`Base: ${BASE}`,'','## PWA
  `- Erros de instalabilidade: ${JSON.stringify(report.pwa.installabilityErrors||[])}`,
  `- Erros do manifesto: ${JSON.stringify(report.pwa.manifestErrors||[])}`,
  `- Service worker: ${JSON.stringify(report.pwa.serviceWorker||{})}`,
- `- Recarga offline: ${report.pwa.offlineReload||'não testada'}`,
+ `- Recarga offline: ${report.pwa.offlineReload||'não testada'}${report.pwa.offlineBanner?` · navigator.onLine ${report.pwa.offlineBanner.onLine} · faixa "sem internet" ${report.pwa.offlineBanner.faixa?'sim':'**não**'}`:''}`,
  `- Aviso de nova versão: ${report.pwa.updateBanner||'não testado'}${report.pwa.afterUpdate?' · depois de atualizar: '+JSON.stringify(report.pwa.afterUpdate):''}`,'','## Telas'];
 const axeTotals={};
 for(const s of report.screens){
