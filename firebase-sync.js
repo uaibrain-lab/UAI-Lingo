@@ -20,7 +20,11 @@ async function initialize(){
   import('https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js'),
   import('https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js')
  ]);
- const firebaseApp=app.getApps().length?app.getApp():app.initializeApp(window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG);const authentication=auth.getAuth(firebaseApp);const firestore=db.getFirestore(firebaseApp);
+ const firebaseApp=app.getApps().length?app.getApp():app.initializeApp(window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG);
+ // App Check opcional: só liga com a chave do reCAPTCHA v3 em firebase-config.js (e nunca no emulador).
+ const siteKey=window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG.appCheckSiteKey;
+ if(siteKey&&!emulators){const check=await import('https://www.gstatic.com/firebasejs/11.10.0/firebase-app-check.js');check.initializeAppCheck(firebaseApp,{provider:new check.ReCaptchaV3Provider(siteKey),isTokenAutoRefreshEnabled:true});}
+ const authentication=auth.getAuth(firebaseApp);const firestore=db.getFirestore(firebaseApp);
  if(emulators){
   auth.connectAuthEmulator(authentication,emulators.authUrl,{disableWarnings:true});
   db.connectFirestoreEmulator(firestore,emulators.firestoreHost,emulators.firestorePort);

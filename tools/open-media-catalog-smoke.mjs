@@ -63,7 +63,7 @@ invalidPlayback(fireside,{url:'https://www.easyspanish.fm/28?redirect=https://ev
 invalidPlayback(podbean,{url:'https://www.swedishlinguist.com/contact/'});
 ok(validateMediaCatalog([fireside,{...fireside,id:'same-podcast-player',title:'Título alternativo',url:'https://www.easyspanish.fm/100'}]).some(e=>/player\/mídia duplicado/.test(e)),'mesmo player não pode ser atribuído a duas entradas');
 const csp=JSON.parse(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8')).hosting.headers[0].headers.find(h=>h.key==='Content-Security-Policy').value;
-ok(csp.includes('frame-src https://www.youtube-nocookie.com https://www.youtube.com https://embed.ted.com https://player.fireside.fm https://www.podbean.com;'),'CSP adiciona somente dois provedores autorizados de podcast');
+ok(csp.includes('frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/ https://www.youtube-nocookie.com https://www.youtube.com https://embed.ted.com https://player.fireside.fm https://www.podbean.com;'),'CSP: só os players autorizados e o reCAPTCHA do App Check');
 // Os cursos de imersão en/fr também usam as fontes compartilhadas.
 for(const lang of ['en','fr'])ok(mediaForLang(lang).length>=7&&mediaForLang(lang).some(e=>e.kind==='podcast'),'fontes de imersão '+lang);
 for(const lang of ['cs','da','fi','hr','nl','pl','pt','ru','de']){
