@@ -76,3 +76,92 @@ Ana: El sábado sí. ¡Perfecto!
 Los lunes y los miércoles voy al gimnasio. Los martes tengo clase de inglés. El viernes por la noche salgo con mis amigos y el domingo como en casa de mis padres.
 ? O que a pessoa faz às terças? | Aula de inglês | Academia | Sai com os amigos | Almoça com os pais => Los martes tengo clase de inglés.
 ? Quando ela almoça com os pais? | No domingo | Na sexta | Na segunda | No sábado => el domingo como en casa de mis padres
+@grammar-marcadores-temporales
+El año pasado fui a México por primera vez. Hace dos semanas volví a Madrid y ayer empecé un trabajo nuevo. Anoche llamé a mi amiga Lupe para contarle todo.
+? Quando a pessoa foi ao México? | No ano passado | Há duas semanas | Ontem | Ontem à noite => El año pasado fui a México
+? O que ela fez ontem à noite? | Ligou para uma amiga | Voltou a Madri | Começou um trabalho | Viajou ao México => Anoche llamé a mi amiga Lupe
+@grammar-preterito-irregular
+El sábado fuimos a la sierra. Hizo mucho frío, pero estuvimos muy bien. Pedro trajo bocadillos y yo puse música en el coche. Por la tarde no pudimos subir al pico porque empezó a nevar.
+? Quem levou os sanduíches? | Pedro | Quem narra | Ninguém | Os dois => Pedro trajo bocadillos
+? Por que não subiram ao pico? | Começou a nevar | Estava calor demais | O carro quebrou | Estavam cansados => empezó a nevar
+@grammar-preterito-perfecto
+Lucía: ¿Has visto a Marcos esta mañana?
+Diego: No, todavía no lo he visto. Creo que ha ido al médico.
+Lucía: ¿Y ya has terminado el informe?
+Diego: Sí, lo he terminado hace un rato.
+? Onde Diego acha que Marcos foi? | Ao médico | Ao trabalho | Para casa | À academia => Creo que ha ido al médico.
+? Diego já terminou o relatório? | Sim, há pouco | Ainda não | Vai terminar amanhã | Não sabe => lo he terminado hace un rato
+@grammar-acentuacion-general
+En el examen de español, Sofía escribió “arbol” y “cancion” sin tilde. La profesora le explicó: “Árbol lleva tilde porque es llana y termina en l; canción, porque es aguda y termina en n”.
+? Que erro Sofía cometeu? | Escreveu duas palavras sem acento | Trocou b por v em várias palavras do texto | Esqueceu um ponto | Escreveu em português => sin tilde
+? Por que canción leva acento? | É aguda e termina em n | É esdrúxula | Termina em vogal | É paroxítona e termina em l => es aguda y termina en n
+@grammar-preterito-vs-imperfecto
+Era una mañana de domingo y hacía sol. Yo estaba en el parque con mi perro cuando, de repente, empezó a llover. Corrimos a casa, pero llegamos completamente mojados.
+? Como estava o tempo no começo? | Fazia sol | Chovia | Estava nublado | Fazia frio => hacía sol
+? O que aconteceu de repente? | Começou a chover | O cachorro fugiu | Encontrou um amigo | O parque fechou => de repente, empezó a llover
+@grammar-solia
+Cuando era pequeño, solía pasar los veranos en el pueblo de mis abuelos. Por las mañanas solíamos bañarnos en el río y por las noches mi abuelo nos contaba historias.
+? Onde a pessoa passava os verões? | Na cidadezinha dos avós | Na praia, com os primos | Na cidade grande | Na casa dos tios => en el pueblo de mis abuelos
+? O que o avô fazia à noite? | Contava histórias | Nadava no rio | Cozinhava | Assistia à televisão => mi abuelo nos contaba historias
+@grammar-pronombres-objeto-indirecto
+Mañana es el cumpleaños de mi madre. Le voy a regalar un libro de cocina. A mis hermanos les he pedido una tarta de chocolate, porque a ella le encanta el chocolate.
+? O que a pessoa vai dar à mãe? | Um livro de culinária | Um bolo de chocolate | Flores | Uma viagem => Le voy a regalar un libro de cocina.
+? O que pediu aos irmãos? | Um bolo de chocolate | Um livro | Que liguem para a mãe | Que comprem flores => les he pedido una tarta de chocolate
+@grammar-doble-objeto
+Ana: ¿Le has dado las llaves a Jorge?
+Pablo: Sí, se las di ayer.
+Ana: ¿Y el mapa? ¿Me lo prestas para el viaje?
+Pablo: Claro, te lo traigo esta tarde.
+? Quando Pablo deu as chaves a Jorge? | Ontem | Hoje | Amanhã | Ainda não deu => se las di ayer
+? Quando Pablo vai levar o mapa para Ana? | Esta tarde | Ontem | Na viagem | No fim de semana => te lo traigo esta tarde
+@grammar-superlativos
+Este es el restaurante más famoso de la ciudad, pero no es el mejor. El mejor está en mi barrio: es pequeñísimo, baratísimo y la paella es buenísima.
+? Qual é o restaurante mais famoso? | Este | O do bairro | O mais barato | Nenhum => Este es el restaurante más famoso
+? Como é o melhor restaurante, segundo quem fala? | Pequeníssimo e baratíssimo | Grande e caro | Famoso e caro | Longe do bairro => es pequeñísimo, baratísimo
+@grammar-tan-como
+Mi hermano y yo somos muy parecidos. Él es tan alto como yo y come tanto como yo. La única diferencia: él no estudia tanto como yo y tiene más tiempo libre.
+? Em que os irmãos são iguais? | Na altura e no quanto comem | No quanto estudam | No tempo livre | Em tudo => es tan alto como yo y come tanto como yo
+? Quem tem mais tempo livre? | O irmão | Quem narra | Os dois igualmente | Nenhum dos dois => él no estudia tanto como yo y tiene más tiempo libre
+@grammar-imperativo-negativo
+En la biblioteca hay un cartel con estas normas: “No comas dentro. No hables por teléfono. No dejes la mochila en la silla. No uses el ordenador más de dos horas”.
+? O que não se pode deixar na cadeira? | A mochila | O celular | Os livros | O casaco => No dejes la mochila en la silla.
+? Qual é o limite para usar o computador? | Duas horas | Uma hora | Três horas | Não há limite => No uses el ordenador más de dos horas
+@grammar-imperativo-irregular
+Madre: Pon la mesa, por favor, y ven a la cocina.
+Hijo: ¿Qué hago?
+Madre: Haz la ensalada. Y luego sal a comprar pan.
+Hijo: Vale, ¡ten paciencia!
+? O que a mãe pede primeiro? | Pôr a mesa | Fazer a salada | Comprar pão | Lavar a louça => Pon la mesa, por favor
+? O que o filho deve fazer depois da salada? | Sair para comprar pão | Pôr a mesa | Ir para o quarto | Lavar as mãos => luego sal a comprar pan
+@grammar-b-v-basico
+En mi barrio hay un bar que se llama “El Vaso Verde”. Los viernes voy allí con mis vecinos y bebemos un vino blanco. El camarero, Benito, es muy amable.
+? Como se chama o bar? | El Vaso Verde | El Vino Blanco | Benito | Los Vecinos => se llama “El Vaso Verde”
+? Quando a pessoa vai ao bar? | Às sextas | Aos sábados | Todo dia | Às segundas => Los viernes voy allí
+@grammar-condicional-simple
+Con un mes de vacaciones, yo viajaría a Argentina. Visitaría Buenos Aires y comería asado todos los días. Mi pareja, en cambio, preferiría quedarse en casa y descansar.
+? Para onde quem narra viajaria? | Para a Argentina | Para o Chile, de carro | Para casa | Para a Espanha => yo viajaría a Argentina
+? O que o parceiro ou a parceira preferiria? | Ficar em casa e descansar | Viajar junto pela Argentina | Comer churrasco | Visitar Buenos Aires => preferiría quedarse en casa y descansar
+@grammar-si-presente-futuro
+Si mañana hace buen tiempo, iremos a la playa. Si llueve, nos quedaremos en casa y veremos una película. Y si Carlos viene, haremos una paella para todos.
+? O que farão se chover? | Ficarão em casa e verão um filme | Irão à praia mesmo com chuva, de guarda-chuva | Farão uma paella | Sairão com Carlos => nos quedaremos en casa y veremos una película
+? Quando vão fazer paella? | Se Carlos vier | Se fizer sol | Se chover | Amanhã de qualquer jeito => si Carlos viene, haremos una paella
+@grammar-por-para
+Mañana salgo para Lisboa. Voy por trabajo, pero me quedo el fin de semana para conocer la ciudad. Compré el billete por internet por solo cuarenta euros.
+? Por que a pessoa vai a Lisboa? | Por trabalho | Para estudar | Para ver a família | Por causa de uma festa => Voy por trabajo
+? Quanto custou a passagem? | Quarenta euros | Quatorze euros | Cem euros | Não diz => por solo cuarenta euros
+@grammar-secuencia-temporal
+Cuando llegué al aeropuerto, el avión ya había salido. Me quedé sin palabras. Después hablé con la aerolínea y me dieron un billete para el vuelo siguiente, que salía tres horas más tarde.
+? O que tinha acontecido quando a pessoa chegou? | O avião já tinha saído | O voo estava atrasado | A companhia estava fechada | Ela esqueceu a mala => el avión ya había salido
+? Quanto tempo depois saía o voo seguinte? | Três horas | Uma hora | No dia seguinte | Trinta minutos => salía tres horas más tarde
+@grammar-estilo-indirecto
+Ayer me llamó Marta. Me dijo que estaba en Valencia y que volvía el domingo. También me preguntó si podía recogerla en la estación.
+? Onde Marta estava? | Em Valência | Em Madri, com a família | Na estação | Em casa => estaba en Valencia
+? O que Marta pediu? | Que a buscassem na estação | Que ligassem no domingo | Dinheiro emprestado | Um lugar para dormir => si podía recogerla en la estación
+@grammar-conectores-argumentativos
+Prefiero vivir en el centro porque está todo cerca. Además, no necesito coche. Sin embargo, los pisos son más caros y hay mucho ruido; por eso muchos jóvenes viven en las afueras.
+? Por que a pessoa prefere o centro? | Está tudo perto | É mais barato | É mais silencioso | Tem mais estacionamento => porque está todo cerca
+? Por que muitos jovens moram na periferia? | Os apartamentos do centro são caros e barulhentos | Preferem ter carro e uma casa com jardim grande | Trabalham fora | O centro é longe => los pisos son más caros y hay mucho ruido
+@grammar-cambios-temporales
+El lunes Pablo me dijo: “Mañana te llamo”. Hoy es jueves y le cuento a mi hermana: “Pablo me dijo que me llamaría al día siguiente, pero no me ha llamado”.
+? O que Pablo prometeu na segunda? | Ligar no dia seguinte | Ligar na quinta-feira à noite | Visitar a irmã | Mandar uma mensagem => me llamaría al día siguiente
+? Pablo cumpriu a promessa? | Não, ainda não ligou | Sim, ligou na terça de manhã | Sim, ligou hoje | Ligou para a irmã => no me ha llamado
