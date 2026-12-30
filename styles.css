@@ -1291,7 +1291,7 @@ html:has(#app .run-wrap),html:has(#app .exam-page){overscroll-behavior-y:none}
 @media(max-width:1024px){.run-footer:not(.correct):not(.incorrect):has(>span.muted):not(:has(.btn:not(:disabled))){display:none}}
 @media(max-width:480px){.xp-day small.xp-alt{visibility:hidden}.xp-day small{font-size:11px}}
 /* UI/UX r275: Início no celular: "Hora de revisar?" não encosta no cartão de baixo */
-@media(max-width:850px){.home-grid+section{margin-top:14px}}
+.home-grid+section{margin-top:14px}
 /* UI/UX r276: fim da lição com o celular deitado: medalha e números menores para os botões aparecerem sem rolar */
 @media(max-height:500px) and (orientation:landscape){
  .finish-wrap{min-height:0;padding:12px 20px 20px}
@@ -1302,4 +1302,4 @@ html:has(#app .run-wrap),html:has(#app .exam-page){overscroll-behavior-y:none}
  .finish-wrap .finish-stats>div{padding:8px 10px;gap:2px}
  .finish-wrap .finish-stats strong{font-size:20px}
 }
-@media(max-width:850px){section+section.tutor-entry{margin-top:14px}}
+section+section.tutor-entry{margin-top:14px}
