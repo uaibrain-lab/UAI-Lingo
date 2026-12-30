@@ -559,6 +559,46 @@ _ was now out of the [question]
 text:
 There was no possibility of taking a walk that day. We had been wandering, indeed, in the leafless shrubbery an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further outdoor exercise was now out of the question.
 
+@ treasure-island | C1 | historia | Treasure Island: the opening | A:treasure_island_1307_librivox/treasureisland_01_stevenson_64kb.mp3 | https://archive.org/details/treasure_island_1307_librivox
+credit: Robert Louis Stevenson, Treasure Island (1883), voluntários do LibriVox · domínio público
+intro: O começo de “A Ilha do Tesouro”, contado por Jim Hawkins. A gravação começa com um aviso do LibriVox e os títulos da parte e do capítulo; o trecho abaixo vem logo depois. É uma frase só, longa.
+? Who asked the narrator to write the story? | Squire Trelawney, Dr. Livesey and others | His father | The old seaman | The owner of the inn
+= “Squire Trelawney, Dr. Livesey, and the rest of these gentlemen having asked me”.
+? What will the narrator keep secret? | The exact position of the island | The names of the gentlemen | How the story ends | The year it all happened
+= Ele só esconde “the bearings of the island”, a localização exata.
+? Why does he keep that secret? | There is still treasure there | He has forgotten it | It is dangerous to travel there | The island no longer exists
+= “there is still treasure not yet lifted”: ainda há tesouro lá.
+? What did the narrator's father do? | He ran the Admiral Benbow inn | He was a sailor | He was a doctor | He owned a ship
+= “when my father kept the Admiral Benbow inn”.
+_ the whole particulars about Treasure [Island]
+_ still treasure not yet [lifted]
+_ the brown old seaman with the sabre [cut]
+* the bearings = a posição, as coordenadas
+* lodging = hospedagem
+* sabre cut = cicatriz de golpe de sabre
+text:
+Squire Trelawney, Dr. Livesey, and the rest of these gentlemen having asked me to write down the whole particulars about Treasure Island, from the beginning to the end, keeping nothing back but the bearings of the island, and that only because there is still treasure not yet lifted, I take up my pen in the year of grace 17—, and go back to the time when my father kept the Admiral Benbow inn and the brown old seaman with the sabre cut first took up his lodging under our roof.
+
+@ time-machine | B2 | historia | The Time Machine: the opening | A:time_machine_1201_librivox/timemachine_01_wells_64kb.mp3 | https://archive.org/details/time_machine_1201_librivox
+credit: H. G. Wells, The Time Machine (1895), voluntários do LibriVox · domínio público
+intro: O começo de “A Máquina do Tempo”, de H. G. Wells. A gravação começa com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois.
+? What is the main character called in the story? | The Time Traveller | Mr Wells | The Doctor | The Professor
+= “The Time Traveller (for so it will be convenient to speak of him)”.
+? What was he doing? | Explaining a difficult idea | Building a machine | Telling a funny story | Reading a newspaper
+= “expounding a recondite matter”: explicando um assunto difícil.
+? What colour were his eyes? | Grey | Blue | Brown | Green
+= “His grey eyes shone and twinkled”.
+? How did his face look? | Red and lively | Pale and tired | Sad and serious | Calm and bored
+= “his usually pale face was flushed and animated”.
+_ a recondite matter to [us]
+_ His grey eyes shone and [twinkled]
+_ flushed and [animated]
+* to expound = expor, explicar em detalhe
+* recondite = obscuro, difícil
+* flushed = corado
+text:
+The Time Traveller (for so it will be convenient to speak of him) was expounding a recondite matter to us. His grey eyes shone and twinkled, and his usually pale face was flushed and animated.
+
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
