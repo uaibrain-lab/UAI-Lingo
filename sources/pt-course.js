@@ -74,6 +74,18 @@ function addLectures(units){
  }
 }
 
+// Questões do banco de avaliação: a dica explica o tema em vez de só repetir a resposta.
+function addAssessmentTips(units){
+ for(const lesson of units.flatMap(u=>u.lessons)){if(lesson.sourceRef?.kind!=='assessment')continue;
+  for(const q of lesson.exercises){if(!String(q.tip||'').startsWith('Resposta do banco original'))continue;
+   const pt=q.grammarSlug&&grammar.get('grammar-'+q.grammarSlug);
+   if(pt){const m=pt.mistakes[0]?.replace(/\*/g,'').replace(/\s*\(.*\)\s*$/,'');q.tip=`Resposta: ${q.answer}. ${pt.concept}`+(m?` Erro comum: ${m}`:' Se errou, reveja a lição dessa regra.');}
+   else if(q.skill==='reading')q.tip=`Resposta: ${q.answer}. Volte ao texto do enunciado e procure a frase que confirma a resposta.`;
+   else if(q.skill==='vocabulary')q.tip=`Resposta: ${q.answer}. Se errou, anote a palavra com um exemplo e reveja-a nas lições de vocabulário do nível.`;
+   else q.tip=`Resposta: ${q.answer}. Se errou, reveja a lição do tema antes de seguir.`;}
+ }
+}
+
 // Leituras por lição de gramática (lectures-grammar.txt): "@chave-da-gramática", texto ou diálogo e duas perguntas.
 const grammarLectures=read('lectures-grammar.txt')?parseLectures(read('lectures-grammar.txt')):[];
 function addGrammarLectures(units){
@@ -141,6 +153,6 @@ function addReview(units){
  }
 }
 
- return {courseId,packLevels,grammar,lectures,grammarLectures,unitTests,ptPack,apply(units){addGrammar(units);addLectures(units);addGrammarLectures(units);addTests(units);addReview(units);},
-  applyTexts(units){addGrammar(units);addLectures(units);addGrammarLectures(units);addTests(units);addReview(units);}};
+ return {courseId,packLevels,grammar,lectures,grammarLectures,unitTests,ptPack,apply(units){addGrammar(units);addAssessmentTips(units);addLectures(units);addGrammarLectures(units);addTests(units);addReview(units);},
+  applyTexts(units){addGrammar(units);addAssessmentTips(units);addLectures(units);addGrammarLectures(units);addTests(units);addReview(units);}};
 }
