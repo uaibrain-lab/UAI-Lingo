@@ -73,7 +73,7 @@ export async function deleteAccount(){requests.push({kind:'delete'});}
  cloud.finishFirst();await wait();await wait();
  assert.ok(stored().courseOnboarding['fr-pt-a1'],'concurrent change preserved');assert.equal(stored().settings.cloudSync.dirty,true);
  await tick(SYNC_POLICY.minInterval);assert.equal(cloud.requests.length,2);assert.ok(cloud.requests[1].snapshot.courseOnboarding['fr-pt-a1']);assert.equal(cloud.requests[1].snapshot.sessions[0].courseId,spanish.id);assert.equal(cloud.requests[1].snapshot.sessions[0].correct,7);assert.equal(stored().settings.cloudSync.dirty,false);
- await act('finish-return');await act('nav',{route:'ajustes'});assert.match(main.innerHTML,/Sincronizado em/);
+ await act('finish-return');await act('nav',{route:'ajustes'});assert.match(main.innerHTML,/Salvo na conta em/);
  await act('logout');await tick(SYNC_POLICY.pullInterval*2);assert.equal(cloud.requests.length,2,'logout suspends automatic sync');
  assert.equal(stored().ownerUid,'uidA');
  console.log('PASS: app offline -> reconnect -> automatic push -> concurrent language edit and completed Spanish lesson -> batched resync -> logout, simulated transport.');
