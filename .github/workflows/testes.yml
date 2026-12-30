@@ -4,10 +4,11 @@ on:
     branches: [main, feat/local-first-study-plan-v056]
   pull_request:
   workflow_dispatch:
+  workflow_call:
 permissions:
   contents: read
 concurrency:
-  group: testes-${{ github.ref }}
+  group: testes-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   app:

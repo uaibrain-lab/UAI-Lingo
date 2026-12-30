@@ -1,0 +1,64 @@
+name: Publicar
+# Publica o site no Firebase Hosting só quando alguém toca em "Run workflow".
+# Nunca roda sozinho no push. Primeiro passa pela mesma suíte do "Testes";
+# se algum teste falhar, nada é publicado.
+# Só o Hosting é publicado: as regras do Firestore e o resto do projeto não mudam.
+#
+# Precisa de um secret do repositório chamado FIREBASE_SERVICE_ACCOUNT com o
+# conteúdo inteiro do arquivo .json da chave da conta de serviço do Firebase.
+# O projeto é lido da própria chave (project_id). Para forçar outro, crie a
+# variável do repositório FIREBASE_PROJECT_ID.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  testes:
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/testes.yml
+  publicar:
+    needs: testes
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Conferir a chave do Firebase
+        env:
+          CHAVE: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          PROJETO_FIXO: ${{ vars.FIREBASE_PROJECT_ID }}
+        run: |
+          if [ -z "$CHAVE" ]; then
+            echo "::error::Falta o secret FIREBASE_SERVICE_ACCOUNT (a chave .json da conta de serviço do Firebase). Nada foi publicado."
+            exit 1
+          fi
+          umask 077
+          printf '%s' "$CHAVE" > "$RUNNER_TEMP/chave-firebase.json"
+          if ! jq -e '.type == "service_account" and (.project_id | length > 0)' "$RUNNER_TEMP/chave-firebase.json" > /dev/null; then
+            echo "::error::O secret FIREBASE_SERVICE_ACCOUNT não parece ser a chave .json de uma conta de serviço. Cole o arquivo inteiro, de { até }."
+            exit 1
+          fi
+          PROJETO="${PROJETO_FIXO:-$(jq -r .project_id "$RUNNER_TEMP/chave-firebase.json")}"
+          echo "PROJETO=$PROJETO" >> "$GITHUB_ENV"
+          echo "Projeto Firebase: $PROJETO"
+      - name: Publicar no Firebase Hosting
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/chave-firebase.json
+        run: npx --yes firebase-tools@14 deploy --only hosting --project "$PROJETO" --non-interactive --message "Publicado pelo botão (${GITHUB_SHA::7})"
+      - name: Apagar a chave do disco
+        if: always()
+        run: rm -f "$RUNNER_TEMP/chave-firebase.json"
+      - name: Resumo
+        run: |
+          {
+            echo "### Site publicado"
+            echo ""
+            echo "Versão: \`${GITHUB_SHA::7}\`"
+            echo ""
+            echo "Endereço: https://$PROJETO.web.app"
+          } >> "$GITHUB_STEP_SUMMARY"
