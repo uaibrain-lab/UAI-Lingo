@@ -165,3 +165,57 @@ Prefiero vivir en el centro porque está todo cerca. Además, no necesito coche.
 El lunes Pablo me dijo: “Mañana te llamo”. Hoy es jueves y le cuento a mi hermana: “Pablo me dijo que me llamaría al día siguiente, pero no me ha llamado”.
 ? O que Pablo prometeu na segunda? | Ligar no dia seguinte | Ligar na quinta-feira à noite | Visitar a irmã | Mandar uma mensagem => me llamaría al día siguiente
 ? Pablo cumpriu a promessa? | Não, ainda não ligou | Sim, ligou na terça de manhã | Sim, ligou hoje | Ligou para a irmã => no me ha llamado
+@grammar-expresiones-deseo
+Querida Laura: este año quiero que vengas a vernos en verano. Mis padres desean que conozcas el pueblo y a mí me gustaría que te quedaras al menos una semana. ¡Ojalá puedas!
+? Quando quem escreve quer que Laura venha? | No verão | No Natal | No inverno | No ano que vem, em março => quiero que vengas a vernos en verano
+? Por quanto tempo gostaria que Laura ficasse? | Pelo menos uma semana | Um fim de semana | Um mês inteiro, até setembro | Dois dias => me gustaría que te quedaras al menos una semana
+@grammar-ojala
+Mañana tengo la entrevista de trabajo. Ojalá no haya tráfico y llegue a tiempo. Ojalá me pregunten por mi experiencia en el extranjero, porque es mi punto fuerte.
+? O que a pessoa tem amanhã? | Uma entrevista de emprego | Uma viagem ao exterior | Uma prova de espanhol | Uma consulta médica => tengo la entrevista de trabajo
+? Sobre o que ela espera que perguntem? | A experiência no exterior | O salário | O trânsito da cidade | Os estudos de idiomas => Ojalá me pregunten por mi experiencia en el extranjero
+@grammar-subjuntivo-duda
+Dicen que van a cerrar la biblioteca del barrio, pero yo no creo que la cierren. Dudo que el ayuntamiento quiera perder el apoyo de los vecinos. Eso sí, es posible que reduzcan el horario.
+? Quem narra acredita que a biblioteca vai fechar? | Não acredita | Sim, tem certeza | Acha que já fechou | Não tem opinião sobre isso => yo no creo que la cierren
+? O que ela acha possível? | Que reduzam o horário | Que fechem no verão | Que mudem de bairro | Que a prefeitura compre livros novos => es posible que reduzcan el horario
+@grammar-subjuntivo-valoracion
+Me parece fantástico que abran un parque nuevo en el barrio. Lo que no me gusta es que corten los árboles viejos para hacerlo. Es una pena que nadie haya preguntado a los vecinos.
+? Do que a pessoa gosta na notícia? | Do parque novo | Do corte das árvores | Da consulta aos moradores | Do novo estacionamento => Me parece fantástico que abran un parque nuevo
+? O que ela lamenta? | Que ninguém tenha perguntado aos moradores | Que o parque seja pequeno | Que o bairro seja velho | Que abram tarde => Es una pena que nadie haya preguntado a los vecinos.
+@grammar-marcadores-perfecto
+Esta semana he ido dos veces al dentista y todavía me duele la muela. Ayer fui también a la farmacia y compré unas pastillas. Últimamente no he tenido mucha suerte.
+? Quantas vezes a pessoa foi ao dentista esta semana? | Duas | Uma | Três | Nenhuma, foi à farmácia => he ido dos veces al dentista
+? O que ela fez ontem? | Foi à farmácia | Foi ao dentista pela terceira vez | Ficou em casa | Comprou um remédio pela internet => Ayer fui también a la farmacia
+@grammar-se-impersonal
+En este pueblo se vive muy bien. Se come de maravilla, se duerme sin ruido y se puede ir andando a todas partes. Lo malo es que en invierno se aburre uno un poco.
+? Como é a vida no povoado? | Muito boa | Muito barulhenta | Cara demais para os moradores | Difícil sem carro => se vive muy bien
+? Qual é o lado ruim? | No inverno é um pouco chato | Não se come bem | Há muito barulho à noite | É preciso carro para tudo => en invierno se aburre uno un poco
+@grammar-se-pasivo
+Se alquila piso en el centro: tres habitaciones, dos baños y terraza. Se aceptan mascotas. No se admiten fiestas. Se piden dos meses de fianza.
+? O que o anúncio aceita? | Animais de estimação | Festas | Fiador sem caução | Contratos de um mês => Se aceptan mascotas.
+? Quanto se pede de caução? | Dois meses | Um mês | Três meses | Nada => Se piden dos meses de fianza.
+@grammar-donde-cuando-relativo
+Este es el barrio donde crecí. Aquí está la plaza donde jugaba al fútbol con mis amigos. Todavía recuerdo el día cuando cerraron el cine viejo: toda la calle lloró.
+? O que a pessoa fazia na praça? | Jogava futebol | Ia ao cinema | Vendia frutas | Encontrava a família aos domingos => la plaza donde jugaba al fútbol
+? Que dia ela ainda lembra? | O dia em que fecharam o cinema | O dia em que se mudou | O primeiro dia de aula | O dia do jogo da final => el día cuando cerraron el cine viejo
+@grammar-cuyo
+El premio fue para una escritora chilena cuya novela trata de la vida en el desierto de Atacama. La autora, cuyos libros se han traducido a veinte idiomas, vive en Valparaíso.
+? Sobre o que é o romance premiado? | A vida no deserto do Atacama | A cidade de Valparaíso | Uma viagem pela Espanha | A história de um prêmio => cuya novela trata de la vida en el desierto de Atacama
+? Em quantos idiomas os livros dela foram traduzidos? | Vinte | Dois | Doze | Nenhum => se han traducido a veinte idiomas
+@grammar-si-imperfecto-subjuntivo
+Si tuviera más tiempo, aprendería a tocar la guitarra. Si viviera cerca del mar, iría a nadar todos los días. Pero trabajo diez horas al día y vivo en Madrid, así que de momento solo sueño.
+? O que a pessoa faria com mais tempo? | Aprenderia a tocar violão | Iria nadar | Mudaria de emprego | Moraria perto do mar => aprendería a tocar la guitarra
+? Quantas horas por dia ela trabalha? | Dez | Oito | Doze | Seis => trabajo diez horas al día
+@grammar-suposiciones-futuro
+Marta: Llaman a la puerta. ¿Quién será a estas horas?
+Pablo: Será el vecino. Siempre viene a pedir sal.
+Marta: Son las once de la noche... Estará preocupado por algo.
+? A que horas tocam a campainha? | Às onze da noite | Às sete da manhã | À meia-noite | Às onze da manhã => Son las once de la noche
+? Por que, segundo Pablo, o vizinho costuma vir? | Para pedir sal | Para reclamar do barulho | Para devolver algo emprestado | Para conversar => Siempre viene a pedir sal.
+@grammar-tildes-diacriticas
+Mi hermano me preguntó: “¿Tú quieres té o café?”. Le dije que sí, que quería té, pero sin azúcar. Él siempre se olvida de que no tomo azúcar, mas no me enfado.
+? O que a pessoa quer beber? | Chá | Café | Suco | Água => quería té
+? Do que o irmão sempre se esquece? | Que ela não toma açúcar | Que ela prefere café | De fazer o chá | De perguntar => no tomo azúcar
+@grammar-g-j-h
+El jefe de mi hermana es ingeniero y viaja mucho a Japón. Hoy ha traído jamón para todos y una hoja con fotos del viaje. Mi hermana dice que su trabajo es muy exigente.
+? Para onde o chefe viaja muito? | Para o Japão | Para a Alemanha | Para o México | Para a Argentina => viaja mucho a Japón
+? O que ele trouxe hoje? | Presunto e uma folha com fotos | Um livro de engenharia | Chá japonês | Um presente para a irmã => ha traído jamón para todos
