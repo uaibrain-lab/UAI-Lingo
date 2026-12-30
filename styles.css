@@ -1311,3 +1311,4 @@ section+section.tutor-entry{margin-top:14px}
 /* UI/UX r281: diagnóstico e superteste no celular: o topo não cola "NIVELAMENTO" com "1 / 9" (o número já aparece no rodapé) */
 .exam-page .study-top{gap:10px}
 @media(max-width:480px){.exam-page:not(.tcf-page) .study-top>span:last-child:not(:first-child):not(.tcf-timer){display:none}}
+.finish-stats span,.unit-band small,.brand-copy small{font-size:11px}
