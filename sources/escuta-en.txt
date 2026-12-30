@@ -639,6 +639,26 @@ _ a white rabbit with pink [eyes]
 text:
 Alice had sat on the bank by her sister till she was tired. Once or twice she had looked at the book her sister held in her hand, but there were no pictures in it, “and what is the use of a book,” thought Alice, “without pictures?” She asked herself as well as she could, for the hot day made her feel quite dull, if it would be worth while to get up and pick some daisies to make a chain. Just then a white rabbit with pink eyes ran close by her.
 
+@ alice-race | A2 | historia | Alice in Wonderland, in words of one syllable: a race | A:aliceinwonderlandinwordsofonesyllable_1604_librivox/aliceinwonderlandinwordsofonesyllable_03_gorham_64kb.mp3 | https://archive.org/details/aliceinwonderlandinwordsofonesyllable_1604_librivox
+credit: Lewis Carroll, recontado por J. C. Gorham em palavras de uma sílaba (1905), voluntários do LibriVox · domínio público
+intro: O começo do capítulo “A Race”: Alice e os bichos saem molhados do lago de lágrimas. A gravação começa com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois.
+? Where were the animals? | On the bank | In the water | In a house | Under a tree
+= “as they stood or sat on the bank”.
+? How did they all feel? | Wet and cross | Dry and happy | Hot and tired | Cold but calm
+= “all were as wet and cross as could be”: molhados e mal-humorados.
+? What did they want first? | To get dry | To eat something | To go home | To have a race
+= “The first thought, of course, was how to get dry.”
+? How did Alice act with the animals? | As if she had known them all her life | As if she was afraid of them | As if they were her pets | As if she did not like them
+= “as if she had known them all her life”.
+_ a queer looking [crowd]
+_ how to get [dry]
+_ known them all her [life]
+* queer = estranho, esquisito
+* cross = zangado, mal-humorado
+* drooped = caíam, pendiam
+text:
+They were a queer looking crowd as they stood or sat on the bank—the wings and tails of the birds drooped to the earth; the fur of the beasts clung close to them, and all were as wet and cross as could be. The first thought, of course, was how to get dry. They had a long talk about this, and Alice joined with them as if she had known them all her life.
+
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
