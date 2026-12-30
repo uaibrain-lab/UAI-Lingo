@@ -9699,7 +9699,7 @@
               "type": "choice",
               "prompt": "Complete: “Vous ___ cette chanson ?”",
               "choices": [
-                "savez",
+                "connaissent",
                 "connaissez",
                 "sachez",
                 "connaître"
@@ -9971,7 +9971,7 @@
           "exercises": [
             {
               "type": "choice",
-              "prompt": "Complete: “Non, je n’ai pas ___ lu ce roman.”",
+              "prompt": "Complete: “Non, je n’ai pas ___ lu ce roman.” (ainda)",
               "choices": [
                 "déjà",
                 "encore",
@@ -16615,7 +16615,7 @@
               "prompt": "Complete: “___ le journal, la crise s’aggrave.”",
               "choices": [
                 "Selon",
-                "Pendant",
+                "Depuis que",
                 "Parce que",
                 "Bien que"
               ],
@@ -17691,14 +17691,14 @@
             },
             {
               "type": "choice",
-              "prompt": "Complete: “Le film est trop long pour que les enfants le ___.”",
+              "prompt": "Complete: “Le film est trop long pour que les enfants le ___ jusqu’au bout.”",
               "choices": [
                 "suivront",
                 "suivaient-ils",
                 "suivre",
-                "suivent jusqu’au bout"
+                "suivent"
               ],
-              "answer": "suivent jusqu’au bout",
+              "answer": "suivent",
               "tip": "Trop… pour que + subjonctif: trop long pour que les enfants le suivent jusqu’au bout.",
               "id": "b2-consequence-q2"
             },
@@ -21666,7 +21666,7 @@
               "type": "choice",
               "prompt": "Complete: “Les ventes ont chuté ___ 15 %.”",
               "choices": [
-                "à",
+                "sur",
                 "en",
                 "par",
                 "de"
@@ -21795,7 +21795,7 @@
               "type": "choice",
               "prompt": "Complete: “Il est probable qu’il ___.”",
               "choices": [
-                "pleuve",
+                "pleuvant",
                 "pleuvoir",
                 "plût-il",
                 "pleuvra"
