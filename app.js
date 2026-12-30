@@ -303,7 +303,9 @@ function settleFocus(token){
  const again=token.heading?heading:token.id?document.getElementById(token.id):[...document.querySelectorAll(`#app [data-action="${token.action}"]`)].find(b=>JSON.stringify(b.dataset)===token.data)||document.querySelector(`#app [data-action="${token.action}"]`);
  if(token.heading)heading.setAttribute('tabindex','-1');again?.focus?.({preventScroll:true});}
 function screenTitle(){const c=document.querySelector?.('#app .topbar .crumb strong')?.textContent?.trim();if(c){const t=c.split(/\s+/).map(w=>['IA','TCF'].includes(w)?w:w.toLowerCase()).join(' ');return t.charAt(0).toUpperCase()+t.slice(1);}if(exam)return exam.kind==='placement'?'Diagnóstico':'Superteste';if(deck)return 'Cartões de palavras';if(run)return run.mode==='lesson'?'Lição':'Treino';return theoryLessonId?'Lição':'';}
-function syncTitle(){try{const t=screenTitle();document.title=(t?t+' · ':'')+'UaiBrain Línguas';}catch{}}
+function syncTitle(){try{const t=screenTitle();document.title=(t?t+' · ':'')+'UaiBrain Línguas';}catch{}syncBadge();}
+// App instalado: o ícone mostra quantas questões estão prontas para revisar (some quando não há nenhuma).
+let lastBadge=-1;function syncBadge(){try{if(run||exam||typeof navigator==='undefined'||!('setAppBadge' in navigator)||!isStandalone())return;const n=dueCount();if(n===lastBadge)return;lastBadge=n;(n?navigator.setAppBadge(n):navigator.clearAppBadge())?.catch?.(()=>{});}catch{}}
 function render(){const token=focusToken(),side=document.querySelector?.('#app .sidebar')?.scrollTop||0;renderPage();syncLayer();settleFocus(token);if(side){const a=document.querySelector?.('#app .sidebar');if(a)a.scrollTop=side;}revealPressedFilters();syncTitle();}
 // No celular os filtros rolam de lado: depois de redesenhar, deixa o filtro escolhido à vista.
 function revealPressedFilters(){try{document.querySelectorAll?.('.speaking-filters,.video-filters')?.forEach(row=>{if(row.scrollWidth<=row.clientWidth)return;const b=row.querySelector('[aria-pressed="true"]');if(b&&b.offsetLeft+b.offsetWidth>row.clientWidth)row.scrollLeft=b.offsetLeft-row.offsetLeft-16;});}catch{}}
