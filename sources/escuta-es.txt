@@ -739,6 +739,65 @@ _ una abeja [haragana]
 text:
 Había una vez en una colmena una abeja que no quería trabajar, es decir, recorría los árboles uno por uno para tomar el jugo de las flores; pero en vez de conservarlo para convertirlo en miel, se lo tomaba del todo. Era, pues, una abeja haragana.
 
+@ guerra-yacares | A2 | historia | La guerra de los yacarés | A:cuentosdelaselva_1603_librivox/cuentosdelaselva_07_quiroga_64kb.mp3 | https://archive.org/details/cuentosdelaselva_1603_librivox
+credit: Horacio Quiroga, Cuentos de la selva (1918), voluntários do LibriVox · domínio público
+intro: O começo de “La guerra de los yacarés”, de Horacio Quiroga: jacarés vivem num rio onde o homem nunca esteve. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Dónde vivían los yacarés? | En un río muy grande | En un lago pequeño | En el mar | En una ciudad
+= “En un río muy grande… vivían muchos yacarés”.
+? ¿Cómo era el país? | Desierto, sin hombres | Lleno de ciudades | Muy frío | Cerca del mar
+= “en un país desierto donde nunca había estado el hombre”.
+? ¿Cuántos yacarés había? | Más de cien o más de mil | Solo dos | Unos diez | Ninguno
+= “Eran más de cien o más de mil.”
+? ¿Quién no había estado nunca allí? | El hombre | Los peces | Los pájaros | Los yacarés
+= “donde nunca había estado el hombre”.
+_ En un río muy [grande]
+_ vivían muchos [yacarés]
+_ Eran más de cien o más de [mil]
+* desierto = deserto, vazio
+* el yacaré = o jacaré
+text:
+En un río muy grande, en un país desierto donde nunca había estado el hombre, vivían muchos yacarés. Eran más de cien o más de mil.
+
+@ cachorros-coati | A1 | historia | Historia de dos cachorros de coatí | A:cuentosdelaselva_1603_librivox/cuentosdelaselva_02_quiroga_64kb.mp3 | https://archive.org/details/cuentosdelaselva_1603_librivox
+credit: Horacio Quiroga, Cuentos de la selva (1918), voluntários do LibriVox · domínio público
+intro: O começo da “Historia de dos cachorros de coatí y de dos cachorros de hombre”, de Horacio Quiroga. A gravação abre com um aviso do LibriVox e o título longo; o trecho abaixo vem logo depois.
+? ¿Cuántos hijos tenía el coatí? | Tres | Dos | Cuatro | Uno
+= “un coatí que tenía tres hijos”.
+? ¿Dónde vivían? | En el monte | En una casa | En el río | En la ciudad
+= “Vivían en el monte”.
+? ¿Qué comían? | Frutas, raíces y huevos | Carne y pescado | Pan y leche | Solo hojas
+= “comiendo frutas, raíces y huevos de pajaritos”.
+? ¿De qué eran los huevos? | De pajaritos | De gallina | De tortuga | De serpiente
+= “huevos de pajaritos”: de passarinhos.
+_ un coatí que tenía tres [hijos]
+_ Vivían en el [monte]
+_ huevos de [pajaritos]
+* el coatí = o quati
+* el cachorro = o filhote
+* la raíz = a raiz
+text:
+Había una vez un coatí que tenía tres hijos. Vivían en el monte comiendo frutas, raíces y huevos de pajaritos.
+
+@ gama-ciega | A2 | historia | La gama ciega | A:cuentosdelaselva_1603_librivox/cuentosdelaselva_08_quiroga_64kb.mp3 | https://archive.org/details/cuentosdelaselva_1603_librivox
+credit: Horacio Quiroga, Cuentos de la selva (1918), voluntários do LibriVox · domínio público
+intro: O começo de “La gama ciega”, de Horacio Quiroga: uma corça tem dois filhotes gêmeos. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Cuántos hijos tuvo la gama? | Dos mellizos | Uno solo | Tres | Cuatro
+= “tuvo dos hijos mellizos”: gêmeos.
+? ¿Por qué era raro? | Los venados casi nunca tienen mellizos | Era ciega | Vivía en la ciudad | Era muy vieja
+= “cosa rara entre los venados”.
+? ¿Qué pasó con uno de los hijos? | Se lo comió un gato montés | Se perdió en el río | Se fue a la ciudad | Se enfermó
+= “Un gato montés se comió a uno de ellos”.
+? ¿Quién quedó? | Solo la hembra | Solo el macho | Los dos | Ninguno
+= “quedó sólo la hembra”.
+_ que tuvo dos hijos [mellizos]
+_ Un gato montés se comió a uno de [ellos]
+_ quedó sólo la [hembra]
+* el venado / la gama = o veado / a corça
+* mellizos = gêmeos
+* el gato montés = o gato-do-mato
+text:
+Había una vez un venado, una gama, que tuvo dos hijos mellizos, cosa rara entre los venados. Un gato montés se comió a uno de ellos, y quedó sólo la hembra.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
