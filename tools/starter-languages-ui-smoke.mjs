@@ -28,7 +28,7 @@ for(const c of sampleCourses.filter(c=>c.merged)){
  await act('nav',{route:'inicio'});assert(main.innerHTML.includes(c.greeting));if(c.id!=='es-pt-a1')assert.doesNotMatch(main.innerHTML,/data-route="acervo"/); // no English/French-only links (espanhol tem Sons do espanhol)
  await act('nav',{route:'ajustes'});assert(main.innerHTML.includes('Testar áudio em '+c.language.toLocaleLowerCase('pt-BR')));await act('test-voice');assert.equal(utterances.at(-1).lang,c.locale);assert.equal(utterances.at(-1).text,c.voiceSample);
  await act('nav',{route:'tutor'});fields.set('#tutor-input',{value:'Como digo bom dia em '+c.language+'?'});await act('tutor-send');
- assert.match(tutor.innerHTML,/Material do curso/);assert.match(tutor.innerHTML,/Lição:/);
+ assert.match(tutor.innerHTML,/tutor-message assistant/);assert.match(tutor.innerHTML,/Lição:/);
  await act('nav',{route:'aprender'});
  const l=c.units[0].lessons[0];await act('start-lesson',{id:l.id});assert.match(main.innerHTML,/ENTENDA O CONCEITO/);
  await act('theory-audio',{text:l.theory.examples[0].source});assert.equal(utterances.at(-1).lang,c.locale);

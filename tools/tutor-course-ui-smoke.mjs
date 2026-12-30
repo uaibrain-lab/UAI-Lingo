@@ -11,7 +11,7 @@ globalThis.localStorage={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.
 await import('../src/app.js');await new Promise(r=>setTimeout(r,20));
 const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({dataset:{action,...dataset},disabled:false})}});await new Promise(r=>setTimeout(r,20));};
 const send=async(value)=>{fields.set('#tutor-input',{value});await act('tutor-send');};
-assert.match(main.innerHTML,/Material do curso · sem IA neste navegador/);
+assert.doesNotMatch(main.innerHTML,/data-action="tutor-start"/);// sem WebGPU: só o material do curso, sem botão de ativar
 assert.match(main.innerHTML,/data-action="tutor-guide"/);
 assert.match(main.innerHTML,/<textarea id="tutor-input"[^>]*>/);
 assert.doesNotMatch(main.innerHTML,/<textarea id="tutor-input"[^>]*disabled/);
