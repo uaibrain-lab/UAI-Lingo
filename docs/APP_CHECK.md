@@ -41,6 +41,8 @@ do app instalada não consegue salvar na conta até o app se atualizar.
 
 Na mesma parte das APIs, ative a proteção (**Aplicar** / **Enforce**) em **Cloud Firestore** e em **Authentication**.
 
+Se o Tutor online estiver ligado (`docs/TUTOR_IA.md`), a proteção de **Firebase AI Logic** vai logo no começo, sem esperar.
+
 ## Se algo der errado
 
 Desative a proteção no mesmo lugar. O progresso de ninguém se perde: tudo continua salvo nos aparelhos e volta

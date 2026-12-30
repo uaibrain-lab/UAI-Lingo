@@ -14,9 +14,13 @@ export function tutorMessages(context,mode,history,question){
  return [{role:'system',content:system+promptMaterial(context)},...recent,{role:'user',content:tutorInput(question)}];
 }
 export const canUseTutor=(env=globalThis)=>Boolean(env.isSecureContext&&env.navigator?.gpu&&env.Worker&&env.caches);
-export function createTutor({makeWorker=()=>new Worker(new URL('./tutor-worker.js',import.meta.url),{type:'module'}),supported=()=>canUseTutor(),clearCache=()=>removeTutorCache(),onChange=()=>{}}={}){
+// cloud: IA online (Gemini pelo Firebase, ver tutor-cloud.js). ready() diz se dá para usar agora; generate() responde em pedaços;
+// explain() traduz o erro e diz se vale cair para a IA do aparelho.
+const noCloud={ready:()=>false,generate:null,explain:()=>({message:'',fallback:true})};
+export function createTutor({makeWorker=()=>new Worker(new URL('./tutor-worker.js',import.meta.url),{type:'module'}),supported=()=>canUseTutor(),clearCache=()=>removeTutorCache(),onChange=()=>{},cloud=noCloud}={}){
  let worker=null,sequence=0,scope='',timer=null;
- const fresh=()=>({status:'idle',error:'',progress:0,mode:'explain',history:[],draft:'',partial:''});
+ const fresh=()=>({status:'idle',error:'',progress:0,mode:'explain',history:[],draft:'',partial:'',online:false,resume:'idle',notice:''});
+ const localReady=()=>Boolean(worker)&&(view.online?view.resume==='ready':view.status==='ready');
  let view=fresh();
  const appendCourse=(question,answer)=>{update({history:[...view.history,{role:'user',content:question},{role:'assistant',content:answer.content,source:answer.source}].slice(-20),draft:'',partial:'',error:''});return true;};
  const emit=()=>onChange({...view,history:view.history.map(m=>({...m}))});
@@ -36,8 +40,26 @@ export function createTutor({makeWorker=()=>new Worker(new URL('./tutor-worker.j
   }
   if(m.type==='error')fail(typeof m.message==='string'?m.message.slice(0,240):'Erro na IA local.');
  }
+ function askLocal(messages){
+  update({status:'generating',partial:'',error:'',online:false});
+  sequence++;timeout(3*60_000,'A resposta demorou demais. Tente uma pergunta mais curta.');
+  try{worker.postMessage({id:sequence,type:'generate',messages});}catch{fail('Falha ao enviar a pergunta para a IA local.');}
+ }
+ // Online primeiro; se a internet ou a cota falharem, a IA do aparelho responde (se já estiver baixada), sem travar.
+ function askCloud(history,question,messages){
+  const resume=view.status==='ready'?'ready':'idle',ticket=++sequence;
+  update({status:'generating',online:true,resume,draft:'',history:[...history,{role:'user',content:question}].slice(-20),partial:'',error:'',notice:''});
+  Promise.resolve().then(()=>cloud.generate(messages,{onToken:t=>{if(ticket===sequence)update({partial:limited(view.partial+t,2400)});},isCurrent:()=>ticket===sequence}))
+   .then(()=>{if(ticket!==sequence)return;const text=view.partial.trim();
+    if(!text){update({status:resume,online:false,partial:'',error:'A IA não respondeu. Escreva a pergunta de outro jeito e tente de novo.'});return;}
+    update({history:[...view.history,{role:'assistant',content:text}].slice(-20),partial:'',status:resume,online:false});})
+   .catch(e=>{if(ticket!==sequence)return;const why=cloud.explain(e)||{message:'A IA online não respondeu.',fallback:true};
+    if(why.fallback&&worker&&resume==='ready'){update({online:false,status:'ready',notice:why.message+' Respondendo com a IA do aparelho.'});askLocal(messages);return;}
+    update({status:resume,online:false,partial:'',error:why.message+(why.fallback&&supported()?' Para usar sem internet, baixe a IA do aparelho no menu ⋯.':'')});});
+  return true;
+ }
  return {
-  get model(){return MODEL;},get snapshot(){return {...view,history:view.history.map(m=>({...m}))};},
+  get model(){return MODEL;},get online(){return cloud.ready();},get snapshot(){return {...view,history:view.history.map(m=>({...m}))};},
   context(key){if(key!==scope){scope=key;terminate();view=fresh();emit();}},
   close(){terminate();scope='';view=fresh();emit();},
   mode(mode){if(mode!==view.mode&&Object.hasOwn(TUTOR_MODES,mode)&&!['generating','loading','clearing'].includes(view.status))update({mode,history:[],partial:'',draft:''});},
@@ -59,14 +81,12 @@ export function createTutor({makeWorker=()=>new Worker(new URL('./tutor-worker.j
    if(view.mode==='explain'){
     const answer=answerCourseQuestion(context,question);
     if(answer)return appendCourse(question,answer);
-    if(view.status!=='ready'||!worker)return appendCourse(question,{content:'Não encontrei uma resposta exata no material disponível. Use os botões da lição ou ative o tutor de IA, se o seu aparelho permitir.',source:''});
+    if(!(cloud.ready()&&cloud.generate)&&(view.status!=='ready'||!worker))return appendCourse(question,{content:'Não encontrei uma resposta exata no material disponível. Use os botões da lição ou ative o tutor de IA, se o seu aparelho permitir.',source:''});
    }
+   const history=view.history,messages=tutorMessages(context,view.mode,history,question);
+   if(cloud.ready()&&cloud.generate)return askCloud(history,question,messages);
    if(view.status!=='ready'||!worker)return false;
-   const history=view.history;
-   const messages=tutorMessages(context,view.mode,history,question);
-   update({status:'generating',draft:'',history:[...history,{role:'user',content:question}].slice(-20),partial:'',error:''});
-   sequence++;timeout(3*60_000,'A resposta demorou demais. Tente uma pergunta mais curta.');
-   try{worker.postMessage({id:sequence,type:'generate',messages});}catch{fail('Falha ao enviar a pergunta para a IA local.');}
+   update({draft:'',history:[...history,{role:'user',content:question}].slice(-20),notice:''});askLocal(messages);
    return true;
   },
   guide(context,action){
@@ -74,8 +94,8 @@ export function createTutor({makeWorker=()=>new Worker(new URL('./tutor-worker.j
    const answer=guideAnswer(context,action);
    return answer?appendCourse(COURSE_ACTIONS[action],answer):false;
   },
-  stop(){if(!['loading','generating','ready'].includes(view.status))return;terminate();update({status:'idle',partial:'',progress:0,error:''});},
-  clearConversation(){if(view.status==='generating')terminate();update({history:[],partial:'',draft:'',status:view.status==='generating'?'idle':view.status,error:''});},
+  stop(){if(view.online&&view.status==='generating'){sequence++;update({status:view.resume,online:false,partial:'',error:''});return;}if(!['loading','generating','ready'].includes(view.status))return;terminate();update({status:'idle',partial:'',progress:0,error:''});},
+  clearConversation(){if(view.online&&view.status==='generating'){sequence++;update({history:[],partial:'',draft:'',status:view.resume,online:false,error:'',notice:''});return;}if(view.status==='generating')terminate();update({history:[],partial:'',draft:'',status:view.status==='generating'?'idle':view.status,error:''});},
   async deleteModel(){
    terminate();const ticket=sequence;update({status:'clearing',progress:0,partial:'',history:[],draft:'',error:''});
    try{await clearCache();if(ticket===sequence)update({status:'idle'});}

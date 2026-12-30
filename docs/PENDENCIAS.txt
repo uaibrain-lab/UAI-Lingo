@@ -13,6 +13,10 @@ PARA O GUSTAVO (precisa do console do Firebase)
 [ ] 3. Depois de publicar o site, ativar o tutor de IA uma vez para ver
        se carrega (a regra de segurança dele mudou e não foi testada
        num aparelho com WebGPU).
+[ ] 4. Tutor online com o Gemini (grátis, plano Spark): passo a passo em
+       docs/TUTOR_IA.md. Precisa do projeto, ligar o AI Logic com a
+       "Gemini Developer API", o App Check (obrigatório para a IA) e
+       mandar a configuração pública para colar em firebase-config.js.
 
 ======================================================================
 PARA O PRÓXIMO AGENTE (código)
@@ -20,14 +24,17 @@ PARA O PRÓXIMO AGENTE (código)
 Antes de começar: confirme com o Gustavo que nenhuma outra sessão está
 enviando commits. Mover arquivos com outra sessão ativa gera conflitos.
 
-[ ] A. Organizar os arquivos .js da raiz (mais de 100) em pastas, como src/.
+[x] A. Feito em 30/12 (1de13bfa): módulos em src/, atualização testada no CI
+       (atualizacao.yml), inclusive sem internet. Antes era:
+       Organizar os arquivos .js da raiz (mais de 100) em pastas, como src/.
        Atualizar junto: index.html (modulepreload), sw.js (lista SHELL e
        padrões de cache), firebase.json (ignore e CSP do tutor-worker.js),
        tools/ (testes e scripts leem os arquivos por caminho),
        .github/workflows/ui-review.yml (filtro "paths") e os imports.
        Cuidado: o app é PWA instalado; subir a versão do CACHE e testar a
        atualização a partir da versão antiga, inclusive sem internet.
-[ ] B. Dividir app.js (cerca de 400 KB, linhas com mais de 1.000
+[x] B. Primeiro passo feito em 30/12 (a17bde90): telas em src/screens/.
+       Antes era: Dividir app.js (cerca de 400 KB, linhas com mais de 1.000
        caracteres) em módulos por tela. Fazer em passos pequenos, com os
        testes a cada passo.
 [x] C. Feito em 30/12 (9f731b41): npm audit com 0 alertas. Os altos vinham

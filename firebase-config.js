@@ -7,7 +7,10 @@ window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG = {
   apiKey: "...", authDomain: "seu-projeto.firebaseapp.com",
   projectId: "seu-projeto", appId: "...",
   // Recomendado: chave de site do reCAPTCHA v3 registrada no App Check (ver docs/APP_CHECK.md).
-  appCheckSiteKey: "..."
+  // Obrigatória para o Tutor online com o Gemini (ver docs/TUTOR_IA.md).
+  appCheckSiteKey: "...",
+  // Opcionais do Tutor online: outro modelo do Gemini, ou false para desligar só a IA online.
+  // aiModel: "gemini-3.5-flash-lite", aiTutor: false
 };
 */
 

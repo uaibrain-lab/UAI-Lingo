@@ -1,5 +1,6 @@
 // Firebase totalmente opcional, importado apenas quando o usuário escolhe conectar.
 import {resolveFirebaseEmulators} from './firebase-emulator-mode.js';
+import {ensureAppCheck} from './firebase-shared.js';
 import {SHARDS,accountGuard} from './account-sync-model.js';
 import {SYNC2,mergeItems,chunkHash,validateChunkDoc,validateForCloud} from './sync-v2-model.js';
 import {syncV2} from './sync-v2-engine.js';
@@ -22,8 +23,8 @@ async function initialize(){
  ]);
  const firebaseApp=app.getApps().length?app.getApp():app.initializeApp(window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG);
  // App Check opcional: só liga com a chave do reCAPTCHA v3 em firebase-config.js (e nunca no emulador).
- const siteKey=window.UAIBRAIN_LINGUAS_FIREBASE_CONFIG.appCheckSiteKey;
- if(siteKey&&!emulators){const check=await import('https://www.gstatic.com/firebasejs/11.10.0/firebase-app-check.js');check.initializeAppCheck(firebaseApp,{provider:new check.ReCaptchaV3Provider(siteKey),isTokenAutoRefreshEnabled:true});}
+ // Fica em firebase-shared.js porque o Tutor online usa o mesmo app e não pode ligar o App Check de novo.
+ if(!emulators)await ensureAppCheck(firebaseApp);
  const authentication=auth.getAuth(firebaseApp);const firestore=db.getFirestore(firebaseApp);
  if(emulators){
   auth.connectAuthEmulator(authentication,emulators.authUrl,{disableWarnings:true});

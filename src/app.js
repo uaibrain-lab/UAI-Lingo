@@ -43,6 +43,7 @@ import {configured,currentUser,login,loginEmail,registerEmail,resetEmailPassword
 import {accountGuard,hasLocalProgress,validateRestoreOwnership} from './account-sync-model.js';
 import {tutorMaterial,COURSE_ACTIONS} from './tutor-course.js';
 import {createTutor,TUTOR_MODES,canUseTutor} from './tutor.js';
+import {cloudReady,cloudGenerate,cloudError} from './tutor-cloud.js';
 import {createAutoSyncScheduler,syncMetadata,setSyncMetadata,mergeSyncResponse} from './auto-sync.js';
 import {lessonGuide,unitTestQuestions,scoreUnitTest,displayChoices} from './learning.js';
 import {detectiveQuestions} from './error-detective.js';
@@ -381,20 +382,20 @@ function tutorContext(){
 // No celular a resposta aparece abaixo dos botões de consulta: leva a vista até ela quando chega.
 function revealTutorReply(before){let tries=0;const tick=()=>{const msgs=document.querySelectorAll?.('.tutor-chat .tutor-message')||[];if(msgs.length>before){msgs[msgs.length-1].scrollIntoView?.({block:'center',behavior:globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return;}if(++tries<30)setTimeout(tick,50);};setTimeout(tick,30);}
 function tutorBody(v){
- const available=canUseTutor()&&!['unsupported'].includes(v.status),busy=['loading','generating','clearing'].includes(v.status),active=['ready','generating'].includes(v.status),loading=v.status==='loading',canSend=!busy&&(v.mode==='explain'||v.status==='ready');
+ const online=cloudReady(),available=canUseTutor()&&!['unsupported'].includes(v.status),busy=['loading','generating','clearing'].includes(v.status),active=['ready','generating'].includes(v.status)&&!(v.online&&v.resume!=='ready'),loading=v.status==='loading',canSend=!busy&&(v.mode==='explain'||v.status==='ready'||online);
  // Só um chat: mensagens, campo e enviar. Modos e limpeza ficam no menu "⋯"; a IA local é um botão só, que some depois.
  const ai=!available?'':loading?`<div class="tutor-bar" role="status"><progress aria-label="Baixando o tutor" max="100" value="${Math.round(v.progress*100)}"></progress><span>${Math.round(v.progress*100)}%</span>${btn('tutor-stop','Cancelar','btn text')}</div>`
-  :!active&&!busy?`<div class="tutor-bar">${btn('tutor-start',`Ativar conversa livre com IA (${localTutor.model.downloadMB} MB)`,'btn secondary')}</div>`:'';
- const menu=`<details class="tutor-menu"><summary aria-label="Opções do tutor">⋯</summary><div class="tutor-menu-list">${Object.entries(TUTOR_MODES).map(([mode,name])=>btn('tutor-mode',esc(name),'btn '+(v.mode===mode?'primary':'text'),`data-mode="${mode}" aria-pressed="${v.mode===mode}" ${busy?'disabled':''}`)).join('')}${btn('tutor-clear','Limpar conversa','btn text',busy?'disabled':'')}${active?btn('tutor-stop','Desativar IA','btn text'):''}${available?btn('tutor-delete','Liberar espaço','btn text',busy?'disabled':''):''}</div></details>`;
+  :!active&&!busy&&!online?`<div class="tutor-bar">${btn('tutor-start',`Ativar conversa livre com IA (${localTutor.model.downloadMB} MB)`,'btn secondary')}</div>`:'';
+ const menu=`<details class="tutor-menu"><summary aria-label="Opções do tutor">⋯</summary><div class="tutor-menu-list">${Object.entries(TUTOR_MODES).map(([mode,name])=>btn('tutor-mode',esc(name),'btn '+(v.mode===mode?'primary':'text'),`data-mode="${mode}" aria-pressed="${v.mode===mode}" ${busy?'disabled':''}`)).join('')}${btn('tutor-clear','Limpar conversa','btn text',busy?'disabled':'')}${online&&available&&!active&&!busy?btn('tutor-start',`Baixar IA para usar sem internet (${localTutor.model.downloadMB} MB)`,'btn text'):''}${active?btn('tutor-stop','Desativar IA do aparelho','btn text'):''}${available?btn('tutor-delete','Liberar espaço','btn text',busy?'disabled':''):''}</div></details>`;
  const chips=`<div class="tutor-chips" role="group" aria-label="Sugestões">${Object.entries(COURSE_ACTIONS).map(([action,label])=>btn('tutor-guide',esc(label),'tutor-chip',`data-guide="${action}" ${busy?'disabled':''}`)).join('')}</div>`;
- return `<div class="tutor-head">${menu}</div>${v.error?`<p class="tutor-error" role="alert">${esc(v.error)}</p>`:''}
+ return `<div class="tutor-head">${menu}</div>${v.error?`<p class="tutor-error" role="alert">${esc(v.error)}</p>`:''}${v.notice?`<p class="tutor-notice" role="status">${esc(v.notice)}</p>`:''}
  <div class="tutor-chat" role="region" tabindex="0" aria-label="Conversa com o tutor">${v.history.length?v.history.map(m=>`<article class="tutor-message ${m.role==='user'?'student':'assistant'}"><p>${esc(m.content)}</p>${m.source?`<small class="tutor-source">Lição: ${esc(m.source)}</small>`:''}</article>`).join(''):`<div class="tutor-empty"><p>${v.mode==='correct'?'Cole um texto curto para corrigir.':v.mode==='conversation'?'Escreva para começar a conversa.':'Pergunte sobre a lição ou escolha uma sugestão.'}</p>${chips}</div>`}
  ${v.status==='generating'?`<article class="tutor-message assistant"><p id="tutor-partial">${esc(v.partial||'…')}</p></article>`:''}</div>
  ${ai}
- <div class="tutor-compose"><label for="tutor-input" class="sr-only">Sua mensagem</label><textarea id="tutor-input" rows="1" maxlength="600" placeholder="${available&&!active&&v.mode!=='explain'?'Ative a IA para usar este modo':'Escreva aqui…'}" ${!canSend?'disabled':''}>${esc(v.draft)}</textarea>${v.status==='generating'?btn('tutor-stop','■','btn secondary tutor-send','aria-label="Parar resposta"'):btn('tutor-send','↑','btn primary tutor-send',`aria-label="Enviar" ${!canSend?'disabled':''}`)}</div>`;
+ <div class="tutor-compose"><label for="tutor-input" class="sr-only">Sua mensagem</label><textarea id="tutor-input" rows="1" maxlength="600" placeholder="${!online&&available&&!active&&v.mode!=='explain'?'Ative a IA para usar este modo':'Escreva aqui…'}" ${!canSend?'disabled':''}>${esc(v.draft)}</textarea>${v.status==='generating'?btn('tutor-stop','■','btn secondary tutor-send','aria-label="Parar resposta"'):btn('tutor-send','↑','btn primary tutor-send',`aria-label="Enviar" ${!canSend?'disabled':''}`)}</div>${online?'<p class="tutor-privacy">Com internet, suas mensagens vão para o Gemini, do Google, que pode usá-las para melhorar seus produtos. Não escreva dados pessoais.</p>':''}`;
 }
 let lastTutorStatus='';
-const localTutor=createTutor({onChange:v=>{
+const localTutor=createTutor({cloud:{ready:()=>cloudReady(),generate:(m,o)=>cloudGenerate(m,o),explain:e=>cloudError(e)},onChange:v=>{
  const host=$('#tutor-view');if(page!=='tutor'||!host)return;
  if(v.status==='generating'&&lastTutorStatus==='generating'&&$('#tutor-partial')){$('#tutor-partial').textContent=v.partial||'…';return;}
  lastTutorStatus=v.status;host.innerHTML=tutorBody(v);
@@ -1829,6 +1830,8 @@ window.addEventListener('popstate',()=>{if(!layerInHistory)return;layerInHistory
 window.addEventListener('hashchange',()=>{if(run||exam||theoryLessonId||deck)return;const selected=location.hash.replace(/^#\/?/,'');if(routes.includes(selected)&&page!==selected){resetSourceSelection();if(page==='tutor'){localTutor.close();tutorLessonId=null;}page=selected;render();scrollTo({top:0,behavior:'instant'});}});
 document.addEventListener('toggle',event=>{const id=event.target?.dataset?.settings;if(!id)return;if(event.target.open)settingsOpen.add(id);else settingsOpen.delete(id);},true);
 window.addEventListener('beforeunload',()=>{cleanupSpeech();localTutor.close();});
+// O Tutor online depende da internet: ao cair ou voltar a conexão, a tela do Tutor se ajusta.
+for(const ev of ['online','offline'])window.addEventListener(ev,()=>{if(page==='tutor'&&!run&&!exam)render();});
 document.body?.classList?.toggle('is-offline',navigator.onLine===false);window.addEventListener('pageshow',()=>document.body?.classList?.toggle('is-offline',navigator.onLine===false));
 window.addEventListener('online',()=>{document.body?.classList?.remove('is-offline');void resumeAccountSession();autoSync.schedule('resume');refreshCloudStatus();notify('Conexão restabelecida.');});
 window.addEventListener('offline',()=>{document.body?.classList?.add('is-offline');autoSync.pause();refreshCloudStatus();notify('Sem internet. O que já foi baixado continua funcionando.');});

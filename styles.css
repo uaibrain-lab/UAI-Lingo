@@ -1496,3 +1496,6 @@ button.chest .chest-icon{animation:chestWiggle 1.6s ease-in-out infinite}
 .practice-exam .practice-main{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-3)}
 .practice-fold>summary{min-height:44px}.practice-more .practice-links{margin-top:var(--space-3)}
 .medal-line{margin:0;font-weight:700;color:#fbbf24;animation:levelIn .45s cubic-bezier(.2,1.4,.4,1)}@media(prefers-reduced-motion:reduce){.medal-line{animation:none}}
+/* r299: Tutor online */
+.tutor-notice{margin:0 0 var(--space-2);font-size:12px;color:var(--muted)}
+.tutor-privacy{margin:var(--space-2) 0 0;font-size:11px;line-height:1.5;color:var(--muted2);text-align:center}
