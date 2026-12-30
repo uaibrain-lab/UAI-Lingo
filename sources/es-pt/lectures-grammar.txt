@@ -286,3 +286,65 @@ Detenido un ladrón que robaba bicicletas en el campus. Muere el pintor Antonio 
 La ministra afirmó ayer que el nuevo tren estará listo en 2028. Sin embargo, la oposición replicó que las obras van muy retrasadas y subrayó que el presupuesto se ha duplicado.
 ? Quando o trem fica pronto, segundo a ministra? | Em 2028 | Ano que vem | Em 2026 | Não deu data => el nuevo tren estará listo en 2028
 ? O que a oposição destacou? | Que o orçamento dobrou | Que o trem é rápido | Que as obras acabaram | Que a ministra tem razão => subrayó que el presupuesto se ha duplicado
+@grammar-subjuntivo-final
+El ayuntamiento ha ampliado el horario de las bibliotecas para que los estudiantes puedan preparar los exámenes de junio. Además, ha instalado enchufes en todas las mesas a fin de que nadie tenga que buscar dónde cargar el portátil.
+? Para que o horário foi ampliado? | Para os estudantes prepararem as provas | Para receber mais turistas estrangeiros no verão | Para abrir aos domingos | Para economizar energia => para que los estudiantes puedan preparar los exámenes de junio
+? Por que instalaram tomadas nas mesas? | Para ninguém procurar onde carregar o notebook | Para vender carregadores e cabos na biblioteca | Para os funcionários | Porque as antigas quebraram => a fin de que nadie tenga que buscar dónde cargar el portátil
+@grammar-subjuntivo-relativo
+Buscamos una persona que hable inglés y francés, que tenga experiencia en atención al cliente y que pueda trabajar los fines de semana. Ofrecemos un contrato que incluye formación y un buen ambiente de trabajo.
+? Que idiomas a pessoa precisa falar? | Inglês e francês | Só inglês | Espanhol e alemão | Francês e italiano => que hable inglés y francés
+? O que o contrato inclui? | Formação | Carro da empresa | Moradia paga | Folga todos os fins de semana => un contrato que incluye formación
+@grammar-nominalizacion
+La aprobación del presupuesto se retrasó por la falta de acuerdo entre los partidos. Tras la negociación de la semana pasada, se espera la firma definitiva antes de fin de mes.
+? Por que a aprovação do orçamento atrasou? | Faltou acordo entre os partidos | Faltou dinheiro para pagar as obras públicas | Houve greve | O ministro viajou => por la falta de acuerdo entre los partidos
+? Quando se espera a assinatura? | Antes do fim do mês | Na semana passada, depois da negociação | No ano que vem | Não há previsão => se espera la firma definitiva antes de fin de mes
+@grammar-impersonalidad
+Se recomienda llegar al aeropuerto con dos horas de antelación. Está prohibido llevar líquidos de más de cien mililitros en el equipaje de mano. Dicen que este verano habrá más controles.
+? Com quanta antecedência se recomenda chegar? | Duas horas | Uma hora | Três horas | Meia hora => con dos horas de antelación
+? O que dizem sobre este verão? | Haverá mais controles | Haverá menos voos | Os líquidos serão liberados | Os voos serão mais baratos => este verano habrá más controles
+@grammar-ortotipografia-academica
+En el artículo, la autora cita a Ortega y Gasset: «Yo soy yo y mi circunstancia». Escribe los títulos de libros en cursiva y desarrolla la sigla la primera vez: Real Academia Española (RAE).
+? Como a autora escreve os títulos de livros? | Em itálico | Entre aspas | Em maiúsculas | Sublinhados => los títulos de libros en cursiva
+? O que ela faz com a sigla na primeira vez? | Escreve por extenso | Omite | Põe entre parênteses sem explicar | Escreve em minúsculas => desarrolla la sigla la primera vez
+@grammar-derivacion
+Mi sobrino es un pequeño inventor: ha rediseñado su bicicleta, ha deshecho la radio del abuelo y ahora dice que va a construir un robot imparable. Su madre, agotada, le ha prohibido tocar el ordenador.
+? O que o sobrinho fez com o rádio do avô? | Desmontou | Consertou | Vendeu | Pintou => ha deshecho la radio del abuelo
+? O que a mãe proibiu? | Mexer no computador | Andar de bicicleta pelo bairro sem capacete | Construir o robô | Visitar o avô => le ha prohibido tocar el ordenador
+@grammar-precision-lexica
+El informe presenta tres deficiencias: no dispone de datos recientes, no cuenta con fuentes fiables y no plantea soluciones concretas. La comisión ha solicitado que se elabore una nueva versión.
+? Quantas deficiências o relatório apresenta? | Três | Duas | Quatro | Nenhuma => El informe presenta tres deficiencias
+? O que a comissão pediu? | Uma nova versão | Mais dinheiro | Mais tempo de prazo | Que o relatório seja publicado => ha solicitado que se elabore una nueva versión
+@grammar-sarcasmo
+Carlos llegó a la reunión con una hora de retraso. Su compañera le dijo: “Vaya, qué puntual, gracias por honrarnos con tu presencia”. Todos se rieron, menos Carlos.
+? Quanto Carlos se atrasou? | Uma hora | Dez minutos | Meia hora | Não se atrasou => con una hora de retraso
+? Quem não riu? | Carlos | A colega | Ninguém riu | O chefe => Todos se rieron, menos Carlos.
+@grammar-doble-sentido
+En la puerta de una tienda de ropa había un cartel: “Se vende ropa de mujer usada”. Un cliente entró riéndose y preguntó si la mujer también estaba a la venta. La dueña cambió el cartel: “Se vende ropa usada de mujer”.
+? Por que o cliente riu? | O cartaz era ambíguo | A roupa era cara | A loja estava fechada | A dona era sua amiga => preguntó si la mujer también estaba a la venta
+? Como ficou o cartaz novo? | Se vende ropa usada de mujer | Se vende ropa de mujer usada y nueva | Ropa nueva de mujer | Se alquila ropa => “Se vende ropa usada de mujer”
+@grammar-persuasion
+Todos queremos una ciudad más limpia. Según los datos municipales, el treinta por ciento de los residuos podría reciclarse y no se recicla. Como madre y como vecina, os pido un gesto pequeño: separad la basura en casa.
+? Que percentual dos resíduos poderia ser reciclado? | Trinta por cento | Três por cento, segundo a prefeitura | Metade | Todo => el treinta por ciento de los residuos podría reciclarse
+? O que a oradora pede? | Que separem o lixo em casa | Que votem nela nas próximas eleições | Que comprem menos | Que limpem a rua => separad la basura en casa
+@grammar-figuras-literarias
+Y el viento soplaba, y la lluvia golpeaba, y el mar rugía, y nosotros, callados, esperábamos el amanecer. Llegó la luz, tímida y dorada, a acariciar la playa.
+? O que o grupo esperava? | O amanhecer | O barco | O fim da chuva | A maré baixar => esperábamos el amanecer
+? Como chegou a luz? | Tímida e dourada | Forte e branca | De repente, sem aviso | Muito tarde => Llegó la luz, tímida y dorada
+@grammar-diferencias-regionales
+En Madrid, Lucas le dijo a un amigo mexicano: “Voy a coger el autobús”. El amigo se rio y le explicó que en México mejor se dice “tomar el camión”. Desde entonces, Lucas usa “tomar” cuando viaja por América.
+? Como se diz pegar o ônibus no México, segundo o amigo? | Tomar el camión | Coger el autobús | Agarrar la guagua | Subir al colectivo => en México mejor se dice “tomar el camión”
+? O que Lucas faz desde então? | Usa tomar quando viaja pela América | Usa coger em todo lugar, sem se preocupar | Deixou de pegar ônibus | Pede táxi => Lucas usa “tomar” cuando viaja por América
+@grammar-voseo
+Sofía: Che, ¿vos venís al asado del sábado?
+Martín: Sí, obvio. ¿Qué querés que lleve?
+Sofía: Traé el vino y el pan, que la carne la pongo yo.
+? Onde é o encontro? | Num churrasco no sábado | Num bar do centro na sexta à noite | Na casa de Martín | Num restaurante => ¿vos venís al asado del sábado?
+? O que Martín deve levar? | O vinho e o pão | A carne e o carvão para a churrasqueira | Sobremesa | Nada => Traé el vino y el pan
+@grammar-critica-constructiva
+Tu presentación ha sido muy clara y los gráficos son excelentes. Quizás podrías reducir un poco el texto de las diapositivas, porque hay demasiadas palabras. Una alternativa sería poner solo los datos clave.
+? O que foi elogiado? | A clareza e os gráficos | A duração e o tom de voz da apresentação | O texto dos slides | A pontualidade => ha sido muy clara y los gráficos son excelentes
+? Qual alternativa é sugerida? | Pôr só os dados principais | Tirar os gráficos e falar só com o texto | Falar mais rápido | Fazer mais slides => poner solo los datos clave
+@grammar-reformulacion
+El proyecto no es rentable, es decir, cuesta más de lo que gana. Mejor dicho: de momento no es rentable, pero podría serlo en dos años. En definitiva, necesitamos paciencia.
+? O que significa que o projeto não é rentável? | Custa mais do que rende | É ilegal e precisa de licença da prefeitura | É lento | Ninguém o conhece => cuesta más de lo que gana
+? Em quanto tempo poderia ser rentável? | Dois anos | Dois meses | Dez anos | Nunca => podría serlo en dos años
