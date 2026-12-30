@@ -881,6 +881,26 @@ _ Le second eut l'[âne]
 text:
 Un meunier ne laissa pour tous biens, à trois enfants qu'il avait, que son moulin, son âne et son chat. Les partages furent bientôt faits: ni le notaire ni le procureur n'y furent point appelés, ils auraient eu bientôt mangé tout le pauvre patrimoine. L'aîné eut le moulin. Le second eut l'âne. Et le plus jeune n'eut que le chat.
 
+@ cendrillon | A2 | historia | Cendrillon | A:contes_temps_passe_librivox/contes_du_temps_passe_07_perrault_64kb.mp3 | https://archive.org/details/contes_temps_passe_librivox
+credit: Charles Perrault, Histoires ou contes du temps passé (1697), voluntários do LibriVox · domínio público
+intro: O começo da Cinderela, de Perrault: um fidalgo se casa de novo com uma mulher orgulhosa. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? Qui a épousé le gentilhomme ? | Une femme très fière | Une jeune fille douce | Une reine | Une fée
+= « la plus hautaine et la plus fière qu'on eût jamais vue ».
+? Combien de filles avait cette femme ? | Deux | Une | Trois | Aucune
+= « Elle avait deux filles de son humeur ».
+? Comment étaient ses filles ? | Comme leur mère | Très gentilles | Très timides | Très pauvres
+= « qui lui ressemblaient en toutes choses »: iguais à mãe.
+? D'où vient la bonté de la fille du mari ? | De sa mère | De son père | De sa marraine | De ses sœurs
+= « elle tenait cela de sa mère, qui était la meilleure personne du monde ».
+_ en secondes [noces]
+_ en toutes [choses]
+_ la meilleure personne du [monde]
+* en secondes noces = em segundas núpcias, no segundo casamento
+* hautaine = arrogante
+* tenir de quelqu'un = puxar a alguém
+text:
+Il était une fois un gentilhomme qui épousa en secondes noces une femme, la plus hautaine et la plus fière qu'on eût jamais vue. Elle avait deux filles de son humeur, et qui lui ressemblaient en toutes choses. Le mari avait de son côté une jeune fille, mais d'une douceur et d'une bonté sans exemple: elle tenait cela de sa mère, qui était la meilleure personne du monde.
+
 @ bovary | C1 | historia | Madame Bovary : le nouveau | A:madame_bovary_neb_librivox/madamebovary_01_flaubert_64kb.mp3 | https://archive.org/details/madame_bovary_neb_librivox
 credit: Gustave Flaubert, voluntários do LibriVox · domínio público
 intro: A primeira frase do romance: a chegada de um aluno novo. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
