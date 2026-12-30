@@ -74,6 +74,16 @@ function addLectures(units){
  }
 }
 
+// Leituras por lição de gramática (lectures-grammar.txt): "@chave-da-gramática", texto ou diálogo e duas perguntas.
+const grammarLectures=read('lectures-grammar.txt')?parseLectures(read('lectures-grammar.txt')):[];
+function addGrammarLectures(units){
+ const byKey=new Map(units.flatMap(u=>u.lessons).map(l=>[l.id.match(keyPattern)?.[1],l]).filter(([k])=>k));
+ for(const lecture of grammarLectures){const lesson=byKey.get(lecture.id);if(!lesson)continue;
+  if(lesson.exercises.some(q=>q.id.startsWith(lesson.id+'-glect')))continue;
+  lesson.exercises.push(...lecture.questions.map((q,i)=>({type:lecture.dialogue?'dialogue':'read',id:`${lesson.id}-glect${i+1}`,prompt:q.prompt,...(lecture.dialogue?{turns:lecture.turns}:{passage:lecture.passage}),choices:[q.answer,...q.wrong],answer:q.answer,tip:`O trecho que mostra isso: “${q.proof}”`})));
+ }
+}
+
 // Prova inédita (tests.txt): não repete textos da prática; soma-se às questões por lição.
 const unitTests=read('tests.txt')?parseLectures(read('tests.txt')):[];
 function addTests(units){
@@ -131,6 +141,6 @@ function addReview(units){
  }
 }
 
- return {courseId,packLevels,grammar,lectures,unitTests,ptPack,apply(units){addGrammar(units);addLectures(units);addTests(units);addReview(units);},
-  applyTexts(units){addGrammar(units);addLectures(units);addTests(units);addReview(units);}};
+ return {courseId,packLevels,grammar,lectures,grammarLectures,unitTests,ptPack,apply(units){addGrammar(units);addLectures(units);addGrammarLectures(units);addTests(units);addReview(units);},
+  applyTexts(units){addGrammar(units);addLectures(units);addGrammarLectures(units);addTests(units);addReview(units);}};
 }

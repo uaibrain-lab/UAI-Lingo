@@ -1,0 +1,78 @@
+@grammar-tener
+Tengo veinticinco años y tengo dos hermanos. Mi hermana tiene un perro muy grande. Hoy hace mucho calor y todos tenemos sed, así que vamos a un bar a tomar algo frío.
+? Quantos irmãos tem quem narra? | Dois | Um | Três | Nenhum => tengo dos hermanos
+? Por que eles vão ao bar? | Porque estão com sede | Porque estão com fome | Porque é tarde | Porque o cachorro quer => todos tenemos sed
+@grammar-pronombres-sujeto
+Nosotros somos de Valencia, pero ella es de Bilbao. Él trabaja en un banco y yo estudio Medicina. ¿Y vosotros? ¿Vosotros estudiáis o trabajáis?
+? Quem é de Bilbao? | Ela | Ele | Nós | Vocês => ella es de Bilbao
+? O que faz quem narra? | Estuda Medicina | Trabalha num banco | Mora em Bilbao | Trabalha e estuda => yo estudio Medicina
+@grammar-articulos-definidos
+Los lunes voy al mercado con mi abuela. Ella compra el pan, la fruta y los huevos. Después tomamos un café en el bar de la plaza. El café de ese bar es el mejor del barrio.
+? Quando a pessoa vai ao mercado? | Às segundas | Aos domingos | Todo dia | Às sextas => Los lunes voy al mercado
+? Onde fica o bar? | Na praça | No mercado | Na casa da avó | Ao lado do banco => el bar de la plaza
+@grammar-signos-interrogacion-exclamacio
+Camarero: ¡Buenas tardes! ¿Qué vais a tomar?
+Elena: ¡Hola! Para mí, un café con leche.
+Jorge: ¿Tienen zumo de naranja?
+Camarero: ¡Claro! Ahora mismo os lo traigo.
+? O que Jorge pergunta? | Se há suco de laranja | Quanto custa o café com leite | Onde fica o banheiro | Se há mesa livre => ¿Tienen zumo de naranja?
+? Como o garçom responde a Jorge? | Que tem, sim | Que acabou | Que só tem café | Que é caro => ¡Claro! Ahora mismo os lo traigo.
+@grammar-genero-sustantivos
+En mi mochila hay un libro, una agenda, un lápiz y una foto de mi familia. También llevo el mapa de la ciudad, porque soy nueva aquí y no conozco las calles.
+? Por que a pessoa leva o mapa? | Porque é nova na cidade | Porque gosta de mapas | Porque vai viajar | Porque estuda geografia => soy nueva aquí
+? Que foto há na mochila? | Da família | Da cidade | Dos amigos | Do mapa => una foto de mi familia
+@grammar-articulos-indefinidos
+En mi calle hay una panadería, un supermercado pequeño y unos bares con terraza. No hay ningún cine, pero hay una biblioteca muy bonita al final de la calle.
+? O que não existe na rua? | Um cinema | Uma padaria | Uma biblioteca | Bares com terraço => No hay ningún cine
+? Onde fica a biblioteca? | No fim da rua | Ao lado da padaria | No supermercado | Em outra rua => al final de la calle
+@grammar-adjetivos-descriptivos
+Mi amiga Carmen es alta, morena y muy simpática. Tiene el pelo largo y los ojos verdes. Es una persona tranquila, pero cuando juega al fútbol es muy competitiva.
+? De que cor são os olhos de Carmen? | Verdes | Castanhos | Azuis | Pretos => los ojos verdes
+? Como Carmen fica quando joga futebol? | Muito competitiva | Muito tranquila | Cansada | Tímida => es muy competitiva
+@grammar-demostrativos
+Vendedora: ¿Qué manzanas quieres, estas o esas?
+Lucas: Esas rojas, por favor. Y aquel melón del fondo, ¿cuánto cuesta?
+Vendedora: Aquel cuesta tres euros.
+? Que maçãs Lucas quer? | As vermelhas | As verdes | As que estão perto da vendedora | Nenhuma => Esas rojas, por favor.
+? Quanto custa o melão do fundo? | Três euros | Dois euros | Cinco euros | Um euro => Aquel cuesta tres euros.
+@grammar-verbos-reflexivos
+Me despierto a las siete, pero me levanto a las siete y cuarto. Primero me ducho y después me visto. Mi hermano, en cambio, se levanta muy tarde y se ducha por la noche.
+? A que horas a pessoa se levanta? | Às sete e quinze | Às sete | Às oito | Muito tarde => me levanto a las siete y cuarto
+? Quando o irmão toma banho? | À noite | De manhã | Às sete | Depois de se vestir => se ducha por la noche
+@grammar-horas
+Elena: ¿Qué hora es?
+Jorge: Son las nueve menos diez.
+Elena: ¡Uf! La clase empieza a las nueve. ¡Vamos!
+Jorge: Tranquila, la escuela está muy cerca.
+? Que horas são? | Dez para as nove | Nove e dez | Nove em ponto | Dez horas => Son las nueve menos diez.
+? A que horas começa a aula? | Às nove | Às nove e dez | Às dez | Às oito e cinquenta => La clase empieza a las nueve.
+@grammar-tambien-tampoco
+Marta: A mí me encanta el cine.
+Pablo: A mí también. Pero no me gustan las películas de terror.
+Marta: A mí tampoco. Prefiero las comedias.
+Pablo: Pues yo no, yo prefiero las de acción.
+? Do que Marta e Pablo não gostam? | De filmes de terror | De comédias | De cinema | De filmes de ação => no me gustan las películas de terror
+? O que Pablo prefere? | Filmes de ação | Comédias | Filmes de terror | Ficar em casa => yo prefiero las de acción
+@grammar-muy-mucho
+Mi barrio es muy tranquilo, pero tiene mucha vida por la tarde. Hay muchos parques y muy pocos coches. Me gusta mucho pasear por allí con mi perro.
+? Como é o bairro? | Muito tranquilo | Muito barulhento | Cheio de carros | Sem parques => Mi barrio es muy tranquilo
+? O que a pessoa gosta de fazer no bairro? | Passear com o cachorro | Dirigir pelo bairro à noite | Ir ao cinema | Dormir cedo => Me gusta mucho pasear por allí con mi perro.
+@grammar-hay
+En mi ciudad hay dos museos, un río y muchos restaurantes. No hay playa, pero hay un lago muy bonito a veinte minutos en autobús.
+? Quantos museus há na cidade? | Dois | Um | Muitos | Nenhum => hay dos museos
+? Onde fica o lago? | A vinte minutos de ônibus | Bem no centro, ao lado do rio | Ao lado da praia | Perto do rio => a veinte minutos en autobús
+@grammar-preposiciones-lugar
+Mi habitación es pequeña. La cama está al lado de la ventana y el escritorio está delante de la puerta. Mis libros están encima del escritorio y mis zapatos, debajo de la cama.
+? Onde está a cama? | Ao lado da janela | Na frente da porta | Embaixo da escrivaninha | No meio do quarto => La cama está al lado de la ventana
+? Onde estão os sapatos? | Embaixo da cama | Em cima da escrivaninha | Atrás da porta | Ao lado da janela => mis zapatos, debajo de la cama
+@grammar-querer-poder
+Lucas: ¿Quieres venir al cine esta noche?
+Ana: Quiero, pero no puedo. Tengo un examen mañana.
+Lucas: ¿Y el sábado? ¿Puedes el sábado?
+Ana: El sábado sí. ¡Perfecto!
+? Por que Ana não pode ir hoje? | Tem prova amanhã | Não gosta de cinema | Está doente | Vai trabalhar => Tengo un examen mañana.
+? Quando eles vão ao cinema? | No sábado | Hoje à noite | Amanhã | No domingo => El sábado sí.
+@grammar-dias-semana
+Los lunes y los miércoles voy al gimnasio. Los martes tengo clase de inglés. El viernes por la noche salgo con mis amigos y el domingo como en casa de mis padres.
+? O que a pessoa faz às terças? | Aula de inglês | Academia | Sai com os amigos | Almoça com os pais => Los martes tengo clase de inglés.
+? Quando ela almoça com os pais? | No domingo | Na sexta | Na segunda | No sábado => el domingo como en casa de mis padres
