@@ -699,6 +699,26 @@ _ regulating the [circulation]
 text:
 Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation.
 
+@ frankenstein | C2 | historia | Frankenstein: the first letter | A:frankenstein_1107_librivox/frankenstein_00_shelley_64kb.mp3 | https://archive.org/details/frankenstein_1107_librivox
+credit: Mary Shelley, Frankenstein (1818), voluntários do LibriVox · domínio público
+intro: O romance começa com cartas de um explorador à irmã, de São Petersburgo. A gravação começa com um aviso do LibriVox e os títulos; o trecho abaixo é o começo da primeira carta, logo depois do destinatário e da data.
+? Who is the letter to? | The writer's sister | The writer's mother | A ship captain | A doctor in London
+= “my dear sister”; a carta é para Mrs. Saville, na Inglaterra.
+? How did the sister feel about the enterprise? | Worried that it would go wrong | Excited and proud | Completely indifferent | Jealous of her brother
+= “an enterprise which you have regarded with such evil forebodings”: maus pressentimentos.
+? What news does he give first? | Nothing bad has happened | The ship has sunk | He is coming home | He has lost his money
+= “no disaster has accompanied the commencement of an enterprise”.
+? How is he feeling about his plan? | More and more confident | Afraid and ready to give up | Bored | Unsure whether to continue
+= “increasing confidence in the success of my undertaking”.
+_ such evil [forebodings]
+_ I arrived here [yesterday]
+_ the success of my [undertaking]
+* to rejoice = alegrar-se
+* forebodings = pressentimentos (ruins)
+* undertaking = empreendimento
+text:
+You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings. I arrived here yesterday, and my first task is to assure my dear sister of my welfare and increasing confidence in the success of my undertaking.
+
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
