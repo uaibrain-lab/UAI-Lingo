@@ -1,6 +1,21 @@
 // Outras traduções certas para as questões de digitar do inglês (UAI-Lingo). Chave: a resposta do curso; valor: formas que também valem. Contrações e grafia britânica/americana já são aceitas pela correção.
 // A chave é a resposta do curso; vale para as questões de digitar (não para os ditados) e de falar.
 export const ENGLISH_TYPE_ALIASES={
+ "The documents were delivered yesterday.": ["The documents were handed over yesterday."],
+ "We need to look into the problem": ["We need to investigate the problem", "We have to investigate the problem", "We need to look into the issue"],
+ "We had to put off the appointment.": ["We had to postpone the appointment."],
+ "She suggested that the figures might change.": ["She suggested the figures might change.", "She suggested that the numbers might change."],
+ "The proposal is expected to be reviewed soon": ["The proposal is expected to be analysed soon", "The proposal is expected to be analyzed soon", "It is expected that the proposal will be reviewed soon"],
+ "Although the policy is costly, it may save time": ["Although the policy is expensive, it may save time", "Although the policy is costly, it could save time"],
+ "The survey suggests a trend but cannot prove causation": ["The research suggests a trend but cannot prove causation", "The survey suggests a trend, but it does not prove causation", "The survey suggests a trend but does not prove causation"],
+ "The survey found an association, not a cause.": ["The research found an association, not a cause."],
+ "Would you consider a shorter trial period": ["Would you consider a shorter test period"],
+ "The evidence is limited; nevertheless, the pattern is worth studying": ["The evidence is limited; still, the pattern is worth studying", "The evidence is limited; even so, the pattern is worth studying"],
+ "The meeting was put off until next week": ["The meeting was postponed until next week", "The meeting was postponed to the following week", "The meeting was put off until the following week"],
+ "It is a long shot, but the proposal might work": ["It is unlikely, but the proposal might work", "It is unlikely, but the proposal may work"],
+ "The evidence suggests a benefit, but the sample was small": ["The evidence points to a benefit, but the sample was small"],
+ "To put this into perspective, consider the earlier figures": ["To put this in context, consider the earlier figures", "To put this into context, consider the previous figures"],
+ "The proposal addresses the concern, although questions remain": ["The proposal addresses the concern, although doubts remain", "The proposal responds to the concern, although doubts remain"],
  "He cleaned the room.": ["He cleaned up the room."],
  "When did he arrive?": ["When did he get here?", "What time did he arrive?"],
  "Did you visit the museum yesterday": ["Did you go to the museum yesterday"],
