@@ -116,7 +116,7 @@ O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://gi
 - Corrigida a gravação do ID de cada questão nas sessões concluídas, permitindo análise de desempenho por item. Na sincronização com clientes antigos, a versão com mais IDs é preservada.
 - Regras Firestore reforçadas: proibição de exclusão do progresso principal, validações de tipos e limites de mapas; Emulators restritos a 127.0.0.1.
 - 31 verificações REST Auth/Firestore preparadas; **não executadas neste ambiente** por indisponibilidade do Firebase CLI/Emulators.
-- Para executar localmente no Windows (Java 21, Node 20+), instale conscientemente `firebase-tools@15` e rode `powershell -ExecutionPolicy Bypass -File .\tools\validar-firebase-local.ps1`. Veja `VALIDACAO_INTEGRADA_V55.md`.
+- Para executar localmente no Windows (Java 25, Node 20+), instale conscientemente `firebase-tools@15` e rode `powershell -ExecutionPolicy Bypass -File .\tools\validar-firebase-local.ps1`. Veja `VALIDACAO_INTEGRADA_V55.md`.
 - Zero deploy; Firebase produção permanece desconfigurado. O acervo CLE nos quatro níveis permanece base de consulta curricular, sem redistribuição dos PDFs.
 
 ---
