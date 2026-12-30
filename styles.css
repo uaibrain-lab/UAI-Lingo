@@ -1280,3 +1280,8 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 /* UI/UX r259: cartão de palavras pode ser tocado para virar */
 .flash.flash-tap{cursor:pointer;-webkit-tap-highlight-color:transparent}
 @media(hover:hover){.flash.flash-tap:hover{border-color:var(--purple)}}
+/* UI/UX r261: gráfico de 14 dias com o dia do mês (antes Q, S, S… repetiam letras) e "hoje" no fim */
+.xp-day small{white-space:nowrap;font-variant-numeric:tabular-nums}
+.xp-day small.is-today{color:var(--purple);font-weight:800}
+@media(max-width:420px){.xp-day small{font-size:10.5px}}
+@media(max-width:340px){.xp-day small{font-size:9.5px}}
