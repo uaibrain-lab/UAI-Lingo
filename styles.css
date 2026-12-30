@@ -1266,3 +1266,6 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 
 /* UI/UX r241: números do Início no celular com rótulos menos espaçados */
 @media(max-width:480px){.stats-overview .metric>div>small{letter-spacing:.3px;font-size:9.5px;line-height:1.3}}
+
+/* UI/UX r244: celular deitado, o cartão do dia no Início fica mais baixo e os dois botões aparecem */
+@media(max-height:440px) and (orientation:landscape){.welcome{min-height:0;padding:18px 24px 20px}.welcome h1{font-size:26px;margin:10px 0 4px}.welcome p{line-height:1.5}.hero-actions{margin-top:12px;flex-wrap:nowrap}.hero-actions .btn{min-height:44px;padding:10px 16px}.hero-visual{display:none}.welcome{grid-template-columns:1fr}}
