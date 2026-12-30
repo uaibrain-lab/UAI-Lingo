@@ -1,0 +1,332 @@
+#ce
+@A1
+% Tarea 1 · Textos breves
+[Cartel en una biblioteca] BIBLIOTECA MUNICIPAL. Préstamo de libros: máximo cuatro libros durante quince días. Para llevarse libros, hay que tener el carné de la biblioteca. Es gratis. En la sala de lectura, por favor, apaguen el móvil.
+? ¿Qué se necesita para llevarse libros? | El carné de la biblioteca | Pagar una pequeña cantidad | Apagar el móvil en casa
+= “Para llevarse libros, hay que tener el carné de la biblioteca”, que é gratuito.
+@A1
+[Nota en la nevera] Pablo: hoy llego tarde del trabajo, a las nueve más o menos. En el horno hay lasaña para cenar. Por favor, saca al perro a las siete. Un beso, mamá.
+? ¿Qué tiene que hacer Pablo? | Sacar al perro | Preparar la cena | Ir al trabajo de su madre
+= A mãe pede que ele leve o cachorro para passear às sete; a lasanha já está pronta.
+@A1
+[Anuncio en la universidad] Busco compañero para practicar español e inglés. Soy de Irlanda y estudio aquí un año. Podemos quedar dos veces por semana en la cafetería. Escríbeme: Liam.
+? ¿Qué busca Liam? | Una persona para practicar idiomas | Un piso cerca de la universidad | Un trabajo de camarero en la cafetería de la universidad
+= Ele procura um parceiro para praticar espanhol e inglês.
+@A1
+[Mensaje de móvil] ¡Hola, Ana! El concierto de mañana empieza a las ocho, pero las puertas abren a las siete. ¿Quedamos a las siete menos cuarto en la entrada? Yo llevo las entradas. Sara.
+? ¿A qué hora quiere quedar Sara? | A las siete menos cuarto | A las ocho, cuando empieza el concierto | A las siete y cuarto
+= “¿Quedamos a las siete menos cuarto en la entrada?”
+@A1
+[Cartel en un restaurante] MENÚ DEL DÍA: 12 euros. Primer plato, segundo plato, pan, bebida y postre o café. De lunes a viernes, solo al mediodía.
+? ¿Cuándo se puede comer el menú del día? | Un martes a mediodía | Un sábado por la noche | Un domingo a mediodía
+= Só de segunda a sexta, no almoço.
+@A2
+% Tarea 2 · Carta personal
+[Correo de Andrés a su amigo Hugo] ¡Hola, Hugo! ¿Qué tal todo por Lima? Aquí en Granada ya empieza a hacer frío por las noches, aunque durante el día todavía se puede ir en camiseta.
+Te escribo porque tengo una noticia: ¡por fin he aprobado el examen de conducir! Era mi tercer intento. La primera vez suspendí el teórico, y la segunda me puse tan nervioso en el práctico que no vi un semáforo en rojo. Esta vez fui mucho más tranquilo, porque estuve practicando con mi tío todos los domingos de septiembre.
+Mi padre me ha dejado su coche viejo, un coche pequeño y rojo que tiene más de quince años. No es muy bonito, pero funciona bien y gasta poca gasolina. El próximo fin de semana quiero ir con unos amigos a la Alpujarra, unos pueblos de montaña que están a una hora y media de aquí. Dicen que el jamón de allí es buenísimo.
+¿Y tú? ¿Sigues con el curso de fotografía? La última foto que subiste, la del mercado, me encantó. Si vienes a España en verano, podemos hacer un viaje juntos en mi coche, aunque te aviso: no tiene aire acondicionado.
+Un abrazo, Andrés.
+? ¿Qué noticia le da Andrés a Hugo? | Ha aprobado el examen de conducir | Se ha comprado un coche nuevo | Se va a vivir a Lima con su familia el año que viene
+= “¡Por fin he aprobado el examen de conducir!”
+@A2 +
+? ¿Qué le pasó a Andrés en el segundo intento? | No vio un semáforo en rojo | Suspendió el examen teórico | Llegó tarde al examen
+= Na segunda vez ficou nervoso no prático e não viu um semáforo vermelho.
+@A2 +
+? ¿Cómo es el coche de Andrés? | Viejo, pero funciona bien | Nuevo y muy bonito | Grande y gasta mucha gasolina
+= Tem mais de quinze anos, “no es muy bonito, pero funciona bien”.
+@A2 +
+? ¿Qué quiere hacer Andrés el próximo fin de semana? | Ir a unos pueblos de montaña | Visitar a su tío | Hacer un curso de fotografía
+= Quer ir à Alpujarra, povoados de montanha a uma hora e meia.
+@A2 +
+? ¿Qué le avisa Andrés a Hugo sobre el viaje en verano? | El coche no tiene aire acondicionado | El viaje en coche hasta la costa es muy largo y cansado | No tiene tiempo en verano
+= “Te aviso: no tiene aire acondicionado.”
+@B1
+% Tarea 3 · Tres textos
+[Tres personas hablan de su primer trabajo]
+NURIA: Mi primer trabajo fue en una tienda de ropa, los fines de semana, cuando tenía diecisiete años. Ganaba poco, pero aprendí a tratar con clientes difíciles, algo que todavía me sirve hoy como abogada. Lo peor eran los domingos de rebajas: no podía ni sentarme.
+ÓSCAR: Empecé como camarero en un hotel de la costa un verano. Fue durísimo: turnos de diez horas y un jefe que gritaba por todo. Pensé en dejarlo muchas veces, pero no lo hice porque necesitaba el dinero para la universidad. Allí conocí a mis mejores amigos, que siguen siéndolo.
+LETICIA: Yo cuidaba niños por las tardes. La familia era encantadora y los niños, muy simpáticos, aunque el pequeño no quería hacer nunca los deberes. Gracias a esa experiencia descubrí que me gustaba enseñar, y ahora soy maestra de primaria.
+? ¿Quién eligió su profesión gracias a su primer trabajo? | Leticia | Nuria | Óscar
+= Cuidando crianças, Leticia descobriu que gostava de ensinar e virou professora.
+@B1 +
+? ¿Quién tuvo un jefe desagradable? | Óscar | Leticia | Nuria
+= Óscar tinha “un jefe que gritaba por todo”.
+@B1 +
+? ¿Quién trabajaba solo los sábados y domingos? | Nuria | Óscar | Leticia
+= Nuria trabalhava numa loja de roupas nos fins de semana.
+@B1 +
+? ¿Quién usa todavía lo que aprendió en su trabajo actual? | Nuria | Leticia | Óscar
+= Aprender a tratar clientes difíceis ainda serve a ela como advogada.
+@B1 +
+? ¿Quién siguió en el trabajo por motivos económicos? | Óscar | Nuria | Leticia
+= Pensou em sair, mas precisava do dinheiro para a faculdade.
+@B1 +
+? ¿Quién habla de un niño que no quería estudiar? | Leticia | Óscar | Nuria
+= O pequeno “no quería hacer nunca los deberes”.
+@B1 +
+? ¿Quién hizo amistades duraderas en su primer trabajo? | Óscar | Leticia | Nuria
+= No hotel conheceu os melhores amigos, que continuam sendo.
+@B1 +
+? ¿Para quién eran especialmente cansados algunos días? | Nuria | Óscar | Leticia
+= Nos domingos de liquidação ela nem conseguia sentar.
+@B2
+% Tarea 4 · Fragmentos que faltan
+[Texto 1: Las bibliotecas ya no son silenciosas] Hace unas décadas, entrar en una biblioteca significaba bajar la voz y buscar un libro en las estanterías. [1] Hoy muchas bibliotecas públicas ofrecen talleres de robótica, clubes de lectura, préstamo de herramientas e incluso salas donde ensayar con un grupo de música.
+Este cambio responde a una necesidad real. [2] Las bibliotecas, en cambio, siguen siendo espacios gratuitos donde cualquiera puede pasar la tarde sin tener que consumir nada.
+No todos los usuarios están contentos. [3] Algunas bibliotecas han resuelto el conflicto separando las zonas: una planta para el estudio en silencio y otra para las actividades.
+[4] Al fin y al cabo, el objetivo sigue siendo el mismo que hace un siglo: dar acceso al conocimiento a quien no puede pagarlo.
+Fragmentos: A) Los estudiantes que preparan oposiciones se quejan del ruido. B) Esa imagen tradicional ha cambiado por completo. C) En muchos barrios han desaparecido los lugares de encuentro que no exigen gastar dinero. D) Lo importante, dicen los bibliotecarios, es no perder de vista para qué existen. E) Por eso el préstamo de libros ha dejado de existir.
+? ¿Qué fragmento va en el hueco [1]? | B | E | C
+= “Esa imagen tradicional” retoma a cena descrita antes e anuncia o que mudou. E contradiz o texto.
+@B2 +
+? ¿Qué fragmento va en el hueco [2]? | C | D | A
+= A “necesidad real” é a falta de lugares de encontro gratuitos; “en cambio” contrasta com isso.
+@B2 +
+? ¿Qué fragmento va en el hueco [3]? | A | C | E
+= Depois de “no todos están contentos” vem a queixa: o barulho para quem estuda.
+@B2 +
+? ¿Qué fragmento va en el hueco [4]? | D | B | E
+= “Al fin y al cabo, el objetivo sigue siendo…” explica para que as bibliotecas existem.
+@B2
+[Texto 2: El auge de la bicicleta eléctrica] La bicicleta eléctrica ha dejado de ser una rareza. [1] Sus defensores destacan que permite recorrer distancias largas sin llegar sudando al trabajo y que facilita subir cuestas a personas mayores o con poca forma física.
+[2] En algunas ciudades, los accidentes en los que están implicadas estas bicicletas han aumentado, sobre todo en carriles compartidos con peatones.
+Otro problema es el precio. [3] Para compensarlo, varios gobiernos regionales ofrecen ayudas de hasta trescientos euros a quien deje de usar el coche para ir a trabajar.
+[4] Si se logra, el resultado podría ser ciudades con menos tráfico, menos ruido y un aire más limpio.
+Fragmentos: A) Una buena bicicleta eléctrica cuesta más que muchas motos pequeñas. B) En los últimos cinco años, sus ventas se han multiplicado por tres. C) Su rápida expansión, sin embargo, también plantea problemas de seguridad. D) El reto ahora es integrarlas en la ciudad de forma ordenada. E) Por eso nadie las usa para ir al trabajo.
+? ¿Qué fragmento va en el hueco [1]? | B | E | A
+= “Ha dejado de ser una rareza” pede um dado de crescimento: as vendas triplicaram.
+@B2 +
+? ¿Qué fragmento va en el hueco [2]? | C | D | B
+= O texto passa às desvantagens; os acidentes explicam os “problemas de seguridad”.
+@B2 +
+? ¿Qué fragmento va en el hueco [3]? | A | C | E
+= “Otro problema es el precio” se completa com quanto custa uma boa bicicleta.
+@B2 +
+? ¿Qué fragmento va en el hueco [4]? | D | A | B
+= “Si se logra” retoma “el reto”: integrá-las de forma ordenada.
+@B2
+% Tarea 5 · Texto con huecos
+[Artículo: Aprender idiomas después de los cuarenta] Durante mucho tiempo se dio por hecho que, pasada la infancia, aprender un idioma era (1) ___ imposible. Los niños, se decía, absorben las lenguas como esponjas, mientras que los adultos solo pueden aspirar a chapurrearlas. La investigación reciente matiza bastante (2) ___ idea.
+Es cierto que los niños tienen ventaja en la pronunciación: quien empieza antes de la adolescencia tiene más probabilidades de sonar como un nativo. Sin embargo, los adultos aprenden más deprisa la gramática y el vocabulario, (3) ___ que pueden apoyarse en lo que ya saben de su propia lengua y en estrategias de estudio que los niños todavía no dominan.
+El verdadero obstáculo, según muchos profesores, no es la edad (4) ___ el miedo al ridículo. Un adulto que se equivoca delante de otros (5) ___ siente a menudo más incómodo que un niño, y esa incomodidad le lleva a hablar menos. Y sin hablar, (6) ___ difícil progresar.
+De ahí que muchos métodos insistan en crear un ambiente en el que equivocarse no tenga consecuencias. Los intercambios de idiomas con nativos, las clases en grupos pequeños o las aplicaciones (7) ___ permiten practicar en privado responden a esa misma necesidad.
+Tampoco hay que subestimar la motivación. Quien aprende un idioma porque lo necesita para su trabajo o (8) ___ se ha enamorado de una cultura suele perseverar más que quien estudia por obligación. (9) ___ embargo, la motivación inicial rara vez basta: lo que marca la diferencia es la constancia, aunque solo (10) ___ de quince minutos al día.
+En definitiva, nunca es tarde para empezar, siempre que uno (11) ___ dispuesto a equivocarse. Como dice un viejo profesor de idiomas, el único error imperdonable es no (12) ___ ninguno.
+? Hueco (1) | prácticamente | práctico | práctica
+= Advérbio que modifica o adjetivo “imposible”: “prácticamente imposible”.
+@B2 +
+? Hueco (2) | esa | ese | esos
+= “Idea” é feminino singular: esa idea.
+@C1 +
+? Hueco (3) | ya | así | tan
+= “Ya que” introduz a causa: porque podem se apoiar no que já sabem.
+@C1 +
+? Hueco (4) | sino | pero | si no
+= Depois de negação, a correção usa “sino”: no es la edad sino el miedo.
+@C1 +
+? Hueco (5) | se | le | lo
+= Verbo pronominal: “sentirse incómodo”, “se siente”.
+@C1 +
+? Hueco (6) | resulta | resulte | resultara
+= Afirmação geral no indicativo: “sin hablar, resulta difícil progresar”.
+@C1 +
+? Hueco (7) | que | quienes | cuyas
+= Relativo para coisas, sujeito do verbo: “las aplicaciones que permiten”.
+@C1 +
+? Hueco (8) | porque | para que | aunque
+= Coordena com a causa anterior: “porque lo necesita… o porque se ha enamorado”.
+@C1 +
+? Hueco (9) | Sin | Con | Por
+= A locução é “sin embargo”.
+@C1 +
+? Hueco (10) | sea | es | será
+= Concessão hipotética com “aunque solo”: subjuntivo, “aunque solo sea de quince minutos”.
+@C1 +
+? Hueco (11) | esté | está | estuviera
+= “Siempre que” com valor de condição pede subjuntivo presente: “siempre que uno esté dispuesto”.
+@C1 +
+? Hueco (12) | cometer | cometiendo | cometido
+= Depois de “no”, como sujeito da frase, vai o infinitivo: “no cometer ninguno”.
+#co
+@A1
+% Tarea 1 · Conversación breve
+Recepcionista: Hotel Mirador, buenas tardes.
+Cliente: Hola, buenas tardes. Quiero reservar una habitación para el fin de semana.
+Recepcionista: Muy bien. ¿Para cuántas personas?
+Cliente: Para dos personas. Mi hermana y yo.
+Recepcionista: ¿Y para qué días?
+Cliente: Del viernes al domingo. Llegamos el viernes por la noche, sobre las diez.
+Recepcionista: Perfecto. Tenemos una habitación doble con vistas al mar. Son ochenta euros por noche, con desayuno.
+Cliente: ¿El desayuno está incluido?
+Recepcionista: Sí, de ocho a once de la mañana. Y hay aparcamiento gratis.
+Cliente: ¡Qué bien! Vamos en coche. ¿Y la piscina está abierta?
+Recepcionista: Lo siento, la piscina está cerrada hasta junio.
+Cliente: Vale, no pasa nada. Hago la reserva.
+? La clienta viaja con… | su hermana | su madre | una amiga
+= “Para dos personas. Mi hermana y yo.”
+@A1 +
+? Llegan al hotel… | el viernes por la noche | el sábado por la mañana | el domingo a las diez
+= “Llegamos el viernes por la noche, sobre las diez.”
+@A1 +
+? La habitación cuesta… | ochenta euros por noche | ochenta euros el fin de semana | dieciocho euros por noche
+= “Son ochenta euros por noche, con desayuno.”
+@A1 +
+? Van al hotel en… | coche | tren | autobús
+= “Vamos en coche”, e o estacionamento é grátis.
+@A1 +
+? La piscina… | está cerrada | abre a las once | es gratis
+= “La piscina está cerrada hasta junio.”
+@A2
+% Tarea 2 · Anuncios y noticias
+Locutora: Atención, por favor. Se comunica a los señores clientes que el centro comercial cerrará en quince minutos. Les rogamos que se dirijan a las cajas para realizar sus compras. Gracias.
+? ¿Qué deben hacer los clientes? | Ir a pagar pronto | Salir por la puerta de emergencia | Volver dentro de quince minutos
+= O shopping fecha em quinze minutos e pedem que passem nos caixas.
+@A2
+Locutor: El Ayuntamiento informa de que, debido a la carrera popular del domingo, las calles del centro estarán cortadas al tráfico de ocho a dos. Se recomienda usar el transporte público.
+? ¿Por qué se cortan las calles el domingo? | Por una carrera | Por obras | Por una manifestación
+= “Debido a la carrera popular del domingo.”
+@A2
+Locutora: Y ahora, una noticia curiosa: un perro ha recorrido más de cincuenta kilómetros para volver a casa de sus dueños, que se habían mudado a otra ciudad hace un mes. Los vecinos lo reconocieron en la puerta de la antigua casa.
+? ¿Dónde encontraron al perro? | Delante de su antigua casa | En la nueva ciudad de sus dueños | En una carretera a cincuenta kilómetros
+= Os vizinhos o reconheceram na porta da casa antiga.
+@A2
+Locutor: ¿Te gustan los animales y tienes tiempo libre? La protectora de animales San Roque busca voluntarios para pasear perros los fines de semana. No hace falta experiencia. Más información en nuestra página web.
+? ¿Qué busca la protectora? | Personas que paseen perros | Familias que adopten gatos | Veterinarios con experiencia
+= Procuram voluntários para passear com cachorros nos fins de semana.
+@A2
+Locutora: Se informa a los pasajeros del vuelo con destino a Bogotá de que la puerta de embarque ha cambiado. El embarque se realizará por la puerta veintidós, y no por la doce como estaba previsto.
+? ¿Qué ha cambiado? | La puerta de embarque | La hora del vuelo | El destino del vuelo
+= O embarque passa da porta doze para a vinte e dois.
+@B1
+% Tarea 3 · Ocho personas, un tema: aprender a cocinar
+Persona 1: Yo aprendí a cocinar con vídeos de internet durante el confinamiento. Antes no sabía ni freír un huevo. Ahora preparo la cena todos los días y, la verdad, me relaja muchísimo después del trabajo.
+? ¿Qué dice esta persona sobre cocinar? | Le ayuda a descansar | Le aburre bastante | Lo hace solo los fines de semana
+= “Me relaja muchísimo después del trabajo.”
+@B1
+Persona 2: A mí me enseñó mi abuela. Lo malo es que nunca medía nada: un poco de esto, un puñado de aquello. Ahora intento repetir sus recetas y nunca me salen igual. Me falta algo, y creo que es ella.
+? ¿Qué problema tiene esta persona? | No consigue que las recetas salgan como las de su abuela | No le gusta la comida de su abuela | Su abuela no quiere enseñarle
+= As receitas nunca saem iguais porque a avó não media nada.
+@B1
+Persona 3: Me apunté a un curso de cocina japonesa porque quería conocer gente nueva en la ciudad. La cocina, sinceramente, no se me da muy bien, pero he hecho un grupo de amigos estupendo y quedamos cada semana.
+? ¿Qué ha conseguido esta persona con el curso? | Hacer amigos | Ser un buen cocinero | Viajar a Japón
+= A cozinha não vai muito bem, mas fez um grupo de amigos ótimo.
+@B1
+Persona 4: Cocinar en casa me ha permitido ahorrar muchísimo. Antes comía fuera casi todos los días, y gastaba una fortuna. Ahora llevo la comida al trabajo en un táper y con lo que ahorro me he pagado un viaje.
+? ¿Qué ventaja destaca esta persona? | El ahorro de dinero | La salud | Tener más tiempo libre por las tardes
+= Economizou tanto que pagou uma viagem.
+@B1
+Persona 5: Desde que me diagnosticaron intolerancia a la lactosa, tuve que aprender a cocinar por obligación. Al principio me daba mucha pereza, pero he descubierto platos que no conocía y ahora disfruto probando cosas nuevas.
+? ¿Cómo empezó a cocinar esta persona? | Por un problema de salud | Por un curso del trabajo | Por recomendación de un amigo
+= Começou por obrigação, depois de um diagnóstico de intolerância à lactose.
+@B1
+Persona 6: Mis hijos y yo cocinamos juntos los domingos. Ellos eligen la receta, vamos juntos al mercado y luego lo preparamos. A veces la cocina queda hecha un desastre, pero es el mejor momento de la semana.
+? ¿Qué es lo más importante para esta persona? | Pasar tiempo con sus hijos | Que la cocina quede limpia | Comprar en el mercado
+= “Es el mejor momento de la semana”, cozinhando com os filhos.
+@B1
+Persona 7: Trabajé dos años en un restaurante y, curiosamente, ahora en casa casi no cocino. Después de pasar diez horas entre fogones, lo último que me apetece es ponerme a cocinar otra vez.
+? ¿Por qué esta persona casi no cocina en casa? | Porque ya cocinaba mucho en su trabajo | Porque no sabe cocinar | Porque prefiere comer siempre en restaurantes caros
+= Depois de dez horas no fogão do restaurante, não tem vontade de cozinhar em casa.
+@B1
+Persona 8: Lo que más me gusta es invitar a mis amigos a cenar. Me paso toda la tarde preparando platos, aunque me pongo nerviosa por si algo sale mal. Por suerte, mis amigos siempre dicen que todo está buenísimo.
+? ¿Qué siente esta persona cuando invita a sus amigos? | Cierta preocupación por el resultado | Mucho aburrimiento | Vergüenza de que vean lo pequeña que es su casa
+= Ela fica nervosa com medo de algo dar errado.
+@B2
+% Tarea 4 · Entrevista
+Entrevistador: Hoy nos acompaña Carmen Ruiz, arquitecta especializada en rehabilitar edificios antiguos. Carmen, ¿por qué rehabilitar en lugar de construir de nuevo?
+Carmen: Por muchas razones, pero la principal es ambiental. Construir un edificio nuevo genera muchísimas emisiones: el cemento, el transporte de materiales, los residuos de la demolición. Cuando rehabilitamos, aprovechamos la estructura que ya existe, y eso supone un ahorro enorme de energía. Hay estudios que hablan de hasta un setenta por ciento menos de emisiones.
+Entrevistador: Pero rehabilitar no siempre es más barato, ¿no?
+Carmen: No, y es importante decirlo. A veces sale más caro, porque cada edificio antiguo es una sorpresa. Empiezas a quitar una pared y descubres que la madera está podrida o que las tuberías son de plomo. Por eso siempre recomiendo a los clientes reservar una parte del presupuesto para imprevistos, un diez o un quince por ciento.
+Entrevistador: ¿Qué es lo más difícil de su trabajo?
+Carmen: Encontrar el equilibrio entre conservar y adaptar. Un edificio del siglo diecinueve no se pensó para tener ascensor, calefacción o internet. Si lo cambias todo, pierdes lo que lo hacía especial. Si no cambias nada, nadie quiere vivir en él. Mi trabajo consiste en encontrar ese punto intermedio.
+Entrevistador: ¿Y los vecinos? Imagino que no siempre están de acuerdo.
+Carmen: Es la parte que menos se ve y la que más tiempo lleva. En un edificio de viviendas hay que poner de acuerdo a veinte familias con necesidades distintas: la señora mayor que necesita un ascensor, la familia joven que no quiere pagar más... Muchas veces paso más horas en reuniones de vecinos que delante de los planos.
+Entrevistador: ¿Cree que la rehabilitación tiene futuro?
+Carmen: Estoy convencida. En Europa, la mayoría de los edificios que existirán dentro de treinta años ya están construidos. No podemos derribarlos todos. La pregunta no es si vamos a rehabilitar, sino cómo vamos a hacerlo bien.
+Entrevistador: Un consejo para quien vaya a reformar su casa.
+Carmen: Que no tenga prisa. Una buena obra empieza mucho antes del primer martillazo: con un buen estudio del edificio y con paciencia.
+? Según Carmen, ¿cuál es la principal razón para rehabilitar? | El beneficio para el medio ambiente | El precio más bajo | La rapidez con la que se terminan las obras
+= “La principal es ambiental”: aproveita a estrutura e economiza energia.
+@B2 +
+? ¿Qué dice Carmen sobre el coste de rehabilitar? | Puede salir más caro de lo previsto | Siempre es más barato que construir | Es imposible calcularlo
+= Às vezes sai mais caro, porque cada prédio antigo é uma surpresa.
+@B2 +
+? ¿Qué recomienda a sus clientes? | Guardar dinero para problemas inesperados | Cambiar todas las tuberías | Comprar solo edificios construidos en el siglo diecinueve
+= Reservar de dez a quinze por cento do orçamento para imprevistos.
+@B2 +
+? ¿Qué considera lo más difícil de su trabajo? | Equilibrar lo que se conserva y lo que se cambia | Encontrar edificios antiguos | Instalar internet en los edificios
+= “Encontrar el equilibrio entre conservar y adaptar.”
+@B2 +
+? ¿Qué pasa si se cambia todo en un edificio antiguo? | Pierde su carácter especial | Nadie quiere vivir en él porque es incómodo | Se vuelve más barato
+= “Si lo cambias todo, pierdes lo que lo hacía especial.” Não mudar nada é que espanta os moradores.
+@B2 +
+? ¿Qué dice sobre las reuniones de vecinos? | Le ocupan mucho tiempo | Son muy fáciles | Las evita siempre que puede y deja que otros decidan
+= Muitas vezes passa mais horas em reuniões de vizinhos do que diante das plantas.
+@B2 +
+? ¿Por qué cree que la rehabilitación tiene futuro? | Porque la mayoría de los edificios futuros ya existen | Porque construir está prohibido en Europa | Porque es mucho más rápida y barata que construir un edificio nuevo
+= Dentro de trinta anos, a maioria dos prédios da Europa já está construída.
+@B2 +
+? ¿Qué consejo da al final? | Tomarse el tiempo necesario | Empezar la obra cuanto antes | Contratar a muchos albañiles
+= “Que no tenga prisa”: a obra começa com estudo e paciência.
+@B2
+% Tarea 5 · Conferencia
+Conferenciante: Buenos días. Hoy quiero hablarles de una palabra que usamos constantemente: “multitarea”. Nos enorgullecemos de contestar correos mientras escuchamos una reunión, o de mirar el móvil mientras cocinamos. Pero ¿de verdad hacemos varias cosas a la vez?
+Conferenciante: La respuesta de la psicología es bastante clara: para tareas que requieren atención, no. Lo que hacemos es cambiar rápidamente de una tarea a otra. Y cada cambio tiene un coste. El cerebro necesita unos segundos para reorientarse, y esos segundos, acumulados a lo largo del día, se convierten en horas.
+Conferenciante: Hay una excepción importante: las tareas automáticas. Podemos caminar y hablar al mismo tiempo, o escuchar música mientras planchamos, porque una de las dos actividades no exige atención consciente. El problema aparece cuando las dos tareas compiten por los mismos recursos, como leer un correo y escuchar a alguien que nos habla.
+Conferenciante: Lo más llamativo de los estudios es que las personas que se consideran buenas en la multitarea suelen rendir peor que las demás cuando se las pone a prueba. Es decir, la confianza en esa habilidad no se corresponde con la realidad. Probablemente, lo que han desarrollado no es una capacidad, sino una costumbre: la de interrumpirse constantemente.
+Conferenciante: ¿Qué podemos hacer? Algo tan sencillo como agrupar tareas similares: contestar todos los correos en un bloque de tiempo, en lugar de hacerlo cada vez que llega uno. O apagar las notificaciones durante una hora al día. No se trata de renunciar a la tecnología, sino de decidir nosotros cuándo le prestamos atención.
+? ¿Qué hacemos realmente cuando creemos hacer varias cosas a la vez? | Pasamos de una tarea a otra rápidamente | Hacemos dos tareas con la misma atención | Usamos partes distintas del cerebro sin esfuerzo
+= Para tarefas que exigem atenção, alternamos rapidamente, e cada troca custa tempo.
+@B2 +
+? ¿Por qué podemos caminar y hablar al mismo tiempo? | Porque caminar no exige atención consciente | Porque hablar es una tarea automática | Porque las dos tareas son igual de difíciles
+= Uma das atividades é automática e não compete pela atenção.
+@C1 +
+? Según la conferenciante, ¿cuándo aparece el problema? | Cuando dos tareas necesitan los mismos recursos mentales | Cuando una tarea es automática | Cuando escuchamos música
+= Quando as duas tarefas competem pelos mesmos recursos, como ler e ouvir alguém.
+@C1 +
+? ¿Qué dicen los estudios sobre quienes se creen buenos en la multitarea? | Rinden peor que los demás | Son más creativos | Trabajan más rápido y cometen menos errores
+= “Suelen rendir peor que las demás cuando se las pone a prueba.”
+@C1 +
+? ¿Qué sugiere la conferenciante que han desarrollado esas personas? | El hábito de interrumpirse | Una capacidad especial | Una memoria mejor que la de las demás personas
+= “No es una capacidad, sino una costumbre: la de interrumpirse constantemente.”
+@C1 +
+? ¿Cuál es la idea de su propuesta final? | Controlar cuándo atendemos a la tecnología | Dejar de usar el móvil | Hacer siempre una sola tarea al día, sin excepciones
+= “No se trata de renunciar a la tecnología, sino de decidir nosotros cuándo le prestamos atención.”
+@C1
+% Tarea 6 · Debate radiofónico
+Moderadora: Buenas tardes. En “Mesa abierta” debatimos hoy sobre el turismo en las grandes ciudades. ¿Hay que limitarlo? Nos acompañan Javier Soler, concejal de turismo, y Lucía Pardo, portavoz de una asociación de vecinos del centro histórico.
+Javier: Gracias. Quiero empezar por algo que a veces se olvida: el turismo da trabajo a miles de personas en esta ciudad. Hablar de limitarlo así, sin más, me parece peligroso. Dicho esto, reconozco que hay barrios donde la situación se nos ha ido de las manos.
+Lucía: Me alegra que lo reconozca, porque los vecinos llevamos años diciéndolo. En mi calle había una panadería, una ferretería y una mercería. Hoy hay tres tiendas de recuerdos y una heladería. No estamos en contra de los turistas, sino de que el barrio se haya convertido en un decorado donde ya no se puede vivir.
+Javier: Entiendo la queja, pero los comercios cambian por muchas razones, no solo por el turismo. Lo que sí hemos detectado es el problema de los pisos turísticos. Por eso este año no se concederán nuevas licencias en el centro.
+Lucía: Es un paso, pero llega tarde. El daño ya está hecho: los alquileres se han duplicado y muchas familias se han tenido que ir. Congelar las licencias no devuelve a nadie a su casa.
+Javier: Ninguna medida va a deshacer lo ocurrido de un día para otro. Lo que podemos hacer es evitar que siga empeorando y, al mismo tiempo, repartir mejor a los visitantes, promocionando otros barrios.
+Lucía: Siempre que esos otros barrios estén de acuerdo. No queremos exportar el problema.
+Moderadora: ¿Algún punto de encuentro?
+Javier: Que el turismo tiene que estar al servicio de la ciudad, y no al revés.
+Lucía: En eso estamos de acuerdo. La diferencia es que nosotros lo decimos desde hace diez años.
+? ¿Cuál es la posición inicial de Javier? | Advierte contra limitar el turismo sin matices | Quiere prohibir el turismo en el centro | Cree que no hay ningún problema
+= Diz que limitar “así, sin más” é perigoso, mas reconhece problemas em alguns bairros.
+@C1 +
+? ¿Qué quiere decir Lucía con que el barrio es “un decorado”? | Que ya no es un lugar para vivir | Que es muy bonito para los turistas | Que van a rodar una película allí
+= Os comércios dos moradores sumiram, e o bairro virou cenário onde não se vive.
+@C1 +
+? ¿Qué medida anuncia Javier? | No dar nuevas licencias de pisos turísticos | Cerrar las tiendas de recuerdos | Bajar por ley los alquileres de todos los pisos del centro
+= Este ano não haverá novas licenças de apartamentos turísticos no centro.
+@C1 +
+? ¿Por qué Lucía considera insuficiente esa medida? | No repara el daño que ya se ha producido | Solo afecta a los turistas extranjeros | Va a subir todavía más los alquileres
+= “Congelar las licencias no devuelve a nadie a su casa.”
+@C1 +
+? ¿Qué condición pone Lucía a la idea de promocionar otros barrios? | Que sus vecinos lo acepten | Que el Ayuntamiento lo pague | Que no haya más turistas
+= “Siempre que esos otros barrios estén de acuerdo. No queremos exportar el problema.”
+@C1 +
+? ¿Qué sugiere Lucía con su última frase? | Que los vecinos tenían razón desde hace tiempo | Que no está de acuerdo con Javier en nada | Que el problema empezó hace diez años
+= Concordam no princípio, mas ela lembra que os moradores dizem isso há dez anos.
+#ee
+Has recibido este mensaje de tu compañera de clase Elena: «¡Hola! El sábado celebro mi cumpleaños en casa con una cena. ¿Vienes? Si puedes, trae algo de beber. Ah, y dime si tienes alguna alergia, porque voy a cocinar yo.» Respóndele: dale las gracias, dile si vas a ir o no y por qué, ofrécete a llevar algo y cuéntale si hay algo que no puedes comer.|100|150
+Elige una de estas dos opciones. A) Escribe una entrada para un blog de viajes sobre un lugar que te sorprendió: descríbelo, cuenta qué hiciste y explica si lo recomendarías y a quién. B) Escribe una carta al periódico de tu ciudad sobre un problema del barrio (ruido, limpieza, transporte): explica la situación, sus consecuencias y propón dos soluciones.|150|200
+#eo
+Tarea 1 · Responde a unas preguntas sobre ti: ¿con quién vives?, ¿qué estudias o en qué trabajas?, ¿qué te gusta hacer en tu tiempo libre?|0|60
+Tarea 2 · Describe esta escena como si la vieras en una foto: una estación de tren a primera hora de la mañana, con gente esperando en el andén, un vendedor de periódicos, una pareja despidiéndose y un tren que llega con retraso. Di qué ves y qué crees que siente cada persona.|60|180
+Tarea 3 · Imagina que llamas a un gimnasio para apuntarte. Pregunta por el horario, el precio mensual, las clases que ofrecen y si hay matrícula. Habla como si el recepcionista te respondiera.|60|150
+Tarea 4 · Habla sobre una costumbre o fiesta de tu país: cuándo se celebra, qué se hace, qué significado tiene y cómo la vives tú.|90|210
+Tarea 5 · Un colegio quiere prohibir los teléfonos móviles a los alumnos durante toda la jornada. Da tu opinión: explica las ventajas y los inconvenientes, pon ejemplos y propón una solución equilibrada.|90|210

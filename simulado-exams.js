@@ -9,7 +9,7 @@ export const EXAMS={
   lead:'No formato do Linguaskill, o teste de nível da Cambridge: leitura e escuta com questões de três alternativas, do A1 ao C1, nos mesmos tipos de tarefa da prova.',
   about:'O Linguaskill é feito no computador e tem quatro módulos que podem ser feitos separados: leitura (cerca de 40 min) e escuta (cerca de 40 min), que se adaptam ao seu desempenho e mudam de número de questões; escrita (55 min: um e-mail de pelo menos 50 palavras e um texto de pelo menos 250); e fala (cerca de 16 min, gravada, com apresentação, resumo, discussão, recomendação e argumentação). O resultado sai por nível, do abaixo de A1 ao C1 ou acima. Aqui a leitura e a escuta têm número fixo de questões, da mais fácil à mais difícil.',
   source:{name:'site da Cambridge English',url:'https://www.cambridgeenglish.org/in/exams-and-tests/linguaskill/information-about-the-test/test-formats-and-task-types'}},
- 'es-pt-a1':{id:'siele',title:'SIELE Global',short:'SIELE',lang:'es-ES',sets:[1],levels:['A1','A2','B1','B2','C1'],options:3,
+ 'es-pt-a1':{id:'siele',title:'SIELE Global',short:'SIELE',lang:'es-ES',sets:[1,2],levels:['A1','A2','B1','B2','C1'],options:3,
   sections:{ce:{name:'Comprensión de lectura',pt:'Compreensão de leitura',count:38,minutes:60,plan:[5,5,8,10,10]},
    co:{name:'Comprensión auditiva',pt:'Compreensão auditiva',count:38,minutes:55,plays:2,plan:[5,5,8,10,10]}},
   order:['ce','co'],tasks:{ee:2,eo:5},writeMinutes:25,

@@ -26,6 +26,8 @@ for(const [course,e] of Object.entries(EXAMS)){assert.equal(examFor(course),e);a
   assert.equal(estimateLevel(all,Object.fromEntries(all.filter(q=>['A1','A2','B1'].includes(q.level)).map(q=>[q.id,q.answer])),e.levels).level,'B1');
   assert.equal(estimateLevel(all,Object.fromEntries(all.filter(q=>q.level===top).map(q=>[q.id,q.answer])),e.levels).level,null);
   total+=all.length;}}
+// Nenhuma questão se repete entre as provas do mesmo exame.
+for(const e of Object.values(EXAMS)){const seen=new Set();for(const n of e.sets){const p=JSON.parse(read(`content/simulado/${e.id}-${n}.json`));for(const k of e.order)for(const q of p[k]){const sig=q.prompt+'|'+(q.passage||JSON.stringify(q.turns));assert.ok(!seen.has(sig),'repetida: '+q.id);seen.add(sig);}}}
 assert.equal(countWords('Hola,  ¿qué tal?\n'),3);assert.equal(clock(125000),'2:05');
 assert.equal(readResults({'sim:siele:r:a1':'{"v":1,"picks":{},"at":1}','sim:siele:r:b':'lixo','sim:outro:r:c':'{"v":1,"picks":{},"at":2}','sim:siele:ee1:1':'texto'},EXAMS['es-pt-a1']).length,1);
 const sw=read('sw.js'),app=read('app.js');
