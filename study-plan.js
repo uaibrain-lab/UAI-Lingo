@@ -26,6 +26,8 @@ export function validatePlan(course,plan){
   !planLevels(course,plan.startUnit).includes(plan.targetLevel))return null;
  return {version:1,startDate:plan.startDate,startUnit:plan.startUnit,targetLevel:plan.targetLevel,weeks:plan.weeks,minutes:plan.minutes,days:plan.days,...(altDays(plan)?{weekdays:[...ALT_WEEKDAYS]}:{})};
 }
+// Dias da semana do plano (0 = domingo ... 6 = sábado), para a sequência não quebrar nos dias de descanso.
+export function planWeekdays(plan){return plan?[...(plan.weekdays||WEEKDAYS[plan.days]||[])]:null;}
 export function readPlan(course,settings){
  const plans=settings?.studyPlans;
  if(!plans||typeof plans!=='object'||!Object.hasOwn(plans,course.id))return null;

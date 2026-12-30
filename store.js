@@ -161,7 +161,35 @@ export function mergeProgress(local,remote){const map=new Map();for(const s of [
  map.set(s.id,previous?{...s,...(Array.isArray(best)?{details:best}:{})}:s);}const reviews={...(remote.reviews||{})};for(const [id,r] of Object.entries(local.reviews||{})){if(!reviews[id]||Number(r?.last||0)>=Number(reviews[id]?.last||0))reviews[id]=r;}const waivers=new Map();for(const w of [...(remote.waivers||[]),...(local.waivers||[])])if(w?.courseId&&w?.unitId&&Array.isArray(w.lessonIds))waivers.set(`${w.courseId}:${w.unitId}`,w);const courseOnboarding={...(remote.courseOnboarding||{}),...(local.courseOnboarding||{})};const mastery=mergeMastery(remote.mastery||{},local.mastery||{},masteryFromSessions(remote.sessions||[]),masteryFromSessions(local.sessions||[]));return {...local,mastery,sessions:[...map.values()].sort((a,b)=>Number(a.timestamp||0)-Number(b.timestamp||0)),reviews,waivers:[...waivers.values()],courseOnboarding,videoWatched:{...(remote.videoWatched||{}),...(local.videoWatched||{})},updatedAt:Date.now()};}
 export function recordReview(reviews,id,correct,date=Date.now()){const prev=reviews[id]||{repetitions:0,interval:0,lapses:0};const repetitions=correct?prev.repetitions+1:0;const interval=correct?(repetitions===1?1:repetitions===2?3:Math.min(90,Math.ceil(prev.interval*2.2))):0;return {...reviews,[id]:{repetitions,interval,lapses:prev.lapses+(correct?0:1),due:date+(correct?interval*86400000:600000),last:date,lastCorrect:correct}};}
 export const isoDay=(date)=>{const d=new Date(date);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;};
-export function streak(sessions){const days=new Set(sessions.map(s=>isoDay(s.timestamp)));let d=new Date();if(!days.has(isoDay(d)))d.setDate(d.getDate()-1);let n=0;while(days.has(isoDay(d))){n++;d.setDate(d.getDate()-1);}return n;}
+// Sequência de dias. Um dia sem estudo não quebra a sequência se for fora dos dias do plano de estudos (planDays:
+// 0 = domingo ... 6 = sábado) ou se for a folga da semana (um dia por semana, de segunda a domingo). Tudo é calculado
+// das sessões salvas: nada novo para guardar nem sincronizar, e o resultado é o mesmo em todos os aparelhos.
+export function streakInfo(sessions,{planDays=null,now=Date.now()}={}){
+ const days=new Set();let first=Infinity;
+ for(const s of sessions||[]){const t=Number(s?.timestamp);if(!Number.isFinite(t)||t<=0)continue;days.add(isoDay(t));first=Math.min(first,t);}
+ const today=new Date(now),todayKey=isoDay(today),studiedToday=days.has(todayKey);
+ const plan=Array.isArray(planDays)&&planDays.length&&planDays.length<7?new Set(planDays):null;
+ const weekOf=d=>{const m=new Date(d);m.setDate(m.getDate()-((m.getDay()+6)%7));return isoDay(m);};
+ const restWeeks=new Set();let n=0,rest=0;const d=new Date(today);
+ if(!studiedToday)d.setDate(d.getDate()-1);
+ const floor=isoDay(first===Infinity?now:first);
+ for(let i=0;i<4000&&isoDay(d)>=floor;i++,d.setDate(d.getDate()-1)){
+  if(days.has(isoDay(d))){n++;continue;}
+  if(plan&&!plan.has(d.getDay()))continue;
+  const w=weekOf(d);
+  if(!restWeeks.has(w)){restWeeks.add(w);rest++;continue;}
+  break;
+ }
+ return {days:n,studiedToday,restUsedThisWeek:restWeeks.has(weekOf(today)),restDays:rest};
+}
+export function streak(sessions,options){return streakInfo(sessions,options).days;}
+// Maior sequência já feita (para conquistas que não somem quando a sequência atual acaba).
+export function bestStreak(sessions,{planDays=null}={}){
+ const ends=[...new Set((sessions||[]).map(s=>Number(s?.timestamp)).filter(t=>Number.isFinite(t)&&t>0).map(t=>isoDay(t)))].sort();
+ let best=0,checked=0;
+ for(let i=ends.length-1;i>=0&&checked<400;i--,checked++){const [y,m,d]=ends[i].split('-').map(Number);best=Math.max(best,streakInfo(sessions,{planDays,now:new Date(y,m-1,d,23,59).getTime()}).days);}
+ return best;
+}
 export function masteryFromSessions(sessions){const mastery={};for(const s of sessions||[])if(s?.courseId&&s?.lessonId&&s?.mode==='lesson'&&s.total>0&&s.correct/s.total>=.7){const course=mastery[s.courseId]||{};course[s.lessonId]=Math.max(Number(course[s.lessonId]||0),Number(s.timestamp||0));mastery[s.courseId]=course;}return mastery;}
 export function mergeMastery(...sources){const result={};for(const src of sources)if(src&&typeof src==='object'&&!Array.isArray(src)){for(const [cid,lessons] of Object.entries(src)){if(!/^[a-z0-9-]{1,70}$/.test(cid)||!lessons||typeof lessons!=='object'||Array.isArray(lessons))continue;const target=result[cid]||{};for(const [lid,date] of Object.entries(lessons))if(/^[a-z0-9-]{1,70}$/.test(lid)&&Number.isFinite(Number(date)))target[lid]=Math.max(Number(target[lid]||0),Number(date));result[cid]=target;}}return result;}
 export function completedMap(sessions,courseId,waivers=[],mastery={},units=[]){const ids=new Set(sessions.filter(s=>s.courseId===courseId&&s.mode==='lesson'&&s.total>0&&s.correct/s.total>=.7).map(s=>s.lessonId));for(const id of Object.keys(mastery?.[courseId]||{}))ids.add(id);for(const w of waivers)if(w.courseId===courseId){for(const id of w.lessonIds||[])ids.add(id);} /* Novas lições não recebem domínio retroativo. */ return ids;}

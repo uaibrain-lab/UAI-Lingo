@@ -1321,3 +1321,11 @@ section+section.tutor-entry{margin-top:14px}
 /* UI/UX r289: ícone novo do Fale Fácil no menu lateral */
 .brand-icon.brand-logo{background:none;box-shadow:none;transform:none;width:44px;height:44px;border-radius:12px;overflow:hidden}
 .brand-icon.brand-logo img{display:block;width:44px;height:44px}
+/* UI/UX r290: meta do dia e sequência no fim da lição */
+.finish-day{width:100%;max-width:420px;margin:14px auto 4px;padding:12px 14px;border:1px solid var(--border);border-radius:14px;background:var(--surface);text-align:left}
+.finish-goal{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px}
+.finish-goal strong{font-variant-numeric:tabular-nums}
+.finish-goal.is-hit span{font-weight:800;color:var(--green)}
+.finish-day .progress-line{margin:8px 0 6px}
+.finish-day p{margin:0;font-size:13px;color:var(--muted)}
+@media (orientation:landscape) and (max-height:500px){.finish-day{margin:8px auto 2px;padding:8px 12px}.finish-day p{font-size:12px}}
