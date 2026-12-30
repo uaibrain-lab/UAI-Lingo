@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {NATURAL_EN_A2} from '../sources/natural-en-a2.js';
 import {NATURAL_EN_A1} from '../sources/natural-en-a1.js';
@@ -88,7 +89,7 @@ for(const [lv,map] of [['c1',{...NATURAL_ES_C1,...NATURAL_ES_C1_VOCAB,...PB('c1'
 for(const map of [NATURAL_ES_PHRASEBOOK,NATURAL_EN_A1,NATURAL_EN_A2,NATURAL_EN_B1,NATURAL_EN_B2,NATURAL_EN_C1C2,NATURAL_FR_A1,NATURAL_FR_A2B1,NATURAL_FR_B2,NATURAL_FR_C1C2,NATURAL_ES_A1,NATURAL_ES_A2,NATURAL_ES_B1,NATURAL_ES_B1_VOCAB,NATURAL_ES_B2,NATURAL_ES_B2_VOCAB,NATURAL_ES_C1,NATURAL_ES_C1_VOCAB,NATURAL_ES_C2,NATURAL_ES_C2_VOCAB,NATURAL_ES_A1_VOCAB,NATURAL_ES_A2_VOCAB])for(const [id,e] of Object.entries(map)){
  assert.equal(new Set(e.lines.map(l=>l.target)).size,e.lines.length,`${id}: traduções distintas`);assert.equal(new Set(e.lines.map(l=>l.source)).size,e.lines.length,`${id}: frases distintas`);
  assert.equal(new Set([e.quiz.answer,...e.quiz.wrong]).size,4,`${id}: quiz sem repetição`);}
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(app,/COMO OS NATIVOS FALAM/);assert.match(app,/naturalSpeechCard\(ls\)/);
 {const {speakNatural}=await import('../sources/natural-speech.js');
  const q=speakNatural('x',{source:'What’s up? – Not much, you?',target:'E aí? – Nada de mais, e você?',note:'n'});

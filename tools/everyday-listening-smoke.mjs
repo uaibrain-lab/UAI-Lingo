@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {everydayListening} from '../src/everyday-listening.js';
 import {openArchive,archiveById,gradeArchiveQuestions,validateArchive} from '../src/public-domain-library.js';
@@ -33,7 +34,7 @@ const state=blank(),e=everydayListening[4];
 for(const [key,value] of Object.entries({before:'Hypothesis about accents',evidence:'Regional expressions',summary:'My own detailed summary',notes:'Vocabulary notes',quiz:JSON.stringify({answers:e.questions.map(q=>q.correctIndex)})}))state.writing[`archive:${e.id}:${key}`]=value;
 const copy=sanitizeState(JSON.parse(JSON.stringify(state)));
 for(const kind of ['before','evidence','summary','notes','quiz'])assert.equal(copy.writing[`archive:${e.id}:${kind}`],state.writing[`archive:${e.id}:${kind}`]);
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');assert.match(app,/archive-region/);assert.match(app,/e\.origin/);assert.match(app,/Ouvir na fonte original/);assert.doesNotMatch(app,/O áudio e a transcrição estão na mesma página oficial da NASA/);
+const app=appSource();assert.match(app,/archive-region/);assert.match(app,/e\.origin/);assert.match(app,/Ouvir na fonte original/);assert.doesNotMatch(app,/O áudio e a transcrição estão na mesma página oficial da NASA/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/everyday-listening\.js/);assert.match(sw,/v676-natural/);
 const hosting=JSON.parse(fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8'));
 assert.ok(hosting.hosting.headers[0].headers.some(x=>x.key==='Content-Security-Policy'));

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {openArchive,archiveById,validateArchive,gradeArchiveQuestions} from '../src/public-domain-library.js';
 import {blank,sanitizeState} from '../src/store.js';
@@ -32,7 +33,7 @@ const state=blank();state.writing['archive:alice-bank:notes']='My reading notes'
 const copy=sanitizeState(JSON.parse(JSON.stringify(state)));
 assert.equal(copy.writing['archive:alice-bank:notes'],'My reading notes');
 assert.ok(copy.writing['archive:alice-bank:quiz'].includes('answers'));
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(app,/import\('\.\/public-domain-library\.js'\)/);
 assert.doesNotMatch(app,/from '\.\/src\/public-domain-library\.js'/);
 for(const action of ['archive-open','archive-back','archive-choice','archive-grade','archive-save','archive-mark','archive-retry','archive-kind','archive-level','archive-hear','archive-hear-slow'])assert.ok(app.includes(`'${action}'`),`missing action ${action}`);

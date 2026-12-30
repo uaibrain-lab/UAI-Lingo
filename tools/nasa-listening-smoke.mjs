@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {nasaListening} from '../src/nasa-listening.js';
 import {openArchive,archiveById,validateArchive,gradeArchiveQuestions} from '../src/public-domain-library.js';
@@ -39,7 +40,7 @@ state.writing[`archive:${example.id}:summary`]='An original summary in English';
 state.writing[`archive:${example.id}:quiz`]=JSON.stringify({answers:example.questions.map(q=>q.correctIndex)});
 const restored=sanitizeState(JSON.parse(JSON.stringify(state)));
 for(const part of ['before','evidence','summary','quiz'])assert.equal(restored.writing[`archive:${example.id}:${part}`],state.writing[`archive:${example.id}:${part}`]);
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(app,/archive-listening-log/);assert.match(app,/archive-\${kind}/);assert.match(app,/captureArchiveNotes/);
 assert.match(app,/\['text','spoken'\]\.includes\(e\.type\)/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {frenchListening,frenchSounds,frenchListeningById,frenchSoundById,frenchStudyKey,frenchListeningPortfolioMarkdown,validateFrenchExtension} from '../src/francais-escuta.js';
 import {blank,sanitizeState} from '../src/store.js';
@@ -46,7 +47,7 @@ assert.match(portfolio,/tv5monde\.com/);
 assert.match(portfolio,/Une source ne suffit pas/);
 assert.doesNotMatch(portfolio,/English content preserved/);
 
-const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(app,/renderFrenchArchive/);
 assert.match(app,/import\('\.\/francais-escuta\.js'\)/);
 assert.match(app,/fr-listen-open/);assert.match(app,/fr-library-media/);assert.match(app,/fr-listen-export/);assert.match(app,/fr-listening-\$\{field\}/);assert.match(app,/hypothesis','evidence','limits/);

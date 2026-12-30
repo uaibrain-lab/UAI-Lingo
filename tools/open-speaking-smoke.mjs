@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {openSpeakingChallenges,getOpenChallenge,openChallengeKey,cleanOpenChecks,validateOpenChallenges} from '../src/speaking-challenges.js';
 import {conversations} from '../src/conversation-practice.js';
@@ -37,5 +38,5 @@ assert.deepEqual(cleanOpenChecks(restored.writing[checksKey]),[true,false,true])
 const comparison=oralComparison(restored.writing[key],restored.writing[retryKey]);assert.equal(comparison.changed,true);
 assert.ok(!('speaking:en-pt-a1:greet-a1' in restored.writing));
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/speaking-challenges\.js/);assert.match(sw,/v676-natural/);assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
-const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');for(const action of ['challenge-open','challenge-save','challenge-save-retry','challenge-check','challenge-mic','challenge-record','challenge-hear','challenge-next'])assert.ok(app.includes(`'${action}'`),action);
+const app=appSource();for(const action of ['challenge-open','challenge-save','challenge-save-retry','challenge-check','challenge-mic','challenge-record','challenge-hear','challenge-next'])assert.ok(app.includes(`'${action}'`),action);
 console.log('PASS open speaking: 128 original open prompts, 6 CEFR levels, source distinction, local state/backup, sanitization, voice and offline pre-cache.');

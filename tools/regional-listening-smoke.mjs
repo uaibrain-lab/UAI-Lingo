@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {regionalListening} from '../src/regional-listening.js';
 import {openArchive,archiveById,gradeArchiveQuestions,validateArchive} from '../src/public-domain-library.js';
@@ -59,7 +60,7 @@ assert.doesNotMatch(md,/## Transcri(?:ç|c)ão oficial/);
 const tampered=structuredClone(openArchive);
 tampered.at(-1).speechMode='invented';
 assert.throws(()=>validateArchive(tampered),/Proveniência/);
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 for(const action of ['archive-rubric','archive-mode'])assert.ok(app.includes(`'${action}'`));
 assert.match(app,/archive-provenance/);
 assert.match(app,/\['C1','C2'\]\.includes\(e\.level\)/);

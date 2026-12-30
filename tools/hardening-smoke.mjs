@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {sampleCourses,validateCourse} from '../src/data.js';
 import {createPlacement} from '../src/placement.js';
@@ -38,7 +39,7 @@ assert.match(csp,/object-src 'none'/);assert.match(csp,/youtube-nocookie\.com/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
 assert.match(sw,/const cached=await cache\.match\(req\)/);
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(app,/document\.documentElement\.lang='pt-BR'/);
 assert.match(app,/strong lang="\$\{attributes\(course\(\)\.locale\)\}"/);
 assert.match(app,/markCoursesDirty/);

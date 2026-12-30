@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import zlib from 'node:zlib';
 import {PT_PACKS,ensurePt,markdown,meaningExercises,translation,promptText,orderable} from '../src/theory-pt.js';
@@ -7,7 +8,7 @@ const sw=read('sw.js').toString();assert.match(sw,/theory-pt\.js/);assert.match(
 // Texto de usuário/pacote nunca vira HTML.
 assert.ok(!markdown('<img src=x onerror=1> **a** | b').includes('<img'));
 assert.match(markdown('| a | b |\n|---|---|\n| 1 | 2 |'),/<table>/);
-const app=read('src/app.js').toString(),cut=(a,b)=>app.slice(app.indexOf(a),app.indexOf(b));
+const app=appSource().toString(),cut=(a,b)=>app.slice(app.indexOf(a),app.indexOf(b));
 // A ajuda (leitura + tradução da resposta) existe só na prática, nunca em prova ou diagnóstico.
 assert.ok(cut('function renderRun()','function renderRunReview').includes('run-support'));
 assert.equal(app.split('class="run-support"').length,2);

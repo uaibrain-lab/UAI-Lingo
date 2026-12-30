@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {resolveStudyShortcut as key,shortcutLegend} from '../src/keyboard-navigation.js';
 const call=(screen,keyName,extra={})=>key({screen,key:keyName,...extra});
@@ -23,7 +24,7 @@ assert.equal(call('run','Escape'),null);
 assert.match(shortcutLegend('run','choice'),/1.*4.*Selecionar alternativa/);
 assert.doesNotMatch(shortcutLegend('run','type'),/Selecionar alternativa/);
 assert.match(shortcutLegend('atelier','type'),/Enter/);
-const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(app,/addEventListener\('keydown',dispatchStudyShortcut\)/);
 assert.match(app,/event\.isComposing/);
 assert.match(app,/event\.repeat/);

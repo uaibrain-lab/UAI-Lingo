@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {isCorrectForLocale,nearMiss} from '../src/data.js';
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 // Japonês e chinês: espaço do modelo é opcional; nos demais idiomas ele conta.
 const q={answer:'わたし は がくせい です。'};
 assert.ok(isCorrectForLocale(q,'わたしはがくせいです','ja-JP'));assert.ok(!isCorrectForLocale(q,'わたしわがくせいです','ja-JP'));

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {blank,sanitizeState,mergeProgress} from '../src/store.js';
 import {competencyStats} from '../src/skills.js';
 import {cloudPayload} from '../src/firebase-sync.js';
@@ -38,7 +39,7 @@ const repeated=mergeWriting(conflicted,{'fr:essai:c1':{text:'Versão do segundo 
 assert.deepEqual(repeated.writing,conflicted.writing,'repeated merges cannot clone recovery entries');
 const durable=sanitizeState({...local,...mergeProgress(local,{sessions:[{id:'s2',courseId:'fr-pt-a1',lessonId:'b',timestamp:100,total:3,correct:3,mode:'lesson',xp:35}]})});
 assert.equal(durable.sessions.length,2);assert.equal(durable.writing['fr:essai:c1'],local.writing['fr:essai:c1']);
-const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(app,/async function synchronizeAccount/);
 assert.match(app,/await saveQueue;/);
 assert.match(app,/validateRestoreOwnership\(data,state,currentUser\(\)\?\.uid\)/);

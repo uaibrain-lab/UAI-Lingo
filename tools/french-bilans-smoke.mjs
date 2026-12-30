@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {validateFrenchBilans,FRENCH_LEVELS,getFrenchBilan,frenchBilanKey,gradeFrenchBilan,frenchBilanHistory,frenchBilanProgress,frenchBilanPortfolio} from '../src/francais-bilans.js';
 import {blank,sanitizeState} from '../src/store.js';
@@ -37,7 +38,7 @@ assert.equal(mergeWriting(blank(),{[frenchBilanKey(level,'oral')]:{text:'Texte r
 assert.match(frenchBilanPortfolio(data,copy.writing),/Je voudrais défendre une évaluation nuancée/);
 const broken=structuredClone(data);broken[0].reading[0].choices[2]=broken[0].reading[0].choices[1];assert.throws(()=>validateFrenchBilans(broken));
 for(const bad of ['B3','../../C2',null])assert.throws(()=>frenchBilanKey(bad,'writing'));
-const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 for(const action of ['fr-bilan-open','fr-bilan-choice','fr-bilan-grade','fr-bilan-retry','fr-bilan-read','fr-bilan-listen','fr-bilan-save','fr-bilan-export','fr-bilan-back'])assert.match(app,new RegExp(action));
 assert.match(app,/lang="fr"/);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');

@@ -26,7 +26,7 @@ não mudaram: `diagnostic-bank.js` virou `src/diagnostic-bank.js`, e assim por d
 
 ## Interface (canal de UI/UX)
 
-`src/app.js` (telas), `styles.css`, `index.html`, `src/keyboard-navigation.js`, `src/speech.js`, `src/fala.js`,
+`src/app.js` (estado, rotas e ações), `src/screens/` (telas: `home.js` Início/Praticar/Progresso/Palavras/Idiomas, `lesson.js` lição/revisão/diagnóstico, `settings.js` Ajustes, `studio.js` Estúdio, `media.js` fontes, leituras e catálogos), `styles.css`, `index.html`, `src/keyboard-navigation.js`, `src/speech.js`, `src/fala.js`,
 `src/character-lab.js`, `src/tutor*.js`, `src/store.js`, `src/study-plan.js`, sincronização em `src/*sync*.js`.
 
 ## Regras que continuam valendo
@@ -44,3 +44,6 @@ não mudaram: `diagnostic-bank.js` virou `src/diagnostic-bank.js`, e assim por d
 - Testes: `python3 tools/run-smokes-v37.py` (todos precisam passar) e o CI.
 - Quem ainda está com a versão antiga recebe a nova normalmente: o `sw.js` entrega os módulos de `src/` mesmo se
   uma página antiga pedir o endereço antigo. O workflow "Atualização da versão antiga" testa isso num Chromium.
+
+- Uma tela em `src/screens/` importa de `../app.js` o estado e as funções que usa; `src/app.js` exporta essa lista
+  no fim do arquivo. Os testes que procuram trechos do código usam `tools/app-source.mjs` (app.js + telas).

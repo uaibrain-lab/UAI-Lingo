@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {curatedVideos,embedUrl,watchUrl} from '../src/youtube-library.js';
 import {getListeningGuide,noteKey,sanitizeListeningNote} from '../src/listening-guides.js';
@@ -26,7 +27,7 @@ assert.equal(sanitizeListeningNote('x'.repeat(2600)).length,2500);
 assert.ok(getListeningGuide(curatedVideos[0]).before.length>10,'todo vídeo precisa de guia de estudo');
 const raw=blank();raw.writing[noteKey(additions[0],'evidence')]='Because she focuses on listening.';
 assert.equal(sanitizeState(JSON.parse(JSON.stringify(raw))).writing[noteKey(additions[0],'evidence')],'Because she focuses on listening.');
-const appCode=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const appCode=appSource();
 assert.match(appCode,/media-answer-expected/);assert.match(appCode,/media-answer-incorrect/);
 assert.match(appCode,/saveListeningNotes\(media\)/);assert.match(appCode,/getListeningGuide\(v\)/);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');

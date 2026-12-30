@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {courseManifest,validateCourse} from '../src/data.js';
@@ -51,7 +52,7 @@ const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/cache\.put\(req,response\.clone\(\)\)/);
 assert.match(sw,/fr-pt-a1-a1\.json/);
 assert.doesNotMatch(sw,/['"]\.\/content\/fr-pt-a1-c2\.json['"]/); // C2 is truly loaded on demand.
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(app,/placementPicker=true;render\(\);return;/);
 assert.doesNotMatch(app,/módulo complementar A1|desta prévia|Testar conhecimentos A1/);
 console.log('PASS: 2 courses, all 12 packs byte-for-byte faithful to authored content; full French A1–C2 (64/192/2496), level-specific 9-item placement, hashes, identities, optional French caching.');

@@ -8,6 +8,7 @@ on:
       - 'sw.js'
       - 'index.html'
       - 'src/app.js'
+      - 'src/screens/**'
       - 'tools/upgrade-review.mjs'
       - '.github/workflows/atualizacao.yml'
   workflow_dispatch:

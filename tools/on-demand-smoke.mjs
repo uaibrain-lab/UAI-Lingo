@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {validateCourse} from '../src/data.js';
-const code=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const code=appSource();
 for(const filename of ['writing-lab.js','advanced-readings.js','conversation-practice.js','conversation-branches.js']){
  assert.ok(code.includes(`import('./${filename}')`),'Lazy import is required for '+filename);
  assert.ok(!code.includes(`from './${filename}'`),'Static import should not eagerly run '+filename);

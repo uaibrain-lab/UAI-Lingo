@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {courseManifest} from '../src/course-manifest.js';
 import {grammarModules,grammarKey,gradeGrammar} from '../src/francais-grammaire.js';
@@ -27,7 +28,7 @@ assert.equal(grammarRecommendationStatus('a1-etre',{[key]:'corrompido'})[0].stat
 assert.equal(grammarRecommendationStatus('a1-etre',{[key]:JSON.stringify({version:1,answers:[0,-1,10]})})[0].status,'não realizada');
 assert.equal(saved.writing[grammarKey('etre-identite','production')],'Bonjour, je suis étudiant et j’habite à Nice.');
 for(const module of grammarModules){assert.equal(gradeGrammar(module,module.questions.map(q=>q.answer)).correct,3)}
-const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(app,/grammarRecommendationStatus\(ls\.id,state\.writing\)/);
 assert.match(app,/lesson-grammar-open/);

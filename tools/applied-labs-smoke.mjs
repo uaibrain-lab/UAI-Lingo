@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {english,allLessons,validateCourse} from '../src/data.js';
 import {appliedLabUnitIds} from '../src/applied-labs.js';
@@ -58,6 +59,6 @@ assert.ok(completedMap([],english.id,stored.waivers).has('u19-fundamentos'));
 assert.ok(!completedMap([],english.id,stored.waivers).has('applied-u19'),'Novas lições não devem aparecer dominadas pela dispensa antiga');
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);assert.match(sw,/en-pt-a1-a1\.json/);
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(app,/Ouvir devagar/);assert.match(app,/hear-dialogue-slow/);assert.match(app,/speakConversation\(currentQ\(\)\.turns,course\(\)\.locale,\.68\)/);
 console.log(`PASS: ${expected.length} oficinas em seis níveis, ${practice} práticas, ${exams} questões inéditas, testes, PWA, escuta lenta e progresso legado.`);

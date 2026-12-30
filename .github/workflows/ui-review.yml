@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - 'src/app.js'
+      - 'src/screens/**'
       - 'styles.css'
       - 'index.html'
       - 'manifest.webmanifest'

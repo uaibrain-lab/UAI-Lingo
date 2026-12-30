@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {internationalListening} from '../src/international-listening.js';
 import {openArchive,archiveById,gradeArchiveQuestions,validateArchive} from '../src/public-domain-library.js';
@@ -65,7 +66,7 @@ assert.doesNotMatch(md,/## Transcri(?:ç|c)ão/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/international-listening\.js/);assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 for(const action of ['archive-relisten-start','archive-relisten-done','archive-relisten-cancel','archive-due-only'])assert.match(app,new RegExp(action));
 const spoof=structuredClone(openArchive);spoof.at(-1).duration='99:99';
 assert.throws(()=>validateArchive(spoof),/Proveniência/);

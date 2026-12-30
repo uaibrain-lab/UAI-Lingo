@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {oralFocus,oralRetryKey,oralObservations,oralComparison} from '../src/oral-rehearsal.js';
 import {conversations} from '../src/conversation-practice.js';
@@ -27,5 +28,5 @@ const restored=sanitizeState(JSON.parse(JSON.stringify(state)));
 assert.equal(restored.writing[original],state.writing[original]);assert.equal(restored.writing[retry],state.writing[retry]);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/oral-rehearsal\.js/);assert.match(sw,/v676-natural/);
 assert.doesNotMatch(sw,/clients\.claim\(|addEventListener\('install'[^\n]*skipWaiting\(/);
-assert.match(readFileSync(new URL('../src/app.js',import.meta.url),'utf8'),/speaking-save-retry/);
+assert.match(appSource(),/speaking-save-retry/);
 console.log('PASS oral-rehearsal: all levels, text-only indicators, revision deltas, user data separation, bounded input and offline cache.');

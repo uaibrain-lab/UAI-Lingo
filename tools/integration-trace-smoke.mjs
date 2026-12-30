@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {blank,mergeProgress} from '../src/store.js';
 import {serializeCloudSession,sessionShards} from '../src/account-sync-model.js';
 import {cloudPayload} from '../src/firebase-sync.js';
 import {buildChunks} from '../src/sync-v2-model.js';
-const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert(app.includes('details:run.results.filter(r=>!r.retry).map(({id,type,correct})=>({id,type,correct}))'),'O encerramento da sessão deve preservar IDs');
 const old={id:'session-0',courseId:'fr-pt-a1',lessonId:'fr-a1-01',mode:'lesson',timestamp:1,correct:1,total:2,xp:5,details:[{type:'choice',correct:true},{type:'listen',correct:false}]};
 const traced={...old,details:[{id:'fr-a1-q1',type:'choice',correct:true},{id:'fr-a1-q2',type:'listen',correct:false}]};

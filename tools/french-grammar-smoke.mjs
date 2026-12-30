@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {grammarModules,GRAMMAR_LEVELS,grammarById,grammarKey,gradeGrammar,validateGrammar} from '../src/francais-grammaire.js';
 import {blank,sanitizeState} from '../src/store.js';
@@ -30,7 +31,7 @@ const shards=writingShards(saved);assert.equal(shards.reduce((acc,s)=>acc+Object
 for(const shard of shards)safeWritingPayload(shard);
 assert.ok(shardFor(key)>=0&&shardFor(key)<8);
 const merged=mergeWriting(blank(),{[key]:{text:'Ma nouvelle rédaction.',at:12}});assert.equal(merged.writing[key],'Ma nouvelle rédaction.');
-const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(app,/renderGrammar\(/);assert.match(app,/grammar-grade/);assert.match(app,/grammar-save/);assert.match(app,/grammar-export/);assert.match(app,/\['gramatica','Gramática'/);assert.match(sw,/francais-grammaire\.js/);assert.match(sw,/francais-grammaire-avance\.js/);
 assert.match(sw,/uaibrain-linguas-v676-natural-20261226-r485/);assert.match(sw,/francais-grammaire-perfectionnement\.js/);assert.match(app,/grammar-mistakes/);

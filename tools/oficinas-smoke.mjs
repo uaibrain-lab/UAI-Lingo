@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {OFICINA_LANGS,found,size,goal,read as saved,officeKey} from '../src/oficinas.js';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
@@ -21,6 +22,6 @@ assert.equal(size("L'été, c'est bien.",'fr'),3);assert.equal(size('你好！�
 assert.equal(saved({[officeKey('es','w','meet')]:'{"v":1,"t":"x","c":[]}'},'es','w','meet').t,'x');
 assert.equal(saved({x:'não é json'},'es','w','meet'),null);
 assert.match(officeKey('zh','c','negotiate'),/^[a-z0-9:_-]{1,130}$/i);
-assert.match(read('sw.js'),/oficinas\\\.js/);assert.match(read('src/app.js'),/import\('\.\/oficinas\.js'\)/);
+assert.match(read('sw.js'),/oficinas\\\.js/);assert.match(appSource(),/import\('\.\/oficinas\.js'\)/);
 {const es=JSON.parse(read('content/oficinas/es.json'));assert.ok(es.conversations.length>=24,'espanhol com conversas extras');assert.ok(es.writing.length>=24,'espanhol com escritas extras');}
 console.log('PASS oficinas');

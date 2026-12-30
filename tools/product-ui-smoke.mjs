@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {english} from '../src/data.js';
 import {advancedIndependentIds} from '../src/independent-advanced.js';
@@ -31,7 +32,7 @@ for(const id of advancedIndependentIds){
  assert.ok(!scoreUnitTest(unit,skip.map((q,i)=>({questionId:q.id,correct:i!==3})),'skip').pass);
 }
 assert.equal(count,32);
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8'),css=fs.readFileSync(new URL('../styles.css',import.meta.url),'utf8');
+const app=appSource(),css=fs.readFileSync(new URL('../styles.css',import.meta.url),'utf8');
 assert.match(app,/level-selector/);assert.match(app,/data-action="learn-level"/);assert.match(app,/searchableUnits\(\[u\],learnQuery,visibleLevel\)/);
 assert.match(app,/author-mode-input/);assert.match(app,/state.settings.authorMode/);
 assert.doesNotMatch(app,/unidades em desenvolvimento|cobertura estrutural completa|versão inicial/);

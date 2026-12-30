@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {EXAMS,examFor} from '../src/simulado-exams.js';
@@ -30,7 +31,7 @@ for(const [course,e] of Object.entries(EXAMS)){assert.equal(examFor(course),e);a
 for(const e of Object.values(EXAMS)){const seen=new Set();for(const n of e.sets){const p=JSON.parse(read(`content/simulado/${e.id}-${n}.json`));for(const k of e.order)for(const q of p[k]){const sig=q.prompt+'|'+(q.passage||JSON.stringify(q.turns));assert.ok(!seen.has(sig),'repetida: '+q.id);seen.add(sig);}}}
 assert.equal(countWords('Hola,  ¿qué tal?\n'),3);assert.equal(clock(125000),'2:05');
 assert.equal(readResults({'sim:siele:r:a1':'{"v":1,"picks":{},"at":1}','sim:siele:r:b':'lixo','sim:outro:r:c':'{"v":1,"picks":{},"at":2}','sim:siele:ee1:1':'texto'},EXAMS['es-pt-a1']).length,1);
-const sw=read('sw.js'),app=read('src/app.js');
+const sw=read('sw.js'),app=appSource();
 assert.match(sw,/simulado\\\.js/);assert.match(sw,/\.\/src\/simulado-exams\.js/);assert.match(sw,/tcf\|simulado/);
 assert.match(app,/'simulado'/);assert.match(app,/import\('\.\/simulado\.js'\)/);assert.match(app,/action\.startsWith\('sim-'\)/);
 assert.match(read('.github/workflows/testes.yml'),/build-simulado\.mjs --check/);

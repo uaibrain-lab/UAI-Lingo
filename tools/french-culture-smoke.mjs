@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {courseManifest} from '../src/course-manifest.js';
 import {frenchCultureModules,cultureById,cultureForLesson,cultureKey,cultureAttempt,gradeCulture,validateCulture} from '../src/francais-lexique-culture.js';
@@ -37,7 +38,7 @@ assert.equal(cultureById('inexistent'),null);
 assert.equal(cultureForLesson('a1-etre'),null);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/v676-natural/);assert.match(sw,/francais-lexique-culture\.js/);assert.match(sw,/francais-culture-parcours\.js/);
-const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 for(const action of ['lesson-culture-open','culture-return-lesson','culture-grade','culture-save','culture-export','captureCultureProduction'])assert.ok(app.includes(action),action);
 assert.ok(app.indexOf('1. Leia antes de responder')<app.indexOf('2. Agora responda'));
 console.log('PASS 66 módulos originais, 198 questões, todas as 10 lições sem gramática cobertas, chaves de escrita/sync, validação e cache offline.');

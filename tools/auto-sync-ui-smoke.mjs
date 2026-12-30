@@ -28,6 +28,8 @@ try{
  for(const entry of await readdir(path.join(root,'src')))if(entry.endsWith('.js')&&!['app.js','firebase-sync.js'].includes(entry))await symlink(path.join(root,'src',entry),path.join(dir,'src',entry));
  await writeFile(path.join(dir,'package.json'),'{"type":"module"}');
  await writeFile(path.join(dir,'src/app.js'),await readFile(path.join(root,'src/app.js')));
+ // As telas importam ../app.js: copiadas (não ligadas), para usarem a cópia de app.js deste teste.
+ await mkdir(path.join(dir,'src/screens'));for(const f of await readdir(path.join(root,'src/screens')))await writeFile(path.join(dir,'src/screens',f),await readFile(path.join(root,'src/screens',f)));
  await writeFile(path.join(dir,'src/firebase-sync.js'),`
  let user=null;export const requests=[];let resolveFirst;
  export const configured=()=>true;export const currentUser=()=>user;

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import fs from 'node:fs';
 import {english} from '../src/data.js';
 import {independentA1NextIds} from '../src/independent-a1-next.js';
@@ -34,7 +35,7 @@ for(const id of independentA1NextIds){
  assert.equal(assessmentReviewPlan(u,skip,skip.map(()=>({correct:true}))).length,0);
 }
 assert.equal(count,72);assert.equal(passages.size,18);assert.equal(dialogues.size,18);
-const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(app,/assessmentReviewPlan\(unit,exam\.questions,exam\.answers\)/);
 assert.match(app,/Seu próximo passo/);assert.match(app,/Como revisar:/);
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {grammarModules,grammarById,gradeGrammar,grammarKey,validateGrammar} from '../src/francais-grammaire.js';
 import {perfectionnementModules} from '../src/francais-grammaire-perfectionnement.js';
@@ -38,7 +39,7 @@ assert.ok(writingShards(initial).flatMap(o=>Object.keys(o)).includes(newKey));
 const newer=mergeWriting(blank(),{[newKey]:{text:initial.writing[newKey],at:123}});
 assert.equal(newer.writing[newKey],initial.writing[newKey]);
 const sw=readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+const app=appSource();
 assert.match(sw,/francais-grammaire-perfectionnement\.js/);
 assert.match(app,/grammarOnlyMistakes/);
 assert.match(app,/Nenhum erro registrado neste filtro/);

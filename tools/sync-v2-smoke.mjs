@@ -2,6 +2,7 @@
 // Usa um Firestore em memória (relógio do servidor, transações, 1 MiB por documento e espelho das regras).
 // Não substitui o Emulator real: ver tools/firebase-emulator-integration.mjs --run.
 import assert from 'node:assert/strict';
+import {appSource} from './app-source.mjs';
 import {readFileSync} from 'node:fs';
 import {blank,sanitizeState,mergeProgress} from '../src/store.js';
 import {SYNC2,CHUNK_ID_PATTERN,buildChunks,chunkHash,validateChunkDoc,validateForCloud,mergeItems,reviewGroup,sessionChunkId} from '../src/sync-v2-model.js';
@@ -227,7 +228,7 @@ const ids=s=>new Set(s.sessions.map(x=>x.id));
  assert.equal(loaded.waivers.length,300);assert.equal(Object.keys(loaded.videoWatched).length,500);
  const merged=mergeProgress(loaded,{sessions:Array.from({length:300},(_,i)=>({id:`r${i}`,courseId:'en-pt-a1',lessonId:'x',correct:1,total:1,xp:1,mode:'lesson',timestamp:i})),waivers:[{courseId:'d',unitId:'z',lessonIds:['a']}]});
  assert.equal(merged.sessions.length,1500);assert.equal(merged.waivers.length,301);
- const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
+ const app=appSource();
  assert.doesNotMatch(app,/state\.sessions\.slice\(-500\)/,'o app não apara mais o histórico ao concluir uma lição');
 }
 // 10. Proteção das cotas gratuitas: teto por execução, orçamento diário por aparelho e reinício no dia seguinte.
