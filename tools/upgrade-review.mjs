@@ -45,7 +45,11 @@ try{
   ok('arquivos do pré-carregamento existem',!bad.length,bad.slice(0,8).join(', '));}
  await page.evaluate(()=>{window.__sw=[];navigator.serviceWorker.getRegistration().then(reg=>{reg.addEventListener('updatefound',()=>{const w=reg.installing;window.__sw.push('updatefound');w?.addEventListener('statechange',()=>window.__sw.push(w.state));});});});
  await page.waitForTimeout(300);
- const upd=await page.evaluate(async()=>{try{const reg=await navigator.serviceWorker.getRegistration();await reg?.update();return 'ok';}catch(e){return String(e);}});
+ {const r=await fetch(new URL('sw.js',URL_));const t=await r.text();console.log('sw.js no servidor:',r.status,r.headers.get('last-modified'),(t.match(/const CACHE='[^']+'/)||[''])[0]);}
+ // Como na vida real: abrir o app de novo faz o navegador procurar a versão nova.
+ await page.reload({waitUntil:'domcontentloaded'});await page.waitForSelector(APP,{timeout:30000});
+ await page.evaluate(()=>{window.__sw=[];navigator.serviceWorker.getRegistration().then(reg=>{reg.addEventListener('updatefound',()=>{const w=reg.installing;window.__sw.push('updatefound');w?.addEventListener('statechange',()=>window.__sw.push(w.state));});});});
+ const upd=await page.evaluate(async()=>{try{const reg=await navigator.serviceWorker.getRegistration();const r=await reg?.update();return 'ok '+(r?.installing?.state||'')+'/'+(r?.waiting?.state||'');}catch(e){return String(e);}});
  console.log('update():',upd);
  const banner=await page.waitForSelector('#update-banner',{timeout:45000}).then(()=>true).catch(()=>false);
  const swState=await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();const sw=await fetch('./sw.js',{cache:'no-store'}).then(r=>r.text()).catch(e=>String(e));return {installing:reg?.installing?.state||null,waiting:reg?.waiting?.state||null,active:reg?.active?.scriptURL||null,cacheLine:(sw.match(/const CACHE='[^']+'/)||[''])[0]};});
