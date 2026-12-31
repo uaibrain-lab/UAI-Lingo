@@ -15,9 +15,10 @@ const app=appSource();
 assert.match(app,/function catalogCourses\(\)/);assert.match(app,/const all=catalogCourses\(\)/);assert.match(app,/<small>Em desenvolvimento<\/small>/);
 assert.match(read('sw.js'),/\.\/src\/course-release\.js/);assert.match(read('README.md'),/course-release\.js/);
 console.log(`PASS línguas liberadas: ${sampleCourses.filter(c=>isReleased(c.id)).length} de ${sampleCourses.length} (acima de ${RELEASE_MIN}%)`);
-// Os cursos de imersão do FreeLingo saíram do app (31/12/2026): nem catálogo, nem crédito no rodapé de Ajustes.
-{const fs=await import('node:fs');const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8'),set=fs.readFileSync(new URL('../src/screens/settings.js',import.meta.url),'utf8');
- if(!app.includes("const removedCourse=id=>/^fl-/.test(String(id||''));")||!app.includes('allCourses().filter(c=>!removedCourse(c.id))'))throw Error('cursos fl- devem sair do catálogo');
- if(!app.includes('c.id===state.settings.courseId&&!removedCourse(c.id)'))throw Error('quem estava num curso fl- volta ao inglês');
- if(set.includes('Imersão adaptada do FreeLingo'))throw Error('rodapé não deve citar a imersão do FreeLingo');
- console.log('PASS imersão do FreeLingo fora do app');}
+// O FreeLingo não aparece nas telas (crédito só no GitHub), e japonês, russo e mandarim continuam no app, ocultos até ficarem prontos.
+{const fs=await import('node:fs');const set=fs.readFileSync(new URL('../src/screens/settings.js',import.meta.url),'utf8');
+ const {sampleCourses}=await import('../src/data.js'),{isReleased}=await import('../src/course-release.js');
+ if(set.includes('FreeLingo'))throw Error('rodapé não deve citar o FreeLingo');
+ if(sampleCourses.some(c=>/FreeLingo/.test(c.description||'')))throw Error('descrição de curso não deve citar o FreeLingo');
+ for(const id of ['fl-ja-jp','fl-ru-ru','fl-zh-cn']){if(!sampleCourses.some(c=>c.id===id))throw Error('curso deve continuar no app: '+id);if(isReleased(id))throw Error('curso deve seguir oculto: '+id);}
+ console.log('PASS FreeLingo fora das telas; imersão no app, oculta');}

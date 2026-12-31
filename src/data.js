@@ -5,7 +5,9 @@ import {courseManifest} from './course-manifest.js';
 const isNode=typeof process!=='undefined' && Boolean(process.versions?.node);
 const deepClone=x=>JSON.parse(JSON.stringify(x));
 let english, frenchPreview, additionalCourses;
-const fromManifest=()=>Object.entries(courseManifest.courses).filter(([id])=>!['en-pt-a1','fr-pt-a1'].includes(id)).map(([,value])=>deepClone(value));
+// O crédito ao FreeLingo fica no GitHub (NOTICE.md), não nas telas: a descrição mostrada no app sai sem o nome (31/12, pedido dele).
+const plainText=c=>{if(typeof c.description==='string')c.description=c.description.replace(/\s*FreeLingo\b/g,'');return c;};
+const fromManifest=()=>Object.entries(courseManifest.courses).filter(([id])=>!['en-pt-a1','fr-pt-a1'].includes(id)).map(([,value])=>plainText(deepClone(value)));
 if(isNode){
  const source=await import('./data-source.js');
  english=source.english;

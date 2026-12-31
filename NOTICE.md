@@ -10,7 +10,7 @@ O código de autoria do projeto UAI-Lingo nesta versão é disponibilizado sob a
 - Materiais originais: captura integral dos arquivos Python da camada de dados e da licença, em `sources/freelingo/*.zip`; `sources/freelingo/index.json` identifica os caminhos, tamanhos e hashes Git SHA-1 originais. Arquivos extraídos dos ZIPs são os mesmos blobs upstream.
 - Modificação de 2026-12-16: `tools/build-immersion.py` converte os dados para o motor UAI-Lingo, cria exercícios determinísticos de prática complementar e preserva o banco original. `tools/build-course-packs.mjs` empacota o currículo e verifica artefatos; `content/fl-*.json.gz` é a distribuição compilada em pacotes por nível.
 - O material continua em seu idioma original, com notas/traduções disponíveis no upstream. Não representa endosso dos autores originais nem revisão profissional das novas atividades.
-- 31/12/2026: os cursos de imersão (japonês, russo e mandarim) saíram do app e do site publicado, porque quase todo o material estava sem tradução. Os pacotes `content/fl-*` e `content/pt/fl-*` continuam neste repositório. Do FreeLingo, o app publicado ainda usa o vocabulário por tema (seção abaixo).
+- 31/12/2026: o app publicado deixou de exibir menções ao FreeLingo nas telas; os créditos e a licença ficam neste repositório.
 
 O código-fonte correspondente, arquivos originais e instruções de compilação estão no [repositório UAI-Lingo](https://github.com/uaibrain-lab/UAI-Lingo/tree/feat/local-first-study-plan-v056), também vinculado na interface. Os modelos opcionais de IA e bibliotecas externas continuam sujeitos a suas próprias licenças.
 
