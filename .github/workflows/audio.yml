@@ -1,0 +1,54 @@
+name: Áudio gravado
+# Grava em MP3, com a voz neural livre Piper, as frases do app que ainda não têm áudio, e envia para a main.
+# Assim o áudio toca em qualquer navegador, mesmo sem voz instalada no aparelho. Não publica o site.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/*.json'
+      - 'content/*.json.gz'
+      - 'src/diagnostic-bank.js'
+      - 'src/assessment-banks.js'
+      - 'src/audio-key.js'
+      - 'tools/collect-speech.mjs'
+      - 'tools/make-audio.py'
+      - '.github/workflows/audio.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: audio
+  cancel-in-progress: false
+jobs:
+  gravar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q "piper-tts==1.2.0"
+      - name: Baixar as vozes
+        run: |
+          mkdir -p /tmp/voices && cd /tmp/voices
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0
+          for v in en/en_US/ljspeech/medium/en_US-ljspeech-medium fr/fr_FR/siwis/medium/fr_FR-siwis-medium es/es_ES/davefx/medium/es_ES-davefx-medium; do
+            curl -fsSL -o "$(basename $v).onnx" "$base/$v.onnx"
+            curl -fsSL -o "$(basename $v).onnx.json" "$base/$v.onnx.json"
+          done
+          ls -la
+      - run: node tools/collect-speech.mjs > /tmp/speech.jsonl
+      - run: python tools/make-audio.py /tmp/speech.jsonl /tmp/voices
+      - name: Enviar para a main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio
+          git diff --cached --quiet && { echo "Nada novo."; exit 0; }
+          git commit -q -m "Áudio gravado: frases novas (Piper)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*10)); done
+          exit 1

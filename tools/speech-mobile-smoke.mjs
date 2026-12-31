@@ -15,4 +15,17 @@ assert.deepEqual(log.filter(x=>x.startsWith('speak')),['speak:lost','speak:lost'
 log.length=0;speaking=false;speak('ok','en-US');await new Promise(r=>setTimeout(r,800));assert.deepEqual(log.filter(x=>x.startsWith('speak')),['speak:ok']);
 log.length=0;speaking=false;assert.equal(unlockSpeech(),true);assert.equal(unlockSpeech(),false);assert.deepEqual(log,['speak: '],'libera uma vez só, em silêncio');assert.equal(last.volume,0);
 const app=(await import('node:fs')).readFileSync(new URL('../src/app.js',import.meta.url),'utf8');assert.match(app,/kinds=\['touchend','click','keydown'\]/);assert.doesNotMatch(app,/\['pointerdown','touchend','keydown'\]/);
+// Áudio gravado: com arquivo para a frase, toca o MP3 (funciona sem voz no aparelho e com o iPhone no silencioso).
+{const {audioKey}=await import('../src/audio-key.js');const {loadAudioIndex,audioFile,speakConversation,unlockAudioFiles}=await import('../src/speech.js');
+ const plays=[];let failNext=false;globalThis.Audio=class{constructor(){this.src='';this.muted=false;}setAttribute(){}pause(){plays.push('pause:'+this.src.slice(-20));}play(){plays.push(this.src);if(failNext){failNext=false;return Promise.reject(Object.assign(Error('x'),{name:'NotAllowedError'}));}setTimeout(()=>this.onended?.(),5);return Promise.resolve();}};
+ const k1=audioKey('Good morning','en-US'),k2=audioKey('Bonjour','fr-FR');
+ await loadAudioIndex(async url=>{assert.match(url,/\/audio\/index\.json$/);return {ok:true,json:async()=>({en:[k1],fr:[k2],es:[]})};});
+ assert.match(audioFile(' Good   morning ','en-GB'),new RegExp(`/audio/en/${k1}\\.mp3$`),'mesma chave com espaços e variante do idioma');assert.equal(audioFile('Hello there','en-US'),null);
+ log.length=0;speak('Good morning','en-US');assert.ok(plays.at(-1).endsWith(k1+'.mp3'));assert.ok(!log.includes('speak:Good morning'),'não usa a voz do aparelho quando há arquivo');
+ log.length=0;speak('Hello there','en-US');assert.ok(log.includes('speak:Hello there'),'sem arquivo: voz do aparelho');
+ failNext=true;log.length=0;speak('Good morning','en-US');await new Promise(r=>setTimeout(r,5));assert.ok(log.includes('speak:Good morning'),'arquivo falhou: cai para a voz do aparelho');
+ plays.length=0;speakConversation([{speaker:'A',text:'Good morning'},{speaker:'B',text:'Good morning'}],'en-US');await new Promise(r=>setTimeout(r,450));assert.equal(plays.filter(x=>x.endsWith('.mp3')).length,2,'diálogo inteiro pelos arquivos');
+ assert.equal(unlockAudioFiles(),true);assert.equal(unlockAudioFiles(),false);
+ const sw=(await import('node:fs')).readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/status:206/);assert.match(sw,/AUDIO_CACHE='fale-facil-audio-v1'/);
+ const exam=(await import('node:fs')).readFileSync(new URL('../src/screens/lesson.js',import.meta.url),'utf8');assert.doesNotMatch(exam,/navegador compatível/);}
 console.log('speech mobile ok');

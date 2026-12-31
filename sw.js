@@ -1,11 +1,12 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v676-natural-20261226-r531';
+const CACHE='uaibrain-linguas-v676-natural-20261226-r532';
+const AUDIO_CACHE='fale-facil-audio-v1';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 // Módulo de caracteres (kana, kanji, hanzi): baixado sob demanda e mantido offline depois.
 const CHARACTER_ASSETS=/\/(?:content\/(?:(?:chars|pt|en|vocab|tcf|simulado|real|oficinas|fala)\/|outline-)[a-z0-9-]+\.json|open-media-catalog\.js|tcf\.js|simulado\.js|escuta-real\.js|oficinas\.js|fala\.js|vendor\/hanzi-writer\.esm\.js|character-(?:lab|data|art)\.js)$/;
 const OPTIONAL_FRENCH_LEVELS=['a2','b1','b2','c1','c2'];
 const SHELL=[
- './','./index.html','./privacidade.html','./styles.css','./src/app.js','./src/screens/home.js','./src/screens/lesson.js','./src/screens/settings.js','./src/screens/studio.js','./src/screens/media.js','./src/rewards.js','./src/tutor-cloud.js','./src/ai-feedback.js','./src/firebase-shared.js','./src/data.js','./src/course-validate.js','./src/course-manifest.js',
+ './','./index.html','./privacidade.html','./styles.css','./src/app.js','./src/screens/home.js','./src/screens/lesson.js','./src/screens/settings.js','./src/screens/studio.js','./src/screens/media.js','./src/rewards.js','./src/tutor-cloud.js','./src/ai-feedback.js','./src/audio-key.js','./src/firebase-shared.js','./src/data.js','./src/course-validate.js','./src/course-manifest.js',
  './src/keyboard-navigation.js','./src/learning.js','./src/store.js','./src/persistence-snapshot.js','./src/speech.js','./src/placement.js','./src/diagnostic-bank.js',
  './src/curriculum.js','./src/study-plan.js','./src/review-queue.js','./src/auto-sync.js','./src/tutor.js','./src/tutor-course.js','./src/tutor-assets.js','./src/tutor-worker.js','./src/francais-culture-parcours.js','./src/english-parcours.js','./src/english-sons.js','./src/francais-sons-parcours.js','./src/english-sons-parcours.js','./src/spanish-sons-parcours.js','./src/spanish-sons.js','./src/spanish-parcours.js','./src/francais-lexique-culture.js','./firebase-config.js','./src/firebase-sync.js','./src/firebase-emulator-mode.js','./src/account-sync-model.js','./src/sync-v2-model.js','./src/sync-v2-engine.js','./src/open-media-catalog.js','./src/skills.js',
  './src/assessment-feedback.js','./src/error-detective.js','./src/lesson-search.js','./src/writing-rubrics.js','./src/francais-grammaire-parcours.js',
@@ -41,6 +42,22 @@ self.addEventListener('fetch',event=>{
    const moved=new URL('./src/'+rel,self.registration.scope).href;
    const hit=await cache.match(moved);if(hit)return hit;
    try{const r=await fetch(moved);if(r.ok)return r;}catch{}
+  }
+  // Áudio gravado (audio/xx/<chave>.mp3): guardado à parte, num cache que não some a cada versão, na 1ª vez que toca.
+  // O Safari pede o áudio em trechos (cabeçalho Range): a resposta precisa ser 206 com o trecho, senão não toca.
+  if(/\/audio\/(?:en|fr|es)\/[0-9a-f]{16}\.mp3$/.test(path)){
+   const audio=await caches.open(AUDIO_CACHE),key=url.origin+url.pathname;let hit=await audio.match(key);
+   if(!hit){try{const r=await fetch(key);if(!r.ok)return r;await audio.put(key,r.clone()).catch(()=>{});hit=r;}catch{return new Response('',{status:503,statusText:'Offline'});}}
+   const range=req.headers.get('range');if(!range)return hit;
+   const buf=await hit.clone().arrayBuffer(),size=buf.byteLength,m=/bytes=(\d*)-(\d*)/.exec(range)||[];
+   let start=m[1]?Number(m[1]):Math.max(0,size-Number(m[2]||0)),end=m[1]&&m[2]?Number(m[2]):size-1;end=Math.min(end,size-1);
+   if(!(start<=end))return new Response('',{status:416,headers:{'Content-Range':`bytes */${size}`}});
+   return new Response(buf.slice(start,end+1),{status:206,headers:{'Content-Type':'audio/mpeg','Content-Range':`bytes ${start}-${end}/${size}`,'Content-Length':String(end-start+1),'Accept-Ranges':'bytes'}});
+  }
+  // A lista das frases gravadas muda quando entra conteúdo novo: busca na rede primeiro, e usa a cópia sem internet.
+  if(/\/audio\/index\.json$/.test(path)){
+   try{const r=await fetch(req,{cache:'no-cache'});if(r.ok){await cache.put(req,r.clone()).catch(()=>{});return r;}}catch{}
+   return (await cache.match(req))||new Response('{}',{headers:{'Content-Type':'application/json'}});
   }
   const cached=await cache.match(req);
   if(cached)return cached;

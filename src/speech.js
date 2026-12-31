@@ -1,3 +1,4 @@
+import {audioKey,audioLang} from './audio-key.js';
 let activeRecognition=null;
 let activeRecorder=null;
 let activeStream=null;
@@ -13,7 +14,7 @@ export function voiceStatus(lang){if(!('speechSynthesis' in window))return 'miss
 let speechWatch=null,onSilent=null;
 export function onSpeechSilent(callback){onSilent=callback;}
 function watch(utter){clearTimeout(speechWatch);const done=()=>clearTimeout(speechWatch);utter.onstart=done;utter.onerror=e=>{done();if(e?.error&&!['interrupted','canceled'].includes(e.error))onSilent?.(e.error);};speechWatch=setTimeout(()=>onSilent?.('silent'),5000);speechWatch?.unref?.();}
-export function speak(text,lang='en-US',rate=.88){
+function ttsSpeak(text,lang='en-US',rate=.88){
  if(!('speechSynthesis' in window))throw Error('Seu navegador não oferece leitura de voz.');
  const utter=new SpeechSynthesisUtterance(text);utter.lang=lang;utter.rate=rate;utter.pitch=1;
  const list=speechSynthesis.getVoices(),choice=matchingVoices(list,lang)[0];if(list.length&&!choice)throw Error('Seu aparelho não tem voz neste idioma. Leia o texto escrito.');if(choice)utter.voice=choice;
@@ -42,7 +43,7 @@ export function unlockSpeech(){
 }
 // Sequência de falas com pausa natural e vozes distintas quando disponíveis.
 // Não usa IA paga nem produz arquivo MP3; a qualidade depende das vozes instaladas.
-export function speakConversation(turns,lang='en-US',rate=.86){
+function ttsConversation(turns,lang='en-US',rate=.86){
  if(!('speechSynthesis' in window))throw Error('Seu aparelho não tem voz para ler em voz alta.');
  const list=speechSynthesis.getVoices(),matched=matchingVoices(list,lang);if(list.length&&!matched.length)throw Error('Seu aparelho não tem voz neste idioma. Leia o diálogo escrito.');
  const installed=matched.filter(v=>v.localService===true),all=installed.length?installed:matched;
@@ -76,4 +77,44 @@ export async function startRecording(onStop){
  rec.start();return true;
 }
 export function stopRecording(){if(activeRecorder&&activeRecorder.state!=='inactive')activeRecorder.stop();activeRecorder=null;if(activeStream){activeStream.getTracks().forEach(t=>t.stop());activeStream=null;}}
-export function cleanupSpeech(){clearTimeout(speechWatch);stopRecognition();stopRecording();if('speechSynthesis' in window)speechSynthesis.cancel();}
+export function cleanupSpeech(){clearTimeout(speechWatch);stopRecognition();stopRecording();stopFile();if('speechSynthesis' in window)speechSynthesis.cancel();}
+
+// Áudio gravado (MP3 em audio/, feito com voz neural livre no CI): toca em qualquer navegador, inclusive no iPhone
+// com o botão de silencioso ligado ou sem voz instalada. Só quando a frase não tem arquivo, usa a voz do aparelho.
+const AUDIO_BASE=new URL('../audio/',import.meta.url);
+let audioIndex=null,indexPending=null,player=null,fileTicket=0;
+export function loadAudioIndex(fetcher=globalThis.fetch){
+ if(audioIndex||indexPending||!fetcher)return indexPending;
+ indexPending=Promise.resolve().then(()=>fetcher(new URL('index.json',AUDIO_BASE).href)).then(r=>r&&r.ok?r.json():{}).then(j=>{audioIndex=Object.fromEntries(['en','fr','es'].map(l=>[l,new Set(Array.isArray(j?.[l])?j[l]:[])]));}).catch(()=>{audioIndex=null;}).finally(()=>{indexPending=null;});
+ return indexPending;
+}
+export function audioFile(text,lang){const l=audioLang(lang),key=audioKey(text,l);return audioIndex?.[l]?.has(key)?new URL(`${l}/${key}.mp3`,AUDIO_BASE).href:null;}
+function getPlayer(){if(player||typeof Audio==='undefined')return player;player=new Audio();player.preload='auto';try{player.setAttribute('playsinline','');player.preservesPitch=true;}catch{}return player;}
+function stopFile(){fileTicket++;try{player?.pause();}catch{}}
+// Toca uma lista de arquivos em sequência no mesmo elemento de áudio (o iPhone libera o elemento depois do 1º toque).
+function playFiles(srcs,rate,onFail){
+ const p=getPlayer();if(!p||!srcs.length)return false;
+ if('speechSynthesis' in globalThis)try{speechSynthesis.cancel();}catch{}
+ const ticket=++fileTicket;let i=0;
+ const next=()=>{if(ticket!==fileTicket)return;if(i>=srcs.length){p.onended=null;return;}
+  p.onended=()=>{i++;if(i<srcs.length)setTimeout(next,i?350:0);};p.onerror=()=>{if(ticket===fileTicket)onFail?.();};
+  p.muted=false;p.src=srcs[i];p.playbackRate=Math.max(.6,Math.min(1.2,rate/.9));
+  const r=p.play();if(r?.catch)r.catch(e=>{if(ticket===fileTicket&&e?.name!=='AbortError')onFail?.();});};
+ next();return true;
+}
+export function speak(text,lang='en-US',rate=.88){
+ const src=audioFile(text,lang);
+ if(src&&playFiles([src],rate,()=>{try{ttsSpeak(text,lang,rate);}catch{onSilent?.('missing');}}))return {src};
+ stopFile();if(!audioIndex)loadAudioIndex();
+ return ttsSpeak(text,lang,rate);
+}
+export function speakConversation(turns,lang='en-US',rate=.86){
+ const srcs=(turns||[]).map(t=>audioFile(t?.text,lang));
+ if(srcs.length&&srcs.every(Boolean)&&playFiles(srcs,rate,()=>{try{ttsConversation(turns,lang,rate);}catch{onSilent?.('missing');}}))return;
+ stopFile();if(!audioIndex)loadAudioIndex();
+ return ttsConversation(turns,lang,rate);
+}
+// Primeiro toque: além da voz do aparelho, libera o elemento de áudio (som mudo de 0,1 s) para o iPhone tocar os arquivos depois.
+const SILENT='data:audio/mp3;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjU4LjI5LjEwMAAAAAAAAAAAAAAA//tQwAAAAAAAAAAAAAAAAAAAAAAASW5mbwAAAA8AAAACAAABIADAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA//////////////////////////////////////////////8AAAAATGF2YzU4LjU0AAAAAAAAAAAAAAAAJAAAAAAAAAAAASDs90hvAAAAAAAAAAAAAAAAAAAA//tQxAADwAABpAAAACAAADSAAAAETEFNRTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV';
+let fileUnlocked=false;
+export function unlockAudioFiles(){if(fileUnlocked)return false;const p=getPlayer();if(!p)return false;fileUnlocked=true;try{p.muted=true;p.src=SILENT;const r=p.play();const done=()=>{try{if(p.src===SILENT)p.pause();p.muted=false;}catch{}};r?.then?r.then(done,done):done();}catch{}return true;}
