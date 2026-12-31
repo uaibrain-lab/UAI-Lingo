@@ -542,11 +542,11 @@ The Mole had been working very hard all the morning, spring-cleaning his little 
 @ jane-eyre | C1 | historia | Jane Eyre: the opening | A:jane_eyre_librivox/jane_eyre_01_bronte_64kb.mp3 | https://archive.org/details/jane_eyre_librivox
 credit: Charlotte Brontë, Jane Eyre (1847), voluntários do LibriVox · domínio público
 intro: O começo do romance de Charlotte Brontë, contado pela própria Jane, ainda criança. A gravação começa com um aviso do LibriVox e o número do capítulo; o trecho abaixo vem logo depois.
-? Why was a walk impossible that day? | The weather was cold and wet | Jane was ill | The family had visitors | It was already dark
+? Why was a walk impossible that day? | The weather was cold and wet | Jane was ill | The family had visitors all day | It was already dark
 = O vento frio trouxe nuvens escuras e uma chuva penetrante.
 ? Where had they walked in the morning? | In the leafless shrubbery | Along the river | In the village | Around the lake
 = “wandering… in the leafless shrubbery an hour in the morning”.
-? When did Mrs. Reed have dinner early? | When there were no guests | Every Sunday | On rainy days | When Jane was away
+? When did Mrs. Reed have dinner early? | When there were no guests | Every Sunday | On rainy days | When Jane was away at school
 = “Mrs. Reed, when there was no company, dined early”.
 ? What does “out of the question” mean here? | Impossible | Necessary | Forbidden by Mrs. Reed | Surprising
 = Sair de novo para se exercitar já não era possível.
@@ -562,9 +562,9 @@ There was no possibility of taking a walk that day. We had been wandering, indee
 @ treasure-island | C1 | historia | Treasure Island: the opening | A:treasure_island_1307_librivox/treasureisland_01_stevenson_64kb.mp3 | https://archive.org/details/treasure_island_1307_librivox
 credit: Robert Louis Stevenson, Treasure Island (1883), voluntários do LibriVox · domínio público
 intro: O começo de “A Ilha do Tesouro”, contado por Jim Hawkins. A gravação começa com um aviso do LibriVox e os títulos da parte e do capítulo; o trecho abaixo vem logo depois. É uma frase só, longa.
-? Who asked the narrator to write the story? | Squire Trelawney, Dr. Livesey and others | His father | The old seaman | The owner of the inn
+? Who asked the narrator to write the story? | Squire Trelawney, Dr. Livesey and others | His father | The old seaman | The owner of the inn and his wife
 = “Squire Trelawney, Dr. Livesey, and the rest of these gentlemen having asked me”.
-? What will the narrator keep secret? | The exact position of the island | The names of the gentlemen | How the story ends | The year it all happened
+? What will the narrator keep secret? | The exact position of the island | The names of the gentlemen | How the story ends | The year it all happened, and nothing else
 = Ele só esconde “the bearings of the island”, a localização exata.
 ? Why does he keep that secret? | There is still treasure there | He has forgotten it | It is dangerous to travel there | The island no longer exists
 = “there is still treasure not yet lifted”: ainda há tesouro lá.
@@ -584,7 +584,7 @@ credit: H. G. Wells, The Time Machine (1895), voluntários do LibriVox · domín
 intro: O começo de “A Máquina do Tempo”, de H. G. Wells. A gravação começa com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois.
 ? What is the main character called in the story? | The Time Traveller | Mr Wells | The Doctor | The Professor
 = “The Time Traveller (for so it will be convenient to speak of him)”.
-? What was he doing? | Explaining a difficult idea | Building a machine | Telling a funny story | Reading a newspaper
+? What was he doing? | Explaining a difficult idea | Building a machine | Telling a funny story about his trip | Reading a newspaper
 = “expounding a recondite matter”: explicando um assunto difícil.
 ? What colour were his eyes? | Grey | Blue | Brown | Green
 = “His grey eyes shone and twinkled”.
@@ -604,11 +604,11 @@ credit: Beatrix Potter, The Tale of Peter Rabbit (1902), voluntários do LibriVo
 intro: O começo da história de Pedro Coelho, de Beatrix Potter. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
 ? How many little rabbits were there? | Four | Three | Two | Five
 = “there were four little Rabbits”: Flopsy, Mopsy, Cotton-tail e Peter.
-? Where did they live? | Under the root of a big tree | In a house in the village | In Mr. McGregor's garden | Next to the river
+? Where did they live? | Under the root of a big tree | In a house in the village | In Mr. McGregor's garden | Next to the river, in a small house
 = “in a sand-bank, underneath the root of a very big fir-tree”.
 ? Where can the young rabbits go? | Into the fields or down the lane | Into Mr. McGregor's garden | Only to the river | To the shop with their mother
 = “you may go into the fields or down the lane”.
-? Why must they stay out of Mr. McGregor's garden? | Their father had an accident there | The garden is closed | Mr. McGregor has a dog | There is nothing to eat there
+? Why must they stay out of Mr. McGregor's garden? | Their father had an accident there | The garden is closed | Mr. McGregor has a dog | There is nothing for them to eat there
 = O pai deles sofreu um “acidente” lá e virou torta.
 _ four little [Rabbits]
 _ a very big [fir-tree]
@@ -628,7 +628,7 @@ intro: O começo de “Alice no País das Maravilhas” numa versão para crian�
 = “till she was tired”.
 ? What was wrong with her sister's book? | It had no pictures | It was too long | It was in French | It had no words
 = “there were no pictures in it”.
-? What ran close by her? | A white rabbit with pink eyes | A black cat | A small dog | A brown mouse
+? What ran close by her? | A white rabbit with pink eyes | A black cat | A small dog | A brown mouse with a long tail
 = “Just then a white rabbit with pink eyes ran close by her.”
 _ till she was [tired]
 _ some daisies to make a [chain]
@@ -648,7 +648,7 @@ intro: O começo do capítulo “A Race”: Alice e os bichos saem molhados do l
 = “all were as wet and cross as could be”: molhados e mal-humorados.
 ? What did they want first? | To get dry | To eat something | To go home | To have a race
 = “The first thought, of course, was how to get dry.”
-? How did Alice act with the animals? | As if she had known them all her life | As if she was afraid of them | As if they were her pets | As if she did not like them
+? How did Alice act with the animals? | As if she had known them all her life | As if she was afraid of them | As if they were her pets | As if she did not like them at all
 = “as if she had known them all her life”.
 _ a queer looking [crowd]
 _ how to get [dry]
@@ -662,7 +662,7 @@ They were a queer looking crowd as they stood or sat on the bank—the wings and
 @ secret-garden | B1 | historia | The Secret Garden: the opening | A:secret_garden_1105_librivox/secretgarden_01_burnett_64kb.mp3 | https://archive.org/details/secret_garden_1105_librivox
 credit: Frances Hodgson Burnett, The Secret Garden (1911), voluntários do LibriVox · domínio público
 intro: O começo de “O Jardim Secreto”, que apresenta a menina Mary Lennox. A gravação começa com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois.
-? Where was Mary sent to live? | With her uncle at Misselthwaite Manor | With her parents in India | At a school in London | With her grandmother
+? Where was Mary sent to live? | With her uncle at Misselthwaite Manor | With her parents in India | At a school in London | With her grandmother in a small town
 = “sent to Misselthwaite Manor to live with her uncle”.
 ? What did everybody say about her? | She looked very unpleasant | She was very beautiful | She was very clever | She was always happy
 = “the most disagreeable-looking child ever seen”.
@@ -688,7 +688,7 @@ intro: Um dos começos mais famosos da literatura em inglês. A gravação come�
 = “having little or no money in my purse”.
 ? What did he decide to do? | Go to sea for a while | Find a job in town | Visit his family | Write a book
 = “I thought I would sail about a little and see the watery part of the world”.
-? Why does he go to sea, in his words? | To drive away his bad mood | To get rich quickly | To escape the police | To find a lost friend
+? Why does he go to sea, in his words? | To drive away his bad mood | To get rich quickly | To escape the police | To find a lost friend from his school days
 = “a way I have of driving off the spleen”: espantar o mau humor, a melancolia.
 _ never mind how long [precisely]
 _ the watery part of the [world]
@@ -704,7 +704,7 @@ credit: Mary Shelley, Frankenstein (1818), voluntários do LibriVox · domínio 
 intro: O romance começa com cartas de um explorador à irmã, de São Petersburgo. A gravação começa com um aviso do LibriVox e os títulos; o trecho abaixo é o começo da primeira carta, logo depois do destinatário e da data.
 ? Who is the letter to? | The writer's sister | The writer's mother | A ship captain | A doctor in London
 = “my dear sister”; a carta é para Mrs. Saville, na Inglaterra.
-? How did the sister feel about the enterprise? | Worried that it would go wrong | Excited and proud | Completely indifferent | Jealous of her brother
+? How did the sister feel about the enterprise? | Worried that it would go wrong | Excited and proud | Completely indifferent | Jealous of her brother and his success
 = “an enterprise which you have regarded with such evil forebodings”: maus pressentimentos.
 ? What news does he give first? | Nothing bad has happened | The ship has sunk | He is coming home | He has lost his money
 = “no disaster has accompanied the commencement of an enterprise”.
@@ -718,6 +718,66 @@ _ the success of my [undertaking]
 * undertaking = empreendimento
 text:
 You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings. I arrived here yesterday, and my first task is to assure my dear sister of my welfare and increasing confidence in the success of my undertaking.
+
+@ little-women | B1 | historia | Little Women: Christmas without presents | A:little_women_0711_librivox/littlewomen_01_alcott_64kb.mp3 | https://archive.org/details/little_women_0711_librivox
+credit: Louisa May Alcott, Little Women (1868), voluntários do LibriVox · domínio público
+intro: O começo de “Mulherzinhas”: as quatro irmãs March reclamam de um Natal sem presentes. A gravação começa com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois.
+? What is Jo unhappy about? | There will be no presents | It is too cold | She has to work | Her father is ill
+= “Christmas won’t be Christmas without any presents”.
+? Why is Meg unhappy? | Being poor is hard | She lost her dress | She has no friends | She is tired of school
+= “It’s so dreadful to be poor!”, olhando para o vestido velho.
+? What does Amy think is unfair? | Some girls have nice things and others nothing | Jo gets more presents | She has to share her room with her sisters | Christmas is too short
+= Algumas meninas têm muitas coisas bonitas, e outras nada.
+? How does Beth feel? | Content with her family | Angry with her sisters | Sad and lonely | Bored at home
+= “We’ve got Father and Mother, and each other,” said Beth contentedly.
+_ grumbled Jo, lying on the [rug]
+_ looking down at her old [dress]
+_ said Beth contentedly from her [corner]
+* to grumble = resmungar
+* dreadful = horrível
+* an injured sniff = uma fungada ofendida
+text:
+“Christmas won’t be Christmas without any presents,” grumbled Jo, lying on the rug. “It’s so dreadful to be poor!” sighed Meg, looking down at her old dress. “I don’t think it’s fair for some girls to have plenty of pretty things, and other girls nothing at all,” added little Amy, with an injured sniff. “We’ve got Father and Mother, and each other,” said Beth contentedly from her corner.
+
+@ great-expectations | B2 | historia | Great Expectations: Pip | A:great_expectations_v2_1211_librivox/greatexpectations_01_dickens_64kb.mp3 | https://archive.org/details/great_expectations_v2_1211_librivox
+credit: Charles Dickens, Great Expectations (1861), voluntários do LibriVox · domínio público
+intro: O começo de “Grandes Esperanças”: o menino Pip explica de onde vem o nome dele. A gravação começa com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois.
+? Why is the narrator called Pip? | As a baby he could not say his full name | His father chose it | It was his grandfather's name | His sister gave him a nickname when he was born
+= “my infant tongue could make of both names nothing longer or more explicit than Pip”.
+? How does he know his father's family name? | From his tombstone and his sister | From an old letter | From his school | From a neighbour
+= “on the authority of his tombstone and my sister”.
+? Who did his sister marry? | The blacksmith | A teacher | A sailor | A doctor
+= “Mrs. Joe Gargery, who married the blacksmith”.
+? How did he imagine his parents? | From their tombstones | From old photographs | From his sister's stories | From a painting
+= Nunca viu fotos deles; as primeiras ideias vieram das lápides.
+_ my Christian name [Philip]
+_ who married the [blacksmith]
+_ before the days of [photographs]
+* the tombstone = a lápide
+* likeness = retrato, semelhança
+* unreasonably = sem razão, sem lógica
+text:
+My father’s family name being Pirrip, and my Christian name Philip, my infant tongue could make of both names nothing longer or more explicit than Pip. I give Pirrip as my father’s family name, on the authority of his tombstone and my sister,—Mrs. Joe Gargery, who married the blacksmith. As I never saw my father or my mother, and never saw any likeness of either of them (for their days were long before the days of photographs), my first fancies regarding what they were like were unreasonably derived from their tombstones.
+
+@ scandal-bohemia | C1 | historia | Sherlock Holmes: A Scandal in Bohemia | A:adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_01_doyle_64kb.mp3 | https://archive.org/details/adventures_sherlockholmes_1007_librivox
+credit: Arthur Conan Doyle, The Adventures of Sherlock Holmes (1892), voluntários do LibriVox · domínio público
+intro: O começo de “Um Escândalo na Boêmia”, contado pelo doutor Watson. A gravação começa com um aviso do LibriVox, o título do conto e o número da parte (I); o trecho abaixo vem logo depois.
+? Who is “the woman” for Holmes? | Irene Adler | Mrs. Hudson | Watson's wife | A queen
+= “the woman”: Irene Adler, citada logo depois.
+? How does Holmes usually refer to her? | Only as “the woman” | By her first name | As “the actress” | He never speaks of her
+= “I have seldom heard him mention her under any other name.”
+? Did Holmes love her? | No, he felt no such emotion | Yes, deeply | Only at first | Watson does not say anything about it
+= “It was not that he felt any emotion akin to love for Irene Adler.”
+? How does Watson describe Holmes's mind? | Cold, precise and balanced | Warm and romantic | Confused, nervous and often angry | Lazy and slow
+= “his cold, precise but admirably balanced mind”.
+_ she is always the [woman]
+_ akin to love for Irene [Adler]
+_ admirably balanced [mind]
+* seldom = raramente
+* to eclipse = ofuscar, eclipsar
+* abhorrent = repugnante, odioso
+text:
+To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind.
 
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
