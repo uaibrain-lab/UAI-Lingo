@@ -799,6 +799,46 @@ _ a mode of [autobiography]
 text:
 The artist is the creator of beautiful things. To reveal art and conceal the artist is art’s aim. The critic is he who can translate into another manner or a new material his impression of beautiful things. The highest as the lowest form of criticism is a mode of autobiography. Those who find ugly meanings in beautiful things are corrupt without being charming.
 
+@ call-wild | B2 | historia | The Call of the Wild: the opening | A:call_ofthe_wild_1010_librivox/callofwild3_01_london_64kb.mp3 | https://archive.org/details/call_ofthe_wild_1010_librivox
+credit: Jack London, The Call of the Wild (1903), voluntários do LibriVox · domínio público
+intro: O começo de “O Chamado da Floresta”, sobre o cachorro Buck e a corrida do ouro. A gravação começa com um aviso do LibriVox, o título do capítulo e um poema curto; o trecho abaixo vem logo depois do poema.
+? Who is Buck? | A dog | A gold miner | A journalist | A ship captain
+= “every tide-water dog, strong of muscle”: Buck é um cachorro.
+? What could Buck not do? | Read the newspapers | Swim in cold water | Pull a heavy sled | Find his way home
+= “Buck did not read the newspapers”.
+? What had men found in the Arctic? | A yellow metal | A new kind of dog | A lost ship | An old city
+= “had found a yellow metal”: ouro.
+? Why were thousands of men going north? | Because of the gold | To escape a war | To hunt animals | To build a railway across the region
+= O ouro achado no Ártico e as empresas de transporte levavam milhares ao Norte.
+_ he would have known that trouble was [brewing]
+_ from Puget Sound to San [Diego]
+_ rushing into the [Northland]
+* trouble was brewing = havia encrenca a caminho
+* to grope = tatear, andar às apalpadelas
+* to boom = promover, fazer alarde
+text:
+Buck did not read the newspapers, or he would have known that trouble was brewing, not alone for himself, but for every tide-water dog, strong of muscle and with warm, long hair, from Puget Sound to San Diego. Because men, groping in the Arctic darkness, had found a yellow metal, and because steamship and transportation companies were booming the find, thousands of men were rushing into the Northland.
+
+@ dorian-studio | C1 | historia | The Picture of Dorian Gray: the studio | A:picture_dorian_gray_1204_librivox/pictureofdoriangray_01_wilde_64kb.mp3 | https://archive.org/details/picture_dorian_gray_1204_librivox
+credit: Oscar Wilde, The Picture of Dorian Gray (1891), voluntários do LibriVox · domínio público
+intro: O começo do capítulo 1 de “O Retrato de Dorian Gray”: o ateliê de um pintor num dia de verão. A gravação começa com um aviso do LibriVox e o título do capítulo; o trecho abaixo vem logo depois. É uma frase só.
+? What was the studio filled with? | The smell of roses | The sound of music | Many paintings | Bright sunlight
+= “The studio was filled with the rich odour of roses”.
+? What season is it? | Summer | Winter | Autumn | Early spring
+= “the light summer wind”.
+? Where did the scents come in from? | The garden, through the open door | A shop nearby | The kitchen | A window facing the street
+= “there came through the open door” o perfume do jardim.
+? Which flower had a heavy scent? | The lilac | The rose | The tulip | The lily
+= “the heavy scent of the lilac”.
+_ the rich odour of [roses]
+_ through the open [door]
+_ the pink-flowering [thorn]
+* odour = odor, cheiro
+* to stir = agitar-se, mexer-se
+* the lilac = o lilás (flor)
+text:
+The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn.
+
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
