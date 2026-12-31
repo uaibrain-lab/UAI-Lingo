@@ -798,6 +798,66 @@ _ quedó sólo la [hembra]
 text:
 Había una vez un venado, una gama, que tuvo dos hijos mellizos, cosa rara entre los venados. Un gato montés se comió a uno de ellos, y quedó sólo la hembra.
 
+@ yabebiri | B1 | historia | Cuentos de la selva: el paso del Yabebirí | A:cuentosdelaselva_1603_librivox/cuentosdelaselva_05_quiroga_64kb.mp3 | https://archive.org/details/cuentosdelaselva_1603_librivox
+credit: Horacio Quiroga, Cuentos de la selva (1918), voluntários do LibriVox · domínio público
+intro: O começo de “A passagem do Yabebirí”, de Horacio Quiroga: um rio de Misiones, na Argentina, cheio de arraias. A gravação começa com um aviso do LibriVox e o título do conto; o trecho abaixo vem logo depois.
+? ¿Qué quiere decir “Yabebirí”? | Río de las rayas | Río de los peces grandes | Agua que corre rápido | Tierra de los yacarés
+= “Yabebirí” quiere decir precisamente “Río de las rayas”.
+? ¿Por qué es peligroso meter un pie en el agua? | Hay muchísimas rayas | El agua está muy fría | Hay mucha corriente | El río es muy profundo en la orilla
+= “Hay tantas, que a veces es peligroso meter un solo pie en el agua.”
+? ¿Qué le pasó al hombre que conoció el narrador? | Una raya lo picó en el talón | Se cayó al río de noche | Perdió su canoa | Se lastimó pescando con red
+= “lo picó una raya en el talón”, y volvió a casa llorando de dolor.
+? ¿Cómo pescan algunos hombres en el Yabebirí? | Con bombas de dinamita | Con redes muy largas | Con anzuelos de hierro | Con las manos, en la orilla
+= “van a cazarlos con bombas de dinamita”.
+_ que está en [Misiones]
+_ meter un solo pie en el [agua]
+_ lo picó una raya en el [talón]
+* la raya = a arraia
+* renqueando = mancando
+* la legua = a légua (uns 5 km)
+text:
+En el río Yabebirí, que está en Misiones, hay muchas rayas, porque "Yabebirí" quiere decir precisamente, "Río de las rayas". Hay tantas, que a veces es peligroso meter un solo pie en el agua. Yo conocí un hombre a quien lo picó una raya en el talón y que tuvo que caminar renqueando media legua para llegar a su casa: el hombre iba llorando y cayéndose de dolor. Es uno de los dolores más fuertes que se puede sentir. Como en el Yabebirí hay también muchos otros pescados, algunos hombres van a cazarlos con bombas de dinamita.
+
+@ juego-burro | B1 | historia | La Edad de Oro: un juego nuevo y otros viejos | A:edad_de_oro_1001_librivox/edaddeoro_06_marti_64kb.mp3 | https://archive.org/details/edad_de_oro_1001_librivox
+credit: José Martí, La Edad de Oro (1889), voluntários do LibriVox · domínio público
+intro: José Martí conta às crianças uma brincadeira que viu nos Estados Unidos, “o jogo do burro”. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Dónde se juega el “juego del burro”? | En los Estados Unidos | En Cuba | En España | En Francia
+= “Ahora hay en los Estados Unidos un juego muy curioso”.
+? ¿Cómo se sabe que en una casa juegan al burro? | Se oyen muchas carcajadas | Se ve un burro en la puerta | Los niños cantan | Hay música toda la tarde
+= “cuando se oyen muchas carcajadas en una casa, es que están jugando al burro”.
+? ¿Quiénes lo juegan? | Niños y personas mayores | Solo los niños pequeños | Solo las niñas | Solo los maestros de la escuela
+= “No lo juegan los niños sólo, sino las personas mayores.”
+? ¿Dónde se pinta el burro? | En papel grande o tela blanca | En la pared de la casa | En el suelo del patio | En una pizarra de la escuela
+= “En una hoja de papel grande o en un pedazo de tela blanca”.
+_ que llaman el juego del [burro]
+_ cuando se oyen muchas [carcajadas]
+_ como del tamaño de un [perro]
+* la carcajada = a gargalhada
+* el pedazo = o pedaço
+* el tamaño = o tamanho
+text:
+Ahora hay en los Estados Unidos un juego muy curioso, que llaman el juego del burro. En verano, cuando se oyen muchas carcajadas en una casa, es que están jugando al burro. No lo juegan los niños sólo, sino las personas mayores. Y es lo más fácil de hacer. En una hoja de papel grande o en un pedazo de tela blanca se pinta un burro, como del tamaño de un perro.
+
+@ iliada-marti | B2 | historia | La Edad de Oro: la Ilíada, de Homero | A:edad_de_oro_1001_librivox/edaddeoro_05_marti_64kb.mp3 | https://archive.org/details/edad_de_oro_1001_librivox
+credit: José Martí, La Edad de Oro (1889), voluntários do LibriVox · domínio público
+intro: José Martí explica às crianças o que é a Ilíada e quem a compôs. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? ¿Desde cuándo es famosa la Ilíada? | Desde hace dos mil quinientos años | Desde la Edad Media | Desde hace quinientos años | Desde que se imprimió el primer libro
+= “Hace dos mil quinientos años era ya famoso en Grecia el poema”.
+? ¿Cómo era Homero, según unos? | Un poeta ciego que cantaba de pueblo en pueblo | Un rey que escribía en su palacio | Un soldado de la guerra de Troya | Un maestro de una escuela de Atenas
+= “el poeta ciego de la barba de rizos, que andaba de pueblo en pueblo”.
+? ¿Qué dicen otros sobre el poema? | Que lo compusieron diferentes cantores | Que es una traducción del latín | Que lo escribió una mujer | Que es una historia moderna
+= “el poema lo fueron componiendo diferentes cantores”.
+? ¿Por qué Martí cree que es obra de una sola persona? | El estilo no cambia del principio al fin | Lleva la firma de Homero | Lo dicen todos los sabios | Fue encontrado en un solo libro antiguo
+= Não muda o jeito de falar, de pensar nem de fazer os versos.
+_ al compás de la [lira]
+_ diferentes [cantores]
+_ sin necesidad de verle el [nombre]
+* la barba de rizos = a barba cacheada
+* al compás de = ao ritmo de
+* los aedas = os aedos (cantores da Grécia antiga)
+text:
+Hace dos mil quinientos años era ya famoso en Grecia el poema de la Ilíada. Unos dicen que lo compuso Homero, el poeta ciego de la barba de rizos, que andaba de pueblo en pueblo cantando sus versos al compás de la lira, como hacían los aedas de entonces. Otros dicen que no hubo Homero, sino que el poema lo fueron componiendo diferentes cantores. Pero no parece que pueda haber trabajo de muchos en un poema donde no cambia el modo de hablar, ni el de pensar, ni el de hacer los versos, y donde desde el principio hasta el fin se ve tan claro el carácter de cada persona que puede decirse quién es por lo que dice o hace, sin necesidad de verle el nombre.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
