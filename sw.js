@@ -1,5 +1,5 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v676-natural-20261226-r534';
+const CACHE='uaibrain-linguas-v676-natural-20261226-r535';
 const AUDIO_CACHE='fale-facil-audio-v1';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 // Módulo de caracteres (kana, kanji, hanzi): baixado sob demanda e mantido offline depois.
@@ -19,7 +19,9 @@ const SHELL=[
  './content/en-pt-a1-b2.json','./content/en-pt-a1-c1.json','./content/en-pt-a1-c2.json',
  './content/fr-pt-a1-a1.json',
 ];
-self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)));});
+// Instala buscando cada arquivo direto no site (cache:'reload'): sem isso o navegador podia entregar a cópia
+// antiga guardada por até 1 hora, e a versão nova nascia com arquivos da anterior (aconteceu no iPhone em 31/12).
+self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})))));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('uaibrain-linguas-')&&key!==CACHE).map(key=>caches.delete(key)))));});
 // Cache-first static assets: the active client keeps a consistent version until all tabs close.
 // Navigation uses shell from the active cache. New SW activates naturally, no forced activation.

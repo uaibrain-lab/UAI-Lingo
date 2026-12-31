@@ -29,3 +29,10 @@ const app=(await import('node:fs')).readFileSync(new URL('../src/app.js',import.
  const sw=(await import('node:fs')).readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.match(sw,/status:206/);assert.match(sw,/AUDIO_CACHE='fale-facil-audio-v1'/);
  const exam=(await import('node:fs')).readFileSync(new URL('../src/screens/lesson.js',import.meta.url),'utf8');assert.doesNotMatch(exam,/navegador compatível/);}
 console.log('speech mobile ok');
+// A versão nova do app tem de nascer com os arquivos novos: a instalação ignora a cópia guardada pelo navegador,
+// o site manda conferir scripts a cada visita e a CSP aceita o som mudo (data:) que libera o áudio no iPhone.
+{const fs=await import('node:fs');const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8'),fb=fs.readFileSync(new URL('../firebase.json',import.meta.url),'utf8');
+ if(!sw.includes("cache.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})))"))throw Error('instalação do service worker deve usar cache reload');
+ if(!/"source": "\*\*\/\*\.@\(js\|mjs\|css\|json\|webmanifest\)"[\s\S]{0,120}"no-cache"/.test(fb))throw Error('scripts devem ter Cache-Control no-cache');
+ if((fb.match(/media-src 'self' data: blob:/g)||[]).length!==2)throw Error('CSP deve permitir data: em media-src');
+ console.log('PASS atualização sem cópia velha e som mudo liberado pela CSP');}
