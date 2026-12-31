@@ -112,13 +112,20 @@ def listen(ls, key, text, pool, filler=(), meaning=""):
     # As erradas também usam a frase completa das frases-modelo (sources/es-pt/frases-modelo.txt).
     pool = [DRILLS.get(x, [x])[0] for x in pool]
     filler = [DRILLS.get(x, [x])[0] for x in filler]
-    alternatives = [x for x in uniq(pool) if x != text][:3]
+    own = [x for x in uniq(pool) if x != text]
+    close = lambda x: len(x) <= 3 * len(text) and len(text) <= 3 * len(x)
+    alternatives = [x for x in own if close(x)][:3]
     # Faltando alternativas da própria lição, completa com frases do nível a partir de um ponto que
     # depende da frase, para que as lições não repitam sempre as mesmas três erradas.
     rest = [x for x in uniq(filler) if x != text and x not in alternatives]
     if len(alternatives) < 3 and rest:
-        start = int(hashlib.sha256(text.encode()).hexdigest(), 16) % len(rest)
-        alternatives += (rest[start:] + rest[:start])[:3 - len(alternatives)]
+        # Entre as frases do nível, prefere as de tamanho parecido (uma errada muito curta ou muito
+        # longa entrega a resposta), girando entre as mais próximas para variar de lição para lição.
+        near = sorted(rest, key=lambda x: (abs(len(x) - len(text)), x))[:9]
+        start = int(hashlib.sha256(text.encode()).hexdigest(), 16) % len(near)
+        alternatives += (near[start:] + near[:start])[:3 - len(alternatives)]
+    # Só volta a usar uma frase da lição de tamanho muito diferente se faltarem outras.
+    alternatives += [x for x in own if x not in alternatives][:3 - len(alternatives)]
     if alternatives:
         question(ls, key, "listen", "Ouça e selecione a expressão exata.", text,
                  speech=text, choices=[text, *alternatives],
