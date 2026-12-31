@@ -11,7 +11,9 @@ assert.ok(!isCorrectForLocale({answer:'가방이 있어요'},'가방이있어요
 // Repetição de erro não pode mudar nota, XP nem agenda de revisão.
 assert.match(app,/if\(!q\.retry\)\{if\(correct\)\{run\.correct\+\+;[^]*?state\.reviews=recordReview/);assert.match(app,/total:runTotal\(\)/);
 // Praticar: revisão e treino livre; a lista completa de exercícios fica recolhida, e cada unidade traz a sua prática.
-assert.match(app,/<h2>Exercícios<\/h2>/);assert.match(app,/PRACTICE_GROUPS/);assert.doesNotMatch(app,/Mais para praticar|<summary>Todos os exercícios/);assert.match(app,/finishPractice\(run\.lessonId\)/);assert.match(app,/unitPractice\(u\)/);
+assert.match(app,/<h2>Exercícios<\/h2>/);assert.match(app,/PRACTICE_GROUPS/);assert.doesNotMatch(app,/Mais para praticar|<summary>Todos os exercícios/);assert.match(app,/finishPractice\(run\.lessonId\)/);
+// Cada unidade traz uma gravação real (história, TED, entrevista), vídeo ou música do nível; Praticar mostra as do nível e os podcasts.
+assert.match(app,/function unitMedia\(u\)/);assert.match(app,/action==='path-real'/);assert.match(app,/Para ouvir no seu nível/);assert.match(app,/Histórias, palestras TED e entrevistas/);assert.match(app,/\['fontes','Podcasts e mais'/);assert.match(app,/unitPractice\(u\)/);
 // A prova não recebe teclado com as letras da resposta.
 const exam=app.slice(app.indexOf('function renderExam('),app.indexOf('function renderRun()'));assert.ok(!/\$\{[^}]*typeKeys\(q\)/.test(exam.slice(0,exam.indexOf('function makeRun'))));
 assert.match(app,/function savedRun\(\)/);assert.match(app,/addEventListener\('popstate'/);

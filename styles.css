@@ -1513,3 +1513,11 @@ button.chest .chest-icon{animation:chestWiggle 1.6s ease-in-out infinite}
 .ai-fb-out{margin:0;padding:var(--space-3);border-radius:12px;background:color-mix(in srgb,var(--purple) 10%,var(--surface));white-space:pre-wrap;color:var(--text)!important;font-size:13px;line-height:1.6;width:100%}
 .ai-fb-out.is-error{background:var(--surface-2);color:var(--muted)!important}
 .ai-fb-note{color:var(--muted2);font-size:11px}
+/* r302: mídia do nível no Praticar e subtítulos nos exercícios */
+.practice-link{align-items:center}.practice-link-text{display:grid;gap:2px;text-align:left}.practice-link-text small{font-size:12px;color:var(--muted);font-weight:500}
+.practice-count{margin-left:auto;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--orange);color:#10162b}
+.level-media-list{display:grid;gap:var(--space-2)}
+.level-media-item{display:flex;align-items:center;gap:var(--space-3);width:100%;min-height:56px;padding:var(--space-3) var(--space-4);border-radius:14px;border:1px solid var(--border);background:var(--surface);color:var(--text);text-align:left;font:inherit}
+.level-media-item>span:first-child{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--purple) 16%,var(--surface));font-size:18px;flex:none}
+.level-media-item>span:last-child{display:grid;gap:2px}.level-media-item small{color:var(--muted);font-size:12px}
+@media(min-width:851px){.level-media-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
