@@ -1899,12 +1899,16 @@ function applyUpdate(){
 }
 const appVersionLabel=()=>appVersion?` · Versão ${appVersion}`:'';
 // Versão em uso (a do cache do app), mostrada no rodapé de Ajustes: ajuda a ver se o aparelho já atualizou.
-let appVersion='';globalThis.caches?.keys?.().then(keys=>{const k=keys.filter(k=>/^uaibrain-linguas-.*-r\d+$/.test(k)).sort().pop();if(k){appVersion=k.match(/-r(\d+)$/)[1];if(page==='ajustes'&&!run&&!exam)render();}}).catch(()=>{});
+let appVersion='';
+// Pergunta ao service worker que serve esta página qual versão ele entrega (não o cache mais novo, que pode
+// ser de uma versão baixada e ainda esperando: foi o que confundiu no iPhone em 31/12).
+function readAppVersion(){try{const sw=navigator.serviceWorker?.controller;if(!sw||typeof MessageChannel==='undefined')return;const ch=new MessageChannel();ch.port1.onmessage=e=>{const m=/-r(\d+)$/.exec(String(e.data?.cache||''));if(m&&m[1]!==appVersion){appVersion=m[1];if(page==='ajustes'&&!run&&!exam)render();}};sw.postMessage({type:'VERSION'},[ch.port2]);}catch{}}
+if(typeof navigator!=='undefined'&&navigator.serviceWorker)readAppVersion();
 function registerServiceWorker(){
  navigator.serviceWorker.register('./sw.js').then(reg=>{
   // Versão nova pronta: entra sozinha assim que for seguro (sem lição, prova ou texto pela metade), sem apagar
   // nada (o progresso fica no aparelho, fora do service worker). Enquanto não for seguro, mostra o aviso e tenta de novo.
-  const safe=()=>!run&&!exam&&!deck&&document.visibilityState!=='hidden'&&![...(document.querySelectorAll?.('textarea,input[type=text],input:not([type])')||[])].some(el=>String(el.value||'').trim()&&el.id!=='lesson-search-input');
+  const safe=()=>!run&&!exam&&!deck&&document.visibilityState!=='hidden'&&![...(document.querySelectorAll?.('textarea,input[type=text],input:not([type])')||[])].some(el=>el.id!=='lesson-search-input'&&String(el.value||'').trim()!==String(el.defaultValue||'').trim());
   const tryApply=()=>{if(!swWaiting||updateRequested)return;if(safe()){updateRequested=true;swWaiting.postMessage({type:'SKIP_WAITING'});}};
   const announce=worker=>{swWaiting=worker;tryApply();if(!updateRequested){showUpdateBanner();clearInterval(autoUpdateTimer);autoUpdateTimer=setInterval(tryApply,20000);}};
   if(reg.waiting&&navigator.serviceWorker.controller)announce(reg.waiting);

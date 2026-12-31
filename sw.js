@@ -1,5 +1,5 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v676-natural-20261226-r538';
+const CACHE='uaibrain-linguas-v676-natural-20261226-r539';
 const AUDIO_CACHE='fale-facil-audio-v1';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 // Módulo de caracteres (kana, kanji, hanzi): baixado sob demanda e mantido offline depois.
@@ -80,4 +80,4 @@ self.addEventListener('fetch',event=>{
 });
 
 // O app avisa o usuário e só então pede a troca de versão, para não interromper uma lição em andamento.
-self.addEventListener('message',event=>{if(event.data&&event.data.type==='SKIP_WAITING')self.skipWaiting();});
+self.addEventListener('message',event=>{if(event.data&&event.data.type==='SKIP_WAITING')self.skipWaiting();if(event.data&&event.data.type==='VERSION')event.ports?.[0]?.postMessage({cache:CACHE});});
