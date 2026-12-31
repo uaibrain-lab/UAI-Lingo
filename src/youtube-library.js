@@ -36,7 +36,7 @@ export function normalizeVideo(source){
 export function embedUrl(video){
  const id=parseYouTubeId(video?.videoId||'');if(!id)throw Error('Identificador inválido.');
  const start=Math.max(0,Math.min(86400,Math.trunc(Number(video?.startSeconds)||0)));
- return `https://www.youtube-nocookie.com/embed/${id}?rel=0&cc_load_policy=1${start?`&start=${start}`:''}`;
+ return `https://www.youtube-nocookie.com/embed/${id}?rel=0&playsinline=1&cc_load_policy=1${start?`&start=${start}`:''}`;
 }
 export function watchUrl(video){
  const id=parseYouTubeId(video?.videoId||'');return id?`https://www.youtube.com/watch?v=${id}`:null;

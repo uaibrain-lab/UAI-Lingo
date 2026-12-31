@@ -12,25 +12,33 @@ export function matchingVoices(voices,lang){
 export function voiceStatus(lang){if(!('speechSynthesis' in window))return 'missing';const list=speechSynthesis.getVoices?.()||[];return !list.length?'unknown':matchingVoices(list,lang).length?'ok':'missing';}
 let speechWatch=null,onSilent=null;
 export function onSpeechSilent(callback){onSilent=callback;}
-function watch(utter){clearTimeout(speechWatch);const done=()=>clearTimeout(speechWatch);utter.onstart=done;utter.onerror=done;speechWatch=setTimeout(()=>onSilent?.(),5000);}
+function watch(utter){clearTimeout(speechWatch);const done=()=>clearTimeout(speechWatch);utter.onstart=done;utter.onerror=e=>{done();if(e?.error&&!['interrupted','canceled'].includes(e.error))onSilent?.(e.error);};speechWatch=setTimeout(()=>onSilent?.('silent'),5000);speechWatch?.unref?.();}
 export function speak(text,lang='en-US',rate=.88){
  if(!('speechSynthesis' in window))throw Error('Seu navegador não oferece leitura de voz.');
  const utter=new SpeechSynthesisUtterance(text);utter.lang=lang;utter.rate=rate;utter.pitch=1;
  const list=speechSynthesis.getVoices(),choice=matchingVoices(list,lang)[0];if(list.length&&!choice)throw Error('Seu aparelho não tem voz neste idioma. Leia o texto escrito.');if(choice)utter.voice=choice;
  watch(utter);say(utter);return utter;
 }
-// Celular: o Chrome do Android às vezes engole uma fala pedida logo depois de cancel(), e fica em pausa
-// depois de trocar de aba; o Safari do iPhone só libera a voz depois de uma fala feita dentro de um toque.
-let lastUtter=null,speechUnlocked=false;
+// Celular. Três problemas reais, um em cada linha abaixo:
+// 1) o Chrome do Android às vezes engole a fala pedida logo depois de cancel() (o app cancela ao trocar de questão):
+//    fala na hora e, se em 700 ms ela não começou, pede de novo uma vez;
+// 2) o iPhone só libera a voz quando a primeira fala sai dentro de um toque: por isso nunca adiar a fala com setTimeout;
+// 3) o iPhone descarta a fala se ninguém guarda referência a ela antes de terminar.
+let lastUtter=null,speechUnlocked=false,retryTimer=null;
 function say(utter){
- lastUtter=utter;// guarda a referência: sem ela o iPhone pode descartar a fala antes de terminar
+ lastUtter=utter;clearTimeout(retryTimer);
+ if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();
  try{speechSynthesis.resume?.();}catch{}
- const busy=speechSynthesis.speaking||speechSynthesis.pending;speechSynthesis.cancel();
- if(busy)setTimeout(()=>{if(lastUtter===utter)speechSynthesis.speak(utter);},90);else speechSynthesis.speak(utter);
+ let started=false;const prev=utter.onstart;utter.onstart=e=>{started=true;prev?.(e);};
+ speechSynthesis.speak(utter);
+ retryTimer=setTimeout(()=>{if(!started&&lastUtter===utter&&!speechSynthesis.speaking){try{speechSynthesis.cancel();speechSynthesis.speak(utter);}catch{}}},700);retryTimer?.unref?.();
 }
+// Chamado no primeiro toque (touchend/click/tecla, que são os gestos que o iPhone aceita): uma fala muda libera a voz
+// para as falas automáticas que vêm depois, como o áudio da primeira questão.
 export function unlockSpeech(){
- if(speechUnlocked||typeof window==='undefined'||!('speechSynthesis' in window))return;speechUnlocked=true;
- try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;u.rate=10;speechSynthesis.speak(u);}catch{}
+ if(speechUnlocked||typeof window==='undefined'||!('speechSynthesis' in window))return false;speechUnlocked=true;
+ try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;u.rate=1;u.lang='en-US';speechSynthesis.speak(u);}catch{}
+ return true;
 }
 // Sequência de falas com pausa natural e vozes distintas quando disponíveis.
 // Não usa IA paga nem produz arquivo MP3; a qualidade depende das vozes instaladas.

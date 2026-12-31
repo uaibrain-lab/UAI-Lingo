@@ -11,7 +11,7 @@ assert.ok(!isCorrectForLocale({answer:'가방이 있어요'},'가방이있어요
 // Repetição de erro não pode mudar nota, XP nem agenda de revisão.
 assert.match(app,/if\(!q\.retry\)\{if\(correct\)\{run\.correct\+\+;[^]*?state\.reviews=recordReview/);assert.match(app,/total:runTotal\(\)/);
 // Praticar: revisão e treino livre; a lista completa de exercícios fica recolhida, e cada unidade traz a sua prática.
-assert.match(app,/<summary>Todos os exercícios<\/summary>/);assert.doesNotMatch(app,/Mais para praticar/);assert.match(app,/unitPractice\(u\)/);
+assert.match(app,/<h2>Exercícios<\/h2>/);assert.match(app,/PRACTICE_GROUPS/);assert.doesNotMatch(app,/Mais para praticar|<summary>Todos os exercícios/);assert.match(app,/finishPractice\(run\.lessonId\)/);assert.match(app,/unitPractice\(u\)/);
 // A prova não recebe teclado com as letras da resposta.
 const exam=app.slice(app.indexOf('function renderExam('),app.indexOf('function renderRun()'));assert.ok(!/\$\{[^}]*typeKeys\(q\)/.test(exam.slice(0,exam.indexOf('function makeRun'))));
 assert.match(app,/function savedRun\(\)/);assert.match(app,/addEventListener\('popstate'/);

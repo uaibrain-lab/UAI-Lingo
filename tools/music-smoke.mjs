@@ -38,7 +38,7 @@ await click('song-filter',{level:'todos'});
 await click('song-open',{id:'song-a1-world'});
 assert.match(main.innerHTML,/Teste de compreensão/);
 assert.doesNotMatch(main.innerHTML,/<iframe/);
-assert.match(main.innerHTML,/Carregar música/);
+assert.match(main.innerHTML,/Tocar a música/);
 await click('song-play');
 assert.match(main.innerHTML,/youtube-nocookie.com\/embed\/CaCSuzR4DwM/);
 selected=[0,0,0];await click('media-grade',{kind:'song'});

@@ -36,7 +36,7 @@ assert.match(main.innerHTML,/Do schools kill creativity?/);
 assert.doesNotMatch(main.innerHTML,/Welcome!/);
 await act('video-filter',{level:'todos'});
 await act('video-open',{id:'voa-welcome'});
-assert.match(main.innerHTML,/Carregar vídeo/);
+assert.match(main.innerHTML,/Assistir ao vídeo/);assert.match(main.innerHTML.indexOf('youtube-frame-area')<main.innerHTML.indexOf('Antes de assistir')?'ok':'x',/ok/,'o vídeo vem antes das tarefas');
 assert.doesNotMatch(main.innerHTML,/<iframe/);
 await act('video-play');
 assert.match(main.innerHTML,/youtube-nocookie.com\/embed\/heycg7D5VZw/);

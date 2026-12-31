@@ -21,6 +21,10 @@ on:
       - 'src/store.js'
       - 'sw.js'
       - 'tools/ui-review.mjs'
+      - 'tools/check-videos.mjs'
+      - 'src/youtube-library.js'
+      - 'src/music-library.js'
+      - 'src/video-assessments.js'
       - '.github/workflows/ui-review.yml'
   workflow_dispatch:
 permissions:
@@ -47,6 +51,9 @@ jobs:
           python3 -m http.server 8017 --bind 127.0.0.1 >/dev/null 2>&1 &
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:8017/ >/dev/null && break; sleep 1; done
           UI_REVIEW_URL=http://127.0.0.1:8017/ UI_REVIEW_APP_DIR=. node tools/ui-review.mjs
+      # Vídeos e músicas: confere se cada um ainda existe e aceita tocar dentro do app.
+      - if: always()
+        run: mkdir -p ui-review && timeout 300 node tools/check-videos.mjs > ui-review/videos.md 2>&1 || true
       - if: always()
         run: cat ui-review/report.md >> "$GITHUB_STEP_SUMMARY" || true
       - if: always()
