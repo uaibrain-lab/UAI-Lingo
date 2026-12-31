@@ -1545,3 +1545,6 @@ button.chest .chest-icon{animation:chestWiggle 1.6s ease-in-out infinite}
 .practice-more .practice-link-text small{font-size:13px;font-weight:500;line-height:1.35;color:var(--muted);background:none;padding:0;border-radius:0}
 .practice-more .practice-link::after{content:"›";font-size:22px;line-height:1;color:var(--muted)}
 .practice-more .practice-count{margin-left:0}
+/* ♫ ao lado do "Boa! Você acertou.": ouvir a resposta de novo, sem ocupar espaço. */
+.feedback-message .hear-answer{display:inline-grid;place-items:center;width:36px;height:36px;margin-left:8px;vertical-align:middle;border-radius:50%;border:1px solid currentColor;background:transparent;color:inherit;font-size:16px;line-height:1;opacity:.85}
+.feedback-message .hear-answer:hover{opacity:1}

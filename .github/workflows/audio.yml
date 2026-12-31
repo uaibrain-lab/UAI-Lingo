@@ -7,6 +7,7 @@ on:
     paths:
       - 'content/*.json'
       - 'content/*.json.gz'
+      - 'content/vocab/*.json'
       - 'src/diagnostic-bank.js'
       - 'src/assessment-banks.js'
       - 'src/audio-key.js'

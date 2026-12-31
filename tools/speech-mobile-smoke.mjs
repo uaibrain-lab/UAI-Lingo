@@ -36,3 +36,7 @@ console.log('speech mobile ok');
  if(!/"source": "\*\*\/\*\.@\(js\|mjs\|css\|json\|webmanifest\)"[\s\S]{0,120}"no-cache"/.test(fb))throw Error('scripts devem ter Cache-Control no-cache');
  if((fb.match(/media-src 'self' data: blob:/g)||[]).length!==2)throw Error('CSP deve permitir data: em media-src');
  console.log('PASS atualização sem cópia velha e som mudo liberado pela CSP');}
+// Som em todo exercício: a resposta no idioma toca ao corrigir e tem um ♫; tocar numa palavra ou par também soa.
+{const fs=await import('node:fs');const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8'),les=fs.readFileSync(new URL('../src/screens/lesson.js',import.meta.url),'utf8'),col=fs.readFileSync(new URL('../tools/collect-speech.mjs',import.meta.url),'utf8');
+ for(const [ok,what] of [[/function targetAnswer\(q\)/.test(app),'targetAnswer'],[app.includes("if(q.type!=='speak'&&lsGet('uai-autoplay')!=='0')sayTarget(targetAnswer(q));"),'toca ao corrigir'],[app.includes("action==='hear-answer'"),'botão ouvir resposta'],[app.includes('sayTarget(currentQ().tokens?.[i])'),'som ao montar'],[app.includes('sayTarget(currentQ().pairs?.[run.matchLeft]?.[0])'),'som ao associar'],[les.includes('data-action="hear-answer"'),'♫ na correção'],[col.includes("['order','type','speak'].includes(o.type)"),'respostas gravadas'],[col.includes('content/vocab/'),'palavras por tema gravadas']])if(!ok)throw Error('falta: '+what);
+ console.log('PASS som em todos os tipos de exercício');}
