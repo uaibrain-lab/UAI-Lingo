@@ -858,6 +858,46 @@ _ sin necesidad de verle el [nombre]
 text:
 Hace dos mil quinientos años era ya famoso en Grecia el poema de la Ilíada. Unos dicen que lo compuso Homero, el poeta ciego de la barba de rizos, que andaba de pueblo en pueblo cantando sus versos al compás de la lira, como hacían los aedas de entonces. Otros dicen que no hubo Homero, sino que el poema lo fueron componiendo diferentes cantores. Pero no parece que pueda haber trabajo de muchos en un poema donde no cambia el modo de hablar, ni el de pensar, ni el de hacer los versos, y donde desde el principio hasta el fin se ve tan claro el carácter de cada persona que puede decirse quién es por lo que dice o hace, sin necesidad de verle el nombre.
 
+@ quijote-6 | C2 | historia | Don Quijote, capítulo VI: el escrutinio de la librería | A:don_quijote_vol1_0706_librivox/quijote_vol1_05_cervantes_64kb.mp3 | https://archive.org/details/don_quijote_vol1_0706_librivox
+credit: Miguel de Cervantes, Don Quijote de la Mancha, primera parte (1605), voluntários do LibriVox · domínio público
+intro: O começo do capítulo VI: enquanto dom Quixote dorme, o padre, o barbeiro, a sobrinha e a ama entram na biblioteca para decidir quais livros de cavalaria queimar. A gravação abre com um aviso do LibriVox, o título do capítulo e a frase “El cual aún todavía dormía”; o trecho abaixo vem logo depois. O espanhol é do século XVII.
+? ¿Qué pidió el cura a la sobrina? | Las llaves del cuarto de los libros | Un vaso de agua | Los papeles de don Quijote | Permiso para entrar en la casa
+= “Pidió las llaves, a la sobrina, del aposento donde estaban los libros”.
+? ¿Qué hallaron en el aposento? | Más de cien libros grandes y otros pequeños | Unas armas viejas y oxidadas | Un encantador escondido | Solo unos pocos libros de misa
+= “hallaron más de cien cuerpos de libros grandes, muy bien encuadernados, y otros pequeños”.
+? ¿Para qué trajo el ama agua bendita? | Para echar a los encantadores de los libros | Para limpiar el polvo del cuarto | Para curar a don Quijote | Para regar las plantas del patio
+= “rocíe este aposento, no esté aquí algún encantador de los muchos que tienen estos libros”.
+? ¿Qué decidió hacer el licenciado? | Mirar los libros uno a uno antes de quemarlos | Quemarlos todos sin mirarlos | Guardarlos para leerlos él | Devolverlos a la librería del pueblo
+= Mandou o barbeiro passar os livros um a um, porque alguns talvez não merecessem o fogo.
+_ y ella se las dio de muy buena [gana]
+_ con una escudilla de agua bendita y un [hisopo]
+_ que no mereciesen castigo de [fuego]
+* el aposento = o aposento, o quarto
+* la priesa = a pressa (forma antiga de “prisa”)
+* el hisopo = o hissope, para espalhar água benta
+text:
+Pidió las llaves, a la sobrina, del aposento donde estaban los libros, autores del daño, y ella se las dio de muy buena gana. Entraron dentro todos, y la ama con ellos, y hallaron más de cien cuerpos de libros grandes, muy bien encuadernados, y otros pequeños; y, así como el ama los vio, volvióse a salir del aposento con gran priesa, y tornó luego con una escudilla de agua bendita y un hisopo, y dijo: —Tome vuestra merced, señor licenciado: rocíe este aposento, no esté aquí algún encantador de los muchos que tienen estos libros, y nos encanten, en pena de las que les queremos dar echándolos del mundo. Causó risa al licenciado la simplicidad del ama, y mandó al barbero que le fuese dando de aquellos libros uno a uno, para ver de qué trataban, pues podía ser hallar algunos que no mereciesen castigo de fuego.
+
+@ rinconete | C2 | historia | Novelas ejemplares: Rinconete y Cortadillo | A:novelas_ejemplares_1110_librivox/novelasejemplares_21_cervantes_64kb.mp3 | https://archive.org/details/novelas_ejemplares_1110_librivox
+credit: Miguel de Cervantes, Novelas ejemplares (1613), voluntários do LibriVox · domínio público
+intro: O começo de “Rinconete e Cortadillo”: dois rapazes pobres se encontram numa venda na estrada para a Andaluzia. A gravação abre com um aviso do LibriVox e o título; o trecho abaixo vem logo depois. O espanhol é do século XVII.
+? ¿Dónde se encontraron los dos muchachos? | En una venta en el camino a Andalucía | En una plaza de Sevilla | En la casa de un hidalgo | En un barco rumbo a América
+= “En la venta del Molinillo… como vamos de Castilla a la Andalucía”.
+? ¿Qué edad tenían? | Uno de catorce o quince, el otro no más de diecisiete | Los dos tenían veinte años | Eran niños de diez años | Uno era joven y el otro ya viejo
+= “de hasta edad de catorce a quince años, el uno, y el otro no pasaba de diecisiete”.
+? ¿Cómo iban vestidos? | Con ropa rota y vieja | Con ropa de caballeros ricos | Con uniforme de soldados | Con ropa nueva de fiesta
+= “muy descosidos, rotos y maltratados”; nem capa tinham.
+? ¿Qué llevaba uno de ellos en la cabeza? | Una montera verde de cazador | Un casco de hierro | Una corona de flores | Nada, iba sin sombrero
+= “Traía el uno montera verde de cazador.”
+_ un día de los calorosos del [verano]
+_ descosidos, rotos y [maltratados]
+_ Traía el uno montera verde de [cazador]
+* la venta = a estalagem de estrada
+* descosido = descosturado
+* las medias de carne = “meias de carne”: sem meias, com as pernas de fora (ironia)
+text:
+En la venta del Molinillo, que está puesta en los fines de los famosos campos de Alcudia, como vamos de Castilla a la Andalucía, un día de los calorosos del verano se hallaron en ella acaso dos muchachos de hasta edad de catorce a quince años, el uno, y el otro no pasaba de diecisiete. Ambos de buena gracia, pero muy descosidos, rotos y maltratados. Capa, no la tenían; los calzones eran de lienzo, y las medias de carne; bien es verdad que lo enmendaban los zapatos, porque los de uno eran alpargates tan traídos como llevados, y los del otro picados y sin suelas, de manera que más le servían de cormas, que de zapatos. Traía el uno montera verde de cazador. El otro un sombrero sin toquilla, bajo de copa y ancho de falda.
+
 @ victor-pey | B1 | entrevista | Cien años y cuatro días | W:6/62/V%C3%ADctor_Pey_04-09-2015_ES.ogg | https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Pey_04-09-2015_ES.ogg
 credit: Víctor Pey; gravação de Marco Correa · CC BY-SA 4.0
 intro: Víctor Pey, engenheiro nascido na Espanha e radicado no Chile, conta a própria vida aos 100 anos. Ele menciona a guerra.
