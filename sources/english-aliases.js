@@ -322,6 +322,9 @@ export const ENGLISH_TYPE_ALIASES={
 };
 // Ordenar palavras: outras ordens naturais com as mesmas palavras (advérbio de tempo ou oração com if no começo ou no fim).
 export const ENGLISH_ORDER_ALIASES={
+ "I am walking right now":["Right now I am walking"],
+ "Then I took the bus":["I then took the bus"],
+ "You do not have to book on weekdays":["On weekdays you do not have to book"],
  "It is cold today":["Today it is cold"],
  "It will rain tomorrow":["Tomorrow it will rain"],
  "She is flying next week":["Next week she is flying"],
