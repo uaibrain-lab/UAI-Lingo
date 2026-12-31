@@ -255,6 +255,9 @@ async function runExtras(device){
   await click(page,'[data-action="select-course"][data-id="fr-pt-a1"]');await click(page,'[data-action="begin-zero"]');
   await page.evaluate(()=>navigator.serviceWorker.ready).catch(()=>{});await page.reload({waitUntil:'domcontentloaded'});await page.waitForSelector('#app :is(.layout,.welcome-learning,.picker)',{timeout:15000});
   await go(page,'ajustes');
+  // Todos os grupos de Ajustes abertos, para conferir o espaçamento entre campos, textos e botões.
+  await page.evaluate(()=>document.querySelectorAll('details.settings-group').forEach(d=>d.open=true));await audit(page,'27-ajustes-aberto',device);
+  await page.evaluate(()=>document.querySelectorAll('details.settings-group').forEach(d=>d.open=false));
   await click(page,'details[data-settings="offline"] > summary');
   if(await click(page,'[data-action="offline-download"]')){
    await page.waitForFunction(()=>/Pronto|Não foi possível/.test(document.getElementById('offline-status')?.textContent||''),null,{timeout:120000}).catch(()=>{});

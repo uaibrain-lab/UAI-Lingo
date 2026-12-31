@@ -1029,7 +1029,7 @@ body.is-offline .run-header,body.is-offline .exam-page .study-top{top:calc(26px 
 /* r53: grupos de Ajustes fechados sem espaço vazio embaixo do título. */
 .settings-group:not([open]){gap:0}
 .settings-group:not([open])::details-content{display:none}
-.settings-body .btn+p,.settings-body .btn+.muted{margin-top:8px}
+
 /* r57: links "Abrir … ↗" das fontes externas com alvo de toque de 44 px. */
 .video-external a{display:inline-flex;align-items:center;min-height:44px}
 /* r58: simulado TCF com o celular deitado: o bloco "Escute" vira uma linha e sobra espaço para as alternativas. */
@@ -1521,3 +1521,17 @@ button.chest .chest-icon{animation:chestWiggle 1.6s ease-in-out infinite}
 .level-media-item>span:first-child{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--purple) 16%,var(--surface));font-size:18px;flex:none}
 .level-media-item>span:last-child{display:grid;gap:2px}.level-media-item small{color:var(--muted);font-size:12px}
 @media(min-width:851px){.level-media-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Ajustes: cada grupo empilha seus itens com o mesmo respiro (31/12). Antes, parágrafos, campos e botões
+   vinham colados uns nos outros, porque cada um tinha uma margem diferente ou nenhuma. */
+.settings-body{display:grid;gap:14px;padding:2px 20px 22px}
+.settings-body>*{margin:0}
+.settings-body>.btn:not(.wide){justify-self:start}
+.settings-body .form-label{display:grid;gap:8px;margin:0}
+.settings-body .creator-preferences{margin:6px 0 0;padding:14px 0 0}
+.settings-body .creator-preferences[open]{display:grid;gap:12px}
+.settings-body .creator-preferences>*{margin:0}
+.settings-body .account-form{margin:0;gap:12px}
+.settings-body .account-form>p{margin:0}
+.settings-body .mic-test{padding:10px 12px;border-radius:10px;background:var(--surface-2);font-size:13px}
+.settings-body small.muted{display:block;line-height:1.5}
+.settings-foot{margin:26px 0 8px}
