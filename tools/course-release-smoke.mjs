@@ -15,3 +15,9 @@ const app=appSource();
 assert.match(app,/function catalogCourses\(\)/);assert.match(app,/const all=catalogCourses\(\)/);assert.match(app,/<small>Em desenvolvimento<\/small>/);
 assert.match(read('sw.js'),/\.\/src\/course-release\.js/);assert.match(read('README.md'),/course-release\.js/);
 console.log(`PASS línguas liberadas: ${sampleCourses.filter(c=>isReleased(c.id)).length} de ${sampleCourses.length} (acima de ${RELEASE_MIN}%)`);
+// Os cursos de imersão do FreeLingo saíram do app (31/12/2026): nem catálogo, nem crédito no rodapé de Ajustes.
+{const fs=await import('node:fs');const app=fs.readFileSync(new URL('../src/app.js',import.meta.url),'utf8'),set=fs.readFileSync(new URL('../src/screens/settings.js',import.meta.url),'utf8');
+ if(!app.includes("const removedCourse=id=>/^fl-/.test(String(id||''));")||!app.includes('allCourses().filter(c=>!removedCourse(c.id))'))throw Error('cursos fl- devem sair do catálogo');
+ if(!app.includes('c.id===state.settings.courseId&&!removedCourse(c.id)'))throw Error('quem estava num curso fl- volta ao inglês');
+ if(set.includes('Imersão adaptada do FreeLingo'))throw Error('rodapé não deve citar a imersão do FreeLingo');
+ console.log('PASS imersão do FreeLingo fora do app');}

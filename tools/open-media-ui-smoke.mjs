@@ -18,7 +18,7 @@ const act=async(action,dataset={})=>{handlers.click({target:{closest:()=>({datas
 await until(()=>main.innerHTML.includes('Seus idiomas'),'catálogo inicial');
 let variants=0,players=0;
 const labels={music:'Música',podcast:'Podcast',video:'Vídeo',audio:'Áudio'};
-for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.id))){
+for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.id)&&!c.id.startsWith('fl-'))){
  const list=mediaForLang(courseLang(course.locale));
  await act('select-course',{id:course.id});
  await until(()=>document.documentElement.dataset.courseLocale===course.locale&&main.innerHTML.includes('data-action="begin-zero"'),'seleção '+course.id);
@@ -89,5 +89,5 @@ for(const course of sampleCourses.filter(c=>!['en-pt-a1','fr-pt-a1'].includes(c.
  await until(()=>main.innerHTML.includes('Seus idiomas'),'retorno aos idiomas');
  variants++;
 }
-assert.equal(variants,sampleCourses.length-2);
+assert.equal(variants,sampleCourses.filter(c=>!c.id.startsWith('fl-')).length-2);
 console.log('PASS: página Fontes, links externos seguros, contagem/categoria e navegação em '+variants+' variantes de cursos; '+players+' ativações verificadas, sem player automático.');

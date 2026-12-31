@@ -198,7 +198,10 @@ const hasFrenchAteliers=()=>course().id==='fr-pt-a1';
 const hasSpanishGrammar=()=>course().id==='es-pt-a1';
 // Cursos com a página Léxico e cultura.
 const hasCulturePage=()=>course().id==='fr-pt-a1'||hasEnglishExtras()||hasSpanishGrammar();
-const course=()=>allCourses().find(c=>c.id===state.settings.courseId)||sampleCourses[0];
+// Cursos de imersão vindos do FreeLingo (japonês, russo, mandarim) saíram do app em 31/12/2026, a pedido dele: quase nada
+// era aproveitável sem tradução. Os pacotes seguem no repositório; quem estava num deles volta ao inglês, e o histórico fica salvo.
+const removedCourse=id=>/^fl-/.test(String(id||''));
+const course=()=>allCourses().find(c=>c.id===state.settings.courseId&&!removedCourse(c.id))||sampleCourses[0];
 const lessons=()=>allLessons(course());
 const completed=()=>completedMap(state.sessions,course().id,state.waivers||[],state.mastery||{},course().units);
 const totalCourses=()=>allCourses().length;
@@ -855,7 +858,7 @@ function courseList(){const rank=c=>c.coverage==='immersion'&&!c.merged&&!PT_PAC
  return `${all.length>6?'<label class="course-filter"><span class="sr-only">Buscar idioma</span><input id="course-filter" type="search" autocomplete="off" placeholder="Buscar idioma"></label>':''}<div class="course-list">${a.map(row).join('')}</div>${b.length?`<h2 class="course-group">Imersão</h2><div class="course-list">${b.map(row).join('')}</div>`:''}<p id="course-none" class="muted" role="status" hidden>Nenhum idioma encontrado.</p>`;}
 // Línguas abaixo de 75% de desenvolvimento ficam fora da lista (course-release.js), exceto a atual e as que a pessoa já começou.
 const builtInCourse=c=>sampleCourses.some(x=>x.id===c.id);
-function catalogCourses(){return allCourses().filter(c=>!builtInCourse(c)||isReleased(c.id)||state.settings.authorMode||!firstVisit()&&(course().id===c.id||state.sessions.some(x=>x.courseId===c.id)||Boolean(state.courseOnboarding?.[c.id])));}
+function catalogCourses(){return allCourses().filter(c=>!removedCourse(c.id)).filter(c=>!builtInCourse(c)||isReleased(c.id)||state.settings.authorMode||!firstVisit()&&(course().id===c.id||state.sessions.some(x=>x.courseId===c.id)||Boolean(state.courseOnboarding?.[c.id])));}
 function firstVisit(){return lsGet('uai-picked')!=='1'&&!state.sessions.length&&!Object.keys(state.courseOnboarding||{}).length&&!(state.waivers||[]).length;}
 function readingStored(id,part){return state.writing?.[`advanced-reading:${id}:${part}`]||'';}
 function renderAdvancedReading(){

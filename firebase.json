@@ -34,7 +34,10 @@
       "audit/**",
       "screenshots/**",
       "docs/**",
-      "ui-review/**"
+      "ui-review/**",
+      "content/fl-*",
+      "content/pt/fl-*",
+      "content/chars/**"
     ],
     "headers": [
       {
