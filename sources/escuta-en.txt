@@ -779,6 +779,26 @@ _ admirably balanced [mind]
 text:
 To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind.
 
+@ dorian-preface | C2 | historia | The Picture of Dorian Gray: the preface | A:picture_dorian_gray_1204_librivox/pictureofdoriangray_00_wilde_64kb.mp3 | https://archive.org/details/picture_dorian_gray_1204_librivox
+credit: Oscar Wilde, The Picture of Dorian Gray (1891), voluntários do LibriVox · domínio público
+intro: O prefácio de “O Retrato de Dorian Gray”, feito de frases curtas sobre arte. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois. A faixa inteira tem pouco mais de três minutos.
+? According to Wilde, what is the artist? | The creator of beautiful things | A critic of other people's work | A teacher of morals | A collector of old paintings
+= “The artist is the creator of beautiful things.”
+? What is the aim of art? | To show the art and hide the artist | To make the artist famous | To teach people how to live | To copy nature exactly
+= “To reveal art and conceal the artist is art’s aim.”
+? What does criticism really reveal? | Something about the critic himself | The true value of the work | The artist's intentions | Nothing at all
+= “a mode of autobiography”: a crítica fala de quem critica.
+? What does Wilde say about people who find ugly meanings in beautiful things? | They are corrupt, and not charming | They are the best critics | They understand art deeply | They should become artists themselves
+= “corrupt without being charming”.
+_ the creator of beautiful [things]
+_ conceal the artist is art’s [aim]
+_ a mode of [autobiography]
+* to conceal = esconder
+* aim = objetivo
+* charming = encantador
+text:
+The artist is the creator of beautiful things. To reveal art and conceal the artist is art’s aim. The critic is he who can translate into another manner or a new material his impression of beautiful things. The highest as the lowest form of criticism is a mode of autobiography. Those who find ugly meanings in beautiful things are corrupt without being charming.
+
 @ pride | C1 | historia | Pride and Prejudice: the opening | A:pride_and_prejudice_librivox/prideandprejudice_01-03_austen_64kb.mp3 | https://archive.org/details/pride_and_prejudice_librivox
 credit: Jane Austen, voluntários do LibriVox · domínio público
 intro: A abertura do romance, com sua ironia famosa. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
