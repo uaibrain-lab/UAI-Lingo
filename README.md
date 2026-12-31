@@ -6,7 +6,7 @@ Aplicativo gratuito e de código aberto para aprender idiomas, que funciona sem 
 
 > Atualização: o app tem 8 cursos. Espanhol, italiano e alemão agora são um curso só por idioma (9 lições em português seguidas do material do A1 ao C2); o progresso salvo é migrado. Os cursos importados de inglês (britânico e americano), francês, português (Brasil e Portugal), coreano, polonês, holandês, sueco, dinamarquês, finlandês, tcheco, croata e romeno foram removidos. Números de versões anteriores abaixo podem contar com eles.
 
-O catálogo incorpora o conteúdo curricular estático do [FreeLingo](https://github.com/ArtCC/freelingo) (revisão `3eb525375ca7285c8443dc1fd66bd39321332970`) sob a licença AGPL-3.0, autorizada pelo proprietário do projeto.
+Os cursos de inglês, francês e espanhol são do próprio projeto. Do [FreeLingo](https://github.com/ArtCC/freelingo) (revisão `3eb525375ca7285c8443dc1fd66bd39321332970`, AGPL-3.0) o app publicado usa só parte do vocabulário por tema de inglês e francês (palavra, pronúncia e frase de exemplo; as traduções são do projeto). Detalhes em [NOTICE.md](NOTICE.md).
 
 - **20 variantes / 18 idiomas**, 120 pacotes de nível, 960 unidades originais + 120 unidades de revisão, 6.334 lições e 70.946 exercícios do adaptador (incluem 2.595 questões do banco original).
 - 2.528 tópicos de gramática, 20.418 entradas de vocabulário, 5.917 expressões de uso. Conteúdo de imersão no idioma-alvo, com interface e instruções em português; não são traduções PT-BR inéditas nem certificações de nível.
