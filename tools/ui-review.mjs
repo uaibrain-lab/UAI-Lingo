@@ -446,6 +446,8 @@ async function runDevice(device){
    }
   }
   for(const [route,label] of [['praticar','13-praticar'],['progresso','13b-progresso'],['ajustes','14-ajustes'],['cursos','15-idiomas'],['plano','16-plano']]){await go(page,route);await audit(page,label,device);}
+  // Lista de exercícios do Praticar (fica abaixo da dobra no celular).
+  await go(page,'praticar');await page.evaluate(()=>document.querySelector('.practice-more')?.scrollIntoView({block:'start'}));await audit(page,'13c-praticar-exercicios',device);
   if(device.name==='360-claro'||device.name==='360-escuro'){// Projeto final A1: texto de leitura nos dois temas.
    await go(page,'praticar');if(await click(page,'[data-action="milestone-open"]')){await page.waitForTimeout(400);await audit(page,'13c-projeto-final',device);
     if(await page.locator('.reading-passage').count()){await page.locator('.reading-passage').first().scrollIntoViewIfNeeded().catch(()=>{});await page.evaluate(()=>window.scrollBy(0,-60));await audit(page,'13d-projeto-final-texto',device);}}}
