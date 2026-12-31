@@ -1508,3 +1508,8 @@ button.chest .chest-icon{animation:chestWiggle 1.6s ease-in-out infinite}
 .finish-practice>div{display:flex;flex-wrap:wrap;gap:var(--space-2)}
 .practice-group+.practice-group{margin-top:var(--space-4)}.practice-group h3{font-size:14px;color:var(--muted);margin:0 0 var(--space-2);font-weight:800;letter-spacing:.02em}
 .video-consent{display:grid;justify-items:center;gap:var(--space-2);padding:var(--space-5) var(--space-4);text-align:center}
+/* r301: avaliação pelo Tutor embaixo das respostas abertas */
+.ai-fb{display:grid;gap:var(--space-2);justify-items:start;margin-top:var(--space-2)}
+.ai-fb-out{margin:0;padding:var(--space-3);border-radius:12px;background:color-mix(in srgb,var(--purple) 10%,var(--surface));white-space:pre-wrap;color:var(--text)!important;font-size:13px;line-height:1.6;width:100%}
+.ai-fb-out.is-error{background:var(--surface-2);color:var(--muted)!important}
+.ai-fb-note{color:var(--muted2);font-size:11px}

@@ -1,11 +1,11 @@
 // Keep this list in sync with the generated course manifest; see tools/build-course-packs.mjs.
-const CACHE='uaibrain-linguas-v676-natural-20261226-r530';
+const CACHE='uaibrain-linguas-v676-natural-20261226-r531';
 // Higher-level French packs are cached on demand to preserve English-first install speed.
 // Módulo de caracteres (kana, kanji, hanzi): baixado sob demanda e mantido offline depois.
 const CHARACTER_ASSETS=/\/(?:content\/(?:(?:chars|pt|en|vocab|tcf|simulado|real|oficinas|fala)\/|outline-)[a-z0-9-]+\.json|open-media-catalog\.js|tcf\.js|simulado\.js|escuta-real\.js|oficinas\.js|fala\.js|vendor\/hanzi-writer\.esm\.js|character-(?:lab|data|art)\.js)$/;
 const OPTIONAL_FRENCH_LEVELS=['a2','b1','b2','c1','c2'];
 const SHELL=[
- './','./index.html','./privacidade.html','./styles.css','./src/app.js','./src/screens/home.js','./src/screens/lesson.js','./src/screens/settings.js','./src/screens/studio.js','./src/screens/media.js','./src/rewards.js','./src/tutor-cloud.js','./src/firebase-shared.js','./src/data.js','./src/course-validate.js','./src/course-manifest.js',
+ './','./index.html','./privacidade.html','./styles.css','./src/app.js','./src/screens/home.js','./src/screens/lesson.js','./src/screens/settings.js','./src/screens/studio.js','./src/screens/media.js','./src/rewards.js','./src/tutor-cloud.js','./src/ai-feedback.js','./src/firebase-shared.js','./src/data.js','./src/course-validate.js','./src/course-manifest.js',
  './src/keyboard-navigation.js','./src/learning.js','./src/store.js','./src/persistence-snapshot.js','./src/speech.js','./src/placement.js','./src/diagnostic-bank.js',
  './src/curriculum.js','./src/study-plan.js','./src/review-queue.js','./src/auto-sync.js','./src/tutor.js','./src/tutor-course.js','./src/tutor-assets.js','./src/tutor-worker.js','./src/francais-culture-parcours.js','./src/english-parcours.js','./src/english-sons.js','./src/francais-sons-parcours.js','./src/english-sons-parcours.js','./src/spanish-sons-parcours.js','./src/spanish-sons.js','./src/spanish-parcours.js','./src/francais-lexique-culture.js','./firebase-config.js','./src/firebase-sync.js','./src/firebase-emulator-mode.js','./src/account-sync-model.js','./src/sync-v2-model.js','./src/sync-v2-engine.js','./src/open-media-catalog.js','./src/skills.js',
  './src/assessment-feedback.js','./src/error-detective.js','./src/lesson-search.js','./src/writing-rubrics.js','./src/francais-grammaire-parcours.js',

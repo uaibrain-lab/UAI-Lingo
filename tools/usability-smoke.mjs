@@ -18,7 +18,7 @@ assert.match(app,/function savedRun\(\)/);assert.match(app,/addEventListener\('p
 console.log('usability-smoke ok');
 // Foco e anúncio: a tela é redesenhada inteira, então isto não pode sumir.
 const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');assert.match(html,/id="sr-live"[^>]*aria-live/);
-assert.match(app,/renderPage\(\);syncLayer\(\);settleFocus\(token\)/);assert.match(app,/back\.inert=true/);assert.match(app,/back\.inert=false/);
+assert.match(app,/renderPage\(\);decorateFeedback\([^;]*\);syncLayer\(\);settleFocus\(token\)/);assert.match(app,/back\.inert=true/);assert.match(app,/back\.inert=false/);
 // Deslizes de digitação: segunda chance, nunca acerto automático.
 const nm=(a,b,l)=>nearMiss({answer:a},b,l);
 assert.equal(nm('Je suis étudiant.','je suis etudiant','fr-FR'),'accent');assert.equal(nm('I am a student.','I am a studant','en-US'),'typo');assert.equal(nm('student','stduent','en-US'),'typo');
