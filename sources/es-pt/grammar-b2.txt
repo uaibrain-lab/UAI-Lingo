@@ -276,7 +276,7 @@ Em textos acadêmicos prefira atenuar (*parece que*); só use *sin duda* com cer
 - **Mais-que-perfeito**: o que veio antes: *Nunca había sentido tanto miedo.*
 - **Perfeito**: comentário de hoje: *Es la historia más aterradora que he vivido.*
 = Era una noche oscura. El viento soplaba con fuerza. De repente, escuché un ruido. Alguien había entrado en la casa. | Era uma noite escura. O vento soprava forte. De repente, ouvi um barulho. Alguém tinha entrado na casa.
-= Napoleón nace en Córcega en 1769. A los dieciséis años ingresa en la academia militar. | Napoleão nasce na Córsega em 1769. Aos dezesseis anos entra na academia militar.
+= Napoleón nace en Córcega en 1769. A los dieciséis años ya es oficial de artillería. | Napoleão nasce na Córsega em 1769. Aos dezesseis anos já é oficial de artilharia.
 = Cuando llegué a la estación, el tren ya había salido, así que tuve que esperar dos horas. | Quando cheguei à estação, o trem já tinha saído, então tive que esperar duas horas.
 = Hacía un frío terrible y nevaba sin parar; aun así, decidimos salir a buscarlo. | Fazia um frio terrível e nevava sem parar; mesmo assim, decidimos sair para procurá-lo.
 ! Era una noche oscura. De repente, se escuchaba un ruido. → Era una noche oscura. De repente, se escuchó un ruido. (o acontecimento pontual vai no indefinido)

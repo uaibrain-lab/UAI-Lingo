@@ -319,7 +319,7 @@ export const NATURAL_ES_PHRASEBOOK={
  // C2
  [P+'grammar-edicion-b6f2073f731f']:{intro:'Quem edita textos tem jargão próprio: esto chirría, hay un dequeísmo, sobra una coma, reformúlalo que queda farragoso.',lines:[
   L('Esta frase chirría un poco.','Esta frase soa estranha.','Chirriar é ranger e, por extensão, soar mal num texto.'),
-  L('Aquí hay un dequeísmo: es pienso que, no pienso de que.','Aqui tem um dequeísmo: é pienso que, não pienso de que.','O dequeísmo é pôr de antes de que sem necessidade: pienso de que.','neutro'),
+  L('Aquí hay un dequeísmo: lo correcto es «pienso que», no «pienso de que».','Aqui tem um dequeísmo: o correto é “pienso que”, não “pienso de que”.','O dequeísmo é pôr de antes de que sem necessidade: pienso de que.','neutro'),
   L('Sobra una coma entre sujeto y verbo.','Sobra uma vírgula entre sujeito e verbo.','Sobrar é estar sobrando; a vírgula entre sujeito e verbo é erro clássico.','neutro'),
   L('Queda farragoso, reformúlalo.','Ficou pesado, reformula.','Farragoso é confuso e pesado; reformúlalo = reescreve.')],
   quiz:Q('O que é “dequeísmo”?','Usar “de que” onde a norma pede só “que”.',['Omitir o “de” obrigatório.','Usar “que” duas vezes.','Trocar “que” por “cual”.'],'Dequeísmo é pôr de antes de que sem necessidade, como em pienso de que.')},
@@ -343,7 +343,7 @@ export const NATURAL_ES_PHRASEBOOK={
   quiz:Q('O que significa “chavales” na Espanha?','Jovens, garotada.',['Velhos, idosos.','Professores.','Turistas estrangeiros.'],'Chaval ou chavala é jovem, garoto, na Espanha; chavales é o plural.')},
  [P+'phrasebook-rhetoric-c2-part-1-45a6b29a23e2']:{intro:'A retórica também vive na fala: perguntas retóricas, ironia e repetição aparecem em discussões de bar tanto quanto em discursos.',lines:[
   L('¿Y qué quieres que te diga?','E o que você quer que eu diga?','¿Qué quieres que te diga? é pergunta retórica de resignação.'),
-  L('Sí, sí, y los cerdos vuelan.','Claro, e porco voa.','Y los cerdos vuelan é ironia para dizer que não acredita.','gíria'),
+  L('Sí, sí, y yo me lo creo.','Sei, e eu acredito.','Y yo me lo creo, dito com ironia, quer dizer que você não acredita em nada daquilo.','gíria'),
   L('Una y otra vez, siempre lo mismo.','De novo e de novo, sempre a mesma coisa.','Una y otra vez é “de novo e de novo”, repetição enfática.'),
   L('No es por nada, pero te lo dije.','Não é por nada, mas eu te avisei.','No es por nada, pero… é fórmula irônica antes de uma alfinetada.')],
   quiz:Q('Qual frase expressa ironia para negar algo?','Sí, claro, y yo soy el Papa.',['Sí, claro, el Papa lo dice.','Sí, el Papa soy claro.','Claro que sí, yo Papa.'],'Y yo soy el Papa é fórmula irônica para dizer que não acredita.')},

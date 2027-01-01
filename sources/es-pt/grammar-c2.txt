@@ -43,7 +43,7 @@ Cada fato se situa em relação a um **ponto de referência**; não se recua o t
 - Gerúndios e particípios absolutos.
 - Figuras: metáfora, personificação, sinestesia.
 - Arcaísmos para evocar época: *veíase*.
-= Del salón en el ángulo oscuro, de su dueño tal vez olvidada, silenciosa y cubierta de polvo veíase el arpa. | No canto escuro do salão, talvez esquecida pelo dono, silenciosa e coberta de pó, via-se a harpa.
+= Del salón en el ángulo oscuro, de su dueño tal vez olvidada, silenciosa y cubierta de polvo, veíase el arpa. | No canto escuro do salão, talvez esquecida pelo dono, silenciosa e coberta de pó, via-se a harpa.
 = Macondo era entonces una aldea de veinte casas de barro y cañabrava construidas a la orilla de un río de aguas diáfanas. | Macondo era então uma aldeia de vinte casas de barro e taquara, à beira de um rio de águas cristalinas.
 = La luz, efímera y temblorosa, se deslizaba por los muros del convento. | A luz, efêmera e trêmula, deslizava pelos muros do convento.
 = Terminada la cena, los invitados salieron al jardín. | Terminado o jantar, os convidados saíram para o jardim.
@@ -244,7 +244,7 @@ Expressões do dia a dia: *me sabe mal* (fico sem graça), *no me da la vida* (n
 - **RAE** (1713) e **ASALE** (23 academias) descrevem a norma; o **Instituto Cervantes** promove a língua.
 - O espanhol é **policêntrico**: há várias normas cultas.
 - É oficial em cerca de 20 países; o México tem o maior número de falantes.
-= La ASALE, que reúne a 23 academias, publicó la Nueva gramática de la lengua española, primera gramática panhispánica. | A ASALE, que reúne 23 academias, publicou a Nova gramática da língua espanhola, a primeira gramática pan-hispânica.
+= La ASALE, que reúne a las academias de la lengua española, publicó la Nueva gramática de la lengua española, primera gramática panhispánica. | A ASALE, que reúne as academias da língua espanhola, publicou a Nova gramática da língua espanhola, a primeira gramática pan-hispânica.
 = El español es una lengua policéntrica: tan válido es el yeísmo de Buenos Aires como la distinción de Madrid. | O espanhol é policêntrico: o yeísmo de Buenos Aires vale tanto quanto a distinção de Madri.
 = El Instituto Cervantes estima que en 2060 Estados Unidos será el segundo país hispanohablante del mundo. | O Instituto Cervantes estima que em 2060 os Estados Unidos serão o segundo país de fala espanhola do mundo.
 = El Instituto Cervantes tiene centros en decenas de países para enseñar español. | O Instituto Cervantes tem centros em dezenas de países para ensinar espanhol.
@@ -257,7 +257,7 @@ Expressões do dia a dia: *me sabe mal* (fico sem graça), *no me da la vida* (n
 - **EUA**: segunda língua mais falada, sem oficialidade federal para o espanhol.
 
 **Diglossia**: duas línguas com prestígio desigual.
-= En Paraguay, el guaraní no solo es cooficial sino que es lengua de uso cotidiano para más del 80 % de la población, un caso único en América. | No Paraguai, o guarani é cooficial e usado no dia a dia por mais de 80% da população, caso único na América.
+= En Paraguay, el guaraní no solo es cooficial sino que es lengua de uso cotidiano para la mayoría de la población, un caso único en América. | No Paraguai, o guarani é cooficial e usado no dia a dia pela maioria da população, caso único na América.
 = La Ley de Normalización Lingüística de Galicia establece el gallego como lengua propia de la comunidad, junto al castellano como oficial del Estado. | A Lei de Normalização Linguística da Galícia define o galego como língua própria da comunidade, ao lado do castelhano, oficial do Estado.
 = En México, más de 7 millones de personas hablan una lengua indígena, pero muchas de estas lenguas están en peligro de extinción por falta de políticas efectivas de revitalización. | No México, mais de 7 milhões falam uma língua indígena, mas muitas estão ameaçadas por falta de políticas de revitalização.
 = En Cataluña, el catalán y el castellano son lenguas oficiales. | Na Catalunha, o catalão e o castelhano são línguas oficiais.
