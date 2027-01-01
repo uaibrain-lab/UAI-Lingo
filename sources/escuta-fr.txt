@@ -961,6 +961,46 @@ _ sur le fourneau de la [cuisine]
 text:
 Le 24 mai 1863, un dimanche, mon oncle, le professeur Lidenbrock, revint précipitamment vers sa petite maison située au numéro 19 de König-strasse, l'une des plus anciennes rues du vieux quartier de Hambourg. La bonne Marthe dut se croire fort en retard, car le dîner commençait à peine à chanter sur le fourneau de la cuisine.
 
+@ blondine | A1 | historia | Blondine: le roi, la reine et la princesse | A:nouveaux_contes_de_fees_pour_les_petits_enfants_ezwa_0810_librivox/nvxcontesdefees_01_segur_64kb.mp3 | https://archive.org/details/nouveaux_contes_de_fees_pour_les_petits_enfants_ezwa_0810_librivox
+credit: Comtesse de Ségur, Nouveaux contes de fées pour les petits enfants (1857), voluntários do LibriVox · domínio público
+intro: O começo de um conto de fadas para crianças pequenas: um rei bom, uma rainha boa e a princesa Blondine. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois. Basta ouvir o primeiro minuto.
+? Comment s'appelle le roi ? | Bénin | Doucette | Blondine | Minon
+= « Il y avait un roi qui s'appelait Bénin ».
+? Pourquoi tout le monde aime le roi ? | Il est bon | Il est riche | Il est grand | Il est jeune
+= « tout le monde l'aimait, parce qu'il était bon ».
+? Pourquoi la princesse s'appelle Blondine ? | Elle a les cheveux blonds | Elle aime les fleurs | Sa maman s'appelle Blonde | Elle a les yeux bleus
+= « à cause de ses magnifiques cheveux, blonds ».
+? Qu'est-ce qui arrive à la reine ? | Elle meurt | Elle part en voyage | Elle a un fils | Elle devient une fée
+= « Malheureusement la reine mourut peu de mois après la naissance de Blondine ».
+_ un roi qui s'appelait [Bénin]
+_ Sa femme, la reine [Doucette]
+_ le roi pleura beaucoup et [longtemps]
+* le roi, la reine = o rei, a rainha
+* les méchants = as pessoas más
+* il pleura = ele chorou
+text:
+Il y avait un roi qui s'appelait Bénin; tout le monde l'aimait, parce qu'il était bon; les méchants le craignaient, parce qu'il était juste. Sa femme, la reine Doucette, était aussi bonne que lui. Ils avaient une petite princesse qui s'appelait Blondine à cause de ses magnifiques cheveux, blonds, et qui était bonne et charmante comme son papa le roi et comme sa maman la reine. Malheureusement la reine mourut peu de mois après la naissance de Blondine, et le roi pleura beaucoup et longtemps.
+
+@ petit-henri | A1 | historia | Le bon petit Henri | A:nouveaux_contes_de_fees_pour_les_petits_enfants_ezwa_0810_librivox/nvxcontesdefees_05_segur_64kb.mp3 | https://archive.org/details/nouveaux_contes_de_fees_pour_les_petits_enfants_ezwa_0810_librivox
+credit: Comtesse de Ségur, Nouveaux contes de fées pour les petits enfants (1857), voluntários do LibriVox · domínio público
+intro: O começo de “O bom pequeno Henri”: um menino de sete anos que cuida da casa enquanto a mãe trabalha. A gravação começa com um aviso do LibriVox e o título; o trecho abaixo vem logo depois.
+? Avec qui vit Henri ? | Avec sa maman | Avec son papa | Avec sa grand-mère | Avec un roi
+= « une pauvre femme qui était veuve et qui vivait seule avec son petit Henri ».
+? Quel âge a Henri ? | Sept ans | Trois ans | Dix ans | Quinze ans
+= « il n'eût encore que sept ans ».
+? Que fait Henri pendant que sa maman travaille ? | Le ménage | Ses devoirs | Du sport | Rien du tout
+= « il faisait tout le ménage pendant que la pauvre maman travaillait ».
+? Qu'est-ce qu'il y a en face de la fenêtre ? | Une très haute montagne | Une grande ville | La mer | Une école
+= « en face de leur fenêtre était une haute montagne ».
+_ vivait seule avec son petit [Henri]
+_ il faisait la cuisine, il bêchait et cultivait le [jardin]
+_ en face de leur fenêtre était une haute [montagne]
+* la veuve = a viúva
+* le ménage = as tarefas da casa
+* il balayait = ele varria
+text:
+Il y avait une fois une pauvre femme qui était veuve et qui vivait seule avec son petit Henri; elle l'aimait tendrement, et elle avait bien raison de l'aimer, car jamais on n'avait vu un plus charmant enfant. Quoiqu'il n'eût encore que sept ans, il faisait tout le ménage pendant que la pauvre maman travaillait pour aller ensuite vendre son ouvrage et faire vivre son petit Henri et elle-même. Il balayait, il lavait le plancher, il faisait la cuisine, il bêchait et cultivait le jardin, et, quand son ouvrage était fini, il se mettait à raccommoder ses habits, les souliers de sa maman, ou bien à faire des bancs, des tables et tout ce qu'il avait la force de fabriquer. La maison où ils vivaient était à eux; elle était isolée; en face de leur fenêtre était une haute montagne si haute que personne n'avait jamais pu monter jusqu'au sommet; d'ailleurs elle était entourée d'un torrent, de murs élevés et de précipices infranchissables.
+
 @ bovary | C1 | historia | Madame Bovary : le nouveau | A:madame_bovary_neb_librivox/madamebovary_01_flaubert_64kb.mp3 | https://archive.org/details/madame_bovary_neb_librivox
 credit: Gustave Flaubert, voluntários do LibriVox · domínio público
 intro: A primeira frase do romance: a chegada de um aluno novo. A gravação começa com um aviso curto do LibriVox; o trecho abaixo vem logo depois, e não é preciso ouvir o resto.
